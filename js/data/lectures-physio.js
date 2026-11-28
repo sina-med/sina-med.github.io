@@ -19925,12 +19925,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    ],
    "answer": 0,
    "notes": [
-    "Phosphorylated compounds can't cross the membrane; the phosphate must be removed first.",
-    "Listed as a fate of G6P.",
-    "Listed as a fate of G6P.",
-    "Listed as a fate of G6P."
+    "Phosphorylated compounds can't cross the membrane, so G6P is trapped. Only cells with glucose 6-phosphatase (liver, kidney, intestine, slide 40) can release it, as free glucose after removing the phosphate.",
+    "A fate on slide 32: G6P not needed for energy can be turned into fat or amino acids.",
+    "A fate on slide 32: G6P is polymerised to store glycogen.",
+    "A fate on slide 32: G6P is oxidised (glycolysis) to extract its energy."
    ],
-   "why": "Slide 32: G6P can be converted to fat or amino acids, polymerised to glycogen, or oxidised; it can't leave the cell.",
+   "why": "Slide 32: G6P can be converted to fat or amino acids, polymerised to glycogen, or oxidised for energy. As G6P it can't leave the cell (phosphorylated compounds don't cross the membrane); the liver only releases glucose after glucose 6-phosphatase removes the phosphate (slide 40).",
    "slides": [
     {
      "src": "files/slides/physio-bioen-regulation/32.jpg",
