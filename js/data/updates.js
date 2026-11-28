@@ -7,8 +7,7 @@ SINA.updates = [
     "Added: dictionary. Select a word in a question, an explanation or a lecture and tap Define, or search from Settings \u2192 Dictionary. Definitions come from Wikipedia and Wiktionary.",
     "Added: optional \u201cExplain the reasoning\u201d box under answered questions. Sina checks the explanation for the key ideas and shows which ones are mentioned; it never changes the score.",
     "Added: a short guided tour on the first visit, pointing out the main buttons. Replay it from Settings \u2192 How Sina works.",
-    "Added: anonymous answer statistics, to find questions that are wrong, unclear or too hard. No name, account or email is recorded; it can be turned off in Settings."
-,
+    "Added: anonymous answer statistics, to find questions that are wrong, unclear or too hard. No name, account or email is recorded; it can be turned off in Settings.",
     "Fixed: 1 reported question, Physiology, Bioenergetics 2: regulation of energy metabolism."
   ] },
   { date: "25 November 2026", items: [
