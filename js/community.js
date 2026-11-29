@@ -117,10 +117,40 @@
   }
 
   function fmtTime(t) { var d = new Date(t), now = new Date(); var hm = ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2); return d.toDateString() === now.toDateString() ? hm : d.getDate() + "/" + (d.getMonth() + 1) + " " + hm; }
+  /* ---------- "I'm confused": a message can point at one question ----------
+     The link travels inside the text as ⟦q:lectureId:questionKey⟧ so the database rules need no new field. */
+  var QTAG = /^⟦q:([\w-]+):([a-z0-9]+)⟧\s*/, PENDING = "sina:chatQ";
+  function qKeyOf(q) { var S = window.SINA || {}, t = (q.q || "") + "|" + (q.options || []).join("|"), h = 5381; for (var i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; var k = h.toString(36); return (S.qAlias && S.qAlias[k]) || k; }
+  function findQ(lid, key) {
+    var L = window.SINA && SINA.lectures && SINA.lectures[lid]; if (!L) return null;
+    var hit = null; (L.mcqs || []).some(function (q) { if (qKeyOf(q) === key) { hit = q; return true; } });
+    return hit && { q: hit, lec: String(L.title || lid).split(":")[0] };
+  }
+  function qCard(lid, key, tag) {
+    var f = findQ(lid, key), t = f ? f.q.q.replace(/\s*\(choose all\)\s*$/i, "") : "This question is no longer on Sina";
+    var inner = '<span class="cq-k">Question · ' + esc(f ? f.lec : "") + '</span><span class="cq-t">' + esc(t.length > 140 ? t.slice(0, 137) + "…" : t) + "</span>";
+    return f ? "<" + tag + ' class="cm-q" href="#/find/q/' + esc(lid) + "/k-" + esc(key) + '">' + inner + "</" + tag + ">" : '<span class="cm-q gone">' + inner + "</span>";
+  }
+  function bodyHTML(x) {
+    var m = QTAG.exec(x || ""); if (!m) return '<p class="cm-x">' + esc(x || "") + "</p>";
+    var rest = x.slice(m[0].length);
+    return qCard(m[1], m[2], "a") + (rest ? '<p class="cm-x">' + esc(rest) + "</p>" : "");
+  }
   function msgHTML(m, mine, key) {
     return '<li class="cm' + (mine ? " mine" : "") + '" data-k="' + esc(key) + '"><p class="cm-h"><span class="cm-n">' + esc(m.n || "?") + "</span>" + (m.a ? '<span class="cm-acc" title="Sina account">✓</span>' : "") + '<time>' + (m.t ? fmtTime(m.t) : "") + "</time>" +
-      (isMod() ? '<button type="button" class="cm-del" aria-label="Delete this message" title="Delete">&times;</button>' : "") + '</p><p class="cm-x">' + esc(m.x || "") + "</p></li>";
+      (isMod() ? '<button type="button" class="cm-del" aria-label="Delete this message" title="Delete">&times;</button>' : "") + "</p>" + bodyHTML(m.x) + "</li>";
   }
+  function pending() { try { return JSON.parse(sessionStorage.getItem(PENDING) || "null"); } catch (e) { return null; } }
+  function setPending(v) { try { if (v) sessionStorage.setItem(PENDING, JSON.stringify(v)); else sessionStorage.removeItem(PENDING); } catch (e) {} }
+  /* under every answered question: "Still confused? Ask the chat" */
+  document.addEventListener("sina:feedback", function (e) {
+    var d = e.detail || {}; if (!FIREBASE || !d.el || !d.lec || !d.key || d.el.querySelector(".ask-line")) return;
+    d.el.insertAdjacentHTML("beforeend", '<p class="ask-line"><button type="button" class="ask-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5h16a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5H10l-5 4v-4H4A1.5 1.5 0 0 1 2.5 15V5A1.5 1.5 0 0 1 4 3.5z"/></svg>I\u2019m confused, ask the chat</button></p>');
+    d.el.querySelector(".ask-btn").onclick = function () {
+      setPending({ l: d.lec, k: d.key });
+      var y = year(); location.hash = "#/chat" + (y && myRooms().indexOf(y) > -1 ? "/" + y : "");
+    };
+  });
 
   /* #/chat/mod: sign in with the moderator email and password created in the Firebase console */
   function modView(setView) {
@@ -189,6 +219,7 @@
       '<div class="ch-tabs" role="tablist">' + tabs + "</div>" + lockNote +
       '<ul class="ch-list" id="ch-list" aria-live="polite" aria-label="Messages in ' + ROOMS[room] + '"><li class="ch-empty">Loading messages…</li></ul>' +
       '<form class="ch-form" id="ch-form"><div class="ch-me">Posting as <b id="ch-name">' + esc(myName()) + '</b> <button type="button" class="linkbtn" id="ch-rename">change</button></div>' +
+      '<div class="ch-att" id="ch-att" hidden></div>' +
       '<div class="ch-row"><textarea id="ch-text" rows="1" maxlength="' + MAX + '" placeholder="Message ' + ROOMS[room] + '" aria-label="Message"></textarea><button class="btn primary" type="submit" id="ch-send">Send</button></div>' +
       '<p class="ch-rules">Please keep it respectful and kind!</p><p class="ch-err" id="ch-err" role="alert"></p></form></div>', "Chat");
 
@@ -232,11 +263,25 @@
       ref.once("value").then(function (s) { first = false; if (!s.numChildren() && !list.children.length) list.innerHTML = '<li class="ch-empty">No messages yet. Say hello!</li>'; list.scrollTop = list.scrollHeight; });
     }).catch(function () { list.innerHTML = '<li class="ch-empty">Could not connect to the chat. Check your connection and reload.</li>'; });
 
+    /* a question brought here from "I'm confused" sits above the box until it is sent or removed */
+    var att = document.getElementById("ch-att"), pq = pending();
+    function showAtt() {
+      pq = pending();
+      if (!pq || !findQ(pq.l, pq.k)) { att.hidden = true; att.innerHTML = ""; ta.placeholder = "Message " + ROOMS[room]; return; }
+      att.hidden = false;
+      att.innerHTML = qCard(pq.l, pq.k, "div") + '<button type="button" class="ch-att-x" aria-label="Remove the question">&times;</button>';
+      att.querySelector(".ch-att-x").onclick = function () { setPending(null); showAtt(); ta.focus(); };
+      ta.placeholder = "What confuses you about it?";
+    }
+    showAtt(); if (pq) ta.focus();
+
     var lastSend = 0;
     form.onsubmit = function (e) {
       e.preventDefault(); err.textContent = "";
       var x = ta.value.replace(/\s+$/g, "").replace(/^\s+/g, "");
-      if (!x) return;
+      var pq2 = pending(), tag = pq2 && findQ(pq2.l, pq2.k) ? "⟦q:" + pq2.l + ":" + pq2.k + "⟧ " : "";
+      if (!x && !tag) return;
+      x = (tag + x).slice(0, MAX);
       if (Date.now() - lastSend < 3000) { err.textContent = "Wait a few seconds between messages."; return; }
       if (myRooms().indexOf(room) < 0) { err.textContent = "Log in to your Sina account to write here."; return; }
       var btn = document.getElementById("ch-send"); btn.disabled = true;
@@ -245,13 +290,13 @@
         up["rooms/" + room + "/msgs/" + key] = { u: uid, n: myName(), x: x.slice(0, MAX), t: now, a: !!(acct() && acct().user) };
         up["lastPost/" + uid] = now;   /* the database rules use this to refuse floods */
         return db.ref().update(up);
-      }).then(function () { lastSend = Date.now(); ta.value = ""; ta.style.height = "auto"; ta.focus(); var nm = document.getElementById("ch-name"); if (nm) nm.textContent = myName(); },
+      }).then(function () { lastSend = Date.now(); if (tag) { setPending(null); showAtt(); } ta.value = ""; ta.style.height = "auto"; ta.focus(); var nm = document.getElementById("ch-name"); if (nm) nm.textContent = myName(); },
         function () { err.textContent = "Not sent. Wait a few seconds and try again."; })
         .then(function () { btn.disabled = false; });
     };
   }
 
-  window.SinaChat = { view: view, configured: function () { return !!FIREBASE; }, counts: function () { return counts; } };
+  window.SinaChat = { view: view, body: bodyHTML, configured: function () { return !!FIREBASE; }, counts: function () { return counts; } };
   /* start the counter once the page has settled, so it never slows the first load */
   if (FIREBASE) window.addEventListener("load", function () { setTimeout(startPresence, 1200); });
 })();

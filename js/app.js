@@ -3120,6 +3120,8 @@
     var sub = subjectById(L.subject);
     var head = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/subject/' + sub.id + '">' + esc(sub.name) + '</a> / <a href="#/lecture/' + lid + '">' + esc(L.title) + "</a></p>";
     if (kind === "q") {
+      /* "k-<key>": a question linked from the chat, found by its key so the link survives questions being added or removed */
+      if (/^k-/.test(ref)) { var want = ref.slice(2); (L.mcqs || []).some(function (x, n) { if (qKey(x) === want) { ref = String(n); return true; } }); }
       var q = (L.mcqs || [])[+ref]; if (!q) return notFound();
       setView(head + '<h1>Question from ' + esc(L.title) + '</h1><div class="panel-q" id="fq"></div><div class="row" style="margin-top:1.2rem"><a class="btn primary" href="#/subject/' + sub.id + "/questions/" + lid + '">All questions on this lecture</a><a class="btn" href="#/lecture/' + lid + '">Open the lecture</a></div></div>', "Question");
       var c = {}; for (var k in q) c[k] = q[k]; c._lid = lid;
