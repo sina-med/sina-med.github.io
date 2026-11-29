@@ -125,7 +125,6 @@
     if (m) m.setAttribute("content", t === "dark" ? "#1b1d20" : "#faf8f3");
   }
   var dotBtn = document.getElementById("theme-dot");
-  document.addEventListener("click", function (e) { var t = e.target.closest && e.target.closest("[data-theme-toggle]"); if (!t) return; e.preventDefault(); if (dotBtn) dotBtn.click(); });
   if (dotBtn) dotBtn.addEventListener("click", function (e) {
     var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
     function go() { applyTheme(next); store.set("sina:theme", next); }

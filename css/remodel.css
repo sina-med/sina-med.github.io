@@ -512,6 +512,5 @@ html.lenis, html.lenis body { height: auto; }
 .site-header .search-toggle, .site-header .gear-btn { min-height: 0; aspect-ratio: 1; }
 
 /* phones: the header holds at most what fits. Light/dark moves to the settings menu, the online counter to the site menu */
-.settings-menu a.sm-theme { display: none; }
-@media (max-width: 480px) { .site-header .theme-dot { display: none; } .settings-menu a.sm-theme { display: flex; } }
+@media (max-width: 480px) { .site-header .theme-dot { display: none; } }
 @media (max-width: 374px) { .site-header .online-btn { display: none; } }
