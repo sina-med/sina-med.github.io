@@ -410,25 +410,29 @@
   }
   function smartOpen() { return !!(window.SinaSmart && SinaSmart.available && SinaSmart.available()); } /* Smart practice beta: the entry points show only while the beta is open */
   function mrow(href, label, tag, i, extra) {
-    var n = (i + 1 < 10 ? "0" : "") + (i + 1);
-    return '<a class="mrow" style="--i:' + i + '" href="' + href + '"' + (extra || "") + '><span class="mn">' + n + '</span><span class="ml">' + esc(label) + "</span>" + (tag ? '<span class="mtag">' + esc(tag) + "</span>" : "") + "</a>";
+    return '<a class="mrow" style="--i:' + i + '" href="' + href + '"' + (extra || "") + '><span class="ml">' + esc(label) + "</span>" + (tag ? '<span class="mtag">' + esc(tag) + "</span>" : "") + "</a>";
   }
+  /* the menu is grouped: Study, Together, More (a group with no rows shows no label) */
+  function mgroup(label, rows, i) { return rows ? '<p class="mgrp" style="--i:' + i + '">' + esc(label) + "</p>" + rows : ""; }
   function renderDrawer() {
-    var items = [], i = 0, h = "";
+    var i = 0, h = "", g, gi;
     h += mrow("#/", T("nav.home"), "", i++);
-    var subjBtn = '<button class="mrow" style="--i:' + (i) + '" type="button" data-go="mv-subj" aria-haspopup="true"><span class="mn">' + ((i + 1 < 10 ? "0" : "") + (i + 1)) + '</span><span class="ml">Subjects</span></button>'; i++;
-    h += subjBtn;
-    if (progMidterms().length) h += mrow("#/midterm", "Upcoming midterms", "", i++);
+    gi = i++; g = '<button class="mrow" style="--i:' + (i) + '" type="button" data-go="mv-subj" aria-haspopup="true"><span class="ml">Subjects</span></button>'; i++;
+    if (progMidterms().length) g += mrow("#/midterm", "Upcoming midterms", "", i++);
     var practiceSubs = progSubjects().filter(function (sb) { return practiceCount(sb).lec || practiceCount(sb).papers; });
-    if (practiceSubs.length) h += mrow("#/practice", "Practice questions", "", i++);
-    h += mrow("#/papers", T("nav.papers"), "", i++);
-    if (wlOn()) h += mrow("#/clinidle", "Clinidle", wlCase(wlDay()) ? "Today" : "", i++);
-    if (window.SinaFriends && SinaFriends.on()) h += mrow("#/friends", "Friends", SinaFriends.badge() ? "New" : "", i++);
-    if (window.SinaChat && SinaChat.configured()) { var oc = (SinaChat.counts() || {}).all || 0; h += mrow("#/chat", "Chat", oc ? oc + " online" : "", i++); }
-    h += mrow("#/apps", T("nav.apps"), "", i++);
-    if (S.usmle) h += mrow("#/usmle", "USMLE prep", "", i++);
-    if (smartOpen()) h += mrow("#/smart/enable/sina-smart-beta", "Smart practice", "Beta", i++);
-    h += mrow("#/updates", T("nav.updates"), newBadge() ? "New" : "", i++);
+    if (practiceSubs.length) g += mrow("#/practice", "Practice questions", "", i++);
+    g += mrow("#/papers", T("nav.papers"), "", i++);
+    if (wlOn()) g += mrow("#/clinidle", "Clinidle", wlCase(wlDay()) ? "Today" : "", i++);
+    if (smartOpen()) g += mrow("#/smart/enable/sina-smart-beta", "Smart practice", "Beta", i++);
+    h += mgroup("Study", g, gi);
+    gi = i++; g = "";
+    if (window.SinaFriends && SinaFriends.on()) g += mrow("#/friends", "Friends", SinaFriends.badge() ? "New" : "", i++);
+    if (window.SinaChat && SinaChat.configured()) { var oc = (SinaChat.counts() || {}).all || 0; g += mrow("#/chat", "Chat", oc ? oc + " online" : "", i++); }
+    h += mgroup("Together", g, gi);
+    gi = i++; g = mrow("#/apps", T("nav.apps"), "", i++);
+    if (S.usmle) g += mrow("#/usmle", "USMLE prep", "", i++);
+    g += mrow("#/updates", T("nav.updates"), newBadge() ? "New" : "", i++);
+    h += mgroup("More", g, gi);
     var subj = '<button class="mback" type="button" data-go="mv-main">← Back</button>', j = 0;
     progSemesters().forEach(function (sem) {
       subj += '<p class="msem">' + esc(T("home.semester", { n: sem.replace(/^S/, "") })) + "</p>";
@@ -1233,8 +1237,7 @@
         (n === 1 ? '<a class="btn primary" href="#/lecture/' + m.groups[0].items[0] + '">Revise the lecture</a>' : '<a class="btn primary" href="#/midterm">Revise the lectures</a>') + midSubs(m).map(function (sid) { var sb = subjectById(sid); return '<a class="btn" href="#/practice/' + sid + '/lectures/midterm">' + (midSubs(m).length > 1 && sb ? esc(sb.name) + " questions" : "Practice questions") + "</a>"; }).join("") + '<a class="btn" href="#/weak/midterm">Weak-spot quiz</a>' +
         (midSubs(m).length === 1 && (S.papers || []).some(function (x) { return x.subject === m.subject; }) ? '<a class="btn" href="#/practice/' + m.subject + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" + midWidgets(m) + (cram ? cramPlan(m, dl) : "") + "</div>";
     });
-    var ann = !store.get("sina:ann1112", false) ? '<div class="note announce friendly" role="status"><button type="button" class="ann-x" aria-label="Close this message">&times;</button><p>Hey guys, hope you’re all doing well! Added <a href="#/account">accounts</a> to the website so u can save progress across devices. If you guys have more suggestions like these don’t be shy and <a href="https://forms.gle/F8G5jWpr6S1NoMmdA" target="_blank" rel="noopener">submit them</a>. Good luck with your studies!</p></div>' : "";
-    var html = '<div class="wrap wide">' + ann + '<section class="hero slim"><div class="hero-grid"><div class="hero-text"><p class="hero-brand">Sina<span>.</span></p><h1>Study each lecture, then <em>test yourself</em> on it.</h1>' +
+    var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><p class="hero-brand">Sina<span>.</span></p><h1>Study each lecture, then <em>test yourself</em> on it.</h1>' +
       '<div class="home-search"><input id="home-search" type="search" placeholder="Search a lecture, subject or past paper" aria-label="Search lectures, subjects and past papers" autocomplete="off"><div class="home-results" id="home-results" hidden></div></div></div>' + caduceusHTML() + "</div>" +
       quickTiles() + midHTML + "</section>" +
       '<h2 id="subjects">' + esc(T("home.subjects")) + ' <span class="prog-tag">' + esc(progName()) + '</span></h2>' +
@@ -1243,7 +1246,6 @@
       "</div>";
     setView(html, "");
     startCaduceus(document.getElementById("cad")); animateRings(); flipCountdowns();
-    var ax = app.querySelector(".ann-x"); if (ax) ax.onclick = function () { store.set("sina:ann1112", true); var n = ax.closest(".announce"); if (n) n.remove(); };
     revealOnScroll(app.querySelectorAll(".subject-list > li, .sem-title"));
     app.querySelectorAll(".sub-toggle").forEach(function (b) { b.onclick = function () { var li = b.closest("li"), o = !li.classList.contains("open"); li.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); }; });
     app.querySelectorAll(".cram-bar").forEach(function (b) { b.onclick = function () { var pl = b.closest(".cram-plan"), o = !pl.classList.contains("open"); pl.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); store.set("sina:cramOpen", o); }; });
@@ -2144,11 +2146,18 @@
         var full = fullRun, best = store.get(key, 0);
         if (full && score > best && !/:smart$/.test(lec.id)) { best = score; store.set(key, best); } /* no best-score key for Smart MCQ beta sessions */
         var missed = wrong.slice();
-        p.innerHTML = scoreRevealHTML(score, qs.length) +
+        /* recap: one mark per question, in order; tap one to go back to it */
+        var recap = '<div class="recap" aria-label="Your answers, question by question">' + qs.map(function (q, n) {
+          var d = done[n] || { skipped: true }, k = d.ok ? "ok" : d.skipped || !d.chosen || !d.chosen.length ? "skip" : d.pts > 0 ? "part" : "no";
+          var lab = { ok: "right", no: "wrong", part: "partly right", skip: "not answered" }[k];
+          return '<button type="button" class="recap-m ' + k + '" style="--i:' + Math.min(n, 24) + '" data-n="' + n + '" aria-label="Question ' + (n + 1) + ": " + lab + '">' + { ok: "✓", no: "×", part: "½", skip: "–" }[k] + "</button>";
+        }).join("") + "</div>";
+        p.innerHTML = scoreRevealHTML(score, qs.length) + recap +
           (full ? "<p>Best score on this device: " + fmtPts(best) + " / " + all.length + ".</p>" : "<p>Retry of the questions you missed.</p>") +
           '<div class="row">' + (markedList(marked).length ? '<button class="btn primary" id="gomk">Go back to marked questions (' + markedList(marked).length + ')</button>' : "") + (missed.length ? '<button class="btn primary" id="rev">Show only my wrong answers (' + missed.length + ')</button><button class="btn" id="retry">Retry only these</button>' : '<p class="src">No wrong answers. Well done.</p>') +
           '<button class="btn" id="again">' + (full ? "Try again" : "Back to the full quiz") + '</button></div>' + weakHTML(missed.map(function (w) { return { q: w.q, lid: lec.id }; })) + '<div id="review"></div>';
         scoreReveal(p, score, qs.length); streak = 0;
+        p.querySelectorAll(".recap-m").forEach(function (b) { b.onclick = function () { i = +b.dataset.n; render(); window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - 120); }; });
         /* Smart MCQ beta hook: lets the beta add its revision summary under the score */
         try { document.dispatchEvent(new CustomEvent("sina:quizend", { detail: { lec: lec.id, qs: qs, done: done, panel: p } })); } catch (e) {}
         var gm = p.querySelector("#gomk"); if (gm) gm.onclick = function () { i = markedList(marked)[0]; render(); window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - 120); };
@@ -2553,23 +2562,14 @@
     var returning = !!(store.get("sina:program", null) && store.get("sina:welcomed", null));
     var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
     var box = w.querySelector(".wbox"), h1 = box.querySelector("h1");
-    box.insertAdjacentHTML("afterbegin", '<div class="w-art">' + caduceusHTML().replace('id="cad"', 'id="cad-welcome"') + "</div>");
-    h1.outerHTML = '<p class="w-brand" aria-label="Sina">' + "Sina".split("").map(function (ch, i) { return '<span style="--i:' + i + '">' + ch + "</span>"; }).join("") + '<span class="dot" style="--i:4">.</span></p><svg class="w-ecg" viewBox="0 0 200 24" aria-hidden="true"><polyline pathLength="100" points="0,12 70,12 78,12 84,6 90,12 96,12 101,1 107,23 113,8 118,12 130,12 200,12"/></svg><h1 class="w-title">Your study buddy.</h1>';
+    /* First Beat: one ECG sweep that ends at the wordmark, then its dot beats once (about 1.2 s). Taps work from the start. */
+    h1.outerHTML = '<svg class="w-beat" viewBox="0 0 230 95" aria-hidden="true"><path pathLength="1" d="M8 52H70l12-15 10 26 15-49 13 62 12-24h85"/></svg>' +
+      '<p class="w-brand" aria-label="Sina">Sina<span class="dot">.</span></p><h1 class="w-title">Your study buddy.</h1>';
     var eb = box.querySelector(".weyebrow"), tt = box.querySelector(".w-title"); if (eb && tt) tt.after(eb);
-    w.hidden = false; w.classList.add("intro");
+    w.hidden = false; w.classList.add("intro", "beat");
+    if (reduce) w.classList.add("skip");
     document.body.classList.add("noscroll");
-    var anim = { grow: 2.8, delay: 0.5 };
-    startCaduceus(w.querySelector("canvas"), anim);
-    w.insertAdjacentHTML("beforeend", '<button type="button" class="w-skip">Skip intro &rsaquo;</button>');
-    var readyT = setTimeout(function () { w.classList.add("ready"); }, 4900);
-    var skip = function () {
-      if (w.classList.contains("skip")) return; w.classList.add("skip"); anim.grow = 0.001; anim.delay = 0;
-      clearTimeout(readyT); setTimeout(function () { w.classList.add("ready"); }, 300);
-      var f = w.querySelector(".w-year.on") || w.querySelector(".w-year") || w.querySelector("#enter"); if (f) f.focus({ preventScroll: true });
-    };
-    if (reduce) skip();
-    w.addEventListener("click", function (e) { if (!w.classList.contains("ready")) { e.preventDefault(); e.stopPropagation(); skip(); } }, true);
-    document.addEventListener("keydown", function k(e) { if (!document.body.contains(w)) { document.removeEventListener("keydown", k); return; } if (!w.classList.contains("ready") && (e.key === "Escape" || e.key === "Enter" || e.key === " ")) { e.preventDefault(); skip(); } });
+    setTimeout(function () { w.classList.add("ready"); }, reduce ? 0 : 1100);
     var btn = w.querySelector("#enter");
     function leave() {
       store.set("sina:welcomed", true); store.set("sina:yearAsked", "1");

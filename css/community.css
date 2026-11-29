@@ -307,3 +307,11 @@ a.fr-now:hover { text-decoration: underline; }
 .fr-review .fr-na { font-style: italic; }
 .fr-review .fr-pt { font-variant-numeric: tabular-nums; color: var(--ink); font-weight: 600; }
 .fr-game .fr-how { margin: .2rem 0 0; }
+
+/* duel: the answer locks at once; the other options step back, the question stays put */
+.fr-opt { transition: opacity .18s ease, border-color .12s ease, background-color .12s ease; }
+.fr-opt.fr-off { opacity: .45; }
+.fr-opt .fr-lock { margin-left: auto; font-size: .78rem; font-weight: 700; color: var(--accent); animation: frLock .22s cubic-bezier(.2,.8,.2,1) both; }
+.fr-status.fr-st-in { animation: frLock .24s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes frLock { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .fr-opt .fr-lock, .fr-status.fr-st-in { animation: none; } }

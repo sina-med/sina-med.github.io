@@ -426,8 +426,7 @@
         (n === 1 ? '<a class="btn primary" href="#/lecture/' + m.groups[0].items[0] + '">Revise the lecture</a>' : '<a class="btn primary" href="#/midterm">Revise the lectures</a>') + midSubs(m).map(function (sid) { var sb = subjectById(sid); return '<a class="btn" href="#/practice/' + sid + '/lectures/midterm">' + (midSubs(m).length > 1 && sb ? esc(sb.name) + " questions" : "Practice questions") + "</a>"; }).join("") + '<a class="btn" href="#/weak/midterm">Weak-spot quiz</a>' +
         (midSubs(m).length === 1 && (S.papers || []).some(function (x) { return x.subject === m.subject; }) ? '<a class="btn" href="#/practice/' + m.subject + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" + midWidgets(m) + (cram ? cramPlan(m, dl) : "") + "</div>";
     });
-    var ann = !store.get("sina:ann1112", false) ? '<div class="note announce friendly" role="status"><button type="button" class="ann-x" aria-label="Close this message">&times;</button><p>Hey guys, hope you’re all doing well! Added <a href="#/account">accounts</a> to the website so u can save progress across devices. If you guys have more suggestions like these don’t be shy and <a href="https://forms.gle/F8G5jWpr6S1NoMmdA" target="_blank" rel="noopener">submit them</a>. Good luck with your studies!</p></div>' : "";
-    var html = '<div class="wrap wide">' + ann + '<section class="hero slim"><div class="hero-grid"><div class="hero-text"><p class="hero-brand">Sina<span>.</span></p><h1>Study each lecture, then <em>test yourself</em> on it.</h1>' +
+    var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><p class="hero-brand">Sina<span>.</span></p><h1>Study each lecture, then <em>test yourself</em> on it.</h1>' +
       '<div class="home-search"><input id="home-search" type="search" placeholder="Search a lecture, subject or past paper" aria-label="Search lectures, subjects and past papers" autocomplete="off"><div class="home-results" id="home-results" hidden></div></div></div>' + caduceusHTML() + "</div>" +
       quickTiles() + midHTML + "</section>" +
       '<h2 id="subjects">' + esc(T("home.subjects")) + ' <span class="prog-tag">' + esc(progName()) + '</span></h2>' +
@@ -436,7 +435,6 @@
       "</div>";
     setView(html, "");
     startCaduceus(document.getElementById("cad")); animateRings(); flipCountdowns();
-    var ax = app.querySelector(".ann-x"); if (ax) ax.onclick = function () { store.set("sina:ann1112", true); var n = ax.closest(".announce"); if (n) n.remove(); };
     revealOnScroll(app.querySelectorAll(".subject-list > li, .sem-title"));
     app.querySelectorAll(".sub-toggle").forEach(function (b) { b.onclick = function () { var li = b.closest("li"), o = !li.classList.contains("open"); li.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); }; });
     app.querySelectorAll(".cram-bar").forEach(function (b) { b.onclick = function () { var pl = b.closest(".cram-plan"), o = !pl.classList.contains("open"); pl.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); store.set("sina:cramOpen", o); }; });

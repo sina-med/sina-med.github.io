@@ -530,15 +530,17 @@
       q.options.forEach(function (o, i) {
         var cls = "fr-opt";
         if (!open) { if (i === q.answer) cls += " ok"; else if (mine && mine.o === i) cls += " no"; }
-        else if (mine && mine.o === i) cls += " fr-pk";
+        else if (mine && mine.o === i) cls += " fr-pk"; else if (mine) cls += " fr-off";
         var tag = !open && theirs && theirs.o === i ? '<span class="fr-their">' + esc(oppName()) + "</span>" : "";
-        h += '<button type="button" class="' + cls + '" data-i="' + i + '"' + (open && !mine ? "" : " disabled") + '><span class="fr-l">' + LT[i] + "</span><span>" + esc(o) + "</span>" + tag + "</button>";
+        h += '<button type="button" class="' + cls + '" data-i="' + i + '"' + (open && !mine ? "" : " disabled") + '><span class="fr-l">' + LT[i] + "</span><span>" + esc(o) + "</span>" + (open && mine && mine.o === i ? '<span class="fr-lock">Locked</span>' : "") + tag + "</button>";
       });
-      h += '</div><p class="fr-status">' + (open ? (mine ? "Locked in." : "") + (theirs ? " " + esc(oppName()) + " has answered." : "") : "+" + points(mine, sec, q) + " for you · +" + points(theirs, sec, q) + " for " + esc(oppName())) + "</p>";
+      h += '</div><p class="fr-status' + (open && mine ? " fr-st-in" : "") + '" role="status">' + (open ? (mine ? (theirs ? "Answer locked. " + esc(oppName()) + " has answered too." : "Answer locked. Waiting for " + esc(oppName()) + ".") : theirs ? esc(oppName()) + " has answered." : "") : "+" + points(mine, sec, q) + " for you · +" + points(theirs, sec, q) + " for " + esc(oppName())) + "</p>";
       box.innerHTML = h;
       box.querySelectorAll(".fr-opt:not([disabled])").forEach(function (b) { b.onclick = function () {
         var t2 = now() - D.t0 - k * slot; if (t2 > sec * 1000 || ans(me, k)) return;
-        box.querySelectorAll(".fr-opt").forEach(function (z) { z.disabled = true; }); b.classList.add("fr-pk");
+        box.querySelectorAll(".fr-opt").forEach(function (z) { z.disabled = true; if (z !== b) z.classList.add("fr-off"); }); b.classList.add("fr-pk");
+        b.insertAdjacentHTML("beforeend", '<span class="fr-lock">Locked</span>');
+        var st = box.querySelector(".fr-status"); if (st) { st.textContent = "Answer locked. Waiting for " + oppName() + "."; st.classList.add("fr-st-in"); }
         ref("duels/" + id + "/ans/" + me + "/" + k).set({ o: +b.dataset.i, ms: Math.max(0, Math.round(t2)) }).catch(function () {});
       }; });
     }

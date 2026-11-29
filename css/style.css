@@ -1911,10 +1911,12 @@ nav.quick { max-width: none; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .mrow { display: flex; align-items: baseline; justify-content: center; position: relative; width: 100%; overflow: hidden; border: 0; border-bottom: 1px solid var(--line); background: none; color: var(--ink); padding: 0.34rem 0 0.4rem; cursor: pointer; text-decoration: none; font-family: var(--serif); font-weight: 600; font-size: clamp(1.25rem, 3.6vw, 1.75rem); line-height: 1.15; }
 :root[data-theme="dark"] .mrow { color: var(--ink); }
 .mrow .ml { display: block; transform: translateY(110%); opacity: 0; transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s, letter-spacing var(--t-slow), color var(--t-base); }
-.mrow .mn { position: absolute; left: 0; top: 50%; translate: 0 -50%; font: 500 0.66rem var(--mono, "IBM Plex Mono", monospace); color: var(--muted); opacity: 0; transition: opacity 0.6s; }
+.mgrp { margin: 1.1rem 0 0.1rem; text-align: center; font: 500 0.8rem var(--sans); letter-spacing: 0.02em; color: var(--muted); opacity: 0; transition: opacity 0.6s; }
+.drawer.is-open .mgrp { opacity: 1; transition-delay: calc(var(--i, 0) * 60ms + 200ms); }
+.mgrp + .mrow { border-top: 1px solid var(--line); }
 .mrow .mtag { position: absolute; right: 0; top: 50%; translate: 0 -50%; font: 700 0.62rem var(--mono, "IBM Plex Mono", monospace); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-ink); background: var(--accent); padding: 0.15rem 0.4rem; border-radius: 4px; opacity: 0; transition: opacity 0.6s; }
 .drawer.is-open .mrow .ml { transform: none; opacity: 1; transition-delay: calc(var(--i, 0) * 60ms + 120ms), calc(var(--i, 0) * 60ms + 120ms), 0s, 0s; transition-duration: 0.8s, 0.6s, 0.18s, 0.1s; }
-.drawer.is-open .mrow .mn, .drawer.is-open .mrow .mtag { opacity: 1; transition-delay: calc(var(--i, 0) * 60ms + 400ms); }
+.drawer.is-open .mrow .mtag { opacity: 1; transition-delay: calc(var(--i, 0) * 60ms + 400ms); }
 .mrow::after { content: ""; position: absolute; left: 0; bottom: -1px; height: 1px; width: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
 .mrow:hover .ml, .mrow:focus-visible .ml { letter-spacing: 0.02em; color: var(--accent); }
 :root[data-theme="dark"] .mrow:hover .ml, :root[data-theme="dark"] .mrow:focus-visible .ml { color: var(--sage); }
@@ -2067,3 +2069,28 @@ div.smb-exp { border-radius: 16px; }
 .dict-card p { margin: 0 0 8px; line-height: 1.5; }
 .dict-src { font-size: .8rem; color: var(--muted); clear: both; }
 @media (max-width: 560px) { .dict { left: 0; right: 0; bottom: 0; width: auto; max-height: 75vh; border-radius: 18px 18px 0 0; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); } }
+
+/* First Beat intro (welcome screen): the ECG sweep draws to the wordmark, its dot beats once, then the year choice appears */
+.welcome.beat .w-beat { display: block; width: min(230px, 70vw); height: auto; margin: 0 auto -1.1rem; color: var(--accent); overflow: visible; }
+.welcome.beat .w-beat path { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: fbDraw .65s cubic-bezier(.33, 0, .2, 1) forwards; }
+.welcome.beat .w-brand { animation: fbRise .5s .4s cubic-bezier(.2, .8, .2, 1) both; letter-spacing: -.03em; }
+.welcome.beat .w-brand .dot { display: inline-block; animation: fbBeat .45s .66s cubic-bezier(.2, .8, .2, 1) both; }
+.welcome.beat .w-title, .welcome.beat .weyebrow, .welcome.beat .w-pick, .welcome.beat .w-year, .welcome.beat #enter, .welcome.beat .wbox > p:not(.w-brand) { animation: fbRise .4s .85s cubic-bezier(.2, .8, .2, 1) both; }
+.welcome.beat .w-year:nth-child(2) { animation-delay: .92s; }
+@keyframes fbDraw { to { stroke-dashoffset: 0; } }
+@keyframes fbRise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes fbBeat { 0% { opacity: 0; transform: scale(.4); } 60% { opacity: 1; transform: scale(1.35); } 100% { transform: scale(1); } }
+.welcome.beat.skip *, .welcome.beat.skip *::before { animation-duration: .01s !important; animation-delay: 0s !important; }
+@media (prefers-reduced-motion: reduce) { .welcome.beat * { animation-duration: .01s !important; animation-delay: 0s !important; } }
+
+/* quiz recap: one mark per question under the score, appearing in order; tap to go back to that question */
+.recap { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin: .4rem auto 1rem; max-width: 34rem; }
+.recap-m { min-width: 44px; min-height: 44px; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); font: 700 1rem var(--sans); cursor: pointer; animation: recapIn .32s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(var(--i) * 55ms + .5s); }
+.recap-m.ok { color: var(--good); border-color: color-mix(in srgb, var(--good) 45%, var(--line)); }
+.recap-m.no { color: var(--bad); border-color: color-mix(in srgb, var(--bad) 45%, var(--line)); }
+.recap-m.part { color: var(--accent); }
+.recap-m.skip { color: var(--muted); }
+.recap-m:hover, .recap-m:focus-visible { border-color: var(--accent); outline: none; }
+.recap-m:focus-visible { box-shadow: 0 0 0 2px var(--accent); }
+@keyframes recapIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .recap-m { animation: none; } }

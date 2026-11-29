@@ -71,11 +71,18 @@
         var full = fullRun, best = store.get(key, 0);
         if (full && score > best && !/:smart$/.test(lec.id)) { best = score; store.set(key, best); } /* no best-score key for Smart MCQ beta sessions */
         var missed = wrong.slice();
-        p.innerHTML = scoreRevealHTML(score, qs.length) +
+        /* recap: one mark per question, in order; tap one to go back to it */
+        var recap = '<div class="recap" aria-label="Your answers, question by question">' + qs.map(function (q, n) {
+          var d = done[n] || { skipped: true }, k = d.ok ? "ok" : d.skipped || !d.chosen || !d.chosen.length ? "skip" : d.pts > 0 ? "part" : "no";
+          var lab = { ok: "right", no: "wrong", part: "partly right", skip: "not answered" }[k];
+          return '<button type="button" class="recap-m ' + k + '" style="--i:' + Math.min(n, 24) + '" data-n="' + n + '" aria-label="Question ' + (n + 1) + ": " + lab + '">' + { ok: "✓", no: "×", part: "½", skip: "–" }[k] + "</button>";
+        }).join("") + "</div>";
+        p.innerHTML = scoreRevealHTML(score, qs.length) + recap +
           (full ? "<p>Best score on this device: " + fmtPts(best) + " / " + all.length + ".</p>" : "<p>Retry of the questions you missed.</p>") +
           '<div class="row">' + (markedList(marked).length ? '<button class="btn primary" id="gomk">Go back to marked questions (' + markedList(marked).length + ')</button>' : "") + (missed.length ? '<button class="btn primary" id="rev">Show only my wrong answers (' + missed.length + ')</button><button class="btn" id="retry">Retry only these</button>' : '<p class="src">No wrong answers. Well done.</p>') +
           '<button class="btn" id="again">' + (full ? "Try again" : "Back to the full quiz") + '</button></div>' + weakHTML(missed.map(function (w) { return { q: w.q, lid: lec.id }; })) + '<div id="review"></div>';
         scoreReveal(p, score, qs.length); streak = 0;
+        p.querySelectorAll(".recap-m").forEach(function (b) { b.onclick = function () { i = +b.dataset.n; render(); window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - 120); }; });
         /* Smart MCQ beta hook: lets the beta add its revision summary under the score */
         try { document.dispatchEvent(new CustomEvent("sina:quizend", { detail: { lec: lec.id, qs: qs, done: done, panel: p } })); } catch (e) {}
         var gm = p.querySelector("#gomk"); if (gm) gm.onclick = function () { i = markedList(marked)[0]; render(); window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - 120); };

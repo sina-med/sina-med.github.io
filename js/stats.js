@@ -82,7 +82,7 @@
   function css() {
     if (document.getElementById("sst-css")) return;
     var s = document.createElement("style"); s.id = "sst-css";
-    s.textContent = ".sst-note{box-sizing:border-box;border:1px solid var(--line-strong,rgba(127,127,127,.4));border-radius:12px;padding:.8rem 1rem;margin:0 0 1rem;background:var(--surface,transparent)}" +
+    s.textContent = ".sst-line{margin:1rem 0 0;font-size:.82rem;color:var(--muted)}.sst-line .linkbtn{font-size:inherit}" + ".sst-note{box-sizing:border-box;border:1px solid var(--line-strong,rgba(127,127,127,.4));border-radius:12px;padding:.8rem 1rem;margin:0 0 1rem;background:var(--surface,transparent)}" +
       ".sst-note p{margin:.35rem 0}.sst-note .row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}" +
       ".settings-menu button.sst-item{align-items:flex-start;flex-wrap:nowrap}.sst-item .sst-main{flex:1;display:block;width:13rem}" +
       ".sst-item .sst-lbl{display:block}.sst-item .sst-desc{display:block;margin-top:.15rem;font-size:.78rem;font-weight:400;opacity:.75;line-height:1.3}" +
@@ -98,17 +98,12 @@
     var panel = bar.parentNode;
     if (!panel || !panel.parentNode) return;
     css();
-    var box = document.createElement("div"); box.id = "sst-note"; box.className = "sst-note"; box.setAttribute("role", "note");
-    box.innerHTML = "<p><strong>Helping us fix questions</strong></p>" +
-      "<p>Sina now keeps anonymous statistics on quiz answers: how often each question is answered, how often it is answered correctly, and which options are chosen. This helps us find questions that are wrong, unclear or too hard, and fix them.</p>" +
-      "<p>We do not record your name, account, email or any personal details, and your own progress is not affected.</p>" +
-      '<p class="meta">You can turn this off at any time in Settings.</p>' +
-      '<div class="row"><button class="btn primary" type="button" data-sst="on">OK</button><button class="btn" type="button" data-sst="off">Turn off</button></div>';
-    panel.parentNode.insertBefore(box, panel);
+    /* one quiet line under the first quiz, shown once */
+    var box = document.createElement("p"); box.id = "sst-note"; box.className = "sst-line"; box.setAttribute("role", "note");
+    box.innerHTML = 'Sina counts answers anonymously to fix bad questions. <button type="button" class="linkbtn" data-sst="off">Turn off</button>';
+    panel.parentNode.insertBefore(box, panel.nextSibling);
     if (p === null) set(PREF, "shown");
-    box.querySelectorAll("[data-sst]").forEach(function (b) {
-      b.onclick = function () { setPref(b.dataset.sst); box.remove(); };
-    });
+    box.querySelector("[data-sst]").onclick = function () { setPref("off"); box.textContent = "Turned off. You can turn it back on in Settings."; };
   }
   function setPref(v) {
     set(PREF, v);
