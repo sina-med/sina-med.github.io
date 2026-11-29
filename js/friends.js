@@ -208,10 +208,17 @@
     }).catch(function () {}).then(function () { lgBusy = false; paint(); moveMoment(); });
   }
   /* tier badge: a shield in the tier's colour with one chevron per tier */
-  function badge(t, size) {
+  /* the move moment: a snake climbs the shield (green, up) or slides down it (red, down) */
+  var SNAKE_UP = "M24 47C15 43 33 38 24 33S15 23 24 18 30 12 24 10", SNAKE_DOWN = "M24 10C30 12 33 13 24 18S15 28 24 33 33 43 24 47";
+  function snakeSVG(dir) {
+    var d = dir === "up" ? SNAKE_UP : SNAKE_DOWN;
+    return '<g class="fb-snake ' + dir + '"><path class="sn-shadow" d="' + d + '" pathLength="100"/><path class="sn-body" d="' + d + '" pathLength="100"/>' +
+      '<g class="sn-head" style="offset-path: path(\'' + d + '\')"><ellipse rx="3.6" ry="2.7"/><circle class="sn-eye" cx="1.2" cy="-1" r=".7"/></g></g>';
+  }
+  function badge(t, size, snake) {
     var ch = "";
     for (var i = 0; i <= t; i++) ch += '<path d="M15 ' + (31 - i * 5) + 'l9 -5 9 5" />';
-    return '<svg class="fr-badge t' + t + '" viewBox="0 0 48 56" width="' + (size || 40) + '" height="' + Math.round((size || 40) * 56 / 48) + '" aria-hidden="true"><path class="fb-s" d="M24 2 44 9v17c0 14-9 23-20 28C13 49 4 40 4 26V9z"/><g class="fb-c">' + ch + "</g></svg>";
+    return '<svg class="fr-badge t' + t + '" viewBox="0 0 48 56" width="' + (size || 40) + '" height="' + Math.round((size || 40) * 56 / 48) + '" aria-hidden="true"><path class="fb-s" d="M24 2 44 9v17c0 14-9 23-20 28C13 49 4 40 4 26V9z"/><g class="fb-c">' + ch + "</g>" + (snake ? snakeSVG(snake) : "") + "</svg>";
   }
   /* the once-a-week moment: moved up, moved down */
   function moveMoment() {
@@ -219,7 +226,7 @@
     if (!m || m.seen || m.wk !== wkId() || m.from === m.to || document.querySelector(".fr-move")) return;
     var up = m.to > m.from, el = document.createElement("div");
     el.className = "fr-move" + (up ? " up" : " down"); el.setAttribute("role", "dialog"); el.setAttribute("aria-label", up ? "Moved up a league" : "Moved down a league");
-    el.innerHTML = '<div class="fm-card"><div class="fm-badge">' + badge(m.to, 96) + "</div>" +
+    el.innerHTML = '<div class="fm-card"><div class="fm-badge">' + badge(m.to, 104, up ? "up" : "down") + "</div>" +
       "<h2>" + (up ? "You moved up to " : "You moved down to ") + TIERS[m.to] + "</h2>" +
       "<p>" + (up ? "You finished " + ordinal(m.rank) + " of " + m.of + " in " + TIERS[m.from] + " last week." : "You finished " + ordinal(m.rank) + " of " + m.of + " last week. Finish in the top " + MOVE + " this week to move back up.") + "</p>" +
       '<button type="button" class="btn primary">See this week\u2019s league</button></div>';
