@@ -235,10 +235,10 @@ SINA.lectures["anat3-orbit"] = {
   {
    "q": "Which orbital wall is the thickest and strongest?",
    "options": [
-    "Roof (orbital plate of frontal, lesser wing of sphenoid)",
-    "Floor (maxilla, zygomatic, palatine)",
-    "Medial wall (maxilla, lacrimal, ethmoid, sphenoid)",
-    "Lateral wall (zygomatic and greater wing of sphenoid)"
+    "Roof",
+    "Floor",
+    "Medial wall",
+    "Lateral wall"
    ],
    "answer": 3,
    "why": "The lateral wall (zygomatic bone + greater wing of the sphenoid) is the strongest. The medial wall, thinned by the lamina papyracea, is the thinnest.",
@@ -312,8 +312,8 @@ SINA.lectures["anat3-orbit"] = {
   {
    "q": "Which nerve passes through the superior orbital fissure OUTSIDE the common tendinous ring?",
    "options": [
-    "Trochlear nerve (CN IV)",
-    "Abducens nerve (CN VI)",
+    "Trochlear nerve",
+    "Abducens nerve",
     "Nasociliary nerve",
     "Inferior division of the oculomotor nerve"
    ],
@@ -353,10 +353,10 @@ SINA.lectures["anat3-orbit"] = {
   {
    "q": "The infraorbital nerve is a continuation of which nerve?",
    "options": [
-    "Ophthalmic nerve (V1)",
-    "Mandibular nerve (V3)",
-    "Facial nerve (VII)",
-    "Maxillary nerve (V2)"
+    "Ophthalmic nerve",
+    "Mandibular nerve",
+    "Facial nerve",
+    "Maxillary nerve"
    ],
    "answer": 3,
    "why": "The maxillary nerve enters the orbit via the inferior orbital fissure and continues as the infraorbital nerve, which leaves through the infraorbital foramen onto the face.",
@@ -410,7 +410,7 @@ SINA.lectures["anat3-orbit"] = {
     "About 45 degrees",
     "About 90 degrees",
     "About 180 degrees",
-    "Parallel (0 degrees)"
+    "Parallel"
    ],
    "answer": 1,
    "why": "The lateral walls of the two orbits meet at about 90 degrees. The two orbital axes make about 45 degrees with each other, while the medial walls are roughly parallel.",
@@ -425,7 +425,7 @@ SINA.lectures["anat3-orbit"] = {
   {
    "q": "Which structures pass through the superior orbital fissure INSIDE the common tendinous ring? (choose all)",
    "options": [
-    "Abducens nerve (CN VI)",
+    "Abducens nerve",
     "Nasociliary nerve",
     "Frontal nerve",
     "Superior ophthalmic vein"
@@ -1555,10 +1555,10 @@ SINA.lectures["anat3-face-osteology"] = {
   {
    "q": "Which structures pass through the foramina of the cribriform plate?",
    "options": [
-    "Olfactory nerve fibres (CN I)",
+    "Olfactory nerve fibres",
     "Optic nerve and ophthalmic artery",
     "Middle meningeal artery and vein",
-    "Maxillary nerve (CN V2)"
+    "Maxillary nerve"
    ],
    "answer": 0,
    "why": "The cribriform plate is the sieve-like roof of the nasal cavity. Its small openings carry the fibres of the olfactory nerves from the nose to the brain.",
@@ -1668,10 +1668,10 @@ SINA.lectures["anat3-face-osteology"] = {
   {
    "q": "Which nerve enters the mandibular foramen on the inner surface of the ramus?",
    "options": [
-    "Facial nerve (CN VII)",
-    "Mental nerve (terminal branch)",
+    "Facial nerve",
+    "Mental nerve",
     "Inferior alveolar nerve",
-    "Maxillary nerve (V2)"
+    "Maxillary nerve"
    ],
    "answer": 2,
    "why": "The inferior alveolar nerve (from V3) enters the mandibular foramen and runs in the mandibular canal. Its mental branch later exits through the mental foramen.",
@@ -2771,10 +2771,10 @@ SINA.lectures["anat3-facial-muscles"] = {
   {
    "q": "Which nerve supplies the muscles of facial expression?",
    "options": [
-    "Facial nerve (CN VII)",
-    "Trigeminal nerve (CN V)",
-    "Mandibular nerve (V3)",
-    "Glossopharyngeal nerve (CN IX)"
+    "Facial nerve",
+    "Trigeminal nerve",
+    "Mandibular nerve",
+    "Glossopharyngeal nerve"
    ],
    "answer": 0,
    "why": "All the muscles of facial expression are supplied by the facial nerve. The trigeminal nerve, through V3, supplies the muscles of mastication instead.",
@@ -2843,7 +2843,7 @@ SINA.lectures["anat3-facial-muscles"] = {
   {
    "q": "Which muscle is known as the frowning muscle and draws the eyebrows medially and downward?",
    "options": [
-    "Procerus (nasal group)",
+    "Procerus",
     "Corrugator supercilii",
     "Orbicularis oculi, orbital part",
     "Nasalis, transverse part"
@@ -2938,10 +2938,10 @@ SINA.lectures["anat3-facial-muscles"] = {
   {
    "q": "The levator palpebrae superioris is supplied by which nerve?",
    "options": [
-    "Facial nerve (CN VII)",
-    "Oculomotor nerve (CN III)",
-    "Trochlear nerve (CN IV)",
-    "Abducens nerve (CN VI), the lateral rectus nerve"
+    "Facial nerve",
+    "Oculomotor nerve",
+    "Trochlear nerve",
+    "Abducens nerve, the lateral rectus nerve"
    ],
    "answer": 1,
    "why": "It arises from the lesser wing of the sphenoid above the optic canal and inserts into the superior tarsal plate. Unlike the facial muscles around it, it is supplied by CN III.",
@@ -2997,10 +2997,10 @@ SINA.lectures["anat3-facial-muscles"] = {
   {
    "q": "Which nerve supplies the muscles of mastication?",
    "options": [
-    "Facial nerve (CN VII)",
-    "Maxillary nerve (V2)",
-    "Hypoglossal nerve (CN XII)",
-    "Mandibular nerve (V3)"
+    "Facial nerve",
+    "Maxillary nerve",
+    "Hypoglossal nerve",
+    "Mandibular nerve"
    ],
    "answer": 3,
    "why": "All four muscles of mastication are supplied by branches of the mandibular division of the trigeminal nerve.",
@@ -3171,7 +3171,7 @@ SINA.lectures["anat3-facial-muscles"] = {
    "q": "Which structure is at the arrow?",
    "target": "zyg-arch",
    "options": [
-    "Condylar process (head and neck)",
+    "Condylar process",
     "Zygomatic arch: masseter origin",
     "Pterygoid plates: pterygoid origins",
     "Coronoid process: temporalis insertion"
@@ -3198,7 +3198,7 @@ SINA.lectures["anat3-facial-muscles"] = {
     "Angle",
     "Ramus: masseter insertion",
     "Body of mandible",
-    "Condylar process (head and neck)"
+    "Condylar process"
    ],
    "answer": 3,
    "why": "The arrow points to the condylar process (head and neck). The fully labelled diagram is on the Visual tab."
@@ -5142,10 +5142,10 @@ SINA.lectures["anat3-orbital-appendages"] = {
   {
    "q": "Which nerve supplies the levator palpebrae superioris?",
    "options": [
-    "Facial nerve (CN VII)",
-    "Oculomotor nerve (CN III)",
-    "Trochlear nerve (CN IV)",
-    "Abducens nerve (CN VI), as for the lateral rectus"
+    "Facial nerve",
+    "Oculomotor nerve",
+    "Trochlear nerve",
+    "Abducens nerve, as for the lateral rectus"
    ],
    "answer": 1,
    "why": "The levator palpebrae superioris raises the upper eyelid and is supplied by CN III. Its smooth part, the superior tarsal muscle, is supplied by sympathetic fibres.",
@@ -5215,7 +5215,7 @@ SINA.lectures["anat3-orbital-appendages"] = {
    "q": "Which glands are modified apocrine sweat glands in the eyelid?",
    "options": [
     "Sebaceous glands of Zeis",
-    "Tarsal (meibomian) glands",
+    "Tarsal glands",
     "Goblet cells of the conjunctiva",
     "Ciliary glands of Moll"
    ],
@@ -5588,7 +5588,7 @@ SINA.lectures["anat3-orbital-appendages"] = {
    "options": [
     "Tarsal plate",
     "Loose CT and fat",
-    "Cilia (eyelashes)",
+    "Cilia",
     "Skin"
    ],
    "answer": 1,
@@ -5599,7 +5599,7 @@ SINA.lectures["anat3-orbital-appendages"] = {
    "target": "muscle",
    "options": [
     "Tarsal plate",
-    "Cilia (eyelashes)",
+    "Cilia",
     "Orbicularis oculi",
     "Loose CT and fat"
    ],
@@ -5610,7 +5610,7 @@ SINA.lectures["anat3-orbital-appendages"] = {
    "q": "Which structure is at the arrow?",
    "target": "tarsus",
    "options": [
-    "Tarsal (meibomian) glands",
+    "Tarsal glands",
     "Skin",
     "Superior conjunctival fornix",
     "Tarsal plate"
@@ -6433,10 +6433,10 @@ SINA.lectures["anat3-eyeball-1"] = {
   {
    "q": "Which nerve carries sensation from the cornea?",
    "options": [
-    "The maxillary nerve (V2)",
-    "The facial nerve (CN VII)",
-    "The optic nerve (CN II)",
-    "The ophthalmic nerve (V1)"
+    "The maxillary nerve",
+    "The facial nerve",
+    "The optic nerve",
+    "The ophthalmic nerve"
    ],
    "answer": 3,
    "why": "The cornea is highly sensitive and its sensation is carried by the ophthalmic division of the trigeminal nerve.",
@@ -6505,9 +6505,9 @@ SINA.lectures["anat3-eyeball-1"] = {
   {
    "q": "What happens to the pupil on parasympathetic stimulation in bright light?",
    "options": [
-    "It widens (mydriasis), by the dilator pupillae",
+    "It widens, by the dilator pupillae",
     "It stays the same size",
-    "It narrows (miosis), by the sphincter pupillae",
+    "It narrows, by the sphincter pupillae",
     "It becomes oval"
    ],
    "answer": 2,
@@ -6914,7 +6914,7 @@ SINA.lectures["anat3-eyeball-1"] = {
    "options": [
     "Sclera",
     "Anterior chamber",
-    "Choroid (uvea)",
+    "Choroid",
     "Cornea"
    ],
    "answer": 0,
@@ -6927,7 +6927,7 @@ SINA.lectures["anat3-eyeball-1"] = {
     "Ciliary body",
     "Cornea",
     "Optic nerve",
-    "Choroid (uvea)"
+    "Choroid"
    ],
    "answer": 1,
    "why": "The arrow points to the cornea. The fully labelled diagram is on the Visual tab."
@@ -6938,7 +6938,7 @@ SINA.lectures["anat3-eyeball-1"] = {
    "options": [
     "Lens",
     "Retina",
-    "Choroid (uvea)",
+    "Choroid",
     "Vitreous humour"
    ],
    "answer": 2,
@@ -6962,7 +6962,7 @@ SINA.lectures["anat3-eyeball-1"] = {
    "options": [
     "Vitreous humour",
     "Lens",
-    "Choroid (uvea)",
+    "Choroid",
     "Fovea / macula"
    ],
    "answer": 0,
@@ -7607,7 +7607,7 @@ SINA.lectures["anat3-ocular-muscles"] = {
   {
    "q": "From where do all four rectus muscles arise?",
    "options": [
-    "The common ring tendon (annulus of Zinn)",
+    "The common ring tendon",
     "The body of the sphenoid, at the apex",
     "The orbital surface of the maxilla, in front",
     "The trochlea"
@@ -8122,7 +8122,7 @@ SINA.lectures["anat3-ocular-muscles"] = {
    "q": "Which structure is at the arrow?",
    "target": "retina",
    "options": [
-    "Retina (both eyes)",
+    "Retina",
     "Optic nerve",
     "Optic tract",
     "Optic radiation"
@@ -8872,10 +8872,10 @@ SINA.lectures["anat3-eye-innervation"] = {
   {
    "q": "Which nerve supplies the superior oblique muscle?",
    "options": [
-    "Oculomotor nerve (CN III)",
-    "Trochlear nerve (CN IV)",
-    "Abducens nerve (CN VI)",
-    "Ophthalmic nerve (V1)"
+    "Oculomotor nerve",
+    "Trochlear nerve",
+    "Abducens nerve",
+    "Ophthalmic nerve"
    ],
    "answer": 1,
    "why": "The lecture lists: motor supply CN III, parasympathetic supply CN III, motor supply CN IV, motor supply CN VI. LR6 SO4 still applies.",
@@ -9076,7 +9076,7 @@ SINA.lectures["anat3-eye-innervation"] = {
    "q": "What is the afferent limb of the corneal reflex?",
    "options": [
     "The temporal branch of the facial nerve",
-    "The ophthalmic nerve (V1)",
+    "The ophthalmic nerve",
     "The optic nerve",
     "The short ciliary nerves"
    ],
@@ -9170,10 +9170,10 @@ SINA.lectures["anat3-eye-innervation"] = {
   {
    "q": "Which cranial nerves supply the extraocular muscles? (choose all)",
    "options": [
-    "Oculomotor (CN III)",
-    "Abducens (CN VI)",
-    "Optic (CN II)",
-    "Facial (CN VII)"
+    "Oculomotor",
+    "Abducens",
+    "Optic",
+    "Facial"
    ],
    "answers": [
     0,
@@ -9217,7 +9217,7 @@ SINA.lectures["anat3-eye-innervation"] = {
   {
    "q": "Which structures are on the efferent limb of the pupillary light reflex? (choose all)",
    "options": [
-    "Oculomotor nerve (CN III)",
+    "Oculomotor nerve",
     "Ciliary ganglion",
     "Optic nerve",
     "Lateral geniculate nucleus"
@@ -9260,7 +9260,7 @@ SINA.lectures["anat3-eye-innervation"] = {
    "q": "Which structure is at the arrow?",
    "target": "retina",
    "options": [
-    "Retina (both eyes)",
+    "Retina",
     "Primary visual cortex",
     "Optic radiation",
     "Optic tract"
@@ -9296,7 +9296,7 @@ SINA.lectures["anat3-eye-innervation"] = {
    "q": "Which structure is at the arrow?",
    "target": "tract",
    "options": [
-    "Retina (both eyes)",
+    "Retina",
     "Optic radiation",
     "Optic nerve",
     "Optic tract"
@@ -9309,7 +9309,7 @@ SINA.lectures["anat3-eye-innervation"] = {
    "target": "lgn",
    "options": [
     "Lateral geniculate nucleus",
-    "Retina (both eyes)",
+    "Retina",
     "Primary visual cortex",
     "Optic chiasm"
    ],
@@ -10160,7 +10160,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
   {
    "q": "Which muscle is involved in ptosis, and which nerve supplies it?",
    "options": [
-    "Levator palpebrae superioris (CN III)",
+    "Levator palpebrae superioris",
     "Orbicularis oculi, supplied by CN VII",
     "Superior rectus, supplied by CN IV",
     "Ciliary muscle, supplied by CN VI"
@@ -10440,7 +10440,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "q": "Which structure is at the arrow?",
    "target": "retina",
    "options": [
-    "Retina (both eyes)",
+    "Retina",
     "Primary visual cortex",
     "Lateral geniculate nucleus",
     "Optic radiation"
@@ -10477,7 +10477,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "target": "tract",
    "options": [
     "Primary visual cortex",
-    "Retina (both eyes)",
+    "Retina",
     "Optic nerve",
     "Optic tract"
    ],
@@ -11450,10 +11450,10 @@ SINA.lectures["anat3-sinuses"] = {
   {
    "q": "Which nerves supply the frontal sinus?",
    "options": [
-    "Branches of the maxillary nerve (V2)",
-    "The facial nerve (CN VII)",
-    "The supraorbital nerve (V1)",
-    "The olfactory nerve (CN I)"
+    "Branches of the maxillary nerve",
+    "The facial nerve",
+    "The supraorbital nerve",
+    "The olfactory nerve"
    ],
    "answer": 2,
    "why": "The frontal sinus is supplied by branches of the supraorbital nerve and supratrochlear nerve from the ophthalmic nerve (V1). Its blood supply comes from branches of the anterior ethmoidal, supraorbital and supratrochlear arteries.",
@@ -11506,7 +11506,7 @@ SINA.lectures["anat3-sinuses"] = {
    "options": [
     "The supraorbital and supratrochlear nerves only",
     "The infraorbital and alveolar nerves only",
-    "The nasociliary nerve (V1) and V2",
+    "The nasociliary nerve and V2",
     "The olfactory nerve"
    ],
    "answer": 2,
@@ -11576,10 +11576,10 @@ SINA.lectures["anat3-sinuses"] = {
   {
    "q": "Which nerve innervates the maxillary sinus?",
    "options": [
-    "The ophthalmic nerve (V1)",
-    "The mandibular nerve (V3)",
-    "The facial nerve (CN VII)",
-    "The maxillary nerve (V2)"
+    "The ophthalmic nerve",
+    "The mandibular nerve",
+    "The facial nerve",
+    "The maxillary nerve"
    ],
    "answer": 3,
    "why": "It is innervated by the infraorbital and alveolar branches of the maxillary nerve (V2), receives blood through branches from the infraorbital and superior alveolar branches of the maxillary arteries, and drains its lymph to the submandibular nodes.",
@@ -12547,8 +12547,8 @@ SINA.lectures["anat3-oral-cavity"] = {
    "options": [
     "The buccal nerve, a branch of V3",
     "The greater palatine nerve, from V2",
-    "The lingual nerve (V3)",
-    "The facial nerve (CN VII)"
+    "The lingual nerve",
+    "The facial nerve"
    ],
    "answer": 2,
    "why": "Sensory supply of the oral cavity: roof, the greater palatine and nasopalatine nerves (branches of the maxillary nerve); floor, the lingual nerve (branch of the mandibular nerve); cheek, the buccal nerve (branch of the mandibular nerve).",
@@ -12563,10 +12563,10 @@ SINA.lectures["anat3-oral-cavity"] = {
   {
    "q": "Which nerve supplies the buccinator and orbicularis oris?",
    "options": [
-    "The mandibular nerve (V3)",
-    "The maxillary nerve (V2)",
-    "The hypoglossal nerve (CN XII)",
-    "The facial nerve (CN VII)"
+    "The mandibular nerve",
+    "The maxillary nerve",
+    "The hypoglossal nerve",
+    "The facial nerve"
    ],
    "answer": 3,
    "why": "Motor supply: the muscle in the cheek (buccinator) and the lip (orbicularis oris) are supplied by branches of the facial nerve.",
@@ -12750,7 +12750,7 @@ SINA.lectures["anat3-oral-cavity"] = {
    "options": [
     "The chorda tympani, from CN VII",
     "The lingual nerve, from V3",
-    "The glossopharyngeal nerve (CN IX)",
+    "The glossopharyngeal nerve",
     "The internal laryngeal nerve, from CN X"
    ],
    "answer": 1,
@@ -12766,10 +12766,10 @@ SINA.lectures["anat3-oral-cavity"] = {
   {
    "q": "Which nerve supplies all the muscles of the tongue except palatoglossus?",
    "options": [
-    "The hypoglossal nerve (CN XII)",
-    "The vagus nerve (CN X)",
-    "The glossopharyngeal nerve (CN IX)",
-    "The facial nerve (CN VII)"
+    "The hypoglossal nerve",
+    "The vagus nerve",
+    "The glossopharyngeal nerve",
+    "The facial nerve"
    ],
    "answer": 0,
    "why": "Motor supply: the hypoglossal nerve supplies all the muscles; the vagus nerve supplies the palatoglossus.",
@@ -12892,8 +12892,8 @@ SINA.lectures["anat3-oral-cavity"] = {
   {
    "q": "Which duct crosses the masseter and pierces the buccinator?",
    "options": [
-    "The submandibular (Wharton's) duct",
-    "The parotid (Stensen's) duct",
+    "The submandibular duct",
+    "The parotid duct",
     "The sublingual ducts of Rivinus",
     "The nasolacrimal duct"
    ],
@@ -12964,10 +12964,10 @@ SINA.lectures["anat3-oral-cavity"] = {
   {
    "q": "Which nerves carry taste from the tongue? (choose all)",
    "options": [
-    "Chorda tympani (CN VII)",
-    "Glossopharyngeal nerve (CN IX)",
-    "Lingual nerve (V3)",
-    "Hypoglossal nerve (CN XII)"
+    "Chorda tympani",
+    "Glossopharyngeal nerve",
+    "Lingual nerve",
+    "Hypoglossal nerve"
    ],
    "answers": [
     0,
@@ -13052,7 +13052,7 @@ SINA.lectures["anat3-oral-cavity"] = {
     "Hard palate",
     "Sulcus terminalis and foramen cecum",
     "Frenulum",
-    "Posterior third (pharyngeal part)"
+    "Posterior third"
    ],
    "answer": 0,
    "why": "The arrow points to the hard palate. The fully labelled diagram is on the Visual tab."
@@ -13073,10 +13073,10 @@ SINA.lectures["anat3-oral-cavity"] = {
    "q": "Which structure is at the arrow?",
    "target": "uvula",
    "options": [
-    "Anterior two thirds (oral part)",
+    "Anterior two thirds",
     "Frenulum",
     "Uvula",
-    "Posterior third (pharyngeal part)"
+    "Posterior third"
    ],
    "answer": 2,
    "why": "The arrow points to the uvula. The fully labelled diagram is on the Visual tab."
@@ -13087,7 +13087,7 @@ SINA.lectures["anat3-oral-cavity"] = {
    "options": [
     "Vestibule",
     "Hard palate",
-    "Anterior two thirds (oral part)",
+    "Anterior two thirds",
     "Palatine tonsil"
    ],
    "answer": 3,
@@ -13097,10 +13097,10 @@ SINA.lectures["anat3-oral-cavity"] = {
    "q": "Which structure is at the arrow?",
    "target": "tongue-ant",
    "options": [
-    "Anterior two thirds (oral part)",
+    "Anterior two thirds",
     "Uvula",
     "Frenulum",
-    "Posterior third (pharyngeal part)"
+    "Posterior third"
    ],
    "answer": 0,
    "why": "The arrow points to the anterior two thirds (oral part). The fully labelled diagram is on the Visual tab."
@@ -14300,10 +14300,10 @@ SINA.lectures["anat3-nasal-cavity"] = {
   {
    "q": "Which two cranial nerves supply the nasal cavity?",
    "options": [
-    "The facial (VII) and glossopharyngeal (IX) nerves",
-    "The optic (II) and oculomotor (III) nerves",
-    "The trigeminal (V) and olfactory (I) nerves",
-    "The vagus (X) and accessory (XI) nerves"
+    "The facial and glossopharyngeal nerves",
+    "The optic and oculomotor nerves",
+    "The trigeminal and olfactory nerves",
+    "The vagus and accessory nerves"
    ],
    "answer": 2,
    "why": "Innervation is provided by branches of V and I: sensory nerves from V (the spheno-palatine nerve from V2 and the internal nasal nerve) and the olfactory nerves (CN I).",
@@ -15996,9 +15996,9 @@ SINA.lectures["anat3-larynx"] = {
    "target": "hyoid",
    "options": [
     "Hyoid bone",
-    "Laryngeal prominence (Adam’s apple)",
+    "Laryngeal prominence",
     "Thyroid cartilage",
-    "Cricoid cartilage (complete ring)"
+    "Cricoid cartilage"
    ],
    "answer": 0,
    "why": "The arrow points to the hyoid bone. The fully labelled diagram is on the Visual tab.",
@@ -16013,7 +16013,7 @@ SINA.lectures["anat3-larynx"] = {
    "q": "Which structure is at the arrow?",
    "target": "thyrohyoid",
    "options": [
-    "Cricoid cartilage (complete ring)",
+    "Cricoid cartilage",
     "Thyrohyoid membrane",
     "Thyroid cartilage",
     "Trachea"
@@ -16049,8 +16049,8 @@ SINA.lectures["anat3-larynx"] = {
    "q": "Which structure is at the arrow?",
    "target": "thyroid-cart",
    "options": [
-    "Cricoid cartilage (complete ring)",
-    "Laryngeal prominence (Adam’s apple)",
+    "Cricoid cartilage",
+    "Laryngeal prominence",
     "Epiglottis",
     "Thyroid cartilage"
    ],
@@ -16067,7 +16067,7 @@ SINA.lectures["anat3-larynx"] = {
    "q": "Which structure is at the arrow?",
    "target": "prominence",
    "options": [
-    "Laryngeal prominence (Adam’s apple)",
+    "Laryngeal prominence",
     "Trachea",
     "Thyrohyoid membrane",
     "Superior thyroid notch"
@@ -16478,7 +16478,7 @@ SINA.lectures["anat3-larynx"] = {
   {
    "q": "Which epithelium lines most of the larynx?",
    "options": [
-    "Respiratory (ciliated columnar) epithelium",
+    "Respiratory epithelium",
     "Non-keratinised stratified squamous everywhere",
     "Keratinised squamous",
     "Transitional epithelium"
@@ -16574,7 +16574,7 @@ SINA.lectures["anat3-larynx"] = {
   {
    "q": "What does the intensity (loudness) of the voice depend on?",
    "options": [
-    "The force of expiration (subglottic pressure)",
+    "The force of expiration",
     "The shape of the supralaryngeal cavities",
     "The vibration speed of the folds",
     "The length of the epiglottis"
@@ -17600,10 +17600,10 @@ SINA.lectures["anat3-pharynx"] = {
   {
    "q": "Which nerve supplies most pharyngeal muscles?",
    "options": [
-    "The vagus nerve (CN X)",
-    "The glossopharyngeal nerve (CN IX)",
-    "The mandibular nerve (V3)",
-    "The hypoglossal nerve (CN XII)"
+    "The vagus nerve",
+    "The glossopharyngeal nerve",
+    "The mandibular nerve",
+    "The hypoglossal nerve"
    ],
    "answer": 0,
    "why": "The vagus innervates all the muscles of the pharynx and soft palate except the tensor veli palatini (CN V3) and the stylopharyngeus (CN IX).",
@@ -17838,8 +17838,8 @@ SINA.lectures["anat3-pharynx"] = {
    "options": [
     "The maxillary nerve, V2",
     "The vagus nerve alone",
-    "The mandibular nerve (V3)",
-    "The facial nerve (CN VII)"
+    "The mandibular nerve",
+    "The facial nerve"
    ],
    "answer": 0,
    "why": "Sensory innervation: the upper pharynx by the maxillary nerve (V2) and the glossopharyngeal nerve (CN IX); the lower pharynx by the vagus nerve (CN X).",
@@ -18001,7 +18001,7 @@ SINA.lectures["anat3-pharynx"] = {
     "Palatine tonsil",
     "Oropharynx",
     "Laryngopharynx",
-    "Piriform recess (fossa)"
+    "Piriform recess"
    ],
    "answer": 1,
    "why": "The arrow points to the oropharynx. The fully labelled diagram is on the Visual tab."
@@ -18011,7 +18011,7 @@ SINA.lectures["anat3-pharynx"] = {
    "target": "laryngopharynx",
    "options": [
     "Auditory tube and torus",
-    "Pharyngeal tonsil (adenoids)",
+    "Pharyngeal tonsil",
     "Laryngopharynx",
     "Palatine tonsil"
    ],
@@ -18034,7 +18034,7 @@ SINA.lectures["anat3-pharynx"] = {
    "q": "Which structure is at the arrow?",
    "target": "pharyngeal-tonsil",
    "options": [
-    "Pharyngeal tonsil (adenoids)",
+    "Pharyngeal tonsil",
     "Auditory tube and torus",
     "Soft palate",
     "Nasopharynx"
@@ -19456,8 +19456,8 @@ SINA.lectures["anat3-thyroid"] = {
    "target": "thyroid-cart",
    "options": [
     "Thyroid cartilage",
-    "Left lobe (lateral lobe)",
-    "Right lobe (lateral lobe)",
+    "Left lobe",
+    "Right lobe",
     "Cricoid cartilage"
    ],
    "answer": 0,
@@ -19473,9 +19473,9 @@ SINA.lectures["anat3-thyroid"] = {
    "q": "Which structure is at the arrow?",
    "target": "cricoid",
    "options": [
-    "Pyramidal lobe (inconstant)",
+    "Pyramidal lobe",
     "Cricoid cartilage",
-    "Left lobe (lateral lobe)",
+    "Left lobe",
     "Superior thyroid artery"
    ],
    "answer": 1,
@@ -19494,7 +19494,7 @@ SINA.lectures["anat3-thyroid"] = {
     "Thyroid cartilage",
     "Inferior thyroid artery",
     "Trachea",
-    "Right lobe (lateral lobe)"
+    "Right lobe"
    ],
    "answer": 2,
    "why": "The arrow points to the trachea. The fully labelled diagram is on the Visual tab.",
@@ -19511,8 +19511,8 @@ SINA.lectures["anat3-thyroid"] = {
    "options": [
     "Cricoid cartilage",
     "Isthmus",
-    "Left lobe (lateral lobe)",
-    "Right lobe (lateral lobe)"
+    "Left lobe",
+    "Right lobe"
    ],
    "answer": 3,
    "why": "The arrow points to the right lobe (lateral lobe). The fully labelled diagram is on the Visual tab.",
@@ -19527,9 +19527,9 @@ SINA.lectures["anat3-thyroid"] = {
    "q": "Which structure is at the arrow?",
    "target": "left-lobe",
    "options": [
-    "Left lobe (lateral lobe)",
+    "Left lobe",
     "Superior thyroid artery",
-    "Right lobe (lateral lobe)",
+    "Right lobe",
     "Thyroid cartilage"
    ],
    "answer": 0,
@@ -19764,7 +19764,7 @@ SINA.lectures["anat3-thyroid"] = {
   {
    "q": "Through which trunk does the superior thyroid vein often reach the internal jugular?",
    "options": [
-    "The thyro-linguo-facial (Farabeuf) trunk",
+    "The thyro-linguo-facial trunk",
     "The thyrocervical trunk",
     "The brachiocephalic trunk",
     "The costocervical trunk"
@@ -21062,7 +21062,7 @@ SINA.lectures["anat3-neck-triangles"] = {
    "q": "Which structure is at the arrow?",
    "target": "scm",
    "options": [
-    "Sternocleidomastoid (SCM)",
+    "Sternocleidomastoid",
     "Anterior triangle",
     "Trapezius",
     "Submandibular triangle"
@@ -21074,7 +21074,7 @@ SINA.lectures["anat3-neck-triangles"] = {
    "q": "Which structure is at the arrow?",
    "target": "trapezius",
    "options": [
-    "Sternocleidomastoid (SCM)",
+    "Sternocleidomastoid",
     "Trapezius",
     "Anterior triangle",
     "Muscular triangle"
@@ -22600,10 +22600,10 @@ SINA.lectures["anat3-ear-1"] = {
    "q": "Which structure is at the arrow?",
    "target": "pinna",
    "options": [
-    "Auricle (pinna)",
+    "Auricle",
     "Mastoid air cells",
     "Semicircular canals",
-    "Oval window (fenestra vestibuli)"
+    "Oval window"
    ],
    "answer": 0,
    "why": "The arrow points to the auricle (pinna). The fully labelled diagram is on the Visual tab.",
@@ -22620,7 +22620,7 @@ SINA.lectures["anat3-ear-1"] = {
    "options": [
     "Mastoid air cells",
     "External auditory canal",
-    "Round window (fenestra cochleae)",
+    "Round window",
     "Malleus"
    ],
    "answer": 1,
@@ -22638,8 +22638,8 @@ SINA.lectures["anat3-ear-1"] = {
    "options": [
     "Cochlea",
     "Semicircular canals",
-    "Tympanic membrane (eardrum)",
-    "Tympanic cavity (middle ear)"
+    "Tympanic membrane",
+    "Tympanic cavity"
    ],
    "answer": 2,
    "why": "The arrow points to the tympanic membrane (eardrum). The fully labelled diagram is on the Visual tab.",
@@ -22654,10 +22654,10 @@ SINA.lectures["anat3-ear-1"] = {
    "q": "Which structure is at the arrow?",
    "target": "tympanic-cavity",
    "options": [
-    "Oval window (fenestra vestibuli)",
-    "Tympanic membrane (eardrum)",
-    "Auricle (pinna)",
-    "Tympanic cavity (middle ear)"
+    "Oval window",
+    "Tympanic membrane",
+    "Auricle",
+    "Tympanic cavity"
    ],
    "answer": 3,
    "why": "The arrow points to the tympanic cavity (middle ear). The fully labelled diagram is on the Visual tab.",
@@ -22692,7 +22692,7 @@ SINA.lectures["anat3-ear-1"] = {
    "options": [
     "Mastoid air cells",
     "Incus",
-    "Tympanic cavity (middle ear)",
+    "Tympanic cavity",
     "Malleus"
    ],
    "answer": 1,
@@ -22738,7 +22738,7 @@ SINA.lectures["anat3-ear-1"] = {
     "Cochlea",
     "Malleus",
     "Stapes",
-    "Facial nerve (VII)"
+    "Facial nerve"
    ],
    "answer": 1,
    "why": "Malleus: the outer ossicle, its handle attached to the eardrum.",
@@ -22768,7 +22768,7 @@ SINA.lectures["anat3-ear-1"] = {
    "q": "Which structure is highlighted in orange?",
    "options": [
     "Vestibule and semicircular canals",
-    "Facial nerve (VII)",
+    "Facial nerve",
     "Incus",
     "Cochlea"
    ],
@@ -22836,7 +22836,7 @@ SINA.lectures["anat3-ear-1"] = {
     "Cochlea",
     "Vestibule and semicircular canals",
     "Incus",
-    "Facial nerve (VII)"
+    "Facial nerve"
    ],
    "answer": 3,
    "why": "Facial nerve (VII): the nerve running through the temporal bone in its own canal, close to the middle ear.",
@@ -24674,7 +24674,7 @@ SINA.lectures["anat3-ear-2"] = {
     "Vestibule",
     "Round window",
     "Ampulla",
-    "Oval window (stapes)"
+    "Oval window"
    ],
    "answer": 0,
    "why": "The arrow points to the vestibule. The fully labelled diagram is on the Visual tab.",
@@ -24691,7 +24691,7 @@ SINA.lectures["anat3-ear-2"] = {
    "options": [
     "Saccule",
     "Utricle",
-    "Anterior (superior) semicircular canal",
+    "Anterior semicircular canal",
     "Ampulla"
    ],
    "answer": 1,
@@ -24707,7 +24707,7 @@ SINA.lectures["anat3-ear-2"] = {
    "q": "Which structure is at the arrow?",
    "target": "saccule",
    "options": [
-    "Oval window (stapes)",
+    "Oval window",
     "Endolymphatic duct and sac",
     "Saccule",
     "Posterior semicircular canal"
@@ -24728,7 +24728,7 @@ SINA.lectures["anat3-ear-2"] = {
     "Round window",
     "Vestibule",
     "Posterior semicircular canal",
-    "Anterior (superior) semicircular canal"
+    "Anterior semicircular canal"
    ],
    "answer": 3,
    "why": "The arrow points to the anterior (superior) semicircular canal. The fully labelled diagram is on the Visual tab.",
@@ -24744,9 +24744,9 @@ SINA.lectures["anat3-ear-2"] = {
    "target": "posterior-scc",
    "options": [
     "Posterior semicircular canal",
-    "Anterior (superior) semicircular canal",
+    "Anterior semicircular canal",
     "Round window",
-    "Modiolus (central pillar)"
+    "Modiolus"
    ],
    "answer": 0,
    "why": "The arrow points to the posterior semicircular canal. The fully labelled diagram is on the Visual tab.",
@@ -24762,7 +24762,7 @@ SINA.lectures["anat3-ear-2"] = {
    "target": "lateral-scc",
    "options": [
     "Cochlea",
-    "Lateral (horizontal) semicircular canal",
+    "Lateral semicircular canal",
     "Endolymphatic duct and sac",
     "Ampulla"
    ],
@@ -24778,7 +24778,7 @@ SINA.lectures["anat3-ear-2"] = {
   {
    "q": "Which structure is highlighted in orange?",
    "options": [
-    "Facial nerve (VII)",
+    "Facial nerve",
     "Incus",
     "Vestibule and semicircular canals",
     "Cochlea"
@@ -26463,9 +26463,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    "q": "Which structure is at the arrow?",
    "target": "white",
    "options": [
-    "White matter (funiculi)",
-    "Grey matter (butterfly)",
-    "Lateral horn (T1 to L2, S2 to S4)",
+    "White matter",
+    "Grey matter",
+    "Lateral horn",
     "Dorsal root and ganglion"
    ],
    "answer": 0,
@@ -26481,8 +26481,8 @@ SINA.lectures["anat3-spinal-cord"] = {
    "q": "Which structure is at the arrow?",
    "target": "grey",
    "options": [
-    "Anterior median fissure (deep)",
-    "Grey matter (butterfly)",
+    "Anterior median fissure",
+    "Grey matter",
     "Central canal",
     "Ventral root"
    ],
@@ -26499,10 +26499,10 @@ SINA.lectures["anat3-spinal-cord"] = {
    "q": "Which structure is at the arrow?",
    "target": "dorsal-horn",
    "options": [
-    "Anterior median fissure (deep)",
-    "Anterior (ventral) horn: motor",
-    "Posterior (dorsal) horn: sensory",
-    "White matter (funiculi)"
+    "Anterior median fissure",
+    "Anterior horn: motor",
+    "Posterior horn: sensory",
+    "White matter"
    ],
    "answer": 2,
    "why": "The arrow points to the posterior (dorsal) horn: sensory. The fully labelled diagram is on the Visual tab.",
@@ -26518,9 +26518,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    "target": "ventral-horn",
    "options": [
     "Central canal",
-    "White matter (funiculi)",
-    "Posterior (dorsal) horn: sensory",
-    "Anterior (ventral) horn: motor"
+    "White matter",
+    "Posterior horn: sensory",
+    "Anterior horn: motor"
    ],
    "answer": 3,
    "why": "The arrow points to the anterior (ventral) horn: motor. The fully labelled diagram is on the Visual tab.",
@@ -26535,8 +26535,8 @@ SINA.lectures["anat3-spinal-cord"] = {
    "q": "Which structure is at the arrow?",
    "target": "lateral-horn",
    "options": [
-    "Lateral horn (T1 to L2, S2 to S4)",
-    "Anterior (ventral) horn: motor",
+    "Lateral horn",
+    "Anterior horn: motor",
     "Central canal",
     "Ventral root"
    ],
@@ -26553,10 +26553,10 @@ SINA.lectures["anat3-spinal-cord"] = {
    "q": "Which structure is at the arrow?",
    "target": "central-canal",
    "options": [
-    "White matter (funiculi)",
+    "White matter",
     "Central canal",
-    "Posterior median sulcus (shallow)",
-    "Anterior (ventral) horn: motor"
+    "Posterior median sulcus",
+    "Anterior horn: motor"
    ],
    "answer": 1,
    "why": "The arrow points to the central canal. The fully labelled diagram is on the Visual tab.",
@@ -26642,8 +26642,8 @@ SINA.lectures["anat3-spinal-cord"] = {
   {
    "q": "Which horn of the grey matter contains the motor neurons that supply skeletal muscles?",
    "options": [
-    "Anterior (ventral) horn",
-    "Posterior (dorsal) horn",
+    "Anterior horn",
+    "Posterior horn",
     "Lateral horn",
     "None; motor neurons are in the white matter"
    ],
@@ -26930,8 +26930,8 @@ SINA.lectures["anat3-spinal-cord"] = {
   {
    "q": "Which structure is highlighted in orange?",
    "options": [
-    "Anterior (ventral) horn",
-    "Posterior (dorsal) horn",
+    "Anterior horn",
+    "Posterior horn",
     "Gracile fasciculus",
     "Posterior spinocerebellar tract"
    ],
@@ -26962,9 +26962,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    "q": "Which structure is highlighted in orange?",
    "options": [
     "Cuneate fasciculus",
-    "Anterior (ventral) horn",
+    "Anterior horn",
     "Lateral spinothalamic tract",
-    "Posterior (dorsal) horn"
+    "Posterior horn"
    ],
    "answer": 3,
    "why": "Posterior (dorsal) horn: grey matter receiving sensory fibres.",
@@ -28177,10 +28177,10 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "Which cranial nerve emerges from the dorsal brainstem?",
    "options": [
-    "The trochlear nerve (CN IV)",
-    "The trigeminal nerve (CN V)",
-    "The abducens nerve (CN VI)",
-    "The oculomotor nerve (CN III)"
+    "The trochlear nerve",
+    "The trigeminal nerve",
+    "The abducens nerve",
+    "The oculomotor nerve"
    ],
    "answer": 0,
    "why": "Your professor's own question. CN IV is the only nerve emerging from the posterior surface, below the colliculi.",
@@ -28599,10 +28599,10 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "Which nerves emerge behind the olive?",
    "options": [
-    "Glossopharyngeal (IX)",
-    "Vagus (X)",
-    "Hypoglossal (XII)",
-    "Abducens (VI)"
+    "Glossopharyngeal",
+    "Vagus",
+    "Hypoglossal",
+    "Abducens"
    ],
    "answers": [
     0,
@@ -28652,7 +28652,7 @@ SINA.lectures["anat3-brainstem"] = {
    "options": [
     "CN XII, hypoglossal",
     "Pons",
-    "CN VII and VIII (cerebellopontine angle)",
+    "CN VII and VIII",
     "Medulla oblongata"
    ],
    "answer": 1,
@@ -28688,7 +28688,7 @@ SINA.lectures["anat3-brainstem"] = {
    "options": [
     "Olive",
     "CN VI, abducens",
-    "CN VII and VIII (cerebellopontine angle)",
+    "CN VII and VIII",
     "Cerebral peduncles"
    ],
    "answer": 3,
@@ -28705,7 +28705,7 @@ SINA.lectures["anat3-brainstem"] = {
    "target": "pyramid",
    "options": [
     "Pyramid",
-    "CN VII and VIII (cerebellopontine angle)",
+    "CN VII and VIII",
     "Pons",
     "CN V, trigeminal"
    ],
@@ -28725,7 +28725,7 @@ SINA.lectures["anat3-brainstem"] = {
     "Midbrain",
     "Olive",
     "CN XII, hypoglossal",
-    "CN IX, X, XI (behind the olive)"
+    "CN IX, X, XI"
    ],
    "answer": 1,
    "why": "The arrow points to the olive. The fully labelled diagram is on the Visual tab.",
@@ -28815,10 +28815,10 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "Which cranial nerve leaves the brainstem between the two cerebral peduncles?",
    "options": [
-    "Oculomotor nerve (III)",
-    "Trochlear nerve (IV)",
-    "Trigeminal nerve (V)",
-    "Hypoglossal nerve (XII)"
+    "Oculomotor nerve",
+    "Trochlear nerve",
+    "Trigeminal nerve",
+    "Hypoglossal nerve"
    ],
    "answer": 0,
    "why": "The oculomotor nerve exits from the interpeduncular fossa, between the peduncles.",
@@ -28839,10 +28839,10 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "Which cranial nerves emerge from the medulla?",
    "options": [
-    "Glossopharyngeal (IX)",
-    "Vagus (X)",
-    "Hypoglossal (XII)",
-    "Oculomotor (III)"
+    "Glossopharyngeal",
+    "Vagus",
+    "Hypoglossal",
+    "Oculomotor"
    ],
    "answers": [
     0,
@@ -29037,7 +29037,7 @@ SINA.lectures["anat3-brainstem"] = {
    "options": [
     "Superior colliculus",
     "Medulla oblongata",
-    "Cerebral peduncle (crus cerebri)",
+    "Cerebral peduncle",
     "Midbrain"
    ],
    "answer": 3,
@@ -29073,7 +29073,7 @@ SINA.lectures["anat3-brainstem"] = {
     "Medulla oblongata",
     "Pons",
     "Superior colliculus",
-    "Cerebral peduncle (crus cerebri)"
+    "Cerebral peduncle"
    ],
    "answer": 1,
    "why": "Pons: the bulging middle part of the brainstem.",
@@ -29098,7 +29098,7 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "Which structure is highlighted in orange?",
    "options": [
-    "Cerebral peduncle (crus cerebri)",
+    "Cerebral peduncle",
     "Midbrain",
     "Pons",
     "Medulla oblongata"
@@ -29157,7 +29157,7 @@ SINA.lectures["anat3-brainstem"] = {
     "Midbrain",
     "Pons",
     "Superior colliculus",
-    "Cerebral peduncle (crus cerebri)"
+    "Cerebral peduncle"
    ],
    "answer": 2,
    "why": "Superior colliculus: the upper pair of bumps on the back of the midbrain: visual reflexes.",
@@ -29192,7 +29192,7 @@ SINA.lectures["anat3-brainstem"] = {
    "options": [
     "Inferior colliculus",
     "Midbrain",
-    "Cerebral peduncle (crus cerebri)",
+    "Cerebral peduncle",
     "Superior colliculus"
    ],
    "answer": 0,
@@ -29226,10 +29226,10 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "Which cranial nerve is highlighted in orange?",
    "options": [
-    "Oculomotor nerve (III)",
-    "Optic nerve (II)",
-    "Trigeminal nerve (V)",
-    "Facial nerve (VII)"
+    "Oculomotor nerve",
+    "Optic nerve",
+    "Trigeminal nerve",
+    "Facial nerve"
    ],
    "answer": 0,
    "why": "Oculomotor nerve (III): leaves the midbrain between the cerebral peduncles.",
@@ -29254,10 +29254,10 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "Which cranial nerve is highlighted in orange?",
    "options": [
-    "Glossopharyngeal nerve (IX)",
-    "Vagus nerve (X)",
-    "Hypoglossal nerve (XII)",
-    "Trigeminal nerve (V)"
+    "Glossopharyngeal nerve",
+    "Vagus nerve",
+    "Hypoglossal nerve",
+    "Trigeminal nerve"
    ],
    "answer": 3,
    "why": "Trigeminal nerve (V): the large nerve leaving the side of the pons.",
@@ -29282,10 +29282,10 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "Which cranial nerve is highlighted in orange?",
    "options": [
-    "Hypoglossal nerve (XII)",
-    "Abducens nerve (VI)",
-    "Facial nerve (VII)",
-    "Optic nerve (II)"
+    "Hypoglossal nerve",
+    "Abducens nerve",
+    "Facial nerve",
+    "Optic nerve"
    ],
    "answer": 1,
    "why": "Abducens nerve (VI): leaves at the pontomedullary junction, near the midline.",
@@ -29310,10 +29310,10 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "Which cranial nerve is highlighted in orange?",
    "options": [
-    "Facial nerve (VII)",
-    "Glossopharyngeal nerve (IX)",
-    "Oculomotor nerve (III)",
-    "Optic nerve (II)"
+    "Facial nerve",
+    "Glossopharyngeal nerve",
+    "Oculomotor nerve",
+    "Optic nerve"
    ],
    "answer": 0,
    "why": "Facial nerve (VII): leaves at the cerebellopontine angle, with VIII.",
@@ -29338,10 +29338,10 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "Which cranial nerve is highlighted in orange?",
    "options": [
-    "Optic nerve (II)",
-    "Oculomotor nerve (III)",
-    "Glossopharyngeal nerve (IX)",
-    "Vagus nerve (X)"
+    "Optic nerve",
+    "Oculomotor nerve",
+    "Glossopharyngeal nerve",
+    "Vagus nerve"
    ],
    "answer": 2,
    "why": "Glossopharyngeal nerve (IX): leaves the medulla behind the olive, above the vagus.",
@@ -29366,10 +29366,10 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "Which cranial nerve is highlighted in orange?",
    "options": [
-    "Facial nerve (VII)",
-    "Abducens nerve (VI)",
-    "Hypoglossal nerve (XII)",
-    "Vagus nerve (X)"
+    "Facial nerve",
+    "Abducens nerve",
+    "Hypoglossal nerve",
+    "Vagus nerve"
    ],
    "answer": 3,
    "why": "Vagus nerve (X): leaves the medulla behind the olive, below IX.",
@@ -29394,10 +29394,10 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "Which cranial nerve is highlighted in orange?",
    "options": [
-    "Hypoglossal nerve (XII)",
-    "Abducens nerve (VI)",
-    "Vagus nerve (X)",
-    "Oculomotor nerve (III)"
+    "Hypoglossal nerve",
+    "Abducens nerve",
+    "Vagus nerve",
+    "Oculomotor nerve"
    ],
    "answer": 0,
    "why": "Hypoglossal nerve (XII): leaves the medulla between the pyramid and the olive.",
@@ -30871,9 +30871,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "target": "frontal",
    "options": [
     "Frontal lobe",
-    "Lateral sulcus (Sylvius)",
-    "Wernicke’s area (understanding)",
-    "Postcentral gyrus (sensory strip)"
+    "Lateral sulcus",
+    "Wernicke’s area",
+    "Postcentral gyrus"
    ],
    "answer": 0,
    "why": "The arrow points to the frontal lobe. The fully labelled diagram is on the Visual tab.",
@@ -30888,9 +30888,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "q": "Which structure is at the arrow?",
    "target": "parietal",
    "options": [
-    "Precentral gyrus (motor strip)",
+    "Precentral gyrus",
     "Parietal lobe",
-    "Lateral sulcus (Sylvius)",
+    "Lateral sulcus",
     "Occipital lobe"
    ],
    "answer": 1,
@@ -30906,7 +30906,7 @@ SINA.lectures["anat3-cerebrum"] = {
    "q": "Which structure is at the arrow?",
    "target": "occipital",
    "options": [
-    "Lateral sulcus (Sylvius)",
+    "Lateral sulcus",
     "Cerebellum",
     "Occipital lobe",
     "Parietal lobe"
@@ -30924,9 +30924,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "q": "Which structure is at the arrow?",
    "target": "temporal",
    "options": [
-    "Postcentral gyrus (sensory strip)",
-    "Lateral sulcus (Sylvius)",
-    "Central sulcus (Rolando)",
+    "Postcentral gyrus",
+    "Lateral sulcus",
+    "Central sulcus",
     "Temporal lobe"
    ],
    "answer": 3,
@@ -30942,9 +30942,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "q": "Which structure is at the arrow?",
    "target": "central-sulcus",
    "options": [
-    "Central sulcus (Rolando)",
-    "Postcentral gyrus (sensory strip)",
-    "Wernicke’s area (understanding)",
+    "Central sulcus",
+    "Postcentral gyrus",
+    "Wernicke’s area",
     "Frontal lobe"
    ],
    "answer": 0,
@@ -30960,9 +30960,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "q": "Which structure is at the arrow?",
    "target": "lateral-sulcus",
    "options": [
-    "Postcentral gyrus (sensory strip)",
-    "Lateral sulcus (Sylvius)",
-    "Broca’s area (speech)",
+    "Postcentral gyrus",
+    "Lateral sulcus",
+    "Broca’s area",
     "Occipital lobe"
    ],
    "answer": 1,
@@ -31562,10 +31562,10 @@ SINA.lectures["anat3-cerebrum"] = {
   {
    "q": "Which gyrus or area is highlighted in orange?",
    "options": [
-    "Transverse temporal gyri (Heschl)",
+    "Transverse temporal gyri",
     "Postcentral gyrus",
     "Inferior temporal gyrus",
-    "Fusiform (lateral occipitotemporal) gyrus"
+    "Fusiform gyrus"
    ],
    "answer": 1,
    "why": "Postcentral gyrus: the gyrus just behind the central sulcus: the primary somatosensory cortex.",
@@ -31705,7 +31705,7 @@ SINA.lectures["anat3-cerebrum"] = {
     "Middle temporal gyrus",
     "Cuneus",
     "Insula",
-    "Gyrus rectus (straight gyrus)"
+    "Gyrus rectus"
    ],
    "answer": 0,
    "why": "Middle temporal gyrus: the middle gyrus of the lateral temporal lobe.",
@@ -31917,7 +31917,7 @@ SINA.lectures["anat3-cerebrum"] = {
    "q": "Which gyrus or area is highlighted in orange?",
    "options": [
     "Parahippocampal gyrus",
-    "Transverse temporal gyri (Heschl)",
+    "Transverse temporal gyri",
     "Cingulate gyrus",
     "Precentral gyrus"
    ],
@@ -32058,7 +32058,7 @@ SINA.lectures["anat3-cerebrum"] = {
    "options": [
     "Supramarginal gyrus",
     "Paracentral lobule",
-    "Transverse temporal gyri (Heschl)",
+    "Transverse temporal gyri",
     "Triangular part of the inferior frontal gyrus"
    ],
    "answer": 1,
@@ -32140,9 +32140,9 @@ SINA.lectures["anat3-cerebrum"] = {
   {
    "q": "Which gyrus or area is highlighted in orange?",
    "options": [
-    "Gyrus rectus (straight gyrus)",
+    "Gyrus rectus",
     "Middle frontal gyrus",
-    "Fusiform (lateral occipitotemporal) gyrus",
+    "Fusiform gyrus",
     "Cuneus"
    ],
    "answer": 0,
@@ -32513,7 +32513,7 @@ SINA.lectures["anat3-cerebrum"] = {
     "Primary motor cortex",
     "Primary auditory cortex",
     "Primary somatosensory cortex",
-    "Broca's area (speech production)"
+    "Broca's area"
    ],
    "answer": 2,
    "why": "The postcentral gyrus, behind the central sulcus, is the primary sensory cortex for touch, pain and temperature.",
@@ -32541,7 +32541,7 @@ SINA.lectures["anat3-cerebrum"] = {
     "Primary auditory cortex",
     "Primary motor cortex",
     "Primary visual cortex",
-    "Broca's area (speech production)"
+    "Broca's area"
    ],
    "answer": 2,
    "why": "The banks of the calcarine sulcus, between cuneus and lingual gyrus, hold the primary visual cortex.",
@@ -32570,7 +32570,7 @@ SINA.lectures["anat3-cerebrum"] = {
    "options": [
     "Primary motor cortex",
     "Primary auditory cortex",
-    "Broca's area (speech production)",
+    "Broca's area",
     "Primary somatosensory cortex"
    ],
    "answer": 1,
@@ -32648,10 +32648,10 @@ SINA.lectures["anat3-cerebrum"] = {
   {
    "q": "Which sulcus lies between the highlighted gyri?",
    "options": [
-    "Central sulcus (Rolando)",
+    "Central sulcus",
     "Parieto-occipital sulcus",
     "Cingulate sulcus",
-    "Lateral sulcus (Sylvius)"
+    "Lateral sulcus"
    ],
    "answer": 0,
    "why": "The central sulcus separates the precentral gyrus (motor) in front from the postcentral gyrus (sensory) behind.",
@@ -32678,8 +32678,8 @@ SINA.lectures["anat3-cerebrum"] = {
    "q": "Which sulcus lies between the highlighted gyri?",
    "options": [
     "Calcarine sulcus",
-    "Central sulcus (Rolando)",
-    "Lateral sulcus (Sylvius)",
+    "Central sulcus",
+    "Lateral sulcus",
     "Parieto-occipital sulcus"
    ],
    "answer": 0,
@@ -33652,10 +33652,10 @@ SINA.lectures["anat3-diencephalon"] = {
   {
    "q": "Which geniculate body relays vision?",
    "options": [
-    "The medial one (MGB)",
+    "The medial one",
     "The pulvinar nuclei",
     "The mammillary bodies",
-    "The lateral one (LGB)"
+    "The lateral one"
    ],
    "answer": 3,
    "why": "The LGB receives visual input from the retina via the optic tract and relays it via the optic radiations to the occipital cortex. The MGB relays hearing from the inferior colliculus to the temporal cortex.",
@@ -34261,7 +34261,7 @@ SINA.lectures["anat3-diencephalon"] = {
     "Midbrain",
     "Hypothalamus",
     "Third ventricle",
-    "Pituitary gland (via infundibulum)"
+    "Pituitary gland"
    ],
    "answer": 2,
    "why": "The arrow points to the third ventricle. The fully labelled diagram is on the Visual tab.",
@@ -34276,7 +34276,7 @@ SINA.lectures["anat3-diencephalon"] = {
    "q": "Which structure is at the arrow?",
    "target": "hypothalamus",
    "options": [
-    "Pituitary gland (via infundibulum)",
+    "Pituitary gland",
     "Mammillary body",
     "Third ventricle",
     "Hypothalamus"
@@ -34314,7 +34314,7 @@ SINA.lectures["anat3-diencephalon"] = {
    "options": [
     "Third ventricle",
     "Mammillary body",
-    "Pituitary gland (via infundibulum)",
+    "Pituitary gland",
     "Hypothalamus"
    ],
    "answer": 1,
@@ -34815,10 +34815,10 @@ SINA.lectures["anat3-diencephalon"] = {
   {
    "q": "Which cranial nerve is highlighted in orange?",
    "options": [
-    "Abducens nerve (VI)",
-    "Glossopharyngeal nerve (IX)",
-    "Optic nerve (II)",
-    "Vagus nerve (X)"
+    "Abducens nerve",
+    "Glossopharyngeal nerve",
+    "Optic nerve",
+    "Vagus nerve"
    ],
    "answer": 2,
    "why": "Optic nerve (II): runs from the eye to the optic chiasm.",
@@ -36113,10 +36113,10 @@ SINA.lectures["anat3-descending-tracts"] = {
    "q": "Which structure is at the arrow?",
    "target": "cortex",
    "options": [
-    "Primary motor cortex (precentral gyrus, Betz cells)",
-    "Anterior corticospinal tract (uncrossed, trunk)",
-    "Ventral horn (lower motor neurons)",
-    "Pyramidal decussation (about 90% cross)"
+    "Primary motor cortex",
+    "Anterior corticospinal tract",
+    "Ventral horn",
+    "Pyramidal decussation"
    ],
    "answer": 0,
    "why": "The arrow points to the primary motor cortex (precentral gyrus, betz cells). The fully labelled diagram is on the Visual tab."
@@ -36125,10 +36125,10 @@ SINA.lectures["anat3-descending-tracts"] = {
    "q": "Which structure is at the arrow?",
    "target": "capsule",
    "options": [
-    "Cerebral peduncle (midbrain)",
-    "Internal capsule (posterior limb)",
-    "Lateral corticospinal tract (crossed, limbs)",
-    "Ventral horn (lower motor neurons)"
+    "Cerebral peduncle",
+    "Internal capsule",
+    "Lateral corticospinal tract",
+    "Ventral horn"
    ],
    "answer": 1,
    "why": "The arrow points to the internal capsule (posterior limb). The fully labelled diagram is on the Visual tab."
@@ -36137,10 +36137,10 @@ SINA.lectures["anat3-descending-tracts"] = {
    "q": "Which structure is at the arrow?",
    "target": "peduncle",
    "options": [
-    "Lateral corticospinal tract (crossed, limbs)",
-    "Pons (fibres split into fascicles)",
-    "Cerebral peduncle (midbrain)",
-    "Pyramidal decussation (about 90% cross)"
+    "Lateral corticospinal tract",
+    "Pons",
+    "Cerebral peduncle",
+    "Pyramidal decussation"
    ],
    "answer": 2,
    "why": "The arrow points to the cerebral peduncle (midbrain). The fully labelled diagram is on the Visual tab."
@@ -36149,10 +36149,10 @@ SINA.lectures["anat3-descending-tracts"] = {
    "q": "Which structure is at the arrow?",
    "target": "pons",
    "options": [
-    "Anterior corticospinal tract (uncrossed, trunk)",
-    "Lateral corticospinal tract (crossed, limbs)",
-    "Cerebral peduncle (midbrain)",
-    "Pons (fibres split into fascicles)"
+    "Anterior corticospinal tract",
+    "Lateral corticospinal tract",
+    "Cerebral peduncle",
+    "Pons"
    ],
    "answer": 3,
    "why": "The arrow points to the pons (fibres split into fascicles). The fully labelled diagram is on the Visual tab."
@@ -36161,10 +36161,10 @@ SINA.lectures["anat3-descending-tracts"] = {
    "q": "Which structure is at the arrow?",
    "target": "pyramid",
    "options": [
-    "Medullary pyramid (medulla)",
-    "Pons (fibres split into fascicles)",
-    "Anterior corticospinal tract (uncrossed, trunk)",
-    "Internal capsule (posterior limb)"
+    "Medullary pyramid",
+    "Pons",
+    "Anterior corticospinal tract",
+    "Internal capsule"
    ],
    "answer": 0,
    "why": "The arrow points to the medullary pyramid (medulla). The fully labelled diagram is on the Visual tab."
@@ -36173,10 +36173,10 @@ SINA.lectures["anat3-descending-tracts"] = {
    "q": "Which structure is at the arrow?",
    "target": "decussation",
    "options": [
-    "Anterior corticospinal tract (uncrossed, trunk)",
-    "Pyramidal decussation (about 90% cross)",
-    "Ventral horn (lower motor neurons)",
-    "Primary motor cortex (precentral gyrus, Betz cells)"
+    "Anterior corticospinal tract",
+    "Pyramidal decussation",
+    "Ventral horn",
+    "Primary motor cortex"
    ],
    "answer": 1,
    "why": "The arrow points to the pyramidal decussation (about 90% cross). The fully labelled diagram is on the Visual tab."
@@ -37286,10 +37286,10 @@ SINA.lectures["anat3-pns"] = {
   {
    "q": "Which cranial nerves carry parasympathetic fibres? (choose all)",
    "options": [
-    "Oculomotor (III)",
-    "Vagus (X)",
-    "Trochlear (IV)",
-    "Hypoglossal (XII)"
+    "Oculomotor",
+    "Vagus",
+    "Trochlear",
+    "Hypoglossal"
    ],
    "answers": [
     0,
@@ -37350,9 +37350,9 @@ SINA.lectures["anat3-pns"] = {
    "q": "Which structure is at the arrow?",
    "target": "cervical",
    "options": [
-    "Cervical plexus (C1 to C5)",
-    "Sciatic nerve (L4 to S3)",
-    "Brachial plexus (C4 to T1)",
+    "Cervical plexus",
+    "Sciatic nerve",
+    "Brachial plexus",
     "Radial, axillary, ulnar, median"
    ],
    "answer": 0,
@@ -37362,10 +37362,10 @@ SINA.lectures["anat3-pns"] = {
    "q": "Which structure is at the arrow?",
    "target": "phrenic",
    "options": [
-    "Brachial plexus (C4 to T1)",
-    "Phrenic nerve (to the diaphragm)",
+    "Brachial plexus",
+    "Phrenic nerve",
     "Radial, axillary, ulnar, median",
-    "Spinal cord (31 pairs of nerves)"
+    "Spinal cord"
    ],
    "answer": 1,
    "why": "The arrow points to the phrenic nerve (to the diaphragm). The fully labelled diagram is on the Visual tab."
@@ -37374,10 +37374,10 @@ SINA.lectures["anat3-pns"] = {
    "q": "Which structure is at the arrow?",
    "target": "brachial",
    "options": [
-    "Spinal cord (31 pairs of nerves)",
+    "Spinal cord",
     "Radial, axillary, ulnar, median",
-    "Brachial plexus (C4 to T1)",
-    "Cervical plexus (C1 to C5)"
+    "Brachial plexus",
+    "Cervical plexus"
    ],
    "answer": 2,
    "why": "The arrow points to the brachial plexus (c4 to t1). The fully labelled diagram is on the Visual tab."
@@ -37386,9 +37386,9 @@ SINA.lectures["anat3-pns"] = {
    "q": "Which structure is at the arrow?",
    "target": "arm-nerves",
    "options": [
-    "Phrenic nerve (to the diaphragm)",
-    "Thoracic nerves (T1 to T12)",
-    "Cervical plexus (C1 to C5)",
+    "Phrenic nerve",
+    "Thoracic nerves",
+    "Cervical plexus",
     "Radial, axillary, ulnar, median"
    ],
    "answer": 3,
@@ -37398,10 +37398,10 @@ SINA.lectures["anat3-pns"] = {
    "q": "Which structure is at the arrow?",
    "target": "intercostal",
    "options": [
-    "Thoracic nerves (T1 to T12)",
-    "Phrenic nerve (to the diaphragm)",
-    "Lumbar plexus (femoral nerve)",
-    "Sacral plexus (L4 to S4)"
+    "Thoracic nerves",
+    "Phrenic nerve",
+    "Lumbar plexus",
+    "Sacral plexus"
    ],
    "answer": 0,
    "why": "The arrow points to the thoracic nerves (t1 to t12). The fully labelled diagram is on the Visual tab."
@@ -37410,10 +37410,10 @@ SINA.lectures["anat3-pns"] = {
    "q": "Which structure is at the arrow?",
    "target": "lumbar",
    "options": [
-    "Sciatic nerve (L4 to S3)",
-    "Lumbar plexus (femoral nerve)",
-    "Thoracic nerves (T1 to T12)",
-    "Brachial plexus (C4 to T1)"
+    "Sciatic nerve",
+    "Lumbar plexus",
+    "Thoracic nerves",
+    "Brachial plexus"
    ],
    "answer": 1,
    "why": "The arrow points to the lumbar plexus (femoral nerve). The fully labelled diagram is on the Visual tab."

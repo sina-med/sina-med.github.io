@@ -394,7 +394,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "options": [
     "Primordial follicle",
     "Primary follicle",
-    "Mature (Graafian) follicle",
+    "Mature follicle",
     "Corpus luteum"
    ],
    "answer": 2,
@@ -2429,7 +2429,7 @@ SINA.lectures["embryo1-folding"] = {
    "q": "The period most sensitive to teratogens is:",
    "options": [
     "Germinal",
-    "Embryonic (weeks 3-8)",
+    "Embryonic",
     "Late fetal",
     "Neonatal"
    ],
@@ -2870,7 +2870,7 @@ SINA.lectures["embryo1-placenta"] = {
    "q": "The placenta and fetal membranes develop from the:",
    "options": [
     "Inner cell mass",
-    "Trophoblast (outer cell mass)",
+    "Trophoblast",
     "Epiblast",
     "Hypoblast"
    ],
@@ -4278,7 +4278,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "q": "Quickening is first felt around:",
    "options": [
     "Month 3",
-    "Month 5 (weeks 17-20)",
+    "Month 5",
     "Month 7",
     "Month 9"
    ],
@@ -5092,7 +5092,7 @@ SINA.lectures["embryo1-git"] = {
    "options": [
     "Foregut",
     "Midgut",
-    "Hindgut (cloaca)",
+    "Hindgut",
     "Mesoderm"
    ],
    "answer": 2,

@@ -496,7 +496,7 @@ SINA.lectures["pharma-dynamics"] = {
    "options": [
     "Ligand-gated ion channels",
     "Intracellular receptors",
-    "Enzyme-linked (tyrosine kinase) receptors",
+    "Enzyme-linked receptors",
     "G protein-coupled receptors"
    ],
    "answer": 2,
@@ -2199,10 +2199,10 @@ SINA.lectures["pharma-trials"] = {
   {
    "q": "A toxicity with incidence 1 in 10,000 is usually found in:",
    "options": [
-    "Phase 3 (large comparative trials)",
-    "Phase 1 (healthy volunteers)",
+    "Phase 3",
+    "Phase 1",
     "Phase 4 post-marketing",
-    "Phase 2 (proof of concept)"
+    "Phase 2"
    ],
    "answer": 2,
    "why": "Several hundred thousand exposures may be needed.",

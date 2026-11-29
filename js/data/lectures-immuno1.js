@@ -973,7 +973,7 @@ SINA.lectures["immuno1-cells"] = {
    "q": "Macrophages present antigen to T cells using:",
    "options": [
     "Histamine",
-    "HLA-DR (MHC class II)",
+    "HLA-DR",
     "Perforin",
     "Lysozyme"
    ],
@@ -1069,8 +1069,8 @@ SINA.lectures["immuno1-cells"] = {
    "options": [
     "Bone marrow",
     "Thymus only",
-    "Blood (50%)",
-    "Epithelia (gut, skin)"
+    "Blood",
+    "Epithelia"
    ],
    "answer": 3,
    "why": "Not restricted to classical MHC.",
@@ -2230,7 +2230,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "q": "Antigen recognition is performed by the:",
    "options": [
     "Secretory component",
-    "Fab fragment (variable domains)",
+    "Fab fragment",
     "Fc fragment",
     "J chain"
    ],
@@ -3038,7 +3038,7 @@ SINA.lectures["immuno1-complement"] = {
     "Inhibitors",
     "Opsonins",
     "Proteases forming pores",
-    "Anaphylatoxins (inflammation)"
+    "Anaphylatoxins"
    ],
    "answer": 3,
    "why": "Also chemotactic.",
@@ -6850,7 +6850,7 @@ SINA.lectures["immuno1-mhc"] = {
     "CD4-MHC II",
     "C3b-CR1",
     "IgG-FcR",
-    "B7 (CD80/86)-CD28"
+    "B7-CD28"
    ],
    "answer": 3,
    "why": "Signal 2.",
@@ -7383,7 +7383,7 @@ SINA.lectures["immuno1-testing"] = {
   {
    "q": "Labelled techniques are:",
    "options": [
-    "More sensitive (ng to pg/mL)",
+    "More sensitive",
     "Less sensitive",
     "Obsolete",
     "Only visible by eye"

@@ -1152,7 +1152,7 @@ SINA.lectures["histo1-epithelium"] = {
     "Pseudostratified columnar epithelium",
     "Simple squamous epithelium",
     "Simple cuboidal epithelium",
-    "Transitional epithelium (urothelium)"
+    "Transitional epithelium"
    ],
    "answer": 1,
    "why": "The arrow points to: Simple squamous epithelium. One layer of flat cells with irregular borders; lines vessels (endothelium), lung alveoli and serous cavities (mesothelium); diffusion and filtration."
@@ -1186,7 +1186,7 @@ SINA.lectures["histo1-epithelium"] = {
    "target": "ps",
    "options": [
     "Simple squamous epithelium",
-    "Transitional epithelium (urothelium)",
+    "Transitional epithelium",
     "Stratified squamous epithelium",
     "Pseudostratified columnar epithelium"
    ],
@@ -1209,7 +1209,7 @@ SINA.lectures["histo1-epithelium"] = {
    "q": "Which element is at the arrow?",
    "target": "tr",
    "options": [
-    "Transitional epithelium (urothelium)",
+    "Transitional epithelium",
     "Pseudostratified columnar epithelium",
     "Simple cuboidal epithelium",
     "Simple squamous epithelium"
@@ -3088,7 +3088,7 @@ SINA.lectures["histo1-bone"] = {
    "q": "Which element is at the arrow?",
    "target": "hc",
    "options": [
-    "Haversian (central) canal",
+    "Haversian canal",
     "Other lamellae",
     "Volkmann's canals",
     "Osteocytes"
@@ -3112,7 +3112,7 @@ SINA.lectures["histo1-bone"] = {
    "q": "Which element is at the arrow?",
    "target": "ocy",
    "options": [
-    "Haversian (central) canal",
+    "Haversian canal",
     "Concentric lamellae",
     "Osteocytes",
     "Cement line"
@@ -3124,7 +3124,7 @@ SINA.lectures["histo1-bone"] = {
    "q": "Which element is at the arrow?",
    "target": "vk",
    "options": [
-    "Haversian (central) canal",
+    "Haversian canal",
     "Other lamellae",
     "Volkmann's canals",
     "Cement line"
@@ -3139,7 +3139,7 @@ SINA.lectures["histo1-bone"] = {
     "Cement line",
     "Osteocytes",
     "Volkmann's canals",
-    "Haversian (central) canal"
+    "Haversian canal"
    ],
    "answer": 0,
    "why": "The arrow points to: Cement line. A layer of mineralised matrix, poor in collagen, marking the outer limit of each osteon."
@@ -3150,7 +3150,7 @@ SINA.lectures["histo1-bone"] = {
    "options": [
     "Volkmann's canals",
     "Other lamellae",
-    "Haversian (central) canal",
+    "Haversian canal",
     "Concentric lamellae"
    ],
    "answer": 1,
@@ -4503,7 +4503,7 @@ SINA.lectures["histo1-muscle"] = {
    "q": "Which element is at the arrow?",
    "target": "z",
    "options": [
-    "Z line (disc)",
+    "Z line",
     "A band",
     "I band",
     "Sarcomere"
@@ -4516,7 +4516,7 @@ SINA.lectures["histo1-muscle"] = {
    "target": "i",
    "options": [
     "I band",
-    "Z line (disc)",
+    "Z line",
     "A band",
     "Sarcomere"
    ],
@@ -4527,7 +4527,7 @@ SINA.lectures["histo1-muscle"] = {
    "q": "Which element is at the arrow?",
    "target": "a",
    "options": [
-    "Z line (disc)",
+    "Z line",
     "Sarcomere",
     "A band",
     "H zone and M line"
@@ -4554,7 +4554,7 @@ SINA.lectures["histo1-muscle"] = {
     "I band",
     "H zone and M line",
     "Sarcomere",
-    "Z line (disc)"
+    "Z line"
    ],
    "answer": 2,
    "why": "The arrow points to: Sarcomere. The repeating unit from one Z line to the next; the sliding of actin over myosin shortens it and produces the cross-striations of skeletal and cardiac muscle."
@@ -5130,7 +5130,7 @@ SINA.lectures["histo1-nervous"] = {
    "options": [
     "Dendrites",
     "Nerve wrappings",
-    "Cell body (perikaryon)",
+    "Cell body",
     "Axon"
    ],
    "answer": 0,
@@ -5141,7 +5141,7 @@ SINA.lectures["histo1-nervous"] = {
    "target": "soma",
    "options": [
     "Dendrites",
-    "Cell body (perikaryon)",
+    "Cell body",
     "Nerve wrappings",
     "Axon"
    ],
@@ -5155,7 +5155,7 @@ SINA.lectures["histo1-nervous"] = {
     "Dendrites",
     "Nerve wrappings",
     "Axon",
-    "Cell body (perikaryon)"
+    "Cell body"
    ],
    "answer": 2,
    "why": "The arrow points to: Axon. A single, thinner process leaving from the axon hillock, which lacks Nissl bodies; carries impulses away to synapses."
@@ -5166,7 +5166,7 @@ SINA.lectures["histo1-nervous"] = {
    "options": [
     "Nerve wrappings",
     "Dendrites",
-    "Cell body (perikaryon)",
+    "Cell body",
     "Myelin sheath"
    ],
    "answer": 3,
@@ -5176,7 +5176,7 @@ SINA.lectures["histo1-nervous"] = {
    "q": "Which element is at the arrow?",
    "target": "wrap",
    "options": [
-    "Cell body (perikaryon)",
+    "Cell body",
     "Dendrites",
     "Nerve wrappings",
     "Myelin sheath"

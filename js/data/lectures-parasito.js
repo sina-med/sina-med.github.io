@@ -276,7 +276,7 @@ SINA.lectures["parasito-intro"] = {
    "options": [
     "Schistosoma Mansoni",
     "schistosoma Mansoni",
-    "Schistosoma mansoni (italics)",
+    "Schistosoma mansoni",
     "SCHISTOSOMA MANSONI"
    ],
    "answer": 2,
@@ -457,7 +457,7 @@ SINA.lectures["parasito-intro"] = {
     "A dead-end cycle in humans",
     "An indirect cycle with a snail",
     "A short direct cycle",
-    "Long direct cycle (maturation in soil)"
+    "Long direct cycle"
    ],
    "answer": 3,
    "why": "Single host, but eggs mature outside.",
@@ -490,7 +490,7 @@ SINA.lectures["parasito-intro"] = {
   {
    "q": "Evening anal pruritus in a child suggests:",
    "options": [
-    "Pinworm (oxyurosis)",
+    "Pinworm",
     "Giardiasis",
     "Malaria",
     "Ascariasis"
@@ -1047,7 +1047,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "q": "Ritchie's method is a:",
    "options": [
     "Physical flotation in salt water",
-    "Diphasic (water/ether) concentration",
+    "Diphasic concentration",
     "A staining method for protozoa",
     "A technique for blood parasites"
    ],
@@ -1747,7 +1747,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "options": [
     "Dead end",
     "Long direct",
-    "Short direct (monoxenous)",
+    "Short direct",
     "Indirect with an intermediate host"
    ],
    "answer": 2,
@@ -3748,7 +3748,7 @@ SINA.lectures["parasito-malaria"] = {
     "48 h",
     "24 h",
     "7 days",
-    "72 h (quartan)"
+    "72 h"
    ],
    "answer": 3,
    "why": "Benign quartan fever.",
@@ -3763,8 +3763,8 @@ SINA.lectures["parasito-malaria"] = {
   {
    "q": "P. knowlesi is found in:",
    "options": [
-    "South-East Asia (macaque reservoir)",
-    "South America (Amazon basin)",
+    "South-East Asia",
+    "South America",
     "Morocco and North Africa",
     "Sub-Saharan Africa"
    ],
@@ -4540,7 +4540,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
     "Never, the placenta blocks it",
     "Before conception only",
     "First trimester, with mild lesions",
-    "Third trimester (but lesions milder)"
+    "Third trimester"
    ],
    "answer": 3,
    "why": "First-trimester infection is rarer but more severe.",
@@ -4562,7 +4562,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "options": [
     "Encephalitis",
     "Fatal",
-    "Asymptomatic (80%)",
+    "Asymptomatic",
     "Chorioretinitis"
    ],
    "answer": 2,
@@ -5216,7 +5216,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
     "Tsetse flies",
     "Anopheles",
     "Ticks",
-    "Sandflies (Phlebotomus)"
+    "Sandflies"
    ],
    "answer": 3,
    "why": "Female sandflies take blood meals.",
@@ -5346,7 +5346,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "options": [
     "Sternal bone marrow puncture",
     "Stool examination",
-    "Lumbar puncture (CSF)",
+    "Lumbar puncture",
     "Urine sediment"
    ],
    "answer": 0,
@@ -5462,7 +5462,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
   {
    "q": "Where is the skin sample taken for diagnosis?",
    "options": [
-    "Edge of the lesion (scraping or dermal juice)",
+    "Edge of the lesion",
     "Peripheral blood only",
     "The centre of the crust only",
     "Healthy skin far from the lesion"
@@ -5523,7 +5523,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "options": [
     "Visual fields",
     "Hearing",
-    "ECG (QT prolongation)",
+    "ECG",
     "Skin colour"
    ],
    "answer": 2,
@@ -5965,7 +5965,7 @@ SINA.lectures["parasito-nematodes"] = {
    "options": [
     "Ancylostoma",
     "Ascaris",
-    "Enterobius (pinworm)",
+    "Enterobius",
     "Trichuris"
    ],
    "answer": 2,
@@ -6130,7 +6130,7 @@ SINA.lectures["parasito-nematodes"] = {
   {
    "q": "According to the lecture, which exceptional surgical complications of ascariasis are described?",
    "options": [
-    "Intestinal obstruction (occlusion)",
+    "Intestinal obstruction",
     "Peritonitis",
     "Rectal prolapse",
     "Terminal haematuria"
@@ -6160,7 +6160,7 @@ SINA.lectures["parasito-nematodes"] = {
     "A thick mamillated coat",
     "Lemon shape, two polar plugs",
     "A large lateral spine",
-    "A lid (operculum)"
+    "A lid"
    ],
    "answer": 1,
    "why": "Double shell, not embryonated.",
@@ -7259,7 +7259,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "options": [
     "Protozoa",
     "Nematodes",
-    "Trematodes (flatworms)",
+    "Trematodes",
     "Cestodes"
    ],
    "answer": 2,
@@ -8716,7 +8716,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "options": [
     "The main reservoir of the parasite",
     "Definitive hosts carrying adult worms",
-    "Accidental intermediate hosts (dead end)",
+    "Accidental intermediate hosts",
     "Vectors that spread eggs to sheep"
    ],
    "answer": 2,
@@ -8733,7 +8733,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "q": "How do humans become infected?",
    "options": [
     "Eating undercooked mutton or beef",
-    "Swallowing eggs (dogs, raw vegetables)",
+    "Swallowing eggs",
     "Skin penetration while walking barefoot",
     "Bites of mosquitoes that fed on dogs"
    ],
@@ -8773,7 +8773,7 @@ SINA.lectures["parasito-hydatidosis"] = {
   {
    "q": "Which layer of the hydatid cyst is NOT parasitic?",
    "options": [
-    "Pericyst (host tissue)",
+    "Pericyst",
     "Ectocyst",
     "Germinal layer",
     "Brood capsule"
@@ -8930,7 +8930,7 @@ SINA.lectures["parasito-hydatidosis"] = {
     "Excludes the disease completely",
     "Means the patient is cured",
     "Is impossible in practice",
-    "Does not exclude it (e.g. calcified cyst)"
+    "Does not exclude it"
    ],
    "answer": 3,
    "why": "Sensitivity is not 100%.",
@@ -10188,7 +10188,7 @@ SINA.lectures["parasito-malassezioses"] = {
   {
    "q": "Which is a favouring factor for malassezioses?",
    "options": [
-    "Sweating (sauna, sport) and summer",
+    "Sweating and summer",
     "Cold, dry winter weather",
     "A low-fat diet",
     "Antibiotics only"
@@ -11570,7 +11570,7 @@ SINA.lectures["parasito-aspergillosis"] = {
   {
    "q": "An aspergilloma develops:",
    "options": [
-    "In a pre-existing cavity (e.g. old TB)",
+    "In a pre-existing cavity",
     "In a healthy lung without lesions",
     "Inside the bloodstream after surgery",
     "In the skin after a minor wound"
@@ -12293,7 +12293,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
     "Serology on a single serum",
     "Stool parasitological exam",
     "Blood culture on fungal media",
-    "Direct exam of BAL (Grocott, MGG) or PCR"
+    "Direct exam of BAL or PCR"
    ],
    "answer": 3,
    "why": "It cannot be cultured.",

@@ -2193,7 +2193,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    "q": "Lactose is made of:",
    "options": [
     "Glucose + fructose",
-    "Galactose + glucose (β1-4)",
+    "Galactose + glucose",
     "Two glucoses",
     "Mannose + glucose"
    ],
@@ -2900,8 +2900,8 @@ SINA.lectures["biochem1-lipids"] = {
    "q": "Most body cholesterol comes from:",
    "options": [
     "Bacteria",
-    "Biosynthesis (80%)",
-    "Diet (80%)",
+    "Biosynthesis",
+    "Diet",
     "Bile"
    ],
    "answer": 1,
@@ -3087,7 +3087,7 @@ SINA.lectures["biochem1-lipids"] = {
     "Palmitic acid is C16:0",
     "They are oxidised for energy by β-oxidation",
     "Trans double bonds are natural and beneficial",
-    "Linoleic acid is C18:2 (ω6)"
+    "Linoleic acid is C18:2"
    ],
    "answers": [1, 2, 4],
    "why": "Cis bonds are the natural ones; trans fats from hydrogenated oils raise cardiovascular risk."
