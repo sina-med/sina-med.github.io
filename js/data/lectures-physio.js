@@ -15441,14 +15441,14 @@ SINA.lectures["physio-renal-nephron"] = {
   {
    "q": "Histology shows proximal tubule cells packed with mitochondria and topped with a brush border of microvilli. Why does this fit the job the nephron lecture gives this segment?",
    "options": [
-    "It reabsorbs most ions, water and nutrients: microvilli add surface and mitochondria supply ATP for transport",
+    "It reabsorbs most ions, water and nutrients",
     "It secretes ADH into the filtrate",
     "It filters plasma out of the blood",
-    "It stores urine before it reaches the pelvis"
+    "It stores urine before the pelvis"
    ],
    "answer": 0,
    "notes": [
-    "Structure follows function: the busiest reabsorbing segment has the largest surface and the most energy.",
+    "Slide 5: the PCT reabsorbs ions, water and nutrients. Microvilli add surface and mitochondria supply ATP for this transport.",
     "ADH comes from the posterior pituitary.",
     "Filtration happens in the glomerulus.",
     "Urine is stored in the bladder."
