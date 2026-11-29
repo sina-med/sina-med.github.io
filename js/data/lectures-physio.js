@@ -14958,66 +14958,6 @@ SINA.lectures["physio-renal-nephron"] = {
    ]
   },
   {
-   "q": "With maximal ADH, compared with normal:",
-   "options": [
-    "↑ Water reabsorbed",
-    "↓ Urine volume",
-    "↑ Urine concentration",
-    "↓ Aquaporin-2 in the apical membrane"
-   ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "multi": true,
-   "hint": "choose all correct answers",
-   "why": "Reabsorption rises from 119 to 119.75 mL/min and urine falls from 1 to 0.25 mL/min, so wastes are more concentrated.",
-   "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct: water conservation concentrates the wastes.",
-    "Wrong: ADH inserts more AQP2."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/physio-renal-nephron/15.jpg",
-     "lec": "Renal physiology 2",
-     "n": 15
-    }
-   ]
-  },
-  {
-   "q": "Without ADH, in the collecting duct:",
-   "options": [
-    "↓ cAMP signalling in the cells",
-    "↓ Aquaporin-2 in the apical membrane",
-    "↑ Urine volume",
-    "↑ Water reabsorption"
-   ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "multi": true,
-   "hint": "choose all correct answers",
-   "why": "No ADH: no receptor → cAMP signal, no AQP2 insertion, less water reabsorbed, so urine volume rises (about 15 mL/min).",
-   "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: water reabsorption falls (about 105 mL/min)."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/physio-renal-nephron/20.jpg",
-     "lec": "Renal physiology 2",
-     "n": 20
-    }
-   ]
-  },
-  {
    "q": "Which sequence describes ADH action on the collecting duct?",
    "options": [
     "Receptor → cAMP → AQP2 inserted → water reabsorbed by osmosis",
@@ -15086,30 +15026,6 @@ SINA.lectures["physio-renal-nephron"] = {
      "src": "files/slides/physio-renal-nephron/20.jpg",
      "lec": "Renal physiology 2",
      "n": 20
-    }
-   ]
-  },
-  {
-   "q": "When mesangial cells contract, glomerular blood flow:",
-   "options": [
-    "↓ Decreases",
-    "↑ Increases",
-    "↔ Does not change",
-    "↑ Doubles"
-   ],
-   "answer": 0,
-   "why": "Mesangial cells are smooth muscle-like and regulate glomerular blood flow by contracting.",
-   "notes": [
-    "Correct.",
-    "Wrong: contraction reduces flow.",
-    "Wrong: that is their job.",
-    "Wrong."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/physio-renal-nephron/09.jpg",
-     "lec": "Renal physiology 2",
-     "n": 9
     }
    ]
   },
@@ -15332,7 +15248,24 @@ SINA.lectures["physio-renal-nephron"] = {
     "None of them"
    ],
    "answer": 0,
-   "chart": {"who":"All three pass about 10 L a day of dilute urine","rows":[["Patient A","ADH very low, after a head injury"],["Patient B","ADH high, normal pituitary"],["Patient C","ADH low, drinks 10 L a day"]],"ask":"Which patient has nephrogenic diabetes insipidus?"},
+   "chart": {
+    "who": "All three pass about 10 L a day of dilute urine",
+    "rows": [
+     [
+      "Patient A",
+      "ADH very low, after a head injury"
+     ],
+     [
+      "Patient B",
+      "ADH high, normal pituitary"
+     ],
+     [
+      "Patient C",
+      "ADH low, drinks 10 L a day"
+     ]
+    ],
+    "ask": "Which patient has nephrogenic diabetes insipidus?"
+   },
    "notes": [
     "ADH is high but the urine stays dilute: the kidney resists vasopressin.",
     "No ADH is made or released: central diabetes insipidus.",
@@ -15407,6 +15340,178 @@ SINA.lectures["physio-renal-nephron"] = {
      "src": "files/slides/semio-endo-diabetes/09.jpg",
      "lec": "Diabetes semiology",
      "n": 9
+    }
+   ]
+  },
+  {
+   "q": "Histology adds that mesangial cells carry receptors for angiotensin II and for atrial natriuretic factor. Which pairing is right?",
+   "options": [
+    "Angiotensin II: contraction, ↓ glomerular blood flow. ANF: relaxation, ↑ flow",
+    "Angiotensin II: relaxation, ↑ flow. ANF: contraction, ↓ flow",
+    "Both make them contract",
+    "Neither changes glomerular blood flow"
+   ],
+   "answer": 0,
+   "notes": [
+    "Angiotensin II activation reduces flow; ANF from the atria is a vasodilator.",
+    "The two are reversed.",
+    "ANF is a vasodilator, so it relaxes them.",
+    "Mesangial contraction is how they regulate glomerular flow."
+   ],
+   "why": "Nephron lecture, slide 10: mesangial cells are smooth muscle-like and regulate glomerular blood flow by contracting. Histology of the urinary system: they have angiotensin II receptors, whose activation reduces flow, and receptors for natriuretic factor from the atria, a vasodilator.",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/10.jpg",
+     "lec": "Renal physiology 2",
+     "n": 10
+    },
+    {
+     "src": "files/slides/histo1-urinary/19.jpg",
+     "lec": "Histology of the urinary system",
+     "n": 19
+    }
+   ]
+  },
+  {
+   "q": "Histology shows proximal tubule cells packed with mitochondria and topped with a brush border of microvilli. Why does this fit the job the nephron lecture gives this segment?",
+   "options": [
+    "It reabsorbs most ions, water and nutrients: microvilli add surface and mitochondria supply ATP for transport",
+    "It secretes ADH into the filtrate",
+    "It filters plasma out of the blood",
+    "It stores urine before it reaches the pelvis"
+   ],
+   "answer": 0,
+   "notes": [
+    "Structure follows function: the busiest reabsorbing segment has the largest surface and the most energy.",
+    "ADH comes from the posterior pituitary.",
+    "Filtration happens in the glomerulus.",
+    "Urine is stored in the bladder."
+   ],
+   "why": "Nephron lecture, slide 5: the proximal convoluted tubule reabsorbs ions, water and nutrients. Histology of the urinary system: its cuboidal cells have numerous mitochondria and a brush border of microvilli.",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "lec": "Renal physiology 2",
+     "n": 5
+    },
+    {
+     "src": "files/slides/histo1-urinary/23.jpg",
+     "lec": "Histology of the urinary system",
+     "n": 23
+    }
+   ]
+  },
+  {
+   "q": "A 45-year-old has an aldosterone-secreting adenoma of the adrenal cortex. Using the nephron lecture, why is his blood pressure high?",
+   "options": [
+    "The tubule reabsorbs more Na⁺ and water follows, so blood volume rises",
+    "Aldosterone inserts AQP2 like ADH, so he loses water",
+    "His kidney stops filtering",
+    "Aldosterone makes him pass more urine, so his vessels constrict"
+   ],
+   "answer": 0,
+   "notes": [
+    "More Na⁺ and water kept in the body: more volume, higher pressure.",
+    "Water follows the Na⁺ that aldosterone retains; it doesn't act like ADH.",
+    "GFR isn't the problem.",
+    "Aldosterone retains salt and water, lowering urine output."
+   ],
+   "why": "Nephron lecture, slide 21: aldosterone from the adrenal cortex increases Na⁺ reabsorption. Adrenal semiology: Conn's adenoma causes hypertension with hypokalaemia.",
+   "chart": {
+    "who": "45-year-old, hard-to-control hypertension",
+    "rows": [
+     [
+      "BP",
+      "170/105 mmHg"
+     ],
+     [
+      "K⁺",
+      "2.9 mmol/L"
+     ],
+     [
+      "Aldosterone/renin",
+      "High"
+     ]
+    ],
+    "ask": "Why is his blood pressure high?"
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/21.jpg",
+     "lec": "Renal physiology 2",
+     "n": 21
+    },
+    {
+     "src": "files/slides/semio-endo-adrenal/p66.jpg",
+     "lec": "Adrenal semiology",
+     "n": "p66"
+    },
+    {
+     "src": "files/slides/semio-endo-adrenal/p68.jpg",
+     "lec": "Adrenal semiology",
+     "n": "p68"
+    }
+   ],
+   "follow": {
+    "q": "Which electrolyte disorder goes with it?",
+    "options": [
+     "Hypokalaemia",
+     "Hyperkalaemia",
+     "Hypernatraemia from water loss",
+     "Hypercalcaemia"
+    ],
+    "answer": 0,
+    "notes": [
+     "K⁺ is lost in exchange for the Na⁺ retained; below 3.5 mmol/L.",
+     "Aldosterone excess lowers potassium.",
+     "Water follows the sodium, so sodium stays near normal.",
+     "Calcium is not the electrolyte affected here."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/semio-endo-adrenal/p68.jpg",
+      "lec": "Adrenal semiology",
+      "n": "p68"
+     },
+     {
+      "src": "files/slides/semio-endo-adrenal/p67.jpg",
+      "lec": "Adrenal semiology",
+      "n": "p67"
+     }
+    ]
+   }
+  },
+  {
+   "q": "From age 30, nephrons are lost at the lecture's rate. An 80-year-old has lost about half of them. What does toxicokinetics tell you about drugs removed by his kidneys?",
+   "options": [
+    "Clearance falls and half-life lengthens, so doses may need to be reduced to avoid accumulation",
+    "Clearance rises, so he needs higher doses",
+    "Nothing changes until all nephrons are lost",
+    "Only liver metabolism is affected by age"
+   ],
+   "answer": 0,
+   "notes": [
+    "t½ = ln2 × Vd/Cl: lower clearance, longer half-life, more accumulation.",
+    "Fewer nephrons clear less, not more.",
+    "Every nephron lost lowers filtration capacity.",
+    "Age also lowers renal function, not only liver enzymes."
+   ],
+   "why": "Nephron lecture, slide 2: physiological nephron loss of about 1% per year from 30. Toxicokinetics: half-life = ln2 × Vd/Cl, and clearance is the rate at which a drug or toxicant is removed.",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/02.jpg",
+     "lec": "Renal physiology 2",
+     "n": 2
+    },
+    {
+     "src": "files/slides/toxico-kinetics/63.jpg",
+     "lec": "Toxicokinetics",
+     "n": 63
+    },
+    {
+     "src": "files/slides/physio-renal-intro/05.jpg",
+     "lec": "Renal physiology 1",
+     "n": 5
     }
    ]
   }
