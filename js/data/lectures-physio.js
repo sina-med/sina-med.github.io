@@ -15478,21 +15478,21 @@ SINA.lectures["physio-renal-nephron"] = {
    }
   },
   {
-   "q": "From age 30, nephrons are lost at the lecture's rate. An 80-year-old has lost about half of them. What does toxicokinetics tell you about drugs removed by his kidneys?",
+   "q": "Nephrons are lost at about 1% a year from age 30. A man's creatinine clearance was 130 mL/min at 30. If his clearance fell in step with his nephrons, which stage of chronic kidney disease would he reach at 80?",
    "options": [
-    "Clearance falls and half-life lengthens, so doses may need to be reduced to avoid accumulation",
-    "Clearance rises, so he needs higher doses",
-    "Nothing changes until all nephrons are lost",
-    "Only liver metabolism is affected by age"
+    "Moderate CKD, most often without clinical impact",
+    "Significant CKD, between 20 and 50 mL/min",
+    "Severe CKD, with most biological disorders present",
+    "No CKD, because the loss is physiological"
    ],
    "answer": 0,
    "notes": [
-    "t½ = ln2 × Vd/Cl: lower clearance, longer half-life, more accumulation.",
-    "Fewer nephrons clear less, not more.",
-    "Every nephron lost lowers filtration capacity.",
-    "Age also lowers renal function, not only liver enzymes."
+    "50 years at about 1% a year is about half the nephrons: 130 becomes about 65 mL/min, inside the 50 to 70 band.",
+    "Significant CKD starts below 50 mL/min; losing half leaves him above that.",
+    "Severe CKD is 5 to 20 mL/min, far below 65.",
+    "Physiological does not mean harmless: the clearance itself still falls into a CKD band."
    ],
-   "why": "Nephron lecture, slide 2: physiological nephron loss of about 1% per year from 30. Toxicokinetics: half-life = ln2 × Vd/Cl, and clearance is the rate at which a drug or toxicant is removed.",
+   "why": "Renal physiology 2, slide 2: physiological nephron loss of about 1% per year from age 30, so about half are gone by 80 and 130 mL/min becomes about 65. Clinical Biochemistry, renal exploration, slide 19: normal clearance in men is 130 ± 20 mL/min; slide 21: 50 to 70 mL/min is moderate CKD, most often without clinical impact.",
    "slides": [
     {
      "src": "files/slides/physio-renal-nephron/02.jpg",
@@ -15500,14 +15500,14 @@ SINA.lectures["physio-renal-nephron"] = {
      "n": 2
     },
     {
-     "src": "files/slides/toxico-kinetics/63.jpg",
-     "lec": "Toxicokinetics",
-     "n": 63
+     "src": "files/slides/biochem-renal/21.jpg",
+     "lec": "Renal exploration",
+     "n": 21
     },
     {
-     "src": "files/slides/physio-renal-intro/05.jpg",
-     "lec": "Renal physiology 1",
-     "n": 5
+     "src": "files/slides/biochem-renal/19.jpg",
+     "lec": "Renal exploration",
+     "n": 19
     }
    ]
   }
@@ -20108,31 +20108,36 @@ SINA.lectures["physio-bioen-regulation"] = {
    }
   },
   {
-   "q": "Metformin and iron in overdose both poison mitochondrial respiration. Which blood finding do they cause?",
+   "q": "Oxygen is the final electron acceptor of the respiratory chain. In a patient in shock, the tissues get too little oxygen. Which acid builds up in the blood?",
    "options": [
-    "Lactic acidosis",
-    "Metabolic alkalosis",
-    "Low lactate",
-    "Hyperkalaemia from muscle damage only"
+    "Lactic acid, a fixed acid the kidneys have to eliminate",
+    "Carbonic acid, cleared by the lungs",
+    "Ketone bodies, from a lack of insulin",
+    "Phosphoric acid, from dietary protein"
    ],
    "answer": 0,
    "notes": [
-    "With the respiratory chain blocked, pyruvate is turned into lactate.",
-    "The acid builds up; the blood doesn't become alkaline.",
-    "Lactate rises, not falls.",
-    "Not the mechanism described for these toxicants."
+    "Without oxygen, pyruvate is turned into lactate: an organic fixed acid, strongly dissociated, eliminated by the kidneys.",
+    "CO₂ is the volatile acid and the lungs clear it; it is not what hypoxic cells make in excess.",
+    "Ketone bodies are fixed acids too, but they come from fat breakdown when insulin is lacking, not from missing oxygen.",
+    "Phosphoric acid is a mineral fixed acid from the diet, not from hypoxia."
    ],
-   "why": "Toxicology, systemic toxicity: iron is a mitochondrial poison, causing lactic acidosis, and metformin inhibits mitochondrial respiration. Bioenergetics 2, slide 34: without the final O₂ step, too little ATP is made.",
+   "why": "Bioenergetics 2, slide 34: oxygen is the final electron acceptor, and without it the cell makes too little ATP. Biochemistry S1, carbohydrate metabolism, slide 23: without oxygen, pyruvate becomes lactate. Clinical Biochemistry, acid-base balance, slide 5: lactic acid is an organic fixed acid, very aggressive because highly dissociated, eliminated by the kidneys.",
    "slides": [
-    {
-     "src": "files/slides/toxico-systemic/62.jpg",
-     "lec": "Systemic toxicology",
-     "n": 62
-    },
     {
      "src": "files/slides/physio-bioen-regulation/34.jpg",
      "lec": "Bioenergetics 2",
      "n": 34
+    },
+    {
+     "src": "files/slides/biochem1-carb-metabolism/23.jpg",
+     "lec": "Carbohydrate metabolism",
+     "n": 23
+    },
+    {
+     "src": "files/slides/biochem-acid-base/05.jpg",
+     "lec": "Acid-base balance",
+     "n": 5
     }
    ]
   }
