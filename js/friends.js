@@ -128,7 +128,27 @@
     });
   }
   function paint() { if (redraw) { try { redraw(); } catch (e) {} } }
-  function badgeDraw() { if (A().redraw) A().redraw(); }
+  function badgeDraw() { hdrDot(); reqBar(); if (A().redraw) A().redraw(); }
+  /* red dot on the Friends button in the header: requests, duel invites or an unseen league move */
+  function hdrDot() { var d = document.querySelector("#fr-btn .ndot"); if (d) d.hidden = !window.SinaFriends.badge(); }
+
+  /* ---------- friend request card (on every page, like the duel invite) ----------
+     Shown once per request. "Not now" only hides it: the request stays in Friends. It waits while a duel or a timed exam is on screen. */
+  var reqT = null;
+  function busy() { return !!document.querySelector(".fr.fr-live, .exam-bar") || /^#\/friends(\/|$)/.test(location.hash); }
+  function reqBar() {
+    var bar = document.getElementById("fr-req"), seen = get("sina:frqSeen", {}), ids = Object.keys(reqs).filter(function (k) { return !seen[k]; });
+    if (!ids.length) { if (bar) bar.remove(); return; }
+    if (busy()) { if (bar) bar.remove(); clearTimeout(reqT); reqT = setTimeout(reqBar, 5000); return; }
+    var id = ids[0], v = reqs[id] || {};
+    if (!bar) { bar = document.createElement("div"); bar.id = "fr-req"; bar.className = "fr-inv fr-req"; bar.setAttribute("role", "alert"); document.body.appendChild(bar); }
+    var inv = document.getElementById("fr-inv"); bar.style.bottom = inv ? "calc(" + (inv.offsetHeight + 24) + "px + env(safe-area-inset-bottom, 0px))" : "";   /* above a duel invite, never on top of it */
+    bar.innerHTML = "<p><b>" + esc(v.n || "A classmate") + "</b> wants to be your friend<span>" + (ids.length > 1 ? (ids.length - 1) + " more request" + (ids.length > 2 ? "s" : "") + " in Friends" : "See each other's streak, duel and share a league") + "</span></p>" +
+      '<div><button type="button" class="btn primary" data-a="y">Accept</button><button type="button" class="btn" data-a="n">Not now</button></div>';
+    function done() { var s = get("sina:frqSeen", {}); s[id] = Date.now(); put("sina:frqSeen", s); bar.remove(); setTimeout(reqBar, 400); }
+    bar.querySelector('[data-a="y"]').onclick = function () { accept(id).catch(function () {}); done(); };
+    bar.querySelector('[data-a="n"]').onclick = done;
+  }
 
   /* ---------- friend requests ---------- */
   function request(pid, n) {
@@ -363,7 +383,7 @@
     bar.querySelector('[data-a="y"]').onclick = function () { bar.remove(); acceptDuel(id).catch(function () { toast("This duel has expired."); }); };
     bar.querySelector('[data-a="n"]').onclick = function () { bar.remove(); declineDuel(id); };
   }
-  window.addEventListener("hashchange", function () { if (me) inviteBar(); });
+  window.addEventListener("hashchange", function () { if (me) { inviteBar(); reqBar(); } hdrDot(); });
 
   /* ---------- pages ---------- */
   var SV = null;
@@ -608,6 +628,7 @@
   window.SinaFriends = {
     on: function () { return true; },
     badge: function () { var m = get("sina:lgMove", null); return Object.keys(reqs).length > 0 || Object.keys(invites).length > 0 || !!(m && !m.seen && m.from !== m.to && m.wk === wkId()); },
+    summary: function () { return { req: Object.keys(reqs).length, n: Object.keys(friends).length }; },
     view: view
   };
 })();

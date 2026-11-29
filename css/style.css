@@ -2094,3 +2094,13 @@ div.smb-exp { border-radius: 16px; }
 .recap-m:focus-visible { box-shadow: 0 0 0 2px var(--accent); }
 @keyframes recapIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .recap-m { animation: none; } }
+
+/* What's new now lives in the menu: its red dot sits on the menu button */
+.menu-btn .mdot { position: absolute; top: -3px; right: -3px; width: 10px; height: 10px; border-radius: 50%; background: #d3243b; border: 2px solid var(--bg); }
+.menu-btn .mdot[hidden] { display: none; }
+.fr-hbtn svg { flex: none; color: currentColor; }
+@media (max-width: 374px) { .fr-hbtn { width: 34px; padding: 0 !important; justify-content: center; } .fr-hbtn .nlbl { display: none !important; } }
+@media (max-width: 440px) { .fr-hbtn { padding: 0 .45rem !important; gap: .25rem; } .fr-hbtn svg { width: 15px; height: 15px; } }
+/* the menu's ring art never widens the page */
+.drawer { overflow-x: hidden; box-sizing: border-box; max-width: 100%; }
+@media (max-width: 440px) and (min-width: 375px) { .bar .left { gap: .2rem !important; } .fr-hbtn { font-size: .72rem !important; padding: 0 .38rem !important; } .hdr-actions { gap: .2rem; } }

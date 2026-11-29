@@ -1,7 +1,8 @@
   /* ---------- what's new ---------- */
   document.addEventListener("click", function (e) { var x = e.target.closest && e.target.closest(".cl-x, .cl-go"); if (!x) return; store.set("sina:clIntro", true); if (x.classList.contains("cl-x")) { var b = x.closest(".cl-ban"); if (b) b.remove(); } });
   function updateNewsDot() {
-    var d = document.querySelector("#news-btn .ndot"); if (d) d.hidden = !newBadge();
+    /* What's new lives in the menu: its dot shows on the menu button */
+    var d = document.querySelector("#menu-btn .mdot"); if (d) { d.hidden = !newBadge(); document.getElementById("menu-btn").setAttribute("aria-label", newBadge() ? "Open menu, What's new has news" : "Open menu"); }
     var w = document.getElementById("wl-btn"); if (!w) return;   /* Wardle button: shown when this year has a series; dot until today's case is done */
     var on = wlOn(); w.hidden = !on;
     if (on) { var td = wlAll()[wlDay()]; w.querySelector(".ndot").hidden = !wlCase(wlDay()) || !!(td && td.done); }
@@ -18,6 +19,7 @@
       wl: '<path d="M6 3v6a5 5 0 0 0 10 0V3" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><path d="M11 14v2a4 4 0 0 0 8 0v-3" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="19" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="2.1"/>',
       lb: '<path d="M7 4h10v4a5 5 0 0 1-10 0z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
       cards: '<rect x="3.5" y="7.5" width="12.5" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M8 4.5h10.5a2 2 0 0 1 2 2V17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
+      fr: '<circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="16.5" cy="9" r="2.6" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M16 14.2a4.6 4.6 0 0 1 5 4.8" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
       paper: '<path d="M7 3h7l4 4v14H7z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M14 3v4h4M10 12h5M10 16h5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>'
     };
     var t = function (href, k, title, sub, cls) { return '<a class="qtile' + (cls ? " " + cls : "") + '" href="' + href + '"><span class="qt-ico"><svg viewBox="0 0 24 24" aria-hidden="true">' + ico[k] + '</svg></span><span class="qt-t">' + title + '</span><span class="qt-s">' + sub + "</span></a>"; };
@@ -45,7 +47,8 @@
     h += t("#/mistakes", "redo", "Redo my mistakes", mk ? mk + " question" + (mk > 1 ? "s" : "") + " to redo" : "No mistakes yet", mk ? "qt-hot" : "");
     h += t("#/weak", "weak", "Weak spots", seen >= 6 ? "Quiz your 5 weakest lectures" : "Shows up as you answer", "");
     h += t("#/progress", "prog", "My progress", seen ? Math.round(ok / seen * 100) + "% accuracy · " + seen + " answered" : "Start a quiz to track it");
-    if (S.api) h += t("#/leaderboard", "lb", "Leaderboard", "Best past paper scores");
+    if (window.SinaFriends && SinaFriends.on()) { var fs = SinaFriends.summary ? SinaFriends.summary() : { req: 0, n: 0 }; h += t("#/friends", "fr", "Friends", fs.req ? fs.req + " friend request" + (fs.req > 1 ? "s" : "") : fs.n ? fs.n + " friend" + (fs.n > 1 ? "s" : "") + " · duels and leagues" : "Add classmates, duel, leagues", fs.req ? "qt-hot" : ""); }
+    else if (S.api) h += t("#/leaderboard", "lb", "Leaderboard", "Best past paper scores");
     return h + "</nav>";
   }
   function newBadge() {
@@ -72,6 +75,9 @@
     if (!w) return;
     /* returning visitors who already picked a year: the intro still plays, but no year choice; the year is remembered (change it from the year button in the header) */
     var returning = !!(store.get("sina:program", null) && store.get("sina:welcomed", null));
+    /* the intro plays once, on the first visit to Home: returning students and shared links go straight in */
+    var deep = location.hash && !/^#\/?$/.test(location.hash);
+    if (returning || deep) { w.remove(); return; }
     var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
     var box = w.querySelector(".wbox"), h1 = box.querySelector("h1");
     /* First Beat: one ECG sweep that ends at the wordmark, then its dot beats once (about 1.2 s). Taps work from the start. */
