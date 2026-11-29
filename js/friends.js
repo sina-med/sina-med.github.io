@@ -62,7 +62,7 @@
       C = c;
       ref(".info/serverTimeOffset").on("value", function (s) { offset = s.val() || 0; });
       return ensureMe();
-    }).then(function () { listen(); publish(); return me; });
+    }).then(function () { listen(); publish(); settle().then(moveMoment).catch(function () {}); return me; });
     bootP.catch(function () { bootP = null; });
     return bootP;
   }
@@ -172,31 +172,63 @@
   /* ---------- leagues: groups of about 20 in the same year and track, tiers move every Monday ---------- */
   var lgBusy = false;
   function lgPath(pos) { return "lg/" + pos.wk + "/" + pos.tr + "/" + pos.tier + "/" + pos.g; }
+  /* Monday: settle last week once (move up, down or stay), then join this week's league with the first point */
+  function settle() {
+    var pos = get("sina:lg", null), wk = wkId(), T = get("sina:lgTier", null);
+    if (T && T.wk === wk) return Promise.resolve(T.tier);
+    var tier = pos ? pos.tier : 0;
+    var last = pos && pos.wk === prevWk() && pos.tr === track() ? ref(lgPath(pos)).once("value") : Promise.resolve(null);
+    return last.then(function (s) {
+      if (s) {
+        var rows = []; s.forEach(function (c) { rows.push({ id: c.key, p: (c.val() || {}).p || 0 }); });
+        rows.sort(function (a, b) { return b.p - a.p; });
+        var rank = rows.map(function (r) { return r.id; }).indexOf(me), from = tier;
+        if (rank > -1 && rank < MOVE && rows[rank].p > 0 && tier < TIERS.length - 1) tier++;
+        else if (rank > -1 && rows.length >= 2 * MOVE && rank >= rows.length - MOVE && tier > 0) tier--;
+        if (rank > -1) put("sina:lgMove", { wk: wk, from: from, to: tier, rank: rank + 1, of: rows.length, seen: false });
+      }
+      put("sina:lgTier", { wk: wk, tier: tier }); badgeDraw();
+      return tier;
+    });
+  }
   function league(points) {
     if (!me || !track() || lgBusy) return;
     var pos = get("sina:lg", null), wk = wkId();
     if (pos && pos.wk === wk && pos.tr === track()) { ref(lgPath(pos) + "/" + me).set({ n: name(), p: points }).catch(function () {}); return; }
-    if (!points) return;   /* join the week's league with the first point */
     lgBusy = true;
-    var tier = pos ? pos.tier : 0;
-    var last = pos && pos.wk === prevWk() && pos.tr === track() ? ref(lgPath(pos)).once("value") : Promise.resolve(null);
-    last.then(function (s) {
-      if (s) {
-        var rows = []; s.forEach(function (c) { rows.push({ id: c.key, p: (c.val() || {}).p || 0 }); });
-        rows.sort(function (a, b) { return b.p - a.p; });
-        var rank = rows.map(function (r) { return r.id; }).indexOf(me);
-        if (rank > -1 && rank < MOVE && rows[rank].p > 0) tier = Math.min(TIERS.length - 1, tier + 1);
-        else if (rank > -1 && rows.length >= 2 * MOVE && rank >= rows.length - MOVE) tier = Math.max(0, tier - 1);
-      }
-      return ref("lg/" + wk + "/" + track() + "/" + tier).once("value");
-    }).then(function (s) {
-      var pick = null, n = 0;
-      s.forEach(function (c) { n++; if (pick === null && c.numChildren() < GROUP) pick = c.key; });
-      if (pick === null) pick = String(n);
-      var np = { wk: wk, tr: track(), tier: tier, g: pick };
-      return ref(lgPath(np) + "/" + me).set({ n: name(), p: points }).then(function () { put("sina:lg", np); });
-    }).catch(function () {}).then(function () { lgBusy = false; paint(); });
+    settle().then(function (tier) {
+      if (!points) return;   /* join the week's league with the first point */
+      return ref("lg/" + wk + "/" + track() + "/" + tier).once("value").then(function (s) {
+        var pick = null, n = 0;
+        s.forEach(function (c) { n++; if (pick === null && c.numChildren() < GROUP) pick = c.key; });
+        if (pick === null) pick = String(n);
+        var np = { wk: wk, tr: track(), tier: tier, g: pick };
+        return ref(lgPath(np) + "/" + me).set({ n: name(), p: points }).then(function () { put("sina:lg", np); });
+      });
+    }).catch(function () {}).then(function () { lgBusy = false; paint(); moveMoment(); });
   }
+  /* tier badge: a shield in the tier's colour with one chevron per tier */
+  function badge(t, size) {
+    var ch = "";
+    for (var i = 0; i <= t; i++) ch += '<path d="M15 ' + (31 - i * 5) + 'l9 -5 9 5" />';
+    return '<svg class="fr-badge t' + t + '" viewBox="0 0 48 56" width="' + (size || 40) + '" height="' + Math.round((size || 40) * 56 / 48) + '" aria-hidden="true"><path class="fb-s" d="M24 2 44 9v17c0 14-9 23-20 28C13 49 4 40 4 26V9z"/><g class="fb-c">' + ch + "</g></svg>";
+  }
+  /* the once-a-week moment: moved up, moved down */
+  function moveMoment() {
+    var m = get("sina:lgMove", null);
+    if (!m || m.seen || m.wk !== wkId() || m.from === m.to || document.querySelector(".fr-move")) return;
+    var up = m.to > m.from, el = document.createElement("div");
+    el.className = "fr-move" + (up ? " up" : " down"); el.setAttribute("role", "dialog"); el.setAttribute("aria-label", up ? "Moved up a league" : "Moved down a league");
+    el.innerHTML = '<div class="fm-card"><div class="fm-badge">' + badge(m.to, 96) + "</div>" +
+      "<h2>" + (up ? "You moved up to " : "You moved down to ") + TIERS[m.to] + "</h2>" +
+      "<p>" + (up ? "You finished " + ordinal(m.rank) + " of " + m.of + " in " + TIERS[m.from] + " last week." : "You finished " + ordinal(m.rank) + " of " + m.of + " last week. Finish in the top " + MOVE + " this week to move back up.") + "</p>" +
+      '<button type="button" class="btn primary">See this week\u2019s league</button></div>';
+    document.body.appendChild(el);
+    function close(go) { m.seen = true; put("sina:lgMove", m); badgeDraw(); el.classList.add("out"); setTimeout(function () { el.remove(); }, 250); if (go) location.hash = "#/friends/league"; }
+    el.querySelector(".btn").onclick = function () { close(true); };
+    el.addEventListener("click", function (e) { if (e.target === el) close(false); });
+  }
+  function ordinal(n) { var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
 
   /* ---------- duels ---------- */
   function pool(src) {
@@ -316,7 +348,7 @@
       var rows = Object.keys(friends).map(function (f) { var d = fdata[f] || {}; return { f: f, d: d, q: d.w && d.w.wk === wk ? d.w.q : 0 }; }).sort(function (a, b) { return b.q - a.q; });
       var h = "";
       var rq = Object.keys(reqs);
-      if (rq.length) h += '<section class="fr-sec"><h2>Requests</h2><ul class="fr-list">' + rq.map(function (r) { return '<li class="fr-row"><span class="fr-n">' + esc(reqs[r].n) + '</span><span class="fr-act"><button type="button" class="btn primary sm" data-acc="' + esc(r) + '">Accept</button><button type="button" class="btn sm" data-dec="' + esc(r) + '">Decline</button></span></li>'; }).join("") + "</ul></section>";
+      if (rq.length) h += '<section class="fr-sec"><h2>Requests</h2><ul class="fr-list">' + rq.map(function (r) { return '<li class="fr-row"><span class="fr-main"><span class="fr-n">' + esc(reqs[r].n) + '</span><span class="fr-sub">Wants to be your friend</span></span><span class="fr-act"><button type="button" class="btn primary sm" data-acc="' + esc(r) + '">Accept</button><button type="button" class="btn sm" data-dec="' + esc(r) + '">Decline</button></span></li>'; }).join("") + "</ul></section>";
       h += '<section class="fr-sec"><h2>This week</h2>';
       if (!rows.length) h += '<p class="meta">No friends yet. Share your code below, search for a name, or tap a name in the chat.</p>';
       else h += '<ol class="fr-list fr-rank">' + rows.map(function (r, i) {
@@ -349,7 +381,7 @@
       Promise.all([byC, search(v)]).then(function (r) {
         var list = r[1].slice();
         if (r[0] && r[0] !== me && !list.some(function (x) { return x.id === r[0]; })) list.unshift({ id: r[0], n: "Code " + v.toUpperCase() });
-        res.innerHTML = list.length ? list.map(function (x) { return '<li class="fr-row"><span class="fr-main"><span class="fr-n">' + esc(x.n) + '</span>' + (x.tr ? '<span class="fr-sub">' + esc(trackName(x.tr)) + "</span>" : "") + '</span><span class="fr-act">' + (friends[x.id] ? '<span class="meta">Friend</span>' : '<button type="button" class="btn sm" data-add="' + esc(x.id) + '">Add</button>') + "</span></li>"; }).join("") : '<li class="meta">Nobody found.</li>';
+        res.innerHTML = list.length ? list.map(function (x) { return '<li class="fr-row"><span class="fr-main"><span class="fr-n">' + esc(x.n) + '</span>' + (x.tr ? '<span class="fr-sub">' + esc(trackName(x.tr)) + "</span>" : "") + '</span><span class="fr-act">' + (friends[x.id] ? '<span class="meta">Friend</span>' : '<button type="button" class="btn sm" data-add="' + esc(x.id) + '">' + (reqs[x.id] ? "Accept" : "Add") + "</button>") + "</span></li>"; }).join("") : '<li class="meta">Nobody found.</li>';
         res.querySelectorAll("[data-add]").forEach(function (b) { b.onclick = function () { b.disabled = true; request(b.dataset.add).then(function (r2) { b.textContent = r2 === "friends" ? "Friends" : "Sent"; }); }; });
       }).catch(function () { res.innerHTML = '<li class="meta">Could not search. Try again.</li>'; });
     };
@@ -459,7 +491,7 @@
       var h = '<p class="fr-res">' + (a === b ? "Draw" : won ? "You won" : esc(oppName()) + " won") + '</p><div class="fr-score big"><span>' + esc(name()) + " <b>" + a + "</b></span><span><b>" + b + "</b> " + esc(oppName()) + "</span></div>" + (won ? '<p class="meta">+5 league points</p>' : "") + '<ol class="fr-review">';
       D.qs.forEach(function (c, k) {
         var x = qAt(c); if (!x) return; var q = x.q, m = ans(me, k), o = ans(opp(), k);
-        var mk = function (v) { return v ? (v.o === q.answer ? "✓" : "✗") : "–"; };
+        var mk = function (v) { return v ? (v.o === q.answer ? '<b class="ok">✓</b>' : '<b class="no">✗</b>') : '<b>–</b>'; };
         h += '<li><a href="#/find/q/' + esc(x.l) + "/k-" + esc(A().qKey(q)) + '">' + esc(q.q) + '</a><span class="fr-rv"><span>You ' + mk(m) + "</span><span>" + esc(oppName()) + " " + mk(o) + "</span></span></li>";
       });
       h += '</ol><div class="row"><a class="btn primary" href="#/friends/duel">New duel</a>' + (friends[opp()] ? "" : '<button type="button" class="btn" id="fr-addopp">Add ' + esc(oppName()) + " as a friend</button>") + "</div>";
@@ -470,10 +502,11 @@
 
   /* League */
   function leagueView() {
-    var pos = get("sina:lg", null), wk = wkId();
+    var pos = get("sina:lg", null), wk = wkId(), T = get("sina:lgTier", null), tierNow = T && T.wk === wk ? T.tier : pos ? pos.tier : 0;
+    var how = '<p class="fr-how">1 point for each right answer, your Clinidle score × 10, and 5 for each duel won. On Monday the top ' + MOVE + " move up a league and the bottom " + MOVE + " move down.</p>";
     if (!pos || pos.wk !== wk || pos.tr !== track()) {
-      SV(shell("league", '<p class="fr-wait">Answer a question to join this week\'s league.</p><p class="meta">You play against about 20 students of ' + esc(trackName(track()) || "your year") + '. 1 point for each right answer, your Clinidle score × 10, and 5 for each duel won. Every Monday the top 5 move up a tier and the bottom 5 move down.</p>'), "League");
-      return;
+      SV(shell("league", '<div class="fr-tier"><span class="fr-tb">' + badge(tierNow, 44) + '</span><span class="fr-tt"><b>' + TIERS[tierNow] + ' league</b><span>Answer a question to join this week\u2019s group of about ' + GROUP + " students in " + esc(trackName(track()) || "your year") + ".</span></span></div>" + how), "League");
+      moveMoment(); return;
     }
     SV(shell("league", '<div id="fr-lg"><p class="meta">Loading…</p></div>'), "League");
     var box = document.getElementById("fr-lg"), r = ref(lgPath(pos));
@@ -484,15 +517,21 @@
       var end = new Date(wk + "T00:00:00"); end.setDate(end.getDate() + 7);
       var left = Math.max(0, end - new Date()), dd = Math.floor(left / 864e5), hh = Math.floor(left % 864e5 / 36e5);
       var up = pos.tier < TIERS.length - 1, down = pos.tier > 0 && rows.length >= 2 * MOVE;
-      var h = '<div class="fr-tier t' + pos.tier + '"><b>' + TIERS[pos.tier] + ' league</b><span>' + (dd ? dd + " d " : "") + hh + ' h left</span></div><ol class="fr-list fr-lgl">';
+      var my = rows.map(function (x) { return x.id; }).indexOf(me), st;
+      if (up && my > -1 && my < MOVE) st = "You are " + ordinal(my + 1) + ": in the top " + MOVE + ", you move up on Monday.";
+      else if (down && my >= rows.length - MOVE) st = "You are " + ordinal(my + 1) + ": in the bottom " + MOVE + ". Climb " + (my - (rows.length - MOVE) + 1) + " place" + (my - (rows.length - MOVE) === 0 ? "" : "s") + " to stay in " + TIERS[pos.tier] + ".";
+      else if (up && my >= MOVE) st = "You are " + ordinal(my + 1) + ", " + (my - MOVE + 1) + " place" + (my - MOVE ? "s" : "") + " from moving up.";
+      else st = "You are " + ordinal(my + 1) + ".";
+      var h = '<div class="fr-tier"><span class="fr-tb">' + badge(pos.tier, 44) + '</span><span class="fr-tt"><b>' + TIERS[pos.tier] + " league</b><span>" + st + '</span></span><span class="fr-left">' + (dd ? dd + " d " : "") + hh + ' h left</span></div><ol class="fr-list fr-lgl">';
       rows.forEach(function (x, i) {
-        if (up && i === MOVE) h += '<li class="fr-zone">Promotion zone ↑</li>';
-        if (down && i === rows.length - MOVE) h += '<li class="fr-zone">Demotion zone ↓</li>';
-        h += '<li class="fr-row' + (x.id === me ? " me" : "") + '"><span class="fr-i">' + (i + 1) + '</span><span class="fr-main"><span class="fr-n">' + esc(x.n) + (friends[x.id] ? ' <span class="fr-tagf">friend</span>' : "") + '</span></span><span class="fr-pts">' + x.p + "</span></li>";
+        if (down && i === rows.length - MOVE && i > 0) h += '<li class="fr-zone down">Bottom ' + MOVE + " move down</li>";
+        h += '<li class="fr-row' + (x.id === me ? " me" : "") + (up && i < MOVE ? " upz" : "") + '"><span class="fr-i">' + (i + 1) + '</span><span class="fr-main"><span class="fr-n">' + esc(x.n) + (friends[x.id] ? ' <span class="fr-tagf">friend</span>' : "") + '</span></span><span class="fr-pts">' + x.p + "</span></li>";
+        if (up && i === MOVE - 1 && rows.length > MOVE) h += '<li class="fr-zone up">Top ' + MOVE + " move up</li>";
       });
-      box.innerHTML = h + '</ol><p class="meta">1 point for each right answer, your Clinidle score × 10, and 5 for each duel won.</p>';
+      box.innerHTML = h + "</ol>" + how;
     }
     r.on("value", draw, function () { box.innerHTML = '<p class="meta">Could not load the league.</p>'; });
+    moveMoment();
   }
 
   /* start in the background for students who already joined (stats, studying now, invites) */
@@ -500,7 +539,7 @@
 
   window.SinaFriends = {
     on: function () { return true; },
-    badge: function () { return Object.keys(reqs).length > 0 || Object.keys(invites).length > 0; },
+    badge: function () { var m = get("sina:lgMove", null); return Object.keys(reqs).length > 0 || Object.keys(invites).length > 0 || !!(m && !m.seen && m.from !== m.to && m.wk === wkId()); },
     view: view
   };
 })();

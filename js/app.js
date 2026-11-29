@@ -125,6 +125,7 @@
     if (m) m.setAttribute("content", t === "dark" ? "#1b1d20" : "#faf8f3");
   }
   var dotBtn = document.getElementById("theme-dot");
+  document.addEventListener("click", function (e) { var t = e.target.closest && e.target.closest("[data-theme-toggle]"); if (!t) return; e.preventDefault(); if (dotBtn) dotBtn.click(); });
   if (dotBtn) dotBtn.addEventListener("click", function (e) {
     var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
     function go() { applyTheme(next); store.set("sina:theme", next); }
@@ -424,6 +425,7 @@
     h += mrow("#/papers", T("nav.papers"), "", i++);
     if (wlOn()) h += mrow("#/clinidle", "Clinidle", wlCase(wlDay()) ? "Today" : "", i++);
     if (window.SinaFriends && SinaFriends.on()) h += mrow("#/friends", "Friends", SinaFriends.badge() ? "New" : "", i++);
+    if (window.SinaChat && SinaChat.configured()) { var oc = (SinaChat.counts() || {}).all || 0; h += mrow("#/chat", "Chat", oc ? oc + " online" : "", i++); }
     h += mrow("#/apps", T("nav.apps"), "", i++);
     if (S.usmle) h += mrow("#/usmle", "USMLE prep", "", i++);
     if (smartOpen()) h += mrow("#/smart/enable/sina-smart-beta", "Smart practice", "Beta", i++);
