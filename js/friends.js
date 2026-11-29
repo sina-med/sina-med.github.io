@@ -208,17 +208,39 @@
     }).catch(function () {}).then(function () { lgBusy = false; paint(); moveMoment(); });
   }
   /* tier badge: a shield in the tier's colour with one chevron per tier */
-  /* the move moment: a snake climbs the shield (green, up) or slides down it (red, down) */
-  var SNAKE_UP = "M24 47C15 43 33 38 24 33S15 23 24 18 30 12 24 10", SNAKE_DOWN = "M24 10C30 12 33 13 24 18S15 28 24 33 33 43 24 47";
-  function snakeSVG(dir) {
-    var d = dir === "up" ? SNAKE_UP : SNAKE_DOWN;
-    return '<g class="fb-snake ' + dir + '"><path class="sn-shadow" d="' + d + '" pathLength="100"/><path class="sn-body" d="' + d + '" pathLength="100"/>' +
-      '<g class="sn-head" style="offset-path: path(\'' + d + '\')"><ellipse rx="3.6" ry="2.7"/><circle class="sn-eye" cx="1.2" cy="-1" r=".7"/></g></g>';
+  /* the move moment: a snake comes out from behind the shield on the right, rises across the back to the left and curls over the front (green, up); down plays the same route backwards in red */
+  /* back = behind the shield (lower right → up, across the back → out at the upper left); front = curls over the left edge onto the face */
+  var SN_BACK = "M33 47C45 49 55 42 52 33C49 24 33 27 20 23C9 20 -5 22 -4 12", SN_FRONT = "M-4 12C-5 3 6 2 10 9S12 25 21 26 32 21 33 13";
+  function snakeParts(dir) {
+    function seg(cls, d) { return '<g class="fb-snake ' + dir + " " + cls + '"><path class="sn-shadow" d="' + d + '"/><path class="sn-body" d="' + d + '"/><g class="sn-head"><ellipse rx="3.6" ry="2.7"/><circle class="sn-eye" cx="1.2" cy="-1" r=".7"/></g></g>'; }
+    return { back: seg("sn-back", SN_BACK), front: seg("sn-front", SN_FRONT) };
   }
   function badge(t, size, snake) {
-    var ch = "";
+    var ch = "", sp = snake ? snakeParts(snake) : null, vb = sp ? "-12 -6 72 68" : "0 0 48 56", w = size || 40, wpx = sp ? Math.round(w * 72 / 48) : w;
     for (var i = 0; i <= t; i++) ch += '<path d="M15 ' + (31 - i * 5) + 'l9 -5 9 5" />';
-    return '<svg class="fr-badge t' + t + '" viewBox="0 0 48 56" width="' + (size || 40) + '" height="' + Math.round((size || 40) * 56 / 48) + '" aria-hidden="true"><path class="fb-s" d="M24 2 44 9v17c0 14-9 23-20 28C13 49 4 40 4 26V9z"/><g class="fb-c">' + ch + "</g>" + (snake ? snakeSVG(snake) : "") + "</svg>";
+    return '<svg class="fr-badge t' + t + '" viewBox="' + vb + '" width="' + wpx + '" height="' + Math.round(wpx * (sp ? 68 / 72 : 56 / 48)) + '" aria-hidden="true">' + (sp ? sp.back : "") +
+      '<path class="fb-s" d="M24 2 44 9v17c0 14-9 23-20 28C13 49 4 40 4 26V9z"/><g class="fb-c">' + ch + "</g>" + (sp ? sp.front : "") + "</svg>";
+  }
+  /* one snake of fixed length slides along back+front; up: emerges from behind and ends on the face, down: the same route in reverse, head first */
+  function runSnake(svg, dir, fixedP) {
+    var B = svg.querySelector(".sn-back"), F = svg.querySelector(".sn-front"); if (!B || !F) return;
+    var pb = B.querySelector(".sn-body"), pf = F.querySelector(".sn-body"), Lb = pb.getTotalLength(), Lf = pf.getTotalLength(), T = Lb + Lf, W = T * 0.55;
+    [B, F].forEach(function (g) { g.querySelectorAll("path").forEach(function (p) { p.style.strokeDasharray = W + " " + (T * 3); }); });
+    var up = dir === "up", a0 = up ? -W : T - W, a1 = up ? T - W : Lb * 0.1;   /* down ends with the head poking out at the lower right */
+    function at(path, L, s) { s = Math.max(0, Math.min(L, s)); var p = path.getPointAtLength(s), q = path.getPointAtLength(Math.min(L, s + 0.5)), r = path.getPointAtLength(Math.max(0, s - 0.5)); return { x: p.x, y: p.y, ang: Math.atan2(q.y - r.y, q.x - r.x) * 180 / Math.PI }; }
+    function frame(p) {
+      var a = a0 + (a1 - a0) * p, lead = up ? a + W : a;
+      [[B, 0], [F, Lb]].forEach(function (g) { g[0].querySelectorAll("path").forEach(function (x) { x.style.strokeDashoffset = -(a - g[1]); }); });
+      var onF = lead > Lb, hp = onF ? at(pf, Lf, lead - Lb) : at(pb, Lb, lead), hb = B.querySelector(".sn-head"), hf = F.querySelector(".sn-head");
+      var ang = hp.ang + (up ? 0 : 180), tr = "translate(" + hp.x.toFixed(2) + "px," + hp.y.toFixed(2) + "px) rotate(" + ang.toFixed(1) + "deg)";
+      var vis = lead > 0.5 && lead < T - 0.5 || up && p > 0.99 || !up;
+      hb.style.transform = hf.style.transform = tr; hb.style.opacity = !onF && vis ? 1 : 0; hf.style.opacity = onF && vis ? 1 : 0;
+    }
+    function ease(x) { return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
+    if (fixedP != null) return frame(fixedP);
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return frame(1);
+    frame(0); var t0 = null, D = 2000;
+    setTimeout(function () { requestAnimationFrame(function step(ts) { if (t0 === null) t0 = ts; var p = Math.min(1, (ts - t0) / D); frame(ease(p)); if (p < 1) requestAnimationFrame(step); }); }, 350);
   }
   /* the once-a-week moment: moved up, moved down */
   function moveMoment() {
@@ -231,6 +253,7 @@
       "<p>" + (up ? "You finished " + ordinal(m.rank) + " of " + m.of + " in " + TIERS[m.from] + " last week." : "You finished " + ordinal(m.rank) + " of " + m.of + " last week. Finish in the top " + MOVE + " this week to move back up.") + "</p>" +
       '<button type="button" class="btn primary">See this week\u2019s league</button></div>';
     document.body.appendChild(el);
+    runSnake(el.querySelector(".fr-badge"), up ? "up" : "down");
     function close(go) { m.seen = true; put("sina:lgMove", m); badgeDraw(); el.classList.add("out"); setTimeout(function () { el.remove(); }, 250); if (go) location.hash = "#/friends/league"; }
     el.querySelector(".btn").onclick = function () { close(true); };
     el.addEventListener("click", function (e) { if (e.target === el) close(false); });
