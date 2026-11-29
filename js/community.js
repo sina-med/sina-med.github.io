@@ -88,7 +88,7 @@
   function badge() {
     var b = document.getElementById("online-btn");
     if (!b) {
-      var anchor = document.getElementById("news-btn"); if (!anchor) return;
+      var anchor = document.getElementById("fr-btn") || document.getElementById("news-btn"); if (!anchor) return;
       anchor.insertAdjacentHTML("afterend", '<a class="news-btn online-btn" id="online-btn" href="#/chat" aria-live="polite"><i class="on-dot" aria-hidden="true"></i><span class="on-n"></span><span class="on-l"> online</span></a>');
       b = document.getElementById("online-btn");
     }

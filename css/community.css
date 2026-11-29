@@ -315,3 +315,14 @@ a.fr-now:hover { text-decoration: underline; }
 .fr-status.fr-st-in { animation: frLock .24s cubic-bezier(.2,.8,.2,1) both; }
 @keyframes frLock { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .fr-opt .fr-lock, .fr-status.fr-st-in { animation: none; } }
+
+/* Dark mode: solid orange buttons use a deeper orange so white text passes 4.5:1 (#bd390b ≈ 5.6:1; #d9480f was 4.3:1).
+   Bright orange stays for links, tabs' text, bars and highlights. */
+:root[data-theme="dark"] .btn.primary, :root[data-theme="dark"] .ch-tab[aria-selected="true"], :root[data-theme="dark"] .fr-seg button[aria-pressed="true"],
+:root[data-theme="dark"] .qtile.qt-go, :root[data-theme="dark"] .skip, :root[data-theme="dark"] .badge, :root[data-theme="dark"] .mm-root, :root[data-theme="dark"] .dlbtn,
+:root[data-theme="dark"] .to-top, :root[data-theme="dark"] .opt.picked .letter, :root[data-theme="dark"] .has-sub.open .sub-toggle, :root[data-theme="dark"] .rb-ico,
+:root[data-theme="dark"] .fs-n, :root[data-theme="dark"] .weak-sn, :root[data-theme="dark"] .chips.quick button.on, :root[data-theme="dark"] .wl-field button,
+:root[data-theme="dark"] .wl-btn.primary, :root[data-theme="dark"] .cl-k span, :root[data-theme="dark"] .cl-go, :root[data-theme="dark"] .dict-go, :root[data-theme="dark"] .mrow .mtag {
+  background-color: #bd390b; border-color: #bd390b;
+}
+:root[data-theme="dark"] .btn.primary:hover { background-color: #a83209; border-color: #a83209; }
