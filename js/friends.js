@@ -171,6 +171,8 @@
 
   /* ---------- leagues: groups of about 20 in the same year and track, tiers move every Monday ---------- */
   var lgBusy = false;
+  /* higher score first; on a tie, whoever reached the score first ranks higher */
+  function byScore(a, b) { return b.p - a.p || (a.u || 9e15) - (b.u || 9e15); }
   function lgPath(pos) { return "lg/" + pos.wk + "/" + pos.tr + "/" + pos.tier + "/" + pos.g; }
   /* Monday: settle last week once (move up, down or stay), then join this week's league with the first point */
   function settle() {
@@ -180,8 +182,8 @@
     var last = pos && pos.wk === prevWk() && pos.tr === track() ? ref(lgPath(pos)).once("value") : Promise.resolve(null);
     return last.then(function (s) {
       if (s) {
-        var rows = []; s.forEach(function (c) { rows.push({ id: c.key, p: (c.val() || {}).p || 0 }); });
-        rows.sort(function (a, b) { return b.p - a.p; });
+        var rows = []; s.forEach(function (c) { rows.push({ id: c.key, p: (c.val() || {}).p || 0, u: (c.val() || {}).u || 0 }); });
+        rows.sort(byScore);
         var rank = rows.map(function (r) { return r.id; }).indexOf(me), from = tier;
         if (rank > -1 && rank < MOVE && rows[rank].p > 0 && tier < TIERS.length - 1) tier++;
         else if (rank > -1 && rows.length >= 2 * MOVE && rank >= rows.length - MOVE && tier > 0) tier--;
@@ -194,7 +196,7 @@
   function league(points) {
     if (!me || !track() || lgBusy) return;
     var pos = get("sina:lg", null), wk = wkId();
-    if (pos && pos.wk === wk && pos.tr === track()) { ref(lgPath(pos) + "/" + me).set({ n: name(), p: points }).catch(function () {}); return; }
+    if (pos && pos.wk === wk && pos.tr === track()) { ref(lgPath(pos) + "/" + me).set({ n: name(), p: points, u: TS() }).catch(function () {}); return; }
     lgBusy = true;
     settle().then(function (tier) {
       if (!points) return;   /* join the week's league with the first point */
@@ -203,7 +205,7 @@
         s.forEach(function (c) { n++; if (pick === null && c.numChildren() < GROUP) pick = c.key; });
         if (pick === null) pick = String(n);
         var np = { wk: wk, tr: track(), tier: tier, g: pick };
-        return ref(lgPath(np) + "/" + me).set({ n: name(), p: points }).then(function () { put("sina:lg", np); });
+        return ref(lgPath(np) + "/" + me).set({ n: name(), p: points, u: TS() }).then(function () { put("sina:lg", np); });
       });
     }).catch(function () {}).then(function () { lgBusy = false; paint(); moveMoment(); });
   }
@@ -310,8 +312,8 @@
     if (st === "go") d.t0 = now() + 6000;
     return ref("duels/" + id).set(d).then(function () { return id; });
   }
-  function challenge(f, cfg) {
-    var fn = (fdata[f] || {}).n || "";
+  function challenge(f, cfg, nm) {
+    var fn = (fdata[f] || {}).n || nm || "";
     return newDuel(f, fn, cfg, "inv").then(function (id) {
       return ref("inv/" + f + "/" + id).set({ n: name(), lb: labelOf(cfg.src), qn: cfg.n, sec: cfg.sec, t: TS() }).then(function () { return id; });
     });
@@ -514,6 +516,7 @@
       }
       if (D.st === "no" || D.st === "x") { if (drawn !== D.st) { drawn = D.st; box.innerHTML = '<p class="fr-wait">' + (D.st === "no" ? esc(oppName()) + " declined the duel." : "The duel was cancelled.") + '</p><a class="btn" href="#/friends/duel">New duel</a>'; } return; }
       var sec = D.cfg.sec, slot = sec * 1000 + 3500, t = now() - D.t0, k = Math.floor(t / slot), n = D.qs.length;
+      var fr = box.closest(".fr"); if (fr) fr.classList.toggle("fr-live", t < (D.qs.length) * slot);
       if (t < 0) { var cd = "cd" + Math.ceil(-t / 1000); if (drawn !== cd) { drawn = cd; box.innerHTML = '<p class="fr-vs"><b>' + esc(D.an) + "</b> vs <b>" + esc(D.bn) + '</b></p><p class="fr-count">' + Math.ceil(-t / 1000) + "</p><p class=\"meta\">" + esc(labelOf(D.cfg.src)) + "</p>"; } return; }
       if (k >= n) return results();
       var x = qAt(D.qs[k]), q = x && x.q, ph = t - k * slot, open = ph < sec * 1000, mine = ans(me, k), theirs = ans(opp(), k);
@@ -541,17 +544,24 @@
     }
     function results() {
       if (drawn === "end") return; drawn = "end"; clearInterval(dTimer);
-      var a = total(me), b = total(opp()), won = a > b, w = week();
+      var fr = box.closest(".fr"); if (fr) fr.classList.remove("fr-live");
+      var a = total(me), b = total(opp()), won = a > b, w = week(), sec = D.cfg.sec, missed = 0;
       if (won && !w.duels[id]) { w.duels[id] = 1; w.p += 5; put("sina:fwk", w); soon(); }
-      var h = '<p class="fr-res">' + (a === b ? "Draw" : won ? "You won" : esc(oppName()) + " won") + '</p><div class="fr-score big"><span>' + esc(name()) + " <b>" + a + "</b></span><span><b>" + b + "</b> " + esc(oppName()) + "</span></div>" + (won ? '<p class="meta">+5 league points</p>' : "") + '<ol class="fr-review">';
+      /* questions I missed go to "Redo my mistakes", like any quiz */
+      var mk = get("sina:mistakes", {});
+      D.qs.forEach(function (c, k) { var x = qAt(c); if (!x) return; var m = ans(me, k); if (!m || m.o !== x.q.answer) { mk[A().qKey(x.q)] = { l: x.l, t: Date.now() }; missed++; } });
+      if (missed) put("sina:mistakes", mk);
+      var h = '<p class="fr-res">' + (a === b ? "Draw" : won ? "You won" : esc(oppName()) + " won") + '</p><div class="fr-score big"><span>' + esc(name()) + " <b>" + a + "</b></span><span><b>" + b + "</b> " + esc(oppName()) + "</span></div>" +
+        '<p class="fr-how">A right answer scores 500, plus up to 500 more the faster you answer. Wrong or no answer scores 0.' + (won ? " Winning adds 5 points to your league." : "") + "</p>" + '<ol class="fr-review">';
       D.qs.forEach(function (c, k) {
         var x = qAt(c); if (!x) return; var q = x.q, m = ans(me, k), o = ans(opp(), k);
-        var mk = function (v) { return v ? (v.o === q.answer ? '<b class="ok">✓</b>' : '<b class="no">✗</b>') : '<b>–</b>'; };
-        h += '<li><a href="#/find/q/' + esc(x.l) + "/k-" + esc(A().qKey(q)) + '">' + esc(q.q) + '</a><span class="fr-rv"><span>You ' + mk(m) + "</span><span>" + esc(oppName()) + " " + mk(o) + "</span></span></li>";
+        var mk1 = function (v) { return !v ? '<span class="fr-na">No answer</span>' : v.o === q.answer ? '<b class="ok">✓</b> <span class="fr-pt">+' + points(v, sec, q) + "</span>" : '<b class="no">✗</b>'; };
+        h += '<li><a href="#/find/q/' + esc(x.l) + "/k-" + esc(A().qKey(q)) + '">' + esc(q.q) + '</a><span class="fr-rv"><span>You ' + mk1(m) + "</span><span>" + esc(oppName()) + " " + mk1(o) + "</span></span></li>";
       });
-      h += '</ol><div class="row"><a class="btn primary" href="#/friends/duel">New duel</a>' + (friends[opp()] ? "" : '<button type="button" class="btn" id="fr-addopp">Add ' + esc(oppName()) + " as a friend</button>") + "</div>";
+      h += '</ol><div class="row"><button type="button" class="btn primary" id="fr-again">Rematch</button>' + (missed ? '<a class="btn" href="#/mistakes">Redo my mistakes</a>' : "") + '<a class="btn" href="#/friends/duel">New duel</a>' + (friends[opp()] ? "" : '<button type="button" class="btn" id="fr-addopp">Add ' + esc(oppName()) + " as a friend</button>") + "</div>";
       box.innerHTML = h;
       var ad = document.getElementById("fr-addopp"); if (ad) ad.onclick = function () { ad.disabled = true; request(opp()).then(function (r) { ad.textContent = r === "friends" ? "Friends" : "Request sent"; }); };
+      var ag = document.getElementById("fr-again"); ag.onclick = function () { ag.disabled = true; challenge(opp(), D.cfg, oppName()).then(function (nid) { location.hash = "#/friends/duel/" + nid; }, function () { ag.disabled = false; ag.textContent = "Could not start"; }); };
     }
   }
 
@@ -567,8 +577,8 @@
     var box = document.getElementById("fr-lg"), r = ref(lgPath(pos));
     function draw(s) {
       if (!box.isConnected) { r.off(); return; }
-      var rows = []; s.forEach(function (c) { rows.push({ id: c.key, n: (c.val() || {}).n, p: (c.val() || {}).p || 0 }); });
-      rows.sort(function (a, b) { return b.p - a.p; });
+      var rows = []; s.forEach(function (c) { rows.push({ id: c.key, n: (c.val() || {}).n, p: (c.val() || {}).p || 0, u: (c.val() || {}).u || 0 }); });
+      rows.sort(byScore);
       var end = new Date(wk + "T00:00:00"); end.setDate(end.getDate() + 7);
       var left = Math.max(0, end - new Date()), dd = Math.floor(left / 864e5), hh = Math.floor(left % 864e5 / 36e5);
       var up = pos.tier < TIERS.length - 1, down = pos.tier > 0 && rows.length >= 2 * MOVE;
