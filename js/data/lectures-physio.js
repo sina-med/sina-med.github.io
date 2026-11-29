@@ -15425,10 +15425,6 @@ SINA.lectures["physio-renal-nephron"] = {
       "170/105 mmHg"
      ],
      [
-      "K⁺",
-      "2.9 mmol/L"
-     ],
-     [
       "Aldosterone/renin",
       "High"
      ]
