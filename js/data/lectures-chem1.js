@@ -3055,8 +3055,8 @@ SINA.lectures["chem1-bohr"] = {
   {
    "q": "Is the n = 3 → 2 hydrogen line in the visible range?",
    "options": [
-    "No, it is infrared (Paschen)",
-    "No, it is ultraviolet (Lyman)",
+    "No, it is infrared",
+    "No, it is ultraviolet",
     "Only for He⁺",
     "Yes, it is a Balmer line"
    ],
@@ -3068,8 +3068,8 @@ SINA.lectures["chem1-bohr"] = {
    "q": "Is the n = 4 → 2 hydrogen line in the visible range?",
    "options": [
     "Yes, it is a Balmer line",
-    "No, it is infrared (Paschen)",
-    "No, it is ultraviolet (Lyman)",
+    "No, it is infrared",
+    "No, it is ultraviolet",
     "Only for He⁺"
    ],
    "answer": 0,
@@ -3080,9 +3080,9 @@ SINA.lectures["chem1-bohr"] = {
    "q": "Is the n = 5 → 2 hydrogen line in the visible range?",
    "options": [
     "Only for He⁺",
-    "No, it is infrared (Paschen)",
+    "No, it is infrared",
     "Yes, it is a Balmer line",
-    "No, it is ultraviolet (Lyman)"
+    "No, it is ultraviolet"
    ],
    "answer": 2,
    "why": "The four visible lines end on n = 2.",
@@ -3091,10 +3091,10 @@ SINA.lectures["chem1-bohr"] = {
   {
    "q": "Is the n = 6 → 2 hydrogen line in the visible range?",
    "options": [
-    "No, it is infrared (Paschen)",
+    "No, it is infrared",
     "Only for He⁺",
     "Yes, it is a Balmer line",
-    "No, it is ultraviolet (Lyman)"
+    "No, it is ultraviolet"
    ],
    "answer": 2,
    "why": "The four visible lines end on n = 2.",
@@ -3105,7 +3105,7 @@ SINA.lectures["chem1-bohr"] = {
    "options": [
     "Ultraviolet",
     "Microwave",
-    "Visible (mostly)",
+    "Visible",
     "Infrared"
    ],
    "answer": 0,
@@ -3117,7 +3117,7 @@ SINA.lectures["chem1-bohr"] = {
    "options": [
     "Ultraviolet",
     "Microwave",
-    "Visible (mostly)",
+    "Visible",
     "Infrared"
    ],
    "answer": 3,
@@ -3127,7 +3127,7 @@ SINA.lectures["chem1-bohr"] = {
   {
    "q": "Lines ending on n = 2 in hydrogen are found in the:",
    "options": [
-    "Visible (mostly)",
+    "Visible",
     "Microwave",
     "Infrared",
     "Ultraviolet"
@@ -3687,7 +3687,7 @@ SINA.lectures["chem1-quantum"] = {
    "options": [
     "Mass and charge",
     "Z and A",
-    "Position and speed (momentum)",
+    "Position and speed",
     "Energy and time only"
    ],
    "answer": 2,
@@ -3808,7 +3808,7 @@ SINA.lectures["chem1-quantum"] = {
    "q": "For l = 3, mₗ can take:",
    "options": [
     "±½",
-    "−3 to +3 (7 values)",
+    "−3 to +3",
     "0 to 3",
     "1 to 7"
    ],
@@ -4614,7 +4614,7 @@ SINA.lectures["chem1-quantum"] = {
     "The shape only",
     "The orientation",
     "The spin",
-    "The shell (size and energy)"
+    "The shell"
    ],
    "answer": 3,
    "why": "",
@@ -4974,7 +4974,7 @@ SINA.lectures["chem1-quantum"] = {
     "n",
     "mₗ",
     "l",
-    "mₛ (spin)"
+    "mₛ"
    ],
    "answer": 3,
    "why": "Pauli exclusion principle.",
@@ -5045,7 +5045,7 @@ SINA.lectures["chem1-quantum"] = {
    "options": [
     "n",
     "l",
-    "mₛ (spin)",
+    "mₛ",
     "mₗ only"
    ],
    "answer": 2,
@@ -8347,7 +8347,7 @@ SINA.lectures["chem1-periodic"] = {
    "q": "Alkali metal oxides such as Na₂O give:",
    "options": [
     "Noble gases",
-    "Strong bases (NaOH)",
+    "Strong bases",
     "Strong acids",
     "Neutral salts only"
    ],
@@ -8384,7 +8384,7 @@ SINA.lectures["chem1-periodic"] = {
    "options": [
     "ns¹",
     "ns²",
-    "ns² np⁶ (He: 1s²)",
+    "ns² np⁶",
     "ns² np⁵"
    ],
    "answer": 2,
@@ -8418,7 +8418,7 @@ SINA.lectures["chem1-periodic"] = {
   {
    "q": "The f block elements are placed:",
    "options": [
-    "In two rows below the table (the 'balconies')",
+    "In two rows below the table",
     "In column 1",
     "Above the table",
     "In column 18"
@@ -9187,7 +9187,7 @@ SINA.lectures["chem1-bonds"] = {
   {
    "q": "A π molecular orbital comes from:",
    "options": [
-    "Side (lateral) overlap",
+    "Side overlap",
     "s orbitals only",
     "Axial overlap",
     "Nuclear fusion"
@@ -9570,7 +9570,7 @@ SINA.lectures["chem1-bonds"] = {
    "q": "The bond between Na and Cl is mainly:",
    "options": [
     "Polar covalent",
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Metallic",
     "Ionic"
    ],
@@ -9582,7 +9582,7 @@ SINA.lectures["chem1-bonds"] = {
    "q": "The bond between Mg and O is mainly:",
    "options": [
     "Ionic",
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Metallic",
     "Polar covalent"
    ],
@@ -9594,7 +9594,7 @@ SINA.lectures["chem1-bonds"] = {
    "q": "The bond between K and Br is mainly:",
    "options": [
     "Ionic",
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Polar covalent",
     "Metallic"
    ],
@@ -9606,7 +9606,7 @@ SINA.lectures["chem1-bonds"] = {
    "q": "The bond between Ca and F is mainly:",
    "options": [
     "Ionic",
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Polar covalent",
     "Metallic"
    ],
@@ -9618,7 +9618,7 @@ SINA.lectures["chem1-bonds"] = {
    "q": "The bond between H and H is mainly:",
    "options": [
     "Metallic",
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Polar covalent",
     "Ionic"
    ],
@@ -9630,7 +9630,7 @@ SINA.lectures["chem1-bonds"] = {
    "q": "The bond between Cl and Cl is mainly:",
    "options": [
     "Ionic",
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Metallic",
     "Polar covalent"
    ],
@@ -9644,7 +9644,7 @@ SINA.lectures["chem1-bonds"] = {
     "Metallic",
     "Ionic",
     "Polar covalent",
-    "Pure (non-polar) covalent"
+    "Pure covalent"
    ],
    "answer": 3,
    "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
@@ -9653,7 +9653,7 @@ SINA.lectures["chem1-bonds"] = {
   {
    "q": "The bond between H and Cl is mainly:",
    "options": [
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Polar covalent",
     "Metallic",
     "Ionic"
@@ -9665,7 +9665,7 @@ SINA.lectures["chem1-bonds"] = {
   {
    "q": "The bond between H and O is mainly:",
    "options": [
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Ionic",
     "Polar covalent",
     "Metallic"
@@ -9678,7 +9678,7 @@ SINA.lectures["chem1-bonds"] = {
    "q": "The bond between N and H is mainly:",
    "options": [
     "Polar covalent",
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Metallic",
     "Ionic"
    ],
@@ -9689,7 +9689,7 @@ SINA.lectures["chem1-bonds"] = {
   {
    "q": "The bond between C and O is mainly:",
    "options": [
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Metallic",
     "Polar covalent",
     "Ionic"
@@ -9703,7 +9703,7 @@ SINA.lectures["chem1-bonds"] = {
    "options": [
     "Ionic",
     "Polar covalent",
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Metallic"
    ],
    "answer": 0,
@@ -9906,7 +9906,7 @@ SINA.lectures["chem1-bonds"] = {
    "q": "A dash (H–H) in a Lewis structure represents:",
    "options": [
     "A single electron",
-    "A shared electron pair (binding doublet)",
+    "A shared electron pair",
     "An ionic charge",
     "A lone pair"
    ],
@@ -9965,7 +9965,7 @@ SINA.lectures["chem1-bonds"] = {
   {
    "q": "Kossel's theory explains:",
    "options": [
-    "The electrovalent (ionic) bond",
+    "The electrovalent bond",
     "Molecular orbitals",
     "Hydrogen bonds",
     "The covalent bond"
@@ -9989,7 +9989,7 @@ SINA.lectures["chem1-bonds"] = {
   {
    "q": "A σ molecular orbital comes from:",
    "options": [
-    "Axial (head-on) overlap",
+    "Axial overlap",
     "Ionic attraction",
     "Side overlap",
     "No overlap"
@@ -10025,7 +10025,7 @@ SINA.lectures["chem1-bonds"] = {
   {
    "q": "Covalent bonds are typical of:",
    "options": [
-    "Organic (carbon) compounds",
+    "Organic compounds",
     "Noble gases",
     "Metal salts",
     "Alloys"
@@ -10169,7 +10169,7 @@ SINA.lectures["chem1-bonds"] = {
   {
    "q": "The bond between K and Cl is mainly:",
    "options": [
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Ionic",
     "Metallic",
     "Polar covalent"
@@ -10181,7 +10181,7 @@ SINA.lectures["chem1-bonds"] = {
   {
    "q": "The bond between N and N is mainly:",
    "options": [
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Ionic",
     "Polar covalent",
     "Metallic"
@@ -10194,7 +10194,7 @@ SINA.lectures["chem1-bonds"] = {
    "q": "The bond between C and H is mainly:",
    "options": [
     "Metallic",
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Polar covalent",
     "Ionic"
    ],
@@ -10206,7 +10206,7 @@ SINA.lectures["chem1-bonds"] = {
    "q": "The bond between Na and O is mainly:",
    "options": [
     "Metallic",
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Ionic",
     "Polar covalent"
    ],
@@ -10218,7 +10218,7 @@ SINA.lectures["chem1-bonds"] = {
    "q": "The bond between F and F is mainly:",
    "options": [
     "Ionic",
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Polar covalent",
     "Metallic"
    ],
@@ -10231,7 +10231,7 @@ SINA.lectures["chem1-bonds"] = {
    "options": [
     "Polar covalent",
     "Metallic",
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Ionic"
    ],
    "answer": 0,
@@ -10241,7 +10241,7 @@ SINA.lectures["chem1-bonds"] = {
   {
    "q": "The bond between Mg and Cl is mainly:",
    "options": [
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Metallic",
     "Ionic",
     "Polar covalent"
@@ -10253,7 +10253,7 @@ SINA.lectures["chem1-bonds"] = {
   {
    "q": "The bond between H and F is mainly:",
    "options": [
-    "Pure (non-polar) covalent",
+    "Pure covalent",
     "Polar covalent",
     "Ionic",
     "Metallic"
@@ -11408,10 +11408,10 @@ SINA.lectures["chem1-solutions"] = {
   {
    "q": "A solution has [H₃O⁺] = 10⁻¹ M at 25 °C. Its pH is:",
    "options": [
-    "13 (basic)",
-    "2 (acidic)",
-    "−1 (acidic)",
-    "1 (acidic)"
+    "13",
+    "2",
+    "−1",
+    "1"
    ],
    "answer": 3,
    "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
@@ -11420,10 +11420,10 @@ SINA.lectures["chem1-solutions"] = {
   {
    "q": "A solution has [H₃O⁺] = 10⁻² M at 25 °C. Its pH is:",
    "options": [
-    "2 (acidic)",
-    "12 (basic)",
-    "3 (acidic)",
-    "−2 (acidic)"
+    "2",
+    "12",
+    "3",
+    "−2"
    ],
    "answer": 0,
    "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
@@ -11432,10 +11432,10 @@ SINA.lectures["chem1-solutions"] = {
   {
    "q": "A solution has [H₃O⁺] = 10⁻³ M at 25 °C. Its pH is:",
    "options": [
-    "3 (acidic)",
-    "−3 (acidic)",
-    "4 (acidic)",
-    "11 (basic)"
+    "3",
+    "−3",
+    "4",
+    "11"
    ],
    "answer": 0,
    "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
@@ -11444,10 +11444,10 @@ SINA.lectures["chem1-solutions"] = {
   {
    "q": "A solution has [H₃O⁺] = 10⁻⁴ M at 25 °C. Its pH is:",
    "options": [
-    "10 (basic)",
-    "4 (acidic)",
-    "5 (acidic)",
-    "−4 (acidic)"
+    "10",
+    "4",
+    "5",
+    "−4"
    ],
    "answer": 1,
    "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
@@ -11456,10 +11456,10 @@ SINA.lectures["chem1-solutions"] = {
   {
    "q": "A solution has [H₃O⁺] = 10⁻⁵ M at 25 °C. Its pH is:",
    "options": [
-    "5 (acidic)",
-    "6 (acidic)",
-    "9 (basic)",
-    "−5 (acidic)"
+    "5",
+    "6",
+    "9",
+    "−5"
    ],
    "answer": 0,
    "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
@@ -11468,10 +11468,10 @@ SINA.lectures["chem1-solutions"] = {
   {
    "q": "A solution has [H₃O⁺] = 10⁻⁷ M at 25 °C. Its pH is:",
    "options": [
-    "8 (neutral)",
-    "0 (acidic)",
-    "7 (neutral)",
-    "−7 (neutral)"
+    "8",
+    "0",
+    "7",
+    "−7"
    ],
    "answer": 2,
    "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
@@ -11480,10 +11480,10 @@ SINA.lectures["chem1-solutions"] = {
   {
    "q": "A solution has [H₃O⁺] = 10⁻⁹ M at 25 °C. Its pH is:",
    "options": [
-    "9 (basic)",
-    "10 (basic)",
-    "5 (acidic)",
-    "−9 (basic)"
+    "9",
+    "10",
+    "5",
+    "−9"
    ],
    "answer": 0,
    "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
@@ -11492,10 +11492,10 @@ SINA.lectures["chem1-solutions"] = {
   {
    "q": "A solution has [H₃O⁺] = 10⁻¹¹ M at 25 °C. Its pH is:",
    "options": [
-    "−11 (basic)",
-    "11 (basic)",
-    "3 (acidic)",
-    "12 (basic)"
+    "−11",
+    "11",
+    "3",
+    "12"
    ],
    "answer": 1,
    "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
@@ -11504,10 +11504,10 @@ SINA.lectures["chem1-solutions"] = {
   {
    "q": "A solution has [H₃O⁺] = 10⁻¹² M at 25 °C. Its pH is:",
    "options": [
-    "13 (basic)",
-    "2 (acidic)",
-    "12 (basic)",
-    "−12 (basic)"
+    "13",
+    "2",
+    "12",
+    "−12"
    ],
    "answer": 2,
    "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",

@@ -930,7 +930,7 @@ SINA.lectures["physics1-states"] = {
    "q": "Why do salts dissociate well in water?",
    "options": [
     "Water is non-polar",
-    "Water has a high dielectric constant (78.5)",
+    "Water has a high dielectric constant",
     "Water has a low dielectric constant",
     "Water is a gas"
    ],
@@ -2193,7 +2193,7 @@ SINA.lectures["physics1-gases"] = {
     "P = 0",
     "V ∝ T",
     "P ∝ 1/T",
-    "P ∝ T (absolute)"
+    "P ∝ T"
    ],
    "answer": 3,
    "why": "P/T = constant.",
@@ -2828,7 +2828,7 @@ SINA.lectures["physics1-energetics"] = {
    "options": [
     "h/g",
     "mgh",
-    "g·h (J/kg)",
+    "g·h",
     "m·g"
    ],
    "answer": 2,
@@ -6706,7 +6706,7 @@ SINA.lectures["physics1-respiration"] = {
    "q": "Which element is at the arrow?",
    "target": "atm",
    "options": [
-    "Pulmonary capillary (entering)",
+    "Pulmonary capillary",
     "Tissue exchange",
     "Alveolar air",
     "Atmospheric air"
@@ -6733,7 +6733,7 @@ SINA.lectures["physics1-respiration"] = {
     "Atmospheric air",
     "Alveolar-capillary diffusion",
     "Alveolar air",
-    "Pulmonary capillary (entering)"
+    "Pulmonary capillary"
    ],
    "answer": 3,
    "why": "The arrow points to: Pulmonary capillary (entering). Venous blood PO₂ ≈ 40, PCO₂ ≈ 47 mmHg: O₂ enters the blood, CO₂ leaves."
@@ -6742,7 +6742,7 @@ SINA.lectures["physics1-respiration"] = {
    "q": "Which element is at the arrow?",
    "target": "tis",
    "options": [
-    "Pulmonary capillary (entering)",
+    "Pulmonary capillary",
     "Tissue exchange",
     "Atmospheric air",
     "Alveolar air"
@@ -6754,7 +6754,7 @@ SINA.lectures["physics1-respiration"] = {
    "q": "Which element is at the arrow?",
    "target": "fick",
    "options": [
-    "Pulmonary capillary (entering)",
+    "Pulmonary capillary",
     "Alveolar air",
     "Alveolar-capillary diffusion",
     "Tissue exchange"

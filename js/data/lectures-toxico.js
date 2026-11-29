@@ -379,7 +379,7 @@ SINA.lectures["toxico-intro"] = {
    "q": "Paracetamol overdose is an example of a:",
    "options": [
     "Non-specific toxicant",
-    "Morphological toxicant (liver injury)",
+    "Morphological toxicant",
     "Immunoallergic toxicant",
     "Functional toxicant"
    ],
@@ -561,7 +561,7 @@ SINA.lectures["toxico-intro"] = {
     "Carbon monoxide",
     "Paraquat",
     "Tamarix aphylla",
-    "Paraphenylenediamine (PPD)"
+    "Paraphenylenediamine"
    ],
    "answer": 3,
    "why": "Takaout beldia is Tamarix aphylla.",
@@ -594,8 +594,8 @@ SINA.lectures["toxico-intro"] = {
   {
    "q": "The basis of antidote treatment is:",
    "options": [
-    "Synergy (additive or potentiating)",
-    "Antagonism (chemical or functional)",
+    "Synergy",
+    "Antagonism",
     "Cumulative toxicity of the poison",
     "Enzyme induction by the toxicant"
    ],
@@ -2865,10 +2865,10 @@ SINA.lectures["toxico-systemic"] = {
   {
    "q": "Nitrous oxide abuse causes which anaemia?",
    "options": [
-    "Microcytic (iron-deficiency type)",
-    "Haemolytic (G6PD-type)",
-    "Megaloblastic (B12 inactivation)",
-    "Aplastic (marrow failure)"
+    "Microcytic",
+    "Haemolytic",
+    "Megaloblastic",
+    "Aplastic"
    ],
    "answer": 2,
    "why": "MCV above 100 fL.",
@@ -3048,7 +3048,7 @@ SINA.lectures["toxico-systemic"] = {
     "Respiratory acidosis",
     "Normal gases",
     "Metabolic alkalosis only",
-    "Respiratory alkalosis (low PCO₂)"
+    "Respiratory alkalosis"
    ],
    "answer": 3,
    "why": "Later a high anion gap metabolic acidosis.",

@@ -437,7 +437,7 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "The bacteriological era of public health was founded on:",
    "options": [
-    "Germ theory (Pasteur, Koch)",
+    "Germ theory",
     "Insulin",
     "Sanitation laws",
     "Genetics"
@@ -3341,7 +3341,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    "options": [
     "Incidence",
     "Case fatality",
-    "Lifetime (period) prevalence",
+    "Lifetime prevalence",
     "Point prevalence"
    ],
    "answer": 2,
@@ -4306,7 +4306,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "options": [
     "Individual patients",
     "Only animals",
-    "Groups of people (populations)",
+    "Groups of people",
     "Only microbes"
    ],
    "answer": 2,

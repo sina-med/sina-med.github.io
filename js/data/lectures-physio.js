@@ -465,8 +465,8 @@ SINA.lectures["physio-intro-neuro"] = {
   {
    "q": "What separates the parietal and occipital lobes?",
    "options": [
-    "The central sulcus (Rolando)",
-    "The lateral (Sylvian) fissure",
+    "The central sulcus",
+    "The lateral fissure",
     "The calcarine sulcus",
     "The parieto-occipital sulcus"
    ],
@@ -897,9 +897,9 @@ SINA.lectures["physio-intro-neuro"] = {
    "q": "Which structure is at the arrow?",
    "target": "white",
    "options": [
-    "White matter (funiculi)",
-    "Grey matter (butterfly)",
-    "Anterior (ventral) horn: motor",
+    "White matter",
+    "Grey matter",
+    "Anterior horn: motor",
     "Dorsal root and ganglion"
    ],
    "answer": 0,
@@ -910,9 +910,9 @@ SINA.lectures["physio-intro-neuro"] = {
    "target": "grey",
    "options": [
     "Ventral root",
-    "Grey matter (butterfly)",
+    "Grey matter",
     "Central canal",
-    "Posterior median sulcus (shallow)"
+    "Posterior median sulcus"
    ],
    "answer": 1,
    "why": "The arrow points to the grey matter (butterfly)."
@@ -921,10 +921,10 @@ SINA.lectures["physio-intro-neuro"] = {
    "q": "Which structure is at the arrow?",
    "target": "dorsal-horn",
    "options": [
-    "Posterior median sulcus (shallow)",
-    "Anterior (ventral) horn: motor",
-    "Posterior (dorsal) horn: sensory",
-    "Anterior median fissure (deep)"
+    "Posterior median sulcus",
+    "Anterior horn: motor",
+    "Posterior horn: sensory",
+    "Anterior median fissure"
    ],
    "answer": 2,
    "why": "The arrow points to the posterior (dorsal) horn: sensory."
@@ -934,9 +934,9 @@ SINA.lectures["physio-intro-neuro"] = {
    "target": "ventral-horn",
    "options": [
     "Central canal",
-    "Posterior (dorsal) horn: sensory",
-    "Grey matter (butterfly)",
-    "Anterior (ventral) horn: motor"
+    "Posterior horn: sensory",
+    "Grey matter",
+    "Anterior horn: motor"
    ],
    "answer": 3,
    "why": "The arrow points to the anterior (ventral) horn: motor."
@@ -945,9 +945,9 @@ SINA.lectures["physio-intro-neuro"] = {
    "q": "Which structure is at the arrow?",
    "target": "lateral-horn",
    "options": [
-    "Lateral horn (T1 to L2, S2 to S4)",
-    "Anterior (ventral) horn: motor",
-    "Posterior (dorsal) horn: sensory",
+    "Lateral horn",
+    "Anterior horn: motor",
+    "Posterior horn: sensory",
     "Central canal"
    ],
    "answer": 0,
@@ -1527,10 +1527,10 @@ SINA.lectures["physio-neurons"] = {
   {
    "q": "Which zone of the neuron initiates action potentials?",
    "options": [
-    "The dendrites (input zone)",
-    "The axon (conducting zone)",
+    "The dendrites",
+    "The axon",
     "The axon hillock",
-    "The terminals (output zone)"
+    "The terminals"
    ],
    "answer": 2,
    "why": "Four zones: input (dendrites and cell body), trigger (axon hillock), conducting (axon) and output (axon terminals).",
@@ -1830,7 +1830,7 @@ SINA.lectures["physio-neurons"] = {
   {
    "q": "At what potential do voltage-gated Na+ channels open?",
    "options": [
-    "-70 mV (rest)",
+    "-70 mV",
     "-50 to -55 mV",
     "-90 mV",
     "+30 mV"
@@ -2040,9 +2040,9 @@ SINA.lectures["physio-neurons"] = {
    "q": "Which phase of the action potential is at the arrow?",
    "target": "rest",
    "options": [
-    "Resting potential (-70 mV)",
-    "Threshold (-50 to -55 mV)",
-    "Peak (about +30 to +35 mV)",
+    "Resting potential",
+    "Threshold",
+    "Peak",
     "Falling phase: K+ flows out"
    ],
    "answer": 0,
@@ -2053,8 +2053,8 @@ SINA.lectures["physio-neurons"] = {
    "target": "threshold",
    "options": [
     "Falling phase: K+ flows out",
-    "Threshold (-50 to -55 mV)",
-    "Peak (about +30 to +35 mV)",
+    "Threshold",
+    "Peak",
     "Rising phase: Na+ rushes in"
    ],
    "answer": 1,
@@ -2065,9 +2065,9 @@ SINA.lectures["physio-neurons"] = {
    "target": "rising",
    "options": [
     "Falling phase: K+ flows out",
-    "Afterhyperpolarization (dip below rest)",
+    "Afterhyperpolarization",
     "Rising phase: Na+ rushes in",
-    "Peak (about +30 to +35 mV)"
+    "Peak"
    ],
    "answer": 2,
    "why": "The arrow points to the rising phase: na+ rushes in. The fully labelled graph is on the Visual tab."
@@ -2078,8 +2078,8 @@ SINA.lectures["physio-neurons"] = {
    "options": [
     "Falling phase: K+ flows out",
     "Rising phase: Na+ rushes in",
-    "Resting potential (-70 mV)",
-    "Peak (about +30 to +35 mV)"
+    "Resting potential",
+    "Peak"
    ],
    "answer": 3,
    "why": "The arrow points to the peak (about +30 to +35 mv). The fully labelled graph is on the Visual tab."
@@ -2089,9 +2089,9 @@ SINA.lectures["physio-neurons"] = {
    "target": "falling",
    "options": [
     "Falling phase: K+ flows out",
-    "Resting potential (-70 mV)",
-    "Afterhyperpolarization (dip below rest)",
-    "Peak (about +30 to +35 mV)"
+    "Resting potential",
+    "Afterhyperpolarization",
+    "Peak"
    ],
    "answer": 0,
    "why": "The arrow points to the falling phase: k+ flows out. The fully labelled graph is on the Visual tab."
@@ -2101,8 +2101,8 @@ SINA.lectures["physio-neurons"] = {
    "target": "hyper",
    "options": [
     "Falling phase: K+ flows out",
-    "Afterhyperpolarization (dip below rest)",
-    "Peak (about +30 to +35 mV)",
+    "Afterhyperpolarization",
+    "Peak",
     "Rising phase: Na+ rushes in"
    ],
    "answer": 1,
@@ -2996,8 +2996,8 @@ SINA.lectures["physio-myotatic"] = {
   {
    "q": "Which spindle endings signal only static limb position (length), not the velocity of movement?",
    "options": [
-    "Secondary (group II) endings",
-    "Primary (group Ia) endings",
+    "Secondary endings",
+    "Primary endings",
     "Golgi tendon organs",
     "Free nerve endings"
    ],
@@ -3250,7 +3250,7 @@ SINA.lectures["physio-myotatic"] = {
   {
    "q": "Which are polysynaptic reflexes? (choose all)",
    "options": [
-    "Golgi tendon organ reflex (inverse myotatic)",
+    "Golgi tendon organ reflex",
     "Crossed extensor reflex",
     "Myotatic reflex",
     "Patellar reflex"
@@ -3284,9 +3284,9 @@ SINA.lectures["physio-myotatic"] = {
    "target": "cord",
    "options": [
     "Integrating centre",
-    "Ia afferent (from the spindle)",
-    "Muscle spindle (stretch receptor)",
-    "Alpha motor neuron (to quadriceps)"
+    "Ia afferent",
+    "Muscle spindle",
+    "Alpha motor neuron"
    ],
    "answer": 0,
    "why": "The arrow points to the integrating centre. The fully labelled arc is on the Visual tab."
@@ -3295,10 +3295,10 @@ SINA.lectures["physio-myotatic"] = {
    "q": "Which part of the reflex arc is at the arrow?",
    "target": "drg",
    "options": [
-    "Quadriceps (contracts)",
-    "Dorsal root ganglion (sensory cell body)",
+    "Quadriceps",
+    "Dorsal root ganglion",
     "Integrating centre",
-    "Ia afferent (from the spindle)"
+    "Ia afferent"
    ],
    "answer": 1,
    "why": "The arrow points to the dorsal root ganglion (sensory cell body). The fully labelled arc is on the Visual tab."
@@ -3307,9 +3307,9 @@ SINA.lectures["physio-myotatic"] = {
    "q": "Which part of the reflex arc is at the arrow?",
    "target": "ia",
    "options": [
-    "Muscle spindle (stretch receptor)",
-    "Patellar ligament (tapped)",
-    "Ia afferent (from the spindle)",
+    "Muscle spindle",
+    "Patellar ligament",
+    "Ia afferent",
     "Inhibitory interneuron"
    ],
    "answer": 2,
@@ -3320,9 +3320,9 @@ SINA.lectures["physio-myotatic"] = {
    "target": "alpha",
    "options": [
     "Inhibitory interneuron",
-    "Patellar ligament (tapped)",
-    "Quadriceps (contracts)",
-    "Alpha motor neuron (to quadriceps)"
+    "Patellar ligament",
+    "Quadriceps",
+    "Alpha motor neuron"
    ],
    "answer": 3,
    "why": "The arrow points to the alpha motor neuron (to quadriceps). The fully labelled arc is on the Visual tab."
@@ -3332,9 +3332,9 @@ SINA.lectures["physio-myotatic"] = {
    "target": "interneuron",
    "options": [
     "Inhibitory interneuron",
-    "Hamstrings (relax: reciprocal inhibition)",
+    "Hamstrings",
     "Integrating centre",
-    "Alpha motor neuron (to quadriceps)"
+    "Alpha motor neuron"
    ],
    "answer": 0,
    "why": "The arrow points to the inhibitory interneuron. The fully labelled arc is on the Visual tab."
@@ -3343,10 +3343,10 @@ SINA.lectures["physio-myotatic"] = {
    "q": "Which part of the reflex arc is at the arrow?",
    "target": "spindle",
    "options": [
-    "Patellar ligament (tapped)",
-    "Muscle spindle (stretch receptor)",
-    "Dorsal root ganglion (sensory cell body)",
-    "Ia afferent (from the spindle)"
+    "Patellar ligament",
+    "Muscle spindle",
+    "Dorsal root ganglion",
+    "Ia afferent"
    ],
    "answer": 1,
    "why": "The arrow points to the muscle spindle (stretch receptor). The fully labelled arc is on the Visual tab."
@@ -4588,9 +4588,9 @@ SINA.lectures["physio-muscle-2"] = {
    "target": "terminal",
    "options": [
     "Motor nerve terminal",
-    "Synaptic cleft (about 50 nm)",
-    "ACh vesicles (about 1000 ACh each)",
-    "Actin and myosin (Ca2+ binds troponin)"
+    "Synaptic cleft",
+    "ACh vesicles",
+    "Actin and myosin"
    ],
    "answer": 0,
    "why": "The arrow points to the motor nerve terminal. The fully labelled diagram is on the Visual tab."
@@ -4599,9 +4599,9 @@ SINA.lectures["physio-muscle-2"] = {
    "q": "Which structure is at the arrow?",
    "target": "vesicles",
    "options": [
-    "T-tubule (DHP receptor)",
-    "ACh vesicles (about 1000 ACh each)",
-    "Actin and myosin (Ca2+ binds troponin)",
+    "T-tubule",
+    "ACh vesicles",
+    "Actin and myosin",
     "Voltage-gated Ca2+ channel"
    ],
    "answer": 1,
@@ -4611,10 +4611,10 @@ SINA.lectures["physio-muscle-2"] = {
    "q": "Which structure is at the arrow?",
    "target": "ca-channel",
    "options": [
-    "Motor end plate (nicotinic ACh receptors)",
-    "ACh vesicles (about 1000 ACh each)",
+    "Motor end plate",
+    "ACh vesicles",
     "Voltage-gated Ca2+ channel",
-    "Synaptic cleft (about 50 nm)"
+    "Synaptic cleft"
    ],
    "answer": 2,
    "why": "The arrow points to the voltage-gated ca2+ channel. The fully labelled diagram is on the Visual tab."
@@ -4625,8 +4625,8 @@ SINA.lectures["physio-muscle-2"] = {
    "options": [
     "Motor nerve terminal",
     "Voltage-gated Ca2+ channel",
-    "T-tubule (DHP receptor)",
-    "Synaptic cleft (about 50 nm)"
+    "T-tubule",
+    "Synaptic cleft"
    ],
    "answer": 3,
    "why": "The arrow points to the synaptic cleft (about 50 nm). The fully labelled diagram is on the Visual tab."
@@ -4635,10 +4635,10 @@ SINA.lectures["physio-muscle-2"] = {
    "q": "Which structure is at the arrow?",
    "target": "endplate",
    "options": [
-    "Motor end plate (nicotinic ACh receptors)",
-    "Actin and myosin (Ca2+ binds troponin)",
+    "Motor end plate",
+    "Actin and myosin",
     "Motor nerve terminal",
-    "Synaptic cleft (about 50 nm)"
+    "Synaptic cleft"
    ],
    "answer": 0,
    "why": "The arrow points to the motor end plate (nicotinic ach receptors). The fully labelled diagram is on the Visual tab."
@@ -4647,10 +4647,10 @@ SINA.lectures["physio-muscle-2"] = {
    "q": "Which structure is at the arrow?",
    "target": "ttubule",
    "options": [
-    "Actin and myosin (Ca2+ binds troponin)",
-    "T-tubule (DHP receptor)",
-    "ACh vesicles (about 1000 ACh each)",
-    "Sarcoplasmic reticulum (ryanodine receptor, Ca2+ store)"
+    "Actin and myosin",
+    "T-tubule",
+    "ACh vesicles",
+    "Sarcoplasmic reticulum"
    ],
    "answer": 1,
    "why": "The arrow points to the t-tubule (dhp receptor). The fully labelled diagram is on the Visual tab."
@@ -5867,8 +5867,8 @@ SINA.lectures["physio-pain"] = {
    "q": "Which structure is at the arrow?",
    "target": "white",
    "options": [
-    "White matter (funiculi)",
-    "Lateral horn (T1 to L2, S2 to S4)",
+    "White matter",
+    "Lateral horn",
     "Dorsal root and ganglion",
     "Central canal"
    ],
@@ -5880,9 +5880,9 @@ SINA.lectures["physio-pain"] = {
    "target": "grey",
    "options": [
     "Dorsal root and ganglion",
-    "Grey matter (butterfly)",
-    "Lateral horn (T1 to L2, S2 to S4)",
-    "Posterior (dorsal) horn: sensory"
+    "Grey matter",
+    "Lateral horn",
+    "Posterior horn: sensory"
    ],
    "answer": 1,
    "why": "The arrow points to the grey matter (butterfly)."
@@ -5892,9 +5892,9 @@ SINA.lectures["physio-pain"] = {
    "target": "dorsal-horn",
    "options": [
     "Dorsal root and ganglion",
-    "Anterior (ventral) horn: motor",
-    "Posterior (dorsal) horn: sensory",
-    "Posterior median sulcus (shallow)"
+    "Anterior horn: motor",
+    "Posterior horn: sensory",
+    "Posterior median sulcus"
    ],
    "answer": 2,
    "why": "The arrow points to the posterior (dorsal) horn: sensory."
@@ -5905,8 +5905,8 @@ SINA.lectures["physio-pain"] = {
    "options": [
     "Dorsal root and ganglion",
     "Ventral root",
-    "Posterior (dorsal) horn: sensory",
-    "Anterior (ventral) horn: motor"
+    "Posterior horn: sensory",
+    "Anterior horn: motor"
    ],
    "answer": 3,
    "why": "The arrow points to the anterior (ventral) horn: motor."
@@ -7044,7 +7044,7 @@ SINA.lectures["physio-stress"] = {
    "target": "hypothalamus",
    "options": [
     "Hypothalamus",
-    "Pineal gland (epithalamus)",
+    "Pineal gland",
     "Third ventricle",
     "Corpus callosum"
    ],
@@ -7056,7 +7056,7 @@ SINA.lectures["physio-stress"] = {
    "target": "pituitary",
    "options": [
     "Subthalamus",
-    "Pituitary gland (via infundibulum)",
+    "Pituitary gland",
     "Thalamus",
     "Mammillary body"
    ],
@@ -7067,8 +7067,8 @@ SINA.lectures["physio-stress"] = {
    "q": "Which structure is at the arrow?",
    "target": "thalamus",
    "options": [
-    "Pituitary gland (via infundibulum)",
-    "Pineal gland (epithalamus)",
+    "Pituitary gland",
+    "Pineal gland",
     "Thalamus",
     "Mammillary body"
    ],
@@ -7082,7 +7082,7 @@ SINA.lectures["physio-stress"] = {
     "Hypothalamus",
     "Foramen of Monro",
     "Mammillary body",
-    "Pineal gland (epithalamus)"
+    "Pineal gland"
    ],
    "answer": 3,
    "why": "The arrow points to the pineal gland (epithalamus)."
@@ -9377,7 +9377,7 @@ SINA.lectures["physio-vestibular"] = {
     "Utricle",
     "Round window",
     "Cochlea",
-    "Lateral (horizontal) semicircular canal"
+    "Lateral semicircular canal"
    ],
    "answer": 0,
    "why": "The arrow points to the utricle."
@@ -9400,7 +9400,7 @@ SINA.lectures["physio-vestibular"] = {
    "options": [
     "Utricle",
     "Round window",
-    "Lateral (horizontal) semicircular canal",
+    "Lateral semicircular canal",
     "Vestibule"
    ],
    "answer": 2,
@@ -9411,8 +9411,8 @@ SINA.lectures["physio-vestibular"] = {
    "target": "ampulla",
    "options": [
     "Endolymphatic duct and sac",
-    "Anterior (superior) semicircular canal",
-    "Lateral (horizontal) semicircular canal",
+    "Anterior semicircular canal",
+    "Lateral semicircular canal",
     "Ampulla"
    ],
    "answer": 3,
@@ -12646,7 +12646,7 @@ SINA.lectures["physio-muscle-1"] = {
    "q": "Strength training increases muscle size mainly by:",
    "options": [
     "Adding new muscle fibres",
-    "Enlarging existing fibres (hypertrophy)",
+    "Enlarging existing fibres",
     "Converting smooth to skeletal muscle",
     "Increasing the number of motor neurons"
    ],
@@ -12687,7 +12687,7 @@ SINA.lectures["physio-muscle-1"] = {
    "q": "Which part of myosin holds the ATP-binding site?",
    "options": [
     "The tail",
-    "The head (S1, catalytic domain)",
+    "The head",
     "The light chains only",
     "The coiled coil"
    ],
@@ -12782,7 +12782,7 @@ SINA.lectures["physio-muscle-1"] = {
    "q": "Which protein pumps Ca²⁺ back into the SR?",
    "options": [
     "Ryanodine receptor",
-    "SR Ca²⁺ ATPase (SERCA)",
+    "SR Ca²⁺ ATPase",
     "Na⁺/K⁺ ATPase",
     "Calmodulin"
    ],
@@ -15976,7 +15976,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "q": "Which cells contain renin granules and sense blood pressure?",
    "options": [
     "Macula densa cells",
-    "Granular (juxtaglomerular) cells",
+    "Granular cells",
     "Podocytes",
     "Intercalated cells"
    ],
@@ -16172,7 +16172,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
   {
    "q": "The main stimulus for ANP secretion is:",
    "options": [
-    "Cardiac (atrial) distension",
+    "Cardiac distension",
     "Hypoglycaemia",
     "Low blood pressure",
     "Dehydration"
@@ -16763,7 +16763,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "options": [
     "20%",
     "One third",
-    "65% (two thirds)",
+    "65%",
     "99%"
    ],
    "answer": 2,
@@ -17509,9 +17509,9 @@ SINA.lectures["physio-renal-acidbase"] = {
   {
    "q": "Where is most filtered bicarbonate reabsorbed?",
    "options": [
-    "Proximal tubule (about 85%)",
-    "Thick ascending limb (about 85%)",
-    "Collecting duct (about 50%)",
+    "Proximal tubule",
+    "Thick ascending limb",
+    "Collecting duct",
     "Glomerulus"
    ],
    "answer": 0,
@@ -22300,7 +22300,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "q": "Cyanide inhibits:",
    "options": [
     "Complex I",
-    "Complex IV (cytochrome c oxidase)",
+    "Complex IV",
     "ATP synthase directly",
     "The Krebs cycle"
    ],
@@ -22317,7 +22317,7 @@ SINA.lectures["physio-bioen-balance"] = {
   {
    "q": "DNP (dinitrophenol) acts as:",
    "options": [
-    "A Complex IV (cytochrome oxidase) inhibitor",
+    "A Complex IV inhibitor",
     "A protonophore that uncouples ATP synthesis",
     "An activator of ATP synthase",
     "An inhibitor of hexokinase in glycolysis"
@@ -22562,7 +22562,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "options": [
     "Stronger",
     "Weaker",
-    "Opposite (hunger)",
+    "Opposite",
     "Absent"
    ],
    "answer": 1,
@@ -23059,7 +23059,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "q": "BMI is calculated as:",
    "options": [
     "Height / weight",
-    "Weight (kg) / height (m)²",
+    "Weight / height²",
     "Weight × height",
     "Waist / hip"
    ],
@@ -23195,7 +23195,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "q": "Obesity with high leptin levels suggests:",
    "options": [
     "Leptin deficiency from an ob mutation",
-    "An abnormal leptin receptor (Ob-R)",
+    "An abnormal leptin receptor",
     "Ghrelin deficiency in the stomach",
     "Perfectly normal leptin signalling"
    ],

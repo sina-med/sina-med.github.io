@@ -561,10 +561,10 @@ SINA.lectures["biochem-preanalytical"] = {
   {
    "q": "In the recommended order of tubes:",
    "options": [
-    "The antiglycolytic (grey) tube comes after the EDTA tube",
+    "The antiglycolytic tube comes after the EDTA tube",
     "The heparin tube comes before the dry tube",
     "The EDTA tube is drawn first",
-    "The citrate (sky blue) tube comes before the EDTA (mauve) tube"
+    "The citrate tube comes before the EDTA tube"
    ],
    "answers": [
     0,
@@ -1712,7 +1712,7 @@ SINA.lectures["biochem-preanalytical"] = {
   {
    "q": "On the prescription, the clinician must mention:",
    "options": [
-    "The sampling conditions (e.g. an infusion)",
+    "The sampling conditions",
     "The analyser model",
     "The clinical information",
     "The brand of the tubes"
@@ -2382,7 +2382,7 @@ SINA.lectures["biochem-preanalytical"] = {
   {
    "q": "The conditions and limits of use of sampling equipment (e.g. expiry date) are found:",
    "options": [
-    "On the leaflet (prospectus)",
+    "On the leaflet",
     "On the prescription",
     "In the GBEA only",
     "On the patient's file"
@@ -2515,7 +2515,7 @@ SINA.lectures["biochem-preanalytical"] = {
     "The antiglycolytic tube",
     "The EDTA tube",
     "The thrombin tube",
-    "The glass dry tube without additive (red)"
+    "The glass dry tube without additive"
    ],
    "answers": [
     3
@@ -4037,9 +4037,9 @@ SINA.lectures["biochem-adrenal-medulla"] = {
    "q": "The enzyme that converts noradrenaline into adrenaline is:",
    "options": [
     "Dopamine beta-hydroxylase",
-    "Phenylalanine N-methyl transferase (PNMT)",
+    "Phenylalanine N-methyl transferase",
     "DOPA decarboxylase",
-    "Catechol-O-methyl transferase (COMT) of the liver"
+    "Catechol-O-methyl transferase of the liver"
    ],
    "answers": [
     1
@@ -4803,7 +4803,7 @@ SINA.lectures["biochem-adrenal-medulla"] = {
    "options": [
     "Maximal",
     "Higher than during stress",
-    "Low (basic secretion)",
+    "Low",
     "Zero"
    ],
    "answers": [
@@ -5725,7 +5725,7 @@ SINA.lectures["biochem-adrenal-medulla"] = {
     "Never present",
     "Always intermittent",
     "Permanent in about 70% of cases",
-    "Intermittent ('in fits') in about 30%"
+    "Intermittent in about 30%"
    ],
    "answers": [
     2,
@@ -5940,7 +5940,7 @@ SINA.lectures["biochem-adrenal-medulla"] = {
   {
    "q": "Catecholamines are synthesised by:",
    "options": [
-    "Nerve cells (e.g. splanchnic nerves)",
+    "Nerve cells",
     "The thyroid",
     "The adrenal medulla",
     "The adrenal cortex"
@@ -6675,7 +6675,7 @@ SINA.lectures["biochem-insulin"] = {
    "q": "Insulin actions:",
    "options": [
     "Gluconeogenesis",
-    "Triglyceride production (lipogenesis)",
+    "Triglyceride production",
     "Lipolysis",
     "Filling adipose cells with fatty acids and glucose"
    ],
@@ -7058,7 +7058,7 @@ SINA.lectures["biochem-insulin"] = {
    "q": "Stimuli of the insulin secretory granules named in the lecture:",
    "options": [
     "Cold exposure",
-    "Food (glucose)",
+    "Food",
     "Fasting",
     "Glucagon"
    ],
@@ -9037,8 +9037,8 @@ SINA.lectures["biochem-insulin"] = {
   {
    "q": "Insulin represses gluconeogenesis at two levels:",
    "options": [
-    "Metabolic (inhibiting the pathway in the liver)",
-    "Genetic (repressing gluconeogenic genes)",
+    "Metabolic",
+    "Genetic",
     "Only by blocking glucose entry",
     "Only in the muscle"
    ],
@@ -9884,7 +9884,7 @@ SINA.lectures["biochem-hepatic"] = {
   {
    "q": "Efferent blood leaves the liver through:",
    "options": [
-    "The supra-hepatic (hepatic) veins to the inferior vena cava",
+    "The supra-hepatic veins to the inferior vena cava",
     "The portal vein",
     "The common bile duct",
     "The hepatic artery"
@@ -10216,7 +10216,7 @@ SINA.lectures["biochem-hepatic"] = {
     "Insulin",
     "Gastrin",
     "Secretin",
-    "Cholecystokinin (CCK)"
+    "Cholecystokinin"
    ],
    "answer": 3,
    "why": "Secreted by the lining of the small intestine.",
@@ -11058,7 +11058,7 @@ SINA.lectures["biochem-hepatic"] = {
     "3.4 to 17.1 µmol/L",
     "35 to 50 g/L",
     "30 to 50 µmol/L",
-    "0 to 3.4 µmol/L (0-2 mg/L)"
+    "0 to 3.4 µmol/L"
    ],
    "answer": 3,
    "why": "Slide 36: “Conjugated bilirubin : 0 - 2 mg/L (0 - 3.4 µmol/L )”",
@@ -11095,7 +11095,7 @@ SINA.lectures["biochem-hepatic"] = {
    "options": [
     "Neonatal physiological jaundice",
     "Haemolysis",
-    "Bile duct obstruction (lithiasis or cirrhosis)",
+    "Bile duct obstruction",
     "Fasting"
    ],
    "answer": 2,
@@ -11131,9 +11131,9 @@ SINA.lectures["biochem-hepatic"] = {
   {
    "q": "At physiological pH, blood ammonia is mainly in the form of:",
    "options": [
-    "Free NH3 (98%)",
+    "Free NH3",
     "Urea",
-    "Ammonium NH4+ (98%)",
+    "Ammonium NH4+",
     "Glutamate"
    ],
    "answer": 2,
@@ -11653,7 +11653,7 @@ SINA.lectures["biochem-steroids"] = {
   {
    "q": "The initial precursor of steroid hormones is:",
    "options": [
-    "Dehydroepiandrosterone (DHEA)",
+    "Dehydroepiandrosterone",
     "Tyrosine",
     "Pregnenolone",
     "Progesterone"
@@ -11930,10 +11930,10 @@ SINA.lectures["biochem-steroids"] = {
   {
    "q": "The most abundant oestrogen in a genitally active woman is:",
    "options": [
-    "Estradiol (E2)",
-    "Oestrone (E1)",
+    "Estradiol",
+    "Oestrone",
     "Progesterone",
-    "Oestriol (E3)"
+    "Oestriol"
    ],
    "answers": [
     0
@@ -12204,7 +12204,7 @@ SINA.lectures["biochem-steroids"] = {
    "q": "Mineralocorticoid biosynthesis:",
    "options": [
     "Goes through progesterone, which the adrenal cortex does not secrete",
-    "Deoxycorticosterone (DOC) is the strongest mineralocorticoid",
+    "Deoxycorticosterone is the strongest mineralocorticoid",
     "Corticosterone is stronger than aldosterone",
     "Happens only in the glomerular zone"
    ],
@@ -12835,7 +12835,7 @@ SINA.lectures["biochem-steroids"] = {
    "q": "Testicular pathology:",
    "options": [
     "Panhypopituitarism gives low FSH, LH and testosterone",
-    "Klinefelter syndrome (XXY) gives high FSH and LH with low testosterone",
+    "Klinefelter syndrome gives high FSH and LH with low testosterone",
     "Turner syndrome is a testicular disorder",
     "Male pseudohermaphroditism is due to excess DHT"
    ],
@@ -12934,7 +12934,7 @@ SINA.lectures["biochem-steroids"] = {
     "Hypermenorrhoea points to dominant hyperoestrogenism",
     "Turner syndrome has an XXY karyotype",
     "Dysmenorrhoea points to excess progesterone",
-    "Turner syndrome is an ovarian dysgenesis (XO)"
+    "Turner syndrome is an ovarian dysgenesis"
    ],
    "answers": [
     0,
@@ -13121,7 +13121,7 @@ SINA.lectures["biochem-steroids"] = {
    "options": [
     "Cortisol",
     "Aldosterone",
-    "DHEA (DHA)",
+    "DHEA",
     "Oestriol"
    ],
    "answers": [
@@ -13395,10 +13395,10 @@ SINA.lectures["biochem-steroids"] = {
   {
    "q": "The predominant oestrogen after menopause is:",
    "options": [
-    "Oestrone (E1), about 99%",
-    "Oestradiol (E2)",
+    "Oestrone, about 99%",
+    "Oestradiol",
     "Testosterone",
-    "Oestriol (E3)"
+    "Oestriol"
    ],
    "answers": [
     0
@@ -13510,7 +13510,7 @@ SINA.lectures["biochem-steroids"] = {
     "Exerts feedback on the pituitary",
     "Is converted into testosterone and oestrogens",
     "Is the most potent androgen",
-    "Is produced by the adrenal cortex (from DHEA) and the gonads"
+    "Is produced by the adrenal cortex and the gonads"
    ],
    "answers": [
     1,
@@ -13945,7 +13945,7 @@ SINA.lectures["biochem-steroids"] = {
   {
    "q": "21-hydroxylase acting on progesterone gives:",
    "options": [
-    "Deoxycorticosterone (DOC)",
+    "Deoxycorticosterone",
     "Cortisol",
     "Androstenedione",
     "Oestrone"
@@ -14165,7 +14165,7 @@ SINA.lectures["biochem-steroids"] = {
    "options": [
     "The fetal liver",
     "The adrenal medulla",
-    "The ovary (corpus luteum stimulated by hCG)",
+    "The ovary",
     "The feto-placental unit"
    ],
    "answers": [
@@ -14252,7 +14252,7 @@ SINA.lectures["biochem-steroids"] = {
    "q": "In the fetus, cortisol helps:",
    "options": [
     "Development of the liver's glycogen function",
-    "Synthesis of pulmonary surfactant (indirectly) late in pregnancy",
+    "Synthesis of pulmonary surfactant late in pregnancy",
     "Closure of the neural tube",
     "Formation of the thyroid"
    ],
@@ -14324,7 +14324,7 @@ SINA.lectures["biochem-steroids"] = {
    "options": [
     "Development of secondary sexual characteristics at puberty",
     "Inhibition of osteoblasts",
-    "Slight premenstrual water retention (tense breasts)",
+    "Slight premenstrual water retention",
     "Lower uterine excitability in pregnancy"
    ],
    "answers": [
@@ -14378,7 +14378,7 @@ SINA.lectures["biochem-steroids"] = {
     "Has no effect",
     "Stimulates milk secretion during pregnancy",
     "Opposes lactogenesis during pregnancy",
-    "Is anti-oestrogenic (used for breast cysts)"
+    "Is anti-oestrogenic"
    ],
    "answers": [
     2,
@@ -14554,7 +14554,7 @@ SINA.lectures["biochem-steroids"] = {
    "options": [
     "Low cortisol with low ACTH",
     "Conn syndrome",
-    "Central (pituitary) hypocorticism",
+    "Central hypocorticism",
     "High ACTH"
    ],
    "answers": [
@@ -14612,7 +14612,7 @@ SINA.lectures["biochem-steroids"] = {
    "q": "Turner syndrome:",
    "options": [
     "Has an XXY karyotype",
-    "Has an XO karyotype (or XO/XX mosaic)",
+    "Has an XO karyotype",
     "Is a testicular tumour",
     "Is an ovarian dysgenesis"
    ],
@@ -15260,7 +15260,7 @@ SINA.lectures["biochem-cardiac"] = {
   {
    "q": "Chronic heart failure evolves:",
    "options": [
-    "Slowly and progressively ('low-noise')",
+    "Slowly and progressively",
     "In hours",
     "Only in children",
     "Suddenly with chest pain"
@@ -15566,7 +15566,7 @@ SINA.lectures["biochem-cardiac"] = {
    "options": [
     "No cardiac isoform",
     "Three isoforms",
-    "Two isoforms: one in striated muscle, one in myocardium (cTnT)",
+    "Two isoforms: one in striated muscle, one in myocardium",
     "One isoform common to all muscles"
    ],
    "answer": 2,
@@ -16160,7 +16160,7 @@ SINA.lectures["biochem-cardiac"] = {
    "q": "Low CRP concentrations can only be measured with:",
    "options": [
     "BNP assays",
-    "The ultrasensitive CRP (CRPus) assay",
+    "The ultrasensitive CRP assay",
     "Troponin assays",
     "A standard CRP assay"
    ],
@@ -16597,7 +16597,7 @@ SINA.lectures["biochem-cardiac"] = {
    "q": "Troponins regulate:",
    "options": [
     "Blood clotting",
-    "Muscle (contractile) activity",
+    "Muscle activity",
     "Urea synthesis",
     "Iron transport"
    ],
@@ -17313,7 +17313,7 @@ SINA.lectures["biochem-renal"] = {
     "P x V / U",
     "U x V / P",
     "U x P / V",
-    "V / (U x P)"
+    "V /"
    ],
    "answer": 1,
    "why": "Clearance = urinary concentration x urine flow / plasma concentration.",
@@ -17621,7 +17621,7 @@ SINA.lectures["biochem-renal"] = {
   {
    "q": "Too long a fast can distort creatinine through interference by:",
    "options": [
-    "Acetoacetone (ketone bodies)",
+    "Acetoacetone",
     "Urea",
     "Glucose",
     "Bilirubin only"
@@ -17794,7 +17794,7 @@ SINA.lectures["biochem-renal"] = {
    "options": [
     "Obese patients only",
     "Pregnant women only",
-    "Subjects with low muscle mass (children, elderly, cirrhotic, malnourished)",
+    "Subjects with low muscle mass",
     "Athletes only"
    ],
    "answer": 2,
@@ -18079,7 +18079,7 @@ SINA.lectures["biochem-renal"] = {
    "options": [
     "Glucose / 18",
     "Na + Cl + HCO3",
-    "[(Na + K) × 2] + urea + glucose (mmol/L)",
+    "[(Na + K) × 2] + urea + glucose, in mmol/L",
     "Urea × 2"
    ],
    "answer": 2,
@@ -18231,7 +18231,7 @@ SINA.lectures["biochem-renal"] = {
    "options": [
     "Acute blood loss",
     "Dehydration",
-    "Diabetes insipidus (ADH dysfunction)",
+    "Diabetes insipidus",
     "Water restriction"
    ],
    "answer": 2,
@@ -18782,7 +18782,7 @@ SINA.lectures["biochem-renal"] = {
    "options": [
     "Protein filtration",
     "Bilirubin excretion",
-    "Elimination of water (a tubular function)",
+    "Elimination of water",
     "Calcium absorption"
    ],
    "answer": 2,
@@ -19721,7 +19721,7 @@ SINA.lectures["biochem-spe"] = {
   {
    "q": "Which changes are seen on the SPE in nephrotic syndrome?",
    "options": [
-    "Alpha-2 rises (alpha-2 macroglobulin)",
+    "Alpha-2 rises",
     "Albumin falls",
     "Gamma rises",
     "Albumin rises"
@@ -19934,10 +19934,10 @@ SINA.lectures["biochem-spe"] = {
   {
    "q": "Nephrotic syndrome raises which fraction?",
    "options": [
-    "Alpha-2 (alpha-2 macroglobulin)",
-    "Beta (complement C3)",
-    "Albumin (oncotic pressure)",
-    "Gamma (immunoglobulins)"
+    "Alpha-2",
+    "Beta",
+    "Albumin",
+    "Gamma"
    ],
    "answer": 0,
    "why": "While albumin falls through urinary loss.",
@@ -20273,7 +20273,7 @@ SINA.lectures["biochem-spe"] = {
    "options": [
     "All positively charged",
     "Partly positive, partly negative",
-    "All negatively charged (anions)",
+    "All negatively charged",
     "Neutral"
    ],
    "answer": 2,
@@ -20366,7 +20366,7 @@ SINA.lectures["biochem-spe"] = {
   {
    "q": "Agarose gel is preferred to paper because it is:",
    "options": [
-    "More sensitive (better transparency and porosity)",
+    "More sensitive",
     "Positively charged",
     "Cheaper",
     "Faster to dry"
@@ -21167,7 +21167,7 @@ SINA.lectures["biochem-spe"] = {
     "It replaces SPE",
     "It changes the albumin level",
     "It is required for transfusion",
-    "The disease (e.g. Kahler, Waldenström) and its treatment differ"
+    "The disease and its treatment differ"
    ],
    "answer": 3,
    "why": "Slide 29: “This technique therefore allows excess monoclonal immunoglobulins in the serum. This Ig typing is important because the pathology for which it is responsible will be different (Kahler's disease, Waldenstrom's disease, etc.), and therefore patient treatment will be different.”",
@@ -21222,7 +21222,7 @@ SINA.lectures["biochem-spe"] = {
    "q": "Recurrent bacterial infections lead to SPE because of suspected:",
    "options": [
     "Cirrhosis",
-    "Immune deficiency (hypogammaglobulinaemia)",
+    "Immune deficiency",
     "Inflammation",
     "Myeloma"
    ],
@@ -21319,7 +21319,7 @@ SINA.lectures["biochem-spe"] = {
     "Giemsa",
     "Gram stain",
     "Ziehl-Neelsen",
-    "Amido black (Amidoschwartz)"
+    "Amido black"
    ],
    "answer": 3,
    "why": "Slide 10: “d) Protein staining: with Amidoschwartz highlights 5 bands of different coloring intensity”",
@@ -21395,7 +21395,7 @@ SINA.lectures["biochem-spe"] = {
     "Fibrinogen artefact only",
     "Nephrotic syndrome",
     "Polyclonal infection response",
-    "Monoclonal gammopathy (possibly myeloma)"
+    "Monoclonal gammopathy"
    ],
    "answer": 3,
    "why": "Confirm by immunofixation.",
@@ -21563,7 +21563,7 @@ SINA.lectures["biochem-spe"] = {
   {
    "q": "Proteins migrate towards the anode because at pH 8.6 their:",
    "options": [
-    "Acidic groups (e.g. Asp, Glu) are ionised negatively",
+    "Acidic groups are ionised negatively",
     "Size is large",
     "Basic groups are all positive",
     "Charge is zero"
@@ -22588,7 +22588,7 @@ SINA.lectures["biochem-lipids"] = {
    "options": [
     "Any value",
     "10 g/L",
-    "3.5 g/L (4 mmol/L)",
+    "3.5 g/L",
     "1 g/L"
    ],
    "answer": 2,
@@ -23013,7 +23013,7 @@ SINA.lectures["biochem-lipids"] = {
    "q": "The number of major apolipoprotein classes is:",
    "options": [
     "3",
-    "5 (A, B, C, D, E)",
+    "5",
     "10",
     "4"
    ],
@@ -23243,7 +23243,7 @@ SINA.lectures["biochem-lipids"] = {
     "Phospholipids",
     "Cholesterol",
     "Free fatty acids",
-    "Triglycerides (over 95%)"
+    "Triglycerides"
    ],
    "answer": 3,
    "why": "Slide 15: “Triglycerides (represent more than 95% of dietary lipids)”",
@@ -23585,7 +23585,7 @@ SINA.lectures["biochem-lipids"] = {
     "Cardiac profile",
     "Lipidogram only",
     "Serum protein electrophoresis",
-    "Exploration of a lipid anomaly (ELA)"
+    "Exploration of a lipid anomaly"
    ],
    "answer": 3,
    "why": "Slide 23: “The lipid profile is currently called \"Exploration of a Lipid Anomaly\" (ELA)”",
@@ -25474,7 +25474,7 @@ SINA.lectures["biochem-calcium"] = {
     "Oestrogen, testosterone and progesterone",
     "TSH, T3 and T4",
     "Insulin, glucagon and cortisol",
-    "PTH, calcitonin and vitamin D (calcitriol)"
+    "PTH, calcitonin and vitamin D"
    ],
    "answer": 3,
    "why": "Slide 4: “Parathyroid hormone (PTH) … Calcitonin (CT) … Vitamin D”",
@@ -25529,7 +25529,7 @@ SINA.lectures["biochem-calcium"] = {
    "q": "Total body calcium in a normal adult is about:",
    "options": [
     "10 kg",
-    "1 kg (25 moles)",
+    "1 kg",
     "100 g",
     "600 g"
    ],
@@ -25702,7 +25702,7 @@ SINA.lectures["biochem-calcium"] = {
     "Protein-bound calcium",
     "All calcium",
     "Bone calcium",
-    "Ultrafiltrable calcium (about half of blood calcium)"
+    "Ultrafiltrable calcium"
    ],
    "answer": 3,
    "why": "Slide 8: “through the urine: concerns only ultrafiltrable calcium, which is filtered by the renal glomerulus (ie half of the calcium circulating in the blood). The majority of this filtered Calcium (95%) will be reabsorbed, because the Calciuria depends on the calcemia:”",
@@ -25816,7 +25816,7 @@ SINA.lectures["biochem-calcium"] = {
     "1 kg",
     "60 g",
     "6 kg",
-    "600 g (0.8% of body mass)"
+    "600 g"
    ],
    "answer": 3,
    "why": "Slide 11: “0.8% of body mass = 600g(20moles)”",
@@ -26143,7 +26143,7 @@ SINA.lectures["biochem-calcium"] = {
    "q": "The most active vitamin D3 metabolite is:",
    "options": [
     "24,25-dihydroxy-vitamin D",
-    "1,25-dihydroxy-vitamin D3 (calcitriol)",
+    "1,25-dihydroxy-vitamin D3",
     "25-hydroxy-cholecalciferol",
     "Cholecalciferol"
    ],
@@ -26180,7 +26180,7 @@ SINA.lectures["biochem-calcium"] = {
   {
    "q": "On the kidney, calcitriol:",
    "options": [
-    "Increases tubular reabsorption of calcium and phosphate (less calciuria)",
+    "Increases tubular reabsorption of calcium and phosphate",
     "Blocks reabsorption",
     "Increases calciuria",
     "Has no action"
@@ -26696,7 +26696,7 @@ SINA.lectures["biochem-calcium"] = {
     "Bound to albumin",
     "Inside bone",
     "Complexed with phosphate only",
-    "The ultrafiltrable, active form (45% of serum calcium)"
+    "The ultrafiltrable, active form"
    ],
    "answer": 3,
    "why": "Slide 6: “Among the overall serum calcium concentration: … Half (50%) is diffused by the kidney: 45% is in the form of ionized calcium and 5% as calcium complexed with salts.”",
@@ -27270,8 +27270,8 @@ SINA.lectures["biochem-iron"] = {
    "q": "In which form is heme iron?",
    "options": [
     "Metallic iron",
-    "Ferrous (Fe2+)",
-    "Ferric (Fe3+)",
+    "Ferrous",
+    "Ferric",
     "Fe4+"
    ],
    "answer": 1,
@@ -27434,7 +27434,7 @@ SINA.lectures["biochem-iron"] = {
     "Iron x 25",
     "Ferritin / 25",
     "Transferrin / 25",
-    "Transferrin (g/L) x 25"
+    "Transferrin in g/L x 25"
    ],
    "answer": 3,
    "why": "TIBC 60 to 95 µmol/L in adults.",
@@ -27962,7 +27962,7 @@ SINA.lectures["biochem-iron"] = {
   {
    "q": "Haemoglobin contains about what share of body iron?",
    "options": [
-    "60% (2.4 g)",
+    "60%",
     "5%",
     "35%",
     "90%"
@@ -27981,7 +27981,7 @@ SINA.lectures["biochem-iron"] = {
   {
    "q": "Myoglobin contains about:",
    "options": [
-    "5% (0.2 g) of body iron",
+    "5% of body iron",
     "35%",
     "0.01 g",
     "60%"
@@ -28002,7 +28002,7 @@ SINA.lectures["biochem-iron"] = {
    "options": [
     "Ferrous Fe2+",
     "Fe4+",
-    "Ferric Fe3+ (oxidised, trivalent)",
+    "Ferric Fe3+",
     "Metallic Fe"
    ],
    "answer": 2,
@@ -28210,7 +28210,7 @@ SINA.lectures["biochem-iron"] = {
    "q": "Iron absorption increases with:",
    "options": [
     "Low vitamin C",
-    "Increased erythropoietic activity (bleeding, haemolysis)",
+    "Increased erythropoietic activity",
     "Alkaline medium",
     "Iron overload"
    ],
@@ -28934,7 +28934,7 @@ SINA.lectures["biochem-iron"] = {
     "Only the diet",
     "Only the haemoglobin",
     "Only the ferritin number",
-    "Clinical context (bleeding, inflammation, liver disease), age and sex"
+    "Clinical context, age and sex"
    ],
    "answer": 3,
    "why": "Slide 24: “The martial assessment must always be interpreted according to : a- Clinical context: … presence of liver disease b- Age c- Gender”",
@@ -30300,7 +30300,7 @@ SINA.lectures["biochem-water"] = {
     "It contains more proteins",
     "Active pumping",
     "Hormones",
-    "It lacks proteins (Donnan equilibrium)"
+    "It lacks proteins"
    ],
    "answer": 3,
    "why": "Anions ×1.05, cations ×0.95.",
@@ -30869,7 +30869,7 @@ SINA.lectures["biochem-water"] = {
   {
    "q": "Intracellular water in a 70 kg adult is about:",
    "options": [
-    "28 litres (2/3 of body water)",
+    "28 litres",
     "42 litres",
     "3 litres",
     "12 litres"
@@ -30889,7 +30889,7 @@ SINA.lectures["biochem-water"] = {
    "q": "Interstitial fluid represents about:",
    "options": [
     "20%",
-    "15% of body weight (12 litres)",
+    "15% of body weight",
     "40%",
     "5%"
    ],
@@ -30967,7 +30967,7 @@ SINA.lectures["biochem-water"] = {
     "Only cells",
     "Only proteins",
     "Only electrolytes",
-    "Dissociated (electrolytes) and undissociated (glucose, urea) forms"
+    "Dissociated and undissociated forms"
    ],
    "answer": 3,
    "why": "Slide 7: “and undissociated (glucose, urea, etc.)”",
@@ -31175,7 +31175,7 @@ SINA.lectures["biochem-water"] = {
    "options": [
     "Only with sodium",
     "Randomly",
-    "From the less concentrated (hypotonic) to the more concentrated (hypertonic) medium",
+    "From the less concentrated to the more concentrated medium",
     "From hypertonic to hypotonic"
    ],
    "answer": 2,
@@ -31365,7 +31365,7 @@ SINA.lectures["biochem-water"] = {
    "options": [
     "Hypertension",
     "High sodium",
-    "A drop in blood pressure (hypovolaemia)",
+    "A drop in blood pressure",
     "High potassium"
    ],
    "answer": 2,
@@ -31591,7 +31591,7 @@ SINA.lectures["biochem-water"] = {
   {
    "q": "Hyponatraemia can result from:",
    "options": [
-    "Excess ADH (reduced free water excretion)",
+    "Excess ADH",
     "Water deficit",
     "Diabetes insipidus",
     "Excess sodium intake"
@@ -31991,7 +31991,7 @@ SINA.lectures["biochem-water"] = {
    "q": "Extracellular dehydration is caused by:",
    "options": [
     "Excess ADH",
-    "Loss of isotonic fluid (water and sodium), e.g. vomiting or diarrhoea",
+    "Loss of isotonic fluid, e.g. vomiting or diarrhoea",
     "Excess sodium intake",
     "Water deficit only"
    ],
@@ -32066,7 +32066,7 @@ SINA.lectures["biochem-water"] = {
   {
    "q": "Intracellular hyperhydration results from:",
    "options": [
-    "A drop in plasma osmolarity (sodium loss or dilution)",
+    "A drop in plasma osmolarity",
     "Hypernatraemia",
     "Water deficit",
     "Excess glucose"
@@ -32646,7 +32646,7 @@ SINA.lectures["biochem-acid-base"] = {
     "Ketone bodies",
     "Lactic acid",
     "Sulphuric acid",
-    "Volatile acid (CO2)"
+    "Volatile acid"
    ],
    "answer": 3,
    "why": "CO2 is the volatile acid; fixed acids (lactic, ketones, phosphoric, sulphuric) go by the kidneys.",
@@ -32759,7 +32759,7 @@ SINA.lectures["biochem-acid-base"] = {
     "Free H+",
     "Bicarbonate",
     "Titratable acid",
-    "Ammonium (NH4+)"
+    "Ammonium"
    ],
    "answer": 3,
    "why": "NH4+ two thirds; titratable acid (H2PO4-) one third; free H+ little.",
@@ -32942,7 +32942,7 @@ SINA.lectures["biochem-acid-base"] = {
     "Sulphuric acid",
     "Lactic acid",
     "Ketone bodies",
-    "CO₂ (volatile acid)"
+    "CO₂"
    ],
    "answer": 3,
    "why": "Fixed acids are eliminated by the kidneys.",
@@ -33013,7 +33013,7 @@ SINA.lectures["biochem-acid-base"] = {
    "options": [
     "Haemoglobin/haemoglobinate",
     "Albumin/proteinate",
-    "Phosphate (H₂PO₄⁻/HPO₄²⁻)",
+    "Phosphate",
     "Ammonia/ammonium"
    ],
    "answer": 0,
@@ -33426,7 +33426,7 @@ SINA.lectures["biochem-acid-base"] = {
     "7.4",
     "6",
     "8",
-    "7 (about 100 nmol/L H+)"
+    "7"
    ],
    "answer": 3,
    "why": "Slide 4: “Moreover, Acid-base balance is assessed by the proton (H+) concentration : pH = -log[H+] Plasma [H+] = 38–42 mmol/L → pH = 7.37 to 7.43 Intracellular [H+] = 100 mmol/L → pH = 7”",
@@ -33443,7 +33443,7 @@ SINA.lectures["biochem-acid-base"] = {
    "q": "Carbonic anhydrase is involved in:",
    "options": [
     "Excreting ammonium",
-    "Eliminating volatile acid (CO2) through the lungs",
+    "Eliminating volatile acid through the lungs",
     "Making ketone bodies",
     "Making lactic acid"
    ],
@@ -34403,7 +34403,7 @@ SINA.lectures["biochem-acid-base"] = {
   {
    "q": "pH 7.25, PaCO2 60 mmHg, HCO3− 26 mmol/L indicates:",
    "options": [
-    "Acute (uncompensated) respiratory acidosis",
+    "Acute respiratory acidosis",
     "Metabolic acidosis",
     "Respiratory alkalosis",
     "Metabolic alkalosis"
@@ -34499,7 +34499,7 @@ SINA.lectures["biochem-acid-base"] = {
    "q": "Plasma proteins act as buffers because they are:",
    "options": [
     "Neutral",
-    "Weak acids (proteinate)",
+    "Weak acids",
     "Strong acids",
     "Strong bases"
    ],
@@ -34634,7 +34634,7 @@ SINA.lectures["biochem-acid-base"] = {
     "Pure metabolic acidosis",
     "Normal values",
     "Pure respiratory alkalosis",
-    "A compensated (or mixed) disorder"
+    "A compensated disorder"
    ],
    "answer": 3,
    "why": "Always look at PaCO2 and bicarbonate, not just pH.",
@@ -36106,9 +36106,9 @@ SINA.lectures["biochem-thyroid"] = {
   {
    "q": "Iodine bound to the tyrosines of thyroglobulin gives:",
    "options": [
-    "Diiodotyrosine (DIT)",
+    "Diiodotyrosine",
     "Thyroglobulin antibodies",
-    "Monoiodotyrosine (MIT)",
+    "Monoiodotyrosine",
     "TSH"
    ],
    "answers": [
@@ -36331,8 +36331,8 @@ SINA.lectures["biochem-thyroid"] = {
    "q": "Thyroid disease:",
    "options": [
     "Is rare",
-    "Has a morphological aspect (goitre, nodule, cancer)",
-    "Has an endocrine aspect (hyper- or hypothyroidism)",
+    "Has a morphological aspect",
+    "Has an endocrine aspect",
     "A goitre always means hyperthyroidism"
    ],
    "answers": [
@@ -36794,7 +36794,7 @@ SINA.lectures["biochem-thyroid"] = {
    "q": "Iodide (I⁻) is oxidised into active iodine (I₂):",
    "options": [
     "At the apex of the thyrocyte",
-    "By thyroid peroxidase (TPO)",
+    "By thyroid peroxidase",
     "In the lysosomes",
     "By deiodinase"
    ],
@@ -37522,7 +37522,7 @@ SINA.lectures["biochem-thyroid"] = {
    "q": "In bone, thyroid hormones:",
    "options": [
     "Prevent mineralisation",
-    "Allow maturation and ossification (mineralisation) of cartilage",
+    "Allow maturation and ossification of cartilage",
     "Block GH",
     "Promote GH secretion and act in synergy with it"
    ],
@@ -37852,7 +37852,7 @@ SINA.lectures["biochem-thyroid"] = {
    "options": [
     "Anti-insulin antibodies",
     "Anti-thyroglobulin antibodies",
-    "Anti-peroxidase (anti-TPO) antibodies",
+    "Anti-peroxidase antibodies",
     "Anti-TSH receptor stimulating antibodies"
    ],
    "answers": [
@@ -37906,7 +37906,7 @@ SINA.lectures["biochem-thyroid"] = {
     "Tachycardia",
     "Dwarfism",
     "Gigantism",
-    "Cretinism (mental retardation)"
+    "Cretinism"
    ],
    "answers": [
     1,

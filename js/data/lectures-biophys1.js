@@ -1204,7 +1204,7 @@ SINA.lectures["biophys1-interactions"] = {
    "q": "Which is a passive dosimeter?",
    "options": [
     "Electronic dosimeter",
-    "Thermoluminescent dosimeter (TLD)",
+    "Thermoluminescent dosimeter",
     "Ionisation chamber",
     "Geiger counter"
    ],
@@ -1669,7 +1669,7 @@ SINA.lectures["biophys1-radiobiology"] = {
     "Sievert",
     "Becquerel",
     "Curie",
-    "Gray (J/kg)"
+    "Gray"
    ],
    "answer": 3,
    "why": "1 rad = 0.01 Gy.",
@@ -1743,7 +1743,7 @@ SINA.lectures["biophys1-radiobiology"] = {
   {
    "q": "The main initial target of ionising radiation in the body is:",
    "options": [
-    "Water (radiolysis)",
+    "Water",
     "Bone",
     "Fat",
     "Proteins"

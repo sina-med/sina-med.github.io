@@ -444,7 +444,7 @@ SINA.lectures["pathanat-intro"] = {
    "q": "Immunohistochemistry, molecular biology and (rarely) electron microscopy are used in the diagnostic process mainly to:",
    "options": [
     "Replace macroscopic examination entirely",
-    "Complement morphological (macroscopic/microscopic) analysis",
+    "Complement morphological analysis",
     "Only stage lung cancer",
     "Determine the patient's prognosis alone"
    ],
@@ -518,7 +518,7 @@ SINA.lectures["pathanat-intro"] = {
     "Magnetic resonance imaging",
     "Uroscopy",
     "Ultrasound",
-    "Artificial intelligence (e.g. PathAI)"
+    "Artificial intelligence"
    ],
    "answer": 3,
    "why": "The lecture also cites digital pathology, single-cell sequencing and spatial transcriptomics as future directions.",
@@ -734,7 +734,7 @@ SINA.lectures["pathanat-intro"] = {
    "options": [
     "Aetiology",
     "Clinical manifestations",
-    "Morphological changes (lesion)",
+    "Morphological changes",
     "Pathogenesis"
    ],
    "answer": 0,
@@ -757,7 +757,7 @@ SINA.lectures["pathanat-intro"] = {
    "target": "morphology",
    "options": [
     "Pathogenesis",
-    "Morphological changes (lesion)",
+    "Morphological changes",
     "Clinical manifestations",
     "Anatomo-clinical diagnosis"
    ],
@@ -768,7 +768,7 @@ SINA.lectures["pathanat-intro"] = {
    "q": "Which element is at the arrow?",
    "target": "clinical",
    "options": [
-    "Morphological changes (lesion)",
+    "Morphological changes",
     "Anatomo-clinical diagnosis",
     "Clinical manifestations",
     "Pathogenesis"
@@ -782,7 +782,7 @@ SINA.lectures["pathanat-intro"] = {
    "options": [
     "Prognosis and treatment",
     "Anatomo-clinical diagnosis",
-    "Morphological changes (lesion)",
+    "Morphological changes",
     "Clinical manifestations"
    ],
    "answer": 1,
@@ -795,7 +795,7 @@ SINA.lectures["pathanat-intro"] = {
     "Clinical manifestations",
     "Prognosis and treatment",
     "Aetiology",
-    "Morphological changes (lesion)"
+    "Morphological changes"
    ],
    "answer": 1,
    "why": "The arrow points to: Prognosis and treatment. Pathology's roles: diagnosis, prognostic evaluation, response to therapy, research."
@@ -2792,7 +2792,7 @@ SINA.lectures["pathanat-adaptation"] = {
     "Thyroid atrophy",
     "Thyroid aplasia",
     "Thyroid metaplasia",
-    "Goitre (thyroid hyperplasia)"
+    "Goitre"
    ],
    "answer": 3,
    "why": "A modifiable risk factor; age and genetics (BRCA1) are non-modifiable."
@@ -3670,7 +3670,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "options": [
     "Colloidal iron",
     "Alcian blue",
-    "Periodic acid-Schiff (PAS)",
+    "Periodic acid-Schiff",
     "H&E"
    ],
    "answer": 2,
@@ -5108,10 +5108,10 @@ SINA.lectures["pathanat-cell-death"] = {
   {
    "q": "Fibrinoid necrosis stains like:",
    "options": [
-    "Mucin (pale blue-grey)",
-    "Fibrin (homogeneous eosinophilic)",
-    "Fat (clear, empty spaces)",
-    "Collagen (pale pink fibres)"
+    "Mucin",
+    "Fibrin",
+    "Fat",
+    "Collagen"
    ],
    "answer": 1,
    "why": "Immune complexes plus fibrin in vessel walls in autoimmune disease.",
@@ -5301,7 +5301,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "q": "Which element is at the arrow?",
    "target": "necrosis",
    "options": [
-    "Intrinsic (mitochondrial) pathway",
+    "Intrinsic pathway",
     "Clearance of apoptotic bodies",
     "Necrosis",
     "Inflammation"
@@ -5328,7 +5328,7 @@ SINA.lectures["pathanat-cell-death"] = {
     "Inflammation",
     "Apoptosis",
     "Executioner caspases",
-    "Intrinsic (mitochondrial) pathway"
+    "Intrinsic pathway"
    ],
    "answer": 0,
    "why": "The arrow points to: Inflammation. Leaked contents attract leukocytes; only after necrosis."
@@ -5340,7 +5340,7 @@ SINA.lectures["pathanat-cell-death"] = {
     "Clearance of apoptotic bodies",
     "Executioner caspases",
     "Irreversible injury",
-    "Intrinsic (mitochondrial) pathway"
+    "Intrinsic pathway"
    ],
    "answer": 3,
    "why": "The arrow points to: Intrinsic (mitochondrial) pathway. The most frequent; balance of BCL-2 versus Bax/Bak; converges on caspase 9."
@@ -5350,7 +5350,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "target": "extrinsic",
    "options": [
     "Clearance of apoptotic bodies",
-    "Extrinsic (death receptor) pathway",
+    "Extrinsic pathway",
     "Executioner caspases",
     "Necrosis"
    ],
@@ -5373,8 +5373,8 @@ SINA.lectures["pathanat-cell-death"] = {
    "q": "Which element is at the arrow?",
    "target": "phagocytosis",
    "options": [
-    "Intrinsic (mitochondrial) pathway",
-    "Extrinsic (death receptor) pathway",
+    "Intrinsic pathway",
+    "Extrinsic pathway",
     "Clearance of apoptotic bodies",
     "Apoptosis"
    ],
@@ -6037,7 +6037,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
     "Fibroblasts",
     "Neutrophils",
     "Myofibroblasts",
-    "Astrocytes (gliosis)"
+    "Astrocytes"
    ],
    "answer": 3,
    "why": "Brain repair produces gliosis rather than fibrous scar.",
@@ -8518,7 +8518,7 @@ SINA.lectures["pathanat-onco-intro"] = {
   {
    "q": "Which tumour has benign morphology but is locally aggressive and relapses after incomplete resection?",
    "options": [
-    "Desmoid tumour (fibromatosis)",
+    "Desmoid tumour",
     "Lipoma",
     "Basal cell carcinoma",
     "Thyroid adenoma"
@@ -8554,7 +8554,7 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Metastasis from the pancreas",
     "Adenocarcinoma of the stomach",
     "Teratoma of the stomach wall",
-    "Heterotopia (developmental pseudotumour)"
+    "Heterotopia"
    ],
    "answer": 3,
    "why": "Heterotopia is the presence of cells not normally found in that tissue — a non-tumoral lesion."
@@ -8641,7 +8641,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "options": [
     "Only after symptoms have appeared",
     "Only in men over 50",
-    "Pre-invasive stages (e.g. cervical, breast)",
+    "Pre-invasive stages",
     "Only once metastases have formed"
    ],
    "answer": 2,
@@ -8964,10 +8964,10 @@ SINA.lectures["pathanat-onco-intro"] = {
   {
    "q": "Psammoma bodies are seen in:",
    "options": [
-    "Chondroma (cartilage lobules)",
-    "Leiomyoma (smooth muscle bundles)",
-    "Meningioma (whorls with central calcification)",
-    "Lipoma (mature fat cells)"
+    "Chondroma",
+    "Leiomyoma",
+    "Meningioma",
+    "Lipoma"
    ],
    "answer": 2,
    "why": "Meningiothelial cells arranged in whorls."
@@ -10134,7 +10134,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "q": "In the lecture's classification of chemical carcinogens, cyclophosphamide and nitrosoureas are:",
    "options": [
     "Promoters without mutagenic action",
-    "Direct-acting carcinogens (anticancer drugs)",
+    "Direct-acting carcinogens",
     "Viral oncoproteins",
     "Indirect carcinogens such as benzopyrene"
    ],
@@ -10303,7 +10303,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "options": [
     "Melanoma",
     "CML",
-    "Retinoblastoma (RB loss)",
+    "Retinoblastoma",
     "Lung cancer"
    ],
    "answer": 2,
@@ -10339,7 +10339,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "options": [
     "MYC, removing a growth brake",
     "ALK, removing a kinase",
-    "p16 and p14 (RB and p53 brakes)",
+    "p16 and p14",
     "HER2, removing a receptor"
    ],
    "answer": 2,

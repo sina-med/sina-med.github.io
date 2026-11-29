@@ -1023,9 +1023,9 @@ SINA.lectures["term1-cardio"] = {
    "q": "'Cardiology' is decoded as:",
    "options": [
     "Heart inflammation",
-    "Heart study (read root first)",
+    "Heart study",
     "Heart record",
-    "Study of the heart (suffix meaning first)"
+    "Study of the heart"
    ],
    "answer": 3,
    "why": "-logy = study of; cardi/o = heart.",
@@ -2077,8 +2077,8 @@ SINA.lectures["term1-resp"] = {
    "options": [
     "Normal, easy breathing",
     "Temporary absence of breathing",
-    "Slow breathing (< 10/min)",
-    "Abnormally rapid breathing (> 20/min)"
+    "Slow breathing",
+    "Abnormally rapid breathing"
    ],
    "answer": 3,
    "why": "tachy- = rapid.",
@@ -2171,7 +2171,7 @@ SINA.lectures["term1-resp"] = {
    "options": [
     "Haemothorax",
     "Pneumothorax",
-    "Pyothorax (empyema)",
+    "Pyothorax",
     "Atelectasis"
    ],
    "answer": 2,
@@ -4776,7 +4776,7 @@ SINA.lectures["term1-immune"] = {
     "Lymph nodes",
     "Thymus",
     "Spleen",
-    "Lacteals (gut)"
+    "Lacteals"
    ],
    "answer": 3,
    "why": "With fat-soluble vitamins.",
@@ -6836,7 +6836,7 @@ SINA.lectures["term1-skin"] = {
   {
    "q": "Sebaceous glands secrete:",
    "options": [
-    "Sebum (oil)",
+    "Sebum",
     "Keratin",
     "Sweat",
     "Melanin"

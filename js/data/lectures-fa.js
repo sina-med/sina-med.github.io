@@ -457,7 +457,7 @@ SINA.lectures["fa-protection"] = {
    "options": [
     "Just above the navel, as for other adults",
     "To the side of the neck, over the carotid",
-    "To the centre of the chest (breastbone)",
+    "To the centre of the chest",
     "Between the shoulder blades, on the back"
    ],
    "answer": 2,
@@ -3755,10 +3755,10 @@ SINA.lectures["fa-neural"] = {
   {
    "q": "Which intracranial component has the largest volume in a healthy adult?",
    "options": [
-    "Blood (100–150 mL)",
-    "CSF (100–150 mL)",
-    "Brain tissue (glia and neurons)",
-    "Extracellular fluid (< 75 mL)"
+    "Blood",
+    "CSF",
+    "Brain tissue",
+    "Extracellular fluid"
    ],
    "answer": 2,
    "why": "Glia (700–900 mL) and neurons (500–700 mL) far outweigh blood and CSF (100–150 mL each), which is why blood and CSF are the volumes that can be shifted to compensate.",
@@ -3846,7 +3846,7 @@ SINA.lectures["fa-neural"] = {
    "options": [
     "Projectile vomiting",
     "Papilloedema",
-    "Abducens (CN VI) palsy",
+    "Abducens palsy",
     "Sunken fontanelle in an infant"
    ],
    "answers": [
@@ -5199,7 +5199,7 @@ SINA.lectures["fa-cardiovascular"] = {
    "options": [
     "Treat the cause only and withhold oxygen",
     "Give catecholamines and ignore the cause",
-    "Restore oxygen delivery (oxygen, fluids, catecholamines) and treat the cause",
+    "Restore oxygen delivery and treat the cause",
     "Wait for invasive monitoring before any treatment"
    ],
    "answer": 2,
@@ -5407,7 +5407,7 @@ SINA.lectures["fa-cardiovascular"] = {
   {
    "q": "Which belong to haemodynamic assessment of shock? (choose all)",
    "options": [
-    "Pulmonary artery (Swan-Ganz) catheter",
+    "Pulmonary artery catheter",
     "Bone density scan",
     "Spirometry",
     "Arterial pressure monitoring"
@@ -5888,7 +5888,7 @@ SINA.lectures["fa-cardiovascular"] = {
    "options": [
     "Hypovolaemic",
     "Cardiogenic",
-    "Distributive (anaphylactic)",
+    "Distributive",
     "Obstructive"
    ],
    "answer": 2,
@@ -5949,7 +5949,7 @@ SINA.lectures["fa-cardiovascular"] = {
    "q": "After a C5 spinal cord injury, a patient has BP 80/45, warm skin and a slow pulse. Which type of shock is this?",
    "options": [
     "Hypovolaemic",
-    "Neurogenic (distributive)",
+    "Neurogenic",
     "Cardiogenic",
     "Obstructive"
    ],
@@ -5984,7 +5984,7 @@ SINA.lectures["fa-cardiovascular"] = {
    "q": "A ventilated trauma patient suddenly has BP 70/40, distended neck veins, absent breath sounds on one side and a deviated trachea. Which shock, and what stops it?",
    "options": [
     "Hypovolaemic: blood transfusion",
-    "Obstructive (tension pneumothorax): needle decompression or chest drain",
+    "Obstructive: needle decompression or chest drain",
     "Cardiogenic: dobutamine",
     "Distributive: noradrenaline"
    ],
@@ -6288,7 +6288,7 @@ SINA.lectures["fa-cardiovascular"] = {
    "q": "A septic patient breathes at 30/min with a PaCO₂ of 28 mmHg. What is the best explanation?",
    "options": [
     "Opioid overdose",
-    "Respiratory compensation for lactic (metabolic) acidosis",
+    "Respiratory compensation for lactic acidosis",
     "Chronic CO₂ retention",
     "Hypoventilation"
    ],
@@ -6409,7 +6409,7 @@ SINA.lectures["fa-cardiovascular"] = {
   {
    "q": "A 72-year-old with a urinary tract infection has T 38.9 °C, BP 78/42, HR 118, warm flushed skin, a bounding pulse and flat neck veins. Which type of shock is this?",
    "options": [
-    "Distributive (septic)",
+    "Distributive",
     "Hypovolaemic",
     "Cardiogenic",
     "Obstructive"
@@ -6493,8 +6493,8 @@ SINA.lectures["fa-cardiovascular"] = {
    "options": [
     "Cardiogenic",
     "Hypovolaemic",
-    "Distributive (septic)",
-    "Obstructive (tension pneumothorax)"
+    "Distributive",
+    "Obstructive"
    ],
    "answer": 0,
    "why": "Chest pain from a myocardial infarction weakens the pump: low CO, cold skin, and blood backing up into the lungs (crackles) and veins (high CVP).",
@@ -7794,7 +7794,7 @@ SINA.lectures["fa-respiratory"] = {
   {
    "q": "Which type of restrictive disorder raises the A–a gradient?",
    "options": [
-    "Parenchymal (fibrosis, ARDS, oedema)",
+    "Parenchymal",
     "Neuromuscular",
     "Chest wall deformity",
     "Pleural disease only"
@@ -7955,8 +7955,8 @@ SINA.lectures["fa-respiratory"] = {
   {
    "q": "Exercising muscle becomes warmer, more acidic and richer in CO₂. What happens to haemoglobin's hold on oxygen?",
    "options": [
-    "It holds O₂ more tightly (left shift)",
-    "It releases O₂ more easily (right shift)",
+    "It holds O₂ more tightly",
+    "It releases O₂ more easily",
     "Nothing changes",
     "It stops carrying O₂"
    ],
@@ -8075,7 +8075,7 @@ SINA.lectures["fa-respiratory"] = {
    "q": "A C3–C5 spinal cord injury causes respiratory failure mainly by affecting:",
    "options": [
     "The upper airway",
-    "The respiratory pump (diaphragm)",
+    "The respiratory pump",
     "The alveoli and capillaries",
     "Haemoglobin"
    ],
@@ -8126,7 +8126,7 @@ SINA.lectures["fa-respiratory"] = {
    "q": "An obese patient with normal lungs has a reduced FRC and TLC. Why?",
    "options": [
     "Lack of surfactant",
-    "Reduced chest wall compliance (a tight box)",
+    "Reduced chest wall compliance",
     "Emphysema",
     "Airway obstruction"
    ],
@@ -8193,10 +8193,10 @@ SINA.lectures["fa-respiratory"] = {
   {
    "q": "On room air with PaCO₂ 40 mmHg and PaO₂ 60 mmHg, what is the A–a gradient?",
    "options": [
-    "About 0 mmHg (normal)",
-    "About 10 mmHg (normal)",
-    "About 40 mmHg (increased)",
-    "About 90 mmHg (increased)"
+    "About 0 mmHg",
+    "About 10 mmHg",
+    "About 40 mmHg",
+    "About 90 mmHg"
    ],
    "answer": 2,
    "why": "PAO₂ ≈ 150 − 40/0.8 = 100 mmHg; A–a = 100 − 60 = 40 mmHg, increased (normal < 10–15): V/Q mismatch, shunt or diffusion.",
@@ -11664,10 +11664,10 @@ SINA.lectures["fa-digestive"] = {
   {
    "q": "The commonest cause of drug-induced liver injury is:",
    "options": [
-    "Isoniazid (antituberculosis)",
-    "Amoxicillin (antibiotic)",
-    "Ibuprofen (NSAID)",
-    "Paracetamol (acetaminophen)"
+    "Isoniazid",
+    "Amoxicillin",
+    "Ibuprofen",
+    "Paracetamol"
    ],
    "answer": 3,
    "why": "Accidental or intentional overdose."

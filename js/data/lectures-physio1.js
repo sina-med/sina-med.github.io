@@ -5480,7 +5480,7 @@ SINA.lectures["physio1-oral"] = {
    "q": "The muscles of mastication are supplied by:",
    "options": [
     "Facial nerve",
-    "Mandibular nerve (V3)",
+    "Mandibular nerve",
     "Hypoglossal nerve",
     "Vagus nerve"
    ],
@@ -6931,7 +6931,7 @@ SINA.lectures["physio1-gastric-secretion"] = {
   {
    "q": "As secretion rate rises, the H⁺ concentration of gastric juice:",
    "options": [
-    "Stays about constant (150-160 mM)",
+    "Stays about constant",
     "Roughly doubles with each meal",
     "Falls progressively towards zero",
     "Becomes alkaline at high flow"
@@ -8255,7 +8255,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "q": "A mediator of peristaltic contraction is:",
    "options": [
     "Nitric oxide",
-    "Serotonin (5-HT)",
+    "Serotonin",
     "VIP",
     "Somatostatin"
    ],
@@ -9746,7 +9746,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "options": [
     "Propulsive contractions",
     "Haustral contractions",
-    "Mass movements (HAPCs)",
+    "Mass movements",
     "Urge"
    ],
    "answer": 1,
@@ -9770,7 +9770,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "options": [
     "Gastrocolic reflex",
     "Urge",
-    "Mass movements (HAPCs)",
+    "Mass movements",
     "Propulsive contractions"
    ],
    "answer": 3,
@@ -9783,7 +9783,7 @@ SINA.lectures["physio1-colon-motility"] = {
     "Gastrocolic reflex",
     "Retrograde contractions",
     "Haustral contractions",
-    "Mass movements (HAPCs)"
+    "Mass movements"
    ],
    "answer": 3,
    "why": "The arrow points to: Mass movements (HAPCs). Mass movements, a few times a day, pushing stool from the ascending colon to the rectosigmoid."
@@ -9807,7 +9807,7 @@ SINA.lectures["physio1-colon-motility"] = {
     "Propulsive contractions",
     "Urge",
     "Retrograde contractions",
-    "Mass movements (HAPCs)"
+    "Mass movements"
    ],
    "answer": 1,
    "why": "The arrow points to: Urge. Mass movements filling the rectum precede the sensation of urgency and defecation."
@@ -11547,7 +11547,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "q": "Dopamine inhibits prolactin through:",
    "options": [
     "Gs",
-    "Gi (D2)",
+    "Gi",
     "Gq",
     "RTK"
    ],
@@ -12210,7 +12210,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "options": [
     "Anterior pituitary lobe",
     "Supraoptic and paraventricular nuclei",
-    "Arcuate (infundibular) nucleus",
+    "Arcuate nucleus",
     "Median eminence of the stalk"
    ],
    "answer": 1,

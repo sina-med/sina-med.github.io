@@ -865,7 +865,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "options": [
     "Haematopoietic stem cell",
     "Progenitors",
-    "Precursors (blasts)",
+    "Precursors",
     "Mature cells"
    ],
    "answer": 0,
@@ -889,7 +889,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "options": [
     "Haematopoietic stem cell",
     "Progenitors",
-    "Precursors (blasts)",
+    "Precursors",
     "Haematopoietic growth factors"
    ],
    "answer": 2,
@@ -900,7 +900,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "target": "mat",
    "options": [
     "Progenitors",
-    "Precursors (blasts)",
+    "Precursors",
     "Haematopoietic stem cell",
     "Mature cells"
    ],
@@ -911,7 +911,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "q": "Which element is at the arrow?",
    "target": "gf",
    "options": [
-    "Precursors (blasts)",
+    "Precursors",
     "Mature cells",
     "Haematopoietic growth factors",
     "Progenitors"
@@ -1952,7 +1952,7 @@ SINA.lectures["hemato1-iron"] = {
   {
    "q": "Which dietary iron is best absorbed?",
    "options": [
-    "Haem iron (Fe²⁺)",
+    "Haem iron",
     "Iron in spinach",
     "Non-haem Fe³⁺",
     "Iron in breast milk only"
@@ -4423,7 +4423,7 @@ SINA.lectures["hemato1-wbc-1"] = {
    "q": "Neutrophils and monocytes share which progenitor?",
    "options": [
     "CFU-Eo",
-    "GMP (CFU-GM)",
+    "GMP",
     "MEP",
     "CLP"
    ],
@@ -7501,7 +7501,7 @@ SINA.lectures["hemato1-platelets"] = {
    "q": "Which bleeding pattern is typical of platelet disorders?",
    "options": [
     "Haemarthrosis",
-    "Mucocutaneous (petechiae, epistaxis, gums)",
+    "Mucocutaneous",
     "Deep muscle haematoma",
     "Delayed bleeding after surgery only"
    ],
@@ -7519,7 +7519,7 @@ SINA.lectures["hemato1-platelets"] = {
    "q": "Which is a mechanism of increased platelet destruction?",
    "options": [
     "Aplastic anaemia",
-    "Immune thrombocytopenia (ITP)",
+    "Immune thrombocytopenia",
     "Hypersplenism",
     "B12 deficiency"
    ],
@@ -7572,8 +7572,8 @@ SINA.lectures["hemato1-platelets"] = {
   {
    "q": "What must be ruled out first in low platelets?",
    "options": [
-    "Immune thrombocytopenia (ITP)",
-    "Pseudo-thrombocytopenia (EDTA clumping)",
+    "Immune thrombocytopenia",
+    "Pseudo-thrombocytopenia",
     "Acute leukaemia with marrow failure",
     "DIC"
    ],
@@ -7618,7 +7618,7 @@ SINA.lectures["hemato1-platelets"] = {
   {
    "q": "Schistocytes on the smear suggest:",
    "options": [
-    "Bernard-Soulier (giant platelets)",
+    "Bernard-Soulier",
     "A microangiopathic process such as DIC",
     "Iron deficiency with reactive platelets",
     "Viral marrow suppression"
@@ -7637,7 +7637,7 @@ SINA.lectures["hemato1-platelets"] = {
    "q": "First-line treatment of ITP is:",
    "options": [
     "Platelet transfusion",
-    "Corticosteroids (prednisone)",
+    "Corticosteroids",
     "Splenectomy",
     "Iron"
    ],
@@ -8098,10 +8098,10 @@ SINA.lectures["hemato1-bleeding"] = {
   {
    "q": "Bleeding disorders rank as which cause of haematology consultation?",
    "options": [
-    "First (ahead of anaemia)",
-    "Second (after anaemia)",
-    "Third (after leukaemia)",
-    "Rare (under 1%)"
+    "First",
+    "Second",
+    "Third",
+    "Rare"
    ],
    "answer": 1,
    "why": "Often underdiagnosed.",
@@ -8199,7 +8199,7 @@ SINA.lectures["hemato1-bleeding"] = {
    "q": "The ISTH-BAT is:",
    "options": [
     "A laboratory test",
-    "A bleeding assessment tool (score)",
+    "A bleeding assessment tool",
     "A drug",
     "A coagulation factor"
    ],
@@ -8324,10 +8324,10 @@ SINA.lectures["hemato1-bleeding"] = {
   {
    "q": "Which drugs should VWD patients avoid?",
    "options": [
-    "Paracetamol (acetaminophen)",
-    "Antiplatelet agents (aspirin, NSAIDs)",
-    "Tranexamic acid (antifibrinolytic)",
-    "Desmopressin (DDAVP)"
+    "Paracetamol",
+    "Antiplatelet agents",
+    "Tranexamic acid",
+    "Desmopressin"
    ],
    "answer": 1,
    "why": "They worsen bleeding.",

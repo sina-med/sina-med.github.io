@@ -2464,8 +2464,8 @@ SINA.lectures["semio-resp-syndromes"] = {
   {
    "q": "Which nerve involvement signs occur in mediastinal syndromes? (choose all)",
    "options": [
-    "Dysphonia (recurrent)",
-    "Hiccups (phrenic)",
+    "Dysphonia",
+    "Hiccups",
     "Diplopia",
     "Hearing loss"
    ],
@@ -6963,7 +6963,7 @@ SINA.lectures["semio-gi-exam"] = {
   {
    "q": "After a course of antibiotics, a patient has a white plaque on the tongue. What is the most likely cause?",
    "options": [
-    "A fungal infection (oral candidiasis)",
+    "A fungal infection",
     "Vitamin B12 deficiency",
     "Iron deficiency anaemia",
     "Inflammatory bowel disease"
@@ -7493,7 +7493,7 @@ SINA.lectures["semio-gi-jaundice"] = {
    "q": "Aetiologies of jaundice include:",
    "options": [
     "Obstruction of the bile ducts",
-    "Excess bilirubin production (haemolysis)",
+    "Excess bilirubin production",
     "Infection such as viral hepatitis",
     "Genetic conditions"
    ],
@@ -8590,7 +8590,7 @@ SINA.lectures["semio-gi-jaundice"] = {
    "q": "A 60-year-old has painless, progressive jaundice with itching, dark urine and pale stools. Conjugated bilirubin, GGT and ALP are raised. Which test comes first to find the cause?",
    "options": [
     "Abdominal ultrasound looking for dilated bile ducts",
-    "Haemolysis tests (LDH, haptoglobin)",
+    "Haemolysis tests",
     "Liver biopsy",
     "Genetic studies for Gilbert syndrome"
    ],
@@ -10649,7 +10649,7 @@ SINA.lectures["semio-gi-constipation"] = {
    "q": "In the classification diagram of constipation, dyssynergic defecation belongs to:",
    "options": [
     "Functional defecation disorders",
-    "Slow-transit constipation (myopathy/neuropathy)",
+    "Slow-transit constipation",
     "Neurologic disorders of secondary constipation",
     "Primary colonic disorders of secondary constipation"
    ],
@@ -11950,8 +11950,8 @@ SINA.lectures["semio-gi-vomiting"] = {
    "q": "Measuring blood glucose in a vomiting patient mainly rules out:",
    "options": [
     "Diabetic ketoacidosis",
-    "Hyperthyroidism (thyrotoxicosis)",
-    "Pregnancy (hCG)",
+    "Hyperthyroidism",
+    "Pregnancy",
     "Intestinal ileus"
    ],
    "why": "Glucose levels: rule out diabetic ketoacidosis (DKA).",
@@ -14377,7 +14377,7 @@ SINA.lectures["semio-endo-thyroid"] = {
    "q": "In the thyroid dysfunction aetiology table, subacute thyroiditis and painless thyroiditis are classified as:",
    "options": [
     "Thyrotoxicosis from destructive thyroiditis",
-    "Hormone insufficiency (hypothyroidism)",
+    "Hormone insufficiency",
     "Normal thyroid function",
     "Hyperthyroidism from hormone overproduction by a functional nodule"
    ],
@@ -14912,9 +14912,9 @@ SINA.lectures["semio-endo-thyroid"] = {
    "q": "Causes of hypothyroidism listed in the lecture include:",
    "options": [
     "Thyroidectomy",
-    "Radioactive iodine (131I) therapy",
+    "Radioactive iodine therapy",
     "Amiodarone or lithium",
-    "Toxic adenoma (autonomous hyperfunctioning nodule)"
+    "Toxic adenoma"
    ],
    "answers": [
     0,
@@ -15052,7 +15052,7 @@ SINA.lectures["semio-endo-thyroid"] = {
    "options": [
     "Hypothyroidism due to Hashimoto thyroiditis is the most likely diagnosis",
     "Graves' disease is likely, given the goitre",
-    "Subacute (de Quervain) thyroiditis is likely",
+    "Subacute thyroiditis is likely",
     "Thyroid carcinoma is the most likely diagnosis"
    ],
    "answer": 0,
@@ -15926,7 +15926,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "q": "A 35-year-old has a painful, tender, firm thyroid two weeks after a flu-like illness, with palpitations. What is the most likely diagnosis?",
    "options": [
-    "Subacute (de Quervain) thyroiditis",
+    "Subacute thyroiditis",
     "Graves' disease",
     "Toxic adenoma",
     "Hashimoto's thyroiditis"
@@ -17754,7 +17754,7 @@ SINA.lectures["semio-endo-adrenal"] = {
    "q": "In the zona reticularis, per the steroidogenesis diagram:",
    "options": [
     "17,20-lyase (CYP17) turns 17(OH)-pregnenolone into DHEA",
-    "Sulfotransferase (SULT2A1) turns DHEA into DHEAS",
+    "Sulfotransferase turns DHEA into DHEAS",
     "3beta-HSD has very low activity",
     "DHEA can be converted to androstenedione"
    ],
@@ -22943,8 +22943,8 @@ SINA.lectures["semio-gi-gerd"] = {
    "options": [
     "Erosions",
     "Ulcerations",
-    "Fibrotic narrowing (peptic stricture)",
-    "Metaplasia (Barrett's oesophagus)"
+    "Fibrotic narrowing",
+    "Metaplasia"
    ],
    "answers": [
     0,
@@ -23176,7 +23176,7 @@ SINA.lectures["semio-gi-gerd"] = {
   {
    "q": "A man has chest pain after heavy meals. Cardiac tests are normal, and antacids help. What is the likely explanation?",
    "options": [
-    "Non-cardiac chest pain from GERD (pseudo-anginal pain)",
+    "Non-cardiac chest pain from GERD",
     "Stable angina",
     "Pulmonary embolism",
     "Pericarditis"
@@ -26317,7 +26317,7 @@ SINA.lectures["semio-endo-pituitary"] = {
     "5 x 10 x 15 mm",
     "5 x 5 x 5 cm",
     "1 x 1 x 1 mm",
-    "2 x 3 x 4 cm (a large mass)"
+    "2 x 3 x 4 cm"
    ],
    "answer": 0,
    "why": "Slide 4 gives pituitary dimensions of 5x10x15 mm, lying in the sella turcica below the optic chiasm.",
@@ -26338,10 +26338,10 @@ SINA.lectures["semio-endo-pituitary"] = {
   {
    "q": "Lateral extension of a pituitary tumour causes diplopia by compressing the cranial nerves:",
    "options": [
-    "III (oculomotor)",
-    "IV (trochlear)",
-    "VI (abducens)",
-    "VII (facial)"
+    "Oculomotor nerve",
+    "Trochlear nerve",
+    "Abducens nerve",
+    "Facial nerve"
    ],
    "answers": [
     0,
@@ -28792,10 +28792,10 @@ SINA.lectures["semio-endo-diabetes"] = {
   {
    "q": "On a urine test strip, findings relevant to diabetes and its complications include:",
    "options": [
-    "Glucose (glycosuria)",
-    "Ketones (ketonuria)",
-    "Protein (proteinuria)",
-    "Free thyroid hormones (T4)"
+    "Glucose",
+    "Ketones",
+    "Protein",
+    "Free thyroid hormones"
    ],
    "answers": [
     0,
@@ -30093,7 +30093,7 @@ SINA.lectures["semio-endo-diabetes"] = {
    "q": "The ophthalmological examination of a diabetic includes:",
    "options": [
     "Visual acuity with and without optical correction",
-    "Intraocular pressure measurement (glaucoma test)",
+    "Intraocular pressure measurement",
     "Examination of the iris and lens for rubeosis iridis and cataract",
     "Examination of the vitreous and fundus after pupillary dilation"
    ],
@@ -30347,7 +30347,7 @@ SINA.lectures["semio-endo-diabetes"] = {
    "options": [
     "Uses a 10 g monofilament",
     "Is applied to plantar sites such as the big toe and metatarsal heads",
-    "Assesses deep (proprioceptive) sensation",
+    "Assesses deep sensation",
     "Is applied to the dorsum of the foot"
    ],
    "answers": [

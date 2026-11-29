@@ -857,7 +857,7 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "options": [
     "T10",
     "C3",
-    "C6 (cricoid)",
+    "C6",
     "T4"
    ],
    "answer": 2,
@@ -1566,7 +1566,7 @@ SINA.lectures["anat2-small-intestine"] = {
    "q": "Bile and pancreatic juice enter the duodenum in its:",
    "options": [
     "1st part",
-    "2nd (descending) part",
+    "2nd part",
     "4th part",
     "3rd part"
    ],
@@ -2127,7 +2127,7 @@ SINA.lectures["anat2-colon"] = {
     "Faeces storage",
     "Protein digestion by pancreatic enzymes",
     "Water absorption",
-    "Vitamin K production (flora)"
+    "Vitamin K production"
    ],
    "answer": 1,
    "why": "That happens in the small intestine.",
@@ -3569,7 +3569,7 @@ SINA.lectures["anat2-biliary"] = {
   {
    "q": "The ampulla opens into the:",
    "options": [
-    "Descending (2nd) duodenum",
+    "Descending duodenum",
     "Jejunum",
     "First part of duodenum",
     "Stomach"
@@ -4915,7 +4915,7 @@ SINA.lectures["anat2-spleen"] = {
     "Liver resection",
     "Total splenectomy only",
     "Kidney transplant",
-    "Partial (segmental) splenectomy"
+    "Partial splenectomy"
    ],
    "answer": 3,
    "why": "Spleen preservation.",
@@ -5467,7 +5467,7 @@ SINA.lectures["anat2-vessels"] = {
    "q": "The SMA supplies all of the small intestine except the:",
    "options": [
     "Jejunum",
-    "Duodenum (mostly)",
+    "Duodenum",
     "Terminal ileum",
     "Ileum"
    ],
@@ -5485,7 +5485,7 @@ SINA.lectures["anat2-vessels"] = {
    "q": "The renal arteries arise:",
    "options": [
     "At L4",
-    "Just below the SMA (L1-L2)",
+    "Just below the SMA",
     "Above the coeliac trunk",
     "From the IMA"
    ],
@@ -6791,7 +6791,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "q": "The superior rectal vein drains into the:",
    "options": [
     "IVC",
-    "IMV (portal system)",
+    "IMV",
     "Internal iliac vein",
     "Left renal vein"
    ],
@@ -6862,7 +6862,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
   {
    "q": "Erection is mainly mediated by:",
    "options": [
-    "Parasympathetic fibres (S2-S4)",
+    "Parasympathetic fibres",
     "Sympathetic fibres",
     "Vagus",
     "Pudendal motor fibres only"

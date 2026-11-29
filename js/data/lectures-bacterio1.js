@@ -5528,7 +5528,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "q": "Compared with typical pneumonia, treatment of C. pneumoniae is:",
    "options": [
     "Shorter",
-    "Longer (>10-14 days)",
+    "Longer",
     "Not needed",
     "Only topical"
    ],
@@ -6665,7 +6665,7 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "q": "Culture of M. pneumoniae is rarely done because it:",
    "options": [
     "Grows overnight",
-    "Is slow (6-20 days) and insensitive",
+    "Is slow and insensitive",
     "Needs no special media",
     "Is dangerous"
    ],
@@ -7817,7 +7817,7 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
   {
    "q": "Non-typhoidal Salmonella usually cause:",
    "options": [
-    "Enteric (typhoid) fever",
+    "Enteric fever",
     "Self-limited gastroenteritis",
     "Purulent meningitis",
     "Lobar pneumonia"

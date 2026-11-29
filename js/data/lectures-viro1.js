@@ -1780,7 +1780,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "q": "A late, rare complication of measles is:",
    "options": [
     "Reye's syndrome",
-    "Sclerosing panencephalitis (SSPE)",
+    "Sclerosing panencephalitis",
     "Bilateral orchitis",
     "Laryngotracheobronchitis"
    ],
@@ -2660,7 +2660,7 @@ SINA.lectures["viro1-hepatitis"] = {
     "HAV",
     "HBV",
     "HCV",
-    "HEV (China)"
+    "HEV"
    ],
    "answer": 2,
    "why": "",
@@ -3180,8 +3180,8 @@ SINA.lectures["viro1-retroviruses"] = {
    "q": "The retrovirus genome consists of:",
    "options": [
     "dsDNA",
-    "Two copies of (+)ssRNA",
-    "One (−)ssRNA",
+    "Two copies ofssRNA",
+    "OnessRNA",
     "Segmented dsRNA"
    ],
    "answer": 1,
@@ -6687,7 +6687,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
   {
    "q": "The first HIV reverse transcriptase inhibitor of major benefit was:",
    "options": [
-    "Zidovudine (AZT)",
+    "Zidovudine",
     "Oseltamivir",
     "Ribavirin",
     "Ganciclovir"

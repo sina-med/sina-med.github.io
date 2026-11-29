@@ -951,7 +951,7 @@ SINA.lectures["infect-antivirals"] = {
   {
    "q": "Ganciclovir's main toxicity is:",
    "options": [
-    "Myelotoxicity (neutropenia, thrombocytopenia)",
+    "Myelotoxicity",
     "Nephrotoxicity with renal failure",
     "Hepatotoxicity with jaundice",
     "Ototoxicity with hearing loss"
@@ -2222,7 +2222,7 @@ SINA.lectures["infect-hiv"] = {
    "options": [
     "Generalised in the whole population",
     "Absent from the country",
-    "Mostly vertical (mother to child)",
+    "Mostly vertical",
     "Concentrated in key populations"
    ],
    "answer": 3,
@@ -3437,7 +3437,7 @@ SINA.lectures["infect-meningitis"] = {
     "Normal cerebrospinal fluid",
     "Meningococcal or pneumococcal meningitis",
     "Tuberculous meningitis",
-    "Viral (lymphocytic) meningitis"
+    "Viral meningitis"
    ],
    "answer": 1,
    "why": "≥ 1,000 cells/mm³."
@@ -4413,7 +4413,7 @@ SINA.lectures["infect-tiac"] = {
    "q": "A TIAC must be:",
    "options": [
     "Ignored if mild",
-    "Reported (notifiable)",
+    "Reported",
     "Treated at home only",
     "Treated with antibiotics always"
    ],
@@ -4975,7 +4975,7 @@ SINA.lectures["infect-leptospirosis"] = {
    "q": "Which test is positive earliest?",
    "options": [
     "ELISA IgM",
-    "PCR in blood (day 1)",
+    "PCR in blood",
     "Culture",
     "MAT"
    ],
@@ -4985,7 +4985,7 @@ SINA.lectures["infect-leptospirosis"] = {
   {
    "q": "The reference serological method is:",
    "options": [
-    "Microscopic agglutination test (MAT)",
+    "Microscopic agglutination test",
     "Widal-Felix agglutination test",
     "Complement fixation test",
     "Western blot confirmation"
@@ -5485,7 +5485,7 @@ SINA.lectures["infect-rickettsiosis"] = {
    "options": [
     "Rose spots on the abdomen",
     "Erythema migrans around the bite",
-    "The black inoculation eschar (tache noire)",
+    "The black inoculation eschar",
     "Koplik spots in the mouth"
    ],
    "answer": 2,
@@ -5962,7 +5962,7 @@ SINA.lectures["infect-rabies"] = {
    "options": [
     "Bites of infected mosquitoes",
     "Blood transfusion from carriers",
-    "Saliva (bites, scratches, licks)",
+    "Saliva",
     "The faecal-oral route"
    ],
    "answer": 2,
@@ -6092,7 +6092,7 @@ SINA.lectures["infect-rabies"] = {
   {
    "q": "A dog can shed rabies virus in saliva before showing signs for about:",
    "options": [
-    "3 days (1-7)",
+    "3 days",
     "It never does",
     "3 months",
     "3 weeks"

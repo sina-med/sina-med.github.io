@@ -2128,7 +2128,7 @@ SINA.lectures["genetics1-replication"] = {
    "options": [
     "Topoisomerase",
     "Leading strand",
-    "RPA (SSB)",
+    "RPA",
     "Helicase"
    ],
    "answer": 0,
@@ -2152,7 +2152,7 @@ SINA.lectures["genetics1-replication"] = {
    "options": [
     "Primase-Pol α",
     "Leading strand",
-    "RPA (SSB)",
+    "RPA",
     "Helicase"
    ],
    "answer": 2,
@@ -2189,7 +2189,7 @@ SINA.lectures["genetics1-replication"] = {
     "Leading strand",
     "Lagging strand",
     "Helicase",
-    "RPA (SSB)"
+    "RPA"
    ],
    "answer": 1,
    "why": "The arrow points to: Lagging strand. Made discontinuously away from the fork as Okazaki fragments by Pol δ."
@@ -2199,7 +2199,7 @@ SINA.lectures["genetics1-replication"] = {
    "target": "pcna",
    "options": [
     "Primase-Pol α",
-    "RPA (SSB)",
+    "RPA",
     "PCNA",
     "Leading strand"
    ],
@@ -2224,7 +2224,7 @@ SINA.lectures["genetics1-replication"] = {
    "options": [
     "Lagging strand",
     "Ligation",
-    "RPA (SSB)",
+    "RPA",
     "Leading strand"
    ],
    "answer": 1,
@@ -2693,7 +2693,7 @@ SINA.lectures["genetics1-transcription"] = {
    "options": [
     "Template strand",
     "Promoter",
-    "Sense strand (U for T)",
+    "Sense strand",
     "Antisense strand"
    ],
    "answer": 2,
@@ -2797,7 +2797,7 @@ SINA.lectures["genetics1-transcription"] = {
    "q": "Which factor binds the promoter first?",
    "options": [
     "TFIIH",
-    "TFIID (TBP)",
+    "TFIID",
     "TFIIE",
     "TFIIF"
    ],
@@ -4240,9 +4240,9 @@ SINA.lectures["genetics1-translation"] = {
    "q": "The eukaryotic ribosome is:",
    "options": [
     "100S",
-    "70S (30S + 50S)",
+    "70S",
     "60S",
-    "80S (40S + 60S)"
+    "80S"
    ],
    "answer": 3,
    "why": "About 60% rRNA.",
@@ -5022,7 +5022,7 @@ SINA.lectures["genetics1-mutation"] = {
   {
    "q": "Sickle cell disease results from which type of mutation?",
    "options": [
-    "Missense (Glu→Val)",
+    "Missense",
     "Nonsense",
     "Silent",
     "Frameshift"
@@ -5143,7 +5143,7 @@ SINA.lectures["genetics1-mutation"] = {
    "options": [
     "Missense",
     "Nonsense",
-    "Synonymous (silent)",
+    "Synonymous",
     "Substitution"
    ],
    "answer": 3,
@@ -5155,7 +5155,7 @@ SINA.lectures["genetics1-mutation"] = {
    "options": [
     "Nonsense",
     "Readthrough",
-    "Synonymous (silent)",
+    "Synonymous",
     "Substitution"
    ],
    "answer": 2,
@@ -5168,7 +5168,7 @@ SINA.lectures["genetics1-mutation"] = {
     "Nonsense",
     "Missense",
     "Readthrough",
-    "Synonymous (silent)"
+    "Synonymous"
    ],
    "answer": 1,
    "why": "The arrow points to: Missense. Changes one amino acid; conservative or non-conservative. Sickle cell disease: HBB Glu→Val."
@@ -5180,7 +5180,7 @@ SINA.lectures["genetics1-mutation"] = {
     "Readthrough",
     "Nonsense",
     "Missense",
-    "Synonymous (silent)"
+    "Synonymous"
    ],
    "answer": 1,
    "why": "The arrow points to: Nonsense. Creates a stop codon: truncated, often degraded protein. Duchenne (DMD); β-thalassaemia codon 39 (Gln→stop)."
@@ -5845,7 +5845,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    "q": "Which test is first-line for unexplained developmental delay?",
    "options": [
     "FISH",
-    "Microarray (CMA)",
+    "Microarray",
     "MLPA",
     "Karyotype"
    ],
@@ -6446,7 +6446,7 @@ SINA.lectures["genetics1-heredity"] = {
    "options": [
     "Mitochondrial inheritance",
     "Complete penetrance",
-    "Incomplete penetrance (~90%)",
+    "Incomplete penetrance",
     "X-linked inheritance"
    ],
    "answer": 2,
@@ -6718,7 +6718,7 @@ SINA.lectures["genetics1-heredity"] = {
    "options": [
     "X-linked dominant",
     "Autosomal recessive",
-    "Y-linked (holandric)",
+    "Y-linked",
     "Autosomal dominant"
    ],
    "answer": 1,
@@ -6728,7 +6728,7 @@ SINA.lectures["genetics1-heredity"] = {
    "q": "Which element is at the arrow?",
    "target": "xr",
    "options": [
-    "Y-linked (holandric)",
+    "Y-linked",
     "X-linked recessive",
     "Autosomal recessive",
     "X-linked dominant"
@@ -6742,7 +6742,7 @@ SINA.lectures["genetics1-heredity"] = {
    "options": [
     "X-linked dominant",
     "X-linked recessive",
-    "Y-linked (holandric)",
+    "Y-linked",
     "Autosomal recessive"
    ],
    "answer": 0,
@@ -6752,7 +6752,7 @@ SINA.lectures["genetics1-heredity"] = {
    "q": "Which element is at the arrow?",
    "target": "y",
    "options": [
-    "Y-linked (holandric)",
+    "Y-linked",
     "X-linked dominant",
     "Mitochondrial",
     "X-linked recessive"

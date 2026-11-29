@@ -1675,7 +1675,7 @@ SINA.lectures["anat1-scapular"] = {
    "options": [
     "Dorsal scapular nerve",
     "Axillary nerve",
-    "Spinal accessory nerve (CN XI)",
+    "Spinal accessory nerve",
     "Thoracodorsal nerve"
    ],
    "answer": 2,
@@ -1955,7 +1955,7 @@ SINA.lectures["anat1-scapular"] = {
     "Wrist extension",
     "Elbow flexion",
     "Grip",
-    "Shoulder abduction (deltoid)"
+    "Shoulder abduction"
    ],
    "answer": 3,
    "why": "Also teres minor.",
@@ -1977,9 +1977,9 @@ SINA.lectures["anat1-scapular"] = {
    "q": "Which element is at the arrow?",
    "target": "tmi",
    "options": [
-    "Quadrangular (humerotricipital) space",
+    "Quadrangular space",
     "Teres minor",
-    "Triangular (omo-tricipital) space",
+    "Triangular space",
     "Long head of triceps"
    ],
    "answer": 1,
@@ -1992,7 +1992,7 @@ SINA.lectures["anat1-scapular"] = {
     "Teres minor",
     "Long head of triceps",
     "Teres major",
-    "Quadrangular (humerotricipital) space"
+    "Quadrangular space"
    ],
    "answer": 3,
    "why": "The arrow points to: Quadrangular (humerotricipital) space. Lateral to the long head of triceps: axillary nerve and posterior circumflex humeral artery."
@@ -2001,10 +2001,10 @@ SINA.lectures["anat1-scapular"] = {
    "q": "Which element is at the arrow?",
    "target": "tri",
    "options": [
-    "Triangular (omo-tricipital) space",
+    "Triangular space",
     "Teres major",
     "Long head of triceps",
-    "Quadrangular (humerotricipital) space"
+    "Quadrangular space"
    ],
    "answer": 0,
    "why": "The arrow points to: Triangular (omo-tricipital) space. Medial to the long head of triceps: circumflex scapular artery."
@@ -2015,8 +2015,8 @@ SINA.lectures["anat1-scapular"] = {
    "options": [
     "Teres major",
     "Long head of triceps",
-    "Quadrangular (humerotricipital) space",
-    "Triangular (omo-tricipital) space"
+    "Quadrangular space",
+    "Triangular space"
    ],
    "answer": 1,
    "why": "The arrow points to: Long head of triceps. From the infraglenoid tubercle; divides the space into two."
@@ -2028,7 +2028,7 @@ SINA.lectures["anat1-scapular"] = {
     "Teres major",
     "Triangular interval",
     "Long head of triceps",
-    "Triangular (omo-tricipital) space"
+    "Triangular space"
    ],
    "answer": 0,
    "why": "The arrow points to: Teres major. Lower boundary; adducts and medially rotates the arm."
@@ -2040,7 +2040,7 @@ SINA.lectures["anat1-scapular"] = {
     "Teres minor",
     "Long head of triceps",
     "Triangular interval",
-    "Triangular (omo-tricipital) space"
+    "Triangular space"
    ],
    "answer": 2,
    "why": "The arrow points to: Triangular interval. Below teres major: the radial nerve passes into the posterior arm."
@@ -6855,7 +6855,7 @@ SINA.lectures["anat1-thorax-myology"] = {
     "Protract the scapula",
     "Raise the ribs",
     "Flex the spine",
-    "Lower the ribs (expiration)"
+    "Lower the ribs"
    ],
    "answer": 3,
    "why": "Fibres at right angles to the external ones.",
@@ -10540,7 +10540,7 @@ SINA.lectures["anat1-intro"] = {
   {
    "q": "A plane dividing the body into equal right and left halves is the:",
    "options": [
-    "Median (midsagittal)",
+    "Median",
     "Frontal",
     "Parasagittal",
     "Transverse"
@@ -10641,7 +10641,7 @@ SINA.lectures["anat1-intro"] = {
   {
    "q": "Supination turns the palm:",
    "options": [
-    "Forward (anteriorly)",
+    "Forward",
     "Downward always",
     "Backward",
     "Toward the thigh"

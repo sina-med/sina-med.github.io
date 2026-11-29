@@ -437,7 +437,7 @@ SINA.lectures["history-physiology"] = {
     "Vivisection of dogs in his laboratory",
     "Chemical analysis of bile and gastric juice",
     "Microscopic study of the stomach wall",
-    "A patient with a gastric fistula (Alexis St. Martin)"
+    "A patient with a gastric fistula"
    ],
    "answer": 3,
    "why": "His awareness of research elsewhere let him exploit this 'accident' — discovery favours the prepared mind.",
@@ -1595,8 +1595,8 @@ SINA.lectures["history-pathology"] = {
   {
    "q": "An ontological theory of disease focuses on:",
    "options": [
-    "What the patient has (the outside)",
-    "What the patient is (the inside)",
+    "What the patient has",
+    "What the patient is",
     "The prognosis",
     "The patient's feelings"
    ],
@@ -1922,10 +1922,10 @@ SINA.lectures["history-pathology"] = {
   {
    "q": "Malpractice lawsuits are linked to which function of pathology?",
    "options": [
-    "Identify the ailment (diagnosis)",
-    "Predict outcomes (prognosis)",
-    "Prove or refute an explanation (forensic pathology)",
-    "Explain suffering (spiritual or scientific)"
+    "Identify the ailment",
+    "Predict outcomes",
+    "Prove or refute an explanation",
+    "Explain suffering"
    ],
    "answer": 2,
    "why": "Autopsies became widespread in medicine and law in the 19th century.",
@@ -4669,7 +4669,7 @@ SINA.lectures["history-epidemics"] = {
    "q": "Cuba's response to AIDS is cited as:",
    "options": [
     "A model of early, evidence-based control",
-    "A questionable control measure (sanatoria)",
+    "A questionable control measure",
     "A national vaccination programme against HIV",
     "An epidemic ignored by the authorities"
    ],
@@ -6339,7 +6339,7 @@ SINA.lectures["history-surgery"] = {
    "q": "Medieval surgery was dominated by the work of:",
    "options": [
     "Ambroise Paré",
-    "Al-Zahrawi (Abulcasis)",
+    "Al-Zahrawi",
     "Galen of Pergamon",
     "Joseph Lister"
    ],
@@ -6430,7 +6430,7 @@ SINA.lectures["history-surgery"] = {
    "options": [
     "Heart transplant",
     "Gall-bladder surgery",
-    "Acute appendicitis (1889)",
+    "Acute appendicitis",
     "Kidney transplant"
    ],
    "answer": 2,
@@ -6791,7 +6791,7 @@ SINA.lectures["history-surgery"] = {
     "Robots",
     "Lasers",
     "Bypass machines",
-    "Hypothermia (Lillehei, 1952)"
+    "Hypothermia"
    ],
    "answer": 3,
    "why": "Cooling the patient bought time.",
@@ -6917,7 +6917,7 @@ SINA.lectures["history-surgery"] = {
    "options": [
     "Prehistoric surgery",
     "Antisepsis and asepsis",
-    "Al-Zahrawi (Abulcasis)",
+    "Al-Zahrawi",
     "Edwin Smith Papyrus"
    ],
    "answer": 2,
@@ -6930,7 +6930,7 @@ SINA.lectures["history-surgery"] = {
     "Anaesthesia",
     "Ambroise Paré",
     "Transplantation",
-    "Al-Zahrawi (Abulcasis)"
+    "Al-Zahrawi"
    ],
    "answer": 1,
    "why": "The arrow points to: Ambroise Paré. 1510–1590, father of surgery: 'I bandage them but God heals them'."
@@ -6939,7 +6939,7 @@ SINA.lectures["history-surgery"] = {
    "q": "Which element is at the arrow?",
    "target": "anesthesia",
    "options": [
-    "Al-Zahrawi (Abulcasis)",
+    "Al-Zahrawi",
     "Anaesthesia",
     "Prehistoric surgery",
     "Babylonian code"
@@ -6963,7 +6963,7 @@ SINA.lectures["history-surgery"] = {
    "q": "Which element is at the arrow?",
    "target": "optimism",
    "options": [
-    "Al-Zahrawi (Abulcasis)",
+    "Al-Zahrawi",
     "Surgical optimism",
     "Transplantation",
     "Anaesthesia"
@@ -6977,7 +6977,7 @@ SINA.lectures["history-surgery"] = {
    "options": [
     "Ambroise Paré",
     "Babylonian code",
-    "Al-Zahrawi (Abulcasis)",
+    "Al-Zahrawi",
     "Transplantation"
    ],
    "answer": 3,
@@ -8017,7 +8017,7 @@ SINA.lectures["history-medical-art"] = {
    "q": "An NVC request should be:",
    "options": [
     "A firm demand that must be obeyed",
-    "Concrete and asked with willingness ('would you be willing...')",
+    "Concrete and asked with willingness",
     "Vague, so the other person is not pressured",
     "Silent, leaving the other to guess the need"
    ],
