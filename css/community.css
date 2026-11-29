@@ -280,17 +280,23 @@ a.fr-now:hover { text-decoration: underline; }
 
 
 /* the snake on the move moment: positions are driven by runSnake() in friends.js */
+.fb-snake { --sn: #1fbf6a; --sn-d: #0f7a40; }
+.fb-snake.down { --sn: #e5484d; --sn-d: #9b2226; }
 .fb-snake path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 0 999; }
-.fb-snake .sn-shadow { stroke: rgba(0,0,0,.35); stroke-width: 6.2; }
-.fb-snake .sn-body { stroke-width: 4; }
-.fb-snake.up .sn-body { stroke: #1fbf6a; }
-.fb-snake.up ellipse { fill: #1fbf6a; }
-.fb-snake.down .sn-body { stroke: #e5484d; }
-.fb-snake.down ellipse { fill: #e5484d; }
-.fb-snake .sn-eye { fill: #fff; }
+.fb-snake .sn-shadow { stroke: rgba(0,0,0,.32); }
+.fb-snake .sn-body { stroke: var(--sn); }
+.fb-snake .sn-band { stroke: var(--sn-d); stroke-width: 1.7; stroke-linecap: butt; }
+.fb-snake .sn-skull { fill: var(--sn); stroke: rgba(0,0,0,.32); stroke-width: .9; }
+.fb-snake .sn-eye { fill: #f4e27a; }
+.fb-snake .sn-pupil { fill: #111; }
+.fb-snake .sn-tongue { stroke: #d6304a; stroke-width: .8; transform: scaleX(0); transform-origin: 5.2px 0; }
+.sn-flick .sn-tongue { animation: snTongue .9s .1s ease-out 2; }
+@keyframes snTongue { 0%, 100% { transform: scaleX(0); } 30%, 60% { transform: scaleX(1); } }
 .fb-snake .sn-head { opacity: 0; }
 .fr-move .fb-c { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .fr-move, .fm-card { animation-duration: .2s !important; }
+  .sn-flick .sn-tongue { animation: none; }
 }
+
 
