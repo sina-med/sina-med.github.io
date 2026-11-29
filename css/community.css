@@ -92,3 +92,21 @@ html.tr-lock .site-header.hdr-hide { transform: none; }   /* the header stays pu
 #mod-form input { display: block; width: 100%; box-sizing: border-box; margin-bottom: .55rem; }
 .cm-del { margin-left: .3rem; width: 1.5rem; height: 1.5rem; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--bad); font-size: 1.1rem; line-height: 1; cursor: pointer; }
 .cm-del:hover, .cm-del:focus-visible { background: var(--alert-soft); }
+
+/* "I'm confused": the question a message is about */
+.ask-line { margin: .5rem 0 0; }
+.ask-btn { display: inline-flex; align-items: center; gap: .45rem; font: inherit; font-size: .88rem; font-weight: 600; color: var(--accent); background: none; border: 1px solid var(--line-strong); border-radius: 999px; padding: .4rem .85rem; cursor: pointer; }
+.ask-btn svg { width: 1rem; height: 1rem; fill: currentColor; flex: 0 0 auto; }
+.ask-btn:hover { border-color: var(--accent); }
+.cm-q { display: block; margin: .3rem 0 .15rem; padding: .45rem .6rem; border-left: 3px solid var(--accent); border-radius: 6px; background: color-mix(in srgb, var(--accent) 9%, transparent); color: var(--ink); text-decoration: none; }
+a.cm-q:hover .cq-t { text-decoration: underline; }
+.cm-q.gone { border-left-color: var(--line-strong); color: var(--muted); }
+.cq-k { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .03em; color: var(--accent); }
+.cm-q.gone .cq-k { color: var(--muted); }
+.cq-t { display: block; font-size: .88rem; line-height: 1.35; overflow-wrap: anywhere; }
+.ch-att { position: relative; margin-bottom: .45rem; }
+.ch-att .cm-q { margin: 0; padding-right: 2.2rem; }
+.ch-att-x { position: absolute; top: 50%; right: .35rem; transform: translateY(-50%); width: 1.8rem; height: 1.8rem; border-radius: 50%; border: 0; background: none; color: var(--muted); font-size: 1.2rem; line-height: 1; cursor: pointer; }
+.ch-att-x:hover { color: var(--ink); background: var(--line); }
+.ch-list .cm-q .cq-t, .ch-att .cm-q .cq-t { color: var(--ink); }
+.cm-q.gone .cq-t { color: var(--muted); }
