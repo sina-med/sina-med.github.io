@@ -8689,7 +8689,13 @@ SINA.lectures["history-booklet"] = {
     "Study of nature"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Structure is not the root meaning.",
+    "Correct: Ana, up, + tomē, cutting: dissection.",
+    "Wrong: The word describes the act of cutting.",
+    "Wrong: Study of nature is physiology: physis and logos."
+   ],
+   "why": "Anatome means cutting up: dissection.",
    "slides": [
     {
      "src": "files/slides/history-booklet/07.jpg",
@@ -8727,7 +8733,13 @@ SINA.lectures["history-booklet"] = {
     "Embalming destroyed the organs"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Sculptors studied the surface of the body closely.",
+    "Correct: Restrictions on human dissection limited knowledge.",
+    "Wrong: Galen came later, in Roman times, and dissected animals.",
+    "Wrong: Embalming is Egyptian, not the Greek limitation."
+   ],
+   "why": "In ancient Greece human dissection was generally forbidden or restricted, so internal anatomy came mostly from animals.",
    "slides": [
     {
      "src": "files/slides/history-booklet/08.jpg",
@@ -8765,7 +8777,13 @@ SINA.lectures["history-booklet"] = {
     "Teleological reasoning"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Empiricism relies on experience and observation.",
+    "Wrong: Positivism seeks laws through observation.",
+    "Wrong: Sensualism holds that knowledge comes from the senses.",
+    "Correct: Purpose-based explanation is teleological."
+   ],
+   "why": "Explaining a structure by the purpose it serves is teleology: telos, purpose.",
    "slides": [
     {
      "src": "files/slides/history-booklet/09.jpg",
@@ -8841,7 +8859,13 @@ SINA.lectures["history-booklet"] = {
     "Allowed resurrectionists to supply medical schools legally"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Legal access to unclaimed bodies, with regulation.",
+    "Wrong: It made dissection legal and regulated, not banned.",
+    "Wrong: Donation was not made compulsory.",
+    "Wrong: It was meant to end body snatching."
+   ],
+   "why": "The 1832 Anatomy Act gave medical schools legal access to unclaimed bodies and regulated dissection, ending the trade of the resurrectionists.",
    "slides": [
     {
      "src": "files/slides/history-booklet/12.jpg",
@@ -8860,7 +8884,13 @@ SINA.lectures["history-booklet"] = {
     "Henry Vandyke Carter"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Leonardo lived in the Renaissance.",
+    "Wrong: Robert Knox was the anatomist linked to the Burke and Hare murders.",
+    "Wrong: Vesalius wrote De humani corporis fabrica in 1543.",
+    "Correct: Henry Vandyke Carter drew the plates."
+   ],
+   "why": "Gray's Anatomy (1858) was illustrated by Henry Vandyke Carter.",
    "slides": [
     {
      "src": "files/slides/history-booklet/12.jpg",
@@ -8879,7 +8909,13 @@ SINA.lectures["history-booklet"] = {
     "Function and organ"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Structure belongs to anatomy.",
+    "Correct: Physis = nature, logos = study.",
+    "Wrong: Life is bios.",
+    "Wrong: Function is not the meaning of physis."
+   ],
+   "why": "Physis, nature, + logos, study: the study of nature.",
    "slides": [
     {
      "src": "files/slides/history-booklet/15.jpg",
@@ -8898,7 +8934,13 @@ SINA.lectures["history-booklet"] = {
     "Positivism"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Mechanism explains life by physics and chemistry alone.",
+    "Wrong: Empiricism is about knowledge from experience.",
+    "Correct: A special life force: vitalism.",
+    "Wrong: Positivism seeks observable laws."
+   ],
+   "why": "Vitalism: living beings have a life force beyond physics and chemistry.",
    "slides": [
     {
      "src": "files/slides/history-booklet/15.jpg",
@@ -8917,7 +8959,13 @@ SINA.lectures["history-booklet"] = {
     "Earth and coldness"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Yellow bile: fire, hot and dry.",
+    "Wrong: Water and cold is phlegm.",
+    "Wrong: Air and warmth is blood.",
+    "Wrong: Earth and cold is black bile."
+   ],
+   "why": "Four humours: yellow bile goes with fire, hot and dry; blood with air, phlegm with water, black bile with earth.",
    "slides": [
     {
      "src": "files/slides/history-booklet/16.jpg",
@@ -8955,7 +9003,13 @@ SINA.lectures["history-booklet"] = {
     "The aorta and the vena cava"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Passage through the lungs was described later, by Ibn al-Nafis and Servetus.",
+    "Wrong: Galen did not describe a pulmonary circuit.",
+    "Correct: Galen thought blood seeped from the right to the left ventricle through invisible pores in the septum; the pulmonary circulation came later.",
+    "Wrong: The aorta and vena cava do not link the two sides."
+   ],
+   "why": "Galen thought blood seeped from the right to the left ventricle through invisible pores in the septum; the pulmonary circulation came later.",
    "slides": [
     {
      "src": "files/slides/history-booklet/17.jpg",
@@ -9031,7 +9085,13 @@ SINA.lectures["history-booklet"] = {
     "Positivism"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Iatrochemistry explained the body through chemistry.",
+    "Wrong: Homeostasis came from Claude Bernard and Cannon.",
+    "Correct: Electricity in muscle and nerve: bioelectricity.",
+    "Wrong: Positivism is Comte's philosophy."
+   ],
+   "why": "Galvani made frog muscles contract with electricity, founding bioelectricity.",
    "slides": [
     {
      "src": "files/slides/history-booklet/20.jpg",
@@ -9050,7 +9110,13 @@ SINA.lectures["history-booklet"] = {
     "Experimental stage"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: The theological stage explains by gods.",
+    "Wrong: The metaphysical stage explains by abstract forces.",
+    "Correct: Laws found by observation: the positive stage.",
+    "Wrong: Comte had no stage by this name."
+   ],
+   "why": "Comte's three stages: theological, metaphysical, then the positive stage, which seeks laws through observation.",
    "slides": [
     {
      "src": "files/slides/history-booklet/21.jpg",
@@ -9069,7 +9135,13 @@ SINA.lectures["history-booklet"] = {
     "Grey and white matter"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Dorsal roots sensory, ventral roots motor.",
+    "Wrong: Sympathetic and parasympathetic is a different division.",
+    "Wrong: Cranial versus spinal is about where nerves leave.",
+    "Wrong: Grey and white matter are tissue types."
+   ],
+   "why": "Bell and Magendie showed that the dorsal roots are sensory and the ventral roots motor.",
    "slides": [
     {
      "src": "files/slides/history-booklet/21.jpg",
@@ -9088,7 +9160,13 @@ SINA.lectures["history-booklet"] = {
     "William Beaumont"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Magendie was Bernard's teacher.",
+    "Wrong: Comte founded positivism.",
+    "Correct: Claude Bernard introduced the milieu intérieur, the stable internal environment behind homeostasis.",
+    "Wrong: Beaumont studied digestion through a fistula."
+   ],
+   "why": "Claude Bernard introduced the milieu intérieur, the stable internal environment behind homeostasis.",
    "slides": [
     {
      "src": "files/slides/history-booklet/22.jpg",
@@ -9107,7 +9185,13 @@ SINA.lectures["history-booklet"] = {
     "Done by the liver"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Digestion is mainly chemical, through gastric juice.",
+    "Wrong: He showed it was not purely mechanical.",
+    "Wrong: Animal spirits were an older idea.",
+    "Wrong: He studied the stomach, not the liver."
+   ],
+   "why": "Through St Martin's gastric fistula, Beaumont showed that gastric juice digests food chemically.",
    "slides": [
     {
      "src": "files/slides/history-booklet/22.jpg",
@@ -9145,7 +9229,13 @@ SINA.lectures["history-booklet"] = {
     "Cerebellum"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: The lesion was frontal.",
+    "Wrong: The occipital lobe handles vision.",
+    "Correct: Left frontal lobe: Broca's area.",
+    "Wrong: The cerebellum coordinates movement."
+   ],
+   "why": "Broca linked loss of speech production to a lesion of the left frontal lobe, Broca's area.",
    "slides": [
     {
      "src": "files/slides/history-booklet/23.jpg",

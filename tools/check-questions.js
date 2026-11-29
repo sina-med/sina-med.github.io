@@ -22,7 +22,7 @@ for (const [lid, L] of Object.entries(S.lectures)) {
     if (n && Array.isArray(q.notes) && q.notes.length !== n) add("Notes do not match the number of options", at);
     if (n && !q.notes && !q.why) add("No explanation at all", at);
     /* brackets that are part of a name or formula (poly(A), t(8;14), (+)ssRNA, equations) are allowed */
-    if ((q.options || []).some(o => /\s\([^()]*\)/.test(String(o)) && !/\S\(|^\(|[×÷=]|\s[+−-]\s/.test(String(o)))) add("Option contains parentheses", at);
+    if ((q.options || []).some(o => /\s\([^()]*\)/.test(String(o)) && !/\S\(|^\(|\)\S|[×÷=]|\s[+−-]\s/.test(String(o)))) add("Option contains parentheses", at);
     (q.slides || []).forEach(s => { if (s.src && !/^https?:/.test(s.src) && !fs.existsSync(path.join(__dirname, "..", s.src))) add("Slide image missing", at + "  → " + s.src); });
     if (q.img && !/^https?:|^data:/.test(q.img) && !fs.existsSync(path.join(__dirname, "..", q.img))) add("Question image missing", at + "  → " + q.img);
     const key = String(q.q || "").trim().toLowerCase();
