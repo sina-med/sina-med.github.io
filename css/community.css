@@ -300,3 +300,10 @@ a.fr-now:hover { text-decoration: underline; }
 }
 
 
+
+/* during a match: only the match on screen */
+.fr.fr-live > .crumbs, .fr.fr-live > h1, .fr.fr-live > .fr-tabs { display: none; }
+.fr.fr-live .fr-game { padding-top: .6rem; }
+.fr-review .fr-na { font-style: italic; }
+.fr-review .fr-pt { font-variant-numeric: tabular-nums; color: var(--ink); font-weight: 600; }
+.fr-game .fr-how { margin: .2rem 0 0; }
