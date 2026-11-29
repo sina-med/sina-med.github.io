@@ -209,10 +209,20 @@
   }
   /* tier badge: a shield in the tier's colour with one chevron per tier */
   /* the move moment: a snake comes out from behind the shield on the right, rises across the back to the left and curls over the front (green, up); down plays the same route backwards in red */
-  /* back = behind the shield (lower right → up, across the back → out at the upper left); front = curls over the left edge onto the face */
+  /* back = behind the shield (lower right, up across the back, out at the upper left); front = curls over the left edge onto the face */
   var SN_BACK = "M33 47C45 49 55 42 52 33C49 24 33 27 20 23C9 20 -5 22 -4 12", SN_FRONT = "M-4 12C-5 3 6 2 10 9S12 25 21 26 32 21 33 13";
+  var SN_K = 7;   /* body drawn as overlapping pieces so it tapers from neck to tail */
   function snakeParts(dir) {
-    function seg(cls, d) { return '<g class="fb-snake ' + dir + " " + cls + '"><path class="sn-shadow" d="' + d + '"/><path class="sn-body" d="' + d + '"/><g class="sn-head"><ellipse rx="3.6" ry="2.7"/><circle class="sn-eye" cx="1.2" cy="-1" r=".7"/></g></g>'; }
+    function seg(cls, d) {
+      var s = "", b = "", i;
+      for (i = 0; i < SN_K; i++) s += '<path class="sn-shadow" d="' + d + '"/>';
+      for (i = 0; i < SN_K; i++) b += '<path class="sn-body" d="' + d + '"/>';
+      return '<g class="fb-snake ' + dir + " " + cls + '">' + s + b + '<path class="sn-band" d="' + d + '"/>' +
+        '<g class="sn-head"><path class="sn-tongue" d="M5.2 0H9M9 0 10.6 -1.3M9 0 10.6 1.3"/>' +
+        '<path class="sn-skull" d="M5.8 0C5.2 -1.3 3.4 -2.5 1.2 -3.4-1.2 -4.3-3.4 -3.6-4.2 -2.1V2.1C-3.4 3.6-1.2 4.3 1.2 3.4 3.4 2.5 5.2 1.3 5.8 0Z"/>' +
+        '<ellipse class="sn-eye" cx="1" cy="-2.35" rx=".95" ry=".8"/><ellipse class="sn-eye" cx="1" cy="2.35" rx=".95" ry=".8"/>' +
+        '<ellipse class="sn-pupil" cx="1.15" cy="-2.35" rx=".22" ry=".65"/><ellipse class="sn-pupil" cx="1.15" cy="2.35" rx=".22" ry=".65"/></g></g>';
+    }
     return { back: seg("sn-back", SN_BACK), front: seg("sn-front", SN_FRONT) };
   }
   function badge(t, size, snake) {
@@ -221,26 +231,41 @@
     return '<svg class="fr-badge t' + t + '" viewBox="' + vb + '" width="' + wpx + '" height="' + Math.round(wpx * (sp ? 68 / 72 : 56 / 48)) + '" aria-hidden="true">' + (sp ? sp.back : "") +
       '<path class="fb-s" d="M24 2 44 9v17c0 14-9 23-20 28C13 49 4 40 4 26V9z"/><g class="fb-c">' + ch + "</g>" + (sp ? sp.front : "") + "</svg>";
   }
-  /* one snake of fixed length slides along back+front; up: emerges from behind and ends on the face, down: the same route in reverse, head first */
+  /* one snake of fixed length slides along back+front; up: head first out from behind, ends on the face; down: the same route backwards, head first, ends hanging off the lower right */
   function runSnake(svg, dir, fixedP) {
     var B = svg.querySelector(".sn-back"), F = svg.querySelector(".sn-front"); if (!B || !F) return;
-    var pb = B.querySelector(".sn-body"), pf = F.querySelector(".sn-body"), Lb = pb.getTotalLength(), Lf = pf.getTotalLength(), T = Lb + Lf, W = T * 0.55;
-    [B, F].forEach(function (g) { g.querySelectorAll("path").forEach(function (p) { p.style.strokeDasharray = W + " " + (T * 3); }); });
-    var up = dir === "up", a0 = up ? -W : T - W, a1 = up ? T - W : Lb * 0.1;   /* down ends with the head poking out at the lower right */
+    var segs = [[B, 0], [F, 0]], pb = B.querySelector(".sn-body"), pf = F.querySelector(".sn-body"), Lb = pb.getTotalLength(), Lf = pf.getTotalLength(), T = Lb + Lf, W = T * 0.55, BIG = T * 4;
+    segs[1][1] = Lb;
+    var up = dir === "up", a0 = up ? -W : T - W, a1 = up ? T - W : Lb * 0.1;
+    var neck = 4.6, tail = 0.9, piece = W / SN_K;
+    function widthAt(i) { var f = (i + 1) / SN_K; f = up ? f : 1 - (i / SN_K); return tail + (neck - tail) * Math.pow(f, 0.7); }
     function at(path, L, s) { s = Math.max(0, Math.min(L, s)); var p = path.getPointAtLength(s), q = path.getPointAtLength(Math.min(L, s + 0.5)), r = path.getPointAtLength(Math.max(0, s - 0.5)); return { x: p.x, y: p.y, ang: Math.atan2(q.y - r.y, q.x - r.x) * 180 / Math.PI }; }
+    function bands(a, off) {   /* small dark scales along the spine, moving with the snake; none on the thin tail */
+      var out = [0], st = up ? a + W * 0.3 : a + 3, e = up ? a + W - 4 : a + W * 0.7, s, last = 0;
+      for (s = st; s < e; s += 3) { var x = s - off; if (x < 0) continue; out.push(x - last, 1.1); last = x + 1.1; }
+      out.push(BIG); return out.join(" ");
+    }
     function frame(p) {
       var a = a0 + (a1 - a0) * p, lead = up ? a + W : a;
-      [[B, 0], [F, Lb]].forEach(function (g) { g[0].querySelectorAll("path").forEach(function (x) { x.style.strokeDashoffset = -(a - g[1]); }); });
+      segs.forEach(function (g) {
+        var off = g[1], sh = g[0].querySelectorAll(".sn-shadow"), bd = g[0].querySelectorAll(".sn-body"), band = g[0].querySelector(".sn-band");
+        for (var i = 0; i < SN_K; i++) {
+          var s0 = a + i * piece - (i ? 0.6 : 0), len = piece + (i ? 0.6 : 0), w = widthAt(i);
+          [sh[i], bd[i]].forEach(function (el, j) { el.style.strokeDasharray = len + " " + BIG; el.style.strokeDashoffset = -(s0 - off); el.style.strokeWidth = (w + (j ? 0 : 1.8)).toFixed(2); });
+        }
+        band.style.strokeDasharray = bands(a, off); band.style.strokeDashoffset = 0;
+      });
       var onF = lead > Lb, hp = onF ? at(pf, Lf, lead - Lb) : at(pb, Lb, lead), hb = B.querySelector(".sn-head"), hf = F.querySelector(".sn-head");
       var ang = hp.ang + (up ? 0 : 180), tr = "translate(" + hp.x.toFixed(2) + "px," + hp.y.toFixed(2) + "px) rotate(" + ang.toFixed(1) + "deg)";
-      var vis = lead > 0.5 && lead < T - 0.5 || up && p > 0.99 || !up;
+      var vis = up ? lead > 0.5 : true;
       hb.style.transform = hf.style.transform = tr; hb.style.opacity = !onF && vis ? 1 : 0; hf.style.opacity = onF && vis ? 1 : 0;
     }
     function ease(x) { return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
+    function flick() { svg.classList.add("sn-flick"); }
     if (fixedP != null) return frame(fixedP);
-    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return frame(1);
-    frame(0); var t0 = null, D = 2000;
-    setTimeout(function () { requestAnimationFrame(function step(ts) { if (t0 === null) t0 = ts; var p = Math.min(1, (ts - t0) / D); frame(ease(p)); if (p < 1) requestAnimationFrame(step); }); }, 350);
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) { frame(1); return; }
+    frame(0); var t0 = null, D = 2200;
+    setTimeout(function () { requestAnimationFrame(function step(ts) { if (t0 === null) t0 = ts; var p = Math.min(1, (ts - t0) / D); frame(ease(p)); if (p < 1) requestAnimationFrame(step); else flick(); }); }, 350);
   }
   /* the once-a-week moment: moved up, moved down */
   function moveMoment() {
