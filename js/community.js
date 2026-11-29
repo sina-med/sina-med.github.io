@@ -137,7 +137,7 @@
     return qCard(m[1], m[2], "a") + (rest ? '<p class="cm-x">' + esc(rest) + "</p>" : "");
   }
   function msgHTML(m, mine, key) {
-    return '<li class="cm' + (mine ? " mine" : "") + '" data-k="' + esc(key) + '"><p class="cm-h"><span class="cm-n">' + esc(m.n || "?") + "</span>" + (m.a ? '<span class="cm-acc" title="Sina account">✓</span>' : "") + '<time>' + (m.t ? fmtTime(m.t) : "") + "</time>" +
+    return '<li class="cm' + (mine ? " mine" : "") + '" data-k="' + esc(key) + '" data-u="' + esc(m.u || "") + '"><p class="cm-h"><span class="cm-n">' + esc(m.n || "?") + "</span>" + (m.a ? '<span class="cm-acc" title="Sina account">✓</span>' : "") + '<time>' + (m.t ? fmtTime(m.t) : "") + "</time>" +
       (isMod() ? '<button type="button" class="cm-del" aria-label="Delete this message" title="Delete">&times;</button>' : "") + "</p>" + bodyHTML(m.x) + "</li>";
   }
   function pending() { try { return JSON.parse(sessionStorage.getItem(PENDING) || "null"); } catch (e) { return null; } }
@@ -296,6 +296,8 @@
     };
   }
 
+  /* shared with js/friends.js: the same Firebase connection and anonymous sign-in */
+  window.SinaFB = { on: function () { return !!FIREBASE; }, ready: function () { return ready().then(function () { return { db: db, fb: fb, uid: uid }; }); }, name: myName, setName: function (n) { var c = checkName(n); if (!c.err) put(NICK, c.name); return c; } };
   window.SinaChat = { view: view, body: bodyHTML, configured: function () { return !!FIREBASE; }, counts: function () { return counts; } };
   /* start the counter once the page has settled, so it never slows the first load */
   if (FIREBASE) window.addEventListener("load", function () { setTimeout(startPresence, 1200); });

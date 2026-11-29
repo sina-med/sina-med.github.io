@@ -84,7 +84,7 @@
     del: function (k) { try { localStorage.removeItem(k); } catch (e) {} syncTouch(k); }
   };
   /* ---------- account sync: which saved keys travel between devices ---------- */
-  var SYNC_SKIP = /^sina:(akkey|dev|remind|lb|lbPending|midsheet|acct|mt|welcomed|psaDismissed|ann\w*|lang|sumLang)$/;
+  var SYNC_SKIP = /^sina:(fdev|akkey|dev|remind|lb|lbPending|midsheet|acct|mt|welcomed|psaDismissed|ann\w*|lang|sumLang)$/;
   function syncable(k) { return /^sina:/.test(k) && !SYNC_SKIP.test(k.split(":").slice(0, 2).join(":")) && !SYNC_SKIP.test(k); }
   var syncTimer = 0;
   function syncTouch(k) {
@@ -423,6 +423,7 @@
     if (practiceSubs.length) h += mrow("#/practice", "Practice questions", "", i++);
     h += mrow("#/papers", T("nav.papers"), "", i++);
     if (wlOn()) h += mrow("#/clinidle", "Clinidle", wlCase(wlDay()) ? "Today" : "", i++);
+    if (window.SinaFriends && SinaFriends.on()) h += mrow("#/friends", "Friends", SinaFriends.badge() ? "New" : "", i++);
     h += mrow("#/apps", T("nav.apps"), "", i++);
     if (S.usmle) h += mrow("#/usmle", "USMLE prep", "", i++);
     if (smartOpen()) h += mrow("#/smart/enable/sina-smart-beta", "Smart practice", "Beta", i++);
@@ -2921,6 +2922,14 @@
     for (;;) { var s = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); if (days.indexOf(s) < 0) break; n++; d.setDate(d.getDate() - 1); }
     return n;
   }
+  /* what js/friends.js needs from the app: read-only views of progress, never the answers themselves */
+  window.SinaApp = {
+    prog: function () { return PROG; }, streak: function () { return streakDays(); }, today: function () { return today(); },
+    subjects: function () { return progSubjects(); }, midterms: function () { return progMidterms(); },
+    lectureTitle: function (id) { return lectureTitle(id) || (S.lectures[id] || {}).title || id; },
+    qKey: function (q) { return qKey(q); }, toast: function (m, ms) { toast(m, ms); }, redraw: function () { try { renderDrawer(); } catch (e) {} },
+    clinidle: function () { try { if (!wlOn()) return null; var n = wlDay(), st = wlAll()[n]; return st && st.done && st.live ? { day: n, score: st.score, squares: wlSquares(st) } : null; } catch (e) { return null; } }
+  };
   function ringSVG(pct, label) {
     var C = 2 * Math.PI * 42;
     return '<svg class="pring" viewBox="0 0 100 100" aria-label="' + esc(label) + '"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" cx="50" cy="50" r="42" stroke-dasharray="' + C + '" stroke-dashoffset="' + C + '" data-to="' + (C * (1 - pct / 100)) + '"/><text x="50" y="57">' + pct + "%</text></svg>";
@@ -3998,6 +4007,7 @@
     if (parts[0] === "install") return installView();
     if (parts[0] === "tour" && window.SinaTour) { location.replace("#/"); SinaTour.open(); return; }
     if (parts[0] === "chat" && window.SinaChat) return SinaChat.view(setView, parts[1]);
+    if (parts[0] === "friends" && window.SinaFriends) return SinaFriends.view(setView, parts[1], parts[2]);
     if (parts[0] === "find") return findView(parts[1], parts[2], decodeURIComponent(parts[3] || ""));
     if (parts[0] === "practice") return parts[1] ? practiceView(parts[1], parts[2], parts[3]) : practiceHome();
     if (parts[0] === "papers") return papersView(parts[1]);
