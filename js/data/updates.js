@@ -7,7 +7,8 @@ SINA.updates = [
     "Added: live duels. Challenge a friend or a random student of the same year to 5, 10 or 15 questions from a lecture or a midterm, both on the same question at the same time. A right answer scores 500, plus up to 500 more for speed. Missed questions go to Redo my mistakes.",
     "Added: weekly leagues (Bronze to Diamond) in groups of about 20 students of the same year. Points come from right answers, Clinidle and duels won; on Monday the top 5 move up and the bottom 5 move down.",
     "Added: \u201cI\u2019m confused, ask the chat\u201d under every answered question. It attaches the question to a chat message, so others can open it and help.",
-    "Changed: Sina opens faster on phones. After the first visit it starts from the copy saved on the phone instead of re-checking every file over the network, and it works offline."
+    "Changed: Sina opens faster on phones. After the first visit it starts from the copy saved on the phone instead of re-checking every file over the network, and it works offline.",
+    "Fixed: 1 reported question, Physiology, Renal physiology 2: physiology of the nephron."
   ] },
   { date: "28 November 2026", items: [
     "Added: chat, with the number of students online in the header. Global room for everyone; 1st and 2nd year rooms for students logged in to an account. Each student picks a chat name, so real names stay private.",
