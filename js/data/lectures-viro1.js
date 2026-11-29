@@ -266,7 +266,13 @@ SINA.lectures["viro1-intro"] = {
     "Receptor-binding proteins"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Every virus has a nucleic acid.",
+    "Correct: No ribosomes and no energy system.",
+    "Wrong: Most viruses have a capsid.",
+    "Wrong: Receptor-binding proteins let them enter cells."
+   ],
+   "why": "Viruses have no ribosomes and no energy-making system, so they must use a host cell.",
    "slides": [
     {
      "src": "files/slides/viro1-intro/07.jpg",
@@ -284,7 +290,13 @@ SINA.lectures["viro1-intro"] = {
     "They divide by binary fission"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Some giant viruses are larger than small bacteria.",
+    "Correct: Every virus contains only one type of nucleic acid, DNA or RNA.",
+    "Wrong: Many are naked.",
+    "Wrong: Viruses do not divide; they assemble."
+   ],
+   "why": "Every virus contains only one type of nucleic acid, DNA or RNA.",
    "slides": [
     {
      "src": "files/slides/viro1-intro/11.jpg",
@@ -420,7 +432,13 @@ SINA.lectures["viro1-intro"] = {
     "They depend on helper viruses"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: RNA polymerases make many copying errors, so RNA viruses exist as clouds of variants: quasispecies.",
+    "Wrong: Not all RNA viruses are enveloped.",
+    "Wrong: RNA virus genomes are small.",
+    "Wrong: Most do not need helpers."
+   ],
+   "why": "RNA polymerases make many copying errors, so RNA viruses exist as clouds of variants: quasispecies.",
    "slides": [
     {
      "src": "files/slides/viro1-intro/29.jpg",
@@ -438,7 +456,13 @@ SINA.lectures["viro1-intro"] = {
     "HTLV-1"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: EBV causes Burkitt lymphoma and nasopharyngeal carcinoma.",
+    "Correct: HHV-8 causes Kaposi sarcoma.",
+    "Wrong: HPV causes cervical cancer.",
+    "Wrong: HTLV-1 causes adult T-cell leukaemia."
+   ],
+   "why": "HHV-8 causes Kaposi sarcoma.",
    "slides": [
     {
      "src": "files/slides/viro1-intro/34.jpg",
@@ -510,7 +534,13 @@ SINA.lectures["viro1-intro"] = {
     "Only DNA"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Never both.",
+    "Correct: A virion contains DNA or RNA, never both.",
+    "Wrong: DNA viruses exist.",
+    "Wrong: RNA viruses exist."
+   ],
+   "why": "A virion contains DNA or RNA, never both.",
    "slides": [
     {
      "src": "files/slides/viro1-intro/10.jpg",
@@ -982,7 +1012,13 @@ SINA.lectures["viro1-diagnosis"] = {
     "A rash caused by the virus"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: That is serology.",
+    "Correct: Visible damage in cultured cells.",
+    "Wrong: That is PCR.",
+    "Wrong: A rash is a clinical sign."
+   ],
+   "why": "A cytopathic effect is the visible damage a virus causes to cells in culture.",
    "slides": [
     {
      "src": "files/slides/viro1-diagnosis/15.jpg",
@@ -1036,7 +1072,13 @@ SINA.lectures["viro1-diagnosis"] = {
     "Immunodeficiency"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Past infection is IgG.",
+    "Correct: IgM appears first and marks recent infection; IgG marks past infection or immunity.",
+    "Wrong: Vaccination gives mainly IgG.",
+    "Wrong: IgM does not indicate immunodeficiency."
+   ],
+   "why": "IgM appears first and marks recent infection; IgG marks past infection or immunity.",
    "slides": [
     {
      "src": "files/slides/viro1-diagnosis/44.jpg",
@@ -1054,7 +1096,13 @@ SINA.lectures["viro1-diagnosis"] = {
     "Binding, washing, reading"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: These are nucleic acid extraction steps.",
+    "Correct: Each PCR cycle: denaturation, annealing of primers, extension by the polymerase.",
+    "Wrong: These are steps of protein synthesis.",
+    "Wrong: These are steps of an ELISA."
+   ],
+   "why": "Each PCR cycle: denaturation, annealing of primers, extension by the polymerase.",
    "slides": [
     {
      "src": "files/slides/viro1-diagnosis/33.jpg",
@@ -1095,7 +1143,13 @@ SINA.lectures["viro1-diagnosis"] = {
     "A single virion"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Far too few to find.",
+    "Correct: Electron microscopy needs about 10⁵ to 10⁶ virions per mL.",
+    "Wrong: Far more than needed.",
+    "Wrong: One virion cannot be found."
+   ],
+   "why": "Electron microscopy needs about 10⁵ to 10⁶ virions per mL.",
    "slides": [
     {
      "src": "files/slides/viro1-diagnosis/18.jpg",
@@ -1113,7 +1167,13 @@ SINA.lectures["viro1-diagnosis"] = {
     "It detects antibodies"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Antigen detection needs no live virus, unlike culture.",
+    "Wrong: Culture isolates the strain.",
+    "Wrong: It is faster, not slower.",
+    "Wrong: Antigen tests detect antigen, not antibodies."
+   ],
+   "why": "Antigen detection needs no live virus, unlike culture.",
    "slides": [
     {
      "src": "files/slides/viro1-diagnosis/17.jpg",
@@ -1154,7 +1214,13 @@ SINA.lectures["viro1-diagnosis"] = {
     "Degradation of the antibodies"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Not about enzyme activity.",
+    "Correct: One-way workflow in molecular labs prevents contamination and false positives from amplified DNA.",
+    "Wrong: Not about freezing.",
+    "Wrong: Not about antibodies."
+   ],
+   "why": "One-way workflow in molecular labs prevents contamination and false positives from amplified DNA.",
    "slides": [
     {
      "src": "files/slides/viro1-diagnosis/30.jpg",
@@ -1595,7 +1661,13 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "Circular DNA"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Influenza is an RNA virus.",
+    "Wrong: It is negative-sense and segmented.",
+    "Correct: Influenza has a negative-sense single-stranded RNA genome in 8 segments, which allows reassortment.",
+    "Wrong: Not a DNA virus."
+   ],
+   "why": "Influenza has a negative-sense single-stranded RNA genome in 8 segments, which allows reassortment.",
    "slides": [
     {
      "src": "files/slides/viro1-orthomyxo-paramyxo/08.jpg",
@@ -1618,7 +1690,13 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "The polymerase"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: NP and M define the type, A, B or C.",
+    "Correct: Influenza A subtypes are named by the haemagglutinin and neuraminidase, as in H1N1.",
+    "Wrong: M2 is an ion channel, not the subtype marker.",
+    "Wrong: The polymerase does not define subtypes."
+   ],
+   "why": "Influenza A subtypes are named by the haemagglutinin and neuraminidase, as in H1N1.",
    "slides": [
     {
      "src": "files/slides/viro1-orthomyxo-paramyxo/17.jpg",
@@ -1654,7 +1732,13 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "Vaccine failure"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Drift causes seasonal epidemics.",
+    "Correct: Pandemics come from antigenic shift: reassortment of segments gives a new HA or NA nobody is immune to.",
+    "Wrong: Superinfection is a complication, not the cause of a pandemic.",
+    "Wrong: Vaccine failure does not create new subtypes."
+   ],
+   "why": "Pandemics come from antigenic shift: reassortment of segments gives a new HA or NA nobody is immune to.",
    "slides": [
     {
      "src": "files/slides/viro1-orthomyxo-paramyxo/20.jpg",
@@ -1672,7 +1756,13 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "H5N1"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: H2N2 was the 1957 Asian flu.",
+    "Wrong: H3N2 was the 1968 Hong Kong flu.",
+    "Correct: The 1918 Spanish flu was H1N1.",
+    "Wrong: H5N1 is avian influenza."
+   ],
+   "why": "The 1918 Spanish flu was H1N1.",
    "slides": [
     {
      "src": "files/slides/viro1-orthomyxo-paramyxo/13.jpg",
@@ -1708,7 +1798,13 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "SSPE"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Kawasaki disease is actually treated with aspirin.",
+    "Correct: Aspirin in children with influenza or varicella can cause Reye's syndrome: acute encephalopathy and liver failure.",
+    "Wrong: Guillain-Barré is not linked to aspirin.",
+    "Wrong: SSPE is a late complication of measles."
+   ],
+   "why": "Aspirin in children with influenza or varicella can cause Reye's syndrome: acute encephalopathy and liver failure.",
    "slides": [
     {
      "src": "files/slides/viro1-orthomyxo-paramyxo/29.jpg",
@@ -1726,7 +1822,13 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "6 months"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Influenza incubates for about 2 to 3 days.",
+    "Wrong: Too long.",
+    "Wrong: Too long.",
+    "Wrong: Too long."
+   ],
+   "why": "Influenza incubates for about 2 to 3 days.",
    "slides": [
     {
      "src": "files/slides/viro1-orthomyxo-paramyxo/23.jpg",
@@ -1767,7 +1869,13 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "Scarlet fever"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Rubella has no Koplik spots.",
+    "Correct: Koplik spots, white spots on the buccal mucosa, are pathognomonic of measles.",
+    "Wrong: Mumps causes parotitis.",
+    "Wrong: Scarlet fever is bacterial."
+   ],
+   "why": "Koplik spots, white spots on the buccal mucosa, are pathognomonic of measles.",
    "slides": [
     {
      "src": "files/slides/viro1-orthomyxo-paramyxo/40.jpg",
@@ -1826,7 +1934,13 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "Otitis only"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Croup is mainly parainfluenza.",
+    "Correct: RSV typically causes bronchiolitis in infants.",
+    "Wrong: Meningitis is not typical of RSV.",
+    "Wrong: Otitis can follow, but bronchiolitis is the classic disease."
+   ],
+   "why": "RSV typically causes bronchiolitis in infants.",
    "slides": [
     {
      "src": "files/slides/viro1-orthomyxo-paramyxo/57.jpg",
@@ -1844,7 +1958,13 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "Electron microscopy"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Culture is slow.",
+    "Correct: The lecture's rapid method for RSV is indirect immunofluorescence on respiratory secretions.",
+    "Wrong: Serology is too late for diagnosis.",
+    "Wrong: Electron microscopy is not routine."
+   ],
+   "why": "The lecture's rapid method for RSV is indirect immunofluorescence on respiratory secretions.",
    "slides": [
     {
      "src": "files/slides/viro1-orthomyxo-paramyxo/53.jpg",
@@ -1867,7 +1987,13 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "Parotitis"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Bronchiolitis is mainly RSV.",
+    "Correct: Parainfluenza types 1 and 2 classically cause croup, laryngotracheobronchitis.",
+    "Wrong: Pneumonia is less typical.",
+    "Wrong: Parotitis is mumps."
+   ],
+   "why": "Parainfluenza types 1 and 2 classically cause croup, laryngotracheobronchitis.",
    "slides": [
     {
      "src": "files/slides/viro1-orthomyxo-paramyxo/37.jpg",
@@ -1908,7 +2034,13 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "It has no vaccine"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Measles has no animal reservoir, a single serotype and an effective vaccine, so it could be eradicated.",
+    "Wrong: Measles is an RNA virus.",
+    "Wrong: It mutates, but has one stable serotype.",
+    "Wrong: There is an effective vaccine, MMR."
+   ],
+   "why": "Measles has no animal reservoir, a single serotype and an effective vaccine, so it could be eradicated.",
    "slides": [
     {
      "src": "files/slides/viro1-orthomyxo-paramyxo/48.jpg",
@@ -1926,7 +2058,13 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "Replace MMR"
    ],
    "answer": 1,
-   "why": ""
+   "notes": [
+    "Wrong: It does not prevent the rash.",
+    "Correct: It reduces complications and mortality.",
+    "Wrong: It is not an antiviral.",
+    "Wrong: It does not replace vaccination."
+   ],
+   "why": "Vitamin A reduces the severity and complications of measles, especially in malnourished children."
   },
   {
    "q": "Which element is at the arrow?",
@@ -2381,7 +2519,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "HEV"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: HAV is a picornavirus (Hepatovirus); HBV is a hepadnavirus, HCV a flavivirus, HEV a hepevirus.",
+    "Wrong: HBV is a hepadnavirus, a DNA virus.",
+    "Wrong: HCV is a flavivirus.",
+    "Wrong: HEV belongs to the Hepeviridae."
+   ],
+   "why": "HAV is a picornavirus (Hepatovirus); HBV is a hepadnavirus, HCV a flavivirus, HEV a hepevirus.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/13.jpg",
@@ -2399,7 +2543,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "C and D"
    ],
    "answer": 1,
-   "why": ""
+   "notes": [
+    "Wrong: B and C spread through blood and sex.",
+    "Correct: A and E spread faeco-orally, through contaminated food and water; B, C and D spread through blood and body fluids.",
+    "Wrong: B and D are blood-borne.",
+    "Wrong: C and D are blood-borne."
+   ],
+   "why": "A and E spread faeco-orally, through contaminated food and water; B, C and D spread through blood and body fluids."
   },
   {
    "q": "Acute hepatitis A is diagnosed by:",
@@ -2410,7 +2560,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "HBsAg"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: IgG shows past infection or vaccination.",
+    "Correct: IgM marks the acute infection.",
+    "Wrong: HAV is an RNA virus.",
+    "Wrong: HBsAg is a hepatitis B marker."
+   ],
+   "why": "Anti-HAV IgM marks acute hepatitis A; IgG marks past infection or vaccination.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/19.jpg",
@@ -2428,7 +2584,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "Has no vaccine"
    ],
    "answer": 1,
-   "why": ""
+   "notes": [
+    "Wrong: It does not become chronic.",
+    "Correct: Hepatitis A is always acute and never becomes chronic.",
+    "Wrong: Liver cancer follows chronic B and C.",
+    "Wrong: There is an effective vaccine."
+   ],
+   "why": "Hepatitis A is always acute and never becomes chronic."
   },
   {
    "q": "Hepatitis E is particularly severe in:",
@@ -2439,7 +2601,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "Vaccinated adults"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Children usually have mild disease.",
+    "Correct: Severe, sometimes fulminant, in pregnancy.",
+    "Wrong: Young men are not a high-risk group for severity.",
+    "Wrong: Vaccination protects rather than worsens."
+   ],
+   "why": "Hepatitis E can be fulminant in pregnant women, with high mortality.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/41.jpg",
@@ -2457,7 +2625,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "5 years"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Too early: acute infections last weeks to months.",
+    "Wrong: 3 months is still within the acute window.",
+    "Correct: HBsAg persisting more than 6 months defines chronic hepatitis B.",
+    "Wrong: The definition does not wait 5 years."
+   ],
+   "why": "HBsAg persisting more than 6 months defines chronic hepatitis B.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/42.jpg",
@@ -2475,7 +2649,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "HBeAg"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: HBsAg is the antigen of infection, not of vaccination.",
+    "Wrong: Anti-HBc means a real infection.",
+    "Correct: The vaccine contains HBsAg only, so vaccinated people make anti-HBs alone; anti-HBc appears only after real infection.",
+    "Wrong: HBeAg means active replication."
+   ],
+   "why": "The vaccine contains HBsAg only, so vaccinated people make anti-HBs alone; anti-HBc appears only after real infection.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/42.jpg",
@@ -2493,7 +2673,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "Anti-HBe"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: IgM against the core: acute infection.",
+    "Wrong: IgG anti-HBc shows past or chronic infection.",
+    "Wrong: Anti-HBs shows immunity.",
+    "Wrong: Anti-HBe shows reduced replication."
+   ],
+   "why": "Anti-HBc IgM is the marker of acute hepatitis B.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/42.jpg",
@@ -2511,7 +2697,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "Resolved past infection"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Recovery is shown by anti-HBs.",
+    "Correct: HBeAg indicates active replication and high infectivity.",
+    "Wrong: Vaccination gives anti-HBs only.",
+    "Wrong: Resolved infection: anti-HBc IgG and anti-HBs."
+   ],
+   "why": "HBeAg indicates active replication and high infectivity.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/42.jpg",
@@ -2552,7 +2744,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "Host DNA polymerase only"
    ],
    "answer": 1,
-   "why": ""
+   "notes": [
+    "Wrong: RNA-dependent RNA polymerase is used by RNA viruses such as HCV.",
+    "Correct: Reverse transcription of pregenomic RNA.",
+    "Wrong: Rolling circle is how HDV replicates.",
+    "Wrong: HBV brings its own polymerase with reverse transcriptase activity."
+   ],
+   "why": "HBV is a DNA virus that replicates through an RNA intermediate by reverse transcription."
   },
   {
    "q": "Hepatitis D virus requires:",
@@ -2563,7 +2761,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "HEV capsid"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: HAV plays no part.",
+    "Correct: HDV is defective: it needs HBsAg from HBV for its envelope.",
+    "Wrong: HCV does not help HDV.",
+    "Wrong: HEV does not help HDV."
+   ],
+   "why": "HDV is defective: it needs HBsAg from HBV for its envelope.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/42.jpg",
@@ -2586,7 +2790,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "Immunity"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Clearance is more likely in co-infection, not superinfection.",
+    "Correct: Chronic HDV with severe disease.",
+    "Wrong: Superinfection is usually severe.",
+    "Wrong: It does not lead to immunity."
+   ],
+   "why": "Superinfection of a chronic HBV carrier usually becomes chronic HDV with severe liver disease, often cirrhosis.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/52.jpg",
@@ -2604,7 +2814,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "Hepeviridae"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Hepadnaviridae is HBV.",
+    "Correct: HCV belongs to the Flaviviridae.",
+    "Wrong: Picornaviridae is HAV.",
+    "Wrong: Hepeviridae is HEV."
+   ],
+   "why": "HCV belongs to the Flaviviridae.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/57.jpg",
@@ -2622,7 +2838,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "Protection from vaccination"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Chronic infection needs detectable RNA.",
+    "Correct: Anti-HCV with no detectable HCV RNA means a resolved infection, or a false-positive antibody test.",
+    "Wrong: In very early infection RNA appears before antibodies.",
+    "Wrong: There is no HCV vaccine."
+   ],
+   "why": "Anti-HCV with no detectable HCV RNA means a resolved infection, or a false-positive antibody test.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/67.jpg",
@@ -2640,7 +2862,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "> 95%"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Far below current results.",
+    "Wrong: Far below current results.",
+    "Wrong: Below current results.",
+    "Correct: Direct-acting antivirals cure more than 95% of HCV infections."
+   ],
+   "why": "Direct-acting antivirals cure more than 95% of HCV infections.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/57.jpg",
@@ -2663,7 +2891,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "HEV"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: HAV has a vaccine.",
+    "Wrong: HBV has a vaccine.",
+    "Correct: There is no vaccine against HCV.",
+    "Wrong: An HEV vaccine exists, though not widely used."
+   ],
+   "why": "There is no vaccine against HCV.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/60.jpg",
@@ -2681,7 +2915,13 @@ SINA.lectures["viro1-hepatitis"] = {
     "Gastric cancer"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Chronic HBV and HCV infections are major causes of hepatocellular carcinoma.",
+    "Wrong: They mainly cause HCC.",
+    "Wrong: Not the pancreas.",
+    "Wrong: Gastric cancer is linked to H. pylori."
+   ],
+   "why": "Chronic HBV and HCV infections are major causes of hepatocellular carcinoma.",
    "slides": [
     {
      "src": "files/slides/viro1-hepatitis/34.jpg",
@@ -3162,7 +3402,13 @@ SINA.lectures["viro1-retroviruses"] = {
     "DNA helicase"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: RNA-dependent RNA polymerase belongs to other RNA viruses.",
+    "Correct: Reverse transcriptase, which makes DNA from RNA, defines retroviruses.",
+    "Wrong: Neuraminidase is an influenza enzyme.",
+    "Wrong: Helicase is not the defining enzyme."
+   ],
+   "why": "Reverse transcriptase, which makes DNA from RNA, defines retroviruses.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/05.jpg",
@@ -3180,12 +3426,18 @@ SINA.lectures["viro1-retroviruses"] = {
    "q": "The retrovirus genome consists of:",
    "options": [
     "dsDNA",
-    "Two copies ofssRNA",
-    "OnessRNA",
+    "Two copies of (+)ssRNA",
+    "One (−)ssRNA",
     "Segmented dsRNA"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: They are RNA viruses.",
+    "Correct: Retroviruses carry two copies of positive-sense single-stranded RNA.",
+    "Wrong: Retroviruses are positive-sense and diploid.",
+    "Wrong: Segmented dsRNA is rotavirus."
+   ],
+   "why": "Retroviruses carry two copies of positive-sense single-stranded RNA.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/05.jpg",
@@ -3203,7 +3455,13 @@ SINA.lectures["viro1-retroviruses"] = {
     "Integrase"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: gp41 mediates fusion.",
+    "Correct: gp120 binds CD4; gp41 then drives fusion.",
+    "Wrong: p24 is the capsid protein.",
+    "Wrong: Integrase inserts the viral DNA."
+   ],
+   "why": "gp120 binds CD4; gp41 then drives fusion.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/13.jpg",
@@ -3221,7 +3479,13 @@ SINA.lectures["viro1-retroviruses"] = {
     "TLR4"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: CD8 marks cytotoxic T cells.",
+    "Correct: HIV also needs a chemokine co-receptor: CCR5 or CXCR4.",
+    "Wrong: ICAM-1 is an adhesion molecule.",
+    "Wrong: TLR4 senses LPS."
+   ],
+   "why": "HIV also needs a chemokine co-receptor: CCR5 or CXCR4.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/05.jpg",
@@ -3262,7 +3526,13 @@ SINA.lectures["viro1-retroviruses"] = {
     "tat"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: gag encodes structural proteins such as p24.",
+    "Correct: pol encodes the enzymes: reverse transcriptase, integrase and protease.",
+    "Wrong: env encodes gp120 and gp41.",
+    "Wrong: tat is a regulatory gene."
+   ],
+   "why": "pol encodes the enzymes: reverse transcriptase, integrase and protease.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/13.jpg",
@@ -3280,7 +3550,13 @@ SINA.lectures["viro1-retroviruses"] = {
     "Gorillas only"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Sooty mangabeys gave HIV-2.",
+    "Correct: HIV-1 group M came from SIV of chimpanzees; HIV-2 came from sooty mangabeys.",
+    "Wrong: Macaques are not the source.",
+    "Wrong: Gorillas gave some rarer HIV-1 groups."
+   ],
+   "why": "HIV-1 group M came from SIV of chimpanzees; HIV-2 came from sooty mangabeys.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/10.jpg",
@@ -3298,7 +3574,13 @@ SINA.lectures["viro1-retroviruses"] = {
     "A DNA virus, not a retrovirus"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: It is less virulent.",
+    "Correct: HIV-2 is found mainly in West Africa; it is less transmissible and progresses more slowly.",
+    "Wrong: Not East Asia.",
+    "Wrong: It is a retrovirus."
+   ],
+   "why": "HIV-2 is found mainly in West Africa; it is less transmissible and progresses more slowly.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/11.jpg",
@@ -3321,7 +3603,13 @@ SINA.lectures["viro1-retroviruses"] = {
     "6 months"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Too short.",
+    "Correct: Without treatment, AIDS develops on average 8 to 10 years after infection.",
+    "Wrong: Too long.",
+    "Wrong: Too short."
+   ],
+   "why": "Without treatment, AIDS develops on average 8 to 10 years after infection.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/21.jpg",
@@ -3339,7 +3627,13 @@ SINA.lectures["viro1-retroviruses"] = {
     "50/mm³ only"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: 1000 is within the normal range.",
+    "Wrong: 500 is the threshold for moderate deficit.",
+    "Correct: AIDS is defined by a CD4 count below 200/mm³, or by an AIDS-defining illness.",
+    "Wrong: The definition does not wait for 50."
+   ],
+   "why": "AIDS is defined by a CD4 count below 200/mm³, or by an AIDS-defining illness.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/22.jpg",
@@ -3375,7 +3669,13 @@ SINA.lectures["viro1-retroviruses"] = {
     "Culture"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Flow cytometry counts CD4 cells.",
+    "Correct: Viral load, HIV RNA in plasma, is measured by real-time PCR.",
+    "Wrong: ELISA detects antibodies or antigen.",
+    "Wrong: Culture is not used for viral load."
+   ],
+   "why": "Viral load, HIV RNA in plasma, is measured by real-time PCR.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/29.jpg",
@@ -3393,7 +3693,13 @@ SINA.lectures["viro1-retroviruses"] = {
     "Never in pregnancy"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Waiting for CD4 < 200 is outdated.",
+    "Correct: Antiretroviral therapy is started early, whatever the CD4 count.",
+    "Wrong: Waiting for AIDS loses immune function.",
+    "Wrong: Treatment in pregnancy protects the baby."
+   ],
+   "why": "Antiretroviral therapy is started early, whatever the CD4 count.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/30.jpg",
@@ -3411,7 +3717,13 @@ SINA.lectures["viro1-retroviruses"] = {
     "Primary infection"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Post-exposure prophylaxis is PEP.",
+    "Correct: PrEP: pre-exposure prophylaxis, antiretrovirals taken before possible exposure.",
+    "Wrong: Not a protease regimen.",
+    "Wrong: Not primary infection."
+   ],
+   "why": "PrEP: pre-exposure prophylaxis, antiretrovirals taken before possible exposure.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/32.jpg",
@@ -3447,7 +3759,13 @@ SINA.lectures["viro1-retroviruses"] = {
     "Respiratory droplets"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: HTLV-1 spreads notably through breast milk, as well as sex and blood.",
+    "Wrong: Not mosquitoes.",
+    "Wrong: Not faeco-oral.",
+    "Wrong: Not respiratory."
+   ],
+   "why": "HTLV-1 spreads notably through breast milk, as well as sex and blood.",
    "slides": [
     {
      "src": "files/slides/viro1-retroviruses/38.jpg",
@@ -3908,7 +4226,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Segmented RNA"
    ],
    "answer": 1,
-   "why": ""
+   "notes": [
+    "Wrong: They are DNA viruses.",
+    "Correct: Herpesviruses have a large double-stranded DNA genome.",
+    "Wrong: ssDNA viruses are parvoviruses.",
+    "Wrong: Segmented RNA belongs to influenza and rotavirus."
+   ],
+   "why": "Herpesviruses have a large double-stranded DNA genome."
   },
   {
    "q": "The shared property of all herpesviruses is:",
@@ -3919,7 +4243,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "No envelope"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: The genome stays as an episome, it does not integrate.",
+    "Correct: Latency for life, with reactivation.",
+    "Wrong: They spread by contact and saliva.",
+    "Wrong: Herpesviruses are enveloped."
+   ],
+   "why": "Every herpesvirus establishes lifelong latency and can reactivate.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/10.jpg",
@@ -3942,7 +4272,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Lymph nodes"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Sacral ganglia are typical of genital HSV-2.",
+    "Correct: After oral infection, HSV-1 travels up sensory nerves to the trigeminal ganglion.",
+    "Wrong: Thoracic ganglia hold VZV in shingles.",
+    "Wrong: Latency is in neurons, not lymph nodes."
+   ],
+   "why": "After oral infection, HSV-1 travels up sensory nerves to the trigeminal ganglion.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/09.jpg",
@@ -3965,7 +4301,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Absent"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: It does not integrate.",
+    "Correct: Latent herpes DNA stays as a circular episome in the nucleus, not integrated.",
+    "Wrong: It is in the nucleus.",
+    "Wrong: The DNA remains, which is why it can reactivate."
+   ],
+   "why": "Latent herpes DNA stays as a circular episome in the nucleus, not integrated.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/12.jpg",
@@ -3983,7 +4325,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "The drugs are too weak"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: No replication, nothing for the drug to block.",
+    "Wrong: Herpesviruses are DNA viruses.",
+    "Wrong: Latent virus is inside neurons.",
+    "Wrong: The issue is latency, not drug strength."
+   ],
+   "why": "Antivirals act on replicating virus; latent virus does not replicate, so it cannot be cleared.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/11.jpg",
@@ -4001,7 +4349,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Rabies"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Enteroviruses cause meningitis more than encephalitis.",
+    "Correct: HSV is the first cause of sporadic viral encephalitis.",
+    "Wrong: Measles encephalitis is rare.",
+    "Wrong: Rabies is rare and has a different presentation."
+   ],
+   "why": "HSV is the first cause of sporadic viral encephalitis.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/16.jpg",
@@ -4019,7 +4373,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Spinal cord"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: The occipital lobe is not typical.",
+    "Correct: HSV encephalitis typically affects the temporal lobes.",
+    "Wrong: The cerebellum is not typical.",
+    "Wrong: The spinal cord is not involved."
+   ],
+   "why": "HSV encephalitis typically affects the temporal lobes.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/15.jpg",
@@ -4037,7 +4397,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Through blood transfusion"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Transplacental infection is rare.",
+    "Correct: Neonatal herpes is usually caught during delivery, from the mother's genital tract.",
+    "Wrong: Breast milk is not the usual route.",
+    "Wrong: Transfusion is not the usual route."
+   ],
+   "why": "Neonatal herpes is usually caught during delivery, from the mother's genital tract.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/16.jpg",
@@ -4055,7 +4421,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "EBV"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: HSV-1 causes cold sores.",
+    "Correct: Shingles is reactivation of latent VZV, the varicella virus.",
+    "Wrong: CMV does not cause shingles.",
+    "Wrong: EBV causes mononucleosis."
+   ],
+   "why": "Shingles is reactivation of latent VZV, the varicella virus.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/19.jpg",
@@ -4073,7 +4445,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "HSV-2"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: CMV gives a mononucleosis-like illness, but the classic cause is EBV.",
+    "Correct: Infectious mononucleosis is caused by EBV; CMV can cause a similar picture.",
+    "Wrong: HHV-8 causes Kaposi sarcoma.",
+    "Wrong: HSV-2 causes genital herpes."
+   ],
+   "why": "Infectious mononucleosis is caused by EBV; CMV can cause a similar picture.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/20.jpg",
@@ -4109,7 +4487,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Zidovudine"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Aciclovir works poorly on CMV.",
+    "Correct: Ganciclovir is the drug of choice for CMV; aciclovir is for HSV and VZV.",
+    "Wrong: Oseltamivir treats influenza.",
+    "Wrong: Zidovudine treats HIV."
+   ],
+   "why": "Ganciclovir is the drug of choice for CMV; aciclovir is for HSV and VZV.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/25.jpg",
@@ -4127,7 +4511,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Toxoid"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: It is a live vaccine.",
+    "Correct: The varicella vaccine is live attenuated.",
+    "Wrong: Not a subunit vaccine.",
+    "Wrong: Toxoids are for toxins such as tetanus."
+   ],
+   "why": "The varicella vaccine is live attenuated.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/26.jpg",
@@ -4150,7 +4540,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Toxoid"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Zostavax was the live vaccine.",
+    "Correct: Shingrix is a recombinant subunit vaccine: glycoprotein E plus an adjuvant.",
+    "Wrong: Not a killed whole virus.",
+    "Wrong: Not a toxoid."
+   ],
+   "why": "Shingrix is a recombinant subunit vaccine: glycoprotein E plus an adjuvant.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/28.jpg",
@@ -4168,7 +4564,13 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Tzanck smear only"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Serology does not diagnose an active lesion.",
+    "Correct: PCR on the lesion is the preferred method: fast, sensitive and specific.",
+    "Wrong: Culture is slower and less sensitive.",
+    "Wrong: Tzanck smear cannot tell HSV from VZV."
+   ],
+   "why": "PCR on the lesion is the preferred method: fast, sensitive and specific.",
    "slides": [
     {
      "src": "files/slides/viro1-herpesviruses/24.jpg",
@@ -4619,7 +5021,13 @@ SINA.lectures["viro1-hpv"] = {
     "Retrovirus"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: It is a DNA virus.",
+    "Correct: HPV is a naked virus with a circular double-stranded DNA genome.",
+    "Wrong: HPV has no envelope.",
+    "Wrong: It is not a retrovirus."
+   ],
+   "why": "HPV is a naked virus with a circular double-stranded DNA genome.",
    "slides": [
     {
      "src": "files/slides/viro1-hpv/32.jpg",
@@ -4637,7 +5045,13 @@ SINA.lectures["viro1-hpv"] = {
     "31 only"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: 6 and 11 cause warts.",
+    "Correct: HPV 16 and 18 cause most cervical cancers.",
+    "Wrong: 1 and 2 cause skin warts.",
+    "Wrong: 31 is high-risk but causes far fewer cancers."
+   ],
+   "why": "HPV 16 and 18 cause most cervical cancers.",
    "slides": [
     {
      "src": "files/slides/viro1-hpv/45.jpg",
@@ -4655,7 +5069,13 @@ SINA.lectures["viro1-hpv"] = {
     "45 and 52"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: 16 and 18 are high-risk for cancer.",
+    "Correct: Genital warts are mainly HPV 6 and 11, low-risk types.",
+    "Wrong: 31 and 33 are high-risk types.",
+    "Wrong: 45 and 52 are high-risk types."
+   ],
+   "why": "Genital warts are mainly HPV 6 and 11, low-risk types.",
    "slides": [
     {
      "src": "files/slides/viro1-hpv/45.jpg",
@@ -4673,7 +5093,13 @@ SINA.lectures["viro1-hpv"] = {
     "Tzanck cell"
    ],
    "answer": 1,
-   "why": ""
+   "notes": [
+    "Wrong: Reed-Sternberg cells belong to Hodgkin lymphoma.",
+    "Correct: The koilocyte, a squamous cell with a perinuclear halo, is typical of HPV infection.",
+    "Wrong: Clue cells belong to bacterial vaginosis.",
+    "Wrong: Tzanck cells belong to herpes."
+   ],
+   "why": "The koilocyte, a squamous cell with a perinuclear halo, is typical of HPV infection."
   },
   {
    "q": "Harald zur Hausen received the Nobel Prize for linking HPV to:",
@@ -4684,7 +5110,13 @@ SINA.lectures["viro1-hpv"] = {
     "Skin cancer"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Warts were already linked to viruses.",
+    "Correct: Zur Hausen won the 2008 Nobel Prize for showing HPV causes cervical cancer.",
+    "Wrong: Not the main finding.",
+    "Wrong: Not the main finding."
+   ],
+   "why": "Zur Hausen won the 2008 Nobel Prize for showing HPV causes cervical cancer.",
    "slides": [
     {
      "src": "files/slides/viro1-hpv/31.jpg",
@@ -4702,7 +5134,13 @@ SINA.lectures["viro1-hpv"] = {
     "DNA plasmids"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Not live.",
+    "Correct: HPV vaccines are virus-like particles of the L1 capsid protein, with no viral DNA.",
+    "Wrong: Not whole virus.",
+    "Wrong: Not DNA vaccines."
+   ],
+   "why": "HPV vaccines are virus-like particles of the L1 capsid protein, with no viral DNA.",
    "slides": [
     {
      "src": "files/slides/viro1-hpv/28.jpg",
@@ -4725,7 +5163,13 @@ SINA.lectures["viro1-hpv"] = {
     "All 200 known genotypes of HPV"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: It also covers 6 and 11.",
+    "Correct: 6, 11, 16, 18, 31, 33, 45, 52 and 58.",
+    "Wrong: That is the quadrivalent vaccine.",
+    "Wrong: No vaccine covers every type."
+   ],
+   "why": "The nonavalent vaccine covers 6, 11, 16, 18, 31, 33, 45, 52 and 58.",
    "slides": [
     {
      "src": "files/slides/viro1-hpv/45.jpg",
@@ -4743,7 +5187,13 @@ SINA.lectures["viro1-hpv"] = {
     "A lifetime always"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Far too fast.",
+    "Correct: Progression from infection to invasive cancer usually takes 7 to 30 years, which is why screening works.",
+    "Wrong: Too fast.",
+    "Wrong: Most infections clear and never progress."
+   ],
+   "why": "Progression from infection to invasive cancer usually takes 7 to 30 years, which is why screening works.",
    "slides": [
     {
      "src": "files/slides/viro1-hpv/42.jpg",
@@ -4761,7 +5211,13 @@ SINA.lectures["viro1-hpv"] = {
     "Cataract"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Not encephalitis.",
+    "Correct: HPV passed at birth can cause recurrent respiratory, laryngeal, papillomatosis.",
+    "Wrong: Not hepatitis.",
+    "Wrong: Not cataract."
+   ],
+   "why": "HPV passed at birth can cause recurrent respiratory, laryngeal, papillomatosis.",
    "slides": [
     {
      "src": "files/slides/viro1-hpv/38.jpg",
@@ -4779,7 +5235,13 @@ SINA.lectures["viro1-hpv"] = {
     "Culture"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: The Pap smear examines cervical cells for abnormalities.",
+    "Wrong: Colposcopy follows an abnormal smear.",
+    "Wrong: Serology is not used for screening.",
+    "Wrong: HPV is not cultured for screening."
+   ],
+   "why": "The Pap smear examines cervical cells for abnormalities.",
    "slides": [
     {
      "src": "files/slides/viro1-hpv/43.jpg",
@@ -4797,7 +5259,13 @@ SINA.lectures["viro1-hpv"] = {
     "None"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Far too low.",
+    "Correct: About half of CIN 1 lesions regress spontaneously.",
+    "Wrong: Too high.",
+    "Wrong: Many do regress."
+   ],
+   "why": "About half of CIN 1 lesions regress spontaneously.",
    "slides": [
     {
      "src": "files/slides/viro1-hpv/42.jpg",
@@ -5274,7 +5742,13 @@ SINA.lectures["viro1-rabies"] = {
     "Brick-shaped"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: It is enveloped and not icosahedral.",
+    "Correct: The rabies virus, a rhabdovirus, is bullet-shaped and enveloped.",
+    "Wrong: It is enveloped.",
+    "Wrong: Brick-shaped is the poxviruses."
+   ],
+   "why": "The rabies virus, a rhabdovirus, is bullet-shaped and enveloped.",
    "slides": [
     {
      "src": "files/slides/viro1-rabies/05.jpg",
@@ -5310,7 +5784,13 @@ SINA.lectures["viro1-rabies"] = {
     "24 hours"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Too short.",
+    "Correct: Rabies usually incubates for 2 to 3 months, depending on the distance from the bite to the brain.",
+    "Wrong: Rarely that long.",
+    "Wrong: Too short."
+   ],
+   "why": "Rabies usually incubates for 2 to 3 months, depending on the distance from the bite to the brain.",
    "slides": [
     {
      "src": "files/slides/viro1-rabies/10.jpg",
@@ -5328,7 +5808,13 @@ SINA.lectures["viro1-rabies"] = {
     "Profuse watery diarrhoea"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: No spreading rash.",
+    "Correct: An early sign is pain or tingling at the bite site, as the virus reaches the nerves.",
+    "Wrong: No jaundice.",
+    "Wrong: No diarrhoea."
+   ],
+   "why": "An early sign is pain or tingling at the bite site, as the virus reaches the nerves.",
    "slides": [
     {
      "src": "files/slides/viro1-rabies/10.jpg",
@@ -5346,7 +5832,13 @@ SINA.lectures["viro1-rabies"] = {
     "Botulism"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Paralytic rabies is quieter.",
+    "Correct: Hydrophobia, spasms on trying to drink, is typical of furious rabies.",
+    "Wrong: Tetanus gives lockjaw.",
+    "Wrong: Botulism gives flaccid paralysis."
+   ],
+   "why": "Hydrophobia, spasms on trying to drink, is typical of furious rabies.",
    "slides": [
     {
      "src": "files/slides/viro1-rabies/11.jpg",
@@ -5364,7 +5856,13 @@ SINA.lectures["viro1-rabies"] = {
     "Waiting for symptoms"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Antibiotics do not act on the virus.",
+    "Correct: The first step is to wash the wound with soap and water for 15 minutes.",
+    "Wrong: Suturing is delayed.",
+    "Wrong: Waiting is fatal: rabies is almost always lethal once symptoms start."
+   ],
+   "why": "The first step is to wash the wound with soap and water for 15 minutes.",
    "slides": [
     {
      "src": "files/slides/viro1-rabies/16.jpg",
@@ -5387,7 +5885,13 @@ SINA.lectures["viro1-rabies"] = {
     "IV"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Category I is touching or feeding an animal.",
+    "Wrong: Category II is nibbling or minor scratches without bleeding.",
+    "Correct: A transdermal bite is WHO category III, the most severe.",
+    "Wrong: There is no category IV."
+   ],
+   "why": "A transdermal bite is WHO category III, the most severe.",
    "slides": [
     {
      "src": "files/slides/viro1-rabies/19.jpg",
@@ -5405,7 +5909,13 @@ SINA.lectures["viro1-rabies"] = {
     "Oral antiviral therapy"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Washing alone is not enough.",
+    "Wrong: Immunoglobulin is also needed.",
+    "Correct: Category III needs both vaccine and rabies immunoglobulin.",
+    "Wrong: There is no oral antiviral."
+   ],
+   "why": "Category III needs both vaccine and rabies immunoglobulin.",
    "slides": [
     {
      "src": "files/slides/viro1-rabies/19.jpg",
@@ -5423,7 +5933,13 @@ SINA.lectures["viro1-rabies"] = {
     "0 only"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Essen schedule: vaccine on days 0, 3, 7, 14 and 28.",
+    "Wrong: 0, 7, 21 is a pre-exposure schedule.",
+    "Wrong: 0, 1, 6 months is hepatitis B.",
+    "Wrong: One dose is not enough."
+   ],
+   "why": "Essen schedule: vaccine on days 0, 3, 7, 14 and 28.",
    "slides": [
     {
      "src": "files/slides/viro1-rabies/18.jpg",
@@ -5459,7 +5975,13 @@ SINA.lectures["viro1-rabies"] = {
     "Sarah Nelms"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Jenner developed smallpox vaccination.",
+    "Correct: Pasteur's first rabies vaccine went to Joseph Meister in 1885.",
+    "Wrong: James Phipps was Jenner's first patient.",
+    "Wrong: Sarah Nelms was the milkmaid in Jenner's story."
+   ],
+   "why": "Pasteur's first rabies vaccine went to Joseph Meister in 1885.",
    "slides": [
     {
      "src": "files/slides/viro1-rabies/03.jpg",
@@ -5477,7 +5999,13 @@ SINA.lectures["viro1-rabies"] = {
     "Rodents"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Dog rabies is largely controlled there.",
+    "Correct: In the Americas, where dog rabies is controlled, bats cause most human deaths.",
+    "Wrong: Cats are less common sources.",
+    "Wrong: Rodents rarely transmit rabies."
+   ],
+   "why": "In the Americas, where dog rabies is controlled, bats cause most human deaths.",
    "slides": [
     {
      "src": "files/slides/viro1-rabies/12.jpg",
@@ -5930,7 +6458,13 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "Sapovirus"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Norovirus leads outbreaks at all ages.",
+    "Correct: Rotavirus is the leading cause of severe diarrhoea in children under 5.",
+    "Wrong: Astrovirus causes milder disease.",
+    "Wrong: Sapovirus causes milder disease."
+   ],
+   "why": "Rotavirus is the leading cause of severe diarrhoea in children under 5.",
    "slides": [
     {
      "src": "files/slides/viro1-gastroenteritis/13.jpg",
@@ -5948,7 +6482,13 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "Hepatitis A"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Rotavirus mainly affects young children.",
+    "Correct: Norovirus is the leading cause of gastroenteritis outbreaks at all ages.",
+    "Wrong: Enteric adenoviruses mainly affect children.",
+    "Wrong: Hepatitis A causes hepatitis, not gastroenteritis outbreaks."
+   ],
+   "why": "Norovirus is the leading cause of gastroenteritis outbreaks at all ages.",
    "slides": [
     {
      "src": "files/slides/viro1-gastroenteritis/13.jpg",
@@ -5966,7 +6506,13 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "(−)ssRNA"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Positive single-stranded RNA belongs to norovirus.",
+    "Correct: Rotavirus has a double-stranded RNA genome in 11 segments.",
+    "Wrong: Not a DNA virus.",
+    "Wrong: Negative ssRNA belongs to influenza."
+   ],
+   "why": "Rotavirus has a double-stranded RNA genome in 11 segments.",
    "slides": [
     {
      "src": "files/slides/viro1-gastroenteritis/11.jpg",
@@ -5984,7 +6530,13 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "Adenoviridae"
    ],
    "answer": 1,
-   "why": ""
+   "notes": [
+    "Wrong: Caliciviridae is norovirus.",
+    "Correct: Rotavirus belongs to the Reoviridae.",
+    "Wrong: Picornaviridae includes HAV and enteroviruses.",
+    "Wrong: Adenoviridae is a DNA family."
+   ],
+   "why": "Rotavirus belongs to the Reoviridae."
   },
   {
    "q": "Norovirus belongs to:",
@@ -5995,7 +6547,13 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "Parvoviridae"
    ],
    "answer": 0,
-   "why": ""
+   "notes": [
+    "Correct: Norovirus belongs to the Caliciviridae.",
+    "Wrong: Reoviridae is rotavirus.",
+    "Wrong: Astroviridae is astrovirus.",
+    "Wrong: Parvoviridae is a DNA family."
+   ],
+   "why": "Norovirus belongs to the Caliciviridae."
   },
   {
    "q": "Enteric adenoviruses are serotypes:",
@@ -6006,7 +6564,13 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "6 and 11"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Not the enteric types.",
+    "Correct: Enteric adenoviruses are serotypes 40 and 41.",
+    "Wrong: 16 and 18 are high-risk HPV types.",
+    "Wrong: 6 and 11 are wart-causing HPV types."
+   ],
+   "why": "Enteric adenoviruses are serotypes 40 and 41.",
    "slides": [
     {
      "src": "files/slides/viro1-gastroenteritis/07.jpg",
@@ -6024,7 +6588,13 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "Capsid lipid"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: VP6 is internal and used for diagnosis.",
+    "Correct: Neutralising antibodies target the outer capsid proteins VP7 and VP4.",
+    "Wrong: NSP4 is an enterotoxin.",
+    "Wrong: Rotavirus has no lipid envelope."
+   ],
+   "why": "Neutralising antibodies target the outer capsid proteins VP7 and VP4.",
    "slides": [
     {
      "src": "files/slides/viro1-gastroenteritis/11.jpg",
@@ -6042,7 +6612,13 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "Bacteriostatic soap"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Quaternary ammonium works poorly on naked viruses.",
+    "Wrong: Chlorhexidine is not reliable against norovirus.",
+    "Correct: Norovirus is non-enveloped and resists many disinfectants; bleach, sodium hypochlorite, inactivates it.",
+    "Wrong: Soap alone does not inactivate it."
+   ],
+   "why": "Norovirus is non-enveloped and resists many disinfectants; bleach, sodium hypochlorite, inactivates it.",
    "slides": [
     {
      "src": "files/slides/viro1-gastroenteritis/17.jpg",
@@ -6060,7 +6636,13 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "Steroids"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Antibiotics do not act on viruses.",
+    "Correct: Treatment is rehydration, oral or intravenous.",
+    "Wrong: There is no specific antiviral.",
+    "Wrong: Steroids are not indicated."
+   ],
+   "why": "Treatment is rehydration, oral or intravenous.",
    "slides": [
     {
      "src": "files/slides/viro1-gastroenteritis/25.jpg",
@@ -6078,7 +6660,13 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "Intradermally"
    ],
    "answer": 0,
-   "why": ""
+   "notes": [
+    "Correct: Rotavirus vaccines are live oral vaccines.",
+    "Wrong: Not injected.",
+    "Wrong: Not intranasal.",
+    "Wrong: Not intradermal."
+   ],
+   "why": "Rotavirus vaccines are live oral vaccines."
   },
   {
    "q": "The Vesikari score measures:",
@@ -6107,7 +6695,13 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "GV"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: GI.1 is the prototype Norwalk virus, not the dominant one.",
+    "Correct: GII.4 is the dominant norovirus genotype worldwide.",
+    "Wrong: GIV is rare.",
+    "Wrong: GV infects animals."
+   ],
+   "why": "GII.4 is the dominant norovirus genotype worldwide.",
    "slides": [
     {
      "src": "files/slides/viro1-gastroenteritis/07.jpg",
@@ -6130,7 +6724,13 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "It has no capsid"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: No reliable culture system and high genetic variability have held back a norovirus vaccine.",
+    "Wrong: Norovirus is an RNA virus.",
+    "Wrong: It can be severe in the old and the very young.",
+    "Wrong: It has a capsid."
+   ],
+   "why": "No reliable culture system and high genetic variability have held back a norovirus vaccine.",
    "slides": [
     {
      "src": "files/slides/viro1-gastroenteritis/23.jpg",
@@ -6549,7 +7149,13 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
     "Salk's polio vaccine"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Pasteur came later, though he coined the general use of the word.",
+    "Correct: Vaccine comes from vacca, cow: Jenner used cowpox to protect against smallpox in 1796.",
+    "Wrong: Koch's postulates concern proof of causation.",
+    "Wrong: Salk's polio vaccine came in the 1950s."
+   ],
+   "why": "Vaccine comes from vacca, cow: Jenner used cowpox to protect against smallpox in 1796.",
    "slides": [
     {
      "src": "files/slides/viro1-vaccines-antivirals/03.jpg",
@@ -6567,7 +7173,13 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
     "HPV"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Rabies vaccine is inactivated.",
+    "Wrong: Hepatitis B vaccine is recombinant.",
+    "Correct: Measles vaccine is live attenuated, part of MMR.",
+    "Wrong: HPV vaccine is made of virus-like particles."
+   ],
+   "why": "Measles vaccine is live attenuated, part of MMR.",
    "slides": [
     {
      "src": "files/slides/viro1-vaccines-antivirals/21.jpg",
@@ -6585,7 +7197,13 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
     "Health workers"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Healthy children receive live vaccines routinely.",
+    "Correct: Live vaccines can replicate, so they are avoided in pregnancy and immunodeficiency.",
+    "Wrong: Age alone is not a contraindication.",
+    "Wrong: Health workers are encouraged to be vaccinated."
+   ],
+   "why": "Live vaccines can replicate, so they are avoided in pregnancy and immunodeficiency.",
    "slides": [
     {
      "src": "files/slides/viro1-vaccines-antivirals/21.jpg",
@@ -6603,7 +7221,13 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
     "mRNA"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: It is not live.",
+    "Correct: The hepatitis B vaccine is recombinant HBsAg protein.",
+    "Wrong: It is not whole inactivated virus.",
+    "Wrong: It is not an mRNA vaccine."
+   ],
+   "why": "The hepatitis B vaccine is recombinant HBsAg protein.",
    "slides": [
     {
      "src": "files/slides/viro1-vaccines-antivirals/21.jpg",
@@ -6639,7 +7263,13 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
     "Each person needs two vaccines"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: It is about human populations.",
+    "Correct: Herd immunity: when enough people are immune, transmission stops and the unprotected are shielded.",
+    "Wrong: Vaccination also builds it.",
+    "Wrong: The number of doses does not define it."
+   ],
+   "why": "Herd immunity: when enough people are immune, transmission stops and the unprotected are shielded.",
    "slides": [
     {
      "src": "files/slides/viro1-vaccines-antivirals/20.jpg",
@@ -6657,7 +7287,13 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
     "Viruses are extracellular"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Viruses replicate with the host cell's machinery, so blocking them without harming the cell is hard.",
+    "Wrong: Size is not the problem.",
+    "Wrong: Viruses have no cell walls.",
+    "Wrong: Viruses replicate inside cells."
+   ],
+   "why": "Viruses replicate with the host cell's machinery, so blocking them without harming the cell is hard.",
    "slides": [
     {
      "src": "files/slides/viro1-vaccines-antivirals/25.jpg",
@@ -6693,7 +7329,13 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
     "Ganciclovir"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Zidovudine, AZT, was the first major reverse transcriptase inhibitor for HIV.",
+    "Wrong: Oseltamivir is for influenza.",
+    "Wrong: Ribavirin is a broad nucleoside analogue.",
+    "Wrong: Ganciclovir is for CMV."
+   ],
+   "why": "Zidovudine, AZT, was the first major reverse transcriptase inhibitor for HIV.",
    "slides": [
     {
      "src": "files/slides/viro1-vaccines-antivirals/30.jpg",
@@ -6711,7 +7353,13 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
     "Integration"
    ],
    "answer": 2,
-   "why": ""
+   "notes": [
+    "Wrong: Entry is blocked by other drugs.",
+    "Wrong: It does not block replication.",
+    "Correct: Oseltamivir inhibits neuraminidase, which blocks release of new virions.",
+    "Wrong: Integration is HIV, not influenza."
+   ],
+   "why": "Oseltamivir inhibits neuraminidase, which blocks release of new virions."
   },
   {
    "q": "Which disease has been eradicated by vaccination?",
@@ -6722,7 +7370,13 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
     "Rabies"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Polio is close to eradication but not eradicated.",
+    "Correct: Smallpox was declared eradicated in 1980.",
+    "Wrong: Measles is not eradicated.",
+    "Wrong: Rabies has animal reservoirs."
+   ],
+   "why": "Smallpox was declared eradicated in 1980.",
    "slides": [
     {
      "src": "files/slides/viro1-vaccines-antivirals/22.jpg",
@@ -6740,7 +7394,13 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
     "Lack of immunity"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Rhinoviruses have over 100 serotypes, so one vaccine cannot cover them.",
+    "Wrong: Rhinoviruses are not latent.",
+    "Wrong: They do not integrate.",
+    "Wrong: Infection does give immunity, but only to one serotype."
+   ],
+   "why": "Rhinoviruses have over 100 serotypes, so one vaccine cannot cover them.",
    "slides": [
     {
      "src": "files/slides/viro1-vaccines-antivirals/22.jpg",
@@ -6758,7 +7418,13 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
     "Directly killing infected cells"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: No live virus is injected.",
+    "Correct: mRNA vaccines make the host cells produce the antigen, which then triggers immunity.",
+    "Wrong: Ready-made antibodies are passive immunisation.",
+    "Wrong: They train immunity; they do not kill cells directly."
+   ],
+   "why": "mRNA vaccines make the host cells produce the antigen, which then triggers immunity.",
    "slides": [
     {
      "src": "files/slides/viro1-vaccines-antivirals/21.jpg",

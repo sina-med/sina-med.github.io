@@ -7538,7 +7538,13 @@ SINA.lectures["physio1-pancreas"] = {
     "500 mL"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: 100 mL is far too little.",
+    "Correct: The pancreas secretes about 1.5 to 3 L of juice a day.",
+    "Wrong: 10 L is far too much.",
+    "Wrong: 500 mL is too little."
+   ],
+   "why": "The pancreas secretes about 1.5 to 3 L of juice a day.",
    "slides": [
     {
      "src": "files/slides/physio1-pancreas/13.jpg",
@@ -7603,7 +7609,13 @@ SINA.lectures["physio1-pancreas"] = {
     "Hypercalcaemia and mumps"
    ],
    "answer": 0,
-   "why": ""
+   "notes": [
+    "Correct: Gallstones and alcohol cause most cases of acute pancreatitis.",
+    "Wrong: Viruses and trauma are rarer causes.",
+    "Wrong: Drugs and tumours are rarer causes.",
+    "Wrong: Hypercalcaemia and mumps are rarer causes."
+   ],
+   "why": "Gallstones and alcohol cause most cases of acute pancreatitis."
   },
   {
    "q": "Faecal elastase is used to detect:",
@@ -8342,7 +8354,13 @@ SINA.lectures["physio1-small-intestine-motility"] = {
     "The pylorus closes"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Faster motility shortens the time for absorption, so more fluid reaches the colon.",
+    "Wrong: Secretion does not stop.",
+    "Wrong: Bile loss is a different mechanism.",
+    "Wrong: A closed pylorus would slow transit."
+   ],
+   "why": "Faster motility shortens the time for absorption, so more fluid reaches the colon.",
    "slides": [
     {
      "src": "files/slides/physio1-small-intestine-motility/10.jpg",
@@ -9618,7 +9636,13 @@ SINA.lectures["physio1-colon-motility"] = {
     "Lumbar splanchnic nerves"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: The vagus supplies up to about the proximal two thirds.",
+    "Correct: Pelvic splanchnic nerves, S2 to S4.",
+    "Wrong: The phrenic nerve supplies the diaphragm.",
+    "Wrong: Lumbar splanchnic nerves are sympathetic."
+   ],
+   "why": "The distal colon gets its parasympathetic supply from the pelvic splanchnic nerves, S2 to S4; the vagus reaches only the proximal colon.",
    "slides": [
     {
      "src": "files/slides/physio1-colon-motility/07.jpg",
@@ -9641,7 +9665,13 @@ SINA.lectures["physio1-colon-motility"] = {
     "Relaxes the internal sphincter"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Motility rises with parasympathetic activity.",
+    "Correct: Less motility, more sphincter tone.",
+    "Wrong: Mass movements are triggered by the gastrocolic reflex.",
+    "Wrong: It contracts the internal sphincter."
+   ],
+   "why": "Sympathetic stimulation inhibits colonic motility and contracts the internal anal sphincter.",
    "slides": [
     {
      "src": "files/slides/physio1-colon-motility/18.jpg",
@@ -9677,7 +9707,13 @@ SINA.lectures["physio1-colon-motility"] = {
     "Stool culture"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Colonoscopy cannot show missing ganglion cells.",
+    "Correct: Biopsy shows the aganglionic segment.",
+    "Wrong: A barium swallow looks at the oesophagus.",
+    "Wrong: Stool culture looks for infection."
+   ],
+   "why": "Hirschsprung disease is confirmed by rectal biopsy showing absent ganglion cells.",
    "slides": [
     {
      "src": "files/slides/physio1-colon-motility/25.jpg",
@@ -9695,7 +9731,13 @@ SINA.lectures["physio1-colon-motility"] = {
     "Empty the caecum into the ileum"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: They slow transit.",
+    "Correct: Slower transit favours absorption.",
+    "Wrong: Defecation is triggered by rectal distension.",
+    "Wrong: Contents do not flow back into the ileum."
+   ],
+   "why": "Retrograde contractions slow transit, keeping contents longer for absorption of water and salts.",
    "slides": [
     {
      "src": "files/slides/physio1-colon-motility/15.jpg",
@@ -10330,7 +10372,13 @@ SINA.lectures["physio1-anorectal"] = {
     "Colonic inertia"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Incontinence is loss of control.",
+    "Correct: Paradoxical contraction on straining: dyssynergia.",
+    "Wrong: Hirschsprung is missing ganglion cells.",
+    "Wrong: Colonic inertia is slow transit."
+   ],
+   "why": "Dyssynergic defecation: the pelvic floor contracts instead of relaxing on straining.",
    "slides": [
     {
      "src": "files/slides/physio1-anorectal/28.jpg",
@@ -10348,7 +10396,13 @@ SINA.lectures["physio1-anorectal"] = {
     "Barium swallow"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Manometry measures pressures, not anatomy.",
+    "Correct: Ultrasound images the sphincters.",
+    "Wrong: Colonoscopy views the mucosa.",
+    "Wrong: A barium swallow images the oesophagus."
+   ],
+   "why": "Endoanal ultrasound shows the anatomy of the sphincters and their defects; manometry measures function.",
    "slides": [
     {
      "src": "files/slides/physio1-anorectal/27.jpg",
@@ -10366,7 +10420,13 @@ SINA.lectures["physio1-anorectal"] = {
     "The IAS relaxes"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: The external anal sphincter is striated muscle: it can hold continence only briefly before it tires.",
+    "Wrong: The internal sphincter is smooth muscle with tonic contraction.",
+    "Wrong: Continence holds the stool in, it does not empty the rectum.",
+    "Wrong: IAS relaxation is part of the reflex, not why holding fails."
+   ],
+   "why": "The external anal sphincter is striated muscle: it can hold continence only briefly before it tires.",
    "slides": [
     {
      "src": "files/slides/physio1-anorectal/13.jpg",
@@ -10839,7 +10899,13 @@ SINA.lectures["physio1-microbiota"] = {
     "Mucus production"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Colonocyte energy is butyrate.",
+    "Correct: Propionate: liver gluconeogenesis.",
+    "Wrong: Vitamin K comes from bacterial synthesis, not from propionate.",
+    "Wrong: Mucus integrity is linked to Akkermansia."
+   ],
+   "why": "Of the short-chain fatty acids, propionate goes to the liver and regulates gluconeogenesis; butyrate feeds colonocytes.",
    "slides": [
     {
      "src": "files/slides/physio1-microbiota/10.jpg",
@@ -10880,7 +10946,13 @@ SINA.lectures["physio1-microbiota"] = {
     "Vitamin C synthesis"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: It is linked to a healthy mucus layer.",
+    "Wrong: Methane comes from archaea.",
+    "Wrong: Gastric ulcer is Helicobacter pylori.",
+    "Wrong: Humans do not get vitamin C from gut bacteria."
+   ],
+   "why": "Akkermansia muciniphila lives in the mucus layer and is associated with its integrity.",
    "slides": [
     {
      "src": "files/slides/physio1-microbiota/12.jpg",
@@ -10970,7 +11042,13 @@ SINA.lectures["physio1-microbiota"] = {
     "Bile resistance"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Antibiotic resistance is a different idea.",
+    "Correct: Commensals prevent pathogen growth.",
+    "Wrong: Transplant rejection is immunology.",
+    "Wrong: Bile resistance is a property of some bacteria, not this concept."
+   ],
+   "why": "Colonisation resistance: commensal bacteria stop pathogens from settling and growing.",
    "slides": [
     {
      "src": "files/slides/physio1-microbiota/12.jpg",
@@ -10988,7 +11066,13 @@ SINA.lectures["physio1-microbiota"] = {
     "Chylomicrons"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Bile acids are made from cholesterol, not the other way round.",
+    "Correct: Primary into secondary bile acids.",
+    "Wrong: Bilirubin comes from haem.",
+    "Wrong: Chylomicrons are lipoproteins made by enterocytes."
+   ],
+   "why": "Gut bacteria turn primary bile acids into secondary bile acids, such as deoxycholic and lithocholic acid.",
    "slides": [
     {
      "src": "files/slides/physio1-microbiota/11.jpg",
@@ -11457,7 +11541,13 @@ SINA.lectures["physio1-endocrine-intro"] = {
     "Arachidonic acid"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Tyrosine gives thyroid hormones and catecholamines.",
+    "Correct: Steroid hormones are made from cholesterol.",
+    "Wrong: Tryptophan gives serotonin and melatonin.",
+    "Wrong: Arachidonic acid gives eicosanoids."
+   ],
+   "why": "Steroid hormones are made from cholesterol.",
    "slides": [
     {
      "src": "files/slides/physio1-endocrine-intro/25.jpg",
@@ -11534,7 +11624,13 @@ SINA.lectures["physio1-endocrine-intro"] = {
     "JAK/STAT"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Gs and cAMP is used by TSH, ACTH and glucagon.",
+    "Correct: TRH and GnRH receptors are Gq-coupled: phospholipase C, IP₃ and Ca²⁺.",
+    "Wrong: Gi lowers cAMP, as for dopamine on prolactin.",
+    "Wrong: JAK/STAT is used by GH and prolactin."
+   ],
+   "why": "TRH and GnRH receptors are Gq-coupled: phospholipase C, IP₃ and Ca²⁺.",
    "slides": [
     {
      "src": "files/slides/physio1-endocrine-intro/49.jpg",
@@ -11670,7 +11766,13 @@ SINA.lectures["physio1-endocrine-intro"] = {
     "Hormone deficiency"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: That describes slow desensitisation.",
+    "Correct: Rapid, and not overcome by more hormone.",
+    "Wrong: Up-regulation increases the response.",
+    "Wrong: It is about the response, not the amount of hormone."
+   ],
+   "why": "Tachyphylaxis is a rapid loss of response that more hormone does not overcome.",
    "slides": [
     {
      "src": "files/slides/physio1-endocrine-intro/36.jpg",
@@ -11706,7 +11808,13 @@ SINA.lectures["physio1-endocrine-intro"] = {
     "Neurocrine"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Endocrine travels in the blood to distant cells.",
+    "Wrong: Paracrine acts on neighbouring cells.",
+    "Correct: Autocrine: the hormone acts on the cell that released it.",
+    "Wrong: Neurocrine is released by neurons."
+   ],
+   "why": "Autocrine: the hormone acts on the cell that released it.",
    "slides": [
     {
      "src": "files/slides/physio1-endocrine-intro/27.jpg",
@@ -12322,7 +12430,13 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
     "Raising oxytocin"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Stimulating ADH would reduce urine.",
+    "Correct: Alcohol inhibits ADH release, so less water is reabsorbed and diuresis follows.",
+    "Wrong: Aldosterone is not the main target.",
+    "Wrong: Oxytocin does not cause diuresis."
+   ],
+   "why": "Alcohol inhibits ADH release, so less water is reabsorbed and diuresis follows.",
    "slides": [
     {
      "src": "files/slides/physio1-hypothalamus-pituitary/03.jpg",
@@ -12463,7 +12577,13 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
     "GH falls"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: High TRH drives prolactin up.",
+    "Wrong: T4 is low in hypothyroidism.",
+    "Wrong: Dopamine inhibits prolactin.",
+    "Wrong: GH does not control prolactin."
+   ],
+   "why": "In primary hypothyroidism, TRH rises; TRH also stimulates prolactin secretion.",
    "slides": [
     {
      "src": "files/slides/physio1-hypothalamus-pituitary/05.jpg",
@@ -12504,7 +12624,13 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
     "GH"
    ],
    "answer": 0,
-   "why": ""
+   "notes": [
+    "Correct: High prolactin inhibits GnRH, lowering LH and FSH and suppressing fertility.",
+    "Wrong: TSH is not the link to fertility.",
+    "Wrong: ACTH is not involved.",
+    "Wrong: GH is not the target."
+   ],
+   "why": "High prolactin inhibits GnRH, lowering LH and FSH and suppressing fertility."
   },
   {
    "q": "Which element is at the arrow?",
@@ -12987,7 +13113,13 @@ SINA.lectures["physio1-thyroid"] = {
     "MIT"
    ],
    "answer": 1,
-   "why": ""
+   "notes": [
+    "Wrong: T3 comes from MIT + DIT.",
+    "Correct: Coupling on thyroglobulin: DIT + DIT gives T4; MIT + DIT gives T3.",
+    "Wrong: rT3 is made by deiodinating T4, not by coupling.",
+    "Wrong: MIT is a single iodinated tyrosine, not a coupling product."
+   ],
+   "why": "Coupling on thyroglobulin: DIT + DIT gives T4; MIT + DIT gives T3."
   },
   {
    "q": "The most potent thyroid hormone at the receptor is:",
@@ -13088,7 +13220,13 @@ SINA.lectures["physio1-thyroid"] = {
     "Nuclear receptor"
    ],
    "answer": 1,
-   "why": ""
+   "notes": [
+    "Wrong: Gs and cAMP is how TSH acts on the thyroid cell.",
+    "Correct: TRH binds a Gq-coupled receptor: phospholipase C, IP₃ and a rise in Ca²⁺ in the thyrotrophs.",
+    "Wrong: JAK/STAT is used by GH and prolactin.",
+    "Wrong: Nuclear receptors are for thyroid and steroid hormones."
+   ],
+   "why": "TRH binds a Gq-coupled receptor: phospholipase C, IP₃ and a rise in Ca²⁺ in the thyrotrophs."
   },
   {
    "q": "The best single screening test of thyroid function is:",
@@ -13117,7 +13255,13 @@ SINA.lectures["physio1-thyroid"] = {
     "Bohr effect"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Jod-Basedow is the opposite, hyperthyroidism after iodine in a nodular gland.",
+    "Correct: Excess iodide blocks synthesis: Wolff-Chaikoff.",
+    "Wrong: The Haldane effect concerns CO₂ carriage by haemoglobin.",
+    "Wrong: The Bohr effect concerns O₂ affinity of haemoglobin."
+   ],
+   "why": "Wolff-Chaikoff: a large iodide load acutely blocks organification and hormone synthesis.",
    "slides": [
     {
      "src": "files/slides/physio1-thyroid/02.jpg",
@@ -13135,7 +13279,13 @@ SINA.lectures["physio1-thyroid"] = {
     "Block NIS"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Anti-TPO antibodies are typical of Hashimoto's.",
+    "Correct: TSH-receptor stimulating antibodies.",
+    "Wrong: That is not the mechanism of Graves'.",
+    "Wrong: Blocking NIS would reduce hormone, not increase it."
+   ],
+   "why": "Graves' disease: antibodies stimulate the TSH receptor, so the gland overproduces hormone without TSH.",
    "slides": [
     {
      "src": "files/slides/physio1-thyroid/05.jpg",
@@ -13176,7 +13326,13 @@ SINA.lectures["physio1-thyroid"] = {
     "Lowering Ca²⁺"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: More β-receptors, more sensitivity to catecholamines.",
+    "Wrong: It does not act by blocking the vagus.",
+    "Wrong: Aldosterone does not set heart rate.",
+    "Wrong: Lower Ca²⁺ would weaken the heart, not speed it."
+   ],
+   "why": "Thyroid hormone up-regulates cardiac β-adrenergic receptors, making the heart more sensitive to catecholamines: tachycardia.",
    "slides": [
     {
      "src": "files/slides/physio1-thyroid/06.jpg",
@@ -13199,7 +13355,13 @@ SINA.lectures["physio1-thyroid"] = {
     "Acromegaly"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Myxoedema coma is severe hypothyroidism in adults.",
+    "Correct: Congenital deficiency: cretinism.",
+    "Wrong: Graves' disease is hyperthyroidism.",
+    "Wrong: Acromegaly is excess GH in adults."
+   ],
+   "why": "Thyroid hormone lack from birth causes cretinism: impaired growth and mental development.",
    "slides": [
     {
      "src": "files/slides/physio1-thyroid/08.jpg",
@@ -13217,7 +13379,13 @@ SINA.lectures["physio1-thyroid"] = {
     "Low TSH"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Hashimoto's is autoimmune destruction of the thyroid with anti-TPO antibodies; TSH rises as hormone falls.",
+    "Wrong: TSH-receptor stimulating antibodies are Graves'.",
+    "Wrong: It is autoimmune, not iodine excess.",
+    "Wrong: TSH is high, because the gland fails."
+   ],
+   "why": "Hashimoto's is autoimmune destruction of the thyroid with anti-TPO antibodies; TSH rises as hormone falls.",
    "slides": [
     {
      "src": "files/slides/physio1-thyroid/08.jpg",
@@ -13253,7 +13421,13 @@ SINA.lectures["physio1-thyroid"] = {
     "STAT"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: The thyroid hormone receptor binds DNA mostly as a heterodimer with the retinoid X receptor, RXR.",
+    "Wrong: The glucocorticoid receptor works as a homodimer.",
+    "Wrong: CREB is a cAMP-response transcription factor.",
+    "Wrong: STATs belong to cytokine signalling."
+   ],
+   "why": "The thyroid hormone receptor binds DNA mostly as a heterodimer with the retinoid X receptor, RXR.",
    "slides": [
     {
      "src": "files/slides/physio1-thyroid/06.jpg",

@@ -11758,7 +11758,13 @@ SINA.lectures["physio-chemical"] = {
     "Serotonin"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: GABA is the main inhibitory transmitter of the brain.",
+    "Wrong: glycine is inhibitory too, mainly in the spinal cord.",
+    "Correct: glutamate is the main excitatory transmitter of the brain.",
+    "Wrong: serotonin modulates learning, emotion and behaviour; it is not the main excitatory transmitter."
+   ],
+   "why": "Lecture table of neurotransmitters: glutamate is the main excitatory transmitter in the brain; GABA the main inhibitory one, and glycine is also inhibitory.",
    "slides": [
     {
      "src": "files/slides/physio-chemical/28.jpg",
@@ -11835,7 +11841,13 @@ SINA.lectures["physio-chemical"] = {
     "Blocking Ca²⁺ entry"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: SSRIs leave the receptors free; blocking them would weaken the serotonin signal.",
+    "Correct: they block serotonin reuptake, so serotonin stays longer in the synapse.",
+    "Wrong: removal by an enzyme is how acetylcholine ends; SSRIs act on reuptake.",
+    "Wrong: Ca²⁺ entry triggers release; SSRIs do not touch it."
+   ],
+   "why": "SSRIs block serotonin reuptake into the presynaptic terminal, keeping serotonin longer in the synaptic cleft: the lecture's example of a drug acting on transmitter removal (used in depression).",
    "slides": [
     {
      "src": "files/slides/physio-chemical/38.jpg",
@@ -11894,7 +11906,13 @@ SINA.lectures["physio-chemical"] = {
     "Increasing acetylcholinesterase in the synaptic cleft"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: more open K⁺ channels would shorten the action potential and reduce release.",
+    "Correct: cAMP blocks K⁺ channels, the presynaptic action potential lasts longer, more Ca²⁺ enters and more transmitter is released.",
+    "Wrong: Ca²⁺ channel changes belong to habituation, and blocking them would reduce release.",
+    "Wrong: more acetylcholinesterase would remove transmitter faster, the opposite of sensitization."
+   ],
+   "why": "Sensitization: serotonin → cAMP cascade → K⁺ channels blocked → presynaptic action potential prolonged → more Ca²⁺ enters → more transmitter released.",
    "slides": [
     {
      "src": "files/slides/physio-chemical/64.jpg",
@@ -11953,7 +11971,13 @@ SINA.lectures["physio-chemical"] = {
     "Travel long distances without decrement"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: that describes action potentials; receptor potentials are graded.",
+    "Correct: receptor potentials are graded, have no refractory period and can summate.",
+    "Wrong: receptor potentials are depolarizing.",
+    "Wrong: graded potentials fade with distance; action potentials travel without decrement."
+   ],
+   "why": "The receptor potential is a depolarizing graded potential with no refractory period that can summate; a stronger stimulus gives a larger receptor potential and more action potentials per second.",
    "slides": [
     {
      "src": "files/slides/physio-chemical/50.jpg",
@@ -12628,7 +12652,13 @@ SINA.lectures["physio-muscle-1"] = {
     "Actin, myosin and titin"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: it is the reverse, one T-tubule between two cisternae.",
+    "Correct: one T-tubule flanked by two terminal cisternae of the SR.",
+    "Wrong: myofibrils are bundles of filaments, not part of the triad.",
+    "Wrong: these are muscle proteins, not membrane structures."
+   ],
+   "why": "Triad = one T-tubule + two terminal cisternae of the sarcoplasmic reticulum, where the action potential in the T-tubule triggers Ca²⁺ release from the SR.",
    "slides": [
     {
      "src": "files/slides/physio-muscle-1/18.jpg",
@@ -12669,7 +12699,13 @@ SINA.lectures["physio-muscle-1"] = {
     "3 heavy and 3 light chains"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: 2 heavy chains and 4 light chains.",
+    "Wrong: the numbers are reversed.",
+    "Wrong: heavy and light chains differ.",
+    "Wrong: there are 2 heavy chains, not 3."
+   ],
+   "why": "Myosin is a hexamer of 2 heavy chains and 4 light chains; the heavy chains form the heads and the coiled tails.",
    "slides": [
     {
      "src": "files/slides/physio-muscle-1/02.jpg",
@@ -12692,7 +12728,13 @@ SINA.lectures["physio-muscle-1"] = {
     "The coiled coil"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: the tails coil together and pack into the thick filament.",
+    "Correct: the head, the S1 fragment, holds the ATP-binding site and the actin-binding site.",
+    "Wrong: the light chains sit on the neck, the lever arm; the ATP site is in the head.",
+    "Wrong: the coiled coil is the tail."
+   ],
+   "why": "The myosin head (S1 fragment) holds all the motor function: a catalytic domain with the ATP-binding site and the actin-binding site; the neck acts as the lever arm.",
    "slides": [
     {
      "src": "files/slides/physio-muscle-1/14.jpg",
@@ -12787,7 +12829,13 @@ SINA.lectures["physio-muscle-1"] = {
     "Calmodulin"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: the ryanodine receptor is the channel that lets Ca²⁺ out of the SR.",
+    "Correct: SERCA, the SR Ca²⁺ ATPase, removes Ca²⁺ from the sarcoplasm into the SR.",
+    "Wrong: the Na⁺/K⁺ ATPase is in the sarcolemma and moves Na⁺ and K⁺.",
+    "Wrong: calmodulin binds Ca²⁺ in smooth muscle; it does not pump it."
+   ],
+   "why": "SR membrane proteins: ryanodine receptors release Ca²⁺; the SR Ca²⁺ ATPase (SERCA) pumps it back, which ends contraction.",
    "slides": [
     {
      "src": "files/slides/physio-muscle-1/27.jpg",
@@ -12805,7 +12853,13 @@ SINA.lectures["physio-muscle-1"] = {
     "No cross-bridges form"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: shortening is an isotonic contraction.",
+    "Correct: myosin heads generate tension but the load is too great for the filaments to slide.",
+    "Wrong: actin and myosin never change length; they slide.",
+    "Wrong: cross-bridges form and rotate, which is what produces the tension."
+   ],
+   "why": "Isometric: myosin heads rotate and generate tension, but the thin filaments cannot slide because the opposing load is too great, so the muscle does not shorten.",
    "slides": [
     {
      "src": "files/slides/physio-muscle-1/32.jpg",
@@ -12864,7 +12918,13 @@ SINA.lectures["physio-muscle-1"] = {
     "Contractility"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: extensibility is the ability to be stretched.",
+    "Correct: elasticity is recoil to resting length.",
+    "Wrong: conductivity is propagating action potentials along the sarcolemma.",
+    "Wrong: contractility is shortening with force."
+   ],
+   "why": "Muscle properties: contractility, conductivity, excitability, extensibility (can be stretched) and elasticity (recoils to resting length).",
    "slides": [
     {
      "src": "files/slides/physio-muscle-1/06.jpg",
@@ -12882,7 +12942,13 @@ SINA.lectures["physio-muscle-1"] = {
     "Has no actin"
    ],
    "answer": 1,
-   "why": ""
+   "notes": [
+    "Wrong: smooth muscle has no sarcomeres at all.",
+    "Correct: The lecture notes that smooth muscle has no sarcomeres, which is one reason it is slow; its Ca²⁺-binding protein is calmodulin and its coupling uses second messengers.",
+    "Wrong: smooth muscle uses calmodulin; troponin is skeletal and cardiac.",
+    "Wrong: smooth muscle contains actin and myosin."
+   ],
+   "why": "The lecture notes that smooth muscle has no sarcomeres, which is one reason it is slow; its Ca²⁺-binding protein is calmodulin and its coupling uses second messengers."
   },
   {
    "q": "Which element is at the arrow?",
@@ -23059,7 +23125,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "q": "BMI is calculated as:",
    "options": [
     "Height / weight",
-    "Weight / height²",
+    "Weight in kg / height in m²",
     "Weight × height",
     "Waist / hip"
    ],

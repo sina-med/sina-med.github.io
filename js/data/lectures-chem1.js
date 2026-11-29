@@ -1356,7 +1356,13 @@ SINA.lectures["chem1-matter"] = {
     "Protons and neutrons"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Neutrons are nucleons too.",
+    "Wrong: Electrons are outside the nucleus.",
+    "Wrong: Electrons are not in the nucleus.",
+    "Correct: Both particles of the nucleus."
+   ],
+   "why": "Nucleons are the particles of the nucleus: protons and neutrons. Electrons sit outside it.",
    "x": 1
   },
   {
@@ -1368,7 +1374,13 @@ SINA.lectures["chem1-matter"] = {
     "Its mass number A"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: The atomic number Z, the number of protons, defines the element.",
+    "Wrong: Molar mass varies with the isotopes.",
+    "Wrong: Isotopes of one element have different numbers of neutrons.",
+    "Wrong: Isotopes share Z but differ in A."
+   ],
+   "why": "The atomic number Z, the number of protons, defines the element.",
    "x": 1
   },
   {
@@ -1380,7 +1392,13 @@ SINA.lectures["chem1-matter"] = {
     "The number of neutrons"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Equal numbers of electrons and protons.",
+    "Wrong: A − Z is the number of neutrons.",
+    "Wrong: The mass number counts protons and neutrons.",
+    "Wrong: Neutrons carry no charge, so they do not set the electron count."
+   ],
+   "why": "A neutral atom has as many electrons as protons, so their charges cancel.",
    "x": 1
   },
   {
@@ -1416,7 +1434,13 @@ SINA.lectures["chem1-matter"] = {
     "1 g"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: 9.109 × 10⁻³¹ kg is the electron.",
+    "Correct: The neutron weighs about 1.675 × 10⁻²⁷ kg, roughly 1839 times the electron.",
+    "Wrong: 1.602 × 10⁻¹⁹ is the charge of the electron in coulombs, not a mass.",
+    "Wrong: 1 g is about the mass of a mole of nucleons."
+   ],
+   "why": "The neutron weighs about 1.675 × 10⁻²⁷ kg, roughly 1839 times the electron.",
    "x": 1
   },
   {
@@ -1440,7 +1464,13 @@ SINA.lectures["chem1-matter"] = {
     "Magnetism only"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Nuclear forces act inside the nucleus.",
+    "Correct: Electrical attraction and sharing of electrons hold atoms together.",
+    "Wrong: Gravity is far too weak between atoms.",
+    "Wrong: Magnetism alone does not form bonds."
+   ],
+   "why": "Bonds come from electrical forces between electrons and nuclei, including the sharing of electrons.",
    "x": 1
   },
   {
@@ -1464,7 +1494,13 @@ SINA.lectures["chem1-matter"] = {
     "Oxygen-16"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: The scale is based on carbon-12.",
+    "Wrong: Hydrogen-1 was used historically, not today.",
+    "Wrong: Iron-56 is not the reference.",
+    "Wrong: Oxygen-16 was an older chemists' reference."
+   ],
+   "why": "The atomic mass unit is defined as 1/12 of the mass of a carbon-12 atom.",
    "x": 1
   },
   {
@@ -1476,7 +1512,13 @@ SINA.lectures["chem1-matter"] = {
     "Their chemical properties"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Same atomic number: same element.",
+    "Wrong: The number of protons is Z, which is shared.",
+    "Correct: Isotopes have the same Z but different numbers of neutrons, so different mass numbers.",
+    "Wrong: Chemistry depends on the electrons, so isotopes react alike."
+   ],
+   "why": "Isotopes have the same Z but different numbers of neutrons, so different mass numbers.",
    "x": 1
   },
   {
@@ -2845,7 +2887,13 @@ SINA.lectures["chem1-bohr"] = {
     "Absorbs a photon"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: The number of electrons does not change.",
+    "Correct: Moving down releases a photon.",
+    "Wrong: Ionisation would take the electron to n = ∞.",
+    "Wrong: Absorption raises the electron to a higher n."
+   ],
+   "why": "Falling from n = 5 to n = 2 releases energy as a photon of energy ΔE = hν.",
    "x": 1
   },
   {
@@ -2857,7 +2905,13 @@ SINA.lectures["chem1-bohr"] = {
     "3 × 10⁸ J·s"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: 6.02 × 10²³ is Avogadro's number.",
+    "Correct: Planck's constant is about 6.626 × 10⁻³⁴ J·s.",
+    "Wrong: 1.602 × 10⁻¹⁹ is the charge of the electron in coulombs.",
+    "Wrong: 3 × 10⁸ is the speed of light in m/s."
+   ],
+   "why": "h ≈ 6.626 × 10⁻³⁴ J·s.",
    "x": 1
   },
   {
@@ -2869,7 +2923,13 @@ SINA.lectures["chem1-bohr"] = {
     "n = ∞, E = 0"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: n starts at 1.",
+    "Wrong: n = 2 is the first excited state.",
+    "Wrong: n = 1 at −13.6 eV is the ground state, not the limit.",
+    "Correct: The electron is freed at n = ∞, where E = 0."
+   ],
+   "why": "At n = ∞ the electron is free: E = 0, the ionisation limit. The ground state, n = 1, is at −13.6 eV.",
    "x": 1
   },
   {
@@ -2881,7 +2941,13 @@ SINA.lectures["chem1-bohr"] = {
     "Δx·Δp ≥ h/2π"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: λ = h/mv is de Broglie.",
+    "Wrong: E = mc² is Einstein.",
+    "Correct: Angular momentum comes in multiples of h/2π.",
+    "Wrong: That is Heisenberg's uncertainty principle."
+   ],
+   "why": "Bohr: the angular momentum is quantised, mvr = n·h/2π.",
    "x": 1
   },
   {
@@ -2893,7 +2959,13 @@ SINA.lectures["chem1-bohr"] = {
     "Magnetism"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Gravity is far too weak at this scale.",
+    "Correct: Negative electrons are attracted by the positive nucleus.",
+    "Wrong: The nuclear force holds protons and neutrons, not electrons.",
+    "Wrong: Magnetism does not hold the electrons."
+   ],
+   "why": "Rutherford: electrons orbit the positive nucleus, held by electrostatic attraction.",
    "x": 1
   },
   {
@@ -2905,7 +2977,13 @@ SINA.lectures["chem1-bohr"] = {
     "An electric discharge through low-pressure hydrogen, split by a prism"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Burning gives water, not the atomic spectrum.",
+    "Wrong: Iron gives a different spectrum.",
+    "Wrong: X-ray diffraction studies crystal structure.",
+    "Correct: Discharge, then a prism splits the emitted light into lines."
+   ],
+   "why": "An electric discharge through hydrogen at low pressure excites the atoms; the emitted light, split by a prism, gives a line spectrum.",
    "x": 1
   },
   {
@@ -2941,7 +3019,13 @@ SINA.lectures["chem1-bohr"] = {
     "n = 1"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: n starts at 1.",
+    "Wrong: n = 2 is the first excited state.",
+    "Wrong: n = ∞ is the ionisation limit.",
+    "Correct: The ground state is the lowest level, n = 1, at −13.6 eV."
+   ],
+   "why": "The ground state is the lowest level, n = 1, at −13.6 eV.",
    "x": 1
   },
   {
@@ -2953,7 +3037,13 @@ SINA.lectures["chem1-bohr"] = {
     "ΔE = mc"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: The formula divides where it should multiply.",
+    "Correct: The photon carries the energy gap: |ΔE| = hν.",
+    "Wrong: A transition always exchanges energy.",
+    "Wrong: That is not a valid energy relation."
+   ],
+   "why": "The energy of the photon equals the gap between the levels: |ΔE| = hν.",
    "x": 1
   },
   {
@@ -3109,7 +3199,13 @@ SINA.lectures["chem1-bohr"] = {
     "Infrared"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Falling to n = 1 gives the largest energy jumps: UV.",
+    "Wrong: Microwaves have far less energy.",
+    "Wrong: Visible lines end on n = 2.",
+    "Wrong: Infrared lines end on n = 3 or higher."
+   ],
+   "why": "Transitions ending on n = 1, the Lyman series, release the largest energies: ultraviolet.",
    "x": 1
   },
   {
@@ -3121,7 +3217,13 @@ SINA.lectures["chem1-bohr"] = {
     "Infrared"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: UV lines end on n = 1.",
+    "Wrong: Microwaves are lower in energy still.",
+    "Wrong: Visible lines end on n = 2.",
+    "Correct: Transitions ending on n = 3, the Paschen series, release small energies: infrared."
+   ],
+   "why": "Transitions ending on n = 3, the Paschen series, release small energies: infrared.",
    "x": 1
   },
   {
@@ -3133,7 +3235,13 @@ SINA.lectures["chem1-bohr"] = {
     "Ultraviolet"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Ending on n = 2 gives visible light.",
+    "Wrong: Microwaves have far less energy.",
+    "Wrong: Infrared lines end on n = 3 or higher.",
+    "Wrong: UV lines end on n = 1."
+   ],
+   "why": "Transitions ending on n = 2, the Balmer series, give the visible lines.",
    "x": 1
   },
   {
@@ -3301,7 +3409,13 @@ SINA.lectures["chem1-bohr"] = {
     "Z R_H"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: The constant grows with Z, it does not shrink.",
+    "Correct: Energies scale with Z²: Z² R_H.",
+    "Wrong: Unchanged only for hydrogen, where Z = 1.",
+    "Wrong: The dependence is on Z², not Z."
+   ],
+   "why": "For a hydrogen-like ion with nuclear charge Z, energies scale with Z², so R becomes Z² R_H.",
    "x": 1
   },
   {
@@ -3313,7 +3427,13 @@ SINA.lectures["chem1-bohr"] = {
     "Metals"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Only one-electron atoms and ions.",
+    "Wrong: It fails for atoms with several electrons.",
+    "Wrong: It does not describe molecular bonds.",
+    "Wrong: Metals have many electrons."
+   ],
+   "why": "Bohr's model works only for one-electron systems: H, He⁺, Li²⁺.",
    "x": 1
   }
  ],
@@ -4581,7 +4701,13 @@ SINA.lectures["chem1-quantum"] = {
     "λ = h / (m·v)"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: The formula is inverted.",
+    "Wrong: c / h mixes the speed of light with Planck's constant; not de Broglie.",
+    "Wrong: h·ν is the energy of a photon, E = hν.",
+    "Correct: λ = h divided by the momentum m·v."
+   ],
+   "why": "De Broglie: any moving particle has a wavelength λ = h / (m·v), with m·v its momentum.",
    "x": 1
   },
   {
@@ -4593,7 +4719,13 @@ SINA.lectures["chem1-quantum"] = {
     "The orbit radius"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: ψ² gives the probability of presence.",
+    "Wrong: Energy comes from solving the equation, not from ψ².",
+    "Wrong: The charge of the electron is constant.",
+    "Wrong: Quantum mechanics has no fixed orbit radius."
+   ],
+   "why": "ψ² is proportional to the probability of finding the electron at a point (the probability density).",
    "x": 1
   },
   {
@@ -4605,7 +4737,13 @@ SINA.lectures["chem1-quantum"] = {
     "An orbit"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: A shell is a group of orbitals with the same n.",
+    "Correct: The orbital is the high-probability region around the nucleus.",
+    "Wrong: The nucleus holds protons and neutrons.",
+    "Wrong: Orbits are Bohr's fixed paths, replaced by orbitals."
+   ],
+   "why": "An atomic orbital is the region of space where the probability of finding the electron is very high.",
    "x": 1
   },
   {
@@ -4617,7 +4755,13 @@ SINA.lectures["chem1-quantum"] = {
     "The shell"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Shape is l.",
+    "Wrong: Orientation is mₗ.",
+    "Wrong: Spin is mₛ.",
+    "Correct: n gives the shell: its size and main energy level."
+   ],
+   "why": "n gives the shell: its size and main energy level.",
    "x": 1
   },
   {
@@ -4629,7 +4773,13 @@ SINA.lectures["chem1-quantum"] = {
     "The spin"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: l, from 0 to n − 1, gives the subshell and its shape: s, p, d, f.",
+    "Wrong: The shell is n.",
+    "Wrong: Orientation is mₗ.",
+    "Wrong: Spin is mₛ."
+   ],
+   "why": "l, from 0 to n − 1, gives the subshell and its shape: s, p, d, f.",
    "x": 1
   },
   {
@@ -4641,7 +4791,13 @@ SINA.lectures["chem1-quantum"] = {
     "The orientation and number of orbitals"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: The energy level is mainly n.",
+    "Wrong: Spin is mₛ.",
+    "Wrong: Shape is l.",
+    "Correct: mₗ gives orientation and the number of orbitals."
+   ],
+   "why": "mₗ runs from −l to +l: it gives the orientation of the orbitals and their number, 2l + 1.",
    "x": 1
   },
   {
@@ -4653,7 +4809,13 @@ SINA.lectures["chem1-quantum"] = {
     "+½ or −½"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Spin is not an integer.",
+    "Wrong: Spin takes half values.",
+    "Wrong: −1, 0, +1 are the mₗ values for l = 1.",
+    "Correct: The spin quantum number has only two values: +½ or −½."
+   ],
+   "why": "The spin quantum number has only two values: +½ or −½.",
    "x": 1
   },
   {
@@ -4677,7 +4839,13 @@ SINA.lectures["chem1-quantum"] = {
     "mvr = nh/2π"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Position and momentum uncertainties: Δx · Δp ≥ h/2π.",
+    "Wrong: λ = h/mv is de Broglie.",
+    "Wrong: E = hν is Planck's photon energy.",
+    "Wrong: mvr = nh/2π is Bohr's quantisation."
+   ],
+   "why": "Heisenberg: position and momentum cannot both be known exactly; Δx · Δp ≥ h/2π.",
    "x": 1
   },
   {
@@ -4689,7 +4857,13 @@ SINA.lectures["chem1-quantum"] = {
     "Because 2d is too high in energy"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: n can be any positive integer.",
+    "Correct: For n = 2, l can only be 0 or 1; d needs l = 2.",
+    "Wrong: Capacity does not decide whether a subshell exists.",
+    "Wrong: It does not exist at all, whatever its energy."
+   ],
+   "why": "l runs from 0 to n − 1. For n = 2, l is 0 (s) or 1 (p); a d subshell needs l = 2, so it starts at n = 3.",
    "x": 1
   },
   {
@@ -4989,7 +5163,13 @@ SINA.lectures["chem1-quantum"] = {
     "n"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: 2n² is the number of electrons a shell can hold.",
+    "Wrong: l goes from 0 to n − 1, which is n values.",
+    "Wrong: n² is the number of orbitals in the shell.",
+    "Correct: Shell n has n subshells, l = 0 to n − 1."
+   ],
+   "why": "Shell n has n subshells, l = 0 to n − 1.",
    "x": 1
   },
   {
@@ -5001,7 +5181,13 @@ SINA.lectures["chem1-quantum"] = {
     "Lower in energy"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Higher n means farther and higher in energy.",
+    "Wrong: It moves away from the nucleus.",
+    "Wrong: The size and energy change with n.",
+    "Wrong: Energy rises with n."
+   ],
+   "why": "Higher n: a bigger shell, the electron farther from the nucleus and at higher energy.",
    "x": 1
   },
   {
@@ -5013,7 +5199,13 @@ SINA.lectures["chem1-quantum"] = {
     "Z"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: The electron moves to a higher n.",
+    "Wrong: The mass number A belongs to the nucleus.",
+    "Wrong: Spin does not rise with absorbed energy.",
+    "Wrong: Z, the number of protons, does not change."
+   ],
+   "why": "Absorbing energy promotes the electron to a higher shell: n increases.",
    "x": 1
   },
   {
@@ -5025,7 +5217,13 @@ SINA.lectures["chem1-quantum"] = {
     "2l"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: A subshell has 2l + 1 orbitals: s 1, p 3, d 5, f 7.",
+    "Wrong: l + 1 gives 2 for p instead of 3.",
+    "Wrong: n² counts all orbitals in a shell.",
+    "Wrong: 2l gives 0 for s, but s has one orbital."
+   ],
+   "why": "A subshell has 2l + 1 orbitals: s 1, p 3, d 5, f 7.",
    "x": 1
   },
   {
@@ -5037,7 +5235,13 @@ SINA.lectures["chem1-quantum"] = {
     "Elliptical orbits"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Fixed circular orbits were Bohr's model.",
+    "Correct: Only probabilities of presence remain.",
+    "Wrong: A cloud is a probability, not a fixed path.",
+    "Wrong: Elliptical orbits were Sommerfeld's refinement of Bohr."
+   ],
+   "why": "Quantum mechanics gives up exact trajectories: it gives the probability of presence of the electron.",
    "x": 1
   },
   {
@@ -5049,7 +5253,13 @@ SINA.lectures["chem1-quantum"] = {
     "mₗ only"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: n sets the shell.",
+    "Wrong: l sets the subshell shape.",
+    "Correct: Spin gives the electron its own magnetic moment.",
+    "Wrong: mₗ orients orbitals, but the electron's own magnetism comes from spin."
+   ],
+   "why": "The spin, mₛ = +½ or −½, makes each electron behave like a tiny magnet; unpaired spins give paramagnetism.",
    "x": 1
   }
  ],
@@ -6652,7 +6862,13 @@ SINA.lectures["chem1-configuration"] = {
     "Occupy lower-energy orbitals first"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Hund's rule: electrons spread out before pairing.",
+    "Wrong: That is Pauli's exclusion principle.",
+    "Wrong: Parallel spins in separate orbitals is Hund's rule, and paired electrons have opposite spins.",
+    "Correct: Aufbau: electrons fill the lowest-energy orbitals first."
+   ],
+   "why": "Aufbau: electrons fill the lowest-energy orbitals first.",
    "x": 1
   },
   {
@@ -6676,7 +6892,13 @@ SINA.lectures["chem1-configuration"] = {
     "An orbital, holding up to 2 electrons with opposite spins"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: The nucleus is not drawn as boxes.",
+    "Wrong: Electrons are the arrows inside the boxes.",
+    "Wrong: A shell is a row of several boxes.",
+    "Correct: One box is one orbital, up to 2 electrons."
+   ],
+   "why": "Each box is one orbital; it holds at most 2 electrons, with opposite spins (Pauli).",
    "x": 1
   },
   {
@@ -6700,7 +6922,13 @@ SINA.lectures["chem1-configuration"] = {
     "Dumbbell"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: No orbital is a straight line.",
+    "Wrong: Clover-leaf shapes are d orbitals.",
+    "Correct: s orbitals are spherical.",
+    "Wrong: Dumbbells are p orbitals."
+   ],
+   "why": "s orbitals are spherical.",
    "x": 1
   },
   {
@@ -6712,7 +6940,13 @@ SINA.lectures["chem1-configuration"] = {
     "Atomic mass only"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: The outer configuration explains valency, family properties and spectra.",
+    "Wrong: Density depends on packing and mass.",
+    "Wrong: Neutrons are not part of the electron configuration.",
+    "Wrong: Atomic mass comes from the nucleus."
+   ],
+   "why": "The outer configuration explains valency, family properties and spectra.",
    "x": 1
   },
   {
@@ -8124,7 +8358,13 @@ SINA.lectures["chem1-periodic"] = {
     "Halogens"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Li is not one.",
+    "Correct: Li is in period 2, group 1: 2s¹.",
+    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Li is not one.",
+    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Li is not one."
+   ],
+   "why": "Li is in period 2, group 1: 2s¹, so it belongs to the alkali metals.",
    "x": 1
   },
   {
@@ -8136,7 +8376,13 @@ SINA.lectures["chem1-periodic"] = {
     "Alkaline earth metals"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Na is not one.",
+    "Correct: Na is in period 3, group 1: 3s¹.",
+    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Na is not one.",
+    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Na is not one."
+   ],
+   "why": "Na is in period 3, group 1: 3s¹, so it belongs to the alkali metals.",
    "x": 1
   },
   {
@@ -8148,7 +8394,13 @@ SINA.lectures["chem1-periodic"] = {
     "Noble gases"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; K is not one.",
+    "Correct: K is in period 4, group 1: 4s¹.",
+    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; K is not one.",
+    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; K is not one."
+   ],
+   "why": "K is in period 4, group 1: 4s¹, so it belongs to the alkali metals.",
    "x": 1
   },
   {
@@ -8160,7 +8412,13 @@ SINA.lectures["chem1-periodic"] = {
     "Alkali metals"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Be is not one.",
+    "Correct: Be is in period 2, group 2: 2s².",
+    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Be is not one.",
+    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Be is not one."
+   ],
+   "why": "Be is in period 2, group 2: 2s², so it belongs to the alkaline earth metals.",
    "x": 1
   },
   {
@@ -8172,7 +8430,13 @@ SINA.lectures["chem1-periodic"] = {
     "Halogens"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Mg is in period 3, group 2: 3s².",
+    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Mg is not one.",
+    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Mg is not one.",
+    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Mg is not one."
+   ],
+   "why": "Mg is in period 3, group 2: 3s², so it belongs to the alkaline earth metals.",
    "x": 1
   },
   {
@@ -8184,7 +8448,13 @@ SINA.lectures["chem1-periodic"] = {
     "Alkaline earth metals"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Ca is not one.",
+    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Ca is not one.",
+    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Ca is not one.",
+    "Correct: Ca is in period 4, group 2: 4s²."
+   ],
+   "why": "Ca is in period 4, group 2: 4s², so it belongs to the alkaline earth metals.",
    "x": 1
   },
   {
@@ -8196,7 +8466,13 @@ SINA.lectures["chem1-periodic"] = {
     "Alkaline earth metals"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; F is not one.",
+    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; F is not one.",
+    "Correct: F is in period 2, group 17: 2s² 2p⁵.",
+    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; F is not one."
+   ],
+   "why": "F is in period 2, group 17: 2s² 2p⁵, so it belongs to the halogens.",
    "x": 1
   },
   {
@@ -8208,7 +8484,13 @@ SINA.lectures["chem1-periodic"] = {
     "Alkali metals"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Cl is not one.",
+    "Correct: Cl is in period 3, group 17: 3s² 3p⁵.",
+    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Cl is not one.",
+    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Cl is not one."
+   ],
+   "why": "Cl is in period 3, group 17: 3s² 3p⁵, so it belongs to the halogens.",
    "x": 1
   },
   {
@@ -8220,7 +8502,13 @@ SINA.lectures["chem1-periodic"] = {
     "Halogens"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Br is not one.",
+    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Br is not one.",
+    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Br is not one.",
+    "Correct: Br is in period 4, group 17: 4s² 4p⁵."
+   ],
+   "why": "Br is in period 4, group 17: 4s² 4p⁵, so it belongs to the halogens.",
    "x": 1
   },
   {
@@ -8232,7 +8520,13 @@ SINA.lectures["chem1-periodic"] = {
     "Noble gases"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Ne is not one.",
+    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Ne is not one.",
+    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Ne is not one.",
+    "Correct: Ne is in period 2, group 18: 2s² 2p⁶."
+   ],
+   "why": "Ne is in period 2, group 18: 2s² 2p⁶, so it belongs to the noble gases.",
    "x": 1
   },
   {
@@ -8244,7 +8538,13 @@ SINA.lectures["chem1-periodic"] = {
     "Noble gases"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Ar is not one.",
+    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Ar is not one.",
+    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Ar is not one.",
+    "Correct: Ar is in period 3, group 18: 3s² 3p⁶."
+   ],
+   "why": "Ar is in period 3, group 18: 3s² 3p⁶, so it belongs to the noble gases.",
    "x": 1
   },
   {
@@ -8256,7 +8556,13 @@ SINA.lectures["chem1-periodic"] = {
     "Noble gases"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Kr is not one.",
+    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Kr is not one.",
+    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Kr is not one.",
+    "Correct: Kr is in period 4, group 18: 4s² 4p⁶."
+   ],
+   "why": "Kr is in period 4, group 18: 4s² 4p⁶, so it belongs to the noble gases.",
    "x": 1
   },
   {
@@ -8280,7 +8586,13 @@ SINA.lectures["chem1-periodic"] = {
     "8 periods and 7 columns"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Periods are the 7 rows; the 18 are columns.",
+    "Correct: The modern periodic table has 7 periods (rows) and 18 columns (groups).",
+    "Wrong: The table is not square.",
+    "Wrong: There are 18 columns, not 7."
+   ],
+   "why": "The modern periodic table has 7 periods (rows) and 18 columns (groups).",
    "x": 1
   },
   {
@@ -8292,7 +8604,13 @@ SINA.lectures["chem1-periodic"] = {
     "Mercury"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Sodium is a soft solid.",
+    "Wrong: Iron is solid.",
+    "Wrong: Copper is solid.",
+    "Correct: Mercury is liquid at room temperature."
+   ],
+   "why": "Mercury is the only metal that is liquid at normal temperature and pressure.",
    "x": 1
   },
   {
@@ -8304,7 +8622,13 @@ SINA.lectures["chem1-periodic"] = {
     "Form cations and have basic oxides"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Acidic oxides are typical of non-metals.",
+    "Wrong: Metals are good conductors of heat and electricity.",
+    "Wrong: Anions are formed by non-metals.",
+    "Correct: Metals form cations and basic oxides."
+   ],
+   "why": "Metals lose electrons to form cations, and their oxides are basic.",
    "x": 1
   },
   {
@@ -8340,7 +8664,13 @@ SINA.lectures["chem1-periodic"] = {
     "The same mass"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Each element has its own Z.",
+    "Wrong: The number of shells is shared along a period, a row.",
+    "Correct: Same column, same outer configuration.",
+    "Wrong: Mass rises down a column."
+   ],
+   "why": "A column (group) shares the same outer-shell configuration, hence similar chemistry.",
    "x": 1
   },
   {
@@ -8352,7 +8682,13 @@ SINA.lectures["chem1-periodic"] = {
     "Neutral salts only"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Oxides do not produce noble gases.",
+    "Correct: Na₂O dissolves to give NaOH, a strong base.",
+    "Wrong: Strong acids come from non-metal oxides.",
+    "Wrong: The solution is strongly basic."
+   ],
+   "why": "Alkali metal oxides react with water to give strong bases: Na₂O + H₂O → 2 NaOH.",
    "x": 1
   },
   {
@@ -8364,7 +8700,13 @@ SINA.lectures["chem1-periodic"] = {
     "Monovalent"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: They are metals.",
+    "Correct: Two outer electrons lost: M²⁺.",
+    "Wrong: Halogens are group 17.",
+    "Wrong: Monovalent M⁺ is the alkali metals."
+   ],
+   "why": "Alkaline earth metals have ns² outer electrons and lose both: bivalent, M²⁺.",
    "x": 1
   },
   {
@@ -8376,7 +8718,13 @@ SINA.lectures["chem1-periodic"] = {
     "Form M²⁺"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Inert describes the noble gases.",
+    "Wrong: Halogens gain electrons.",
+    "Correct: Gaining one electron completes the octet: X⁻.",
+    "Wrong: M²⁺ is the alkaline earth metals."
+   ],
+   "why": "Halogens (ns² np⁵) are one electron short of the octet and gain it to form X⁻.",
    "x": 1
   },
   {
@@ -8388,7 +8736,13 @@ SINA.lectures["chem1-periodic"] = {
     "ns² np⁵"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: ns¹ is the alkali metals.",
+    "Wrong: ns² is the alkaline earth metals.",
+    "Correct: Noble gases have a full outer shell ns² np⁶ (helium: 1s²), which makes them almost inert.",
+    "Wrong: ns² np⁵ is the halogens."
+   ],
+   "why": "Noble gases have a full outer shell ns² np⁶ (helium: 1s²), which makes them almost inert.",
    "x": 1
   },
   {
@@ -8400,7 +8754,13 @@ SINA.lectures["chem1-periodic"] = {
     "Atomic number Z"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Density is not the ordering rule.",
+    "Wrong: Mendeleev used atomic mass; the modern table uses Z.",
+    "Wrong: Discovery date plays no part.",
+    "Correct: Elements follow increasing Z."
+   ],
+   "why": "The modern table orders elements by atomic number Z, the number of protons.",
    "x": 1
   },
   {
@@ -8412,7 +8772,13 @@ SINA.lectures["chem1-periodic"] = {
     "Noble gases"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Halogens are group 17, in the p block.",
+    "Correct: The d block is the transition metals.",
+    "Wrong: Alkali metals are group 1, in the s block.",
+    "Wrong: Noble gases are group 18, in the p block."
+   ],
+   "why": "The d block, groups 3 to 12, is the transition metals.",
    "x": 1
   },
   {
@@ -8424,7 +8790,13 @@ SINA.lectures["chem1-periodic"] = {
     "In column 18"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Two separate rows under the table.",
+    "Wrong: Column 1 is the alkali metals.",
+    "Wrong: Nothing is placed above the table.",
+    "Wrong: Column 18 is the noble gases."
+   ],
+   "why": "The f block, lanthanides and actinides, is placed in two rows below the main table.",
    "x": 1
   },
   {
@@ -9803,7 +10175,13 @@ SINA.lectures["chem1-bonds"] = {
     "3"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: 4 pairs would need 8 non-bonding electrons; O has only 6 valence electrons.",
+    "Correct: O keeps 4 non-bonding electrons, which is 2 pairs.",
+    "Wrong: 1 pair would leave O with 6 electrons around it, short of the octet.",
+    "Wrong: 3 pairs is the count for Cl in HCl."
+   ],
+   "why": "Lone pairs on the central atom = (valence electrons of the central atom − electrons used in its bonds) ÷ 2. O has 6 valence electrons and uses 2 in its two O–H bonds: 4 left, so 2 lone pairs.",
    "x": 1
   },
   {
@@ -9815,7 +10193,13 @@ SINA.lectures["chem1-bonds"] = {
     "1"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: 3 pairs would need 6 non-bonding electrons; N has 5 and uses 3 in bonds.",
+    "Wrong: 2 pairs is H₂O, where O has 6 valence electrons.",
+    "Wrong: 0 pairs is CH₄, where all 4 carbon electrons bond.",
+    "Correct: N keeps 2 non-bonding electrons: 1 pair."
+   ],
+   "why": "Lone pairs on the central atom = (valence electrons of the central atom − electrons used in its bonds) ÷ 2. N has 5 valence electrons and uses 3 in its three N–H bonds: 2 left, so 1 lone pair.",
    "x": 1
   },
   {
@@ -9827,7 +10211,13 @@ SINA.lectures["chem1-bonds"] = {
     "2"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Carbon has no electrons left after its 4 bonds.",
+    "Correct: All 4 valence electrons of C are in bonds.",
+    "Wrong: 3 pairs is Cl in HCl.",
+    "Wrong: 2 pairs is O in H₂O."
+   ],
+   "why": "Lone pairs on the central atom = (valence electrons of the central atom − electrons used in its bonds) ÷ 2. C has 4 valence electrons and uses all 4 in its four C–H bonds: no lone pair.",
    "x": 1
   },
   {
@@ -9839,7 +10229,13 @@ SINA.lectures["chem1-bonds"] = {
     "4"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: S keeps 4 non-bonding electrons: 2 pairs.",
+    "Wrong: 1 pair is N in NH₃.",
+    "Wrong: 3 pairs is Cl in HCl.",
+    "Wrong: 4 pairs would need 8 non-bonding electrons."
+   ],
+   "why": "Lone pairs on the central atom = (valence electrons of the central atom − electrons used in its bonds) ÷ 2. S, like O in the same group, has 6 valence electrons and uses 2 in its two S–H bonds: 2 lone pairs, as in water.",
    "x": 1
   },
   {
@@ -9851,7 +10247,13 @@ SINA.lectures["chem1-bonds"] = {
     "3"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: 5 pairs would mean 10 non-bonding electrons, more than Cl has.",
+    "Wrong: 2 pairs is O in H₂O.",
+    "Wrong: 4 pairs would leave no electron for the bond.",
+    "Correct: Cl keeps 6 non-bonding electrons: 3 pairs."
+   ],
+   "why": "Lone pairs on the central atom = (valence electrons of the central atom − electrons used in its bonds) ÷ 2. Cl has 7 valence electrons and uses 1 in the H–Cl bond: 6 left, so 3 lone pairs.",
    "x": 1
   },
   {
@@ -9911,7 +10313,13 @@ SINA.lectures["chem1-bonds"] = {
     "A lone pair"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: A single electron is drawn as a dot.",
+    "Correct: A dash is one shared pair of electrons.",
+    "Wrong: Charges are written as + or − signs.",
+    "Wrong: Lone pairs are drawn as pairs of dots on one atom."
+   ],
+   "why": "A shared electron pair, the binding doublet, is drawn as a dash: H–H.",
    "x": 1
   },
   {
@@ -9935,7 +10343,13 @@ SINA.lectures["chem1-bonds"] = {
     "A double bond and no lone pairs"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: A single bond would leave both atoms short of the octet.",
+    "Correct: Triple bond plus one lone pair on C and one on O: 10 electrons in all.",
+    "Wrong: C and O are both non-metals: they share electrons.",
+    "Wrong: A double bond with no lone pairs uses only 4 of the 10 electrons."
+   ],
+   "why": "CO has 4 + 6 = 10 valence electrons: a triple bond uses 6 and the remaining 4 form one lone pair on each atom.",
    "x": 1
   },
   {
@@ -9947,7 +10361,13 @@ SINA.lectures["chem1-bonds"] = {
     "Water"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Sodium is held by metallic bonding.",
+    "Wrong: Noble gases form almost no bonds.",
+    "Wrong: Methane has no H on an electronegative atom, so no hydrogen bonds.",
+    "Correct: Water molecules are held together by hydrogen bonds."
+   ],
+   "why": "A hydrogen bonded to oxygen carries a partial positive charge and is attracted to the lone pairs of a neighbouring molecule: these hydrogen bonds explain many properties of water.",
    "x": 1
   },
   {
@@ -9959,7 +10379,13 @@ SINA.lectures["chem1-bonds"] = {
     "Metallic bonds"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Ionic compounds are crystalline solids at room temperature.",
+    "Correct: Ions pack into a lattice stabilised by lattice enthalpy.",
+    "Wrong: There are no discrete molecules in an ionic crystal, only a repeating lattice.",
+    "Wrong: Metallic bonding is a different type, between metal atoms."
+   ],
+   "why": "Ionic compounds are cations and anions arranged in a crystal lattice, stabilised by the lattice enthalpy.",
    "x": 1
   },
   {
@@ -9971,7 +10397,13 @@ SINA.lectures["chem1-bonds"] = {
     "The covalent bond"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Kossel's theory is about ions attracting: the electrovalent bond.",
+    "Wrong: Molecular orbitals are the LCAO theory.",
+    "Wrong: Hydrogen bonds are a weaker, separate interaction.",
+    "Wrong: Sharing of electrons is Lewis's covalent bond."
+   ],
+   "why": "Kossel: ions with a noble-gas configuration attract electrostatically, the electrovalent (ionic) bond, as in MgCl₂.",
    "x": 1
   },
   {
@@ -9995,7 +10427,13 @@ SINA.lectures["chem1-bonds"] = {
     "No overlap"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Head-on overlap along the bond axis gives a σ orbital.",
+    "Wrong: Ionic attraction involves no orbital overlap.",
+    "Wrong: Side overlap gives π orbitals.",
+    "Wrong: Without overlap no molecular orbital forms."
+   ],
+   "why": "Axial (head-on) overlap of atomic orbitals gives σ orbitals; side overlap gives π orbitals.",
    "x": 1
   },
   {
@@ -10007,7 +10445,13 @@ SINA.lectures["chem1-bonds"] = {
     "σz below π"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: s–p interaction separates the levels.",
+    "Wrong: An antibonding orbital always lies above its bonding partner.",
+    "Correct: With s–p mixing, π2p lies below σ2pz.",
+    "Wrong: σz below π is the order for O₂ and F₂, where s–p mixing is small."
+   ],
+   "why": "For B₂, C₂ and N₂ (Z ≤ 7), 2s–2p mixing pushes σ2pz up, so the π2p orbitals lie below σ2pz.",
    "x": 1
   },
   {
@@ -10019,7 +10463,13 @@ SINA.lectures["chem1-bonds"] = {
     "4 MOs in total"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Each bonding MO comes with an antibonding partner.",
+    "Wrong: The split is equal: 4 and 4.",
+    "Correct: 8 AOs give 4 bonding and 4 antibonding MOs.",
+    "Wrong: 8 AOs give 8 MOs, not 4."
+   ],
+   "why": "As many MOs form as AOs combine: 8 AOs give 8 MOs, half bonding and half antibonding.",
    "x": 1
   },
   {
@@ -10031,7 +10481,13 @@ SINA.lectures["chem1-bonds"] = {
     "Alloys"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Carbon compounds are held by shared electrons.",
+    "Wrong: Noble gases form almost no bonds.",
+    "Wrong: Metal salts are ionic.",
+    "Wrong: Alloys are held by metallic bonding."
+   ],
+   "why": "Covalent bonds, shared electrons, are typical of organic (carbon) compounds.",
    "x": 1
   },
   {
@@ -10043,7 +10499,13 @@ SINA.lectures["chem1-bonds"] = {
     "React to form stronger bonds"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Weak bonds mean low bond energy.",
+    "Wrong: Strongly bonded compounds are the most stable.",
+    "Wrong: Weakly bonded compounds react readily.",
+    "Correct: They react to form stronger, more stable bonds."
+   ],
+   "why": "The stronger the bonds, the more stable the compound; weakly bonded compounds react to form stronger bonds.",
    "x": 1
   },
   {
@@ -10055,7 +10517,13 @@ SINA.lectures["chem1-bonds"] = {
     "20"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: 19 is odd; SO₂ has no extra electron.",
+    "Correct: S 6 + O 6 × 2 = 18 valence electrons.",
+    "Wrong: 16 would leave out one oxygen's electrons.",
+    "Wrong: 20 would need 2 extra electrons, as in an anion."
+   ],
+   "why": "S 6 + O 6 × 2 = 18 valence electrons.",
    "x": 1
   },
   {
@@ -10067,7 +10535,13 @@ SINA.lectures["chem1-bonds"] = {
     "20"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: O 6 × 3 = 18 valence electrons.",
+    "Wrong: 16 is one O short of 2 electrons.",
+    "Wrong: 19 is odd; ozone is neutral.",
+    "Wrong: 20 would need a 2− charge."
+   ],
+   "why": "O 6 × 3 = 18 valence electrons.",
    "x": 1
   },
   {
@@ -10079,7 +10553,13 @@ SINA.lectures["chem1-bonds"] = {
     "18"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: 16 forgets the extra electron and miscounts O.",
+    "Wrong: 20 would be a 3− ion.",
+    "Wrong: 19 adds 2 for a 1− charge.",
+    "Correct: 17 + 1 for the negative charge = 18."
+   ],
+   "why": "N 5 + O 6 × 2 = 17, plus 1 for the negative charge = 18.",
    "x": 1
   },
   {
@@ -10091,7 +10571,13 @@ SINA.lectures["chem1-bonds"] = {
     "16"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: C 4 + H 1 × 4 + O 6 = 14 valence electrons.",
+    "Wrong: 12 leaves out 2 electrons.",
+    "Wrong: 15 is odd; methanol is neutral.",
+    "Wrong: 16 would add 2 electrons."
+   ],
+   "why": "C 4 + H 1 × 4 + O 6 = 14 valence electrons.",
    "x": 1
   },
   {
@@ -10103,7 +10589,13 @@ SINA.lectures["chem1-bonds"] = {
     "14"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: 12 leaves out 2 electrons.",
+    "Wrong: 15 is odd; H₂O₂ is neutral.",
+    "Wrong: 16 would add 2 electrons.",
+    "Correct: H 1 × 2 + O 6 × 2 = 14 valence electrons."
+   ],
+   "why": "H 1 × 2 + O 6 × 2 = 14 valence electrons.",
    "x": 1
   },
   {
@@ -10115,7 +10607,13 @@ SINA.lectures["chem1-bonds"] = {
     "25"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: B 3 + F 7 × 3 = 24 valence electrons.",
+    "Wrong: 26 would need 2 extra electrons.",
+    "Wrong: 22 leaves out 2 electrons.",
+    "Wrong: 25 is odd; BF₃ is neutral."
+   ],
+   "why": "B 3 + F 7 × 3 = 24 valence electrons.",
    "x": 1
   },
   {
@@ -10127,7 +10625,13 @@ SINA.lectures["chem1-bonds"] = {
     "9"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: 10 adds 2 electrons.",
+    "Wrong: 6 leaves out 2 electrons.",
+    "Correct: Si 4 + H 1 × 4 = 8 valence electrons, as for CH₄ (same group).",
+    "Wrong: 9 is odd; SiH₄ is neutral."
+   ],
+   "why": "Si 4 + H 1 × 4 = 8 valence electrons, as for CH₄ (same group).",
    "x": 1
   },
   {
@@ -10139,7 +10643,13 @@ SINA.lectures["chem1-bonds"] = {
     "10"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: P 5 + H 1 × 3 = 8 valence electrons, as for NH₃ (same group).",
+    "Wrong: 6 leaves out 2 electrons.",
+    "Wrong: 9 is odd; PH₃ is neutral.",
+    "Wrong: 10 adds 2 electrons."
+   ],
+   "why": "P 5 + H 1 × 3 = 8 valence electrons, as for NH₃ (same group).",
    "x": 1
   },
   {
@@ -10151,7 +10661,13 @@ SINA.lectures["chem1-bonds"] = {
     "8"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: C 4 + N 5 = 9, plus 1 for the negative charge = 10.",
+    "Wrong: 12 adds 3 for a 1− charge.",
+    "Wrong: 11 adds 2 for a 1− charge.",
+    "Wrong: 8 subtracts instead of adding."
+   ],
+   "why": "C 4 + N 5 = 9, plus 1 for the negative charge = 10.",
    "x": 1
   },
   {
@@ -10163,7 +10679,13 @@ SINA.lectures["chem1-bonds"] = {
     "11"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: 11 − 1 for the positive charge = 10.",
+    "Wrong: 8 removes 3 electrons.",
+    "Wrong: 12 adds an electron instead of removing it.",
+    "Wrong: 11 forgets the positive charge."
+   ],
+   "why": "N 5 + O 6 = 11, minus 1 for the positive charge = 10.",
    "x": 1
   },
   {
@@ -10175,7 +10697,13 @@ SINA.lectures["chem1-bonds"] = {
     "Polar covalent"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Identical atoms are needed for pure covalent.",
+    "Correct: K gives its electron to Cl: ionic.",
+    "Wrong: Metallic bonding is between metal atoms.",
+    "Wrong: The difference is too large for sharing: K⁺ and Cl⁻ form."
+   ],
+   "why": "Metal + non-metal with a large electronegativity difference, K 0.8 and Cl 3.2: an ionic bond.",
    "x": 1
   },
   {
@@ -10187,7 +10715,13 @@ SINA.lectures["chem1-bonds"] = {
     "Metallic"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Identical atoms, equal sharing.",
+    "Wrong: Ionic needs a metal and a non-metal.",
+    "Wrong: Identical atoms have no electronegativity difference.",
+    "Wrong: Nitrogen is a non-metal."
+   ],
+   "why": "Two identical atoms share equally: a pure covalent bond, a triple bond in N₂.",
    "x": 1
   },
   {
@@ -10199,7 +10733,13 @@ SINA.lectures["chem1-bonds"] = {
     "Ionic"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Metallic bonding is between metal atoms.",
+    "Wrong: C and H are not identical, so sharing is not exactly equal.",
+    "Correct: Small difference: shared unequally, polar covalent.",
+    "Wrong: The difference is far too small for ions."
+   ],
+   "why": "C 2.55 and H 2.20 differ slightly: unequal sharing, a weakly polar covalent bond.",
    "x": 1
   },
   {
@@ -10211,7 +10751,13 @@ SINA.lectures["chem1-bonds"] = {
     "Polar covalent"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Metallic bonding is between metal atoms.",
+    "Wrong: The atoms are different, so not pure covalent.",
+    "Correct: Na gives electrons to O: ionic.",
+    "Wrong: The difference is too large for sharing."
+   ],
+   "why": "Na 0.9 and O 3.4: a metal and a strongly electronegative non-metal: ionic, as in Na₂O.",
    "x": 1
   },
   {
@@ -10223,7 +10769,13 @@ SINA.lectures["chem1-bonds"] = {
     "Metallic"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Ionic needs a large electronegativity difference.",
+    "Correct: Identical atoms, equal sharing.",
+    "Wrong: Identical atoms have no difference to polarise the bond.",
+    "Wrong: Fluorine is a non-metal."
+   ],
+   "why": "Two identical atoms share equally: pure covalent, as in F₂.",
    "x": 1
   },
   {
@@ -10235,7 +10787,13 @@ SINA.lectures["chem1-bonds"] = {
     "Ionic"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Different non-metals sharing unequally.",
+    "Wrong: Both are non-metals.",
+    "Wrong: The atoms differ, so the sharing is unequal.",
+    "Wrong: The difference is too small for ions."
+   ],
+   "why": "S 2.6 and O 3.4: two non-metals with a moderate difference, a polar covalent bond.",
    "x": 1
   },
   {
@@ -10247,7 +10805,13 @@ SINA.lectures["chem1-bonds"] = {
     "Polar covalent"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: The atoms differ strongly.",
+    "Wrong: Metallic bonding is between metal atoms.",
+    "Correct: Mg 1.3 and Cl 3.2: metal + non-metal; Mg loses 2 electrons, as in MgCl₂.",
+    "Wrong: The difference is too large for sharing."
+   ],
+   "why": "Mg 1.3 and Cl 3.2: metal + non-metal; Mg loses 2 electrons, as in MgCl₂.",
    "x": 1
   },
   {
@@ -10259,7 +10823,13 @@ SINA.lectures["chem1-bonds"] = {
     "Metallic"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: The atoms differ, so the sharing is unequal.",
+    "Correct: Unequal sharing, with δ+ on H and δ− on F.",
+    "Wrong: HF is a molecule, not a lattice of ions.",
+    "Wrong: Both are non-metals."
+   ],
+   "why": "H 2.2 and F 4.0: two non-metals sharing very unequally: a strongly polar covalent bond.",
    "x": 1
   },
   {
@@ -10271,7 +10841,13 @@ SINA.lectures["chem1-bonds"] = {
     "Loses 2 electrons to reach a noble-gas configuration"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: Ionic compounds transfer electrons, they do not share them.",
+    "Wrong: Mg gives its electrons away.",
+    "Wrong: Chlorine gains electrons; magnesium loses them.",
+    "Correct: Mg loses 2 electrons and reaches the configuration of neon."
+   ],
+   "why": "Mg loses its 2 valence electrons to become Mg²⁺ with the neon configuration; each Cl gains one.",
    "x": 1
   },
   {
@@ -10283,7 +10859,13 @@ SINA.lectures["chem1-bonds"] = {
     "Losing 7 electrons"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Two identical atoms cannot transfer electrons to each other.",
+    "Correct: One shared pair completes both octets.",
+    "Wrong: F₂ has a single bond.",
+    "Wrong: Losing 7 electrons would need enormous energy."
+   ],
+   "why": "Each F has 7 valence electrons; sharing one pair gives each an octet: F–F.",
    "x": 1
   },
   {
@@ -10307,7 +10889,13 @@ SINA.lectures["chem1-bonds"] = {
     "10 dots"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: 2 dots is helium, or a group 2 element.",
+    "Correct: Neon has 8 valence electrons.",
+    "Wrong: Dots show valence electrons; neon has 8.",
+    "Wrong: Only the valence electrons are drawn, not all 10."
+   ],
+   "why": "Lewis symbols show valence electrons as dots: neon has 8 (2s² 2p⁶).",
    "x": 1
   },
   {
@@ -10319,7 +10907,13 @@ SINA.lectures["chem1-bonds"] = {
     "Only positive charges"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: Unequal sharing separates charge partially.",
+    "Correct: The charges are partial, δ+ and δ−.",
+    "Wrong: Full charges belong to ionic bonds.",
+    "Wrong: There is a δ− on the more electronegative atom as well."
+   ],
+   "why": "The more electronegative atom pulls the shared pair: partial charges δ− and δ+ appear, as in water.",
    "x": 1
   },
   {
@@ -10331,7 +10925,13 @@ SINA.lectures["chem1-bonds"] = {
     "Half-filled"
    ],
    "answer": 1,
-   "why": "",
+   "notes": [
+    "Wrong: σ*1s exists; it is simply not filled.",
+    "Correct: Both electrons are in σ1s, so σ*1s is empty.",
+    "Wrong: A full σ*1s would cancel the bond, as in He₂.",
+    "Wrong: Half-filled σ*1s is H₂⁻ or He₂⁺."
+   ],
+   "why": "H₂ has 2 electrons, both in σ1s; the antibonding σ*1s stays empty, giving bond order 1.",
    "x": 1
   },
   {
@@ -11750,7 +12350,13 @@ SINA.lectures["chem1-solutions"] = {
     "Contains particles larger than 1 µm"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: No light scattering and no separation by filtration.",
+    "Wrong: Scattering light is the Tyndall effect of colloids.",
+    "Wrong: Sedimenting belongs to suspensions.",
+    "Wrong: Particles over 1 µm make a suspension."
+   ],
+   "why": "A true solution has dissolved particles too small to scatter light or be filtered out; it never settles.",
    "x": 1
   },
   {
@@ -11762,7 +12368,13 @@ SINA.lectures["chem1-solutions"] = {
     "Less solute than its solubility"
    ],
    "answer": 3,
-   "why": "",
+   "notes": [
+    "Wrong: More than the solubility is supersaturated.",
+    "Wrong: With no solute it is just the solvent.",
+    "Wrong: Exactly the solubility is saturated.",
+    "Correct: Below the solubility: unsaturated."
+   ],
+   "why": "Unsaturated: less solute than the solubility allows, so more can still dissolve.",
    "x": 1
   },
   {
@@ -11774,7 +12386,13 @@ SINA.lectures["chem1-solutions"] = {
     "Conducts electricity strongly"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: Water self-ionises slightly.",
+    "Wrong: Neutral describes its pH, not its behaviour as acid and base.",
+    "Correct: It can donate and accept protons.",
+    "Wrong: Pure water conducts electricity poorly."
+   ],
+   "why": "Water is amphoteric: it can give a proton (acid) or take one (base); it self-ionises into H₃O⁺ and OH⁻.",
    "x": 1
   },
   {
@@ -11798,7 +12416,13 @@ SINA.lectures["chem1-solutions"] = {
     "About 5 L"
    ],
    "answer": 2,
-   "why": "",
+   "notes": [
+    "Wrong: 70 L would be 100% of body mass.",
+    "Wrong: 100 L is more than the whole body mass.",
+    "Correct: Water is about 60 to 65% of body mass: roughly 45 L in a 70 kg adult.",
+    "Wrong: 5 L is about the blood volume."
+   ],
+   "why": "Water is about 60 to 65% of body mass: roughly 45 L in a 70 kg adult.",
    "x": 1
   },
   {
@@ -11810,7 +12434,13 @@ SINA.lectures["chem1-solutions"] = {
     "Waxes"
    ],
    "answer": 0,
-   "why": "",
+   "notes": [
+    "Correct: Polar water dissolves polar and ionic substances.",
+    "Wrong: Fats are non-polar.",
+    "Wrong: Hydrophobic means it does not mix with water.",
+    "Wrong: Waxes are non-polar."
+   ],
+   "why": "Water is polar: it dissolves hydrophilic substances such as acids, bases and many salts; like dissolves like.",
    "x": 1
   },
   {
