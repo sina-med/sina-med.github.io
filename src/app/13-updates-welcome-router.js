@@ -74,23 +74,14 @@
     var returning = !!(store.get("sina:program", null) && store.get("sina:welcomed", null));
     var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
     var box = w.querySelector(".wbox"), h1 = box.querySelector("h1");
-    box.insertAdjacentHTML("afterbegin", '<div class="w-art">' + caduceusHTML().replace('id="cad"', 'id="cad-welcome"') + "</div>");
-    h1.outerHTML = '<p class="w-brand" aria-label="Sina">' + "Sina".split("").map(function (ch, i) { return '<span style="--i:' + i + '">' + ch + "</span>"; }).join("") + '<span class="dot" style="--i:4">.</span></p><svg class="w-ecg" viewBox="0 0 200 24" aria-hidden="true"><polyline pathLength="100" points="0,12 70,12 78,12 84,6 90,12 96,12 101,1 107,23 113,8 118,12 130,12 200,12"/></svg><h1 class="w-title">Your study buddy.</h1>';
+    /* First Beat: one ECG sweep that ends at the wordmark, then its dot beats once (about 1.2 s). Taps work from the start. */
+    h1.outerHTML = '<svg class="w-beat" viewBox="0 0 230 95" aria-hidden="true"><path pathLength="1" d="M8 52H70l12-15 10 26 15-49 13 62 12-24h85"/></svg>' +
+      '<p class="w-brand" aria-label="Sina">Sina<span class="dot">.</span></p><h1 class="w-title">Your study buddy.</h1>';
     var eb = box.querySelector(".weyebrow"), tt = box.querySelector(".w-title"); if (eb && tt) tt.after(eb);
-    w.hidden = false; w.classList.add("intro");
+    w.hidden = false; w.classList.add("intro", "beat");
+    if (reduce) w.classList.add("skip");
     document.body.classList.add("noscroll");
-    var anim = { grow: 2.8, delay: 0.5 };
-    startCaduceus(w.querySelector("canvas"), anim);
-    w.insertAdjacentHTML("beforeend", '<button type="button" class="w-skip">Skip intro &rsaquo;</button>');
-    var readyT = setTimeout(function () { w.classList.add("ready"); }, 4900);
-    var skip = function () {
-      if (w.classList.contains("skip")) return; w.classList.add("skip"); anim.grow = 0.001; anim.delay = 0;
-      clearTimeout(readyT); setTimeout(function () { w.classList.add("ready"); }, 300);
-      var f = w.querySelector(".w-year.on") || w.querySelector(".w-year") || w.querySelector("#enter"); if (f) f.focus({ preventScroll: true });
-    };
-    if (reduce) skip();
-    w.addEventListener("click", function (e) { if (!w.classList.contains("ready")) { e.preventDefault(); e.stopPropagation(); skip(); } }, true);
-    document.addEventListener("keydown", function k(e) { if (!document.body.contains(w)) { document.removeEventListener("keydown", k); return; } if (!w.classList.contains("ready") && (e.key === "Escape" || e.key === "Enter" || e.key === " ")) { e.preventDefault(); skip(); } });
+    setTimeout(function () { w.classList.add("ready"); }, reduce ? 0 : 1100);
     var btn = w.querySelector("#enter");
     function leave() {
       store.set("sina:welcomed", true); store.set("sina:yearAsked", "1");

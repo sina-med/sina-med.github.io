@@ -46,12 +46,12 @@
   }
   function leaveQuestion() { if (savedLast !== undefined) { home(); restoreLast(); } }
 
-  function steps() {
+  function steps(full) {
     var chatOn = !!(window.SinaChat && SinaChat.configured()), inst;
     if (standalone()) inst = '<p class="tr-ok">You\'re already using Sina from your home screen.</p>';
     else if (isIOS()) inst = "<ol><li>Open Sina in <b>Safari</b>, tap <b>Share</b> (square with an arrow), then <b>Add to Home Screen</b>.</li><li>From then on, open Sina from the icon: it keeps its own progress.</li></ol>";
     else inst = "<ol><li>In <b>Chrome</b>, tap the menu <b>⋮</b>, then <b>Add to Home screen</b> or <b>Install app</b>.</li><li>Open Sina from the new icon.</li></ol>";
-    return [
+    var all = [
       { t: "Welcome to Sina", b: "<p>Every lecture has a <b>summary</b>, <b>questions</b> and <b>flashcards</b>.</p><p>Let's take a quick look around: it takes under a minute.</p>", go: function () { home(); top(); } },
       { el: "#prog-btn", t: "Your year", b: "<p>Switch year here any time. Subjects and lectures follow the year you pick.</p>", go: top },
       { el: "#home-search", t: "Search", b: "<p>Find any lecture, subject or past paper by typing a few letters.</p>" },
@@ -70,6 +70,13 @@
       chatOn ? { el: "#online-btn", t: "Chat", b: "<p>How many students are online right now. Tap it to open the chat: <b>Global</b> for everyone, plus your year's room when you're logged in.</p>", go: top } : null,
       { el: '#settings-menu a[href="#/tour"]', menu: "settings", t: "That's it!", b: "<p>You can replay this tour any time from <b>Settings → How Sina works</b>. Good luck with your studies!</p>" }
     ].filter(Boolean);
+    if (full) return all;
+    /* first visit: just the four things needed to start; the full tour stays in Settings → How Sina works */
+    var pick = all.filter(function (s) { return s.el === "#prog-btn" || s.el === "#home-search" || s.el === "#subjects" || s.el === ".quick"; });
+    pick[0] = Object.assign({}, pick[0], { t: "Welcome to Sina", b: "<p>Every lecture has a <b>summary</b>, <b>questions</b> and <b>flashcards</b>.</p><p>Start with your year: switch it here any time. Subjects and lectures follow the year you pick.</p>" });
+    var endS = pick[pick.length - 1];
+    pick[pick.length - 1] = Object.assign({}, endS, { b: endS.b + "<p>See everything else any time in <b>Settings → How Sina works</b>.</p>" });
+    return pick;
   }
 
   /* ---------- the overlay ---------- */
@@ -133,10 +140,10 @@
     }
   }
 
-  function open() {
+  function open(full) {
     if (root) return;
     last = document.activeElement;
-    var list = steps(), k = 0;
+    var list = steps(full), k = 0;
     root = document.createElement("div");
     root.className = "tr-root tr-center";
     root.innerHTML = '<div class="tr-block"></div><div class="tr-hole"></div><i class="tr-arrow" hidden></i><div class="tr-card" role="dialog" aria-modal="true" aria-labelledby="tr-title" aria-live="polite"></div>';
@@ -196,5 +203,5 @@
   /* visitors whose welcome screen was skipped: try once things have settled */
   window.addEventListener("load", function () { setTimeout(function () { if (!document.getElementById("welcome")) maybeOpen(); }, 1500); });
 
-  window.SinaTour = { open: function () { home(); setTimeout(open, 150); }, reset: function () { try { localStorage.removeItem(KEY); } catch (e) {} } };
+  window.SinaTour = { open: function () { home(); setTimeout(function () { open(true); }, 150); }, reset: function () { try { localStorage.removeItem(KEY); } catch (e) {} } };
 })();

@@ -26,25 +26,29 @@
   }
   function smartOpen() { return !!(window.SinaSmart && SinaSmart.available && SinaSmart.available()); } /* Smart practice beta: the entry points show only while the beta is open */
   function mrow(href, label, tag, i, extra) {
-    var n = (i + 1 < 10 ? "0" : "") + (i + 1);
-    return '<a class="mrow" style="--i:' + i + '" href="' + href + '"' + (extra || "") + '><span class="mn">' + n + '</span><span class="ml">' + esc(label) + "</span>" + (tag ? '<span class="mtag">' + esc(tag) + "</span>" : "") + "</a>";
+    return '<a class="mrow" style="--i:' + i + '" href="' + href + '"' + (extra || "") + '><span class="ml">' + esc(label) + "</span>" + (tag ? '<span class="mtag">' + esc(tag) + "</span>" : "") + "</a>";
   }
+  /* the menu is grouped: Study, Together, More (a group with no rows shows no label) */
+  function mgroup(label, rows, i) { return rows ? '<p class="mgrp" style="--i:' + i + '">' + esc(label) + "</p>" + rows : ""; }
   function renderDrawer() {
-    var items = [], i = 0, h = "";
+    var i = 0, h = "", g, gi;
     h += mrow("#/", T("nav.home"), "", i++);
-    var subjBtn = '<button class="mrow" style="--i:' + (i) + '" type="button" data-go="mv-subj" aria-haspopup="true"><span class="mn">' + ((i + 1 < 10 ? "0" : "") + (i + 1)) + '</span><span class="ml">Subjects</span></button>'; i++;
-    h += subjBtn;
-    if (progMidterms().length) h += mrow("#/midterm", "Upcoming midterms", "", i++);
+    gi = i++; g = '<button class="mrow" style="--i:' + (i) + '" type="button" data-go="mv-subj" aria-haspopup="true"><span class="ml">Subjects</span></button>'; i++;
+    if (progMidterms().length) g += mrow("#/midterm", "Upcoming midterms", "", i++);
     var practiceSubs = progSubjects().filter(function (sb) { return practiceCount(sb).lec || practiceCount(sb).papers; });
-    if (practiceSubs.length) h += mrow("#/practice", "Practice questions", "", i++);
-    h += mrow("#/papers", T("nav.papers"), "", i++);
-    if (wlOn()) h += mrow("#/clinidle", "Clinidle", wlCase(wlDay()) ? "Today" : "", i++);
-    if (window.SinaFriends && SinaFriends.on()) h += mrow("#/friends", "Friends", SinaFriends.badge() ? "New" : "", i++);
-    if (window.SinaChat && SinaChat.configured()) { var oc = (SinaChat.counts() || {}).all || 0; h += mrow("#/chat", "Chat", oc ? oc + " online" : "", i++); }
-    h += mrow("#/apps", T("nav.apps"), "", i++);
-    if (S.usmle) h += mrow("#/usmle", "USMLE prep", "", i++);
-    if (smartOpen()) h += mrow("#/smart/enable/sina-smart-beta", "Smart practice", "Beta", i++);
-    h += mrow("#/updates", T("nav.updates"), newBadge() ? "New" : "", i++);
+    if (practiceSubs.length) g += mrow("#/practice", "Practice questions", "", i++);
+    g += mrow("#/papers", T("nav.papers"), "", i++);
+    if (wlOn()) g += mrow("#/clinidle", "Clinidle", wlCase(wlDay()) ? "Today" : "", i++);
+    if (smartOpen()) g += mrow("#/smart/enable/sina-smart-beta", "Smart practice", "Beta", i++);
+    h += mgroup("Study", g, gi);
+    gi = i++; g = "";
+    if (window.SinaFriends && SinaFriends.on()) g += mrow("#/friends", "Friends", SinaFriends.badge() ? "New" : "", i++);
+    if (window.SinaChat && SinaChat.configured()) { var oc = (SinaChat.counts() || {}).all || 0; g += mrow("#/chat", "Chat", oc ? oc + " online" : "", i++); }
+    h += mgroup("Together", g, gi);
+    gi = i++; g = mrow("#/apps", T("nav.apps"), "", i++);
+    if (S.usmle) g += mrow("#/usmle", "USMLE prep", "", i++);
+    g += mrow("#/updates", T("nav.updates"), newBadge() ? "New" : "", i++);
+    h += mgroup("More", g, gi);
     var subj = '<button class="mback" type="button" data-go="mv-main">← Back</button>', j = 0;
     progSemesters().forEach(function (sem) {
       subj += '<p class="msem">' + esc(T("home.semester", { n: sem.replace(/^S/, "") })) + "</p>";
