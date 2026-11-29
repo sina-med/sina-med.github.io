@@ -501,7 +501,8 @@
     function opp() { return D.a === me ? D.b : D.a; }
     function oppName() { return D.a === me ? D.bn : D.an; }
     function ans(p, k) { return ((D.ans || {})[p] || {})[k]; }
-    function total(p) { var t = 0; D.qs.forEach(function (c, k) { var x = qAt(c); t += points(ans(p, k), D.cfg.sec, x && x.q); }); return t; }
+    /* upTo: only questions already revealed count, so the score never gives an answer away while a question is open */
+    function total(p, upTo) { var t = 0; D.qs.forEach(function (c, k) { if (upTo != null && k >= upTo) return; var x = qAt(c); t += points(ans(p, k), D.cfg.sec, x && x.q); }); return t; }
     function tick(force) {
       if (!box.isConnected) { stopDuel(); return; }
       if (!D) return;
@@ -524,7 +525,7 @@
       var bar = box.querySelector(".fr-time i"); if (bar) bar.style.width = (open ? Math.max(0, 100 - ph / (sec * 10)) : 0) + "%";
       if (key === drawn && !force) return; drawn = key;
       if (!q) { box.innerHTML = '<p class="meta">This question is no longer on Sina; it is skipped.</p>'; return; }
-      var me1 = total(me), op1 = total(opp());
+      var me1 = total(me, open ? k : k + 1), op1 = total(opp(), open ? k : k + 1);
       var h = '<div class="fr-score"><span>' + esc(name()) + " <b>" + me1 + '</b></span><span class="fr-qn">' + (k + 1) + " / " + n + "</span><span><b>" + op1 + "</b> " + esc(oppName()) + "</span></div>" +
         '<div class="fr-time"><i style="width:' + (open ? Math.max(0, 100 - ph / (sec * 10)) : 0) + '%"></i></div><p class="fr-q">' + esc(q.q) + '</p><div class="fr-opts">';
       q.options.forEach(function (o, i) {
