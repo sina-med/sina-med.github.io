@@ -1,0 +1,506 @@
+/* Friends: a circle of friends, live duels and weekly leagues (Firebase Realtime Database, same project as the chat).
+   What leaves the device: a chat name, the year and track, the streak, the number of questions done this week,
+   today's Clinidle result and the lecture being studied, each of which can be hidden; league points; duel answers.
+   Accuracy is never shared. Database rules: community/friends-rules.json. */
+(function () {
+  "use strict";
+  var off = { on: function () { return false; }, badge: function () { return false; }, view: function () {} };
+  if (!window.SinaFB || !SinaFB.on()) { window.SinaFriends = off; return; }
+
+  var TIERS = ["Bronze", "Silver", "Gold", "Platinum", "Diamond"], GROUP = 20, MOVE = 5;
+  var C = null, me = null, bootP = null, offset = 0, friends = {}, fdata = {}, flive = {}, fon = {}, reqs = {}, invites = {}, redraw = null;
+  function A() { return window.SinaApp || {}; }
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } }
+  function put(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); if (window.SinaSync && SinaSync.touch) SinaSync.touch(k); } catch (e) {} }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function pad(x) { return ("0" + x).slice(-2); }
+  function rand(n, abc) { abc = abc || "abcdefghijkmnpqrstuvwxyz23456789"; var a = new Uint32Array(n), s = ""; crypto.getRandomValues(a); for (var i = 0; i < n; i++) s += abc[a[i] % abc.length]; return s; }
+  function now() { return Date.now() + offset; }
+  function TS() { return C.fb.database.ServerValue.TIMESTAMP; }
+  function wkId(d) { d = d || new Date(); var x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); x.setDate(x.getDate() - (x.getDay() + 6) % 7); return x.getFullYear() + "-" + pad(x.getMonth() + 1) + "-" + pad(x.getDate()); }
+  function prevWk() { var d = new Date(); d.setDate(d.getDate() - 7); return wkId(d); }
+  function track() { return String((A().prog && A().prog()) || ""); }
+  function year() { return track().split("-")[0]; }
+  function name() { return SinaFB.name(); }
+  function priv() { return get("sina:fpriv", {}); }
+  function ref(p) { return C.db.ref(p); }
+  function toast(m) { if (A().toast) A().toast(m, 3500); }
+
+  /* ---------- this week's counters (synced with the account, like the rest of progress) ---------- */
+  function week() { var w = get("sina:fwk", null); if (!w || w.wk !== wkId()) w = { wk: wkId(), q: 0, p: 0, cl: 0, duels: {} }; return w; }
+  function addPoints(n, q) { var w = week(); w.p += n; w.q += q || 0; put("sina:fwk", w); soon(); }
+  document.addEventListener("sina:feedback", function (e) {
+    var d = e.detail || {}; if (d.skipped) return;
+    addPoints(d.ok ? 1 : 0, 1);
+  });
+
+  /* ---------- identity: one player id per student, shared by all their devices when they have an account ---------- */
+  function claimCode(id, tries) {
+    var code = rand(4, "ABCDEFGHJKLMNPQRSTUVWXYZ23456789");
+    return ref("codes/" + code).transaction(function (cur) { return cur === null ? id : undefined; }).then(function (r) {
+      if (r.committed) return code;
+      if (tries > 5) throw new Error("code");
+      return claimCode(id, (tries || 0) + 1);
+    });
+  }
+  function ensureMe() {
+    var P = get("sina:pid", null), uid = C.uid;
+    if (!P || !P.id || !P.key) {
+      var id = ref("players").push().key, key = rand(28);
+      return ref("pkeys/" + id).set(key).then(function () { return ref("owners/" + id + "/" + uid).set(key); })
+        .then(function () { return claimCode(id); })
+        .then(function (code) { me = id; put("sina:pid", { id: id, key: key, code: code }); put("sina:fdev", uid); return ref("uidpid/" + uid).set(id); });
+    }
+    me = P.id;
+    if (get("sina:fdev", null) === uid) return Promise.resolve();
+    return ref("owners/" + P.id + "/" + uid).set(P.key).then(function () { return ref("uidpid/" + uid).set(P.id); }).then(function () { put("sina:fdev", uid); });
+  }
+  function joined() { return !!get("sina:pid", null); }
+  function boot() {
+    if (bootP) return bootP;
+    bootP = SinaFB.ready().then(function (c) {
+      C = c;
+      ref(".info/serverTimeOffset").on("value", function (s) { offset = s.val() || 0; });
+      return ensureMe();
+    }).then(function () { listen(); publish(); return me; });
+    bootP.catch(function () { bootP = null; });
+    return bootP;
+  }
+
+  /* ---------- what friends see ---------- */
+  var pubT = null;
+  function soon() { if (!me) return; clearTimeout(pubT); pubT = setTimeout(publish, 2500); }
+  function publish() {
+    if (!me || !name()) return;
+    var w = week(), h = priv(), cl = A().clinidle ? A().clinidle() : null, P = get("sina:pid", {});
+    if (cl && w.cl !== cl.day) { w.cl = cl.day; w.p += Math.round((cl.score || 0) * 10); put("sina:fwk", w); }
+    ref("players/" + me).set({
+      n: name(), nl: name().toLowerCase(), tr: track() || "other", code: P.code || "",
+      s: h.s ? null : (A().streak ? A().streak() : 0),
+      w: h.w ? null : { wk: w.wk, q: w.q },
+      c: h.c || !cl ? null : { d: A().today(), s: cl.score, sq: cl.squares },
+      t: TS()
+    }).catch(function () {});
+    league(w.p);
+    studying();
+  }
+  /* "studying now": the lecture whose questions or summary is open, visible to friends only */
+  var lastLive = "";
+  function studying() {
+    if (!me) return;
+    var m = /^#\/(?:subject\/[^\/]+\/questions|lecture|find\/q)\/([^\/?]+)/.exec(location.hash), lid = m && m[1];
+    var S = window.SINA || {}, ok = lid && S.lectures && S.lectures[lid] && !priv().now && document.visibilityState !== "hidden";
+    var v = ok ? lid : "";
+    if (v === lastLive) return; lastLive = v;
+    var r = ref("live/" + me);
+    if (!ok) { r.remove().catch(function () {}); return; }
+    var L = S.lectures[lid];
+    r.onDisconnect().remove();
+    r.set({ l: lid, ti: String(A().lectureTitle(lid)).split(":")[0], sub: L.subject || "", t: TS() }).catch(function () {});
+  }
+  window.addEventListener("hashchange", function () { if (me) studying(); });
+  document.addEventListener("visibilitychange", function () { if (me) studying(); });
+
+  /* ---------- listeners: friends, requests, accepted requests, duel invites ---------- */
+  function listen() {
+    var on = ref("on/" + me); on.onDisconnect().remove(); on.set(TS()).catch(function () {});
+    ref(".info/connected").on("value", function (s) { if (s.val() === true) { on.onDisconnect().remove(); on.set(TS()).catch(function () {}); lastLive = "x"; studying(); } });
+    ref("friends/" + me).on("value", function (s) {
+      var next = s.val() || {};
+      Object.keys(friends).forEach(function (f) { if (!next[f]) { ref("players/" + f).off(); ref("live/" + f).off(); ref("on/" + f).off(); delete fdata[f]; delete flive[f]; delete fon[f]; } });
+      Object.keys(next).forEach(function (f) {
+        if (friends[f]) return;
+        ref("players/" + f).on("value", function (x) { fdata[f] = x.val(); paint(); });
+        ref("live/" + f).on("value", function (x) { flive[f] = x.val(); paint(); }, function () { flive[f] = null; });
+        ref("on/" + f).on("value", function (x) { fon[f] = !!x.val(); paint(); });
+      });
+      friends = next; paint();
+    });
+    ref("frq/" + me).on("value", function (s) { reqs = s.val() || {}; paint(); badgeDraw(); });
+    ref("acc/" + me).on("child_added", function (s) {
+      ref("friends/" + me + "/" + s.key).set(true).then(function () { return s.ref.remove(); }).catch(function () {});
+      var n = (s.val() || {}).n; if (n) toast(n + " accepted your friend request.");
+    });
+    ref("inv/" + me).on("value", function (s) {
+      invites = {}; var v = s.val() || {};
+      Object.keys(v).forEach(function (k) { if (v[k] && now() - (v[k].t || 0) < 120000) invites[k] = v[k]; else ref("inv/" + me + "/" + k).remove().catch(function () {}); });
+      inviteBar(); paint(); badgeDraw();
+    });
+  }
+  function paint() { if (redraw) { try { redraw(); } catch (e) {} } }
+  function badgeDraw() { if (A().redraw) A().redraw(); }
+
+  /* ---------- friend requests ---------- */
+  function request(pid, n) {
+    if (!pid || pid === me || friends[pid]) return Promise.resolve("already");
+    if (reqs[pid]) return accept(pid);
+    return ref("frq/" + pid + "/" + me).set({ n: name(), t: TS() }).then(function () { return "sent"; });
+  }
+  function accept(from) {
+    var n = (reqs[from] || {}).n || "";
+    return ref("friends/" + me + "/" + from).set(true)
+      .then(function () { return ref("acc/" + from + "/" + me).set({ n: name(), t: TS() }); })
+      .then(function () { return ref("frq/" + me + "/" + from).remove(); }).then(function () { if (n) toast(n + " is now your friend."); return "friends"; });
+  }
+  function decline(from) { return ref("frq/" + me + "/" + from).remove(); }
+  function unfriend(f) { return ref("friends/" + me + "/" + f).remove(); }
+  function byCode(code) { return ref("codes/" + String(code).toUpperCase().replace(/^SINA-?/, "").replace(/[^A-Z0-9]/g, "")).once("value").then(function (s) { return s.val(); }); }
+  function search(q) {
+    q = String(q || "").toLowerCase().trim(); if (q.length < 2) return Promise.resolve([]);
+    return ref("players").orderByChild("nl").startAt(q).endAt(q + "").limitToFirst(12).once("value").then(function (s) {
+      var out = []; s.forEach(function (c) { if (c.key !== me) out.push({ id: c.key, n: (c.val() || {}).n, tr: (c.val() || {}).tr }); }); return out;
+    });
+  }
+  /* tapping a name in the chat */
+  document.addEventListener("click", function (e) {
+    var n = e.target.closest && e.target.closest(".ch-list .cm-n"); if (!n) return;
+    var li = n.closest(".cm"), u = li && li.dataset.u; if (!u || li.classList.contains("mine")) return;
+    boot().then(function () { return ref("uidpid/" + u).once("value"); }).then(function (s) {
+      var pid = s && s.val(); if (!pid || pid === me) return;
+      popMenu(n, friends[pid] ? null : [["Add " + n.textContent + " as a friend", function () { request(pid).then(function (r) { toast(r === "friends" ? "You are now friends." : "Friend request sent."); }); }]]);
+    }).catch(function () {});
+  });
+  function popMenu(anchor, items) {
+    var old = document.querySelector(".fr-pop"); if (old) old.remove(); if (!items) return;
+    var m = document.createElement("div"); m.className = "fr-pop";
+    items.forEach(function (it) { var b = document.createElement("button"); b.type = "button"; b.textContent = it[0]; b.onclick = function () { m.remove(); it[1](); }; m.appendChild(b); });
+    document.body.appendChild(m);
+    var r = anchor.getBoundingClientRect(); m.style.top = Math.round(r.bottom + 6) + "px"; m.style.left = Math.round(Math.max(8, Math.min(innerWidth - m.offsetWidth - 8, r.left))) + "px";
+    setTimeout(function () { document.addEventListener("click", function x(ev) { if (!m.contains(ev.target)) { m.remove(); document.removeEventListener("click", x, true); } }, true); }, 0);
+  }
+
+  /* ---------- leagues: groups of about 20 in the same year and track, tiers move every Monday ---------- */
+  var lgBusy = false;
+  function lgPath(pos) { return "lg/" + pos.wk + "/" + pos.tr + "/" + pos.tier + "/" + pos.g; }
+  function league(points) {
+    if (!me || !track() || lgBusy) return;
+    var pos = get("sina:lg", null), wk = wkId();
+    if (pos && pos.wk === wk && pos.tr === track()) { ref(lgPath(pos) + "/" + me).set({ n: name(), p: points }).catch(function () {}); return; }
+    if (!points) return;   /* join the week's league with the first point */
+    lgBusy = true;
+    var tier = pos ? pos.tier : 0;
+    var last = pos && pos.wk === prevWk() && pos.tr === track() ? ref(lgPath(pos)).once("value") : Promise.resolve(null);
+    last.then(function (s) {
+      if (s) {
+        var rows = []; s.forEach(function (c) { rows.push({ id: c.key, p: (c.val() || {}).p || 0 }); });
+        rows.sort(function (a, b) { return b.p - a.p; });
+        var rank = rows.map(function (r) { return r.id; }).indexOf(me);
+        if (rank > -1 && rank < MOVE && rows[rank].p > 0) tier = Math.min(TIERS.length - 1, tier + 1);
+        else if (rank > -1 && rows.length >= 2 * MOVE && rank >= rows.length - MOVE) tier = Math.max(0, tier - 1);
+      }
+      return ref("lg/" + wk + "/" + track() + "/" + tier).once("value");
+    }).then(function (s) {
+      var pick = null, n = 0;
+      s.forEach(function (c) { n++; if (pick === null && c.numChildren() < GROUP) pick = c.key; });
+      if (pick === null) pick = String(n);
+      var np = { wk: wk, tr: track(), tier: tier, g: pick };
+      return ref(lgPath(np) + "/" + me).set({ n: name(), p: points }).then(function () { put("sina:lg", np); });
+    }).catch(function () {}).then(function () { lgBusy = false; paint(); });
+  }
+
+  /* ---------- duels ---------- */
+  function pool(src) {
+    var S = window.SINA || {}, ids = [];
+    if (/^mid:/.test(src)) { var m = (A().midterms() || []).filter(function (x) { return x.id === src.slice(4); })[0]; (m ? m.groups : []).forEach(function (g) { g.items.forEach(function (it) { ids.push(it.id); }); }); }
+    else ids = [src];
+    var out = [];
+    ids.forEach(function (l) { ((S.lectures[l] || {}).mcqs || []).forEach(function (q, i) { if (!q.target && !q.answers && !q.flow && !q.chart && !q.img && !q.fig && q.options && q.options.length > 1 && typeof q.answer === "number") out.push(l + "|" + i); }); });
+    return out;
+  }
+  function pickQs(cfg) { var p = pool(cfg.src); for (var i = p.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = p[i]; p[i] = p[j]; p[j] = t; } return p.slice(0, cfg.n); }
+  function qAt(code) { var k = code.split("|"), L = (window.SINA.lectures || {})[k[0]]; return L && L.mcqs[+k[1]] ? { l: k[0], q: L.mcqs[+k[1]] } : null; }
+  function sources() {
+    var out = [];
+    (A().midterms() || []).forEach(function (m) { if (pool("mid:" + m.id).length >= 5) out.push({ v: "mid:" + m.id, t: "Mixed: " + m.title }); });
+    (A().subjects() || []).forEach(function (sb) { (sb.groups || []).forEach(function (g) { g.items.forEach(function (it) { var n = pool(it.id).length; if (n >= 5) out.push({ v: it.id, t: String(A().lectureTitle(it.id)), g: sb.name }); }); }); });
+    return out;
+  }
+  function labelOf(src) { var s = sources().filter(function (x) { return x.v === src; })[0]; return s ? s.t : src; }
+  function newDuel(b, bn, cfg, st) {
+    var id = ref("duels").push().key, qs = pickQs(cfg);
+    if (qs.length < cfg.n) return Promise.reject(new Error("few"));
+    var d = { a: me, an: name(), b: b, bn: bn || "", cfg: cfg, qs: qs, st: st, t: TS() };
+    if (st === "go") d.t0 = now() + 6000;
+    return ref("duels/" + id).set(d).then(function () { return id; });
+  }
+  function challenge(f, cfg) {
+    var fn = (fdata[f] || {}).n || "";
+    return newDuel(f, fn, cfg, "inv").then(function (id) {
+      return ref("inv/" + f + "/" + id).set({ n: name(), lb: labelOf(cfg.src), qn: cfg.n, sec: cfg.sec, t: TS() }).then(function () { return id; });
+    });
+  }
+  function acceptDuel(id) {
+    return ref("inv/" + me + "/" + id).remove().then(function () { return ref("duels/" + id).update({ st: "go", t0: now() + 5000 }); }).then(function () { location.hash = "#/friends/duel/" + id; });
+  }
+  function declineDuel(id) { ref("inv/" + me + "/" + id).remove().catch(function () {}); ref("duels/" + id + "/st").set("no").catch(function () {}); }
+  /* random opponent: wait in the queue of your year and track, or take the longest-waiting player */
+  var mmRef = null, mmHit = null;
+  function findOpponent(cfg, onWait) {
+    var tr = track(), q = ref("mm/" + tr);
+    return q.once("value").then(function (s) {
+      var cands = []; s.forEach(function (c) { var v = c.val() || {}; if (c.key !== me && !v.d && now() - (v.t || 0) < 90000) cands.push({ id: c.key, v: v }); });
+      cands.sort(function (a, b) { return a.v.t - b.v.t; });
+      function tryNext() {
+        var c = cands.shift();
+        if (!c) {   /* nobody waiting: wait for someone */
+          mmRef = ref("mm/" + tr + "/" + me); mmRef.onDisconnect().remove();
+          return mmRef.set({ n: name(), cfg: cfg, lb: labelOf(cfg.src), t: TS() }).then(function () {
+            onWait();
+            return new Promise(function (ok) {
+              mmHit = mmRef.child("d"); mmHit.on("value", function (x) { var id = x.val(); if (!id) return; stopWaiting(); ok(id); });
+            });
+          });
+        }
+        return newDuel(c.id, c.v.n, c.v.cfg, "go").then(function (id) {
+          return ref("mm/" + tr + "/" + c.id + "/d").transaction(function (cur) { return cur === null ? id : undefined; }).then(function (r) {
+            if (r.committed) return id;
+            ref("duels/" + id + "/st").set("x"); return tryNext();
+          });
+        });
+      }
+      return tryNext();
+    });
+  }
+  function stopWaiting() { if (mmHit) { mmHit.off(); mmHit = null; } if (mmRef) { mmRef.onDisconnect().cancel(); mmRef.remove().catch(function () {}); mmRef = null; } }
+  function points(a, sec, q) { return a && q && a.o === q.answer ? Math.round(500 + 500 * Math.max(0, 1 - (a.ms || 0) / (sec * 1000))) : 0; }
+
+  /* ---------- duel invite bar (on every page) ---------- */
+  function inviteBar() {
+    var bar = document.getElementById("fr-inv"), ids = Object.keys(invites);
+    if (/^#\/friends\/duel\//.test(location.hash) || !ids.length) { if (bar) bar.remove(); return; }
+    var id = ids[0], v = invites[id];
+    if (!bar) { bar = document.createElement("div"); bar.id = "fr-inv"; bar.className = "fr-inv"; bar.setAttribute("role", "alert"); document.body.appendChild(bar); }
+    bar.innerHTML = "<p><b>" + esc(v.n) + "</b> challenges you to a duel<span>" + esc(v.lb) + " · " + v.qn + " questions · " + v.sec + " s</span></p><div><button type=\"button\" class=\"btn primary\" data-a=\"y\">Accept</button><button type=\"button\" class=\"btn\" data-a=\"n\">Not now</button></div>";
+    bar.querySelector('[data-a="y"]').onclick = function () { bar.remove(); acceptDuel(id).catch(function () { toast("This duel has expired."); }); };
+    bar.querySelector('[data-a="n"]').onclick = function () { bar.remove(); declineDuel(id); };
+  }
+  window.addEventListener("hashchange", function () { if (me) inviteBar(); });
+
+  /* ---------- pages ---------- */
+  var SV = null;
+  function tabs(cur) {
+    var t = [["", "Circle"], ["duel", "Duel"], ["league", "League"]];
+    return '<div class="ch-tabs fr-tabs" role="tablist">' + t.map(function (x) { return '<a role="tab" class="ch-tab" href="#/friends' + (x[0] ? "/" + x[0] : "") + '" aria-selected="' + (cur === x[0]) + '">' + x[1] + (x[0] === "" && Object.keys(reqs).length ? ' <i class="fr-dot"></i>' : "") + "</a>"; }).join("") + "</div>";
+  }
+  function shell(cur, body) { return '<div class="wrap narrow fr"><p class="crumbs"><a href="#/">Home</a> / Friends</p><h1>Friends</h1>' + tabs(cur) + body + "</div>"; }
+  function view(setView, sub, arg) {
+    SV = setView; redraw = null; stopDuel();
+    if (sub !== "duel" || !arg) stopWaiting();
+    if (!name()) return pickName(sub, arg);
+    if (sub === "add" && arg) { setView(shell("", '<p class="meta">Adding…</p>'), "Friends"); }
+    else setView(shell(sub || "", '<p class="meta">Connecting…</p>'), "Friends");
+    boot().then(function () {
+      if (sub === "add" && arg) return byCode(arg).then(function (pid) {
+        if (!pid) { toast("No student has that code."); location.replace("#/friends"); return; }
+        request(pid).then(function (r) { toast(r === "already" ? "Already friends." : r === "friends" ? "You are now friends." : "Friend request sent."); location.replace("#/friends"); });
+      });
+      if (sub === "duel" && arg) return duelView(arg);
+      if (sub === "duel") return duelHome();
+      if (sub === "league") return leagueView();
+      return circleView();
+    }).catch(function () { setView(shell(sub || "", '<p class="meta">Could not connect. Check your connection and reload.</p>'), "Friends"); });
+  }
+  function pickName(sub, arg) {
+    SV(shell(sub || "", '<form class="ch-pick" id="fr-pick"><h2>Choose your name</h2><p class="meta">Friends, duel opponents and your league see this name. It is the same as your chat name.</p>' +
+      '<div class="ch-row"><input id="fr-nick" maxlength="24" autocomplete="off" placeholder="e.g. NightOwl"><button class="btn primary" type="submit">Continue</button></div><p class="ch-err" id="fr-err" role="alert"></p></form>'), "Friends");
+    var f = document.getElementById("fr-pick"); document.getElementById("fr-nick").focus();
+    f.onsubmit = function (e) { e.preventDefault(); var c = SinaFB.setName(document.getElementById("fr-nick").value); if (c.err) { document.getElementById("fr-err").textContent = c.err; return; } view(SV, sub, arg); };
+  }
+
+  /* Circle */
+  function circleView() {
+    var P = get("sina:pid", {}), url = location.origin + location.pathname + "#/friends/add/" + P.code;
+    function draw() {
+      var box = document.getElementById("fr-body"); if (!box) { redraw = null; return; }
+      var mine = A().clinidle ? A().clinidle() : null, wk = wkId();
+      var rows = Object.keys(friends).map(function (f) { var d = fdata[f] || {}; return { f: f, d: d, q: d.w && d.w.wk === wk ? d.w.q : 0 }; }).sort(function (a, b) { return b.q - a.q; });
+      var h = "";
+      var rq = Object.keys(reqs);
+      if (rq.length) h += '<section class="fr-sec"><h2>Requests</h2><ul class="fr-list">' + rq.map(function (r) { return '<li class="fr-row"><span class="fr-n">' + esc(reqs[r].n) + '</span><span class="fr-act"><button type="button" class="btn primary sm" data-acc="' + esc(r) + '">Accept</button><button type="button" class="btn sm" data-dec="' + esc(r) + '">Decline</button></span></li>'; }).join("") + "</ul></section>";
+      h += '<section class="fr-sec"><h2>This week</h2>';
+      if (!rows.length) h += '<p class="meta">No friends yet. Share your code below, search for a name, or tap a name in the chat.</p>';
+      else h += '<ol class="fr-list fr-rank">' + rows.map(function (r, i) {
+        var d = r.d, lv = flive[r.f], line = [];
+        if (d.s) line.push("🔥 " + d.s + " day" + (d.s === 1 ? "" : "s"));
+        line.push(r.q + " question" + (r.q === 1 ? "" : "s") + " this week");
+        var cl = d.c && d.c.d === A().today() ? (mine ? '<span class="fr-cl" title="Today\'s Clinidle">' + esc(d.c.sq || "") + " " + esc(d.c.s) + "</span>" : '<span class="fr-cl muted">Played Clinidle today</span>') : "";
+        var now2 = lv && lv.l ? '<a class="fr-now" href="#/subject/' + esc(lv.sub) + "/questions/" + esc(lv.l) + '"><i class="on-dot"></i>Studying ' + esc(lv.ti) + "</a>" : fon[r.f] ? '<span class="fr-now"><i class="on-dot"></i>Online</span>' : "";
+        return '<li class="fr-row"><span class="fr-i">' + (i + 1) + '</span><span class="fr-main"><span class="fr-n">' + esc(d.n || "…") + '</span><span class="fr-sub">' + line.join(" · ") + "</span>" + cl + now2 + '</span><span class="fr-act"><button type="button" class="btn sm" data-duel="' + esc(r.f) + '"' + (fon[r.f] ? "" : " disabled title=\"Not online\"") + '>Duel</button><button type="button" class="linkbtn fr-x" data-rm="' + esc(r.f) + '" aria-label="Remove ' + esc(d.n || "") + '">&times;</button></span></li>';
+      }).join("") + "</ol>";
+      h += "</section>";
+      box.innerHTML = h;
+      box.querySelectorAll("[data-acc]").forEach(function (b) { b.onclick = function () { accept(b.dataset.acc); }; });
+      box.querySelectorAll("[data-dec]").forEach(function (b) { b.onclick = function () { decline(b.dataset.dec); }; });
+      box.querySelectorAll("[data-rm]").forEach(function (b) { b.onclick = function () { var row = b.closest(".fr-row"); if (row.classList.contains("arm")) unfriend(b.dataset.rm); else { row.classList.add("arm"); b.textContent = "Remove?"; setTimeout(function () { if (row.isConnected) { row.classList.remove("arm"); b.innerHTML = "&times;"; } }, 3000); } }; });
+      box.querySelectorAll("[data-duel]").forEach(function (b) { b.onclick = function () { location.hash = "#/friends/duel"; sessionStorage.setItem("sina:duelVs", b.dataset.duel); }; });
+    }
+    SV(shell("", '<div id="fr-body"></div>' +
+      '<section class="fr-sec"><h2>Add a friend</h2><form class="ch-row" id="fr-find"><input id="fr-q" autocomplete="off" placeholder="Name or code, e.g. 7K2Q" aria-label="Name or friend code"><button class="btn primary" type="submit">Find</button></form><ul class="fr-list" id="fr-res"></ul></section>' +
+      '<section class="fr-sec fr-me"><h2>Your code</h2><div class="fr-code"><div class="fr-qr" id="fr-qr" aria-label="QR code to add you"></div><div><p class="fr-big">' + esc(P.code || "") + '</p><p class="meta">Friends scan the QR code or type this code.</p><button type="button" class="btn sm" id="fr-copy">Copy link</button></div></div></section>' +
+      '<section class="fr-sec"><h2>What friends see</h2><div class="fr-priv" id="fr-priv"></div></section>'), "Friends");
+    redraw = draw; draw();
+    qr(document.getElementById("fr-qr"), url);
+    document.getElementById("fr-copy").onclick = function () { var b = this; (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () { b.textContent = "Copied"; }, function () { b.textContent = url; }); };
+    var res = document.getElementById("fr-res");
+    document.getElementById("fr-find").onsubmit = function (e) {
+      e.preventDefault(); var v = document.getElementById("fr-q").value.trim(); if (!v) return;
+      res.innerHTML = '<li class="meta">Searching…</li>';
+      var byC = /^(sina-?)?[A-Za-z0-9]{4}$/i.test(v) ? byCode(v) : Promise.resolve(null);
+      Promise.all([byC, search(v)]).then(function (r) {
+        var list = r[1].slice();
+        if (r[0] && r[0] !== me && !list.some(function (x) { return x.id === r[0]; })) list.unshift({ id: r[0], n: "Code " + v.toUpperCase() });
+        res.innerHTML = list.length ? list.map(function (x) { return '<li class="fr-row"><span class="fr-main"><span class="fr-n">' + esc(x.n) + '</span>' + (x.tr ? '<span class="fr-sub">' + esc(trackName(x.tr)) + "</span>" : "") + '</span><span class="fr-act">' + (friends[x.id] ? '<span class="meta">Friend</span>' : '<button type="button" class="btn sm" data-add="' + esc(x.id) + '">Add</button>') + "</span></li>"; }).join("") : '<li class="meta">Nobody found.</li>';
+        res.querySelectorAll("[data-add]").forEach(function (b) { b.onclick = function () { b.disabled = true; request(b.dataset.add).then(function (r2) { b.textContent = r2 === "friends" ? "Friends" : "Sent"; }); }; });
+      }).catch(function () { res.innerHTML = '<li class="meta">Could not search. Try again.</li>'; });
+    };
+    var pv = document.getElementById("fr-priv"), items = [["s", "My streak"], ["w", "Questions done this week"], ["c", "Today's Clinidle result"], ["now", "The lecture I am studying"]];
+    function drawPriv() {
+      var h = priv();
+      pv.innerHTML = items.map(function (x) { return '<label class="fr-tg"><input type="checkbox" data-k="' + x[0] + '"' + (h[x[0]] ? "" : " checked") + "> " + x[1] + "</label>"; }).join("") + '<p class="meta">Your accuracy is never shared.</p>';
+      pv.querySelectorAll("input").forEach(function (i) { i.onchange = function () { var h2 = priv(); h2[i.dataset.k] = !i.checked; put("sina:fpriv", h2); lastLive = "x"; publish(); }; });
+    }
+    drawPriv();
+  }
+  function trackName(tr) { var m = /^y(\d)-(\w+)/.exec(tr || ""); return m ? (m[1] === "1" ? "1st" : m[1] === "2" ? "2nd" : m[1] + "th") + " year " + m[2].charAt(0).toUpperCase() + m[2].slice(1) : ""; }
+  function qr(el, text) {
+    function draw() { try { var q = window.qrcode(0, "M"); q.addData(text); q.make(); el.innerHTML = q.createSvgTag({ cellSize: 4, margin: 2, scalable: true }); } catch (e) {} }
+    if (window.qrcode) return draw();
+    var s = document.createElement("script"); s.src = "js/vendor/qrcode.min.js"; s.onload = draw; document.head.appendChild(s);
+  }
+
+  /* Duel home: pick a lecture, the number of questions and the time, then a friend or a random opponent */
+  function duelHome() {
+    var src = sources(), vs = sessionStorage.getItem("sina:duelVs") || "", last = get("sina:duelCfg", { n: 10, sec: 30 });
+    sessionStorage.removeItem("sina:duelVs");
+    var groups = {}; src.forEach(function (s) { var g = s.g || "Midterms"; (groups[g] = groups[g] || []).push(s); });
+    var opts = Object.keys(groups).map(function (g) { return '<optgroup label="' + esc(g) + '">' + groups[g].map(function (s) { return '<option value="' + esc(s.v) + '"' + (s.v === last.src ? " selected" : "") + ">" + esc(s.t) + "</option>"; }).join("") + "</optgroup>"; }).join("");
+    var fl = Object.keys(friends).filter(function (f) { return fon[f]; });
+    SV(shell("duel", '<form class="fr-duel" id="fr-duel">' +
+      '<label class="fr-lab" for="fr-src">Questions from</label><select id="fr-src">' + opts + "</select>" +
+      '<div class="fr-two"><div><span class="fr-lab">Questions</span><div class="fr-seg" data-k="n">' + [5, 10, 15].map(function (n) { return '<button type="button" data-v="' + n + '" aria-pressed="' + (last.n === n) + '">' + n + "</button>"; }).join("") + '</div></div>' +
+      '<div><span class="fr-lab">Time per question</span><div class="fr-seg" data-k="sec">' + [15, 20, 30, 45].map(function (n) { return '<button type="button" data-v="' + n + '" aria-pressed="' + (last.sec === n) + '">' + n + " s</button>"; }).join("") + "</div></div></div>" +
+      '<span class="fr-lab">Opponent</span><div class="fr-opp">' +
+      (fl.length ? fl.map(function (f) { return '<button type="button" class="btn" data-vs="' + esc(f) + '"' + (f === vs ? ' aria-pressed="true"' : "") + ">" + esc((fdata[f] || {}).n || "Friend") + "</button>"; }).join("") : '<p class="meta">None of your friends is online right now.</p>') +
+      '</div><button type="button" class="btn primary fr-rand" id="fr-rand">Find an opponent in ' + esc(trackName(track()) || "your year") + "</button>" +
+      '<p class="meta" id="fr-dmsg" role="status"></p></form>'), "Duel");
+    var cfg = { src: document.getElementById("fr-src").value || (src[0] || {}).v, n: last.n, sec: last.sec };
+    document.getElementById("fr-src").onchange = function () { cfg.src = this.value; };
+    document.querySelectorAll(".fr-seg").forEach(function (sg) { sg.querySelectorAll("button").forEach(function (b) { b.onclick = function () { sg.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); }); cfg[sg.dataset.k] = +b.dataset.v; }; }); });
+    var msg = document.getElementById("fr-dmsg");
+    function save() { put("sina:duelCfg", cfg); }
+    function bad() { if (pool(cfg.src).length < cfg.n) { msg.textContent = "This lecture has fewer than " + cfg.n + " questions that work in a duel. Choose fewer questions."; return true; } }
+    document.querySelectorAll("[data-vs]").forEach(function (b) { b.onclick = function () { if (bad()) return; save(); b.disabled = true; challenge(b.dataset.vs, cfg).then(function (id) { location.hash = "#/friends/duel/" + id; }, function () { b.disabled = false; msg.textContent = "Could not send the challenge."; }); }; });
+    document.getElementById("fr-rand").onclick = function () {
+      if (bad()) return; save(); var b = this; b.disabled = true; msg.textContent = "Looking for an opponent…";
+      findOpponent(cfg, function () {
+        msg.innerHTML = 'Waiting for someone in ' + esc(trackName(track())) + ' to join… <button type="button" class="linkbtn" id="fr-stop">Stop</button>';
+        document.getElementById("fr-stop").onclick = function () { stopWaiting(); b.disabled = false; msg.textContent = ""; };
+      }).then(function (id) { location.hash = "#/friends/duel/" + id; }, function () { b.disabled = false; msg.textContent = "Could not start. Try again."; });
+    };
+  }
+
+  /* the duel itself: both players see the same question at the same moment */
+  var dRef = null, dTimer = null;
+  function stopDuel() { if (dRef) { dRef.off(); dRef = null; } clearInterval(dTimer); dTimer = null; }
+  function duelView(id) {
+    var D = null, drawn = "", LT = "ABCDEFGH";
+    SV(shell("duel", '<div id="fr-game" class="fr-game"><p class="meta">Loading the duel…</p></div>'), "Duel");
+    var box = document.getElementById("fr-game");
+    dRef = ref("duels/" + id);
+    dRef.on("value", function (s) { D = s.val(); tick(true); }, function () { box.innerHTML = '<p class="meta">This duel is not available.</p>'; });
+    dTimer = setInterval(tick, 200);
+    function opp() { return D.a === me ? D.b : D.a; }
+    function oppName() { return D.a === me ? D.bn : D.an; }
+    function ans(p, k) { return ((D.ans || {})[p] || {})[k]; }
+    function total(p) { var t = 0; D.qs.forEach(function (c, k) { var x = qAt(c); t += points(ans(p, k), D.cfg.sec, x && x.q); }); return t; }
+    function tick(force) {
+      if (!box.isConnected) { stopDuel(); return; }
+      if (!D) return;
+      if (D.st === "inv") {
+        if (drawn === "inv" && !force) return; drawn = "inv";
+        box.innerHTML = D.a === me ? '<p class="fr-wait">Waiting for <b>' + esc(D.bn) + "</b> to accept…</p><p class=\"meta\">" + esc(labelOf(D.cfg.src)) + " · " + D.cfg.n + " questions · " + D.cfg.sec + ' s each</p><button type="button" class="btn" id="fr-cancel">Cancel</button>'
+          : '<p class="fr-wait"><b>' + esc(D.an) + "</b> challenges you</p><p class=\"meta\">" + esc(labelOf(D.cfg.src)) + " · " + D.cfg.n + " questions · " + D.cfg.sec + ' s each</p><div class="row"><button type="button" class="btn primary" id="fr-yes">Accept</button><button type="button" class="btn" id="fr-no">Decline</button></div>';
+        var c = document.getElementById("fr-cancel"); if (c) c.onclick = function () { ref("duels/" + id + "/st").set("x"); ref("inv/" + D.b + "/" + id).remove().catch(function () {}); };
+        var y = document.getElementById("fr-yes"); if (y) y.onclick = function () { acceptDuel(id); };
+        var n = document.getElementById("fr-no"); if (n) n.onclick = function () { declineDuel(id); location.hash = "#/friends"; };
+        return;
+      }
+      if (D.st === "no" || D.st === "x") { if (drawn !== D.st) { drawn = D.st; box.innerHTML = '<p class="fr-wait">' + (D.st === "no" ? esc(oppName()) + " declined the duel." : "The duel was cancelled.") + '</p><a class="btn" href="#/friends/duel">New duel</a>'; } return; }
+      var sec = D.cfg.sec, slot = sec * 1000 + 3500, t = now() - D.t0, k = Math.floor(t / slot), n = D.qs.length;
+      if (t < 0) { var cd = "cd" + Math.ceil(-t / 1000); if (drawn !== cd) { drawn = cd; box.innerHTML = '<p class="fr-vs"><b>' + esc(D.an) + "</b> vs <b>" + esc(D.bn) + '</b></p><p class="fr-count">' + Math.ceil(-t / 1000) + "</p><p class=\"meta\">" + esc(labelOf(D.cfg.src)) + "</p>"; } return; }
+      if (k >= n) return results();
+      var x = qAt(D.qs[k]), q = x && x.q, ph = t - k * slot, open = ph < sec * 1000, mine = ans(me, k), theirs = ans(opp(), k);
+      var key = "q" + k + (open ? "o" : "r") + (mine ? "m" : "") + (theirs ? "t" : "");
+      var bar = box.querySelector(".fr-time i"); if (bar) bar.style.width = (open ? Math.max(0, 100 - ph / (sec * 10)) : 0) + "%";
+      if (key === drawn && !force) return; drawn = key;
+      if (!q) { box.innerHTML = '<p class="meta">This question is no longer on Sina; it is skipped.</p>'; return; }
+      var me1 = total(me), op1 = total(opp());
+      var h = '<div class="fr-score"><span>' + esc(name()) + " <b>" + me1 + '</b></span><span class="fr-qn">' + (k + 1) + " / " + n + "</span><span><b>" + op1 + "</b> " + esc(oppName()) + "</span></div>" +
+        '<div class="fr-time"><i style="width:' + (open ? Math.max(0, 100 - ph / (sec * 10)) : 0) + '%"></i></div><p class="fr-q">' + esc(q.q) + '</p><div class="fr-opts">';
+      q.options.forEach(function (o, i) {
+        var cls = "fr-opt";
+        if (!open) { if (i === q.answer) cls += " ok"; else if (mine && mine.o === i) cls += " no"; }
+        else if (mine && mine.o === i) cls += " fr-pk";
+        var tag = !open && theirs && theirs.o === i ? '<span class="fr-their">' + esc(oppName()) + "</span>" : "";
+        h += '<button type="button" class="' + cls + '" data-i="' + i + '"' + (open && !mine ? "" : " disabled") + '><span class="fr-l">' + LT[i] + "</span><span>" + esc(o) + "</span>" + tag + "</button>";
+      });
+      h += '</div><p class="fr-status">' + (open ? (mine ? "Locked in." : "") + (theirs ? " " + esc(oppName()) + " has answered." : "") : "+" + points(mine, sec, q) + " for you · +" + points(theirs, sec, q) + " for " + esc(oppName())) + "</p>";
+      box.innerHTML = h;
+      box.querySelectorAll(".fr-opt:not([disabled])").forEach(function (b) { b.onclick = function () {
+        var t2 = now() - D.t0 - k * slot; if (t2 > sec * 1000 || ans(me, k)) return;
+        box.querySelectorAll(".fr-opt").forEach(function (z) { z.disabled = true; }); b.classList.add("fr-pk");
+        ref("duels/" + id + "/ans/" + me + "/" + k).set({ o: +b.dataset.i, ms: Math.max(0, Math.round(t2)) }).catch(function () {});
+      }; });
+    }
+    function results() {
+      if (drawn === "end") return; drawn = "end"; clearInterval(dTimer);
+      var a = total(me), b = total(opp()), won = a > b, w = week();
+      if (won && !w.duels[id]) { w.duels[id] = 1; w.p += 5; put("sina:fwk", w); soon(); }
+      var h = '<p class="fr-res">' + (a === b ? "Draw" : won ? "You won" : esc(oppName()) + " won") + '</p><div class="fr-score big"><span>' + esc(name()) + " <b>" + a + "</b></span><span><b>" + b + "</b> " + esc(oppName()) + "</span></div>" + (won ? '<p class="meta">+5 league points</p>' : "") + '<ol class="fr-review">';
+      D.qs.forEach(function (c, k) {
+        var x = qAt(c); if (!x) return; var q = x.q, m = ans(me, k), o = ans(opp(), k);
+        var mk = function (v) { return v ? (v.o === q.answer ? "✓" : "✗") : "–"; };
+        h += '<li><a href="#/find/q/' + esc(x.l) + "/k-" + esc(A().qKey(q)) + '">' + esc(q.q) + '</a><span class="fr-rv"><span>You ' + mk(m) + "</span><span>" + esc(oppName()) + " " + mk(o) + "</span></span></li>";
+      });
+      h += '</ol><div class="row"><a class="btn primary" href="#/friends/duel">New duel</a>' + (friends[opp()] ? "" : '<button type="button" class="btn" id="fr-addopp">Add ' + esc(oppName()) + " as a friend</button>") + "</div>";
+      box.innerHTML = h;
+      var ad = document.getElementById("fr-addopp"); if (ad) ad.onclick = function () { ad.disabled = true; request(opp()).then(function (r) { ad.textContent = r === "friends" ? "Friends" : "Request sent"; }); };
+    }
+  }
+
+  /* League */
+  function leagueView() {
+    var pos = get("sina:lg", null), wk = wkId();
+    if (!pos || pos.wk !== wk || pos.tr !== track()) {
+      SV(shell("league", '<p class="fr-wait">Answer a question to join this week\'s league.</p><p class="meta">You play against about 20 students of ' + esc(trackName(track()) || "your year") + '. 1 point for each right answer, your Clinidle score × 10, and 5 for each duel won. Every Monday the top 5 move up a tier and the bottom 5 move down.</p>'), "League");
+      return;
+    }
+    SV(shell("league", '<div id="fr-lg"><p class="meta">Loading…</p></div>'), "League");
+    var box = document.getElementById("fr-lg"), r = ref(lgPath(pos));
+    function draw(s) {
+      if (!box.isConnected) { r.off(); return; }
+      var rows = []; s.forEach(function (c) { rows.push({ id: c.key, n: (c.val() || {}).n, p: (c.val() || {}).p || 0 }); });
+      rows.sort(function (a, b) { return b.p - a.p; });
+      var end = new Date(wk + "T00:00:00"); end.setDate(end.getDate() + 7);
+      var left = Math.max(0, end - new Date()), dd = Math.floor(left / 864e5), hh = Math.floor(left % 864e5 / 36e5);
+      var up = pos.tier < TIERS.length - 1, down = pos.tier > 0 && rows.length >= 2 * MOVE;
+      var h = '<div class="fr-tier t' + pos.tier + '"><b>' + TIERS[pos.tier] + ' league</b><span>' + (dd ? dd + " d " : "") + hh + ' h left</span></div><ol class="fr-list fr-lgl">';
+      rows.forEach(function (x, i) {
+        if (up && i === MOVE) h += '<li class="fr-zone">Promotion zone ↑</li>';
+        if (down && i === rows.length - MOVE) h += '<li class="fr-zone">Demotion zone ↓</li>';
+        h += '<li class="fr-row' + (x.id === me ? " me" : "") + '"><span class="fr-i">' + (i + 1) + '</span><span class="fr-main"><span class="fr-n">' + esc(x.n) + (friends[x.id] ? ' <span class="fr-tagf">friend</span>' : "") + '</span></span><span class="fr-pts">' + x.p + "</span></li>";
+      });
+      box.innerHTML = h + '</ol><p class="meta">1 point for each right answer, your Clinidle score × 10, and 5 for each duel won.</p>';
+    }
+    r.on("value", draw, function () { box.innerHTML = '<p class="meta">Could not load the league.</p>'; });
+  }
+
+  /* start in the background for students who already joined (stats, studying now, invites) */
+  if (joined()) window.addEventListener("load", function () { setTimeout(function () { boot().catch(function () {}); }, 1800); });
+
+  window.SinaFriends = {
+    on: function () { return true; },
+    badge: function () { return Object.keys(reqs).length > 0 || Object.keys(invites).length > 0; },
+    view: view
+  };
+})();
