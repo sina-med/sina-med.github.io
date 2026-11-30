@@ -177,13 +177,13 @@
     $("pl-on").onclick = function () { set("on", 1); route([]); };
   }
   function controls(b) {
-    return '<span class="row" style="margin-top:.3rem">' + (b.kind !== "checkpoint" && b.min > 5 ? '<button class="linkbtn" type="button" data-short="' + esc(b.id) + '" data-min="' + b.min + '">Shorten</button>' : "") +
-      '<button class="linkbtn" type="button" data-move="' + esc(b.id) + '">Move to tomorrow</button></span>';
+    return '<span class="row" style="margin-top:.3rem">' + (b.kind !== "checkpoint" && b.min > 5 ? '<button class="linkbtn" type="button" data-plshort="' + esc(b.id) + '" data-plmin="' + b.min + '">Shorten</button>' : "") +
+      '<button class="linkbtn" type="button" data-plmove="' + esc(b.id) + '">Move to tomorrow</button></span>';
   }
   function home() {
     var B = build(), td = today(), d0 = B.plan.days[0], next = d0 && d0.blocks[0], active = get("cp", null), nextDay = null;
     if (!next) B.plan.days.forEach(function (d) { if (!nextDay && d.blocks.length) nextDay = d; });
-    var h = head(TITLE) + '<p class="meta">' + (B.exam ? esc(B.exam.title) + ": " + dayName(P.dayOf(dateMs(B.exam.date))) + ", " + dateOf(dateMs(B.exam.date)) + "." + (B.exam.tbc || B.exam.part ? " The lectures are not fully announced yet." : "") : "No exam date is announced for your subjects.") + "</p>";
+    var h = head(TITLE) + '<p class="meta">' + (B.exam ? esc(B.exam.title) + ": " + (P.dayOf(dateMs(B.exam.date)) - td < 7 ? dayName(P.dayOf(dateMs(B.exam.date))) + ", " : "") + dateOf(dateMs(B.exam.date)) + "." + (B.exam.tbc || B.exam.part ? " The lectures are not fully announced yet." : "") : "No exam date is announced for your subjects.") + "</p>";
     if (active && S.lectures[active.l]) h += '<section class="pl-next"><h2>Checkpoint in progress</h2><p>' + esc(title(active.l)) + ", " + Object.keys(active.ans).length + " of " + active.keys.length + ' answered.</p><p class="row"><a class="btn primary" href="#/planner/checkpoint/' + active.l + '">Resume</a></p></section>';
     else if (next) h += '<section class="pl-next"><h2>' + esc(blockTitle(next)) + "</h2><p>" + kindTag(next.kind) + next.min + " min · " + esc(next.why) + '</p><p class="row"><a class="btn primary" href="' + href(next) + '">Start</a></p>' + controls(next) + "</section>";
     else h += '<section class="pl-next"><h2>Nothing left for today</h2><p>' + (nextDay ? "Next: " + esc(blockTitle(nextDay.blocks[0])) + ", " + dayName(nextDay.day) + "." : "No block is planned before the exam.") + "</p></section>";
@@ -204,9 +204,9 @@
       '</p><p class="row"><button class="btn" type="button" id="pl-save">Save</button><button class="btn" type="button" id="pl-off">Turn off</button><button class="btn" type="button" id="pl-del">Delete planner history</button></p></details>' +
       '<p class="pl-s">Past papers taken in exam mode are not used by the planner. Ordinary quizzes count as practice only.</p></div>';
     H().setView(h, TITLE);
-    document.querySelectorAll("[data-short]").forEach(function (b) { b.onclick = function () { modify(b.dataset.short, { min: Math.max(5, Math.round(+b.dataset.min / 2)) }); home(); }; });
-    document.querySelectorAll("[data-move]").forEach(function (b) { b.onclick = function () { modify(b.dataset.move, { day: td + 1 }); home(); }; });
-    $("pl-save").onclick = function () { var a = []; document.querySelectorAll("[data-sub]").forEach(function (c) { if (c.checked) a.push(c.dataset.sub); }); set("set", { daily: Math.max(10, Math.min(480, +$("pl-d").value || 40)), subjects: a }); home(); };
+    document.querySelectorAll("#app [data-plshort]").forEach(function (b) { b.onclick = function () { modify(b.dataset.plshort, { min: Math.max(5, Math.round(+b.dataset.plmin / 2)) }); home(); }; });
+    document.querySelectorAll("#app [data-plmove]").forEach(function (b) { b.onclick = function () { modify(b.dataset.plmove, { day: td + 1 }); home(); }; });
+    $("pl-save").onclick = function () { var a = []; document.querySelectorAll("#app [data-sub]").forEach(function (c) { if (c.checked) a.push(c.dataset.sub); }); set("set", { daily: Math.max(10, Math.min(480, +$("pl-d").value || 40)), subjects: a }); home(); };
     $("pl-off").onclick = function () { set("on", 0); route([]); };
     $("pl-del").onclick = function () { if (!window.confirm("Delete your planner history on this device? This cannot be undone.")) return; ["ev", "seen", "min", "ex", "cp", "cps", "prac", "mod"].forEach(function (n) { try { localStorage.removeItem(key(n)); } catch (e) {} }); home(); };
   }
@@ -297,7 +297,7 @@
     h += '<p class="row">' + (act ? '<a class="btn primary" href="' + href(act) + '">' + esc(blockTitle(act)) + "</a>" : '<a class="btn primary" href="#/planner">Back to the plan</a>') + "</p>";
     if (c.keys) h += "<details><summary>See the questions and answers</summary>" + c.keys.filter(function (k) { return qs[k]; }).map(function (k) { return answerHTML(qs[k], c.ans[k] || [], true); }).join("") + "</details>";
     H().setView(h + "</div>", "Result");
-    document.querySelectorAll("[data-rep]").forEach(function (b) { b.onclick = function () { H().reportMistake(qs[b.dataset.rep].q, lid); }; });
+    document.querySelectorAll("#app [data-rep]").forEach(function (b) { b.onclick = function () { H().reportMistake(qs[b.dataset.rep].q, lid); }; });
   }
   function answerHTML(x, a, rep) {
     var q = x.q;
@@ -352,7 +352,7 @@
       (L.exam || []).slice(0, 12).map(function (y) { return "<li>" + y + "</li>"; }).join("") + '</ul><p><a href="#/lecture/' + lid + '/summary" target="_blank" rel="noopener">Open the full summary</a></p><p>How did it go? This is your own check and is shown on its own, not added to a score.</p><p class="row">' +
       Object.keys(GRADE).map(function (g) { return '<button class="btn" type="button" data-g="' + g + '">' + GRADE[g] + "</button>"; }).join("") + "</p></div></div>", TITLE);
     $("pl-show").onclick = function () { this.hidden = true; $("pl-sum").hidden = false; };
-    document.querySelectorAll("[data-g]").forEach(function (b) { b.onclick = function () { var e = get("ex", {}); e[lid] = { g: b.dataset.g, t: now() }; set("ex", e); finish(after ? after + ":prereq" : lid + ":explain", 2); location.hash = "#/planner"; }; });
+    document.querySelectorAll("#app [data-g]").forEach(function (b) { b.onclick = function () { var e = get("ex", {}); e[lid] = { g: b.dataset.g, t: now() }; set("ex", e); finish(after ? after + ":prereq" : lid + ":explain", 2); location.hash = "#/planner"; }; });
   }
 
   /* ---------- my reports (also without the planner) ---------- */
@@ -363,8 +363,8 @@
       return "<li><strong>" + r.state + '</strong> <span class="pl-s">' + dateOf(r.t) + " · " + help[r.state] + "</span><br>" + esc(r.q) + (r.note ? '<br><span class="pl-s">' + esc(r.note) + "</span>" : "") +
         (r.state === "Pending send" ? '<p class="row"><button class="btn primary" type="button" data-retry="' + r.k + '">Retry</button><button class="btn" type="button" data-drop="' + r.k + '">Discard</button></p>' : "") + "</li>";
     }).join("") + "</ul>" + (l.some(function (r) { return r.state === "Resolved"; }) ? '<p class="row"><button class="btn" type="button" id="pl-clr">Clear resolved reports</button></p>' : "") : "<p>You have not reported any question on this device.</p>") + '<p class="pl-s">A picture added to a report is not kept if the first send fails.</p></div>', "My reports");
-    document.querySelectorAll("[data-retry]").forEach(function (b) { b.onclick = function () { b.disabled = true; b.textContent = "Sending…"; SinaReports.retry(b.dataset.retry).then(function (r) { if (r !== "sent") H().toast("Still not sent. Try again later.", 3500); reports(); }); }; });
-    document.querySelectorAll("[data-drop]").forEach(function (b) { b.onclick = function () { SinaReports.discard(b.dataset.drop); reports(); }; });
+    document.querySelectorAll("#app [data-retry]").forEach(function (b) { b.onclick = function () { b.disabled = true; b.textContent = "Sending…"; SinaReports.retry(b.dataset.retry).then(function (r) { if (r !== "sent") H().toast("Still not sent. Try again later.", 3500); reports(); }); }; });
+    document.querySelectorAll("#app [data-drop]").forEach(function (b) { b.onclick = function () { SinaReports.discard(b.dataset.drop); reports(); }; });
     if ($("pl-clr")) $("pl-clr").onclick = function () { SinaReports.clearResolved(); reports(); };
   }
   function route(p) {
