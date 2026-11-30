@@ -314,6 +314,11 @@
       e.preventDefault(); t.scrollBy({ left: (e.key === "ArrowRight" ? 1 : -1) * t.clientWidth, behavior: "smooth" });
     });
   })();
+  /* the reasoning behind the answer; questions without option notes already show it under the correct option */
+  function whyHTML(q) {
+    if (!q.why || !(q.notes && q.notes.some(function (x) { return x; }))) return "";
+    return '<div class="q-why"><p class="q-why-h">How it works</p><p>' + esc(q.why) + "</p></div>";
+  }
   /* outside sources for answers that go beyond the lecture slides */
   function refsHTML(q) {
     if (!q.refs || !q.refs.length) return "";

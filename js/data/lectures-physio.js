@@ -10359,6 +10359,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Ten times too low: that is severe kidney failure.",
     "Ten times too high.",
     "Too low for a healthy adult."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -10388,6 +10398,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "About 180 L/day in men (150 L in women).",
     "Ten times too low.",
     "Ten times too high."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -10412,6 +10432,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Far too little: urine would be over 150 L a day.",
     "Only about 1.5 L of 180 L leaves as urine: 99% is reabsorbed.",
     "Then all 180 L would be excreted."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -10423,7 +10453,7 @@ SINA.lectures["physio-renal-gfr"] = {
     "70 to 90 nm"
    ],
    "answer": 3,
-   "why": "The fenestrated endothelium has 70 to 90 nm pores: small enough to exclude blood cells, highly permeable.",
+   "why": "The fenestrated endothelium has 70 to 90 nm pores: small enough to keep blood cells in, but very leaky to plasma. Outside sources quote slightly different sizes (Lecturio about 100 nm, StatPearls under 70 nm); for the exam use the lecture's 70 to 90 nm.",
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/08.jpg",
@@ -10436,6 +10466,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "30 nm is the width of the filtration slits.",
     "8 nm is the cut-off of the basement membrane.",
     "70–90 nm pores: small enough to keep blood cells in."
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -10460,6 +10500,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Mesangial cells sit between capillaries; they don't form slits.",
     "The macula densa senses NaCl in the distal tubule.",
     "Pedicels wrap the capillaries and leave 30 nm slits."
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -10471,7 +10521,7 @@ SINA.lectures["physio-renal-gfr"] = {
     "Both 0 percent"
    ],
    "answer": 0,
-   "why": "Plasma is about 7 percent protein; the filtrate only 0.03 percent.",
+   "why": "Plasma is about 7 percent protein; the filtrate only 0.03 percent. The basement membrane stops proteins by size, and its negative charge repels albumin, which is itself negatively charged.",
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/08.jpg",
@@ -10489,6 +10539,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Reversed: the filtrate has almost no protein.",
     "The barrier keeps protein out of the filtrate.",
     "Plasma does contain protein (about 7%)."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Proteinuria",
+     "u": "https://www.statpearls.com/point-of-care/27887"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -10518,6 +10578,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Not only water: electrolytes, glucose, amino acids, wastes and vitamins too.",
     "Almost anything under 3 nm crosses freely.",
     "Proteins are kept out."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -10542,6 +10612,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "That is proteinuria (albuminuria).",
     "That is glucosuria.",
     "That is polyuria."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Proteinuria",
+     "u": "https://www.statpearls.com/point-of-care/27887"
+    },
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    }
    ]
   },
   {
@@ -10553,7 +10633,7 @@ SINA.lectures["physio-renal-gfr"] = {
     "Too much water"
    ],
    "answer": 2,
-   "why": "Prolonged strenuous exercise reduces renal perfusion, and the glomerulus deteriorates under prolonged hypoxia, allowing temporary proteinuria or haematuria.",
+   "why": "Prolonged strenuous exercise diverts blood away from the kidneys. The glomerulus is starved of oxygen, its barrier deteriorates, and protein or red cells leak through. StatPearls lists heavy exercise as a benign cause of transient proteinuria that settles once the trigger stops.",
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/13.jpg",
@@ -10566,6 +10646,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Nothing blocks the ureters.",
     "Strenuous exercise reduces kidney perfusion; the hypoxic glomerulus leaks.",
     "Water intake doesn't cause proteinuria."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Proteinuria",
+     "u": "https://www.statpearls.com/point-of-care/27887"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -10590,6 +10680,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Blood hydrostatic pressure pushes fluid out of the glomerulus.",
     "Capsular pressure pushes back against filtration.",
     "Reabsorption happens later, in the tubule."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    }
    ]
   },
   {
@@ -10601,7 +10701,7 @@ SINA.lectures["physio-renal-gfr"] = {
     "About 10 mmHg"
    ],
    "answer": 3,
-   "why": "Textbook values: glomerular hydrostatic about 60, capsular about 18, colloid osmotic about 32 mmHg, giving about 10 mmHg.",
+   "why": "Slide 14: 55 − 30 − 15 = 10 mmHg. OpenStax uses the same three numbers. Other textbooks quote about 60, 18 and 32 mmHg; whichever set you use, the answer is about 10 mmHg pushing fluid out.",
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/14.jpg",
@@ -10614,6 +10714,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Far too high.",
     "There is a positive NFP; otherwise no filtration.",
     "Hydrostatic 55 − (capsular 15 + colloid osmotic 30) ≈ 10 mmHg."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    }
    ]
   },
   {
@@ -10638,6 +10748,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Not a subtraction.",
     "GFR = NFP × Kf.",
     "Urine volume isn't part of the formula."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    },
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    }
    ]
   },
   {
@@ -10662,6 +10782,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Flow isn't the problem; the pressure is.",
     "The capsule isn't the cause.",
     "Nephron number isn't the reason given."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual: Hypertensive arteriolar nephrosclerosis",
+     "u": "https://www.msdmanuals.com/professional/nephrology/renovascular-disorders/hypertensive-arteriolar-nephrosclerosis"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -10686,6 +10816,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Fluid moves too fast to be reabsorbed, so urine output rises.",
     "Azotemia comes with a low GFR.",
     "Urine output rises, it doesn't stop."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Azotemia",
+     "u": "https://www.statpearls.com/point-of-care/18067"
+    }
    ]
   },
   {
@@ -10710,6 +10850,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Dehydration is a risk of a high GFR.",
     "Wastes aren't eliminated: azotemia.",
     "Electrolyte loss is a risk of a high GFR."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Azotemia",
+     "u": "https://www.statpearls.com/point-of-care/18067"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -10721,7 +10871,7 @@ SINA.lectures["physio-renal-gfr"] = {
     "About 600 times"
    ],
    "answer": 0,
-   "why": "The filtrate formed daily equals 50 to 60 times the body's blood volume.",
+   "why": "About 180 L of filtrate a day from only about 3 L of plasma: the plasma is filtered 50 to 60 times a day.",
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/16.jpg",
@@ -10734,6 +10884,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Far too few.",
     "Too few: 50–60 times a day.",
     "Far too many."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Physiology, body fluids",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK482447/"
+    }
    ]
   },
   {
@@ -10762,6 +10922,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Negatively charged proteoglycan gel; repels albumin, excludes molecules over 8 nm.",
     "Slits between podocyte foot processes; the last layer before the capsular space.",
     "The fibrous capsule around the kidney; not part of the filtration barrier."
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -10789,6 +10959,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Fluid in the capsule pushes back.",
     "That is the force driving filtration.",
     "The pulse isn't one of the three forces."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    }
    ]
   },
   {
@@ -10816,6 +10996,16 @@ SINA.lectures["physio-renal-gfr"] = {
     "Trauma can damage the filter.",
     "Drinking water doesn't damage it.",
     "Sleep doesn't damage it."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Proteinuria",
+     "u": "https://www.statpearls.com/point-of-care/27887"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -10833,12 +11023,12 @@ SINA.lectures["physio-renal-gfr"] = {
    ],
    "multi": true,
    "hint": "choose all correct answers",
-   "why": "GFR = NFP × Kf. Higher glomerular pressure (or efferent constriction, which raises it) and a larger Kf raise GFR; capsular pressure opposes filtration.",
+   "why": "GFR = NFP × Kf, and NFP = glomerular pressure − colloid osmotic pressure − capsular pressure. Anything that raises the first term or Kf raises GFR. Think of Q = P / R on slide 17: a tight exit raises the pressure upstream of it, in the glomerulus.",
    "notes": [
-    "Correct.",
-    "Correct: it raises glomerular pressure.",
-    "Correct.",
-    "Wrong: it opposes filtration."
+    "Correct: it is the only force pushing fluid out, so more of it means a higher net filtration pressure.",
+    "Correct: the narrowed exit traps blood in the glomerulus, so its pressure rises.",
+    "Correct: GFR = NFP × Kf, so a more permeable or larger filter lets more through at the same pressure.",
+    "Wrong: fluid already in the capsule pushes back, so more of it lowers net filtration pressure."
    ],
    "slides": [
     {
@@ -10850,6 +11040,16 @@ SINA.lectures["physio-renal-gfr"] = {
      "src": "files/slides/physio-renal-gfr/17.jpg",
      "lec": "Renal physiology 3",
      "n": 17
+    }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
     }
    ]
   },
@@ -10870,10 +11070,10 @@ SINA.lectures["physio-renal-gfr"] = {
    "hint": "choose all correct answers",
    "why": "Colloid osmotic and capsular pressures oppose filtration; less glomerular pressure lowers NFP. Efferent constriction raises GFR.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: it raises GFR."
+    "Correct: more plasma protein pulls more water back into the capillary, against filtration.",
+    "Correct: a backed-up capsule, as in a blocked ureter, pushes back against filtration.",
+    "Correct: less of the only outward force means a lower net filtration pressure.",
+    "Wrong: a narrowed exit traps blood in the glomerulus and raises GFR."
    ],
    "slides": [
     {
@@ -10885,6 +11085,16 @@ SINA.lectures["physio-renal-gfr"] = {
      "src": "files/slides/physio-renal-gfr/19.jpg",
      "lec": "Renal physiology 3",
      "n": 19
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
     }
    ]
   },
@@ -10899,16 +11109,26 @@ SINA.lectures["physio-renal-gfr"] = {
    "answer": 0,
    "why": "65 − 30 − 15 = 20 mmHg, so GFR rises. The slide's normal values: 55 − 30 − 15 = 10 mmHg.",
    "notes": [
-    "Correct.",
-    "Wrong: 55 − 30 − 15 is the normal value.",
-    "Wrong.",
-    "Wrong: the opposing pressures still subtract."
+    "Correct: 65 − 30 − 15 = 20 mmHg, twice the normal 10.",
+    "Wrong: 10 mmHg is the normal value, with 55 mmHg glomerular pressure.",
+    "Wrong: a higher outward force can't bring the net pressure to zero.",
+    "Wrong: the two opposing pressures still have to be subtracted."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/14.jpg",
      "lec": "Renal physiology 3",
      "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
     }
    ]
   },
@@ -10923,16 +11143,26 @@ SINA.lectures["physio-renal-gfr"] = {
    "answer": 0,
    "why": "55 − 40 − 15 = 0 mmHg: filtration would stop. The slide's normal values: 55 − 30 − 15 = 10 mmHg.",
    "notes": [
-    "Correct.",
-    "Wrong: colloid pressure opposes filtration.",
-    "Wrong.",
-    "Wrong: 55 − 40 − 15 = 0."
+    "Correct: 55 − 40 − 15 = 0 mmHg, so filtration stops.",
+    "Wrong: colloid osmotic pressure pulls water back in, so raising it lowers the net pressure.",
+    "Wrong: one of the three forces changed, so the net pressure must change.",
+    "Wrong: 55 − 40 − 15 is 0, not −10."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/14.jpg",
      "lec": "Renal physiology 3",
      "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
     }
    ]
   },
@@ -10952,16 +11182,26 @@ SINA.lectures["physio-renal-gfr"] = {
    "hint": "choose all correct answers",
    "why": "A damaged barrier lets proteins and blood cells through: proteinuria and haematuria.",
    "notes": [
-    "Correct: proteinuria.",
-    "Correct: haematuria.",
-    "Wrong: it rises.",
-    "Wrong."
+    "Correct: a damaged barrier lets albumin through: proteinuria.",
+    "Correct: larger holes let red cells through: haematuria.",
+    "Wrong: damage makes the filter leakier, so more protein reaches the urine, not less.",
+    "Wrong: small solutes are filtered as before; damage adds things, it doesn't stop filtration."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/13.jpg",
      "lec": "Renal physiology 3",
      "n": 13
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Proteinuria",
+     "u": "https://www.statpearls.com/point-of-care/27887"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
     }
    ]
   },
@@ -10974,18 +11214,28 @@ SINA.lectures["physio-renal-gfr"] = {
     "Stop entirely"
    ],
    "answer": 0,
-   "why": "The negatively charged proteoglycan gel repels albumin; without the charge more albumin would pass.",
+   "why": "The basement membrane stops albumin two ways: by size and by its negative charge, which repels the negatively charged albumin. StatPearls describes the same charge barrier against albumin.",
    "notes": [
-    "Correct.",
-    "Wrong.",
-    "Wrong: the charge is what repels albumin.",
-    "Wrong."
+    "Correct: albumin is negatively charged, so without the repelling charge more of it gets through.",
+    "Wrong: losing a barrier can't hold back more albumin.",
+    "Wrong: the charge is half of what keeps albumin out; size is the other half.",
+    "Wrong: losing the charge makes the filter leakier, it doesn't block it."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/08.jpg",
      "lec": "Renal physiology 3",
      "n": 8
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Proteinuria",
+     "u": "https://www.statpearls.com/point-of-care/27887"
+    },
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
     }
    ]
   },
@@ -11006,16 +11256,26 @@ SINA.lectures["physio-renal-gfr"] = {
    "hint": "choose all correct answers",
    "why": "Molecules under about 3 nm pass freely (water, electrolytes, glucose, amino acids, wastes). Albumin is held back.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: repelled and too large."
+    "Correct: glucose is under 3 nm, so it is filtered freely, then reabsorbed in the tubule.",
+    "Correct: amino acids are under 3 nm and filtered freely.",
+    "Correct: urea is a small nitrogenous waste, filtered freely.",
+    "Wrong: albumin is held back by its size and its negative charge."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/11.jpg",
      "lec": "Renal physiology 3",
      "n": 11
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
     }
    ]
   },
@@ -11034,18 +11294,28 @@ SINA.lectures["physio-renal-gfr"] = {
    ],
    "multi": true,
    "hint": "choose all correct answers",
-   "why": "Protein-bound calcium, iron and thyroid hormone are not filtered; glucose passes freely.",
+   "why": "Slide 12: calcium, iron and thyroid hormone are small, but they ride on plasma proteins, and the proteins can't cross the barrier, so the bound share stays in the blood.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: glucose is filtered freely."
+    "Correct: small itself, but the share bound to plasma proteins can't cross.",
+    "Correct: iron travels bound to transferrin, a protein, so it stays in the blood.",
+    "Correct: most thyroid hormone circulates bound to proteins, so little is filtered.",
+    "Wrong: glucose travels free in plasma and is filtered freely."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/12.jpg",
      "lec": "Renal physiology 3",
      "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    },
+    {
+     "t": "StatPearls: Physiology, body fluids",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK482447/"
     }
    ]
   },
@@ -11070,6 +11340,16 @@ SINA.lectures["physio-renal-gfr"] = {
      "src": "files/slides/physio-renal-gfr/10.jpg",
      "lec": "Renal physiology 3",
      "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
     }
    ]
   },
@@ -11104,6 +11384,16 @@ SINA.lectures["physio-renal-gfr"] = {
      "lec": "Renal physiology 3",
      "n": 20
     }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -11133,6 +11423,16 @@ SINA.lectures["physio-renal-gfr"] = {
      "lec": "Renal physiology 3",
      "n": 16
     }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, body fluids",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK482447/"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    }
    ]
   },
   {
@@ -11150,12 +11450,22 @@ SINA.lectures["physio-renal-gfr"] = {
     "That is the intracellular share of body water.",
     "That is the extracellular share of body water."
    ],
-   "why": "Slide 4: ECF is 1/3 of body water, split into 80% interstitial fluid and 20% plasma.",
+   "why": "Slide 4: ECF is 1/3 of body water, split into about 80% interstitial fluid and 20% plasma. StatPearls gives plasma about 5% and interstitial fluid about 12% of body weight, the same 1 to 4 ratio, roughly.",
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/04.jpg",
      "lec": "Renal physiology 3",
      "n": 4
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, body fluids",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK482447/"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
     }
    ]
   },
@@ -11195,6 +11505,16 @@ SINA.lectures["physio-renal-gfr"] = {
      "lec": "Renal physiology 3",
      "n": 21
     }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Azotemia",
+     "u": "https://www.statpearls.com/point-of-care/18067"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -11218,6 +11538,16 @@ SINA.lectures["physio-renal-gfr"] = {
      "src": "files/slides/physio-renal-gfr/15.jpg",
      "lec": "Renal physiology 3",
      "n": 15
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual: Hypertensive arteriolar nephrosclerosis",
+     "u": "https://www.msdmanuals.com/professional/nephrology/renovascular-disorders/hypertensive-arteriolar-nephrosclerosis"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
     }
    ]
   },
@@ -11247,6 +11577,16 @@ SINA.lectures["physio-renal-gfr"] = {
      "src": "files/slides/physio-renal-gfr/14.jpg",
      "lec": "Renal physiology 3",
      "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    },
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
     }
    ]
   },
@@ -11281,6 +11621,325 @@ SINA.lectures["physio-renal-gfr"] = {
      "src": "files/slides/fa-renal/31.jpg",
      "lec": "Renal function",
      "n": 31
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Azotemia",
+     "u": "https://www.statpearls.com/point-of-care/18067"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    }
+   ]
+  },
+  {
+   "q": "Dilating the afferent arteriole:",
+   "options": [
+    "↑ Blood flow into the glomerulus",
+    "↑ Glomerular hydrostatic pressure",
+    "↑ GFR",
+    "↓ GFR"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "choose all correct answers",
+   "why": "Slide 17, lower panel: dilate the afferent arteriole and glomerular pressure and GFR rise. Lecturio: afferent dilation increases blood flow, glomerular pressure and GFR together.",
+   "notes": [
+    "Correct: a wider entrance has less resistance, so more blood comes in.",
+    "Correct: more blood entering the same capillaries raises their pressure.",
+    "Correct: higher glomerular pressure means a higher net filtration pressure.",
+    "Wrong: GFR falls when the afferent arteriole narrows, or the efferent one widens."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-gfr/17.jpg",
+     "lec": "Renal physiology 3",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physio-renal-gfr/18.jpg",
+     "lec": "Renal physiology 3",
+     "n": 18
+    }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
+   ]
+  },
+  {
+   "q": "Dilating the efferent arteriole lowers GFR because:",
+   "options": [
+    "Blood leaves the glomerulus more easily, so glomerular pressure falls",
+    "Less blood enters the glomerulus",
+    "Colloid osmotic pressure rises",
+    "Capsular pressure rises"
+   ],
+   "answer": 0,
+   "why": "Slide 19, lower panel: dilating the efferent arteriole lowers glomerular pressure and GFR. Lecturio: efferent dilation lowers GFR but raises renal blood flow, the opposite of efferent constriction.",
+   "notes": [
+    "Correct: a wider exit has less resistance, blood drains out faster, and the pressure in the capillaries drops.",
+    "Wrong: the entrance is unchanged; flow through the kidney actually rises.",
+    "Wrong: nothing here adds protein to the plasma.",
+    "Wrong: the capsule isn't affected by the arteriole."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-gfr/19.jpg",
+     "lec": "Renal physiology 3",
+     "n": 19
+    },
+    {
+     "src": "files/slides/physio-renal-gfr/20.jpg",
+     "lec": "Renal physiology 3",
+     "n": 20
+    }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
+   ]
+  },
+  {
+   "q": "Constricting the efferent arteriole raises glomerular pressure. The lecture explains this with:",
+   "options": [
+    "Q = P / R: a resistance downstream raises the pressure upstream of it",
+    "GFR = NFP × Kf: Kf rises",
+    "Colloid osmotic pressure falls",
+    "More filtration slits open"
+   ],
+   "answer": 0,
+   "why": "Slides 17 and 18 show Q = P / R next to the arterioles: resistance at the efferent exit holds blood in the glomerulus, raising glomerular hydrostatic pressure and so GFR.",
+   "notes": [
+    "Correct: like pinching the end of a hose, the narrowed exit backs blood up and the pressure in the glomerulus rises.",
+    "Wrong: Kf depends on the filter itself, not on the arteriole.",
+    "Wrong: the constriction doesn't change plasma proteins.",
+    "Wrong: the slits are a fixed part of the podocytes."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-gfr/17.jpg",
+     "lec": "Renal physiology 3",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physio-renal-gfr/18.jpg",
+     "lec": "Renal physiology 3",
+     "n": 18
+    }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
+   ]
+  },
+  {
+   "q": "In what order does blood and then filtrate travel through the renal corpuscle?",
+   "options": [
+    "Afferent arteriole, glomerulus, then filtrate into Bowman's capsule and the proximal convoluted tubule",
+    "Efferent arteriole, glomerulus, then filtrate into the afferent arteriole",
+    "Glomerulus, afferent arteriole, then filtrate into the efferent arteriole",
+    "Bowman's capsule, glomerulus, then filtrate into the afferent arteriole"
+   ],
+   "answer": 0,
+   "why": "Slide 5: blood enters by the afferent arteriole, passes through the glomerulus and leaves by the efferent arteriole. The filtrate collects in Bowman's capsule and flows on into the proximal convoluted tubule.",
+   "notes": [
+    "Correct: blood comes in by the afferent arteriole, is filtered in the glomerulus, and the filtrate leaves through the capsule into the proximal tubule.",
+    "Wrong: the efferent arteriole is the way out for blood, not the way in.",
+    "Wrong: blood reaches the glomerulus through the afferent arteriole, it doesn't leave by it.",
+    "Wrong: filtrate never flows back into an arteriole."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-gfr/05.jpg",
+     "lec": "Renal physiology 3",
+     "n": 5
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    }
+   ]
+  },
+  {
+   "q": "Podocytes are modified cells of:",
+   "options": [
+    "The epithelium of Bowman's capsule that wraps the glomerular capillaries",
+    "The capillary endothelium",
+    "The proximal convoluted tubule",
+    "The smooth muscle of the afferent arteriole"
+   ],
+   "answer": 0,
+   "why": "Slide 6: the epithelium around the glomerular capillaries is modified into podocytes, whose foot processes leave the filtration slits. Lecturio: podocytes form the outer, epithelial layer of the barrier.",
+   "notes": [
+    "Correct: the inner layer of the capsule is modified into podocytes, whose pedicels wrap each capillary.",
+    "Wrong: the endothelium is the fenestrated first layer, on the blood side.",
+    "Wrong: the tubule starts after the capsule.",
+    "Wrong: arteriole smooth muscle controls flow, it doesn't filter."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-gfr/06.jpg",
+     "lec": "Renal physiology 3",
+     "n": 6
+    },
+    {
+     "src": "files/slides/physio-renal-gfr/10.jpg",
+     "lec": "Renal physiology 3",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    }
+   ]
+  },
+  {
+   "q": "Which does the filtration membrane turn back?",
+   "options": [
+    "Large anions",
+    "Plasma proteins",
+    "Blood cells",
+    "Creatinine"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "choose all correct answers",
+   "why": "Slides 7 and 9: turned back are blood cells, plasma proteins, large anions, protein-bound minerals and hormones, and most molecules over 8 nm. Passed through are water, electrolytes, glucose, amino acids, fatty acids, vitamins, urea, uric acid and creatinine.",
+   "notes": [
+    "Correct: their size and negative charge keep them in the blood.",
+    "Correct: too large, and albumin is repelled by the charge.",
+    "Correct: far larger than the 70 to 90 nm endothelial pores.",
+    "Wrong: creatinine is a small waste and passes into the filtrate, which is how it leaves the body."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-gfr/07.jpg",
+     "lec": "Renal physiology 3",
+     "n": 7
+    },
+    {
+     "src": "files/slides/physio-renal-gfr/09.jpg",
+     "lec": "Renal physiology 3",
+     "n": 9
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
+   ]
+  },
+  {
+   "q": "The filtration coefficient Kf depends on:",
+   "options": [
+    "The permeability and surface area of the filtration barrier",
+    "Glomerular blood pressure",
+    "Plasma protein concentration",
+    "The volume of urine produced"
+   ],
+   "answer": 0,
+   "why": "Slide 16: GFR = NFP × Kf, and Kf depends on the permeability and surface area of the barrier. Lecturio calls Kf a measure of surface area and glomerular permeability.",
+   "notes": [
+    "Correct: a leakier or larger filter lets more fluid through at the same pressure.",
+    "Wrong: blood pressure is part of NFP, the other factor.",
+    "Wrong: plasma proteins set colloid osmotic pressure, part of NFP.",
+    "Wrong: urine volume is a result of filtration, not a cause."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-gfr/16.jpg",
+     "lec": "Renal physiology 3",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Glomerular filtration",
+     "u": "https://www.lecturio.com/concepts/glomerular-filtration/"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
+   ]
+  },
+  {
+   "q": "What is the normal GFR in a woman?",
+   "options": [
+    "About 105 mL/min",
+    "About 125 mL/min",
+    "About 50 mL/min",
+    "About 180 mL/min"
+   ],
+   "answer": 0,
+   "why": "Slide 16: about 105 mL/min or 150 L/day in women, against 125 mL/min or 180 L/day in men. OpenStax gives the same averages.",
+   "notes": [
+    "Correct: about 105 mL/min, or 150 L a day.",
+    "Wrong: 125 mL/min is the value for men.",
+    "Wrong: far too low for a healthy adult.",
+    "Wrong: 180 is litres per day in men, not mL per minute."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-gfr/16.jpg",
+     "lec": "Renal physiology 3",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
     }
    ]
   }
