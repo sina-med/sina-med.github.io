@@ -67,10 +67,11 @@
       if (r.st === "sent") return Promise.resolve("sent");
       r.d = d;
     } else a[d.k] = { t: now(), st: "pending", rid: now().toString(36) + Math.random().toString(36).slice(2, 10), d: d };
+    a[d.k].pic = img ? 1 : 0;   /* pictures are too large to keep: a failed send loses it, and the page says so */
     if (!save(a)) return Promise.resolve("unsaved");
     return send(d.k, img);
   }
-  function list() { var a = all(); return Object.keys(a).map(function (k) { return { k: k, t: a[k].t, state: state(k), q: a[k].d.q, src: a[k].d.src, note: a[k].d.note }; }); }
+  function list() { var a = all(); return Object.keys(a).map(function (k) { return { k: k, t: a[k].t, state: state(k), q: a[k].d.q, src: a[k].d.src, note: a[k].d.note, pic: !!a[k].pic }; }); }
   function clearResolved() { var a = all(); Object.keys(a).forEach(function (k) { if (resolved(k, a[k])) delete a[k]; }); save(a); }
   function discard(k) { var a = all(); if (a[k] && a[k].st !== "sent") { delete a[k]; save(a); } }
   window.SinaQStatus = { key: key };

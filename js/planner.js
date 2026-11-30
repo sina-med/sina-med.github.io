@@ -38,7 +38,7 @@
       set("seen", seen);
       ev.push({ t: t, k: k, l: lid, ok: d.ok ? 1 : 0, c: wrong, ms: Math.round(pending), f: f }); set("ev", P.prune(ev));
       /* an item of an unfinished checkpoint answered elsewhere is no longer unseen evidence */
-      var cp = get("cp", null); if (cp && cp.keys.indexOf(k) >= 0 && (cp.tainted || []).indexOf(k) < 0) { cp.tainted = (cp.tainted || []).concat(k); cp.unseen = Math.max(0, cp.unseen - 1); set("cp", cp); }
+      var cp = get("cp", null); if (cp && cp.fresh && cp.fresh[k]) { cp.fresh[k] = 0; set("cp", cp); }
       addTime(lid, pending); curLec = lid;
     } else curLec = null;
     pending = 0;
@@ -104,7 +104,7 @@
     Object.keys(A).forEach(function (a) { A[a].forEach(function (k) { by[k] = a; }); });
     (S.lectures[lid].mcqs || []).forEach(function (q) {
       var k = H().qKey(q); if (!q.options || q.options.length < 2 || seen[k]) return; seen[k] = 1;
-      var x = { k: k, a: by[k] || null, ans: q.answers || [q.answer], q: q };
+      var x = { k: k, a: by[k] || null, ans: q.answers || [q.answer], fmt: P.format(q), q: q };
       (q.img || q.m3d || q.target || q.occ || q.flow || q.chart ? pic : text).push(x);
     });
     return { text: text, pic: pic };
@@ -129,8 +129,9 @@
     var mod = get("mod", {}), td = today(), dirty = false;
     Object.keys(mod).forEach(function (id) { if (mod[id].day !== undefined && mod[id].day < td) { delete mod[id].day; dirty = true; } });
     if (dirty) set("mod", mod);
-    return { list: list, other: other, exam: ms.filter(function (m) { return (m.subjects || [m.subject]).some(function (x) { return st.subjects.indexOf(x) >= 0; }); })[0] || null, set: st, plan: P.schedule(list, td, st.daily, mod) };
+    return { list: list, other: other, exams: mine(ms, st), exam: mine(ms, st)[0] || null, set: st, plan: P.schedule(list, td, st.daily, mod) };
   }
+  function mine(ms, st) { return ms.filter(function (m) { return (m.subjects || [m.subject]).some(function (x) { return st.subjects.indexOf(x) >= 0; }); }); }
   function modify(id, o) { var m = get("mod", {}); m[id] = Object.assign(m[id] || {}, o); set("mod", m); }
   /* a finished block leaves today's plan and may come back later */
   function finish(id, days) { var m = get("mod", {}); m[id] = { day: today() + days }; set("mod", m); }
@@ -139,11 +140,16 @@
   function css() {
     if ($("pl-css")) return;
     var s = document.createElement("style"); s.id = "pl-css";
-    s.textContent = ".pl-next{border:1px solid var(--line-strong);border-radius:12px;padding:1rem 1.1rem;margin:1rem 0;background:var(--surface)}.pl-next h2{margin:0 0 .3rem}.pl-next p{margin:.35rem 0}.pl-list{list-style:none;padding:0;margin:.5rem 0}.pl-list>li{border-top:1px solid var(--line);padding:.6rem 0}" +
-      ".pl-s{color:var(--muted);font-size:.85rem}.pl-kind{display:inline-block;font-size:.8rem;font-weight:700;border:1px solid var(--line-strong);border-radius:99px;padding:.1rem .6rem;margin-right:.5rem}.pl-kind.cp{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}" +
-      ".pl-t summary{cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;padding:.7rem 0;border-top:1px solid var(--line)}.pl-t summary .pl-s{grid-column:1/-1}.pl-t dl{display:grid;grid-template-columns:max-content 1fr;gap:.3rem 1rem;margin:.2rem 0 1rem}.pl-t dt{color:var(--muted)}.pl-t dd{margin:0}" +
-      ".pl-big{font-size:1.6rem;font-weight:700;margin:.5rem 0}.pl-ta{box-sizing:border-box;width:100%;font:inherit;padding:.6rem;margin:.5rem 0;background:var(--surface);color:var(--ink);border:1px solid var(--line-strong);border-radius:8px}.pl-set input[type=number]{width:5.5rem;font:inherit;padding:.3rem}.pl-set label{display:inline-flex;gap:.4rem;align-items:center;margin:.25rem 1rem .25rem 0}" +
-      ".pl-cp .opt[aria-pressed=true]{border-color:var(--accent);background:var(--accent-soft)}.pl-conf button[aria-pressed=true]{border-color:var(--accent);background:var(--accent-soft)}.pl-conf{margin:.8rem 0}";
+    s.textContent = ".pl-top{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;justify-content:space-between;margin:.8rem 0 1rem}.pl-top p{margin:0;min-width:0;flex:1 1 16rem}.pl-card{border:1px solid var(--line-strong);border-radius:16px;padding:1.1rem 1.2rem;margin:1rem 0;background:var(--surface)}.pl-card h2{margin:.3rem 0}.pl-card p{margin:.4rem 0}" +
+      ".pl-list{list-style:none;padding:0;margin:.4rem 0}.pl-list>li{border-top:1px solid var(--line);padding:.7rem 0}.pl-b{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.1rem 1rem}.pl-b>.pl-s{grid-column:1/-1}.pl-n{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}" +
+      ".pl-s{color:var(--muted);font-size:.88rem}.pl-kind{display:inline-block;font-size:.8rem;font-weight:700;border:1px solid var(--line-strong);border-radius:99px;padding:.1rem .6rem}.pl-kind.cp{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}.pl-acts{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem}.pl-acts .linkbtn{min-height:32px}" +
+      ".pl-note{border:1px solid var(--line-strong);border-radius:12px;padding:.7rem .9rem;margin:.8rem 0;background:var(--surface-2)}.pl-note p{margin:.25rem 0}" +
+      ".pl-t summary{cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.1rem 1rem;padding:.3rem 0}.pl-t summary .pl-s{grid-column:1/-1}.pl-t dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.3rem 1rem;margin:.5rem 0 1rem}.pl-t dt{color:var(--muted)}.pl-t dd{margin:0}" +
+      ".pl-big{font-family:var(--serif);font-size:2rem;font-weight:600;margin:.3rem 0;font-variant-numeric:tabular-nums}.pl-ta{box-sizing:border-box;width:100%;font:inherit;padding:.6rem;margin:.5rem 0;background:var(--surface);color:var(--ink);border:1px solid var(--line-strong);border-radius:12px}.pl-set input[type=number]{width:5.5rem;font:inherit;padding:.3rem}.pl-set label{display:inline-flex;gap:.4rem;align-items:center;margin:.25rem 1rem .25rem 0}" +
+      ".pl-cp fieldset{border:0;padding:0;margin:0;min-width:0}.pl-cp legend{padding:0}.pl-cp .opt{align-items:start}.pl-cp .opt input{margin:.28rem 0 0;width:1.1rem;height:1.1rem;accent-color:var(--accent)}.pl-cp .opt:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}.pl-cp .opt:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:2px}" +
+      ".pl-pos{display:flex;gap:1rem;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:.4rem;margin:.6rem 0 1rem;font-variant-numeric:tabular-nums}.pl-conf{margin:1rem 0;font-size:.9rem;color:var(--muted)}.pl-conf label{margin-left:.8rem;display:inline-flex;gap:.35rem;align-items:center;min-height:32px}.pl-ev{font-weight:700}" +
+      "@media(prefers-reduced-motion:no-preference){.pl-said{animation:pl-in .25s ease-out}.pl-t details[open]>dl{animation:pl-in .2s ease-out}}@keyframes pl-in{from{transform:translateY(-4px)}to{transform:none}}" +
+      "@media(max-width:480px){.pl-t dl{grid-template-columns:1fr}.pl-t dt{margin-top:.3rem}}";
     document.head.appendChild(s);
   }
   /* asks on the button itself: the first press explains, the second acts (browser dialogs are blocked in some frames) */
@@ -154,158 +160,224 @@
   function dayName(d) { var n = d - today(); if (n <= 0) return "today"; if (n === 1) return "tomorrow"; var x = new Date(); x.setDate(x.getDate() + n); return x.toLocaleDateString("en-GB", n < 7 ? { weekday: "long" } : { weekday: "short", day: "numeric", month: "short" }); }
   function dateOf(t) { return new Date(t).toLocaleDateString("en-GB", { day: "numeric", month: "short" }); }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  function count(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
   function pc(c) { return Math.round(100 * c.right / c.n); }
   var GRADE = { got: "Got it", partly: "Partly", missed: "Missed" };
-  function untestedText(t) { return t.untested.length ? t.untested.join(", ") + " still untested" : ""; }
-  function areaNote(id) { return Object.keys(areasOf(id)).length && (META.areasChecked || []).indexOf(id) < 0 ? "Topic areas are a draft, not yet checked by a tutor." : ""; }
-  function scoreLine(x, c) {
-    var b = [c.right + "/" + c.n + " correct", pc(c) + "%"], u = untestedText(x.t), nc = P.nextCheck(x.t, today(), x.examDay);
-    if (c.limited) b.push("Limited evidence"); if (u) b.push(u);
-    b.push(nc === null ? "no further check before the exam" : x.pool ? "next check " + dayName(nc) : "no unseen questions left for now");
-    return b.join(" · ");
+  var WRITTEN = "Written questions only: figures, images and 3D models are not tested here.";
+  function mapped(id) { return Object.keys(areasOf(id)).length > 0; }
+  function areaNote(id) { return !mapped(id) ? "Area coverage unavailable for this lecture." : (META.areasChecked || []).indexOf(id) < 0 ? "Topic areas are a draft, not yet checked by a tutor." : ""; }
+  /* every reason a result is limited, told apart */
+  function whyLimited(c, bankN) {
+    return c.why.map(function (w) {
+      if (w === "bank") return "Small bank: this lecture has " + bankN + " written questions. Some are kept for practice, so the checkpoint has " + (c.n + c.excluded) + " instead of " + P.C.CP_SIZE + ".";
+      if (w === "short") return "Short check: you chose " + (c.n + c.excluded) + " questions instead of a full checkpoint.";
+      if (w === "excluded") return "Questions withdrawn: " + count(c.excluded, "question") + " became unavailable during the attempt and " + (c.excluded === 1 ? "is" : "are") + " not scored.";
+      return "Previously seen questions: " + (c.n - c.unseen) + " of " + c.n + ".";
+    });
   }
+  function nextText(x) { var d = P.nextCheck(x.t, today(), x.examDay); return !x.t.last ? (x.pool ? "not checked yet" : "no unseen questions left") : d === null ? "no further check before the exam" : x.pool ? "next check " + dayName(d) : "next check when new questions are free"; }
+  function areaName(a) { return a.charAt(0).toLowerCase() + a.slice(1); }
+  function areaText(a) { return /^[A-Z]{2}/.test(a) ? a : areaName(a); }
   function blockTitle(b) {
-    var a = b.area ? b.area.toLowerCase().replace(/^gfr/, "GFR").replace(/^adh/, "ADH") + ", " + b.title : b.title;
-    return { checkpoint: "Checkpoint: " + b.title, practice: "Review " + a, worked: "Worked answers: " + a, explain: "Explain from memory: " + b.title, prereq: "Refresh first: " + (b.pre ? title(b.pre) : b.title) }[b.kind];
+    return { checkpoint: (b.size ? "Short checkpoint" : "Checkpoint") + ": " + b.title, practice: "Review " + (b.area ? areaText(b.area) + ": " : "") + b.title, worked: "Worked answers: " + b.title, explain: "Explain from memory: " + b.title, prereq: "Refresh first: " + (b.pre ? title(b.pre) : b.title) }[b.kind];
   }
   function href(b) { return "#/planner/" + b.kind + "/" + (b.kind === "prereq" ? b.pre + "/" + b.l : b.l); }
-  function kindTag(k) { return '<span class="pl-kind' + (k === "checkpoint" ? " cp" : "") + '">' + { checkpoint: "Checkpoint", practice: "Practice", worked: "Worked answers", explain: "Explain it", prereq: "Refresher" }[k] + "</span>"; }
+  var KIND = { checkpoint: "Checkpoint", practice: "Practice", worked: "Worked answers", explain: "Explain it", prereq: "Refresher" };
+  var START = { checkpoint: "Start checkpoint", practice: "Start practice", worked: "Read worked answers", explain: "Start explaining", prereq: "Start refresher" };
+  function kindTag(k) { return '<span class="pl-kind' + (k === "checkpoint" ? " cp" : "") + '">' + KIND[k] + "</span>"; }
+  function reason(b, x) {
+    var c = x && x.t.last, a = b.area && c && c.areas[b.area];
+    if (b.kind === "practice" && a) return a[0] + " of " + a[1] + " right on your last checkpoint";
+    return b.why;
+  }
 
   /* ---------- home ---------- */
+  var said = null, editing = false;   /* a one-time message after a move, with its undo */
   function optIn() {
-    H().setView(head(TITLE) + "<p>Plans what to study before your exam, from short checkpoints you take without help.</p>" +
-      "<p>It shows your real results: the score, the date, what was tested and what was not. It does not predict your exam mark.</p>" +
+    H().setView(head(TITLE) + "<p>Plans what to study before your exam.</p><p><strong>Checkpoints</strong> measure what you know: no help, answers at the end. <strong>Practice</strong> teaches: answers after each question, and it never changes a checkpoint score.</p>" +
+      "<p>You see your real results. The planner does not predict your exam mark.</p>" +
       '<p class="meta">Your answers stay on this device. No account is needed, and the planner gives no League points.</p><p class="row"><button class="btn primary" type="button" id="pl-on">Start the planner</button></p><p><a href="#/planner/reports">My reports</a></p></div>', TITLE);
     $("pl-on").onclick = function () { set("on", 1); route([]); };
   }
-  function controls(b) {
-    return '<span class="row" style="margin-top:.3rem">' + (b.kind !== "checkpoint" && b.min > 5 ? '<button class="linkbtn" type="button" data-plshort="' + esc(b.id) + '" data-plmin="' + b.min + '">Shorten</button>' : "") +
-      '<button class="linkbtn" type="button" data-plmove="' + esc(b.id) + '">Move to tomorrow</button></span>';
+  function examLine(B) {
+    var e = B.exam, d;
+    if (!e) return "No exam is announced for your subjects. The plan covers the next 7 days and changes by itself when a date is announced.";
+    d = P.dayOf(dateMs(e.date));
+    return "<strong>" + esc(e.title) + "</strong>, " + (d - today() < 7 ? dayName(d) + ", " : "") + dateOf(dateMs(e.date)) + ". " + (e.tbc ? "Lectures not announced yet, so the whole scope is planned." : e.part ? "Some lectures are not announced yet." : "Lectures confirmed.") +
+      (B.exams.length > 1 ? " Then " + B.exams.slice(1).map(function (m) { return esc(m.title) + ", " + dateOf(dateMs(m.date)); }).join("; ") + ". The nearest exam gets time first." : "");
   }
+  function overText(b, daily) { return b.over ? '<div class="pl-note"><p><strong>' + b.min + " min, " + b.over + " over your " + daily + "-minute day.</strong></p></div>" : ""; }
+  function shortSize(b, B) { var x = find(B, b.l), n = Math.max(5, Math.min(10, Math.floor(B.set.daily / 0.75))); return b.kind === "checkpoint" && !b.size && x && x.pool > n ? n : 0; }
+  function find(B, id) { return B.list.concat(B.other).filter(function (x) { return x.id === id; })[0] || null; }
+  function controls(b, B) {
+    var n = shortSize(b, B);
+    return '<span class="pl-acts">' + (n ? '<button class="linkbtn" type="button" data-plsize="' + esc(b.id) + '" data-n="' + n + '">Try a shorter check (' + n + " questions)</button>" : "") +
+      (b.size ? '<button class="linkbtn" type="button" data-plfull="' + esc(b.id) + '">Use the full checkpoint</button>' : "") +
+      (b.kind !== "checkpoint" && b.min > 5 ? '<button class="linkbtn" type="button" data-plshort="' + esc(b.id) + '" data-plmin="' + b.min + '">Shorten to ' + Math.max(5, Math.round(b.min / 2)) + " min</button>" : "") +
+      '<button class="linkbtn" type="button" data-plmove="' + esc(b.id) + '">Reschedule to tomorrow</button></span>';
+  }
+  function blockRow(b, B) { return '<li><div class="pl-b"><a href="' + href(b) + '">' + esc(blockTitle(b)) + '</a><span class="pl-n">' + b.min + ' min</span><span class="pl-s">' + esc(cap(reason(b, find(B, b.l)))) + (b.over ? " · " + b.over + " min over your day" : "") + "</span></div>" + controls(b, B) + "</li>"; }
   function home() {
-    var B = build(), td = today(), d0 = B.plan.days[0], next = d0 && d0.blocks[0], active = get("cp", null), nextDay = null;
-    if (!next) B.plan.days.forEach(function (d) { if (!nextDay && d.blocks.length) nextDay = d; });
-    var h = head(TITLE) + '<p class="meta">' + (B.exam ? esc(B.exam.title) + ": " + (P.dayOf(dateMs(B.exam.date)) - td < 7 ? dayName(P.dayOf(dateMs(B.exam.date))) + ", " : "") + dateOf(dateMs(B.exam.date)) + "." + (B.exam.tbc || B.exam.part ? " The lectures are not fully announced yet." : "") : "No exam date is announced for your subjects.") + "</p>";
-    if (active && S.lectures[active.l]) h += '<section class="pl-next"><h2>Checkpoint in progress</h2><p>' + esc(title(active.l)) + ", " + Object.keys(active.ans).length + " of " + active.keys.length + ' answered.</p><p class="row"><a class="btn primary" href="#/planner/checkpoint/' + active.l + '">Resume</a></p></section>';
-    else if (next) h += '<section class="pl-next"><h2>' + esc(blockTitle(next)) + "</h2><p>" + kindTag(next.kind) + next.min + " min · " + esc(next.why) + '</p><p class="row"><a class="btn primary" href="' + href(next) + '">Start</a></p>' + controls(next) + "</section>";
-    else h += '<section class="pl-next"><h2>Nothing left for today</h2><p>' + (nextDay ? "Next: " + esc(blockTitle(nextDay.blocks[0])) + ", " + dayName(nextDay.day) + "." : "No block is planned before the exam.") + "</p></section>";
-    var later = "";
-    B.plan.days.forEach(function (d, i) {
-      var bl = i === 0 && !active ? d.blocks.slice(1) : d.blocks; if (!bl.length) return;
-      later += "<h3>" + cap(dayName(d.day)) + ' <span class="pl-s">' + bl.reduce(function (a, b) { return a + b.min; }, 0) + ' min</span></h3><ul class="pl-list">' + bl.map(function (b) { return '<li><a href="' + href(b) + '">' + esc(blockTitle(b)) + '</a> <span class="pl-s">' + b.min + " min · " + esc(b.why) + "</span>" + controls(b) + "</li>"; }).join("") + "</ul>";
-    });
-    if (later) h += "<h2>Then</h2>" + later;
-    var lost = B.plan.deferred.filter(function (b) { return !b.late; }), wait = B.plan.deferred.filter(function (b) { return b.late; });
-    if (lost.length) h += "<details><summary>" + lost.length + " block" + (lost.length > 1 ? "s" : "") + ' deferred: not enough time</summary><ul class="pl-list">' + lost.map(function (b) { return '<li><a href="' + href(b) + '">' + esc(blockTitle(b)) + '</a> <span class="pl-s">' + b.min + " min · " + esc(b.reason) + "</span></li>"; }).join("") + "</ul></details>";
-    if (wait.length) h += "<details><summary>" + wait.length + ' planned after this week</summary><ul class="pl-list">' + wait.map(function (b) { return "<li>" + esc(blockTitle(b)) + ' <span class="pl-s">' + dayName(b.from) + "</span></li>"; }).join("") + "</ul></details>";
-    h += '<h2>Lectures</h2><p class="pl-s">Study targets: at least 70%, aim for 80%. A score describes one checkpoint on one day.</p><div class="pl-t">' + B.list.map(rowHTML).join("") + "</div>";
-    if (B.other.length) h += "<details><summary>" + B.other.length + ' lectures not on this exam</summary><div class="pl-t">' + B.other.map(rowHTML).join("") + "</div></details>";
-    var pend = window.SinaReports ? SinaReports.list().filter(function (r) { return r.state === "Pending send"; }).length : 0;
-    h += '<p><a href="#/planner/reports">My reports</a>' + (pend ? " (" + pend + " pending send)" : "") + '</p><details class="pl-set"><summary>Planner settings</summary><p><label>Minutes per day <input type="number" id="pl-d" min="10" max="480" step="5" value="' + B.set.daily + '"></label></p><p>' +
+    var B = build(), td = today(), d0 = B.plan.days[0], cp = activeCp(), todays = d0 ? d0.blocks : [], next = todays[0], later = B.plan.days.slice(1).filter(function (d) { return d.blocks.length; });
+    var h = head(TITLE) + '<div class="pl-top"><p>' + examLine(B) + '<br><span class="pl-s">' + B.set.daily + ' minutes a day</span></p><button class="btn" type="button" id="pl-edit" aria-expanded="' + editing + '" aria-controls="pl-set">Edit plan</button></div>' +
+      '<section class="pl-card pl-set" id="pl-set"' + (editing ? "" : " hidden") + '><h2>Edit plan</h2><p><label>Minutes per day <input type="number" id="pl-d" min="10" max="480" step="5" value="' + B.set.daily + '"></label></p><p>' +
       subjects().map(function (s) { return '<label><input type="checkbox" data-sub="' + s.id + '"' + (B.set.subjects.indexOf(s.id) >= 0 ? " checked" : "") + "> " + esc(s.name) + "</label>"; }).join("") +
-      '</p><p class="row"><button class="btn" type="button" id="pl-save">Save</button><button class="btn" type="button" id="pl-off">Turn off</button><button class="btn" type="button" id="pl-del">Delete planner history</button></p></details>' +
-      '<p class="pl-s">Past papers taken in exam mode are not used by the planner. Ordinary quizzes count as practice only.</p></div>';
-    H().setView(h, TITLE);
-    document.querySelectorAll("#app [data-plshort]").forEach(function (b) { b.onclick = function () { modify(b.dataset.plshort, { min: Math.max(5, Math.round(+b.dataset.plmin / 2)) }); home(); }; });
-    document.querySelectorAll("#app [data-plmove]").forEach(function (b) { b.onclick = function () { modify(b.dataset.plmove, { day: td + 1 }); home(); }; });
-    $("pl-save").onclick = function () { var a = []; document.querySelectorAll("#app [data-sub]").forEach(function (c) { if (c.checked) a.push(c.dataset.sub); }); set("set", { daily: Math.max(10, Math.min(480, +$("pl-d").value || 40)), subjects: a }); home(); };
+      '</p><p class="pl-s">Exams and their lectures come from Sina\'s midterm list. Days are shared by time left, confirmed lectures and your results.</p><p class="row"><button class="btn primary" type="button" id="pl-save">Save</button><button class="btn" type="button" id="pl-off">Turn off the planner</button><button class="btn" type="button" id="pl-del">Delete planner history</button></p></section>' +
+      '<div role="status" id="pl-said">' + (said ? '<div class="pl-note pl-said"><p>' + esc(said.text) + ' <button class="linkbtn" type="button" id="pl-undo">Undo</button></p></div>' : "") + "</div>";
+    h += "<h2>Today</h2>";
+    if (cp) { var ek = P.eligible(cp, qsOf(cp.l).text); h += '<section class="pl-card"><p>' + kindTag("checkpoint") + '</p><h2>' + esc(title(cp.l)) + "</h2><p>" + P.answered(cp, ek) + " of " + ek.length + ' answered</p><p class="row"><a class="btn primary" href="#/planner/checkpoint/' + cp.l + '">Resume checkpoint</a><button class="btn" type="button" id="pl-disc">Discard attempt</button></p><p class="pl-s" id="pl-disc-t">Discarding gives no score. Questions you already viewed count as seen and stay out of checkpoints for 21 days.</p></section>'; }
+    else if (next) h += '<section class="pl-card"><p>' + kindTag(next.kind) + '</p><h2>' + esc(blockTitle(next).replace(/^(Short c|C)heckpoint: /, "")) + "</h2><p>" + next.min + " min · " + esc(cap(reason(next, find(B, next.l)))) + "</p>" + overText(next, B.set.daily) + '<p class="row"><a class="btn primary" href="' + href(next) + '">' + START[next.kind] + "</a></p>" + controls(next, B) + "</section>";
+    else {
+      var dry = B.list.length && B.list.every(function (x) { return !x.pool; });
+      h += '<section class="pl-card"><h2>' + (later.length ? "Finished for today" : dry ? "No unseen questions left" : "Nothing to plan") + "</h2><p>" +
+        (later.length ? "Next: " + esc(blockTitle(later[0].blocks[0])) + ", " + dayName(later[0].day) + "." : dry ? "Every written question was seen in the last 21 days. You can still explain a lecture from memory or reread its summary." : B.list.length ? "No block fits before the exam. Open a lecture below to practise." : "Choose at least one subject with lectures in Edit plan.") + "</p></section>";
+    }
+    var rest = cp ? todays : todays.slice(1);
+    if (rest.length) h += '<ul class="pl-list">' + rest.map(function (b) { return blockRow(b, B); }).join("") + "</ul>";
+    if (B.list.length && B.list.every(function (x) { return !x.t.last; }) && !cp) h += '<p class="pl-s">A checkpoint measures what you know, without help. Practice teaches and never changes a checkpoint score. Start with one checkpoint per lecture.</p>';
+    var lost = B.plan.deferred.filter(function (b) { return !b.late; }), wait = B.plan.deferred.filter(function (b) { return b.late; });
+    h += "<h2>Upcoming</h2>" + (later.length ? "<details><summary>" + count(later.reduce(function (a, d) { return a + d.blocks.length; }, 0), "block") + " until " + dayName(later[later.length - 1].day) + "</summary>" + later.map(function (d) { return "<h3>" + cap(dayName(d.day)) + ' <span class="pl-s">' + d.blocks.reduce(function (a, b) { return a + b.min; }, 0) + " of " + B.set.daily + ' min</span></h3><ul class="pl-list">' + d.blocks.map(function (b) { return blockRow(b, B); }).join("") + "</ul>"; }).join("") + "</details>" : '<p class="pl-s">Nothing after today.</p>');
+    if (lost.length) h += "<details><summary>" + count(lost.length, "block") + ' deferred: not enough time</summary><ul class="pl-list">' + lost.map(function (b) { return '<li><div class="pl-b"><a href="' + href(b) + '">' + esc(blockTitle(b)) + '</a><span class="pl-n">' + b.min + ' min</span><span class="pl-s">' + cap(b.reason) + ". " + (b.need > 0 ? "It would fit with " + b.need + " more minutes on one day." : b.need === null ? "It cannot fit before the exam any more." : "") + "</span></div>" + (b.moved ? '<span class="pl-acts"><button class="linkbtn" type="button" data-plback="' + esc(b.id) + '">Put back today</button></span>' : "") + "</li>"; }).join("") + "</ul></details>";
+    if (wait.length) h += "<details><summary>" + wait.length + ' planned after this week</summary><ul class="pl-list">' + wait.map(function (b) { return '<li><div class="pl-b"><span>' + esc(blockTitle(b)) + '</span><span class="pl-n">' + dayName(b.from) + "</span></div></li>"; }).join("") + "</ul></details>";
+    h += '<h2>Lecture evidence</h2><p class="pl-s">Study targets: at least 70%, aim for 80%. A score describes one checkpoint on one day.</p><div class="pl-t">' + B.list.map(rowHTML).join("") + "</div>";
+    if (B.other.length) h += "<details><summary>" + count(B.other.length, "lecture") + ' not on an announced exam</summary><div class="pl-t">' + B.other.map(rowHTML).join("") + "</div></details>";
+    var pend = window.SinaReports ? SinaReports.list().filter(function (r) { return r.state === "Pending send"; }).length : 0;
+    H().setView(h + '<p><a href="#/planner/reports">My reports</a>' + (pend ? " (" + pend + " pending send)" : "") + '</p><p class="pl-s">Past papers taken in exam mode are not used. Ordinary quizzes count as practice only.</p></div>', TITLE);
+    var undo = said; said = null;
+    if (undo && $("pl-undo")) $("pl-undo").onclick = function () { set("mod", undo.mod); home(); };
+    function each(sel, fn) { document.querySelectorAll("#app " + sel).forEach(function (b) { b.onclick = function () { fn(b); }; }); }
+    function change(id, o, text) { var before = get("mod", {}); modify(id, o); said = { text: text, mod: before }; home(); var u = $("pl-undo"); if (u) u.focus(); }
+    function named(id) { var f = null; B.plan.days.forEach(function (d) { d.blocks.forEach(function (b) { if (b.id === id) f = b; }); }); return f || B.plan.deferred.filter(function (b) { return b.id === id; })[0]; }
+    each("[data-plshort]", function (b) { var m = Math.max(5, Math.round(+b.dataset.plmin / 2)); change(b.dataset.plshort, { min: m }, "Shortened to " + m + " min."); });
+    each("[data-plsize]", function (b) { change(b.dataset.plsize, { size: +b.dataset.n }, "Short check of " + b.dataset.n + " questions. The result will say it is a smaller sample."); });
+    each("[data-plfull]", function (b) { change(b.dataset.plfull, { size: 0 }, "Back to the full checkpoint."); });
+    each("[data-plback]", function (b) { change(b.dataset.plback, { day: td }, "Put back today."); });
+    each("[data-plmove]", function (b) {
+      var x = named(b.dataset.plmove), lastDay = x.examDay === null ? Infinity : x.examDay - 1;
+      var from = td; B.plan.days.forEach(function (d) { if (d.blocks.indexOf(x) >= 0) from = d.day; });
+      if (from + 1 > lastDay && !again(b, from + 1 === x.examDay ? "That is the exam day, so it would not be planned. Move anyway" : "That is after the exam, so it would not be planned. Move anyway")) return;
+      change(x.id, { day: from + 1 }, from + 1 > lastDay ? "Taken out of the plan: " + blockTitle(x) + "." : "Moved to " + dayName(from + 1) + " or the next day with room: " + blockTitle(x) + ".");
+    });
+    $("pl-edit").onclick = function () { editing = !editing; $("pl-set").hidden = !editing; this.setAttribute("aria-expanded", String(editing)); };
+    $("pl-save").onclick = function () { var a = []; document.querySelectorAll("#app [data-sub]").forEach(function (c) { if (c.checked) a.push(c.dataset.sub); }); set("set", { daily: Math.max(10, Math.min(480, +$("pl-d").value || 40)), subjects: a }); editing = false; home(); };
     $("pl-off").onclick = function () { set("on", 0); route([]); };
     $("pl-del").onclick = function () { if (!again(this, "Delete everything: this cannot be undone")) return; ["ev", "seen", "min", "ex", "cp", "cps", "prac", "mod"].forEach(function (n) { try { localStorage.removeItem(key(n)); } catch (e) {} }); home(); };
+    if ($("pl-disc")) $("pl-disc").onclick = function () { if (again(this, "Discard: no score is kept")) { discard(cp); home(); } };
   }
-  function reviewText(x) { var d = P.nextCheck(x.t, today(), x.examDay); return d === null ? "no further check before the exam" : "next review " + (x.pool || !x.t.last ? dayName(d) : "when new questions are free"); }
   function rowHTML(x) {
-    var t = x.t, c = t.last, A = Object.keys(areasOf(x.id)), cov = A.length ? (A.length - t.untested.length) + " of " + A.length + " areas tested" : "no area list yet";
-    var b = c ? [c.right + "/" + c.n + " correct", pc(c) + "%", dateOf(c.done)].concat(c.limited ? ["Limited evidence"] : []) : ["no checkpoint yet"];
-    var dl = [["Explain it", t.explain ? GRADE[t.explain.g] + ", " + dateOf(t.explain.t) + " (your own grade)" : "not done"]];
+    var t = x.t, c = t.last, A = Object.keys(areasOf(x.id));
+    var ev = c ? c.right + "/" + c.n + " · " + pc(c) + "%" : "Not tested", line = c ? [dateOf(c.done)].concat(c.limited ? ["Limited evidence"] : []).concat(t.untested.length ? ["Some areas untested"] : []) : [];
+    var dl = [];
+    if (c) dl.push(["Result", c.right + " of " + c.n + " correct on " + dateOf(c.done)]);
+    if (c && c.limited) dl.push(["Why limited", whyLimited(c, t.bank).join(" ")]);
+    dl.push(["Never tested", A.length ? (t.untested.length ? t.untested.join(", ") : "no area") : "Area coverage unavailable"]);
+    dl.push(["Practice", count(t.practised, "answer") + (c ? " since this checkpoint" : "")]);
+    if (t.explain) dl.push(["Explain it", GRADE[t.explain.g] + ", " + dateOf(t.explain.t) + " (your own grade)"]);
     if (c && c.sure[1]) dl.push(["Confidence", "sure on " + c.sure[1] + ", right on " + c.sure[0] + " of those"]);
-    dl.push(["Quiz time", x.min >= 1 ? "about " + Math.round(x.min) + " min (estimate)" : "none yet"]);
-    if (A.length) dl.push(["Untested", t.untested.length ? t.untested.join(", ") : "none"]);
-    dl.push(["Practice", t.practised + " answer" + (t.practised === 1 ? "" : "s") + (c ? " since this checkpoint" : "")], ["Questions", t.bank + " written" + (t.small ? ", so evidence stays limited" : "") + ", " + t.seen + " seen"]);
-    if (t.stalled) dl.push(["Note", "practice is not raising the score, so the plan changes the activity"]);
-    if (areaNote(x.id)) dl.push(["Areas", areaNote(x.id)]);
-    return "<details><summary><span>" + esc(x.title) + "</span><span>" + (c ? pc(c) + "%" : "–") + '</span><span class="pl-s">' + esc(b.join(" · ") + " · " + cov + " · " + reviewText(x)) + "</span></summary><dl>" +
-      dl.map(function (y) { return "<dt>" + y[0] + "</dt><dd>" + esc(y[1]) + "</dd>"; }).join("") + '</dl><p class="row"><a class="btn" href="#/planner/checkpoint/' + x.id + '">Checkpoint</a><a class="btn" href="#/planner/practice/' + x.id + '">Practice</a><a class="btn" href="#/planner/explain/' + x.id + '">Explain it</a></p></details>';
+    if (x.min >= 1) dl.push(["Quiz time", "about " + Math.round(x.min) + " min (estimate)"]);
+    dl.push(["Written questions", t.bank + ", " + t.seen + " seen"]);
+    if (t.stalled) dl.push(["Note", "Practice is not raising the score, so the plan changes the activity."]);
+    if (A.length && areaNote(x.id)) dl.push(["Areas", areaNote(x.id)]);
+    return '<details><summary><span>' + esc(x.title) + '</span><span class="pl-n' + (c ? " pl-ev" : "") + '">' + ev + '</span><span class="pl-s">' + esc(line.concat(nextText(x)).join(" · ")) + "</span></summary><dl>" +
+      dl.map(function (y) { return "<dt>" + y[0] + "</dt><dd>" + esc(y[1]) + "</dd>"; }).join("") + '</dl><p class="row">' + (c ? '<a class="btn" href="#/planner/result/' + x.id + '">See result</a>' : "") + '<a class="btn" href="#/planner/checkpoint/' + x.id + '">Checkpoint</a><a class="btn" href="#/planner/practice/' + x.id + '">Practice</a><a class="btn" href="#/planner/explain/' + x.id + '">Explain it</a></p></details>';
   }
-  function one(lid) { var B = build(); return B.list.concat(B.other).filter(function (x) { return x.id === lid; })[0] || null; }
+  function one(lid) { return find(build(), lid); }
   function gone() { H().setView(head(TITLE) + '<p class="empty-note">This lecture is not in your planner.</p><p><a class="btn" href="#/planner">Back to the plan</a></p></div>', TITLE); }
 
   /* ---------- checkpoint ---------- */
+  function activeCp() { var cp = get("cp", null); return cp && S.lectures[cp.l] ? cp : null; }
+  function dropCp() { try { localStorage.removeItem(key("cp")); } catch (e) {} }
+  /* viewed questions are no longer unseen, even without a score */
+  function discard(cp) { var seen = get("seen", {}), t = now(); (cp.viewed || []).forEach(function (k) { P.see(seen, k, familyOf(cp.l, k), t); }); set("seen", seen); dropCp(); }
   function checkpoint(lid) {
-    var cp = get("cp", null);
-    if (cp && S.lectures[cp.l] && cp.l !== lid) {
-      H().setView(head("Finish your checkpoint first", "Checkpoint") + "<p>" + esc(title(cp.l)) + ' is still open.</p><p class="row"><a class="btn primary" href="#/planner/checkpoint/' + cp.l + '">Resume it</a></p></div>', TITLE); return;
-    }
-    var x = one(lid); if (!x) return gone();
+    var cp = activeCp(), x = one(lid); if (!x) return gone();
     var q = qsOf(lid).text;
-    if (cp) return player(cp, q, x);
-    var draft = P.drawCheckpoint(lid, q, get("seen", {}), now());
-    if (!draft.keys.length) { H().setView(head(esc(title(lid)), "Checkpoint") + '<p class="empty-note">Every written question was seen in the last 21 days, so a new checkpoint would not be independent.</p><p class="row"><a class="btn primary" href="#/planner/practice/' + lid + '">Practice instead</a></p></div>', TITLE); return; }
-    var lim = draft.keys.length < P.C.CP_SIZE || draft.unseen < draft.keys.length;
-    H().setView(head(esc(title(lid)), "Checkpoint") + "<p>" + kindTag("checkpoint") + draft.keys.length + " questions, about " + Math.max(3, Math.round(draft.keys.length * 0.75)) + " min</p>" +
-      "<ul><li>The questions are fixed now and do not depend on your practice.</li><li>You see the answers after you submit.</li><li>You can stop and resume. Work without notes.</li></ul>" +
-      (lim ? "<p><strong>Limited evidence:</strong> " + (draft.keys.length < P.C.CP_SIZE ? "this lecture has too few free questions for a full checkpoint." : "some questions were seen before.") + "</p>" : "") +
-      (areaNote(lid) ? '<p class="pl-s">' + areaNote(lid) + "</p>" : "") + '<p class="row"><button class="btn primary" type="button" id="pl-go">Start the checkpoint</button></p></div>', TITLE);
-    $("pl-go").onclick = function () { set("cp", draft); player(draft, q, x); };
-  }
-  function player(cp, qs, x) {
-    var by = {}; qs.forEach(function (q) { by[q.k] = q; });
-    /* a question hidden since the start (suspended or reported) is left out of the score */
-    var keys = cp.keys.filter(function (k) { return by[k]; }), i = keys.findIndex(function (k) { return !cp.ans[k] || !cp.ans[k].length; }); if (i < 0) i = keys.length - 1;
-    if (!keys.length) { try { localStorage.removeItem(key("cp")); } catch (e) {} location.hash = "#/planner"; return; }
-    function save() { set("cp", cp); }
-    function draw() {
-      var k = keys[i], q = by[k].q, a = cp.ans[k] || [], c = cp.conf[k], left = keys.filter(function (y) { return !cp.ans[y] || !cp.ans[y].length; }).length;
-      H().setView(head(esc(title(cp.l)), "Checkpoint") + '<div class="pl-cp" data-l="' + cp.l + '"><p>' + kindTag("checkpoint") + "Question " + (i + 1) + " of " + keys.length + '</p><p class="qtext">' + esc(q.q) + '</p><p class="pl-s">Tick every correct option.</p>' +
-        q.options.map(function (o, n) { return '<button class="opt" type="button" data-o="' + n + '" aria-pressed="' + (a.indexOf(n) >= 0) + '"><span class="letter">' + "ABCDEFGH"[n] + "</span><span>" + esc(o) + "</span></button>"; }).join("") +
-        '<p class="pl-conf" role="group" aria-label="How sure are you?"><span class="pl-s">How sure? (optional) </span><button class="btn small" type="button" data-c="1" aria-pressed="' + (c === 1) + '">Sure</button> <button class="btn small" type="button" data-c="0" aria-pressed="' + (c === 0) + '">Not sure</button></p>' +
-        '<p class="row"><button class="btn" type="button" id="cp-p"' + (i ? "" : " disabled") + ">Previous</button>" + (i + 1 < keys.length ? '<button class="btn primary" type="button" id="cp-n">Next</button>' : "") +
-        '<button class="btn' + (i + 1 < keys.length ? "" : " primary") + '" type="button" id="cp-s">Submit</button></p><p id="cp-w" role="status">' + (left ? left + " not answered yet" : "All answered") + "</p></div></div>", "Checkpoint");
-      document.querySelectorAll(".pl-cp [data-o]").forEach(function (b) { b.onclick = function () { var n = +b.dataset.o, v = cp.ans[k] || [], at = v.indexOf(n); if (at < 0) v = v.concat(n); else v = v.filter(function (z) { return z !== n; }); cp.ans[k] = v; save(); b.setAttribute("aria-pressed", String(at < 0)); }; });
-      document.querySelectorAll(".pl-cp [data-c]").forEach(function (b) { b.onclick = function () { cp.conf[k] = +b.dataset.c; save(); document.querySelectorAll(".pl-cp [data-c]").forEach(function (z) { z.setAttribute("aria-pressed", String(z === b)); }); }; });
-      $("cp-p").onclick = function () { i--; draw(); };
-      if ($("cp-n")) $("cp-n").onclick = function () { i++; draw(); };
-      $("cp-s").onclick = function () {
-        var l = keys.filter(function (y) { return !cp.ans[y] || !cp.ans[y].length; }).length;
-        if (l && !again(this, "Submit anyway")) { $("cp-w").textContent = l + " question" + (l > 1 ? "s are" : " is") + " not answered and will count as missed."; return; }
-        submit(cp, qs);
-      };
+    if (cp && cp.l !== lid) {
+      var ek = P.eligible(cp, qsOf(cp.l).text);
+      H().setView(head("You have an open checkpoint", "Checkpoint") + "<p>" + esc(title(cp.l)) + ": " + P.answered(cp, ek) + " of " + ek.length + " answered. Only one checkpoint can be open at a time.</p>" +
+        '<p class="row"><a class="btn primary" href="#/planner/checkpoint/' + cp.l + '">Resume checkpoint</a><button class="btn" type="button" id="cp-d">Discard attempt</button></p><p class="pl-s">Discarding gives no score. Questions you already viewed count as seen and stay out of checkpoints for 21 days.</p></div>', TITLE);
+      $("cp-d").onclick = function () { if (again(this, "Discard: no score is kept")) { discard(cp); checkpoint(lid); } }; return;
     }
-    draw();
+    if (cp) return player(cp, q);
+    var m = get("mod", {})[lid + ":checkpoint"], draft = P.drawCheckpoint(lid, q, get("seen", {}), now(), m && m.size || 0), n = draft.keys.length, old = draft.keys.filter(function (k) { return !draft.fresh[k]; }).length;
+    if (!n) { H().setView(head(esc(title(lid)), "Checkpoint") + '<p class="empty-note">Every written question was seen in the last 21 days, so a new checkpoint would not be independent.</p><p class="row"><a class="btn primary" href="#/planner/explain/' + lid + '">Explain it from memory</a><a class="btn" href="#/planner">Back to the plan</a></p></div>', TITLE); return; }
+    var why = whyLimited({ n: n, excluded: 0, unseen: n - old, why: [].concat(draft.short ? ["short"] : n < P.C.CP_SIZE ? ["bank"] : [], old ? ["seen"] : []) }, q.length);
+    H().setView(head(esc(title(lid)), "Checkpoint") + "<p>" + kindTag("checkpoint") + " " + count(n, "question") + ", about " + P.minutesFor(n) + " min</p>" +
+      "<ul><li>Work without notes. Answers come after you submit.</li><li>The questions are fixed now, whatever you practise.</li><li>You can leave and resume at the same question.</li><li>" + WRITTEN + "</li></ul>" +
+      (why.length ? '<div class="pl-note"><p><strong>Limited evidence</strong></p>' + why.map(function (w) { return "<p>" + w + "</p>"; }).join("") + "</div>" : "") +
+      (areaNote(lid) ? '<p class="pl-s">' + areaNote(lid) + "</p>" : "") + '<p class="row"><button class="btn primary" type="button" id="pl-go">Start checkpoint</button><a class="btn" href="#/planner">Back to the plan</a></p></div>', TITLE);
+    $("pl-go").onclick = function () { set("cp", draft); player(draft, q); };
   }
-  function submit(cp, qs) {
+  function lostCp(cp) {
+    H().setView(head(esc(title(cp.l)), "Checkpoint") + '<p class="empty-note">Every question of this checkpoint has become unavailable, so there is nothing to score. Nothing is recorded against you.</p><p class="row"><button class="btn primary" type="button" id="cp-r">Start a new checkpoint</button><a class="btn" href="#/planner" id="cp-b">Back to the plan</a></p></div>', TITLE);
+    $("cp-r").onclick = function () { discard(cp); checkpoint(cp.l); };
+  }
+  function player(cp, qs) {
+    var by = {}; qs.forEach(function (q) { by[q.k] = q; });
+    var keys = P.eligible(cp, qs), gone = cp.keys.length - keys.length, i = keys.indexOf(cp.at); if (i < 0) i = 0;
+    if (!keys.length) return lostCp(cp);
+    function save() { set("cp", cp); }
+    H().setView(head(esc(title(cp.l)), "Checkpoint") + '<div class="pl-cp" data-l="' + cp.l + '"><p>' + kindTag("checkpoint") + "</p>" + (gone ? '<div class="pl-note"><p>' + count(gone, "question") + " became unavailable and will not be scored.</p></div>" : "") + '<div class="pl-pos"><strong id="cp-pos"></strong><span class="pl-s" id="cp-w" role="status"></span></div><div id="cp-q"></div>' +
+      '<p class="row"><button class="btn" type="button" id="cp-p">Previous</button><button class="btn" type="button" id="cp-n">Next</button><button class="btn" type="button" id="cp-s">Submit</button></p><p><a href="#/planner">Leave and continue later</a></p></div></div>', "Checkpoint");
+    function left() { return keys.length - P.answered(cp, keys); }
+    function tally() { $("cp-w").textContent = (keys.length - left()) + " of " + keys.length + " answered"; }
+    function draw(focus) {
+      var k = keys[i], x = by[k], q = x.q, a = cp.ans[k] || [], c = cp.conf[k], type = x.fmt === "single" ? "radio" : "checkbox";
+      cp.at = k; if (cp.viewed.indexOf(k) < 0) cp.viewed.push(k); save();
+      $("cp-pos").textContent = "Question " + (i + 1) + " of " + keys.length; tally();
+      $("cp-q").innerHTML = '<fieldset><legend><span class="qtext" id="cp-t" tabindex="-1">' + esc(q.q) + '</span></legend><p><strong>' + (x.fmt === "single" ? "Choose one answer" : "Select all that apply") + "</strong></p>" +
+        q.options.map(function (o, n) { return '<label class="opt"><input type="' + type + '" name="cp-o" value="' + n + '"' + (a.indexOf(n) >= 0 ? " checked" : "") + "><span>" + esc(o) + "</span></label>"; }).join("") + "</fieldset>" +
+        (type === "radio" ? '<p><button class="linkbtn" type="button" id="cp-c">Clear answer</button></p>' : "") +
+        '<div class="pl-conf" role="group" aria-label="How sure are you? Optional">How sure? Optional, not scored.<label><input type="radio" name="cp-cf" value="1"' + (c === 1 ? " checked" : "") + '> Sure</label><label><input type="radio" name="cp-cf" value="0"' + (c === 0 ? " checked" : "") + "> Not sure</label></div>";
+      document.querySelectorAll("#cp-q [name=cp-o]").forEach(function (b) { b.onchange = function () { var v = []; document.querySelectorAll("#cp-q [name=cp-o]").forEach(function (z) { if (z.checked) v.push(+z.value); }); if (v.length) cp.ans[k] = v; else delete cp.ans[k]; save(); tally(); }; });
+      document.querySelectorAll("#cp-q [name=cp-cf]").forEach(function (b) { b.onchange = function () { cp.conf[k] = +b.value; save(); }; });
+      if ($("cp-c")) $("cp-c").onclick = function () { delete cp.ans[k]; save(); draw(true); };
+      $("cp-p").disabled = !i; $("cp-n").disabled = i + 1 >= keys.length; $("cp-n").classList.toggle("primary", i + 1 < keys.length); $("cp-s").classList.toggle("primary", i + 1 >= keys.length);
+      delete $("cp-s").dataset.sure; $("cp-s").textContent = "Submit";
+      if (focus) $("cp-t").focus({ preventScroll: true });
+    }
+    $("cp-p").onclick = function () { if (i) { i--; draw(true); } };
+    $("cp-n").onclick = function () { if (i + 1 < keys.length) { i++; draw(true); } };
+    $("cp-s").onclick = function () { var l = left(); if (l && !again(this, "Submit with " + l + " blank")) { $("cp-w").textContent = count(l, "question") + " not answered: counted as missed."; return; } submit(cp); };
+    draw(false);
+  }
+  function submit(cp) {
     tick();
-    var t = now(), r = P.scoreCheckpoint(cp, qs, t), seen = get("seen", {}), cps = get("cps", []);
-    r.ans = cp.ans; r.keys = cp.keys;
-    cp.keys.forEach(function (k) { P.see(seen, k, familyOf(cp.l, k), t); });
+    /* the bank is read again: a question may have been withdrawn or reported since the page opened */
+    var cur = get("cp", cp), t = now(), r = P.scoreCheckpoint(cur, qsOf(cp.l).text, t), seen = get("seen", {}), cps = get("cps", []);
+    if (!r) return lostCp(cur);
+    r.ans = cur.ans; r.keys = cur.keys;
+    cur.keys.forEach(function (k) { P.see(seen, k, familyOf(cur.l, k), t); });
     /* full answers are kept for the latest checkpoint of a lecture only */
     cps.forEach(function (c) { if (c.l === r.l) { delete c.ans; delete c.keys; } });
     cps.push(r);
     if (!set("cps", cps)) return;
-    set("seen", seen); var m = get("mod", {}); Object.keys(m).forEach(function (id) { if (id.indexOf(cp.l + ":") === 0) delete m[id]; }); set("mod", m);
-    try { localStorage.removeItem(key("cp")); localStorage.removeItem(key("prac")); } catch (e) {}
-    location.hash = "#/planner/result/" + cp.l;
+    set("seen", seen); var m = get("mod", {}); Object.keys(m).forEach(function (id) { if (id.indexOf(cur.l + ":") === 0) delete m[id]; }); set("mod", m);
+    dropCp(); try { localStorage.removeItem(key("prac")); } catch (e) {}
+    location.hash = "#/planner/result/" + cur.l;
   }
   function result(lid) {
     var x = one(lid); if (!x || !x.t.last) return gone();
-    var c = x.t.last, qs = {}, act = P.blocks([x], today()).filter(function (b) { return b.kind !== "checkpoint"; })[0];
+    var c = x.t.last, qs = {}, act = P.blocks([x], today()).filter(function (b) { return b.kind !== "checkpoint"; })[0], A = Object.keys(c.areas), nt = nextText(x);
     qsOf(lid).text.forEach(function (q) { qs[q.k] = q; });
-    var h = head(esc(title(lid)), "Result") + "<p>" + kindTag("checkpoint") + dateOf(c.done) + '</p><p class="pl-big">' + c.right + " of " + c.n + " correct</p><p>" + esc(scoreLine(x, c)) + "</p>";
-    if (c.limited) h += "<p><strong>Limited evidence:</strong> " + (c.n < P.C.CP_SIZE ? "only " + c.n + " questions" : "") + (c.n < P.C.CP_SIZE && c.unseen < c.n ? ", and " : "") + (c.unseen < c.n ? (c.n - c.unseen) + " seen before" : "") + ".</p>";
-    var A = Object.keys(c.areas);
-    if (A.length) h += "<h2>Tested</h2><ul>" + A.map(function (a) { return "<li>" + esc(a) + ": " + c.areas[a][0] + " of " + c.areas[a][1] + "</li>"; }).join("") + "</ul>";
-    if (x.t.untested.length) h += "<h2>Not tested</h2><ul>" + x.t.untested.map(function (a) { return "<li>" + esc(a) + "</li>"; }).join("") + "</ul>";
-    if (!A.length) h += '<p class="pl-s">This lecture has no list of areas yet, so what the questions left out is not known.</p>';
+    var list = function (f) { return (c.keys || []).filter(function (k) { return qs[k] && f(k); }); }, miss = list(function (k) { return c.missed.indexOf(k) >= 0; }), ok = list(function (k) { return c.missed.indexOf(k) < 0; });
+    var h = head(esc(title(lid)), "Result") + "<p>" + kindTag("checkpoint") + " " + dateOf(c.done) + '</p><p class="pl-big">' + c.right + " of " + c.n + " correct</p><p>" + pc(c) + "%" + (pc(c) >= 80 ? ", at the 80% study target" : pc(c) >= 70 ? ", above the 70% study target" : ", under the 70% study target") + ". " + cap(nt) + "." + (c.blank ? " " + count(c.blank, "blank") + " counted as missed." : "") + "</p>";
+    h += act ? '<section class="pl-card"><h2>' + esc(blockTitle(act)) + "</h2><p>" + act.min + " min · " + esc(cap(reason(act, x))) + '</p><p class="row"><a class="btn primary" href="' + href(act) + '">' + START[act.kind] + "</a></p></section>" : '<p class="row"><a class="btn primary" href="#/planner">Back to the plan</a></p>';
+    if (c.limited) h += '<div class="pl-note"><p><strong>Limited evidence</strong></p>' + whyLimited(c, x.t.bank).map(function (w) { return "<p>" + w + "</p>"; }).join("") + "</div>";
+    if (A.length) h += '<h2>Tested in this checkpoint</h2><ul class="pl-list">' + A.map(function (a) { return '<li><div class="pl-b"><span>' + esc(a) + '</span><span class="pl-n">' + c.areas[a][0] + " of " + c.areas[a][1] + "</span></div></li>"; }).join("") + "</ul>";
+    if (mapped(lid)) h += "<h2>Never tested</h2><p>" + (x.t.untested.length ? esc(x.t.untested.join(", ")) : "Every listed area has been tested at least once.") + "</p>";
     if (areaNote(lid)) h += '<p class="pl-s">' + areaNote(lid) + "</p>";
-    h += '<p class="row">' + (act ? '<a class="btn primary" href="' + href(act) + '">' + esc(blockTitle(act)) + "</a>" : '<a class="btn primary" href="#/planner">Back to the plan</a>') + "</p>";
-    if (c.keys) h += "<details><summary>See the questions and answers</summary>" + c.keys.filter(function (k) { return qs[k]; }).map(function (k) { return answerHTML(qs[k], c.ans[k] || [], true); }).join("") + "</details>";
+    if (c.keys) h += "<h2>Questions and answers</h2>" + (miss.length ? "<details><summary>" + count(miss.length, "missed question") + "</summary>" + miss.map(function (k) { return answerHTML(qs[k], c.ans[k] || [], true); }).join("") + "</details>" : "") + (ok.length ? "<details><summary>" + count(ok.length, "correct answer") + "</summary>" + ok.map(function (k) { return answerHTML(qs[k], c.ans[k] || [], true); }).join("") + "</details>" : "") +
+      (c.excluded ? '<p class="pl-s">' + count(c.excluded, "question") + " withdrawn during the attempt: left out of the score, the areas and this list.</p>" : "");
+    h += '<p class="pl-s">' + WRITTEN + ' "Unseen" means not answered on this device since you turned the planner on. Answers on other devices or in exam-mode papers are not known.</p>';
     H().setView(h + "</div>", "Result");
     document.querySelectorAll("#app [data-rep]").forEach(function (b) { b.onclick = function () { H().reportMistake(qs[b.dataset.rep].q, lid); }; });
   }
   function answerHTML(x, a, rep) {
     var q = x.q;
-    return '<div class="rev-item"><p class="qtext">' + esc(q.q) + "</p>" + q.options.map(function (o, n) {
-      var r = x.ans.indexOf(n) >= 0, p = a.indexOf(n) >= 0;
-      return '<div class="opt static' + (r ? " correct" : p ? " wrong" : "") + '"><span class="letter">' + "ABCDEFGH"[n] + "</span><span>" + esc(o) + "</span>" + (p ? '<span class="pl-s"> your answer</span>' : "") + ((q.notes || [])[n] ? '<span class="onote">' + esc(q.notes[n]) + "</span>" : "") + "</div>";
+    return '<div class="rev-item"><p class="qtext">' + esc(q.q) + "</p>" + (a.length ? "" : '<p class="pl-s">You left this blank.</p>') + q.options.map(function (o, n) {
+      var r = x.ans.indexOf(n) >= 0, p = a.indexOf(n) >= 0, tag = r && p ? "✓ Right, your answer" : r ? "✓ Right answer" : p ? "✕ Your answer" : "";
+      return '<div class="opt static' + (r ? " correct" : p ? " wrong" : "") + '"><span class="letter">' + "ABCDEFGH"[n] + "</span><span>" + esc(o) + "</span>" + (tag ? '<span class="pl-s">' + tag + "</span>" : "") + ((q.notes || [])[n] ? '<span class="onote">' + esc(q.notes[n]) + "</span>" : "") + "</div>";
     }).join("") + (q.why ? "<p>" + esc(q.why) + "</p>" : "") + (rep ? '<p><button class="linkbtn" type="button" data-rep="' + x.k + '">Report a mistake in this question</button></p>' : "") + "</div>";
   }
 
@@ -333,8 +405,8 @@
         if (keys.length) set("prac", { l: lid, t: now(), keys: keys });
       }
       if (!keys.length) { H().setView(head(esc(title(lid)), "Practice") + '<p class="empty-note">No unseen practice question is left. The checkpoint questions are kept aside on purpose.</p><p class="row"><a class="btn primary" href="#/planner/explain/' + lid + '">Explain it instead</a></p></div>', TITLE); return; }
-      var L = S.lectures[lid], qs = keys.map(function (k) { var c = H().shuffleQ(by[k].q), o = {}; for (var y in c) o[y] = c[y]; o._k = k; o._lid = lid; o._fig = L.visual && L.visual.figure; if (by[k].a) o._from = by[k].a; return o; });
-      H().setView(head(esc(title(lid)), "Practice") + "<p>" + kindTag("practice") + 'Answers are shown after each question. Practice does not change your checkpoint score.</p><div id="plq"></div></div>', "Practice");
+      var L = S.lectures[lid], qs = keys.map(function (k) { var c = H().shuffleQ(by[k].q), o = {}; for (var y in c) o[y] = c[y]; o._k = k; o._lid = lid; o._fmt = by[k].fmt; o._fig = L.visual && L.visual.figure; if (by[k].a) o._from = by[k].a; return o; });
+      H().setView(head(esc(title(lid)), "Practice") + "<p>" + kindTag("practice") + ' Answers are shown after each question. Practice does not change your checkpoint score.</p><div id="plq"></div></div>', "Practice");
       live = { qs: qs, run: [] };
       H().questionsPanel($("plq"), { id: "mix:plan-practice:smart", _title: TITLE, mcqs: qs });
     });
@@ -343,13 +415,13 @@
   function worked(lid) {
     var x = one(lid); if (!x || !x.t.last) return gone();
     var qs = qsOf(lid).text, c = x.t.last, miss = qs.filter(function (q) { return c.missed.indexOf(q.k) >= 0; });
-    H().setView(head(esc(title(lid)), "Worked answers") + "<p>" + kindTag("worked") + "Read each answer, then say why the right option is right before moving on.</p>" + miss.map(function (q) { return answerHTML(q, (c.ans || {})[q.k] || []); }).join("") +
+    H().setView(head(esc(title(lid)), "Worked answers") + "<p>" + kindTag("worked") + " Read each answer, then say why the right option is right before moving on.</p>" + miss.map(function (q) { return answerHTML(q, (c.ans || {})[q.k] || []); }).join("") +
       '<p class="row"><button class="btn primary" type="button" id="pl-done">Done</button></p></div>', TITLE);
     $("pl-done").onclick = function () { finish(lid + ":worked", 2); location.hash = "#/planner"; };
   }
   function explain(lid, after) {
     var L = S.lectures[lid]; if (!L) return gone();
-    H().setView(head(esc(title(lid)), after ? "Refresher" : "Explain it") + "<p>" + kindTag(after ? "prereq" : "explain") + 'No notes: say it aloud or write it. What you write is not saved.</p><ol><li>What is it?</li><li>What does it do?</li><li>How does it work?</li></ol>' +
+    H().setView(head(esc(title(lid)), after ? "Refresher" : "Explain it") + "<p>" + kindTag(after ? "prereq" : "explain") + ' No notes: say it aloud or write it. What you write is not saved.</p><ol><li>What is it?</li><li>What does it do?</li><li>How does it work?</li></ol>' +
       '<label for="pl-ta">Your explanation (optional)</label><textarea class="pl-ta" id="pl-ta" rows="5"></textarea><p class="row"><button class="btn primary" type="button" id="pl-show">Compare with the key points</button></p><div id="pl-sum" hidden><h2>Key points</h2><ul>' +
       (L.exam || []).slice(0, 12).map(function (y) { return "<li>" + y + "</li>"; }).join("") + '</ul><p><a href="#/lecture/' + lid + '/summary" target="_blank" rel="noopener">Open the full summary</a></p><p>How did it go? This is your own check and is shown on its own, not added to a score.</p><p class="row">' +
       Object.keys(GRADE).map(function (g) { return '<button class="btn" type="button" data-g="' + g + '">' + GRADE[g] + "</button>"; }).join("") + "</p></div></div>", TITLE);
@@ -362,9 +434,9 @@
     var l = SinaReports.list().sort(function (a, b) { return b.t - a.t; });
     var help = { "Pending send": "Not sent yet. The question stays visible.", "Sent": "Waiting for a decision. Hidden on this device for 14 days at most.", "Resolved": "Dealt with. The question is shown again unless it was withdrawn." };
     H().setView(head("My reports", "My reports") + (l.length ? '<ul class="pl-list">' + l.map(function (r) {
-      return "<li><strong>" + r.state + '</strong> <span class="pl-s">' + dateOf(r.t) + " · " + help[r.state] + "</span><br>" + esc(r.q) + (r.note ? '<br><span class="pl-s">' + esc(r.note) + "</span>" : "") +
+      return "<li><strong>" + r.state + '</strong> <span class="pl-s">' + dateOf(r.t) + " · " + help[r.state] + "</span><br>" + esc(r.q) + (r.note ? '<br><span class="pl-s">' + esc(r.note) + "</span>" : "") + (r.pic && r.state === "Pending send" ? '<br><strong>Your picture was not kept.</strong> Retry sends the text only.' : "") +
         (r.state === "Pending send" ? '<p class="row"><button class="btn primary" type="button" data-retry="' + r.k + '">Retry</button><button class="btn" type="button" data-drop="' + r.k + '">Discard</button></p>' : "") + "</li>";
-    }).join("") + "</ul>" + (l.some(function (r) { return r.state === "Resolved"; }) ? '<p class="row"><button class="btn" type="button" id="pl-clr">Clear resolved reports</button></p>' : "") : "<p>You have not reported any question on this device.</p>") + '<p class="pl-s">A picture added to a report is not kept if the first send fails.</p></div>', "My reports");
+    }).join("") + "</ul>" + (l.some(function (r) { return r.state === "Resolved"; }) ? '<p class="row"><button class="btn" type="button" id="pl-clr">Clear resolved reports</button></p>' : "") : "<p>You have not reported any question on this device.</p>") + '<p class="pl-s">Pictures are not kept when a send fails. To add one again, open the question and report it again: that replaces the pending report.</p></div>', "My reports");
     document.querySelectorAll("#app [data-retry]").forEach(function (b) { b.onclick = function () { b.disabled = true; b.textContent = "Sending…"; SinaReports.retry(b.dataset.retry).then(function (r) { if (r !== "sent") H().toast("Still not sent. Try again later.", 3500); reports(); }); }; });
     document.querySelectorAll("#app [data-drop]").forEach(function (b) { b.onclick = function () { SinaReports.discard(b.dataset.drop); reports(); }; });
     if ($("pl-clr")) $("pl-clr").onclick = function () { SinaReports.clearResolved(); reports(); };

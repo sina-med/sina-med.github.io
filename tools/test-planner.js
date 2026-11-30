@@ -24,9 +24,9 @@ test("checkpoint: same items for the same start, whatever the practice results w
 test("checkpoint: 20 items spread over the areas", () => { const q = bank(60, ["A", "B", "C", "D"]), k = P.drawCheckpoint("l", q, {}, T0).keys; assert.equal(k.length, 20); const c = {}; k.forEach(x => { const a = q.find(y => y.k === x).a; c[a] = (c[a] || 0) + 1; }); assert.deepEqual(c, { A: 5, B: 5, C: 5, D: 5 }); });
 test("practice never uses the held-back items", () => { const q = bank(60), r = P.reserve(q); assert.equal(Object.keys(r).length, 20); assert(P.practiceSet(q, {}, T0, 60, []).every(x => !r[x.k])); assert.equal(P.practiceSet(q, {}, T0, 60, []).length, 40); });
 test("a second checkpoint shares no item with the first", () => { const q = bank(60), a = P.drawCheckpoint("l", q, {}, T0), seen = {}; a.keys.forEach(k => seen[k] = T0); const b = P.drawCheckpoint("l", q, seen, T0 + D); assert.equal(b.keys.length, 20); assert(b.keys.every(k => !a.keys.includes(k))); });
-test("items seen in the last 21 days are never drawn", () => { const q = bank(24), seen = {}; q.forEach(x => seen[x.k] = T0); assert.equal(P.drawCheckpoint("l", q, seen, T0 + 20 * D).keys.length, 0); const b = P.drawCheckpoint("l", q, seen, T0 + 22 * D); assert(b.keys.length); assert.equal(b.unseen, 0); });
+test("items seen in the last 21 days are never drawn", () => { const q = bank(24), seen = {}; q.forEach(x => seen[x.k] = T0); assert.equal(P.drawCheckpoint("l", q, seen, T0 + 20 * D).keys.length, 0); const b = P.drawCheckpoint("l", q, seen, T0 + 22 * D); assert(b.keys.length); assert(b.keys.every(k => b.fresh[k] === 0)); });
 test("scoring: right, missed, areas, unanswered counts as missed, several right options", () => {
-  const q = [{ k: "a", a: "A", ans: [0] }, { k: "b", a: "B", ans: [1, 3] }, { k: "c", a: "B", ans: [0] }], cp = { id: "x", l: "l", t: T0, keys: ["a", "b", "c"], unseen: 3, ans: { a: [0], b: [3, 1] }, conf: { a: 1 } }, r = P.scoreCheckpoint(cp, q, T0);
+  const q = [{ k: "a", a: "A", ans: [0] }, { k: "b", a: "B", ans: [1, 3] }, { k: "c", a: "B", ans: [0] }], cp = { id: "x", l: "l", t: T0, keys: ["a", "b", "c"], fresh: { a: 1, b: 1, c: 1 }, ans: { a: [0], b: [3, 1] }, conf: { a: 1 } }, r = P.scoreCheckpoint(cp, q, T0);
   assert.equal(r.right, 2); assert.deepEqual(r.missed, ["c"]); assert.deepEqual(r.areas, { A: [1, 1], B: [1, 2] }); assert.deepEqual(r.sure, [1, 1]);
 });
 test("a missed practice answer leaves a strong checkpoint untouched", () => {
@@ -39,6 +39,34 @@ test("thresholds are study targets at 70% and 80%", () => { assert.equal(at(13).
 test("untested areas are named", () => { const q = bank(60, ["A", "B"]), cp = take(q, 10, T0); delete cp.areas.B; assert.deepEqual(top({ qs: q, areas: ["A", "B"], cps: [cp] }).untested, ["B"]); });
 test("no projection or ready label in the engine", () => { const s = fs.readFileSync(path.join(__dirname, "../js/planner-core.js"), "utf8"); assert(!/proj\b|readiness|"ready"/.test(s)); assert(!("proj" in none)); });
 
+/* answer format and score accounting (critique of 30 Nov) */
+test("format comes from authoring, not from how many options are right", () => { assert.equal(P.format({ answer: 0 }), "single"); assert.equal(P.format({ answers: [0] }), "multi"); assert.equal(P.format({ answers: [0, 2] }), "multi"); assert.equal(P.format({ answer: 1, multi: true }), "multi"); });
+test("a single-answer item never needs more than one option", () => { const S = bankPage(); for (const l in S.lectures) (S.lectures[l].mcqs || []).forEach(q => { if (P.format(q) === "single") assert.equal((q.answers || [q.answer]).length, 1, l); }); });
+test("single: right option scores, a changed selection keeps the last one", () => { const q = [{ k: "a", a: null, ans: [1] }], cp = { id: "x", l: "l", t: 0, keys: ["a"], fresh: { a: 1 }, ans: { a: [1] }, conf: {} }; assert.equal(P.scoreCheckpoint(cp, q, 1).right, 1); });
+test("items removed before submission: score, unseen, coverage and note agree", () => {
+  const q = bank(60, ["A", "B"]), cp = answer(P.drawCheckpoint("l", q, {}, T0), 20), gone = cp.keys.filter((k, i) => i < 2), r = P.scoreCheckpoint(cp, q.filter(x => !gone.includes(x.k)), T0 + 1);
+  assert.equal(r.n, 18); assert.equal(r.unseen, 18); assert.equal(r.right, 18); assert.equal(r.excluded, 2); assert.equal(Object.values(r.areas).reduce((a, b) => a + b[1], 0), 18); assert.deepEqual(r.why, ["excluded"]); assert(r.limited);
+});
+test("removed items are out of the missed list and the confidence count", () => { const q = bank(60), cp = answer(P.drawCheckpoint("l", q, {}, T0), 0); cp.keys.forEach(k => cp.conf[k] = 1); const r = P.scoreCheckpoint(cp, q.filter(x => x.k !== cp.keys[0]), T0); assert.equal(r.missed.length, 19); assert.equal(r.sure[1], 19); });
+test("all items removed: nothing is scored", () => { const q = bank(60), cp = P.drawCheckpoint("l", q, {}, T0); assert.equal(P.scoreCheckpoint(cp, [], T0), null); });
+test("an item answered elsewhere during the attempt is no longer unseen", () => { const q = bank(60), cp = answer(P.drawCheckpoint("l", q, {}, T0), 20); cp.fresh[cp.keys[3]] = 0; const r = P.scoreCheckpoint(cp, q, T0); assert.equal(r.unseen, 19); assert.deepEqual(r.why, ["seen"]); });
+test("the answered count ignores emptied answers", () => { const cp = { keys: ["a", "b", "c"], ans: { a: [0], b: [] } }; assert.equal(P.answered(cp), 1); });
+test("blanks count as missed and are reported", () => { const q = bank(60), cp = P.drawCheckpoint("l", q, {}, T0); cp.ans[cp.keys[0]] = [0]; const r = P.scoreCheckpoint(cp, q, T0); assert.equal(r.blank, 19); assert.equal(r.missed.length, 19); });
+test("limited evidence says why: small bank, short check, seen before", () => {
+  const b20 = bank(20), cp = P.drawCheckpoint("l", b20, {}, T0); assert.equal(cp.keys.length, 10); assert.deepEqual(P.scoreCheckpoint(cp, b20, T0).why, ["bank"]);
+  const s = P.drawCheckpoint("l", bank(60), {}, T0, 8); assert.equal(s.keys.length, 8); assert.deepEqual(P.scoreCheckpoint(s, bank(60), T0).why, ["short"]);
+});
+test("a short check still covers the areas", () => { const q = bank(60, ["A", "B", "C", "D"]), k = P.drawCheckpoint("l", q, {}, T0, 8).keys; assert.equal(new Set(k.map(x => q.find(y => y.k === x).a)).size, 4); });
+test("a 15-minute checkpoint on a 10-minute day shows the overage", () => { const l = [row("a", none, { pool: 20 })], b = P.schedule(l, today, 10, {}).days[0].blocks[0]; assert.equal(b.min, 15); assert.equal(b.over, 5); const s = P.schedule(l, today, 10, { "a:checkpoint": { size: 12 } }).days[0].blocks[0]; assert.equal(s.min, 9); assert.equal(s.over, undefined); assert.equal(s.size, 12); });
+test("checkpoint time follows its size", () => assert.equal(P.blocks([row("a", none, { pool: 10 })], today)[0].min, 8));
+test("an exhausted bank offers no checkpoint", () => assert.equal(P.blocks([row("a", none, { pool: 0 })], today).length, 0));
+test("deferred work says how much time it lacks, or that no day is left", () => {
+  const s = P.schedule(fill(12, i => row("t" + i, none, { pool: 20, examDay: today + 1 })), today, 40, {}); assert(s.deferred.every(b => b.need > 0));
+  const m = P.schedule([row("a", none, { examDay: today + 1 })], today, 40, { "a:checkpoint": { day: today + 1 } }); assert.equal(m.deferred[0].need, null);
+});
+test("several exams: the nearer one comes first", () => { const s = P.schedule([row("far", none, { examDay: today + 20 }), row("near", none, { examDay: today + 3 })], today, 40, {}); assert.equal(s.days[0].blocks[0].l, "near"); });
+test("no exam: a plan for the week", () => { const s = P.schedule([row("a", none, { examDay: null })], today, 40, {}); assert.equal(s.days.length, 7); assert.equal(s.days[0].blocks.length, 1); });
+
 /* schedule */
 test("an untested topic gets a checkpoint with a plain reason", () => { const b = P.blocks([row("a", none)], today); assert.equal(b[0].kind, "checkpoint"); assert.equal(b[0].why, "not tested yet"); assert(b[0].diag); });
 test("a weak checkpoint leads to practice on the missed area", () => { const q = bank(60, ["A", "B"]), b = P.blocks([row("a", top({ qs: q, areas: ["A", "B"], cps: [take(q, 8, T0)] }))], today); assert.equal(b[0].kind, "practice"); assert(b[0].area); assert.equal(b[0].why, "missed on your last checkpoint"); });
@@ -50,7 +78,7 @@ test("a stalled topic stays, with another activity", () => {
 });
 test("a stalled topic with a weak prerequisite gets a refresher", () => { const cps = [take(bank(60), 10, T0 - 9 * D), take(bank(60), 10, T0 - 5 * D)], b = P.blocks([row("a", top({ cps }), { prereq: ["b"] }), row("b", at(8))], today); assert.equal(b[0].kind, "prereq"); assert.equal(b[0].pre, "b"); });
 test("schedule keeps to the minutes of each day and loses nothing", () => {
-  const l = fill(30, i => row("t" + i, none)), s = P.schedule(l, today, 40, {}); s.days.forEach(d => assert(d.blocks.reduce((a, b) => a + b.min, 0) <= 40));
+  const l = fill(30, i => row("t" + i, none, { pool: 20 })), s = P.schedule(l, today, 40, {}); s.days.forEach(d => assert(d.blocks.reduce((a, b) => a + b.min, 0) <= 40));
   assert.equal(s.days.reduce((a, d) => a + d.blocks.length, 0) + s.deferred.length, 30); assert(s.deferred.length && s.deferred.every(b => b.reason));
 });
 test("diagnostic slots are kept beside urgent review", () => { const l = fill(6, i => row("w" + i, at(2), { core: true, freq: 1 })).concat(row("new", none)); const s = P.schedule(l, today, 40, {}); assert(s.days[0].blocks.some(b => b.l === "new")); assert(s.days[0].blocks.some(b => b.kind === "practice")); });

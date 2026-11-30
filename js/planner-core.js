@@ -2,7 +2,8 @@
    Projected exam scores and the old badge are deferred until delayed retest data supports them
    (the old model is kept in tools/research). What a student sees is what happened: score, size, date, areas.
    Answer record: { t, k: question key, l: lecture, ok, c: [WRONG options chosen], ms: estimated time, f: "item" | "family" | 0 }
-   Checkpoint: { id, l, t, keys, ans: {key: [options]}, conf: {key: 0|1}, done, right, n, unseen, areas: {area: [right, n]}, missed: [keys] } */
+   Checkpoint: { id, l, t, keys, fresh: {key: 0|1}, ans: {key: [options]}, conf: {key: 0|1}, viewed, i } and once scored
+   { done, right, n, unseen, excluded, blank, areas: {area: [right, n]}, missed: [keys], why: [short|bank|excluded|seen] } */
 (function (root) {
   "use strict";
   var DAY = 86400000;
@@ -41,29 +42,42 @@
     return out;
   }
   function reserve(qs) { var r = {}; stratify(qs, reserveSize(qs.length), "reserve").forEach(function (q) { r[q.k] = 1; }); return r; }
-  /* Unseen held-back items, then other unseen items, then items not seen for 21 days. Nothing more recent. */
-  function drawCheckpoint(lid, qs, seen, now) {
-    var res = reserve(qs), pick = [], size = Math.min(C.CP_SIZE, Math.max(reserveSize(qs.length), 1));
+  /* Unseen held-back items, then other unseen items, then items not seen for 21 days. Nothing more recent.
+     Whether each item was unseen is fixed here, item by item, so the score can be derived from whatever stays eligible. */
+  function drawCheckpoint(lid, qs, seen, now, want) {
+    var res = reserve(qs), pick = [], size = Math.min(want || C.CP_SIZE, C.CP_SIZE, Math.max(reserveSize(qs.length), 1)), fresh = {};
     [function (q) { return res[q.k] && seen[q.k] === undefined; }, function (q) { return !res[q.k] && seen[q.k] === undefined; },
       function (q) { return seen[q.k] !== undefined && now - seen[q.k] >= C.FRESH_AFTER; }].forEach(function (f) {
       if (pick.length < size) pick = pick.concat(stratify(qs.filter(f), size - pick.length, lid));
     });
-    return { id: lid + "@" + now, l: lid, t: now, keys: pick.map(function (q) { return q.k; }), unseen: pick.filter(function (q) { return seen[q.k] === undefined; }).length, ans: {}, conf: {} };
+    pick.forEach(function (q) { fresh[q.k] = seen[q.k] === undefined ? 1 : 0; });
+    return { id: lid + "@" + now, l: lid, t: now, keys: pick.map(function (q) { return q.k; }), fresh: fresh, short: !!want && want < C.CP_SIZE && reserveSize(qs.length) > pick.length, ans: {}, conf: {}, viewed: [], i: 0 };
   }
-  /* Only the checkpoint's own answers are read: practice, hints and later mistakes cannot change it. */
+  function eligible(cp, qs) { var by = {}; qs.forEach(function (q) { by[q.k] = 1; }); return cp.keys.filter(function (k) { return by[k]; }); }
+  function answered(cp, keys) { return (keys || cp.keys).filter(function (k) { return (cp.ans[k] || []).length > 0; }).length; }
+  /* Only the checkpoint's own answers are read: practice, hints and later mistakes cannot change it.
+     Score, size, unseen count, missed items, areas and the evidence note all come from the same eligible items.
+     null when no item is left: there is nothing to score. */
   function scoreCheckpoint(cp, qs, t) {
-    var by = {}, areas = {}, missed = [], right = 0, sure = [0, 0];
+    var keys = eligible(cp, qs), by = {}, areas = {}, missed = [], right = 0, sure = [0, 0], unseen = 0, n = keys.length;
+    if (!n) return null;
     qs.forEach(function (q) { by[q.k] = q; });
-    cp.keys.forEach(function (k) {
-      var q = by[k]; if (!q) return;
-      var a = (cp.ans[k] || []).slice().sort(), ok = a.length === q.ans.length && q.ans.slice().sort().every(function (x, i) { return x === a[i]; });
+    keys.forEach(function (k) {
+      var q = by[k], a = (cp.ans[k] || []).slice().sort(), ok = a.length === q.ans.length && q.ans.slice().sort().every(function (x, i) { return x === a[i]; });
       if (ok) right++; else missed.push(k);
+      if (cp.fresh[k]) unseen++;
       if (cp.conf[k] === 1) { sure[1]++; if (ok) sure[0]++; }
       if (q.a) { areas[q.a] = areas[q.a] || [0, 0]; areas[q.a][1]++; if (ok) areas[q.a][0]++; }
     });
-    var n = cp.keys.filter(function (k) { return by[k]; }).length;
-    return { id: cp.id, l: cp.l, t: cp.t, done: t, right: right, n: n, unseen: cp.unseen, areas: areas, missed: missed, sure: sure, limited: n < C.CP_SIZE || cp.unseen < n };
+    var excluded = cp.keys.length - n, why = [];
+    if (cp.short) why.push("short"); else if (cp.keys.length < C.CP_SIZE) why.push("bank");
+    if (excluded) why.push("excluded");
+    if (unseen < n) why.push("seen");
+    return { id: cp.id, l: cp.l, t: cp.t, done: t, right: right, n: n, unseen: unseen, excluded: excluded, blank: n - answered(cp, keys), areas: areas, missed: missed, sure: sure, why: why, limited: why.length > 0 };
   }
+  /* Item format comes from how the item was authored (several-answer items are stored as a list or flagged "multi", also when only
+     one option is right), never from how many options are right. */
+  function format(q) { return q.multi === true || Array.isArray(q.answers) ? "multi" : "single"; }
 
   /* ---------- one topic ---------- */
   /* opt: { qs, areas: [names] or [], cps: finished checkpoints, recs, seen, explain, now } */
@@ -97,15 +111,16 @@
 
   /* ---------- schedule ---------- */
   /* list: [{ id, title, t, examDay (null = none), scope: confirmed|subject, core, freq, prereq: [ids], pool: checkpoint items left }] */
+  function minutesFor(n) { return Math.max(3, Math.round(n * 0.75)); }
   function blocks(list, today) {
     var out = [], by = {}; list.forEach(function (x) { by[x.id] = x; });
-    function add(x, kind, pr, why, extra) { out.push(Object.assign({ id: x.id + ":" + kind, l: x.id, title: x.title, kind: kind, min: C.MINUTES[kind], p: pr, why: why, examDay: x.examDay, from: today }, extra || {})); }
+    function add(x, kind, pr, why, extra) { out.push(Object.assign({ id: x.id + ":" + kind, l: x.id, title: x.title, kind: kind, min: kind === "checkpoint" ? minutesFor(x.pool) : C.MINUTES[kind], p: pr, why: why, examDay: x.examDay, from: today }, extra || {})); }
     list.forEach(function (x) {
       if (x.examDay !== null && x.examDay < today) return;
       var t = x.t, left = x.examDay === null ? 30 : x.examDay - today;
       /* urgency rises as the exam nears; importance, scope and past papers scale it */
       var w = (1 + 3 / (1 + left / 3)) * (x.core ? 2 : 1) * (x.scope === "confirmed" ? 1.5 : 1) * (1 + (x.freq || 0));
-      if (!t.last) { add(x, "checkpoint", w * 1.0, "not tested yet", { diag: true }); return; }
+      if (!t.last) { if (x.pool > 0) add(x, "checkpoint", w * 1.0, "not tested yet", { diag: true }); return; }
       var nc = nextCheck(t, today, x.examDay), gap = Math.max(0.05, C.TARGET - t.pct + 0.1), area = t.weak[0] || null;
       if (t.pct < C.TARGET) {
         var weakPre = (x.prereq || []).filter(function (p) { return by[p] && by[p].t.pct !== null && by[p].t.pct < C.MIN; })[0];
@@ -126,7 +141,7 @@
     var all = blocks(list, today), exams = list.map(function (x) { return x.examDay; }).filter(function (d) { return d !== null && d >= today; });
     var span = exams.length ? Math.max(1, Math.min(7, Math.max.apply(null, exams) - today)) : 7, days = [], deferred = [];
     for (var i = 0; i < span; i++) days.push({ day: today + i, left: minutes, diag: 0, blocks: [] });
-    all.forEach(function (b) { var m = (mod || {})[b.id]; if (m && m.min) b.min = m.min; if (m && m.day >= today) { b.from = Math.max(b.from, m.day); b.moved = true; } });
+    all.forEach(function (b) { var m = (mod || {})[b.id]; if (m && m.size && b.kind === "checkpoint") { b.size = m.size; b.min = Math.min(b.min, minutesFor(m.size)); } else if (m && m.min) b.min = m.min; if (m && m.day >= today) { b.from = Math.max(b.from, m.day); b.moved = true; } });
     all.sort(function (a, b) { return b.p - a.p || (a.id < b.id ? -1 : 1); });
     function last(b) { return b.examDay === null ? Infinity : Math.max(today, b.examDay - 1); }
     function put(b, quota) {
@@ -136,7 +151,7 @@
         /* a day always takes one block, even a long one, as long as it is the day's first */
         if (b.min > d.left && !(d.blocks.length === 0 && minutes > 0 && b.min > minutes)) continue;
         if (quota && d.diag > 0 && d.diag + b.min > minutes * C.DIAG_SHARE) continue;
-        d.blocks.push(b); d.left -= b.min; if (b.diag) d.diag += b.min; return true;
+        d.blocks.push(b); d.left -= b.min; if (b.min > minutes) b.over = b.min - minutes; if (b.diag) d.diag += b.min; return true;
       }
       return false;
     }
@@ -146,6 +161,9 @@
       if (put(b, false)) return;
       b.late = b.from > days[days.length - 1].day;
       b.reason = b.from > last(b) ? "moved past the exam" : b.late ? "planned for later" : "no time left before " + (b.examDay !== null && b.examDay - today <= 7 ? "the exam" : "the end of the week");
+      /* what it would take: the smallest extra time on one of the days it may still use; null when no day is left for it */
+      var open = days.filter(function (d) { return d.day >= b.from && d.day <= last(b); });
+      b.need = open.length ? Math.min.apply(null, open.map(function (d) { return b.min - d.left; })) : null;
       deferred.push(b);
     });
     days.forEach(function (d) { d.blocks.sort(function (a, b) { return b.p - a.p; }); });
@@ -179,6 +197,6 @@
       }
     };
   }
-  var api = { C: C, DAY: DAY, dayOf: dayOf, see: see, prune: prune, reserve: reserve, reserveSize: reserveSize, drawCheckpoint: drawCheckpoint, scoreCheckpoint: scoreCheckpoint, topic: topic, nextCheck: nextCheck, blocks: blocks, schedule: schedule, practiceSet: practiceSet, adapt: adapt, timer: timer };
+  var api = { C: C, DAY: DAY, dayOf: dayOf, see: see, prune: prune, reserve: reserve, reserveSize: reserveSize, drawCheckpoint: drawCheckpoint, scoreCheckpoint: scoreCheckpoint, eligible: eligible, answered: answered, format: format, minutesFor: minutesFor, topic: topic, nextCheck: nextCheck, blocks: blocks, schedule: schedule, practiceSet: practiceSet, adapt: adapt, timer: timer };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.SinaPlanCore = api;
 })(typeof window !== "undefined" ? window : this);
