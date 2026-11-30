@@ -2,6 +2,7 @@
   document.addEventListener("click", function (e) { var x = e.target.closest && e.target.closest(".cl-x, .cl-go"); if (!x) return; store.set("sina:clIntro", true); if (x.classList.contains("cl-x")) { var b = x.closest(".cl-ban"); if (b) b.remove(); } });
   function updateNewsDot() {
     /* What's new lives in the menu: its dot shows on the menu button */
+    if (window.SinaTabs) SinaTabs.sync();
     var d = document.querySelector("#menu-btn .mdot"); if (d) { d.hidden = !newBadge(); document.getElementById("menu-btn").setAttribute("aria-label", newBadge() ? "Open menu, What's new has news" : "Open menu"); }
     var w = document.getElementById("wl-btn"); if (!w) return;   /* Wardle button: shown when this year has a series; dot until today's case is done */
     var on = wlOn(); w.hidden = !on;

@@ -113,9 +113,12 @@
     }); });
     rows.sort(function (a, b) { return a.cov - b.cov || (a.acc === null ? -1 : a.acc) - (b.acc === null ? -1 : b.acc); });
     var perDay = Math.ceil(left / Math.max(dl, 1));
+    /* say which days the plan counts: today up to the day before the exam */
+    var DN = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], lastDay = new Date(); lastDay.setDate(lastDay.getDate() + Math.max(dl, 1) - 1);
+    var span = dl > 1 ? " (" + dl + " days: today to " + DN[lastDay.getDay()] + ")" : "";
     var tip = dl === 0 ? "Exam day: skim the summaries and high-yield tabs; no new material." :
       dl === 1 ? "Last day: redo your mistakes and do one past paper in Exam mode." :
-      left ? "Do about <strong>" + perDay + " questions a day</strong> to cover every midterm question at least once." : "Every midterm question answered right at least once. Keep going with past papers in Exam mode.";
+      left ? "Do about <strong>" + perDay + " questions a day</strong>" + span + " to cover every midterm question at least once." : "Every midterm question answered right at least once. Keep going with past papers in Exam mode.";
     var openPlan = store.get("sina:cramOpen", false), weak = rows.filter(function (r) { return r.cov < 1; }).slice(0, 2);
     var lead = dl <= 1 ? (dl === 0 ? "Exam day" : "Last day") : left ? "~" + perDay + " questions a day" : "All covered";
     var startWith = weak.length ? "Start with " + weak.map(function (r) { return r.title; }).join(" and ") : "Every lecture covered";

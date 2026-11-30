@@ -221,6 +221,8 @@
       g.setAttribute("aria-expanded", String(!!html));
       var cur = lb.querySelector('[aria-selected="true"]'); if (cur) g.setAttribute("aria-activedescendant", cur.id); else g.removeAttribute("aria-activedescendant");
       b.disabled = !ui.pick;
+      /* typed but not picked: say why Guess is off */
+      var nt = box.querySelector(".wl-note"); if (nt && !ui.msg) nt.textContent = !ui.pick && g.value.trim() ? "Choose an answer from the list to enable Guess." : "";
     }
     function top() { var r = box.getBoundingClientRect(); if (r.top < 0) window.scrollTo({ top: window.scrollY + r.top - 80, behavior: "smooth" }); }
     function next() {

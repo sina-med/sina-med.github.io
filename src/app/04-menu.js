@@ -32,6 +32,8 @@
   function mgroup(label, rows, i) { return rows ? '<p class="mgrp" style="--i:' + i + '">' + esc(label) + "</p>" + rows : ""; }
   function renderDrawer() {
     var i = 0, h = "", g, gi;
+    /* phones: the year lives here, since the header has no room for it */
+    h += '<button type="button" class="mrow sm m-year" style="--i:0" id="m-year"><span class="ml">' + esc(progName()) + '</span><span class="mtag">Change year</span></button>';
     h += mrow("#/", T("nav.home"), "", i++);
     gi = i++; g = '<button class="mrow" style="--i:' + (i) + '" type="button" data-go="mv-subj" aria-haspopup="true"><span class="ml">Subjects</span></button>'; i++;
     if (progMidterms().length) g += mrow("#/midterm", "Upcoming midterms", "", i++);
@@ -64,6 +66,7 @@
       b.addEventListener("click", function () {
         drawer.querySelectorAll(".mview").forEach(function (v) { v.classList.toggle("cur", v.id === b.getAttribute("data-go")); });
         var f = drawer.querySelector(".mview.cur .mrow:not(.soon), .mview.cur .mback"); if (f) f.focus({ preventScroll: true });
+        tabSync();
       });
     });
   }
@@ -76,6 +79,7 @@
   function openDrawer() {
     renderDrawer();
     showDrawer(true, true);
+    var my = document.getElementById("m-year"); if (my) my.onclick = function () { closeDrawer(); tabSync(); yearChooser(); };
     document.body.classList.add("noscroll");
     menuBtn.setAttribute("aria-expanded", "true");
     menuBtn.setAttribute("aria-label", "Close menu");
@@ -87,6 +91,32 @@
     document.body.classList.remove("noscroll");
     menuBtn.setAttribute("aria-expanded", "false");
     menuBtn.setAttribute("aria-label", "Open menu");
+    tabSync();
+  }
+  /* ---------- phones: bottom tab bar (Home, Subjects, Practice, Friends, More) ---------- */
+  var tabbar = document.getElementById("tabbar");
+  function tabSync() {
+    if (!tabbar) return;
+    var h = location.hash, on = isOpen() ? (drawer.querySelector("#mv-subj.cur") ? "subj" : "more")
+      : /^#\/?$/.test(h) || !h ? "home" : /^#\/(subject|lecture|find)\//.test(h) ? "subj" : /^#\/(practice|papers|paper|mistakes|weak|review|progress|midterm|resume)\b/.test(h) ? "prac" : /^#\/friends\b/.test(h) ? "fr" : "";
+    tabbar.querySelectorAll(".tb").forEach(function (b) { if (b.dataset.t === on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
+    var fd = tabbar.querySelector('[data-t="fr"] .ndot'); if (fd) fd.hidden = !(window.SinaFriends && SinaFriends.badge && SinaFriends.badge());
+    var md = tabbar.querySelector('[data-t="more"] .ndot'); if (md) md.hidden = !newBadge();
+    document.body.classList.toggle("no-tabbar", /^#\/chat\b/.test(h));   /* the chat keeps its message box at the bottom */
+  }
+  window.SinaTabs = { sync: tabSync };
+  if (tabbar) {
+    tabbar.querySelector('[data-t="more"]').addEventListener("click", function () { if (isOpen() && !drawer.querySelector("#mv-subj.cur")) closeDrawer(); else { openDrawer(); } tabSync(); });
+    tabbar.querySelector('[data-t="subj"]').addEventListener("click", function () {
+      if (isOpen() && drawer.querySelector("#mv-subj.cur")) { closeDrawer(); tabSync(); return; }
+      if (!isOpen()) openDrawer();
+      var g = drawer.querySelector('[data-go="mv-subj"]'); if (g) g.click(); tabSync();
+    });
+    tabbar.addEventListener("click", function (e) { var a = e.target.closest("a.tb"); if (a && isOpen()) closeDrawer(); });
+    window.addEventListener("hashchange", tabSync);
+    /* hide the bar while typing, so it never sits on top of the keyboard */
+    document.addEventListener("focusin", function (e) { if (e.target.matches && e.target.matches("input:not([type=checkbox]):not([type=radio]), textarea, select")) document.body.classList.add("kb-open"); });
+    document.addEventListener("focusout", function () { setTimeout(function () { var a = document.activeElement; if (!(a && a.matches && a.matches("input:not([type=checkbox]):not([type=radio]), textarea, select"))) document.body.classList.remove("kb-open"); }, 50); });
   }
   /* kept for the code that still calls it: the menu is always an overlay */
   function applyLayout() { document.body.classList.remove("pinned"); }
