@@ -7,7 +7,8 @@ SINA.updates = [
     "Added: a pop-up when someone sends you a friend request.",
     "Changed: the intro only plays on the first visit.",
     "Fixed: \u201cI\u2019m confused\u201d now attaches the question from any quiz.",
-    "Fixed: 1 reported question, Physiology, Renal physiology 3: glomerular filtration."
+    "Fixed: 1 reported question, Physiology, Renal physiology 3: glomerular filtration.",
+    "Fixed: going back to an answered question no longer adds league points again."
   ] },
   { date: "29 November 2026", items: [
     "Added: Friends, live duels and weekly leagues. Add classmates, see how their week is going, challenge them to a quick quiz and climb from Bronze to Diamond.",
