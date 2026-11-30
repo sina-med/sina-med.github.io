@@ -328,3 +328,47 @@ a.fr-now:hover { text-decoration: underline; }
 :root[data-theme="dark"] .btn.primary:hover { background-color: #a83209; border-color: #a83209; }
 /* phones: duel invites and friend requests sit above the bottom tab bar */
 @media (max-width: 760px) { .fr-inv { bottom: calc(12px + var(--tabh)); } body.no-tabbar .fr-inv, body.kb-open .fr-inv { bottom: calc(12px + env(safe-area-inset-bottom, 0px)); } }
+
+/* ===================== Polish pass (Nov 2026) ===================== */
+/* Shapes: 12 px for controls, 16 px for cards and popovers, 22 px for sheets and dialogs; pills stay round */
+:root { --r-ctl: 12px; --r-card: 16px; --r-sheet: 22px; }
+.btn:not(.pill-btn), .opt, .fr-opt, .dlbtn, .cl-go, .wl-field button, .dict-go, select, .rdlg-box textarea, .ch-pick input, .fr-q, #fr-q, .ch-input textarea, .qcustom { border-radius: var(--r-ctl); }
+.mid-card, .cl-ban, nav.quick, .w-year, .yc-opt, .settings-menu, .prog-menu, .fr-tier, .note, .why, .psa, .check-item, .rev-item, .sst-note { border-radius: var(--r-card); }
+.fm-card, .rdlg-box, .dict, .fr-inv, .yc-box, .ak-modal { border-radius: var(--r-sheet); }
+@media (max-width: 560px) { .dict { border-radius: var(--r-sheet) var(--r-sheet) 0 0; } }
+/* no coloured stripe down the left edge: a soft full border instead */
+.why, .psa, .check-item { border: 1px solid color-mix(in srgb, var(--sage) 26%, transparent); border-left-width: 1px; }
+.check-item { border-color: color-mix(in srgb, var(--alert) 30%, transparent); }
+.mm-branch { border-left-width: 1px; border-color: color-mix(in srgb, var(--mmc) 55%, var(--line-strong)); }
+/* type: the monospace face is kept for codes and timers only */
+.prog-tag, .sem-title, .subject-list .tag, .subject-list a.subgroup .sg-n, .mrow .mtag, .smb-subj .smb-cnt, .msem, .mback, .mhint { font-family: var(--sans); letter-spacing: .01em; }
+.subject-list .tag, .subject-list a.subgroup .sg-n, .smb-subj .smb-cnt, .prog-tag { font-variant-numeric: tabular-nums; }
+.sem-title, .msem { text-transform: none; letter-spacing: .01em; font-weight: 600; font-size: .85rem; }
+.mrow .mtag { text-transform: none; letter-spacing: 0; font-size: .7rem; }
+.mback { text-transform: none; letter-spacing: 0; font-size: .8rem; }
+.fr-big, .exam-time, .fr-count, #xt { font-family: var(--mono); }
+/* Motion: the menu opens in about 0.2 s, all rows together (the rings keep their own entrance) */
+.drawer.is-open .mrow .ml { transition-delay: 0s, 0s, 0s, 0s !important; transition-duration: .22s, .18s, .18s, .1s !important; }
+.drawer .mrow .ml { transform: translateY(10px); }
+.drawer.is-open .mrow .mtag, .drawer.is-open .mgrp { transition-delay: 0s !important; transition-duration: .2s !important; }
+/* Motion: flashcards cross-fade to the answer (0.16 s) instead of a long 3D turn; diagrams stay put */
+.fcard.flip3d.flipped { transform: none; }
+.fc-back { transform: none; opacity: 0; visibility: hidden; }
+.fcard.flip3d .fc-face { transition: opacity .16s ease, visibility .16s; }
+.fcard.flipped .fc-back { opacity: 1; visibility: visible; }
+.fcard.flipped .fc-front { opacity: 0; visibility: hidden; }
+/* quiz navigator legend */
+.qg-legend { list-style: none; display: flex; flex-wrap: wrap; gap: .35rem .75rem; margin: 0 0 .7rem; padding: 0; font-size: .8rem; color: var(--muted); }
+.qg-legend li { display: inline-flex; align-items: center; gap: .35rem; }
+.qg-sw { position: relative; width: 14px; height: 14px; border-radius: 4px; border: 1px solid var(--line-strong); background: var(--bg); }
+.qg-sw.ok { border-color: var(--good); background: color-mix(in srgb, var(--good) 14%, var(--bg)); }
+.qg-sw.bad { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 14%, var(--bg)); }
+.qg-sw.mk::after { content: "\2713"; position: absolute; top: -5px; right: -5px; width: 11px; height: 11px; border-radius: 50%; background: var(--good); color: #fff; font-size: 8px; line-height: 11px; text-align: center; }
+.qg-sw.cur { border: 2px solid var(--ink); }
+.qg-legend li:has(.mk) { gap: .5rem; }
+/* search: results grouped by type */
+.sgrp { margin: .7rem .75rem .25rem; font-size: .76rem; font-weight: 700; color: var(--muted); }
+.sgrp:first-child { margin-top: .35rem; }
+.search-results .none, #home-results .none { padding: .8rem .9rem; }
+.fr-score .fr-nr { display: block; font-size: .78rem; font-weight: 500; color: var(--muted); margin-top: .15rem; }
+.fr-score.big > span:last-child { text-align: right; }

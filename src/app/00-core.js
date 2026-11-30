@@ -84,7 +84,7 @@
     del: function (k) { try { localStorage.removeItem(k); } catch (e) {} syncTouch(k); }
   };
   /* ---------- account sync: which saved keys travel between devices ---------- */
-  var SYNC_SKIP = /^sina:(fdev|akkey|dev|remind|lb|lbPending|midsheet|acct|mt|welcomed|psaDismissed|ann\w*|lang|sumLang)$/;
+  var SYNC_SKIP = /^sina:(fdev|akkey|dev|remind|lb|lbPending|midsheet|acct|mt|welcomed|psaDismissed|ann\w*|lang|sumLang|cdDay)$/;
   function syncable(k) { return /^sina:/.test(k) && !SYNC_SKIP.test(k.split(":").slice(0, 2).join(":")) && !SYNC_SKIP.test(k); }
   var syncTimer = 0;
   function syncTouch(k) {

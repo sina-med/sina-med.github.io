@@ -84,7 +84,7 @@
     del: function (k) { try { localStorage.removeItem(k); } catch (e) {} syncTouch(k); }
   };
   /* ---------- account sync: which saved keys travel between devices ---------- */
-  var SYNC_SKIP = /^sina:(fdev|akkey|dev|remind|lb|lbPending|midsheet|acct|mt|welcomed|psaDismissed|ann\w*|lang|sumLang)$/;
+  var SYNC_SKIP = /^sina:(fdev|akkey|dev|remind|lb|lbPending|midsheet|acct|mt|welcomed|psaDismissed|ann\w*|lang|sumLang|cdDay)$/;
   function syncable(k) { return /^sina:/.test(k) && !SYNC_SKIP.test(k.split(":").slice(0, 2).join(":")) && !SYNC_SKIP.test(k); }
   var syncTimer = 0;
   function syncTouch(k) {
@@ -578,14 +578,18 @@
     q.split(/\s+/).filter(Boolean).forEach(function (w) { var e = esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); h = h.replace(new RegExp("(^|[^a-z0-9&;])(" + e + ")(?![0-9])", "gi"), "$1<mark>$2</mark>"); });
     return h;
   }
+  /* results grouped by type, best match first inside each group */
   function hitsHTML(hits) {
-    return hits.length
-      ? hits.map(function (r) {
-          var tt = r.deep ? markHit(r.title.length > 110 ? r.title.slice(0, 107) + "…" : r.title, hits.q) : esc(r.title);
-          var inner = '<span class="sk' + (r.deep ? " deep" : "") + '">' + esc(r.kind) + '</span><span class="st">' + tt + '</span><span class="ss">' + esc(r.sub) + "</span>";
-          return r.href ? '<a href="' + r.href + '">' + inner + "</a>" : '<span class="dim">' + inner + "</span>";
-        }).join("")
-      : '<p class="none">Nothing matches that yet.</p>';
+    if (!hits.length) return '<p class="none">Nothing matches \u201c' + esc(hits.q || "") + '\u201d in ' + esc(progName()) + '. Try a shorter word or check the spelling.</p>';
+    var GROUPS = [["Subjects and lectures", ["Subject", "Lecture", "Coming soon"]], ["Past papers", ["Past paper"]], ["Questions", ["Question"]], ["Flashcards", ["Flashcard"]]];
+    return GROUPS.map(function (g) {
+      var list = hits.filter(function (r) { return g[1].indexOf(r.kind) > -1; }); if (!list.length) return "";
+      return '<p class="sgrp">' + g[0] + "</p>" + list.map(function (r) {
+        var tt = r.deep ? markHit(r.title.length > 110 ? r.title.slice(0, 107) + "…" : r.title, hits.q) : markHit(r.title, hits.q);
+        var inner = '<span class="sk' + (r.deep ? " deep" : "") + '">' + esc(r.kind) + '</span><span class="st">' + tt + '</span><span class="ss">' + esc(r.sub) + "</span>";
+        return r.href ? '<a href="' + r.href + '">' + inner + "</a>" : '<span class="dim">' + inner + "</span>";
+      }).join("");
+    }).join("");
   }
   function runSearch() {
     var q = sInput.value.trim();
@@ -828,7 +832,8 @@
     function cnt() { var m = 0; for (var k in o.marked) if (o.marked[k]) m++; return m; }
     function lab() { var m = cnt(); gb.innerHTML = "<span>" + (o.i + 1) + " / " + o.n + "</span>" + (m ? '<span class="qb-mn">' + CHK + m + "</span>" : "") + '<svg class="qb-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'; gb.setAttribute("aria-label", "Question " + (o.i + 1) + " of " + o.n + (m ? ", " + m + " marked" : "") + ". Show all questions"); }
     function fill() {
-      var h = '<p class="qg-h">Tap a number to go to that question.' + (cnt() ? " Ticked ones are marked." : "") + '</p><div class="qg-list">';
+      /* a legend, so the colours and the tick mean something at a glance */
+      var h = '<p class="qg-h">Tap a number to go to that question.</p><ul class="qg-legend" aria-label="Legend"><li><i class="qg-sw"></i>Not answered</li><li><i class="qg-sw ok"></i>Right</li><li><i class="qg-sw bad"></i>Wrong</li><li><i class="qg-sw mk"></i>Marked</li><li><i class="qg-sw cur"></i>This question</li></ul><div class="qg-list">';
       for (var k = 0; k < o.n; k++) h += '<button type="button" class="qg ' + o.state(k) + (o.marked[k] ? " mk" : "") + (k === o.i ? " cur" : "") + '" data-k="' + k + '">' + (k + 1) + "</button>";
       gp.innerHTML = h + "</div>";
       gp.querySelectorAll("[data-k]").forEach(function (b) { b.onclick = function () { o.go(+b.dataset.k); }; });
@@ -4017,8 +4022,11 @@
       '<div class="mid-ring">' + heartRing(st.pct, st.done) + '<span>' + st.done + " of " + st.total + " midterm questions right</span></div></div>";
   }
   function flipCountdowns() {
+    /* the count-down plays once a day; after that the number simply shows */
+    var today = new Date().toDateString(), played = store.get("sina:cdDay", "") === today; if (!played) store.set("sina:cdDay", today);
     app.querySelectorAll(".flipnum").forEach(function (el) {
       var to = +el.getAttribute("data-to"), cur = +el.textContent;
+      if (played) { el.textContent = to; return; }
       (function step() { if (cur <= to) { el.textContent = to; return; } cur--; el.classList.remove("tick"); void el.offsetWidth; el.classList.add("tick"); setTimeout(function () { el.textContent = cur; step2(); }, 180); })();
       function step2() { if (cur > to) setTimeout(function () { cur--; el.classList.remove("tick"); void el.offsetWidth; el.classList.add("tick"); setTimeout(function () { el.textContent = cur; step2(); }, 180); }, 260); }
     });
