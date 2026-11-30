@@ -177,7 +177,8 @@
     if (parts[0] === "anking") return ankingView(parts[1]);
     if (parts[0] === "year" && progValid(parts[1])) { setProgram(parts[1], true); location.replace("#/"); return; }
     if (parts[0] === "midterm") return midtermView();
-    if (parts[0] === "planner" && window.SinaPlanner) return SinaPlanner.route(parts.slice(1));
+    if (parts[0] === "labs" && window.SinaLabs && SinaLabs.view(setView, esc)) return;   /* only the moderator; anyone else gets "not found" */
+    if (parts[0] === "planner" && window.SinaPlanner && window.SinaLabs && SinaLabs.on("planner")) return SinaPlanner.route(parts.slice(1));
     if (parts[0] === "progress") return progressView();
     if (parts[0] === "account") return accountView();
     if (parts[0] === "mistakes") return mistakesView();
@@ -306,5 +307,5 @@
   }
   /* Smart MCQ beta: read-only access to the question renderer and helpers (used by js/smart-beta.js only) */
   window.SinaBeta = { qKey: qKey, questionsPanel: questionsPanel, setView: setView, esc: esc, shuffle: shuffle, shuffleQ: shuffleQ, toast: toast, lectureTitle: lectureTitle,
-    program: function () { return PROG; }, midterms: progMidterms, reportMistake: reportMistake };   /* also used by the exam planner */
+    program: function () { return PROG; }, midterms: progMidterms, reportMistake: reportMistake, drawer: renderDrawer };   /* also used by the exam planner */
 })();

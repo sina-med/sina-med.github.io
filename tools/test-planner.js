@@ -100,7 +100,7 @@ test("the idle timer stops at 3 minutes", () => { const t = P.timer(); t.touch(0
 test("inactive time adds nothing", () => { const t = P.timer(); let s = 0; for (let i = 0; i < 60; i++) { t.touch(i * 1000); s += t.tick(i * 1000, false); } assert.equal(s, 0); });
 
 /* pilot blueprint against the real bank */
-function bankPage() { const ctx = vm.createContext({ console: { log() {} }, localStorage: {} }); ctx.window = ctx; const root = path.join(__dirname, ".."); for (const m of fs.readFileSync(path.join(root, "index.html"), "utf8").matchAll(/<script src="js\/data\/([^"]+)"/g)) vm.runInContext(fs.readFileSync(path.join(root, "js/data", m[1]), "utf8"), ctx); return ctx.SINA; }
+function bankPage() { const ctx = vm.createContext({ console: { log() {} }, localStorage: {} }); ctx.window = ctx; const root = path.join(__dirname, ".."); for (const m of fs.readFileSync(path.join(root, "index.html"), "utf8").matchAll(/<script src="js\/data\/([^"]+)"/g)) vm.runInContext(fs.readFileSync(path.join(root, "js/data", m[1]), "utf8"), ctx); vm.runInContext(fs.readFileSync(path.join(root, "js/data/planmeta.js"), "utf8"), ctx); return ctx.SINA; }
 const key = (S, q) => { const t = (q.q || "") + "|" + (q.options || []).join("|"); let h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; h = h.toString(36); return S.qAlias[h] || h; };
 test("blueprint keys exist, once, in the right lecture", () => { const S = bankPage(); for (const l in S.planMeta.areas) { const ks = S.lectures[l].mcqs.map(q => key(S, q)), all = [].concat(...Object.values(S.planMeta.areas[l])); assert.equal(new Set(all).size, all.length, l); all.forEach(k => assert(ks.includes(k), l + " " + k)); } });
 
@@ -134,5 +134,25 @@ test("staff suspension hides, a checked explanation replaces, an open quiz list 
   const k = page().k; assert.equal(page({ status: { suspended: { [k]: 1 } } }).left(), 1); assert.equal(page({ status: { fixed: { [k]: { why: "new" } } } }).S.lectures.l.mcqs[0].why, "new");
 });
 test("an open quiz keeps its numbering when a report hides a question", async () => { const p = page(), open = p.S.lectures.l.mcqs; await p.rep(); assert.equal(open.length, 2); assert.equal(p.left(), 1); });
+
+/* owner-only gate: the real js/labs.js */
+function labs(opt) {
+  opt = opt || {}; const store = opt.flag ? { "sinalabs:on": JSON.stringify(opt.flag) } : {}, on = {}, files = [], o = { mod: !!opt.mod, redraw: 0, hash: 0, views: 0, html: "" };
+  const ctx = { JSON, Array, Object, Event: function () {}, localStorage: { getItem: k => store[k] === undefined ? null : store[k], setItem: (k, v) => { store[k] = v; } }, location: { hash: opt.hash || "#/", reload() { o.reloaded = 1; } },
+    document: { readyState: "complete", addEventListener: (n, f) => { on[n] = f; }, createElement: () => ({}), querySelectorAll: () => o.buttons || [], head: { appendChild: s => { files.push(s.src); if (opt.offline) return s.onerror(); if (/planner\.js$/.test(s.src)) ctx.SinaPlanner = {}; if (/js\/qstatus\.js$/.test(s.src)) ctx.SinaReports = {}; s.onload(); } } },
+    dispatchEvent: () => { o.hash++; }, addEventListener() {}, SinaBeta: { drawer: () => { o.redraw++; } }, SinaChat: opt.noChat ? undefined : { isMod: () => o.mod, ready: () => ({ then: f => f() }) } };
+  ctx.window = ctx; vm.runInNewContext(fs.readFileSync(path.join(__dirname, "../js/labs.js"), "utf8"), ctx);
+  return { o, files, store, mod: () => on["sina:mod"](), L: ctx.SinaLabs, view: () => ctx.SinaLabs.view(h => { o.views++; o.html = h; }, x => x) };
+}
+test("student: no file is loaded, nothing redrawn, #/labs does not exist", () => { const p = labs(); p.mod(); assert.deepEqual(p.files, []); assert.equal(p.o.redraw + p.o.hash, 0); assert.equal(p.view(), false); assert.equal(p.o.views, 0); assert.equal(p.L.on("planner"), false); });
+test("a student who edits the flag in storage still gets nothing", () => { const p = labs({ flag: ["planner"], hash: "#/planner" }); p.mod(); assert.deepEqual(p.files, []); assert.equal(p.L.on("planner"), false); assert.equal(p.o.hash, 0); });
+test("no chat (blocked or offline): nothing is shown", () => { const p = labs({ flag: ["planner"], noChat: true }); assert.deepEqual(p.files, []); assert.equal(p.L.on("planner"), false); assert.equal(p.view(), false); });
+test("moderator without the switch: the page lists it, nothing is loaded", () => { const p = labs({ mod: true }); p.mod(); assert.deepEqual(p.files, []); assert.equal(p.view(), true); assert(/Exam planner/.test(p.o.html)); });
+test("moderator with the switch: the files load in order and the gate opens", () => { const p = labs({ mod: true, flag: ["planner"] }); assert.deepEqual(p.files, ["js/data/qstatus.js", "js/data/planmeta.js", "js/qstatus.js", "js/planner-core.js", "js/planner.js"]); assert(p.L.on("planner")); p.mod(); assert.equal(p.files.length, 5); });
+test("signing out closes the gate at once", () => { const p = labs({ mod: true, flag: ["planner"] }); p.o.mod = false; assert.equal(p.L.on("planner"), false); assert.equal(p.view(), false); });
+test("a quiz in progress is not redrawn when the feature loads", () => { assert.equal(labs({ mod: true, flag: ["planner"], hash: "#/lecture/x" }).o.hash, 0); assert(labs({ mod: true, flag: ["planner"], hash: "#/planner" }).o.hash > 0); });
+test("a failed load leaves the gate closed", () => { const p = labs({ mod: true, flag: ["planner"], offline: true }); assert.equal(p.L.on("planner"), false); });
+test("hiding it reloads the page, and the switch never syncs", () => { const p = labs({ mod: true, flag: ["planner"] }), b = { dataset: { lab: "planner" } }; p.o.buttons = [b]; p.view(); b.onclick(); assert.equal(p.store["sinalabs:on"], "[]"); assert.equal(p.o.reloaded, 1); assert(Object.keys(p.store).every(k => !k.startsWith("sina:"))); });
+test("the site itself loads only labs.js: no planner file in index.html or the offline cache", () => { const r = path.join(__dirname, ".."); for (const f of ["index.html", "sw.js"]) { const s = fs.readFileSync(path.join(r, f), "utf8"); assert(/js\/labs\.js/.test(s), f); assert(!/planner|planmeta|qstatus/.test(s), f); } });
 process.on("unhandledRejection", e => { throw e; });
 Promise.all(wait).then(() => console.log(n + " tests passed."));
