@@ -146,6 +146,8 @@
       ".pl-cp .opt[aria-pressed=true]{border-color:var(--accent);background:var(--accent-soft)}.pl-conf button[aria-pressed=true]{border-color:var(--accent);background:var(--accent-soft)}.pl-conf{margin:.8rem 0}";
     document.head.appendChild(s);
   }
+  /* asks on the button itself: the first press explains, the second acts (browser dialogs are blocked in some frames) */
+  function again(b, text) { if (b.dataset.sure) return true; b.dataset.sure = "1"; b.textContent = text; return false; }
   var TITLE = "Exam planner";
   function head(t, sub) { return '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / ' + (sub ? '<a href="#/planner">' + TITLE + "</a> / " + esc(sub) : TITLE) + "</p><h1>" + t + "</h1>"; }
   function title(id) { return H().lectureTitle(id) || (S.lectures[id] || {}).title || id; }
@@ -208,7 +210,7 @@
     document.querySelectorAll("#app [data-plmove]").forEach(function (b) { b.onclick = function () { modify(b.dataset.plmove, { day: td + 1 }); home(); }; });
     $("pl-save").onclick = function () { var a = []; document.querySelectorAll("#app [data-sub]").forEach(function (c) { if (c.checked) a.push(c.dataset.sub); }); set("set", { daily: Math.max(10, Math.min(480, +$("pl-d").value || 40)), subjects: a }); home(); };
     $("pl-off").onclick = function () { set("on", 0); route([]); };
-    $("pl-del").onclick = function () { if (!window.confirm("Delete your planner history on this device? This cannot be undone.")) return; ["ev", "seen", "min", "ex", "cp", "cps", "prac", "mod"].forEach(function (n) { try { localStorage.removeItem(key(n)); } catch (e) {} }); home(); };
+    $("pl-del").onclick = function () { if (!again(this, "Delete everything: this cannot be undone")) return; ["ev", "seen", "min", "ex", "cp", "cps", "prac", "mod"].forEach(function (n) { try { localStorage.removeItem(key(n)); } catch (e) {} }); home(); };
   }
   function reviewText(x) { var d = P.nextCheck(x.t, today(), x.examDay); return d === null ? "no further check before the exam" : "next review " + (x.pool || !x.t.last ? dayName(d) : "when new questions are free"); }
   function rowHTML(x) {
@@ -264,7 +266,7 @@
       if ($("cp-n")) $("cp-n").onclick = function () { i++; draw(); };
       $("cp-s").onclick = function () {
         var l = keys.filter(function (y) { return !cp.ans[y] || !cp.ans[y].length; }).length;
-        if (l && !window.confirm(l + " question" + (l > 1 ? "s are" : " is") + " not answered and will count as missed. Submit?")) return;
+        if (l && !again(this, "Submit anyway")) { $("cp-w").textContent = l + " question" + (l > 1 ? "s are" : " is") + " not answered and will count as missed."; return; }
         submit(cp, qs);
       };
     }
