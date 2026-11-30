@@ -141,7 +141,7 @@
         if (!skipped) followMount(document.getElementById("fb"), q);
         p.querySelector("#rep").onclick = function () { reportMistake(q, lec.id); };
         /* optional written reasoning (js/reason.js): adds its box to the feedback, never touches score or progress */
-        try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, ok: ok, skipped: !!skipped, el: document.getElementById("fb") } })); } catch (e) {}
+        try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, ok: ok, skipped: !!skipped, fresh: fresh, el: document.getElementById("fb") } })); } catch (e) {}
         saveResume();
         var qe = p.querySelector(".qecg"); if (qe) qe.outerHTML = ecgProgress(done.filter(Boolean).length / qs.length);
         var fw = p.querySelector("#fwd"); fw.classList.add("primary"); fw.innerHTML = (i + 1 < qs.length ? "Next" : "See score") + " &rarr;";
