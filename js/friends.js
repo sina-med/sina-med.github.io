@@ -389,7 +389,8 @@
   var SV = null;
   function tabs(cur) {
     var t = [["", "Circle"], ["duel", "Duel"], ["league", "League"]];
-    return '<div class="ch-tabs fr-tabs" role="tablist">' + t.map(function (x) { return '<a role="tab" class="ch-tab" href="#/friends' + (x[0] ? "/" + x[0] : "") + '" aria-selected="' + (cur === x[0]) + '">' + x[1] + (x[0] === "" && Object.keys(reqs).length ? ' <i class="fr-dot"></i>' : "") + "</a>"; }).join("") + "</div>";
+    if ((window.SINA || {}).api) t.push(["board", "Leaderboard", "#/leaderboard"]);   /* past-paper leaderboard: its own page, shown under these tabs */
+    return '<div class="ch-tabs fr-tabs" role="tablist">' + t.map(function (x) { return '<a role="tab" class="ch-tab" href="' + (x[2] || "#/friends" + (x[0] ? "/" + x[0] : "")) + '" aria-selected="' + (cur === x[0]) + '">' + x[1] + (x[0] === "" && Object.keys(reqs).length ? ' <i class="fr-dot"></i>' : "") + "</a>"; }).join("") + "</div>";
   }
   function shell(cur, body) { return '<div class="wrap narrow fr"><p class="crumbs"><a href="#/">Home</a> / Friends</p><h1>Friends</h1>' + tabs(cur) + body + "</div>"; }
   function view(setView, sub, arg) {
@@ -630,6 +631,8 @@
     on: function () { return true; },
     badge: function () { var m = get("sina:lgMove", null); return Object.keys(reqs).length > 0 || Object.keys(invites).length > 0 || !!(m && !m.seen && m.from !== m.to && m.wk === wkId()); },
     summary: function () { return { req: Object.keys(reqs).length, n: Object.keys(friends).length }; },
-    view: view
+    view: view,
+    /* the Friends heading and tabs, for the leaderboard page */
+    header: function (cur) { return '<p class="crumbs"><a href="#/">Home</a> / Friends</p><h1>Friends</h1>' + tabs(cur); }
   };
 })();
