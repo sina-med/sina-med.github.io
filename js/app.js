@@ -2258,7 +2258,7 @@
         if (!skipped) followMount(document.getElementById("fb"), q);
         p.querySelector("#rep").onclick = function () { reportMistake(q, lec.id); };
         /* optional written reasoning (js/reason.js): adds its box to the feedback, never touches score or progress */
-        try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, ok: ok, skipped: !!skipped, fresh: fresh, el: document.getElementById("fb") } })); } catch (e) {}
+        try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, quiz: lec.id, ok: ok, skipped: !!skipped, fresh: fresh, el: document.getElementById("fb") } })); } catch (e) {}
         saveResume();
         var qe = p.querySelector(".qecg"); if (qe) qe.outerHTML = ecgProgress(done.filter(Boolean).length / qs.length);
         var fw = p.querySelector("#fwd"); fw.classList.add("primary"); fw.innerHTML = (i + 1 < qs.length ? "Next" : "See score") + " &rarr;";
@@ -3117,9 +3117,11 @@
     };
     v.querySelector("#rd-send").onclick = function () {
       var b = this; b.disabled = true; b.textContent = "Sending…";
-      try { document.dispatchEvent(new CustomEvent("sina:report", { detail: { k: q._k || qKey(q) } })); } catch (e) {}   /* js/qstatus.js hides it on this device at once */
-      fetch(S.api, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ type: "report", src: q._lid || src, k: q._k || qKey(q), q: q.q, options: q.options, answer: ans, note: v.querySelector("#rd-note").value, img: pic || "" }) })
-        .then(function () { close(); toast("Thanks, the report was sent."); }, function () { b.disabled = false; b.textContent = "Send report"; toast("Could not send. Check your connection."); });
+      SinaReports.report({ k: q._k || qKey(q), src: q._lid || src, q: q.q, options: q.options, answer: ans, note: v.querySelector("#rd-note").value }, pic || "").then(function (r) {
+        if (r === "sent") { close(); toast("Thanks, the report was sent."); }
+        else if (r === "pending") { close(); toast("Pending send: saved on this device. Retry it in Exam planner, My reports.", 5000); }
+        else { b.disabled = false; b.textContent = "Send report"; toast("Could not save the report on this device."); }
+      });
     };
   }
   function reportMistake(q, src) {
@@ -4253,5 +4255,5 @@
   }
   /* Smart MCQ beta: read-only access to the question renderer and helpers (used by js/smart-beta.js only) */
   window.SinaBeta = { qKey: qKey, questionsPanel: questionsPanel, setView: setView, esc: esc, shuffle: shuffle, shuffleQ: shuffleQ, toast: toast, lectureTitle: lectureTitle,
-    program: function () { return PROG; }, midterms: progMidterms };   /* also used by the exam planner */
+    program: function () { return PROG; }, midterms: progMidterms, reportMistake: reportMistake };   /* also used by the exam planner */
 })();

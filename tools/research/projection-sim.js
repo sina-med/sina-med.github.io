@@ -1,5 +1,5 @@
-/* Stress simulations of the planner scoring, behind the critique report. Run: node tools/planner-sim.js */
-const P = require("../js/planner-core.js"), D = P.DAY, T = Date.UTC(2026, 0, 1);
+/* Stress simulations of the planner scoring, behind the critique report. Run: node tools/research/projection-sim.js */
+const P = require("./projection-v01.js"), D = P.DAY, T = Date.UTC(2026, 0, 1);
 let s = 11; const r = () => (s = s * 16807 % 2147483647) / 2147483647, q = (a, p) => a.sort((x, y) => x - y)[Math.floor(a.length * p)];
 const base = Object.assign({}, P.C), rule = (w, cap) => Object.assign(P.C, base, { S_WRONG: w, S_MAX: cap });
 const gen = (p, n, days) => Array.from({ length: n }, (_, i) => ({ t: T + i * days * D / n, k: "" + i, l: "a", ok: r() < p ? 1 : 0 }));

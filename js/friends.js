@@ -30,7 +30,7 @@
   function week() { var w = get("sina:fwk", null); if (!w || w.wk !== wkId()) w = { wk: wkId(), q: 0, p: 0, cl: 0, duels: {} }; return w; }
   function addPoints(n, q) { var w = week(); w.p += n; w.q += q || 0; put("sina:fwk", w); soon(); }
   document.addEventListener("sina:feedback", function (e) {
-    var d = e.detail || {}; if (d.skipped || !d.fresh) return;   /* only the first answer in a quiz counts, not re-showing it with Previous */
+    var d = e.detail || {}; if (d.skipped || !d.fresh || /^mix:plan-/.test(d.quiz || "")) return;   /* exam planner answers stay on the device */   /* only the first answer in a quiz counts, not re-showing it with Previous */
     addPoints(d.ok ? 1 : 0, 1);
   });
 
