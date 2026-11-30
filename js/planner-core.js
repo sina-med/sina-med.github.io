@@ -6,7 +6,8 @@
   var DAY = 86400000;
   var C = {
     READY: 0.80, MIN: 0.70, MIN_FRESH: 20, HALF_LIFE: 14, FRESH_AFTER: 21 * DAY, GROWTH: 1.5,
-    S_START: 7, S_RESET: 3,          /* choice: stability in days before any answer / after a fresh wrong answer */
+    S_START: 7, S_MIN: 3,            /* choice: stability in days before any answer / lowest value */
+    S_WRONG: 0.5,                    /* Saad, 30 Nov 2026: a fresh wrong answer halves S (the spec first said reset to a short value) */
     NO_EXAM_DAYS: 14,                /* choice: projection horizon when no exam date is known */
     FAST: 8000, SLOW: 45000,         /* choice: error speed limits */
     PREREQ_SHARE: 0.25,              /* choice: share of a topic's priority passed to its weak prerequisite */
@@ -39,7 +40,7 @@
     f.forEach(function (r) {
       var x = Math.pow(0.5, Math.max(0, now - r.t) / DAY / C.HALF_LIFE);
       w += x; if (r.ok) s += x;
-      S = r.ok ? S * C.GROWTH : C.S_RESET;
+      S = r.ok ? S * C.GROWTH : Math.max(C.S_MIN, S * C.S_WRONG);
       if (!r.ok) { wrong++; if (r.ms && r.ms < C.FAST) fast++; else if (r.ms > C.SLOW) slow++; }
     });
     all.forEach(function (x) {

@@ -9,7 +9,9 @@ const fill = (c, f) => Array.from({ length: c }, (_, i) => f(i));
 
 test("accuracy: 14-day half-life", () => near(top([R(1, 0, 0), R(2, 14, 1)], 14, 20).acc, 1 / 1.5));
 test("decay: R = exp(-dt/S), S grows x1.5", () => { const t = top([R(1, 0, 1)], 0, 10); near(t.S, P.C.S_START * 1.5); near(t.proj, Math.exp(-10 / t.S)); });
-test("a fresh wrong answer resets S", () => near(top([R(1, 0, 1), R(2, 0, 1), R(3, 0, 0)], 0, 5).S, P.C.S_RESET));
+test("a fresh wrong answer halves S", () => near(top([R(1, 0, 1), R(2, 0, 1), R(3, 0, 0)], 0, 5).S, P.C.S_START * 1.5 * 1.5 / 2));
+test("S never falls below the minimum", () => near(top(fill(8, i => R(i, 0, 0)), 0, 5).S, P.C.S_MIN));
+test("one miss does not collapse a strong student", () => { const g = fill(40, i => R(i, 0, i % 10 ? 1 : 0)); assert(top(g, 0, 10).proj - top(g.concat(R(99, 0, 0)), 0, 10).proj < 0.1); });
 test("a repeat within 20 hours changes neither accuracy nor stability", () => {
   const a = top([R(1, 0, 0)], 1, 5), b = top([R(1, 0, 0), R(1, 0.5, 1)], 1, 5); near(a.acc, b.acc); near(a.S, b.S); near(a.proj, b.proj);
 });
@@ -95,7 +97,7 @@ test("a simulated student reaches 80% when there is time, judged on exam day", (
   const long = sim(60), short = sim(6); console.log("      60 days: " + Math.round(long * 100) + "%, 6 days: " + Math.round(short * 100) + "% of simulated students ready on exam day");
   assert(long >= 0.8); assert(short < long);
 });
-/* how far one unlucky answer moves the projection, printed because the spec's topic-level S makes it large */
+/* how far one unlucky answer moves the projection, printed for reference */
 { const good = fill(40, i => R(i, 0, i % 10 ? 1 : 0)), miss = good.concat(R(99, 0, 0));
   console.log("note 90% student, exam in 10 days: projected " + Math.round(top(good, 0, 10).proj * 100) + "%, after one more miss " + Math.round(top(miss, 0, 10).proj * 100) + "%"); }
 console.log(n + " tests passed.");
