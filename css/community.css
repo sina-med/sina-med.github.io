@@ -372,3 +372,7 @@ a.fr-now:hover { text-decoration: underline; }
 .search-results .none, #home-results .none { padding: .8rem .9rem; }
 .fr-score .fr-nr { display: block; font-size: .78rem; font-weight: 500; color: var(--muted); margin-top: .15rem; }
 .fr-score.big > span:last-child { text-align: right; }
+/* "How it works": the reasoning under a checked question */
+.q-why { margin: .9rem 0 .2rem; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: var(--r-card, 16px); background: color-mix(in srgb, var(--sage) 7%, var(--surface)); }
+.q-why-h { margin: 0 0 .3rem; font-size: .8rem; font-weight: 700; color: var(--muted); }
+.q-why p:last-child { margin: 0; line-height: 1.55; }
