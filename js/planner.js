@@ -109,8 +109,15 @@
     });
     return { text: text, pic: pic };
   }
+  /* results saved by an older version have no reasons: work out what can be known */
+  function results() {
+    return get("cps", []).map(function (c) {
+      if (!c.why) { c.excluded = 0; c.blank = 0; c.why = [].concat(c.n < P.C.CP_SIZE ? ["bank"] : [], c.unseen < c.n ? ["seen"] : []); }
+      return c;
+    });
+  }
   function build() {
-    var st = settings(), ev = get("ev", []), seen = get("seen", {}), ex = get("ex", {}), cps = get("cps", []), min = get("min", {}), ms = mids(), list = [], other = [], by = {};
+    var st = settings(), ev = get("ev", []), seen = get("seen", {}), ex = get("ex", {}), cps = results(), min = get("min", {}), ms = mids(), list = [], other = [], by = {};
     ev.forEach(function (r) { (by[r.l] = by[r.l] || []).push(r); });
     subjects().filter(function (s) { return st.subjects.indexOf(s.id) >= 0; }).forEach(function (s) {
       var subMids = ms.filter(function (m) { return (m.subjects || [m.subject]).indexOf(s.id) >= 0; });
@@ -175,7 +182,7 @@
       return "Previously seen questions: " + (c.n - c.unseen) + " of " + c.n + ".";
     });
   }
-  function nextText(x) { var d = P.nextCheck(x.t, today(), x.examDay); return !x.t.last ? (x.pool ? "not checked yet" : "no unseen questions left") : d === null ? "no further check before the exam" : x.pool ? "next check " + dayName(d) : "next check when new questions are free"; }
+  function nextText(x) { var d = P.nextCheck(x.t, today(), x.examDay); return !x.t.last ? (x.pool ? "" : "no unseen questions left") : d === null ? "no further check before the exam" : x.pool ? "next check " + dayName(d) : "next check when new questions are free"; }
   function areaName(a) { return a.charAt(0).toLowerCase() + a.slice(1); }
   function areaText(a) { return /^[A-Z]{2}/.test(a) ? a : areaName(a); }
   function blockTitle(b) {
@@ -226,7 +233,7 @@
       '<div role="status" id="pl-said">' + (said ? '<div class="pl-note pl-said"><p>' + esc(said.text) + ' <button class="linkbtn" type="button" id="pl-undo">Undo</button></p></div>' : "") + "</div>";
     h += "<h2>Today</h2>";
     if (cp) { var ek = P.eligible(cp, qsOf(cp.l).text); h += '<section class="pl-card"><p>' + kindTag("checkpoint") + '</p><h2>' + esc(title(cp.l)) + "</h2><p>" + P.answered(cp, ek) + " of " + ek.length + ' answered</p><p class="row"><a class="btn primary" href="#/planner/checkpoint/' + cp.l + '">Resume checkpoint</a><button class="btn" type="button" id="pl-disc">Discard attempt</button></p><p class="pl-s" id="pl-disc-t">Discarding gives no score. Questions you already viewed count as seen and stay out of checkpoints for 21 days.</p></section>'; }
-    else if (next) h += '<section class="pl-card"><p>' + kindTag(next.kind) + '</p><h2>' + esc(blockTitle(next).replace(/^(Short c|C)heckpoint: /, "")) + "</h2><p>" + next.min + " min · " + esc(cap(reason(next, find(B, next.l)))) + "</p>" + overText(next, B.set.daily) + '<p class="row"><a class="btn primary" href="' + href(next) + '">' + START[next.kind] + "</a></p>" + controls(next, B) + "</section>";
+    else if (next) h += '<section class="pl-card"><p>' + kindTag(next.kind) + '</p><h2>' + esc(blockTitle(next).replace(/^(Short c|C)heckpoint: /, "")) + "</h2><p>" + next.min + " min" + (next.size ? " · short check, " + next.size + " questions" : "") + " · " + esc(cap(reason(next, find(B, next.l)))) + "</p>" + overText(next, B.set.daily) + '<p class="row"><a class="btn primary" href="' + href(next) + '">' + START[next.kind] + "</a></p>" + controls(next, B) + "</section>";
     else {
       var dry = B.list.length && B.list.every(function (x) { return !x.pool; });
       h += '<section class="pl-card"><h2>' + (later.length ? "Finished for today" : dry ? "No unseen questions left" : "Nothing to plan") + "</h2><p>" +
@@ -234,7 +241,7 @@
     }
     var rest = cp ? todays : todays.slice(1);
     if (rest.length) h += '<ul class="pl-list">' + rest.map(function (b) { return blockRow(b, B); }).join("") + "</ul>";
-    if (B.list.length && B.list.every(function (x) { return !x.t.last; }) && !cp) h += '<p class="pl-s">A checkpoint measures what you know, without help. Practice teaches and never changes a checkpoint score. Start with one checkpoint per lecture.</p>';
+    if (B.list.length && B.list.every(function (x) { return !x.t.last; }) && !cp && next) h += '<p class="pl-s">A checkpoint measures what you know, without help. Practice teaches and never changes a checkpoint score. Start with one checkpoint per lecture.</p>';
     var lost = B.plan.deferred.filter(function (b) { return !b.late; }), wait = B.plan.deferred.filter(function (b) { return b.late; });
     h += "<h2>Upcoming</h2>" + (later.length ? "<details><summary>" + count(later.reduce(function (a, d) { return a + d.blocks.length; }, 0), "block") + " until " + dayName(later[later.length - 1].day) + "</summary>" + later.map(function (d) { return "<h3>" + cap(dayName(d.day)) + ' <span class="pl-s">' + d.blocks.reduce(function (a, b) { return a + b.min; }, 0) + " of " + B.set.daily + ' min</span></h3><ul class="pl-list">' + d.blocks.map(function (b) { return blockRow(b, B); }).join("") + "</ul>"; }).join("") + "</details>" : '<p class="pl-s">Nothing after today.</p>');
     if (lost.length) h += "<details><summary>" + count(lost.length, "block") + ' deferred: not enough time</summary><ul class="pl-list">' + lost.map(function (b) { return '<li><div class="pl-b"><a href="' + href(b) + '">' + esc(blockTitle(b)) + '</a><span class="pl-n">' + b.min + ' min</span><span class="pl-s">' + cap(b.reason) + ". " + (b.need > 0 ? "It would fit with " + b.need + " more minutes on one day." : b.need === null ? "It cannot fit before the exam any more." : "") + "</span></div>" + (b.moved ? '<span class="pl-acts"><button class="linkbtn" type="button" data-plback="' + esc(b.id) + '">Put back today</button></span>' : "") + "</li>"; }).join("") + "</ul></details>";
@@ -246,7 +253,7 @@
     var undo = said; said = null;
     if (undo && $("pl-undo")) $("pl-undo").onclick = function () { set("mod", undo.mod); home(); };
     function each(sel, fn) { document.querySelectorAll("#app " + sel).forEach(function (b) { b.onclick = function () { fn(b); }; }); }
-    function change(id, o, text) { var before = get("mod", {}); modify(id, o); said = { text: text, mod: before }; home(); var u = $("pl-undo"); if (u) u.focus(); }
+    function change(id, o, text) { var before = get("mod", {}); modify(id, o); said = { text: typeof text === "function" ? text() : text, mod: before }; home(); var u = $("pl-undo"); if (u) u.focus(); }
     function named(id) { var f = null; B.plan.days.forEach(function (d) { d.blocks.forEach(function (b) { if (b.id === id) f = b; }); }); return f || B.plan.deferred.filter(function (b) { return b.id === id; })[0]; }
     each("[data-plshort]", function (b) { var m = Math.max(5, Math.round(+b.dataset.plmin / 2)); change(b.dataset.plshort, { min: m }, "Shortened to " + m + " min."); });
     each("[data-plsize]", function (b) { change(b.dataset.plsize, { size: +b.dataset.n }, "Short check of " + b.dataset.n + " questions. The result will say it is a smaller sample."); });
@@ -256,7 +263,10 @@
       var x = named(b.dataset.plmove), lastDay = x.examDay === null ? Infinity : x.examDay - 1;
       var from = td; B.plan.days.forEach(function (d) { if (d.blocks.indexOf(x) >= 0) from = d.day; });
       if (from + 1 > lastDay && !again(b, from + 1 === x.examDay ? "That is the exam day, so it would not be planned. Move anyway" : "That is after the exam, so it would not be planned. Move anyway")) return;
-      change(x.id, { day: from + 1 }, from + 1 > lastDay ? "Taken out of the plan: " + blockTitle(x) + "." : "Moved to " + dayName(from + 1) + " or the next day with room: " + blockTitle(x) + ".");
+      change(x.id, { day: from + 1 }, function () {
+        var at = null, late = null, P2 = build().plan; P2.days.forEach(function (d) { d.blocks.forEach(function (y) { if (y.id === x.id) at = d.day; }); }); P2.deferred.forEach(function (y) { if (y.id === x.id && y.late) late = y.from; });
+        return blockTitle(x) + (at !== null ? " moved to " + dayName(at) + "." : late !== null ? " moved to " + dayName(late) + "." : " is no longer planned before the exam. Find it under deferred.");
+      });
     });
     $("pl-edit").onclick = function () { editing = !editing; $("pl-set").hidden = !editing; this.setAttribute("aria-expanded", String(editing)); };
     $("pl-save").onclick = function () { var a = []; document.querySelectorAll("#app [data-sub]").forEach(function (c) { if (c.checked) a.push(c.dataset.sub); }); set("set", { daily: Math.max(10, Math.min(480, +$("pl-d").value || 40)), subjects: a }); editing = false; home(); };
@@ -278,14 +288,14 @@
     dl.push(["Written questions", t.bank + ", " + t.seen + " seen"]);
     if (t.stalled) dl.push(["Note", "Practice is not raising the score, so the plan changes the activity."]);
     if (A.length && areaNote(x.id)) dl.push(["Areas", areaNote(x.id)]);
-    return '<details><summary><span>' + esc(x.title) + '</span><span class="pl-n' + (c ? " pl-ev" : "") + '">' + ev + '</span><span class="pl-s">' + esc(line.concat(nextText(x)).join(" · ")) + "</span></summary><dl>" +
+    return '<details><summary><span>' + esc(x.title) + '</span><span class="pl-n' + (c ? " pl-ev" : "") + '">' + ev + '</span><span class="pl-s">' + esc(line.concat(nextText(x) || []).join(" · ")) + "</span></summary><dl>" +
       dl.map(function (y) { return "<dt>" + y[0] + "</dt><dd>" + esc(y[1]) + "</dd>"; }).join("") + '</dl><p class="row">' + (c ? '<a class="btn" href="#/planner/result/' + x.id + '">See result</a>' : "") + '<a class="btn" href="#/planner/checkpoint/' + x.id + '">Checkpoint</a><a class="btn" href="#/planner/practice/' + x.id + '">Practice</a><a class="btn" href="#/planner/explain/' + x.id + '">Explain it</a></p></details>';
   }
   function one(lid) { return find(build(), lid); }
   function gone() { H().setView(head(TITLE) + '<p class="empty-note">This lecture is not in your planner.</p><p><a class="btn" href="#/planner">Back to the plan</a></p></div>', TITLE); }
 
   /* ---------- checkpoint ---------- */
-  function activeCp() { var cp = get("cp", null); return cp && S.lectures[cp.l] ? cp : null; }
+  function activeCp() { var cp = get("cp", null); return cp && S.lectures[cp.l] && cp.fresh && cp.viewed ? cp : null; }   /* an attempt saved by an older version cannot be scored correctly: it is ignored */
   function dropCp() { try { localStorage.removeItem(key("cp")); } catch (e) {} }
   /* viewed questions are no longer unseen, even without a score */
   function discard(cp) { var seen = get("seen", {}), t = now(); (cp.viewed || []).forEach(function (k) { P.see(seen, k, familyOf(cp.l, k), t); }); set("seen", seen); dropCp(); }
@@ -338,7 +348,7 @@
     }
     $("cp-p").onclick = function () { if (i) { i--; draw(true); } };
     $("cp-n").onclick = function () { if (i + 1 < keys.length) { i++; draw(true); } };
-    $("cp-s").onclick = function () { var l = left(); if (l && !again(this, "Submit with " + l + " blank")) { $("cp-w").textContent = count(l, "question") + " not answered: counted as missed."; return; } submit(cp); };
+    $("cp-s").onclick = function () { var ek = P.eligible(cp, qsOf(cp.l).text), l = ek.length - P.answered(cp, ek); if (l && !again(this, "Submit with " + l + " blank")) { $("cp-w").textContent = count(l, "question") + " not answered: counted as missed."; return; } submit(cp); };
     draw(false);
   }
   function submit(cp) {
