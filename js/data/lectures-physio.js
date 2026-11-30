@@ -13954,8 +13954,8 @@ SINA.lectures["physio-renal-intro"] = {
       "Kidneys",
       "form urine"
      ],
-     "lx": 104.0,
-     "ly": 208.0
+     "lx": 104,
+     "ly": 208
     },
     "ure": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"208\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -13963,8 +13963,8 @@ SINA.lectures["physio-renal-intro"] = {
       "Ureters",
       "carry urine down"
      ],
-     "lx": 288.0,
-     "ly": 208.0
+     "lx": 288,
+     "ly": 208
     },
     "bla": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"392\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -13972,8 +13972,8 @@ SINA.lectures["physio-renal-intro"] = {
       "Bladder",
       "stores urine"
      ],
-     "lx": 472.0,
-     "ly": 208.0
+     "lx": 472,
+     "ly": 208
     },
     "urt": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"576\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -13981,16 +13981,16 @@ SINA.lectures["physio-renal-intro"] = {
       "Urethra",
       "urine leaves body"
      ],
-     "lx": 656.0,
-     "ly": 208.0
+     "lx": 656,
+     "ly": 208
     }
    },
    "arrows": {
     "kid": [
      {
       "t": [
-       24.0,
-       187.0
+       24,
+       187
       ],
       "d": [
        -70,
@@ -14002,8 +14002,8 @@ SINA.lectures["physio-renal-intro"] = {
     "ure": [
      {
       "t": [
-       208.0,
-       187.0
+       208,
+       187
       ],
       "d": [
        -70,
@@ -14015,8 +14015,8 @@ SINA.lectures["physio-renal-intro"] = {
     "bla": [
      {
       "t": [
-       392.0,
-       187.0
+       392,
+       187
       ],
       "d": [
        -70,
@@ -14028,8 +14028,8 @@ SINA.lectures["physio-renal-intro"] = {
     "urt": [
      {
       "t": [
-       576.0,
-       187.0
+       576,
+       187
       ],
       "d": [
        -70,
@@ -14051,7 +14051,7 @@ SINA.lectures["physio-renal-intro"] = {
     "In the mediastinum"
    ],
    "answer": 1,
-   "why": "The kidneys are retroperitoneal organs.",
+   "why": "The kidneys lie in the retroperitoneal space, between the parietal peritoneum and the posterior abdominal wall, at about the level of L1 on slide 3. Only their front surface is covered by peritoneum.",
    "slides": [
     {
      "src": "files/slides/physio-renal-intro/03.jpg",
@@ -14064,6 +14064,16 @@ SINA.lectures["physio-renal-intro"] = {
     "Behind the peritoneum, against the posterior abdominal wall.",
     "The lesser sac is a peritoneal space behind the stomach.",
     "The mediastinum is in the thorax."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.4 Gross anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.04%3A_Gross_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
    ]
   },
   {
@@ -14088,6 +14098,16 @@ SINA.lectures["physio-renal-intro"] = {
     "The urethra carries urine out of the body.",
     "The bladder stores urine until it is voided.",
     "The renal pelvis collects urine inside the kidney before the ureter."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.4 Gross anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.04%3A_Gross_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
    ]
   },
   {
@@ -14112,6 +14132,16 @@ SINA.lectures["physio-renal-intro"] = {
     "The urethra carries urine from the bladder to the outside.",
     "Collecting ducts are inside the kidney, before the renal pelvis.",
     "Renal veins carry blood, not urine."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.4 Gross anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.04%3A_Gross_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
    ]
   },
   {
@@ -14136,6 +14166,16 @@ SINA.lectures["physio-renal-intro"] = {
     "Uric acid comes from nucleic acid (purine) breakdown.",
     "Triglycerides give fatty acids and glycerol, not nitrogenous waste.",
     "Haemoglobin breakdown gives bilirubin."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Hyperuricemia",
+     "u": "https://www.statpearls.com/point-of-care/23243"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.2 Physical characteristics of urine (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.02%3A_Physical_Characteristics_of_Urine"
+    }
    ]
   },
   {
@@ -14160,6 +14200,16 @@ SINA.lectures["physio-renal-intro"] = {
     "Urea is a separate waste, made from ammonia in the liver.",
     "Creatinine comes from creatine phosphate in muscle.",
     "Bilirubin comes from haemoglobin breakdown."
+   ],
+   "refs": [
+    {
+     "t": "MedlinePlus: Creatinine test",
+     "u": "https://medlineplus.gov/lab-tests/creatinine-test/"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.2 Physical characteristics of urine (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.02%3A_Physical_Characteristics_of_Urine"
+    }
    ]
   },
   {
@@ -14171,7 +14221,7 @@ SINA.lectures["physio-renal-intro"] = {
     "Acetonuria"
    ],
    "answer": 1,
-   "why": "Pyuria = leukocytes; haematuria = erythrocytes.",
+   "why": "Pyuria means leukocytes in the urine; it usually points to a urinary tract infection. Haematuria is red cells, glucosuria glucose, acetonuria ketones.",
    "slides": [
     {
      "src": "files/slides/physio-renal-intro/07.jpg",
@@ -14184,6 +14234,16 @@ SINA.lectures["physio-renal-intro"] = {
     "Pyuria = leukocytes in the urine.",
     "Glucosuria = glucose in the urine.",
     "Acetonuria = ketones in the urine."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.2 Physical characteristics of urine (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.02%3A_Physical_Characteristics_of_Urine"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
    ]
   },
   {
@@ -14203,16 +14263,26 @@ SINA.lectures["physio-renal-intro"] = {
    "hint": "choose all correct answers",
    "why": "They remove metabolic wastes, endogenous hormones, exogenous chemicals and free radicals; cells are not filtered.",
    "notes": [
-    "Correct: urea, uric acid, creatinine.",
-    "Correct: hormones are cleared from blood.",
-    "Correct: they detoxify free radicals.",
-    "Wrong: blood cells are not filtered; red cells in urine are abnormal (haematuria)."
+    "Correct: urea, uric acid and creatinine are filtered out and leave in the urine.",
+    "Correct: the kidneys clear hormones from the blood, which helps end their action.",
+    "Correct: the lecture lists detoxifying free radicals among kidney functions.",
+    "Wrong: cells are far too big to cross the glomerular filter, so red cells in urine mean damage: haematuria."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-intro/05.jpg",
      "lec": "Renal physiology 1",
      "n": 5
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
     }
    ]
   },
@@ -14233,16 +14303,26 @@ SINA.lectures["physio-renal-intro"] = {
    "hint": "choose all correct answers",
    "why": "Volume, pressure, osmolarity, electrolytes and acid-base (H+/HCO3−).",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct: H+ and HCO3−.",
-    "Wrong: not a renal function."
+    "Correct: by adjusting how much water and salt they keep, the kidneys set blood volume, and so pressure.",
+    "Correct: they excrete more or less water than solute to keep osmolarity steady.",
+    "Correct: they excrete H+ and keep or make HCO3−.",
+    "Wrong: oxygen affinity is a property of haemoglobin in the red cell, not something the kidney controls."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-intro/08.jpg",
      "lec": "Renal physiology 1",
      "n": 8
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
     }
    ]
   },
@@ -14273,6 +14353,16 @@ SINA.lectures["physio-renal-intro"] = {
     "Erythropoietin stimulates red cell production in the bone marrow.",
     "Calcitonin comes from the thyroid and lowers calcium.",
     "Aldosterone comes from the adrenal cortex."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Epoetin alfa (how the kidney makes EPO)",
+     "u": "https://www.statpearls.com/point-of-care/21266"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
+    }
    ]
   },
   {
@@ -14297,6 +14387,16 @@ SINA.lectures["physio-renal-intro"] = {
     "Still too small: more than 100-fold.",
     "Under hypoxia, EPO can rise more than 100-fold.",
     "Hypoxia raises EPO, it doesn't lower it."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Epoetin alfa (how the kidney makes EPO)",
+     "u": "https://www.statpearls.com/point-of-care/21266"
+    },
+    {
+     "t": "Nobel Prize 2019 press release: how cells sense oxygen",
+     "u": "https://www.nobelprize.org/prizes/medicine/2019/press-release/"
+    }
    ]
   },
   {
@@ -14308,12 +14408,17 @@ SINA.lectures["physio-renal-intro"] = {
     "Converted to VEGF"
    ],
    "answer": 0,
-   "why": "HIF is degraded at normal O2; in hypoxia it persists and promotes EPO and erythropoiesis.",
+   "why": "With enough oxygen, enzymes tag HIF-1α so the VHL protein sends it to be destroyed, and EPO stays low. In hypoxia HIF-1α escapes, joins HIF-1β and switches on genes such as EPO and VEGF.",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/10.jpg",
+     "src": "files/slides/physio-renal-intro/15.jpg",
      "lec": "Renal physiology 1",
-     "n": 10
+     "n": 15
+    },
+    {
+     "src": "files/slides/physio-renal-intro/12.jpg",
+     "lec": "Renal physiology 1",
+     "n": 12
     }
    ],
    "notes": [
@@ -14321,6 +14426,16 @@ SINA.lectures["physio-renal-intro"] = {
     "HIF stays inside the cell; it is a transcription factor.",
     "HIF acts on genes, not on EPO receptors.",
     "HIF switches on the VEGF gene; it isn't converted into VEGF."
+   ],
+   "refs": [
+    {
+     "t": "Nobel Prize 2019 press release: how cells sense oxygen",
+     "u": "https://www.nobelprize.org/prizes/medicine/2019/press-release/"
+    },
+    {
+     "t": "StatPearls: Epoetin alfa (how the kidney makes EPO)",
+     "u": "https://www.statpearls.com/point-of-care/21266"
+    }
    ]
   },
   {
@@ -14345,6 +14460,16 @@ SINA.lectures["physio-renal-intro"] = {
     "Vitamin K is needed for clotting factors, not activated by the kidney.",
     "The kidney's 1-alpha-hydroxylase makes calcitriol, the active vitamin D.",
     "Vitamin B12 isn't activated by the kidney."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
+    },
+    {
+     "t": "StatPearls: Physiology, parathyroid hormone",
+     "u": "https://www.statpearls.com/point-of-care/26662"
+    }
    ]
   },
   {
@@ -14356,7 +14481,7 @@ SINA.lectures["physio-renal-intro"] = {
     "Cholesterol"
    ],
    "answer": 1,
-   "why": "In starvation, the kidneys perform gluconeogenesis from amino acids.",
+   "why": "In starvation the kidneys make glucose from amino acids. StatPearls: in prolonged fasting the kidneys can supply up to about 20% of the body's glucose; lactate and glycerol are the other main substrates.",
    "slides": [
     {
      "src": "files/slides/physio-renal-intro/09.jpg",
@@ -14369,6 +14494,16 @@ SINA.lectures["physio-renal-intro"] = {
     "Amino acids are the substrate for renal gluconeogenesis.",
     "Urea is a waste product.",
     "Cholesterol isn't a glucose source."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, gluconeogenesis",
+     "u": "https://www.statpearls.com/point-of-care/22307"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
    ]
   },
   {
@@ -14393,6 +14528,16 @@ SINA.lectures["physio-renal-intro"] = {
     "2019: how cells sense and adapt to oxygen (HIF).",
     "Aquaporins were 2003 (Chemistry).",
     "Not a Nobel topic in the lecture."
+   ],
+   "refs": [
+    {
+     "t": "Nobel Prize 2019 press release: how cells sense oxygen",
+     "u": "https://www.nobelprize.org/prizes/medicine/2019/press-release/"
+    },
+    {
+     "t": "StatPearls: Epoetin alfa (how the kidney makes EPO)",
+     "u": "https://www.statpearls.com/point-of-care/21266"
+    }
    ]
   },
   {
@@ -14412,16 +14557,26 @@ SINA.lectures["physio-renal-intro"] = {
    "hint": "choose all correct answers",
    "why": "Urea, uric acid and creatinine are the nitrogenous wastes; glucose is normally fully reabsorbed.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: not a waste; normally absent from urine."
+    "Correct: made in the liver from the ammonia of amino acids.",
+    "Correct: from the breakdown of nucleic acids, their purines.",
+    "Correct: from creatine phosphate in muscle.",
+    "Wrong: glucose is a fuel, not a waste; it is filtered but normally all reabsorbed."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-intro/06.jpg",
      "lec": "Renal physiology 1",
      "n": 6
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, urea cycle",
+     "u": "https://statpearls.com/point-of-care/30803"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.2 Physical characteristics of urine (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.02%3A_Physical_Characteristics_of_Urine"
     }
    ]
   },
@@ -14435,7 +14590,17 @@ SINA.lectures["physio-renal-intro"] = {
     "Urethra"
    ],
    "answer": 1,
-   "why": "The arrow points to: Kidneys. Retroperitoneal organs that filter plasma and form urine."
+   "why": "The arrow points to: Kidneys. Retroperitoneal organs that filter plasma and form urine.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.4 Gross anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.04%3A_Gross_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -14447,7 +14612,17 @@ SINA.lectures["physio-renal-intro"] = {
     "Bladder"
    ],
    "answer": 1,
-   "why": "The arrow points to: Ureters. Transport urine from the kidneys to the bladder."
+   "why": "The arrow points to: Ureters. Transport urine from the kidneys to the bladder.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.4 Gross anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.04%3A_Gross_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -14459,7 +14634,17 @@ SINA.lectures["physio-renal-intro"] = {
     "Urethra"
    ],
    "answer": 0,
-   "why": "The arrow points to: Bladder. Stores urine until it is voided."
+   "why": "The arrow points to: Bladder. Stores urine until it is voided.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.4 Gross anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.04%3A_Gross_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -14471,7 +14656,17 @@ SINA.lectures["physio-renal-intro"] = {
     "Ureters"
    ],
    "answer": 1,
-   "why": "The arrow points to: Urethra. Carries urine from the bladder to the outside of the body."
+   "why": "The arrow points to: Urethra. Carries urine from the bladder to the outside of the body.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.4 Gross anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.04%3A_Gross_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
+   ]
   },
   {
    "q": "Hypoxia (for example severe anaemia): which go up?",
@@ -14490,16 +14685,36 @@ SINA.lectures["physio-renal-intro"] = {
    "hint": "choose all correct answers",
    "why": "At low oxygen HIF escapes degradation and drives EPO, erythropoiesis and angiogenesis (VEGF), so red cell production rises.",
    "notes": [
-    "Correct: HIF persists when oxygen is low.",
-    "Correct: EPO can rise more than 100-fold.",
-    "Correct: HIF also promotes VEGF.",
-    "Wrong: EPO raises red cell production."
+    "Correct: low oxygen stops HIF from being broken down, so it builds up.",
+    "Correct: HIF switches on the EPO gene; EPO can rise more than 100-fold.",
+    "Correct: HIF also switches on VEGF, which grows new blood vessels.",
+    "Wrong: more EPO means more red cell production, not less."
    ],
    "slides": [
+    {
+     "src": "files/slides/physio-renal-intro/15.jpg",
+     "lec": "Renal physiology 1",
+     "n": 15
+    },
     {
      "src": "files/slides/physio-renal-intro/16.jpg",
      "lec": "Renal physiology 1",
      "n": 16
+    },
+    {
+     "src": "files/slides/physio-renal-intro/12.jpg",
+     "lec": "Renal physiology 1",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Nobel Prize 2019 press release: how cells sense oxygen",
+     "u": "https://www.nobelprize.org/prizes/medicine/2019/press-release/"
+    },
+    {
+     "t": "StatPearls: Epoetin alfa (how the kidney makes EPO)",
+     "u": "https://www.statpearls.com/point-of-care/21266"
     }
    ]
   },
@@ -14514,16 +14729,26 @@ SINA.lectures["physio-renal-intro"] = {
    "answer": 0,
    "why": "Negative feedback: normal oxygen delivery lets HIF be degraded again, so EPO falls.",
    "notes": [
-    "Correct: the loop closes once oxygen delivery is normal.",
-    "Wrong: the stimulus (hypoxia) is gone.",
-    "Wrong: EPO follows oxygen delivery.",
-    "Wrong: there is no stimulus left."
+    "Correct: oxygen delivery is normal again, HIF is broken down, and EPO falls: negative feedback.",
+    "Wrong: the trigger was low oxygen; once it is fixed, there is nothing to keep EPO rising.",
+    "Wrong: EPO follows oxygen delivery, so it can't stay at its peak once oxygen is normal.",
+    "Wrong: with normal oxygen there is no signal left to raise it."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-intro/16.jpg",
      "lec": "Renal physiology 1",
      "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Epoetin alfa (how the kidney makes EPO)",
+     "u": "https://www.statpearls.com/point-of-care/21266"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
     }
    ]
   },
@@ -14538,16 +14763,26 @@ SINA.lectures["physio-renal-intro"] = {
    "answer": 0,
    "why": "Calcitriol raises intestinal calcium absorption through the vitamin D receptor (VDR) and calbindin.",
    "notes": [
-    "Correct.",
-    "Wrong: the opposite.",
-    "Wrong: more calcium is absorbed, not lost.",
-    "Wrong: calbindin rises."
+    "Correct: calcitriol binds its receptor in the gut cell and switches on calbindin and the calcium transporters.",
+    "Wrong: calcitriol is the hormone that increases absorption, not decreases it.",
+    "Wrong: more calcium is absorbed, so less is lost in the faeces.",
+    "Wrong: calbindin, which carries calcium across the gut cell, goes up."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-intro/19.jpg",
      "lec": "Renal physiology 1",
      "n": 19
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, parathyroid hormone",
+     "u": "https://www.statpearls.com/point-of-care/26662"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
     }
    ]
   },
@@ -14567,16 +14802,26 @@ SINA.lectures["physio-renal-intro"] = {
    "hint": "choose all correct answers",
    "why": "PTH raises renal calcium reabsorption; calcitonin lowers plasma calcium.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Wrong: PTH raises it.",
-    "Wrong: calcitonin lowers it."
+    "Correct: PTH raises calcium reabsorption in the distal tubule, so less is lost in the urine.",
+    "Correct: calcitonin from the thyroid C cells lowers plasma calcium by slowing the release of calcium from bone.",
+    "Wrong: PTH is released when calcium is low, so it makes the kidney keep more calcium, not less.",
+    "Wrong: calcitonin is released when calcium is high, and it lowers it."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-intro/20.jpg",
      "lec": "Renal physiology 1",
      "n": 20
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, parathyroid hormone",
+     "u": "https://www.statpearls.com/point-of-care/26662"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
     }
    ]
   },
@@ -14591,16 +14836,26 @@ SINA.lectures["physio-renal-intro"] = {
    "answer": 0,
    "why": "Amino acids lose NH2 as ammonia, which the liver turns into urea. Uric acid comes from nucleic acids.",
    "notes": [
-    "Correct.",
-    "Wrong: uric acid comes from nucleic acids.",
-    "Wrong: glucose in the urine is unrelated.",
-    "Wrong: more amino acids give more ammonia."
+    "Correct: more amino acids give more ammonia, which the liver turns into urea.",
+    "Wrong: uric acid comes from nucleic acids, not protein.",
+    "Wrong: glucose in the urine depends on blood glucose, not on protein breakdown.",
+    "Wrong: more amino acids means more ammonia, not less."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-intro/06.jpg",
      "lec": "Renal physiology 1",
      "n": 6
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, urea cycle",
+     "u": "https://statpearls.com/point-of-care/30803"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.2 Physical characteristics of urine (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.02%3A_Physical_Characteristics_of_Urine"
     }
    ]
   },
@@ -14615,16 +14870,26 @@ SINA.lectures["physio-renal-intro"] = {
    "answer": 0,
    "why": "Proteins → amino acids → NH2 removed as ammonia → the liver converts ammonia to urea.",
    "notes": [
-    "Correct.",
-    "Wrong: nucleic acids give uric acid.",
+    "Correct: amino acids lose their amino group as ammonia, and only the liver turns ammonia into urea.",
+    "Wrong: nucleic acids give uric acid, and urea is made in the liver, not the kidney.",
     "Wrong: creatine phosphate gives creatinine.",
-    "Wrong: backwards."
+    "Wrong: this runs the pathway backwards."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-intro/06.jpg",
      "lec": "Renal physiology 1",
      "n": 6
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, urea cycle",
+     "u": "https://statpearls.com/point-of-care/30803"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.2 Physical characteristics of urine (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.02%3A_Physical_Characteristics_of_Urine"
     }
    ]
   },
@@ -14649,6 +14914,16 @@ SINA.lectures["physio-renal-intro"] = {
      "src": "files/slides/physio-renal-intro/03.jpg",
      "lec": "Renal physiology 1",
      "n": 3
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.4 Gross anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.04%3A_Gross_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
     }
    ]
   },
@@ -14679,6 +14954,16 @@ SINA.lectures["physio-renal-intro"] = {
      "lec": "Renal physiology 1",
      "n": 9
     }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
+    }
    ]
   },
   {
@@ -14702,6 +14987,16 @@ SINA.lectures["physio-renal-intro"] = {
      "src": "files/slides/physio-renal-intro/17.jpg",
      "lec": "Renal physiology 1",
      "n": 17
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
+    },
+    {
+     "t": "StatPearls: Physiology, parathyroid hormone",
+     "u": "https://www.statpearls.com/point-of-care/26662"
     }
    ]
   },
@@ -14731,6 +15026,16 @@ SINA.lectures["physio-renal-intro"] = {
      "src": "files/slides/physio-bioen-regulation/06.jpg",
      "lec": "Bioenergetics 2",
      "n": 6
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, parathyroid hormone",
+     "u": "https://www.statpearls.com/point-of-care/26662"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
     }
    ]
   },
@@ -14798,6 +15103,16 @@ SINA.lectures["physio-renal-intro"] = {
      "lec": "Calcium-phosphate balance",
      "n": 18
     }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    },
+    {
+     "t": "StatPearls: Epoetin alfa (how the kidney makes EPO)",
+     "u": "https://www.statpearls.com/point-of-care/21266"
+    }
    ]
   },
   {
@@ -14827,6 +15142,16 @@ SINA.lectures["physio-renal-intro"] = {
      "lec": "Renal physiology 1",
      "n": 16
     }
+   ],
+   "refs": [
+    {
+     "t": "Nobel Prize 2019 press release: how cells sense oxygen",
+     "u": "https://www.nobelprize.org/prizes/medicine/2019/press-release/"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
+    }
    ]
   },
   {
@@ -14850,6 +15175,16 @@ SINA.lectures["physio-renal-intro"] = {
      "src": "files/slides/physio-renal-intro/05.jpg",
      "lec": "Renal physiology 1",
      "n": 5
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
     }
    ]
   },
@@ -14911,7 +15246,174 @@ SINA.lectures["physio-renal-intro"] = {
       "n": 11
      }
     ]
-   }
+   },
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.2 Physical characteristics of urine (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.02%3A_Physical_Characteristics_of_Urine"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
+   ]
+  },
+  {
+   "q": "In chronic hypoxia, HIF-1α switches cells toward glycolysis. Why does that help?",
+   "options": [
+    "Glycolysis makes ATP without oxygen",
+    "Glycolysis makes more ATP per glucose than mitochondria",
+    "Glycolysis produces oxygen",
+    "Glycolysis lowers the need for glucose"
+   ],
+   "answer": 0,
+   "why": "Slide 12: HIF-1α targets include glycolysis genes, giving hypoxic metabolism, alongside VEGF for angiogenesis and EPO for red cells. The Nobel committee describes the same switch of metabolism to low oxygen, as in muscles during intense exercise.",
+   "notes": [
+    "Correct: glycolysis runs without oxygen, so cells keep making some ATP when oxygen is short.",
+    "Wrong: glycolysis gives only 2 ATP per glucose, far less than the mitochondria.",
+    "Wrong: no metabolic pathway in our cells makes oxygen.",
+    "Wrong: with so little ATP per glucose, cells need more glucose, not less."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-intro/12.jpg",
+     "lec": "Renal physiology 1",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Nobel Prize 2019 press release: how cells sense oxygen",
+     "u": "https://www.nobelprize.org/prizes/medicine/2019/press-release/"
+    },
+    {
+     "t": "StatPearls: Physiology, gluconeogenesis",
+     "u": "https://www.statpearls.com/point-of-care/22307"
+    }
+   ]
+  },
+  {
+   "q": "Red blood cells live on glycolysis and release lactate. Which organs turn that lactate back into glucose?",
+   "options": [
+    "The liver",
+    "The kidney",
+    "The spleen",
+    "The bone marrow"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "hint": "choose all correct answers",
+   "why": "Slide 21: erythrocytes break glucose down to lactate, and both the liver and the kidney turn lactate back into glucose by gluconeogenesis. StatPearls names lactate, glycerol and amino acids as the main substrates.",
+   "notes": [
+    "Correct: the liver does most gluconeogenesis and recycles lactate in the Cori cycle.",
+    "Correct: the kidney also makes glucose from lactate and amino acids, more so in long fasting.",
+    "Wrong: the spleen removes old red cells; it doesn't make glucose.",
+    "Wrong: the marrow makes blood cells, not glucose."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-intro/21.jpg",
+     "lec": "Renal physiology 1",
+     "n": 21
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, gluconeogenesis",
+     "u": "https://www.statpearls.com/point-of-care/22307"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
+   ]
+  },
+  {
+   "q": "Plasma calcium falls. How does PTH bring it back up?",
+   "options": [
+    "↑ Calcium release from bone",
+    "↑ Calcium reabsorption by the kidney",
+    "↑ Activation of vitamin D in the kidney",
+    "↑ Calcitonin release"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "choose all correct answers",
+   "why": "Slides 18 and 20: when calcium is low, the parathyroid glands release PTH, which raises bone resorption, raises renal reabsorption and pushes the kidney to activate vitamin D. StatPearls confirms all three actions.",
+   "notes": [
+    "Correct: PTH indirectly activates osteoclasts, which release calcium from bone.",
+    "Correct: PTH makes the distal tubule keep more calcium.",
+    "Correct: PTH stimulates 1-alpha-hydroxylase, so more calcitriol, and more calcium is absorbed from the gut.",
+    "Wrong: calcitonin lowers calcium, and it is released when calcium is high."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-intro/20.jpg",
+     "lec": "Renal physiology 1",
+     "n": 20
+    },
+    {
+     "src": "files/slides/physio-renal-intro/18.jpg",
+     "lec": "Renal physiology 1",
+     "n": 18
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, parathyroid hormone",
+     "u": "https://www.statpearls.com/point-of-care/26662"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
+    }
+   ]
+  },
+  {
+   "q": "Which organ makes most of the body's erythropoietin?",
+   "options": [
+    "The kidney",
+    "The liver",
+    "The bone marrow",
+    "The spleen"
+   ],
+   "answer": 0,
+   "why": "Slides 9 and 10: the kidneys secrete EPO and raise it when oxygen is low. OpenStax: the kidney produces 85 percent of circulating EPO, the liver the rest. StatPearls: it is made by the peritubular interstitial fibroblasts.",
+   "notes": [
+    "Correct: about 85 percent comes from the kidney, from the fibroblasts between its tubules.",
+    "Wrong: the liver makes only the remaining 15 percent or so.",
+    "Wrong: the marrow is where EPO acts, not where it is made.",
+    "Wrong: the spleen doesn't make EPO."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-intro/09.jpg",
+     "lec": "Renal physiology 1",
+     "n": 9
+    },
+    {
+     "src": "files/slides/physio-renal-intro/10.jpg",
+     "lec": "Renal physiology 1",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.11 The urinary system and homeostasis (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.11%3A_The_Urinary_System_and_Homeostasis"
+    },
+    {
+     "t": "StatPearls: Epoetin alfa (how the kidney makes EPO)",
+     "u": "https://www.statpearls.com/point-of-care/21266"
+    }
+   ]
   }
  ],
  "cards": [
@@ -15105,7 +15607,7 @@ SINA.lectures["physio-renal-nephron"] = {
       "Glomerulus",
       "filters plasma"
      ],
-     "lx": 150.0,
+     "lx": 150,
      "ly": 127.66666666666669
     },
     "pct": {
@@ -15114,7 +15616,7 @@ SINA.lectures["physio-renal-nephron"] = {
       "Proximal tubule",
       "ions, water, nutrients"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 127.66666666666669
     },
     "dlh": {
@@ -15123,7 +15625,7 @@ SINA.lectures["physio-renal-nephron"] = {
       "Descending limb",
       "water out (aquaporins)"
      ],
-     "lx": 610.0,
+     "lx": 610,
      "ly": 127.66666666666669
     },
     "alh": {
@@ -15132,7 +15634,7 @@ SINA.lectures["physio-renal-nephron"] = {
       "Ascending limb",
       "Na+ and Cl− out"
      ],
-     "lx": 610.0,
+     "lx": 610,
      "ly": 288.33333333333337
     },
     "dct": {
@@ -15141,7 +15643,7 @@ SINA.lectures["physio-renal-nephron"] = {
       "Distal tubule",
       "ions, pH balance"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 288.33333333333337
     },
     "cd": {
@@ -15150,7 +15652,7 @@ SINA.lectures["physio-renal-nephron"] = {
       "Collecting duct",
       "water (ADH)"
      ],
-     "lx": 150.0,
+     "lx": 150,
      "ly": 288.33333333333337
     }
    },
@@ -15158,7 +15660,7 @@ SINA.lectures["physio-renal-nephron"] = {
     "glo": [
      {
       "t": [
-       70.0,
+       70,
        106.66666666666667
       ],
       "d": [
@@ -15171,7 +15673,7 @@ SINA.lectures["physio-renal-nephron"] = {
     "pct": [
      {
       "t": [
-       300.0,
+       300,
        106.66666666666667
       ],
       "d": [
@@ -15184,7 +15686,7 @@ SINA.lectures["physio-renal-nephron"] = {
     "dlh": [
      {
       "t": [
-       530.0,
+       530,
        106.66666666666667
       ],
       "d": [
@@ -15197,7 +15699,7 @@ SINA.lectures["physio-renal-nephron"] = {
     "alh": [
      {
       "t": [
-       530.0,
+       530,
        267.33333333333337
       ],
       "d": [
@@ -15210,7 +15712,7 @@ SINA.lectures["physio-renal-nephron"] = {
     "dct": [
      {
       "t": [
-       300.0,
+       300,
        267.33333333333337
       ],
       "d": [
@@ -15223,7 +15725,7 @@ SINA.lectures["physio-renal-nephron"] = {
     "cd": [
      {
       "t": [
-       70.0,
+       70,
        267.33333333333337
       ],
       "d": [
@@ -15259,6 +15761,16 @@ SINA.lectures["physio-renal-nephron"] = {
     "Too few: over 1 million.",
     "Over 1 million nephrons per kidney.",
     "Too many: about 1 million."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
    ]
   },
   {
@@ -15283,6 +15795,16 @@ SINA.lectures["physio-renal-nephron"] = {
     "About 1% per year from the age of 30.",
     "Too fast: that would lose half the nephrons in 10 years.",
     "Far too fast."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
    ]
   },
   {
@@ -15294,7 +15816,7 @@ SINA.lectures["physio-renal-nephron"] = {
     "It depends on posture"
    ],
    "answer": 1,
-   "why": "The afferent arteriole is larger than the efferent arteriole.",
+   "why": "Slide 6: the afferent arteriole is wider than the efferent one. A wide entrance and a narrow exit keep blood under high pressure in the glomerulus, which is what drives filtration.",
    "slides": [
     {
      "src": "files/slides/physio-renal-nephron/06.jpg",
@@ -15307,6 +15829,16 @@ SINA.lectures["physio-renal-nephron"] = {
     "The afferent arteriole is larger, which keeps glomerular pressure high.",
     "They differ in size.",
     "Their size doesn't depend on posture."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
    ]
   },
   {
@@ -15326,10 +15858,10 @@ SINA.lectures["physio-renal-nephron"] = {
    "hint": "choose all correct answers",
    "why": "Mesangial cells contract to regulate flow and engulf trapped macromolecules.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: not their role."
+    "Correct: they sit between the glomerular capillaries and can contract like smooth muscle.",
+    "Correct: by contracting they reduce the filtering surface and so regulate flow and filtration.",
+    "Correct: they clean the filter by engulfing large molecules that get stuck in it.",
+    "Wrong: EPO comes from fibroblasts between the tubules, not from the glomerulus."
    ],
    "slides": [
     {
@@ -15341,6 +15873,16 @@ SINA.lectures["physio-renal-nephron"] = {
      "src": "files/slides/physio-renal-nephron/10.jpg",
      "lec": "Renal physiology 2",
      "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
     }
    ]
   },
@@ -15356,9 +15898,9 @@ SINA.lectures["physio-renal-nephron"] = {
    "why": "Descending limb of the loop of Henle: aquaporins let water pass from the filtrate into the interstitial fluid.",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/09.jpg",
+     "src": "files/slides/physio-renal-nephron/05.jpg",
      "lec": "Renal physiology 2",
-     "n": 9
+     "n": 5
     }
    ],
    "notes": [
@@ -15366,6 +15908,16 @@ SINA.lectures["physio-renal-nephron"] = {
     "Aquaporins let water leave the filtrate into the interstitium.",
     "Filters plasma into the capsule; it does not reabsorb water from the filtrate.",
     "Collects urine; no reabsorption of filtrate water."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
    ]
   },
   {
@@ -15390,6 +15942,16 @@ SINA.lectures["physio-renal-nephron"] = {
     "The ascending limb pumps Na⁺ and Cl⁻ out and is impermeable to water.",
     "The glomerulus filters; it doesn't reabsorb.",
     "The renal pelvis collects urine; no reabsorption."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
    ]
   },
   {
@@ -15404,14 +15966,9 @@ SINA.lectures["physio-renal-nephron"] = {
    "why": "Tubular secretion adds wastes from the blood to the filtrate.",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/09.jpg",
+     "src": "files/slides/physio-renal-nephron/12.jpg",
      "lec": "Renal physiology 2",
-     "n": 9
-    },
-    {
-     "src": "files/slides/physio-renal-nephron/10.jpg",
-     "lec": "Renal physiology 2",
-     "n": 10
+     "n": 12
     }
    ],
    "notes": [
@@ -15419,6 +15976,16 @@ SINA.lectures["physio-renal-nephron"] = {
     "Reabsorption returns useful solutes from the filtrate to the blood.",
     "Secretion moves extra wastes from the blood into the filtrate.",
     "Water conservation is reabsorption of water."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
    ]
   },
   {
@@ -15430,7 +15997,7 @@ SINA.lectures["physio-renal-nephron"] = {
     "About 80%"
    ],
    "answer": 1,
-   "why": "20% is filtered; 80% continues to the peritubular capillaries.",
+   "why": "Slide 14: about 20% of the plasma entering the afferent arteriole is filtered; 80% goes on to the peritubular capillaries. StatPearls calls this the filtration fraction, GFR divided by renal plasma flow, normally about 20%.",
    "slides": [
     {
      "src": "files/slides/physio-renal-nephron/14.jpg",
@@ -15443,6 +16010,16 @@ SINA.lectures["physio-renal-nephron"] = {
     "About one fifth of the plasma is filtered; the rest goes on to the peritubular capillaries.",
     "Too high.",
     "80% is what continues to the peritubular capillaries."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    }
    ]
   },
   {
@@ -15472,6 +16049,16 @@ SINA.lectures["physio-renal-nephron"] = {
     "120 filtered − 119 reabsorbed = 1 mL/min.",
     "15 mL/min is the output without ADH.",
     "119 mL/min is what is reabsorbed."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Physiology, vasopressin",
+     "u": "https://www.statpearls.com/point-of-care/31037"
+    }
    ]
   },
   {
@@ -15496,6 +16083,16 @@ SINA.lectures["physio-renal-nephron"] = {
     "1.5 L/day is the output at normal ADH.",
     "Too much for maximal ADH.",
     "22.5 L/day is the output without ADH."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, vasopressin",
+     "u": "https://www.statpearls.com/point-of-care/31037"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.9 Endocrine regulation of kidney function (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.09%3A_Endocrine_Regulation_of_Kidney_Function"
+    }
    ]
   },
   {
@@ -15525,6 +16122,16 @@ SINA.lectures["physio-renal-nephron"] = {
     "Too low: 15 mL/min × 1440 ≈ 22.5 L.",
     "15 mL/min without ADH ≈ 22.5 L/day.",
     "170 L is the daily filtrate."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Arginine vasopressin disorder (diabetes insipidus)",
+     "u": "https://www.statpearls.com/point-of-care/20428"
+    },
+    {
+     "t": "StatPearls: Physiology, vasopressin",
+     "u": "https://www.statpearls.com/point-of-care/31037"
+    }
    ]
   },
   {
@@ -15544,16 +16151,26 @@ SINA.lectures["physio-renal-nephron"] = {
    "hint": "choose all correct answers",
    "why": "Urine, sweat, breath, faeces (diarrhoea), bleeding, vomiting, rhinorrhoea, tears.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: AQP2 insertion conserves water."
+    "Correct: sweat is water lost through the skin.",
+    "Correct: breathed-out air carries water vapour.",
+    "Correct: diarrhoea can lose litres of water in the faeces.",
+    "Wrong: inserting AQP2 is how the kidney saves water, the opposite of a loss."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-nephron/16.jpg",
      "lec": "Renal physiology 2",
      "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, vasopressin",
+     "u": "https://www.statpearls.com/point-of-care/31037"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.9 Endocrine regulation of kidney function (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.09%3A_Endocrine_Regulation_of_Kidney_Function"
     }
    ]
   },
@@ -15569,6 +16186,11 @@ SINA.lectures["physio-renal-nephron"] = {
    "why": "ADH (vasopressin) is released from the posterior pituitary.",
    "slides": [
     {
+     "src": "files/slides/physio-renal-nephron/17.jpg",
+     "lec": "Renal physiology 2",
+     "n": 17
+    },
+    {
      "src": "files/slides/physio-renal-nephron/21.jpg",
      "lec": "Renal physiology 2",
      "n": 21
@@ -15579,6 +16201,16 @@ SINA.lectures["physio-renal-nephron"] = {
     "ADH is made in the hypothalamus and released from the posterior pituitary.",
     "The adrenal cortex makes aldosterone and cortisol.",
     "Juxtaglomerular cells release renin."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, vasopressin",
+     "u": "https://www.statpearls.com/point-of-care/31037"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.9 Endocrine regulation of kidney function (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.09%3A_Endocrine_Regulation_of_Kidney_Function"
+    }
    ]
   },
   {
@@ -15591,7 +16223,17 @@ SINA.lectures["physio-renal-nephron"] = {
     "Glomerulus"
    ],
    "answer": 3,
-   "why": "The arrow points to: Glomerulus. Filters small solutes from the blood into Bowman's capsule."
+   "why": "The arrow points to: Glomerulus. Filters small solutes from the blood into Bowman's capsule.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -15603,7 +16245,17 @@ SINA.lectures["physio-renal-nephron"] = {
     "Distal convoluted tubule"
    ],
    "answer": 0,
-   "why": "The arrow points to: Proximal convoluted tubule. Reabsorbs ions, water and nutrients; removes toxins and adjusts filtrate pH."
+   "why": "The arrow points to: Proximal convoluted tubule. Reabsorbs ions, water and nutrients; removes toxins and adjusts filtrate pH.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -15615,7 +16267,17 @@ SINA.lectures["physio-renal-nephron"] = {
     "Descending limb of the loop of Henle"
    ],
    "answer": 3,
-   "why": "The arrow points to: Descending limb of the loop of Henle. Aquaporins let water leave the filtrate into the interstitial fluid."
+   "why": "The arrow points to: Descending limb of the loop of Henle. Aquaporins let water leave the filtrate into the interstitial fluid.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -15627,7 +16289,17 @@ SINA.lectures["physio-renal-nephron"] = {
     "Descending limb of the loop of Henle"
    ],
    "answer": 2,
-   "why": "The arrow points to: Ascending limb of the loop of Henle. Reabsorbs Na+ and Cl− into the interstitial fluid."
+   "why": "The arrow points to: Ascending limb of the loop of Henle. Reabsorbs Na+ and Cl− into the interstitial fluid.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -15639,7 +16311,17 @@ SINA.lectures["physio-renal-nephron"] = {
     "Descending limb of the loop of Henle"
    ],
    "answer": 2,
-   "why": "The arrow points to: Distal convoluted tubule. Selectively secretes and absorbs ions to keep blood pH and electrolytes balanced."
+   "why": "The arrow points to: Distal convoluted tubule. Selectively secretes and absorbs ions to keep blood pH and electrolytes balanced.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -15651,7 +16333,17 @@ SINA.lectures["physio-renal-nephron"] = {
     "Descending limb of the loop of Henle"
    ],
    "answer": 0,
-   "why": "The arrow points to: Collecting duct. Reabsorbs solutes and water from the filtrate; water permeability set by ADH."
+   "why": "The arrow points to: Collecting duct. Reabsorbs solutes and water from the filtrate; water permeability set by ADH.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    }
+   ]
   },
   {
    "q": "After heavy sweating or diarrhoea, which go up?",
@@ -15669,16 +16361,26 @@ SINA.lectures["physio-renal-nephron"] = {
    "hint": "choose all correct answers",
    "why": "Water loss → more ADH → more AQP2 inserted → more water reabsorbed and a smaller, more concentrated urine.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Wrong: urine output falls.",
-    "Wrong: AQP2 insertion rises."
+    "Correct: losing water concentrates the blood, and high osmolarity is the strongest trigger for ADH.",
+    "Correct: ADH puts AQP2 water channels in the collecting duct, so more water goes back to the blood.",
+    "Wrong: the body is saving water, so urine output falls.",
+    "Wrong: ADH increases AQP2 in the apical membrane; it doesn't remove it."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-nephron/21.jpg",
      "lec": "Renal physiology 2",
      "n": 21
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, vasopressin",
+     "u": "https://www.statpearls.com/point-of-care/31037"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.9 Endocrine regulation of kidney function (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.09%3A_Endocrine_Regulation_of_Kidney_Function"
     }
    ]
   },
@@ -15693,16 +16395,26 @@ SINA.lectures["physio-renal-nephron"] = {
    "answer": 0,
    "why": "Vasopressin binds its receptor, cAMP (G protein, adenylate cyclase, protein kinase A) makes the cell insert AQP2, and water follows by osmosis.",
    "notes": [
-    "Correct.",
-    "Wrong order, and water is reabsorbed.",
-    "Wrong order and wrong channel.",
-    "Wrong: the lecture's pathway is cAMP and AQP2."
+    "Correct: ADH binds its receptor, cAMP rises, vesicles carrying AQP2 fuse with the apical membrane, and water follows the osmotic gradient.",
+    "Wrong: the receptor is activated first, and water is reabsorbed, not secreted.",
+    "Wrong: the receptor comes before cAMP, and ADH adds AQP2; it doesn't remove a channel.",
+    "Wrong: the lecture's pathway uses cAMP and AQP2, not IP3 and sodium channels."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-nephron/20.jpg",
      "lec": "Renal physiology 2",
      "n": 20
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, vasopressin",
+     "u": "https://www.statpearls.com/point-of-care/31037"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.9 Endocrine regulation of kidney function (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.09%3A_Endocrine_Regulation_of_Kidney_Function"
     }
    ]
   },
@@ -15717,16 +16429,26 @@ SINA.lectures["physio-renal-nephron"] = {
    "answer": 0,
    "why": "Vasopressin arrives in the blood (vasa recta) and binds its membrane receptor on the basolateral side; cAMP then makes the cell insert AQP2 into the apical membrane.",
    "notes": [
-    "Correct.",
-    "Wrong: it comes from the blood, not the filtrate.",
-    "Wrong: it binds a receptor; AQP2 is inserted afterwards.",
-    "Wrong: it acts through a membrane receptor and cAMP."
+    "Correct: ADH travels in the blood, so it reaches the side of the cell facing the blood.",
+    "Wrong: ADH isn't in the filtrate; it arrives from the blood.",
+    "Wrong: AQP2 is what the cell inserts after the receptor is activated; it isn't the receptor.",
+    "Wrong: ADH is a peptide that acts on a membrane receptor; it doesn't enter the nucleus."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-nephron/20.jpg",
      "lec": "Renal physiology 2",
      "n": 20
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, vasopressin",
+     "u": "https://www.statpearls.com/point-of-care/31037"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.9 Endocrine regulation of kidney function (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.09%3A_Endocrine_Regulation_of_Kidney_Function"
     }
    ]
   },
@@ -15741,16 +16463,26 @@ SINA.lectures["physio-renal-nephron"] = {
    "answer": 0,
    "why": "The medullary interstitium is far more concentrated than the filtrate, so water moves out by osmosis.",
    "notes": [
-    "Correct.",
-    "Wrong: water moves passively.",
-    "Wrong: the reverse.",
-    "Wrong: it is osmosis."
+    "Correct: water moves by osmosis toward the more concentrated medulla once channels are open.",
+    "Wrong: there is no water pump; water always moves passively, by osmosis.",
+    "Wrong: if the filtrate were more concentrated, water would move into it, not out.",
+    "Wrong: the force is the osmotic gradient, not pressure inside the tubule."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-nephron/20.jpg",
      "lec": "Renal physiology 2",
      "n": 20
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    },
+    {
+     "t": "StatPearls: Physiology, vasopressin",
+     "u": "https://www.statpearls.com/point-of-care/31037"
     }
    ]
   },
@@ -15765,16 +16497,26 @@ SINA.lectures["physio-renal-nephron"] = {
    "answer": 0,
    "why": "Aldosterone retains Na+, and water is retained with it.",
    "notes": [
-    "Correct.",
-    "Wrong: it raises Na+ reabsorption.",
-    "Wrong: it retains water.",
-    "Wrong: that is ADH."
+    "Correct: aldosterone adds sodium channels and Na+/K+ pumps, and water follows the sodium.",
+    "Wrong: aldosterone is released to keep sodium, so it raises reabsorption.",
+    "Wrong: keeping sodium and water means less urine, not more.",
+    "Wrong: inserting AQP2 is the action of ADH."
    ],
    "slides": [
     {
      "src": "files/slides/physio-renal-nephron/21.jpg",
      "lec": "Renal physiology 2",
      "n": 21
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Aldosterone and the principal cells",
+     "u": "https://www.statpearls.com/point-of-care/17346"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.9 Endocrine regulation of kidney function (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.09%3A_Endocrine_Regulation_of_Kidney_Function"
     }
    ]
   },
@@ -15799,6 +16541,16 @@ SINA.lectures["physio-renal-nephron"] = {
      "src": "files/slides/physio-renal-nephron/04.jpg",
      "lec": "Renal physiology 2",
      "n": 4
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
     }
    ]
   },
@@ -15829,6 +16581,16 @@ SINA.lectures["physio-renal-nephron"] = {
      "lec": "Renal physiology 2",
      "n": 4
     }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    }
    ]
   },
   {
@@ -15846,12 +16608,22 @@ SINA.lectures["physio-renal-nephron"] = {
     "It fine-tunes ions for pH and electrolyte balance.",
     "It reabsorbs water and solutes at the end, mostly under ADH."
    ],
-   "why": "Slide 5: the proximal convoluted tubule reabsorbs ions, water and nutrients.",
+   "why": "Slide 5: the proximal convoluted tubule reabsorbs ions, water and nutrients. OpenStax: it recovers almost 100% of filtered glucose and amino acids and about two thirds of the water and sodium.",
    "slides": [
     {
      "src": "files/slides/physio-renal-nephron/05.jpg",
      "lec": "Renal physiology 2",
      "n": 5
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
     }
    ]
   },
@@ -15877,6 +16649,16 @@ SINA.lectures["physio-renal-nephron"] = {
      "lec": "Renal physiology 2",
      "n": 5
     }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    },
+    {
+     "t": "StatPearls: Aldosterone and the principal cells",
+     "u": "https://www.statpearls.com/point-of-care/17346"
+    }
    ]
   },
   {
@@ -15901,6 +16683,16 @@ SINA.lectures["physio-renal-nephron"] = {
      "lec": "Renal physiology 2",
      "n": 6
     }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
    ]
   },
   {
@@ -15924,6 +16716,16 @@ SINA.lectures["physio-renal-nephron"] = {
      "src": "files/slides/physio-renal-nephron/12.jpg",
      "lec": "Renal physiology 2",
      "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
     }
    ]
   },
@@ -15961,6 +16763,16 @@ SINA.lectures["physio-renal-nephron"] = {
      "src": "files/slides/physio-renal-nephron/15.jpg",
      "lec": "Renal physiology 2",
      "n": 15
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
     }
    ]
   },
@@ -16037,7 +16849,17 @@ SINA.lectures["physio-renal-nephron"] = {
       "n": 20
      }
     ]
-   }
+   },
+   "refs": [
+    {
+     "t": "StatPearls: Arginine vasopressin disorder (diabetes insipidus)",
+     "u": "https://www.statpearls.com/point-of-care/20428"
+    },
+    {
+     "t": "StatPearls: Physiology, vasopressin",
+     "u": "https://www.statpearls.com/point-of-care/31037"
+    }
+   ]
   },
   {
    "q": "Diabetes mellitus and diabetes insipidus both cause polyuria. What is different?",
@@ -16065,6 +16887,16 @@ SINA.lectures["physio-renal-nephron"] = {
      "src": "files/slides/semio-endo-diabetes/09.jpg",
      "lec": "Diabetes semiology",
      "n": 9
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Arginine vasopressin disorder (diabetes insipidus)",
+     "u": "https://www.statpearls.com/point-of-care/20428"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
     }
    ]
   },
@@ -16095,6 +16927,16 @@ SINA.lectures["physio-renal-nephron"] = {
      "lec": "Histology of the urinary system",
      "n": 19
     }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.9 Endocrine regulation of kidney function (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.09%3A_Endocrine_Regulation_of_Kidney_Function"
+    }
    ]
   },
   {
@@ -16123,6 +16965,16 @@ SINA.lectures["physio-renal-nephron"] = {
      "src": "files/slides/histo1-urinary/23.jpg",
      "lec": "Histology of the urinary system",
      "n": 23
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.5 Microscopic anatomy of the kidney (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.05%3A_Microscopic_Anatomy_of_the_Kidney"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
     }
    ]
   },
@@ -16200,7 +17052,17 @@ SINA.lectures["physio-renal-nephron"] = {
       "n": "p67"
      }
     ]
-   }
+   },
+   "refs": [
+    {
+     "t": "StatPearls: Aldosterone and the principal cells",
+     "u": "https://www.statpearls.com/point-of-care/17346"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.9 Endocrine regulation of kidney function (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.09%3A_Endocrine_Regulation_of_Kidney_Function"
+    }
+   ]
   },
   {
    "q": "Nephrons are lost at about 1% a year from age 30. A man's creatinine clearance was 130 mL/min at 30. If his clearance fell in step with his nephrons, which stage of chronic kidney disease would he reach at 80?",
@@ -16233,6 +17095,167 @@ SINA.lectures["physio-renal-nephron"] = {
      "src": "files/slides/biochem-renal/19.jpg",
      "lec": "Renal exploration",
      "n": 19
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    },
+    {
+     "t": "StatPearls: Physiology, renal",
+     "u": "https://www.statpearls.com/point-of-care/28365"
+    }
+   ]
+  },
+  {
+   "q": "Of all the plasma that enters the kidney, how much leaves the body as urine?",
+   "options": [
+    "Less than 1%",
+    "About 20%",
+    "About 80%",
+    "About 50%"
+   ],
+   "answer": 0,
+   "why": "Slide 14: 20% of the plasma is filtered, more than 99% of the plasma that entered the kidney returns to the circulation, and less than 1% of the volume is excreted.",
+   "notes": [
+    "Correct: 20% is filtered, and of that 99% is reabsorbed, so less than 1% is excreted.",
+    "Wrong: 20% is the share filtered at the glomerulus, not the share excreted.",
+    "Wrong: 80% is the share that goes straight on to the peritubular capillaries.",
+    "Wrong: far too much; we would lose most of our plasma."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/14.jpg",
+     "lec": "Renal physiology 2",
+     "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "StatPearls: Physiology, glomerular filtration rate",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+    }
+   ]
+  },
+  {
+   "q": "Without any ADH, the tubules still reabsorb about 105 of the 120 mL filtered each minute. What does this show?",
+   "options": [
+    "Most water is reabsorbed whatever the ADH level, before the collecting duct",
+    "ADH is needed for all water reabsorption",
+    "Water is reabsorbed only in the collecting duct",
+    "The glomerulus stops filtering without ADH"
+   ],
+   "answer": 0,
+   "why": "Slides 21 to 23: water reabsorption is 119 mL/min with normal ADH and still 105 mL/min with none. OpenStax calls the proximal part obligatory water reabsorption, because water follows sodium there; the ADH-controlled collecting duct sets the final urine volume.",
+   "notes": [
+    "Correct: the proximal tubule and descending limb take back most water on their own; ADH only adjusts the last part, in the collecting duct.",
+    "Wrong: if ADH were needed for all of it, urine would be 120 mL/min, not 15.",
+    "Wrong: most water leaves earlier, in the proximal tubule and descending limb.",
+    "Wrong: filtration still runs at 120 mL/min; it is reabsorption that falls."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/21.jpg",
+     "lec": "Renal physiology 2",
+     "n": 21
+    },
+    {
+     "src": "files/slides/physio-renal-nephron/23.jpg",
+     "lec": "Renal physiology 2",
+     "n": 23
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    },
+    {
+     "t": "StatPearls: Physiology, vasopressin",
+     "u": "https://www.statpearls.com/point-of-care/31037"
+    }
+   ]
+  },
+  {
+   "q": "Which process returns useful solutes from the filtrate to the blood?",
+   "options": [
+    "Tubular reabsorption",
+    "Tubular secretion",
+    "Glomerular filtration",
+    "Urine excretion"
+   ],
+   "answer": 0,
+   "why": "Slide 12 lists four processes: glomerular filtration makes a plasma-like filtrate, tubular reabsorption returns useful solutes to the blood, tubular secretion adds extra wastes to the filtrate, and water conservation returns water and concentrates the wastes.",
+   "notes": [
+    "Correct: reabsorption takes glucose, amino acids and ions back from the tubule into the peritubular capillaries.",
+    "Wrong: secretion goes the other way, from blood into the filtrate.",
+    "Wrong: filtration makes the filtrate; it doesn't return anything.",
+    "Wrong: excretion is what is left over and leaves the body."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/12.jpg",
+     "lec": "Renal physiology 2",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-renal-nephron/15.jpg",
+     "lec": "Renal physiology 2",
+     "n": 15
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.6 Physiology of urine formation (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.06%3A_Physiology_of_Urine_Formation"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.7 Tubular reabsorption (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.07%3A_Tubular_Reabsorption"
+    }
+   ]
+  },
+  {
+   "q": "Which change raises ADH release most strongly?",
+   "options": [
+    "A rise in plasma osmolarity",
+    "A fall in plasma osmolarity",
+    "Drinking a large volume of water",
+    "A rise in blood volume"
+   ],
+   "answer": 0,
+   "why": "Slides 16 and 17: water loss raises ADH from the posterior pituitary, and diuresis falls. StatPearls: hyperosmolality is the strongest stimulus for ADH release, and a low blood volume also triggers it.",
+   "notes": [
+    "Correct: concentrated plasma is the strongest trigger, and ADH then saves water to dilute it.",
+    "Wrong: dilute plasma switches ADH off, so extra water is passed.",
+    "Wrong: drinking dilutes the plasma, which lowers ADH.",
+    "Wrong: a fall in blood volume, not a rise, also triggers ADH."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/16.jpg",
+     "lec": "Renal physiology 2",
+     "n": 16
+    },
+    {
+     "src": "files/slides/physio-renal-nephron/17.jpg",
+     "lec": "Renal physiology 2",
+     "n": 17
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, vasopressin",
+     "u": "https://www.statpearls.com/point-of-care/31037"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 25.9 Endocrine regulation of kidney function (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/25%3A_The_Urinary_System/25.09%3A_Endocrine_Regulation_of_Kidney_Function"
     }
    ]
   }
@@ -18586,7 +19609,7 @@ SINA.lectures["physio-bioen-intro"] = {
       "(food)"
      ],
      "lx": 73.33333333333333,
-     "ly": 208.0
+     "ly": 208
     },
     "cat": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"146.667\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -18595,7 +19618,7 @@ SINA.lectures["physio-bioen-intro"] = {
       "exergonic, exothermic"
      ],
      "lx": 226.66666666666669,
-     "ly": 208.0
+     "ly": 208
     },
     "atp": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"300\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -18603,8 +19626,8 @@ SINA.lectures["physio-bioen-intro"] = {
       "ATP",
       "stores, transfers energy"
      ],
-     "lx": 380.0,
-     "ly": 208.0
+     "lx": 380,
+     "ly": 208
     },
     "ana": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"453.333\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -18613,7 +19636,7 @@ SINA.lectures["physio-bioen-intro"] = {
       "endergonic, endothermic"
      ],
      "lx": 533.3333333333333,
-     "ly": 208.0
+     "ly": 208
     },
     "use": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"606.667\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -18622,7 +19645,7 @@ SINA.lectures["physio-bioen-intro"] = {
       "normal function"
      ],
      "lx": 686.6666666666667,
-     "ly": 208.0
+     "ly": 208
     }
    },
    "arrows": {
@@ -18630,7 +19653,7 @@ SINA.lectures["physio-bioen-intro"] = {
      {
       "t": [
        -6.666666666666667,
-       187.0
+       187
       ],
       "d": [
        -70,
@@ -18643,7 +19666,7 @@ SINA.lectures["physio-bioen-intro"] = {
      {
       "t": [
        146.66666666666669,
-       187.0
+       187
       ],
       "d": [
        -70,
@@ -18655,8 +19678,8 @@ SINA.lectures["physio-bioen-intro"] = {
     "atp": [
      {
       "t": [
-       300.0,
-       187.0
+       300,
+       187
       ],
       "d": [
        -70,
@@ -18669,7 +19692,7 @@ SINA.lectures["physio-bioen-intro"] = {
      {
       "t": [
        453.3333333333333,
-       187.0
+       187
       ],
       "d": [
        -70,
@@ -18682,7 +19705,7 @@ SINA.lectures["physio-bioen-intro"] = {
      {
       "t": [
        606.6666666666667,
-       187.0
+       187
       ],
       "d": [
        -70,
@@ -18717,6 +19740,16 @@ SINA.lectures["physio-bioen-intro"] = {
     "All body chemical reactions: catabolism + anabolism.",
     "ATP synthesis is one part of metabolism.",
     "Digestion happens before metabolism, in the gut."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
    ]
   },
   {
@@ -18741,6 +19774,16 @@ SINA.lectures["physio-bioen-intro"] = {
     "Catabolism releases energy (exergonic) and heat (exothermic).",
     "Catabolism releases energy, so it isn't endergonic.",
     "Catabolism releases energy."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
    ]
   },
   {
@@ -18765,6 +19808,16 @@ SINA.lectures["physio-bioen-intro"] = {
     "Anabolism uses more energy than it releases (endergonic).",
     "Releasing heat is catabolism.",
     "Exergonic means releasing energy: catabolism."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
    ]
   },
   {
@@ -18789,6 +19842,16 @@ SINA.lectures["physio-bioen-intro"] = {
     "Active enzymes decide which reactions occur in a cell at a given time.",
     "pH matters but isn't the deciding factor given.",
     "Timing matters only through which enzymes are active."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
    ]
   },
   {
@@ -18808,16 +19871,26 @@ SINA.lectures["physio-bioen-intro"] = {
    "hint": "choose all correct answers",
    "why": "Macronutrients: water, carbohydrates, lipids, proteins. Vitamins and minerals are micronutrients.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: micronutrient."
+    "Correct: we need litres of it a day, a large quantity.",
+    "Correct: proteins are eaten in tens of grams a day.",
+    "Correct: lipids are a major fuel, eaten in large amounts.",
+    "Wrong: vitamins are needed in milligrams or less, so they are micronutrients."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-intro/14.jpg",
      "lec": "Bioenergetics 1",
      "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    },
+    {
+     "t": "University of Minnesota NCC: Primary energy sources, kcal per gram",
+     "u": "https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/primary-energy-sources"
     }
    ]
   },
@@ -18843,6 +19916,16 @@ SINA.lectures["physio-bioen-intro"] = {
     "Nine essential amino acids.",
     "Too many.",
     "There are 20 amino acids in proteins, not all essential."
+   ],
+   "refs": [
+    {
+     "t": "MedlinePlus: Amino acids",
+     "u": "https://www.medlineplus.gov/ency/article/002222.htm"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    }
    ]
   },
   {
@@ -18867,6 +19950,16 @@ SINA.lectures["physio-bioen-intro"] = {
     "Glycine is made by the body.",
     "Tryptophan is one of the nine essential amino acids.",
     "Glutamate is made by the body."
+   ],
+   "refs": [
+    {
+     "t": "MedlinePlus: Amino acids",
+     "u": "https://www.medlineplus.gov/ency/article/002222.htm"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    }
    ]
   },
   {
@@ -18885,16 +19978,26 @@ SINA.lectures["physio-bioen-intro"] = {
    "hint": "choose all correct answers",
    "why": "Linoleic (omega-6) and alpha-linolenic (omega-3) cannot be made.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Wrong: the body can make it.",
-    "Wrong: the body can make it."
+    "Correct: the omega-6 parent; we lack the enzyme to make it, so it must be eaten.",
+    "Correct: the omega-3 parent; humans can't make omega-3 fatty acids.",
+    "Wrong: palmitic acid is the usual product of our own fatty acid synthesis.",
+    "Wrong: stearic acid is made by lengthening palmitic acid, so the body can make it."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-intro/15.jpg",
      "lec": "Bioenergetics 1",
      "n": 15
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Omega-3 fatty acids",
+     "u": "https://www.statpearls.com/point-of-care/26163"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
     }
    ]
   },
@@ -18920,6 +20023,16 @@ SINA.lectures["physio-bioen-intro"] = {
     "Essential = the body can't make it; it must come from food.",
     "Quantity defines macro- vs micronutrients.",
     "The RDA amount doesn't define 'essential'."
+   ],
+   "refs": [
+    {
+     "t": "MedlinePlus: Amino acids",
+     "u": "https://www.medlineplus.gov/ency/article/002222.htm"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    }
    ]
   },
   {
@@ -18944,6 +20057,16 @@ SINA.lectures["physio-bioen-intro"] = {
     "RDAs say how much; essential nutrients say which.",
     "RDAs are a public health guideline; 'essential' is the biological concept.",
     "RDAs cover all nutrients, not only vitamins and minerals."
+   ],
+   "refs": [
+    {
+     "t": "Harvard Health: What are RDAs, DRIs and DVs?",
+     "u": "https://www.health.harvard.edu/nutrition/what-are-rdas-dris-and-dvs"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    }
    ]
   },
   {
@@ -18968,6 +20091,16 @@ SINA.lectures["physio-bioen-intro"] = {
     "1 calorie warms 1 g of water by 1 °C.",
     "Not the definition.",
     "Not the definition."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    },
+    {
+     "t": "University of Minnesota NCC: Primary energy sources, kcal per gram",
+     "u": "https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/primary-energy-sources"
+    }
    ]
   },
   {
@@ -18992,6 +20125,16 @@ SINA.lectures["physio-bioen-intro"] = {
     "A dietary Calorie is 1000 calories.",
     "1 Calorie (dietetics) = 1 kcal = 1000 calories.",
     "A joule is a different unit (1 cal ≈ 4.18 J)."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    },
+    {
+     "t": "University of Minnesota NCC: Primary energy sources, kcal per gram",
+     "u": "https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/primary-energy-sources"
+    }
    ]
   },
   {
@@ -19016,6 +20159,16 @@ SINA.lectures["physio-bioen-intro"] = {
     "Energy with few nutrients, and they suppress appetite.",
     "They do contain usable energy.",
     "Sugar and alcohol are the examples, not fibre."
+   ],
+   "refs": [
+    {
+     "t": "University of Minnesota NCC: Primary energy sources, kcal per gram",
+     "u": "https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/primary-energy-sources"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    }
    ]
   },
   {
@@ -19045,6 +20198,16 @@ SINA.lectures["physio-bioen-intro"] = {
     "Water must come from the diet.",
     "Water is a macronutrient.",
     "Water is needed in large amounts."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    },
+    {
+     "t": "Harvard Health: What are RDAs, DRIs and DVs?",
+     "u": "https://www.health.harvard.edu/nutrition/what-are-rdas-dris-and-dvs"
+    }
    ]
   },
   {
@@ -19057,7 +20220,17 @@ SINA.lectures["physio-bioen-intro"] = {
     "Anabolism"
    ],
    "answer": 2,
-   "why": "The arrow points to: Nutrients. Ingested chemicals used for growth, repair or maintenance of the body."
+   "why": "The arrow points to: Nutrients. Ingested chemicals used for growth, repair or maintenance of the body.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -19069,7 +20242,17 @@ SINA.lectures["physio-bioen-intro"] = {
     "Catabolism"
    ],
    "answer": 3,
-   "why": "The arrow points to: Catabolism. Breaks large molecules into smaller ones; releases more energy than it uses (exergonic, exothermic)."
+   "why": "The arrow points to: Catabolism. Breaks large molecules into smaller ones; releases more energy than it uses (exergonic, exothermic).",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -19081,7 +20264,17 @@ SINA.lectures["physio-bioen-intro"] = {
     "ATP"
    ],
    "answer": 3,
-   "why": "The arrow points to: ATP. Temporarily stores energy from catabolic reactions and transfers it to anabolic reactions."
+   "why": "The arrow points to: ATP. Temporarily stores energy from catabolic reactions and transfers it to anabolic reactions.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -19093,7 +20286,17 @@ SINA.lectures["physio-bioen-intro"] = {
     "Nutrients"
    ],
    "answer": 0,
-   "why": "The arrow points to: Anabolism. Builds large molecules from small ones; consumes more energy than it releases (endergonic, endothermic)."
+   "why": "The arrow points to: Anabolism. Builds large molecules from small ones; consumes more energy than it releases (endergonic, endothermic).",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -19105,7 +20308,17 @@ SINA.lectures["physio-bioen-intro"] = {
     "ATP"
    ],
    "answer": 2,
-   "why": "The arrow points to: Body functions. Normal function, homeostasis, repair and growth."
+   "why": "The arrow points to: Body functions. Normal function, homeostasis, repair and growth.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
+   ]
   },
   {
    "q": "Coupling through ATP: which are correct?",
@@ -19123,16 +20336,26 @@ SINA.lectures["physio-bioen-intro"] = {
    "hint": "choose all correct answers",
    "why": "ATP stores energy released by catabolism and hands it to anabolism.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Wrong: catabolism makes ATP.",
-    "Wrong: anabolism spends ATP."
+    "Correct: the energy released by breaking molecules down is stored by making ATP.",
+    "Correct: building molecules spends ATP, so the ATP is used up.",
+    "Wrong: catabolism releases energy, and that energy goes into making ATP.",
+    "Wrong: building molecules needs energy, which comes from breaking ATP down."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-intro/11.jpg",
      "lec": "Bioenergetics 1",
      "n": 11
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
     }
    ]
   },
@@ -19147,16 +20370,26 @@ SINA.lectures["physio-bioen-intro"] = {
    "answer": 0,
    "why": "1 kcal = 1 000 calories = 1 Calorie in dietetics.",
    "notes": [
-    "Correct.",
-    "Wrong: that confuses kcal and calories.",
-    "Wrong.",
-    "Wrong."
+    "Correct: 1 kcal = 1 000 calories, so 2 000 × 1 000 = 2 000 000 calories.",
+    "Wrong: this treats kcal and calories as the same unit; a kcal is 1 000 times bigger.",
+    "Wrong: this is ten thousand times too small.",
+    "Wrong: this divides instead of multiplying by 1 000."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-intro/18.jpg",
      "lec": "Bioenergetics 1",
      "n": 18
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    },
+    {
+     "t": "University of Minnesota NCC: Primary energy sources, kcal per gram",
+     "u": "https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/primary-energy-sources"
     }
    ]
   },
@@ -19171,16 +20404,26 @@ SINA.lectures["physio-bioen-intro"] = {
    "answer": 0,
    "why": "Alcohol gives 7 kcal/g: 14 × 7 = 98 kcal of 'empty' calories.",
    "notes": [
-    "Correct.",
-    "Wrong: that uses 4 kcal/g.",
-    "Wrong: that uses 9 kcal/g.",
-    "Wrong: alcohol is energy-rich."
+    "Correct: alcohol gives 7 kcal/g, so 14 × 7 = 98 kcal.",
+    "Wrong: 4 kcal/g is the value for carbohydrate and protein, not alcohol.",
+    "Wrong: 9 kcal/g is the value for fat.",
+    "Wrong: alcohol gives energy, 7 kcal/g, but almost no nutrients."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-intro/19.jpg",
      "lec": "Bioenergetics 1",
      "n": 19
+    }
+   ],
+   "refs": [
+    {
+     "t": "University of Minnesota NCC: Primary energy sources, kcal per gram",
+     "u": "https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/primary-energy-sources"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
     }
    ]
   },
@@ -19195,16 +20438,26 @@ SINA.lectures["physio-bioen-intro"] = {
    "answer": 0,
    "why": "RDAs vary with age, sex, pregnancy and other factors; needs go up in pregnancy.",
    "notes": [
-    "Correct.",
-    "Wrong.",
-    "Wrong: that describes essential nutrients, not RDAs.",
-    "Wrong."
+    "Correct: the mother also builds the fetus and placenta, so she needs more of many nutrients.",
+    "Wrong: needs go up, not down, while a baby is growing.",
+    "Wrong: a list that is the same for everyone is the essential nutrients; RDAs change with pregnancy.",
+    "Wrong: the two answer different questions, which nutrients and how much, so one can't replace the other."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-intro/17.jpg",
      "lec": "Bioenergetics 1",
      "n": 17
+    }
+   ],
+   "refs": [
+    {
+     "t": "Harvard Health: What are RDAs, DRIs and DVs?",
+     "u": "https://www.health.harvard.edu/nutrition/what-are-rdas-dris-and-dvs"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
     }
    ]
   },
@@ -19225,16 +20478,26 @@ SINA.lectures["physio-bioen-intro"] = {
    "hint": "choose all correct answers",
    "why": "Essential: nine amino acids (valine among them), minerals such as iodine, omega-3 and omega-6. Alanine can be made by the body.",
    "notes": [
-    "Correct: one of the nine.",
-    "Correct: a mineral.",
-    "Correct: omega-3.",
-    "Wrong: non-essential."
+    "Correct: valine is one of the nine essential amino acids.",
+    "Correct: minerals can't be made in the body, and iodine is one of them.",
+    "Correct: the omega-3 parent fatty acid, which we can't make.",
+    "Wrong: alanine is made easily by the body, so it is non-essential."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-intro/15.jpg",
      "lec": "Bioenergetics 1",
      "n": 15
+    }
+   ],
+   "refs": [
+    {
+     "t": "MedlinePlus: Amino acids",
+     "u": "https://www.medlineplus.gov/ency/article/002222.htm"
+    },
+    {
+     "t": "StatPearls: Omega-3 fatty acids",
+     "u": "https://www.statpearls.com/point-of-care/26163"
     }
    ]
   },
@@ -19249,16 +20512,26 @@ SINA.lectures["physio-bioen-intro"] = {
    "answer": 0,
    "why": "Energy: lipids and carbohydrates; growth: vitamins; repair: proteins and amino acids; necessary chemicals: Na+ and other minerals.",
    "notes": [
-    "Correct.",
-    "Wrong: listed for growth.",
-    "Wrong: listed as necessary chemicals.",
-    "Wrong: an energy source."
+    "Correct: proteins, and the amino acids to make them, repair and maintain the body.",
+    "Wrong: the lecture lists vitamins for growth of new body parts.",
+    "Wrong: minerals such as Na+ are listed as necessary chemicals.",
+    "Wrong: glucose is listed as a source of energy."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-intro/07.jpg",
      "lec": "Bioenergetics 1",
      "n": 7
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    },
+    {
+     "t": "MedlinePlus: Amino acids",
+     "u": "https://www.medlineplus.gov/ency/article/002222.htm"
     }
    ]
   },
@@ -19289,6 +20562,16 @@ SINA.lectures["physio-bioen-intro"] = {
      "lec": "Bioenergetics 1",
      "n": 10
     }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
    ]
   },
   {
@@ -19312,6 +20595,16 @@ SINA.lectures["physio-bioen-intro"] = {
      "src": "files/slides/physio-bioen-intro/10.jpg",
      "lec": "Bioenergetics 1",
      "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
     }
    ]
   },
@@ -19339,6 +20632,16 @@ SINA.lectures["physio-bioen-intro"] = {
      "src": "files/slides/physio-bioen-intro/14.jpg",
      "lec": "Bioenergetics 1",
      "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    },
+    {
+     "t": "Harvard Health: What are RDAs, DRIs and DVs?",
+     "u": "https://www.health.harvard.edu/nutrition/what-are-rdas-dris-and-dvs"
     }
    ]
   },
@@ -19369,6 +20672,16 @@ SINA.lectures["physio-bioen-intro"] = {
      "lec": "Bioenergetics 3",
      "n": 2
     }
+   ],
+   "refs": [
+    {
+     "t": "University of Minnesota NCC: Primary energy sources, kcal per gram",
+     "u": "https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/primary-energy-sources"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    }
    ]
   },
   {
@@ -19397,6 +20710,16 @@ SINA.lectures["physio-bioen-intro"] = {
      "src": "files/slides/physio-bioen-intro/11.jpg",
      "lec": "Bioenergetics 1",
      "n": 11
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
     }
    ]
   },
@@ -19427,6 +20750,16 @@ SINA.lectures["physio-bioen-intro"] = {
      "lec": "Bioenergetics 2",
      "n": 39
     }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, gluconeogenesis",
+     "u": "https://www.statpearls.com/point-of-care/22307"
+    },
+    {
+     "t": "MedlinePlus: Amino acids",
+     "u": "https://www.medlineplus.gov/ency/article/002222.htm"
+    }
    ]
   },
   {
@@ -19455,6 +20788,133 @@ SINA.lectures["physio-bioen-intro"] = {
      "src": "files/slides/semio-endo-thyroid/41.jpg",
      "lec": "Thyroid semiology",
      "n": 41
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Goiter",
+     "u": "https://www.statpearls.com/point-of-care/22351"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    }
+   ]
+  },
+  {
+   "q": "Where are ATP's high-energy bonds?",
+   "options": [
+    "Between its phosphate groups",
+    "Between adenine and ribose",
+    "Inside the adenine ring",
+    "Between ribose and the first phosphate only"
+   ],
+   "answer": 0,
+   "why": "Slide 10 marks the high-energy bonds between the phosphates of ATP. OpenStax: the bond between the second and third phosphate is the greatest source of energy in the cell. StatPearls: the phosphates' negative charges repel each other, which is why these bonds hold so much energy.",
+   "notes": [
+    "Correct: the negatively charged phosphates repel each other, so breaking the bond between them releases a lot of energy.",
+    "Wrong: that bond holds adenosine together and isn't the energy store.",
+    "Wrong: adenine is the base; its ring is not where the energy is stored.",
+    "Wrong: the high-energy bonds are the ones between phosphates, especially the last one."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-intro/10.jpg",
+     "lec": "Bioenergetics 1",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physio-bioen-intro/09.jpg",
+     "lec": "Bioenergetics 1",
+     "n": 9
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.2 Overview of metabolic reactions (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.02%3A_Overview_of_Metabolic_Reactions"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
+   ]
+  },
+  {
+   "q": "The slide converts 313 Cal into 1 308 kJ. About how many kilojoules is a 500 kcal meal?",
+   "options": [
+    "About 2 090 kJ",
+    "About 500 kJ",
+    "About 120 kJ",
+    "About 5 000 kJ"
+   ],
+   "answer": 0,
+   "why": "Slide 18: 313 Cal = 1 308 kJ, so 1 kcal is about 4.18 kJ. Food labels in many countries give both numbers.",
+   "notes": [
+    "Correct: 1 308 ÷ 313 ≈ 4.18 kJ per kcal, and 500 × 4.18 ≈ 2 090 kJ.",
+    "Wrong: a kilojoule is smaller than a kilocalorie, so the number must be bigger.",
+    "Wrong: this divides by 4.18 instead of multiplying.",
+    "Wrong: this multiplies by 10 instead of about 4.18."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-intro/18.jpg",
+     "lec": "Bioenergetics 1",
+     "n": 18
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
+    },
+    {
+     "t": "University of Minnesota NCC: Primary energy sources, kcal per gram",
+     "u": "https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/primary-energy-sources"
+    }
+   ]
+  },
+  {
+   "q": "Which nutrients does the lecture list as providing energy?",
+   "options": [
+    "Lipids",
+    "Carbohydrates such as glucose",
+    "Vitamins",
+    "Na+ and other minerals"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "hint": "choose all correct answers",
+   "why": "Slides 6 and 7: energy comes from lipids and carbohydrates; vitamins help growth; proteins repair and maintain; Na+ and other minerals are necessary chemicals. The NCC lists the energy each gives per gram: fat 9, carbohydrate 4, protein 4, alcohol 7 kcal.",
+   "notes": [
+    "Correct: fats are the densest fuel, 9 kcal/g.",
+    "Correct: glucose is the main quick fuel, 4 kcal/g.",
+    "Wrong: vitamins help growth and enzymes but give no energy.",
+    "Wrong: minerals are necessary chemicals; they give no energy."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-intro/06.jpg",
+     "lec": "Bioenergetics 1",
+     "n": 6
+    },
+    {
+     "src": "files/slides/physio-bioen-intro/07.jpg",
+     "lec": "Bioenergetics 1",
+     "n": 7
+    }
+   ],
+   "refs": [
+    {
+     "t": "University of Minnesota NCC: Primary energy sources, kcal per gram",
+     "u": "https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/primary-energy-sources"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.7 Nutrition and diet (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-7-nutrition-and-diet"
     }
    ]
   }
@@ -19653,7 +21113,7 @@ SINA.lectures["physio-bioen-regulation"] = {
       "(cytoplasm)"
      ],
      "lx": 73.33333333333333,
-     "ly": 208.0
+     "ly": 208
     },
     "acoa": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"146.667\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -19662,7 +21122,7 @@ SINA.lectures["physio-bioen-regulation"] = {
       "from pyruvate"
      ],
      "lx": 226.66666666666669,
-     "ly": 208.0
+     "ly": 208
     },
     "krebs": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"300\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -19670,8 +21130,8 @@ SINA.lectures["physio-bioen-regulation"] = {
       "3. Krebs cycle",
       "(matrix)"
      ],
-     "lx": 380.0,
-     "ly": 208.0
+     "lx": 380,
+     "ly": 208
     },
     "etc": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"453.333\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -19680,7 +21140,7 @@ SINA.lectures["physio-bioen-regulation"] = {
       "(inner membrane)"
      ],
      "lx": 533.3333333333333,
-     "ly": 208.0
+     "ly": 208
     },
     "o2": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"606.667\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -19689,7 +21149,7 @@ SINA.lectures["physio-bioen-regulation"] = {
       "→ water"
      ],
      "lx": 686.6666666666667,
-     "ly": 208.0
+     "ly": 208
     }
    },
    "arrows": {
@@ -19697,7 +21157,7 @@ SINA.lectures["physio-bioen-regulation"] = {
      {
       "t": [
        -6.666666666666667,
-       187.0
+       187
       ],
       "d": [
        -70,
@@ -19710,7 +21170,7 @@ SINA.lectures["physio-bioen-regulation"] = {
      {
       "t": [
        146.66666666666669,
-       187.0
+       187
       ],
       "d": [
        -70,
@@ -19722,8 +21182,8 @@ SINA.lectures["physio-bioen-regulation"] = {
     "krebs": [
      {
       "t": [
-       300.0,
-       187.0
+       300,
+       187
       ],
       "d": [
        -70,
@@ -19736,7 +21196,7 @@ SINA.lectures["physio-bioen-regulation"] = {
      {
       "t": [
        453.3333333333333,
-       187.0
+       187
       ],
       "d": [
        -70,
@@ -19749,7 +21209,7 @@ SINA.lectures["physio-bioen-regulation"] = {
      {
       "t": [
        606.6666666666667,
-       187.0
+       187
       ],
       "d": [
        -70,
@@ -19784,6 +21244,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "70–110 mg/dL (0.7–1.1 g/L).",
     "Too high: that is hyperglycaemia.",
     "1.5–2 g/L is 150–200 mg/dL: too high."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.6 Metabolic states of the body (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.06%3A_Metabolic_States_of_the_Body"
+    },
+    {
+     "t": "StatPearls: Physiology, gluconeogenesis",
+     "u": "https://www.statpearls.com/point-of-care/22307"
+    }
    ]
   },
   {
@@ -19808,6 +21278,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Galactose isn't the monomer of these.",
     "All three are chains of glucose.",
     "Ribose is a pentose in nucleic acids."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, glycogen",
+     "u": "https://www.statpearls.com/point-of-care/22332"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    }
    ]
   },
   {
@@ -19832,6 +21312,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Humans lack the enzyme that breaks cellulose.",
     "Acid doesn't destroy it.",
     "It isn't absorbed."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Lactose intolerance",
+     "u": "https://statpearls.com/point-of-care/24003"
+    }
    ]
   },
   {
@@ -19851,16 +21341,26 @@ SINA.lectures["physio-bioen-regulation"] = {
    "hint": "choose all correct answers",
    "why": "Fibre slows digestion, prevents constipation, fills the stomach, lowers heart risk.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: it slows digestion."
+    "Correct: fibre holds water and adds bulk, so stools move more easily.",
+    "Correct: bulky fibre fills the stomach, so you feel full sooner and eat less.",
+    "Correct: the lecture lists a lower risk of heart disease.",
+    "Wrong: fibre slows digestion, so glucose rises more slowly, not quickly."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-regulation/09.jpg",
      "lec": "Bioenergetics 2",
      "n": 9
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.6 Metabolic states of the body (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.06%3A_Metabolic_States_of_the_Body"
     }
    ]
   },
@@ -19886,6 +21386,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Undigested lactose reaches the colon, where bacteria ferment it into gas and acids.",
     "Lactose isn't absorbed whole.",
     "The liver isn't the source of symptoms."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Lactose intolerance",
+     "u": "https://statpearls.com/point-of-care/24003"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    }
    ]
   },
   {
@@ -19910,6 +21420,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Lactase = β-galactosidase.",
     "Maltase digests maltose.",
     "Hexokinase phosphorylates glucose."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Lactose intolerance",
+     "u": "https://statpearls.com/point-of-care/24003"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    }
    ]
   },
   {
@@ -19934,6 +21454,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Glycolysis → acetyl-CoA → Krebs → electron transport.",
     "Electron transport comes last.",
     "Glycolysis comes first."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    }
    ]
   },
   {
@@ -19958,6 +21488,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "4 is the gross yield, before the 2 used to start.",
     "36 is roughly the whole aerobic yield.",
     "Glycolysis has a positive net yield."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    }
    ]
   },
   {
@@ -19969,7 +21509,7 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Heat"
    ],
    "answer": 2,
-   "why": "Most of the energy remains in pyruvate.",
+   "why": "Slide 18: some of glucose's energy goes into ATP, some into NADH and some is lost as heat, but most stays in the two pyruvate molecules. That is why pyruvate goes on to the mitochondria, where the rest is extracted.",
    "slides": [
     {
      "src": "files/slides/physio-bioen-regulation/18.jpg",
@@ -19982,6 +21522,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Some goes to NADH, not most.",
     "Most of the energy stays in pyruvate.",
     "Some is lost as heat, not most."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    }
    ]
   },
   {
@@ -20006,6 +21556,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Hexokinase phosphorylates glucose to G6P.",
     "Pyruvate is the end of glycolysis.",
     "Glycogen is made by glycogen synthase."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    },
+    {
+     "t": "StatPearls: Biochemistry, glycogen",
+     "u": "https://www.statpearls.com/point-of-care/22332"
+    }
    ]
   },
   {
@@ -20030,6 +21590,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Keeps free glucose low (favouring entry) and traps G6P inside.",
     "This step doesn't need oxygen.",
     "It happens in the cytoplasm."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    },
+    {
+     "t": "StatPearls: Biochemistry, glycogen",
+     "u": "https://www.statpearls.com/point-of-care/22332"
+    }
    ]
   },
   {
@@ -20054,6 +21624,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Two electrons and one proton → NADH (+ H⁺).",
     "It takes two electrons.",
     "It binds electrons too."
+   ],
+   "refs": [
+    {
+     "t": "NIH Office of Dietary Supplements: Niacin",
+     "u": "https://ods.od.nih.gov/factsheets/Niacin/"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    }
    ]
   },
   {
@@ -20078,6 +21658,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "FAD is another carrier.",
     "Oxygen accepts electrons and protons, forming water.",
     "Cytochrome c passes electrons along; it isn't the final acceptor."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
    ]
   },
   {
@@ -20102,6 +21692,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "The Krebs cycle runs in the mitochondrial matrix.",
     "The electron transport chain is in the inner membrane.",
     "No respiration steps happen in the nucleus."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    }
    ]
   },
   {
@@ -20126,6 +21726,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Not the outer membrane.",
     "Cytochromes sit in the inner membrane (cristae).",
     "The matrix holds the Krebs cycle."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
    ]
   },
   {
@@ -20150,6 +21760,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "About 500 g.",
     "Too much: that's closer to body fat stores.",
     "Far too much."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, glycogen",
+     "u": "https://www.statpearls.com/point-of-care/22332"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.6 Metabolic states of the body (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.06%3A_Metabolic_States_of_the_Body"
+    }
    ]
   },
   {
@@ -20174,6 +21794,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "About 75% is in skeletal muscle.",
     "The brain stores almost no glycogen.",
     "Adipose tissue stores fat, not glycogen."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, glycogen",
+     "u": "https://www.statpearls.com/point-of-care/22332"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.6 Metabolic states of the body (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.06%3A_Metabolic_States_of_the_Body"
+    }
    ]
   },
   {
@@ -20193,10 +21823,10 @@ SINA.lectures["physio-bioen-regulation"] = {
    "hint": "choose all correct answers",
    "why": "Lactic acid, amino acids and the glycerol of triglycerides.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: not listed as a glucose source."
+    "Correct: lactate from red cells and muscle is turned back into glucose in the liver: the Cori cycle.",
+    "Correct: glucogenic amino acids from muscle protein are a major source in fasting.",
+    "Correct: the glycerol backbone of triglycerides enters as glyceraldehyde 3-phosphate.",
+    "Wrong: fatty acid chains are broken into acetyl-CoA, which can't be turned back into glucose."
    ],
    "slides": [
     {
@@ -20208,6 +21838,16 @@ SINA.lectures["physio-bioen-regulation"] = {
      "src": "files/slides/physio-bioen-regulation/41.jpg",
      "lec": "Bioenergetics 2",
      "n": 41
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, gluconeogenesis",
+     "u": "https://www.statpearls.com/point-of-care/22307"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
     }
    ]
   },
@@ -20233,6 +21873,16 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Glucose 6-phosphatase removes the phosphate so glucose can leave (liver, kidney, intestine).",
     "Glycogen synthase builds glycogen.",
     "Lactase digests lactose in the gut."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, glycogen",
+     "u": "https://www.statpearls.com/point-of-care/22332"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    }
    ]
   },
   {
@@ -20245,7 +21895,17 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Krebs cycle"
    ],
    "answer": 1,
-   "why": "The arrow points to: Glycolysis. Ten steps in the cytoplasm; glucose → 2 pyruvic acid, net 2 ATP, 2 NADH."
+   "why": "The arrow points to: Glycolysis. Ten steps in the cytoplasm; glucose → 2 pyruvic acid, net 2 ATP, 2 NADH.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -20257,7 +21917,17 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Oxygen"
    ],
    "answer": 2,
-   "why": "The arrow points to: Formation of acetyl-CoA. Oxidation of pyruvate gives 2 acetyl-CoA per glucose."
+   "why": "The arrow points to: Formation of acetyl-CoA. Oxidation of pyruvate gives 2 acetyl-CoA per glucose.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -20269,7 +21939,17 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Krebs cycle"
    ],
    "answer": 3,
-   "why": "The arrow points to: Krebs (citric acid) cycle. In the mitochondrial matrix; enzymes strip H+ and electrons onto NAD+ and FAD."
+   "why": "The arrow points to: Krebs (citric acid) cycle. In the mitochondrial matrix; enzymes strip H+ and electrons onto NAD+ and FAD.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -20281,7 +21961,17 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Electron transport chain"
    ],
    "answer": 3,
-   "why": "The arrow points to: Electron transport chain. Cytochromes in the inner mitochondrial membrane; the proton gradient drives ATP synthase."
+   "why": "The arrow points to: Electron transport chain. Cytochromes in the inner mitochondrial membrane; the proton gradient drives ATP synthase.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -20293,7 +21983,17 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Krebs cycle"
    ],
    "answer": 1,
-   "why": "The arrow points to: Oxygen. Final electron acceptor; each O atom takes 2 electrons and 2 protons to form metabolic water."
+   "why": "The arrow points to: Oxygen. Final electron acceptor; each O atom takes 2 electrons and 2 protons to form metabolic water.",
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
+   ]
   },
   {
    "q": "After a carbohydrate-rich meal, which go up?",
@@ -20311,16 +22011,26 @@ SINA.lectures["physio-bioen-regulation"] = {
    "hint": "choose all correct answers",
    "why": "Glucose not needed now is trapped as G6P and stored as glycogen. Glycogenolysis and large-scale gluconeogenesis are for when glucose is needed.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Wrong: that releases stored glucose.",
-    "Wrong: large-scale in fasting."
+    "Correct: insulin stimulates glycogen synthesis to store the extra glucose.",
+    "Correct: glucose entering cells is trapped as G6P by hexokinase before it is used or stored.",
+    "Wrong: glycogenolysis releases stored glucose, which is the opposite of what is needed after a meal.",
+    "Wrong: making new glucose on a large scale happens in fasting, not after a meal."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-regulation/40.jpg",
      "lec": "Bioenergetics 2",
      "n": 40
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.6 Metabolic states of the body (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.06%3A_Metabolic_States_of_the_Body"
+    },
+    {
+     "t": "StatPearls: Biochemistry, glycogen",
+     "u": "https://www.statpearls.com/point-of-care/22332"
     }
    ]
   },
@@ -20340,16 +22050,26 @@ SINA.lectures["physio-bioen-regulation"] = {
    "hint": "choose all correct answers",
    "why": "Stored glycogen is broken down and new glucose is made from non-carbohydrates.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Wrong: they are used up.",
-    "Wrong: that stores glucose."
+    "Correct: glucagon breaks stored glycogen down to keep blood glucose up.",
+    "Correct: once glycogen runs low, the liver makes new glucose from lactate, amino acids and glycerol.",
+    "Wrong: glycogen stores are being used up, so they fall.",
+    "Wrong: glycogenesis stores glucose, which happens after meals, not in fasting."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-regulation/39.jpg",
      "lec": "Bioenergetics 2",
      "n": 39
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.6 Metabolic states of the body (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.06%3A_Metabolic_States_of_the_Body"
+    },
+    {
+     "t": "StatPearls: Physiology, gluconeogenesis",
+     "u": "https://www.statpearls.com/point-of-care/22307"
     }
    ]
   },
@@ -20369,16 +22089,26 @@ SINA.lectures["physio-bioen-regulation"] = {
    "hint": "choose all correct answers",
    "why": "Oxygen is the final electron acceptor; without it electron transport stops, so mitochondrial ATP and metabolic water fall.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Wrong.",
-    "Wrong: no oxygen to reduce."
+    "Correct: no acceptor at the end means electrons stop flowing, no proton gradient, and almost no mitochondrial ATP.",
+    "Correct: metabolic water is made when oxygen takes up electrons and protons, so none forms.",
+    "Wrong: without oxygen the chain stops, so it can't make more ATP.",
+    "Wrong: water forms at cytochrome a3 only when oxygen is there to be reduced."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-regulation/34.jpg",
      "lec": "Bioenergetics 2",
      "n": 34
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
     }
    ]
   },
@@ -20398,16 +22128,26 @@ SINA.lectures["physio-bioen-regulation"] = {
    "hint": "choose all correct answers",
    "why": "NAD+ comes from niacin; FAD comes from riboflavin.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Wrong pairing.",
-    "Wrong pairing."
+    "Correct: the body turns niacin into NAD+, so a lack of niacin means less NAD+.",
+    "Correct: riboflavin is part of FAD, so a lack of it means less FAD.",
+    "Wrong: FAD comes from riboflavin, not niacin.",
+    "Wrong: NAD+ comes from niacin, not riboflavin."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-regulation/23.jpg",
      "lec": "Bioenergetics 2",
      "n": 23
+    }
+   ],
+   "refs": [
+    {
+     "t": "NIH Office of Dietary Supplements: Niacin",
+     "u": "https://ods.od.nih.gov/factsheets/Niacin/"
+    },
+    {
+     "t": "NIH Office of Dietary Supplements: Riboflavin",
+     "u": "https://ods.od.nih.gov/factsheets/riboflavin-HealthProfessional"
     }
    ]
   },
@@ -20422,16 +22162,26 @@ SINA.lectures["physio-bioen-regulation"] = {
    "answer": 0,
    "why": "Lactase (β-galactosidase): lactose → glucose + galactose.",
    "notes": [
-    "Correct.",
-    "Wrong: that is sucrose.",
-    "Wrong: that is maltose.",
-    "Wrong."
+    "Correct: lactase splits milk sugar into its two monomers, glucose and galactose.",
+    "Wrong: glucose plus fructose is sucrose, split by sucrase.",
+    "Wrong: two glucose molecules make maltose, split by maltase.",
+    "Wrong: no common dietary disaccharide is made of galactose and fructose."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-regulation/10.jpg",
      "lec": "Bioenergetics 2",
      "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Lactose intolerance",
+     "u": "https://statpearls.com/point-of-care/24003"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
     }
    ]
   },
@@ -20446,16 +22196,26 @@ SINA.lectures["physio-bioen-regulation"] = {
    "answer": 0,
    "why": "Oligosaccharides have 3 to 10 monomers; polysaccharides more than 10.",
    "notes": [
-    "Correct.",
-    "Wrong: 2 monomers.",
-    "Wrong: more than 10.",
-    "Wrong: 1."
+    "Correct: oligosaccharides have 3 to 10 monomers, so 3 fits.",
+    "Wrong: a disaccharide has exactly 2 monomers.",
+    "Wrong: polysaccharides have more than 10.",
+    "Wrong: a monosaccharide is a single sugar."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-regulation/04.jpg",
      "lec": "Bioenergetics 2",
      "n": 4
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Biochemistry, glycogen",
+     "u": "https://www.statpearls.com/point-of-care/22332"
     }
    ]
   },
@@ -20475,16 +22235,26 @@ SINA.lectures["physio-bioen-regulation"] = {
    "hint": "choose all correct answers",
    "why": "Galactose and fructose are converted to glucose, so all carbohydrate digestion ends in glucose.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Wrong: not digestible.",
-    "Wrong: a pentose for nucleic acids."
+    "Correct: galactose from milk sugar is converted to glucose, mainly in the liver.",
+    "Correct: fructose from table sugar and fruit is converted to glucose too.",
+    "Wrong: cellulose isn't digested at all, so it never becomes glucose.",
+    "Wrong: ribose is a five-carbon sugar used for nucleic acids."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-regulation/06.jpg",
      "lec": "Bioenergetics 2",
      "n": 6
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Lactose intolerance",
+     "u": "https://statpearls.com/point-of-care/24003"
     }
    ]
   },
@@ -20499,16 +22269,26 @@ SINA.lectures["physio-bioen-regulation"] = {
    "answer": 0,
    "why": "Pumped protons flow back through ATP synthase, which makes ATP: chemiosmosis.",
    "notes": [
-    "Correct.",
-    "Wrong: glycolysis.",
-    "Wrong: glycogenolysis.",
-    "Wrong: digestion."
+    "Correct: protons flow back into the matrix through ATP synthase, which turns and makes ATP.",
+    "Wrong: hexokinase works in glycolysis in the cytoplasm, using ATP, not making it.",
+    "Wrong: glycogen phosphorylase breaks glycogen down; it isn't driven by protons.",
+    "Wrong: lactase is a gut enzyme for milk sugar."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-regulation/29.jpg",
      "lec": "Bioenergetics 2",
      "n": 29
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
     }
    ]
   },
@@ -20539,6 +22319,16 @@ SINA.lectures["physio-bioen-regulation"] = {
      "lec": "Bioenergetics 2",
      "n": 7
     }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Lactose intolerance",
+     "u": "https://statpearls.com/point-of-care/24003"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    }
    ]
   },
   {
@@ -20563,6 +22353,16 @@ SINA.lectures["physio-bioen-regulation"] = {
      "lec": "Bioenergetics 2",
      "n": 3
     }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    }
    ]
   },
   {
@@ -20586,6 +22386,16 @@ SINA.lectures["physio-bioen-regulation"] = {
      "src": "files/slides/physio-bioen-regulation/13.jpg",
      "lec": "Bioenergetics 2",
      "n": 13
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
     }
    ]
   },
@@ -20620,6 +22430,16 @@ SINA.lectures["physio-bioen-regulation"] = {
      "lec": "Bioenergetics 2",
      "n": 21
     }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    }
    ]
   },
   {
@@ -20649,6 +22469,16 @@ SINA.lectures["physio-bioen-regulation"] = {
      "lec": "Bioenergetics 2",
      "n": 25
     }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "NIH Office of Dietary Supplements: Riboflavin",
+     "u": "https://ods.od.nih.gov/factsheets/riboflavin-HealthProfessional"
+    }
    ]
   },
   {
@@ -20666,7 +22496,7 @@ SINA.lectures["physio-bioen-regulation"] = {
     "That is glycolysis before subtracting the 2 ATP used.",
     "Twice the lecture's total."
    ],
-   "why": "Slide 30: 2 ATP from glycolysis, 2 from the citric acid cycle and the rest from the electron transport chain, total 32 ATP.",
+   "why": "Slide 30: 2 ATP from glycolysis, 2 from the citric acid cycle and the rest from the electron transport chain, total 32 ATP. Older textbooks, OpenStax included, give 36; newer estimates are lower because each NADH yields about 2.5 ATP, not 3. For the exam, use the lecture's 32.",
    "slides": [
     {
      "src": "files/slides/physio-bioen-regulation/30.jpg",
@@ -20677,6 +22507,16 @@ SINA.lectures["physio-bioen-regulation"] = {
      "src": "files/slides/physio-bioen-regulation/27.jpg",
      "lec": "Bioenergetics 2",
      "n": 27
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
     }
    ]
   },
@@ -20712,6 +22552,16 @@ SINA.lectures["physio-bioen-regulation"] = {
      "lec": "Bioenergetics 2",
      "n": 36
     }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, glycogen",
+     "u": "https://www.statpearls.com/point-of-care/22332"
+    },
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    }
    ]
   },
   {
@@ -20739,6 +22589,16 @@ SINA.lectures["physio-bioen-regulation"] = {
      "lec": "Bioenergetics 2",
      "n": 38
     }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, glycogen",
+     "u": "https://www.statpearls.com/point-of-care/22332"
+    },
+    {
+     "t": "StatPearls: Physiology, gluconeogenesis",
+     "u": "https://www.statpearls.com/point-of-care/22307"
+    }
    ]
   },
   {
@@ -20762,6 +22622,16 @@ SINA.lectures["physio-bioen-regulation"] = {
      "src": "files/slides/physio-bioen-regulation/32.jpg",
      "lec": "Bioenergetics 2",
      "n": 32
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    },
+    {
+     "t": "StatPearls: Biochemistry, glycogen",
+     "u": "https://www.statpearls.com/point-of-care/22332"
     }
    ]
   },
@@ -20830,7 +22700,17 @@ SINA.lectures["physio-bioen-regulation"] = {
       "n": 20
      }
     ]
-   }
+   },
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    }
+   ]
   },
   {
    "q": "Oxygen is the final electron acceptor of the respiratory chain. In a patient in shock, the tissues get too little oxygen. Which acid builds up in the blood?",
@@ -20863,6 +22743,206 @@ SINA.lectures["physio-bioen-regulation"] = {
      "src": "files/slides/biochem-acid-base/05.jpg",
      "lec": "Acid-base balance",
      "n": 5
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, aerobic glycolysis",
+     "u": "https://www.statpearls.com/point-of-care/17259"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    }
+   ]
+  },
+  {
+   "q": "Which hormones stimulate glycogenolysis?",
+   "options": [
+    "Glucagon",
+    "Epinephrine",
+    "Insulin",
+    "Aldosterone"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "hint": "choose all correct answers",
+   "why": "Slide 37: glycogenesis is stimulated by insulin; glycogenolysis by glucagon and epinephrine. StatPearls: glucagon acts on the liver and epinephrine on liver and muscle, both through protein kinase A.",
+   "notes": [
+    "Correct: glucagon tells the liver to release glucose between meals.",
+    "Correct: epinephrine breaks glycogen down in liver and muscle for a quick burst of fuel.",
+    "Wrong: insulin does the opposite; it stimulates glycogenesis.",
+    "Wrong: aldosterone regulates sodium, not glycogen."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-regulation/37.jpg",
+     "lec": "Bioenergetics 2",
+     "n": 37
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, glycogen",
+     "u": "https://www.statpearls.com/point-of-care/22332"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.6 Metabolic states of the body (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.06%3A_Metabolic_States_of_the_Body"
+    }
+   ]
+  },
+  {
+   "q": "Which hormones does the lecture name as stimulating gluconeogenesis?",
+   "options": [
+    "Cortisol",
+    "Glucagon",
+    "Insulin",
+    "Antidiuretic hormone"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "hint": "choose all correct answers",
+   "why": "Slide 39: gluconeogenesis is stimulated by cortisol and glucagon; it runs all the time but on a large scale in fasting, starvation or a low-carbohydrate diet. OpenStax: in the postabsorptive state glucagon starts gluconeogenesis in the liver.",
+   "notes": [
+    "Correct: cortisol, a stress hormone, raises glucose production from amino acids.",
+    "Correct: glucagon drives the liver to make new glucose in fasting.",
+    "Wrong: insulin switches gluconeogenesis off after a meal.",
+    "Wrong: ADH controls water reabsorption, not glucose."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-regulation/39.jpg",
+     "lec": "Bioenergetics 2",
+     "n": 39
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, gluconeogenesis",
+     "u": "https://www.statpearls.com/point-of-care/22307"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.6 Metabolic states of the body (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.06%3A_Metabolic_States_of_the_Body"
+    }
+   ]
+  },
+  {
+   "q": "Why is glucose broken down in many small enzyme-controlled steps rather than burned in one go?",
+   "options": [
+    "Energy is released in small amounts that can be caught as ATP",
+    "It produces more heat",
+    "It avoids the need for oxygen",
+    "It makes glucose leave the cell"
+   ],
+   "answer": 0,
+   "why": "Slide 14: glucose catabolism is a series of small steps, each controlled by its own enzyme, so the energy released in small amounts is transferred as much as possible to ATP and the rest is released as heat.",
+   "notes": [
+    "Correct: each small step releases a manageable amount of energy, much of which is transferred to ATP; the rest is heat.",
+    "Wrong: burning it in one go would release more heat, and that energy would be lost.",
+    "Wrong: most of the ATP still depends on oxygen at the end of the chain.",
+    "Wrong: once inside, glucose is trapped as G6P; it doesn't leave."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-regulation/14.jpg",
+     "lec": "Bioenergetics 2",
+     "n": 14
+    },
+    {
+     "src": "files/slides/physio-bioen-regulation/13.jpg",
+     "lec": "Bioenergetics 2",
+     "n": 13
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "StatPearls: Physiology, adenosine triphosphate",
+     "u": "https://www.statpearls.com/point-of-care/36330"
+    }
+   ]
+  },
+  {
+   "q": "How does FAD become FADH₂?",
+   "options": [
+    "It takes up 2 protons and 2 electrons",
+    "It takes up 2 electrons and 1 proton",
+    "It takes up 1 electron only",
+    "It loses 2 protons"
+   ],
+   "answer": 0,
+   "why": "Slide 23: NAD⁺ binds two electrons and one proton to become NADH, leaving the other proton free; FAD binds two protons and two electrons to become FADH₂. NIH: FAD is built from riboflavin, NAD from niacin.",
+   "notes": [
+    "Correct: FAD + 2 H⁺ + 2 e⁻ → FADH₂.",
+    "Wrong: that is NAD⁺, which keeps one proton free as H⁺.",
+    "Wrong: coenzymes here carry electrons in pairs.",
+    "Wrong: FAD is reduced, so it gains, not loses."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-regulation/23.jpg",
+     "lec": "Bioenergetics 2",
+     "n": 23
+    }
+   ],
+   "refs": [
+    {
+     "t": "NIH Office of Dietary Supplements: Riboflavin",
+     "u": "https://ods.od.nih.gov/factsheets/riboflavin-HealthProfessional"
+    },
+    {
+     "t": "NIH Office of Dietary Supplements: Niacin",
+     "u": "https://ods.od.nih.gov/factsheets/Niacin/"
+    }
+   ]
+  },
+  {
+   "q": "Why does a reduced coenzyme such as NADH carry energy?",
+   "options": [
+    "Enzymes moved 2 protons and 2 electrons from the glucose metabolite onto it, raising its free energy",
+    "It contains a phosphate bond like ATP",
+    "It is made only when glucose is stored",
+    "It carries oxygen to the mitochondria"
+   ],
+   "answer": 0,
+   "why": "Slides 22 and 26: enzymes remove 2 protons and 2 electrons at a time and transfer them to coenzymes, which become temporary carriers of the energy extracted from glucose. In the mitochondria they hand those electrons to the electron transport chain.",
+   "notes": [
+    "Correct: the electrons taken from glucose now sit on the coenzyme, which has more free energy than before.",
+    "Wrong: its energy is in the electrons it carries, not in a phosphate bond.",
+    "Wrong: NADH is made as glucose is broken down, not stored.",
+    "Wrong: NADH carries electrons, not oxygen."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-regulation/22.jpg",
+     "lec": "Bioenergetics 2",
+     "n": 22
+    },
+    {
+     "src": "files/slides/physio-bioen-regulation/26.jpg",
+     "lec": "Bioenergetics 2",
+     "n": 26
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology, 24.2 Carbohydrate metabolism (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+     "t": "NIH Office of Dietary Supplements: Niacin",
+     "u": "https://ods.od.nih.gov/factsheets/Niacin/"
     }
    ]
   }
@@ -21051,7 +23131,7 @@ SINA.lectures["physio-bioen-lipids"] = {
       "from the intestine"
      ],
      "lx": 73.33333333333333,
-     "ly": 208.0
+     "ly": 208
     },
     "lpl": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"146.667\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -21060,7 +23140,7 @@ SINA.lectures["physio-bioen-lipids"] = {
       "TG to adipocytes"
      ],
      "lx": 226.66666666666669,
-     "ly": 208.0
+     "ly": 208
     },
     "vldl": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"300\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -21068,8 +23148,8 @@ SINA.lectures["physio-bioen-lipids"] = {
       "Liver makes",
       "VLDL"
      ],
-     "lx": 380.0,
-     "ly": 208.0
+     "lx": 380,
+     "ly": 208
     },
     "ldl": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"453.333\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -21078,7 +23158,7 @@ SINA.lectures["physio-bioen-lipids"] = {
       "cholesterol to cells"
      ],
      "lx": 533.3333333333333,
-     "ly": 208.0
+     "ly": 208
     },
     "hdl": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"606.667\" y=\"179\" width=\"160\" height=\"62\" rx=\"10\"/>",
@@ -21087,7 +23167,7 @@ SINA.lectures["physio-bioen-lipids"] = {
       "cholesterol → liver"
      ],
      "lx": 686.6666666666667,
-     "ly": 208.0
+     "ly": 208
     }
    },
    "arrows": {
@@ -21095,7 +23175,7 @@ SINA.lectures["physio-bioen-lipids"] = {
      {
       "t": [
        -6.666666666666667,
-       187.0
+       187
       ],
       "d": [
        -70,
@@ -21108,7 +23188,7 @@ SINA.lectures["physio-bioen-lipids"] = {
      {
       "t": [
        146.66666666666669,
-       187.0
+       187
       ],
       "d": [
        -70,
@@ -21120,8 +23200,8 @@ SINA.lectures["physio-bioen-lipids"] = {
     "vldl": [
      {
       "t": [
-       300.0,
-       187.0
+       300,
+       187
       ],
       "d": [
        -70,
@@ -21134,7 +23214,7 @@ SINA.lectures["physio-bioen-lipids"] = {
      {
       "t": [
        453.3333333333333,
-       187.0
+       187
       ],
       "d": [
        -70,
@@ -21147,7 +23227,7 @@ SINA.lectures["physio-bioen-lipids"] = {
      {
       "t": [
        606.6666666666667,
-       187.0
+       187
       ],
       "d": [
        -70,
@@ -21182,6 +23262,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "15% is the average for men.",
     "Women average about 25% body fat.",
     "Far above average."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
    ]
   },
   {
@@ -21206,6 +23296,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Too low.",
     "80–90% of resting energy comes from fat.",
     "Not all: some comes from carbohydrate."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
    ]
   },
   {
@@ -21217,7 +23317,7 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Does not need lipoproteins to travel"
    ],
    "answer": 1,
-   "why": "Hydrophobic and compact, with 9 vs 4 kcal/g.",
+   "why": "Slide 2: carbohydrate is hydrophilic, so it stores with water and takes up more space; fat is hydrophobic and compact, and gives 9 kcal/g against 4 for carbohydrate. OpenStax: triglycerides yield more than twice the energy per unit mass of carbohydrates and proteins.",
    "slides": [
     {
      "src": "files/slides/physio-bioen-lipids/02.jpg",
@@ -21230,6 +23330,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Hydrophobic, compact, and over twice the energy per gram.",
     "Not the reason given.",
     "Fat does need lipoproteins to travel in blood."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    },
+    {
+     "t": "University of Minnesota NCC: Primary energy sources, kcal per gram",
+     "u": "https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/primary-energy-sources"
+    }
    ]
   },
   {
@@ -21254,6 +23364,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "A glycerol backbone + 3 fatty acids.",
     "That describes a phospholipid.",
     "That would be a carbohydrate."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    },
+    {
+     "t": "Lecturio: Fatty acids and lipids",
+     "u": "https://lecturio.com/concepts/fatty-acids-and-lipids"
+    }
    ]
   },
   {
@@ -21278,6 +23398,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Double bonds mean unsaturated.",
     "Triple bonds mean unsaturated.",
     "Fatty acids are carbon chains (4–24 carbons)."
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Fatty acids and lipids",
+     "u": "https://lecturio.com/concepts/fatty-acids-and-lipids"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    }
    ]
   },
   {
@@ -21302,6 +23432,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Lipoproteins are made in the liver (chylomicrons in the intestine).",
     "The pancreas makes digestive enzymes and hormones.",
     "The spleen doesn't make lipoproteins."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
    ]
   },
   {
@@ -21326,6 +23466,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Polar proteins and phospholipid heads make the shell water-friendly.",
     "Triglyceride is in the core.",
     "The shell has proteins and phospholipids too."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
    ]
   },
   {
@@ -21350,6 +23500,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "LDL has about 6%.",
     "VLDL has about 55%.",
     "Chylomicrons are about 90% triglyceride."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
    ]
   },
   {
@@ -21364,6 +23524,11 @@ SINA.lectures["physio-bioen-lipids"] = {
    "why": "LDL contains mainly cholesterol.",
    "slides": [
     {
+     "src": "files/slides/physio-bioen-lipids/10.jpg",
+     "lec": "Bioenergetics 3",
+     "n": 10
+    },
+    {
      "src": "files/slides/physio-bioen-lipids/14.jpg",
      "lec": "Bioenergetics 3",
      "n": 14
@@ -21374,6 +23539,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "VLDL is mostly triglyceride.",
     "LDL is mainly cholesterol.",
     "HDL is mainly protein."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
    ]
   },
   {
@@ -21398,6 +23573,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "VLDL 30–80 nm.",
     "LDL 18–25 nm.",
     "HDL 5–12 nm: the smallest."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
    ]
   },
   {
@@ -21422,6 +23607,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Lymph absorbs chylomicrons from the small intestine.",
     "Bile carries cholesterol out, not chylomicrons in.",
     "Lipids aren't in the urine."
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    },
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    }
    ]
   },
   {
@@ -21446,6 +23641,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "LDL binds its receptor and is taken in by endocytosis.",
     "Exocytosis releases material.",
     "Not a route for LDL uptake."
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
    ]
   },
   {
@@ -21470,6 +23675,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "HDL removes excess cholesterol to the liver.",
     "That is chylomicrons.",
     "Adipocytes store triglyceride themselves."
+   ],
+   "refs": [
+    {
+     "t": "MedlinePlus: HDL, the good cholesterol",
+     "u": "https://medlineplus.gov/hdlthegoodcholesterol.html"
+    },
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    }
    ]
   },
   {
@@ -21489,16 +23704,26 @@ SINA.lectures["physio-bioen-lipids"] = {
    "hint": "choose all correct answers",
    "why": "Saturated fat, smoking, coffee and stress raise LDL; exercise improves HDL/LDL.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: it improves the ratio."
+    "Correct: the lecture lists saturated fat intake as raising LDL.",
+    "Correct: smoking raises LDL and also lowers HDL.",
+    "Correct: the lecture lists stress among the things that raise LDL.",
+    "Wrong: regular aerobic exercise is the lecture's advice for a better HDL to LDL ratio."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-lipids/12.jpg",
      "lec": "Bioenergetics 3",
      "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "MedlinePlus: Cholesterol",
+     "u": "https://medlineplus.gov/cholesterol.html"
+    },
+    {
+     "t": "MedlinePlus: HDL, the good cholesterol",
+     "u": "https://medlineplus.gov/hdlthegoodcholesterol.html"
     }
    ]
   },
@@ -21524,6 +23749,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Cholesterol → steroid hormones (and vitamin D).",
     "Eicosanoids come from fatty acids.",
     "Glycogen and starch are glucose polymers."
+   ],
+   "refs": [
+    {
+     "t": "MedlinePlus: Cholesterol",
+     "u": "https://medlineplus.gov/cholesterol.html"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
    ]
   },
   {
@@ -21548,6 +23783,16 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Cholesterol is structural and regulatory, not fuel.",
     "It makes membranes more rigid; unsaturated fatty acids make them fluid.",
     "It travels in several lipoproteins, mostly LDL."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    },
+    {
+     "t": "MedlinePlus: Cholesterol",
+     "u": "https://medlineplus.gov/cholesterol.html"
+    }
    ]
   },
   {
@@ -21560,7 +23805,17 @@ SINA.lectures["physio-bioen-lipids"] = {
     "HDL"
    ],
    "answer": 0,
-   "why": "The arrow points to: Chylomicrons. Formed in the small intestine, absorbed by lymph, then drain into the blood; 90% triglyceride."
+   "why": "The arrow points to: Chylomicrons. Formed in the small intestine, absorbed by lymph, then drain into the blood; 90% triglyceride.",
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -21572,7 +23827,17 @@ SINA.lectures["physio-bioen-lipids"] = {
     "LDL"
    ],
    "answer": 1,
-   "why": "The arrow points to: Lipoprotein lipase. Removes lipids from chylomicrons; triglycerides are stored in adipocytes or used by cells."
+   "why": "The arrow points to: Lipoprotein lipase. Removes lipids from chylomicrons; triglycerides are stored in adipocytes or used by cells.",
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -21584,7 +23849,17 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Chylomicrons"
    ],
    "answer": 2,
-   "why": "The arrow points to: VLDL. Very low-density lipoproteins produced by the liver."
+   "why": "The arrow points to: VLDL. Very low-density lipoproteins produced by the liver.",
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -21596,7 +23871,17 @@ SINA.lectures["physio-bioen-lipids"] = {
     "HDL"
    ],
    "answer": 0,
-   "why": "The arrow points to: LDL. VLDLs become LDLs containing mainly cholesterol; cells take them up by receptor-mediated endocytosis."
+   "why": "The arrow points to: LDL. VLDLs become LDLs containing mainly cholesterol; cells take them up by receptor-mediated endocytosis.",
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -21608,7 +23893,17 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Chylomicrons"
    ],
    "answer": 2,
-   "why": "The arrow points to: HDL. Empty shells from the liver pick up cholesterol from tissues and return it to the liver."
+   "why": "The arrow points to: HDL. Empty shells from the liver pick up cholesterol from tissues and return it to the liver.",
+   "refs": [
+    {
+     "t": "MedlinePlus: HDL, the good cholesterol",
+     "u": "https://medlineplus.gov/hdlthegoodcholesterol.html"
+    },
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    }
+   ]
   },
   {
    "q": "Which ↑ the HDL/LDL ratio?",
@@ -21627,16 +23922,26 @@ SINA.lectures["physio-bioen-lipids"] = {
    "hint": "choose all correct answers",
    "why": "The lecture recommends aerobic exercise and avoiding smoking, saturated fats, coffee and stress.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: coffee raises LDL."
+    "Correct: regular aerobic exercise raises HDL.",
+    "Correct: smoking lowers HDL and raises LDL, so stopping helps both.",
+    "Correct: less saturated fat lowers LDL.",
+    "Wrong: the lecture lists coffee among the things that raise LDL, so it worsens the ratio."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-lipids/12.jpg",
      "lec": "Bioenergetics 3",
      "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "MedlinePlus: HDL, the good cholesterol",
+     "u": "https://medlineplus.gov/hdlthegoodcholesterol.html"
+    },
+    {
+     "t": "MedlinePlus: Cholesterol",
+     "u": "https://medlineplus.gov/cholesterol.html"
     }
    ]
   },
@@ -21651,16 +23956,26 @@ SINA.lectures["physio-bioen-lipids"] = {
    "answer": 0,
    "why": "VLDL loses triglyceride and becomes LDL, which is mainly cholesterol (about 53%).",
    "notes": [
-    "Correct.",
-    "Wrong: HDL is made empty by the liver.",
-    "Wrong: chylomicrons come from the gut.",
-    "Wrong."
+    "Correct: losing triglyceride leaves a smaller particle that is mostly cholesterol: LDL.",
+    "Wrong: HDL is made separately by the liver as empty shells.",
+    "Wrong: chylomicrons are made in the gut from dietary fat; VLDL can't turn into one.",
+    "Wrong: VLDL is losing triglyceride, not gaining it."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-lipids/14.jpg",
      "lec": "Bioenergetics 3",
      "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
     }
    ]
   },
@@ -21680,16 +23995,26 @@ SINA.lectures["physio-bioen-lipids"] = {
    "hint": "choose all correct answers",
    "why": "Lipoprotein lipase removes lipids from chylomicrons for storage in adipocytes or use; the liver clears the remnants.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Wrong: they shrink.",
-    "Wrong."
+    "Correct: the enzyme splits the triglycerides in the core, so the chylomicron loses them.",
+    "Correct: the freed fatty acids enter adipocytes to be stored, or other cells to be burnt.",
+    "Wrong: as triglyceride is removed the chylomicron shrinks to a remnant.",
+    "Wrong: lipase removes triglyceride; it doesn't add it."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-lipids/14.jpg",
      "lec": "Bioenergetics 3",
      "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
     }
    ]
   },
@@ -21709,16 +24034,26 @@ SINA.lectures["physio-bioen-lipids"] = {
    "hint": "choose all correct answers",
    "why": "Fat-soluble vitamins are absorbed with dietary fat.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Wrong: water-soluble, unrelated.",
-    "Wrong: K is fat-soluble, so it falls."
+    "Correct: A, D, E and K dissolve in fat and are absorbed with it, so too little fat means less is absorbed.",
+    "Correct: poor absorption over time leads to deficiency.",
+    "Wrong: vitamin C is water-soluble, so dietary fat doesn't affect it.",
+    "Wrong: vitamin K is fat-soluble, so its absorption falls."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-lipids/03.jpg",
      "lec": "Bioenergetics 3",
      "n": 3
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual: Overview of vitamins",
+     "u": "https://www.msdmanuals.com/home/disorders-of-nutrition/vitamins/overview-of-vitamins"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
     }
    ]
   },
@@ -21738,16 +24073,26 @@ SINA.lectures["physio-bioen-lipids"] = {
    "hint": "choose all correct answers",
    "why": "Fat spares glucose for cells that cannot use fat, such as neurons, and spares protein.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Wrong.",
-    "Wrong."
+    "Correct: neurons can't burn fat, so using fat elsewhere leaves glucose for them.",
+    "Correct: with fat as fuel, the body doesn't need to break down protein for energy.",
+    "Wrong: fat spares protein, so less is burnt, not more.",
+    "Wrong: fat spares glucose, so more is left for neurons, not less."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-lipids/03.jpg",
      "lec": "Bioenergetics 3",
      "n": 3
+    }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
     }
    ]
   },
@@ -21762,16 +24107,26 @@ SINA.lectures["physio-bioen-lipids"] = {
    "answer": 0,
    "why": "Fat 9 kcal/g, carbohydrate 4 kcal/g.",
    "notes": [
-    "Correct.",
-    "Wrong: reversed.",
-    "Wrong.",
-    "Wrong: 7 kcal/g is alcohol."
+    "Correct: 10 × 9 = 90 kcal for fat and 10 × 4 = 40 kcal for carbohydrate.",
+    "Wrong: the values are reversed; fat is the denser fuel.",
+    "Wrong: carbohydrate gives less than half the energy of fat per gram.",
+    "Wrong: 7 kcal/g is the value for alcohol, not fat."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-lipids/02.jpg",
      "lec": "Bioenergetics 3",
      "n": 2
+    }
+   ],
+   "refs": [
+    {
+     "t": "University of Minnesota NCC: Primary energy sources, kcal per gram",
+     "u": "https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/primary-energy-sources"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
     }
    ]
   },
@@ -21792,16 +24147,26 @@ SINA.lectures["physio-bioen-lipids"] = {
    "hint": "choose all correct answers",
    "why": "Other lipids: waxes, sterols, fat-soluble vitamins, mono- and diglycerides, phospholipids. Glycogen is a carbohydrate.",
    "notes": [
-    "Correct.",
-    "Correct.",
-    "Correct.",
-    "Wrong: a glucose polymer."
+    "Correct: phospholipids build cell membranes.",
+    "Correct: sterols, such as cholesterol and the steroid hormones, are lipids.",
+    "Correct: waxes are lipids too.",
+    "Wrong: glycogen is a polymer of glucose, a carbohydrate."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-lipids/04.jpg",
      "lec": "Bioenergetics 3",
      "n": 4
+    }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Fatty acids and lipids",
+     "u": "https://lecturio.com/concepts/fatty-acids-and-lipids"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
     }
    ]
   },
@@ -21816,16 +24181,26 @@ SINA.lectures["physio-bioen-lipids"] = {
    "answer": 0,
    "why": "Unsaturated fatty acids add flexibility; cholesterol adds rigidity and stability.",
    "notes": [
-    "Correct.",
-    "Wrong: reversed.",
-    "Wrong.",
-    "Wrong."
+    "Correct: the kinks of unsaturated chains stop them packing tightly, which keeps the membrane fluid, while cholesterol stiffens it.",
+    "Wrong: the roles are swapped.",
+    "Wrong: unsaturated fatty acids make the membrane more flexible, not more rigid.",
+    "Wrong: both change the membrane, in opposite directions."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-lipids/13.jpg",
      "lec": "Bioenergetics 3",
      "n": 13
+    }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Fatty acids and lipids",
+     "u": "https://lecturio.com/concepts/fatty-acids-and-lipids"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
     }
    ]
   },
@@ -21840,16 +24215,26 @@ SINA.lectures["physio-bioen-lipids"] = {
    "answer": 0,
    "why": "The liver excretes excess cholesterol and converts HDL cholesterol into bile salts.",
    "notes": [
-    "Correct.",
-    "Wrong: urea comes from amino acids.",
-    "Wrong.",
-    "Wrong."
+    "Correct: the liver turns cholesterol into bile acids and salts and excretes them in bile.",
+    "Wrong: urea is made from the nitrogen of amino acids.",
+    "Wrong: cholesterol isn't burnt to CO₂; it is not used for energy.",
+    "Wrong: cholesterol can't be turned into glucose."
    ],
    "slides": [
     {
      "src": "files/slides/physio-bioen-lipids/14.jpg",
      "lec": "Bioenergetics 3",
      "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "MedlinePlus: HDL, the good cholesterol",
+     "u": "https://medlineplus.gov/hdlthegoodcholesterol.html"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
     }
    ]
   },
@@ -21875,6 +24260,16 @@ SINA.lectures["physio-bioen-lipids"] = {
      "lec": "Bioenergetics 3",
      "n": 6
     }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Fatty acids and lipids",
+     "u": "https://lecturio.com/concepts/fatty-acids-and-lipids"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    }
    ]
   },
   {
@@ -21898,6 +24293,16 @@ SINA.lectures["physio-bioen-lipids"] = {
      "src": "files/slides/physio-bioen-lipids/10.jpg",
      "lec": "Bioenergetics 3",
      "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
     }
    ]
   },
@@ -21928,6 +24333,16 @@ SINA.lectures["physio-bioen-lipids"] = {
      "lec": "Exploration of a lipid anomaly",
      "n": 16
     }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
    ]
   },
   {
@@ -21952,6 +24367,16 @@ SINA.lectures["physio-bioen-lipids"] = {
      "lec": "Bioenergetics 3",
      "n": 13
     }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Fatty acids and lipids",
+     "u": "https://lecturio.com/concepts/fatty-acids-and-lipids"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    }
    ]
   },
   {
@@ -21975,6 +24400,16 @@ SINA.lectures["physio-bioen-lipids"] = {
      "src": "files/slides/physio-bioen-lipids/13.jpg",
      "lec": "Bioenergetics 3",
      "n": 13
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    },
+    {
+     "t": "MedlinePlus: Cholesterol",
+     "u": "https://medlineplus.gov/cholesterol.html"
     }
    ]
   },
@@ -22032,7 +24467,17 @@ SINA.lectures["physio-bioen-lipids"] = {
       "n": 15
      }
     ]
-   }
+   },
+   "refs": [
+    {
+     "t": "MSD Manual: Overview of vitamins",
+     "u": "https://www.msdmanuals.com/home/disorders-of-nutrition/vitamins/overview-of-vitamins"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
+   ]
   },
   {
    "q": "After a very fatty meal, a blood sample's serum looks milky. Which lipoprotein causes this?",
@@ -22065,6 +24510,16 @@ SINA.lectures["physio-bioen-lipids"] = {
      "src": "files/slides/biochem-lipids/25.jpg",
      "lec": "Exploration of a lipid anomaly",
      "n": 25
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
     }
    ]
   },
@@ -22100,6 +24555,16 @@ SINA.lectures["physio-bioen-lipids"] = {
      "lec": "Bioenergetics 3",
      "n": 3
     }
+   ],
+   "refs": [
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    },
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    }
    ]
   },
   {
@@ -22123,6 +24588,157 @@ SINA.lectures["physio-bioen-lipids"] = {
      "src": "files/slides/physio-bioen-lipids/02.jpg",
      "lec": "Bioenergetics 3",
      "n": 2
+    }
+   ],
+   "refs": [
+    {
+     "t": "University of Minnesota NCC: Primary energy sources, kcal per gram",
+     "u": "https://www.ncc.umn.edu/products/nutrients-nutrient-ratios-and-other-food-components/primary-energy-sources"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    }
+   ]
+  },
+  {
+   "q": "How are the three fatty acids joined to glycerol in a triglyceride?",
+   "options": [
+    "By dehydration synthesis, releasing 3 water molecules",
+    "By hydrolysis, using 3 water molecules",
+    "By peptide bonds",
+    "By glycosidic bonds"
+   ],
+   "answer": 0,
+   "why": "Slide 5: three fatty acid chains are bound to glycerol by dehydration synthesis, releasing 3 water molecules. Lecturio: the links are ester bonds between an –OH of glycerol and the –COOH of each fatty acid.",
+   "notes": [
+    "Correct: each bond removes one water, so three fatty acids release three water molecules.",
+    "Wrong: hydrolysis adds water and splits the triglyceride apart, which is lipolysis.",
+    "Wrong: peptide bonds join amino acids in proteins.",
+    "Wrong: glycosidic bonds join sugars."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-lipids/05.jpg",
+     "lec": "Bioenergetics 3",
+     "n": 5
+    }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Fatty acids and lipids",
+     "u": "https://lecturio.com/concepts/fatty-acids-and-lipids"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    }
+   ]
+  },
+  {
+   "q": "Why does a cis double bond bend a fatty acid chain?",
+   "options": [
+    "The hydrogen atoms are on the same side of the double bond",
+    "The hydrogen atoms are on opposite sides",
+    "It has no double bonds",
+    "It has extra carbons"
+   ],
+   "answer": 0,
+   "why": "Slide 6: in a cis unsaturated fatty acid the H atoms are on the same side, giving a bent shape; in trans they are opposite. Lecturio: most natural unsaturated fats are cis, while trans fats come mainly from hydrogenating oils.",
+   "notes": [
+    "Correct: with both hydrogens on one side, the chain kinks at the double bond.",
+    "Wrong: opposite sides is the trans form, which stays fairly straight.",
+    "Wrong: a chain with no double bonds is saturated and straight.",
+    "Wrong: chain length doesn't create a bend."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-lipids/06.jpg",
+     "lec": "Bioenergetics 3",
+     "n": 6
+    }
+   ],
+   "refs": [
+    {
+     "t": "Lecturio: Fatty acids and lipids",
+     "u": "https://lecturio.com/concepts/fatty-acids-and-lipids"
+    },
+    {
+     "t": "OpenStax Anatomy & Physiology 2e, 24.4 Lipid metabolism (CC BY 4.0)",
+     "u": "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_2e_(OpenStax)/05%3A_Energy_Maintenance_and_Environmental_Exchange/24%3A_Metabolism_and_Nutrition/24.04%3A_Lipid_Metabolism"
+    }
+   ]
+  },
+  {
+   "q": "Why must triglycerides travel in the blood inside lipoproteins?",
+   "options": [
+    "They are nonpolar, so they don't dissolve in the water of plasma",
+    "They are too small to stay in the vessels",
+    "They would be filtered by the kidney",
+    "They need the protein to be digested"
+   ],
+   "answer": 0,
+   "why": "Slide 7: triglycerides are nonpolar and very hydrophobic, so to travel in blood they are packed into lipoproteins, with a hydrophilic shell of polar proteins, phospholipids and cholesterol around a hydrophobic core of triglyceride and cholesterol ester.",
+   "notes": [
+    "Correct: oil and water don't mix, so the triglyceride sits in the hydrophobic core while the hydrophilic shell faces the plasma.",
+    "Wrong: triglycerides are not lost from vessels because of size.",
+    "Wrong: the kidney isn't the reason; solubility is.",
+    "Wrong: they are already digested and re-formed before they travel."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-lipids/07.jpg",
+     "lec": "Bioenergetics 3",
+     "n": 7
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Biochemistry, lipoprotein metabolism",
+     "u": "https://www.statpearls.com/point-of-care/732"
+    },
+    {
+     "t": "MSD Manual: Overview of cholesterol and lipid disorders",
+     "u": "https://msdmanuals.com/home/hormonal-and-metabolic-disorders/cholesterol-disorders/overview-of-cholesterol-and-lipid-disorders"
+    }
+   ]
+  },
+  {
+   "q": "Why does the lecture call a high LDL a warning sign?",
+   "options": [
+    "It correlates with cholesterol deposition in arteries",
+    "It means the liver is removing cholesterol",
+    "It shows fat-soluble vitamins are low",
+    "It means chylomicrons are not being cleared"
+   ],
+   "answer": 0,
+   "why": "Slide 12: high LDL correlates with cholesterol deposition in arteries, while a high HDL shows cholesterol being removed from arteries to the liver. MedlinePlus: a high LDL leads to a build-up of cholesterol in the arteries.",
+   "notes": [
+    "Correct: LDL delivers cholesterol to tissues, and in excess it builds up in artery walls.",
+    "Wrong: removal to the liver is the job of HDL.",
+    "Wrong: LDL doesn't measure vitamins.",
+    "Wrong: chylomicrons are a separate, dietary lipoprotein."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-lipids/12.jpg",
+     "lec": "Bioenergetics 3",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-bioen-lipids/11.jpg",
+     "lec": "Bioenergetics 3",
+     "n": 11
+    }
+   ],
+   "refs": [
+    {
+     "t": "MedlinePlus: Cholesterol",
+     "u": "https://medlineplus.gov/cholesterol.html"
+    },
+    {
+     "t": "MedlinePlus: HDL, the good cholesterol",
+     "u": "https://medlineplus.gov/hdlthegoodcholesterol.html"
     }
    ]
   }
