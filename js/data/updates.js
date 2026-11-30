@@ -9,6 +9,7 @@ SINA.updates = [
     "Fixed: \u201cI\u2019m confused\u201d now attaches the question from any quiz.",
     "Fixed: 1 reported question, Physiology, Renal physiology 3: glomerular filtration.",
     "Added: an offer to get a daily study reminder after finishing a quiz or keeping a streak. Reminders now mention the next midterm.",
+    "Changed: the past paper leaderboard is now a tab in Friends.",
     "Fixed: going back to an answered question no longer adds league points again."
   ] },
   { date: "29 November 2026", items: [

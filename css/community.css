@@ -376,3 +376,5 @@ a.fr-now:hover { text-decoration: underline; }
 .q-why { margin: .9rem 0 .2rem; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: var(--r-card, 16px); background: color-mix(in srgb, var(--sage) 7%, var(--surface)); }
 .q-why-h { margin: 0 0 .3rem; font-size: .8rem; font-weight: 700; color: var(--muted); }
 .q-why p:last-child { margin: 0; line-height: 1.55; }
+/* four Friends tabs (with Leaderboard) stay on one line on phones */
+@media (max-width: 420px) { .fr-tabs { flex-wrap: nowrap; gap: .3rem; } .fr-tabs .ch-tab { padding: .4rem .62rem; font-size: .85rem; white-space: nowrap; } }
