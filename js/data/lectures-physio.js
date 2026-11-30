@@ -10909,18 +10909,23 @@ SINA.lectures["physio-renal-gfr"] = {
     1,
     2
    ],
-   "why": "The barrier has three layers: fenestrated endothelium, basement membrane and the filtration slits between podocyte pedicels.",
+   "why": "Slides 8 and 10: the barrier has three layers: fenestrated endothelium and basement membrane (slide 8), then the filtration slits between podocyte pedicels (slide 10).",
    "slides": [
     {
      "src": "files/slides/physio-renal-gfr/08.jpg",
      "lec": "Renal physiology 3",
      "n": 8
+    },
+    {
+     "src": "files/slides/physio-renal-gfr/10.jpg",
+     "lec": "Renal physiology 3",
+     "n": 10
     }
    ],
    "notes": [
     "70 to 90 nm pores; excludes blood cells.",
     "Negatively charged proteoglycan gel; repels albumin, excludes molecules over 8 nm.",
-    "Slits between podocyte foot processes; the last layer before the capsular space.",
+    "Slide 10: podocyte pedicels form 30 nm, negatively charged filtration slits; the last layer before the capsular space.",
     "The fibrous capsule around the kidney; not part of the filtration barrier."
    ],
    "refs": [
