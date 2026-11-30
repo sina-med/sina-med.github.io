@@ -1281,6 +1281,7 @@
       "</div>";
     setView(html, "");
     startCaduceus(document.getElementById("cad")); animateRings(); flipCountdowns();
+    var stk = streakDays(); if (stk >= 2) { try { remindNudge(app.querySelector(".hero"), "home", stk); } catch (e) {} }
     revealOnScroll(app.querySelectorAll(".subject-list > li, .sem-title"));
     app.querySelectorAll(".sub-toggle").forEach(function (b) { b.onclick = function () { var li = b.closest("li"), o = !li.classList.contains("open"); li.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); }; });
     app.querySelectorAll(".cram-bar").forEach(function (b) { b.onclick = function () { var pl = b.closest(".cram-plan"), o = !pl.classList.contains("open"); pl.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); store.set("sina:cramOpen", o); }; });
@@ -2834,7 +2835,15 @@
   function pushOK() { return "serviceWorker" in navigator && "PushManager" in window && "Notification" in window; }
   function isIOS() { return /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); }
   function standalone() { return (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone; }
+  /* the next dated midterm of this year, so the reminder can say "Physiology midterm in 3 days".
+     It rides inside the subscription JSON (the Push tab keeps that column whole; the push service ignores extra keys). */
+  function remindMid() {
+    var t = today(), m = (typeof progMidterms === "function" ? progMidterms() : []).filter(function (x) { return x.date && x.date >= t; })
+      .sort(function (a, b) { return a.date < b.date ? -1 : 1; })[0];
+    return m ? { mid: /midterm/i.test(m.title) ? m.title : m.title + " midterm", md: m.date } : null;
+  }
   function remindPost(r, sub) {
+    var x = remindMid(); if (x) sub.sina = x; else delete sub.sina;
     return fetch(S.api, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ type: "sub", sub: sub, h: r.h, m: r.m, tz: new Date().getTimezoneOffset(), daily: r.daily, review: r.review, due: remindDue(r) }) });
   }
   /* what will be due at the next reminder: today's if it has not gone off yet, otherwise tomorrow's */
@@ -2842,11 +2851,68 @@
   function remindSync() {
     var r = store.get("sina:remind", null);
     if (!r || !r.on || !S.api || !pushOK() || Notification.permission !== "granted") return;
-    var due = remindDue(r); if (r.synced === today() && r.sdue === due) return;
+    var due = remindDue(r), mk = JSON.stringify(remindMid()); if (r.synced === today() && r.sdue === due && r.smid === mk) return;
     navigator.serviceWorker.ready.then(function (reg) { return reg.pushManager.getSubscription(); }).then(function (sub) {
       if (!sub) return;
-      remindPost(r, sub.toJSON()).then(function () { r.synced = today(); r.sdue = due; store.set("sina:remind", r); });
+      remindPost(r, sub.toJSON()).then(function () { r.synced = today(); r.sdue = due; r.smid = mk; store.set("sina:remind", r); });
     }).catch(function () {});
+  }
+  function hhmm(r) { return ("0" + r.h).slice(-2) + ":" + ("0" + r.m).slice(-2); }
+  function remindTurnOn(r) {
+    return Notification.requestPermission().then(function (p) {
+      if (p !== "granted") throw new Error("Notifications were not allowed.");
+      return navigator.serviceWorker.ready;
+    }).then(function (reg) {
+      return reg.pushManager.getSubscription().then(function (s) { return s || reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64u(S.vapid) }); });
+    }).then(function (sub) { return remindPost(r, sub.toJSON()); }).then(function () {
+      r.on = true; r.synced = today(); r.sdue = remindDue(r); r.smid = JSON.stringify(remindMid()); store.set("sina:remind", r);
+    });
+  }
+
+  /* ---------- reminder nudge: offered at a good moment (a finished quiz, a streak), never more than once a day,
+     not for a week after "Not now", and never again after three "Not now"s ---------- */
+  function remindNudgeOK() {
+    var r = store.get("sina:remind", null), n = store.get("sina:rnudge", {});
+    if ((r && r.on) || !S.api || !S.vapid || (n.no || 0) >= 3 || n.d === today()) return false;
+    if (n.x && dayNo() - n.x < 7) return false;
+    if (isIOS() && !standalone()) return true;   /* offer the home-screen step instead */
+    return pushOK() && Notification.permission !== "denied";
+  }
+  /* the time they are studying now, as tomorrow's reminder: rounded to the half hour, between 07:00 and 22:00 */
+  function remindSlot() {
+    var d = new Date(), t = Math.round((d.getHours() * 60 + d.getMinutes()) / 30) * 30;
+    t = Math.max(7 * 60, Math.min(22 * 60, t)); return { h: Math.floor(t / 60), m: t % 60 };
+  }
+  function remindNudge(after, where, streak) {
+    if (!after || !remindNudgeOK()) return;
+    var n = store.get("sina:rnudge", {}); n.d = today(); store.set("sina:rnudge", n);
+    var sl = remindSlot(), r = { on: false, h: sl.h, m: sl.m, daily: true, review: true };
+    var m = remindMid(), dl = m ? midDaysLeft({ date: m.md }) : null, due = allDue(dayNo() + 1), bits = [];
+    if (m && dl !== null && dl >= 1 && dl <= 14) bits.push(esc(m.mid) + (dl === 1 ? " is tomorrow" : " in " + dl + " days"));
+    if (due) bits.push(due + " review" + (due > 1 ? "s" : "") + " due tomorrow");
+    var ios = isIOS() && !standalone();
+    var head = streak >= 2 ? "Keep your " + streak + "-day streak going" : "Study at this time tomorrow?";
+    var body = ios ? "On iPhone, reminders work once Sina is on your home screen."
+      : "One notification a day at <b>" + hhmm(r) + "</b>" + (bits.length ? ": " + bits.join(" · ") : ", with what is due that day") + ".";
+    after.insertAdjacentHTML("afterend", '<div class="rnudge" role="region" aria-label="Study reminder"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.6L4.3 16h15.4L18 12.6V9a6 6 0 0 0-6-6Zm-2 15a2 2 0 0 0 4 0"/></svg>' +
+      '<div class="rn-t"><p class="rn-h">' + head + '</p><p class="rn-b">' + body + '</p><div class="row">' +
+      (ios ? '<a class="btn primary small" href="#/install">Add to home screen</a>' : '<button type="button" class="btn primary small rn-on">Remind me at ' + hhmm(r) + '</button><a class="linkbtn rn-other" href="#/reminders">Other time</a>') +
+      '<button type="button" class="linkbtn rn-no">Not now</button></div><p class="rn-msg" role="status"></p></div></div>');
+    var box = after.nextElementSibling;
+    try { ev("remind-nudge", where); } catch (e) {}
+    box.querySelector(".rn-no").onclick = function () {
+      var n2 = store.get("sina:rnudge", {}); n2.x = dayNo(); n2.no = (n2.no || 0) + 1; store.set("sina:rnudge", n2);
+      try { ev("remind-dismiss", where); } catch (e) {}
+      box.remove();
+    };
+    var on = box.querySelector(".rn-on");
+    if (on) on.onclick = function () {
+      on.disabled = true; box.querySelector(".rn-msg").textContent = "Turning on…";
+      remindTurnOn(r).then(function () {
+        try { ev("remind-on", where); } catch (e) {}
+        box.querySelector(".rn-t").innerHTML = '<p class="rn-h">Reminders on</p><p class="rn-b">Every day at ' + hhmm(r) + '. Change it any time in <a href="#/reminders">Reminders</a>.</p>';
+      }).catch(function (e) { on.disabled = false; box.querySelector(".rn-msg").textContent = (e && e.message) || "Could not turn reminders on."; });
+    };
   }
   function remindersView() {
     var r = store.get("sina:remind", null) || { on: false, h: 19, m: 0, daily: true, review: true };
@@ -2871,14 +2937,9 @@
     var on = document.getElementById("rm-on");
     if (on) on.onclick = function () {
       read(); msg.textContent = "Turning on…";
-      Notification.requestPermission().then(function (p) {
-        if (p !== "granted") throw new Error("Notifications were not allowed.");
-        return navigator.serviceWorker.ready;
-      }).then(function (reg) {
-        return reg.pushManager.getSubscription().then(function (s) { return s || reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64u(S.vapid) }); });
-      }).then(function (sub) { return remindPost(r, sub.toJSON()); }).then(function () {
-        r.on = true; r.synced = today(); r.sdue = remindDue(r); store.set("sina:remind", r); remindersView();
-        toast("Reminders on. You'll get one a day at " + ("0" + r.h).slice(-2) + ":" + ("0" + r.m).slice(-2) + ".");
+      remindTurnOn(r).then(function () {
+        remindersView();
+        toast("Reminders on. You'll get one a day at " + hhmm(r) + ".");
       }).catch(function (e) { msg.textContent = (e && e.message) || "Could not turn reminders on."; });
     };
     var tb = document.getElementById("rm-test");
@@ -3527,6 +3588,7 @@
   }
   function scoreReveal(p, score, n) {
     try { ev("quiz-finished"); } catch (e) {}
+    try { remindNudge(p.querySelector(".score-reveal"), "quiz", 0); } catch (e) {}
     var ring = p.querySelector(".score-reveal .fg"), num = p.querySelector(".sr-n"), pc = p.querySelector(".sr-pct"), pct = n ? Math.round(score / n * 100) : 0;
     requestAnimationFrame(function () { if (ring) ring.style.strokeDashoffset = ring.getAttribute("data-to"); });
     if (REDUCE) return;
