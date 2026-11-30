@@ -122,9 +122,10 @@
   var QTAG = /^⟦q:([\w-]+):([a-z0-9]+)⟧\s*/, PENDING = "sina:chatQ";
   function qKeyOf(q) { var S = window.SINA || {}, t = (q.q || "") + "|" + (q.options || []).join("|"), h = 5381; for (var i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; var k = h.toString(36); return (S.qAlias && S.qAlias[k]) || k; }
   function findQ(lid, key) {
-    var L = window.SINA && SINA.lectures && SINA.lectures[lid]; if (!L) return null;
-    var hit = null; (L.mcqs || []).some(function (q) { if (qKeyOf(q) === key) { hit = q; return true; } });
-    return hit && { q: hit, lec: String(L.title || lid).split(":")[0] };
+    var S = window.SINA || {}, L = S.lectures && S.lectures[lid], P = !L && (S.papers || []).filter(function (x) { return x.id === lid; })[0];   /* a lecture, or a past paper */
+    if (!L && !P) return null;
+    var hit = null; ((L ? L.mcqs : P.questions) || []).some(function (q) { if (qKeyOf(q) === key) { hit = q; return true; } });
+    return hit && { q: hit, lec: L ? String(L.title || lid).split(":")[0] : String(P.title || "Past paper") };
   }
   function qCard(lid, key, tag) {
     var f = findQ(lid, key), t = f ? f.q.q.replace(/\s*\(choose all\)\s*$/i, "") : "This question is no longer on Sina";

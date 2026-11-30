@@ -63,7 +63,17 @@
 
   /* ---------- search result: one question or one flashcard ---------- */
   function findView(kind, lid, ref) {
-    var L = S.lectures[lid]; if (!L) return notFound();
+    var L = S.lectures[lid];
+    if (!L && kind === "q") {   /* a past-paper question linked from the chat */
+      var P = (S.papers || []).filter(function (x) { return x.id === lid; })[0], pq = null;
+      if (P && /^k-/.test(ref)) (P.questions || []).some(function (x) { if (qKey(x) === ref.slice(2)) { pq = x; return true; } });
+      if (!pq) return notFound();
+      setView('<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/papers">Past papers</a> / <a href="#/paper/' + esc(P.id) + '">' + esc(P.title || P.id) + '</a></p><h1>Question from ' + esc(P.title || "a past paper") + '</h1><div class="panel-q" id="fq"></div><div class="row" style="margin-top:1.2rem"><a class="btn primary" href="#/paper/' + esc(P.id) + '">Open the paper</a></div></div>', "Question");
+      var pc = {}; for (var pk in pq) pc[pk] = pq[pk]; pc._lid = P.id;
+      questionsPanel(document.getElementById("fq"), { id: P.id, mcqs: [pc] });
+      return;
+    }
+    if (!L) return notFound();
     var sub = subjectById(L.subject);
     var head = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/subject/' + sub.id + '">' + esc(sub.name) + '</a> / <a href="#/lecture/' + lid + '">' + esc(L.title) + "</a></p>";
     if (kind === "q") {
