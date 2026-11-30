@@ -61,14 +61,18 @@
     q.split(/\s+/).filter(Boolean).forEach(function (w) { var e = esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); h = h.replace(new RegExp("(^|[^a-z0-9&;])(" + e + ")(?![0-9])", "gi"), "$1<mark>$2</mark>"); });
     return h;
   }
+  /* results grouped by type, best match first inside each group */
   function hitsHTML(hits) {
-    return hits.length
-      ? hits.map(function (r) {
-          var tt = r.deep ? markHit(r.title.length > 110 ? r.title.slice(0, 107) + "…" : r.title, hits.q) : esc(r.title);
-          var inner = '<span class="sk' + (r.deep ? " deep" : "") + '">' + esc(r.kind) + '</span><span class="st">' + tt + '</span><span class="ss">' + esc(r.sub) + "</span>";
-          return r.href ? '<a href="' + r.href + '">' + inner + "</a>" : '<span class="dim">' + inner + "</span>";
-        }).join("")
-      : '<p class="none">Nothing matches that yet.</p>';
+    if (!hits.length) return '<p class="none">Nothing matches \u201c' + esc(hits.q || "") + '\u201d in ' + esc(progName()) + '. Try a shorter word or check the spelling.</p>';
+    var GROUPS = [["Subjects and lectures", ["Subject", "Lecture", "Coming soon"]], ["Past papers", ["Past paper"]], ["Questions", ["Question"]], ["Flashcards", ["Flashcard"]]];
+    return GROUPS.map(function (g) {
+      var list = hits.filter(function (r) { return g[1].indexOf(r.kind) > -1; }); if (!list.length) return "";
+      return '<p class="sgrp">' + g[0] + "</p>" + list.map(function (r) {
+        var tt = r.deep ? markHit(r.title.length > 110 ? r.title.slice(0, 107) + "…" : r.title, hits.q) : markHit(r.title, hits.q);
+        var inner = '<span class="sk' + (r.deep ? " deep" : "") + '">' + esc(r.kind) + '</span><span class="st">' + tt + '</span><span class="ss">' + esc(r.sub) + "</span>";
+        return r.href ? '<a href="' + r.href + '">' + inner + "</a>" : '<span class="dim">' + inner + "</span>";
+      }).join("");
+    }).join("");
   }
   function runSearch() {
     var q = sInput.value.trim();

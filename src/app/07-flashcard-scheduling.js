@@ -95,7 +95,8 @@
     function cnt() { var m = 0; for (var k in o.marked) if (o.marked[k]) m++; return m; }
     function lab() { var m = cnt(); gb.innerHTML = "<span>" + (o.i + 1) + " / " + o.n + "</span>" + (m ? '<span class="qb-mn">' + CHK + m + "</span>" : "") + '<svg class="qb-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'; gb.setAttribute("aria-label", "Question " + (o.i + 1) + " of " + o.n + (m ? ", " + m + " marked" : "") + ". Show all questions"); }
     function fill() {
-      var h = '<p class="qg-h">Tap a number to go to that question.' + (cnt() ? " Ticked ones are marked." : "") + '</p><div class="qg-list">';
+      /* a legend, so the colours and the tick mean something at a glance */
+      var h = '<p class="qg-h">Tap a number to go to that question.</p><ul class="qg-legend" aria-label="Legend"><li><i class="qg-sw"></i>Not answered</li><li><i class="qg-sw ok"></i>Right</li><li><i class="qg-sw bad"></i>Wrong</li><li><i class="qg-sw mk"></i>Marked</li><li><i class="qg-sw cur"></i>This question</li></ul><div class="qg-list">';
       for (var k = 0; k < o.n; k++) h += '<button type="button" class="qg ' + o.state(k) + (o.marked[k] ? " mk" : "") + (k === o.i ? " cur" : "") + '" data-k="' + k + '">' + (k + 1) + "</button>";
       gp.innerHTML = h + "</div>";
       gp.querySelectorAll("[data-k]").forEach(function (b) { b.onclick = function () { o.go(+b.dataset.k); }; });

@@ -145,8 +145,11 @@
       '<div class="mid-ring">' + heartRing(st.pct, st.done) + '<span>' + st.done + " of " + st.total + " midterm questions right</span></div></div>";
   }
   function flipCountdowns() {
+    /* the count-down plays once a day; after that the number simply shows */
+    var today = new Date().toDateString(), played = store.get("sina:cdDay", "") === today; if (!played) store.set("sina:cdDay", today);
     app.querySelectorAll(".flipnum").forEach(function (el) {
       var to = +el.getAttribute("data-to"), cur = +el.textContent;
+      if (played) { el.textContent = to; return; }
       (function step() { if (cur <= to) { el.textContent = to; return; } cur--; el.classList.remove("tick"); void el.offsetWidth; el.classList.add("tick"); setTimeout(function () { el.textContent = cur; step2(); }, 180); })();
       function step2() { if (cur > to) setTimeout(function () { cur--; el.classList.remove("tick"); void el.offsetWidth; el.classList.add("tick"); setTimeout(function () { el.textContent = cur; step2(); }, 180); }, 260); }
     });

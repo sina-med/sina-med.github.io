@@ -574,7 +574,8 @@
       var mk = get("sina:mistakes", {});
       D.qs.forEach(function (c, k) { var x = qAt(c); if (!x) return; var m = ans(me, k); if (!m || m.o !== x.q.answer) { mk[A().qKey(x.q)] = { l: x.l, t: Date.now() }; missed++; } });
       if (missed) put("sina:mistakes", mk);
-      var h = '<p class="fr-res">' + (a === b ? "Draw" : won ? "You won" : esc(oppName()) + " won") + '</p><div class="fr-score big"><span>' + esc(name()) + " <b>" + a + "</b></span><span><b>" + b + "</b> " + esc(oppName()) + "</span></div>" +
+      var right = function (u) { var n = 0; D.qs.forEach(function (c, k) { var x = qAt(c), v = ans(u, k); if (x && v && v.o === x.q.answer) n++; }); return n; }, nq = D.qs.filter(function (c) { return qAt(c); }).length;
+      var h = '<p class="fr-res">' + (a === b ? "Draw" : won ? "You won" : esc(oppName()) + " won") + '</p><div class="fr-score big"><span>' + esc(name()) + " <b>" + a + '</b><small class="fr-nr">' + right(me) + " of " + nq + ' right</small></span><span><b>' + b + "</b> " + esc(oppName()) + '<small class="fr-nr">' + right(opp()) + " of " + nq + " right</small></span></div>" +
         '<p class="fr-how">A right answer scores 500, plus up to 500 more the faster you answer. Wrong or no answer scores 0.' + (won ? " Winning adds 5 points to your league." : "") + "</p>" + '<ol class="fr-review">';
       D.qs.forEach(function (c, k) {
         var x = qAt(c); if (!x) return; var q = x.q, m = ans(me, k), o = ans(opp(), k);
