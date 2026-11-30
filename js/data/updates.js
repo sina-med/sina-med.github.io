@@ -2,21 +2,23 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "30 November 2026", items: [
+    "Changed: on phones, Home, Subjects, Practice, Friends and the menu now sit in a bar at the bottom of the screen.",
+    "Added: a pop-up when someone sends you a friend request.",
+    "Changed: the intro only plays on the first visit.",
+    "Fixed: \u201cI\u2019m confused\u201d now attaches the question from any quiz."
+  ] },
   { date: "29 November 2026", items: [
-    "Added: Friends. Add classmates by code, QR code, name search or by tapping their name in the chat, and see their streak, questions this week, today\u2019s Clinidle and the lecture they are studying. Each student chooses what friends see in Friends \u2192 Circle.",
-    "Added: live duels. Challenge a friend or a random student of the same year to 5, 10 or 15 questions from a lecture or a midterm, both on the same question at the same time. A right answer scores 500, plus up to 500 more for speed. Missed questions go to Redo my mistakes.",
-    "Added: weekly leagues (Bronze to Diamond) in groups of about 20 students of the same year. Points come from right answers, Clinidle and duels won; on Monday the top 5 move up and the bottom 5 move down.",
-    "Added: \u201cI\u2019m confused, ask the chat\u201d under every answered question. It attaches the question to a chat message, so others can open it and help.",
-    "Changed: Sina opens faster on phones. After the first visit it starts from the copy saved on the phone instead of re-checking every file over the network, and it works offline.",
-    "Fixed: 1 reported question, Physiology, Renal physiology 2: physiology of the nephron."
+    "Added: Friends, live duels and weekly leagues. Add classmates, see how their week is going, challenge them to a quick quiz and climb from Bronze to Diamond.",
+    "Added: \u201cI\u2019m confused, ask the chat\u201d under every answered question, to bring the question into the chat.",
+    "Changed: Sina opens faster on phones and works offline.",
+    "Fixed: 1 reported question in Physiology."
   ] },
   { date: "28 November 2026", items: [
-    "Added: chat, with the number of students online in the header. Global room for everyone; 1st and 2nd year rooms for students logged in to an account. Each student picks a chat name, so real names stay private.",
-    "Added: dictionary. Select a word in a question, an explanation or a lecture and tap Define, or search from Settings \u2192 Dictionary. Definitions come from Wikipedia and Wiktionary.",
-    "Added: optional \u201cExplain the reasoning\u201d box under answered questions. Sina checks the explanation for the key ideas and shows which ones are mentioned; it never changes the score.",
-    "Added: a short guided tour on the first visit, pointing out the main buttons. Replay it from Settings \u2192 How Sina works.",
-    "Added: anonymous answer statistics, to find questions that are wrong, unclear or too hard. No name, account or email is recorded; it can be turned off in Settings.",
-    "Fixed: 1 reported question, Physiology, Bioenergetics 2: regulation of energy metabolism."
+    "Added: chat, with a room for everyone and one for each year.",
+    "Added: a dictionary, an optional \u201cExplain the reasoning\u201d box under answers, and a short tour for new visitors.",
+    "Added: anonymous answer statistics to find and fix weak questions. Turn them off in Settings.",
+    "Fixed: 1 reported question in Physiology."
   ] },
   { date: "25 November 2026", items: [
     "Added: 46 new questions for the Nephro/Bioenergetics midterm (Renal physiology 1 to 3, Bioenergetics 1 to 3), including ↑/↓ arrow questions on ADH, EPO, GFR, glucose storage and lipoproteins.",

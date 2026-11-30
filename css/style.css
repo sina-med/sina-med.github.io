@@ -2104,3 +2104,38 @@ div.smb-exp { border-radius: 16px; }
 /* the menu's ring art never widens the page */
 .drawer { overflow-x: hidden; box-sizing: border-box; max-width: 100%; }
 @media (max-width: 440px) and (min-width: 375px) { .bar .left { gap: .2rem !important; } .fr-hbtn { font-size: .72rem !important; padding: 0 .38rem !important; } .hdr-actions { gap: .2rem; } }
+
+/* ---------- phones: bottom tab bar ---------- */
+.tabbar, .m-year { display: none; }
+@media (max-width: 760px) {
+  :root { --tabh: calc(58px + env(safe-area-inset-bottom, 0px)); }
+  .tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 41; display: flex; justify-content: space-around; padding: 6px max(6px, env(safe-area-inset-right, 0px)) calc(6px + env(safe-area-inset-bottom, 0px)) max(6px, env(safe-area-inset-left, 0px)); background: var(--surface); border-top: 1px solid var(--line-strong); }
+  .tabbar .tb { position: relative; flex: 1; min-height: 46px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border: 0; background: none; padding: 0; font: 600 .68rem var(--sans); color: var(--muted); text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: color .15s ease; }
+  .tabbar .tb svg { width: 24px; height: 24px; }
+  .tabbar .tb[aria-current="page"] { color: var(--accent); }
+  :root[data-theme="dark"] .tabbar .tb[aria-current="page"] { color: #f76707; }
+  .tabbar .tb:active { transform: scale(.94); }
+  .tabbar .tb:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; border-radius: 10px; }
+  .tabbar .ndot { position: absolute; top: 3px; left: calc(50% + 6px); width: 9px; height: 9px; border-radius: 50%; background: #d3243b; border: 2px solid var(--surface); }
+  .tabbar .ndot[hidden] { display: none; }
+  body { padding-bottom: var(--tabh); }
+  body.no-tabbar, body.kb-open { padding-bottom: 0; }
+  body.no-tabbar .tabbar, body.kb-open .tabbar, body:has(.exam-bar) .tabbar, body:has(.fr-live) .tabbar, body:has(#welcome:not([hidden])) .tabbar { display: none; }
+  /* the header keeps the logo, search and settings */
+  .site-header .menu-btn, .site-header #prog, .site-header #fr-btn, .site-header #online-btn, .site-header #wl-btn { display: none !important; }
+  .m-year { display: flex; }
+  .drawer { padding-bottom: calc(var(--tabh) + 1rem) !important; }
+  /* anything fixed to the bottom sits above the bar */
+  .toast { bottom: calc(1.4rem + var(--tabh)); }
+  .to-top { bottom: calc(1.2rem + var(--tabh)); }
+  .jump-back { bottom: calc(1.2rem + var(--tabh)); }
+  .upd-bar { bottom: calc(16px + var(--tabh)); }
+  .dict { bottom: calc(16px + var(--tabh)); }
+  .fr-inv { bottom: calc(12px + var(--tabh)); }
+  body.no-tabbar .toast, body.kb-open .toast { bottom: 1.4rem; }
+}
+@media (max-width: 760px) {
+  .tabbar a.tb, :root[data-theme="dark"] .tabbar a.tb, .tabbar button.tb { color: var(--muted); }
+  .tabbar .tb[aria-current="page"] { color: var(--accent) !important; }
+  :root[data-theme="dark"] .tabbar .tb[aria-current="page"] { color: #f76707 !important; }
+}

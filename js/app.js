@@ -416,6 +416,8 @@
   function mgroup(label, rows, i) { return rows ? '<p class="mgrp" style="--i:' + i + '">' + esc(label) + "</p>" + rows : ""; }
   function renderDrawer() {
     var i = 0, h = "", g, gi;
+    /* phones: the year lives here, since the header has no room for it */
+    h += '<button type="button" class="mrow sm m-year" style="--i:0" id="m-year"><span class="ml">' + esc(progName()) + '</span><span class="mtag">Change year</span></button>';
     h += mrow("#/", T("nav.home"), "", i++);
     gi = i++; g = '<button class="mrow" style="--i:' + (i) + '" type="button" data-go="mv-subj" aria-haspopup="true"><span class="ml">Subjects</span></button>'; i++;
     if (progMidterms().length) g += mrow("#/midterm", "Upcoming midterms", "", i++);
@@ -448,6 +450,7 @@
       b.addEventListener("click", function () {
         drawer.querySelectorAll(".mview").forEach(function (v) { v.classList.toggle("cur", v.id === b.getAttribute("data-go")); });
         var f = drawer.querySelector(".mview.cur .mrow:not(.soon), .mview.cur .mback"); if (f) f.focus({ preventScroll: true });
+        tabSync();
       });
     });
   }
@@ -460,6 +463,7 @@
   function openDrawer() {
     renderDrawer();
     showDrawer(true, true);
+    var my = document.getElementById("m-year"); if (my) my.onclick = function () { closeDrawer(); tabSync(); yearChooser(); };
     document.body.classList.add("noscroll");
     menuBtn.setAttribute("aria-expanded", "true");
     menuBtn.setAttribute("aria-label", "Close menu");
@@ -471,6 +475,32 @@
     document.body.classList.remove("noscroll");
     menuBtn.setAttribute("aria-expanded", "false");
     menuBtn.setAttribute("aria-label", "Open menu");
+    tabSync();
+  }
+  /* ---------- phones: bottom tab bar (Home, Subjects, Practice, Friends, More) ---------- */
+  var tabbar = document.getElementById("tabbar");
+  function tabSync() {
+    if (!tabbar) return;
+    var h = location.hash, on = isOpen() ? (drawer.querySelector("#mv-subj.cur") ? "subj" : "more")
+      : /^#\/?$/.test(h) || !h ? "home" : /^#\/(subject|lecture|find)\//.test(h) ? "subj" : /^#\/(practice|papers|paper|mistakes|weak|review|progress|midterm|resume)\b/.test(h) ? "prac" : /^#\/friends\b/.test(h) ? "fr" : "";
+    tabbar.querySelectorAll(".tb").forEach(function (b) { if (b.dataset.t === on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
+    var fd = tabbar.querySelector('[data-t="fr"] .ndot'); if (fd) fd.hidden = !(window.SinaFriends && SinaFriends.badge && SinaFriends.badge());
+    var md = tabbar.querySelector('[data-t="more"] .ndot'); if (md) md.hidden = !newBadge();
+    document.body.classList.toggle("no-tabbar", /^#\/chat\b/.test(h));   /* the chat keeps its message box at the bottom */
+  }
+  window.SinaTabs = { sync: tabSync };
+  if (tabbar) {
+    tabbar.querySelector('[data-t="more"]').addEventListener("click", function () { if (isOpen() && !drawer.querySelector("#mv-subj.cur")) closeDrawer(); else { openDrawer(); } tabSync(); });
+    tabbar.querySelector('[data-t="subj"]').addEventListener("click", function () {
+      if (isOpen() && drawer.querySelector("#mv-subj.cur")) { closeDrawer(); tabSync(); return; }
+      if (!isOpen()) openDrawer();
+      var g = drawer.querySelector('[data-go="mv-subj"]'); if (g) g.click(); tabSync();
+    });
+    tabbar.addEventListener("click", function (e) { var a = e.target.closest("a.tb"); if (a && isOpen()) closeDrawer(); });
+    window.addEventListener("hashchange", tabSync);
+    /* hide the bar while typing, so it never sits on top of the keyboard */
+    document.addEventListener("focusin", function (e) { if (e.target.matches && e.target.matches("input:not([type=checkbox]):not([type=radio]), textarea, select")) document.body.classList.add("kb-open"); });
+    document.addEventListener("focusout", function () { setTimeout(function () { var a = document.activeElement; if (!(a && a.matches && a.matches("input:not([type=checkbox]):not([type=radio]), textarea, select"))) document.body.classList.remove("kb-open"); }, 50); });
   }
   /* kept for the code that still calls it: the menu is always an overlay */
   function applyLayout() { document.body.classList.remove("pinned"); }
@@ -2490,6 +2520,7 @@
   document.addEventListener("click", function (e) { var x = e.target.closest && e.target.closest(".cl-x, .cl-go"); if (!x) return; store.set("sina:clIntro", true); if (x.classList.contains("cl-x")) { var b = x.closest(".cl-ban"); if (b) b.remove(); } });
   function updateNewsDot() {
     /* What's new lives in the menu: its dot shows on the menu button */
+    if (window.SinaTabs) SinaTabs.sync();
     var d = document.querySelector("#menu-btn .mdot"); if (d) { d.hidden = !newBadge(); document.getElementById("menu-btn").setAttribute("aria-label", newBadge() ? "Open menu, What's new has news" : "Open menu"); }
     var w = document.getElementById("wl-btn"); if (!w) return;   /* Wardle button: shown when this year has a series; dot until today's case is done */
     var on = wlOn(); w.hidden = !on;
@@ -3954,9 +3985,12 @@
     }); });
     rows.sort(function (a, b) { return a.cov - b.cov || (a.acc === null ? -1 : a.acc) - (b.acc === null ? -1 : b.acc); });
     var perDay = Math.ceil(left / Math.max(dl, 1));
+    /* say which days the plan counts: today up to the day before the exam */
+    var DN = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], lastDay = new Date(); lastDay.setDate(lastDay.getDate() + Math.max(dl, 1) - 1);
+    var span = dl > 1 ? " (" + dl + " days: today to " + DN[lastDay.getDay()] + ")" : "";
     var tip = dl === 0 ? "Exam day: skim the summaries and high-yield tabs; no new material." :
       dl === 1 ? "Last day: redo your mistakes and do one past paper in Exam mode." :
-      left ? "Do about <strong>" + perDay + " questions a day</strong> to cover every midterm question at least once." : "Every midterm question answered right at least once. Keep going with past papers in Exam mode.";
+      left ? "Do about <strong>" + perDay + " questions a day</strong>" + span + " to cover every midterm question at least once." : "Every midterm question answered right at least once. Keep going with past papers in Exam mode.";
     var openPlan = store.get("sina:cramOpen", false), weak = rows.filter(function (r) { return r.cov < 1; }).slice(0, 2);
     var lead = dl <= 1 ? (dl === 0 ? "Exam day" : "Last day") : left ? "~" + perDay + " questions a day" : "All covered";
     var startWith = weak.length ? "Start with " + weak.map(function (r) { return r.title; }).join(" and ") : "Every lecture covered";

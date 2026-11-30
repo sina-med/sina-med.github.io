@@ -326,3 +326,5 @@ a.fr-now:hover { text-decoration: underline; }
   background-color: #bd390b; border-color: #bd390b;
 }
 :root[data-theme="dark"] .btn.primary:hover { background-color: #a83209; border-color: #a83209; }
+/* phones: duel invites and friend requests sit above the bottom tab bar */
+@media (max-width: 760px) { .fr-inv { bottom: calc(12px + var(--tabh)); } body.no-tabbar .fr-inv, body.kb-open .fr-inv { bottom: calc(12px + env(safe-area-inset-bottom, 0px)); } }
