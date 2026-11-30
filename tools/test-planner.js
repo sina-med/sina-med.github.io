@@ -18,6 +18,12 @@ test("a repeat within 20 hours changes neither accuracy nor stability", () => {
 test("a repeat after 5 days is not fresh, after 21 days it is", () => {
   assert.equal(top([R(1, 0, 1), R(1, 5, 1)], 5, 9).n, 1); assert.equal(top([R(1, 0, 1), R(1, 21, 1)], 21, 30).n, 2);
 });
+test("S never rises above the cap", () => near(top(fill(40, i => R(i, 0, 1)), 0, 10).S, 180));
+test("a well-practised lecture fades without review", () => {
+  const g = fill(60, i => R(i, i / 3, i % 10 ? 1 : 0)), at = d => top(g, 20 + d, null).proj;
+  assert(at(30) < at(0) - 0.1); assert(at(90) < at(30) - 0.1); assert(at(365) < 0.2);
+  assert(top(g, 20, 110).proj < 0.7);
+});
 test("variant group members share freshness", () => assert.equal(top([R(1, 0, 1, { g: "x" }), R(2, 1, 1, { g: "x" })], 2, 9).n, 1));
 test("a correct fresh answer raises projected accuracy", () => { const b = [R(1, 0, 1), R(2, 0, 0)]; assert(top(b.concat(R(3, 1, 1)), 1, 10).proj > top(b, 1, 10).proj); });
 test("time without review lowers it", () => {
