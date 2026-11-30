@@ -62,7 +62,7 @@ test("checkpoint time follows its size", () => assert.equal(P.blocks([row("a", n
 test("an exhausted bank offers no checkpoint", () => assert.equal(P.blocks([row("a", none, { pool: 0 })], today).length, 0));
 test("deferred work says how much time it lacks, or that no day is left", () => {
   const s = P.schedule(fill(12, i => row("t" + i, none, { pool: 20, examDay: today + 1 })), today, 40, {}); assert(s.deferred.every(b => b.need > 0));
-  const m = P.schedule([row("a", none, { examDay: today + 1 })], today, 40, { "a:checkpoint": { day: today + 1 } }); assert.equal(m.deferred[0].need, null);
+  const m = P.schedule([row("a", none, { examDay: today + 1 })], today, 40, { "a:checkpoint": { day: today + 1 } }); assert.equal(m.deferred[0].need, null); assert.equal(m.deferred[0].late, false);
 });
 test("several exams: the nearer one comes first", () => { const s = P.schedule([row("far", none, { examDay: today + 20 }), row("near", none, { examDay: today + 3 })], today, 40, {}); assert.equal(s.days[0].blocks[0].l, "near"); });
 test("no exam: a plan for the week", () => { const s = P.schedule([row("a", none, { examDay: null })], today, 40, {}); assert.equal(s.days.length, 7); assert.equal(s.days[0].blocks.length, 1); });

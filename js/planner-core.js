@@ -159,7 +159,7 @@
     diag.forEach(function (b) { if (!put(b, true)) again.push(b); });
     rest.concat(again).sort(function (a, b) { return b.p - a.p; }).forEach(function (b) {
       if (put(b, false)) return;
-      b.late = b.from > days[days.length - 1].day;
+      b.late = b.from > days[days.length - 1].day && b.from <= last(b);
       b.reason = b.from > last(b) ? "moved past the exam" : b.late ? "planned for later" : "no time left before " + (b.examDay !== null && b.examDay - today <= 7 ? "the exam" : "the end of the week");
       /* what it would take: the smallest extra time on one of the days it may still use; null when no day is left for it */
       var open = days.filter(function (d) { return d.day >= b.from && d.day <= last(b); });
