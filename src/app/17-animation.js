@@ -24,6 +24,7 @@
   }
   function scoreReveal(p, score, n) {
     try { ev("quiz-finished"); } catch (e) {}
+    try { remindNudge(p.querySelector(".score-reveal"), "quiz", 0); } catch (e) {}
     var ring = p.querySelector(".score-reveal .fg"), num = p.querySelector(".sr-n"), pc = p.querySelector(".sr-pct"), pct = n ? Math.round(score / n * 100) : 0;
     requestAnimationFrame(function () { if (ring) ring.style.strokeDashoffset = ring.getAttribute("data-to"); });
     if (REDUCE) return;
