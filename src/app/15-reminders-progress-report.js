@@ -284,11 +284,16 @@
     };
     v.querySelector("#rd-send").onclick = function () {
       var b = this; b.disabled = true; b.textContent = "Sending…";
-      SinaReports.report({ k: q._k || qKey(q), src: q._lid || src, q: q.q, options: q.options, answer: ans, note: v.querySelector("#rd-note").value }, pic || "").then(function (r) {
-        if (r === "sent") { close(); toast("Thanks, the report was sent."); }
-        else if (r === "pending") { close(); toast("Pending send: saved on this device. Retry it in Exam planner, My reports." + (pic ? " The picture was not kept: report this question again to add it." : ""), 6000); }
-        else { b.disabled = false; b.textContent = "Send report"; toast("Could not save the report on this device."); }
-      });
+      if (window.SinaReports && window.SinaLabs && SinaLabs.on("planner")) {
+        SinaReports.report({ k: q._k || qKey(q), src: q._lid || src, q: q.q, options: q.options, answer: ans, note: v.querySelector("#rd-note").value }, pic || "").then(function (r) {
+          if (r === "sent") { close(); toast("Thanks, the report was sent."); }
+          else if (r === "pending") { close(); toast("Pending send: saved on this device. Retry it in Exam planner, My reports." + (pic ? " The picture was not kept: report this question again to add it." : ""), 6000); }
+          else { b.disabled = false; b.textContent = "Send report"; toast("Could not save the report on this device."); }
+        });
+        return;
+      }
+      fetch(S.api, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ type: "report", src: q._lid || src, k: q._k || qKey(q), q: q.q, options: q.options, answer: ans, note: v.querySelector("#rd-note").value, img: pic || "" }) })
+        .then(function () { close(); toast("Thanks, the report was sent."); }, function () { b.disabled = false; b.textContent = "Send report"; toast("Could not send. Check your connection."); });
     };
   }
   function reportMistake(q, src) {

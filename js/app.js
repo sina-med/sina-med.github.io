@@ -420,7 +420,7 @@
     h += '<button type="button" class="mrow sm m-year" style="--i:0" id="m-year"><span class="ml">' + esc(progName()) + '</span><span class="mtag">Change year</span></button>';
     h += mrow("#/", T("nav.home"), "", i++);
     gi = i++; g = '<button class="mrow" style="--i:' + (i) + '" type="button" data-go="mv-subj" aria-haspopup="true"><span class="ml">Subjects</span></button>'; i++;
-    if (window.SinaPlanner) g += mrow("#/planner", "Exam planner", "", i++);
+    if (window.SinaPlanner && window.SinaLabs && SinaLabs.on("planner")) g += mrow("#/planner", "Exam planner", "", i++);
     if (progMidterms().length) g += mrow("#/midterm", "Upcoming midterms", "", i++);
     var practiceSubs = progSubjects().filter(function (sb) { return practiceCount(sb).lec || practiceCount(sb).papers; });
     if (practiceSubs.length) g += mrow("#/practice", "Practice questions", "", i++);
@@ -3117,11 +3117,16 @@
     };
     v.querySelector("#rd-send").onclick = function () {
       var b = this; b.disabled = true; b.textContent = "Sending…";
-      SinaReports.report({ k: q._k || qKey(q), src: q._lid || src, q: q.q, options: q.options, answer: ans, note: v.querySelector("#rd-note").value }, pic || "").then(function (r) {
-        if (r === "sent") { close(); toast("Thanks, the report was sent."); }
-        else if (r === "pending") { close(); toast("Pending send: saved on this device. Retry it in Exam planner, My reports." + (pic ? " The picture was not kept: report this question again to add it." : ""), 6000); }
-        else { b.disabled = false; b.textContent = "Send report"; toast("Could not save the report on this device."); }
-      });
+      if (window.SinaReports && window.SinaLabs && SinaLabs.on("planner")) {
+        SinaReports.report({ k: q._k || qKey(q), src: q._lid || src, q: q.q, options: q.options, answer: ans, note: v.querySelector("#rd-note").value }, pic || "").then(function (r) {
+          if (r === "sent") { close(); toast("Thanks, the report was sent."); }
+          else if (r === "pending") { close(); toast("Pending send: saved on this device. Retry it in Exam planner, My reports." + (pic ? " The picture was not kept: report this question again to add it." : ""), 6000); }
+          else { b.disabled = false; b.textContent = "Send report"; toast("Could not save the report on this device."); }
+        });
+        return;
+      }
+      fetch(S.api, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ type: "report", src: q._lid || src, k: q._k || qKey(q), q: q.q, options: q.options, answer: ans, note: v.querySelector("#rd-note").value, img: pic || "" }) })
+        .then(function () { close(); toast("Thanks, the report was sent."); }, function () { b.disabled = false; b.textContent = "Send report"; toast("Could not send. Check your connection."); });
     };
   }
   function reportMistake(q, src) {
@@ -4126,7 +4131,8 @@
     if (parts[0] === "anking") return ankingView(parts[1]);
     if (parts[0] === "year" && progValid(parts[1])) { setProgram(parts[1], true); location.replace("#/"); return; }
     if (parts[0] === "midterm") return midtermView();
-    if (parts[0] === "planner" && window.SinaPlanner) return SinaPlanner.route(parts.slice(1));
+    if (parts[0] === "labs" && window.SinaLabs && SinaLabs.view(setView, esc)) return;   /* only the moderator; anyone else gets "not found" */
+    if (parts[0] === "planner" && window.SinaPlanner && window.SinaLabs && SinaLabs.on("planner")) return SinaPlanner.route(parts.slice(1));
     if (parts[0] === "progress") return progressView();
     if (parts[0] === "account") return accountView();
     if (parts[0] === "mistakes") return mistakesView();
@@ -4255,5 +4261,5 @@
   }
   /* Smart MCQ beta: read-only access to the question renderer and helpers (used by js/smart-beta.js only) */
   window.SinaBeta = { qKey: qKey, questionsPanel: questionsPanel, setView: setView, esc: esc, shuffle: shuffle, shuffleQ: shuffleQ, toast: toast, lectureTitle: lectureTitle,
-    program: function () { return PROG; }, midterms: progMidterms, reportMistake: reportMistake };   /* also used by the exam planner */
+    program: function () { return PROG; }, midterms: progMidterms, reportMistake: reportMistake, drawer: renderDrawer };   /* also used by the exam planner */
 })();

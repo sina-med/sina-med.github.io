@@ -56,7 +56,7 @@
         return new Promise(function (ok) { var stop = fb.auth().onAuthStateChanged(function (u) { stop(); ok(u); }); });
       })
       .then(function (u) { return u ? { user: u } : fb.auth().signInAnonymously(); })
-      .then(function (c) { uid = c.user.uid; return db; });
+      .then(function (c) { uid = c.user.uid; told(); return db; });
     readyP.catch(function () { readyP = null; });
     return readyP;
   }
@@ -105,15 +105,16 @@
 
   /* ---------- moderator: the Firebase user IDs allowed to delete messages (the database rules check the same list) ---------- */
   var MODS = ["qrz7YcpRVqQ4izBxCn5upDCg4mg1"];
+  function told() { try { document.dispatchEvent(new CustomEvent("sina:mod")); } catch (e) {} }   /* js/labs.js listens */
   function isMod() { return !!uid && MODS.indexOf(uid) > -1; }
   function modEmail() { var u = fb && fb.auth().currentUser; return u && !u.isAnonymous ? u.email : ""; }
   function modSignIn(email, pass) {
     return ready().then(leavePresence).then(function () { return fb.auth().signInWithEmailAndPassword(email, pass); })
-      .then(function (c) { uid = c.user.uid; joinPresence(); });
+      .then(function (c) { uid = c.user.uid; joinPresence(); told(); });
   }
   function modSignOut() {
     return ready().then(leavePresence).then(function () { return fb.auth().signOut(); })
-      .then(function () { return fb.auth().signInAnonymously(); }).then(function (c) { uid = c.user.uid; joinPresence(); });
+      .then(function () { return fb.auth().signInAnonymously(); }).then(function (c) { uid = c.user.uid; joinPresence(); told(); });
   }
 
   function fmtTime(t) { var d = new Date(t), now = new Date(); var hm = ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2); return d.toDateString() === now.toDateString() ? hm : d.getDate() + "/" + (d.getMonth() + 1) + " " + hm; }
@@ -161,7 +162,7 @@
     ready().then(function () {
       if (isMod()) {
         setView(head + '<p class="lede-s">Signed in as moderator: <strong>' + esc(modEmail()) + '</strong>. A &times; next to each message deletes it for everyone.</p>' +
-          '<div class="row"><a class="btn primary" href="#/chat">Open the chat</a><button type="button" class="btn" id="mod-out">Sign out</button></div><p class="ch-err" id="mod-err" role="alert"></p></div>', "Moderator");
+          '<div class="row"><a class="btn primary" href="#/chat">Open the chat</a>' + (window.SinaLabs ? '<a class="btn" href="#/labs">New features</a>' : "") + '<button type="button" class="btn" id="mod-out">Sign out</button></div><p class="ch-err" id="mod-err" role="alert"></p></div>', "Moderator");
         document.getElementById("mod-out").onclick = function () { modSignOut().then(function () { modView(setView); }, function () { document.getElementById("mod-err").textContent = "Could not sign out. Try again."; }); };
         return;
       }
@@ -299,7 +300,7 @@
 
   /* shared with js/friends.js: the same Firebase connection and anonymous sign-in */
   window.SinaFB = { on: function () { return !!FIREBASE; }, ready: function () { return ready().then(function () { return { db: db, fb: fb, uid: uid }; }); }, name: myName, setName: function (n) { var c = checkName(n); if (!c.err) put(NICK, c.name); return c; } };
-  window.SinaChat = { view: view, body: bodyHTML, configured: function () { return !!FIREBASE; }, counts: function () { return counts; } };
+  window.SinaChat = { view: view, body: bodyHTML, configured: function () { return !!FIREBASE; }, counts: function () { return counts; }, isMod: isMod, ready: ready };
   /* start the counter once the page has settled, so it never slows the first load */
   if (FIREBASE) window.addEventListener("load", function () { setTimeout(startPresence, 1200); });
 })();

@@ -13,7 +13,8 @@
   function key(n) { return "sinaplan:" + n + ":" + owner(); }
   function get(n, d) { try { var v = JSON.parse(localStorage.getItem(key(n))); return v === null ? d : v; } catch (e) { return d; } }
   function set(n, v) { try { localStorage.setItem(key(n), JSON.stringify(v)); return true; } catch (e) { if (H()) H().toast("This device is out of space: the planner could not save.", 4000); return false; } }
-  function on() { return get("on", 0) === 1; }
+  function open() { return !window.SinaLabs || SinaLabs.on("planner"); }   /* moderator only until it is released (js/labs.js) */
+  function on() { return open() && get("on", 0) === 1; }
   function now() { return Date.now(); }
   function today() { return P.dayOf(now()); }
   function $(id) { return document.getElementById(id); }
@@ -162,7 +163,7 @@
   /* asks on the button itself: the first press explains, the second acts (browser dialogs are blocked in some frames) */
   function again(b, text) { if (b.dataset.sure) return true; b.dataset.sure = "1"; b.textContent = text; return false; }
   var TITLE = "Exam planner";
-  function head(t, sub) { return '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / ' + (sub ? '<a href="#/planner">' + TITLE + "</a> / " + esc(sub) : TITLE) + "</p><h1>" + t + "</h1>"; }
+  function head(t, sub) { return '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / ' + (sub ? '<a href="#/planner">' + TITLE + "</a> / " + esc(sub) : TITLE) + "</p>" + (window.SinaLabs ? '<p class="pl-s">Only you can see this page.</p>' : "") + "<h1>" + t + "</h1>"; }
   function title(id) { return H().lectureTitle(id) || (S.lectures[id] || {}).title || id; }
   function dayName(d) { var n = d - today(); if (n <= 0) return "today"; if (n === 1) return "tomorrow"; var x = new Date(); x.setDate(x.getDate() + n); return x.toLocaleDateString("en-GB", n < 7 ? { weekday: "long" } : { weekday: "short", day: "numeric", month: "short" }); }
   function dateOf(t) { return new Date(t).toLocaleDateString("en-GB", { day: "numeric", month: "short" }); }
