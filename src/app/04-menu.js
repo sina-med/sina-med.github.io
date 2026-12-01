@@ -36,6 +36,7 @@
     h += '<button type="button" class="mrow sm m-year" style="--i:0" id="m-year"><span class="ml">' + esc(progName()) + '</span><span class="mtag">Change year</span></button>';
     h += mrow("#/", T("nav.home"), "", i++);
     gi = i++; g = '<button class="mrow" style="--i:' + (i) + '" type="button" data-go="mv-subj" aria-haspopup="true"><span class="ml">Subjects</span></button>'; i++;
+    if (window.SinaPlanner && window.SinaLabs && SinaLabs.on("planner")) g += mrow("#/planner", "Exam planner", "", i++);
     if (progMidterms().length) g += mrow("#/midterm", "Upcoming midterms", "", i++);
     var practiceSubs = progSubjects().filter(function (sb) { return practiceCount(sb).lec || practiceCount(sb).papers; });
     if (practiceSubs.length) g += mrow("#/practice", "Practice questions", "", i++);
