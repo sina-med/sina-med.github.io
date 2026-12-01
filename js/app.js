@@ -4261,5 +4261,5 @@
   }
   /* Smart MCQ beta: read-only access to the question renderer and helpers (used by js/smart-beta.js only) */
   window.SinaBeta = { qKey: qKey, questionsPanel: questionsPanel, setView: setView, esc: esc, shuffle: shuffle, shuffleQ: shuffleQ, toast: toast, lectureTitle: lectureTitle,
-    program: function () { return PROG; }, midterms: progMidterms, reportMistake: reportMistake, drawer: renderDrawer };   /* also used by the exam planner */
+    program: function () { return PROG; }, midterms: progMidterms, reportMistake: reportMistake, drawer: renderDrawer, reindex: function () { IDX = null; QIDX = null; } };   /* also used by the exam planner */
 })();
