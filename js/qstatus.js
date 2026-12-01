@@ -32,7 +32,11 @@
     Object.keys(S.lectures || {}).forEach(function (l) { S.lectures[l].mcqs = apply(S.lectures[l].mcqs); });
     (S.papers || []).forEach(function (p) { if (p.questions) p.questions = apply(p.questions); });
     Object.keys(S.paperQs || {}).forEach(function (p) { S.paperQs[p] = apply(S.paperQs[p]); });
+    /* search and mistakes remember positions: build them again */
+    if (window.SinaBeta && SinaBeta.reindex) SinaBeta.reindex();
   }
+  /* the released list, before anything is added or hidden: duels use its positions (js/friends.js) */
+  Object.keys(S.lectures || {}).forEach(function (l) { var L = S.lectures[l]; if (!L._base) L._base = L.mcqs || []; });
   /* questions published by a staff decision */
   Object.keys(st.published || {}).forEach(function (l) { var L = S.lectures[l]; if (L) L.mcqs = (L.mcqs || []).concat(st.published[l]); });
   applyAll();
