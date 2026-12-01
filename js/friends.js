@@ -541,7 +541,7 @@
       var fr = box.closest(".fr"); if (fr) fr.classList.toggle("fr-live", t < (D.qs.length) * slot);
       if (t < 0) { var cd = "cd" + Math.ceil(-t / 1000); if (drawn !== cd) { drawn = cd; box.innerHTML = '<p class="fr-vs"><b>' + esc(D.an) + "</b> vs <b>" + esc(D.bn) + '</b></p><p class="fr-count">' + Math.ceil(-t / 1000) + "</p><p class=\"meta\">" + esc(labelOf(D.cfg.src)) + "</p>"; } return; }
       if (k >= n) return results();
-      var x = qAt(D.qs[k]), q = x && x.q, ph = t - k * slot, open = ph < sec * 1000, mine = ans(me, k), theirs = ans(opp(), k);
+      var x = qAt(D.qs[k]), q = x && x.q, ph = t - k * slot, mine = ans(me, k), theirs = ans(opp(), k), open = ph < sec * 1000 && !(mine && theirs);
       var key = "q" + k + (open ? "o" : "r") + (mine ? "m" : "") + (theirs ? "t" : "");
       var bar = box.querySelector(".fr-time i"); if (bar) bar.style.width = (open ? Math.max(0, 100 - ph / (sec * 10)) : 0) + "%";
       if (key === drawn && !force) return; drawn = key;
