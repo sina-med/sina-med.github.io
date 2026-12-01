@@ -308,16 +308,24 @@
   function ordinal(n) { var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
 
   /* ---------- duels ---------- */
+  /* the lecture as released: js/qstatus.js keeps it in _base when it hides or adds questions, so a position means the same question on every device */
+  function qList(L) { return L._base || L.mcqs || []; }
   function pool(src) {
     var S = window.SINA || {}, ids = [];
     if (/^mid:/.test(src)) { var m = (A().midterms() || []).filter(function (x) { return x.id === src.slice(4); })[0]; (m ? m.groups : []).forEach(function (g) { g.items.forEach(function (it) { ids.push(it.id); }); }); }
     else ids = [src];
     var out = [];
-    ids.forEach(function (l) { ((S.lectures[l] || {}).mcqs || []).forEach(function (q, i) { if (!q.target && !q.answers && !q.flow && !q.chart && !q.img && !q.fig && q.options && q.options.length > 1 && typeof q.answer === "number") out.push(l + "|" + i); }); });
+    ids.forEach(function (l) { var L = S.lectures[l] || {}; qList(L).forEach(function (q, i) { if (L._base && L.mcqs.indexOf(q) < 0) return; /* hidden on this device */ if (!q.target && !q.answers && !q.flow && !q.chart && !q.img && !q.fig && q.options && q.options.length > 1 && typeof q.answer === "number") out.push(l + "|" + i); }); });
     return out;
   }
-  function pickQs(cfg) { var p = pool(cfg.src); for (var i = p.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = p[i]; p[i] = p[j]; p[j] = t; } return p.slice(0, cfg.n); }
-  function qAt(code) { var k = code.split("|"), L = (window.SINA.lectures || {})[k[0]]; return L && L.mcqs[+k[1]] ? { l: k[0], q: L.mcqs[+k[1]] } : null; }
+  function pickQs(cfg) { var p = pool(cfg.src); for (var i = p.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = p[i]; p[i] = p[j]; p[j] = t; } return p.slice(0, cfg.n).map(function (c) { var x = qAt(c); return x ? c + "|" + A().qKey(x.q) : c; }); }
+  /* "lecture|position|key": the key decides when the position holds another question (the two players can have different versions of Sina).
+     Duels started by an older version have no key, and older versions ignore it. */
+  function qAt(code) {
+    var k = code.split("|"), L = (window.SINA.lectures || {})[k[0]], list = L ? qList(L) : [], q = list[+k[1]] || null;
+    if (k[2] && (!q || A().qKey(q) !== k[2])) q = list.filter(function (x) { return A().qKey(x) === k[2]; })[0] || null;
+    return q ? { l: k[0], q: q } : null;
+  }
   function sources() {
     var out = [];
     (A().midterms() || []).forEach(function (m) { if (pool("mid:" + m.id).length >= 5) out.push({ v: "mid:" + m.id, t: "Mixed: " + m.title }); });
