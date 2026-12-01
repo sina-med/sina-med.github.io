@@ -135,6 +135,19 @@ test("staff suspension hides, a checked explanation replaces, an open quiz list 
 });
 test("an open quiz keeps its numbering when a report hides a question", async () => { const p = page(), open = p.S.lectures.l.mcqs; await p.rep(); assert.equal(open.length, 2); assert.equal(p.left(), 1); });
 
+/* duels: the real functions from js/friends.js, two players with different lists */
+function duel(L) {
+  const s = fs.readFileSync(path.join(__dirname, "../js/friends.js"), "utf8"), a = s.indexOf("  function qList(L)"), b = s.indexOf("  function sources()"), ctx = { SINA: { lectures: { l: L } }, A: () => ({ qKey: q => "k" + q.q, midterms: () => [] }), Math };
+  ctx.window = ctx; vm.runInNewContext(s.slice(a, b) + ";this.F={pool,pickQs,qAt}", ctx); return ctx.F;
+}
+const dq = n => ({ q: String(n), options: ["a", "b"], answer: 0 }), ten = fill(10, dq);
+test("duel: same question when one player hides some", () => { const me = duel({ mcqs: ten }), opp = duel({ _base: ten, mcqs: ten.filter(q => q.q !== "0" && q.q !== "4") }); for (const c of me.pickQs({ src: "l", n: 10 })) assert.equal(opp.qAt(c).q.q, me.qAt(c).q.q); });
+test("duel: a hidden question is never picked, and positions stay those of the released list", () => { const p = duel({ _base: ten, mcqs: ten.slice(1) }).pool("l"); assert.equal(p.length, 9); assert.equal(p[0], "l|1"); });
+test("duel: the key wins when the opponent has another version of the lecture", () => { const other = [dq("new")].concat(ten), f = duel({ mcqs: other }); assert.equal(f.qAt("l|3|k3").q.q, "3"); assert.equal(f.qAt("l|3|kgone"), null); });
+test("duel: old codes without a key still work, and old versions can read new codes", () => { const f = duel({ mcqs: ten }); assert.equal(f.qAt("l|3").q.q, "3"); const c = f.pickQs({ src: "l", n: 1 })[0].split("|"); assert.equal(c.length, 3); assert.equal("k" + ten[+c[1]].q, c[2]); });
+test("duel: questions published on this device only are not used", () => { const f = duel({ _base: ten, mcqs: ten.concat(dq("pub")) }); assert.equal(f.pool("l").length, 10); });
+test("the overlay keeps the released list and resets search", async () => { const p = page(); let n = 0; p.S.lectures.l._base.length; await p.rep(); assert.equal(p.S.lectures.l._base.length, 2); assert.equal(p.left(), 1); });
+
 /* owner-only gate: the real js/labs.js */
 function labs(opt) {
   opt = opt || {}; const store = opt.flag ? { "sinalabs:on": JSON.stringify(opt.flag) } : {}, on = {}, files = [], o = { mod: !!opt.mod, redraw: 0, hash: 0, views: 0, html: "" };
