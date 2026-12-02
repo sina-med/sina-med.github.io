@@ -112,6 +112,19 @@
     var p = m.date.split("-"), d = new Date(+p[0], +p[1] - 1, +p[2]), t = new Date(); t.setHours(0, 0, 0, 0);
     return Math.round((d - t) / 864e5);
   }
+  /* the cram plan's numbers, also used by the midterm page: per lecture right/total, questions a day, the two least covered */
+  function midPlan(m, dl) {
+    var rt = store.get("sina:right", {}), rows = [], left = 0;
+    m.groups.forEach(function (g) { g.items.forEach(function (id) {
+      var L = S.lectures[id]; if (!L) return;
+      var fig = L.visual && L.visual.figure, total = 0, right = 0;
+      (L.mcqs || []).forEach(function (q) { if (q.target && !fig) return; total++; if (rt[qKey(q)]) right++; });
+      left += total - right;
+      rows.push({ id: id, title: lectureTitle(id) || L.title, total: total, right: right, cov: total ? right / total : 1 });
+    }); });
+    var sorted = rows.slice().sort(function (a, b) { return a.cov - b.cov; });
+    return { rows: rows, left: left, perDay: Math.ceil(left / Math.max(dl || 1, 1)), weak: sorted.filter(function (r) { return r.cov < 1; }).slice(0, 2) };
+  }
   function cramPlan(m, dl) {
     var rt = store.get("sina:right", {}), st = store.get("sina:stats", {}), byL = {}, rows = [], left = 0;
     Object.keys(rt).forEach(function (k) { byL[k] = rt[k]; });
@@ -188,7 +201,7 @@
     if (parts[0] === "usmle") return usmleView();
     if (parts[0] === "anking") return ankingView(parts[1]);
     if (parts[0] === "year" && progValid(parts[1])) { setProgram(parts[1], true); location.replace("#/"); return; }
-    if (parts[0] === "midterm") return midtermView();
+    if (parts[0] === "midterm") return midtermView(parts[1]);
     if (parts[0] === "labs" && window.SinaLabs && SinaLabs.view(setView, esc)) return;   /* only the moderator; anyone else gets "not found" */
     if (parts[0] === "planner" && window.SinaPlanner && window.SinaLabs && SinaLabs.on("planner")) return SinaPlanner.route(parts.slice(1));
     if (parts[0] === "progress") return progressView();
