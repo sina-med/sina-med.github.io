@@ -4,8 +4,8 @@ SINA.lectures["semio-cv-angina"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Angina pectoris",
- "sourceFile": "Cardiovascular Semiology 4 (Angina Pectoris).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1nPR3dTTx8z_Kw6chp2ebzPP_psEYUafj/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 4 (Angina pectoris).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1IWMWI4_J7uMNct8VeSZScf7gxEsz2HhV/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -142,7 +142,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/12.jpg",
      "lec": "Angina pectoris",
-     "n": 12
+     "n": 13
     }
    ]
   },
@@ -178,12 +178,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/23.jpg",
      "lec": "Angina pectoris",
-     "n": 23
+     "n": 24
     },
     {
      "src": "files/slides/semio-cv-angina/24.jpg",
      "lec": "Angina pectoris",
-     "n": 24
+     "n": 25
     }
    ]
   },
@@ -206,7 +206,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/17.jpg",
      "lec": "Angina pectoris",
-     "n": 17
+     "n": 18
     }
    ]
   },
@@ -235,12 +235,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/20.jpg",
      "lec": "Angina pectoris",
-     "n": 20
+     "n": 21
     },
     {
      "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 20
     }
    ]
   },
@@ -258,7 +258,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 20
     }
    ]
   },
@@ -276,7 +276,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 20
     }
    ]
   },
@@ -294,7 +294,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 20
     }
    ]
   },
@@ -312,12 +312,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/26.jpg",
      "lec": "Angina pectoris",
-     "n": 26
+     "n": 27
     },
     {
      "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 27
+     "n": 28
     }
    ]
   },
@@ -335,7 +335,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 27
+     "n": 28
     }
    ]
   },
@@ -356,12 +356,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/26.jpg",
      "lec": "Angina pectoris",
-     "n": 26
+     "n": 27
     },
     {
      "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 27
+     "n": 28
     }
    ]
   }
