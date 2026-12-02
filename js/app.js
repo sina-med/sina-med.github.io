@@ -4144,7 +4144,7 @@
     if (parts[0] === "resume") return resumeView();
     if (parts[0] === "install") return installView();
     if (parts[0] === "tour" && window.SinaTour) { location.replace("#/"); SinaTour.open(); return; }
-    if (parts[0] === "chat" && window.SinaChat) return SinaChat.view(setView, parts[1]);
+    if (parts[0] === "chat" && window.SinaChat) return SinaChat.view(setView, parts[1], parts.slice(2));
     if (parts[0] === "friends" && window.SinaFriends) return SinaFriends.view(setView, parts[1], parts[2]);
     if (parts[0] === "find") return findView(parts[1], parts[2], decodeURIComponent(parts[3] || ""));
     if (parts[0] === "practice") return parts[1] ? practiceView(parts[1], parts[2], parts[3]) : practiceHome();

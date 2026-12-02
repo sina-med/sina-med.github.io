@@ -1,7 +1,8 @@
 /* Live "online now" counter and student chat (Firebase Realtime Database).
    Inert until FIREBASE below is filled in: see community/SETUP.md.
    Rooms: "global" (everyone reads and writes) and one per year (only students logged in to a Sina account, in that year).
-   Nothing from the student's progress is sent; a chat message carries a nickname, the text and the time. */
+   Nothing from the student's progress is sent; a chat message carries a nickname, the text and the time.
+   Replies, pictures, threads and reports: database rules in community/chat-rules.json. */
 (function () {
   "use strict";
   var FIREBASE = {
@@ -18,7 +19,7 @@
   }; */
   var SDK = "https://www.gstatic.com/firebasejs/10.14.1/";
   var ROOMS = { global: "Global", y1: "1st year", y2: "2nd year" };
-  var MAX = 500, KEEP = 80;
+  var MAX = 500, KEEP = 80, TKEEP = 200;
 
   function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } }
   /* saved keys travel with the student's account: record the change, or the next sync brings back the old value */
@@ -26,8 +27,10 @@
     try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {}
     try { if (window.SinaSync && SinaSync.touch) SinaSync.touch(k); } catch (e) {}
   }
-  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function cssq(s) { return window.CSS && CSS.escape ? CSS.escape(s) : String(s).replace(/["\\]/g, "\\$&"); }
   function acct() { try { return window.SinaSync && SinaSync.acc && SinaSync.acc(); } catch (e) { return null; } }
+  function hasAcct() { var a = acct(); return !!(a && a.user); }
   function year() { var p = String(get("sina:program", "") || ""), y = p.split("-")[0]; return ROOMS[y] ? y : null; }
   /* which rooms this visitor may open */
   function myRooms() { var a = acct(), y = year(), r = ["global"]; if (a && a.user && y) r.push(y); return r; }
@@ -41,6 +44,8 @@
     if (!/^[\p{L}\p{N} _.\-]+$/u.test(n)) return { err: "Letters, numbers, spaces, _ . - only." };
     return { name: n };
   }
+  function toast(m) { if (window.SinaApp && SinaApp.toast) SinaApp.toast(m, 3500); }
+  function reduced() { return window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches; }
 
   /* ---------- Firebase, loaded only when configured ---------- */
   var fb = null, db = null, uid = null, readyP = null;
@@ -97,10 +102,10 @@
     b.setAttribute("aria-label", n + " student" + (n > 1 ? "s" : "") + " online. Open the chat");
   }
 
-  /* ---------- chat page (#/chat, #/chat/y1 …) ---------- */
-  var live = null;   /* the room listener, detached when leaving the page */
+  /* ---------- page listeners, detached when leaving the page or changing room ---------- */
+  var offs = [];
   var renaming = false;   /* "change" next to the name: show the name picker again */
-  function detach() { if (live) { live.ref.off("child_added", live.fn); live.ref.off("child_removed", live.gone); live = null; } countCbs = []; }
+  function detach() { offs.forEach(function (f) { try { f(); } catch (e) {} }); offs = []; countCbs = []; }
   window.addEventListener("hashchange", function () { if (!/^#\/chat\b/.test(location.hash)) detach(); });
 
   /* ---------- moderator: the Firebase user IDs allowed to delete messages (the database rules check the same list) ---------- */
@@ -116,11 +121,25 @@
     return ready().then(leavePresence).then(function () { return fb.auth().signOut(); })
       .then(function () { return fb.auth().signInAnonymously(); }).then(function (c) { uid = c.user.uid; joinPresence(); told(); });
   }
+  /* replies, pictures, threads and reports: the moderator's preview until they are released (js/labs.js, "chat") */
+  var RELEASED = false;
+  function plus() { return RELEASED || !!(window.SinaLabs && SinaLabs.on("chat")); }
 
   function fmtTime(t) { var d = new Date(t), now = new Date(); var hm = ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2); return d.toDateString() === now.toDateString() ? hm : d.getDate() + "/" + (d.getMonth() + 1) + " " + hm; }
-  /* ---------- "I'm confused": a message can point at one question ----------
-     The link travels inside the text as ⟦q:lectureId:questionKey⟧ so the database rules need no new field. */
-  var QTAG = /^⟦q:([\w-]+):([a-z0-9]+)⟧\s*/, PENDING = "sina:chatQ";
+  function ago(t) { var s = Math.max(0, (Date.now() - t) / 1000); return s < 60 ? "just now" : s < 3600 ? Math.floor(s / 60) + " min ago" : s < 86400 ? Math.floor(s / 3600) + " h ago" : Math.floor(s / 86400) + " d ago"; }
+
+  /* ---------- what a message carries ----------
+     Links travel at the start of the text, so the room rules need no new field:
+     ⟦r:key⟧ a reply to that message, ⟦q:lectureId:questionKey⟧ a Sina question, ⟦p:id⟧ a picture stored under pics/id. */
+  var TAG = /^⟦([qrp]):([\w:-]{1,100})⟧\s*/, PENDING = "sina:chatQ";
+  function parse(x) {
+    var o = { rest: String(x || "") }, m;
+    while ((m = TAG.exec(o.rest))) { if (!o[m[1]]) o[m[1]] = m[2]; o.rest = o.rest.slice(m[0].length); }
+    if (o.q) { var i = o.q.lastIndexOf(":"); o.q = i > 0 ? [o.q.slice(0, i), o.q.slice(i + 1)] : null; }
+    return o;
+  }
+  /* one line for a reply excerpt or a report */
+  function gist(x) { var P = parse(x), t = P.rest.replace(/\s+/g, " ").trim(); return t ? (t.length > 90 ? t.slice(0, 87) + "…" : t) : P.p ? "Picture" : P.q ? "Question" : ""; }
   function qKeyOf(q) { var S = window.SINA || {}, t = (q.q || "") + "|" + (q.options || []).join("|"), h = 5381; for (var i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; var k = h.toString(36); return (S.qAlias && S.qAlias[k]) || k; }
   function findQ(lid, key) {
     var S = window.SINA || {}, L = S.lectures && S.lectures[lid], P = !L && (S.papers || []).filter(function (x) { return x.id === lid; })[0];   /* a lecture, or a past paper */
@@ -134,13 +153,18 @@
     return f ? "<" + tag + ' class="cm-q" href="#/find/q/' + esc(lid) + "/k-" + esc(key) + '">' + inner + "</" + tag + ">" : '<span class="cm-q gone">' + inner + "</span>";
   }
   function bodyHTML(x) {
-    var m = QTAG.exec(x || ""); if (!m) return '<p class="cm-x">' + esc(x || "") + "</p>";
-    var rest = x.slice(m[0].length);
-    return qCard(m[1], m[2], "a") + (rest ? '<p class="cm-x">' + esc(rest) + "</p>" : "");
+    var P = parse(x);
+    return (P.q ? qCard(P.q[0], P.q[1], "a") : "") +
+      (P.p ? '<button type="button" class="cm-pic" data-p="' + esc(P.p) + '" aria-label="Open the picture"><span class="cm-pic-st">Loading picture…</span></button>' : "") +
+      (P.rest || (!P.q && !P.p) ? '<p class="cm-x">' + esc(P.rest) + "</p>" : "");
   }
-  function msgHTML(m, mine, key) {
-    return '<li class="cm' + (mine ? " mine" : "") + '" data-k="' + esc(key) + '" data-u="' + esc(m.u || "") + '"><p class="cm-h"><span class="cm-n">' + esc(m.n || "?") + "</span>" + (m.a ? '<span class="cm-acc" title="Sina account">✓</span>' : "") + '<time>' + (m.t ? fmtTime(m.t) : "") + "</time>" +
-      (isMod() ? '<button type="button" class="cm-del" aria-label="Delete this message" title="Delete">&times;</button>' : "") + "</p>" + bodyHTML(m.x) + "</li>";
+  function msgHTML(m, key, parentHTML) {
+    var mine = m.u === uid, P = parse(m.x), more = plus();
+    return '<li class="cm' + (mine ? " mine" : "") + '" data-k="' + esc(key) + '" data-u="' + esc(m.u || "") + '"' + (P.p ? ' data-p="' + esc(P.p) + '"' : "") + '><p class="cm-h"><span class="cm-n">' + esc(m.n || "?") + "</span>" + (m.a ? '<span class="cm-acc" title="Sina account">✓</span>' : "") + '<time>' + (m.t ? fmtTime(m.t) : "") + "</time>" +
+      (isMod() ? '<button type="button" class="cm-del" aria-label="Delete this message" title="Delete">&times;</button>' : "") + "</p>" +
+      (P.r ? '<button type="button" class="cm-par" data-to="' + esc(P.r) + '">' + parentHTML(P.r) + "</button>" : "") +
+      bodyHTML(m.x) +
+      '<p class="cm-f"><button type="button" class="cm-rc" hidden></button>' + (more ? '<button type="button" class="cm-a cm-rep">Reply</button>' + (mine ? "" : '<button type="button" class="cm-a cm-rpt">Report</button>') : "") + "</p></li>";
   }
   function pending() { try { return JSON.parse(sessionStorage.getItem(PENDING) || "null"); } catch (e) { return null; } }
   function setPending(v) { try { if (v) sessionStorage.setItem(PENDING, JSON.stringify(v)); else sessionStorage.removeItem(PENDING); } catch (e) {} }
@@ -154,6 +178,307 @@
     };
   });
 
+  /* ---------- pictures: shrunk on the device, kept in the database under pics/<id>, loaded when they scroll into view ---------- */
+  var PIC_MAX = 230000, picCache = {};
+  function shrink(file) {
+    return new Promise(function (ok, no) {
+      if (!/^image\//.test(file.type || "")) return no(new Error("Choose a picture file."));
+      var url = URL.createObjectURL(file), img = new Image();
+      img.onload = function () {
+        URL.revokeObjectURL(url);
+        var side = 1280, q = 0.76, out = null;
+        for (var i = 0; i < 8; i++) {
+          var k = Math.min(1, side / Math.max(img.naturalWidth, img.naturalHeight)), w = Math.max(1, Math.round(img.naturalWidth * k)), h = Math.max(1, Math.round(img.naturalHeight * k));
+          var c = document.createElement("canvas"); c.width = w; c.height = h;
+          var x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, w, h); x.drawImage(img, 0, 0, w, h);
+          out = { d: c.toDataURL("image/jpeg", q), w: w, h: h };
+          if (out.d.length <= PIC_MAX) return ok(out);
+          if (q > 0.55) q -= 0.1; else side = Math.round(side * 0.8);
+        }
+        no(new Error("This picture is too big, even after shrinking."));
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); no(new Error("This picture could not be opened.")); };
+      img.src = url;
+    });
+  }
+  function fillPic(btn) {
+    var id = btn.dataset.p; if (btn.dataset.done) return; btn.dataset.done = "1";
+    var got = function (v) {
+      picCache[id] = v || false;
+      if (!v || !v.d || v.d.indexOf("data:image/jpeg;base64,") !== 0) { btn.innerHTML = '<span class="cm-pic-st">Picture removed</span>'; btn.disabled = true; return; }
+      btn.innerHTML = '<img alt="Picture sent in the chat" width="' + (+v.w || 320) + '" height="' + (+v.h || 240) + '">';
+      btn.firstChild.src = v.d;
+    };
+    if (id in picCache) return got(picCache[id]);
+    ready().then(function () { return db.ref("pics/" + id).once("value"); }).then(function (s) { got(s.val()); }, function () { btn.innerHTML = '<span class="cm-pic-st">Picture not available</span>'; });
+  }
+  function watchPics(root) {
+    var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); fillPic(e.target); } }); }, { root: root, rootMargin: "200px" }) : null;
+    return function (el) { el.querySelectorAll(".cm-pic").forEach(function (b) { if (io) io.observe(b); else fillPic(b); }); };
+  }
+  /* full size, over the page; Escape or the button closes it and focus goes back */
+  function lightbox(src, from) {
+    var d = document.createElement("div"); d.className = "ch-lb"; d.setAttribute("role", "dialog"); d.setAttribute("aria-modal", "true"); d.setAttribute("aria-label", "Picture");
+    d.innerHTML = '<button type="button" class="ch-lb-x" aria-label="Close">&times;</button><img alt="Picture sent in the chat">';
+    d.querySelector("img").src = src; document.body.appendChild(d);
+    var close = function () { d.remove(); document.removeEventListener("keydown", key); if (from) from.focus(); };
+    var key = function (e) { if (e.key === "Escape") close(); };
+    d.onclick = function (e) { if (e.target === d || e.target.closest(".ch-lb-x")) close(); };
+    document.addEventListener("keydown", key); d.querySelector(".ch-lb-x").focus();
+  }
+
+  /* ---------- reports: anyone can flag a message; only the moderator reads them ---------- */
+  function report(path, m) {
+    if (!confirm("Report this message to the moderator?")) return;
+    ready().then(function () {
+      return db.ref("reports").push({ by: uid, at: path, n: String(m.n || "").slice(0, 24), x: gist(m.x).slice(0, 200), t: fb.database.ServerValue.TIMESTAMP });
+    }).then(function () { toast("Reported. Thank you, the moderator will look at it."); }, function () { alert("Could not send the report. Try again later."); });
+  }
+
+  /* ---------- a list of messages (a room, or a thread), live ----------
+     o: { base: database path of the messages, list, keep, onCount(n) } */
+  function stream(o) {
+    var list = o.list, msgs = {}, kids = {}, first = true, pics = watchPics(list), wrap = list.parentNode;
+    var newBtn = document.createElement("button"); newBtn.type = "button"; newBtn.className = "ch-new"; newBtn.hidden = true; newBtn.textContent = "New messages ↓";
+    wrap.insertBefore(newBtn, list.nextSibling);
+    newBtn.onclick = function () { list.scrollTop = list.scrollHeight; newBtn.hidden = true; };
+    list.addEventListener("scroll", function () { if (list.scrollHeight - list.scrollTop - list.clientHeight < 80) newBtn.hidden = true; });
+    function parentHTML(k) { var p = msgs[k]; return p ? '<span class="cp-n">' + esc(p.n || "?") + '</span><span class="cp-x">' + esc(gist(p.x)) + "</span>" : '<span class="cp-n">Earlier message</span><span class="cp-x">Tap to find it</span>'; }
+    function li(k) { return list.querySelector('li[data-k="' + cssq(k) + '"]'); }
+    function counts(k) {
+      var el = li(k); if (!el) return;
+      var n = (kids[k] || []).length, b = el.querySelector(".cm-rc"); if (!b) return;
+      b.hidden = !n; b.textContent = n === 1 ? "1 reply" : n + " replies";
+    }
+    function flash(el) { el.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" }); el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); }
+    /* a reply whose message is older than what is loaded: fetch just that one */
+    function fetchParent(k) {
+      db.ref(o.base + "/" + k).once("value").then(function (s) {
+        var v = s.val(); if (!v) { list.querySelectorAll('.cm-par[data-to="' + cssq(k) + '"]').forEach(function (b) { b.innerHTML = '<span class="cp-n">Deleted message</span>'; b.disabled = true; }); return; }
+        msgs[k] = msgs[k] || { n: v.n, x: v.x, old: true };
+        list.querySelectorAll('.cm-par[data-to="' + cssq(k) + '"]').forEach(function (b) { b.innerHTML = parentHTML(k); });
+      }).catch(function () {});
+    }
+    var added = function (s) {
+      var m = s.val() || {}, k = s.key, near = list.scrollHeight - list.scrollTop - list.clientHeight < 80;
+      var empty = list.querySelector(".ch-empty"); if (empty) empty.remove();
+      msgs[k] = { n: m.n, x: m.x, u: m.u };
+      /* in time order: after a deletion, the next-older message comes back into the last KEEP and belongs at the top */
+      var t = m.t || 0, after = null;
+      for (var c = list.lastElementChild; c; c = c.previousElementSibling) { if (+c.dataset.t <= t) break; after = c; }
+      var tmp = document.createElement("ul"); tmp.innerHTML = msgHTML(m, k, parentHTML); var el = tmp.firstChild; el.dataset.t = t;
+      list.insertBefore(el, after);
+      var P = parse(m.x);
+      if (P.r) { (kids[P.r] = kids[P.r] || []).push(k); counts(P.r); if (!msgs[P.r]) fetchParent(P.r); }
+      list.querySelectorAll('.cm-par[data-to="' + cssq(k) + '"]').forEach(function (b) { b.innerHTML = parentHTML(k); });
+      counts(k); pics(el);
+      if (!after && (near || first || m.u === uid)) list.scrollTop = list.scrollHeight;
+      else if (!after && !first) newBtn.hidden = false;   /* someone is reading older messages: don't pull them down */
+      if (o.onCount) o.onCount(Object.keys(msgs).length);
+    };
+    /* deleted (by the moderator, its author, or in the Firebase console): gone from every open chat at once */
+    var gone = function (s) {
+      var el = li(s.key); if (el) el.remove();
+      var P = parse((msgs[s.key] || {}).x); delete msgs[s.key];
+      if (P.r && kids[P.r]) { kids[P.r] = kids[P.r].filter(function (x) { return x !== s.key; }); counts(P.r); }
+      if (!list.children.length) list.innerHTML = '<li class="ch-empty">No messages yet. Say hello!</li>';
+    };
+    var ref = db.ref(o.base).orderByChild("t").limitToLast(o.keep || KEEP);
+    list.innerHTML = "";
+    ref.on("child_added", added); ref.on("child_removed", gone);
+    offs.push(function () { ref.off("child_added", added); ref.off("child_removed", gone); newBtn.remove(); });
+    ref.once("value").then(function (s) { first = false; if (!s.numChildren() && !list.children.length) list.innerHTML = '<li class="ch-empty">' + (o.empty || "No messages yet. Say hello!") + "</li>"; list.scrollTop = list.scrollHeight; });
+    list.addEventListener("click", function (e) {
+      var t = e.target.closest ? e.target : null; if (!t) return;
+      var el = t.closest(".cm"); if (!el) return; var k = el.dataset.k, m = msgs[k] || {};
+      if (t.closest(".cm-del") && isMod()) {
+        if (!confirm("Delete this message for everyone?")) return;
+        var up = {}; up[o.base + "/" + k] = null; if (el.dataset.p) up["pics/" + el.dataset.p] = null;
+        db.ref().update(up).catch(function () { db.ref(o.base + "/" + k).remove().catch(function () { alert("Could not delete: this account is not allowed to."); }); });
+        return;
+      }
+      var par = t.closest(".cm-par");
+      if (par) { var p = li(par.dataset.to); if (p) flash(p); else toast("That message is older than the ones shown here."); return; }
+      if (t.closest(".cm-rc")) { var r = (kids[k] || [])[0], re = r && li(r); if (re) flash(re); return; }
+      if (t.closest(".cm-rep") && o.onReply) { o.onReply(k, m); return; }
+      if (t.closest(".cm-rpt")) { report(o.base + "/" + k, m); return; }
+      var pic = t.closest(".cm-pic"); if (pic) { var img = pic.querySelector("img"); if (img) lightbox(img.src, pic); }
+    });
+    return { msgs: msgs };
+  }
+
+  /* ---------- the message box under a stream ----------
+     o: { form, base, room, label, extra(up, now), sent(), askQ: true for "I'm confused" questions } */
+  function composer(o) {
+    var form = o.form, ta = form.querySelector("textarea"), err = form.querySelector(".ch-err"), att = form.querySelector(".ch-att"), btn = form.querySelector("[type=submit]");
+    var DRAFT = "sina:chatDraft:" + o.base, reply = null, pic = null, lastSend = 0;
+    try { ta.value = sessionStorage.getItem(DRAFT) || ""; } catch (e) {}
+    function grow() { ta.style.height = "auto"; ta.style.height = Math.min(ta.scrollHeight, 140) + "px"; }
+    ta.addEventListener("input", function () { grow(); try { sessionStorage.setItem(DRAFT, ta.value); } catch (e) {} });
+    ta.addEventListener("keydown", function (e) { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event("submit")); } });
+    if (ta.value) setTimeout(grow, 0);
+    /* what sits above the box: the message being answered, a question from "I'm confused", a picture */
+    function show() {
+      var pq = o.askQ ? pending() : null, h = "";
+      if (pq && !findQ(pq.l, pq.k)) pq = null;
+      if (reply) h += '<div class="ch-chip"><span class="cp-k">Replying to ' + esc(reply.n || "?") + '</span><span class="cp-x">' + esc(gist(reply.x)) + '</span><button type="button" class="ch-att-x" data-x="r" aria-label="Cancel the reply">&times;</button></div>';
+      if (pq) h += '<div class="ch-chip q">' + qCard(pq.l, pq.k, "div") + '<button type="button" class="ch-att-x" data-x="q" aria-label="Remove the question">&times;</button></div>';
+      if (pic) h += '<div class="ch-chip pic"><img alt="Picture to send" src="' + pic.d + '"><span class="cp-x">Picture, ' + Math.round(pic.d.length * 0.75 / 1024) + ' KB</span><button type="button" class="ch-att-x" data-x="p" aria-label="Remove the picture">&times;</button></div>';
+      att.innerHTML = h; att.hidden = !h;
+      ta.placeholder = reply ? "Reply to " + (reply.n || "?") : pq ? "What confuses you about it?" : pic ? "Add a caption (optional)" : "Message " + o.label;
+    }
+    att.onclick = function (e) {
+      var x = e.target.closest && e.target.closest(".ch-att-x"); if (!x) return;
+      if (x.dataset.x === "r") reply = null; else if (x.dataset.x === "q") setPending(null); else pic = null;
+      show(); ta.focus();
+    };
+    show();
+    var pb = form.querySelector(".ch-pic-btn"), pf = form.querySelector(".ch-file");
+    if (pb) pb.onclick = function () {
+      if (!hasAcct()) { err.textContent = "Pictures are for students logged in to a Sina account."; return; }
+      pf.click();
+    };
+    if (pf) pf.onchange = function () {
+      var f = pf.files && pf.files[0]; pf.value = ""; if (!f) return;
+      err.textContent = ""; pb.disabled = true;
+      shrink(f).then(function (p) { pic = p; show(); ta.focus(); }, function (e2) { err.textContent = e2.message; }).then(function () { pb.disabled = false; });
+    };
+    form.onsubmit = function (e) {
+      e.preventDefault(); err.textContent = "";
+      var text = ta.value.trim(), pq = o.askQ ? pending() : null;
+      if (pq && !findQ(pq.l, pq.k)) pq = null;
+      if (!text && !pq && !pic) return;
+      if (Date.now() - lastSend < 3000) { err.textContent = "Wait a few seconds between messages."; return; }
+      if (o.room && myRooms().indexOf(o.room) < 0) { err.textContent = "Log in to your Sina account to write here."; return; }
+      if (pic && !hasAcct()) { err.textContent = "Pictures are for students logged in to a Sina account."; return; }
+      btn.disabled = true;
+      var sending = pic;
+      ready().then(function () {
+        var now = fb.database.ServerValue.TIMESTAMP, key = db.ref(o.base).push().key, up = {}, picId = sending ? db.ref("pics").push().key : "";
+        var tags = (reply ? "⟦r:" + reply.k + "⟧ " : "") + (pq ? "⟦q:" + pq.l + ":" + pq.k + "⟧ " : "") + (picId ? "⟦p:" + picId + "⟧ " : "");
+        up[o.base + "/" + key] = { u: uid, n: myName(), x: tags + text.slice(0, MAX - tags.length), t: now, a: hasAcct() };
+        up["lastPost/" + uid] = now;   /* the database rules use this to refuse floods */
+        if (picId) { up["pics/" + picId] = { u: uid, d: sending.d, w: sending.w, h: sending.h, t: now }; up["lastPic/" + uid] = now; }
+        if (o.extra) o.extra(up, now);
+        return db.ref().update(up);
+      }).then(function () {
+        lastSend = Date.now(); if (pq) setPending(null); reply = null; pic = null; show();
+        ta.value = ""; grow(); try { sessionStorage.removeItem(DRAFT); } catch (e2) {}
+        ta.focus(); var nm = document.getElementById("ch-name"); if (nm) nm.textContent = myName();
+        if (o.sent) o.sent();
+      }, function () {
+        /* nothing was written: the text, reply and picture stay, so Send again retries the same message */
+        err.textContent = sending ? "Not sent. Pictures may need a few seconds between them; try again shortly." : "Not sent. Wait a few seconds and try again.";
+      }).then(function () { btn.disabled = false; });
+    };
+    return { reply: function (k, m) { reply = { k: k, n: m.n, x: m.x }; show(); ta.focus(); } };
+  }
+  function formHTML(label, room) {
+    var pics = plus();
+    return '<form class="ch-form" id="ch-form"><div class="ch-me">Posting as <b id="ch-name">' + esc(myName()) + '</b> <button type="button" class="linkbtn" id="ch-rename">change</button></div>' +
+      '<div class="ch-att" hidden></div>' +
+      '<div class="ch-row">' + (pics ? '<button type="button" class="ch-pic-btn" aria-label="Add a picture" title="' + (hasAcct() ? "Add a picture" : "Pictures: Sina accounts only") + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l1.6-2.2h6.8L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button><input type="file" class="ch-file" accept="image/*" hidden>' : "") +
+      '<textarea rows="1" maxlength="' + MAX + '" placeholder="Message ' + esc(label) + '" aria-label="Message"></textarea><button class="btn primary" type="submit" id="ch-send">Send</button></div>' +
+      '<p class="ch-rules">Please keep it respectful and kind!' + (pics ? " Pictures: Sina accounts only; the moderator can remove any of them." : "") + '</p><p class="ch-err" role="alert"></p></form>';
+  }
+
+  /* ---------- threads: one topic per thread, for example what a teacher said about the midterm ---------- */
+  function lecOptions() {
+    var A = window.SinaApp || {}, seen = {}, h = '<option value="">No lecture</option>';
+    var add = function (label, items) {
+      var o = items.filter(function (it) { return it.id && !seen[it.id]; }).map(function (it) { seen[it.id] = 1; return '<option value="' + esc(it.id) + '">' + esc(String(it.title || it.id).split(":")[0]) + "</option>"; }).join("");
+      if (o) h += '<optgroup label="' + esc(label) + '">' + o + "</optgroup>";
+    };
+    try { (A.midterms ? A.midterms() : []).forEach(function (m) { var it = []; (m.groups || []).forEach(function (g) { it = it.concat(g.items || []); }); add("Midterm: " + (m.name || ""), it); }); } catch (e) {}
+    try { (A.subjects ? A.subjects() : []).forEach(function (s) { var it = []; (s.groups || []).forEach(function (g) { it = it.concat(g.items || []); }); add(s.name || s.id, it); }); } catch (e) {}
+    return h;
+  }
+  /* "Left heart failure · Pr. Anh Tuan Dinh Xuan" from the lecture's source file */
+  function lecTag(lid, link) {
+    var S = window.SINA || {}, L = S.lectures && S.lectures[lid]; if (!lid) return "";
+    var title = window.SinaApp && SinaApp.lectureTitle ? SinaApp.lectureTitle(lid) : (L && L.title) || lid;
+    var pr = L && /\(((?:Pr|Dr|Prof)\.?\s[^,()]+)/.exec(L.sourceFile || "");
+    var t = esc(String(title).split(":")[0]) + (pr ? " · " + esc(pr[1]) : "");
+    return link && L ? '<a class="th-lec" href="#/lecture/' + esc(lid) + '">' + t + "</a>" : '<span class="th-lec">' + t + "</span>";
+  }
+  function threadsView(setView, room, head, tabs) {
+    setView(head + tabs + '<div class="th-top"><p class="meta">Notes and questions by topic. Pin-worthy ones get pinned by the moderator. These are students talking, not official answers.</p><button type="button" class="btn primary sm" id="th-new">New thread</button></div>' +
+      '<div id="th-form-box"></div><div class="th-filter" id="th-filter"></div><ul class="th-list" id="th-list"><li class="ch-empty">Loading threads…</li></ul></div>', "Threads");
+    var list = document.getElementById("th-list"), filt = document.getElementById("th-filter"), box = document.getElementById("th-form-box"), all = {}, pick = "";
+    function draw() {
+      var ids = Object.keys(all).filter(function (id) { return !pick || all[id].l === pick; }).sort(function (a, b) { return (all[b].pin ? 1 : 0) - (all[a].pin ? 1 : 0) || (all[b].lt || 0) - (all[a].lt || 0); });
+      list.innerHTML = ids.length ? ids.map(function (id) {
+        var t = all[id], c = +t.c || 0;
+        return '<li><a class="th-row' + (t.pin ? " pin" : "") + '" href="#/chat/' + room + "/t/" + esc(id) + '">' + (t.pin ? '<span class="th-pin">Pinned</span>' : "") + '<span class="th-ti">' + esc(t.ti) + '</span><span class="th-meta">' + (t.l ? lecTag(t.l) + " · " : "") + (c === 1 ? "1 post" : c + " posts") + " · " + esc(t.n || "?") + " · " + ago(t.lt || t.t || Date.now()) + "</span></a></li>";
+      }).join("") : '<li class="ch-empty">' + (pick ? "No threads on this lecture yet." : "No threads yet. Start one: what did the teacher say about the midterm?") + "</li>";
+      var lecs = {}; Object.keys(all).forEach(function (id) { if (all[id].l) lecs[all[id].l] = 1; });
+      filt.innerHTML = Object.keys(lecs).length ? '<label for="th-pick">Lecture</label><select id="th-pick"><option value="">All lectures</option>' + Object.keys(lecs).map(function (l) { return '<option value="' + esc(l) + '"' + (l === pick ? " selected" : "") + ">" + esc(String(window.SinaApp ? SinaApp.lectureTitle(l) : l).split(":")[0]) + "</option>"; }).join("") + "</select>" : "";
+      var sel = document.getElementById("th-pick"); if (sel) sel.onchange = function () { pick = sel.value; draw(); };
+    }
+    document.getElementById("th-new").onclick = function () {
+      if (box.firstChild) { box.innerHTML = ""; return; }
+      box.innerHTML = '<form class="ch-pick th-form" id="th-form"><h2>New thread</h2>' +
+        '<label for="th-ti">Title</label><input id="th-ti" maxlength="90" required placeholder="e.g. Pr. Dinh Xuan: what to know for the midterm">' +
+        '<label for="th-l">Lecture (optional)</label><select id="th-l">' + lecOptions() + "</select>" +
+        '<label for="th-x">First note</label><textarea id="th-x" rows="4" maxlength="480" required placeholder="What did the teacher say? Be precise, and say when (lecture, revision session…)."></textarea>' +
+        '<div class="row"><button class="btn primary" type="submit">Start thread</button><button type="button" class="btn" id="th-cancel">Cancel</button></div><p class="ch-err" id="th-err" role="alert"></p></form>';
+      document.getElementById("th-ti").focus();
+      document.getElementById("th-cancel").onclick = function () { box.innerHTML = ""; };
+      document.getElementById("th-form").onsubmit = function (e) {
+        e.preventDefault();
+        var ti = document.getElementById("th-ti").value.replace(/\s+/g, " ").trim(), x = document.getElementById("th-x").value.trim(), l = document.getElementById("th-l").value, er = document.getElementById("th-err"), b = e.target.querySelector("[type=submit]");
+        if (ti.length < 3) { er.textContent = "Give the thread a title (3 characters at least)."; return; }
+        if (!x) { er.textContent = "Write the first note."; return; }
+        if (myRooms().indexOf(room) < 0) { er.textContent = "Log in to your Sina account to write here."; return; }
+        b.disabled = true; er.textContent = "";
+        ready().then(function () {
+          var now = fb.database.ServerValue.TIMESTAMP, tid = db.ref("threads/" + room).push().key, pk = db.ref("tposts/" + room + "/" + tid).push().key, up = {};
+          var t = { u: uid, n: myName(), ti: ti, t: now, lt: now, c: 1 }; if (l) t.l = l;
+          up["threads/" + room + "/" + tid] = t;
+          up["tposts/" + room + "/" + tid + "/" + pk] = { u: uid, n: myName(), x: x.slice(0, MAX), t: now, a: hasAcct() };
+          up["lastPost/" + uid] = now;
+          return db.ref().update(up).then(function () { return tid; });
+        }).then(function (tid) { location.hash = "#/chat/" + room + "/t/" + tid; }, function () { er.textContent = "Could not start the thread. Wait a few seconds and try again."; b.disabled = false; });
+      };
+    };
+    ready().then(function () {
+      var ref = db.ref("threads/" + room), fn = function (s) { all = s.val() || {}; draw(); };
+      ref.on("value", fn, function () { list.innerHTML = '<li class="ch-empty">Threads are not switched on yet.</li>'; });
+      offs.push(function () { ref.off("value", fn); });
+    }).catch(function () { list.innerHTML = '<li class="ch-empty">Could not connect to the chat. Check your connection and reload.</li>'; });
+  }
+  function threadView(setView, room, tid, head, tabs) {
+    setView(head + tabs + '<p class="crumbs th-back"><a href="#/chat/' + room + '/threads">All threads</a></p><div id="th-head"><h2 class="th-h">Loading…</h2></div>' +
+      '<div class="ch-wrap"><ul class="ch-list th-posts" id="ch-list" aria-live="polite"><li class="ch-empty">Loading…</li></ul></div>' + formHTML("this thread") + "</div>", "Thread");
+    var hd = document.getElementById("th-head"), base = "tposts/" + room + "/" + tid, form = document.getElementById("ch-form");
+    form.hidden = true;
+    var rn = document.getElementById("ch-rename"); if (rn) rn.onclick = function () { renaming = true; window.dispatchEvent(new Event("hashchange")); };
+    ready().then(function () {
+      var tref = db.ref("threads/" + room + "/" + tid), drawn = false;
+      var fn = function (s) {
+        var t = s.val();
+        if (!t) { hd.innerHTML = '<h2 class="th-h">This thread was removed.</h2>'; form.hidden = true; return; }
+        hd.innerHTML = '<h2 class="th-h">' + (t.pin ? '<span class="th-pin">Pinned</span> ' : "") + esc(t.ti) + '</h2><p class="meta">' + (t.l ? lecTag(t.l, true) + " · " : "") + "Started by " + esc(t.n || "?") + " · " + ago(t.t || Date.now()) + "</p>" +
+          (isMod() ? '<p class="row"><button type="button" class="btn sm" id="th-pin">' + (t.pin ? "Unpin" : "Pin") + '</button><button type="button" class="btn sm" id="th-del">Delete thread</button></p>' : "");
+        if (isMod()) {
+          document.getElementById("th-pin").onclick = function () { tref.child("pin").set(t.pin ? null : true).catch(function () { alert("Could not change the pin."); }); };
+          document.getElementById("th-del").onclick = function () {
+            if (!confirm("Delete this thread and all its posts for everyone?")) return;
+            var up = {}; up["threads/" + room + "/" + tid] = null; up[base] = null;
+            db.ref().update(up).then(function () { location.hash = "#/chat/" + room + "/threads"; }, function () { alert("Could not delete the thread."); });
+          };
+        }
+        if (drawn) return; drawn = true; form.hidden = false;
+        var S, C = composer({ form: form, base: base, room: room, label: "this thread",
+          extra: function (up, now) { up["threads/" + room + "/" + tid + "/lt"] = now; },
+          sent: function () { tref.child("c").transaction(function (c) { return (+c || 0) + 1; }).catch(function () {}); } });
+        S = stream({ base: base, list: document.getElementById("ch-list"), keep: TKEEP, empty: "No posts yet.", onReply: C.reply });
+      };
+      tref.on("value", fn, function () { hd.innerHTML = '<h2 class="th-h">Threads are not switched on yet.</h2>'; });
+      offs.push(function () { tref.off("value", fn); });
+    }).catch(function () { hd.innerHTML = '<h2 class="th-h">Could not connect to the chat.</h2>'; });
+  }
+
   /* #/chat/mod: sign in with the moderator email and password created in the Firebase console */
   function modView(setView) {
     var head = '<div class="wrap narrow chat"><p class="crumbs"><a href="#/">Home</a> / <a href="#/chat">Chat</a> / Moderator</p><h1>Moderator</h1>';
@@ -162,8 +487,29 @@
     ready().then(function () {
       if (isMod()) {
         setView(head + '<p class="lede-s">Signed in as moderator: <strong>' + esc(modEmail()) + '</strong>. A &times; next to each message deletes it for everyone.</p>' +
-          '<div class="row"><a class="btn primary" href="#/chat">Open the chat</a>' + (window.SinaLabs ? '<a class="btn" href="#/labs">New features</a>' : "") + '<button type="button" class="btn" id="mod-out">Sign out</button></div><p class="ch-err" id="mod-err" role="alert"></p></div>', "Moderator");
+          '<div class="row"><a class="btn primary" href="#/chat">Open the chat</a>' + (window.SinaLabs ? '<a class="btn" href="#/labs">New features</a>' : "") + '<button type="button" class="btn" id="mod-out">Sign out</button></div><p class="ch-err" id="mod-err" role="alert"></p>' +
+          '<h2>Reports</h2><ul class="th-list" id="mod-rep"><li class="ch-empty">Loading…</li></ul></div>', "Moderator");
         document.getElementById("mod-out").onclick = function () { modSignOut().then(function () { modView(setView); }, function () { document.getElementById("mod-err").textContent = "Could not sign out. Try again."; }); };
+        var rl = document.getElementById("mod-rep"), rref = db.ref("reports"), reps = {};
+        var where = function (p) { var m = /^rooms\/(\w+)\/msgs\//.exec(p), t = /^tposts\/(\w+)\/([^\/]+)\//.exec(p); return m ? { href: "#/chat/" + m[1], label: ROOMS[m[1]] || m[1] } : t ? { href: "#/chat/" + t[1] + "/t/" + t[2], label: "Thread in " + (ROOMS[t[1]] || t[1]) } : { href: "#/chat", label: p }; };
+        var fn = function (s) {
+          reps = s.val() || {};
+          var ids = Object.keys(reps).sort(function (a, b) { return (reps[b].t || 0) - (reps[a].t || 0); });
+          rl.innerHTML = ids.length ? ids.map(function (id) {
+            var r = reps[id], w = where(String(r.at || ""));
+            return '<li class="th-row rep" data-id="' + esc(id) + '"><span class="th-ti">' + esc(r.n || "?") + ": " + esc(r.x || "") + '</span><span class="th-meta">' + esc(w.label) + " · " + ago(r.t || Date.now()) + '</span><span class="row"><a class="btn sm" href="' + w.href + '">Open</a><button type="button" class="btn sm" data-do="del">Delete message</button><button type="button" class="btn sm" data-do="ok">Dismiss</button></span></li>';
+          }).join("") : '<li class="ch-empty">No reports.</li>';
+        };
+        rref.on("value", fn, function () { rl.innerHTML = '<li class="ch-empty">Reports are not switched on yet (database rules).</li>'; });
+        offs.push(function () { rref.off("value", fn); });
+        rl.onclick = function (e) {
+          var b = e.target.closest && e.target.closest("[data-do]"); if (!b) return;
+          var id = b.closest("[data-id]").dataset.id, r = reps[id] || {}, up = {}; up["reports/" + id] = null;
+          if (b.dataset.do === "del") {
+            if (!confirm("Delete the reported message for everyone?")) return;
+            db.ref(r.at).once("value").then(function (s) { var p = parse((s.val() || {}).x).p; up[r.at] = null; if (p) up["pics/" + p] = null; return db.ref().update(up); }).catch(function () { alert("Could not delete it."); });
+          } else db.ref().update(up).catch(function () {});
+        };
         return;
       }
       var other = modEmail();
@@ -183,17 +529,19 @@
     }, function () { setView(head + "<p>Could not connect. Check your connection and reload.</p></div>", "Moderator"); });
   }
 
-  function view(setView, want) {
-    detach();
+  /* #/chat, #/chat/y2, #/chat/y2/threads, #/chat/y2/t/<thread id> */
+  function view(setView, want, rest) {
+    detach(); rest = rest || [];
     if (want === "mod") return modView(setView);
     var rooms = myRooms(), y = year(), a = acct();
     var room = want && rooms.indexOf(want) > -1 ? want : "global";
+    var sub = plus() && rest[0] === "threads" ? "threads" : plus() && rest[0] === "t" && rest[1] ? "thread" : "msgs";
     var tabs = Object.keys(ROOMS).map(function (r) {
       var ok = rooms.indexOf(r) > -1;
-      return ok ? '<a role="tab" class="ch-tab" href="#/chat' + (r === "global" ? "" : "/" + r) + '" aria-selected="' + (r === room) + '">' + ROOMS[r] + '<span class="ch-c" data-c="' + r + '"></span></a>' : "";
+      return ok ? '<a role="tab" class="ch-tab" href="#/chat' + (r === "global" && sub === "msgs" ? "" : "/" + r) + (sub === "msgs" ? "" : "/threads") + '" aria-selected="' + (r === room) + '">' + ROOMS[r] + '<span class="ch-c" data-c="' + r + '"></span></a>' : "";
     }).join("");
     var lockNote = "";
-    if (!a) lockNote = '<p class="ch-note">Students with a Sina account can also talk in their year\'s room. <a href="#/account">Log in or create an account</a>.</p>';
+    if (!a) lockNote = '<p class="ch-note">Students with a Sina account can also talk in their year\'s room' + (plus() ? " and send pictures" : "") + '. <a href="#/account">Log in or create an account</a>.</p>';
     else if (!y) lockNote = '<p class="ch-note">Year rooms are open for 1st and 2nd year. Choose your year with the selector at the top left.</p>';
     var head = '<div class="wrap narrow chat"><p class="crumbs"><a href="#/">Home</a> / Chat</p><h1>Chat</h1>';
     if (!FIREBASE) { setView(head + '<p class="lede-s">The chat is not open yet. Check back soon.</p></div>', "Chat"); return; }
@@ -205,97 +553,39 @@
         '<p class="meta">Others only see this name. To stay anonymous, don\'t use your real name or your account username.</p>' +
         '<label class="sr-only" for="ch-nick">Chat name</label><div class="ch-row"><input id="ch-nick" maxlength="24" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="e.g. NightOwl" value="' + esc(was) + '">' +
         '<button class="btn primary" type="submit">' + (was ? "Save" : "Enter the chat") + "</button></div>" +
-        '<p class="ch-err" id="ch-perr" role="alert"></p>' + (was ? '<p><a href="#/chat' + (room === "global" ? "" : "/" + room) + '" id="ch-cancel">Cancel</a></p>' : "") + "</form></div>", "Chat");
+        '<p class="ch-err" id="ch-perr" role="alert"></p>' + (was ? '<p><a href="' + esc(location.hash) + '" id="ch-cancel">Cancel</a></p>' : "") + "</form></div>", "Chat");
       var pf = document.getElementById("ch-pick"), ni = document.getElementById("ch-nick");
       ni.focus();
-      var cancel = document.getElementById("ch-cancel"); if (cancel) cancel.onclick = function (e) { e.preventDefault(); view(setView, want); };
+      var cancel = document.getElementById("ch-cancel"); if (cancel) cancel.onclick = function (e) { e.preventDefault(); view(setView, want, rest); };
       pf.onsubmit = function (e) {
         e.preventDefault();
         var c = checkName(ni.value);
         if (c.err) { document.getElementById("ch-perr").textContent = c.err; return; }
-        put(NICK, c.name); view(setView, want);
+        put(NICK, c.name); view(setView, want, rest);
       };
       return;
     }
-    setView(head + '<p class="meta ch-online"><i class="on-dot" aria-hidden="true"></i> <span id="ch-online">Connecting…</span></p>' +
-      '<div class="ch-tabs" role="tablist">' + tabs + "</div>" + lockNote +
-      '<ul class="ch-list" id="ch-list" aria-live="polite" aria-label="Messages in ' + ROOMS[room] + '"><li class="ch-empty">Loading messages…</li></ul>' +
-      '<form class="ch-form" id="ch-form"><div class="ch-me">Posting as <b id="ch-name">' + esc(myName()) + '</b> <button type="button" class="linkbtn" id="ch-rename">change</button></div>' +
-      '<div class="ch-att" id="ch-att" hidden></div>' +
-      '<div class="ch-row"><textarea id="ch-text" rows="1" maxlength="' + MAX + '" placeholder="Message ' + ROOMS[room] + '" aria-label="Message"></textarea><button class="btn primary" type="submit" id="ch-send">Send</button></div>' +
-      '<p class="ch-rules">Please keep it respectful and kind!</p><p class="ch-err" id="ch-err" role="alert"></p></form></div>', "Chat");
-
-    var list = document.getElementById("ch-list"), form = document.getElementById("ch-form"), ta = document.getElementById("ch-text"), err = document.getElementById("ch-err");
+    var top = '<p class="meta ch-online"><i class="on-dot" aria-hidden="true"></i> <span id="ch-online">Connecting…</span></p><div class="ch-tabs" role="tablist">' + tabs + "</div>" + lockNote +
+      (plus() ? '<nav class="ch-sub" aria-label="Chat sections"><a href="#/chat/' + room + '"' + (sub === "msgs" ? ' aria-current="page"' : "") + '>Messages</a><a href="#/chat/' + room + '/threads"' + (sub !== "msgs" ? ' aria-current="page"' : "") + ">Threads</a></nav>" : "");
     function showCounts(c) {
       var el = document.getElementById("ch-online"); if (!el) return;
       el.textContent = (c.all || 1) + " online now" + (room !== "global" ? " · " + (c[room] || 0) + " in " + ROOMS[room] : "");
       Object.keys(ROOMS).forEach(function (r) { var s = document.querySelector('.ch-c[data-c="' + r + '"]'); if (s) s.textContent = r === "global" ? "" : " " + (c[r] || 0); });
     }
+    if (sub === "threads") { threadsView(setView, room, head, top); countCbs.push(showCounts); showCounts(counts); return; }
+    if (sub === "thread") { threadView(setView, room, rest[1], head, top); countCbs.push(showCounts); showCounts(counts); return; }
+
+    setView(head + top + '<div class="ch-wrap"><ul class="ch-list" id="ch-list" aria-live="polite" aria-label="Messages in ' + ROOMS[room] + '"><li class="ch-empty">Loading messages…</li></ul></div>' + formHTML(ROOMS[room], room) + "</div>", "Chat");
     countCbs.push(showCounts); showCounts(counts);
     var rn = document.getElementById("ch-rename");
-    if (rn) rn.onclick = function () { renaming = true; view(setView, want); };
-    ta.addEventListener("input", function () { ta.style.height = "auto"; ta.style.height = Math.min(ta.scrollHeight, 140) + "px"; });
-    ta.addEventListener("keydown", function (e) { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event("submit")); } });
-
+    if (rn) rn.onclick = function () { renaming = true; view(setView, want, rest); };
+    var base = "rooms/" + room + "/msgs";
+    var C = composer({ form: document.getElementById("ch-form"), base: base, room: room, label: ROOMS[room], askQ: true });
+    if (pending()) document.querySelector("#ch-form textarea").focus();
     ready().then(function () {
-      if (!document.body.contains(list)) return;
-      var ref = db.ref("rooms/" + room + "/msgs").orderByChild("t").limitToLast(KEEP), first = true;
-      list.innerHTML = "";
-      var fn = function (s) {
-        var m = s.val() || {}, near = list.scrollHeight - list.scrollTop - list.clientHeight < 80;
-        var empty = list.querySelector(".ch-empty"); if (empty) empty.remove();
-        /* in time order: after a deletion, the next-older message comes back into the last 80 and belongs at the top */
-        var t = m.t || 0, after = null;
-        for (var c = list.lastElementChild; c; c = c.previousElementSibling) { if (+c.dataset.t <= t) break; after = c; }
-        var tmp = document.createElement("ul"); tmp.innerHTML = msgHTML(m, m.u === uid, s.key); var li = tmp.firstChild; li.dataset.t = t;
-        list.insertBefore(li, after);   /* no trimming here: a message leaving the last KEEP arrives as child_removed */
-        if (!after && (near || first || m.u === uid)) list.scrollTop = list.scrollHeight;
-      };
-      /* deleted (by the moderator, or in the Firebase console): gone from every open chat at once */
-      var gone = function (s) {
-        var li = list.querySelector('li[data-k="' + (window.CSS && CSS.escape ? CSS.escape(s.key) : s.key) + '"]'); if (li) li.remove();
-        if (!list.children.length) list.innerHTML = '<li class="ch-empty">No messages yet. Say hello!</li>';
-      };
-      ref.on("child_added", fn); ref.on("child_removed", gone); live = { ref: ref, fn: fn, gone: gone };
-      list.addEventListener("click", function (e) {
-        var x = e.target.closest && e.target.closest(".cm-del"); if (!x || !isMod()) return;
-        var li = x.closest(".cm"); if (!li || !confirm("Delete this message for everyone?")) return;
-        db.ref("rooms/" + room + "/msgs/" + li.dataset.k).remove().catch(function () { alert("Could not delete: this account is not allowed to."); });
-      });
-      ref.once("value").then(function (s) { first = false; if (!s.numChildren() && !list.children.length) list.innerHTML = '<li class="ch-empty">No messages yet. Say hello!</li>'; list.scrollTop = list.scrollHeight; });
-    }).catch(function () { list.innerHTML = '<li class="ch-empty">Could not connect to the chat. Check your connection and reload.</li>'; });
-
-    /* a question brought here from "I'm confused" sits above the box until it is sent or removed */
-    var att = document.getElementById("ch-att"), pq = pending();
-    function showAtt() {
-      pq = pending();
-      if (!pq || !findQ(pq.l, pq.k)) { att.hidden = true; att.innerHTML = ""; ta.placeholder = "Message " + ROOMS[room]; return; }
-      att.hidden = false;
-      att.innerHTML = qCard(pq.l, pq.k, "div") + '<button type="button" class="ch-att-x" aria-label="Remove the question">&times;</button>';
-      att.querySelector(".ch-att-x").onclick = function () { setPending(null); showAtt(); ta.focus(); };
-      ta.placeholder = "What confuses you about it?";
-    }
-    showAtt(); if (pq) ta.focus();
-
-    var lastSend = 0;
-    form.onsubmit = function (e) {
-      e.preventDefault(); err.textContent = "";
-      var x = ta.value.replace(/\s+$/g, "").replace(/^\s+/g, "");
-      var pq2 = pending(), tag = pq2 && findQ(pq2.l, pq2.k) ? "⟦q:" + pq2.l + ":" + pq2.k + "⟧ " : "";
-      if (!x && !tag) return;
-      x = (tag + x).slice(0, MAX);
-      if (Date.now() - lastSend < 3000) { err.textContent = "Wait a few seconds between messages."; return; }
-      if (myRooms().indexOf(room) < 0) { err.textContent = "Log in to your Sina account to write here."; return; }
-      var btn = document.getElementById("ch-send"); btn.disabled = true;
-      ready().then(function () {
-        var now = fb.database.ServerValue.TIMESTAMP, key = db.ref("rooms/" + room + "/msgs").push().key, up = {};
-        up["rooms/" + room + "/msgs/" + key] = { u: uid, n: myName(), x: x.slice(0, MAX), t: now, a: !!(acct() && acct().user) };
-        up["lastPost/" + uid] = now;   /* the database rules use this to refuse floods */
-        return db.ref().update(up);
-      }).then(function () { lastSend = Date.now(); if (tag) { setPending(null); showAtt(); } ta.value = ""; ta.style.height = "auto"; ta.focus(); var nm = document.getElementById("ch-name"); if (nm) nm.textContent = myName(); },
-        function () { err.textContent = "Not sent. Wait a few seconds and try again."; })
-        .then(function () { btn.disabled = false; });
-    };
+      var list = document.getElementById("ch-list"); if (!list || !document.body.contains(list)) return;
+      stream({ base: base, list: list, onReply: C.reply });
+    }).catch(function () { var list = document.getElementById("ch-list"); if (list) list.innerHTML = '<li class="ch-empty">Could not connect to the chat. Check your connection and reload.</li>'; });
   }
 
   /* shared with js/friends.js: the same Firebase connection and anonymous sign-in */
