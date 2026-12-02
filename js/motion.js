@@ -11,6 +11,18 @@
   var FINE = window.matchMedia && matchMedia("(hover: hover) and (pointer: fine)").matches;
   var gsap = window.gsap;
 
+  /* ---------- idle: after 15 s without touch, mouse or keys, the decorative loops (heartbeat trace,
+     blood cells, caduceus) pause, and they start again on the next movement. A page left open while
+     reading then costs almost nothing. ---------- */
+  var idleT = 0;
+  function wake() {
+    clearTimeout(idleT);
+    idleT = setTimeout(function () { window.sinaIdle = true; document.dispatchEvent(new Event("sina:idle")); }, 15000);
+    if (window.sinaIdle) { window.sinaIdle = false; document.dispatchEvent(new Event("sina:active")); }
+  }
+  ["pointermove", "pointerdown", "keydown", "wheel", "touchstart", "scroll"].forEach(function (e) { window.addEventListener(e, wake, { passive: true, capture: true }); });
+  window.sinaIdle = false; wake();
+
   /* ---------- smooth scrolling ---------- */
   var lenis = null;
   if (!REDUCE && FINE && window.Lenis) {
@@ -76,6 +88,12 @@
         prev = head;
       }
     });
+    /* only while the trace is on screen and someone is using the page */
+    var tw = ecg._pulse, onScreen = true;
+    function sync() { if (!blip.isConnected) { tw.kill(); if (io) io.disconnect(); return; } if (onScreen && !window.sinaIdle) tw.resume(); else tw.pause(); }
+    var io = window.IntersectionObserver ? new IntersectionObserver(function (e) { onScreen = e[0].isIntersecting; sync(); }) : null;
+    if (io) io.observe(ecg);
+    document.addEventListener("sina:idle", sync); document.addEventListener("sina:active", sync);
     function beat() {
       gsap.fromTo(dot, { scale: 1 }, { scale: 2, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", transformOrigin: "50% 50%" });
     }
@@ -180,14 +198,15 @@
       }
     }
     if (REDUCE) { frame(0); return; }
-    var visible = true, last = 0, skip = small ? 2 : 1, n = 0, raf = 0;
+    var visible = true, last = 0, skip = 2, n = 0, raf = 0;   /* 30 frames a second: the drift is slow, so it looks the same at half the work */
     var io = window.IntersectionObserver ? new IntersectionObserver(function (e) { visible = e[0].isIntersecting; if (visible && !raf) raf = requestAnimationFrame(loop); }) : null;
     if (io) io.observe(cv);
     document.addEventListener("visibilitychange", function () { if (!document.hidden && visible && !raf) raf = requestAnimationFrame(loop); });
+    document.addEventListener("sina:active", function () { if (visible && !raf && cv.isConnected) { last = 0; raf = requestAnimationFrame(loop); } });
     function loop(ts) {
       raf = 0;
       if (!cv.isConnected) { if (io) io.disconnect(); if (ro) ro.disconnect(); return; }
-      if (!visible || document.hidden) return;
+      if (!visible || document.hidden || window.sinaIdle) return;
       var dt = last ? Math.min((ts - last) / 16.7, 4) : 1;
       if (++n % skip === 0) { frame(dt * skip); last = ts; } else if (!last) last = ts;
       raf = requestAnimationFrame(loop);
