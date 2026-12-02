@@ -521,14 +521,17 @@ a.fr-now:hover { text-decoration: underline; }
 /* ---------- home: several midterms, one card at a time ---------- */
 .mid-card.mid-swap { position: relative; }
 .mid-card[hidden] { display: none; }
-.mid-next { position: absolute; top: .7rem; right: .8rem; display: inline-flex; align-items: center; gap: .35rem; max-width: 55%; padding: .3rem .55rem .3rem .7rem; border: 1px solid color-mix(in srgb, var(--ink) 16%, transparent); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; font-size: .78rem; font-weight: 600; cursor: pointer; }
+.mid-top { display: flex; align-items: center; justify-content: space-between; gap: .4rem .8rem; flex-wrap: wrap; }
+/* in the text column, beside the eyebrow: it can never sit on the ring or the countdown */
+.mid-next { display: inline-flex; align-items: center; gap: .35rem; max-width: 100%; min-width: 0; padding: .3rem .55rem .3rem .7rem; border: 1px solid color-mix(in srgb, var(--ink) 16%, transparent); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; font-size: .78rem; font-weight: 600; cursor: pointer; }
 .mid-next:hover, .mid-next:focus-visible { border-color: var(--accent); color: var(--accent); }
 .mid-next .mn-n { color: var(--muted); font-variant-numeric: tabular-nums; }
 .mid-next .mn-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .mid-next svg { width: .8rem; height: .8rem; flex: none; }
-.mid-swap .mid-main { padding-right: 0; }
-.mid-swap .mid-eyebrow { padding-right: 11rem; }
-@media (max-width: 40rem) { .mid-swap .mid-eyebrow { padding-right: 0; margin-top: 1.9rem; } .mid-next { max-width: calc(100% - 1.6rem); } }
+@media (max-width: 40rem) { .mid-top { flex-direction: column-reverse; align-items: flex-start; } .mid-next { max-width: 100%; } }
 .mid-card.mid-in { animation: mid-in .18s ease-out; }
 @keyframes mid-in { from { opacity: 0; transform: translateX(8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .mid-card.mid-in { animation: none; } }
+
+/* idle (js/motion.js): the ring's heartbeat stops on the full trace instead of looping */
+html.sina-idle .hring.alive .ecg, html.sina-idle .hring.alive .fg { animation: none; stroke-dashoffset: 0; }
