@@ -4,8 +4,8 @@ SINA.lectures["semio-cv-rhf"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Right heart failure",
- "sourceFile": "Cardiovascular Semiology 3 (Right Heart Failure).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1l556IhtjjwRzV-dH4TeytplbtK3_1XRx/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 3 (Right heart failure).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/12_xlzs3AiA2sj1sE0ceueRG12Tvc8vSC/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -125,7 +125,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 17
     }
    ]
   },
@@ -143,7 +143,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 17
     }
    ]
   },
@@ -161,7 +161,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/12.jpg",
      "lec": "Right heart failure",
-     "n": 12
+     "n": 13
     }
    ]
   },
@@ -179,7 +179,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/13.jpg",
      "lec": "Right heart failure",
-     "n": 13
+     "n": 14
     }
    ]
   },
@@ -197,7 +197,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 17
     }
    ]
   },
@@ -215,7 +215,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/14.jpg",
      "lec": "Right heart failure",
-     "n": 14
+     "n": 15
     }
    ]
   },
@@ -233,7 +233,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 15
+     "n": 16
     }
    ]
   },
@@ -251,7 +251,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 15
+     "n": 16
     }
    ]
   },
@@ -269,7 +269,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/14.jpg",
      "lec": "Right heart failure",
-     "n": 14
+     "n": 15
     }
    ]
   },
@@ -287,7 +287,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/19.jpg",
      "lec": "Right heart failure",
-     "n": 19
+     "n": 20
     }
    ]
   },
@@ -305,7 +305,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/19.jpg",
      "lec": "Right heart failure",
-     "n": 19
+     "n": 20
     }
    ]
   },
@@ -331,7 +331,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/09.jpg",
      "lec": "Right heart failure",
-     "n": 9
+     "n": 10
     }
    ]
   }

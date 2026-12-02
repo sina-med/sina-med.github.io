@@ -1,4 +1,4 @@
-/* semio: 20 lectures, merged for upload. Edit the source files, not this one. */
+/* semio: 21 lectures, merged for upload. Edit the source files, not this one. */
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["semio-resp-symptoms"] = {
  "id": "semio-resp-symptoms",
@@ -2632,8 +2632,8 @@ SINA.lectures["semio-cv-intro"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Cardiovascular semiology: introduction",
- "sourceFile": "Cardiovascular Semiology 1 (Introduction).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1x1o0go29imcnr_ihIcji3Tr3vdurrPbq/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 1 (Introduction).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1y9HOWtea8_SVVIU25xmGGD34h_CLPA5P/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -2704,10 +2704,20 @@ SINA.lectures["semio-cv-intro"] = {
     }
    ],
    "notes": [
-    "3 to 5 minutes of rest gives stable baseline readings.",
-    "Too short to settle.",
-    "Longer than needed.",
-    "Longer than needed."
+    "Correct: 3 to 5 minutes of rest gives stable baseline readings.",
+    "Wrong: Too short to settle.",
+    "Wrong: Longer than needed.",
+    "Wrong: Longer than needed."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Blood pressure measurement",
+     "u": "https://en.wikipedia.org/wiki/Blood_pressure_measurement"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
    ]
   },
   {
@@ -2728,10 +2738,20 @@ SINA.lectures["semio-cv-intro"] = {
     }
    ],
    "notes": [
-    "The dominant arm can be used.",
-    "Cuff pressure on the mastectomy side risks lymphoedema.",
-    "The left arm can be used.",
-    "The non-dominant arm can be used."
+    "Wrong: The dominant arm can be used.",
+    "Correct: Cuff pressure on the mastectomy side risks lymphoedema.",
+    "Wrong: The left arm can be used.",
+    "Wrong: The non-dominant arm can be used."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Blood pressure measurement",
+     "u": "https://en.wikipedia.org/wiki/Blood_pressure_measurement"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
    ]
   },
   {
@@ -2748,14 +2768,24 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/04.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 4
+     "n": 5
     }
    ],
    "notes": [
-    "An appendectomy scar is in the right iliac fossa.",
-    "A lung biopsy does not leave a sternal scar.",
-    "Sternotomy, splitting the sternum, is used for open-heart surgery.",
-    "A rib fracture leaves no scar."
+    "Wrong: An appendectomy scar is in the right iliac fossa.",
+    "Wrong: A lung biopsy does not leave a sternal scar.",
+    "Correct: Sternotomy, splitting the sternum, is used for open-heart surgery.",
+    "Wrong: A rib fracture leaves no scar."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    },
+    {
+     "t": "OpenStax Anatomy and Physiology 2e, 19.1 Heart anatomy (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+    }
    ]
   },
   {
@@ -2772,19 +2802,29 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/05.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 5
+     "n": 6
     },
     {
      "src": "files/slides/semio-cv-intro/06.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 6
+     "n": 7
     }
    ],
    "notes": [
-    "Down syndrome is not the classic link.",
-    "Turner syndrome is not the classic link.",
-    "Cushing syndrome does not deform the sternum.",
-    "Marfan's connective tissue defect deforms the sternum."
+    "Wrong: Down syndrome is not the classic link.",
+    "Wrong: Turner syndrome is not the classic link.",
+    "Wrong: Cushing syndrome does not deform the sternum.",
+    "Correct: Marfan's connective tissue defect deforms the sternum."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pectus excavatum",
+     "u": "https://en.wikipedia.org/wiki/Pectus_excavatum"
+    },
+    {
+     "t": "Wikipedia: Marfan syndrome",
+     "u": "https://en.wikipedia.org/wiki/Marfan_syndrome"
+    }
    ]
   },
   {
@@ -2801,14 +2841,24 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/08.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 8
+     "n": 9
     }
    ],
    "notes": [
-    "Anaemia gives pallor.",
-    "Xanthelasma are cholesterol deposits.",
-    "Hyperthyroidism gives eye signs, not plaques.",
-    "Liver failure gives jaundice."
+    "Wrong: Anaemia gives pallor.",
+    "Correct: Xanthelasma are cholesterol deposits.",
+    "Wrong: Hyperthyroidism gives eye signs, not plaques.",
+    "Wrong: Liver failure gives jaundice."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Xanthelasma",
+     "u": "https://en.wikipedia.org/wiki/Xanthelasma"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
    ]
   },
   {
@@ -2825,14 +2875,24 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/09.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 9
+     "n": 10
     }
    ],
    "notes": [
-    "Hypertensive retinopathy gives other changes.",
-    "Diabetic retinopathy gives other changes.",
-    "Heart failure does not give Roth spots.",
-    "Roth spots are retinal haemorrhages of endocarditis."
+    "Wrong: Hypertensive retinopathy gives other changes.",
+    "Wrong: Diabetic retinopathy gives other changes.",
+    "Wrong: Heart failure does not give Roth spots.",
+    "Correct: Roth spots are retinal haemorrhages of endocarditis."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Roth's spot",
+     "u": "https://en.wikipedia.org/wiki/Roth%27s_spot"
+    },
+    {
+     "t": "MSD Manual Professional: Infective endocarditis",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/endocarditis/infective-endocarditis"
+    }
    ]
   },
   {
@@ -2849,14 +2909,24 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/11.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 11
+     "n": 12
     }
    ],
    "notes": [
-    "With less Hb, saturation must fall lower before cyanosis shows.",
-    "Normal saturation does not cause cyanosis.",
-    "Too high for an anaemic patient.",
-    "It can appear, but late."
+    "Correct: With less Hb, saturation must fall lower before cyanosis shows.",
+    "Wrong: Normal saturation does not cause cyanosis.",
+    "Wrong: Too high for an anaemic patient.",
+    "Wrong: It can appear, but late."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cyanosis",
+     "u": "https://en.wikipedia.org/wiki/Cyanosis"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
    ]
   },
   {
@@ -2873,14 +2943,24 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/13.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 13
+     "n": 14
     }
    ],
    "notes": [
-    "Janeway lesions are painless.",
-    "Splinter haemorrhages are painless.",
-    "Osler nodes are painful immune nodules.",
-    "Roth spots are in the retina and painless."
+    "Wrong: Janeway lesions are painless.",
+    "Wrong: Splinter haemorrhages are painless.",
+    "Correct: Osler nodes are painful immune nodules.",
+    "Wrong: Roth spots are in the retina and painless."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Osler's node",
+     "u": "https://en.wikipedia.org/wiki/Osler%27s_node"
+    },
+    {
+     "t": "MSD Manual Professional: Infective endocarditis",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/endocarditis/infective-endocarditis"
+    }
    ]
   },
   {
@@ -2897,14 +2977,24 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/16.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 16
+     "n": 17
     }
    ],
    "notes": [
-    "External jugulars are less reliable.",
-    "External jugulars are less reliable.",
-    "The left side is less direct.",
-    "The right internal jugular is in direct line with the right atrium."
+    "Wrong: External jugulars are less reliable.",
+    "Wrong: External jugulars are less reliable.",
+    "Wrong: The left side is less direct.",
+    "Correct: The right internal jugular is in direct line with the right atrium."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Jugular venous pressure",
+     "u": "https://en.wikipedia.org/wiki/Jugular_venous_pressure"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
    ]
   },
   {
@@ -2921,14 +3011,24 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/16.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 16
+     "n": 17
     }
    ],
    "notes": [
-    "The JVP reflects right heart filling pressure.",
-    "It is not a test of hydration.",
-    "Carotid pulsation is arterial.",
-    "The thyroid is examined separately."
+    "Correct: The JVP reflects right heart filling pressure.",
+    "Wrong: It is not a test of hydration.",
+    "Wrong: Carotid pulsation is arterial.",
+    "Wrong: The thyroid is examined separately."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Jugular venous pressure",
+     "u": "https://en.wikipedia.org/wiki/Jugular_venous_pressure"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
    ]
   },
   {
@@ -2945,14 +3045,24 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/18.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 18
+     "n": 19
     }
    ],
    "notes": [
-    "Flat fills the veins too much.",
-    "Upright hides the venous column.",
-    "15 to 45 degrees shows the top of the venous column.",
-    "Head down is not used."
+    "Wrong: Flat fills the veins too much.",
+    "Wrong: Upright hides the venous column.",
+    "Correct: 15 to 45 degrees shows the top of the venous column.",
+    "Wrong: Head down is not used."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Jugular venous pressure",
+     "u": "https://en.wikipedia.org/wiki/Jugular_venous_pressure"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
    ]
   },
   {
@@ -2969,14 +3079,24 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/18.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 18
+     "n": 19
     }
    ],
    "notes": [
-    "Too small a rise.",
-    "A sustained rise over 4 cm is positive.",
-    "Too high a threshold.",
-    "A visible vein alone is not enough."
+    "Wrong: Too small a rise.",
+    "Correct: A sustained rise over 4 cm is positive.",
+    "Wrong: Too high a threshold.",
+    "Wrong: A visible vein alone is not enough."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Jugular venous pressure",
+     "u": "https://en.wikipedia.org/wiki/Jugular_venous_pressure"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
    ]
   },
   {
@@ -2993,14 +3113,24 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/20.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 20
+     "n": 21
     }
    ],
    "notes": [
-    "Facial oedema is not dependent.",
-    "The chest wall is not a dependent area.",
-    "The scalp and neck are not dependent.",
-    "Gravity pulls fluid to areas below the heart."
+    "Wrong: Facial oedema is not dependent.",
+    "Wrong: The chest wall is not a dependent area.",
+    "Wrong: The scalp and neck are not dependent.",
+    "Correct: Gravity pulls fluid to areas below the heart."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Edema",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema"
+    },
+    {
+     "t": "Wikipedia: Edema",
+     "u": "https://en.wikipedia.org/wiki/Edema"
+    }
    ]
   },
   {
@@ -3017,14 +3147,24 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
-    "Frothy sputum is left heart failure.",
-    "Orthopnoea is left heart failure.",
-    "Venous congestion distends the neck veins.",
-    "Crackles are left heart failure."
+    "Wrong: Frothy sputum is left heart failure.",
+    "Wrong: Orthopnoea is left heart failure.",
+    "Correct: Venous congestion distends the neck veins.",
+    "Wrong: Crackles are left heart failure."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Jugular venous pressure",
+     "u": "https://en.wikipedia.org/wiki/Jugular_venous_pressure"
+    }
    ]
   },
   {
@@ -3044,14 +3184,469 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/13.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 13
+     "n": 14
     }
    ],
    "notes": [
-    "Osler nodes are an endocarditis sign.",
-    "Janeway lesions are an endocarditis sign.",
-    "Xanthelasma suggests high cholesterol.",
-    "Pectus carinatum is a chest deformity."
+    "Correct: Osler nodes are an endocarditis sign.",
+    "Correct: Janeway lesions are an endocarditis sign.",
+    "Wrong: Xanthelasma suggests high cholesterol.",
+    "Wrong: Pectus carinatum is a chest deformity."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Osler's node",
+     "u": "https://en.wikipedia.org/wiki/Osler%27s_node"
+    },
+    {
+     "t": "MSD Manual Professional: Infective endocarditis",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/endocarditis/infective-endocarditis"
+    }
+   ]
+  },
+  {
+   "q": "Which requirements apply when you measure blood pressure? (choose all)",
+   "options": [
+    "The patient has rested for 3 to 5 minutes",
+    "Measure over a thin sleeve to save time",
+    "Avoid the arm on the side of a mastectomy",
+    "Take a blood sample just before, with the cuff in place",
+    "Explain to the patient what you are doing"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "why": "Slide 3: rest 3 to 5 minutes, bare arm, no blood draw before, explain, and never use the arm on the side of a mastectomy (risk of lymphoedema). Asked in the 2022 semiology midterm.",
+   "notes": [
+    "Correct: rest first, or the reading is falsely high.",
+    "Wrong: always a bare arm; clothing distorts the reading.",
+    "Correct: the mastectomy side risks lymphoedema.",
+    "Wrong: no blood draw before the measurement.",
+    "Correct: explaining calms the patient and the reading."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/03.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 3
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Blood pressure measurement",
+     "u": "https://en.wikipedia.org/wiki/Blood_pressure_measurement"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
+   ]
+  },
+  {
+   "q": "Which findings should you look for in a patient at risk of cardiovascular disease? (choose all)",
+   "options": [
+    "Xanthelasma",
+    "Jugular venous distension",
+    "Osler nodes",
+    "A respiratory rate of 14 per minute"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "All three are cardiovascular signs on the inspection slides: xanthelasma (cholesterol), jugular distension (right heart, CVP) and Osler nodes (endocarditis). This came up in the 2022 midterm and again in a cardio-endocrine mock; the two answer keys disagreed on Osler nodes, but the lecture lists them as a cardiovascular sign.",
+   "notes": [
+    "Correct: a marker of high cholesterol, a cardiovascular risk factor.",
+    "Correct: reflects right heart function and CVP.",
+    "Correct: a sign of infective endocarditis.",
+    "Wrong: 12 to 20 per minute is a normal adult rate."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/08.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 9
+    },
+    {
+     "src": "files/slides/semio-cv-intro/13.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 14
+    },
+    {
+     "src": "files/slides/semio-cv-intro/16.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 17
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    },
+    {
+     "t": "Wikipedia: Osler's node",
+     "u": "https://en.wikipedia.org/wiki/Osler%27s_node"
+    }
+   ]
+  },
+  {
+   "q": "A 52-year-old man has these yellow plaques on his eyelid. Which test is most useful next?",
+   "options": [
+    "Blood cultures",
+    "A fasting lipid profile",
+    "Thyroid function",
+    "A chest X-ray"
+   ],
+   "answer": 1,
+   "why": "Xanthelasma points to hypercholesterolaemia (slide 9), a cardiovascular risk factor, so check the lipids. The slide adds that it is sometimes seen with normal lipids.",
+   "notes": [
+    "Wrong: those are for suspected endocarditis.",
+    "Correct: xanthelasma suggests high cholesterol.",
+    "Wrong: not the first test for xanthelasma.",
+    "Wrong: does not assess cholesterol."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/08.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 9
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Xanthelasma",
+     "u": "https://en.wikipedia.org/wiki/Xanthelasma"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
+   ],
+   "img": "files/slides/semio-cv-intro/q-xanthelasma.jpg"
+  },
+  {
+   "q": "The arrows on this fundus photograph point to red spots with a pale centre. What should you suspect first?",
+   "options": [
+    "Hypercholesterolaemia",
+    "Marfan syndrome",
+    "Infective endocarditis",
+    "Pectus carinatum"
+   ],
+   "answer": 2,
+   "why": "Roth spots, red with a white centre, are the classic eye sign of infective endocarditis (slide 10), though seen in only about 2 percent of patients and also in other diseases such as leukaemia.",
+   "notes": [
+    "Wrong: gives xanthelasma, not retinal haemorrhages.",
+    "Wrong: affects the lens and aorta, not this.",
+    "Correct: Roth spots are its classic retinal sign.",
+    "Wrong: a chest wall deformity."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/09.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Roth's spot",
+     "u": "https://en.wikipedia.org/wiki/Roth%27s_spot"
+    },
+    {
+     "t": "MSD Manual Professional: Infective endocarditis",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/endocarditis/infective-endocarditis"
+    }
+   ],
+   "img": "files/slides/semio-cv-intro/q-roth.jpg"
+  },
+  {
+   "q": "A 34-year-old with fever and a new murmur has a tender, raised red nodule on the finger pad (arrow). What is it?",
+   "options": [
+    "A Janeway lesion",
+    "A splinter haemorrhage",
+    "A xanthoma",
+    "An Osler node"
+   ],
+   "answer": 3,
+   "why": "Osler nodes are painful red nodules on the pads of the fingers and toes, caused by immune complex deposition in infective endocarditis (slide 14).",
+   "notes": [
+    "Wrong: Janeway lesions are flat and painless, on palms and soles.",
+    "Wrong: dark lines under the nail.",
+    "Wrong: a cholesterol deposit, not tender.",
+    "Correct: painful, raised, on the finger pads."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/13.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Osler's node",
+     "u": "https://en.wikipedia.org/wiki/Osler%27s_node"
+    },
+    {
+     "t": "MSD Manual Professional: Infective endocarditis",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/endocarditis/infective-endocarditis"
+    }
+   ],
+   "img": "files/slides/semio-cv-intro/q-osler.jpg"
+  },
+  {
+   "q": "A patient with suspected endocarditis has flat, painless red spots on the palms. Which lesion is this?",
+   "options": [
+    "Osler nodes",
+    "Janeway lesions",
+    "Roth spots",
+    "Clubbing"
+   ],
+   "answer": 1,
+   "why": "Janeway lesions are painless red macules on the palms and soles; Osler nodes are the painful ones (slide 14).",
+   "notes": [
+    "Wrong: those are painful and raised.",
+    "Correct: painless, flat, palms and soles.",
+    "Wrong: those are in the retina.",
+    "Wrong: a nail change, not red spots."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/13.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Janeway lesion",
+     "u": "https://en.wikipedia.org/wiki/Janeway_lesion"
+    },
+    {
+     "t": "MSD Manual Professional: Infective endocarditis",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/endocarditis/infective-endocarditis"
+    }
+   ]
+  },
+  {
+   "q": "Which statements about jugular venous distension are correct? (choose all)",
+   "options": [
+    "It reflects raised pressure in the jugular veins",
+    "It helps assess right heart function",
+    "It reflects central venous pressure",
+    "It is a sign of dehydration",
+    "It is read on the left external jugular vein"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Slide 17: JVD comes from raised jugular venous pressure and evaluates right heart function and CVP; it is not a sign of dehydration, and the right internal jugular vein is the one observed. Asked in the 2022 semiology midterm.",
+   "notes": [
+    "Correct: the vein fills with higher pressure.",
+    "Correct: the right atrium drains through it.",
+    "Correct: the jugular column mirrors CVP.",
+    "Wrong: dehydration lowers the JVP.",
+    "Wrong: the right internal jugular is used."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/16.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 17
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Jugular venous pressure",
+     "u": "https://en.wikipedia.org/wiki/Jugular_venous_pressure"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
+   ]
+  },
+  {
+   "q": "A patient lies at 45 degrees, head turned left. After pressure on the liver, the top of the right internal jugular pulsation stays 6 cm above the sternal angle. How do you read this?",
+   "options": [
+    "Normal, because it is under 8 cm",
+    "Positive: raised central venous pressure, as in right heart failure",
+    "A sign of dehydration",
+    "Meaningless unless measured on the left side"
+   ],
+   "answer": 1,
+   "why": "Slide 19: a sustained rise of more than 4 cm above the sternal angle is positive, pointing to raised CVP and right heart failure.",
+   "notes": [
+    "Wrong: the cut-off in the lecture is 4 cm.",
+    "Correct: over 4 cm sustained is positive.",
+    "Wrong: dehydration lowers it.",
+    "Wrong: the right internal jugular is the one to use."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/18.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 19
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Abdominojugular test",
+     "u": "https://en.wikipedia.org/wiki/Abdominojugular_test"
+    },
+    {
+     "t": "Wikipedia: Jugular venous pressure",
+     "u": "https://en.wikipedia.org/wiki/Jugular_venous_pressure"
+    }
+   ]
+  },
+  {
+   "q": "Which statements about dependent oedema are correct? (choose all)",
+   "options": [
+    "Fluid collects under the skin",
+    "It occurs in parts of the body lower than the heart",
+    "It is mostly seen in the legs and ankles",
+    "It typically causes a dry cough"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Slide 21: fluid builds up under the skin in the lowest parts of the body, usually the legs and ankles (the sacrum when lying down). Asked in the 2022 semiology midterm.",
+   "notes": [
+    "Correct: fluid in the interstitial space under the skin.",
+    "Correct: gravity pulls it to the lowest parts.",
+    "Correct: the commonest site when standing.",
+    "Wrong: a cough is not a sign of oedema."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/20.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 21
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Edema",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema"
+    },
+    {
+     "t": "Wikipedia: Edema",
+     "u": "https://en.wikipedia.org/wiki/Edema"
+    }
+   ]
+  },
+  {
+   "q": "Which are vital signs, checked at the start of every examination? (choose all)",
+   "options": [
+    "Body mass index",
+    "Blood pressure",
+    "Respiratory rate",
+    "Weight"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "why": "The lecture lists heart rate, respiratory rate and blood pressure for every patient (temperature is also a vital sign). BMI and weight are measurements, not vital signs. This question appeared in two semiology mocks.",
+   "notes": [
+    "Wrong: a body measurement, not a vital sign.",
+    "Correct: a vital sign.",
+    "Correct: a vital sign.",
+    "Wrong: a body measurement, not a vital sign."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/03.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 3
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Vital signs",
+     "u": "https://en.wikipedia.org/wiki/Vital_signs"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
+   ]
+  },
+  {
+   "q": "A tall 19-year-old with long fingers and very flexible joints has this chest. Which condition should you think of?",
+   "options": [
+    "Prior open-heart surgery",
+    "Marfan syndrome",
+    "Hypercholesterolaemia",
+    "Right heart failure"
+   ],
+   "answer": 1,
+   "why": "Pectus excavatum with joint hypermobility suggests a connective tissue disease such as Marfan syndrome (slide 6), which matters for the heart because of aortic and valve disease.",
+   "notes": [
+    "Wrong: that leaves a vertical sternal scar.",
+    "Correct: chest deformity plus hypermobility.",
+    "Wrong: shows as xanthelasma.",
+    "Wrong: does not deform the chest."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/05.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 6
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pectus excavatum",
+     "u": "https://en.wikipedia.org/wiki/Pectus_excavatum"
+    },
+    {
+     "t": "Wikipedia: Marfan syndrome",
+     "u": "https://en.wikipedia.org/wiki/Marfan_syndrome"
+    }
+   ],
+   "img": "files/slides/semio-cv-intro/q-pectus.jpg"
+  },
+  {
+   "q": "A breathless patient with haemoglobin 6 g/dL is not cyanosed. Why does this not reassure you?",
+   "options": [
+    "Anaemia always causes cyanosis",
+    "Cyanosis needs enough deoxygenated haemoglobin, so in severe anaemia it appears only at very low saturation",
+    "Cyanosis is only seen in the tongue",
+    "Low haemoglobin raises oxygen saturation"
+   ],
+   "answer": 1,
+   "why": "Slide 12: at Hb 10 g/dL cyanosis appears only at about 70 percent saturation; with even less haemoglobin, a patient can be severely hypoxic without looking blue, and cyanosis then means critical illness.",
+   "notes": [
+    "Wrong: it makes cyanosis harder to see, not more likely.",
+    "Correct: the amount of deoxygenated haemoglobin decides.",
+    "Wrong: central cyanosis is seen on lips and tongue, but that is not the point.",
+    "Wrong: saturation does not rise with anaemia."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/11.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cyanosis",
+     "u": "https://en.wikipedia.org/wiki/Cyanosis"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
    ]
   }
  ],
@@ -3135,8 +3730,8 @@ SINA.lectures["semio-cv-lhf"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Left heart failure",
- "sourceFile": "Cardiovascular Semiology 2 (Left Heart Failure).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1qxdto_alQwJR0o5r1GiUt2_vf_GD-js0/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 2 (Left heart failure).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1WwhoErYoeX2HY4mmuJC1P1t-ZWUCN7oP/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -3201,10 +3796,20 @@ SINA.lectures["semio-cv-lhf"] = {
     }
    ],
    "notes": [
-    "The heart pumps less well than it should.",
-    "A stopped heart is cardiac arrest.",
-    "Valve calcification is a possible cause, not the definition.",
-    "Fluid in the pericardium is an effusion."
+    "Correct: The heart pumps less well than it should.",
+    "Wrong: A stopped heart is cardiac arrest.",
+    "Wrong: Valve calcification is a possible cause, not the definition.",
+    "Wrong: Fluid in the pericardium is an effusion."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -3225,10 +3830,20 @@ SINA.lectures["semio-cv-lhf"] = {
     }
    ],
    "notes": [
-    "Failure to fill is diastolic failure.",
-    "Systolic failure is weak contraction.",
-    "Irregular beating is an arrhythmia.",
-    "The aorta does not relax."
+    "Wrong: Failure to fill is diastolic failure.",
+    "Correct: Systolic failure is weak contraction.",
+    "Wrong: Irregular beating is an arrhythmia.",
+    "Wrong: The aorta does not relax."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -3249,10 +3864,20 @@ SINA.lectures["semio-cv-lhf"] = {
     }
    ],
    "notes": [
-    "Stretched, thin chambers are systolic failure.",
-    "Diastolic failure has thick walls.",
-    "Stiff, thick walls cannot fill properly.",
-    "Calcification is not the description."
+    "Wrong: Stretched, thin chambers are systolic failure.",
+    "Wrong: Diastolic failure has thick walls.",
+    "Correct: Stiff, thick walls cannot fill properly.",
+    "Wrong: Calcification is not the description."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -3269,19 +3894,29 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/08.jpg",
      "lec": "Left heart failure",
-     "n": 8
+     "n": 10
     },
     {
      "src": "files/slides/semio-cv-lhf/09.jpg",
      "lec": "Left heart failure",
-     "n": 9
+     "n": 11
     }
    ],
    "notes": [
-    "The subtraction is the other way round.",
-    "This gives nothing meaningful.",
-    "This gives nothing meaningful.",
-    "Volume at the end of filling minus volume left after ejection."
+    "Wrong: The subtraction is the other way round.",
+    "Wrong: This gives nothing meaningful.",
+    "Wrong: This gives nothing meaningful.",
+    "Correct: Volume at the end of filling minus volume left after ejection."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cardiac output",
+     "u": "https://en.wikipedia.org/wiki/Cardiac_output"
+    },
+    {
+     "t": "OpenStax Anatomy and Physiology 2e, 19.4 Cardiac physiology (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+    }
    ]
   },
   {
@@ -3298,14 +3933,24 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/10.jpg",
      "lec": "Left heart failure",
-     "n": 10
+     "n": 12
     }
    ],
    "notes": [
-    "Too low for a resting adult.",
-    "70 beats x 70 mL is about 5 L/min.",
-    "This is exercise level.",
-    "This is about one stroke volume."
+    "Wrong: Too low for a resting adult.",
+    "Correct: 70 beats x 70 mL is about 5 L/min.",
+    "Wrong: This is exercise level.",
+    "Wrong: This is about one stroke volume."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cardiac output",
+     "u": "https://en.wikipedia.org/wiki/Cardiac_output"
+    },
+    {
+     "t": "OpenStax Anatomy and Physiology 2e, 19.4 Cardiac physiology (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+    }
    ]
   },
   {
@@ -3322,14 +3967,24 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/11.jpg",
      "lec": "Left heart failure",
-     "n": 11
+     "n": 13
     }
    ],
    "notes": [
-    "20% is severe systolic failure.",
-    "40% or less is systolic failure.",
-    "95% is not a normal value.",
-    "Normal is about 64 to 70%."
+    "Wrong: 20% is severe systolic failure.",
+    "Wrong: 40% or less is systolic failure.",
+    "Wrong: 95% is not a normal value.",
+    "Correct: Normal is about 64 to 70%."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Ejection fraction",
+     "u": "https://en.wikipedia.org/wiki/Ejection_fraction"
+    },
+    {
+     "t": "OpenStax Anatomy and Physiology 2e, 19.4 Cardiac physiology (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+    }
    ]
   },
   {
@@ -3346,14 +4001,24 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/13.jpg",
      "lec": "Left heart failure",
-     "n": 13
+     "n": 15
     }
    ],
    "notes": [
-    "Contraction is preserved, so the EF stays normal.",
-    "A low EF is systolic failure.",
-    "Zero is impossible in a living patient.",
-    "Not a realistic value."
+    "Correct: Contraction is preserved, so the EF stays normal.",
+    "Wrong: A low EF is systolic failure.",
+    "Wrong: Zero is impossible in a living patient.",
+    "Wrong: Not a realistic value."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Ejection fraction",
+     "u": "https://en.wikipedia.org/wiki/Ejection_fraction"
+    },
+    {
+     "t": "OpenStax Anatomy and Physiology 2e, 19.4 Cardiac physiology (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+    }
    ]
   },
   {
@@ -3370,14 +4035,24 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/14.jpg",
      "lec": "Left heart failure",
-     "n": 14
+     "n": 16
     }
    ],
    "notes": [
-    "The opposite: less filling, weaker contraction.",
-    "This is not Frank-Starling.",
-    "More stretch gives a stronger contraction.",
-    "Valve closure is unrelated."
+    "Wrong: The opposite: less filling, weaker contraction.",
+    "Wrong: This is not Frank-Starling.",
+    "Correct: More stretch gives a stronger contraction.",
+    "Wrong: Valve closure is unrelated."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Frank-Starling law",
+     "u": "https://en.wikipedia.org/wiki/Frank%E2%80%93Starling_law"
+    },
+    {
+     "t": "OpenStax Anatomy and Physiology 2e, 19.4 Cardiac physiology (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+    }
    ]
   },
   {
@@ -3394,14 +4069,24 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/17.jpg",
      "lec": "Left heart failure",
-     "n": 17
+     "n": 19
     }
    ],
    "notes": [
-    "Hypertension does not rupture the cusps.",
-    "It does not cause effusion.",
-    "It does not cause embolism.",
-    "Pumping against high pressure thickens, then weakens, the muscle."
+    "Wrong: Hypertension does not rupture the cusps.",
+    "Wrong: It does not cause effusion.",
+    "Wrong: It does not cause embolism.",
+    "Correct: Pumping against high pressure thickens, then weakens, the muscle."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -3418,14 +4103,24 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/19.jpg",
      "lec": "Left heart failure",
-     "n": 19
+     "n": 21
     }
    ],
    "notes": [
-    "Low kidney flow activates RAAS, retaining salt and water.",
-    "The parasympathetic system does not retain fluid.",
-    "The thyroid axis does not cause this.",
-    "Insulin does not cause this."
+    "Correct: Low kidney flow activates RAAS, retaining salt and water.",
+    "Wrong: The parasympathetic system does not retain fluid.",
+    "Wrong: The thyroid axis does not cause this.",
+    "Wrong: Insulin does not cause this."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -3442,14 +4137,24 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/19.jpg",
      "lec": "Left heart failure",
-     "n": 19
+     "n": 21
     }
    ],
    "notes": [
-    "Myocarditis weakens contraction (systolic).",
-    "Anaemia causes high-output failure.",
-    "The thick, stiff wall fills poorly.",
-    "Hyperthyroidism causes high-output failure."
+    "Wrong: Myocarditis weakens contraction (systolic).",
+    "Wrong: Anaemia causes high-output failure.",
+    "Correct: The thick, stiff wall fills poorly.",
+    "Wrong: Hyperthyroidism causes high-output failure."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -3470,10 +4175,20 @@ SINA.lectures["semio-cv-lhf"] = {
     }
    ],
    "notes": [
-    "Ascites is a right heart failure sign.",
-    "Blood backs up into the lungs.",
-    "Leg oedema is right-sided.",
-    "Jaundice is not the main consequence."
+    "Wrong: Ascites is a right heart failure sign.",
+    "Correct: Blood backs up into the lungs.",
+    "Wrong: Leg oedema is right-sided.",
+    "Wrong: Jaundice is not the main consequence."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -3490,14 +4205,24 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 21
+     "n": 23
     }
    ],
    "notes": [
-    "This is exertional dyspnoea.",
-    "Sitting relieves breathlessness in heart failure.",
-    "Snoring is unrelated.",
-    "Waking up breathless 1 to 2 hours after falling asleep."
+    "Wrong: This is exertional dyspnoea.",
+    "Wrong: Sitting relieves breathlessness in heart failure.",
+    "Wrong: Snoring is unrelated.",
+    "Correct: Waking up breathless 1 to 2 hours after falling asleep."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Paroxysmal nocturnal dyspnoea",
+     "u": "https://en.wikipedia.org/wiki/Paroxysmal_nocturnal_dyspnoea"
+    },
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    }
    ]
   },
   {
@@ -3514,14 +4239,24 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 21
+     "n": 23
     }
    ],
    "notes": [
-    "Green pus suggests infection.",
-    "Pearly sputum suggests asthma.",
-    "Fluid and red cells leaking into the alveoli give pink froth.",
-    "Chocolate pus suggests an amoebic abscess."
+    "Wrong: Green pus suggests infection.",
+    "Wrong: Pearly sputum suggests asthma.",
+    "Correct: Fluid and red cells leaking into the alveoli give pink froth.",
+    "Wrong: Chocolate pus suggests an amoebic abscess."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Pulmonary edema",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/pulmonary-edema"
+    },
+    {
+     "t": "Wikipedia: Pulmonary edema",
+     "u": "https://en.wikipedia.org/wiki/Pulmonary_edema"
+    }
    ]
   },
   {
@@ -3541,14 +4276,390 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 21
+     "n": 23
     }
    ],
    "notes": [
-    "Orthopnoea is breathlessness lying flat.",
-    "Fluid in the alveoli gives crackles.",
-    "Ascites is a right-sided sign.",
-    "Jaundice is not a lung sign."
+    "Correct: Orthopnoea is breathlessness lying flat.",
+    "Correct: Fluid in the alveoli gives crackles.",
+    "Wrong: Ascites is a right-sided sign.",
+    "Wrong: Jaundice is not a lung sign."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Pulmonary edema",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/pulmonary-edema"
+    },
+    {
+     "t": "Wikipedia: Pulmonary edema",
+     "u": "https://en.wikipedia.org/wiki/Pulmonary_edema"
+    }
+   ]
+  },
+  {
+   "q": "Which signs can be found in isolated left heart failure, without right heart failure? (choose all)",
+   "options": [
+    "Pulmonary oedema",
+    "Enlarged liver and spleen",
+    "Crackles at the lung bases",
+    "Ascites"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "why": "Left heart failure backs blood up into the lungs: pulmonary oedema and crackles. Liver and spleen enlargement and ascites come from systemic congestion, which is right heart failure. This question came up in two past semiology mocks.",
+   "notes": [
+    "Correct: the main consequence of left heart failure.",
+    "Wrong: a right heart failure sign.",
+    "Correct: fluid in the alveoli crackles.",
+    "Wrong: a right heart failure sign."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/02.jpg",
+     "lec": "Left heart failure",
+     "n": 2
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "lec": "Left heart failure",
+     "n": 23
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Pulmonary edema",
+     "u": "https://en.wikipedia.org/wiki/Pulmonary_edema"
+    }
+   ]
+  },
+  {
+   "q": "Which are possible causes of left heart failure? (choose all)",
+   "options": [
+    "Mitral regurgitation",
+    "Aortic stenosis",
+    "Long-standing systemic hypertension",
+    "Chronic hypoxic lung disease"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Valve disease, hypertension and aortic stenosis overload the left ventricle (slides 21 and 23). Chronic hypoxic lung disease strains the right ventricle: cor pulmonale. From a past semiology mock.",
+   "notes": [
+    "Correct: valve disease overloads the left ventricle.",
+    "Correct: pressure overload, a cause of diastolic failure.",
+    "Correct: hypertrophy, then weakness.",
+    "Wrong: it causes right heart failure."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/19.jpg",
+     "lec": "Left heart failure",
+     "n": 21
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
+   ]
+  },
+  {
+   "q": "Which can cause pulmonary oedema of cardiac origin? (choose all)",
+   "options": [
+    "Left heart failure",
+    "Mitral regurgitation",
+    "Severe aortic stenosis",
+    "Drug toxicity"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Anything that raises left-sided filling pressure pushes fluid into the lungs: left heart failure and left-sided valve disease. Drug toxicity can injure the lung, but that is not a cardiovascular cause. From a past semiology mock.",
+   "notes": [
+    "Correct: the commonest cause.",
+    "Correct: regurgitant blood raises left atrial pressure.",
+    "Correct: the left ventricle fails behind the narrow valve.",
+    "Wrong: a non-cardiac cause."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "lec": "Left heart failure",
+     "n": 23
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Pulmonary edema",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/pulmonary-edema"
+    },
+    {
+     "t": "Wikipedia: Pulmonary edema",
+     "u": "https://en.wikipedia.org/wiki/Pulmonary_edema"
+    }
+   ]
+  },
+  {
+   "q": "Echocardiography: end-diastolic volume 140 mL, end-systolic volume 84 mL. What are the stroke volume and ejection fraction?",
+   "options": [
+    "84 mL and 60 percent",
+    "56 mL and 60 percent",
+    "56 mL and 40 percent",
+    "224 mL and 40 percent"
+   ],
+   "answer": 2,
+   "why": "SV = EDV minus ESV = 140 - 84 = 56 mL. EF = SV / EDV = 56 / 140 = 40 percent, the cut-off of systolic heart failure on the slides (40 percent or less).",
+   "notes": [
+    "Wrong: 84 mL is the end-systolic volume.",
+    "Wrong: the stroke volume is right, but 56/140 is 40 percent.",
+    "Correct: 56 mL and 40 percent.",
+    "Wrong: volumes are subtracted, not added."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/10.jpg",
+     "lec": "Left heart failure",
+     "n": 12
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/13.jpg",
+     "lec": "Left heart failure",
+     "n": 15
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Ejection fraction",
+     "u": "https://en.wikipedia.org/wiki/Ejection_fraction"
+    },
+    {
+     "t": "OpenStax Anatomy and Physiology 2e, 19.4 Cardiac physiology (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+    }
+   ]
+  },
+  {
+   "q": "A 70-year-old with long-standing hypertension is breathless. Echo shows a thick, stiff left ventricle with an ejection fraction of 62 percent. Which heart failure is most likely?",
+   "options": [
+    "Systolic heart failure",
+    "Diastolic heart failure",
+    "Isolated right heart failure",
+    "No heart failure, since the EF is normal"
+   ],
+   "answer": 1,
+   "why": "Diastolic failure: the ventricle cannot fill, the walls are thick and stiff, and the EF stays normal (slides 4 and 15). Hypertension is a classic cause.",
+   "notes": [
+    "Wrong: systolic failure has thin chambers and an EF of 40 percent or less.",
+    "Correct: can't fill, EF normal.",
+    "Wrong: the problem is in the left ventricle.",
+    "Wrong: a normal EF does not rule out heart failure."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/04.jpg",
+     "lec": "Left heart failure",
+     "n": 4
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/13.jpg",
+     "lec": "Left heart failure",
+     "n": 15
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
+   ]
+  },
+  {
+   "q": "Heart rate 80 per minute, stroke volume 60 mL. What is the cardiac output?",
+   "options": [
+    "4.8 L per minute",
+    "1.3 L per minute",
+    "48 L per minute",
+    "0.75 L per minute"
+   ],
+   "answer": 0,
+   "why": "CO = HR x SV = 80 x 60 mL = 4800 mL = 4.8 L per minute, close to the normal 5 L per minute on slide 12.",
+   "notes": [
+    "Correct: 80 x 60 mL = 4.8 L.",
+    "Wrong: that divides instead of multiplying.",
+    "Wrong: a unit error: 4800 mL is 4.8 L.",
+    "Wrong: that divides SV by HR."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/10.jpg",
+     "lec": "Left heart failure",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cardiac output",
+     "u": "https://en.wikipedia.org/wiki/Cardiac_output"
+    },
+    {
+     "t": "OpenStax Anatomy and Physiology 2e, 19.4 Cardiac physiology (CC BY 4.0)",
+     "u": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+    }
+   ]
+  },
+  {
+   "q": "A 66-year-old wakes about 2 hours after falling asleep, gasping with a feeling of drowning, and sits on the edge of the bed to recover. What is this symptom?",
+   "options": [
+    "Orthopnoea",
+    "Sleep apnoea",
+    "Paroxysmal nocturnal dyspnoea",
+    "A panic attack"
+   ],
+   "answer": 2,
+   "why": "Slide 23: paroxysmal nocturnal dyspnoea wakes the patient 1 to 2 hours after falling asleep with air hunger or a drowning feeling, a sign of left heart failure.",
+   "notes": [
+    "Wrong: orthopnoea starts as soon as the patient lies flat.",
+    "Wrong: pauses in breathing, often unnoticed by the patient.",
+    "Correct: waking breathless 1 to 2 hours after sleep.",
+    "Wrong: the timing and the drowning feeling point to the heart."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "lec": "Left heart failure",
+     "n": 23
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Paroxysmal nocturnal dyspnoea",
+     "u": "https://en.wikipedia.org/wiki/Paroxysmal_nocturnal_dyspnoea"
+    },
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    }
+   ]
+  },
+  {
+   "q": "A man with left heart failure now sleeps on three pillows because lying flat makes him breathless. Why does lying flat worsen it?",
+   "options": [
+    "It lowers venous return to the heart",
+    "It increases venous return, raising pulmonary venous pressure",
+    "It stops the diaphragm from moving",
+    "It slows the heart rate"
+   ],
+   "answer": 1,
+   "why": "Lying flat shifts blood from the legs back to the chest; the failing left ventricle cannot handle the extra volume, so pulmonary pressure rises: orthopnoea (slide 23).",
+   "notes": [
+    "Wrong: it does the opposite.",
+    "Correct: more blood returns to a heart that can't pump it forward.",
+    "Wrong: the diaphragm still moves.",
+    "Wrong: heart rate is not the mechanism."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "lec": "Left heart failure",
+     "n": 23
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Orthopnea",
+     "u": "https://en.wikipedia.org/wiki/Orthopnea"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
+   ]
+  },
+  {
+   "q": "A patient is anxious, sweating and cannot finish sentences. He coughs up pink, frothy sputum and has crackles over both lungs. What is the most likely diagnosis?",
+   "options": [
+    "Acute pulmonary oedema from left heart failure",
+    "Pneumonia",
+    "An asthma attack",
+    "Isolated right heart failure"
+   ],
+   "answer": 0,
+   "why": "Slide 23: bloody froth, breathlessness, trouble speaking in full sentences, anxiety and sweating are the picture of acute pulmonary oedema.",
+   "notes": [
+    "Correct: the full picture of pulmonary oedema.",
+    "Wrong: pneumonia gives fever and localised signs.",
+    "Wrong: asthma wheezes; frothy pink sputum is not typical.",
+    "Wrong: right heart failure does not flood the lungs."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "lec": "Left heart failure",
+     "n": 23
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Pulmonary edema",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/pulmonary-edema"
+    },
+    {
+     "t": "MSD Manual Professional: Acute heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/heart-failure-hf"
+    }
+   ]
+  },
+  {
+   "q": "Why does activation of the renin-angiotensin-aldosterone system worsen congestion in heart failure?",
+   "options": [
+    "It retains salt and water, raising preload beyond what the weak ventricle can pump",
+    "It lowers preload",
+    "It dilates the coronary arteries",
+    "It restores a normal ejection fraction"
+   ],
+   "answer": 0,
+   "why": "Slide 21: the kidneys sense low flow and retain fluid to raise preload; the failing ventricle cannot use it, so the fluid backs up as congestion.",
+   "notes": [
+    "Correct: more volume, more congestion.",
+    "Wrong: it raises preload.",
+    "Wrong: it constricts vessels.",
+    "Wrong: it does not fix the pump."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/19.jpg",
+     "lec": "Left heart failure",
+     "n": 21
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   }
  ],
@@ -3650,8 +4761,8 @@ SINA.lectures["semio-cv-rhf"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Right heart failure",
- "sourceFile": "Cardiovascular Semiology 3 (Right Heart Failure).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1l556IhtjjwRzV-dH4TeytplbtK3_1XRx/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 3 (Right heart failure).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/12_xlzs3AiA2sj1sE0ceueRG12Tvc8vSC/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -3721,10 +4832,20 @@ SINA.lectures["semio-cv-rhf"] = {
     }
    ],
    "notes": [
-    "Left heart failure raises lung pressure and then strains the right heart.",
-    "Pneumonia is not the most common cause.",
-    "Anaemia is not the most common cause.",
-    "Hyperthyroidism is not the most common cause."
+    "Correct: Left heart failure raises lung pressure and then strains the right heart.",
+    "Wrong: Pneumonia is not the most common cause.",
+    "Wrong: Anaemia is not the most common cause.",
+    "Wrong: Hyperthyroidism is not the most common cause."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -3745,10 +4866,20 @@ SINA.lectures["semio-cv-rhf"] = {
     }
    ],
    "notes": [
-    "Venous return is not lowered.",
-    "Raised pulmonary pressure makes the right ventricle work harder.",
-    "The aorta is on the left side.",
-    "The coronaries are not blocked by this."
+    "Wrong: Venous return is not lowered.",
+    "Correct: Raised pulmonary pressure makes the right ventricle work harder.",
+    "Wrong: The aorta is on the left side.",
+    "Wrong: The coronaries are not blocked by this."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -3769,10 +4900,20 @@ SINA.lectures["semio-cv-rhf"] = {
     }
    ],
    "notes": [
-    "Right to left comes later (Eisenmenger).",
-    "Not initially.",
-    "High left pressure pushes blood to the right side.",
-    "A defect lets blood shunt."
+    "Wrong: Right to left comes later (Eisenmenger).",
+    "Wrong: Not initially.",
+    "Correct: High left pressure pushes blood to the right side.",
+    "Wrong: A defect lets blood shunt."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Atrial septal defect",
+     "u": "https://en.wikipedia.org/wiki/Atrial_septal_defect"
+    },
+    {
+     "t": "Wikipedia: Pulmonary heart disease (cor pulmonale)",
+     "u": "https://en.wikipedia.org/wiki/Pulmonary_heart_disease"
+    }
    ]
   },
   {
@@ -3789,14 +4930,24 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 17
     }
    ],
    "notes": [
-    "Systemic pressure affects the left heart.",
-    "This is a left-sided valve.",
-    "Spasm causes angina.",
-    "Hypoxia narrows lung arteries and raises pulmonary pressure."
+    "Wrong: Systemic pressure affects the left heart.",
+    "Wrong: This is a left-sided valve.",
+    "Wrong: Spasm causes angina.",
+    "Correct: Hypoxia narrows lung arteries and raises pulmonary pressure."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pulmonary heart disease (cor pulmonale)",
+     "u": "https://en.wikipedia.org/wiki/Pulmonary_heart_disease"
+    },
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    }
    ]
   },
   {
@@ -3813,14 +4964,24 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 17
     }
    ],
    "notes": [
-    "A rare congenital defect.",
-    "Cor pulmonale is right heart failure from lung disease.",
-    "Tamponade is fluid compressing the heart.",
-    "Dressler syndrome is pericarditis after a heart attack."
+    "Wrong: A rare congenital defect.",
+    "Correct: Cor pulmonale is right heart failure from lung disease.",
+    "Wrong: Tamponade is fluid compressing the heart.",
+    "Wrong: Dressler syndrome is pericarditis after a heart attack."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pulmonary heart disease (cor pulmonale)",
+     "u": "https://en.wikipedia.org/wiki/Pulmonary_heart_disease"
+    },
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    }
    ]
   },
   {
@@ -3837,14 +4998,24 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/12.jpg",
      "lec": "Right heart failure",
-     "n": 12
+     "n": 13
     }
    ],
    "notes": [
-    "Hypoxia stimulates red cells, not anaemia.",
-    "Platelets are not the response.",
-    "White cells are not the response.",
-    "Low oxygen drives EPO and more red cells."
+    "Wrong: Hypoxia stimulates red cells, not anaemia.",
+    "Wrong: Platelets are not the response.",
+    "Wrong: White cells are not the response.",
+    "Correct: Low oxygen drives EPO and more red cells."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Polycythemia",
+     "u": "https://en.wikipedia.org/wiki/Polycythemia"
+    },
+    {
+     "t": "Wikipedia: Cyanosis",
+     "u": "https://en.wikipedia.org/wiki/Cyanosis"
+    }
    ]
   },
   {
@@ -3861,14 +5032,24 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/13.jpg",
      "lec": "Right heart failure",
-     "n": 13
+     "n": 14
     }
    ],
    "notes": [
-    "Cyanosis shows severe hypoxia.",
-    "Pink skin is normal.",
-    "Hypoxia speeds up breathing.",
-    "Severe hypoxia causes restlessness."
+    "Correct: Cyanosis shows severe hypoxia.",
+    "Wrong: Pink skin is normal.",
+    "Wrong: Hypoxia speeds up breathing.",
+    "Wrong: Severe hypoxia causes restlessness."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Polycythemia",
+     "u": "https://en.wikipedia.org/wiki/Polycythemia"
+    },
+    {
+     "t": "Wikipedia: Cyanosis",
+     "u": "https://en.wikipedia.org/wiki/Cyanosis"
+    }
    ]
   },
   {
@@ -3885,14 +5066,24 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 17
     }
    ],
    "notes": [
-    "The carotid is arterial.",
-    "The thyroid is unrelated.",
-    "Venous congestion fills the jugulars.",
-    "Tracheal shift is a chest sign."
+    "Wrong: The carotid is arterial.",
+    "Wrong: The thyroid is unrelated.",
+    "Correct: Venous congestion fills the jugulars.",
+    "Wrong: Tracheal shift is a chest sign."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -3909,14 +5100,24 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/14.jpg",
      "lec": "Right heart failure",
-     "n": 14
+     "n": 15
     }
    ],
    "notes": [
-    "Hepatitis A is a virus.",
-    "Gallstones are unrelated.",
-    "Pancreatitis is unrelated.",
-    "Chronic congestion damages the liver into cardiac cirrhosis."
+    "Wrong: Hepatitis A is a virus.",
+    "Wrong: Gallstones are unrelated.",
+    "Wrong: Pancreatitis is unrelated.",
+    "Correct: Chronic congestion damages the liver into cardiac cirrhosis."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -3933,14 +5134,24 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 15
+     "n": 16
     }
    ],
    "notes": [
-    "Lying down, fluid moves to the sacrum.",
-    "Ankles are where oedema collects when standing.",
-    "The face is not the main site.",
-    "The hands are not the main site."
+    "Correct: Lying down, fluid moves to the sacrum.",
+    "Wrong: Ankles are where oedema collects when standing.",
+    "Wrong: The face is not the main site.",
+    "Wrong: The hands are not the main site."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Edema",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema"
+    },
+    {
+     "t": "Wikipedia: Edema",
+     "u": "https://en.wikipedia.org/wiki/Edema"
+    }
    ]
   },
   {
@@ -3957,14 +5168,24 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 15
+     "n": 16
     }
    ],
    "notes": [
-    "2 mm is grade 1.",
-    "3 to 4 mm is grade 2.",
-    "Grade 3 is 5 to 6 mm.",
-    "8 mm is grade 4."
+    "Wrong: 2 mm is grade 1.",
+    "Wrong: 3 to 4 mm is grade 2.",
+    "Correct: Grade 3 is 5 to 6 mm.",
+    "Wrong: 8 mm is grade 4."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Edema",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema"
+    },
+    {
+     "t": "Wikipedia: Edema",
+     "u": "https://en.wikipedia.org/wiki/Edema"
+    }
    ]
   },
   {
@@ -3981,14 +5202,24 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/14.jpg",
      "lec": "Right heart failure",
-     "n": 14
+     "n": 15
     }
    ],
    "notes": [
-    "Pleural effusion is in the chest.",
-    "Ascites is fluid in the peritoneum.",
-    "Pericardial effusion surrounds the heart.",
-    "Haemarthrosis is blood in a joint."
+    "Wrong: Pleural effusion is in the chest.",
+    "Correct: Ascites is fluid in the peritoneum.",
+    "Wrong: Pericardial effusion surrounds the heart.",
+    "Wrong: Haemarthrosis is blood in a joint."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -4005,14 +5236,24 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/19.jpg",
      "lec": "Right heart failure",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
-    "Haematemesis is GI bleeding.",
-    "Bloody stools are not a congestion sign.",
-    "Steatorrhoea is malabsorption.",
-    "Gut congestion causes anorexia and discomfort."
+    "Wrong: Haematemesis is GI bleeding.",
+    "Wrong: Bloody stools are not a congestion sign.",
+    "Wrong: Steatorrhoea is malabsorption.",
+    "Correct: Gut congestion causes anorexia and discomfort."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -4029,14 +5270,24 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/19.jpg",
      "lec": "Right heart failure",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
-    "Ascites is right-sided.",
-    "Jugular distension is right-sided.",
-    "Nocturnal dyspnoea comes from lung congestion (left).",
-    "Hepatomegaly is right-sided."
+    "Wrong: Ascites is right-sided.",
+    "Wrong: Jugular distension is right-sided.",
+    "Correct: Nocturnal dyspnoea comes from lung congestion (left).",
+    "Wrong: Hepatomegaly is right-sided."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
    ]
   },
   {
@@ -4061,14 +5312,396 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/09.jpg",
      "lec": "Right heart failure",
-     "n": 9
+     "n": 10
     }
    ],
    "notes": [
-    "Left heart failure is the commonest cause.",
-    "COPD causes cor pulmonale.",
-    "Hyperlipidaemia is not a direct cause.",
-    "Migraine is unrelated."
+    "Correct: Left heart failure is the commonest cause.",
+    "Correct: COPD causes cor pulmonale.",
+    "Wrong: Hyperlipidaemia is not a direct cause.",
+    "Wrong: Migraine is unrelated."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
+   ]
+  },
+  {
+   "q": "Which signs can be found in isolated right heart failure, without left heart failure? (choose all)",
+   "options": [
+    "Enlarged liver and spleen",
+    "Pulmonary oedema",
+    "Ascites",
+    "Dependent oedema"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "why": "Right heart failure backs blood up into the body: hepatosplenomegaly, ascites and dependent oedema (slides 15, 16 and 20). Pulmonary oedema belongs to left heart failure. This question appeared in a past semiology mock, with its mirror question on left heart failure asked twice.",
+   "notes": [
+    "Correct: systemic venous congestion.",
+    "Wrong: a left heart failure sign.",
+    "Correct: fluid in the peritoneum.",
+    "Correct: fluid in the lowest parts of the body."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-rhf/14.jpg",
+     "lec": "Right heart failure",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-cv-rhf/19.jpg",
+     "lec": "Right heart failure",
+     "n": 20
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
+   ]
+  },
+  {
+   "q": "Which can cause right heart failure? (choose all)",
+   "options": [
+    "Chronic hypoxic lung disease",
+    "Severe left heart failure",
+    "A left-to-right shunt such as an atrial septal defect",
+    "Severe pulmonary hypertension",
+    "Mild systemic hypertension"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "The lecture's causes: left heart failure (the commonest), septal defects and chronic lung disease through pulmonary hypertension (cor pulmonale). Mild systemic hypertension loads the left heart. Asked in two past mocks; one asked for \"direct\" causes and left out left heart failure, which acts through raised pulmonary pressure.",
+   "notes": [
+    "Correct: hypoxic vasoconstriction, then cor pulmonale.",
+    "Correct: the commonest cause, through pulmonary pressure.",
+    "Correct: the shunt overloads the right side.",
+    "Correct: the right ventricle pumps against it.",
+    "Wrong: systemic pressure loads the left ventricle."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-rhf/04.jpg",
+     "lec": "Right heart failure",
+     "n": 4
+    },
+    {
+     "src": "files/slides/semio-cv-rhf/06.jpg",
+     "lec": "Right heart failure",
+     "n": 6
+    },
+    {
+     "src": "files/slides/semio-cv-rhf/16.jpg",
+     "lec": "Right heart failure",
+     "n": 17
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pulmonary heart disease (cor pulmonale)",
+     "u": "https://en.wikipedia.org/wiki/Pulmonary_heart_disease"
+    },
+    {
+     "t": "Wikipedia: Atrial septal defect",
+     "u": "https://en.wikipedia.org/wiki/Atrial_septal_defect"
+    }
+   ]
+  },
+  {
+   "q": "Which signs can be found in biventricular (right and left) heart failure? (choose all)",
+   "options": [
+    "Dependent oedema",
+    "Crackles at the lung bases",
+    "Enlarged liver and spleen",
+    "Wheezing"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Both sides fail, so both congestion patterns appear: crackles from the lungs and oedema and hepatosplenomegaly from the body (slide 20). Wheezing is an airway sign and is not in the lecture's table. From a past semiology mock.",
+   "notes": [
+    "Correct: from right heart failure.",
+    "Correct: from left heart failure.",
+    "Correct: from right heart failure.",
+    "Wrong: an airway sign, not in the table."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-rhf/19.jpg",
+     "lec": "Right heart failure",
+     "n": 20
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
+   ]
+  },
+  {
+   "q": "A 64-year-old smoker with COPD has swollen ankles, distended neck veins and a tender, enlarged liver. His lungs have no crackles. What is the most likely diagnosis?",
+   "options": [
+    "Left heart failure",
+    "Cor pulmonale",
+    "Alcoholic cirrhosis",
+    "Nephrotic syndrome"
+   ],
+   "answer": 1,
+   "why": "Chronic lung disease causes hypoxic vasoconstriction and pulmonary hypertension, which strains the right ventricle: cor pulmonale (slide 17). Systemic congestion without pulmonary oedema fits right heart failure.",
+   "notes": [
+    "Wrong: it would give crackles and orthopnoea.",
+    "Correct: lung disease leading to right heart failure.",
+    "Wrong: would not raise the JVP.",
+    "Wrong: gives oedema without a raised JVP."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-rhf/16.jpg",
+     "lec": "Right heart failure",
+     "n": 17
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pulmonary heart disease (cor pulmonale)",
+     "u": "https://en.wikipedia.org/wiki/Pulmonary_heart_disease"
+    },
+    {
+     "t": "MSD Manual Professional: Edema",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema"
+    }
+   ]
+  },
+  {
+   "q": "The same COPD patient has a haematocrit of 58 percent. What explains it?",
+   "options": [
+    "Chronic hypoxia drives red cell production",
+    "Iron overload",
+    "Acute bleeding",
+    "Liver congestion"
+   ],
+   "answer": 0,
+   "why": "Slide 13: chronic hypoxia causes polycythaemia, along with inflammation and endothelial dysfunction.",
+   "notes": [
+    "Correct: hypoxia raises erythropoietin and red cells.",
+    "Wrong: not the mechanism here.",
+    "Wrong: bleeding lowers the haematocrit.",
+    "Wrong: not a cause of polycythaemia."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-rhf/12.jpg",
+     "lec": "Right heart failure",
+     "n": 13
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Polycythemia",
+     "u": "https://en.wikipedia.org/wiki/Polycythemia"
+    },
+    {
+     "t": "Wikipedia: Pulmonary heart disease (cor pulmonale)",
+     "u": "https://en.wikipedia.org/wiki/Pulmonary_heart_disease"
+    }
+   ]
+  },
+  {
+   "q": "What does the dotted line on this neck show?",
+   "options": [
+    "The carotid pulse",
+    "A distended internal jugular vein",
+    "A goitre",
+    "The sternocleidomastoid muscle"
+   ],
+   "answer": 1,
+   "why": "Jugular venous distension, the first sign of systemic venous congestion in right heart failure (slide 15).",
+   "notes": [
+    "Wrong: the carotid is a deeper, brisk arterial pulse.",
+    "Correct: jugular venous distension.",
+    "Wrong: a thyroid swelling sits in the midline.",
+    "Wrong: a muscle, not a vessel."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-rhf/14.jpg",
+     "lec": "Right heart failure",
+     "n": 15
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Jugular venous pressure",
+     "u": "https://en.wikipedia.org/wiki/Jugular_venous_pressure"
+    },
+    {
+     "t": "MSD Manual Professional: Cardiovascular examination",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    }
+   ],
+   "img": "files/slides/semio-cv-rhf/q-jvd.jpg"
+  },
+  {
+   "q": "Pressing on the shin for a few seconds leaves a pit like these. It is 3 to 4 mm deep. Which grade is it?",
+   "options": [
+    "Grade 1",
+    "Grade 2",
+    "Grade 3",
+    "Grade 4"
+   ],
+   "answer": 1,
+   "why": "Slide 16: grade 1 is 2 mm, grade 2 is 3 to 4 mm, grade 3 is 5 to 6 mm, grade 4 is 8 mm.",
+   "notes": [
+    "Wrong: 2 mm.",
+    "Correct: 3 to 4 mm.",
+    "Wrong: 5 to 6 mm.",
+    "Wrong: 8 mm."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-rhf/15.jpg",
+     "lec": "Right heart failure",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Edema",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema"
+    },
+    {
+     "t": "Wikipedia: Edema",
+     "u": "https://en.wikipedia.org/wiki/Edema"
+    }
+   ],
+   "img": "files/slides/semio-cv-intro/q-oedema.jpg"
+  },
+  {
+   "q": "A patient with right heart failure has poor appetite, nausea, abdominal fullness and weight gain. What explains these?",
+   "options": [
+    "Venous congestion of the liver and gut, with fluid retention",
+    "A peptic ulcer",
+    "Pulmonary oedema",
+    "Dehydration"
+   ],
+   "answer": 0,
+   "why": "Slide 20: anorexia, GI distress and weight gain come from systemic venous congestion and retained fluid.",
+   "notes": [
+    "Correct: the congested gut and liver cause the symptoms.",
+    "Wrong: not the heart failure mechanism.",
+    "Wrong: a left heart failure sign.",
+    "Wrong: the patient is fluid overloaded."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-rhf/19.jpg",
+     "lec": "Right heart failure",
+     "n": 20
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Overview of heart failure",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+     "t": "Wikipedia: Heart failure",
+     "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
+   ]
+  },
+  {
+   "q": "An older patient with lung disease becomes restless and confused with a headache; later he has a fast pulse, fast breathing and blue lips. What is happening?",
+   "options": [
+    "Worsening hypoxia",
+    "Hypoglycaemia",
+    "A panic attack",
+    "Dehydration"
+   ],
+   "answer": 0,
+   "why": "Slide 14: restlessness, headache and confusion come first; tachycardia, tachypnoea and cyanosis mark severe hypoxia.",
+   "notes": [
+    "Correct: early then severe hypoxia signs.",
+    "Wrong: would not cause cyanosis.",
+    "Wrong: would not cause cyanosis.",
+    "Wrong: would not cause cyanosis."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-rhf/13.jpg",
+     "lec": "Right heart failure",
+     "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cyanosis",
+     "u": "https://en.wikipedia.org/wiki/Cyanosis"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
+   ]
+  },
+  {
+   "q": "A 35-year-old with an unrepaired atrial septal defect develops a raised JVP and ankle oedema. What is the mechanism?",
+   "options": [
+    "A right-to-left shunt since birth",
+    "Years of left-to-right shunting that overload the right heart",
+    "Left ventricular hypertrophy",
+    "Infection of the valve"
+   ],
+   "answer": 1,
+   "why": "Slide 6: in septal defects blood first flows left to right, overloading the right side until it fails.",
+   "notes": [
+    "Wrong: the shunt starts left to right.",
+    "Correct: volume overload of the right heart.",
+    "Wrong: not the effect of an ASD.",
+    "Wrong: that is endocarditis."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-rhf/06.jpg",
+     "lec": "Right heart failure",
+     "n": 6
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Atrial septal defect",
+     "u": "https://en.wikipedia.org/wiki/Atrial_septal_defect"
+    },
+    {
+     "t": "Wikipedia: Pulmonary heart disease (cor pulmonale)",
+     "u": "https://en.wikipedia.org/wiki/Pulmonary_heart_disease"
+    }
    ]
   }
  ],
@@ -4158,8 +5791,8 @@ SINA.lectures["semio-cv-angina"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Angina pectoris",
- "sourceFile": "Cardiovascular Semiology 4 (Angina Pectoris).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1nPR3dTTx8z_Kw6chp2ebzPP_psEYUafj/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 4 (Angina pectoris).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1IWMWI4_J7uMNct8VeSZScf7gxEsz2HhV/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -4320,7 +5953,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/12.jpg",
      "lec": "Angina pectoris",
-     "n": 12
+     "n": 13
     }
    ],
    "notes": [
@@ -4368,12 +6001,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/23.jpg",
      "lec": "Angina pectoris",
-     "n": 23
+     "n": 24
     },
     {
      "src": "files/slides/semio-cv-angina/24.jpg",
      "lec": "Angina pectoris",
-     "n": 24
+     "n": 25
     }
    ],
    "notes": [
@@ -4402,7 +6035,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/17.jpg",
      "lec": "Angina pectoris",
-     "n": 17
+     "n": 18
     }
    ],
    "notes": [
@@ -4443,12 +6076,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/20.jpg",
      "lec": "Angina pectoris",
-     "n": 20
+     "n": 21
     },
     {
      "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
@@ -4472,7 +6105,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
@@ -4496,7 +6129,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
@@ -4520,7 +6153,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
@@ -4544,12 +6177,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/26.jpg",
      "lec": "Angina pectoris",
-     "n": 26
+     "n": 27
     },
     {
      "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 27
+     "n": 28
     }
    ],
    "notes": [
@@ -4573,7 +6206,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 27
+     "n": 28
     }
    ],
    "notes": [
@@ -4600,12 +6233,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/26.jpg",
      "lec": "Angina pectoris",
-     "n": 26
+     "n": 27
     },
     {
      "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 27
+     "n": 28
     }
    ],
    "notes": [
@@ -4696,8 +6329,8 @@ SINA.lectures["semio-cv-arrhythmia"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Arrhythmias",
- "sourceFile": "Cardiovascular Semiology 5 (Arrhythmia).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1rcrY-SfzSVJKWi9DZzNFnXtMpG1LMx6r/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 5 (Arrhythmia).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1O4hoBwaS1kNbLaxP5aE_LTxM-jbJORmi/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -4835,7 +6468,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/09.jpg",
      "lec": "Arrhythmias",
-     "n": 9
+     "n": 11
     }
    ],
    "notes": [
@@ -4859,7 +6492,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/10.jpg",
      "lec": "Arrhythmias",
-     "n": 10
+     "n": 12
     }
    ],
    "notes": [
@@ -4883,7 +6516,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/23.jpg",
      "lec": "Arrhythmias",
-     "n": 23
+     "n": 27
     }
    ],
    "notes": [
@@ -4907,7 +6540,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/23.jpg",
      "lec": "Arrhythmias",
-     "n": 23
+     "n": 27
     }
    ],
    "notes": [
@@ -4931,7 +6564,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/23.jpg",
      "lec": "Arrhythmias",
-     "n": 23
+     "n": 27
     }
    ],
    "notes": [
@@ -4955,7 +6588,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/18.jpg",
      "lec": "Arrhythmias",
-     "n": 18
+     "n": 20
     }
    ],
    "notes": [
@@ -4979,12 +6612,12 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/17.jpg",
      "lec": "Arrhythmias",
-     "n": 17
+     "n": 19
     },
     {
      "src": "files/slides/semio-cv-arrhythmia/23.jpg",
      "lec": "Arrhythmias",
-     "n": 23
+     "n": 27
     }
    ],
    "notes": [
@@ -5008,7 +6641,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/15.jpg",
      "lec": "Arrhythmias",
-     "n": 15
+     "n": 17
     }
    ],
    "notes": [
@@ -5032,7 +6665,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/15.jpg",
      "lec": "Arrhythmias",
-     "n": 15
+     "n": 17
     }
    ],
    "notes": [
@@ -5056,7 +6689,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/25.jpg",
      "lec": "Arrhythmias",
-     "n": 25
+     "n": 30
     }
    ],
    "notes": [
@@ -5080,7 +6713,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/21.jpg",
      "lec": "Arrhythmias",
-     "n": 21
+     "n": 25
     }
    ],
    "notes": [
@@ -5107,7 +6740,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/15.jpg",
      "lec": "Arrhythmias",
-     "n": 15
+     "n": 17
     }
    ],
    "notes": [
@@ -5204,8 +6837,8 @@ SINA.lectures["semio-cv-revision"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Cardiovascular revision",
- "sourceFile": "Cardiovascular Semiology 6 (Revision).pdf (Pr. Anh Tuan Dinh Xuan, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1sgowHuS3Vb8i0Bzwooek-Jiw3-ji0P2V/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 6 (Revision).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1-qg0J69oVy-yNcwv14pLeTqkVx_uUp1J/view?usp=drivesdk",
  "buildNote": "<strong>Built from the revision slides.</strong> This lecture reviews heart failure and angina, covered in full on their own pages, and adds haemodynamics, coronary flow, endothelial dysfunction and the global burden of cardiovascular disease. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -5383,7 +7016,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/28.jpg",
      "lec": "Cardiovascular revision",
-     "n": 28
+     "n": 29
     }
    ],
    "notes": [
@@ -5407,7 +7040,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/28.jpg",
      "lec": "Cardiovascular revision",
-     "n": 28
+     "n": 29
     }
    ],
    "notes": [
@@ -5431,7 +7064,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
-     "n": 29
+     "n": 30
     }
    ],
    "notes": [
@@ -5455,7 +7088,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
-     "n": 29
+     "n": 30
     }
    ],
    "notes": [
@@ -5479,7 +7112,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
-     "n": 29
+     "n": 30
     }
    ],
    "notes": [
@@ -5554,7 +7187,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
-     "n": 29
+     "n": 30
     }
    ],
    "notes": [
@@ -5640,6 +7273,570 @@ SINA.lectures["semio-cv-revision"] = {
  "verified": "22 Sep 2026"
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
+SINA.lectures["semio-cv-onsite"] = {
+ "id": "semio-cv-onsite",
+ "subject": "semio",
+ "group": "Cardiovascular",
+ "title": "Cardiovascular on site revision",
+ "sourceFile": "Cardiovascular semiology 7 (On site revision).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1SdR4oHpVrtWMZtgt28Zvvmadhoi2PzAX/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the on site revision slides.</strong> The file is called Cardiovascular semiology 7, but its title slide says Lecture 6. Most slides are pictures and two are videos, so the murmur timings are explained with standard physiology where the slide only shows a picture. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The big picture",
+   "html": "<p>This on site revision goes back to basics: how <strong>pressure, flow and resistance</strong> fit together, how the <strong>endothelium</strong> relaxes vessels, and then the <strong>valves</strong>: heart sounds, where to listen, and when each valve disease makes a murmur.</p>"
+  },
+  {
+   "id": "s1",
+   "title": "Pressure, flow and resistance",
+   "html": "<p>The circulation has three parts: the <strong>heart</strong> (the pump), the <strong>vessels</strong> (the pipes) and the <strong>blood</strong> (the fluid). The respiratory, endocrine and nervous systems and the kidneys all act on it.</p><p><strong>Pressure</strong> is measured in mm Hg, <strong>flow</strong> in mL/min, and <strong>resistance</strong> is the friction that opposes flow. <strong>Q = ΔP / R</strong>: at the same pressure, more resistance means less flow.</p><p><strong>Poiseuille's law</strong>: R = 8ηL / πr⁴. Resistance depends on <strong>viscosity</strong> (number of blood cells), <strong>vessel length</strong> and above all the <strong>radius</strong>, which is raised to the fourth power. Vessel diameter is the biggest minute-to-minute control of resistance, and the narrow <strong>arterioles</strong> have the highest resistance.</p>"
+  },
+  {
+   "id": "s2",
+   "title": "The endothelium as a brake",
+   "html": "<p>With a healthy endothelium, <strong>acetylcholine</strong> raises Ca²⁺ in the endothelial cell, which switches on <strong>NO synthase</strong>. NO (the old name is EDRF) diffuses to the smooth muscle and <strong>relaxes</strong> it: vasodilatation, the normal physiology.</p><p>When the endothelium is damaged, acetylcholine reaches the smooth muscle directly, raises its Ca²⁺ and causes <strong>contraction</strong>: vasoconstriction, the pathology. The slides compare the endothelium to a <strong>brake pedal</strong> on vessel tone.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Valves, heart sounds and where to listen",
+   "html": "<p>Two valves sit between atria and ventricles (<strong>mitral</strong> on the left, <strong>tricuspid</strong> on the right) and two between ventricles and arteries (<strong>aortic</strong> and <strong>pulmonary</strong>).</p><p><strong>S1</strong> is the closure of the mitral and tricuspid valves and starts <strong>systole</strong>; the pulse is felt between S1 and S2. <strong>S2</strong> is the closure of the aortic (A2) then pulmonary (P2) valves and starts <strong>diastole</strong>.</p><p>Each valve has its own listening area: aortic and pulmonary at the base of the heart either side of the sternum, tricuspid at the lower left sternal border, mitral at the apex.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "When does each valve make a murmur?",
+   "html": "<p>A murmur is heard when blood goes through a valve the wrong way or through a valve that is too narrow. A <strong>leaky</strong> (regurgitant) valve murmurs when it should be <strong>closed</strong>; a <strong>stenotic</strong> (narrow) valve murmurs when it should be <strong>open</strong>.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Lesion</th><th scope='col'>Timing</th><th scope='col'>Why</th></tr></thead><tbody><tr><th scope='row'>Mitral regurgitation</th><td>Systolic, all through systole</td><td>The mitral valve should be shut while the ventricle contracts</td></tr><tr><th scope='row'>Aortic stenosis</th><td>Systolic, rises then falls</td><td>The aortic valve is open while the ventricle ejects</td></tr><tr><th scope='row'>Mitral stenosis</th><td>Diastolic</td><td>The mitral valve is open while the ventricle fills</td></tr><tr><th scope='row'>Aortic regurgitation</th><td>Diastolic</td><td>The aortic valve should be shut while the ventricle fills</td></tr></tbody></table></div><p>In aortic regurgitation the slide shows the aortic pressure going from 120/80 to <strong>160/60</strong> (wide pulse pressure) and the left ventricle filling from both the atrium and the aorta (end-diastolic pressure 10 rising to 20).</p>"
+  }
+ ],
+ "exam": [
+  "Q = ΔP / R; flow in mL/min, pressure in mm Hg.",
+  "Poiseuille: R = 8ηL / πr⁴; radius matters most.",
+  "Arterioles have the highest resistance.",
+  "Healthy endothelium: ACh → Ca²⁺ → NO synthase → NO → relaxation.",
+  "Damaged endothelium: ACh → smooth muscle Ca²⁺ → contraction.",
+  "S1 = mitral + tricuspid closure; S2 = aortic + pulmonary closure.",
+  "Systolic murmurs: mitral regurgitation, aortic stenosis.",
+  "Diastolic murmurs: mitral stenosis, aortic regurgitation."
+ ],
+ "visual": {
+  "kind": "model",
+  "intro": "",
+  "images": [
+   {
+    "src": "files/slides/semio-cv-onsite/13.jpg",
+    "alt": "Timeline of S1 and S2 with systole and diastole, valves closing at each sound, and the pulse felt in systole.",
+    "caption": "S1 and S2: which valves close, and where systole and diastole sit.",
+    "credit": "Lecture slide 13 (Pr. Anh Tuan Dinh Xuan)."
+   },
+   {
+    "src": "files/slides/semio-cv-onsite/19.jpg",
+    "alt": "Chest with the aortic, pulmonary, tricuspid and mitral listening areas marked.",
+    "caption": "The four listening areas.",
+    "credit": "Lecture slide 19 (Pr. Anh Tuan Dinh Xuan)."
+   }
+  ]
+ },
+ "mcqs": [
+  {
+   "q": "Pressure stays the same and vascular resistance doubles. What happens to flow?",
+   "options": [
+    "It doubles",
+    "It halves",
+    "It stays the same",
+    "It falls to a quarter"
+   ],
+   "answer": 1,
+   "why": "Q = ΔP / R, so doubling R at the same ΔP halves Q.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/06.jpg",
+     "lec": "On site revision",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "That would need resistance to halve.",
+    "Flow is inversely proportional to resistance.",
+    "Flow depends on resistance.",
+    "A quarter would need resistance to go up four times."
+   ]
+  },
+  {
+   "q": "In what unit is blood flow measured on the slides?",
+   "options": [
+    "cm/s",
+    "mm Hg",
+    "mL/min",
+    "mm Hg·min/mL"
+   ],
+   "answer": 2,
+   "why": "Flow is a volume moved per unit time, measured in mL/min.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/04.jpg",
+     "lec": "On site revision",
+     "n": 4
+    }
+   ],
+   "notes": [
+    "That is velocity, not flow.",
+    "mm Hg is pressure.",
+    "Volume per time.",
+    "That is a resistance unit."
+   ]
+  },
+  {
+   "q": "By Poiseuille's law, the radius of a vessel halves. What happens to its resistance?",
+   "options": [
+    "It goes up four times",
+    "It goes up sixteen times",
+    "It halves",
+    "It doubles"
+   ],
+   "answer": 1,
+   "why": "R = 8ηL / πr⁴: halving r multiplies R by 2⁴ = 16.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/06.jpg",
+     "lec": "On site revision",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "That would be r².",
+    "Radius to the fourth power.",
+    "A smaller radius raises resistance.",
+    "Resistance depends on r⁴, not r."
+   ]
+  },
+  {
+   "q": "Which factor gives the biggest minute-to-minute control of vascular resistance?",
+   "options": [
+    "Vessel diameter",
+    "Number of white cells",
+    "Blood viscosity",
+    "Total vessel length"
+   ],
+   "answer": 0,
+   "why": "Vasoconstriction and relaxation change diameter quickly, and resistance depends on radius to the fourth power.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/07.jpg",
+     "lec": "On site revision",
+     "n": 7
+    }
+   ],
+   "notes": [
+    "Diameter changes moment to moment.",
+    "White cells barely affect viscosity.",
+    "Viscosity changes slowly, with volume and red cells.",
+    "Length hardly changes."
+   ]
+  },
+  {
+   "q": "Which vessels have the highest vascular resistance?",
+   "options": [
+    "Venae cavae",
+    "Aorta",
+    "Arterioles",
+    "Large veins"
+   ],
+   "answer": 2,
+   "why": "Arterioles are narrow, so their resistance is high.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/06.jpg",
+     "lec": "On site revision",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "The venae cavae are wide.",
+    "The aorta is wide.",
+    "Small diameter, high resistance.",
+    "Veins are wide and low pressure."
+   ]
+  },
+  {
+   "q": "With a healthy endothelium, acetylcholine relaxes vascular smooth muscle through which messenger?",
+   "options": [
+    "Endothelin-1",
+    "Nitric oxide",
+    "Angiotensin II",
+    "Thromboxane A2"
+   ],
+   "answer": 1,
+   "why": "ACh raises endothelial Ca²⁺, NO synthase makes NO (EDRF), and NO relaxes the smooth muscle.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/09.jpg",
+     "lec": "On site revision",
+     "n": 9
+    }
+   ],
+   "notes": [
+    "Endothelin-1 constricts.",
+    "NO is EDRF.",
+    "Angiotensin II constricts.",
+    "Thromboxane A2 constricts."
+   ]
+  },
+  {
+   "q": "Acetylcholine reaches a vessel whose endothelium is damaged. What does the smooth muscle do?",
+   "options": [
+    "Does not respond",
+    "Relaxes, through prostacyclin",
+    "Relaxes, through NO",
+    "Contracts, as its Ca²⁺ rises"
+   ],
+   "answer": 3,
+   "why": "Without endothelium there is no NO; ACh acts on the smooth muscle directly, Ca²⁺ rises and it contracts.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/09.jpg",
+     "lec": "On site revision",
+     "n": 9
+    }
+   ],
+   "notes": [
+    "It does respond, the wrong way.",
+    "Not on the slide, and still needs endothelium.",
+    "NO needs a working endothelium.",
+    "Direct effect on smooth muscle."
+   ]
+  },
+  {
+   "q": "Which valves close to make the first heart sound (S1)?",
+   "options": [
+    "Mitral and tricuspid",
+    "Mitral and aortic",
+    "Tricuspid and pulmonary",
+    "Aortic and pulmonary"
+   ],
+   "answer": 0,
+   "why": "S1 is the closure of the atrioventricular valves, mitral and tricuspid, at the start of systole.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/13.jpg",
+     "lec": "On site revision",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "The atrioventricular valves.",
+    "One of each pair.",
+    "One of each pair.",
+    "That is S2."
+   ]
+  },
+  {
+   "q": "What do A2 and P2 stand for?",
+   "options": [
+    "The two parts of S1",
+    "Aortic and pulmonary closure in S2",
+    "Atrial and pulmonary contraction",
+    "The two halves of systole"
+   ],
+   "answer": 1,
+   "why": "S2 is aortic closure (A2) followed by pulmonary closure (P2).",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/13.jpg",
+     "lec": "On site revision",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "S1 is mitral and tricuspid.",
+    "The two parts of S2.",
+    "Sounds are valve closures, not contractions.",
+    "S2 marks the end of systole."
+   ]
+  },
+  {
+   "q": "Between which heart sounds is the pulse felt?",
+   "options": [
+    "Only during atrial contraction",
+    "Between S1 and S2",
+    "Between S2 and the next S1",
+    "Only at S2"
+   ],
+   "answer": 1,
+   "why": "The pulse comes with ventricular ejection, in systole, between S1 and S2.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/13.jpg",
+     "lec": "On site revision",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "Atrial contraction comes at the end of diastole.",
+    "Systole.",
+    "That is diastole.",
+    "S2 ends ejection."
+   ]
+  },
+  {
+   "q": "A valve does not close completely. When is its murmur heard?",
+   "options": [
+    "Always in diastole",
+    "When that valve should be closed",
+    "When that valve should be open",
+    "Always in systole"
+   ],
+   "answer": 1,
+   "why": "A leaky valve lets blood back while it should be shut: systole for mitral and tricuspid, diastole for aortic and pulmonary.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/15.jpg",
+     "lec": "On site revision",
+     "n": 15
+    }
+   ],
+   "notes": [
+    "True only for aortic and pulmonary.",
+    "Regurgitation happens when the valve should be shut.",
+    "That is stenosis.",
+    "True only for mitral and tricuspid."
+   ]
+  },
+  {
+   "q": "A valve is narrowed (stenotic). When is its murmur heard?",
+   "options": [
+    "Only at S1",
+    "Only at S2",
+    "When that valve should be open",
+    "When that valve should be closed"
+   ],
+   "answer": 2,
+   "why": "Blood is forced through a narrow opening while the valve is open: systole for aortic, diastole for mitral.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/17.jpg",
+     "lec": "On site revision",
+     "n": 17
+    }
+   ],
+   "notes": [
+    "S1 is a closure sound.",
+    "S2 is a closure sound.",
+    "Flow through a narrow valve.",
+    "That is regurgitation."
+   ]
+  },
+  {
+   "q": "When is the murmur of mitral regurgitation heard?",
+   "options": [
+    "Continuously",
+    "Diastole",
+    "Systole, all the way from S1 to S2",
+    "Only at the end of diastole"
+   ],
+   "answer": 2,
+   "why": "The mitral valve should be shut while the left ventricle contracts, so blood leaks back into the atrium all through systole.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/20.jpg",
+     "lec": "On site revision",
+     "n": 20
+    }
+   ],
+   "notes": [
+    "Continuous murmurs are a different lesion.",
+    "That is mitral stenosis.",
+    "Pansystolic.",
+    "That is the atrial kick."
+   ]
+  },
+  {
+   "q": "When is the murmur of mitral stenosis heard?",
+   "options": [
+    "Systole",
+    "Diastole",
+    "Only at S1",
+    "Only with exercise"
+   ],
+   "answer": 1,
+   "why": "The mitral valve is open while the left ventricle fills, so a narrow valve murmurs in diastole.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/21.jpg",
+     "lec": "On site revision",
+     "n": 21
+    }
+   ],
+   "notes": [
+    "That is mitral regurgitation.",
+    "Filling through a narrow valve.",
+    "S1 is the closure.",
+    "It is there at rest."
+   ]
+  },
+  {
+   "q": "What shape is the murmur of aortic stenosis on the slide's tracing?",
+   "options": [
+    "Falling after S2",
+    "Only at S1",
+    "Flat all through diastole",
+    "Rising then falling in systole"
+   ],
+   "answer": 3,
+   "why": "Blood is ejected through a narrow aortic valve; the murmur rises then falls between S1 and S2.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/23.jpg",
+     "lec": "On site revision",
+     "n": 23
+    }
+   ],
+   "notes": [
+    "That is aortic regurgitation.",
+    "It fills mid-systole.",
+    "Aortic stenosis is systolic.",
+    "Crescendo-decrescendo ejection murmur."
+   ]
+  },
+  {
+   "q": "In aortic regurgitation on the slide, the aortic pressure goes from 120/80 to 160/60. What does this show?",
+   "options": [
+    "A wide pulse pressure",
+    "Low systolic pressure",
+    "Normal pressures",
+    "A narrow pulse pressure"
+   ],
+   "answer": 0,
+   "why": "Blood leaks back from the aorta in diastole, so diastolic pressure falls and the bigger stroke volume raises systolic: the pulse pressure widens.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/24.jpg",
+     "lec": "On site revision",
+     "n": 24
+    }
+   ],
+   "notes": [
+    "160 minus 60 is 100.",
+    "Systolic went up.",
+    "Both numbers changed.",
+    "It goes from 40 to 100."
+   ]
+  },
+  {
+   "q": "Where is the mitral valve best heard?",
+   "options": [
+    "Second right intercostal space",
+    "Second left intercostal space",
+    "Lower left sternal border",
+    "The apex"
+   ],
+   "answer": 3,
+   "why": "The mitral area is at the apex (fifth left intercostal space, midclavicular line).",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/19.jpg",
+     "lec": "On site revision",
+     "n": 19
+    }
+   ],
+   "notes": [
+    "Aortic area.",
+    "Pulmonary area.",
+    "Tricuspid area.",
+    "Mitral area."
+   ]
+  },
+  {
+   "q": "On a frontal chest X-ray, which chamber forms the right border of the heart?",
+   "options": [
+    "Left ventricle",
+    "Right ventricle",
+    "Right atrium",
+    "Left atrium"
+   ],
+   "answer": 2,
+   "why": "The right atrium forms the right heart border; the left ventricle forms most of the left border.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-onsite/18.jpg",
+     "lec": "On site revision",
+     "n": 18
+    }
+   ],
+   "notes": [
+    "Left border.",
+    "The right ventricle is in front.",
+    "Right border.",
+    "The left atrium sits on the left, below the pulmonary artery."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c0",
+   "type": "text",
+   "front": "State the flow equation.",
+   "back": "Q = ΔP / R: flow equals pressure difference over resistance."
+  },
+  {
+   "id": "c1",
+   "type": "text",
+   "front": "Poiseuille's law for resistance?",
+   "back": "R = 8ηL / πr⁴: viscosity, length, and radius to the fourth power."
+  },
+  {
+   "id": "c2",
+   "type": "text",
+   "front": "Three factors of vascular resistance?",
+   "back": "Blood viscosity, vessel length, vessel diameter (the biggest moment-to-moment control)."
+  },
+  {
+   "id": "c3",
+   "type": "text",
+   "front": "Healthy endothelium and acetylcholine?",
+   "back": "ACh → endothelial Ca²⁺ → NO synthase → NO (EDRF) → smooth muscle relaxation."
+  },
+  {
+   "id": "c4",
+   "type": "text",
+   "front": "Damaged endothelium and acetylcholine?",
+   "back": "ACh acts on smooth muscle directly → Ca²⁺ → contraction (vasoconstriction)."
+  },
+  {
+   "id": "c5",
+   "type": "text",
+   "front": "What makes S1 and S2?",
+   "back": "S1: mitral and tricuspid closure, start of systole. S2: aortic (A2) and pulmonary (P2) closure, start of diastole."
+  },
+  {
+   "id": "c6",
+   "type": "text",
+   "front": "Systolic murmurs from the left heart valves?",
+   "back": "Mitral regurgitation (all through systole) and aortic stenosis (rises then falls)."
+  },
+  {
+   "id": "c7",
+   "type": "text",
+   "front": "Diastolic murmurs from the left heart valves?",
+   "back": "Mitral stenosis and aortic regurgitation."
+  },
+  {
+   "id": "c8",
+   "type": "text",
+   "front": "Leaky valve or narrow valve: the timing rule?",
+   "back": "Leaky: when the valve should be closed. Narrow: when the valve should be open."
+  }
+ ],
+ "deeper": [
+  {
+   "title": "Working out a murmur instead of memorising it",
+   "html": "<p>Ask two questions. Is this valve supposed to be open or closed now? Is it leaky or narrow? The mitral and tricuspid valves are closed in systole and open in diastole; the aortic and pulmonary valves are the opposite. A leaky valve murmurs while it should be closed and a narrow valve while it should be open, so every timing in the table follows from those two facts.</p><p class='src'>Source: the lecture's two valve exercises, with standard physiology.</p>"
+  }
+ ],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "2 Dec 2026"
+};
 SINA.lectures["semio-gi-exam"] = {
  "id": "semio-gi-exam",
  "subject": "semio",

@@ -4,8 +4,8 @@ SINA.lectures["semio-cv-arrhythmia"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Arrhythmias",
- "sourceFile": "Cardiovascular Semiology 5 (Arrhythmia).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1rcrY-SfzSVJKWi9DZzNFnXtMpG1LMx6r/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 5 (Arrhythmia).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1O4hoBwaS1kNbLaxP5aE_LTxM-jbJORmi/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
