@@ -2567,8 +2567,8 @@ SINA.lectures["fa-bleeding"] = {
       "Assess: site, artery",
       "or vein, >25% loss?"
      ],
-     "lx": 140.0,
-     "ly": 68.0
+     "lx": 140,
+     "ly": 68
     },
     "protect": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -2576,8 +2576,8 @@ SINA.lectures["fa-bleeding"] = {
       "Protect yourself,",
       "call EMS"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "pressure": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -2585,8 +2585,8 @@ SINA.lectures["fa-bleeding"] = {
       "Dress and press",
       "(direct pressure)"
      ],
-     "lx": 620.0,
-     "ly": 68.0
+     "lx": 620,
+     "ly": 68
     },
     "pack": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"520\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -2594,8 +2594,8 @@ SINA.lectures["fa-bleeding"] = {
       "Pack deep",
       "wounds"
      ],
-     "lx": 620.0,
-     "ly": 198.0
+     "lx": 620,
+     "ly": 198
     },
     "tourniquet": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"280\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -2603,8 +2603,8 @@ SINA.lectures["fa-bleeding"] = {
       "Tourniquet for",
       "massive limb bleeding"
      ],
-     "lx": 380.0,
-     "ly": 198.0
+     "lx": 380,
+     "ly": 198
     },
     "sling": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"40\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -2612,16 +2612,16 @@ SINA.lectures["fa-bleeding"] = {
       "Pelvic sling",
       "on the trochanters"
      ],
-     "lx": 140.0,
-     "ly": 198.0
+     "lx": 140,
+     "ly": 198
     }
    },
    "arrows": {
     "assess": [
      {
       "t": [
-       40.0,
-       48.0
+       40,
+       48
       ],
       "d": [
        -70,
@@ -2633,8 +2633,8 @@ SINA.lectures["fa-bleeding"] = {
     "protect": [
      {
       "t": [
-       280.0,
-       48.0
+       280,
+       48
       ],
       "d": [
        -70,
@@ -2646,8 +2646,8 @@ SINA.lectures["fa-bleeding"] = {
     "pressure": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -2659,8 +2659,8 @@ SINA.lectures["fa-bleeding"] = {
     "pack": [
      {
       "t": [
-       520.0,
-       178.0
+       520,
+       178
       ],
       "d": [
        -70,
@@ -2672,8 +2672,8 @@ SINA.lectures["fa-bleeding"] = {
     "tourniquet": [
      {
       "t": [
-       280.0,
-       178.0
+       280,
+       178
       ],
       "d": [
        -70,
@@ -2685,8 +2685,8 @@ SINA.lectures["fa-bleeding"] = {
     "sling": [
      {
       "t": [
-       40.0,
-       178.0
+       40,
+       178
       ],
       "d": [
        -70,
@@ -2708,7 +2708,30 @@ SINA.lectures["fa-bleeding"] = {
     "10 percent"
    ],
    "answer": 1,
-   "why": "Loss of over 25 percent of blood volume can cause shock."
+   "why": "Loss of over 25 percent of blood volume can cause shock.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/04.jpg",
+     "lec": "Bleeding",
+     "n": 4
+    }
+   ],
+   "notes": [
+    "Wrong: far more than the shock threshold.",
+    "Correct: over 25 percent of blood volume can cause shock.",
+    "Wrong: too little to cause shock.",
+    "Wrong: too little to cause shock."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Hypovolemic shock",
+     "u": "https://en.wikipedia.org/wiki/Hypovolemic_shock"
+    },
+    {
+     "t": "Wikipedia: Bleeding",
+     "u": "https://en.wikipedia.org/wiki/Bleeding"
+    }
+   ]
   },
   {
    "q": "What is the first step to stop external bleeding?",
@@ -2719,7 +2742,30 @@ SINA.lectures["fa-bleeding"] = {
     "Elevation only"
    ],
    "answer": 0,
-   "why": "Protect yourself, apply a dressing and press; wound packing for deep wounds."
+   "why": "Protect yourself, apply a dressing and press; wound packing for deep wounds.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/12.jpg",
+     "lec": "Bleeding",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Correct: the last resort, after pressure and packing.",
+    "Wrong: the first step.",
+    "Wrong: not one of the lecture's steps.",
+    "Wrong: pressure is what stops the bleeding."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    },
+    {
+     "t": "Wikipedia: Bleeding",
+     "u": "https://en.wikipedia.org/wiki/Bleeding"
+    }
+   ]
   },
   {
    "q": "When is a tourniquet indicated?",
@@ -2730,7 +2776,30 @@ SINA.lectures["fa-bleeding"] = {
     "Head wounds"
    ],
    "answer": 1,
-   "why": "Last resort for life-threatening limb bleeding not stopped by pressure."
+   "why": "Last resort for life-threatening limb bleeding not stopped by pressure.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/08.jpg",
+     "lec": "Bleeding",
+     "n": 8
+    }
+   ],
+   "notes": [
+    "Wrong: pressure is enough.",
+    "Correct: massive, life-threatening limb bleeding.",
+    "Wrong: pressure is enough.",
+    "Wrong: a tourniquet cannot go on the head."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
   },
   {
    "q": "How wide should a tourniquet be?",
@@ -2741,7 +2810,30 @@ SINA.lectures["fa-bleeding"] = {
     "20 cm"
    ],
    "answer": 1,
-   "why": "Wide, flat and non-stretch; never wire or rope."
+   "why": "Wide, flat and non-stretch; never wire or rope.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/11.jpg",
+     "lec": "Bleeding",
+     "n": 11
+    }
+   ],
+   "notes": [
+    "Wrong: too thin: it crushes the tissue.",
+    "Correct: wide and flat.",
+    "Wrong: never rope.",
+    "Wrong: not the lecture's width."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
   },
   {
    "q": "Where is a tourniquet placed?",
@@ -2752,7 +2844,30 @@ SINA.lectures["fa-bleeding"] = {
     "Below the wound"
    ],
    "answer": 0,
-   "why": "As close above the wound as possible."
+   "why": "As close above the wound as possible.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/11.jpg",
+     "lec": "Bleeding",
+     "n": 11
+    }
+   ],
+   "notes": [
+    "Correct: between the wound and the heart.",
+    "Wrong: a joint does not compress the artery well.",
+    "Wrong: only for limbs.",
+    "Wrong: blood comes from above the wound."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
   },
   {
    "q": "What must be noted after applying a tourniquet?",
@@ -2763,7 +2878,30 @@ SINA.lectures["fa-bleeding"] = {
     "Nothing"
    ],
    "answer": 0,
-   "why": "Note the time; if over an hour from care, loosen slowly at 60 minutes while pressing."
+   "why": "Note the time; if over an hour from care, loosen slowly at 60 minutes while pressing.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/12.jpg",
+     "lec": "Bleeding",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Correct: the time guides the hospital and the 60-minute rule.",
+    "Wrong: not relevant.",
+    "Wrong: the time is what matters.",
+    "Wrong: the time must be noted."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
   },
   {
    "q": "Which commercial tourniquet is named?",
@@ -2774,7 +2912,30 @@ SINA.lectures["fa-bleeding"] = {
     "AED"
    ],
    "answer": 2,
-   "why": "Combat Application Tourniquet and SOFT."
+   "why": "Combat Application Tourniquet and SOFT.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/10.jpg",
+     "lec": "Bleeding",
+     "n": 10
+    }
+   ],
+   "notes": [
+    "Wrong: a bag-valve-mask, for ventilation.",
+    "Wrong: cardiopulmonary resuscitation, not a device.",
+    "Correct: the Combat Application Tourniquet.",
+    "Wrong: a defibrillator."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
   },
   {
    "q": "Where is a pelvic sling centred?",
@@ -2785,7 +2946,30 @@ SINA.lectures["fa-bleeding"] = {
     "Over the greater trochanters"
    ],
    "answer": 3,
-   "why": "Slide it under the buttocks, centre on the trochanters, cross and tighten."
+   "why": "Slide it under the buttocks, centre on the trochanters, cross and tighten.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "Wrong: lower: on the greater trochanters.",
+    "Wrong: far too low.",
+    "Wrong: too high.",
+    "Correct: the bony prominences of the hips."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ]
   },
   {
    "q": "What should be removed before a pelvic sling?",
@@ -2796,7 +2980,30 @@ SINA.lectures["fa-bleeding"] = {
     "The shoes"
    ],
    "answer": 0,
-   "why": "So objects do not press on the pelvis."
+   "why": "So objects do not press on the pelvis.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "Correct: objects in pockets and a belt press on the pelvis.",
+    "Wrong: remove them first.",
+    "Wrong: not the lecture's point.",
+    "Wrong: not the lecture's point."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ]
   },
   {
    "q": "What must you check besides external bleeding?",
@@ -2807,7 +3014,30 @@ SINA.lectures["fa-bleeding"] = {
     "Internal bleeding"
    ],
    "answer": 3,
-   "why": "Consider internal and external, arterial or venous bleeding."
+   "why": "Consider internal and external, arterial or venous bleeding.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/04.jpg",
+     "lec": "Bleeding",
+     "n": 4
+    }
+   ],
+   "notes": [
+    "Wrong: not relevant.",
+    "Wrong: not enough.",
+    "Wrong: not a first aid check.",
+    "Correct: think of internal as well as external bleeding."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    },
+    {
+     "t": "Wikipedia: Bleeding",
+     "u": "https://en.wikipedia.org/wiki/Bleeding"
+    }
+   ]
   },
   {
    "q": "What are features of a good tourniquet? (choose all)",
@@ -2821,7 +3051,30 @@ SINA.lectures["fa-bleeding"] = {
     0,
     1
    ],
-   "why": "Firm bandage, belt or strap 7.5 to 10 cm wide."
+   "why": "Firm bandage, belt or strap 7.5 to 10 cm wide.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/11.jpg",
+     "lec": "Bleeding",
+     "n": 11
+    }
+   ],
+   "notes": [
+    "Correct: spreads the pressure.",
+    "Correct: keeps the pressure steady.",
+    "Wrong: cuts the skin.",
+    "Wrong: too narrow, it cuts."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
   },
   {
    "q": "Where should you check for hidden bleeding?",
@@ -2832,7 +3085,30 @@ SINA.lectures["fa-bleeding"] = {
     "Only the head and the scalp"
    ],
    "answer": 2,
-   "why": "Profuse bleeding can soak into clothing or pool under the victim."
+   "why": "Profuse bleeding can soak into clothing or pool under the victim.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/05.jpg",
+     "lec": "Bleeding",
+     "n": 5
+    }
+   ],
+   "notes": [
+    "Wrong: bleeding can hide.",
+    "Wrong: check the trunk too.",
+    "Correct: check everywhere.",
+    "Wrong: check everywhere, including under the patient."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    },
+    {
+     "t": "Wikipedia: Bleeding",
+     "u": "https://en.wikipedia.org/wiki/Bleeding"
+    }
+   ]
   },
   {
    "q": "What is the first step to control external bleeding?",
@@ -2843,7 +3119,30 @@ SINA.lectures["fa-bleeding"] = {
     "Elevate the limb without pressure"
    ],
    "answer": 2,
-   "why": "Escalate to packing, then tourniquet."
+   "why": "Escalate to packing, then tourniquet.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/10.jpg",
+     "lec": "Bleeding",
+     "n": 10
+    }
+   ],
+   "notes": [
+    "Wrong: only for pelvic trauma.",
+    "Wrong: the last resort.",
+    "Correct: dressing and pressure first.",
+    "Wrong: pressure is what stops the bleeding."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    },
+    {
+     "t": "Wikipedia: Bleeding",
+     "u": "https://en.wikipedia.org/wiki/Bleeding"
+    }
+   ]
   },
   {
    "q": "Which material must never be used as a tourniquet?",
@@ -2854,7 +3153,30 @@ SINA.lectures["fa-bleeding"] = {
     "Wire or rope"
    ],
    "answer": 3,
-   "why": "Narrow materials cut the skin and crush tissue."
+   "why": "Narrow materials cut the skin and crush tissue.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/11.jpg",
+     "lec": "Bleeding",
+     "n": 11
+    }
+   ],
+   "notes": [
+    "Wrong: a towel can be used.",
+    "Wrong: a belt can be used.",
+    "Wrong: a wide bandage works.",
+    "Correct: they cut the skin."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
   },
   {
    "q": "Where is a tourniquet placed?",
@@ -2865,7 +3187,30 @@ SINA.lectures["fa-bleeding"] = {
     "At the root of the limb always"
    ],
    "answer": 1,
-   "why": "Between the wound and the heart, close to the wound."
+   "why": "Between the wound and the heart, close to the wound.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/11.jpg",
+     "lec": "Bleeding",
+     "n": 11
+    }
+   ],
+   "notes": [
+    "Wrong: blood comes from above the wound.",
+    "Correct: as close above the wound as possible.",
+    "Wrong: it must be above the wound.",
+    "Wrong: as close as possible to the wound, not always high."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
   },
   {
    "q": "How is an improvised tourniquet tightened?",
@@ -2876,7 +3221,30 @@ SINA.lectures["fa-bleeding"] = {
     "By adding more layers"
    ],
    "answer": 2,
-   "why": "Then tie or tape the stick so it does not unwind."
+   "why": "Then tie or tape the stick so it does not unwind.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/12.jpg",
+     "lec": "Bleeding",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Wrong: pulling alone is not tight enough.",
+    "Wrong: improvised ones are not inflated.",
+    "Correct: twist the stick until the bleeding stops.",
+    "Wrong: layers do not tighten it."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
   },
   {
    "q": "If you are more than an hour from care, after 60 minutes you should:",
@@ -2887,7 +3255,30 @@ SINA.lectures["fa-bleeding"] = {
     "Remove the tourniquet at once"
    ],
    "answer": 0,
-   "why": "Retighten if heavy bleeding returns; otherwise leave it loosely in place."
+   "why": "Retighten if heavy bleeding returns; otherwise leave it loosely in place.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/12.jpg",
+     "lec": "Bleeding",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Correct: loosen very slowly while pressing on the wound.",
+    "Wrong: that risks more damage.",
+    "Wrong: not the lecture's advice.",
+    "Wrong: loosen slowly, not at once."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
   },
   {
    "q": "SOFT stands for:",
@@ -2898,7 +3289,30 @@ SINA.lectures["fa-bleeding"] = {
     "Standard Occlusion Field Tourniquet"
    ],
    "answer": 0,
-   "why": "The CAT is the Combat Application Tourniquet."
+   "why": "The CAT is the Combat Application Tourniquet.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/10.jpg",
+     "lec": "Bleeding",
+     "n": 10
+    }
+   ],
+   "notes": [
+    "Correct: Special Operations Forces Tourniquet.",
+    "Wrong: not the name.",
+    "Wrong: not the name.",
+    "Wrong: not the name."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
   },
   {
    "q": "Before applying a pelvic sling you should:",
@@ -2909,7 +3323,30 @@ SINA.lectures["fa-bleeding"] = {
     "Remove belts and pocket items"
    ],
    "answer": 3,
-   "why": "So the sling does not press objects against the pelvis."
+   "why": "So the sling does not press objects against the pelvis.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "Wrong: unnecessary movement can worsen the bleeding.",
+    "Wrong: not a first aid step here.",
+    "Wrong: not for pelvic trauma.",
+    "Correct: remove them first."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ]
   },
   {
    "q": "A pelvic sling is tightened by:",
@@ -2920,7 +3357,30 @@ SINA.lectures["fa-bleeding"] = {
     "Tying it behind the patient's back"
    ],
    "answer": 0,
-   "why": "Secure with a knot, clamp or duct tape."
+   "why": "Secure with a knot, clamp or duct tape.",
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "Correct: cross it in front and pull both ends.",
+    "Wrong: that is how a tourniquet is tightened.",
+    "Wrong: not the lecture's method.",
+    "Wrong: the ends are pulled in front."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2993,6 +3453,443 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "answer": 1,
    "why": "The arrow points to: Pelvic sling. Centred on the greater trochanters, crossed in front and tightened."
+  },
+  {
+   "q": "A cyclist has a deep cut on the forearm with steady bleeding. You have gloves on and have called 15. What do you do first?",
+   "options": [
+    "Apply a tourniquet straight away",
+    "Put a dressing on the wound and press firmly",
+    "Rinse the wound and leave it open",
+    "Raise the arm without pressing"
+   ],
+   "answer": 1,
+   "why": "Direct pressure on a dressing comes first; packing and then a tourniquet only if it fails (slide 10). A Vital Functions mock asked which technique to try first: direct pressure.",
+   "notes": [
+    "Wrong: the last resort, for massive limb bleeding.",
+    "Correct: direct pressure stops most bleeding.",
+    "Wrong: the bleeding has to be stopped first.",
+    "Wrong: pressure is what stops the bleeding."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/10.jpg",
+     "lec": "Bleeding",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    },
+    {
+     "t": "Wikipedia: Bleeding",
+     "u": "https://en.wikipedia.org/wiki/Bleeding"
+    }
+   ]
+  },
+  {
+   "q": "Bright red blood spurts from a thigh wound in time with the pulse. What kind of bleeding is it?",
+   "options": [
+    "Venous",
+    "Capillary",
+    "Arterial",
+    "Internal"
+   ],
+   "answer": 2,
+   "why": "Slide 4 asks whether the bleeding comes from an artery or a vein: arterial blood is bright red and spurts with each heartbeat, so it is lost fast.",
+   "notes": [
+    "Wrong: venous blood is darker and flows steadily.",
+    "Wrong: capillary bleeding oozes.",
+    "Correct: bright red and pulsatile.",
+    "Wrong: this bleeding is visible."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/04.jpg",
+     "lec": "Bleeding",
+     "n": 4
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Bleeding",
+     "u": "https://en.wikipedia.org/wiki/Bleeding"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "You press on a deep thigh wound but blood keeps soaking through and pouring out. What is the next step in the lecture?",
+   "options": [
+    "Pack the wound with gauze to press on the source",
+    "Take the soaked dressing off and start again",
+    "Raise the leg and wait",
+    "Apply a pelvic sling"
+   ],
+   "answer": 0,
+   "why": "Steps: direct pressure, then packing a deep wound with gauze to press directly on the bleeding source, then a tourniquet for massive limb bleeding.",
+   "notes": [
+    "Correct: packing presses on the bleeding source.",
+    "Wrong: removing it disturbs the clot.",
+    "Wrong: waiting lets the victim bleed.",
+    "Wrong: that is for pelvic trauma."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/10.jpg",
+     "lec": "Bleeding",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    },
+    {
+     "t": "Wikipedia: Bleeding",
+     "u": "https://en.wikipedia.org/wiki/Bleeding"
+    }
+   ]
+  },
+  {
+   "q": "Packing fails on a massively bleeding lower leg and you have no commercial tourniquet. What can you improvise one from?",
+   "options": [
+    "A shoelace",
+    "A strip of clothing 7.5 to 10 cm wide, tightened with a stick",
+    "Electrical wire",
+    "A thin elastic band"
+   ],
+   "answer": 1,
+   "why": "Slides 11 and 12: a wide, flat band that does not stretch, wrapped close above the wound and tightened by twisting a stick on the knot. Never wire or rope.",
+   "notes": [
+    "Wrong: too narrow, it cuts.",
+    "Correct: wide, flat, non-stretch, twisted with a stick.",
+    "Wrong: it cuts into the skin.",
+    "Wrong: it stretches and cuts."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/11.jpg",
+     "lec": "Bleeding",
+     "n": 11
+    },
+    {
+     "src": "files/slides/fa-bleeding/12.jpg",
+     "lec": "Bleeding",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "What is the device marked A, and when is it used?",
+   "options": [
+    "A pelvic sling, for pelvic fractures",
+    "A blood pressure cuff",
+    "A commercial windlass tourniquet, for massive limb bleeding when pressure fails",
+    "A splint for a broken arm"
+   ],
+   "answer": 2,
+   "why": "Slide 8 shows commercial tourniquets; slide 10 names the CAT (Combat Application Tourniquet) and the SOFT. They are for massive, life-threatening limb bleeding, as a last resort.",
+   "notes": [
+    "Wrong: a pelvic sling goes around the hips.",
+    "Wrong: not a cuff.",
+    "Correct: a band with a stick (windlass) that is twisted tight.",
+    "Wrong: a splint immobilises, it does not compress."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/08.jpg",
+     "lec": "Bleeding",
+     "n": 8
+    },
+    {
+     "src": "files/slides/fa-bleeding/10.jpg",
+     "lec": "Bleeding",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ],
+   "img": "files/slides/fa-bleeding/q-tourniquet.jpg"
+  },
+  {
+   "q": "You put a tourniquet on at 14:10 and the ambulance is 2 hours away. What should you do at 15:10?",
+   "options": [
+    "Tighten it further",
+    "Take it off completely",
+    "Loosen it very slowly while pressing on the wound, and retighten it if heavy bleeding returns",
+    "Leave it exactly as it is, whatever happens"
+   ],
+   "answer": 2,
+   "why": "Slide 12: when care is more than an hour away, loosen very slowly at 60 minutes while keeping pressure on the wound; retighten if bleeding is heavy again; if it is manageable, leave the tourniquet loose in place.",
+   "notes": [
+    "Wrong: not the lecture's advice.",
+    "Wrong: loosen slowly, do not remove.",
+    "Correct: the 60-minute rule.",
+    "Wrong: the lecture loosens it at 60 minutes."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/12.jpg",
+     "lec": "Bleeding",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "An adult has about 5 litres of blood. Roughly how much blood loss may already cause shock?",
+   "options": [
+    "About 250 mL",
+    "About 500 mL",
+    "About 1.25 litres",
+    "About 4 litres"
+   ],
+   "answer": 2,
+   "why": "Slide 4: losing more than 25 percent of blood volume may cause shock. 25 percent of 5 litres is 1.25 litres.",
+   "notes": [
+    "Wrong: 5 percent.",
+    "Wrong: 10 percent.",
+    "Correct: 25 percent of 5 litres.",
+    "Wrong: 80 percent; shock comes long before."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/04.jpg",
+     "lec": "Bleeding",
+     "n": 4
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Hypovolemic shock",
+     "u": "https://en.wikipedia.org/wiki/Hypovolemic_shock"
+    },
+    {
+     "t": "Wikipedia: Bleeding",
+     "u": "https://en.wikipedia.org/wiki/Bleeding"
+    }
+   ]
+  },
+  {
+   "q": "A motorcyclist in a thick leather jacket is pale and sweaty with a fast pulse, but you see no wound. What should you do?",
+   "options": [
+    "Reassure him: no wound means no bleeding",
+    "Look inside the clothing and underneath him, and think of internal bleeding",
+    "Give him something to drink",
+    "Wait for him to feel better before calling"
+   ],
+   "answer": 1,
+   "why": "Slides 4 and 5: check inside bulky clothing and underneath the patient, and consider internal bleeding. Pallor, sweating and a fast pulse suggest blood loss.",
+   "notes": [
+    "Wrong: bleeding can be hidden or internal.",
+    "Correct: hidden and internal bleeding.",
+    "Wrong: nothing by mouth for an injured victim who may need surgery.",
+    "Wrong: call early."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/04.jpg",
+     "lec": "Bleeding",
+     "n": 4
+    },
+    {
+     "src": "files/slides/fa-bleeding/05.jpg",
+     "lec": "Bleeding",
+     "n": 5
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Hypovolemic shock",
+     "u": "https://en.wikipedia.org/wiki/Hypovolemic_shock"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "What is being applied in these photos, and where is it centred?",
+   "options": [
+    "An improvised pelvic sling, centred on the greater trochanters",
+    "A tourniquet on the thigh",
+    "A pelvic sling centred on the waist",
+    "A belt to hold the trousers up"
+   ],
+   "answer": 0,
+   "why": "Slide 16: the material slides under the buttocks, is centred on the bony prominences of the hips (greater trochanters), crossed in front and tightened by pulling both ends.",
+   "notes": [
+    "Correct: the greater trochanters.",
+    "Wrong: it goes around the pelvis, not a limb.",
+    "Wrong: too high: the trochanters.",
+    "Wrong: a sling to close the pelvis."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ],
+   "img": "files/slides/fa-bleeding/q-pelvic.jpg"
+  },
+  {
+   "q": "Why is a pelvic sling used after a pelvic injury?",
+   "options": [
+    "To keep the legs warm",
+    "To close and stabilise the pelvic ring and limit bleeding inside the pelvis",
+    "To replace a tourniquet on the legs",
+    "To make the patient more comfortable when walking"
+   ],
+   "answer": 1,
+   "why": "A broken pelvis can bleed heavily inside; a binder at the level of the trochanters closes the ring and helps control that bleeding.",
+   "notes": [
+    "Wrong: not its purpose.",
+    "Correct: stabilise and limit bleeding.",
+    "Wrong: it does not stop limb bleeding.",
+    "Wrong: the patient should not walk."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ]
+  },
+  {
+   "q": "Which are steps of applying an improvised tourniquet? (choose all)",
+   "options": [
+    "Wrap a wide band several times close above the wound",
+    "Tie a knot, place a stick on it and tie a second knot",
+    "Twist the stick until the bleeding stops, then secure it",
+    "Write down the time",
+    "Place it below the wound"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "Slides 11 and 12, in order: wrap, knot, stick, second knot, twist until the bleeding stops, tie or tape the stick, note the time.",
+   "notes": [
+    "Correct: close above the wound.",
+    "Correct: the stick works as a windlass.",
+    "Correct: then tie or tape the stick.",
+    "Correct: the time must be noted.",
+    "Wrong: it goes above the wound."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/11.jpg",
+     "lec": "Bleeding",
+     "n": 11
+    },
+    {
+     "src": "files/slides/fa-bleeding/12.jpg",
+     "lec": "Bleeding",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "Why do you put on gloves before touching a bleeding wound?",
+   "options": [
+    "To protect yourself from blood and body fluids",
+    "To keep the wound warm",
+    "To press harder",
+    "Because the victim asks for it"
+   ],
+   "answer": 0,
+   "why": "First aid starts with your own safety: protect yourself with personal protective equipment against blood and body fluids, then call EMS and press.",
+   "notes": [
+    "Correct: protection from blood-borne infection.",
+    "Wrong: not the reason.",
+    "Wrong: not the reason.",
+    "Wrong: it is for your protection."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/10.jpg",
+     "lec": "Bleeding",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Personal protective equipment",
+     "u": "https://en.wikipedia.org/wiki/Personal_protective_equipment"
+    },
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    }
+   ]
   }
  ],
  "cards": [
