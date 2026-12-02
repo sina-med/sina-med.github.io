@@ -90,7 +90,8 @@ SINA.subjects = [
         { id: "semio-cv-rhf", title: "Right heart failure" },
         { id: "semio-cv-angina", title: "Angina pectoris" },
         { id: "semio-cv-arrhythmia", title: "Arrhythmias" },
-        { id: "semio-cv-revision", title: "Cardiovascular revision" }
+        { id: "semio-cv-revision", title: "Cardiovascular revision" },
+        { id: "semio-cv-onsite", title: "Cardiovascular on site revision" }
       ]},
       { name: "Digestive", items: [
         { id: "semio-gi-exam", title: "Digestive physical examination" },
