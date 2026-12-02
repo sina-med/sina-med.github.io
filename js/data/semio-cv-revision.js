@@ -4,8 +4,8 @@ SINA.lectures["semio-cv-revision"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Cardiovascular revision",
- "sourceFile": "Cardiovascular Semiology 6 (Revision).pdf (Pr. Anh Tuan Dinh Xuan, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1sgowHuS3Vb8i0Bzwooek-Jiw3-ji0P2V/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 6 (Revision).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1-qg0J69oVy-yNcwv14pLeTqkVx_uUp1J/view?usp=drivesdk",
  "buildNote": "<strong>Built from the revision slides.</strong> This lecture reviews heart failure and angina, covered in full on their own pages, and adds haemodynamics, coronary flow, endothelial dysfunction and the global burden of cardiovascular disease. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -153,7 +153,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/28.jpg",
      "lec": "Cardiovascular revision",
-     "n": 28
+     "n": 29
     }
    ]
   },
@@ -171,7 +171,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/28.jpg",
      "lec": "Cardiovascular revision",
-     "n": 28
+     "n": 29
     }
    ]
   },
@@ -189,7 +189,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
-     "n": 29
+     "n": 30
     }
    ]
   },
@@ -207,7 +207,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
-     "n": 29
+     "n": 30
     }
    ]
   },
@@ -225,7 +225,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
-     "n": 29
+     "n": 30
     }
    ]
   },
@@ -282,7 +282,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
-     "n": 29
+     "n": 30
     }
    ]
   }

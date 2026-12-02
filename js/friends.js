@@ -171,13 +171,17 @@
       var out = []; s.forEach(function (c) { if (c.key !== me) out.push({ id: c.key, n: (c.val() || {}).n, tr: (c.val() || {}).tr }); }); return out;
     });
   }
-  /* tapping a name in the chat */
+  /* tapping a name in the chat, or a person in "Who's online" */
   document.addEventListener("click", function (e) {
-    var n = e.target.closest && e.target.closest(".ch-list .cm-n"); if (!n) return;
-    var li = n.closest(".cm"), u = li && li.dataset.u; if (!u || li.classList.contains("mine")) return;
+    var n = e.target.closest && e.target.closest(".ch-list .cm-n, .on-p"); if (!n) return;
+    var row = n.classList.contains("on-p") ? n : n.closest(".cm"), u = row && row.dataset.u; if (!u || row.classList.contains("mine") || row.classList.contains("me")) return;
+    var nm = (n.querySelector(".on-n2") ? n.querySelector(".on-n2").firstChild.textContent : n.textContent).trim();
     boot().then(function () { return ref("uidpid/" + u).once("value"); }).then(function (s) {
-      var pid = s && s.val(); if (!pid || pid === me) return;
-      popMenu(n, friends[pid] ? null : [["Add " + n.textContent + " as a friend", function () { request(pid).then(function (r) { toast(r === "friends" ? "You are now friends." : "Friend request sent."); }); }]]);
+      var pid = s && s.val(); if (pid === me) return;
+      if (!pid) { if (row === n) toast(nm + " hasn’t opened Friends yet, so you can’t add them."); return; }
+      popMenu(n, friends[pid]
+        ? (fon[pid] ? [["Challenge " + nm + " to a duel", function () { sessionStorage.setItem("sina:duelVs", pid); location.hash = "#/friends/duel"; }]] : [[nm + " is your friend: see your circle", function () { location.hash = "#/friends"; }]])
+        : [["Add " + nm + " as a friend", function () { request(pid).then(function (r) { toast(r === "friends" ? "You are now friends." : "Friend request sent."); }); }]]);
     }).catch(function () {});
   });
   function popMenu(anchor, items) {
@@ -396,11 +400,12 @@
   /* ---------- pages ---------- */
   var SV = null;
   function tabs(cur) {
-    var t = [["", "Circle"], ["duel", "Duel"], ["league", "League"]];
-    if ((window.SINA || {}).api) t.push(["board", "Leaderboard", "#/leaderboard"]);   /* past-paper leaderboard: its own page, shown under these tabs */
+    var t = [["", "Circle"], ["duel", "Duel"], ["league", "Weekly league"]];
+    if ((window.SINA || {}).api) t.push(["board", "Past papers", "#/leaderboard"]);   /* past-paper leaderboard: its own page, shown under these tabs */
     return '<div class="ch-tabs fr-tabs" role="tablist">' + t.map(function (x) { return '<a role="tab" class="ch-tab" href="' + (x[2] || "#/friends" + (x[0] ? "/" + x[0] : "")) + '" aria-selected="' + (cur === x[0]) + '">' + x[1] + (x[0] === "" && Object.keys(reqs).length ? ' <i class="fr-dot"></i>' : "") + "</a>"; }).join("") + "</div>";
   }
-  function shell(cur, body) { return '<div class="wrap narrow fr"><p class="crumbs"><a href="#/">Home</a> / Friends</p><h1>Friends</h1>' + tabs(cur) + body + "</div>"; }
+  /* the pane fades in when the page changes (css: .fr-pane), never when a list refreshes inside it */
+  function shell(cur, body) { return '<div class="wrap narrow fr"><p class="crumbs"><a href="#/">Home</a> / Friends</p><h1>Friends</h1>' + tabs(cur) + '<div class="fr-pane">' + body + "</div></div>"; }
   function view(setView, sub, arg) {
     SV = setView; redraw = null; stopDuel();
     if (sub !== "duel" || !arg) stopWaiting();
@@ -419,7 +424,7 @@
     }).catch(function () { setView(shell(sub || "", '<p class="meta">Could not connect. Check your connection and reload.</p>'), "Friends"); });
   }
   function pickName(sub, arg) {
-    SV(shell(sub || "", '<form class="ch-pick" id="fr-pick"><h2>Choose your name</h2><p class="meta">Friends, duel opponents and your league see this name. It is the same as your chat name.</p>' +
+    SV(shell(sub || "", '<form class="ch-pick" id="fr-pick"><h2>Choose your name</h2><p class="meta">Friends need a name to recognise you. It shows in your circle, in duels, in your weekly league and in the chat (it is the same as your chat name). Don\'t use your real name if you want to stay anonymous.</p>' +
       '<div class="ch-row"><input id="fr-nick" maxlength="24" autocomplete="off" placeholder="e.g. NightOwl"><button class="btn primary" type="submit">Continue</button></div><p class="ch-err" id="fr-err" role="alert"></p></form>'), "Friends");
     var f = document.getElementById("fr-pick"); document.getElementById("fr-nick").focus();
     f.onsubmit = function (e) { e.preventDefault(); var c = SinaFB.setName(document.getElementById("fr-nick").value); if (c.err) { document.getElementById("fr-err").textContent = c.err; return; } view(SV, sub, arg); };
@@ -431,20 +436,24 @@
     function draw() {
       var box = document.getElementById("fr-body"); if (!box) { redraw = null; return; }
       var mine = A().clinidle ? A().clinidle() : null, wk = wkId();
-      var rows = Object.keys(friends).map(function (f) { var d = fdata[f] || {}; return { f: f, d: d, q: d.w && d.w.wk === wk ? d.w.q : 0 }; }).sort(function (a, b) { return b.q - a.q; });
+      /* studying now, then online, then everyone else; most questions this week first within each */
+      var rows = Object.keys(friends).map(function (f) { var d = fdata[f] || {}; return { f: f, d: d, q: d.w && d.w.wk === wk ? d.w.q : 0, on: flive[f] && flive[f].l ? 2 : fon[f] ? 1 : 0 }; })
+        .sort(function (a, b) { return b.on - a.on || b.q - a.q; });
       var h = "";
       var rq = Object.keys(reqs);
       if (rq.length) h += '<section class="fr-sec"><h2>Requests</h2><ul class="fr-list">' + rq.map(function (r) { return '<li class="fr-row"><span class="fr-main"><span class="fr-n">' + esc(reqs[r].n) + '</span><span class="fr-sub">Wants to be your friend</span></span><span class="fr-act"><button type="button" class="btn primary sm" data-acc="' + esc(r) + '">Accept</button><button type="button" class="btn sm" data-dec="' + esc(r) + '">Decline</button></span></li>'; }).join("") + "</ul></section>";
-      h += '<section class="fr-sec"><h2>This week</h2>';
-      if (!rows.length) h += '<p class="meta">No friends yet. Share your code below, search for a name, or tap a name in the chat.</p>';
-      else h += '<ol class="fr-list fr-rank">' + rows.map(function (r, i) {
+      var nOn = rows.filter(function (r) { return r.on; }).length;
+      h += '<section class="fr-sec"><h2>Friends' + (rows.length ? ' <span class="fr-cnt">' + (nOn ? nOn + " online" : "nobody online") + "</span>" : "") + "</h2>";
+      if (!rows.length) h += '<p class="meta">No friends yet. Share your invite, search for a name below, or tap a name in the chat.</p>';
+      else h += '<ul class="fr-list fr-rank">' + rows.map(function (r) {
         var d = r.d, lv = flive[r.f], line = [];
         if (d.s) line.push("🔥 " + d.s + " day" + (d.s === 1 ? "" : "s"));
         line.push(r.q + " question" + (r.q === 1 ? "" : "s") + " this week");
         var cl = d.c && d.c.d === A().today() ? (mine ? '<span class="fr-cl" title="Today\'s Clinidle">' + esc(d.c.sq || "") + " " + esc(d.c.s) + "</span>" : '<span class="fr-cl muted">Played Clinidle today</span>') : "";
-        var now2 = lv && lv.l ? '<a class="fr-now" href="#/subject/' + esc(lv.sub) + "/questions/" + esc(lv.l) + '"><i class="on-dot"></i>Studying ' + esc(lv.ti) + "</a>" : fon[r.f] ? '<span class="fr-now"><i class="on-dot"></i>Online</span>' : "";
-        return '<li class="fr-row"><span class="fr-i">' + (i + 1) + '</span><span class="fr-main"><span class="fr-n">' + esc(d.n || "…") + '</span><span class="fr-sub">' + line.join(" · ") + "</span>" + cl + now2 + '</span><span class="fr-act"><button type="button" class="btn sm" data-duel="' + esc(r.f) + '"' + (fon[r.f] ? "" : " disabled title=\"Not online\"") + '>Duel</button><button type="button" class="linkbtn fr-x" data-rm="' + esc(r.f) + '" aria-label="Remove ' + esc(d.n || "") + '">&times;</button></span></li>';
-      }).join("") + "</ol>";
+        var now2 = lv && lv.l ? '<a class="fr-now" href="#/subject/' + esc(lv.sub) + "/questions/" + esc(lv.l) + '"><i class="on-dot"></i>Online · studying ' + esc(lv.ti) + "</a>" : fon[r.f] ? '<span class="fr-now"><i class="on-dot"></i>Online</span>' : '<span class="fr-off-t">' + (d.t ? "Last active " + seen(d.t) : "Offline") + "</span>";
+        var nm = String(d.n || "…"), ini = nm.split(/\s+/).map(function (x) { return x.charAt(0); }).join("").slice(0, 2).toUpperCase();
+        return '<li class="fr-row' + (r.on ? " is-on" : "") + '"><span class="fr-av" aria-hidden="true">' + esc(ini) + '</span><span class="fr-main"><span class="fr-n">' + esc(nm) + "</span>" + now2 + '<span class="fr-sub">' + line.join(" · ") + "</span>" + cl + '</span><span class="fr-act">' + (fon[r.f] ? '<button type="button" class="btn sm primary" data-duel="' + esc(r.f) + '">Challenge</button>' : "") + '<button type="button" class="linkbtn fr-x" data-rm="' + esc(r.f) + '" aria-label="Remove ' + esc(nm) + '">&times;</button></span></li>';
+      }).join("") + "</ul>";
       h += "</section>";
       box.innerHTML = h;
       box.querySelectorAll("[data-acc]").forEach(function (b) { b.onclick = function () { accept(b.dataset.acc); }; });
@@ -452,13 +461,12 @@
       box.querySelectorAll("[data-rm]").forEach(function (b) { b.onclick = function () { var row = b.closest(".fr-row"); if (row.classList.contains("arm")) unfriend(b.dataset.rm); else { row.classList.add("arm"); b.textContent = "Remove?"; setTimeout(function () { if (row.isConnected) { row.classList.remove("arm"); b.innerHTML = "&times;"; } }, 3000); } }; });
       box.querySelectorAll("[data-duel]").forEach(function (b) { b.onclick = function () { location.hash = "#/friends/duel"; sessionStorage.setItem("sina:duelVs", b.dataset.duel); }; });
     }
-    SV(shell("", '<div id="fr-body"></div>' +
-      '<section class="fr-sec"><h2>Add a friend</h2><form class="ch-row" id="fr-find"><input id="fr-q" autocomplete="off" placeholder="Name or code, e.g. 7K2Q" aria-label="Name or friend code"><button class="btn primary" type="submit">Find</button></form><ul class="fr-list" id="fr-res"></ul></section>' +
-      '<section class="fr-sec fr-me"><h2>Your code</h2><div class="fr-code"><div class="fr-qr" id="fr-qr" aria-label="QR code to add you"></div><div><p class="fr-big">' + esc(P.code || "") + '</p><p class="meta">Friends scan the QR code or type this code.</p><button type="button" class="btn sm" id="fr-copy">Copy link</button></div></div></section>' +
-      '<section class="fr-sec"><h2>What friends see</h2><div class="fr-priv" id="fr-priv"></div></section>'), "Friends");
+    SV(shell("", '<section class="fr-hero"><div><h2>Your study circle</h2><p class="meta">See who is studying, challenge a friend, and climb your weekly league together.</p></div><button type="button" class="btn primary" id="fr-share">Share invite</button></section>' +
+      '<div id="fr-body"></div>' +
+      '<section class="fr-sec"><h2>Add a friend</h2><form class="ch-row" id="fr-find"><input id="fr-q" autocomplete="off" placeholder="Name or code, e.g. 7K2Q" aria-label="Name or friend code"><button class="btn" type="submit">Find</button></form><ul class="fr-list" id="fr-res"></ul>' +
+      '<details class="fr-privbox"><summary>What friends can see</summary><div class="fr-priv" id="fr-priv"></div></details></section>'), "Friends");
     redraw = draw; draw();
-    qr(document.getElementById("fr-qr"), url);
-    document.getElementById("fr-copy").onclick = function () { var b = this; (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () { b.textContent = "Copied"; }, function () { b.textContent = url; }); };
+    document.getElementById("fr-share").onclick = function () { inviteSheet(P.code, url, this); };
     var res = document.getElementById("fr-res");
     document.getElementById("fr-find").onsubmit = function (e) {
       e.preventDefault(); var v = document.getElementById("fr-q").value.trim(); if (!v) return;
@@ -480,6 +488,25 @@
     drawPriv();
   }
   function trackName(tr) { var m = /^y(\d)-(\w+)/.exec(tr || ""); return m ? (m[1] === "1" ? "1st" : m[1] === "2" ? "2nd" : m[1] + "th") + " year " + m[2].charAt(0).toUpperCase() + m[2].slice(1) : ""; }
+  function seen(t) { var s = Math.max(0, (now() - t) / 1000); return s < 3600 ? Math.max(1, Math.floor(s / 60)) + " min ago" : s < 86400 ? Math.floor(s / 3600) + " h ago" : s < 172800 ? "yesterday" : Math.floor(s / 86400) + " days ago"; }
+  /* Share invite: a sheet with the code, the QR code and a copy button whose result stays visible */
+  function inviteSheet(code, url, from) {
+    var d = document.createElement("dialog"); d.className = "fr-sheet"; d.setAttribute("aria-labelledby", "fr-sh-t");
+    d.innerHTML = '<h2 id="fr-sh-t">Invite a friend</h2><p class="meta">They scan the QR code, open the link, or type your code in Friends.</p>' +
+      '<div class="fr-code"><div class="fr-qr" id="fr-qr" role="img" aria-label="QR code to add you"></div><div><p class="fr-big">' + esc(code || "") + '</p><p class="meta">Your friend code</p></div></div>' +
+      '<div class="row"><button type="button" class="btn primary" id="fr-copy">Copy link</button>' + (navigator.share ? '<button type="button" class="btn" id="fr-sh">Share…</button>' : "") + '<button type="button" class="btn" id="fr-close">Close</button></div><p class="fr-sh-msg" id="fr-sh-msg" role="status"></p>';
+    document.body.appendChild(d);
+    var msg = d.querySelector("#fr-sh-msg");
+    function close() { d.close(); }
+    d.addEventListener("close", function () { d.remove(); if (from) setTimeout(function () { from.focus(); }, 0); });
+    d.addEventListener("click", function (e) { if (e.target === d) close(); });
+    d.querySelector("#fr-close").onclick = close;
+    d.querySelector("#fr-copy").onclick = function () { (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () { msg.textContent = "Link copied. Paste it to your friend."; }, function () { msg.textContent = "Copy this link: " + url; }); };
+    var sh = d.querySelector("#fr-sh"); if (sh) sh.onclick = function () { navigator.share({ title: "Sina", text: "Add me on Sina, my code is " + code, url: url }).then(function () { msg.textContent = "Shared."; }, function () {}); };
+    if (d.showModal) d.showModal(); else d.setAttribute("open", "");
+    qr(d.querySelector("#fr-qr"), url);
+    d.querySelector("#fr-copy").focus();
+  }
   function qr(el, text) {
     function draw() { try { var q = window.qrcode(0, "M"); q.addData(text); q.make(); el.innerHTML = q.createSvgTag({ cellSize: 4, margin: 2, scalable: true }); } catch (e) {} }
     if (window.qrcode) return draw();
@@ -497,23 +524,36 @@
       '<label class="fr-lab" for="fr-src">Questions from</label><select id="fr-src">' + opts + "</select>" +
       '<div class="fr-two"><div><span class="fr-lab">Questions</span><div class="fr-seg" data-k="n">' + [5, 10, 15].map(function (n) { return '<button type="button" data-v="' + n + '" aria-pressed="' + (last.n === n) + '">' + n + "</button>"; }).join("") + '</div></div>' +
       '<div><span class="fr-lab">Time per question</span><div class="fr-seg" data-k="sec">' + [15, 20, 30, 45].map(function (n) { return '<button type="button" data-v="' + n + '" aria-pressed="' + (last.sec === n) + '">' + n + " s</button>"; }).join("") + "</div></div></div>" +
-      '<span class="fr-lab">Opponent</span><div class="fr-opp">' +
-      (fl.length ? fl.map(function (f) { return '<button type="button" class="btn" data-vs="' + esc(f) + '"' + (f === vs ? ' aria-pressed="true"' : "") + ">" + esc((fdata[f] || {}).n || "Friend") + "</button>"; }).join("") : '<p class="meta">None of your friends is online right now.</p>') +
-      '</div><button type="button" class="btn primary fr-rand" id="fr-rand">Find an opponent in ' + esc(trackName(track()) || "your year") + "</button>" +
-      '<p class="meta" id="fr-dmsg" role="status"></p></form>'), "Duel");
+      '<p class="fr-sum" id="fr-sum"></p>' +
+      '<div class="fr-ways"><div class="fr-way"><h2>Challenge a friend</h2><p class="meta">They get an invite and have 2 minutes to accept.</p><div class="fr-opp">' +
+      (fl.length ? fl.map(function (f) { return '<button type="button" class="btn' + (f === vs ? " primary" : "") + '" data-vs="' + esc(f) + '">' + esc((fdata[f] || {}).n || "Friend") + "</button>"; }).join("") : '<p class="meta">None of your friends is online right now.</p>') +
+      '</div></div><div class="fr-way"><h2>Play someone in your year</h2><p class="meta">Matched with another student in ' + esc(trackName(track()) || "your year") + ' who is looking now.</p><button type="button" class="btn" id="fr-rand">Find an opponent</button></div></div>' +
+      '<div class="fr-waitbox" id="fr-dmsg" role="status"></div></form>'), "Duel");
     var cfg = { src: document.getElementById("fr-src").value || (src[0] || {}).v, n: last.n, sec: last.sec };
-    document.getElementById("fr-src").onchange = function () { cfg.src = this.value; };
-    document.querySelectorAll(".fr-seg").forEach(function (sg) { sg.querySelectorAll("button").forEach(function (b) { b.onclick = function () { sg.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); }); cfg[sg.dataset.k] = +b.dataset.v; }; }); });
+    function sum() { var el = document.getElementById("fr-sum"); if (el) el.textContent = labelOf(cfg.src) + " · " + cfg.n + " questions · " + cfg.sec + " s each"; }
+    sum();
+    document.getElementById("fr-src").onchange = function () { cfg.src = this.value; sum(); };
+    document.querySelectorAll(".fr-seg").forEach(function (sg) { sg.querySelectorAll("button").forEach(function (b) { b.onclick = function () { sg.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); }); cfg[sg.dataset.k] = +b.dataset.v; sum(); }; }); });
     var msg = document.getElementById("fr-dmsg");
     function save() { put("sina:duelCfg", cfg); }
     function bad() { if (pool(cfg.src).length < cfg.n) { msg.textContent = "This lecture has fewer than " + cfg.n + " questions that work in a duel. Choose fewer questions."; return true; } }
     document.querySelectorAll("[data-vs]").forEach(function (b) { b.onclick = function () { if (bad()) return; save(); b.disabled = true; challenge(b.dataset.vs, cfg).then(function (id) { location.hash = "#/friends/duel/" + id; }, function () { b.disabled = false; msg.textContent = "Could not send the challenge."; }); }; });
     document.getElementById("fr-rand").onclick = function () {
       if (bad()) return; save(); var b = this; b.disabled = true; msg.textContent = "Looking for an opponent…";
+      var waitT = null;
       findOpponent(cfg, function () {
-        msg.innerHTML = 'Waiting for someone in ' + esc(trackName(track())) + ' to join… <button type="button" class="linkbtn" id="fr-stop">Stop</button>';
-        document.getElementById("fr-stop").onclick = function () { stopWaiting(); b.disabled = false; msg.textContent = ""; };
-      }).then(function (id) { location.hash = "#/friends/duel/" + id; }, function () { b.disabled = false; msg.textContent = "Could not start. Try again."; });
+        /* the queue ignores anyone waiting more than 90 s, so stop there and say so */
+        var t0 = Date.now();
+        msg.innerHTML = '<p class="fr-wait">Waiting for someone in ' + esc(trackName(track()) || "your year") + ' to join</p><p class="meta" id="fr-wt"></p><button type="button" class="btn sm" id="fr-stop">Stop waiting</button>';
+        var wt = document.getElementById("fr-wt");
+        waitT = setInterval(function () {
+          if (!wt.isConnected) { clearInterval(waitT); return; }
+          var left = Math.max(0, 90 - Math.floor((Date.now() - t0) / 1000));
+          wt.textContent = left + " s left";
+          if (!left) { clearInterval(waitT); stopWaiting(); b.disabled = false; msg.innerHTML = '<p class="meta">Nobody joined this time. Try again, or challenge a friend.</p>'; }
+        }, 500);
+        document.getElementById("fr-stop").onclick = function () { clearInterval(waitT); stopWaiting(); b.disabled = false; msg.textContent = "Stopped."; b.focus(); };
+      }).then(function (id) { clearInterval(waitT); location.hash = "#/friends/duel/" + id; }, function () { clearInterval(waitT); b.disabled = false; msg.textContent = "Could not start. Try again."; });
     };
   }
 
@@ -536,15 +576,25 @@
       if (!box.isConnected) { stopDuel(); return; }
       if (!D) return;
       if (D.st === "inv") {
+        /* an invite lasts 2 minutes (the invite bar drops it then too) */
+        var leftMs = 120000 - (now() - (D.t || now()));
+        if (leftMs <= 0) {
+          if (drawn === "exp") return; drawn = "exp";
+          if (D.a === me) ref("inv/" + D.b + "/" + id).remove().catch(function () {});
+          box.innerHTML = '<p class="fr-wait">' + (D.a === me ? esc(D.bn) + " did not answer in time." : "This challenge has expired.") + '</p><div class="row">' + (D.a === me ? '<button type="button" class="btn primary" id="fr-resend">Send again</button>' : "") + '<a class="btn" href="#/friends/duel">New duel</a></div>';
+          var rs = document.getElementById("fr-resend"); if (rs) rs.onclick = function () { rs.disabled = true; challenge(D.b, D.cfg, D.bn).then(function (nid) { location.hash = "#/friends/duel/" + nid; }, function () { rs.disabled = false; rs.textContent = "Could not send"; }); };
+          return;
+        }
+        var ex = document.getElementById("fr-exp"); if (ex) ex.textContent = "Expires in " + Math.floor(leftMs / 60000) + ":" + pad(Math.floor(leftMs % 60000 / 1000));
         if (drawn === "inv" && !force) return; drawn = "inv";
-        box.innerHTML = D.a === me ? '<p class="fr-wait">Waiting for <b>' + esc(D.bn) + "</b> to accept…</p><p class=\"meta\">" + esc(labelOf(D.cfg.src)) + " · " + D.cfg.n + " questions · " + D.cfg.sec + ' s each</p><button type="button" class="btn" id="fr-cancel">Cancel</button>'
+        box.innerHTML = D.a === me ? '<p class="fr-wait">Challenge sent. Waiting for <b>' + esc(D.bn) + "</b> to accept…</p><p class=\"meta\">" + esc(labelOf(D.cfg.src)) + " · " + D.cfg.n + " questions · " + D.cfg.sec + ' s each</p><p class="meta" id="fr-exp"></p><button type="button" class="btn" id="fr-cancel">Cancel challenge</button>'
           : '<p class="fr-wait"><b>' + esc(D.an) + "</b> challenges you</p><p class=\"meta\">" + esc(labelOf(D.cfg.src)) + " · " + D.cfg.n + " questions · " + D.cfg.sec + ' s each</p><div class="row"><button type="button" class="btn primary" id="fr-yes">Accept</button><button type="button" class="btn" id="fr-no">Decline</button></div>';
         var c = document.getElementById("fr-cancel"); if (c) c.onclick = function () { ref("duels/" + id + "/st").set("x"); ref("inv/" + D.b + "/" + id).remove().catch(function () {}); };
         var y = document.getElementById("fr-yes"); if (y) y.onclick = function () { acceptDuel(id); };
         var n = document.getElementById("fr-no"); if (n) n.onclick = function () { declineDuel(id); location.hash = "#/friends"; };
         return;
       }
-      if (D.st === "no" || D.st === "x") { if (drawn !== D.st) { drawn = D.st; box.innerHTML = '<p class="fr-wait">' + (D.st === "no" ? esc(oppName()) + " declined the duel." : "The duel was cancelled.") + '</p><a class="btn" href="#/friends/duel">New duel</a>'; } return; }
+      if (D.st === "no" || D.st === "x") { if (drawn !== D.st && drawn !== "exp") { drawn = D.st; box.innerHTML = '<p class="fr-wait">' + (D.st === "no" ? esc(oppName()) + " declined the duel." : "The duel was cancelled.") + '</p><a class="btn" href="#/friends/duel">New duel</a>'; } return; }
       var sec = D.cfg.sec, slot = sec * 1000 + 3500, t = now() - D.t0, k = Math.floor(t / slot), n = D.qs.length;
       var fr = box.closest(".fr"); if (fr) fr.classList.toggle("fr-live", t < (D.qs.length) * slot);
       if (t < 0) { var cd = "cd" + Math.ceil(-t / 1000); if (drawn !== cd) { drawn = cd; box.innerHTML = '<p class="fr-vs"><b>' + esc(D.an) + "</b> vs <b>" + esc(D.bn) + '</b></p><p class="fr-count">' + Math.ceil(-t / 1000) + "</p><p class=\"meta\">" + esc(labelOf(D.cfg.src)) + "</p>"; } return; }
@@ -562,14 +612,14 @@
         if (!open) { if (i === q.answer) cls += " ok"; else if (mine && mine.o === i) cls += " no"; }
         else if (mine && mine.o === i) cls += " fr-pk"; else if (mine) cls += " fr-off";
         var tag = !open && theirs && theirs.o === i ? '<span class="fr-their">' + esc(oppName()) + "</span>" : "";
-        h += '<button type="button" class="' + cls + '" data-i="' + i + '"' + (open && !mine ? "" : " disabled") + '><span class="fr-l">' + LT[i] + "</span><span>" + esc(o) + "</span>" + (open && mine && mine.o === i ? '<span class="fr-lock">Locked</span>' : "") + tag + "</button>";
+        h += '<button type="button" class="' + cls + '" data-i="' + i + '"' + (open && !mine ? "" : " disabled") + '><span class="fr-l">' + LT[i] + "</span><span>" + esc(o) + "</span>" + (open && mine && mine.o === i ? '<span class="fr-lock">Answer locked</span>' : "") + tag + "</button>";
       });
       h += '</div><p class="fr-status' + (open && mine ? " fr-st-in" : "") + '" role="status">' + (open ? (mine ? (theirs ? "Answer locked. " + esc(oppName()) + " has answered too." : "Answer locked. Waiting for " + esc(oppName()) + ".") : theirs ? esc(oppName()) + " has answered." : "") : "+" + points(mine, sec, q) + " for you · +" + points(theirs, sec, q) + " for " + esc(oppName())) + "</p>";
       box.innerHTML = h;
       box.querySelectorAll(".fr-opt:not([disabled])").forEach(function (b) { b.onclick = function () {
         var t2 = now() - D.t0 - k * slot; if (t2 > sec * 1000 || ans(me, k)) return;
         box.querySelectorAll(".fr-opt").forEach(function (z) { z.disabled = true; if (z !== b) z.classList.add("fr-off"); }); b.classList.add("fr-pk");
-        b.insertAdjacentHTML("beforeend", '<span class="fr-lock">Locked</span>');
+        b.insertAdjacentHTML("beforeend", '<span class="fr-lock">Answer locked</span>');
         var st = box.querySelector(".fr-status"); if (st) { st.textContent = "Answer locked. Waiting for " + oppName() + "."; st.classList.add("fr-st-in"); }
         ref("duels/" + id + "/ans/" + me + "/" + k).set({ o: +b.dataset.i, ms: Math.max(0, Math.round(t2)) }).catch(function () {});
       }; });
@@ -620,10 +670,16 @@
       else if (down && my >= rows.length - MOVE) st = "You are " + ordinal(my + 1) + ": in the bottom " + MOVE + ". Climb " + (my - (rows.length - MOVE) + 1) + " place" + (my - (rows.length - MOVE) === 0 ? "" : "s") + " to stay in " + TIERS[pos.tier] + ".";
       else if (up && my >= MOVE) st = "You are " + ordinal(my + 1) + ", " + (my - MOVE + 1) + " place" + (my - MOVE ? "s" : "") + " from moving up.";
       else st = "You are " + ordinal(my + 1) + ".";
-      var h = '<div class="fr-tier"><span class="fr-tb">' + badge(pos.tier, 44) + '</span><span class="fr-tt"><b>' + TIERS[pos.tier] + " league</b><span>" + st + '</span></span><span class="fr-left">' + (dd ? dd + " d " : "") + hh + ' h left</span></div><ol class="fr-list fr-lgl">';
+      /* the week turns at midnight on Monday on this device's clock */
+      var tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+      var gap = my > 0 ? rows[my - 1].p - rows[my].p : my === 0 && rows.length > 1 ? rows[0].p - rows[1].p : null;
+      var gapT = my > 0 ? (gap ? gap + " point" + (gap === 1 ? "" : "s") + " behind " + ordinal(my) : "Level with " + ordinal(my) + ": answer first to pass") : my === 0 ? (rows.length > 1 ? (gap ? "Ahead by " + gap + " point" + (gap === 1 ? "" : "s") : "Tied for first") : "First to join this week") : "";
+      var h = '<div class="fr-tier"><span class="fr-tb">' + badge(pos.tier, 44) + '</span><span class="fr-tt"><b>' + TIERS[pos.tier] + " league</b><span>" + st + '</span></span><span class="fr-left">' + (dd ? dd + " d " : "") + hh + " h left</span></div>" +
+        (my > -1 ? '<div class="fr-rank-sum"><div><span class="fr-big-r">' + ordinal(my + 1) + '</span><span class="meta">of ' + rows.length + '</span></div><div><b>' + rows[my].p + ' points</b><span class="meta">' + esc(gapT) + "</span></div></div>" : "") +
+        '<p class="fr-reset">Resets Monday at 00:00' + (tz ? ", " + esc(tz.replace(/_/g, " ")) + " time" : "") + '</p><ol class="fr-list fr-lgl">';
       rows.forEach(function (x, i) {
         if (down && i === rows.length - MOVE && i > 0) h += '<li class="fr-zone down">Bottom ' + MOVE + " move down</li>";
-        h += '<li class="fr-row' + (x.id === me ? " me" : "") + (up && i < MOVE ? " upz" : "") + '"><span class="fr-i">' + (i + 1) + '</span><span class="fr-main"><span class="fr-n">' + esc(x.n) + (friends[x.id] ? ' <span class="fr-tagf">friend</span>' : "") + '</span></span><span class="fr-pts">' + x.p + "</span></li>";
+        h += '<li class="fr-row' + (x.id === me ? " me" : "") + (up && i < MOVE ? " upz" : "") + '"' + (x.id === me ? ' aria-current="true"' : "") + '><span class="fr-i">' + (i + 1) + '</span><span class="fr-main"><span class="fr-n">' + esc(x.n) + (x.id === me ? ' <span class="fr-you">You</span>' : "") + (friends[x.id] ? ' <span class="fr-tagf">friend</span>' : "") + '</span></span><span class="fr-pts">' + x.p + "</span></li>";
         if (up && i === MOVE - 1 && rows.length > MOVE) h += '<li class="fr-zone up">Top ' + MOVE + " move up</li>";
       });
       box.innerHTML = h + "</ol>" + how;

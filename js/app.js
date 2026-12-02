@@ -1336,9 +1336,12 @@
             : '<li><span class="soon"><span>' + esc(lectureTitle(id)) + note + '</span><span class="pill muted">Coming</span></span></li>';
         }).join("") + "</ul>";
       });
-      html += "</section>";
+      /* classmates' threads on these lectures (js/community.js; only while the chat preview is on) */
+      var lids = []; m.groups.forEach(function (g) { g.items.forEach(function (id) { if (lids.indexOf(id) < 0) lids.push(id); }); });
+      html += '<div class="mid-talk" data-l="' + esc(lids.join(",")) + '"></div></section>';
     });
     setView(html + "</div>", "Upcoming midterm lectures");
+    if (window.SinaChat && SinaChat.midCard) document.querySelectorAll("#app .mid-talk").forEach(function (el) { SinaChat.midCard(el, el.dataset.l.split(",").filter(Boolean)); });
   }
   /* ---------- class page: Lectures, Questions, Visual, High yield, Resources, Past papers ---------- */
   function subLectures(s) {
@@ -4144,7 +4147,7 @@
     if (parts[0] === "resume") return resumeView();
     if (parts[0] === "install") return installView();
     if (parts[0] === "tour" && window.SinaTour) { location.replace("#/"); SinaTour.open(); return; }
-    if (parts[0] === "chat" && window.SinaChat) return SinaChat.view(setView, parts[1]);
+    if (parts[0] === "chat" && window.SinaChat) return SinaChat.view(setView, parts[1], parts.slice(2));
     if (parts[0] === "friends" && window.SinaFriends) return SinaFriends.view(setView, parts[1], parts[2]);
     if (parts[0] === "find") return findView(parts[1], parts[2], decodeURIComponent(parts[3] || ""));
     if (parts[0] === "practice") return parts[1] ? practiceView(parts[1], parts[2], parts[3]) : practiceHome();
