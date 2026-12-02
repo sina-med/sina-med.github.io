@@ -1273,7 +1273,7 @@
       var dl = midDaysLeft(m), cram = dl !== null && dl >= 0 && dl <= 7, nx = mids[(mi + 1) % mids.length], nxSub = nx && subjectById(nx.subject);
       var swap = mids.length > 1 ? '<button type="button" class="mid-next" data-go="' + ((mi + 1) % mids.length) + '" aria-label="Show the next midterm: ' + esc(nx.title) + " (" + (mi + 1) + " of " + mids.length + ')"><span class="mn-n">' + (mi + 1) + "/" + mids.length + '</span><span class="mn-t">Next: ' + esc(nx.title) + '</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' : "";
       midHTML += '<div class="mid-card' + (cram ? " cram" + (dl <= 1 ? " cram-red" : "") : "") + (mids.length > 1 ? " mid-swap" : "") + '" data-mid="' + mi + '"' + (mids.length > 1 && mi !== midAt ? " hidden" : "") + ">" + swap + '<div class="mid-main"><p class="mid-eyebrow">' + (cram ? (dl === 0 ? "Midterm today" : dl === 1 ? "Midterm tomorrow" : "Midterm week") : "Upcoming") + '</p><h2>' + esc(m.title) + '</h2>' + midCountdown(m) + '<p class="meta">' + esc(midLine(m)) + '</p><div class="row">' +
-        (n === 1 ? '<a class="btn primary" href="#/lecture/' + m.groups[0].items[0] + '">Revise the lecture</a>' : '<a class="btn primary" href="#/midterm">Revise the lectures</a>') + midSubs(m).map(function (sid) { var sb = subjectById(sid); return '<a class="btn" href="#/practice/' + sid + '/lectures/midterm">' + (midSubs(m).length > 1 && sb ? esc(sb.name) + " questions" : "Practice questions") + "</a>"; }).join("") + '<a class="btn" href="#/weak/midterm">Weak-spot quiz</a>' +
+        (n === 1 ? '<a class="btn primary" href="#/lecture/' + m.groups[0].items[0] + '">Revise the lecture</a>' : '<a class="btn primary" href="#/midterm/' + mi + '">Revise the lectures</a>') + midSubs(m).map(function (sid) { var sb = subjectById(sid); return '<a class="btn" href="#/practice/' + sid + '/lectures/midterm">' + (midSubs(m).length > 1 && sb ? esc(sb.name) + " questions" : "Practice questions") + "</a>"; }).join("") + '<a class="btn" href="#/weak/midterm">Weak-spot quiz</a>' +
         (midSubs(m).length === 1 && (S.papers || []).some(function (x) { return x.subject === m.subject; }) ? '<a class="btn" href="#/practice/' + m.subject + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" + midWidgets(m) + (cram ? cramPlan(m, dl) : "") + "</div>";
     });
     var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><p class="hero-brand">Sina<span>.</span></p><h1>Study each lecture, then <em>test yourself</em> on it.</h1>' +
@@ -1330,29 +1330,45 @@
     S.subjects.forEach(function (s) { (s.groups || []).forEach(function (g) { g.items.forEach(function (it) { if (it.id === id) t = it.title; }); }); });
     return t || (S.lectures[id] ? S.lectures[id].title : id);
   }
-  function midtermView() {
+  /* #/midterm, #/midterm/<n>: one upcoming midterm at a time. Left: your preparation and the lectures; right: what classmates noted (js/community.js) */
+  function midtermView(which) {
     var ms = progMidterms();
-    var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / Upcoming midterm lectures</p><h1>Upcoming midterm lectures</h1>';
-    if (!ms.length) html += "<p>No midterm is listed for this year yet.</p>";
-    ms.forEach(function (m) {
-      var sb = subjectById(m.subject), n = 0;
-      m.groups.forEach(function (g) { n += g.items.length; });
-      html += '<section class="midterm"><h2 class="group-title">' + esc(m.title) + '</h2>' + (m.part ? '<p class="meta">' + esc(midLine(m)) + "</p>" : m.tbc ? '<p class="meta">Exact lectures not announced yet. Until they are, this covers ' + esc(midScope(m)) + ".</p>" : '<p class="meta">' + (n === 1 ? "1 lecture" : n + " lectures") + (sb ? ' from <a href="#/subject/' + sb.id + '">' + esc(sb.name) + "</a>" : "") + (n === 1 ? ". Only this lecture is on this midterm.</p>" : ". Only these lectures are on this midterm.</p>")) + (m.practice ? '<p><a class="btn primary" href="' + esc(m.practice.url) + '">' + esc(m.practice.label) + "</a></p>" : "");
-      m.groups.forEach(function (g) {
-        var tb = m.tbc || (m.part && g.tbc), nt = m.notes || {};
-        html += '<h3 class="mid-group">' + esc(g.name) + '</h3>' + (m.part && g.tbc ? '<p class="meta">Exact lectures not announced yet: for now, the whole chapter.</p>' : "") + '<ul class="lec-list">' + g.items.map(function (id) {
-          var note = nt[id] ? '<span class="mid-note">Only: ' + esc(nt[id]) + "</span>" : "";
-          return S.lectures[id]
-            ? '<li><a href="#/lecture/' + id + '"><span>' + esc(lectureTitle(id)) + note + '</span><span class="pill mid">' + (tb ? "Midterm scope" : "On the midterm") + "</span></a></li>"
-            : '<li><span class="soon"><span>' + esc(lectureTitle(id)) + note + '</span><span class="pill muted">Coming</span></span></li>';
+    if (!ms.length) { setView('<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / Midterms</p><h1>Midterms</h1><p>No midterm is listed for this year yet.</p></div>', "Midterms"); return; }
+    var at = which != null && which !== "" && !isNaN(+which) ? +which : (function () { try { return +localStorage.getItem("sinaui:mid") || 0; } catch (e) { return 0; } })();
+    at = Math.max(0, Math.min(ms.length - 1, at));
+    try { localStorage.setItem("sinaui:mid", String(at)); } catch (e) {}
+    var m = ms[at], dl = midDaysLeft(m), st = midStats(m), plan = midPlan(m, dl), nt = m.notes || {};
+    var lids = []; m.groups.forEach(function (g) { g.items.forEach(function (id) { if (lids.indexOf(id) < 0) lids.push(id); }); });
+    var tabs = ms.length > 1 ? '<div class="mt-tabs" role="tablist" aria-label="Upcoming midterms">' + ms.map(function (x, i) {
+      return '<a role="tab" class="mt-tab" href="#/midterm/' + i + '" aria-selected="' + (i === at) + '"' + (i === at ? ' aria-current="page"' : "") + ">" + esc(x.title) + "</a>"; }).join("") + "</div>" : "";
+    var when = "";
+    if (m.date) { var dp = m.date.split("-"), dd = new Date(+dp[0], +dp[1] - 1, +dp[2]); when = dd.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); }
+    var exam = dl !== null && dl >= 0 ? '<div class="mt-exam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span><b>' +
+      (dl === 0 ? "Exam today" : dl === 1 ? "Exam tomorrow" : "Exam in " + dl + " days") + "</b><span>" + esc(when) + "</span></span></div>" : "";
+    var C = 2 * Math.PI * 42, frac = st.total ? st.done / st.total : 0;
+    var ring = '<div class="mt-ring"><svg viewBox="0 0 100 100" role="img" aria-label="' + st.done + " of " + st.total + ' questions answered right"><circle cx="50" cy="50" r="42" class="bg"/><circle cx="50" cy="50" r="42" class="fg" stroke-dasharray="' + (C * frac).toFixed(1) + " " + C.toFixed(1) + '"/><text x="50" y="56">' + st.done + " / " + st.total + "</text></svg><span>answered right</span></div>";
+    var first = plan.weak[0], sub = first && S.lectures[first.id] ? S.lectures[first.id].subject || m.subject : m.subject;
+    var prepT = dl === 0 ? "Exam day" : !plan.left ? "Everything answered right once" : "Today: " + plan.weak.map(function (r) { return r.title; }).join(" and ");
+    var prepL = dl === 0 ? "Skim the summaries and high-yield tabs; no new material." : dl === 1 ? "Last day: redo your mistakes and do one past paper in Exam mode." :
+      !plan.left ? "Keep going with past papers in Exam mode." : "About " + plan.perDay + " questions a day covers every midterm question before the exam.";
+    var papers = midSubs(m).length === 1 && (S.papers || []).some(function (x) { return x.subject === m.subject; });
+    var prep = '<section class="mt-card" aria-labelledby="mt-prep"><p class="mt-k">Your preparation</p><div class="mt-prep">' + ring + '<div class="mt-plan"><h2 id="mt-prep">' + esc(prepT) + "</h2><p>" + esc(prepL) + '</p><div class="row">' +
+      (first ? '<a class="btn primary" href="#/subject/' + sub + "/questions/" + first.id + '">Start today\u2019s session</a>' : '<a class="btn primary" href="#/practice/' + m.subject + '/lectures/midterm">Practise</a>') +
+      '<a class="btn" href="#/weak/midterm">Weak-spot quiz</a>' + (papers ? '<a class="btn" href="#/practice/' + m.subject + '/papers">Past papers</a>' : "") + "</div></div></div></section>";
+    var byId = {}; plan.rows.forEach(function (r) { byId[r.id] = r; });
+    var lec = '<section class="mt-card" aria-labelledby="mt-lec"><h2 id="mt-lec">Lectures in this midterm</h2>' + (m.tbc || m.part ? '<p class="meta">' + esc(midLine(m)) + "</p>" : "") +
+      m.groups.map(function (g) {
+        return (m.groups.length > 1 ? '<p class="mt-grp">' + esc(g.name) + "</p>" : "") + '<ul class="mt-lecs">' + g.items.map(function (id) {
+          var r = byId[id], note = nt[id] ? '<span class="mid-note">Only: ' + esc(nt[id]) + "</span>" : "";
+          if (!S.lectures[id]) return '<li><span class="mt-lec soon"><b>' + esc(lectureTitle(id)) + "</b><span>Coming</span></span></li>";
+          return '<li><a class="mt-lec" href="#/lecture/' + id + '"><b>' + esc(lectureTitle(id)) + "</b>" + note + "<span>" + (r ? r.total + " questions \u00b7 " + r.right + " right" : "") + '</span></a><span class="mt-chip" data-lec="' + esc(id) + '"></span></li>';
         }).join("") + "</ul>";
-      });
-      /* classmates' threads on these lectures (js/community.js; only while the chat preview is on) */
-      var lids = []; m.groups.forEach(function (g) { g.items.forEach(function (id) { if (lids.indexOf(id) < 0) lids.push(id); }); });
-      html += '<div class="mid-talk" data-l="' + esc(lids.join(",")) + '"></div></section>';
-    });
-    setView(html + "</div>", "Upcoming midterm lectures");
-    if (window.SinaChat && SinaChat.midCard) document.querySelectorAll("#app .mid-talk").forEach(function (el) { SinaChat.midCard(el, el.dataset.l.split(",").filter(Boolean)); });
+      }).join("") + "</section>";
+    setView('<div class="wrap mt-page"><p class="crumbs"><a href="#/">Home</a> / Midterms</p>' + tabs +
+      '<div class="mt-head"><div><h1>' + esc(m.title) + '</h1><p class="mt-meta">' + lids.length + (lids.length === 1 ? " lecture" : " lectures") + " \u00b7 " + st.total + " practice questions</p></div>" + exam + "</div>" +
+      '<div class="mt-grid"><div class="mt-col">' + prep + lec + '</div><div class="mt-talk-box" data-l="' + esc(lids.join(",")) + '"></div></div></div>', m.title);
+    var box = app.querySelector(".mt-talk-box");
+    if (window.SinaChat && SinaChat.midCard) SinaChat.midCard(box, lids); else box.remove();
   }
   /* ---------- class page: Lectures, Questions, Visual, High yield, Resources, Past papers ---------- */
   function subLectures(s) {
@@ -4080,6 +4096,19 @@
     var p = m.date.split("-"), d = new Date(+p[0], +p[1] - 1, +p[2]), t = new Date(); t.setHours(0, 0, 0, 0);
     return Math.round((d - t) / 864e5);
   }
+  /* the cram plan's numbers, also used by the midterm page: per lecture right/total, questions a day, the two least covered */
+  function midPlan(m, dl) {
+    var rt = store.get("sina:right", {}), rows = [], left = 0;
+    m.groups.forEach(function (g) { g.items.forEach(function (id) {
+      var L = S.lectures[id]; if (!L) return;
+      var fig = L.visual && L.visual.figure, total = 0, right = 0;
+      (L.mcqs || []).forEach(function (q) { if (q.target && !fig) return; total++; if (rt[qKey(q)]) right++; });
+      left += total - right;
+      rows.push({ id: id, title: lectureTitle(id) || L.title, total: total, right: right, cov: total ? right / total : 1 });
+    }); });
+    var sorted = rows.slice().sort(function (a, b) { return a.cov - b.cov; });
+    return { rows: rows, left: left, perDay: Math.ceil(left / Math.max(dl || 1, 1)), weak: sorted.filter(function (r) { return r.cov < 1; }).slice(0, 2) };
+  }
   function cramPlan(m, dl) {
     var rt = store.get("sina:right", {}), st = store.get("sina:stats", {}), byL = {}, rows = [], left = 0;
     Object.keys(rt).forEach(function (k) { byL[k] = rt[k]; });
@@ -4156,7 +4185,7 @@
     if (parts[0] === "usmle") return usmleView();
     if (parts[0] === "anking") return ankingView(parts[1]);
     if (parts[0] === "year" && progValid(parts[1])) { setProgram(parts[1], true); location.replace("#/"); return; }
-    if (parts[0] === "midterm") return midtermView();
+    if (parts[0] === "midterm") return midtermView(parts[1]);
     if (parts[0] === "labs" && window.SinaLabs && SinaLabs.view(setView, esc)) return;   /* only the moderator; anyone else gets "not found" */
     if (parts[0] === "planner" && window.SinaPlanner && window.SinaLabs && SinaLabs.on("planner")) return SinaPlanner.route(parts.slice(1));
     if (parts[0] === "progress") return progressView();
