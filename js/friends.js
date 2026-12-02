@@ -171,13 +171,17 @@
       var out = []; s.forEach(function (c) { if (c.key !== me) out.push({ id: c.key, n: (c.val() || {}).n, tr: (c.val() || {}).tr }); }); return out;
     });
   }
-  /* tapping a name in the chat */
+  /* tapping a name in the chat, or a person in "Who's online" */
   document.addEventListener("click", function (e) {
-    var n = e.target.closest && e.target.closest(".ch-list .cm-n"); if (!n) return;
-    var li = n.closest(".cm"), u = li && li.dataset.u; if (!u || li.classList.contains("mine")) return;
+    var n = e.target.closest && e.target.closest(".ch-list .cm-n, .on-p"); if (!n) return;
+    var row = n.classList.contains("on-p") ? n : n.closest(".cm"), u = row && row.dataset.u; if (!u || row.classList.contains("mine") || row.classList.contains("me")) return;
+    var nm = (n.querySelector(".on-n2") ? n.querySelector(".on-n2").firstChild.textContent : n.textContent).trim();
     boot().then(function () { return ref("uidpid/" + u).once("value"); }).then(function (s) {
-      var pid = s && s.val(); if (!pid || pid === me) return;
-      popMenu(n, friends[pid] ? null : [["Add " + n.textContent + " as a friend", function () { request(pid).then(function (r) { toast(r === "friends" ? "You are now friends." : "Friend request sent."); }); }]]);
+      var pid = s && s.val(); if (pid === me) return;
+      if (!pid) { if (row === n) toast(nm + " hasn’t opened Friends yet, so you can’t add them."); return; }
+      popMenu(n, friends[pid]
+        ? (fon[pid] ? [["Challenge " + nm + " to a duel", function () { sessionStorage.setItem("sina:duelVs", pid); location.hash = "#/friends/duel"; }]] : [[nm + " is your friend: see your circle", function () { location.hash = "#/friends"; }]])
+        : [["Add " + nm + " as a friend", function () { request(pid).then(function (r) { toast(r === "friends" ? "You are now friends." : "Friend request sent."); }); }]]);
     }).catch(function () {});
   });
   function popMenu(anchor, items) {

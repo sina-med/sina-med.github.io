@@ -1336,9 +1336,12 @@
             : '<li><span class="soon"><span>' + esc(lectureTitle(id)) + note + '</span><span class="pill muted">Coming</span></span></li>';
         }).join("") + "</ul>";
       });
-      html += "</section>";
+      /* classmates' threads on these lectures (js/community.js; only while the chat preview is on) */
+      var lids = []; m.groups.forEach(function (g) { g.items.forEach(function (id) { if (lids.indexOf(id) < 0) lids.push(id); }); });
+      html += '<div class="mid-talk" data-l="' + esc(lids.join(",")) + '"></div></section>';
     });
     setView(html + "</div>", "Upcoming midterm lectures");
+    if (window.SinaChat && SinaChat.midCard) document.querySelectorAll("#app .mid-talk").forEach(function (el) { SinaChat.midCard(el, el.dataset.l.split(",").filter(Boolean)); });
   }
   /* ---------- class page: Lectures, Questions, Visual, High yield, Resources, Past papers ---------- */
   function subLectures(s) {

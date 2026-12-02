@@ -11,7 +11,7 @@
     planner: { name: "Exam planner", about: "Checkpoints, practice and a dated study plan. Also switches reports to the new version with retry.", open: "#/planner", home: /^#\/planner\b/,
       ready: function () { return !!(window.SinaPlanner && window.SinaReports); },
       files: ["js/data/qstatus.js", "js/data/planmeta.js", "js/qstatus.js", "js/planner-core.js", "js/planner.js"] },
-    chat: { name: "Chat: replies, threads, pictures", about: "Reply to a message, threads by topic with lecture tags (pinned by you), pictures for Sina accounts, and Report. Needs the rules in community/chat-rules.json added in the Firebase console.", open: "#/chat", home: /^#\/chat\b/,
+    chat: { name: "Chat: replies, threads, pictures", about: "Reply to a message, threads by topic with lecture tags (pinned by you), pictures for Sina accounts, Report, the Who's online list beside the chat and Student discussion on the midterm page. Needs the rules in community/chat-rules.json added in the Firebase console.", open: "#/chat", home: /^#\/chat\b/,
       ready: function () { return true; }, files: [] }   /* the code is in js/community.js; this only switches its buttons on */
   };
   var state = {};   /* feature -> "loading" | "ok" | "err" */
