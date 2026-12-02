@@ -83,10 +83,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Cough clears secretions and particles to keep the airways open.",
-    "The nose warms the air.",
-    "Type II pneumocytes make surfactant.",
-    "Cough does not regulate blood pressure."
+    "Correct: Cough clears secretions and particles to keep the airways open.",
+    "Wrong: The nose warms the air.",
+    "Wrong: Type II pneumocytes make surfactant.",
+    "Wrong: Cough does not regulate blood pressure."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    },
+    {
+     "t": "MSD Manual Professional: Cough in adults",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/cough-in-adults"
+    }
    ]
   },
   {
@@ -107,10 +117,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "The retina is not a cough zone.",
-    "The ear canal (vagus branch) can trigger cough.",
-    "The spleen is not a cough zone.",
-    "The kidney is not a cough zone."
+    "Wrong: The retina is not a cough zone.",
+    "Correct: The ear canal (vagus branch) can trigger cough.",
+    "Wrong: The spleen is not a cough zone.",
+    "Wrong: The kidney is not a cough zone."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Chest pain",
+     "u": "https://en.wikipedia.org/wiki/Chest_pain"
+    },
+    {
+     "t": "MSD Manual Professional: Chest pain",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+    }
    ]
   },
   {
@@ -131,10 +151,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Under 3 weeks is acute.",
-    "3 to 8 weeks is subacute.",
-    "Over 8 weeks is chronic.",
-    "One week is acute."
+    "Wrong: Under 3 weeks is acute.",
+    "Wrong: 3 to 8 weeks is subacute.",
+    "Correct: Over 8 weeks is chronic.",
+    "Wrong: One week is acute."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    },
+    {
+     "t": "MSD Manual Professional: Cough in adults",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/cough-in-adults"
+    }
    ]
   },
   {
@@ -155,10 +185,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Chronic bronchitis gives a morning cough.",
-    "Bronchiectasis gives a morning cough.",
-    "Pneumothorax gives sudden cough and pain.",
-    "Lying down favours reflux and asthma attacks at night."
+    "Wrong: Chronic bronchitis gives a morning cough.",
+    "Wrong: Bronchiectasis gives a morning cough.",
+    "Wrong: Pneumothorax gives sudden cough and pain.",
+    "Correct: Lying down favours reflux and asthma attacks at night."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    },
+    {
+     "t": "MSD Manual Professional: Cough in adults",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/cough-in-adults"
+    }
    ]
   },
   {
@@ -179,10 +219,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Pleural involvement gives a painful cough.",
-    "Recurrent nerve palsy paralyses one vocal cord, giving two tones.",
-    "Asthma gives a wheezy cough.",
-    "Reflux gives a night cough."
+    "Wrong: Pleural involvement gives a painful cough.",
+    "Correct: Recurrent nerve palsy paralyses one vocal cord, giving two tones.",
+    "Wrong: Asthma gives a wheezy cough.",
+    "Wrong: Reflux gives a night cough."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    },
+    {
+     "t": "MSD Manual Professional: Cough in adults",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/cough-in-adults"
+    }
    ]
   },
   {
@@ -203,10 +253,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Too short.",
-    "One episode of blood is haemoptysis.",
-    "Not the definition.",
-    "Productive cough 3 months a year for 2 consecutive years."
+    "Wrong: Too short.",
+    "Wrong: One episode of blood is haemoptysis.",
+    "Wrong: Not the definition.",
+    "Correct: Productive cough 3 months a year for 2 consecutive years."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    },
+    {
+     "t": "MSD Manual Professional: Cough in adults",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/cough-in-adults"
+    }
    ]
   },
   {
@@ -227,10 +287,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "ACE inhibitors raise bradykinin, causing a dry cough.",
-    "Beta blockers can cause bronchospasm, not this cough.",
-    "Statins do not cause cough.",
-    "Penicillins do not cause cough."
+    "Correct: ACE inhibitors raise bradykinin, causing a dry cough.",
+    "Wrong: Beta blockers can cause bronchospasm, not this cough.",
+    "Wrong: Statins do not cause cough.",
+    "Wrong: Penicillins do not cause cough."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    },
+    {
+     "t": "MSD Manual Professional: Cough in adults",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/cough-in-adults"
+    }
    ]
   },
   {
@@ -251,10 +321,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Too low.",
-    "Over 30 mL is excessive expectoration.",
-    "Bronchorrhoea is over 100 mL/day.",
-    "Too high a threshold."
+    "Wrong: Too low.",
+    "Wrong: Over 30 mL is excessive expectoration.",
+    "Correct: Bronchorrhoea is over 100 mL/day.",
+    "Wrong: Too high a threshold."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Sputum",
+     "u": "https://en.wikipedia.org/wiki/Sputum"
+    },
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    }
    ]
   },
   {
@@ -275,10 +355,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Asthma gives pearly sputum.",
-    "Oedema gives frothy pink sputum.",
-    "Allergy does not cause a foul odour.",
-    "Anaerobes produce foul-smelling sputum."
+    "Wrong: Asthma gives pearly sputum.",
+    "Wrong: Oedema gives frothy pink sputum.",
+    "Wrong: Allergy does not cause a foul odour.",
+    "Correct: Anaerobes produce foul-smelling sputum."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Sputum",
+     "u": "https://en.wikipedia.org/wiki/Sputum"
+    },
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    }
    ]
   },
   {
@@ -299,10 +389,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Fluid in the alveoli gives frothy, pink sputum.",
-    "Pearly sputum is asthma.",
-    "Chocolate sputum suggests an amoebic abscess.",
-    "Purulent sputum is infection."
+    "Correct: Fluid in the alveoli gives frothy, pink sputum.",
+    "Wrong: Pearly sputum is asthma.",
+    "Wrong: Chocolate sputum suggests an amoebic abscess.",
+    "Wrong: Purulent sputum is infection."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Sputum",
+     "u": "https://en.wikipedia.org/wiki/Sputum"
+    },
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    }
    ]
   },
   {
@@ -323,10 +423,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Smoking does not dry the pleura.",
-    "The aorta is unrelated.",
-    "Smoke paralyses and destroys the cilia.",
-    "The diaphragm is unrelated."
+    "Wrong: Smoking does not dry the pleura.",
+    "Wrong: The aorta is unrelated.",
+    "Correct: Smoke paralyses and destroys the cilia.",
+    "Wrong: The diaphragm is unrelated."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Sputum",
+     "u": "https://en.wikipedia.org/wiki/Sputum"
+    },
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    }
    ]
   },
   {
@@ -347,10 +457,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Coughed-up blood is haemoptysis.",
-    "A vomica is a sudden, abundant expectoration of pus.",
-    "This is vomiting.",
-    "This is a dry cough."
+    "Wrong: Coughed-up blood is haemoptysis.",
+    "Correct: A vomica is a sudden, abundant expectoration of pus.",
+    "Wrong: This is vomiting.",
+    "Wrong: This is a dry cough."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Sputum",
+     "u": "https://en.wikipedia.org/wiki/Sputum"
+    },
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    }
    ]
   },
   {
@@ -371,10 +491,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Amoebic pus is chocolate-coloured.",
-    "A liver abscess gives pus with bile.",
-    "A lung abscess gives pus.",
-    "A ruptured hydatid cyst releases clear fluid."
+    "Wrong: Amoebic pus is chocolate-coloured.",
+    "Wrong: A liver abscess gives pus with bile.",
+    "Wrong: A lung abscess gives pus.",
+    "Correct: A ruptured hydatid cyst releases clear fluid."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Sputum",
+     "u": "https://en.wikipedia.org/wiki/Sputum"
+    },
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    }
    ]
   },
   {
@@ -395,10 +525,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Vomited blood is haematemesis.",
-    "Gum bleeding is excluded.",
-    "Blood coughed up from below the glottis.",
-    "A nosebleed is excluded."
+    "Wrong: Vomited blood is haematemesis.",
+    "Wrong: Gum bleeding is excluded.",
+    "Correct: Blood coughed up from below the glottis.",
+    "Wrong: A nosebleed is excluded."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Hemoptysis",
+     "u": "https://en.wikipedia.org/wiki/Hemoptysis"
+    },
+    {
+     "t": "MSD Manual Professional: Hemoptysis",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/hemoptysis"
+    }
    ]
   },
   {
@@ -419,10 +559,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Bright red, frothy blood with cough is haemoptysis.",
-    "Dark blood with food is haematemesis.",
-    "Blood with vomiting is haematemesis.",
-    "A digestive history favours haematemesis."
+    "Correct: Bright red, frothy blood with cough is haemoptysis.",
+    "Wrong: Dark blood with food is haematemesis.",
+    "Wrong: Blood with vomiting is haematemesis.",
+    "Wrong: A digestive history favours haematemesis."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Hemoptysis",
+     "u": "https://en.wikipedia.org/wiki/Hemoptysis"
+    },
+    {
+     "t": "MSD Manual Professional: Hemoptysis",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/hemoptysis"
+    }
    ]
   },
   {
@@ -443,10 +593,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Under 50 mL is low abundance.",
-    "Over 500 mL is high abundance.",
-    "This is low to medium.",
-    "This is medium."
+    "Wrong: Under 50 mL is low abundance.",
+    "Correct: Over 500 mL is high abundance.",
+    "Wrong: between low (under 50 mL) and medium (300 to 500 mL), not high.",
+    "Wrong: below the medium range of 300 to 500 mL, not high."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Hemoptysis",
+     "u": "https://en.wikipedia.org/wiki/Hemoptysis"
+    },
+    {
+     "t": "MSD Manual Professional: Hemoptysis",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/hemoptysis"
+    }
    ]
   },
   {
@@ -467,10 +627,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Too low.",
-    "Too high.",
-    "About 15% have no cause found.",
-    "Far too high."
+    "Wrong: Too low.",
+    "Wrong: Too high.",
+    "Correct: About 15% have no cause found.",
+    "Wrong: Far too high."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Hemoptysis",
+     "u": "https://en.wikipedia.org/wiki/Hemoptysis"
+    },
+    {
+     "t": "MSD Manual Professional: Hemoptysis",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/hemoptysis"
+    }
    ]
   },
   {
@@ -491,10 +661,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "The parietal pleura is very sensitive.",
-    "The chest wall is sensitive.",
-    "The mediastinum is sensitive.",
-    "The lung itself has few pain fibres."
+    "Wrong: The parietal pleura is very sensitive.",
+    "Wrong: The chest wall is sensitive.",
+    "Wrong: The mediastinum is sensitive.",
+    "Correct: The lung itself has few pain fibres."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Chest pain",
+     "u": "https://en.wikipedia.org/wiki/Chest_pain"
+    },
+    {
+     "t": "MSD Manual Professional: Chest pain",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+    }
    ]
   },
   {
@@ -515,10 +695,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Cancer pain is progressive.",
-    "Air suddenly entering the pleura gives sudden stabbing pain.",
-    "Chronic pleurisy is not sudden.",
-    "Mesothelioma pain is progressive."
+    "Wrong: Cancer pain is progressive.",
+    "Correct: Air suddenly entering the pleura gives sudden stabbing pain.",
+    "Wrong: Chronic pleurisy is not sudden.",
+    "Wrong: Mesothelioma pain is progressive."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Chest pain",
+     "u": "https://en.wikipedia.org/wiki/Chest_pain"
+    },
+    {
+     "t": "MSD Manual Professional: Chest pain",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+    }
    ]
   },
   {
@@ -539,10 +729,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Leaning forward eases pericardial pain.",
-    "Pneumothorax is not relieved this way.",
-    "Pneumonia is not relieved this way.",
-    "Dissection is not relieved by position."
+    "Correct: Leaning forward eases pericardial pain.",
+    "Wrong: Pneumothorax is not relieved this way.",
+    "Wrong: Pneumonia is not relieved this way.",
+    "Wrong: Dissection is not relieved by position."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Chest pain",
+     "u": "https://en.wikipedia.org/wiki/Chest_pain"
+    },
+    {
+     "t": "MSD Manual Professional: Chest pain",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+    }
    ]
   },
   {
@@ -563,10 +763,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Coronary pain radiates to the arm or jaw.",
-    "Pleurisy is lateral and worse on breathing.",
-    "Tearing pain to the back in a hypertensive man.",
-    "Oesophageal spasm is not typical of this."
+    "Wrong: Coronary pain radiates to the arm or jaw.",
+    "Wrong: Pleurisy is lateral and worse on breathing.",
+    "Correct: Tearing pain to the back in a hypertensive man.",
+    "Wrong: Oesophageal spasm is not typical of this."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Chest pain",
+     "u": "https://en.wikipedia.org/wiki/Chest_pain"
+    },
+    {
+     "t": "MSD Manual Professional: Chest pain",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+    }
    ]
   },
   {
@@ -587,10 +797,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "About 16 breaths per minute is normal.",
-    "Too slow (bradypnoea).",
-    "Too fast (polypnoea).",
-    "Too fast."
+    "Correct: About 16 breaths per minute is normal.",
+    "Wrong: Too slow (bradypnoea).",
+    "Wrong: Too fast (polypnoea).",
+    "Wrong: Too fast."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
    ]
   },
   {
@@ -611,10 +831,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Breathlessness on sitting up is platypnoea.",
-    "Rapid breathing is polypnoea.",
-    "This is apnoea.",
-    "Orthopnoea is breathlessness lying flat."
+    "Wrong: Breathlessness on sitting up is platypnoea.",
+    "Wrong: Rapid breathing is polypnoea.",
+    "Wrong: This is apnoea.",
+    "Correct: Orthopnoea is breathlessness lying flat."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
    ]
   },
   {
@@ -635,10 +865,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Laryngeal obstruction gives inspiratory dyspnoea.",
-    "Narrow small airways trap air on expiration.",
-    "Effusion is not linked to a phase.",
-    "Pneumothorax is not linked to a phase."
+    "Wrong: Laryngeal obstruction gives inspiratory dyspnoea.",
+    "Correct: Narrow small airways trap air on expiration.",
+    "Wrong: Effusion is not linked to a phase.",
+    "Wrong: Pneumothorax is not linked to a phase."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
    ]
   },
   {
@@ -662,10 +902,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Violent coughing can break ribs.",
-    "Coughing can rupture bullae.",
-    "Not a classic complication.",
-    "Not a classic complication."
+    "Correct: Violent coughing can break ribs.",
+    "Correct: Coughing can rupture bullae.",
+    "Wrong: Not a classic complication.",
+    "Wrong: Not a classic complication."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    },
+    {
+     "t": "MSD Manual Professional: Cough in adults",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/cough-in-adults"
+    }
    ]
   },
   {
@@ -689,10 +939,20 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Infection is a common acute cause.",
-    "Embolism can cause acute cough.",
-    "Chronic bronchitis is chronic.",
-    "ACE inhibitor cough is chronic."
+    "Correct: Infection is a common acute cause.",
+    "Correct: Embolism can cause acute cough.",
+    "Wrong: Chronic bronchitis is chronic.",
+    "Wrong: ACE inhibitor cough is chronic."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    },
+    {
+     "t": "MSD Manual Professional: Cough in adults",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/cough-in-adults"
+    }
    ]
   },
   {
@@ -716,10 +976,308 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "NYHA grades dyspnoea.",
-    "mMRC grades dyspnoea.",
-    "Glasgow grades consciousness.",
-    "APGAR scores newborns."
+    "Correct: NYHA grades dyspnoea.",
+    "Correct: mMRC grades dyspnoea.",
+    "Wrong: Glasgow grades consciousness.",
+    "Wrong: APGAR scores newborns."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
+   ]
+  },
+  {
+   "q": "Which are bronchopulmonary causes of hemoptysis? (choose all)",
+   "options": [
+    "Valvular heart disease",
+    "Bronchial cancer",
+    "Rhinosinusitis",
+    "Pulmonary tuberculosis"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "why": "Cancer and tuberculosis bleed from the lung itself. Valve disease can cause hemoptysis, but it is a cardiovascular cause; blood from the nose or sinuses is not hemoptysis at all. Asked in a semiology mock and again in the 2025 final.",
+   "notes": [
+    "Wrong: a cause of hemoptysis, but cardiovascular, not bronchopulmonary.",
+    "Correct: a leading cause.",
+    "Wrong: nasal bleeding is excluded from hemoptysis.",
+    "Correct: a leading cause."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/44.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 44
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Hemoptysis",
+     "u": "https://en.wikipedia.org/wiki/Hemoptysis"
+    },
+    {
+     "t": "MSD Manual Professional: Hemoptysis",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/hemoptysis"
+    }
+   ]
+  },
+  {
+   "q": "Which are causes of an acute cough? (choose all)",
+   "options": [
+    "Pneumonia",
+    "Exacerbation of asthma",
+    "Pneumothorax",
+    "Chronic bronchitis",
+    "Bronchiectasis"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Acute cough (under 3 weeks): infections, asthma exacerbation, pneumothorax, pleurisy, left heart failure, pulmonary embolism. Chronic bronchitis and bronchiectasis give a chronic cough. Asked in three past papers.",
+   "notes": [
+    "Correct: an acute infection.",
+    "Correct: an acute flare.",
+    "Correct: sudden onset.",
+    "Wrong: chronic by definition.",
+    "Wrong: a chronic morning cough."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/14.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    },
+    {
+     "t": "MSD Manual Professional: Cough in adults",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/cough-in-adults"
+    }
+   ]
+  },
+  {
+   "q": "A 44-year-old suddenly coughs up an abundant amount of pus. What is this sign called?",
+   "options": [
+    "Hemoptysis",
+    "Vomica",
+    "Haematemesis",
+    "Gingivorrhagia"
+   ],
+   "answer": 1,
+   "why": "A vomica is the sudden evacuation through the mouth, during coughing, of an abundant purulent collection (slide 30). From the 2025 semiology final.",
+   "notes": [
+    "Wrong: that is coughed-up blood.",
+    "Correct: sudden coughing up of pus.",
+    "Wrong: vomited blood.",
+    "Wrong: bleeding gums."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/30.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 30
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Sputum",
+     "u": "https://en.wikipedia.org/wiki/Sputum"
+    },
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    }
+   ]
+  },
+  {
+   "q": "Which are cough receptor (tussigenic) zones? (choose all)",
+   "options": [
+    "The external auditory canal",
+    "The pleura",
+    "The trachea",
+    "The bones"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Slide 5: the ear canal, pharynx, larynx, trachea, carina and large bronchi, plus the pleura, mediastinum, pericardium, diaphragm, oesophagus and stomach. Bones are not on the list. From the 2025 semiology final.",
+   "notes": [
+    "Correct: a vagal branch supplies it.",
+    "Correct: pleural irritation triggers cough.",
+    "Correct: a major cough zone.",
+    "Wrong: not a cough zone."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/05.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 5
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    },
+    {
+     "t": "MSD Manual Professional: Cough in adults",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/cough-in-adults"
+    }
+   ]
+  },
+  {
+   "q": "Which are bronchial causes of acute dyspnoea? (choose all)",
+   "options": [
+    "Inhaled foreign body",
+    "Asthma",
+    "Pulmonary embolism",
+    "Acute pulmonary oedema"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "A foreign body and asthma narrow the bronchi. Embolism is a vascular cause and pulmonary oedema a cardiac one, although both cause acute dyspnoea. From a semiology mock.",
+   "notes": [
+    "Correct: it blocks a bronchus.",
+    "Correct: bronchospasm.",
+    "Wrong: vascular, not bronchial.",
+    "Wrong: cardiac, not bronchial."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/75.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 75
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
+   ]
+  },
+  {
+   "q": "A 62-year-old started enalapril for hypertension 4 months ago and now has a dry, tickly cough. Chest X-ray is normal. What is the most likely cause?",
+   "options": [
+    "Chronic bronchitis",
+    "The ACE inhibitor",
+    "Bronchiectasis",
+    "Asthma exacerbation"
+   ],
+   "answer": 1,
+   "why": "A chronic dry cough in a patient on an ACE inhibitor (enalapril) is a classic drug cause (slide 17); bradykinin builds up. Chronic bronchitis and bronchiectasis give a productive cough.",
+   "notes": [
+    "Wrong: that is a productive cough.",
+    "Correct: ACE inhibitors cause a dry chronic cough.",
+    "Wrong: productive, with morning bronchorrhoea.",
+    "Wrong: not the classic picture here."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/17.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 17
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Cough in adults",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/cough-in-adults"
+    },
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    }
+   ]
+  },
+  {
+   "q": "A patient coughs up about 600 mL of bright red, frothy blood over 24 hours. How do you classify it?",
+   "options": [
+    "Low abundance, can wait",
+    "Medium abundance",
+    "High abundance, and an emergency",
+    "Haematemesis"
+   ],
+   "answer": 2,
+   "why": "Slide 40: over 500 mL at once or in 24 hours is high abundance. Every hemoptysis is an emergency, whatever the amount; bright red frothy blood with cough is hemoptysis, not haematemesis.",
+   "notes": [
+    "Wrong: low is under 50 mL, and no hemoptysis can wait.",
+    "Wrong: medium is 300 to 500 mL.",
+    "Correct: over 500 mL.",
+    "Wrong: frothy bright blood with cough is hemoptysis."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/40.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 40
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Hemoptysis",
+     "u": "https://en.wikipedia.org/wiki/Hemoptysis"
+    },
+    {
+     "t": "MSD Manual Professional: Hemoptysis",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/hemoptysis"
+    }
+   ]
+  },
+  {
+   "q": "A tall, thin 20-year-old smoker has sudden stabbing chest pain and breathlessness at rest. What should you suspect first?",
+   "options": [
+    "Acute coronary syndrome",
+    "Pneumothorax",
+    "Pericarditis",
+    "Bronchial cancer"
+   ],
+   "answer": 1,
+   "why": "Sudden stabbing pain suggests pneumothorax (slide 49), classically in a young, tall, thin smoker; it is easy to see on the X-ray.",
+   "notes": [
+    "Wrong: retrosternal oppression in an older patient.",
+    "Correct: sudden, stabbing, young thin smoker.",
+    "Wrong: eased by leaning forward.",
+    "Wrong: progressive pain."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/49.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 49
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    },
+    {
+     "t": "MSD Manual Professional: Chest pain",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+    }
    ]
   }
  ],
@@ -963,10 +1521,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Inspection, palpation, percussion, auscultation.",
-    "Imaging is not a step of the exam.",
-    "These are not exam steps.",
-    "Wrong order, and imaging is not a step."
+    "Correct: Inspection, palpation, percussion, auscultation.",
+    "Wrong: Imaging is not a step of the exam.",
+    "Wrong: These are not exam steps.",
+    "Wrong: Wrong order, and imaging is not a step."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
    ]
   },
   {
@@ -987,10 +1555,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "You need full light.",
-    "Bare chest in full light, seated or standing.",
-    "Clothes hide the signs.",
-    "Not the standard position."
+    "Wrong: You need full light.",
+    "Correct: Bare chest in full light, seated or standing.",
+    "Wrong: Clothes hide the signs.",
+    "Wrong: Not the standard position."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
    ]
   },
   {
@@ -1011,10 +1589,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Pleurisy does not distend the chest.",
-    "Pachypleuritis retracts the chest.",
-    "Air trapping enlarges the AP diameter.",
-    "A tumour gives a local bulge."
+    "Wrong: Pleurisy does not distend the chest.",
+    "Wrong: Pachypleuritis retracts the chest.",
+    "Correct: Air trapping enlarges the AP diameter.",
+    "Wrong: A tumour gives a local bulge."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
    ]
   },
   {
@@ -1035,10 +1623,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "A lateral curve is scoliosis.",
-    "An anterior lumbar curve is lordosis.",
-    "A funnel chest is pectus excavatum.",
-    "Kyphosis is a posterior dorsal curve."
+    "Wrong: A lateral curve is scoliosis.",
+    "Wrong: An anterior lumbar curve is lordosis.",
+    "Wrong: A funnel chest is pectus excavatum.",
+    "Correct: Kyphosis is a posterior dorsal curve."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
    ]
   },
   {
@@ -1059,10 +1657,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "This is the infant rate.",
-    "Adults breathe 12 to 20 times a minute.",
-    "Too slow.",
-    "Too fast."
+    "Wrong: This is the infant rate.",
+    "Correct: Adults breathe 12 to 20 times a minute.",
+    "Wrong: Too slow.",
+    "Wrong: Too fast."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
    ]
   },
   {
@@ -1083,10 +1691,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Not the tripod.",
-    "Not the tripod.",
-    "Not the tripod.",
-    "Leaning forward, hands on knees, to use accessory muscles."
+    "Wrong: Not the tripod.",
+    "Wrong: Not the tripod.",
+    "Wrong: Not the tripod.",
+    "Correct: Leaning forward, hands on knees, to use accessory muscles."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
    ]
   },
   {
@@ -1095,7 +1713,7 @@ SINA.lectures["semio-resp-exam"] = {
     "Nasal flaring",
     "Bradycardia",
     "Warm dry skin",
-    "A slow pulse"
+    "Speaking in full sentences"
    ],
    "answer": 0,
    "why": "Accessory muscle use, nasal flaring, intercostal, subcostal and suprasternal retractions, grunting, pursed lips, paradoxical breathing.",
@@ -1107,10 +1725,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Nasal flaring shows extra effort to breathe.",
-    "Distress usually gives tachycardia.",
-    "Not a sign of effort.",
-    "Distress usually speeds the pulse."
+    "Correct: Nasal flaring shows extra effort to breathe.",
+    "Wrong: Distress usually gives tachycardia.",
+    "Wrong: Not a sign of effort.",
+    "Wrong: a sign of comfortable breathing, not effort."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
    ]
   },
   {
@@ -1131,10 +1759,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Not caused by acute anaemia.",
-    "Not caused by fractures.",
-    "Long-standing hypoxaemia causes clubbing.",
-    "Not linked to vitamin C."
+    "Wrong: Not caused by acute anaemia.",
+    "Wrong: Not caused by fractures.",
+    "Correct: Long-standing hypoxaemia causes clubbing.",
+    "Wrong: Not linked to vitamin C."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Nail clubbing",
+     "u": "https://en.wikipedia.org/wiki/Nail_clubbing"
+    },
+    {
+     "t": "Wikipedia: Hypertrophic osteoarthropathy",
+     "u": "https://en.wikipedia.org/wiki/Hypertrophic_osteoarthropathy"
+    }
    ]
   },
   {
@@ -1155,10 +1793,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "A normal angle is under 180 degrees.",
-    "Not the threshold.",
-    "A normal angle is under 180 degrees.",
-    "180 degrees or more means clubbing."
+    "Wrong: A normal angle is under 180 degrees.",
+    "Wrong: Not the threshold.",
+    "Wrong: A normal angle is under 180 degrees.",
+    "Correct: 180 degrees or more means clubbing."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Nail clubbing",
+     "u": "https://en.wikipedia.org/wiki/Nail_clubbing"
+    },
+    {
+     "t": "Wikipedia: Hypertrophic osteoarthropathy",
+     "u": "https://en.wikipedia.org/wiki/Hypertrophic_osteoarthropathy"
+    }
    ]
   },
   {
@@ -1179,10 +1827,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Painful clubbing with periostitis.",
-    "Simple clubbing is painless.",
-    "Not the difference.",
-    "Spoon nails are koilonychia."
+    "Correct: Painful clubbing with periostitis.",
+    "Wrong: Simple clubbing is painless.",
+    "Wrong: Not the difference.",
+    "Wrong: Spoon nails are koilonychia."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Nail clubbing",
+     "u": "https://en.wikipedia.org/wiki/Nail_clubbing"
+    },
+    {
+     "t": "Wikipedia: Hypertrophic osteoarthropathy",
+     "u": "https://en.wikipedia.org/wiki/Hypertrophic_osteoarthropathy"
+    }
    ]
   },
   {
@@ -1203,10 +1861,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Mydriasis is the opposite.",
-    "Not Horner's.",
-    "Miosis, ptosis and loss of sweating on one side.",
-    "Exophthalmos is not part of it."
+    "Wrong: Mydriasis is the opposite.",
+    "Wrong: Not Horner's.",
+    "Correct: Miosis, ptosis and loss of sweating on one side.",
+    "Wrong: Exophthalmos is not part of it."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Horner's syndrome",
+     "u": "https://en.wikipedia.org/wiki/Horner%27s_syndrome"
+    },
+    {
+     "t": "Wikipedia: Pancoast tumor",
+     "u": "https://en.wikipedia.org/wiki/Pancoast_tumor"
+    }
    ]
   },
   {
@@ -1227,10 +1895,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "The Arabic phrase, not the English one.",
-    "The English phrase given in the lecture.",
-    "Used to examine the throat, not fremitus.",
-    "The French phrase (trente-trois)."
+    "Wrong: The Arabic phrase, not the English one.",
+    "Correct: The English phrase given in the lecture.",
+    "Wrong: Used to examine the throat, not fremitus.",
+    "Wrong: The French phrase (trente-trois)."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumonia",
+     "u": "https://en.wikipedia.org/wiki/Pneumonia"
+    },
+    {
+     "t": "Wikipedia: Percussion (medicine)",
+     "u": "https://en.wikipedia.org/wiki/Percussion_(medicine)"
+    }
    ]
   },
   {
@@ -1251,10 +1929,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Pleural fluid blocks vibrations.",
-    "Air in the pleura blocks vibrations.",
-    "Air blocks vibrations.",
-    "Solid lung transmits vibrations better."
+    "Wrong: Pleural fluid blocks vibrations.",
+    "Wrong: Air in the pleura blocks vibrations.",
+    "Wrong: Air blocks vibrations.",
+    "Correct: Solid lung transmits vibrations better."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumonia",
+     "u": "https://en.wikipedia.org/wiki/Pneumonia"
+    },
+    {
+     "t": "Wikipedia: Percussion (medicine)",
+     "u": "https://en.wikipedia.org/wiki/Percussion_(medicine)"
+    }
    ]
   },
   {
@@ -1275,10 +1963,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "The gastric bubble is resonant.",
-    "The colonic angle is resonant.",
-    "Solid organs are dull.",
-    "Healthy lung is resonant."
+    "Wrong: The gastric bubble is resonant.",
+    "Wrong: The colonic angle is resonant.",
+    "Correct: Solid organs are dull.",
+    "Wrong: Healthy lung is resonant."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Percussion (medicine)",
+     "u": "https://en.wikipedia.org/wiki/Percussion_(medicine)"
+    },
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    }
    ]
   },
   {
@@ -1299,10 +1997,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Excess air gives hyperresonance.",
-    "Fluid gives dullness.",
-    "Consolidation gives dullness.",
-    "Thick pleura gives dullness."
+    "Correct: Excess air gives hyperresonance.",
+    "Wrong: Fluid gives dullness.",
+    "Wrong: Consolidation gives dullness.",
+    "Wrong: Thick pleura gives dullness."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Percussion (medicine)",
+     "u": "https://en.wikipedia.org/wiki/Percussion_(medicine)"
+    },
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    }
    ]
   },
   {
@@ -1323,10 +2031,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Not only expiration.",
-    "Heard in inspiration and early expiration.",
-    "Not at the end.",
-    "It is the normal sound."
+    "Wrong: Not only expiration.",
+    "Correct: Heard in inspiration and early expiration.",
+    "Wrong: Not at the end.",
+    "Wrong: It is the normal sound."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Crackles",
+     "u": "https://en.wikipedia.org/wiki/Crackles"
+    },
+    {
+     "t": "Wikipedia: Stridor",
+     "u": "https://en.wikipedia.org/wiki/Stridor"
+    }
    ]
   },
   {
@@ -1347,10 +2065,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Not the bases.",
-    "Not the axilla.",
-    "Tracheal breathing is heard over the neck.",
-    "Not the abdomen."
+    "Wrong: Not the bases.",
+    "Wrong: Not the axilla.",
+    "Correct: Tracheal breathing is heard over the neck.",
+    "Wrong: Not the abdomen."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Crackles",
+     "u": "https://en.wikipedia.org/wiki/Crackles"
+    },
+    {
+     "t": "Wikipedia: Stridor",
+     "u": "https://en.wikipedia.org/wiki/Stridor"
+    }
    ]
   },
   {
@@ -1371,10 +2099,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Asthma gives wheeze.",
-    "Pneumothorax abolishes sounds.",
-    "Spasm gives stridor.",
-    "Fine velcro crackles suggest fibrosis or fluid."
+    "Wrong: Asthma gives wheeze.",
+    "Wrong: Pneumothorax abolishes sounds.",
+    "Wrong: Spasm gives stridor.",
+    "Correct: Fine velcro crackles suggest fibrosis or fluid."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Crackles",
+     "u": "https://en.wikipedia.org/wiki/Crackles"
+    },
+    {
+     "t": "Wikipedia: Stridor",
+     "u": "https://en.wikipedia.org/wiki/Stridor"
+    }
    ]
   },
   {
@@ -1395,10 +2133,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Rice krispies is crackles.",
-    "A rub sounds like walking on fresh snow.",
-    "Velcro is fibrosis crackles.",
-    "A rooster crow suggests stridor."
+    "Wrong: Rice krispies is crackles.",
+    "Correct: A rub sounds like walking on fresh snow.",
+    "Wrong: Velcro is fibrosis crackles.",
+    "Wrong: A rooster crow suggests stridor."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Crackles",
+     "u": "https://en.wikipedia.org/wiki/Crackles"
+    },
+    {
+     "t": "Wikipedia: Stridor",
+     "u": "https://en.wikipedia.org/wiki/Stridor"
+    }
    ]
   },
   {
@@ -1419,10 +2167,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Stridor is a loud inspiratory upper airway sound.",
-    "Snoring is rhonchi.",
-    "These are crackles.",
-    "This is normal."
+    "Correct: Stridor is a loud inspiratory upper airway sound.",
+    "Wrong: Snoring is rhonchi.",
+    "Wrong: These are crackles.",
+    "Wrong: This is normal."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Crackles",
+     "u": "https://en.wikipedia.org/wiki/Crackles"
+    },
+    {
+     "t": "Wikipedia: Stridor",
+     "u": "https://en.wikipedia.org/wiki/Stridor"
+    }
    ]
   },
   {
@@ -1443,10 +2201,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "This is pneumothorax.",
-    "Not consolidation.",
-    "Dullness with bronchial breathing.",
-    "This is asthma."
+    "Wrong: This is pneumothorax.",
+    "Wrong: Not consolidation.",
+    "Correct: Dullness with bronchial breathing.",
+    "Wrong: This is asthma."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumonia",
+     "u": "https://en.wikipedia.org/wiki/Pneumonia"
+    },
+    {
+     "t": "Wikipedia: Percussion (medicine)",
+     "u": "https://en.wikipedia.org/wiki/Percussion_(medicine)"
+    }
    ]
   },
   {
@@ -1467,10 +2235,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Air: hyperresonance and no breath sounds.",
-    "This is consolidation.",
-    "This is consolidation or fluid.",
-    "Not pneumothorax."
+    "Correct: Air: hyperresonance and no breath sounds.",
+    "Wrong: This is consolidation.",
+    "Wrong: This is consolidation or fluid.",
+    "Wrong: Not pneumothorax."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    },
+    {
+     "t": "MSD Manual Professional: Pneumothorax",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax"
+    }
    ]
   },
   {
@@ -1491,10 +2269,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Not relevant.",
-    "Not relevant.",
-    "Not the key point.",
-    "Look for other serous effusions."
+    "Wrong: Not relevant.",
+    "Wrong: Not relevant.",
+    "Wrong: Not the key point.",
+    "Correct: Look for other serous effusions."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
    ]
   },
   {
@@ -1515,10 +2303,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Asthma has no nodes.",
-    "Tuberculosis often enlarges nodes.",
-    "A fracture has no nodes.",
-    "Pneumothorax has no nodes."
+    "Wrong: Asthma has no nodes.",
+    "Correct: Tuberculosis often enlarges nodes.",
+    "Wrong: A fracture has no nodes.",
+    "Wrong: Pneumothorax has no nodes."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
    ]
   },
   {
@@ -1542,10 +2340,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Fluid blocks the sound.",
-    "Air blocks the sound.",
-    "Asthma gives wheeze.",
-    "Bronchitis gives rhonchi."
+    "Correct: Fluid blocks the sound.",
+    "Correct: Air blocks the sound.",
+    "Wrong: Asthma gives wheeze.",
+    "Wrong: Bronchitis gives rhonchi."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Crackles",
+     "u": "https://en.wikipedia.org/wiki/Crackles"
+    },
+    {
+     "t": "Wikipedia: Stridor",
+     "u": "https://en.wikipedia.org/wiki/Stridor"
+    }
    ]
   },
   {
@@ -1569,10 +2377,20 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Funnel chest.",
-    "Keel chest.",
-    "Not a chest deformity.",
-    "Knock knees."
+    "Correct: Funnel chest.",
+    "Correct: Keel chest.",
+    "Wrong: Not a chest deformity.",
+    "Wrong: Knock knees."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
    ]
   },
   {
@@ -1596,10 +2414,292 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Wheeze is an added sound.",
-    "Crackles are added sounds.",
-    "Vesicular breathing is normal.",
-    "Tracheal breathing is normal."
+    "Correct: Wheeze is an added sound.",
+    "Correct: Crackles are added sounds.",
+    "Wrong: Vesicular breathing is normal.",
+    "Wrong: Tracheal breathing is normal."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Crackles",
+     "u": "https://en.wikipedia.org/wiki/Crackles"
+    },
+    {
+     "t": "Wikipedia: Stridor",
+     "u": "https://en.wikipedia.org/wiki/Stridor"
+    }
+   ]
+  },
+  {
+   "q": "On chest percussion, which cause dullness? (choose all)",
+   "options": [
+    "Pleural effusion",
+    "Pneumothorax",
+    "Emphysema",
+    "Consolidation"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "why": "Fluid and solid lung are dull; air is hyperresonant (slide 35). Asked in a semiology mock.",
+   "notes": [
+    "Correct: fluid is dull.",
+    "Wrong: air is hyperresonant.",
+    "Wrong: air trapping is hyperresonant.",
+    "Correct: solid lung is dull."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-exam/35.jpg",
+     "lec": "Respiratory clinical examination",
+     "n": 35
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Percussion (medicine)",
+     "u": "https://en.wikipedia.org/wiki/Percussion_(medicine)"
+    },
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    }
+   ]
+  },
+  {
+   "q": "On chest percussion, which cause hyperresonance? (choose all)",
+   "options": [
+    "Emphysema",
+    "Pneumothorax",
+    "Consolidation",
+    "Pleural effusion"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Excess air gives hyperresonance: pneumothorax and emphysema (slide 35). From the 2025 semiology final.",
+   "notes": [
+    "Correct: air trapping.",
+    "Correct: air in the pleura.",
+    "Wrong: dull.",
+    "Wrong: dull."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-exam/35.jpg",
+     "lec": "Respiratory clinical examination",
+     "n": 35
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Percussion (medicine)",
+     "u": "https://en.wikipedia.org/wiki/Percussion_(medicine)"
+    },
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    }
+   ]
+  },
+  {
+   "q": "Which are signs of Pierre Marie hypertrophic osteoarthropathy? (choose all)",
+   "options": [
+    "Painful nail clubbing",
+    "Hypertrophy of the extremities",
+    "Chest pain",
+    "Fever"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Slide 24: painful clubbing, enlarged extremities with effusions, vasomotor changes, joint pain and periostitis of the long bones, hereditary or paraneoplastic. Asked in a semiology mock and again in the 2025 final.",
+   "notes": [
+    "Correct: painful, unlike simple clubbing.",
+    "Correct: hypertrophic extremities.",
+    "Wrong: not part of the syndrome.",
+    "Wrong: not part of the syndrome."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-exam/24.jpg",
+     "lec": "Respiratory clinical examination",
+     "n": 24
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Hypertrophic osteoarthropathy",
+     "u": "https://en.wikipedia.org/wiki/Hypertrophic_osteoarthropathy"
+    },
+    {
+     "t": "Wikipedia: Nail clubbing",
+     "u": "https://en.wikipedia.org/wiki/Nail_clubbing"
+    }
+   ]
+  },
+  {
+   "q": "Which are signs of Horner's syndrome? (choose all)",
+   "options": [
+    "Pleurisy",
+    "Digital clubbing",
+    "Ptosis",
+    "Miosis"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "why": "Slide 29: miosis, ptosis with apparent enophthalmos, and loss of sweating on the same side. From a semiology mock.",
+   "notes": [
+    "Wrong: not an eye sign.",
+    "Wrong: a nail sign.",
+    "Correct: drooping eyelid.",
+    "Correct: small pupil."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-exam/29.jpg",
+     "lec": "Respiratory clinical examination",
+     "n": 29
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Horner's syndrome",
+     "u": "https://en.wikipedia.org/wiki/Horner%27s_syndrome"
+    },
+    {
+     "t": "Wikipedia: Pancoast tumor",
+     "u": "https://en.wikipedia.org/wiki/Pancoast_tumor"
+    }
+   ]
+  },
+  {
+   "q": "Which are signs of severe dyspnoea? (choose all)",
+   "options": [
+    "Nasal flaring",
+    "A respiratory rate of 12 to 15 per minute",
+    "Pursed-lip breathing",
+    "Intercostal recession",
+    "Tripod position"
+   ],
+   "answers": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "why": "Slides 13 and 14: accessory muscles, nasal flaring, retractions, grunting, pursed lips and the tripod position show increased work of breathing. 12 to 15 per minute is a normal rate. From the 2022 semiology midterm.",
+   "notes": [
+    "Correct: extra effort to breathe.",
+    "Wrong: a normal adult rate.",
+    "Correct: slows expiration to keep airways open.",
+    "Correct: retractions show effort.",
+    "Correct: leaning on the hands to use accessory muscles."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-exam/13.jpg",
+     "lec": "Respiratory clinical examination",
+     "n": 13
+    },
+    {
+     "src": "files/slides/semio-resp-exam/14.jpg",
+     "lec": "Respiratory clinical examination",
+     "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Shortness of breath",
+     "u": "https://en.wikipedia.org/wiki/Shortness_of_breath"
+    },
+    {
+     "t": "MSD Manual Professional: Dyspnea",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    }
+   ]
+  },
+  {
+   "q": "Over the right lower chest you find dullness, reduced tactile fremitus and absent breath sounds. What is the most likely syndrome?",
+   "options": [
+    "Consolidation",
+    "Pneumothorax",
+    "Pleural effusion",
+    "Emphysema"
+   ],
+   "answer": 2,
+   "why": "Fluid between the pleural layers is dull and blocks vibrations and sound (slides 31, 35 and 42). Consolidation is also dull, but it increases fremitus and gives bronchial breathing.",
+   "notes": [
+    "Wrong: fremitus would be increased.",
+    "Wrong: it would be hyperresonant.",
+    "Correct: dull, fremitus and sounds reduced.",
+    "Wrong: diffusely hyperresonant."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-exam/31.jpg",
+     "lec": "Respiratory clinical examination",
+     "n": 31
+    },
+    {
+     "src": "files/slides/semio-resp-exam/42.jpg",
+     "lec": "Respiratory clinical examination",
+     "n": 42
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
+   ]
+  },
+  {
+   "q": "A febrile patient has dullness, increased tactile fremitus, bronchial breathing and coarse crackles at the left base. What is it?",
+   "options": [
+    "Pleural effusion",
+    "Consolidation, such as pneumonia",
+    "Pneumothorax",
+    "Pulmonary fibrosis"
+   ],
+   "answer": 1,
+   "why": "Slide 42: consolidation is dull with bronchial breathing, coarse crackles and increased vocal resonance; solid lung transmits vibrations better.",
+   "notes": [
+    "Wrong: fremitus would be reduced.",
+    "Correct: dull, fremitus up, bronchial breathing, crackles.",
+    "Wrong: hyperresonant and silent.",
+    "Wrong: fine velcro crackles, normal percussion."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-exam/31.jpg",
+     "lec": "Respiratory clinical examination",
+     "n": 31
+    },
+    {
+     "src": "files/slides/semio-resp-exam/42.jpg",
+     "lec": "Respiratory clinical examination",
+     "n": 42
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumonia",
+     "u": "https://en.wikipedia.org/wiki/Pneumonia"
+    },
+    {
+     "t": "Wikipedia: Crackles",
+     "u": "https://en.wikipedia.org/wiki/Crackles"
+    }
    ]
   }
  ],
@@ -1829,10 +2929,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Fluid between the two pleural layers.",
-    "Air in the pleura is pneumothorax.",
-    "Pus in the alveoli is pneumonia.",
-    "Not an effusion."
+    "Correct: Fluid between the two pleural layers.",
+    "Wrong: Air in the pleura is pneumothorax.",
+    "Wrong: Pus in the alveoli is pneumonia.",
+    "Wrong: Not an effusion."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
    ]
   },
   {
@@ -1858,10 +2968,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Hyperlucency is air (pneumothorax).",
-    "Fluid rises along the wall: a meniscus.",
-    "An air bronchogram is consolidation.",
-    "A cavity with a level is an abscess."
+    "Wrong: Hyperlucency is air (pneumothorax).",
+    "Correct: Fluid rises along the wall: a meniscus.",
+    "Wrong: An air bronchogram is consolidation.",
+    "Wrong: A cavity with a level is an abscess."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
    ]
   },
   {
@@ -1887,10 +3007,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Movement toward the lesion is retraction (collapse).",
-    "A large effusion pushes it.",
-    "Fluid pushes the mediastinum away.",
-    "Not upward."
+    "Wrong: Movement toward the lesion is retraction (collapse).",
+    "Wrong: A large effusion pushes it.",
+    "Correct: Fluid pushes the mediastinum away.",
+    "Wrong: Not upward."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
    ]
   },
   {
@@ -1911,10 +3041,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "The vessels and nerve run under each rib.",
-    "Not through the sternum.",
-    "Not the standard site.",
-    "Above the lower rib avoids the intercostal bundle."
+    "Wrong: The vessels and nerve run under each rib.",
+    "Wrong: Not through the sternum.",
+    "Wrong: Not the standard site.",
+    "Correct: Above the lower rib avoids the intercostal bundle."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
    ]
   },
   {
@@ -1926,7 +3066,7 @@ SINA.lectures["semio-resp-syndromes"] = {
     "Exactly 5 g/L"
    ],
    "answer": 1,
-   "why": "Exudate: albumin over 30 g/L, inflammatory. Transudate: under 30 g/L, mechanical.",
+   "why": "Exudate: albumin over 30 g/L, inflammatory. Transudate: under 30 g/L, mechanical. Most textbooks state this threshold for total pleural protein.",
    "slides": [
     {
      "src": "files/slides/semio-resp-syndromes/16.jpg",
@@ -1935,10 +3075,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Under 30 g/L is a transudate.",
-    "Over 30 g/L is an exudate.",
-    "Not the threshold.",
-    "Not the threshold."
+    "Wrong: Under 30 g/L is a transudate.",
+    "Correct: Over 30 g/L is an exudate.",
+    "Wrong: Not the threshold.",
+    "Wrong: Not the threshold."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
    ]
   },
   {
@@ -1959,10 +3109,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "The X-ray shows the effusion, not its cause.",
-    "Fremitus is a sign, not a cause.",
-    "Spirometry measures function.",
-    "Biopsy gives tissue for the cause."
+    "Wrong: The X-ray shows the effusion, not its cause.",
+    "Wrong: Fremitus is a sign, not a cause.",
+    "Wrong: Spirometry measures function.",
+    "Correct: Biopsy gives tissue for the cause."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
    ]
   },
   {
@@ -1983,10 +3143,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Air in the pleural space collapses the lung.",
-    "Fluid is an effusion.",
-    "Pus in the lung is an abscess.",
-    "Not a pneumothorax."
+    "Correct: Air in the pleural space collapses the lung.",
+    "Wrong: Fluid is an effusion.",
+    "Wrong: Pus in the lung is an abscess.",
+    "Wrong: Not a pneumothorax."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    },
+    {
+     "t": "MSD Manual Professional: Pneumothorax",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax"
+    }
    ]
   },
   {
@@ -2007,10 +3177,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Trauma is a separate type.",
-    "Surgery is iatrogenic.",
-    "No underlying lung disease is found.",
-    "Emphysema makes it secondary."
+    "Wrong: Trauma is a separate type.",
+    "Wrong: Surgery is iatrogenic.",
+    "Correct: No underlying lung disease is found.",
+    "Wrong: Emphysema makes it secondary."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    },
+    {
+     "t": "MSD Manual Professional: Pneumothorax",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax"
+    }
    ]
   },
   {
@@ -2031,10 +3211,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Dullness is fluid or solid.",
-    "Air in the pleura changes the sound.",
-    "A rub is pleurisy.",
-    "Extra air gives hyperresonance."
+    "Wrong: Dullness is fluid or solid.",
+    "Wrong: Air in the pleura changes the sound.",
+    "Wrong: A rub is pleurisy.",
+    "Correct: Extra air gives hyperresonance."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    },
+    {
+     "t": "MSD Manual Professional: Pneumothorax",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax"
+    }
    ]
   },
   {
@@ -2055,10 +3245,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "The visceral pleura line outlines the collapsed lung.",
-    "The angle is where fluid collects.",
-    "The meniscus is fluid.",
-    "An air bronchogram is consolidation."
+    "Correct: The visceral pleura line outlines the collapsed lung.",
+    "Wrong: The angle is where fluid collects.",
+    "Wrong: The meniscus is fluid.",
+    "Wrong: An air bronchogram is consolidation."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    },
+    {
+     "t": "MSD Manual Professional: Pneumothorax",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax"
+    }
    ]
   },
   {
@@ -2079,10 +3279,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "A meniscus alone is fluid.",
-    "Pure lucency is pneumothorax.",
-    "Fluid below, air above, with a flat level.",
-    "An air bronchogram is consolidation."
+    "Wrong: A meniscus alone is fluid.",
+    "Wrong: Pure lucency is pneumothorax.",
+    "Correct: Fluid below, air above, with a flat level.",
+    "Wrong: An air bronchogram is consolidation."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    },
+    {
+     "t": "MSD Manual Professional: Pneumothorax",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax"
+    }
    ]
   },
   {
@@ -2108,10 +3318,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Blood with air is haemopneumothorax.",
-    "Pus with air is pyopneumothorax.",
-    "Chyle is not the definition.",
-    "Clear fluid with air is hydropneumothorax."
+    "Wrong: Blood with air is haemopneumothorax.",
+    "Correct: Pus with air is pyopneumothorax.",
+    "Wrong: Chyle is not the definition.",
+    "Wrong: Clear fluid with air is hydropneumothorax."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    },
+    {
+     "t": "MSD Manual Professional: Pneumothorax",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax"
+    }
    ]
   },
   {
@@ -2132,10 +3352,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Decreased fremitus is fluid or air.",
-    "Absent fremitus is fluid or air.",
-    "Crepitus is subcutaneous air.",
-    "Solid lung transmits vibration better."
+    "Wrong: Decreased fremitus is fluid or air.",
+    "Wrong: Absent fremitus is fluid or air.",
+    "Wrong: Crepitus is subcutaneous air.",
+    "Correct: Solid lung transmits vibration better."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Air bronchogram",
+     "u": "https://en.wikipedia.org/wiki/Air_bronchogram"
+    },
+    {
+     "t": "Wikipedia: Pneumonia",
+     "u": "https://en.wikipedia.org/wiki/Pneumonia"
+    }
    ]
   },
   {
@@ -2161,10 +3391,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Air in the pleura is pneumothorax.",
-    "A cavity is a lucent zone.",
-    "Air-filled bronchi seen through filled alveoli.",
-    "A blunted angle is an effusion."
+    "Wrong: Air in the pleura is pneumothorax.",
+    "Wrong: A cavity is a lucent zone.",
+    "Correct: Air-filled bronchi seen through filled alveoli.",
+    "Wrong: A blunted angle is an effusion."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Air bronchogram",
+     "u": "https://en.wikipedia.org/wiki/Air_bronchogram"
+    },
+    {
+     "t": "Wikipedia: Pneumonia",
+     "u": "https://en.wikipedia.org/wiki/Pneumonia"
+    }
    ]
   },
   {
@@ -2185,10 +3425,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "A blocked bronchus collapses the lung behind it.",
-    "Pneumonia is not retracted.",
-    "An infarct is not retracted.",
-    "Not the classic cause."
+    "Correct: A blocked bronchus collapses the lung behind it.",
+    "Wrong: Pneumonia is not retracted.",
+    "Wrong: An infarct is not retracted.",
+    "Wrong: Not the classic cause."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Air bronchogram",
+     "u": "https://en.wikipedia.org/wiki/Air_bronchogram"
+    },
+    {
+     "t": "Wikipedia: Pneumonia",
+     "u": "https://en.wikipedia.org/wiki/Pneumonia"
+    }
    ]
   },
   {
@@ -2209,10 +3459,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Moving away is a space-occupying lesion.",
-    "Volume loss pulls structures toward it.",
-    "They move.",
-    "Not only downward."
+    "Wrong: Moving away is a space-occupying lesion.",
+    "Correct: Volume loss pulls structures toward it.",
+    "Wrong: They move.",
+    "Wrong: Not only downward."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Air bronchogram",
+     "u": "https://en.wikipedia.org/wiki/Air_bronchogram"
+    },
+    {
+     "t": "Wikipedia: Pneumonia",
+     "u": "https://en.wikipedia.org/wiki/Pneumonia"
+    }
    ]
   },
   {
@@ -2233,10 +3493,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Centrilobular is the blue bloater.",
-    "Chronic bronchitis is the blue bloater.",
-    "Panlobular emphysema is the pink puffer.",
-    "Asthma is not this type."
+    "Wrong: Centrilobular is the blue bloater.",
+    "Wrong: Chronic bronchitis is the blue bloater.",
+    "Correct: Panlobular emphysema is the pink puffer.",
+    "Wrong: Asthma is not this type."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Emphysema",
+     "u": "https://en.wikipedia.org/wiki/Emphysema"
+    },
+    {
+     "t": "Wikipedia: Percussion (medicine)",
+     "u": "https://en.wikipedia.org/wiki/Percussion_(medicine)"
+    }
    ]
   },
   {
@@ -2257,10 +3527,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Dullness is fluid or consolidation.",
-    "A rub is pleurisy.",
-    "Excess air changes the sound.",
-    "Air trapping gives diffuse hyperresonance."
+    "Wrong: Dullness is fluid or consolidation.",
+    "Wrong: A rub is pleurisy.",
+    "Wrong: Excess air changes the sound.",
+    "Correct: Air trapping gives diffuse hyperresonance."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Emphysema",
+     "u": "https://en.wikipedia.org/wiki/Emphysema"
+    },
+    {
+     "t": "Wikipedia: Percussion (medicine)",
+     "u": "https://en.wikipedia.org/wiki/Percussion_(medicine)"
+    }
    ]
   },
   {
@@ -2281,10 +3561,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "An effusion is a fluid syndrome.",
-    "A TB cavern is a cavity.",
-    "Asthma has no cavity.",
-    "Bronchitis has no cavity."
+    "Wrong: An effusion is a fluid syndrome.",
+    "Correct: A TB cavern is a cavity.",
+    "Wrong: Asthma has no cavity.",
+    "Wrong: Bronchitis has no cavity."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    }
    ]
   },
   {
@@ -2305,10 +3595,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "The X-ray is usually normal.",
-    "A meniscus is an effusion.",
-    "An air bronchogram is consolidation.",
-    "Hyperlucency is air."
+    "Correct: The X-ray is usually normal.",
+    "Wrong: A meniscus is an effusion.",
+    "Wrong: An air bronchogram is consolidation.",
+    "Wrong: Hyperlucency is air."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Bronchiectasis",
+     "u": "https://en.wikipedia.org/wiki/Bronchiectasis"
+    },
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    }
    ]
   },
   {
@@ -2329,10 +3629,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Bronchospasm is reversible.",
-    "This is emphysema.",
-    "Permanent, irreversible bronchial dilatation.",
-    "This is pachypleuritis."
+    "Wrong: Bronchospasm is reversible.",
+    "Wrong: This is emphysema.",
+    "Correct: Permanent, irreversible bronchial dilatation.",
+    "Wrong: This is pachypleuritis."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Bronchiectasis",
+     "u": "https://en.wikipedia.org/wiki/Bronchiectasis"
+    },
+    {
+     "t": "Wikipedia: Cough",
+     "u": "https://en.wikipedia.org/wiki/Cough"
+    }
    ]
   },
   {
@@ -2353,10 +3663,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "A clot or tumour blocks the SVC.",
-    "An effusion does not block the SVC.",
-    "Asthma does not.",
-    "A pneumothorax does not."
+    "Correct: A clot or tumour blocks the SVC.",
+    "Wrong: An effusion does not block the SVC.",
+    "Wrong: Asthma does not.",
+    "Wrong: A pneumothorax does not."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Superior vena cava syndrome",
+     "u": "https://en.wikipedia.org/wiki/Superior_vena_cava_syndrome"
+    },
+    {
+     "t": "Wikipedia: Pancoast tumor",
+     "u": "https://en.wikipedia.org/wiki/Pancoast_tumor"
+    }
    ]
   },
   {
@@ -2377,10 +3697,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "The SVC drains the upper body.",
-    "Ascites is not the SVC.",
-    "Hepatomegaly is not the SVC.",
-    "Blocked upper-body drainage swells the face and neck."
+    "Wrong: The SVC drains the upper body.",
+    "Wrong: Ascites is not the SVC.",
+    "Wrong: Hepatomegaly is not the SVC.",
+    "Correct: Blocked upper-body drainage swells the face and neck."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Superior vena cava syndrome",
+     "u": "https://en.wikipedia.org/wiki/Superior_vena_cava_syndrome"
+    },
+    {
+     "t": "Wikipedia: Pancoast tumor",
+     "u": "https://en.wikipedia.org/wiki/Pancoast_tumor"
+    }
    ]
   },
   {
@@ -2401,10 +3731,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Not this syndrome.",
-    "An apical tumour invading the sympathetic chain causes Horner.",
-    "Not this syndrome.",
-    "Not this syndrome."
+    "Wrong: Not this syndrome.",
+    "Correct: An apical tumour invading the sympathetic chain causes Horner.",
+    "Wrong: Not this syndrome.",
+    "Wrong: Not this syndrome."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pancoast tumor",
+     "u": "https://en.wikipedia.org/wiki/Pancoast_tumor"
+    },
+    {
+     "t": "Wikipedia: Horner's syndrome",
+     "u": "https://en.wikipedia.org/wiki/Horner%27s_syndrome"
+    }
    ]
   },
   {
@@ -2428,10 +3768,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Fluid gives dullness.",
-    "Fluid blocks vibrations.",
-    "Hyperresonance is air.",
-    "Bronchial breathing is consolidation."
+    "Correct: Fluid gives dullness.",
+    "Correct: Fluid blocks vibrations.",
+    "Wrong: Hyperresonance is air.",
+    "Wrong: Bronchial breathing is consolidation."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
    ]
   },
   {
@@ -2455,10 +3805,20 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "It confirms the fluid.",
-    "It samples the fluid for tests.",
-    "Spirometry measures volume.",
-    "It does not treat asthma."
+    "Correct: It confirms the fluid.",
+    "Correct: It samples the fluid for tests.",
+    "Wrong: Spirometry measures volume.",
+    "Wrong: It does not treat asthma."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
    ]
   },
   {
@@ -2482,10 +3842,287 @@ SINA.lectures["semio-resp-syndromes"] = {
     }
    ],
    "notes": [
-    "Recurrent laryngeal nerve palsy gives dysphonia.",
-    "Phrenic irritation gives hiccups.",
-    "Diplopia is not a mediastinal sign.",
-    "Hearing loss is not a mediastinal sign."
+    "Correct: Recurrent laryngeal nerve palsy gives dysphonia.",
+    "Correct: Phrenic irritation gives hiccups.",
+    "Wrong: Diplopia is not a mediastinal sign.",
+    "Wrong: Hearing loss is not a mediastinal sign."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pancoast tumor",
+     "u": "https://en.wikipedia.org/wiki/Pancoast_tumor"
+    },
+    {
+     "t": "Wikipedia: Horner's syndrome",
+     "u": "https://en.wikipedia.org/wiki/Horner%27s_syndrome"
+    }
+   ]
+  },
+  {
+   "q": "Which are physical signs of a consolidation syndrome? (choose all)",
+   "options": [
+    "Hyperresonance",
+    "Dullness",
+    "Increased tactile fremitus",
+    "Increased bronchial breath sounds"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "why": "Slide 37: increased fremitus, dullness, bronchial breathing and crackles. Asked in a semiology mock and the 2025 final; the mock's key left out bronchial breath sounds, but the final and the lecture include them.",
+   "notes": [
+    "Wrong: air gives hyperresonance.",
+    "Correct: solid lung is dull.",
+    "Correct: solid lung transmits vibrations.",
+    "Correct: bronchial breathing over consolidated lung."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/37.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 37
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumonia",
+     "u": "https://en.wikipedia.org/wiki/Pneumonia"
+    },
+    {
+     "t": "Wikipedia: Air bronchogram",
+     "u": "https://en.wikipedia.org/wiki/Air_bronchogram"
+    }
+   ]
+  },
+  {
+   "q": "Which are physical signs of an air effusion (pneumothorax) syndrome? (choose all)",
+   "options": [
+    "Hyperresonance",
+    "Absent breath sounds over the area",
+    "Reduced tactile fremitus",
+    "Dullness on percussion"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Slide 27: distended hemithorax, reduced expansion, reduced fremitus, hyperresonance, reduced or absent breath sounds. Asked in a semiology mock and the 2025 final.",
+   "notes": [
+    "Correct: air in the pleura.",
+    "Correct: the lung is pushed away.",
+    "Correct: air blocks vibrations.",
+    "Wrong: dullness is fluid or solid lung."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/27.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 27
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    },
+    {
+     "t": "MSD Manual Professional: Pneumothorax",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax"
+    }
+   ]
+  },
+  {
+   "q": "According to the lecture, which are roles of thoracentesis? (choose all)",
+   "options": [
+    "Confirm the pleural effusion",
+    "Obtain fluid for analysis",
+    "Show the pleural opacity",
+    "Find the cause of the pleurisy on its own"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Slide 13: thoracentesis confirms the effusion, shows the fluid's appearance and gives samples; the cause is confirmed by pleural biopsy or thoracoscopy (slide 17). Past keys disagree here: the 2025 final also accepted \"confirm the etiology\", the mock did not.",
+   "notes": [
+    "Correct: it confirms the fluid.",
+    "Correct: samples for tests.",
+    "Wrong: the X-ray shows the opacity.",
+    "Wrong: biopsy or thoracoscopy confirm the cause."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/13.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 13
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/17.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 17
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Thoracentesis",
+     "u": "https://en.wikipedia.org/wiki/Thoracentesis"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
+   ]
+  },
+  {
+   "q": "Which are early signs of superior vena cava syndrome? (choose all)",
+   "options": [
+    "Tinnitus",
+    "Dizziness",
+    "Sputum",
+    "Fever"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Slide 67: early signs are dizziness, tinnitus, headache, eyelid oedema and jugular turgor; later comes permanent oedema of the face, neck and thorax with collateral veins. From a semiology mock.",
+   "notes": [
+    "Correct: an early sign.",
+    "Correct: an early sign.",
+    "Wrong: not a sign of SVC obstruction.",
+    "Wrong: not a sign of SVC obstruction."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/65.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 65
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/67.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 67
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Superior vena cava syndrome",
+     "u": "https://en.wikipedia.org/wiki/Superior_vena_cava_syndrome"
+    },
+    {
+     "t": "Wikipedia: Pancoast tumor",
+     "u": "https://en.wikipedia.org/wiki/Pancoast_tumor"
+    }
+   ]
+  },
+  {
+   "q": "A 60-year-old with COPD develops sudden stabbing pain on one side, hyperresonance and absent breath sounds. The X-ray shows a visceral pleural line. How is this pneumothorax classified?",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Traumatic",
+    "Iatrogenic"
+   ],
+   "answer": 1,
+   "why": "Slide 22: primary means no lung lesion; secondary means pre-existing lung disease such as COPD or emphysema.",
+   "notes": [
+    "Wrong: primary has no underlying lung disease.",
+    "Correct: COPD is an underlying lung disease.",
+    "Wrong: no injury here.",
+    "Wrong: no procedure here."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/22.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 22
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/28.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 28
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pneumothorax",
+     "u": "https://en.wikipedia.org/wiki/Pneumothorax"
+    },
+    {
+     "t": "MSD Manual Professional: Pneumothorax",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax"
+    }
+   ]
+  },
+  {
+   "q": "Pleural fluid has an albumin of 38 g/L. How do you classify the effusion?",
+   "options": [
+    "Transudate, from a mechanical cause",
+    "Exudate, from an inflammatory cause",
+    "Normal pleural fluid",
+    "Chylothorax"
+   ],
+   "answer": 1,
+   "why": "Slide 16: over 30 g/L is an exudate (inflammatory), under 30 g/L a transudate (mechanical). Most textbooks use total protein for this threshold.",
+   "notes": [
+    "Wrong: under 30 g/L.",
+    "Correct: over 30 g/L.",
+    "Wrong: an effusion is never normal.",
+    "Wrong: needs milky fluid and triglycerides."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/16.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pleural effusion",
+     "u": "https://en.wikipedia.org/wiki/Pleural_effusion"
+    },
+    {
+     "t": "MSD Manual Professional: Pleural effusion",
+     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
+    }
+   ]
+  },
+  {
+   "q": "A smoker has pain down the inner arm, a drooping eyelid and small pupil on the same side, an apical lung mass and a destroyed first rib. Which syndrome is this?",
+   "options": [
+    "Superior vena cava syndrome",
+    "Pancoast-Tobias syndrome",
+    "Inferior vena cava syndrome",
+    "Recurrent nerve palsy"
+   ],
+   "answer": 1,
+   "why": "Slide 72: Pancoast-Tobias is Horner syndrome with an apical tumour and bone lysis; the tumour also reaches the lower brachial plexus.",
+   "notes": [
+    "Wrong: face and neck oedema.",
+    "Correct: Horner, apex tumour, bone lysis.",
+    "Wrong: ascites and leg oedema.",
+    "Wrong: dysphonia."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/72.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 72
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pancoast tumor",
+     "u": "https://en.wikipedia.org/wiki/Pancoast_tumor"
+    },
+    {
+     "t": "Wikipedia: Horner's syndrome",
+     "u": "https://en.wikipedia.org/wiki/Horner%27s_syndrome"
+    }
    ]
   }
  ],

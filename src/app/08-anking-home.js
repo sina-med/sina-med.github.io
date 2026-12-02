@@ -419,10 +419,13 @@
       return s.groups ? '<li><a href="#/subject/' + s.id + '">' + inner + "</a></li>" : '<li><span class="static planned">' + inner + "</span></li>";
     }
     var mids = progMidterms(), midHTML = "";
-    mids.forEach(function (m) {
+    /* several midterms: one card at a time, "Next: …" at the top right cycles through them (the choice is remembered on this device) */
+    var midAt = 0; try { midAt = Math.min(mids.length - 1, Math.max(0, +localStorage.getItem("sinaui:mid") || 0)); } catch (e) {}
+    mids.forEach(function (m, mi) {
       var n = 0; m.groups.forEach(function (g) { n += g.items.length; });
-      var dl = midDaysLeft(m), cram = dl !== null && dl >= 0 && dl <= 7;
-      midHTML += '<div class="mid-card' + (cram ? " cram" + (dl <= 1 ? " cram-red" : "") : "") + '"><div class="mid-main"><p class="mid-eyebrow">' + (cram ? (dl === 0 ? "Midterm today" : dl === 1 ? "Midterm tomorrow" : "Midterm week") : "Upcoming") + '</p><h2>' + esc(m.title) + '</h2>' + midCountdown(m) + '<p class="meta">' + esc(midLine(m)) + '</p><div class="row">' +
+      var dl = midDaysLeft(m), cram = dl !== null && dl >= 0 && dl <= 7, nx = mids[(mi + 1) % mids.length], nxSub = nx && subjectById(nx.subject);
+      var swap = mids.length > 1 ? '<button type="button" class="mid-next" data-go="' + ((mi + 1) % mids.length) + '" aria-label="Show the next midterm: ' + esc(nx.title) + " (" + (mi + 1) + " of " + mids.length + ')"><span class="mn-n">' + (mi + 1) + "/" + mids.length + '</span><span class="mn-t">Next: ' + esc(nx.title) + '</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' : "";
+      midHTML += '<div class="mid-card' + (cram ? " cram" + (dl <= 1 ? " cram-red" : "") : "") + (mids.length > 1 ? " mid-swap" : "") + '" data-mid="' + mi + '"' + (mids.length > 1 && mi !== midAt ? " hidden" : "") + ">" + swap + '<div class="mid-main"><p class="mid-eyebrow">' + (cram ? (dl === 0 ? "Midterm today" : dl === 1 ? "Midterm tomorrow" : "Midterm week") : "Upcoming") + '</p><h2>' + esc(m.title) + '</h2>' + midCountdown(m) + '<p class="meta">' + esc(midLine(m)) + '</p><div class="row">' +
         (n === 1 ? '<a class="btn primary" href="#/lecture/' + m.groups[0].items[0] + '">Revise the lecture</a>' : '<a class="btn primary" href="#/midterm">Revise the lectures</a>') + midSubs(m).map(function (sid) { var sb = subjectById(sid); return '<a class="btn" href="#/practice/' + sid + '/lectures/midterm">' + (midSubs(m).length > 1 && sb ? esc(sb.name) + " questions" : "Practice questions") + "</a>"; }).join("") + '<a class="btn" href="#/weak/midterm">Weak-spot quiz</a>' +
         (midSubs(m).length === 1 && (S.papers || []).some(function (x) { return x.subject === m.subject; }) ? '<a class="btn" href="#/practice/' + m.subject + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" + midWidgets(m) + (cram ? cramPlan(m, dl) : "") + "</div>";
     });
@@ -438,6 +441,14 @@
     var stk = streakDays(); if (stk >= 2) { try { remindNudge(app.querySelector(".hero"), "home", stk); } catch (e) {} }
     revealOnScroll(app.querySelectorAll(".subject-list > li, .sem-title"));
     app.querySelectorAll(".sub-toggle").forEach(function (b) { b.onclick = function () { var li = b.closest("li"), o = !li.classList.contains("open"); li.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); }; });
+    app.querySelectorAll(".mid-next").forEach(function (b) {
+      b.onclick = function () {
+        var to = +b.dataset.go, next = app.querySelector('.mid-card[data-mid="' + to + '"]'), cur = b.closest(".mid-card"); if (!next) return;
+        cur.hidden = true; next.hidden = false; next.classList.remove("mid-in"); void next.offsetWidth; next.classList.add("mid-in");
+        try { localStorage.setItem("sinaui:mid", String(to)); } catch (e) {}
+        var nb = next.querySelector(".mid-next"); if (nb) nb.focus({ preventScroll: true });
+      };
+    });
     app.querySelectorAll(".cram-bar").forEach(function (b) { b.onclick = function () { var pl = b.closest(".cram-plan"), o = !pl.classList.contains("open"); pl.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); store.set("sina:cramOpen", o); }; });
     var art = app.querySelector(".hero-art"), cvh = document.getElementById("cad");
     if (art && cvh) { var excite = function () { art.classList.add("excited"); cvh.dataset.fast = "1"; clearTimeout(art._t); art._t = setTimeout(function () { art.classList.remove("excited"); delete cvh.dataset.fast; }, 2500); }; art.addEventListener("mouseenter", excite); art.addEventListener("click", excite); }

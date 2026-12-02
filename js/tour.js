@@ -17,7 +17,10 @@
   /* ---------- opening and closing the site's own menus ---------- */
   function settings(open) { var m = $("#settings-menu"), b = $("#settings-btn"); if (m && b && m.hidden === open) b.click(); }
   function yearMenu(open) { var m = $("#prog-menu"), b = $("#prog-btn"); if (m && b && m.hidden === open) b.click(); }
-  function closeMenus() { settings(false); yearMenu(false); }
+  /* phones: the year switch, Chat and USMLE prep live in the More drawer, not in the header */
+  function drawerOpen() { var d = $("#drawer"); return !!(d && d.classList.contains("is-open")); }
+  function drawer(open) { if (drawerOpen() === open) return; var b = $("#menu-btn"); if (!visible(b)) b = $('#tabbar [data-t="more"]'); if (b) b.click(); }
+  function closeMenus() { settings(false); yearMenu(false); drawer(false); }
   function headerIn() { var h = $(".site-header"); if (h) h.classList.remove("hdr-hide"); document.documentElement.classList.remove("hdr-off"); }
   function top() { window.scrollTo(0, 0); headerIn(); }
   function home() { if (location.hash && location.hash !== "#/" && location.hash !== "#") location.hash = "#/"; }
@@ -53,7 +56,8 @@
     else inst = "<ol><li>In <b>Chrome</b>, tap the menu <b>⋮</b>, then <b>Add to Home screen</b> or <b>Install app</b>.</li><li>Open Sina from the new icon.</li></ol>";
     var all = [
       { t: "Welcome to Sina", b: "<p>Every lecture has a <b>summary</b>, <b>questions</b> and <b>flashcards</b>.</p><p>Let's take a quick look around: it takes under a minute.</p>", go: function () { home(); top(); } },
-      { el: "#prog-btn", t: "Your year", b: "<p>Switch year here any time. Subjects and lectures follow the year you pick.</p>", go: top },
+      { el: "#prog-btn", t: "Your year", b: "<p>Switch year here any time. Subjects and lectures follow the year you pick.</p>", go: top,
+        ph: { el: "#m-year", menu: "drawer", b: "<p>On a phone your year is under <b>More</b>: switch it here any time. Subjects and lectures follow the year you pick.</p>" } },
       { el: "#home-search", t: "Search", b: "<p>Find any lecture, subject or past paper by typing a few letters.</p>" },
       { el: "#subjects", t: "Your subjects", b: "<p>Open a subject, then a lecture. A good routine: read the summary, then test yourself on the questions straight away.</p>" },
       { el: ".quick", t: "Shortcuts", b: "<p>Pick up where you left off, do the reviews due today, redo your mistakes and follow your progress.</p>" },
@@ -66,14 +70,17 @@
       { el: '#settings-menu a[href="#/reminders"]', menu: "settings", t: "Daily reminders", b: "<p>One notification a day at your time: reviews when some are due, otherwise a nudge to practise.</p>" +
           (isIOS() && !standalone() ? "<p><b>iPhone and iPad:</b> add Sina to your home screen first; notifications only work from the icon.</p>" : "") },
       { el: '#settings-menu a[href="#/account"]', menu: "settings", t: "Your account", b: "<p>A free account syncs your progress across your phone, laptop and the home-screen app." + (chatOn ? " It also opens your year's chat room." : "") + "</p>" },
-      { el: "#prog-menu .pm-usmle", menu: "year", t: "AnKing Step 1", b: "<p>Under <b>USMLE prep</b>: the AnKing deck as questions or flashcards, with its own spaced repetition. It needs the password you were given.</p>" },
-      chatOn ? { el: "#online-btn", t: "Chat", b: "<p>How many students are online right now. Tap it to open the chat: <b>Global</b> for everyone, plus your year's room when you're logged in.</p>", go: top } : null,
+      { el: "#prog-menu .pm-usmle", menu: "year", t: "AnKing Step 1", b: "<p>Under <b>USMLE prep</b>: the AnKing deck as questions or flashcards, with its own spaced repetition. It needs the password you were given.</p>",
+        ph: { el: '#drawer a[href="#/usmle"]', menu: "drawer", b: "<p>Under <b>More → USMLE prep</b>: the AnKing deck as questions or flashcards, with its own spaced repetition. It needs the password you were given.</p>" } },
+      chatOn ? { el: "#online-btn", t: "Chat", b: "<p>How many students are online right now. Tap it to open the chat: <b>Global</b> for everyone, plus your year's room when you're logged in.</p>", go: top,
+        ph: { el: '#drawer a[href="#/chat"]', menu: "drawer", go: null, b: "<p>Open <b>More → Chat</b> to talk with other students: <b>Global</b> for everyone, plus your year's room when you're logged in.</p>" } } : null,
       { el: '#settings-menu a[href="#/tour"]', menu: "settings", t: "That's it!", b: "<p>You can replay this tour any time from <b>Settings → How Sina works</b>. Good luck with your studies!</p>" }
     ].filter(Boolean);
     if (full) return all;
     /* first visit: just the four things needed to start; the full tour stays in Settings → How Sina works */
     var pick = all.filter(function (s) { return s.el === "#prog-btn" || s.el === "#home-search" || s.el === "#subjects" || s.el === ".quick"; });
-    pick[0] = Object.assign({}, pick[0], { t: "Welcome to Sina", b: "<p>Every lecture has a <b>summary</b>, <b>questions</b> and <b>flashcards</b>.</p><p>Start with your year: switch it here any time. Subjects and lectures follow the year you pick.</p>" });
+    pick[0] = Object.assign({}, pick[0], { t: "Welcome to Sina", b: "<p>Every lecture has a <b>summary</b>, <b>questions</b> and <b>flashcards</b>.</p><p>Start with your year: switch it here any time. Subjects and lectures follow the year you pick.</p>",
+      ph: Object.assign({}, pick[0].ph, { b: "<p>Every lecture has a <b>summary</b>, <b>questions</b> and <b>flashcards</b>.</p><p>Start with your year: on a phone it is under <b>More</b>. Subjects and lectures follow the year you pick.</p>" }) });
     var endS = pick[pick.length - 1];
     pick[pick.length - 1] = Object.assign({}, endS, { b: endS.b + "<p>See everything else any time in <b>Settings → How Sina works</b>.</p>" });
     return pick;
@@ -87,19 +94,31 @@
     if (!root) return;
     var card = root.querySelector(".tr-card"), hole = root.querySelector(".tr-hole"), arrow = root.querySelector(".tr-arrow");
     var el = cur && cur.el && $(cur.el);
-    var vw = window.innerWidth, vh = window.innerHeight, cw = card.offsetWidth, ch = card.offsetHeight, gap = 14;
+    /* iPhone: the visible area is smaller than innerHeight while Safari's toolbar shows, and the home indicator takes the bottom strip */
+    var vv = window.visualViewport, vw = window.innerWidth, vh = vv ? Math.min(vv.height, window.innerHeight) : window.innerHeight;
+    var sab = root.querySelector(".tr-sab"), bottom = vh - 8 - (sab ? sab.offsetHeight : 0), gap = 14;
+    card.style.maxHeight = "";
+    var cw = card.offsetWidth, ch = card.offsetHeight;
     if (!visible(el)) {   /* centred card, the whole page dimmed */
       root.classList.add("tr-center"); hole.style.cssText = ""; arrow.hidden = true;
-      card.style.left = Math.max(8, (vw - cw) / 2) + "px"; card.style.top = Math.max(8, (vh - ch) / 2) + "px";
+      if (ch > bottom - 8) { card.style.maxHeight = (bottom - 8) + "px"; ch = card.offsetHeight; }
+      card.style.left = Math.max(8, (vw - cw) / 2) + "px"; card.style.top = Math.max(8, (bottom + 8 - ch) / 2) + "px";
       return;
     }
     root.classList.remove("tr-center");
     var r = el.getBoundingClientRect(), pad = 6;
     var hx = r.left - pad, hy = r.top - pad, hw = r.width + pad * 2, hh = Math.min(r.height + pad * 2, vh * 0.6);
+    var below = hy + hh + gap + ch <= bottom, above = hy - gap - ch >= 8;
+    /* a tall element (the shortcut tiles): light up only its top part, so the card fits underneath instead of covering it */
+    if (!below && !above) { var fit = bottom - ch - gap - hy; if (fit >= 48) { hh = Math.min(hh, fit); below = true; } }
+    if (!below && !above) below = bottom - (hy + hh + gap) >= hy - gap - 8;
+    else if (!below) below = false;
+    /* still too tall for the space: the card scrolls instead of hiding what it points at */
+    var space = below ? bottom - (hy + hh + gap) : hy - gap - 8;
+    if (ch > space) { card.style.maxHeight = Math.max(140, space) + "px"; ch = card.offsetHeight; }
     hole.style.cssText = "left:" + hx + "px;top:" + hy + "px;width:" + hw + "px;height:" + hh + "px";
-    var below = hy + hh + gap + ch <= vh - 8 || hy < vh / 2;
     var top = below ? hy + hh + gap : hy - gap - ch;
-    top = Math.max(8, Math.min(top, vh - ch - 8));
+    top = Math.max(8, Math.min(top, bottom - ch));
     var cx = r.left + r.width / 2, left = Math.max(8, Math.min(cx - cw / 2, vw - cw - 8));
     card.style.left = left + "px"; card.style.top = top + "px";
     arrow.hidden = false; arrow.className = "tr-arrow " + (below ? "up" : "down");
@@ -115,9 +134,11 @@
   function block(e) { if (root && !scrollsInCard(e)) e.preventDefault(); }
   var LOCK = { passive: false, capture: true };
 
+  var doneKey = KEY;
   function close() {
     if (!root) return;
-    markDone(); closeMenus(); leaveQuestion();
+    try { localStorage.setItem(doneKey, "true"); } catch (e) {}
+    closeMenus(); leaveQuestion();
     root.classList.add("leaving"); var r = root; root = null; cur = null;
     setTimeout(function () { r.remove(); }, 200);
     cancelAnimationFrame(raf);
@@ -140,13 +161,17 @@
     }
   }
 
-  function open(full) {
+  /* full: the whole tour; or a list of steps from another page (the threads tour), with its own "seen" key */
+  function open(full, opt) {
     if (root) return;
+    opt = opt || {};
     last = document.activeElement;
-    var list = steps(full), k = 0;
+    var list = Array.isArray(full) ? full : steps(full), k = 0, endLabel = opt.end || "Start studying";
+    doneKey = opt.key || KEY;
+    var phone = !visible($("#prog-btn"));   /* the header has no year button: a phone */
     root = document.createElement("div");
     root.className = "tr-root tr-center";
-    root.innerHTML = '<div class="tr-block"></div><div class="tr-hole"></div><i class="tr-arrow" hidden></i><div class="tr-card" role="dialog" aria-modal="true" aria-labelledby="tr-title" aria-live="polite"></div>';
+    root.innerHTML = '<div class="tr-block"></div><div class="tr-hole"></div><i class="tr-arrow" hidden></i><i class="tr-sab" aria-hidden="true"></i><div class="tr-card" role="dialog" aria-modal="true" aria-labelledby="tr-title" aria-live="polite"></div>';
     document.body.appendChild(root);
     /* the site closes its menus on any click outside them: keep the tour's clicks to itself */
     root.addEventListener("click", function (e) { e.stopPropagation(); });
@@ -156,11 +181,14 @@
     raf = requestAnimationFrame(loop);
 
     function show() {
-      var s = cur = list[k], end = k === list.length - 1, card = root.querySelector(".tr-card");
+      var s0 = list[k], end = k === list.length - 1, card = root.querySelector(".tr-card");
+      /* the phone version of a step whose button the phone header hides */
+      var s = cur = s0.ph && (phone || (!s0.menu && !visible($(s0.el)))) ? Object.assign({}, s0, s0.ph) : s0;
       /* open the menu this step lives in, close the others */
       if (s.go !== toQuestion) leaveQuestion();   /* back home after the question step, whichever way the student moves */
-      if (s.menu === "settings") { yearMenu(false); top(); settings(true); }
-      else if (s.menu === "year") { settings(false); top(); yearMenu(true); }
+      if (s.menu === "settings") { yearMenu(false); drawer(false); top(); settings(true); }
+      else if (s.menu === "year") { settings(false); drawer(false); top(); yearMenu(true); }
+      else if (s.menu === "drawer") { settings(false); yearMenu(false); top(); drawer(true); }
       else closeMenus();
       if (s.go) s.go();
       var acts = (s.a || []).filter(Boolean).map(function (a) { return '<button type="button" class="btn small primary" data-act="' + a.id + '">' + a.label + "</button>"; }).join("");
@@ -169,7 +197,7 @@
         (acts ? '<div class="tr-acts">' + acts + "</div>" : "") +
         '<div class="tr-nav"><button type="button" class="btn tr-back"' + (k ? "" : " disabled") + '>Back</button>' +
         (end ? "" : '<button type="button" class="linkbtn tr-skip">Skip</button>') +
-        '<button type="button" class="btn primary tr-next">' + (end ? "Start studying" : k ? "Next" : "Show me") + "</button></div>";
+        '<button type="button" class="btn primary tr-next">' + (end ? endLabel : k ? "Next" : (opt.first || "Show me")) + "</button></div>";
       card.querySelector(".tr-x").onclick = close;
       card.querySelector(".tr-back").onclick = function () { if (k) { k--; show(); } };
       card.querySelector(".tr-next").onclick = function () { if (end) close(); else { k++; show(); } };
@@ -203,5 +231,11 @@
   /* visitors whose welcome screen was skipped: try once things have settled */
   window.addEventListener("load", function () { setTimeout(function () { if (!document.getElementById("welcome")) maybeOpen(); }, 1500); });
 
-  window.SinaTour = { open: function () { home(); setTimeout(function () { open(true); }, 150); }, reset: function () { try { localStorage.removeItem(KEY); } catch (e) {} } };
+  window.SinaTour = {
+    open: function () { home(); setTimeout(function () { open(true); }, 150); },
+    reset: function () { try { localStorage.removeItem(KEY); } catch (e) {} },
+    /* a short tour for one page: steps [{el, t, b}], shown once per device under key */
+    run: function (list, key, o) { open(list, Object.assign({ key: key, end: "Got it", first: "Next" }, o || {})); },
+    seen: function (key) { try { return !!JSON.parse(localStorage.getItem(key) || "false"); } catch (e) { return false; } }
+  };
 })();

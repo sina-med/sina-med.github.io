@@ -37,6 +37,7 @@ html.tr-lock .site-header.hdr-hide { transform: none; }   /* the header stays pu
 .tr-arrow { position: absolute; width: 18px; height: 18px; background: var(--bg); transform: rotate(45deg); z-index: 1; transition: left .25s ease, top .25s ease; }
 .tr-arrow.up { box-shadow: -2px -2px 3px rgba(0, 0, 0, .08); }
 .tr-arrow[hidden] { display: none; }
+.tr-sab { position: absolute; left: 0; bottom: 0; width: 0; height: env(safe-area-inset-bottom, 0px); pointer-events: none; }   /* measured: the iPhone home-indicator strip */
 .tr-card { position: absolute; z-index: 2; width: min(22rem, calc(100vw - 16px)); max-height: calc(100dvh - 16px); overflow-y: auto; box-sizing: border-box; padding: 1.1rem 1.2rem 1rem; border-radius: 14px; background: var(--bg); color: var(--ink); box-shadow: 0 16px 50px rgba(0, 0, 0, .3); transition: left .25s ease, top .25s ease; }
 @media (prefers-reduced-motion: reduce) { .tr-hole, .tr-arrow, .tr-card { transition: none; } }
 .tr-x { position: absolute; top: .5rem; right: .6rem; width: 2.2rem; height: 2.2rem; border: 0; background: none; color: var(--muted); font-size: 1.6rem; line-height: 1; cursor: pointer; border-radius: 50%; }
@@ -54,9 +55,11 @@ html.tr-lock .site-header.hdr-hide { transform: none; }   /* the header stays pu
 @keyframes tr-in { from { opacity: 0; } }
 
 /* ---------- online counter (header) ---------- */
-.on-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #2fb344; box-shadow: 0 0 0 0 rgba(47, 179, 68, .6); animation: on-pulse 2.4s ease-out infinite; flex: none; }
-@keyframes on-pulse { 0% { box-shadow: 0 0 0 0 rgba(47, 179, 68, .55); } 70%, 100% { box-shadow: 0 0 0 7px rgba(47, 179, 68, 0); } }
-@media (prefers-reduced-motion: reduce) { .on-dot { animation: none; } }
+.on-dot { position: relative; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #2fb344; flex: none; }
+/* the pulse is a ring that grows and fades: transform and opacity run on the graphics card, a box-shadow repainted the page every frame */
+.on-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: rgba(47, 179, 68, .55); animation: on-pulse 2.4s ease-out infinite; }
+@keyframes on-pulse { 0% { transform: scale(1); opacity: .9; } 70%, 100% { transform: scale(2.75); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .on-dot::after { animation: none; display: none; } }
 @media (max-width: 40rem) { .online-btn { padding: 0 .55rem; } .online-btn .on-l { display: none; } }
 
 /* ---------- chat page ---------- */
@@ -514,3 +517,18 @@ a.fr-now:hover { text-decoration: underline; }
 .mt-talk > .meta { margin: 0 0 .7rem; }
 .mt-list { margin-bottom: .8rem; }
 .mt-talk .row { flex-wrap: wrap; }
+
+/* ---------- home: several midterms, one card at a time ---------- */
+.mid-card.mid-swap { position: relative; }
+.mid-card[hidden] { display: none; }
+.mid-next { position: absolute; top: .7rem; right: .8rem; display: inline-flex; align-items: center; gap: .35rem; max-width: 55%; padding: .3rem .55rem .3rem .7rem; border: 1px solid color-mix(in srgb, var(--ink) 16%, transparent); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; font-size: .78rem; font-weight: 600; cursor: pointer; }
+.mid-next:hover, .mid-next:focus-visible { border-color: var(--accent); color: var(--accent); }
+.mid-next .mn-n { color: var(--muted); font-variant-numeric: tabular-nums; }
+.mid-next .mn-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mid-next svg { width: .8rem; height: .8rem; flex: none; }
+.mid-swap .mid-main { padding-right: 0; }
+.mid-swap .mid-eyebrow { padding-right: 11rem; }
+@media (max-width: 40rem) { .mid-swap .mid-eyebrow { padding-right: 0; margin-top: 1.9rem; } .mid-next { max-width: calc(100% - 1.6rem); } }
+.mid-card.mid-in { animation: mid-in .18s ease-out; }
+@keyframes mid-in { from { opacity: 0; transform: translateX(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .mid-card.mid-in { animation: none; } }
