@@ -81,7 +81,7 @@
   }
   function startPresence() {
     ready().then(function () {
-      db.ref(".info/connected").on("value", function (s) { if (s.val() === true) joinPresence(); });
+      db.ref(".info/connected").on("value", function (s) { if (s.val() === true) { joinPresence(); onlLast = ""; onlRef = null; setTimeout(onlWrite, 600); } });
       document.addEventListener("sina:program", function () { if (me) me.update({ y: year() || "other", t: fb.database.ServerValue.TIMESTAMP }); });
       db.ref("presence").on("value", function (s) {
         var c = { all: 0 }; s.forEach(function (ch) { var y = (ch.val() || {}).y || "other"; c.all++; c[y] = (c[y] || 0) + 1; });
@@ -101,6 +101,52 @@
     b.querySelector(".on-n").textContent = n;
     b.setAttribute("aria-label", n + " student" + (n > 1 ? "s" : "") + " online. Open the chat");
   }
+
+  /* ---------- who's online: chat names, and for students who switch it on, what they are doing ----------
+     Kept under onl/<uid>, apart from presence/, so the online counter works even before its rules exist.
+     Students without a Sina account are listed by name only and see only names and "Online"; that part is decided
+     in the app, not by the database, which cannot tell who has a Sina account. */
+  var ONL = "sina:onl";
+  function onlPref() { var p = get(ONL, {}) || {}; return { act: !!p.act, s: String(p.s || "").replace(/\s+/g, " ").trim().slice(0, 40), hide: !!p.hide }; }
+  function lecName(id) { var A = window.SinaApp, S = window.SINA || {}; return String(A && A.lectureTitle ? A.lectureTitle(id) : ((S.lectures || {})[id] || {}).title || id).split(":")[0].slice(0, 80); }
+  /* what this device is doing, from the page that is open */
+  function doing() {
+    var h = location.hash, S = (window.SINA || {}).lectures || {}, m;
+    if ((m = /^#\/lecture\/([^\/?]+)\/cards/.exec(h)) && S[m[1]]) return { k: "cards", l: m[1], ti: lecName(m[1]) };
+    if ((m = /^#\/(?:subject\/[^\/]+\/questions|find\/q)\/([^\/?]+)/.exec(h)) && S[m[1]]) return { k: "mcq", l: m[1], ti: lecName(m[1]) };
+    if ((m = /^#\/lecture\/([^\/?]+)/.exec(h)) && S[m[1]]) return { k: "read", l: m[1], ti: lecName(m[1]) };
+    if (/^#\/papers?\//.test(h)) return { k: "paper" };
+    if (/^#\/(practice|mistakes|review|weak|smart)/.test(h)) return { k: "practice" };
+    if (/^#\/friends\/duel\/./.test(h)) return { k: "duel" };
+    if (/^#\/(clinidle|wardle|curdle|cura|rounds)/.test(h)) return { k: "clinidle" };
+    return null;
+  }
+  function doingText(d) {
+    if (!d) return "";
+    return d.k === "read" ? "Reading " + d.ti : d.k === "mcq" ? "Doing questions: " + d.ti : d.k === "cards" ? "Flashcards: " + d.ti : d.k === "paper" ? "Doing a past paper" :
+      d.k === "practice" ? "Practising questions" : d.k === "duel" ? "In a duel" : d.k === "clinidle" ? "Playing Clinidle" : "";
+  }
+  var onlRef = null, onlLast = "";
+  function onlWrite() {
+    if (!db || !uid) return;
+    var p = onlPref();
+    if (!plus() || !myName() || p.hide) {
+      if (onlRef) { var r = onlRef; onlRef = null; onlLast = ""; r.onDisconnect().cancel().catch(function () {}); r.remove().catch(function () {}); }
+      return;
+    }
+    var a = hasAcct(), v = { n: myName(), a: a, t: fb.database.ServerValue.TIMESTAMP };
+    if (a && p.s) v.s = p.s;
+    if (a && p.act && document.visibilityState !== "hidden") { var d = doing(); if (d) v.d = d; }
+    var key = uid + JSON.stringify([v.n, v.a, v.s, v.d]); if (key === onlLast) return; onlLast = key;
+    if (!onlRef || onlRef.key !== uid) {
+      if (onlRef) onlRef.remove().catch(function () {});   /* the moderator signed in or out: the old ID leaves the list */
+      onlRef = db.ref("onl/" + uid); onlRef.onDisconnect().remove();
+    }
+    onlRef.set(v).catch(function () {});
+  }
+  window.addEventListener("hashchange", function () { setTimeout(onlWrite, 300); });
+  document.addEventListener("visibilitychange", function () { onlWrite(); });
+  document.addEventListener("sina:mod", function () { setTimeout(onlWrite, 800); });
 
   /* ---------- page listeners, detached when leaving the page or changing room ---------- */
   var offs = [];
@@ -402,7 +448,7 @@
     var t = esc(String(title).split(":")[0]) + (pr ? " · " + esc(pr[1]) : "");
     return link && L ? '<a class="th-lec" href="#/lecture/' + esc(lid) + '">' + t + "</a>" : '<span class="th-lec">' + t + "</span>";
   }
-  function threadsView(setView, room, head, tabs) {
+  function threadsView(setView, room, head, tabs, opt) {
     setView(head + tabs + '<div class="th-top"><p class="meta">Notes and questions by topic. Pin-worthy ones get pinned by the moderator. These are students talking, not official answers.</p><button type="button" class="btn primary sm" id="th-new">New thread</button></div>' +
       '<div id="th-form-box"></div><div class="th-filter" id="th-filter"></div><ul class="th-list" id="th-list"><li class="ch-empty">Loading threads…</li></ul></div>', "Threads");
     var list = document.getElementById("th-list"), filt = document.getElementById("th-filter"), box = document.getElementById("th-form-box"), all = {}, pick = "";
@@ -442,6 +488,8 @@
         }).then(function (tid) { location.hash = "#/chat/" + room + "/t/" + tid; }, function () { er.textContent = "Could not start the thread. Wait a few seconds and try again."; b.disabled = false; });
       };
     };
+    /* #/chat/y2/threads/new/<lecture>: "Ask a question" from the midterm page */
+    if (opt && opt.open) { document.getElementById("th-new").click(); var ls = document.getElementById("th-l"); if (ls && opt.l) ls.value = opt.l; }
     ready().then(function () {
       var ref = db.ref("threads/" + room), fn = function (s) { all = s.val() || {}; draw(); };
       ref.on("value", fn, function () { list.innerHTML = '<li class="ch-empty">Threads are not switched on yet.</li>'; });
@@ -573,10 +621,14 @@
       el.textContent = (c.all || 1) + " online now" + (room !== "global" ? " · " + (c[room] || 0) + " in " + ROOMS[room] : "");
       Object.keys(ROOMS).forEach(function (r) { var s = document.querySelector('.ch-c[data-c="' + r + '"]'); if (s) s.textContent = r === "global" ? "" : " " + (c[r] || 0); });
     }
-    if (sub === "threads") { threadsView(setView, room, head, top); countCbs.push(showCounts); showCounts(counts); return; }
+    if (sub === "threads") { threadsView(setView, room, head, top, { open: rest[1] === "new", l: rest[2] || "" }); countCbs.push(showCounts); showCounts(counts); return; }
     if (sub === "thread") { threadView(setView, room, rest[1], head, top); countCbs.push(showCounts); showCounts(counts); return; }
 
-    setView(head + top + '<div class="ch-wrap"><ul class="ch-list" id="ch-list" aria-live="polite" aria-label="Messages in ' + ROOMS[room] + '"><li class="ch-empty">Loading messages…</li></ul></div>' + formHTML(ROOMS[room], room) + "</div>", "Chat");
+    var side = plus();
+    setView((side ? head.replace("wrap narrow chat", "wrap chat chat-side") : head) + top + (side ? '<div class="ch-grid"><div class="ch-main">' : "") +
+      '<div class="ch-wrap"><ul class="ch-list" id="ch-list" aria-live="polite" aria-label="Messages in ' + ROOMS[room] + '"><li class="ch-empty">Loading messages…</li></ul></div>' + formHTML(ROOMS[room], room) +
+      (side ? '</div><details class="on-box" id="on-box"><summary>Who\'s online <span id="on-cnt"></span></summary><ul class="on-list" id="on-list"><li class="meta">Loading…</li></ul><div id="on-me"></div></details></div>' : "") + "</div>", "Chat");
+    if (side) onlineList();
     countCbs.push(showCounts); showCounts(counts);
     var rn = document.getElementById("ch-rename");
     if (rn) rn.onclick = function () { renaming = true; view(setView, want, rest); };
@@ -589,9 +641,69 @@
     }).catch(function () { var list = document.getElementById("ch-list"); if (list) list.innerHTML = '<li class="ch-empty">Could not connect to the chat. Check your connection and reload.</li>'; });
   }
 
+  /* the list next to the messages; on a phone it folds above them */
+  function onlineList() {
+    var box = document.getElementById("on-box"), ul = document.getElementById("on-list"), cnt = document.getElementById("on-cnt"), meBox = document.getElementById("on-me");
+    /* open beside the messages on a wide screen, also when the window is widened later */
+    var mq = window.matchMedia ? matchMedia("(min-width: 60rem)") : null;
+    if (mq) { if (mq.matches) box.open = true; var mqf = function (e) { if (e.matches && box.isConnected) box.open = true; }; if (mq.addEventListener) { mq.addEventListener("change", mqf); offs.push(function () { mq.removeEventListener("change", mqf); }); } }
+    var data = {};
+    function draw() {
+      if (!ul.isConnected) return;
+      var mine = hasAcct(), ids = Object.keys(data).filter(function (k) { return data[k] && data[k].n; });
+      ids.sort(function (x, y) { return (x === uid ? -1 : y === uid ? 1 : 0) || ((data[y].d && mine ? 1 : 0) - (data[x].d && mine ? 1 : 0)) || String(data[x].n).localeCompare(String(data[y].n)); });
+      var all = Math.max(counts.all || 1, ids.length), more = all - ids.length;
+      cnt.textContent = "(" + all + ")";
+      ul.innerHTML = ids.map(function (k) {
+        var v = data[k], line = mine ? (v.s ? esc(v.s) + (v.d ? '<span class="on-d">' + esc(doingText(v.d)) + "</span>" : "") : v.d ? esc(doingText(v.d)) : "Online") : "Online";
+        return '<li><button type="button" class="on-p' + (k === uid ? " me" : "") + '" data-u="' + esc(k) + '"' + (k === uid ? " disabled" : "") + '><i class="on-dot" aria-hidden="true"></i><span class="on-t"><span class="on-n2">' + esc(v.n) + (v.a ? ' <span class="cm-acc" title="Sina account">✓</span>' : "") + (k === uid ? " (you)" : "") + '</span><span class="on-s">' + line + "</span></span></button></li>";
+      }).join("") + (more ? '<li class="on-more">' + more + " more browsing Sina</li>" : "") +
+        (mine ? "" : '<li class="on-more">Log in to a Sina account to see what classmates are studying.</li>');
+    }
+    function drawMe() {
+      var p = onlPref(), acc = hasAcct();
+      meBox.innerHTML = '<details class="on-set"><summary>Your status</summary>' +
+        (acc ? '<label class="sr-only" for="on-s-in">Status</label><input id="on-s-in" maxlength="40" placeholder="e.g. Revising heart failure" value="' + esc(p.s) + '">' +
+          '<label class="fr-tg"><input type="checkbox" id="on-act"' + (p.act ? " checked" : "") + '> Show what I\'m studying</label>' : '<p class="meta">Statuses are for Sina accounts.</p>') +
+        '<label class="fr-tg"><input type="checkbox" id="on-hide"' + (p.hide ? " checked" : "") + '> Hide me from this list</label><p class="meta">Only students with a Sina account see statuses and what people are studying.</p></details>';
+      var si = document.getElementById("on-s-in"), ac = document.getElementById("on-act"), hi = document.getElementById("on-hide");
+      function save() { var q = onlPref(); if (si) q.s = si.value; if (ac) q.act = ac.checked; q.hide = hi.checked; put(ONL, q); onlWrite(); }
+      if (si) si.addEventListener("change", save); if (ac) ac.onchange = save; hi.onchange = save;
+    }
+    drawMe(); countCbs.push(draw);
+    ready().then(function () {
+      if (!ul.isConnected) return;
+      onlWrite();
+      var r = db.ref("onl"), fn = function (s) { data = s.val() || {}; draw(); };
+      r.on("value", fn, function () { ul.innerHTML = '<li class="meta">The online list is not switched on yet.</li>'; });
+      offs.push(function () { r.off("value", fn); });
+    }).catch(function () {});
+  }
+
+  /* the midterm page: the year room's threads on that midterm's lectures */
+  function midCard(el, lids) {
+    if (!FIREBASE || !el || !plus()) return;
+    var y = year(); if (!y || !ROOMS[y]) return;
+    var acc = hasAcct();
+    el.innerHTML = '<section class="mt-talk"><p class="mt-k">From your classmates</p><h3>Student discussion <span class="mt-n"></span></h3><p class="meta">Peer notes and questions. Not official exam guidance.</p><div class="mt-list"><p class="meta">Loading…</p></div>' +
+      '<div class="row">' + (acc ? '<a class="btn" href="#/chat/' + y + '/threads">View all discussions</a><a class="btn primary" href="#/chat/' + y + "/threads/new/" + (lids.length === 1 ? esc(lids[0]) : "") + '">Ask a question</a>' : '<a class="btn primary" href="#/account">Log in to read and join</a>') + "</div></section>";
+    var list = el.querySelector(".mt-list"), n = el.querySelector(".mt-n");
+    ready().then(function () { return db.ref("threads/" + y).once("value"); }).then(function (s) {
+      var all = s.val() || {}, ids = Object.keys(all).filter(function (k) { return all[k] && lids.indexOf(all[k].l) > -1; })
+        .sort(function (a, b) { return (all[b].pin ? 1 : 0) - (all[a].pin ? 1 : 0) || (all[b].lt || 0) - (all[a].lt || 0); });
+      n.textContent = ids.length ? ids.length + (ids.length === 1 ? " thread" : " threads") : "";
+      if (!ids.length) { list.innerHTML = '<p class="meta">No threads on these lectures yet.' + (acc ? " Start one: what did the teacher say?" : "") + "</p>"; return; }
+      if (!acc) { list.innerHTML = '<p class="meta">' + ids.length + " thread" + (ids.length === 1 ? "" : "s") + " from your year on these lectures. Threads are for students with a Sina account.</p>"; return; }
+      list.innerHTML = '<ul class="th-list">' + ids.slice(0, 3).map(function (k) {
+        var t = all[k], c = +t.c || 0;
+        return '<li><a class="th-row' + (t.pin ? " pin" : "") + '" href="#/chat/' + y + "/t/" + esc(k) + '">' + (t.pin ? '<span class="th-pin">Pinned</span>' : "") + '<span class="th-ti">' + esc(t.ti) + '</span><span class="th-meta">' + lecTag(t.l) + " · " + (c === 1 ? "1 post" : c + " posts") + " · " + ago(t.lt || t.t || Date.now()) + "</span></a></li>";
+      }).join("") + "</ul>";
+    }).catch(function () { list.innerHTML = '<p class="meta">Discussion is not switched on yet.</p>'; });
+  }
+
   /* shared with js/friends.js: the same Firebase connection and anonymous sign-in */
   window.SinaFB = { on: function () { return !!FIREBASE; }, ready: function () { return ready().then(function () { return { db: db, fb: fb, uid: uid }; }); }, name: myName, setName: function (n) { var c = checkName(n); if (!c.err) put(NICK, c.name); return c; } };
-  window.SinaChat = { view: view, body: bodyHTML, configured: function () { return !!FIREBASE; }, counts: function () { return counts; }, isMod: isMod, ready: ready };
+  window.SinaChat = { view: view, midCard: midCard, body: bodyHTML, configured: function () { return !!FIREBASE; }, counts: function () { return counts; }, isMod: isMod, ready: ready };
   /* start the counter once the page has settled, so it never slows the first load */
   if (FIREBASE) window.addEventListener("load", function () { setTimeout(startPresence, 1200); });
 })();
