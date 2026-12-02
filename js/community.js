@@ -238,7 +238,7 @@
   /* ---------- a list of messages (a room, or a thread), live ----------
      o: { base: database path of the messages, list, keep, onCount(n) } */
   function stream(o) {
-    var list = o.list, msgs = {}, kids = {}, first = true, pics = watchPics(list), wrap = list.parentNode;
+    var list = o.list, msgs = {}, kids = {}, first = true, born = Date.now(), pics = watchPics(list), wrap = list.parentNode;
     var newBtn = document.createElement("button"); newBtn.type = "button"; newBtn.className = "ch-new"; newBtn.hidden = true; newBtn.textContent = "New messages ↓";
     wrap.insertBefore(newBtn, list.nextSibling);
     newBtn.onclick = function () { list.scrollTop = list.scrollHeight; newBtn.hidden = true; };
@@ -272,8 +272,9 @@
       if (P.r) { (kids[P.r] = kids[P.r] || []).push(k); counts(P.r); if (!msgs[P.r]) fetchParent(P.r); }
       list.querySelectorAll('.cm-par[data-to="' + cssq(k) + '"]').forEach(function (b) { b.innerHTML = parentHTML(k); });
       counts(k); pics(el);
-      if (!after && (near || first || m.u === uid)) list.scrollTop = list.scrollHeight;
-      else if (!after && !first) newBtn.hidden = false;   /* someone is reading older messages: don't pull them down */
+      var opening = first || Date.now() - born < 2000;   /* the messages already there arrive one by one at first */
+      if (!after && (o.top && opening ? false : near || first || m.u === uid)) list.scrollTop = list.scrollHeight;   /* a thread opens on its first note */
+      else if (!after && !opening) newBtn.hidden = false;   /* someone is reading older messages: don't pull them down */
       if (o.onCount) o.onCount(Object.keys(msgs).length);
     };
     /* deleted (by the moderator, its author, or in the Firebase console): gone from every open chat at once */
@@ -287,7 +288,7 @@
     list.innerHTML = "";
     ref.on("child_added", added); ref.on("child_removed", gone);
     offs.push(function () { ref.off("child_added", added); ref.off("child_removed", gone); newBtn.remove(); });
-    ref.once("value").then(function (s) { first = false; if (!s.numChildren() && !list.children.length) list.innerHTML = '<li class="ch-empty">' + (o.empty || "No messages yet. Say hello!") + "</li>"; list.scrollTop = list.scrollHeight; });
+    ref.once("value").then(function (s) { first = false; if (!s.numChildren() && !list.children.length) list.innerHTML = '<li class="ch-empty">' + (o.empty || "No messages yet. Say hello!") + "</li>"; list.scrollTop = o.top ? 0 : list.scrollHeight; });
     list.addEventListener("click", function (e) {
       var t = e.target.closest ? e.target : null; if (!t) return;
       var el = t.closest(".cm"); if (!el) return; var k = el.dataset.k, m = msgs[k] || {};
@@ -397,7 +398,7 @@
   function lecTag(lid, link) {
     var S = window.SINA || {}, L = S.lectures && S.lectures[lid]; if (!lid) return "";
     var title = window.SinaApp && SinaApp.lectureTitle ? SinaApp.lectureTitle(lid) : (L && L.title) || lid;
-    var pr = L && /\(((?:Pr|Dr|Prof)\.?\s[^,()]+)/.exec(L.sourceFile || "");
+    var pr = L && /[(,]\s*((?:Pr|Dr|Prof)\.?\s[^,()]+)/.exec(L.sourceFile || "");   /* "(Pr. X, …)" or "(Course, Pr X)" */
     var t = esc(String(title).split(":")[0]) + (pr ? " · " + esc(pr[1]) : "");
     return link && L ? '<a class="th-lec" href="#/lecture/' + esc(lid) + '">' + t + "</a>" : '<span class="th-lec">' + t + "</span>";
   }
@@ -472,7 +473,7 @@
         var S, C = composer({ form: form, base: base, room: room, label: "this thread",
           extra: function (up, now) { up["threads/" + room + "/" + tid + "/lt"] = now; },
           sent: function () { tref.child("c").transaction(function (c) { return (+c || 0) + 1; }).catch(function () {}); } });
-        S = stream({ base: base, list: document.getElementById("ch-list"), keep: TKEEP, empty: "No posts yet.", onReply: C.reply });
+        S = stream({ base: base, list: document.getElementById("ch-list"), keep: TKEEP, top: true, empty: "No posts yet.", onReply: C.reply });
       };
       tref.on("value", fn, function () { hd.innerHTML = '<h2 class="th-h">Threads are not switched on yet.</h2>'; });
       offs.push(function () { tref.off("value", fn); });
