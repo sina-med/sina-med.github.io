@@ -7,6 +7,8 @@ SINA.updates = [
     "Changed: Cardiovascular semiology 1 to 6 now link to the 2026-2027 slides.",
     "Added: Cardiovascular semiology 7, the on site revision.",
     "Added: a Next button on the home midterm card to switch between midterms.",
+    "Added: a page for each midterm with today's plan, your score and every lecture on the exam.",
+    "Changed: leagues: the whole year shares one league until 20 students play, and joining takes one tap from the home page.",
     "Changed: Friends: share your invite in one tap, online friends first, clearer duels and league standings.",
     "Fixed: the guided tour on iPhone.",
     "Changed: lighter animations, so pages run smoother."
