@@ -2,6 +2,15 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "2 December 2026", items: [
+    "Added: questions for the 8 December midterms, cardiovascular and respiratory semiology and First Aid (protection, alert, bleeding): clinical cases, pictures and questions that came back in past papers, each with sources.",
+    "Changed: Cardiovascular semiology 1 to 6 now link to the 2026-2027 slides.",
+    "Added: Cardiovascular semiology 7, the on site revision.",
+    "Added: a Next button on the home midterm card to switch between midterms.",
+    "Changed: Friends: share your invite in one tap, online friends first, clearer duels and league standings.",
+    "Fixed: the guided tour on iPhone.",
+    "Changed: lighter animations, so pages run smoother."
+  ] },
   { date: "30 November 2026", items: [
     "Changed: on phones, Home, Subjects, Practice, Friends and the menu now sit in a bar at the bottom of the screen.",
     "Added: a pop-up when someone sends you a friend request.",
