@@ -4,8 +4,8 @@ SINA.lectures["semio-cv-lhf"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Left heart failure",
- "sourceFile": "Cardiovascular Semiology 2 (Left Heart Failure).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1qxdto_alQwJR0o5r1GiUt2_vf_GD-js0/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 2 (Left heart failure).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1WwhoErYoeX2HY4mmuJC1P1t-ZWUCN7oP/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -120,12 +120,12 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/08.jpg",
      "lec": "Left heart failure",
-     "n": 8
+     "n": 10
     },
     {
      "src": "files/slides/semio-cv-lhf/09.jpg",
      "lec": "Left heart failure",
-     "n": 9
+     "n": 11
     }
    ]
   },
@@ -143,7 +143,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/10.jpg",
      "lec": "Left heart failure",
-     "n": 10
+     "n": 12
     }
    ]
   },
@@ -161,7 +161,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/11.jpg",
      "lec": "Left heart failure",
-     "n": 11
+     "n": 13
     }
    ]
   },
@@ -179,7 +179,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/13.jpg",
      "lec": "Left heart failure",
-     "n": 13
+     "n": 15
     }
    ]
   },
@@ -197,7 +197,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/14.jpg",
      "lec": "Left heart failure",
-     "n": 14
+     "n": 16
     }
    ]
   },
@@ -215,7 +215,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/17.jpg",
      "lec": "Left heart failure",
-     "n": 17
+     "n": 19
     }
    ]
   },
@@ -233,7 +233,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/19.jpg",
      "lec": "Left heart failure",
-     "n": 19
+     "n": 21
     }
    ]
   },
@@ -251,7 +251,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/19.jpg",
      "lec": "Left heart failure",
-     "n": 19
+     "n": 21
     }
    ]
   },
@@ -287,7 +287,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 21
+     "n": 23
     }
    ]
   },
@@ -305,7 +305,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 21
+     "n": 23
     }
    ]
   },
@@ -326,7 +326,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 21
+     "n": 23
     }
    ]
   }

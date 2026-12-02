@@ -4,8 +4,8 @@ SINA.lectures["semio-cv-intro"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Cardiovascular semiology: introduction",
- "sourceFile": "Cardiovascular Semiology 1 (Introduction).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1x1o0go29imcnr_ihIcji3Tr3vdurrPbq/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 1 (Introduction).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1y9HOWtea8_SVVIU25xmGGD34h_CLPA5P/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {

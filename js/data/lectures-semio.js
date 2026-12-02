@@ -2632,8 +2632,8 @@ SINA.lectures["semio-cv-intro"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Cardiovascular semiology: introduction",
- "sourceFile": "Cardiovascular Semiology 1 (Introduction).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1x1o0go29imcnr_ihIcji3Tr3vdurrPbq/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 1 (Introduction).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1y9HOWtea8_SVVIU25xmGGD34h_CLPA5P/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -2748,7 +2748,7 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/04.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 4
+     "n": 5
     }
    ],
    "notes": [
@@ -2772,12 +2772,12 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/05.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 5
+     "n": 6
     },
     {
      "src": "files/slides/semio-cv-intro/06.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 6
+     "n": 7
     }
    ],
    "notes": [
@@ -2801,7 +2801,7 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/08.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 8
+     "n": 9
     }
    ],
    "notes": [
@@ -2825,7 +2825,7 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/09.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 9
+     "n": 10
     }
    ],
    "notes": [
@@ -2849,7 +2849,7 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/11.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 11
+     "n": 12
     }
    ],
    "notes": [
@@ -2873,7 +2873,7 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/13.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 13
+     "n": 14
     }
    ],
    "notes": [
@@ -2897,7 +2897,7 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/16.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 16
+     "n": 17
     }
    ],
    "notes": [
@@ -2921,7 +2921,7 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/16.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 16
+     "n": 17
     }
    ],
    "notes": [
@@ -2945,7 +2945,7 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/18.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 18
+     "n": 19
     }
    ],
    "notes": [
@@ -2969,7 +2969,7 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/18.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 18
+     "n": 19
     }
    ],
    "notes": [
@@ -2993,7 +2993,7 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/20.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 20
+     "n": 21
     }
    ],
    "notes": [
@@ -3017,7 +3017,7 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
@@ -3044,7 +3044,7 @@ SINA.lectures["semio-cv-intro"] = {
     {
      "src": "files/slides/semio-cv-intro/13.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 13
+     "n": 14
     }
    ],
    "notes": [
@@ -3135,8 +3135,8 @@ SINA.lectures["semio-cv-lhf"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Left heart failure",
- "sourceFile": "Cardiovascular Semiology 2 (Left Heart Failure).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1qxdto_alQwJR0o5r1GiUt2_vf_GD-js0/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 2 (Left heart failure).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1WwhoErYoeX2HY4mmuJC1P1t-ZWUCN7oP/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -3269,12 +3269,12 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/08.jpg",
      "lec": "Left heart failure",
-     "n": 8
+     "n": 10
     },
     {
      "src": "files/slides/semio-cv-lhf/09.jpg",
      "lec": "Left heart failure",
-     "n": 9
+     "n": 11
     }
    ],
    "notes": [
@@ -3298,7 +3298,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/10.jpg",
      "lec": "Left heart failure",
-     "n": 10
+     "n": 12
     }
    ],
    "notes": [
@@ -3322,7 +3322,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/11.jpg",
      "lec": "Left heart failure",
-     "n": 11
+     "n": 13
     }
    ],
    "notes": [
@@ -3346,7 +3346,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/13.jpg",
      "lec": "Left heart failure",
-     "n": 13
+     "n": 15
     }
    ],
    "notes": [
@@ -3370,7 +3370,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/14.jpg",
      "lec": "Left heart failure",
-     "n": 14
+     "n": 16
     }
    ],
    "notes": [
@@ -3394,7 +3394,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/17.jpg",
      "lec": "Left heart failure",
-     "n": 17
+     "n": 19
     }
    ],
    "notes": [
@@ -3418,7 +3418,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/19.jpg",
      "lec": "Left heart failure",
-     "n": 19
+     "n": 21
     }
    ],
    "notes": [
@@ -3442,7 +3442,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/19.jpg",
      "lec": "Left heart failure",
-     "n": 19
+     "n": 21
     }
    ],
    "notes": [
@@ -3490,7 +3490,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 21
+     "n": 23
     }
    ],
    "notes": [
@@ -3514,7 +3514,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 21
+     "n": 23
     }
    ],
    "notes": [
@@ -3541,7 +3541,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 21
+     "n": 23
     }
    ],
    "notes": [
@@ -3650,8 +3650,8 @@ SINA.lectures["semio-cv-rhf"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Right heart failure",
- "sourceFile": "Cardiovascular Semiology 3 (Right Heart Failure).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1l556IhtjjwRzV-dH4TeytplbtK3_1XRx/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 3 (Right heart failure).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/12_xlzs3AiA2sj1sE0ceueRG12Tvc8vSC/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -3789,7 +3789,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 17
     }
    ],
    "notes": [
@@ -3813,7 +3813,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 17
     }
    ],
    "notes": [
@@ -3837,7 +3837,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/12.jpg",
      "lec": "Right heart failure",
-     "n": 12
+     "n": 13
     }
    ],
    "notes": [
@@ -3861,7 +3861,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/13.jpg",
      "lec": "Right heart failure",
-     "n": 13
+     "n": 14
     }
    ],
    "notes": [
@@ -3885,7 +3885,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 17
     }
    ],
    "notes": [
@@ -3909,7 +3909,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/14.jpg",
      "lec": "Right heart failure",
-     "n": 14
+     "n": 15
     }
    ],
    "notes": [
@@ -3933,7 +3933,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 15
+     "n": 16
     }
    ],
    "notes": [
@@ -3957,7 +3957,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 15
+     "n": 16
     }
    ],
    "notes": [
@@ -3981,7 +3981,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/14.jpg",
      "lec": "Right heart failure",
-     "n": 14
+     "n": 15
     }
    ],
    "notes": [
@@ -4005,7 +4005,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/19.jpg",
      "lec": "Right heart failure",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
@@ -4029,7 +4029,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/19.jpg",
      "lec": "Right heart failure",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
@@ -4061,7 +4061,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/09.jpg",
      "lec": "Right heart failure",
-     "n": 9
+     "n": 10
     }
    ],
    "notes": [
@@ -4158,8 +4158,8 @@ SINA.lectures["semio-cv-angina"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Angina pectoris",
- "sourceFile": "Cardiovascular Semiology 4 (Angina Pectoris).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1nPR3dTTx8z_Kw6chp2ebzPP_psEYUafj/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 4 (Angina pectoris).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1IWMWI4_J7uMNct8VeSZScf7gxEsz2HhV/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -4320,7 +4320,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/12.jpg",
      "lec": "Angina pectoris",
-     "n": 12
+     "n": 13
     }
    ],
    "notes": [
@@ -4368,12 +4368,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/23.jpg",
      "lec": "Angina pectoris",
-     "n": 23
+     "n": 24
     },
     {
      "src": "files/slides/semio-cv-angina/24.jpg",
      "lec": "Angina pectoris",
-     "n": 24
+     "n": 25
     }
    ],
    "notes": [
@@ -4402,7 +4402,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/17.jpg",
      "lec": "Angina pectoris",
-     "n": 17
+     "n": 18
     }
    ],
    "notes": [
@@ -4443,12 +4443,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/20.jpg",
      "lec": "Angina pectoris",
-     "n": 20
+     "n": 21
     },
     {
      "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
@@ -4472,7 +4472,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
@@ -4496,7 +4496,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
@@ -4520,7 +4520,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 20
     }
    ],
    "notes": [
@@ -4544,12 +4544,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/26.jpg",
      "lec": "Angina pectoris",
-     "n": 26
+     "n": 27
     },
     {
      "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 27
+     "n": 28
     }
    ],
    "notes": [
@@ -4573,7 +4573,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 27
+     "n": 28
     }
    ],
    "notes": [
@@ -4600,12 +4600,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/26.jpg",
      "lec": "Angina pectoris",
-     "n": 26
+     "n": 27
     },
     {
      "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 27
+     "n": 28
     }
    ],
    "notes": [
@@ -4696,8 +4696,8 @@ SINA.lectures["semio-cv-arrhythmia"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Arrhythmias",
- "sourceFile": "Cardiovascular Semiology 5 (Arrhythmia).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1rcrY-SfzSVJKWi9DZzNFnXtMpG1LMx6r/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 5 (Arrhythmia).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1O4hoBwaS1kNbLaxP5aE_LTxM-jbJORmi/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -4835,7 +4835,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/09.jpg",
      "lec": "Arrhythmias",
-     "n": 9
+     "n": 11
     }
    ],
    "notes": [
@@ -4859,7 +4859,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/10.jpg",
      "lec": "Arrhythmias",
-     "n": 10
+     "n": 12
     }
    ],
    "notes": [
@@ -4883,7 +4883,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/23.jpg",
      "lec": "Arrhythmias",
-     "n": 23
+     "n": 27
     }
    ],
    "notes": [
@@ -4907,7 +4907,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/23.jpg",
      "lec": "Arrhythmias",
-     "n": 23
+     "n": 27
     }
    ],
    "notes": [
@@ -4931,7 +4931,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/23.jpg",
      "lec": "Arrhythmias",
-     "n": 23
+     "n": 27
     }
    ],
    "notes": [
@@ -4955,7 +4955,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/18.jpg",
      "lec": "Arrhythmias",
-     "n": 18
+     "n": 20
     }
    ],
    "notes": [
@@ -4979,12 +4979,12 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/17.jpg",
      "lec": "Arrhythmias",
-     "n": 17
+     "n": 19
     },
     {
      "src": "files/slides/semio-cv-arrhythmia/23.jpg",
      "lec": "Arrhythmias",
-     "n": 23
+     "n": 27
     }
    ],
    "notes": [
@@ -5008,7 +5008,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/15.jpg",
      "lec": "Arrhythmias",
-     "n": 15
+     "n": 17
     }
    ],
    "notes": [
@@ -5032,7 +5032,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/15.jpg",
      "lec": "Arrhythmias",
-     "n": 15
+     "n": 17
     }
    ],
    "notes": [
@@ -5056,7 +5056,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/25.jpg",
      "lec": "Arrhythmias",
-     "n": 25
+     "n": 30
     }
    ],
    "notes": [
@@ -5080,7 +5080,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/21.jpg",
      "lec": "Arrhythmias",
-     "n": 21
+     "n": 25
     }
    ],
    "notes": [
@@ -5107,7 +5107,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     {
      "src": "files/slides/semio-cv-arrhythmia/15.jpg",
      "lec": "Arrhythmias",
-     "n": 15
+     "n": 17
     }
    ],
    "notes": [
@@ -5204,8 +5204,8 @@ SINA.lectures["semio-cv-revision"] = {
  "subject": "semio",
  "group": "Cardiovascular",
  "title": "Cardiovascular revision",
- "sourceFile": "Cardiovascular Semiology 6 (Revision).pdf (Pr. Anh Tuan Dinh Xuan, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1sgowHuS3Vb8i0Bzwooek-Jiw3-ji0P2V/view?usp=drivesdk",
+ "sourceFile": "Cardiovascular semiology 6 (Revision).pdf (Pr. Anh Tuan Dinh Xuan, Cardiovascular Semiology, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1-qg0J69oVy-yNcwv14pLeTqkVx_uUp1J/view?usp=drivesdk",
  "buildNote": "<strong>Built from the revision slides.</strong> This lecture reviews heart failure and angina, covered in full on their own pages, and adds haemodynamics, coronary flow, endothelial dysfunction and the global burden of cardiovascular disease. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -5383,7 +5383,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/28.jpg",
      "lec": "Cardiovascular revision",
-     "n": 28
+     "n": 29
     }
    ],
    "notes": [
@@ -5407,7 +5407,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/28.jpg",
      "lec": "Cardiovascular revision",
-     "n": 28
+     "n": 29
     }
    ],
    "notes": [
@@ -5431,7 +5431,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
-     "n": 29
+     "n": 30
     }
    ],
    "notes": [
@@ -5455,7 +5455,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
-     "n": 29
+     "n": 30
     }
    ],
    "notes": [
@@ -5479,7 +5479,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
-     "n": 29
+     "n": 30
     }
    ],
    "notes": [
@@ -5554,7 +5554,7 @@ SINA.lectures["semio-cv-revision"] = {
     {
      "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
-     "n": 29
+     "n": 30
     }
    ],
    "notes": [
