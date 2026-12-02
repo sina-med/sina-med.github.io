@@ -35,14 +35,26 @@
     }
     var c = cv.getContext("2d"), W = cv.width, H = cv.height, t0 = performance.now(), ph0 = 0, lastT = 0, spd = 1;
     var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-    var cs = getComputedStyle(document.documentElement), v = function (n) { return cs.getPropertyValue(n).trim(); };
+    /* colours are read once, and again only when the theme changes (reading them every frame cost a style pass each time) */
+    var cs = getComputedStyle(document.documentElement), v = function (n) { return cs.getPropertyValue(n).trim(); }, themeKey = "";
+    function colours() { var k = document.documentElement.className + "|" + (document.documentElement.getAttribute("data-theme") || ""); if (k !== themeKey) { themeKey = k; cs = getComputedStyle(document.documentElement); rod = v("--muted"); col = [v("--accent"), v("--snake2") || v("--sage")]; } }
+    var rod, col;
+    /* runs at about 30 frames a second, and only while the caduceus is on screen and the tab is in front */
+    var onScreen = true, raf = 0, lastDraw = 0;
+    var io = window.IntersectionObserver ? new IntersectionObserver(function (e) { onScreen = e[0].isIntersecting; if (onScreen && !raf && !reduce) raf = requestAnimationFrame(frame); }) : null;
+    if (io) io.observe(cv);
+    document.addEventListener("visibilitychange", function () { if (!document.hidden && onScreen && !raf && cv.isConnected && !reduce) raf = requestAnimationFrame(frame); });
+    document.addEventListener("sina:active", function () { if (onScreen && !raf && cv.isConnected && !reduce) raf = requestAnimationFrame(frame); });
     function frame(now) {
-      if (!cv.isConnected) return;
-      cs = getComputedStyle(document.documentElement);
+      raf = 0;
+      if (!cv.isConnected) { if (io) io.disconnect(); return; }
+      if (!onScreen || document.hidden || (window.sinaIdle && lastDraw)) return;   /* idle: stop after the current pose (js/motion.js) */
+      if (lastDraw && now - lastDraw < 30 && !(opt.grow && (now - t0) / 1000 < (opt.delay || 0) + opt.grow)) { raf = requestAnimationFrame(frame); return; }
+      lastDraw = now;
+      colours();
       var t = (now - t0) / 1000, g = opt.grow ? Math.max(0, Math.min(1, (t - (opt.delay || 0)) / opt.grow)) : 1, cx = W / 2, top = H * 0.1, bot = H * 0.96, amp = W * 0.2, turns = 3.1, segs = 160;
       spd += ((cv.dataset.fast ? 3 : 1) - spd) * 0.06; ph0 += (t - lastT) * spd; lastT = t;
       drawWings(ph0);
-      var rod = v("--muted"), col = [v("--accent"), v("--snake2") || v("--sage")];
       c.clearRect(0, 0, W, H);
       var bodies = [];
       for (var s = 0; s < 2; s++) {
@@ -72,9 +84,9 @@
         c.fillStyle = "#111"; c.beginPath(); c.arc(h.w * 0.29, -h.w * 0.25, h.w * 0.08, 0, 7); c.fill();
         c.restore();
       });
-      if (!reduce) requestAnimationFrame(frame);
+      if (!reduce) raf = requestAnimationFrame(frame);
     }
-    requestAnimationFrame(frame);
+    raf = requestAnimationFrame(frame);
   }
 
   /* progress ring with a heartbeat trace; the trace pulses once when the ring has filled */

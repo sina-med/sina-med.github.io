@@ -449,7 +449,7 @@
     return link && L ? '<a class="th-lec" href="#/lecture/' + esc(lid) + '">' + t + "</a>" : '<span class="th-lec">' + t + "</span>";
   }
   function threadsView(setView, room, head, tabs, opt) {
-    setView(head + tabs + '<div class="th-top"><p class="meta">Notes and questions by topic. Pin-worthy ones get pinned by the moderator. These are students talking, not official answers.</p><button type="button" class="btn primary sm" id="th-new">New thread</button></div>' +
+    setView(head + tabs + '<div class="th-top"><p class="meta">Notes and questions by topic. Pin-worthy ones get pinned by the moderator. These are students talking, not official answers. <button type="button" class="linkbtn" id="th-help">How threads work</button></p><button type="button" class="btn primary sm" id="th-new">New thread</button></div>' +
       '<div id="th-form-box"></div><div class="th-filter" id="th-filter"></div><ul class="th-list" id="th-list"><li class="ch-empty">Loading threads…</li></ul></div>', "Threads");
     var list = document.getElementById("th-list"), filt = document.getElementById("th-filter"), box = document.getElementById("th-form-box"), all = {}, pick = "";
     function draw() {
@@ -488,6 +488,8 @@
         }).then(function (tid) { location.hash = "#/chat/" + room + "/t/" + tid; }, function () { er.textContent = "Could not start the thread. Wait a few seconds and try again."; b.disabled = false; });
       };
     };
+    document.getElementById("th-help").onclick = function () { threadsTour(true); };
+    if (!(opt && opt.open)) threadsTour(false);
     /* #/chat/y2/threads/new/<lecture>: "Ask a question" from the midterm page */
     if (opt && opt.open) { document.getElementById("th-new").click(); var ls = document.getElementById("th-l"); if (ls && opt.l) ls.value = opt.l; }
     ready().then(function () {
@@ -496,6 +498,20 @@
       offs.push(function () { ref.off("value", fn); });
     }).catch(function () { list.innerHTML = '<li class="ch-empty">Could not connect to the chat. Check your connection and reload.</li>'; });
   }
+  /* a three-step tour of threads, once per device (js/tour.js runs it); "How threads work" replays it */
+  var TT = "sina:threadsTour";
+  function threadsTour(force) {
+    if (!window.SinaTour || !SinaTour.run || (!force && SinaTour.seen(TT))) return;
+    setTimeout(function () {
+      if (!document.getElementById("th-new")) return;
+      SinaTour.run([
+        { el: "#th-new", t: "Threads", b: "<p>One topic per thread: what a teacher said about the midterm, a slide you didn't get, a past-paper question.</p><p>Tap <b>New thread</b>, give it a clear title and tag the lecture, so classmates can find it.</p>" },
+        { el: "#th-list", t: "Find what matters", b: "<p><b>Pinned</b> threads are chosen by the moderator and stay on top; the rest are sorted by latest activity. Once threads have lecture tags, you can filter by lecture.</p><p>The <b>midterm page</b> also shows the threads on that exam's lectures.</p>" },
+        { el: ".ch-sub", t: "Inside a thread", b: "<ul><li><b>Reply</b> under a note answers that note, with a quote of it.</li><li>The <b>camera</b> button adds a picture of a slide or your notes (Sina accounts).</li><li><b>Report</b> anything wrong or unkind.</li></ul><p>Threads are students' notes, not official answers: check them against the lecture.</p>" }
+      ], TT);
+    }, force ? 50 : 700);
+  }
+
   function threadView(setView, room, tid, head, tabs) {
     setView(head + tabs + '<p class="crumbs th-back"><a href="#/chat/' + room + '/threads">All threads</a></p><div id="th-head"><h2 class="th-h">Loading…</h2></div>' +
       '<div class="ch-wrap"><ul class="ch-list th-posts" id="ch-list" aria-live="polite"><li class="ch-empty">Loading…</li></ul></div>' + formHTML("this thread") + "</div>", "Thread");

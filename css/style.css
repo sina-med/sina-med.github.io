@@ -1903,6 +1903,7 @@ nav.quick { max-width: none; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .drawer .ouro-r.r0 { animation: ouro-cw 150s linear infinite; }
 .drawer .ouro-r.r1 { animation: ouro-ccw 110s linear infinite; }
 .drawer .ouro-r.r2 { animation: ouro-cw 80s linear infinite; }
+.drawer:not(.is-open) .ouro-r { animation-play-state: paused; }   /* no spinning while the menu is closed */
 @keyframes ouro-cw { to { transform: rotate(360deg); } }
 @keyframes ouro-ccw { to { transform: rotate(-360deg); } }
 .mstack { position: relative; width: min(100%, 26rem); max-height: 100%; overflow-y: auto; padding-bottom: calc(clamp(10rem, 26vh, 22rem) * .6); scrollbar-width: none; overscroll-behavior: contain; }
