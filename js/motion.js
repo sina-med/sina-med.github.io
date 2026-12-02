@@ -17,8 +17,8 @@
   var idleT = 0;
   function wake() {
     clearTimeout(idleT);
-    idleT = setTimeout(function () { window.sinaIdle = true; document.dispatchEvent(new Event("sina:idle")); }, 15000);
-    if (window.sinaIdle) { window.sinaIdle = false; document.dispatchEvent(new Event("sina:active")); }
+    idleT = setTimeout(function () { window.sinaIdle = true; document.documentElement.classList.add("sina-idle"); document.dispatchEvent(new Event("sina:idle")); }, 15000);
+    if (window.sinaIdle) { window.sinaIdle = false; document.documentElement.classList.remove("sina-idle"); document.dispatchEvent(new Event("sina:active")); }
   }
   ["pointermove", "pointerdown", "keydown", "wheel", "touchstart", "scroll"].forEach(function (e) { window.addEventListener(e, wake, { passive: true, capture: true }); });
   window.sinaIdle = false; wake();

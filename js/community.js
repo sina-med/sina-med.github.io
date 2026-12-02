@@ -441,6 +441,9 @@
     return h;
   }
   /* "Left heart failure · Pr. Anh Tuan Dinh Xuan" from the lecture's source file */
+  /* what a thread is: a teacher's words, a question, or notes (older threads have none) */
+  var KINDS = { t: "Teacher mention", q: "Question", n: "Notes" };
+  function kindTag(k) { return KINDS[k] ? '<span class="th-kind k-' + k + '">' + KINDS[k] + "</span>" : ""; }
   function lecTag(lid, link) {
     var S = window.SINA || {}, L = S.lectures && S.lectures[lid]; if (!lid) return "";
     var title = window.SinaApp && SinaApp.lectureTitle ? SinaApp.lectureTitle(lid) : (L && L.title) || lid;
@@ -456,7 +459,7 @@
       var ids = Object.keys(all).filter(function (id) { return !pick || all[id].l === pick; }).sort(function (a, b) { return (all[b].pin ? 1 : 0) - (all[a].pin ? 1 : 0) || (all[b].lt || 0) - (all[a].lt || 0); });
       list.innerHTML = ids.length ? ids.map(function (id) {
         var t = all[id], c = +t.c || 0;
-        return '<li><a class="th-row' + (t.pin ? " pin" : "") + '" href="#/chat/' + room + "/t/" + esc(id) + '">' + (t.pin ? '<span class="th-pin">Pinned</span>' : "") + '<span class="th-ti">' + esc(t.ti) + '</span><span class="th-meta">' + (t.l ? lecTag(t.l) + " · " : "") + (c === 1 ? "1 post" : c + " posts") + " · " + esc(t.n || "?") + " · " + ago(t.lt || t.t || Date.now()) + "</span></a></li>";
+        return '<li><a class="th-row' + (t.pin ? " pin" : "") + '" href="#/chat/' + room + "/t/" + esc(id) + '">' + (t.pin || KINDS[t.k] ? '<span class="th-tags">' + (t.pin ? '<span class="th-pin">Pinned</span>' : "") + kindTag(t.k) + "</span>" : "") + '<span class="th-ti">' + esc(t.ti) + '</span><span class="th-meta">' + (t.l ? lecTag(t.l) + " · " : "") + (c === 1 ? "1 post" : c + " posts") + " · " + esc(t.n || "?") + " · " + ago(t.lt || t.t || Date.now()) + "</span></a></li>";
       }).join("") : '<li class="ch-empty">' + (pick ? "No threads on this lecture yet." : "No threads yet. Start one: what did the teacher say about the midterm?") + "</li>";
       var lecs = {}; Object.keys(all).forEach(function (id) { if (all[id].l) lecs[all[id].l] = 1; });
       filt.innerHTML = Object.keys(lecs).length ? '<label for="th-pick">Lecture</label><select id="th-pick"><option value="">All lectures</option>' + Object.keys(lecs).map(function (l) { return '<option value="' + esc(l) + '"' + (l === pick ? " selected" : "") + ">" + esc(String(window.SinaApp ? SinaApp.lectureTitle(l) : l).split(":")[0]) + "</option>"; }).join("") + "</select>" : "";
@@ -466,6 +469,7 @@
       if (box.firstChild) { box.innerHTML = ""; return; }
       box.innerHTML = '<form class="ch-pick th-form" id="th-form"><h2>New thread</h2>' +
         '<label for="th-ti">Title</label><input id="th-ti" maxlength="90" required placeholder="e.g. Pr. Dinh Xuan: what to know for the midterm">' +
+        '<label for="th-k">Type</label><select id="th-k"><option value="q">Question</option><option value="t">Teacher mention: what a teacher said</option><option value="n">Notes</option></select>' +
         '<label for="th-l">Lecture (optional)</label><select id="th-l">' + lecOptions() + "</select>" +
         '<label for="th-x">First note</label><textarea id="th-x" rows="4" maxlength="480" required placeholder="What did the teacher say? Be precise, and say when (lecture, revision session…)."></textarea>' +
         '<div class="row"><button class="btn primary" type="submit">Start thread</button><button type="button" class="btn" id="th-cancel">Cancel</button></div><p class="ch-err" id="th-err" role="alert"></p></form>';
@@ -480,7 +484,7 @@
         b.disabled = true; er.textContent = "";
         ready().then(function () {
           var now = fb.database.ServerValue.TIMESTAMP, tid = db.ref("threads/" + room).push().key, pk = db.ref("tposts/" + room + "/" + tid).push().key, up = {};
-          var t = { u: uid, n: myName(), ti: ti, t: now, lt: now, c: 1 }; if (l) t.l = l;
+          var t = { u: uid, n: myName(), ti: ti, t: now, lt: now, c: 1, k: document.getElementById("th-k").value }; if (l) t.l = l;
           up["threads/" + room + "/" + tid] = t;
           up["tposts/" + room + "/" + tid + "/" + pk] = { u: uid, n: myName(), x: x.slice(0, MAX), t: now, a: hasAcct() };
           up["lastPost/" + uid] = now;
@@ -523,7 +527,7 @@
       var fn = function (s) {
         var t = s.val();
         if (!t) { hd.innerHTML = '<h2 class="th-h">This thread was removed.</h2>'; form.hidden = true; return; }
-        hd.innerHTML = '<h2 class="th-h">' + (t.pin ? '<span class="th-pin">Pinned</span> ' : "") + esc(t.ti) + '</h2><p class="meta">' + (t.l ? lecTag(t.l, true) + " · " : "") + "Started by " + esc(t.n || "?") + " · " + ago(t.t || Date.now()) + "</p>" +
+        hd.innerHTML = (t.pin || KINDS[t.k] ? '<p class="th-tags">' + (t.pin ? '<span class="th-pin">Pinned</span>' : "") + kindTag(t.k) + "</p>" : "") + '<h2 class="th-h">' + esc(t.ti) + '</h2><p class="meta">' + (t.l ? lecTag(t.l, true) + " · " : "") + "Started by " + esc(t.n || "?") + " · " + ago(t.t || Date.now()) + "</p>" +
           (isMod() ? '<p class="row"><button type="button" class="btn sm" id="th-pin">' + (t.pin ? "Unpin" : "Pin") + '</button><button type="button" class="btn sm" id="th-del">Delete thread</button></p>' : "");
         if (isMod()) {
           document.getElementById("th-pin").onclick = function () { tref.child("pin").set(t.pin ? null : true).catch(function () { alert("Could not change the pin."); }); };
@@ -696,25 +700,56 @@
     }).catch(function () {});
   }
 
-  /* the midterm page: the year room's threads on that midterm's lectures */
+  /* the midterm page: the year room's threads on that midterm's lectures, filters by type and by lecture,
+     the thread counts on the lecture rows, and how many classmates are studying these lectures now */
   function midCard(el, lids) {
-    if (!FIREBASE || !el || !plus()) return;
-    var y = year(); if (!y || !ROOMS[y]) return;
-    var acc = hasAcct();
-    el.innerHTML = '<section class="mt-talk"><p class="mt-k">From your classmates</p><h3>Student discussion <span class="mt-n"></span></h3><p class="meta">Peer notes and questions. Not official exam guidance.</p><div class="mt-list"><p class="meta">Loading…</p></div>' +
-      '<div class="row">' + (acc ? '<a class="btn" href="#/chat/' + y + '/threads">View all discussions</a><a class="btn primary" href="#/chat/' + y + "/threads/new/" + (lids.length === 1 ? esc(lids[0]) : "") + '">Ask a question</a>' : '<a class="btn primary" href="#/account">Log in to read and join</a>') + "</div></section>";
-    var list = el.querySelector(".mt-list"), n = el.querySelector(".mt-n");
+    if (!FIREBASE || !el || !plus()) { if (el) el.remove(); return; }
+    var y = year(); if (!y || !ROOMS[y]) { el.remove(); return; }
+    var acc = hasAcct(), all = {}, ids = [], kind = "", lec = "";
+    el.innerHTML = '<section class="mt-card mt-talk" aria-labelledby="mt-talk-h"><h2 id="mt-talk-h">Student discussions <span class="mt-n"></span></h2><p class="meta">Peer notes. Check the exam scope with your course announcement.</p>' +
+      (acc ? '<div class="mt-fil" role="group" aria-label="Show">' + [["", "All"], ["t", "Teacher mentions"], ["q", "Questions"], ["n", "Notes"]].map(function (f) { return '<button type="button" data-k="' + f[0] + '" aria-pressed="' + (f[0] === "") + '">' + f[1] + "</button>"; }).join("") + "</div>" +
+        '<p class="mt-lecf" hidden>Lecture: <b></b> · <button type="button" class="linkbtn">all lectures</button></p>' : "") +
+      '<div class="mt-list"><p class="meta">Loading…</p></div>' +
+      '<div class="row">' + (acc ? '<a class="btn primary" href="#/chat/' + y + "/threads/new/" + (lids.length === 1 ? esc(lids[0]) : "") + '">+ Ask about a lecture</a><a class="btn mt-all" href="#/chat/' + y + '/threads">All threads</a>' : '<a class="btn primary" href="#/account">Log in to read and join</a>') + "</div>" +
+      '<p class="mt-ppl" hidden></p></section>';
+    var list = el.querySelector(".mt-list"), n = el.querySelector(".mt-n"), lf = el.querySelector(".mt-lecf");
+    function draw() {
+      var show = ids.filter(function (k) { return (!kind || all[k].k === kind) && (!lec || all[k].l === lec); });
+      if (!acc) { list.innerHTML = '<p class="meta">' + (ids.length ? ids.length + " thread" + (ids.length === 1 ? "" : "s") + " from your year on these lectures. Threads are for students with a Sina account." : "No threads on these lectures yet.") + "</p>"; return; }
+      list.innerHTML = show.length ? '<ul class="th-list">' + show.slice(0, 3).map(function (k) {
+        var t = all[k], c = +t.c || 0;
+        return '<li><a class="th-row' + (t.pin ? " pin" : "") + '" href="#/chat/' + y + "/t/" + esc(k) + '">' + (t.pin || KINDS[t.k] ? '<span class="th-tags">' + (t.pin ? '<span class="th-pin">Pinned</span>' : "") + kindTag(t.k) + "</span>" : "") +
+          '<span class="th-ti">' + esc(t.ti) + '</span><span class="th-meta">' + (t.l ? lecTag(t.l) + " · " : "") + (c - 1 === 1 ? "1 reply" : Math.max(0, c - 1) + " replies") + " · " + ago(t.lt || t.t || Date.now()) + "</span></a></li>";
+      }).join("") + "</ul>" : '<p class="mt-none">' + (ids.length ? "Nothing of this kind yet." : "No threads on these lectures yet. Ask the first question: what did the teacher say?") + "</p>";
+      if (lf) { lf.hidden = !lec; if (lec) lf.querySelector("b").textContent = String(window.SinaApp ? SinaApp.lectureTitle(lec) : lec).split(":")[0]; }
+      el.querySelectorAll(".mt-fil [data-k]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.k === kind)); });
+      var va = el.querySelector(".mt-all"); if (va) va.textContent = ids.length ? "View all " + ids.length + (ids.length === 1 ? " thread" : " threads") : "All threads";
+      document.querySelectorAll(".mt-chip[data-lec]").forEach(function (c) { var b = c.querySelector("button"); if (b) b.setAttribute("aria-pressed", String(c.dataset.lec === lec)); });
+    }
+    el.addEventListener("click", function (e) {
+      var f = e.target.closest && e.target.closest(".mt-fil [data-k]"); if (f) { kind = f.dataset.k; draw(); return; }
+      if (e.target.closest && e.target.closest(".mt-lecf button")) { lec = ""; draw(); }
+    });
+    /* the lecture rows: "2 threads" filters this card, "Ask" opens a new thread on that lecture */
+    function chips() {
+      document.querySelectorAll(".mt-chip[data-lec]").forEach(function (c) {
+        var id = c.dataset.lec, k = ids.filter(function (x) { return all[x].l === id; }).length;
+        c.innerHTML = !acc ? "" : k ? '<button type="button" class="mt-cb has" aria-pressed="false">' + (k === 1 ? "1 thread" : k + " threads") + "</button>" : '<a class="mt-cb" href="#/chat/' + y + "/threads/new/" + esc(id) + '">Ask</a>';
+        var b = c.querySelector("button"); if (b) b.onclick = function () { lec = lec === id ? "" : id; draw(); el.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+      });
+    }
     ready().then(function () { return db.ref("threads/" + y).once("value"); }).then(function (s) {
-      var all = s.val() || {}, ids = Object.keys(all).filter(function (k) { return all[k] && lids.indexOf(all[k].l) > -1; })
+      all = s.val() || {};
+      ids = Object.keys(all).filter(function (k) { return all[k] && lids.indexOf(all[k].l) > -1; })
         .sort(function (a, b) { return (all[b].pin ? 1 : 0) - (all[a].pin ? 1 : 0) || (all[b].lt || 0) - (all[a].lt || 0); });
       n.textContent = ids.length ? ids.length + (ids.length === 1 ? " thread" : " threads") : "";
-      if (!ids.length) { list.innerHTML = '<p class="meta">No threads on these lectures yet.' + (acc ? " Start one: what did the teacher say?" : "") + "</p>"; return; }
-      if (!acc) { list.innerHTML = '<p class="meta">' + ids.length + " thread" + (ids.length === 1 ? "" : "s") + " from your year on these lectures. Threads are for students with a Sina account.</p>"; return; }
-      list.innerHTML = '<ul class="th-list">' + ids.slice(0, 3).map(function (k) {
-        var t = all[k], c = +t.c || 0;
-        return '<li><a class="th-row' + (t.pin ? " pin" : "") + '" href="#/chat/' + y + "/t/" + esc(k) + '">' + (t.pin ? '<span class="th-pin">Pinned</span>' : "") + '<span class="th-ti">' + esc(t.ti) + '</span><span class="th-meta">' + lecTag(t.l) + " · " + (c === 1 ? "1 post" : c + " posts") + " · " + ago(t.lt || t.t || Date.now()) + "</span></a></li>";
-      }).join("") + "</ul>";
+      chips(); draw();
     }).catch(function () { list.innerHTML = '<p class="meta">Discussion is not switched on yet.</p>'; });
+    /* who is studying these lectures right now: account holders only see it, as with the online list */
+    if (acc) ready().then(function () { return db.ref("onl").once("value"); }).then(function (s) {
+      var o = s.val() || {}, k = Object.keys(o).filter(function (u) { return u !== uid && o[u] && o[u].d && lids.indexOf(o[u].d.l) > -1; }).length, pp = el.querySelector(".mt-ppl");
+      if (k && pp) { pp.hidden = false; pp.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>' + k + (k === 1 ? " classmate studying" : " classmates studying") + ' these lectures · <a href="#/chat">View people</a>'; }
+    }).catch(function () {});
   }
 
   /* shared with js/friends.js: the same Firebase connection and anonymous sign-in */
