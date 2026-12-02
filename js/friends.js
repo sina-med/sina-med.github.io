@@ -209,7 +209,8 @@
         var rows = []; s.forEach(function (c) { rows.push({ id: c.key, p: (c.val() || {}).p || 0, u: (c.val() || {}).u || 0 }); });
         rows.sort(byScore);
         var rank = rows.map(function (r) { return r.id; }).indexOf(me), from = tier;
-        if (rank > -1 && rank < MOVE && rows[rank].p > 0 && tier < TIERS.length - 1) tier++;
+        var real = rows.length >= 2 * MOVE;   /* a group of fewer than 10: nobody moves */
+        if (real && rank > -1 && rank < MOVE && rows[rank].p > 0 && tier < TIERS.length - 1) tier++;
         else if (rank > -1 && rows.length >= 2 * MOVE && rank >= rows.length - MOVE && tier > 0) tier--;
         if (rank > -1) put("sina:lgMove", { wk: wk, from: from, to: tier, rank: rank + 1, of: rows.length, seen: false });
       }
@@ -217,13 +218,39 @@
       return tier;
     });
   }
+  /* how many students of this year are in this week's leagues, all tiers together */
+  function yearCount(wk, tr) {
+    return Promise.all(TIERS.map(function (x, t) { return ref("lg/" + wk + "/" + tr + "/" + t).once("value").then(function (s) { var n = 0; s.forEach(function (g) { n += g.numChildren(); }); return n; }, function () { return 0; }); }))
+      .then(function (a) { return a.reduce(function (x, y) { return x + y; }, 0); });
+  }
+  /* while fewer than GROUP students of a year play, they share ONE league (Bronze, group 0) and tiers wait;
+     someone already placed higher this week joins them there */
+  var poolChecked = "";
+  function poolTier(tier, wk) {
+    if (!tier) return Promise.resolve(0);
+    return yearCount(wk, track()).then(function (n) { if (n >= GROUP) return tier; put("sina:lgTier", { wk: wk, tier: 0 }); return 0; });
+  }
   function league(points) {
     if (!me || !track() || lgBusy) return;
     var pos = get("sina:lg", null), wk = wkId();
-    if (pos && pos.wk === wk && pos.tr === track()) { ref(lgPath(pos) + "/" + me).set({ n: name(), p: points, u: TS() }).catch(function () {}); return; }
+    if (pos && pos.wk === wk && pos.tr === track()) {
+      if (pos.tier > 0 && poolChecked !== wk) {   /* once a session: alone up there while the year is small? come down to the shared league */
+        poolChecked = wk; lgBusy = true;
+        poolTier(pos.tier, wk).then(function (t) {
+          if (t === pos.tier) return ref(lgPath(pos) + "/" + me).set({ n: name(), p: points, u: TS() });
+          return ref(lgPath(pos) + "/" + me).remove().then(function () { return joinGroup(wk, 0, points); });
+        }).catch(function () {}).then(function () { lgBusy = false; paint(); });
+        return;
+      }
+      ref(lgPath(pos) + "/" + me).set({ n: name(), p: points, u: TS() }).catch(function () {}); return;
+    }
     lgBusy = true;
     settle().then(function (tier) {
       if (!points) return;   /* join the week's league with the first point */
+      return poolTier(tier, wk).then(function (t) { poolChecked = wk; return joinGroup(wk, t, points); });
+    }).catch(function () {}).then(function () { lgBusy = false; paint(); moveMoment(); });
+  }
+  function joinGroup(wk, tier, points) {
       return ref("lg/" + wk + "/" + track() + "/" + tier).once("value").then(function (s) {
         var pick = null, n = 0;
         s.forEach(function (c) { n++; if (pick === null && c.numChildren() < GROUP) pick = c.key; });
@@ -231,7 +258,6 @@
         var np = { wk: wk, tr: track(), tier: tier, g: pick };
         return ref(lgPath(np) + "/" + me).set({ n: name(), p: points, u: TS() }).then(function () { put("sina:lg", np); });
       });
-    }).catch(function () {}).then(function () { lgBusy = false; paint(); moveMoment(); });
   }
   /* tier badge: a shield in the tier's colour with one chevron per tier */
   /* the move moment: a snake comes out from behind the shield on the right, rises across the back to the left and curls over the front (green, up); down plays the same route backwards in red */
@@ -664,17 +690,18 @@
       rows.sort(byScore);
       var end = new Date(wk + "T00:00:00"); end.setDate(end.getDate() + 7);
       var left = Math.max(0, end - new Date()), dd = Math.floor(left / 864e5), hh = Math.floor(left % 864e5 / 36e5);
-      var up = pos.tier < TIERS.length - 1, down = pos.tier > 0 && rows.length >= 2 * MOVE;
+      var real = rows.length >= 2 * MOVE, up = real && pos.tier < TIERS.length - 1, down = real && pos.tier > 0;
       var my = rows.map(function (x) { return x.id; }).indexOf(me), st;
       if (up && my > -1 && my < MOVE) st = "You are " + ordinal(my + 1) + ": in the top " + MOVE + ", you move up on Monday.";
       else if (down && my >= rows.length - MOVE) st = "You are " + ordinal(my + 1) + ": in the bottom " + MOVE + ". Climb " + (my - (rows.length - MOVE) + 1) + " place" + (my - (rows.length - MOVE) === 0 ? "" : "s") + " to stay in " + TIERS[pos.tier] + ".";
       else if (up && my >= MOVE) st = "You are " + ordinal(my + 1) + ", " + (my - MOVE + 1) + " place" + (my - MOVE ? "s" : "") + " from moving up.";
+      else if (!real) st = "You are " + ordinal(my + 1) + " of " + rows.length + ". Moving up and down starts when " + (2 * MOVE) + " students are in your league.";
       else st = "You are " + ordinal(my + 1) + ".";
       /* the week turns at midnight on Monday on this device's clock */
       var tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
       var gap = my > 0 ? rows[my - 1].p - rows[my].p : my === 0 && rows.length > 1 ? rows[0].p - rows[1].p : null;
       var gapT = my > 0 ? (gap ? gap + " point" + (gap === 1 ? "" : "s") + " behind " + ordinal(my) : "Level with " + ordinal(my) + ": answer first to pass") : my === 0 ? (rows.length > 1 ? (gap ? "Ahead by " + gap + " point" + (gap === 1 ? "" : "s") : "Tied for first") : "First to join this week") : "";
-      var h = '<div class="fr-tier"><span class="fr-tb">' + badge(pos.tier, 44) + '</span><span class="fr-tt"><b>' + TIERS[pos.tier] + " league</b><span>" + st + '</span></span><span class="fr-left">' + (dd ? dd + " d " : "") + hh + " h left</span></div>" +
+      var h = '<div class="fr-tier"><span class="fr-tb">' + badge(pos.tier, 44) + '</span><span class="fr-tt"><b>' + (real ? TIERS[pos.tier] + " league" : esc(trackName(track()) || "Your year") + " league") + "</b><span>" + st + '</span></span><span class="fr-left">' + (dd ? dd + " d " : "") + hh + " h left</span></div>" +
         (my > -1 ? '<div class="fr-rank-sum"><div><span class="fr-big-r">' + ordinal(my + 1) + '</span><span class="meta">of ' + rows.length + '</span></div><div><b>' + rows[my].p + ' points</b><span class="meta">' + esc(gapT) + "</span></div></div>" : "") +
         '<p class="fr-reset">Resets Monday at 00:00' + (tz ? ", " + esc(tz.replace(/_/g, " ")) + " time" : "") + '</p><ol class="fr-list fr-lgl">';
       rows.forEach(function (x, i) {
@@ -682,11 +709,31 @@
         h += '<li class="fr-row' + (x.id === me ? " me" : "") + (up && i < MOVE ? " upz" : "") + '"' + (x.id === me ? ' aria-current="true"' : "") + '><span class="fr-i">' + (i + 1) + '</span><span class="fr-main"><span class="fr-n">' + esc(x.n) + (x.id === me ? ' <span class="fr-you">You</span>' : "") + (friends[x.id] ? ' <span class="fr-tagf">friend</span>' : "") + '</span></span><span class="fr-pts">' + x.p + "</span></li>";
         if (up && i === MOVE - 1 && rows.length > MOVE) h += '<li class="fr-zone up">Top ' + MOVE + " move up</li>";
       });
-      box.innerHTML = h + "</ol>" + how;
+      box.innerHTML = h + "</ol>" + (real ? how : '<p class="fr-how">1 point for each right answer, your Clinidle score × 10, and 5 for each duel won. While few students play, your whole year shares this league; tiers from Bronze to Diamond start when ' + GROUP + " join.</p>");
     }
     r.on("value", draw, function () { box.innerHTML = '<p class="meta">Could not load the league.</p>'; });
     moveMoment();
   }
+
+  /* ---------- "Join this week's league?": students who answer questions but never opened Friends were never in a league ---------- */
+  function joinBar() {
+    var bar = document.getElementById("fr-join"), home = !location.hash || location.hash === "#" || location.hash === "#/";
+    var ok = home && !joined() && week().q >= 3 && get("sina:lgAsk", "") !== wkId() && !busy() && !document.querySelector("#fr-req, #fr-inv, .tr-root, #welcome:not([hidden])");
+    if (!ok) { if (bar) bar.remove(); return; }
+    if (bar) return;
+    bar = document.createElement("div"); bar.id = "fr-join"; bar.className = "fr-inv fr-req"; bar.setAttribute("role", "dialog"); bar.setAttribute("aria-label", "Join this week's league");
+    bar.innerHTML = "<p><b>Join this week\u2019s league?</b><span>" + week().q + " questions answered this week. Your chat name and points show to students in your year.</span></p>" +
+      '<div><button type="button" class="btn primary" data-a="y">Join</button><button type="button" class="btn" data-a="n">Not now</button></div>';
+    document.body.appendChild(bar);
+    bar.querySelector('[data-a="n"]').onclick = function () { put("sina:lgAsk", wkId()); bar.remove(); };
+    bar.querySelector('[data-a="y"]').onclick = function () {
+      bar.remove(); put("sina:lgAsk", wkId());
+      if (!name()) { location.hash = "#/friends/league"; return; }   /* the Friends page asks for a name first */
+      boot().then(function () { publish(); toast("You\u2019re in this week\u2019s league."); location.hash = "#/friends/league"; }, function () { toast("Could not join. Check your connection."); });
+    };
+  }
+  window.addEventListener("hashchange", function () { setTimeout(joinBar, 600); });
+  window.addEventListener("load", function () { setTimeout(joinBar, 2500); });
 
   /* start in the background for students who already joined (stats, studying now, invites) */
   if (joined()) window.addEventListener("load", function () { setTimeout(function () { boot().catch(function () {}); }, 1800); });
