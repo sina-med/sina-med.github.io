@@ -64,8 +64,8 @@ SINA.lectures["fa-protection"] = {
       "Secure the scene:",
       "hazards, PPE"
      ],
-     "lx": 140.0,
-     "ly": 68.0
+     "lx": 140,
+     "ly": 68
     },
     "check": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -73,8 +73,8 @@ SINA.lectures["fa-protection"] = {
       "Check: primary survey",
       "(ABCDE)"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "call": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -82,8 +82,8 @@ SINA.lectures["fa-protection"] = {
       "Call EMS: 15,",
       "exact location"
      ],
-     "lx": 620.0,
-     "ly": 68.0
+     "lx": 620,
+     "ly": 68
     },
     "airway": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"520\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -91,8 +91,8 @@ SINA.lectures["fa-protection"] = {
       "Airway: head tilt,",
       "chin lift, jaw thrust"
      ],
-     "lx": 620.0,
-     "ly": 198.0
+     "lx": 620,
+     "ly": 198
     },
     "recovery": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"280\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -100,8 +100,8 @@ SINA.lectures["fa-protection"] = {
       "Unconscious, breathing:",
       "recovery position"
      ],
-     "lx": 380.0,
-     "ly": 198.0
+     "lx": 380,
+     "ly": 198
     },
     "choking": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"40\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -109,16 +109,16 @@ SINA.lectures["fa-protection"] = {
       "Choking: back blows,",
       "Heimlich"
      ],
-     "lx": 140.0,
-     "ly": 198.0
+     "lx": 140,
+     "ly": 198
     }
    },
    "arrows": {
     "secure": [
      {
       "t": [
-       40.0,
-       48.0
+       40,
+       48
       ],
       "d": [
        -70,
@@ -130,8 +130,8 @@ SINA.lectures["fa-protection"] = {
     "check": [
      {
       "t": [
-       280.0,
-       48.0
+       280,
+       48
       ],
       "d": [
        -70,
@@ -143,8 +143,8 @@ SINA.lectures["fa-protection"] = {
     "call": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -156,8 +156,8 @@ SINA.lectures["fa-protection"] = {
     "airway": [
      {
       "t": [
-       520.0,
-       178.0
+       520,
+       178
       ],
       "d": [
        -70,
@@ -169,8 +169,8 @@ SINA.lectures["fa-protection"] = {
     "recovery": [
      {
       "t": [
-       280.0,
-       178.0
+       280,
+       178
       ],
       "d": [
        -70,
@@ -182,8 +182,8 @@ SINA.lectures["fa-protection"] = {
     "choking": [
      {
       "t": [
-       40.0,
-       178.0
+       40,
+       178
       ],
       "d": [
        -70,
@@ -205,7 +205,30 @@ SINA.lectures["fa-protection"] = {
     "Call, wait, then leave"
    ],
    "answer": 1,
-   "why": "First aid is immediate care before professional help arrives."
+   "why": "First aid is immediate care before professional help arrives.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/03.jpg",
+     "lec": "Protection and alert",
+     "n": 3
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: that is hospital care, not first aid.",
+    "Correct: preserve life, prevent worsening, promote recovery.",
+    "Wrong: first aid does not diagnose or discharge.",
+    "Wrong: you stay with the victim until help arrives."
+   ]
   },
   {
    "q": "What must a first responder do before acting?",
@@ -216,7 +239,30 @@ SINA.lectures["fa-protection"] = {
     "Secure the scene"
    ],
    "answer": 3,
-   "why": "Stay calm, act within your training, call for help, and secure the scene first."
+   "why": "Stay calm, act within your training, call for help, and secure the scene first.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/07.jpg",
+     "lec": "Protection and alert",
+     "n": 7
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: moving them first can add injury.",
+    "Wrong: check the scene and the victim first.",
+    "Wrong: outside first aid.",
+    "Correct: your safety comes first."
+   ]
   },
   {
    "q": "What are the three Cs of emergency care?",
@@ -227,7 +273,30 @@ SINA.lectures["fa-protection"] = {
     "Count, Compress, Continue"
    ],
    "answer": 2,
-   "why": "Check the victim, call EMS, care for the victim."
+   "why": "Check the victim, call EMS, care for the victim.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/13.jpg",
+     "lec": "Protection and alert",
+     "n": 13
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: not the lecture's three Cs.",
+    "Wrong: not the lecture's three Cs.",
+    "Correct: Check the victim, Call EMS, Care.",
+    "Wrong: those describe CPR, not the three Cs."
+   ]
   },
   {
    "q": "What does ABCDE stand for?",
@@ -238,7 +307,30 @@ SINA.lectures["fa-protection"] = {
     "Airway, Breathing, Circulation, Disability, Exposure"
    ],
    "answer": 3,
-   "why": "The primary survey identifies life threats."
+   "why": "The primary survey identifies life threats.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/14.jpg",
+     "lec": "Protection and alert",
+     "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: blood and drugs are not in ABCDE.",
+    "Wrong: not the primary survey.",
+    "Wrong: not the primary survey.",
+    "Correct: the primary survey."
+   ]
   },
   {
    "q": "What is the Moroccan EMS number?",
@@ -249,7 +341,30 @@ SINA.lectures["fa-protection"] = {
     "911"
    ],
    "answer": 1,
-   "why": "Call 15 with a precise location."
+   "why": "Call 15 with a precise location.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/16.jpg",
+     "lec": "Protection and alert",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: not the EMS number taught.",
+    "Correct: the Moroccan EMS number on slide 16.",
+    "Wrong: the lecture teaches 15 for EMS.",
+    "Wrong: the North American number."
+   ]
   },
   {
    "q": "How long should you check for breathing?",
@@ -260,7 +375,30 @@ SINA.lectures["fa-protection"] = {
     "Up to 10 seconds"
    ],
    "answer": 3,
-   "why": "Look, listen and feel for normal breathing for no more than 10 s."
+   "why": "Look, listen and feel for normal breathing for no more than 10 s.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/21.jpg",
+     "lec": "Protection and alert",
+     "n": 21
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: far too long without acting.",
+    "Wrong: too long.",
+    "Wrong: too long.",
+    "Correct: look, listen, feel for at most 10 seconds."
+   ]
   },
   {
    "q": "What should you do to an overturned vehicle on its side?",
@@ -271,7 +409,30 @@ SINA.lectures["fa-protection"] = {
     "Ignore it"
    ],
    "answer": 0,
-   "why": "Turn off ignitions, block wheels, never right a vehicle on its side."
+   "why": "Turn off ignitions, block wheels, never right a vehicle on its side.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/12.jpg",
+     "lec": "Protection and alert",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Correct: stabilise only if safe and trained; never right it.",
+    "Wrong: moving it risks injury.",
+    "Wrong: righting it can injure the victims.",
+    "Wrong: it can still roll over."
+   ]
   },
   {
    "q": "How is the airway opened in a non-trauma victim?",
@@ -282,7 +443,30 @@ SINA.lectures["fa-protection"] = {
     "Neck flexion"
    ],
    "answer": 1,
-   "why": "Head tilt-chin lift; jaw thrust if cervical injury is suspected."
+   "why": "Head tilt-chin lift; jaw thrust if cervical injury is suspected.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/27.jpg",
+     "lec": "Protection and alert",
+     "n": 27
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: a face-down victim cannot be assessed.",
+    "Correct: hand on forehead, fingers under the chin.",
+    "Wrong: the jaw thrust is for suspected neck injury.",
+    "Wrong: flexing the neck closes the airway."
+   ]
   },
   {
    "q": "Which position suits an unconscious breathing victim?",
@@ -293,7 +477,30 @@ SINA.lectures["fa-protection"] = {
     "The recovery position"
    ],
    "answer": 3,
-   "why": "On the side so vomit or blood drains; the left side in pregnancy."
+   "why": "On the side so vomit or blood drains; the left side in pregnancy.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/35.jpg",
+     "lec": "Protection and alert",
+     "n": 35
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Recovery position",
+     "u": "https://en.wikipedia.org/wiki/Recovery_position"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: the tongue can fall back.",
+    "Wrong: not a first aid position.",
+    "Wrong: an unconscious victim cannot sit safely.",
+    "Correct: keeps the airway open and lets fluids drain."
+   ]
   },
   {
    "q": "Which sign shows complete airway obstruction?",
@@ -304,7 +511,30 @@ SINA.lectures["fa-protection"] = {
     "Forceful coughing"
    ],
    "answer": 2,
-   "why": "Aphonia, no air exchange, no cough; hands grasp the neck."
+   "why": "Aphonia, no air exchange, no cough; hands grasp the neck.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/39.jpg",
+     "lec": "Protection and alert",
+     "n": 39
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: air is still moving.",
+    "Wrong: noisy breathing means some air exchange.",
+    "Correct: no speech, no cough, no air.",
+    "Wrong: a sign of partial obstruction."
+   ]
   },
   {
    "q": "What do you do for partial airway obstruction?",
@@ -315,7 +545,30 @@ SINA.lectures["fa-protection"] = {
     "Blind finger sweeps"
    ],
    "answer": 2,
-   "why": "If air exchange is adequate, encourage forceful coughing and monitor."
+   "why": "If air exchange is adequate, encourage forceful coughing and monitor.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/37.jpg",
+     "lec": "Protection and alert",
+     "n": 37
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: not while the victim can cough.",
+    "Wrong: it does not help.",
+    "Correct: the victim's own cough clears it best.",
+    "Wrong: blind sweeps can push objects deeper."
+   ]
   },
   {
    "q": "How many back blows for a choking infant?",
@@ -326,7 +579,30 @@ SINA.lectures["fa-protection"] = {
     "Five, then five chest thrusts"
    ],
    "answer": 3,
-   "why": "Infant face down on the forearm, head lower, five back blows then five chest thrusts."
+   "why": "Infant face down on the forearm, head lower, five back blows then five chest thrusts.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/44.jpg",
+     "lec": "Protection and alert",
+     "n": 44
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: infants need back blows.",
+    "Wrong: abdominal thrusts are not used in infants.",
+    "Wrong: not the lecture's sequence.",
+    "Correct: 5 back blows, 5 chest thrusts."
+   ]
   },
   {
    "q": "How do you relieve choking in a pregnant woman?",
@@ -337,7 +613,30 @@ SINA.lectures["fa-protection"] = {
     "Back slaps only"
    ],
    "answer": 0,
-   "why": "In obese or pregnant victims use chest (sternal) thrusts instead of abdominal thrusts."
+   "why": "In obese or pregnant victims use chest (sternal) thrusts instead of abdominal thrusts.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/44.jpg",
+     "lec": "Protection and alert",
+     "n": 44
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Correct: the hands go on the breastbone.",
+    "Wrong: they would press on the uterus.",
+    "Wrong: does not clear the airway.",
+    "Wrong: back blows first, then chest thrusts."
+   ]
   },
   {
    "q": "Which are scene hazards? (choose all)",
@@ -351,7 +650,30 @@ SINA.lectures["fa-protection"] = {
     0,
     1
    ],
-   "why": "Fire, chemicals, electricity, water, traffic, unstable structures, aggressive people."
+   "why": "Fire, chemicals, electricity, water, traffic, unstable structures, aggressive people.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/10.jpg",
+     "lec": "Protection and alert",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Correct: electricity is a scene hazard.",
+    "Correct: traffic is a scene hazard.",
+    "Wrong: not a danger.",
+    "Wrong: not a danger."
+   ]
   },
   {
    "q": "A vehicle involved in a crash is lying on its side. What should you do?",
@@ -362,7 +684,30 @@ SINA.lectures["fa-protection"] = {
     "Not try to right it, and stabilise it only if safe and trained"
    ],
    "answer": 3,
-   "why": "Righting it is dangerous; block or rope it only if safe and trained."
+   "why": "Righting it is dangerous; block or rope it only if safe and trained.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/12.jpg",
+     "lec": "Protection and alert",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: righting it can injure the victims.",
+    "Wrong: moving it risks injury.",
+    "Wrong: never start its engine.",
+    "Correct: do not right it; stabilise only if safe and trained."
+   ]
   },
   {
    "q": "What does the D of ABCDE stand for?",
@@ -373,7 +718,30 @@ SINA.lectures["fa-protection"] = {
     "Drugs: list the patient's medications"
    ],
    "answer": 1,
-   "why": "E is Exposure/Environment."
+   "why": "E is Exposure/Environment.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/14.jpg",
+     "lec": "Protection and alert",
+     "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: scene safety comes before the ABCDE.",
+    "Correct: neurological status, including the neck.",
+    "Wrong: not part of the primary survey letters.",
+    "Wrong: not part of the primary survey letters."
+   ]
   },
   {
    "q": "How long should the breathing check last at most?",
@@ -384,7 +752,30 @@ SINA.lectures["fa-protection"] = {
     "30 seconds"
    ],
    "answer": 0,
-   "why": "Look, listen and feel for normal breathing for no more than 10 seconds."
+   "why": "Look, listen and feel for normal breathing for no more than 10 seconds.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/21.jpg",
+     "lec": "Protection and alert",
+     "n": 21
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Correct: at most 10 seconds.",
+    "Wrong: too short to judge breathing.",
+    "Wrong: too long without acting.",
+    "Wrong: too long without acting."
+   ]
   },
   {
    "q": "Why can a supine unconscious victim obstruct their airway?",
@@ -395,7 +786,30 @@ SINA.lectures["fa-protection"] = {
     "The tongue falls back into the pharynx"
    ],
    "answer": 3,
-   "why": "Hence the head tilt/chin lift or jaw thrust."
+   "why": "Hence the head tilt/chin lift or jaw thrust.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/24.jpg",
+     "lec": "Protection and alert",
+     "n": 24
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: not the mechanism on the slide.",
+    "Wrong: the trachea is held open by cartilage.",
+    "Wrong: not the mechanism on the slide.",
+    "Correct: the tongue falls back into the pharynx."
+   ]
   },
   {
    "q": "Which airway manoeuvre is preferred when trauma to the neck is suspected?",
@@ -406,7 +820,30 @@ SINA.lectures["fa-protection"] = {
     "Back blows"
    ],
    "answer": 1,
-   "why": "The jaw thrust opens the airway with less neck movement."
+   "why": "The jaw thrust opens the airway with less neck movement.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/26.jpg",
+     "lec": "Protection and alert",
+     "n": 26
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: can push the object deeper.",
+    "Correct: opens the airway without moving the neck.",
+    "Wrong: moves the neck.",
+    "Wrong: for choking, not airway opening."
+   ]
   },
   {
    "q": "On which side should a pregnant woman be placed in the recovery position?",
@@ -417,7 +854,30 @@ SINA.lectures["fa-protection"] = {
     "Supine"
    ],
    "answer": 0,
-   "why": "The left side keeps the uterus off the inferior vena cava."
+   "why": "The left side keeps the uterus off the inferior vena cava.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/35.jpg",
+     "lec": "Protection and alert",
+     "n": 35
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Correct: the left side, which takes the uterus off the vena cava.",
+    "Wrong: not the recovery position.",
+    "Wrong: the lecture says the left side.",
+    "Wrong: on the back the tongue can fall back."
+   ]
   },
   {
    "q": "Which sign shows a partial rather than complete airway obstruction?",
@@ -428,7 +888,30 @@ SINA.lectures["fa-protection"] = {
     "Aphonia"
    ],
    "answer": 1,
-   "why": "Encourage coughing and monitor."
+   "why": "Encourage coughing and monitor.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/37.jpg",
+     "lec": "Protection and alert",
+     "n": 37
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: the universal choking sign of complete obstruction.",
+    "Correct: a forceful cough means air exchange.",
+    "Wrong: no air exchange: complete obstruction.",
+    "Wrong: loss of voice: complete obstruction."
+   ]
   },
   {
    "q": "How many back blows does the lecture give for an adult choking victim?",
@@ -439,7 +922,30 @@ SINA.lectures["fa-protection"] = {
     "1"
    ],
    "answer": 0,
-   "why": "Rapid, sharp blows between the shoulder blades."
+   "why": "Rapid, sharp blows between the shoulder blades.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/41.jpg",
+     "lec": "Protection and alert",
+     "n": 41
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Correct: 2 to 4 sharp blows between the shoulder blades.",
+    "Wrong: not the lecture's number.",
+    "Wrong: not the lecture's number.",
+    "Wrong: not the lecture's number."
+   ]
   },
   {
    "q": "How should an infant who is choking be managed?",
@@ -450,7 +956,30 @@ SINA.lectures["fa-protection"] = {
     "5 back blows then 5 chest thrusts, head low"
    ],
    "answer": 3,
-   "why": "Face down on the forearm with the head supported."
+   "why": "Face down on the forearm with the head supported.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/44.jpg",
+     "lec": "Protection and alert",
+     "n": 44
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: abdominal thrusts are not used in infants.",
+    "Wrong: not the lecture's technique.",
+    "Wrong: can push the object deeper.",
+    "Correct: face down on the forearm, head low."
+   ]
   },
   {
    "q": "For an obese or pregnant choking victim, thrusts are applied:",
@@ -461,7 +990,30 @@ SINA.lectures["fa-protection"] = {
     "Between the shoulder blades, on the back"
    ],
    "answer": 2,
-   "why": "Same motion as chest compressions for CPR."
+   "why": "Same motion as chest compressions for CPR.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/46.jpg",
+     "lec": "Protection and alert",
+     "n": 46
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Wrong: that is for other adults.",
+    "Wrong: never press on the neck.",
+    "Correct: the centre of the chest, as in CPR.",
+    "Wrong: that is where back blows go."
+   ]
   },
   {
    "q": "Which is NOT one of the three aims of first aid?",
@@ -472,7 +1024,30 @@ SINA.lectures["fa-protection"] = {
     "Prevent the condition worsening"
    ],
    "answer": 0,
-   "why": "Diagnosis belongs to professional care."
+   "why": "Diagnosis belongs to professional care.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/15.jpg",
+     "lec": "Protection and alert",
+     "n": 15
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "notes": [
+    "Correct: first aid does not make the definitive diagnosis.",
+    "Wrong: an aim of first aid.",
+    "Wrong: an aim of first aid.",
+    "Wrong: an aim of first aid."
+   ]
   },
   {
    "q": "What is personal protective equipment for?",
@@ -483,7 +1058,30 @@ SINA.lectures["fa-protection"] = {
     "Calling the EMS from the scene"
    ],
    "answer": 2,
-   "why": "For example gloves against blood and body fluids."
+   "why": "For example gloves against blood and body fluids.",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/09.jpg",
+     "lec": "Protection and alert",
+     "n": 9
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Personal protective equipment",
+     "u": "https://en.wikipedia.org/wiki/Personal_protective_equipment"
+    },
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    }
+   ],
+   "notes": [
+    "Wrong: it protects the rescuer.",
+    "Wrong: it protects the rescuer.",
+    "Correct: against blood, fluids and chemicals.",
+    "Wrong: it protects the rescuer."
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -556,6 +1154,467 @@ SINA.lectures["fa-protection"] = {
    ],
    "answer": 2,
    "why": "The arrow points to: Choking. Back blows between the shoulder blades, then abdominal thrusts."
+  },
+  {
+   "q": "Which can you use to open the airway of an unresponsive victim? (choose all)",
+   "options": [
+    "Head tilt",
+    "Chin lift",
+    "Chest compressions",
+    "Removing a visible foreign object",
+    "Raising the head on a pillow"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "why": "Slide 27: head tilt with chin lift; slide 41: sweep visible material out without pushing it deeper. Asked in two Vital Functions mocks.",
+   "notes": [
+    "Correct: tilts the head back to lift the tongue.",
+    "Correct: lifts the tongue off the pharynx.",
+    "Wrong: they circulate blood, they do not open the airway.",
+    "Correct: clears the obstruction.",
+    "Wrong: flexing the neck closes the airway."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/27.jpg",
+     "lec": "Protection and alert",
+     "n": 27
+    },
+    {
+     "src": "files/slides/fa-protection/41.jpg",
+     "lec": "Protection and alert",
+     "n": 41
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "What can block the airway of an unconscious victim? (choose all)",
+   "options": [
+    "The tongue",
+    "Vomit",
+    "Loose dentures",
+    "The epiglottis closing on its own"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Slide 24: the tongue falls back into the pharynx; slide 36 adds broken teeth, dentures and food, and vomit is cleared during the airway check. From a Vital Functions mock.",
+   "notes": [
+    "Correct: the commonest cause.",
+    "Correct: must be cleared.",
+    "Correct: remove loose dentures.",
+    "Wrong: not a cause given."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/24.jpg",
+     "lec": "Protection and alert",
+     "n": 24
+    },
+    {
+     "src": "files/slides/fa-protection/36.jpg",
+     "lec": "Protection and alert",
+     "n": 36
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "Which are signs of a partial airway obstruction? (choose all)",
+   "options": [
+    "The victim can still speak",
+    "Forceful coughing",
+    "The victim cannot speak",
+    "Hands at the throat with no air exchange"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Slide 37: in partial obstruction the victim can phonate and cough forcefully. Not speaking, no air and the universal choking sign mean complete obstruction (slide 39). From a Vital Functions mock.",
+   "notes": [
+    "Correct: air is still moving.",
+    "Correct: a strong cough means air exchange.",
+    "Wrong: complete obstruction.",
+    "Wrong: complete obstruction."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/37.jpg",
+     "lec": "Protection and alert",
+     "n": 37
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "A man coughs forcefully after a piece of food goes down the wrong way. He can talk. What should you do?",
+   "options": [
+    "Give five back blows at once",
+    "Encourage him to keep coughing and watch closely",
+    "Start chest compressions",
+    "Perform abdominal thrusts"
+   ],
+   "answer": 1,
+   "why": "Slide 37: if air exchange is adequate, encourage forceful coughing and monitor. Back blows and thrusts are for complete obstruction. From a Vital Functions mock.",
+   "notes": [
+    "Wrong: that is for complete obstruction.",
+    "Correct: his own cough is the best tool.",
+    "Wrong: he is breathing; no CPR.",
+    "Wrong: that is for complete obstruction."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/37.jpg",
+     "lec": "Protection and alert",
+     "n": 37
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "Wikipedia: Heimlich maneuver",
+     "u": "https://en.wikipedia.org/wiki/Heimlich_maneuver"
+    }
+   ]
+  },
+  {
+   "q": "A diner suddenly stands up holding his neck like this. He cannot speak or cough. What do you do?",
+   "options": [
+    "Encourage him to cough",
+    "Give him water",
+    "Give 2 to 4 sharp back blows, then abdominal thrusts",
+    "Lay him down and wait for the ambulance"
+   ],
+   "answer": 2,
+   "why": "The universal choking sign with no speech or cough means complete obstruction (slide 39). The lecture's care: 2 to 4 back blows between the shoulder blades, then the Heimlich manoeuvre (slide 41).",
+   "notes": [
+    "Wrong: he cannot cough: complete obstruction.",
+    "Wrong: liquid makes it worse.",
+    "Correct: back blows then abdominal thrusts.",
+    "Wrong: untreated it leads to hypoxic cardiac arrest."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/39.jpg",
+     "lec": "Protection and alert",
+     "n": 39
+    },
+    {
+     "src": "files/slides/fa-protection/41.jpg",
+     "lec": "Protection and alert",
+     "n": 41
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Heimlich maneuver",
+     "u": "https://en.wikipedia.org/wiki/Heimlich_maneuver"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "img": "files/slides/fa-protection/q-choking.jpg"
+  },
+  {
+   "q": "Why does the rescuer push on the breastbone here instead of the upper abdomen?",
+   "options": [
+    "The victim is pregnant, so chest thrusts replace abdominal thrusts",
+    "Chest thrusts are always used in adults",
+    "He is starting CPR",
+    "Back blows are never used"
+   ],
+   "answer": 0,
+   "why": "Slide 46: for obese or pregnant victims, apply the thrusts to the centre of the chest, as for CPR compressions, not the abdomen.",
+   "notes": [
+    "Correct: pregnant or obese: chest thrusts.",
+    "Wrong: most adults get abdominal thrusts.",
+    "Wrong: she is conscious and standing.",
+    "Wrong: back blows come first in the lecture."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/46.jpg",
+     "lec": "Protection and alert",
+     "n": 46
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Heimlich maneuver",
+     "u": "https://en.wikipedia.org/wiki/Heimlich_maneuver"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "img": "files/slides/fa-protection/q-chestthrust.jpg"
+  },
+  {
+   "q": "What is being done to this baby?",
+   "options": [
+    "Recovery position for an infant",
+    "Back blows for a choking infant: face down on the forearm, head lower than the body",
+    "Burping after a feed",
+    "Infant CPR"
+   ],
+   "answer": 1,
+   "why": "Slide 44: a choking infant is laid face down along the forearm, head low and supported; give 5 back blows, then turn and give 5 chest thrusts.",
+   "notes": [
+    "Wrong: that is a side position.",
+    "Correct: 5 back blows, then 5 chest thrusts.",
+    "Wrong: the head is held low on purpose.",
+    "Wrong: CPR is done on the back."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/44.jpg",
+     "lec": "Protection and alert",
+     "n": 44
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "img": "files/slides/fa-protection/q-infant.jpg"
+  },
+  {
+   "q": "These steps put the victim into which position, and when is it used?",
+   "options": [
+    "The recovery position, for an unresponsive victim who is breathing normally",
+    "The CPR position, for a victim who is not breathing",
+    "The shock position, legs raised",
+    "A position for every trauma victim"
+   ],
+   "answer": 0,
+   "why": "Slide 35: an unresponsive victim who breathes adequately goes on the side (left side in pregnancy) and breathing is checked until EMS arrive.",
+   "notes": [
+    "Correct: keeps the airway open and drains vomit.",
+    "Wrong: CPR is done on the back.",
+    "Wrong: not what is shown.",
+    "Wrong: suspected spinal injury: don't move unless unsafe."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/35.jpg",
+     "lec": "Protection and alert",
+     "n": 35
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Recovery position",
+     "u": "https://en.wikipedia.org/wiki/Recovery_position"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "img": "files/slides/fa-protection/q-recovery.jpg"
+  },
+  {
+   "q": "Which manoeuvre is shown, and when should you avoid it?",
+   "options": [
+    "The jaw thrust; avoid it in trauma",
+    "The head tilt with chin lift; avoid it when a neck injury is suspected",
+    "The recovery position; avoid it in pregnancy",
+    "The Heimlich manoeuvre; avoid it in children"
+   ],
+   "answer": 1,
+   "why": "Slide 27 shows the head tilt with chin lift. After a fall or major trauma, suspect the cervical spine and use a jaw thrust instead (slide 26).",
+   "notes": [
+    "Wrong: the jaw thrust is the one used in trauma.",
+    "Correct: tilting the head moves the neck.",
+    "Wrong: this is an airway manoeuvre.",
+    "Wrong: this is an airway manoeuvre."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/26.jpg",
+     "lec": "Protection and alert",
+     "n": 26
+    },
+    {
+     "src": "files/slides/fa-protection/27.jpg",
+     "lec": "Protection and alert",
+     "n": 27
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "img": "files/slides/fa-protection/q-headtilt.jpg"
+  },
+  {
+   "q": "You arrive first at a night-time car crash. An engine is running, you smell fuel, and one car lies on its side. What is the right order?",
+   "options": [
+    "Pull the victims out at once, then call",
+    "Right the car to reach the driver",
+    "Make the scene safe (ignitions off, stay clear), then check the victims, call 15 and give care",
+    "Call 15 and wait in your car without checking anyone"
+   ],
+   "answer": 2,
+   "why": "Slides 12 and 13: secure the scene first (switch off ignitions, never right a vehicle on its side), then the three Cs: Check, Call, Care.",
+   "notes": [
+    "Wrong: moving victims before the scene is safe risks everyone.",
+    "Wrong: never right a vehicle on its side.",
+    "Correct: secure, then check, call and care.",
+    "Wrong: check the victims once it is safe."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/12.jpg",
+     "lec": "Protection and alert",
+     "n": 12
+    },
+    {
+     "src": "files/slides/fa-protection/13.jpg",
+     "lec": "Protection and alert",
+     "n": 13
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "When you call 15, what information matters most?",
+   "options": [
+    "The exact location, with landmarks, map or GPS",
+    "Your own medical history",
+    "Only the word \"accident\", then hang up",
+    "Nothing until first aid is finished"
+   ],
+   "answer": 0,
+   "why": "Slide 15: call early and give an exact location (map, phone, GPS, landmarks) so help can find you. 15 is the Moroccan EMS number (slide 16).",
+   "notes": [
+    "Correct: help must be able to find you.",
+    "Wrong: not needed.",
+    "Wrong: stay on the line and give details.",
+    "Wrong: call early."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/15.jpg",
+     "lec": "Protection and alert",
+     "n": 15
+    },
+    {
+     "src": "files/slides/fa-protection/16.jpg",
+     "lec": "Protection and alert",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "A motorcyclist lies unresponsive after a fall but is breathing normally, and the road is safe. What should you do about his neck?",
+   "options": [
+    "Sit him up to help him breathe",
+    "Keep the head and neck still, use a jaw thrust if the airway needs opening, and do not move him unless the scene becomes unsafe",
+    "Roll him straight into the recovery position",
+    "Remove his helmet and tilt his head back"
+   ],
+   "answer": 1,
+   "why": "After a fall or major trauma, suspect a cervical spine injury: spinal motion restriction, a jaw thrust rather than a head tilt, and no moving unless unsafe (slides 14 and 26).",
+   "notes": [
+    "Wrong: moving the neck risks spinal injury.",
+    "Correct: protect the spine.",
+    "Wrong: moving him risks the spine while he breathes.",
+    "Wrong: tilting moves the neck."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/14.jpg",
+     "lec": "Protection and alert",
+     "n": 14
+    },
+    {
+     "src": "files/slides/fa-protection/26.jpg",
+     "lec": "Protection and alert",
+     "n": 26
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
   }
  ],
  "cards": [
