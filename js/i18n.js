@@ -10,7 +10,7 @@ SINA.i18n = {
   en: {
     "nav.home": "Home", "nav.papers": "Past papers", "nav.apps": "Useful apps", "nav.updates": "What's new", "nav.close": "Close",
     "settings.title": "Settings", "settings.appearance": "Appearance", "settings.light": "Light mode", "settings.dark": "Dark mode",
-    "settings.language": "Language", "settings.soon": "Coming soon",
+    "settings.language": "Language", "settings.soon": "Menus soon; lectures already have a Français tab",
     "program.label": "Year and program", "program.choose": "Choose your year",
     "program.y1-anglo": "1st Year Anglo", "program.y1-franco": "1st Year Franco",
     "program.y2-anglo": "2nd Year Anglo", "program.y2-franco": "2nd Year Franco",

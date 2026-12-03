@@ -447,7 +447,7 @@
       if (sub === "duel") return duelHome();
       if (sub === "league") return leagueView();
       return circleView();
-    }).catch(function () { setView(shell(sub || "", '<p class="meta">Could not connect. Check your connection and reload.</p>'), "Friends"); });
+    }).catch(function (e) { setView(shell(sub || "", '<p class="meta">' + esc(window.SinaFB && SinaFB.why ? SinaFB.why(e) : "Could not reach the server. Reload in a moment.") + '</p>'), "Friends"); });
   }
   function pickName(sub, arg) {
     SV(shell(sub || "", '<form class="ch-pick" id="fr-pick"><h2>Choose your name</h2><p class="meta">Friends need a name to recognise you. It shows in your circle, in duels, in your weekly league and in the chat (it is the same as your chat name). Don\'t use your real name if you want to stay anonymous.</p>' +

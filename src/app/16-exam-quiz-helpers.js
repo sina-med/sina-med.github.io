@@ -1,10 +1,23 @@
   /* ---------- exam mode: timer, no feedback until the end ---------- */
-  function examPanel(p, set, back) {
-    var qs = set.mcqs, n = qs.length, sel = qs.map(function () { return []; }), i = 0, LET = "abcdefgh";
-    var secs = n * 60, end = Date.now() + secs * 1000, timer = null, over = false;
+  /* an exam in progress is kept on this device (answers, question, end time), so a reload or a swipe back does not lose it;
+     the exam page then offers to resume it. Cleared when the exam is submitted. */
+  var EXAM_KEY = "sinaui:exam";
+  function examSaved(set) {
+    try {
+      var x = JSON.parse(localStorage.getItem(EXAM_KEY) || "null"), keys = set.mcqs.map(qKey).join("|");
+      return x && x.id === set.id && x.keys === keys && x.sel && x.sel.length === set.mcqs.length ? x : null;
+    } catch (e) { return null; }
+  }
+  function examPanel(p, set, back, resume) {
+    var qs = set.mcqs, n = qs.length, sel = resume ? resume.sel : qs.map(function () { return []; }), i = resume ? Math.min(resume.i || 0, n - 1) : 0, LET = "abcdefgh";
+    var secs = n * 60, end = resume ? resume.end : Date.now() + secs * 1000, timer = null, over = false, keys = qs.map(qKey).join("|");
+    function save() { try { localStorage.setItem(EXAM_KEY, JSON.stringify({ id: set.id, keys: keys, sel: sel, i: i, end: end })); } catch (e) {} }
+    function leaving(e) { if (!over && document.body.contains(p)) { e.preventDefault(); e.returnValue = ""; } }
+    window.addEventListener("beforeunload", leaving);
     function fmt(s) { s = Math.max(0, Math.round(s)); var m = Math.floor(s / 60); return m + ":" + ("0" + (s % 60)).slice(-2); }
     function multi() { return true; }
     function render() {
+      save();
       var q = qs[i], qfig = q._fig, qph = q.img ? qimgHTML(q) : q.m3d ? m3dHTML(q) : q.flow ? flowHTML(q, false) : q.occ ? occHTML(q, false) : q.target ? photoQ(q._lid || set.id, q.target) : "";
       var pic = qph || (q.target && qfig ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "x" + i }) + "</div>" : "");
       p.innerHTML = '<div class="exam-bar"><span class="exam-time" id="xt">' + fmt((end - Date.now()) / 1000) + '</span><span class="meta"></span><button class="btn small primary" id="xsub">Submit</button></div>' +
@@ -25,7 +38,8 @@
     function tick() { var left = (end - Date.now()) / 1000, el = document.getElementById("xt"); if (!el) { clearInterval(timer); return; } el.textContent = fmt(left); el.classList.toggle("low", left < 120); if (left <= 0 && !over) submit(true); }
     function submit(auto) {
       if (!auto) { var blank = sel.filter(function (s) { return !s.length; }).length; if (!confirm(blank ? blank + " question" + (blank > 1 ? "s are" : " is") + " unanswered. Submit anyway?" : "Submit the exam?")) return; }
-      over = true; clearInterval(timer);
+      over = true; clearInterval(timer); window.removeEventListener("beforeunload", leaving);
+      try { localStorage.removeItem(EXAM_KEY); } catch (e) {}
       var score = 0, used = secs - Math.max(0, (end - Date.now()) / 1000);
       var res = qs.map(function (q, k) { var ans = q.answers || [q.answer], s = sel[k], ok = s.length === ans.length && s.every(function (x) { return ans.indexOf(x) > -1; }); score += qPoints(q, s); trackAnswer(q, set.id, ok); return ok; });
       score = Math.round(score * 100) / 100;
@@ -52,9 +66,13 @@
     render(); timer = setInterval(tick, 1000);
   }
   function examIntro(p, set, back) {
-    var n = set.mcqs.length;
-    p.innerHTML = '<div class="exam-intro"><h2>Exam mode</h2><p>' + n + " questions · " + n + " minute" + (n > 1 ? "s" : "") + ' (1 per question). No answers are shown until you submit. You can move freely between questions and change your answers.</p><div class="row"><button class="btn primary" id="xgo">Start the exam</button>' + (back ? '<button class="btn" id="xback">Cancel</button>' : "") + "</div></div>";
-    p.querySelector("#xgo").onclick = function () { examPanel(p, set, back); };
+    var n = set.mcqs.length, sv = examSaved(set);
+    var svTxt = sv ? (function () { var a = sv.sel.filter(function (s) { return s.length; }).length, left = Math.max(0, Math.round((sv.end - Date.now()) / 60000));
+      return '<p class="meta">You have an unfinished exam here: ' + a + " of " + n + " answered, " + (left ? "about " + left + " min left." : "time is up, so resuming shows your result.") + "</p>"; })() : "";
+    p.innerHTML = '<div class="exam-intro"><h2>Exam mode</h2><p>' + n + " questions · " + n + " minute" + (n > 1 ? "s" : "") + ' (1 per question). No answers are shown until you submit. You can move freely between questions and change your answers.</p>' + svTxt + '<div class="row">' +
+      (sv ? '<button class="btn primary" id="xres">Resume the exam</button><button class="btn" id="xgo">Start again</button>' : '<button class="btn primary" id="xgo">Start the exam</button>') + (back ? '<button class="btn" id="xback">Cancel</button>' : "") + "</div></div>";
+    p.querySelector("#xgo").onclick = function () { try { localStorage.removeItem(EXAM_KEY); } catch (e) {} examPanel(p, set, back); };
+    if (sv) p.querySelector("#xres").onclick = function () { examPanel(p, set, back, sv); };
     if (back) p.querySelector("#xback").onclick = back;
   }
 

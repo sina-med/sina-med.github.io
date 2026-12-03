@@ -5285,6 +5285,44 @@ SINA.lectures["semio-cv-intro"] = {
      "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
     }
    ]
+  },
+  {
+   "q": "Which statements about Roth spots are correct? (choose all)",
+   "options": [
+    "They are retinal haemorrhages with a pale centre",
+    "They are a classic sign of infective endocarditis",
+    "They are a skin sign",
+    "They are most often seen in young children with dark skin"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Roth spots are found in the eye, on fundoscopy: a red haemorrhage with a white or pale centre. They are a classic sign of infective endocarditis, but rare (about 2 percent).",
+   "img": "files/slides/semio-cv-intro/q-roth.jpg",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/09.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 10
+    }
+   ],
+   "notes": [
+    "Correct: a red ring around a white centre, seen in the retina.",
+    "Correct: the classic setting is infective endocarditis.",
+    "Wrong: they are seen in the retina, not on the skin. Skin signs of endocarditis are Osler nodes and Janeway lesions.",
+    "Wrong: they are rare, and not linked to children or skin colour."
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Roth's spot",
+     "u": "https://en.wikipedia.org/wiki/Roth%27s_spot"
+    },
+    {
+     "t": "MSD Manual Professional: Infective endocarditis",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/endocarditis/infective-endocarditis"
+    }
+   ]
   }
  ],
  "cards": [
@@ -6296,6 +6334,43 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "t": "Wikipedia: Heart failure",
      "u": "https://en.wikipedia.org/wiki/Heart_failure"
+    }
+   ]
+  },
+  {
+   "q": "A patient has acute pulmonary oedema from severe left heart failure. Which signs fit? (choose all)",
+   "options": [
+    "Cough with frothy, sometimes pink sputum",
+    "Anxiety and restlessness, with a feeling of drowning",
+    "Dependent oedema of the ankles",
+    "An enlarged liver and spleen"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Fluid floods the alveoli: severe breathlessness, cough with frothy (often blood-tinged) sputum, crackles, anxiety and sweating. Ankle oedema and an enlarged liver and spleen come from right heart failure.",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "lec": "Left heart failure",
+     "n": 23
+    }
+   ],
+   "notes": [
+    "Correct: frothy sputum is the fluid in the alveoli.",
+    "Correct: the patient feels they are drowning and is anxious and sweaty.",
+    "Wrong: dependent oedema is a sign of right heart failure.",
+    "Wrong: an enlarged liver and spleen come from venous congestion in right heart failure."
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Pulmonary edema",
+     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/pulmonary-edema"
+    },
+    {
+     "t": "Wikipedia: Pulmonary edema",
+     "u": "https://en.wikipedia.org/wiki/Pulmonary_edema"
     }
    ]
   }

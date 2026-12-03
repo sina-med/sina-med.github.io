@@ -31,18 +31,22 @@
   }
   var IDX = null, sBox = document.getElementById("search"), sInput = document.getElementById("search-input"), sRes = document.getElementById("search-results");
   function hideSearch() { sRes.hidden = true; sBox.classList.remove("open"); }
+  /* British and American spellings find each other: haemoptysis/hemoptysis, oedema/edema, oesophagus/esophagus, tumour/tumor.
+     The same folding is applied to the query and to the text searched, so it only has to be consistent, not correct English. */
+  function fold(t) { return String(t || "").toLowerCase().replace(/ae/g, "e").replace(/oe/g, "e").replace(/our\b/g, "or"); }
   function searchHits(q) {
-    q = q.toLowerCase();
-    if (!IDX) IDX = searchIndex();
+    var raw = String(q || "").toLowerCase();
+    q = fold(q);
+    if (!IDX) { IDX = searchIndex(); IDX.forEach(function (r) { r.ft = fold(r.title); r.fh = fold(r.hay); }); }
     var words = q.split(/\s+/), scored = [], deepN = { Question: 0, Flashcard: 0 };
     var rx = words.map(function (w) { return new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![0-9])", "i"); });
     IDX.forEach(function (r) {
       if (r.deep) {
-        if (!rx.every(function (x) { return x.test(r.hay); })) return;
-        scored.push({ r: r, score: 3 + (rx.every(function (x) { return x.test(r.title); }) ? 0 : 0.5) + (r.kind === "Flashcard" ? 0.2 : 0) });
+        if (!rx.every(function (x) { return x.test(r.fh); })) return;
+        scored.push({ r: r, score: 3 + (rx.every(function (x) { return x.test(r.ft); }) ? 0 : 0.5) + (r.kind === "Flashcard" ? 0.2 : 0) });
         return;
       }
-      var title = r.title.toLowerCase(), hay = r.hay.toLowerCase();
+      var title = r.ft, hay = r.fh;
       var inTitle = words.every(function (w) { return title.indexOf(w) > -1; });
       var inAll = words.every(function (w) { return hay.indexOf(w) > -1; });
       var anyTitle = words.some(function (w) { return title.indexOf(w) > -1; });
@@ -54,11 +58,11 @@
     scored.sort(function (a, b) { return a.score - b.score; });
     var res = [];
     scored.forEach(function (x) { if (res.length >= 24) return; if (x.r.deep) { if (deepN[x.r.kind] >= (x.r.kind === "Question" ? 8 : 5)) return; deepN[x.r.kind]++; } res.push(x.r); });
-    res.q = q; return res;
+    res.q = raw; return res;
   }
   function markHit(text, q) {
     var h = esc(text); if (!q) return h;
-    q.split(/\s+/).filter(Boolean).forEach(function (w) { var e = esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); h = h.replace(new RegExp("(^|[^a-z0-9&;])(" + e + ")(?![0-9])", "gi"), "$1<mark>$2</mark>"); });
+    q.split(/\s+/).filter(Boolean).forEach(function (w) { var e = esc(fold(w)).replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/e/g, "(?:ae|oe|e)"); h =h.replace(new RegExp("(^|[^a-z0-9&;])(" + e + ")(?![0-9])", "gi"), "$1<mark>$2</mark>"); });
     return h;
   }
   /* results grouped by type, best match first inside each group */

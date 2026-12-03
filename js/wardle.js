@@ -122,7 +122,7 @@
         return '<li class="' + cls + '"><i></i><span>' + esc(s.label) + "</span></li>";
       }).join("") + "</ol>";
     }
-    function head() { return '<div class="wl-top"><h1 class="wl-name">' + esc(o.title || "Clinidle") + '</h1><span class="wl-pts">' + fmt(total()) + " pts</span></div>" + steps(); }
+    function head() { return '<div class="wl-top"><h1 class="wl-name">' + esc(o.title || "Clinidle") + '</h1><span class="wl-pts">' + fmt(total()) + (total() === 1 ? " pt" : " pts") + "</span></div>" + steps(); }
     function patient() {
       return '<section class="wl-pt" aria-label="Patient"><div class="wl-pt-h"><b>' + esc(C.who) + '</b><span class="wl-tag">' + esc(C.tag) + '</span></div><div class="wl-vit">' +
         C.vit.map(function (v) { return "<div><small>" + esc(v[0]) + "</small><b>" + esc(v[1]) + "</b></div>"; }).join("") + '</div><p class="wl-line">' + esc(C.line) + "</p></section>";
@@ -153,7 +153,7 @@
     }
     function menuHTML() {
       var h = '<div class="wl-menu"><p class="wl-lab">' + esc(o.kicker || "Today's patient") + '</p><h1 class="wl-name">' + esc(o.title || "Clinidle") + "</h1>" +
-        '<p class="wl-intro">A patient arrives. Work out what is going on, one stage at a time: the diagnosis, the exam, the results, the treatment, what happens next.</p>' +
+        '<p class="wl-intro">A patient arrives. Work out what is going on, one stage at a time, from the first tests to what happens next.</p>' +
         '<div class="wl-menu-b"><button type="button" class="wl-btn primary" data-a="start">Play</button><button type="button" class="wl-btn" data-a="how" aria-expanded="' + ui.how + '">How to play</button></div>';
       if (ui.how) h += '<ol class="wl-how"><li>Each stage asks one question. Type your answer and pick it from the list.</li><li>A wrong guess shows how close it was: green matches, yellow is close, grey is wrong. It also reveals a new clue.</li><li>Points per stage: 1, 0.75, 0.5, 0.25, then 0 after five wrong guesses.</li><li>Answers stay hidden until the end. The debrief explains every one, with the lecture it comes from.</li><li>One new patient a day. Your score counts on the day only.</li></ol>';
       return h + "</div>";
@@ -238,12 +238,18 @@
       S.tries[i].push(v); ui.q = ""; ui.pick = null; ui.active = 0; ui.msg = "Not " + v + ". A new clue is above."; ui.fresh = true; save(); render(true);
     }
 
-    box.oninput = function (e) { if (e.target.id !== "wl-g") return; ui.q = e.target.value; ui.pick = null; ui.active = 0; var n = box.querySelector(".wl-note"); if (n) n.textContent = ""; ui.msg = ""; drawList(); };
+    box.oninput = function (e) { if (e.target.id !== "wl-g") return; ui.q = e.target.value; ui.pick = null; ui.active = 0; ui.moved = false; var n = box.querySelector(".wl-note"); if (n) n.textContent = ""; ui.msg = ""; drawList(); };
     box.onkeydown = function (e) {
       if (e.target.id !== "wl-g") return;
       var all = box.querySelectorAll(".wl-list li[data-v]");
-      if ((e.key === "ArrowDown" || e.key === "ArrowUp") && all.length) { e.preventDefault(); ui.active = (ui.active + (e.key === "ArrowDown" ? 1 : all.length - 1)) % all.length; drawList(); }
-      if (e.key === "Enter" && !ui.pick) { e.preventDefault(); var cur = all[ui.active]; if (cur && !cur.classList.contains("used")) choose(cur.getAttribute("data-v")); }
+      if ((e.key === "ArrowDown" || e.key === "ArrowUp") && all.length) { e.preventDefault(); ui.active = (ui.active + (e.key === "ArrowDown" ? 1 : all.length - 1)) % all.length; ui.moved = true; drawList(); }
+      if (e.key === "Enter" && !ui.pick) {
+        /* Enter takes the highlighted answer only when it is clearly the one meant: the only one left, one chosen with the arrows,
+           or typed in full. Otherwise "ultrasound" would silently become the first of several ultrasounds and cost a guess. */
+        e.preventDefault(); var cur = all[ui.active], v = cur && cur.getAttribute("data-v"), free = [].filter.call(all, function (li) { return !li.classList.contains("used"); });
+        if (cur && !cur.classList.contains("used") && (ui.moved || free.length === 1 || norm(v) === norm(e.target.value))) choose(v);
+        else if (free.length > 1) { var nt = box.querySelector(".wl-note"); if (nt) nt.textContent = "Several answers match. Pick one from the list (tap it, or use the arrow keys)."; }
+      }
       if (e.key === "Escape") { ui.q = ""; e.target.value = ""; drawList(); }
     };
     function choose(v) { ui.pick = v; var g = box.querySelector("#wl-g"); g.value = v; drawList(); g.focus({ preventScroll: true }); }
