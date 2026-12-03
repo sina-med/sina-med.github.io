@@ -35,11 +35,11 @@
           },
           "lt": {
             ".write": "auth != null && data.parent().exists()",
-            ".validate": "newData.val() === now"
+            ".validate": "newData.val() === now && newData.parent().parent().parent().parent().child('lastPost/' + auth.uid).val() === now"
           },
           "c": {
             ".write": "auth != null && data.parent().exists()",
-            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 100000"
+            ".validate": "newData.isNumber() && ((!data.exists() && newData.val() === 1) || newData.val() === data.val() + 1) && newData.parent().parent().parent().parent().child('lastPost/' + auth.uid).val() === now"
           },
           "pin": {
             ".write": "auth.uid === 'qrz7YcpRVqQ4izBxCn5upDCg4mg1'",
@@ -58,7 +58,7 @@
           ],
           "$pid": {
             ".write": "auth != null && ((!data.exists() && newData.child('u').val() === auth.uid) || (!newData.exists() && data.child('u').val() === auth.uid))",
-            ".validate": "newData.parent().parent().parent().parent().child('threads/' + $room + '/' + $tid).exists() && newData.hasChildren(['u', 'n', 'x', 't']) && newData.child('x').isString() && newData.child('x').val().length >= 1 && newData.child('x').val().length <= 500 && newData.child('n').isString() && newData.child('n').val().length <= 24 && newData.child('t').val() === now",
+            ".validate": "newData.parent().parent().parent().parent().child('threads/' + $room + '/' + $tid).exists() && newData.hasChildren(['u', 'n', 'x', 't']) && newData.child('x').isString() && newData.child('x').val().length >= 1 && newData.child('x').val().length <= 500 && newData.child('n').isString() && newData.child('n').val().length <= 24 && newData.child('t').val() === now && newData.parent().parent().parent().parent().child('lastPost/' + auth.uid).val() === now && (!root.child('lastPost/' + auth.uid).exists() || root.child('lastPost/' + auth.uid).val() < now - 3000)",
             "a": {
               ".validate": "newData.isBoolean()"
             }
@@ -70,7 +70,7 @@
       ".read": "auth.uid === 'qrz7YcpRVqQ4izBxCn5upDCg4mg1'",
       "$id": {
         ".write": "auth != null && ((!data.exists() && newData.child('by').val() === auth.uid) || auth.uid === 'qrz7YcpRVqQ4izBxCn5upDCg4mg1')",
-        ".validate": "newData.hasChildren(['by', 'at', 't']) && newData.child('at').isString() && newData.child('at').val().length <= 200 && (newData.child('at').val().beginsWith('rooms/') || newData.child('at').val().beginsWith('tposts/')) && newData.child('x').isString() && newData.child('x').val().length <= 200 && newData.child('t').val() === now"
+        ".validate": "newData.hasChildren(['by', 'at', 't']) && newData.child('at').isString() && newData.child('at').val().length <= 200 && (newData.child('at').val().beginsWith('rooms/') || newData.child('at').val().beginsWith('tposts/')) && newData.child('x').isString() && newData.child('x').val().length <= 200 && newData.child('t').val() === now && newData.parent().parent().child('lastRep/' + auth.uid).val() === now"
       }
     },
     "onl": {
@@ -107,5 +107,11 @@
         "$other": {
           ".validate": false
         }
+      }
+    },
+    "lastRep": {
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.val() === now && (!data.exists() || now - data.val() >= 30000)"
       }
     },

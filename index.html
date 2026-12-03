@@ -2,6 +2,9 @@
 <html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
+  <!-- Content security policy: where scripts, styles, frames and data may come from. The sha256 values are the two inline scripts below:
+       after editing one of them, update its hash (node tools/csp-hashes.js prints them) or that script stops running. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-i99Dm0Qa5IMFyusMWVhBjWhr54M+Jmc0vofY7y/tuII=' 'sha256-oSlsWn0fFM4Pj4bpV3SLOOykGO9e3OPLXGRVEIM2OIo=' 'sha256-lr+zd9QJY847HSJj8EBIjda0Cq/nn+DVQ1XE/sEhwRA=' https://www.gstatic.com https://gc.zgo.at https://*.firebasedatabase.app https://www.google.com https://www.recaptcha.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://*.firebasedatabase.app wss://*.firebasedatabase.app https://*.googleapis.com https://docs.google.com https://*.googleusercontent.com https://script.google.com https://kejjja1.goatcounter.com https://en.wikipedia.org https://en.wiktionary.org https://www.google.com; frame-src https://sketchfab.com https://www.google.com https://www.recaptcha.net https://sina-chat-f7c98.firebaseapp.com https://drive.google.com https://docs.google.com https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Sina</title>
   <meta name="description" content="Lecture summaries, questions and flashcards for medical students, built from the lectures and checked against references.">
