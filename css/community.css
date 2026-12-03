@@ -596,3 +596,4 @@ a.mt-lec:hover b { text-decoration: underline; }
 .th-addl { margin: .4rem 0 .6rem; padding: .8rem .9rem; border-radius: 12px; border: 1px dashed var(--line-strong); font-size: .9rem; }
 .th-addl select { flex: 1; min-width: 0; font: inherit; padding: .4rem .5rem; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--bg); color: var(--ink); }
 .th-addl .ch-row { margin-top: .4rem; align-items: center; }
+.cm-x a.cm-link { color: var(--accent); text-decoration: underline; overflow-wrap: anywhere; font-weight: 600; }

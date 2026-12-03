@@ -198,11 +198,20 @@
     var inner = '<span class="cq-k">Question · ' + esc(f ? f.lec : "") + '</span><span class="cq-t">' + esc(t.length > 140 ? t.slice(0, 137) + "…" : t) + "</span>";
     return f ? "<" + tag + ' class="cm-q" href="#/find/q/' + esc(lid) + "/k-" + esc(key) + '">' + inner + "</" + tag + ">" : '<span class="cm-q gone">' + inner + "</span>";
   }
+  /* web addresses in a message become links (http and https only), opened in a new tab; a full stop or bracket after them stays text */
+  function linkify(escaped) {
+    return escaped.replace(/\bhttps?:\/\/[^\s<]+/gi, function (u) {
+      var tail = (/[.,!?;:)\]'"]+$/.exec(u) || [""])[0]; u = u.slice(0, u.length - tail.length);
+      if (u.length < 12) return u + tail;
+      var shown = u.replace(/^https?:\/\/(www\.)?/i, ""); if (shown.length > 60) shown = shown.slice(0, 57) + "…";
+      return '<a class="cm-link" href="' + u + '" target="_blank" rel="noopener noreferrer nofollow ugc">' + shown + "</a>" + tail;
+    });
+  }
   function bodyHTML(x) {
     var P = parse(x);
     return (P.q ? qCard(P.q[0], P.q[1], "a") : "") +
       (P.p ? '<button type="button" class="cm-pic" data-p="' + esc(P.p) + '" aria-label="Open the picture"><span class="cm-pic-st">Loading picture…</span></button>' : "") +
-      (P.rest || (!P.q && !P.p) ? '<p class="cm-x">' + esc(P.rest) + "</p>" : "");
+      (P.rest || (!P.q && !P.p) ? '<p class="cm-x">' + linkify(esc(P.rest)) + "</p>" : "");
   }
   function msgHTML(m, key, parentHTML) {
     var mine = m.u === uid, P = parse(m.x), more = plus();
