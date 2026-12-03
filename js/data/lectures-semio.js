@@ -994,6 +994,23 @@ SINA.lectures["semio-resp-symptoms"] = {
   },
   {
    "q": "Most massive hemoptysis comes from the bronchial arteries, not the pulmonary arteries. Why?",
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/07.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 7
+    },
+    {
+     "src": "files/slides/anat1-respiratory/10.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physio1-pulmonary-vascular/15.jpg",
+     "lec": "Pulmonary vascular physiology",
+     "n": 15
+    }
+   ],
    "options": [
     "They carry blood at systemic (aortic) pressure",
     "They carry the deoxygenated blood used for gas exchange",
@@ -1015,6 +1032,13 @@ SINA.lectures["semio-resp-symptoms"] = {
   },
   {
    "q": "A patient with asthma starts propranolol for palpitations. Within days the night cough and wheeze get worse. What is the mechanism?",
+   "slides": [
+    {
+     "src": "files/slides/pharma-asthma/28.jpg",
+     "lec": "Drugs for asthma and COPD",
+     "n": 28
+    }
+   ],
    "options": [
     "Blocking β2 receptors stops the bronchi from relaxing",
     "Blocking cardiac β1 receptors lowers output and floods the lungs",
@@ -1247,6 +1271,13 @@ SINA.lectures["semio-resp-symptoms"] = {
   },
   {
    "q": "A child inhales a peanut and starts coughing. Why does it most often lodge in the right main bronchus?",
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/08.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 8
+    }
+   ],
    "options": [
     "It is wider, shorter and more vertical than the left",
     "It is longer and runs more horizontally under the aortic arch",
@@ -2491,6 +2522,23 @@ SINA.lectures["semio-resp-exam"] = {
   },
   {
    "q": "A smoker has a barrel chest and diffuse hyperresonance. Which lung volume change explains the barrel shape?",
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-exam/33.jpg",
+     "lec": "Respiratory clinical examination",
+     "n": 33
+    },
+    {
+     "src": "files/slides/physio1-lung-volumes/36.jpg",
+     "lec": "Lung volumes and capacities",
+     "n": 36
+    },
+    {
+     "src": "files/slides/physio1-lung-volumes/20.jpg",
+     "lec": "Lung volumes and capacities",
+     "n": 20
+    }
+   ],
    "options": [
     "A raised residual volume and FRC from air trapping",
     "A lower residual volume because the lungs are stiff",
@@ -2511,6 +2559,18 @@ SINA.lectures["semio-resp-exam"] = {
   },
   {
    "q": "Why can a tumour at the lung apex cause Horner's syndrome?",
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-exam/28.jpg",
+     "lec": "Respiratory clinical examination",
+     "n": 28
+    },
+    {
+     "src": "files/slides/anat1-respiratory/05.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 5
+    }
+   ],
    "options": [
     "It reaches the sympathetic chain above the first rib",
     "It compresses the oculomotor nerve as it leaves the neck",
@@ -2655,6 +2715,13 @@ SINA.lectures["semio-resp-exam"] = {
   },
   {
    "q": "A man with COPD has central cyanosis, clubbing and a raised PaCO₂. What oxygen saturation should you aim for?",
+   "slides": [
+    {
+     "src": "files/slides/fa-respiratory/67.jpg",
+     "lec": "Respiratory function: hypoxaemia and hypercapnia",
+     "n": 67
+    }
+   ],
    "options": [
     "88 to 92 percent",
     "92 to 96 percent",
@@ -3831,6 +3898,13 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A patient with lobar pneumonia stays hypoxaemic even on high-flow oxygen. Which mechanism explains this?",
+   "slides": [
+    {
+     "src": "files/slides/fa-respiratory/66.jpg",
+     "lec": "Respiratory function: hypoxaemia and hypercapnia",
+     "n": 66
+    }
+   ],
    "options": [
     "Blood perfuses alveoli full of exudate: a shunt",
     "Alveoli are ventilated but not perfused, as in embolism",
@@ -3890,6 +3964,13 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A patient with heart failure has bilateral pleural effusions with a low protein level. What produced the fluid?",
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/16.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 16
+    }
+   ],
    "options": [
     "Raised capillary hydrostatic pressure: a transudate",
     "More permeable capillaries from inflammation: an exudate",
@@ -4059,6 +4140,18 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A pink puffer has panlobular emphysema. How is his lung compliance changed?",
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/47.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 47
+    },
+    {
+     "src": "files/slides/fa-respiratory/19.jpg",
+     "lec": "Respiratory function: hypoxaemia and hypercapnia",
+     "n": 19
+    }
+   ],
    "options": [
     "Increased, because elastic tissue is destroyed",
     "Decreased, because the lungs are stiff",
@@ -4080,6 +4173,23 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Why does superior vena cava obstruction swell the face, neck and arms but not the legs?",
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/65.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 65
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/67.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 67
+    },
+    {
+     "src": "files/slides/anat1-aorta/12.jpg",
+     "lec": "Thorax parts 6-7: great vessels and",
+     "n": 12
+    }
+   ],
    "options": [
     "The SVC drains the head, neck and upper limbs",
     "The SVC drains the legs, but gravity hides the swelling",
@@ -5299,6 +5409,18 @@ SINA.lectures["semio-cv-intro"] = {
   },
   {
    "q": "Haemoglobin 7.5 g/dL, SaO₂ 100 percent. About how much oxygen does each decilitre of arterial blood carry?",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/12.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 12
+    },
+    {
+     "src": "files/slides/fa-cardiovascular-26/19.jpg",
+     "lec": "Cardiovascular function: shock",
+     "n": 19
+    }
+   ],
    "options": [
     "About 10 mL, half the normal amount",
     "About 20 mL, since saturation is full",
@@ -6008,6 +6130,13 @@ SINA.lectures["semio-cv-lhf"] = {
   },
   {
    "q": "A breathless 70-year-old has crackles at both lung bases. Which blood test best supports heart failure as the cause?",
+   "slides": [
+    {
+     "src": "files/slides/biochem-cardiac/09.jpg",
+     "lec": "Cardiac exploration",
+     "n": 9
+    }
+   ],
    "options": [
     "BNP or NT-proBNP",
     "Troponin C",
@@ -6351,6 +6480,13 @@ SINA.lectures["semio-cv-lhf"] = {
   },
   {
    "q": "A patient with heart failure has a resting heart rate of 110. Which compensation is this, and through which receptor?",
+   "slides": [
+    {
+     "src": "files/slides/physio1-heart/20.jpg",
+     "lec": "Physiology of the heart",
+     "n": 20
+    }
+   ],
    "options": [
     "Sympathetic noradrenaline acting on β1 receptors",
     "Vagal acetylcholine acting on muscarinic receptors",
@@ -6370,30 +6506,51 @@ SINA.lectures["semio-cv-lhf"] = {
    ]
   },
   {
-   "q": "Pink frothy sputum is not always from the heart. Which causes of pulmonary oedema are non-cardiac? (choose all)",
+   "q": "A 72-year-old with left heart failure is on dialysis for kidney failure. His NT-proBNP is very high. How should you read it?",
    "options": [
-    "Acute respiratory distress syndrome (ARDS)",
-    "High altitude",
-    "Left heart failure",
-    "Mitral regurgitation"
+    "As proof of a severe acute decompensation",
+    "With caution: kidney failure distorts NT-proBNP",
+    "As a sign of acute myocardial infarction instead",
+    "As normal, because natriuretic peptides fall with age"
    ],
-   "answers": [
-    0,
-    1
-   ],
-   "why": "Pulmonary oedema can come from left heart failure (high hydrostatic pressure) or from leaky capillaries, as in ARDS and high altitude. Left heart failure and left-sided valve disease are cardiac causes.",
+   "answer": 1,
+   "why": "Stretched ventricles release BNP and NT-proBNP, the markers of chronic heart failure, but NT-proBNP has analytical interference in renal insufficiency, so a high value in a dialysis patient overstates the heart failure. Follow the same peptide in the same laboratory over time.",
    "notes": [
-    "Correct: leaky alveolar capillaries, not high pressure.",
-    "Correct: non-cardiac oedema at altitude.",
-    "Wrong: the commonest cardiac cause.",
-    "Wrong: a cardiac cause: it raises left atrial pressure."
+    "Wrong: the value is distorted by the kidneys, so it cannot prove decompensation on its own.",
+    "Correct: the clinical biochemistry slide warns of interference in renal insufficiency.",
+    "Wrong: infarction is diagnosed with troponin, not natriuretic peptides.",
+    "Wrong: natriuretic peptides rise with age; they do not fall."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-cardiac/10.jpg",
+     "lec": "Cardiac exploration",
+     "n": 10
+    },
+    {
+     "src": "files/slides/biochem-cardiac/09.jpg",
+     "lec": "Cardiac exploration",
+     "n": 9
+    }
    ],
    "links": [
-    "pathanat-vascular"
+    "biochem-cardiac"
    ]
   },
   {
    "q": "In systolic heart failure the left ventricle is dilated. By Laplace's law, what does the larger radius do?",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/06.jpg",
+     "lec": "Left heart failure",
+     "n": 6
+    },
+    {
+     "src": "files/slides/physics1-circulation/18.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 18
+    }
+   ],
    "options": [
     "Raises wall tension, so the muscle needs more oxygen",
     "Lowers wall tension, which protects the muscle",
@@ -7042,6 +7199,23 @@ SINA.lectures["semio-cv-rhf"] = {
   },
   {
    "q": "In COPD, hypoxia narrows the pulmonary arterioles and leads to cor pulmonale. What starts this constriction in the smooth muscle?",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-rhf/09.jpg",
+     "lec": "Right heart failure",
+     "n": 9
+    },
+    {
+     "src": "files/slides/physio1-pulmonary-vascular/03.jpg",
+     "lec": "Pulmonary vascular physiology",
+     "n": 3
+    },
+    {
+     "src": "files/slides/physio1-pulmonary-vascular/04.jpg",
+     "lec": "Pulmonary vascular physiology",
+     "n": 4
+    }
+   ],
    "options": [
     "Hypoxia closes O₂-sensitive K⁺ channels and depolarises the cell",
     "Hypoxia opens K⁺ channels and hyperpolarises the cell",
@@ -7062,6 +7236,13 @@ SINA.lectures["semio-cv-rhf"] = {
   },
   {
    "q": "Which mechanisms produce the oedema of right heart failure? (choose all)",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-rhf/17.jpg",
+     "lec": "Right heart failure",
+     "n": 17
+    }
+   ],
    "options": [
     "Raised venous and capillary hydrostatic pressure",
     "Salt and water retention by the renin-angiotensin-aldosterone system",
@@ -7085,6 +7266,18 @@ SINA.lectures["semio-cv-rhf"] = {
   },
   {
    "q": "Why is the right internal jugular vein the one used to judge right atrial pressure?",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/16.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 17
+    },
+    {
+     "src": "files/slides/anat1-aorta/12.jpg",
+     "lec": "Thorax parts 6-7: great vessels and",
+     "n": 12
+    }
+   ],
    "options": [
     "It drains in a straight line to the right atrium via the SVC",
     "It is the only neck vein that has valves pulsing with the heart",
@@ -7105,6 +7298,13 @@ SINA.lectures["semio-cv-rhf"] = {
   },
   {
    "q": "A patient with a large pericardial effusion has low blood pressure, distended neck veins and cold hands. Which type of shock is this?",
+   "slides": [
+    {
+     "src": "files/slides/fa-cardiovascular-26/39.jpg",
+     "lec": "Cardiovascular function: shock",
+     "n": 39
+    }
+   ],
    "options": [
     "Obstructive shock",
     "Cardiogenic shock from a weak muscle",
@@ -7706,6 +7906,13 @@ SINA.lectures["semio-cv-angina"] = {
   },
   {
    "q": "Why is unstable angina an emergency?",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-angina/14.jpg",
+     "lec": "Angina pectoris",
+     "n": 14
+    }
+   ],
    "options": [
     "It is always fatal",
     "It causes stroke",
@@ -7909,6 +8116,23 @@ SINA.lectures["semio-cv-angina"] = {
   },
   {
    "q": "A man has 40 minutes of chest pain at rest, ST depression, and a high-sensitivity troponin that is raised and rising. What is the diagnosis?",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-angina/05.jpg",
+     "lec": "Angina pectoris",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biochem-cardiac/08.jpg",
+     "lec": "Cardiac exploration",
+     "n": 8
+    },
+    {
+     "src": "files/slides/biochem-cardiac/06.jpg",
+     "lec": "Cardiac exploration",
+     "n": 6
+    }
+   ],
    "options": [
     "Stable angina, since the ST is not raised",
     "Unstable angina, since there is no ST elevation",
@@ -7930,6 +8154,18 @@ SINA.lectures["semio-cv-angina"] = {
   },
   {
    "q": "During an angina attack the ECG changes in DII, DIII and aVF. Which wall and artery are most likely involved?",
+   "slides": [
+    {
+     "src": "files/slides/physio1-ecg/36.jpg",
+     "lec": "Electrocardiography (ECG)",
+     "n": 36
+    },
+    {
+     "src": "files/slides/anat1-heart/25.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 25
+    }
+   ],
    "options": [
     "Inferior wall, right coronary",
     "Anteroseptal wall, left anterior descending",
@@ -8453,6 +8689,13 @@ SINA.lectures["semio-cv-arrhythmia"] = {
   },
   {
    "q": "A patient with atrial fibrillation takes warfarin to prevent stroke. Which clotting factors does it lower?",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-coagulation/15.jpg",
+     "lec": "Coagulation (secondary haemostasis)",
+     "n": 15
+    }
+   ],
    "options": [
     "II, VII, IX and X",
     "V and VIII",
@@ -8473,6 +8716,18 @@ SINA.lectures["semio-cv-arrhythmia"] = {
   },
   {
    "q": "In atrial fibrillation the atria fire 350 to 600 times a minute. Why is the ventricular rate much lower?",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-arrhythmia/27.jpg",
+     "lec": "Arrhythmias",
+     "n": 27
+    },
+    {
+     "src": "files/slides/physio1-heart/31.jpg",
+     "lec": "Physiology of the heart",
+     "n": 31
+    }
+   ],
    "options": [
     "The AV node lets only part of the impulses through",
     "The SA node keeps pacing the ventricles",
@@ -8728,6 +8983,13 @@ SINA.lectures["semio-cv-revision"] = {
   },
   {
    "q": "What does endothelial dysfunction lead to?",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-revision/17.jpg",
+     "lec": "Cardiovascular revision",
+     "n": 17
+    }
+   ],
    "options": [
     "Valve calcification only",
     "Atherothrombosis",
@@ -9512,6 +9774,18 @@ SINA.lectures["semio-cv-onsite"] = {
   },
   {
    "q": "Why does a narrowed (stenotic) valve make a murmur?",
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/14.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 14
+    },
+    {
+     "src": "files/slides/physio1-cardiac-cycle/11.jpg",
+     "lec": "The cardiac cycle and cardiac output",
+     "n": 11
+    }
+   ],
    "options": [
     "Blood speeds up through it and the flow turns turbulent",
     "Blood slows down through it, so the flow becomes laminar",

@@ -3,25 +3,12 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "3 December 2026", items: [
-    "Added: 24 cardiovascular and respiratory semiology questions that tie in other classes (physiology, anatomy, clinical biochemistry, First Aid, pathology, haematology, pharmacology, biophysics). Each lists the lectures it draws on, with links.",
-    "Changed: 11 lecture questions in cardiovascular and respiratory semiology repeated a past-paper question shown in the same tab; they are replaced by new cross-class questions.",
-    "Changed: cardiovascular and respiratory semiology options rewritten so the right answer is no longer often the longest one (from 37 percent of questions to 18 percent); progress kept.",
-    "Changed: clearer explanations on 102 options in cardiovascular and respiratory semiology, where they only said \"too low\" or \"not the main site\"; all 244 questions rechecked.",
-    "Added: Repeated questions, renal and urological semiology: 10 questions from the mocks, each with the papers it came up in.",
-    "Added: past-paper questions asked in 2 or more exams now show \"Came up N times, in N papers\", wherever they come up. Tap the arrow to see the papers and open one. The 81 repeated questions are also in their lectures' questions, in 29 lectures.",
-    "Added: Repeated questions quizzes: the past-paper questions asked in 2 or more exams, most frequent first, each showing how many times it came up and in which exams. Cardiovascular and respiratory semiology (31), gastrointestinal and endocrine semiology (24), Vital Functions & First Aid (13), Anatomy 2 (7) and Embryology (3). Each is first in its subject's past papers. Other subjects have too few repeats for a quiz yet.",
-    "Added: the January 2023 cardiovascular and respiratory semiology exam and the full 2023 retake as quizzes (25 questions each, key by Sina).",
-    "Added: semiology past-paper questions now name their lecture (174 questions linked), so cardiovascular and respiratory past-paper questions count toward the 8 December midterm and the rest are marked as not on it.",
-    "Added: past-paper questions in 22 more subjects name their lecture (1,481 questions), from anatomy, histology and bacteriology to First Aid and public health. They count toward the midterm on that lecture; questions on topics no lecture covers stay unlinked.",
-    "Added: Pr. Tuan's cardiovascular semiology MCQs as a past-paper quiz (8 questions, key by Sina), plus 2 new questions on Roth spots and acute pulmonary oedema.",
-    "Fixed: the midterm count only includes questions on the midterm's lectures. Past papers from other chapters (digestive, endocrine) no longer inflate it, so the ring, the daily plan and the lecture list agree.",
-    "Added: an exam in progress survives a reload or a swipe back; the paper opens on Resume the exam.",
-    "Changed: links can no longer be posted in the chat or threads, to keep out spam and harmful links.",
-    "Fixed: Chat and Friends say what went wrong instead of always blaming the connection.",
-    "Fixed: Clinidle: Enter no longer picks the first of several matching answers; pick one from the list.",
-    "Fixed: search finds British and American spellings alike (haemoptysis and hemoptysis, oedema and edema).",
-    "Fixed: resource icons and case pictures that fail to load are hidden again.",
-    "Fixed: Weak spots says “fewer than 3 answers” instead of “not practised yet”; unknown pages say Page not found."
+    "Added: repeated past-paper questions. Each subject with repeats has a quiz of the questions asked in 2 or more exams, and these questions show how many times they came up, with links to the papers, also inside their lectures' questions.",
+    "Added: more past papers as quizzes, and past-paper questions in most subjects now name their lecture, so they count toward the right midterm.",
+    "Changed: cardiovascular and respiratory semiology questions rechecked: clearer explanations, answers no longer given away by their length, repeated questions replaced, and new questions that link to other classes.",
+    "Changed: every cardiovascular and respiratory semiology and terminology question now shows the slides behind its answer.",
+    "Fixed: the midterm count, exams lost on reload, and several smaller issues in search, chat, Friends and Clinidle.",
+    "Changed: links can no longer be posted in the chat or threads, to keep out spam and harmful links."
   ] },
   { date: "2 December 2026", items: [
     "Added: questions for the 8 December midterms, cardiovascular and respiratory semiology and First Aid (protection, alert, bleeding): clinical cases, pictures and questions that came back in past papers, each with sources.",
