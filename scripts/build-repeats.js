@@ -1,56 +1,125 @@
 /* Builds the "questions that keep coming back" quizzes in js/data/repeats.js.
-   Usage: node scripts/build-repeats.js            writes js/data/repeats.js for every set in SETS
+   Usage: node scripts/build-repeats.js            writes js/data/repeats.js for every set
           node scripts/build-repeats.js --show <set> prints the groups of one set and writes nothing
-   For each set it takes the subject's past-paper questions whose lecture (js/data/paperlec.js) is in the set,
-   groups questions whose stems say the same thing, and keeps those that came up in at least 2 different exams.
-   Papers listed in SAME are the same exam under two names and count once. The question shown is the version
-   from a paper with its own key when there is one, else the most recent. A person reads --show before publishing. */
+          node scripts/build-repeats.js --list       prints every set with its question count and writes nothing
+   One set per subject (semiology is split by block). A set takes the past-paper questions of its subject (and of
+   the subjects in POOL, whose papers mix topics), groups questions that ask the same thing, and keeps those that came
+   up in at least 2 different exams. A question belongs to the set when its lecture (js/data/paperlec.js) is in the
+   subject, or, with no lecture, when its paper is. Papers Sina wrote (mocks with "-sina-" in the id) are not past
+   papers and are left out. Two papers that share most of their questions are one exam under two names (a bank that
+   copies an exam, the same mock posted twice) and count once. A person reads --show before publishing. */
 const fs = require("fs"), vm = require("vm"), path = require("path");
 const ROOT = path.join(__dirname, ".."), DATA = path.join(ROOT, "js", "data");
-const SETS = {
-  "semio-cardioresp": {
-    subject: "semio",
-    title: "Repeated questions: cardiovascular and respiratory semiology",
-    lectures: id => /^semio-(resp-|cv-)/.test(id) || id === "semio-resp-symptoms" || id === "semio-cv-intro"
-  }
+const ctx = vm.createContext({ console, localStorage: {} }); ctx.window = ctx;
+for (const f of fs.readdirSync(DATA).filter(x => x.endsWith(".js") && x !== "repeats.js")) { try { vm.runInContext(fs.readFileSync(path.join(DATA, f), "utf8"), ctx); } catch (e) {} }
+const S = ctx.SINA;
+(S.papers || []).forEach(p => { const q = S.paperQs && S.paperQs[p.id]; if (q && !(p.questions && p.questions.length)) p.questions = q; });
+
+/* semiology is one subject with two midterm blocks: one quiz per block */
+const SPLIT = {
+  semio: [
+    { id: "semio-cardioresp", name: "cardiovascular and respiratory semiology", lectures: id => /^semio-(resp|cv)-/.test(id) },
+    { id: "semio-giendo", name: "gastrointestinal and endocrine semiology", lectures: id => /^semio-(gi|endo)-/.test(id) }
+  ]
 };
-/* same exam, two entries: the second counts as the first */
-const SAME = { "semio-mock-2805": "semio-mock-2026" };
-/* short names for the "came up in" line */
+/* subjects whose papers mix topics: the papers of the whole pool are searched, and each question goes to its own subject */
+const POOL = [["histo1", "embryo1"], ["immuno1", "hemato1"]];
+const SKIP = new Set(["y1-other"]); /* unrelated first-year courses filed together */
+const MIN = 3; /* fewer repeated questions than this: no quiz */
+/* one question bank split into several papers by topic: counts as one source */
+const SERIES = [/^anat3-mcq-/];
+/* short names for the "In:" line where the title is too long */
 const SHORT = {
   "semio-midterm-2022": "2022 midterm", "semio-cr-jan-2023": "January 2023 exam", "semio-resp-retake": "2023 retake",
   "semio-final-2025": "2025 final", "semio-mock-2026": "2026 mock", "semio-mock-correction": "Mock test and correction",
   "semio-mock-resp-correction": "Mock with correction", "semio-cardio-endo-mock": "Cardio-endo mock", "semio-cardio-tuan": "Pr. Tuan's MCQs",
   "semio-gi-endo-retake-2023": "2023 GI-endo retake", "semio-gi-endo-past": "GI-endo past paper", "semio-endo-hristov": "Pr. Hristov's MCQs",
-  "semio-gi-midterm-2023": "2023 GI midterm"
+  "semio-gi-midterm-2023": "2023 GI midterm", "anat3-mcq-p1-s1": "Midterm MCQ bank", "y1-histo-embryo-sets": "Practice MCQs, sets 1 to 5"
 };
-const ctx = vm.createContext({ console, localStorage: {} }); ctx.window = ctx;
-for (const f of fs.readdirSync(DATA).filter(x => x.endsWith(".js") && x !== "repeats.js")) { try { vm.runInContext(fs.readFileSync(path.join(DATA, f), "utf8"), ctx); } catch (e) {} }
-const S = ctx.SINA;
-(S.papers || []).forEach(p => { const q = S.paperQs && S.paperQs[p.id]; if (q && !(p.questions && p.questions.length)) p.questions = q; });
+const shortName = p => {
+  if (SHORT[p.id]) return SHORT[p.id];
+  let t = p.title.replace(/,? (with )?(correction|answers)$/i, "").replace(/ \(scanned\)$/, "");
+  if (t.indexOf(": ") > 0 && t.length > 40) t = t.slice(0, t.indexOf(": "));
+  if (t.length > 40) t = t.replace(/ \([^)]*\)$/, "");
+  const y = /20\d\d(-20\d\d)?/.exec(p.year || "");
+  if (y && t.indexOf(y[0].slice(0, 4)) < 0) t += " " + y[0];
+  else if (/^(June|January|S1|Partial|First session)/.test(p.year || "") && !/partial/i.test(t)) t += " (" + p.year + ")";
+  return t;
+};
+
 /* same key as the app (src/app/10-pictures-maps-plates.js) */
 function qKey(q) { let t = (q.q || "") + "|" + (q.options || []).join("|"), h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; const k = h.toString(36); return (S.qAlias && S.qAlias[k]) || k; }
-const FILL = new Set("a an the of in on to and or is are be by with for as at from that this which what who indicate correct proposition propositions regarding about following statement statements true false choose select can could may patient patients found sign signs clinical there their it its following: all".split(" "));
+const FILL = new Set("a an the of in on to and or is are be by with for as at from that this which what who indicate correct proposition propositions regarding about following statement statements true false choose select can could may patient patients found sign signs clinical there their it its all".split(" "));
 const toks = t => String(t).toLowerCase().replace(/oe/g, "e").replace(/ae/g, "e").replace(/[^a-z0-9]+/g, " ").trim().split(" ").filter(w => w && !FILL.has(w)).map(w => w.replace(/s$/, ""));
 const sim = (a, b) => { const A = new Set(a), B = new Set(b); let n = 0; A.forEach(x => B.has(x) && n++); return n / (A.size + B.size - n || 1); };
 /* words that flip the meaning: two stems that differ on one of these are different questions (right vs left heart failure) */
-const FLIP = new Set("right left acute chronic normal abnormal young elderly child children adult upper lower primary secondary systolic diastolic stenosi insufficiency incompetent obstructive restrictive inspiratory expiratory increase decrease high low hyper hypo not except false true only".split(" "));
+const FLIP = new Set("right left acute chronic normal abnormal young elderly child children adult upper lower primary secondary systolic diastolic stenosi insufficiency incompetent obstructive restrictive inspiratory expiratory increase decrease high low hyper hypo not except false true only anterior posterior superior inferior medial lateral internal external deep superficial male female first second third fourth fifth".split(" "));
 const flipOK = (a, b) => a.filter(w => FLIP.has(w)).join(" ") === b.filter(w => FLIP.has(w)).join(" ");
-const same = (a, b) => flipOK(a, b) && sim(a, b) >= 0.8;
+/* same question: same stem; a short stem ("The liver:") says little, so its options must match too */
+/* a reworded stem ("Determinants of cardiac output:" / "Identify the determinants of cardiac output:") counts when the options match */
+/* one specific term swapped for another (submandibular / lacrimal gland, rubrospinal / tectospinal tract) is a
+   different question: a long word only in one stem and a long word only in the other, not the same word reworded */
+const swapped = (a, b) => {
+  const A = new Set(a), B = new Set(b), p = w => w.slice(0, 6);
+  const onlyA = [...A].filter(w => !B.has(w)), onlyB = [...B].filter(w => !A.has(w));
+  const longA = onlyA.filter(w => w.length >= 7 && !onlyB.some(v => p(v) === p(w)));
+  const longB = onlyB.filter(w => w.length >= 7 && !onlyA.some(v => p(v) === p(w)));
+  return longA.length > 0 && longB.length > 0;
+};
+const same = (a, b) => {
+  if (!flipOK(a.t, b.t) || swapped(a.t, b.t)) return false;
+  const s = sim(a.t, b.t);
+  if (s >= 0.8) return new Set(a.t).size >= 5 && new Set(b.t).size >= 5 || sim(a.o, b.o) >= 0.5;
+  return s >= 0.5 && a.o.length >= 4 && sim(a.o, b.o) >= 0.6;
+};
 const yearOf = p => { const m = /(20\d\d)/.exec((p.year || "") + " " + p.title); return m ? +m[1] : 0; };
+const lecSubject = id => ((S.lectures || {})[id] || {}).subject;
 
-function build(id, set, show) {
-  const items = [];
-  S.papers.filter(p => p.subject === set.subject && p.questions && p.questions.length && !p.repeats).forEach(p => p.questions.forEach(q => {
-    const lec = (S.paperLec || {})[qKey(q)];
-    if (lec && set.lectures(lec)) items.push({ p, q, lec, t: toks(q.q), exam: SAME[p.id] || p.id });
+const isSource = p => p.questions && p.questions.length && !p.repeats && !/-sina-/.test(p.id);
+const itemsOf = subjects => {
+  const out = [];
+  S.papers.filter(p => subjects.includes(p.subject) && isSource(p)).forEach(p => p.questions.forEach(q => {
+    out.push({ p, q, lec: (S.paperLec || {})[qKey(q)], t: toks(q.q), o: toks((q.options || []).join(" ")) });
   }));
+  return out;
+};
+/* papers that share most of their questions are the same exam: union them, the earliest-listed real exam names the pair */
+function examsOf(items) {
+  const byP = new Map(); items.forEach(it => { if (!byP.has(it.p.id)) byP.set(it.p.id, []); byP.get(it.p.id).push(it); });
+  const ids = [...byP.keys()], root = {}; ids.forEach(i => root[i] = i);
+  const find = i => root[i] === i ? i : (root[i] = find(root[i]));
+  SERIES.forEach(re => { const s = ids.filter(i => re.test(i)); s.forEach(i => root[i] = s[0]); });
+  for (let i = 0; i < ids.length; i++) for (let j = i + 1; j < ids.length; j++) {
+    const A = byP.get(ids[i]), B = byP.get(ids[j]), [small, big] = A.length <= B.length ? [A, B] : [B, A];
+    const hit = small.filter(x => big.some(y => same(x, y))).length;
+    /* a copy: nearly all of the smaller paper is in the bigger (the same exam posted twice, a mock inside a longer
+       mock), or most of it is and the bigger is a practice bank. A retake that reuses 21 of 25 questions is a second
+       exam, and the reuse is what this quiz counts. PAIRS=1 prints the overlaps. */
+    const bank = p => /^Practice$/.test(p.year || "");
+    if (process.env.PAIRS && hit >= 3) console.error("pair " + ids[i] + " " + A.length + " / " + ids[j] + " " + B.length + " shared " + hit);
+    if (hit >= 5 && (hit / small.length >= 0.9 || hit / small.length >= 0.6 && bank(big[0].p))) {
+      const a = find(ids[i]), b = find(ids[j]), pa = S.papers.find(p => p.id === a), pb = S.papers.find(p => p.id === b);
+      if (bank(pa) && !bank(pb)) root[a] = b; else root[b] = a;
+    }
+  }
+  const exam = {}; ids.forEach(i => exam[i] = find(i));
+  return exam;
+}
+
+function build(set, show) {
+  const items = itemsOf(set.pool), exam = examsOf(items);
+  items.forEach(it => it.exam = exam[it.p.id]);
   const groups = [];
   items.forEach(it => {
-    const g = groups.find(g => g.members.every(m => same(m.t, it.t)));
-    if (g) g.members.push(it); else groups.push({ lec: it.lec, members: [it] });
+    const g = groups.find(g => g.members.every(m => same(m, it)));
+    if (g) g.members.push(it); else groups.push({ members: [it] });
   });
-  const rep = groups.map(g => {
+  const mine = g => {
+    const lecs = g.members.map(m => m.lec).filter(Boolean);
+    if (lecs.length) return lecs.some(l => set.lectures(l));
+    return !set.lectureOnly && g.members.some(m => m.p.subject === set.subject);
+  };
+  const rep = groups.filter(mine).map(g => {
     const exams = [...new Set(g.members.map(m => m.exam))];
     /* the wording asked most often, then a paper with its own key, then the most recent */
     const n = {}; g.members.forEach(m => { const w = m.t.join(" "); n[w] = (n[w] || 0) + 1; });
@@ -59,28 +128,44 @@ function build(id, set, show) {
     const best = (own.length ? own : pool).slice().sort((a, b) => yearOf(b.p) - yearOf(a.p))[0];
     return { exams, best, g };
   }).filter(r => r.exams.length >= 2).sort((a, b) => b.exams.length - a.exams.length);
+  /* the exams with at least one question on this set's lectures (or, unlinked, from this subject's papers) */
+  const allExams = new Set(items.filter(it => it.lec ? set.lectures(it.lec) : !set.lectureOnly && it.p.subject === set.subject).map(i => i.exam));
   if (show) {
-    rep.forEach(r => { console.log(r.exams.length + "x | " + r.best.q.q.slice(0, 110)); r.g.members.forEach(m => console.log("     " + m.p.id + " | " + m.q.q.slice(0, 90))); });
-    console.log(rep.length + " repeated questions from " + items.length + " questions");
+    const merged = Object.entries(exam).filter(([a, b]) => a !== b);
+    if (merged.length) console.log("counted as one exam: " + merged.map(([a, b]) => a + " = " + b).join(", "));
+    rep.forEach(r => { console.log(r.exams.length + "x | " + r.best.q.q.slice(0, 110)); r.g.members.forEach(m => console.log("     " + m.p.id + " | " + m.q.q.slice(0, 90) + " || " + (m.q.options || []).join(" / ").slice(0, 80))); });
+    console.log(rep.length + " repeated questions from " + items.length + " questions in " + allExams.size + " exams");
     return null;
   }
+  const name = id => { const p = S.papers.find(p => p.id === id); return p ? shortName(p) : id; };
   const qs = rep.map(r => {
     const q = JSON.parse(JSON.stringify(r.best.q));
     q.src = "Came up " + r.exams.length + " times";
-    q.seen = "In: " + r.exams.map(e => SHORT[e] || (S.papers.find(p => p.id === e) || {}).title || e).join(", ");
+    q.seen = "In: " + r.exams.map(name).join("; ");
     return q;
   });
-  const exams = new Set(items.map(i => i.exam));
-  return { paper: { id, subject: set.subject, title: set.title, year: "All years", repeats: true,
-    note: qs.length + " questions that came up in at least 2 of the " + exams.size + " past exams and mocks on these lectures, most frequent first. Each says how many times it came up and where. The version shown is the wording asked most often." }, qs };
+  return { paper: { id: set.id, subject: set.subject, title: "Repeated questions: " + set.name, year: "All years", repeats: true,
+    note: qs.length + " questions that came up in at least 2 of the " + allExams.size + " past exams, mocks and question banks " + (set.split ? "on these lectures" : "in this subject") + ", most frequent first. Each says how many times it came up and where. The version shown is the wording asked most often. Papers that copy another paper count once." }, qs };
 }
 
+/* every set: the split ones, then one per subject with past papers */
+const SETS = [];
+const subjName = id => { const s = (S.subjects || []).find(s => s.id === id); return s ? s.name : id; };
+const withPapers = [...new Set(S.papers.filter(isSource).map(p => p.subject))].filter(s => !SKIP.has(s));
+withPapers.forEach(subject => {
+  const pool = POOL.find(g => g.includes(subject)) || [subject];
+  if (SPLIT[subject]) SPLIT[subject].forEach(x => SETS.push({ id: x.id, subject, name: x.name, pool, lectures: x.lectures, lectureOnly: true, split: true }));
+  else SETS.push({ id: subject + "-repeats", subject, name: subjName(subject), pool, lectures: l => lecSubject(l) === subject });
+});
+
 const args = process.argv.slice(2);
-if (args[0] === "--show") { build(args[1], SETS[args[1]], true); process.exit(0); }
-const out = Object.entries(SETS).map(([id, set]) => build(id, set, false));
+if (args[0] === "--show") { build(SETS.find(s => s.id === args[1]), true); process.exit(0); }
+const out = SETS.map(s => build(s, false));
+if (args[0] === "--list") { out.forEach(o => console.log(o.paper.id + ": " + o.qs.length)); process.exit(0); }
+const kept = out.filter(o => o.qs.length >= MIN);
 const js = "/* Generated by scripts/build-repeats.js: do not edit by hand. Past-paper questions that came up in 2 or more exams, one quiz per set. */\n" +
-  "SINA.paperQs = SINA.paperQs || {};\n" +
-  out.map(o => "SINA.paperQs[" + JSON.stringify(o.paper.id) + "] = " + JSON.stringify(o.qs) + ";\n" +
-    "SINA.papers = SINA.papers || []; SINA.papers.unshift(" + JSON.stringify(o.paper) + ");\n").join("");
+  "SINA.paperQs = SINA.paperQs || {};\nSINA.papers = SINA.papers || [];\n" +
+  kept.map(o => "SINA.paperQs[" + JSON.stringify(o.paper.id) + "] = " + JSON.stringify(o.qs) + ";\n" +
+    "SINA.papers.unshift(" + JSON.stringify(o.paper) + ");\n").join("");
 fs.writeFileSync(path.join(DATA, "repeats.js"), js);
-console.log(out.map(o => o.paper.id + ": " + o.qs.length + " questions").join("\n"));
+console.log(kept.map(o => o.paper.id + ": " + o.qs.length + " questions").join("\n"));
