@@ -4,6 +4,7 @@ window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "3 December 2026", items: [
     "Added: semiology past-paper questions now name their lecture (174 questions linked), so cardiovascular and respiratory past-paper questions count toward the 8 December midterm and the rest are marked as not on it.",
+    "Added: past-paper questions in 22 more subjects name their lecture (1,481 questions), from anatomy, histology and bacteriology to First Aid and public health. They count toward the midterm on that lecture; questions on topics no lecture covers stay unlinked.",
     "Added: Pr. Tuan's cardiovascular semiology MCQs as a past-paper quiz (8 questions, key by Sina), plus 2 new questions on Roth spots and acute pulmonary oedema.",
     "Fixed: the midterm count only includes questions on the midterm's lectures. Past papers from other chapters (digestive, endocrine) no longer inflate it, so the ring, the daily plan and the lecture list agree.",
     "Added: an exam in progress survives a reload or a swipe back; the paper opens on Resume the exam.",
