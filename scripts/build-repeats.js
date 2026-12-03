@@ -19,7 +19,12 @@ const S = ctx.SINA;
 const SPLIT = {
   semio: [
     { id: "semio-cardioresp", name: "cardiovascular and respiratory semiology", lectures: id => /^semio-(resp|cv)-/.test(id) },
-    { id: "semio-giendo", name: "gastrointestinal and endocrine semiology", lectures: id => /^semio-(gi|endo)-/.test(id) }
+    { id: "semio-giendo", name: "gastrointestinal and endocrine semiology", lectures: id => /^semio-(gi|endo)-/.test(id) },
+    /* no neuro or renal lectures on the site yet: their questions have no lecture link, so they are sorted by the words they use */
+    { id: "semio-neuro", name: "neurological semiology", lectures: id => /^semio-neuro-/.test(id),
+      text: /seizure|hemianop|cerebr|cerebell|neuropath|DN4|an(a)?esthesia|apraxia|aphasia|myasthenia|myopath|reflex|paralys|cranial nerve|facial nerve|tremor|parkinson|stroke|hemipleg|parapleg|neurolog|pyramidal|ataxia|dysarthria|meningeal|sensory loss/i },
+    { id: "semio-renal", name: "renal and urological semiology", lectures: id => /^semio-(renal|uro)-/.test(id),
+      text: /urin|renal|kidney|ha?ematuria|prostat|urolith|calcul|bladder|incontinence|\bloin|nephr|glomerul|[a-z]+uria\b/i }
   ]
 };
 /* subjects whose papers mix topics: the papers of the whole pool are searched, and each question goes to its own subject */
@@ -73,6 +78,9 @@ const same = (a, b) => {
   return s >= 0.5 && a.o.length >= 4 && sim(a.o, b.o) >= 0.6;
 };
 const yearOf = p => { const m = /(20\d\d)/.exec((p.year || "") + " " + p.title); return m ? +m[1] : 0; };
+/* a question without a lecture is on a topic when its stem says so, or at least 2 of its options do
+   ("Hyperuricemia:" with "Urolithiasis" among its options stays out of renal) */
+const onTopic = (re, q) => re.test(q.q) || (q.options || []).filter(o => re.test(o)).length >= 2;
 const lecSubject = id => ((S.lectures || {})[id] || {}).subject;
 
 const isSource = p => p.questions && p.questions.length && !p.repeats && !/-sina-/.test(p.id);
@@ -117,6 +125,7 @@ function build(set, show) {
   const mine = g => {
     const lecs = g.members.map(m => m.lec).filter(Boolean);
     if (lecs.length) return lecs.some(l => set.lectures(l));
+    if (set.text) return g.members.some(m => m.p.subject === set.subject && onTopic(set.text, m.q));
     return !set.lectureOnly && g.members.some(m => m.p.subject === set.subject);
   };
   const rep = groups.filter(mine).map(g => {
@@ -129,7 +138,7 @@ function build(set, show) {
     return { exams, best, g };
   }).filter(r => r.exams.length >= 2).sort((a, b) => b.exams.length - a.exams.length);
   /* the exams with at least one question on this set's lectures (or, unlinked, from this subject's papers) */
-  const allExams = new Set(items.filter(it => it.lec ? set.lectures(it.lec) : !set.lectureOnly && it.p.subject === set.subject).map(i => i.exam));
+  const allExams = new Set(items.filter(it => it.lec ? set.lectures(it.lec) : it.p.subject === set.subject && (set.text ? onTopic(set.text, it.q) : !set.lectureOnly)).map(i => i.exam));
   if (show) {
     const merged = Object.entries(exam).filter(([a, b]) => a !== b);
     if (merged.length) console.log("counted as one exam: " + merged.map(([a, b]) => a + " = " + b).join(", "));
@@ -153,7 +162,7 @@ function build(set, show) {
     return q;
   });
   return { paper: { id: set.id, subject: set.subject, title: "Repeated questions: " + set.name, year: "All years", repeats: true,
-    note: qs.length + " questions that came up in at least 2 of the " + allExams.size + " past exams, mocks and question banks " + (set.split ? "on these lectures" : "in this subject") + ", most frequent first. Each says how many times it came up; tap the arrow to see the papers. The version shown is the wording asked most often. Papers that copy another paper count once." }, qs, seen, byLec };
+    note: qs.length + " questions that came up in at least 2 of the " + allExams.size + " past exams, mocks and question banks " + (set.text ? "on this topic" : set.split ? "on these lectures" : "in this subject") + ", most frequent first. Each says how many times it came up; tap the arrow to see the papers. The version shown is the wording asked most often. Papers that copy another paper count once." }, qs, seen, byLec };
 }
 
 /* every set: the split ones, then one per subject with past papers */
@@ -162,7 +171,7 @@ const subjName = id => { const s = (S.subjects || []).find(s => s.id === id); re
 const withPapers = [...new Set(S.papers.filter(isSource).map(p => p.subject))].filter(s => !SKIP.has(s));
 withPapers.forEach(subject => {
   const pool = POOL.find(g => g.includes(subject)) || [subject];
-  if (SPLIT[subject]) SPLIT[subject].forEach(x => SETS.push({ id: x.id, subject, name: x.name, pool, lectures: x.lectures, lectureOnly: true, split: true }));
+  if (SPLIT[subject]) SPLIT[subject].forEach(x => SETS.push({ id: x.id, subject, name: x.name, pool, lectures: x.lectures, text: x.text, lectureOnly: true, split: true }));
   else SETS.push({ id: subject + "-repeats", subject, name: subjName(subject), pool, lectures: l => lecSubject(l) === subject });
 });
 
