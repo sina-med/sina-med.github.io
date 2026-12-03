@@ -63,6 +63,15 @@
     sdkP.catch(function () { sdkP = null; });
     return sdkP;
   }
+  /* why the live features could not start, in words a student can act on: only a real network problem is "your connection" */
+  var lastErr = null;
+  function why(e) {
+    var c = String((e && e.code) || (lastErr && lastErr.code) || "");
+    if (/admin-restricted-operation|operation-not-allowed/.test(c)) return "Chat and Friends are switched off for a moment. Try again later.";
+    if (/app-check|recaptcha/i.test(c)) return "Sina could not check this browser. Reload the page; if it keeps happening, try another browser.";
+    if (typeof navigator !== "undefined" && navigator.onLine === false) return "You are offline. Reconnect, then reload.";
+    return "Could not reach the chat server. Reload in a moment.";
+  }
   function ready() {
     if (!FIREBASE) return Promise.reject(new Error("off"));
     if (readyP) return readyP;
@@ -81,7 +90,7 @@
       })
       .then(function (u) { return u ? { user: u } : fb.auth().signInAnonymously(); })
       .then(function (c) { uid = c.user.uid; told(); return db; });
-    readyP.catch(function () { readyP = null; });
+    readyP.catch(function (e) { lastErr = e; readyP = null; });
     return readyP;
   }
 
@@ -217,11 +226,16 @@
     var inner = '<span class="cq-k">Question · ' + esc(f ? f.lec : "") + '</span><span class="cq-t">' + esc(t.length > 140 ? t.slice(0, 137) + "…" : t) + "</span>";
     return f ? "<" + tag + ' class="cm-q" href="#/find/q/' + esc(lid) + "/k-" + esc(key) + '">' + inner + "</" + tag + ">" : '<span class="cm-q gone">' + inner + "</span>";
   }
-  /* web addresses in a message become links (http and https only), opened in a new tab; a full stop or bracket after them stays text */
+  /* links: students cannot post web addresses (spam, phishing and harmful links); the database rules refuse them too
+     (community/chat-rules.json, same pattern as LINKY). Only the moderator may post links, and only addresses on TRUSTED become clickable. */
+  var LINKY = /(https?:|www\.|[a-z0-9-]+\.(com|net|org|io|ru|xyz|ly|gl|me|co|info|app|link|site|top|click|biz|tk|live|shop|online|gg|to|cc|us|uk|fr|de|ma|gd|sh|dev|page|club|vip|win|icu|cn|in)(\/|\s|$))/i;
+  var TRUSTED = /^https:\/\/((www\.)?sina-med\.github\.io|[a-z]{2,3}\.wikipedia\.org|(www\.)?ncbi\.nlm\.nih\.gov|(www\.)?msdmanuals\.com|(www\.)?youtube\.com|youtu\.be|docs\.google\.com|drive\.google\.com|forms\.gle)(\/|$)/i;
+  function hasLink(t) { return LINKY.test(String(t || "")); }
+  /* web addresses on TRUSTED become links (https only), opened in a new tab; any other address stays plain text; a full stop or bracket after them stays text */
   function linkify(escaped) {
     return escaped.replace(/\bhttps?:\/\/[^\s<]+/gi, function (u) {
       var tail = (/[.,!?;:)\]'"]+$/.exec(u) || [""])[0]; u = u.slice(0, u.length - tail.length);
-      if (u.length < 12) return u + tail;
+      if (u.length < 12 || !TRUSTED.test(u.replace(/&amp;/g, "&"))) return u + tail;
       var shown = u.replace(/^https?:\/\/(www\.)?/i, ""); if (shown.length > 60) shown = shown.slice(0, 57) + "…";
       return '<a class="cm-link" href="' + u + '" target="_blank" rel="noopener noreferrer nofollow ugc">' + shown + "</a>" + tail;
     });
@@ -427,6 +441,7 @@
       if (pq && !findQ(pq.l, pq.k)) pq = null;
       if (!text && !pq && !pic) return;
       if (Date.now() - lastSend < 3000) { err.textContent = "Wait a few seconds between messages."; return; }
+      if (hasLink(text) && !isMod()) { err.textContent = "Links can’t be posted in the chat. Name the lecture, page or resource instead."; return; }
       if (o.room && myRooms().indexOf(o.room) < 0) { err.textContent = "Log in to your Sina account to write here."; return; }
       if (pic && !hasAcct()) { err.textContent = "Pictures are for students logged in to a Sina account."; return; }
       btn.disabled = true;
@@ -512,6 +527,7 @@
         e.preventDefault();
         var ti = document.getElementById("th-ti").value.replace(/\s+/g, " ").trim(), x = document.getElementById("th-x").value.trim(), l = document.getElementById("th-l").value, er = document.getElementById("th-err"), b = e.target.querySelector("[type=submit]");
         if (ti.length < 3) { er.textContent = "Give the thread a title (3 characters at least)."; return; }
+        if ((hasLink(ti) || hasLink(x)) && !isMod()) { er.textContent = "Links can’t be posted. Name the lecture, page or resource instead."; return; }
         if (!l) { er.textContent = "Choose a lecture, or \u201cNot about one lecture\u201d."; return; }
         if (l === "-") l = "";
         if (!x) { er.textContent = "Write the first note."; return; }
@@ -547,7 +563,7 @@
       var ref = db.ref("threads/" + room), fn = function (s) { all = s.val() || {}; draw(); if (asked) firstLoad(); };
       ref.on("value", fn, function () { list.innerHTML = '<li class="ch-empty">Threads are not switched on yet.</li>'; });
       offs.push(function () { ref.off("value", fn); });
-    }).catch(function () { list.innerHTML = '<li class="ch-empty">Could not connect to the chat. Check your connection and reload.</li>'; });
+    }).catch(function (e) { list.innerHTML = '<li class="ch-empty">' + esc(why(e)) + '</li>'; });
   }
   /* a three-step tour of threads, once per device (js/tour.js runs it); "How threads work" replays it */
   var TT = "sina:threadsTour";
@@ -599,7 +615,7 @@
       };
       tref.on("value", fn, function () { hd.innerHTML = '<h2 class="th-h">Threads are not switched on yet.</h2>'; });
       offs.push(function () { tref.off("value", fn); });
-    }).catch(function () { hd.innerHTML = '<h2 class="th-h">Could not connect to the chat.</h2>'; });
+    }).catch(function (e) { hd.innerHTML = '<h2 class="th-h">' + esc(why(e)) + '</h2>'; });
   }
 
   /* #/chat/mod: sign in with the moderator email and password created in the Firebase console */
@@ -649,7 +665,7 @@
           modView(setView);
         }, function () { err.textContent = "Wrong email or password."; b.disabled = false; });
       };
-    }, function () { setView(head + "<p>Could not connect. Check your connection and reload.</p></div>", "Moderator"); });
+    }, function (e) { setView(head + "<p>" + esc(why(e)) + "</p></div>", "Moderator"); });
   }
 
   /* #/chat, #/chat/y2, #/chat/y2/threads, #/chat/y2/t/<thread id> */
@@ -692,7 +708,7 @@
       (plus() ? '<nav class="ch-sub" aria-label="Chat sections"><a href="#/chat/' + room + '"' + (sub === "msgs" ? ' aria-current="page"' : "") + '>Messages</a><a href="#/chat/' + room + '/threads"' + (sub !== "msgs" ? ' aria-current="page"' : "") + ">Threads</a></nav>" : "");
     function showCounts(c) {
       var el = document.getElementById("ch-online"); if (!el) return;
-      el.textContent = (c.all || 1) + " online now" + (room !== "global" ? " · " + (c[room] || 0) + " in " + ROOMS[room] : "");
+      el.textContent = !uid ? "" : (c.all || 1) + " online now" + (room !== "global" ? " · " + (c[room] || 0) + " in " + ROOMS[room] : "");
       Object.keys(ROOMS).forEach(function (r) { var s = document.querySelector('.ch-c[data-c="' + r + '"]'); if (s) s.textContent = r === "global" ? "" : " " + (c[r] || 0); });
     }
     if (sub === "threads") { threadsView(setView, room, head, top, { open: rest[1] === "new", l: rest[2] || "" }); countCbs.push(showCounts); showCounts(counts); return; }
@@ -712,7 +728,7 @@
     ready().then(function () {
       var list = document.getElementById("ch-list"); if (!list || !document.body.contains(list)) return;
       stream({ base: base, list: list, onReply: C.reply });
-    }).catch(function () { var list = document.getElementById("ch-list"); if (list) list.innerHTML = '<li class="ch-empty">Could not connect to the chat. Check your connection and reload.</li>'; });
+    }).catch(function (e) { var list = document.getElementById("ch-list"); if (list) list.innerHTML = '<li class="ch-empty">' + esc(why(e)) + '</li>'; });
   }
 
   /* the list next to the messages; on a phone it folds above them */
@@ -807,7 +823,7 @@
   }
 
   /* shared with js/friends.js: the same Firebase connection and anonymous sign-in */
-  window.SinaFB = { on: function () { return !!FIREBASE; }, ready: function () { return ready().then(function () { return { db: db, fb: fb, uid: uid }; }); }, name: myName, setName: function (n) { var c = checkName(n); if (!c.err) put(NICK, c.name); return c; } };
+  window.SinaFB = { on: function () { return !!FIREBASE; }, why: why, ready: function () { return ready().then(function () { return { db: db, fb: fb, uid: uid }; }); }, name: myName, setName: function (n) { var c = checkName(n); if (!c.err) put(NICK, c.name); return c; } };
   window.SinaChat = { view: view, midCard: midCard, body: bodyHTML, configured: function () { return !!FIREBASE; }, counts: function () { return counts; }, isMod: isMod, ready: ready };
   /* start the counter once the page has settled, so it never slows the first load */
   if (FIREBASE) window.addEventListener("load", function () { setTimeout(startPresence, 1200); });

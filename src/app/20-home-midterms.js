@@ -113,29 +113,33 @@
     return Math.round((d - t) / 864e5);
   }
   /* the cram plan's numbers, also used by the midterm page: per lecture right/total, questions a day, the two least covered */
-  function midPlan(m, dl) {
-    var rt = store.get("sina:right", {}), rows = [], left = 0;
+  /* the one set of questions a midterm counts, per lecture: the lecture's own questions, plus past-paper questions
+     linked to that lecture (S.paperLec). Paper questions with no lecture link are left out: a subject's papers also
+     cover chapters that are not on this midterm. Each question counts once. The ring, the plan and the midterm page all use this. */
+  function midRows(m) {
+    var rt = store.get("sina:right", {}), seen = {}, rows = [], at = {}, pl = S.paperLec || {};
     m.groups.forEach(function (g) { g.items.forEach(function (id) {
-      var L = S.lectures[id]; if (!L) return;
-      var fig = L.visual && L.visual.figure, total = 0, right = 0;
-      (L.mcqs || []).forEach(function (q) { if (q.target && !fig) return; total++; if (rt[qKey(q)]) right++; });
-      left += total - right;
-      rows.push({ id: id, title: lectureTitle(id) || L.title, total: total, right: right, cov: total ? right / total : 1 });
+      var L = S.lectures[id]; if (!L || at[id]) return;
+      var fig = L.visual && L.visual.figure, r = { id: id, title: lectureTitle(id) || L.title, total: 0, right: 0 };
+      (L.mcqs || []).forEach(function (q) { if (q.target && !fig) return; var k = qKey(q); if (seen[k]) return; seen[k] = 1; r.total++; if (rt[k]) r.right++; });
+      at[id] = r; rows.push(r);
     }); });
+    (S.papers || []).forEach(function (x) {
+      if (midSubs(m).indexOf(x.subject) < 0 || !x.questions) return;
+      x.questions.forEach(function (q) { var k = qKey(q), r = at[pl[k]]; if (!r || seen[k]) return; seen[k] = 1; r.total++; if (rt[k]) r.right++; });
+    });
+    rows.forEach(function (r) { r.cov = r.total ? r.right / r.total : 1; });
+    return rows;
+  }
+  function midPlan(m, dl) {
+    var rows = midRows(m), left = 0;
+    rows.forEach(function (r) { left += r.total - r.right; });
     var sorted = rows.slice().sort(function (a, b) { return a.cov - b.cov; });
     return { rows: rows, left: left, perDay: Math.ceil(left / Math.max(dl || 1, 1)), weak: sorted.filter(function (r) { return r.cov < 1; }).slice(0, 2) };
   }
   function cramPlan(m, dl) {
-    var rt = store.get("sina:right", {}), st = store.get("sina:stats", {}), byL = {}, rows = [], left = 0;
-    Object.keys(rt).forEach(function (k) { byL[k] = rt[k]; });
-    m.groups.forEach(function (g) { g.items.forEach(function (id) {
-      var L = S.lectures[id]; if (!L) return;
-      var fig = L.visual && L.visual.figure, total = 0, right = 0;
-      (L.mcqs || []).forEach(function (q) { if (q.target && !fig) return; total++; if (rt[qKey(q)]) right++; });
-      var s2 = st[id] || [0, 0], acc = s2[0] ? Math.round(s2[1] / s2[0] * 100) : null;
-      left += total - right;
-      rows.push({ id: id, title: lectureTitle(id) || L.title, total: total, right: right, cov: total ? right / total : 1, acc: acc });
-    }); });
+    var st = store.get("sina:stats", {}), rows = midRows(m), left = 0;
+    rows.forEach(function (r) { var s2 = st[r.id] || [0, 0]; r.acc = s2[0] ? Math.round(s2[1] / s2[0] * 100) : null; left += r.total - r.right; });
     rows.sort(function (a, b) { return a.cov - b.cov || (a.acc === null ? -1 : a.acc) - (b.acc === null ? -1 : b.acc); });
     var perDay = Math.ceil(left / Math.max(dl, 1));
     /* say which days the plan counts: today up to the day before the exam */
@@ -157,10 +161,8 @@
   }
   /* ---------- home: midterm countdown (flip) and progress ring ---------- */
   function midStats(m) {
-    var ids = [].concat.apply([], m.groups.map(function (g) { return g.items; })), total = 0, rt = store.get("sina:right", {}), done = 0, keys = {};
-    ids.forEach(function (id) { var L = S.lectures[id]; if (!L) return; var fig = L.visual && L.visual.figure; (L.mcqs || []).forEach(function (q) { if (q.target && !fig) return; var k = qKey(q); if (!keys[k]) { total++; keys[k] = 1; } }); });
-    (S.papers || []).forEach(function (x) { if (midSubs(m).indexOf(x.subject) < 0 || !x.questions) return; x.questions.forEach(function (q) { var k = qKey(q); if (!keys[k]) { total++; keys[k] = 1; } }); });
-    Object.keys(rt).forEach(function (k) { if (keys[k]) done++; });
+    var total = 0, done = 0;
+    midRows(m).forEach(function (r) { total += r.total; done += r.right; });
     return { total: total, done: done, pct: !total ? 0 : done && done < total ? Math.min(99, Math.max(1, Math.round(done / total * 100))) : Math.round(done / total * 100) };
   }
   function midWidgets(m) {
