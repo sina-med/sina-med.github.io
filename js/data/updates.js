@@ -3,7 +3,15 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "3 December 2026", items: [
-    "Added: Pr. Tuan's cardiovascular semiology MCQs as a past-paper quiz (8 questions, key by Sina), plus 2 new questions on Roth spots and acute pulmonary oedema."
+    "Added: Pr. Tuan's cardiovascular semiology MCQs as a past-paper quiz (8 questions, key by Sina), plus 2 new questions on Roth spots and acute pulmonary oedema.",
+    "Fixed: the midterm count only includes questions on the midterm's lectures. Past papers from other chapters (digestive, endocrine) no longer inflate it, so the ring, the daily plan and the lecture list agree.",
+    "Added: an exam in progress survives a reload or a swipe back; the paper opens on Resume the exam.",
+    "Changed: links can no longer be posted in the chat or threads, to keep out spam and harmful links.",
+    "Fixed: Chat and Friends say what went wrong instead of always blaming the connection.",
+    "Fixed: Clinidle: Enter no longer picks the first of several matching answers; pick one from the list.",
+    "Fixed: search finds British and American spellings alike (haemoptysis and hemoptysis, oedema and edema).",
+    "Fixed: resource icons and case pictures that fail to load are hidden again.",
+    "Fixed: Weak spots says “fewer than 3 answers” instead of “not practised yet”; unknown pages say Page not found."
   ] },
   { date: "2 December 2026", items: [
     "Added: questions for the 8 December midterms, cardiovascular and respiratory semiology and First Aid (protection, alert, bleeding): clinical cases, pictures and questions that came back in past papers, each with sources.",

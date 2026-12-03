@@ -115,4 +115,10 @@
     var n = 0; sub.groups.forEach(function (g) { n += g.items.length; }); return n;
   }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  /* pictures that fail to load: data-fail="remove" takes the picture away, data-fail="parent" its container.
+     One listener for the whole page, because the content security policy blocks inline onerror="" handlers. */
+  document.addEventListener("error", function (e) {
+    var el = e.target, how = el && el.getAttribute && el.tagName === "IMG" && el.getAttribute("data-fail");
+    if (how === "remove") el.remove(); else if (how === "parent" && el.parentNode) el.parentNode.remove();
+  }, true);
 

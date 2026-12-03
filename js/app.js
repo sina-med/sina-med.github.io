@@ -115,6 +115,12 @@
     var n = 0; sub.groups.forEach(function (g) { n += g.items.length; }); return n;
   }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  /* pictures that fail to load: data-fail="remove" takes the picture away, data-fail="parent" its container.
+     One listener for the whole page, because the content security policy blocks inline onerror="" handlers. */
+  document.addEventListener("error", function (e) {
+    var el = e.target, how = el && el.getAttribute && el.tagName === "IMG" && el.getAttribute("data-fail");
+    if (how === "remove") el.remove(); else if (how === "parent" && el.parentNode) el.parentNode.remove();
+  }, true);
 
   /* ---------- settings menu (light or dark) and suggestion button ---------- */
   var setBtn = document.getElementById("settings-btn"), setMenu = document.getElementById("settings-menu");
@@ -549,18 +555,22 @@
   }
   var IDX = null, sBox = document.getElementById("search"), sInput = document.getElementById("search-input"), sRes = document.getElementById("search-results");
   function hideSearch() { sRes.hidden = true; sBox.classList.remove("open"); }
+  /* British and American spellings find each other: haemoptysis/hemoptysis, oedema/edema, oesophagus/esophagus, tumour/tumor.
+     The same folding is applied to the query and to the text searched, so it only has to be consistent, not correct English. */
+  function fold(t) { return String(t || "").toLowerCase().replace(/ae/g, "e").replace(/oe/g, "e").replace(/our\b/g, "or"); }
   function searchHits(q) {
-    q = q.toLowerCase();
-    if (!IDX) IDX = searchIndex();
+    var raw = String(q || "").toLowerCase();
+    q = fold(q);
+    if (!IDX) { IDX = searchIndex(); IDX.forEach(function (r) { r.ft = fold(r.title); r.fh = fold(r.hay); }); }
     var words = q.split(/\s+/), scored = [], deepN = { Question: 0, Flashcard: 0 };
     var rx = words.map(function (w) { return new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![0-9])", "i"); });
     IDX.forEach(function (r) {
       if (r.deep) {
-        if (!rx.every(function (x) { return x.test(r.hay); })) return;
-        scored.push({ r: r, score: 3 + (rx.every(function (x) { return x.test(r.title); }) ? 0 : 0.5) + (r.kind === "Flashcard" ? 0.2 : 0) });
+        if (!rx.every(function (x) { return x.test(r.fh); })) return;
+        scored.push({ r: r, score: 3 + (rx.every(function (x) { return x.test(r.ft); }) ? 0 : 0.5) + (r.kind === "Flashcard" ? 0.2 : 0) });
         return;
       }
-      var title = r.title.toLowerCase(), hay = r.hay.toLowerCase();
+      var title = r.ft, hay = r.fh;
       var inTitle = words.every(function (w) { return title.indexOf(w) > -1; });
       var inAll = words.every(function (w) { return hay.indexOf(w) > -1; });
       var anyTitle = words.some(function (w) { return title.indexOf(w) > -1; });
@@ -572,11 +582,11 @@
     scored.sort(function (a, b) { return a.score - b.score; });
     var res = [];
     scored.forEach(function (x) { if (res.length >= 24) return; if (x.r.deep) { if (deepN[x.r.kind] >= (x.r.kind === "Question" ? 8 : 5)) return; deepN[x.r.kind]++; } res.push(x.r); });
-    res.q = q; return res;
+    res.q = raw; return res;
   }
   function markHit(text, q) {
     var h = esc(text); if (!q) return h;
-    q.split(/\s+/).filter(Boolean).forEach(function (w) { var e = esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); h = h.replace(new RegExp("(^|[^a-z0-9&;])(" + e + ")(?![0-9])", "gi"), "$1<mark>$2</mark>"); });
+    q.split(/\s+/).filter(Boolean).forEach(function (w) { var e = esc(fold(w)).replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/e/g, "(?:ae|oe|e)"); h =h.replace(new RegExp("(^|[^a-z0-9&;])(" + e + ")(?![0-9])", "gi"), "$1<mark>$2</mark>"); });
     return h;
   }
   /* results grouped by type, best match first inside each group */
@@ -703,7 +713,7 @@
     return '<ul class="apps-grid">' + list.map(function (a) {
       var mono = esc(a.name.charAt(0));
       return '<li class="app-card"><div class="app-top"><span class="app-icon" aria-hidden="true"><span class="mono">' + mono + '</span>' +
-        (a.domain ? '<img alt="" loading="lazy" src="https://www.google.com/s2/favicons?domain=' + esc(a.domain) + '&sz=64" onerror="this.remove()">' : "") + "</span>" +
+        (a.domain ? '<img alt="" loading="lazy" src="https://www.google.com/s2/favicons?domain=' + esc(a.domain) + '&sz=64" data-fail="remove">' : "") + "</span>" +
         '<span class="app-head"><span class="app-name">' + esc(a.name) + '</span><span class="app-kind">' + esc(a.kind || "") + "</span></span></div>" +
         '<p class="app-desc">' + esc(a.desc) + "</p>" +
         '<div class="app-plat">' + (a.platforms || []).map(function (p) { return '<span class="chip">' + esc(p) + "</span>"; }).join("") + "</div>" +
@@ -725,7 +735,7 @@
     U.sections.forEach(function (sec) {
       html += "<h2>" + esc(sec.title) + '</h2><ul class="apps-grid">' + sec.items.map(function (a) {
         return '<li class="app-card"><div class="app-top"><span class="app-icon" aria-hidden="true"><span class="mono">' + esc(a.name.charAt(0)) + '</span>' +
-          (a.domain ? '<img alt="" loading="lazy" src="https://www.google.com/s2/favicons?domain=' + esc(a.domain) + '&sz=64" onerror="this.remove()">' : "") + "</span>" +
+          (a.domain ? '<img alt="" loading="lazy" src="https://www.google.com/s2/favicons?domain=' + esc(a.domain) + '&sz=64" data-fail="remove">' : "") + "</span>" +
           '<span class="app-head"><span class="app-name">' + esc(a.name) + '</span><span class="app-kind">' + esc(a.kind || "") + "</span></span></div>" +
           '<div class="app-plat"><span class="chip cost-' + (COST[a.cost] || "paid") + '">' + esc(a.cost) + "</span></div>" +
           '<p class="app-desc">' + esc(a.desc) + "</p>" +
@@ -777,7 +787,7 @@
     var span = first === null ? 0 : d - first + 1;
     return '<div class="hm"><div class="hm-scroll"><div class="hm-months">' + months + '</div><div class="hm-grid">' + cols + "</div></div>" +
       '<p class="hm-tip" aria-live="polite">' + (tot ? "Tap a day to see its count." : "Each square is a day. It fills in as you study.") + "</p>" +
-      '<div class="hm-stats"><div><b>' + (act ? Math.round(tot / act) : 0) + '</b><span>daily average</span></div><div><b>' + (span ? Math.round(act / span * 100) : 0) + '%</b><span>days studied</span></div><div><b>' + best + '</b><span>longest streak</span></div><div><b>' + cur + '</b><span>current streak</span></div></div>' +
+      '<div class="hm-stats"><div><b>' + (act ? Math.round(tot / act) : 0) + '</b><span>daily average</span></div><div><b>' + (span ? Math.round(act / span * 100) : 0) + '%</b><span>days studied</span></div><div><b>' + best + '</b><span>longest flashcard streak</span></div><div><b>' + cur + '</b><span>current flashcard streak</span></div></div>' +
       '<div class="hm-key" aria-hidden="true">Less <i class="hm-0"></i><i class="hm-1"></i><i class="hm-2"></i><i class="hm-3"></i><i class="hm-4"></i> More</div></div>';
   }
   function heatWire(root) {
@@ -2551,11 +2561,14 @@
         this.parentNode.hidden = true;
         examIntro(document.getElementById("paperq"), { id: x.id + (onlyMid ? ":mid" : ""), paper: !onlyMid, mcqs: qlist().map(function (c) { c._lid = x.id; return c; }) }, function () { paperView(id); });
       };
+      /* an unfinished exam on this paper (after a reload or a swipe back): open straight on "Resume the exam" */
+      if (examSaved({ id: x.id, mcqs: qlist() })) document.getElementById("exam-btn").click();
     }
   }
 
   function notFound() {
-    setView('<div class="wrap"><h1>Not built yet</h1><p>This lecture is on the list, but its page is not ready. <a href="#/">Back to the home page</a>.</p></div>', "Not ready");
+    var lec = /^#\/lecture\//.test(location.hash);
+    setView('<div class="wrap"><h1>' + (lec ? "Not built yet" : "Page not found") + '</h1><p>' + (lec ? "This lecture is on the list, but its page is not ready." : "This page does not exist or is not open yet.") + ' <a href="#/">Back to the home page</a>.</p></div>', lec ? "Not ready" : "Not found");
   }
 
   /* ---------- what's new ---------- */
@@ -3025,7 +3038,7 @@
     if (mid) html += '<div class="chips quick wk-scope" role="group" aria-label="Which lectures"><button type="button" data-w="midterm" aria-pressed="' + only + '"' + (only ? ' class="on"' : "") + ">" + esc(mid.title) + ' lectures</button><button type="button" data-w="all" aria-pressed="' + !only + '"' + (!only ? ' class="on"' : "") + ">All lectures</button></div>";
     if (!W.weak.length) {
       html += '<p class="empty-note">' + (W.rows.length ? "No weak spots: you score 90% or more in every lecture you have practised" + (W.scope ? " for this midterm" : "") + ". Well done." : "Not enough answers yet. Answer at least 3 questions in a few lectures" + (W.scope ? " from this midterm" : "") + " and your weak spots will show here.") + "</p>";
-      if (W.untried.length) html += '<p class="meta">Not practised yet: ' + W.untried.slice(0, 8).map(function (lid) { return '<a href="#/subject/' + S.lectures[lid].subject + "/questions/" + lid + '">' + esc(lectureTitle(lid) || S.lectures[lid].title) + "</a>"; }).join(", ") + (W.untried.length > 8 ? "…" : "") + ".</p>";
+      if (W.untried.length) html += '<p class="meta">Fewer than 3 answers so far: ' + W.untried.slice(0, 8).map(function (lid) { return '<a href="#/subject/' + S.lectures[lid].subject + "/questions/" + lid + '">' + esc(lectureTitle(lid) || S.lectures[lid].title) + "</a>"; }).join(", ") + (W.untried.length > 8 ? "…" : "") + ".</p>";
       setView(html + "</div>", "Weak spots"); wkWire(); return;
     }
     html += '<ol class="wk-list">' + W.weak.map(function (x) {
@@ -3033,7 +3046,7 @@
       return '<li><a href="#/subject/' + S.lectures[x.lid].subject + "/questions/" + x.lid + '"><span class="wk-name">' + esc(lectureTitle(x.lid) || S.lectures[x.lid].title) + '</span><span class="wk-num">' + x.pct + "% right · " + x.r + "/" + x.a + (x.miss ? " · " + x.miss + " to redo" : "") + '</span><span class="pb-track"><span class="pb-fill ' + tone + '" style="--w:' + Math.max(2, x.pct) + '%"></span></span></a><label class="wk-pick"><input type="checkbox" class="wk-chk" value="' + x.lid + '" checked><span>Quiz</span></label></li>';
     }).join("") + "</ol>" +
       '<p class="meta wk-hint">Tick the lectures to include in the quiz, or tap a lecture to practise it on its own.</p><div class="row"><button class="btn primary" id="wk-go" type="button">Start the weak-spot quiz (' + N + " questions)</button></div>" +
-      (W.untried.length ? '<p class="meta">Not practised yet' + (W.scope ? " for this midterm" : "") + ": " + W.untried.slice(0, 6).map(function (lid) { return '<a href="#/subject/' + S.lectures[lid].subject + "/questions/" + lid + '">' + esc(lectureTitle(lid) || S.lectures[lid].title) + "</a>"; }).join(", ") + (W.untried.length > 6 ? "…" : "") + ".</p>" : "") +
+      (W.untried.length ? '<p class="meta">Fewer than 3 answers so far' + (W.scope ? " in this midterm" : "") + ": " + W.untried.slice(0, 6).map(function (lid) { return '<a href="#/subject/' + S.lectures[lid].subject + "/questions/" + lid + '">' + esc(lectureTitle(lid) || S.lectures[lid].title) + "</a>"; }).join(", ") + (W.untried.length > 6 ? "…" : "") + ".</p>" : "") +
       '<div id="wkq"></div></div>';
     setView(html, "Weak spots"); wkWire(); animateRings();
     var goB = document.getElementById("wk-go");
@@ -3078,7 +3091,7 @@
     var st = store.get("sina:stats", {}), seen = 0, ok = 0, rows = [];
     Object.keys(st).forEach(function (lid) { if (!inProgram(lid)) return; seen += st[lid][0]; ok += st[lid][1]; rows.push({ lid: lid, n: st[lid][0], ok: st[lid][1], pct: Math.round(st[lid][1] / st[lid][0] * 100) }); });
     var acc = seen ? Math.round(ok / seen * 100) : 0, mk = mistakeList().length, streak = streakDays();
-    var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / My progress</p><h1>My progress</h1><p class="meta">Saved on this device only.</p>' +
+    var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / My progress</p><h1>My progress</h1><p class="meta">' + (window.SinaSync && SinaSync.acc() ? "Saved on this device and synced to your Sina account." : 'Saved on this device only. <a href="#/account">Create an account</a> to keep it on all your devices.') + '</p>' +
       '<div class="prog-top"><div class="prog-card">' + ringSVG(seen ? acc : null, seen ? "Overall accuracy" : "No answers yet") + '<span>' + (seen ? "Overall accuracy" : "No answers yet") + '</span></div>' +
       '<div class="prog-card"><b class="big">' + seen + '</b><span>questions answered</span></div>' +
       '<div class="prog-card"><b class="big">' + streak + '</b><span>day' + (streak === 1 ? "" : "s") + " in a row</span></div>" +
@@ -3201,7 +3214,7 @@
   function caseHTML(q) {
     var c = q.case; if (!c) return "";
     return '<div class="case-box"><p class="case-h"><span>' + esc(c.title) + "</span><span>" + c.n + " of " + c.of + '</span></p><p class="case-stem">' + esc(c.stem) + "</p>" +
-      '<figure class="qimg case-img"><img src="' + esc(c.img || "files/cases/" + c.id + ".jpg") + '" alt="Picture for this case" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Tap the picture to enlarge it.</figcaption></figure></div>';
+      '<figure class="qimg case-img"><img src="' + esc(c.img || "files/cases/" + c.id + ".jpg") + '" alt="Picture for this case" loading="lazy" data-fail="parent"><figcaption>Tap the picture to enlarge it.</figcaption></figure></div>';
   }
   function qimgHTML(q) {
     return [].concat(q.img).map(function (src) { return '<figure class="qimg"><img src="' + esc(src) + '" alt="Picture for this question" loading="lazy"><figcaption>Tap the picture to enlarge it.</figcaption></figure>'; }).join("");
@@ -3209,12 +3222,25 @@
   document.addEventListener("click", function (e) { var im = e.target.closest && e.target.closest(".qimg img"); if (im) { e.preventDefault(); akZoom(im.src, im.alt); } });
 
   /* ---------- exam mode: timer, no feedback until the end ---------- */
-  function examPanel(p, set, back) {
-    var qs = set.mcqs, n = qs.length, sel = qs.map(function () { return []; }), i = 0, LET = "abcdefgh";
-    var secs = n * 60, end = Date.now() + secs * 1000, timer = null, over = false;
+  /* an exam in progress is kept on this device (answers, question, end time), so a reload or a swipe back does not lose it;
+     the exam page then offers to resume it. Cleared when the exam is submitted. */
+  var EXAM_KEY = "sinaui:exam";
+  function examSaved(set) {
+    try {
+      var x = JSON.parse(localStorage.getItem(EXAM_KEY) || "null"), keys = set.mcqs.map(qKey).join("|");
+      return x && x.id === set.id && x.keys === keys && x.sel && x.sel.length === set.mcqs.length ? x : null;
+    } catch (e) { return null; }
+  }
+  function examPanel(p, set, back, resume) {
+    var qs = set.mcqs, n = qs.length, sel = resume ? resume.sel : qs.map(function () { return []; }), i = resume ? Math.min(resume.i || 0, n - 1) : 0, LET = "abcdefgh";
+    var secs = n * 60, end = resume ? resume.end : Date.now() + secs * 1000, timer = null, over = false, keys = qs.map(qKey).join("|");
+    function save() { try { localStorage.setItem(EXAM_KEY, JSON.stringify({ id: set.id, keys: keys, sel: sel, i: i, end: end })); } catch (e) {} }
+    function leaving(e) { if (!over && document.body.contains(p)) { e.preventDefault(); e.returnValue = ""; } }
+    window.addEventListener("beforeunload", leaving);
     function fmt(s) { s = Math.max(0, Math.round(s)); var m = Math.floor(s / 60); return m + ":" + ("0" + (s % 60)).slice(-2); }
     function multi() { return true; }
     function render() {
+      save();
       var q = qs[i], qfig = q._fig, qph = q.img ? qimgHTML(q) : q.m3d ? m3dHTML(q) : q.flow ? flowHTML(q, false) : q.occ ? occHTML(q, false) : q.target ? photoQ(q._lid || set.id, q.target) : "";
       var pic = qph || (q.target && qfig ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "x" + i }) + "</div>" : "");
       p.innerHTML = '<div class="exam-bar"><span class="exam-time" id="xt">' + fmt((end - Date.now()) / 1000) + '</span><span class="meta"></span><button class="btn small primary" id="xsub">Submit</button></div>' +
@@ -3235,7 +3261,8 @@
     function tick() { var left = (end - Date.now()) / 1000, el = document.getElementById("xt"); if (!el) { clearInterval(timer); return; } el.textContent = fmt(left); el.classList.toggle("low", left < 120); if (left <= 0 && !over) submit(true); }
     function submit(auto) {
       if (!auto) { var blank = sel.filter(function (s) { return !s.length; }).length; if (!confirm(blank ? blank + " question" + (blank > 1 ? "s are" : " is") + " unanswered. Submit anyway?" : "Submit the exam?")) return; }
-      over = true; clearInterval(timer);
+      over = true; clearInterval(timer); window.removeEventListener("beforeunload", leaving);
+      try { localStorage.removeItem(EXAM_KEY); } catch (e) {}
       var score = 0, used = secs - Math.max(0, (end - Date.now()) / 1000);
       var res = qs.map(function (q, k) { var ans = q.answers || [q.answer], s = sel[k], ok = s.length === ans.length && s.every(function (x) { return ans.indexOf(x) > -1; }); score += qPoints(q, s); trackAnswer(q, set.id, ok); return ok; });
       score = Math.round(score * 100) / 100;
@@ -3262,9 +3289,13 @@
     render(); timer = setInterval(tick, 1000);
   }
   function examIntro(p, set, back) {
-    var n = set.mcqs.length;
-    p.innerHTML = '<div class="exam-intro"><h2>Exam mode</h2><p>' + n + " questions · " + n + " minute" + (n > 1 ? "s" : "") + ' (1 per question). No answers are shown until you submit. You can move freely between questions and change your answers.</p><div class="row"><button class="btn primary" id="xgo">Start the exam</button>' + (back ? '<button class="btn" id="xback">Cancel</button>' : "") + "</div></div>";
-    p.querySelector("#xgo").onclick = function () { examPanel(p, set, back); };
+    var n = set.mcqs.length, sv = examSaved(set);
+    var svTxt = sv ? (function () { var a = sv.sel.filter(function (s) { return s.length; }).length, left = Math.max(0, Math.round((sv.end - Date.now()) / 60000));
+      return '<p class="meta">You have an unfinished exam here: ' + a + " of " + n + " answered, " + (left ? "about " + left + " min left." : "time is up, so resuming shows your result.") + "</p>"; })() : "";
+    p.innerHTML = '<div class="exam-intro"><h2>Exam mode</h2><p>' + n + " questions · " + n + " minute" + (n > 1 ? "s" : "") + ' (1 per question). No answers are shown until you submit. You can move freely between questions and change your answers.</p>' + svTxt + '<div class="row">' +
+      (sv ? '<button class="btn primary" id="xres">Resume the exam</button><button class="btn" id="xgo">Start again</button>' : '<button class="btn primary" id="xgo">Start the exam</button>') + (back ? '<button class="btn" id="xback">Cancel</button>' : "") + "</div></div>";
+    p.querySelector("#xgo").onclick = function () { try { localStorage.removeItem(EXAM_KEY); } catch (e) {} examPanel(p, set, back); };
+    if (sv) p.querySelector("#xres").onclick = function () { examPanel(p, set, back, sv); };
     if (back) p.querySelector("#xback").onclick = back;
   }
 
@@ -4097,29 +4128,33 @@
     return Math.round((d - t) / 864e5);
   }
   /* the cram plan's numbers, also used by the midterm page: per lecture right/total, questions a day, the two least covered */
-  function midPlan(m, dl) {
-    var rt = store.get("sina:right", {}), rows = [], left = 0;
+  /* the one set of questions a midterm counts, per lecture: the lecture's own questions, plus past-paper questions
+     linked to that lecture (S.paperLec). Paper questions with no lecture link are left out: a subject's papers also
+     cover chapters that are not on this midterm. Each question counts once. The ring, the plan and the midterm page all use this. */
+  function midRows(m) {
+    var rt = store.get("sina:right", {}), seen = {}, rows = [], at = {}, pl = S.paperLec || {};
     m.groups.forEach(function (g) { g.items.forEach(function (id) {
-      var L = S.lectures[id]; if (!L) return;
-      var fig = L.visual && L.visual.figure, total = 0, right = 0;
-      (L.mcqs || []).forEach(function (q) { if (q.target && !fig) return; total++; if (rt[qKey(q)]) right++; });
-      left += total - right;
-      rows.push({ id: id, title: lectureTitle(id) || L.title, total: total, right: right, cov: total ? right / total : 1 });
+      var L = S.lectures[id]; if (!L || at[id]) return;
+      var fig = L.visual && L.visual.figure, r = { id: id, title: lectureTitle(id) || L.title, total: 0, right: 0 };
+      (L.mcqs || []).forEach(function (q) { if (q.target && !fig) return; var k = qKey(q); if (seen[k]) return; seen[k] = 1; r.total++; if (rt[k]) r.right++; });
+      at[id] = r; rows.push(r);
     }); });
+    (S.papers || []).forEach(function (x) {
+      if (midSubs(m).indexOf(x.subject) < 0 || !x.questions) return;
+      x.questions.forEach(function (q) { var k = qKey(q), r = at[pl[k]]; if (!r || seen[k]) return; seen[k] = 1; r.total++; if (rt[k]) r.right++; });
+    });
+    rows.forEach(function (r) { r.cov = r.total ? r.right / r.total : 1; });
+    return rows;
+  }
+  function midPlan(m, dl) {
+    var rows = midRows(m), left = 0;
+    rows.forEach(function (r) { left += r.total - r.right; });
     var sorted = rows.slice().sort(function (a, b) { return a.cov - b.cov; });
     return { rows: rows, left: left, perDay: Math.ceil(left / Math.max(dl || 1, 1)), weak: sorted.filter(function (r) { return r.cov < 1; }).slice(0, 2) };
   }
   function cramPlan(m, dl) {
-    var rt = store.get("sina:right", {}), st = store.get("sina:stats", {}), byL = {}, rows = [], left = 0;
-    Object.keys(rt).forEach(function (k) { byL[k] = rt[k]; });
-    m.groups.forEach(function (g) { g.items.forEach(function (id) {
-      var L = S.lectures[id]; if (!L) return;
-      var fig = L.visual && L.visual.figure, total = 0, right = 0;
-      (L.mcqs || []).forEach(function (q) { if (q.target && !fig) return; total++; if (rt[qKey(q)]) right++; });
-      var s2 = st[id] || [0, 0], acc = s2[0] ? Math.round(s2[1] / s2[0] * 100) : null;
-      left += total - right;
-      rows.push({ id: id, title: lectureTitle(id) || L.title, total: total, right: right, cov: total ? right / total : 1, acc: acc });
-    }); });
+    var st = store.get("sina:stats", {}), rows = midRows(m), left = 0;
+    rows.forEach(function (r) { var s2 = st[r.id] || [0, 0]; r.acc = s2[0] ? Math.round(s2[1] / s2[0] * 100) : null; left += r.total - r.right; });
     rows.sort(function (a, b) { return a.cov - b.cov || (a.acc === null ? -1 : a.acc) - (b.acc === null ? -1 : b.acc); });
     var perDay = Math.ceil(left / Math.max(dl, 1));
     /* say which days the plan counts: today up to the day before the exam */
@@ -4141,10 +4176,8 @@
   }
   /* ---------- home: midterm countdown (flip) and progress ring ---------- */
   function midStats(m) {
-    var ids = [].concat.apply([], m.groups.map(function (g) { return g.items; })), total = 0, rt = store.get("sina:right", {}), done = 0, keys = {};
-    ids.forEach(function (id) { var L = S.lectures[id]; if (!L) return; var fig = L.visual && L.visual.figure; (L.mcqs || []).forEach(function (q) { if (q.target && !fig) return; var k = qKey(q); if (!keys[k]) { total++; keys[k] = 1; } }); });
-    (S.papers || []).forEach(function (x) { if (midSubs(m).indexOf(x.subject) < 0 || !x.questions) return; x.questions.forEach(function (q) { var k = qKey(q); if (!keys[k]) { total++; keys[k] = 1; } }); });
-    Object.keys(rt).forEach(function (k) { if (keys[k]) done++; });
+    var total = 0, done = 0;
+    midRows(m).forEach(function (r) { total += r.total; done += r.right; });
     return { total: total, done: done, pct: !total ? 0 : done && done < total ? Math.min(99, Math.max(1, Math.round(done / total * 100))) : Math.round(done / total * 100) };
   }
   function midWidgets(m) {
