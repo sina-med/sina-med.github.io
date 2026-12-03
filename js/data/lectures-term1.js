@@ -402,6 +402,13 @@ SINA.lectures["term1-intro"] = {
   },
   {
    "q": "The suffix -rrhaphy means:",
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/30.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 30
+    }
+   ],
    "options": [
     "Surgical suturing",
     "Flow",
@@ -413,6 +420,13 @@ SINA.lectures["term1-intro"] = {
   },
   {
    "q": "The suffix -rrhexis means:",
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/32.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 32
+    }
+   ],
    "options": [
     "Flow",
     "Bleeding",
@@ -424,6 +438,13 @@ SINA.lectures["term1-intro"] = {
   },
   {
    "q": "Which suffix means 'surgical creation of an opening to the body surface'?",
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/32.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 32
+    }
+   ],
    "options": [
     "-plasty",
     "-otomy",
@@ -453,6 +474,13 @@ SINA.lectures["term1-intro"] = {
   },
   {
    "q": "'Eupnoea' means:",
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/37.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 37
+    }
+   ],
    "options": [
     "Difficult breathing",
     "Rapid breathing",
@@ -482,6 +510,13 @@ SINA.lectures["term1-intro"] = {
   },
   {
    "q": "Which is a 'pertaining to' suffix?",
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/31.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 31
+    }
+   ],
    "options": [
     "-ac",
     "-osis",
@@ -493,6 +528,13 @@ SINA.lectures["term1-intro"] = {
   },
   {
    "q": "Pain is classified as a:",
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/29.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 29
+    }
+   ],
    "options": [
     "Diagnosis",
     "Symptom",
@@ -527,6 +569,13 @@ SINA.lectures["term1-intro"] = {
   },
   {
    "q": "'Myelopathy' means disease of the:",
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/33.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 33
+    }
+   ],
    "options": [
     "Kidney pelvis",
     "Muscle",
@@ -538,6 +587,13 @@ SINA.lectures["term1-intro"] = {
   },
   {
    "q": "The region above the stomach is the:",
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/39.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 39
+    }
+   ],
    "options": [
     "Hypogastric region",
     "Umbilical region",
@@ -1953,6 +2009,13 @@ SINA.lectures["term1-resp"] = {
   },
   {
    "q": "Which combining form means lung?",
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/09.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 9
+    }
+   ],
    "options": [
     "phon/o",
     "pleur/o",
@@ -2128,6 +2191,13 @@ SINA.lectures["term1-resp"] = {
   },
   {
    "q": "'Epistaxis' means:",
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/24.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 24
+    }
+   ],
    "options": [
     "Sneezing",
     "Runny nose",
@@ -2139,6 +2209,13 @@ SINA.lectures["term1-resp"] = {
   },
   {
    "q": "'Hypercapnia' means:",
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/27.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 27
+    }
+   ],
    "options": [
     "Excess carbon dioxide in the blood",
     "Fast, shallow breathing",
@@ -2168,6 +2245,13 @@ SINA.lectures["term1-resp"] = {
   },
   {
    "q": "Pus in the pleural cavity is:",
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/32.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 32
+    }
+   ],
    "options": [
     "Haemothorax",
     "Pneumothorax",
@@ -2179,6 +2263,13 @@ SINA.lectures["term1-resp"] = {
   },
   {
    "q": "'Bronchiectasis' is:",
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/31.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 31
+    }
+   ],
    "options": [
     "Permanent dilation of the bronchi",
     "Bronchial bleeding",
@@ -2190,6 +2281,13 @@ SINA.lectures["term1-resp"] = {
   },
   {
    "q": "Atelectasis is:",
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/35.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 35
+    }
+   ],
    "options": [
     "Pus in the lung",
     "Fluid in alveoli",
@@ -2201,6 +2299,13 @@ SINA.lectures["term1-resp"] = {
   },
   {
    "q": "A barking cough with stridor in a child suggests:",
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/29.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 29
+    }
+   ],
    "options": [
     "Diphtheria",
     "Pertussis",
@@ -2212,6 +2317,13 @@ SINA.lectures["term1-resp"] = {
   },
   {
    "q": "Pertussis is also known as:",
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/30.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 30
+    }
+   ],
    "options": [
     "Whooping cough",
     "Diphtheria",
@@ -2223,6 +2335,13 @@ SINA.lectures["term1-resp"] = {
   },
   {
    "q": "The surgical creation of an opening into the trachea for a breathing tube is:",
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/10.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 10
+    }
+   ],
    "options": [
     "Tracheotomy",
     "Thoracotomy",
@@ -2234,6 +2353,13 @@ SINA.lectures["term1-resp"] = {
   },
   {
    "q": "Bronchopneumonia differs from lobar pneumonia by:",
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/37.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 37
+    }
+   ],
    "options": [
     "Affecting only the pleura",
     "Being localised, affecting bronchioles",
@@ -2771,6 +2897,13 @@ SINA.lectures["term1-gi"] = {
   },
   {
    "q": "'Sublingual' means:",
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/10.jpg",
+     "lec": "Digestive system terminology",
+     "n": 10
+    }
+   ],
    "options": [
     "Around the mouth",
     "Behind the teeth",
@@ -3535,6 +3668,13 @@ SINA.lectures["term1-endocrine"] = {
   },
   {
    "q": "'Homeostasis' is formed from:",
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/04.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 4
+    }
+   ],
    "options": [
     "homo same + stasis stop",
     "hom/o blood + stasis",
@@ -3546,6 +3686,13 @@ SINA.lectures["term1-endocrine"] = {
   },
   {
    "q": "Which combining form refers to the adrenal glands?",
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/06.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 6
+    }
+   ],
    "options": [
     "thym/o",
     "adren/o",
@@ -3575,6 +3722,13 @@ SINA.lectures["term1-endocrine"] = {
   },
   {
    "q": "The pineal gland influences:",
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/12.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 12
+    }
+   ],
    "options": [
     "The sleep-wakefulness cycle",
     "Calcium",
@@ -3678,6 +3832,13 @@ SINA.lectures["term1-endocrine"] = {
   },
   {
    "q": "MSH causes:",
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/10.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 10
+    }
+   ],
    "options": [
     "Skin darkening",
     "Ovulation",
@@ -3689,6 +3850,13 @@ SINA.lectures["term1-endocrine"] = {
   },
   {
    "q": "ADH acts by:",
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/11.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 11
+    }
+   ],
    "options": [
     "Reducing water lost in urine",
     "Stimulating labour",
@@ -3700,6 +3868,13 @@ SINA.lectures["term1-endocrine"] = {
   },
   {
    "q": "Oxytocin stimulates:",
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/11.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 11
+    }
+   ],
    "options": [
     "Sleep",
     "Sperm production",
@@ -3711,6 +3886,13 @@ SINA.lectures["term1-endocrine"] = {
   },
   {
    "q": "Where is ADH made?",
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/11.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 11
+    }
+   ],
    "options": [
     "Adrenal",
     "Anterior pituitary",
@@ -3722,6 +3904,13 @@ SINA.lectures["term1-endocrine"] = {
   },
   {
    "q": "Melatonin regulates:",
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/12.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 12
+    }
+   ],
    "options": [
     "Sleep-wake cycle",
     "Blood pressure",
@@ -3733,6 +3922,13 @@ SINA.lectures["term1-endocrine"] = {
   },
   {
    "q": "Which hormone raises blood glucose?",
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/13.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 13
+    }
+   ],
    "options": [
     "Oxytocin",
     "Glucagon",
@@ -4266,6 +4462,13 @@ SINA.lectures["term1-nervous"] = {
   },
   {
    "q": "A glioma is a tumour of:",
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/10.jpg",
+     "lec": "Nervous system terminology",
+     "n": 10
+    }
+   ],
    "options": [
     "A nerve",
     "Bone marrow",
@@ -4277,6 +4480,13 @@ SINA.lectures["term1-nervous"] = {
   },
   {
    "q": "A meningocele is:",
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/11.jpg",
+     "lec": "Nervous system terminology",
+     "n": 11
+    }
+   ],
    "options": [
     "A tumour",
     "Softening of the meninges",
@@ -4288,6 +4498,13 @@ SINA.lectures["term1-nervous"] = {
   },
   {
    "q": "myel/o can mean:",
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/12.jpg",
+     "lec": "Nervous system terminology",
+     "n": 12
+    }
+   ],
    "options": [
     "Brain",
     "Cord or marrow",
@@ -4322,6 +4539,13 @@ SINA.lectures["term1-nervous"] = {
   },
   {
    "q": "'Hemiparesis' means:",
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/14.jpg",
+     "lec": "Nervous system terminology",
+     "n": 14
+    }
+   ],
    "options": [
     "Partial paralysis of one half of the body",
     "Nerve pain",
@@ -4333,6 +4557,13 @@ SINA.lectures["term1-nervous"] = {
   },
   {
    "q": "'Quadriplegia' means:",
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/14.jpg",
+     "lec": "Nervous system terminology",
+     "n": 14
+    }
+   ],
    "options": [
     "Loss of speech",
     "Partial paralysis",
@@ -4344,6 +4575,13 @@ SINA.lectures["term1-nervous"] = {
   },
   {
    "q": "'Aphasia' means:",
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/14.jpg",
+     "lec": "Nervous system terminology",
+     "n": 14
+    }
+   ],
    "options": [
     "Difficulty swallowing",
     "Loss of voice",
@@ -4355,6 +4593,13 @@ SINA.lectures["term1-nervous"] = {
   },
   {
    "q": "'Neurolysis' is:",
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/13.jpg",
+     "lec": "Nervous system terminology",
+     "n": 13
+    }
+   ],
    "options": [
     "Destruction of a nerve",
     "Nerve tumour",
@@ -5598,6 +5843,13 @@ SINA.lectures["term1-repro"] = {
   },
   {
    "q": "'Mastopexy' is:",
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/08.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 8
+    }
+   ],
    "options": [
     "Breast pain",
     "Breast lift",
@@ -5609,6 +5861,13 @@ SINA.lectures["term1-repro"] = {
   },
   {
    "q": "'Orchiopexy' is performed for:",
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/34.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 34
+    }
+   ],
    "options": [
     "An undescended testis",
     "Hydrocele",
@@ -6158,6 +6417,13 @@ SINA.lectures["term1-msk"] = {
   },
   {
    "q": "The shaft of a long bone is the:",
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/05.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 5
+    }
+   ],
    "options": [
     "Diaphysis",
     "Endosteum",
@@ -6274,6 +6540,13 @@ SINA.lectures["term1-msk"] = {
   },
   {
    "q": "kyph/o means:",
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/09.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 9
+    }
+   ],
    "options": [
     "Stiff",
     "Bent, hump",
@@ -6303,6 +6576,13 @@ SINA.lectures["term1-msk"] = {
   },
   {
    "q": "An autograft comes from:",
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/16.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 16
+    }
+   ],
    "options": [
     "The same individual",
     "Another species",
@@ -6314,6 +6594,18 @@ SINA.lectures["term1-msk"] = {
   },
   {
    "q": "'Tetraplegia' means paralysis of:",
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/16.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 16
+    },
+    {
+     "src": "files/slides/term1-msk/18.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 18
+    }
+   ],
    "options": [
     "One limb",
     "Both legs",
@@ -6348,6 +6640,13 @@ SINA.lectures["term1-msk"] = {
   },
   {
    "q": "'Brachydactyly' means:",
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/15.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 15
+    }
+   ],
    "options": [
     "Short fingers",
     "Extra fingers",
@@ -6853,6 +7152,13 @@ SINA.lectures["term1-skin"] = {
   },
   {
    "q": "Which combining form means nail?",
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/05.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 5
+    }
+   ],
    "options": [
     "kerat/o",
     "onych/o",
@@ -6941,6 +7247,13 @@ SINA.lectures["term1-skin"] = {
   },
   {
    "q": "An open comedo is a:",
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/12.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 12
+    }
+   ],
    "options": [
     "Blackhead",
     "Whitehead",
