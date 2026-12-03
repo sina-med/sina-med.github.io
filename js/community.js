@@ -431,12 +431,14 @@
 
   /* ---------- threads: one topic per thread, for example what a teacher said about the midterm ---------- */
   function lecOptions() {
-    var A = window.SinaApp || {}, seen = {}, h = '<option value="">No lecture</option>';
+    var A = window.SinaApp || {}, seen = {}, h = '<option value="" disabled selected>Choose a lecture</option><option value="-">Not about one lecture</option>';
     var add = function (label, items) {
+      /* midterms list lecture ids, subjects list {id, title} */
+      items = items.map(function (it) { return typeof it === "string" ? { id: it, title: A.lectureTitle ? A.lectureTitle(it) : it } : it; });
       var o = items.filter(function (it) { return it.id && !seen[it.id]; }).map(function (it) { seen[it.id] = 1; return '<option value="' + esc(it.id) + '">' + esc(String(it.title || it.id).split(":")[0]) + "</option>"; }).join("");
       if (o) h += '<optgroup label="' + esc(label) + '">' + o + "</optgroup>";
     };
-    try { (A.midterms ? A.midterms() : []).forEach(function (m) { var it = []; (m.groups || []).forEach(function (g) { it = it.concat(g.items || []); }); add("Midterm: " + (m.name || ""), it); }); } catch (e) {}
+    try { (A.midterms ? A.midterms() : []).forEach(function (m) { var it = []; (m.groups || []).forEach(function (g) { it = it.concat(g.items || []); }); add("Midterm: " + (m.title || m.name || ""), it); }); } catch (e) {}
     try { (A.subjects ? A.subjects() : []).forEach(function (s) { var it = []; (s.groups || []).forEach(function (g) { it = it.concat(g.items || []); }); add(s.name || s.id, it); }); } catch (e) {}
     return h;
   }
@@ -470,7 +472,7 @@
       box.innerHTML = '<form class="ch-pick th-form" id="th-form"><h2>New thread</h2>' +
         '<label for="th-ti">Title</label><input id="th-ti" maxlength="90" required placeholder="e.g. Pr. Dinh Xuan: what to know for the midterm">' +
         '<label for="th-k">Type</label><select id="th-k"><option value="q">Question</option><option value="t">Teacher mention: what a teacher said</option><option value="n">Notes</option></select>' +
-        '<label for="th-l">Lecture (optional)</label><select id="th-l">' + lecOptions() + "</select>" +
+        '<label for="th-l">Lecture</label><select id="th-l" required>' + lecOptions() + "</select><p class=\"th-hint\">Threads tagged with a lecture also show on that midterm's page.</p>" +
         '<label for="th-x">First note</label><textarea id="th-x" rows="4" maxlength="480" required placeholder="What did the teacher say? Be precise, and say when (lecture, revision session…)."></textarea>' +
         '<div class="row"><button class="btn primary" type="submit">Start thread</button><button type="button" class="btn" id="th-cancel">Cancel</button></div><p class="ch-err" id="th-err" role="alert"></p></form>';
       document.getElementById("th-ti").focus();
@@ -479,6 +481,8 @@
         e.preventDefault();
         var ti = document.getElementById("th-ti").value.replace(/\s+/g, " ").trim(), x = document.getElementById("th-x").value.trim(), l = document.getElementById("th-l").value, er = document.getElementById("th-err"), b = e.target.querySelector("[type=submit]");
         if (ti.length < 3) { er.textContent = "Give the thread a title (3 characters at least)."; return; }
+        if (!l) { er.textContent = "Choose a lecture, or \u201cNot about one lecture\u201d."; return; }
+        if (l === "-") l = "";
         if (!x) { er.textContent = "Write the first note."; return; }
         if (myRooms().indexOf(room) < 0) { er.textContent = "Log in to your Sina account to write here."; return; }
         b.disabled = true; er.textContent = "";
@@ -494,10 +498,22 @@
     };
     document.getElementById("th-help").onclick = function () { threadsTour(true); };
     if (!(opt && opt.open)) threadsTour(false);
-    /* #/chat/y2/threads/new/<lecture>: "Ask a question" from the midterm page */
-    if (opt && opt.open) { document.getElementById("th-new").click(); var ls = document.getElementById("th-l"); if (ls && opt.l) ls.value = opt.l; }
+    /* #/chat/y2/threads/new/<lecture>: "Ask" from the midterm page. Threads already there come first, filtered to that lecture,
+       so nobody asks again what was answered; the form opens straight away only when there is nothing to read */
+    function openForm() { if (!box.firstChild) document.getElementById("th-new").click(); var ls = document.getElementById("th-l"); if (ls && opt && opt.l) ls.value = opt.l; }
+    var asked = !!(opt && opt.open);
+    function firstLoad() {
+      asked = false;
+      var same = Object.keys(all).filter(function (id) { return !opt.l || all[id].l === opt.l; });
+      if (!same.length) { openForm(); return; }
+      pick = opt.l || ""; draw();
+      var lname = opt.l ? String(window.SinaApp ? SinaApp.lectureTitle(opt.l) : opt.l).split(":")[0] : "";
+      box.innerHTML = '<div class="th-first" role="status"><p><b>' + (same.length === 1 ? "1 thread" : same.length + " threads") + (lname ? " on " + esc(lname) : "") + "</b> already. Check them first: your question may be answered.</p><div class=\"row\"><button type=\"button\" class=\"btn primary\" id=\"th-go\">Start a new thread</button>" + (pick ? '<button type="button" class="btn" id="th-allq">See all threads</button>' : "") + "</div></div>";
+      document.getElementById("th-go").onclick = function () { box.innerHTML = ""; openForm(); };
+      var aq = document.getElementById("th-allq"); if (aq) aq.onclick = function () { pick = ""; box.innerHTML = ""; draw(); };
+    }
     ready().then(function () {
-      var ref = db.ref("threads/" + room), fn = function (s) { all = s.val() || {}; draw(); };
+      var ref = db.ref("threads/" + room), fn = function (s) { all = s.val() || {}; draw(); if (asked) firstLoad(); };
       ref.on("value", fn, function () { list.innerHTML = '<li class="ch-empty">Threads are not switched on yet.</li>'; });
       offs.push(function () { ref.off("value", fn); });
     }).catch(function () { list.innerHTML = '<li class="ch-empty">Could not connect to the chat. Check your connection and reload.</li>'; });
@@ -529,6 +545,14 @@
         if (!t) { hd.innerHTML = '<h2 class="th-h">This thread was removed.</h2>'; form.hidden = true; return; }
         hd.innerHTML = (t.pin || KINDS[t.k] ? '<p class="th-tags">' + (t.pin ? '<span class="th-pin">Pinned</span>' : "") + kindTag(t.k) + "</p>" : "") + '<h2 class="th-h">' + esc(t.ti) + '</h2><p class="meta">' + (t.l ? lecTag(t.l, true) + " · " : "") + "Started by " + esc(t.n || "?") + " · " + ago(t.t || Date.now()) + "</p>" +
           (isMod() ? '<p class="row"><button type="button" class="btn sm" id="th-pin">' + (t.pin ? "Unpin" : "Pin") + '</button><button type="button" class="btn sm" id="th-del">Delete thread</button></p>' : "");
+        if (!t.l && (t.u === uid || isMod())) {
+          hd.insertAdjacentHTML("beforeend", '<form class="th-addl" id="th-addl"><label for="th-al">This thread has no lecture, so it doesn\u2019t show on a midterm page.</label><div class="ch-row"><select id="th-al" required>' + lecOptions() + '</select><button class="btn sm" type="submit">Add lecture</button></div><p class="ch-err" role="alert"></p></form>');
+          document.getElementById("th-addl").onsubmit = function (e) {
+            e.preventDefault(); var v = document.getElementById("th-al").value, er = e.target.querySelector(".ch-err");
+            if (!v || v === "-") { er.textContent = "Choose a lecture."; return; }
+            tref.child("l").set(v).catch(function () { er.textContent = "Could not save. The database rules need the update in community/chat-rules.json."; });
+          };
+        }
         if (isMod()) {
           document.getElementById("th-pin").onclick = function () { tref.child("pin").set(t.pin ? null : true).catch(function () { alert("Could not change the pin."); }); };
           document.getElementById("th-del").onclick = function () {

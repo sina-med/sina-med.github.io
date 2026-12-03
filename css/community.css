@@ -116,7 +116,7 @@ a.cm-q:hover .cq-t { text-decoration: underline; }
 
 /* replies: the message being answered, the reply count, and the actions under a message */
 .ch-wrap { position: relative; }
-.cm-par { display: flex; flex-direction: column; gap: .05rem; width: 100%; margin: .2rem 0 .25rem; padding: .3rem .55rem; border: 0; border-left: 3px solid var(--accent); border-radius: 6px; background: var(--surface); color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
+.cm-par { display: flex; flex-direction: column; gap: .05rem; width: 100%; margin: .2rem 0 .25rem; padding: .3rem .55rem; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
 .cm.mine .cm-par { background: var(--bg); }
 .cm-par:hover .cp-x { text-decoration: underline; }
 .cp-n, .cp-k { font-size: .74rem; font-weight: 700; color: var(--accent); }
@@ -132,7 +132,7 @@ a.cm-q:hover .cq-t { text-decoration: underline; }
 .ch-new { position: absolute; left: 50%; bottom: .6rem; transform: translateX(-50%); padding: .35rem .9rem; border: 0; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font: inherit; font-size: .82rem; font-weight: 700; box-shadow: 0 4px 14px rgba(0, 0, 0, .18); cursor: pointer; }
 /* what waits above the box: a reply, a question, a picture */
 .ch-att:not([hidden]) { display: flex; flex-direction: column; gap: .35rem; }
-.ch-chip { position: relative; display: flex; flex-direction: column; padding: .4rem 2.4rem .4rem .65rem; border: 1px solid var(--line-strong); border-left: 3px solid var(--accent); border-radius: 10px; background: var(--surface); }
+.ch-chip { position: relative; display: flex; flex-direction: column; padding: .4rem 2.4rem .4rem .65rem; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--surface); }
 .ch-chip.q { padding: 0; border: 0; background: none; }
 .ch-chip.q .cm-q { margin: 0; padding-right: 2.2rem; }
 .ch-chip.pic { flex-direction: row; align-items: center; gap: .6rem; }
@@ -589,3 +589,10 @@ a.mt-lec:hover b { text-decoration: underline; }
 .th-kind.k-n { background: #e3eaf6; color: #23407a; }
 @media (max-width: 56rem) { .mt-grid { grid-template-columns: 1fr; } .mt-grid > .mt-talk-box { order: -1; } .mt-plan { padding-left: 0; border-left: 0; } }
 @media (max-width: 40rem) { .mt-card { padding: 1.1rem; } .mt-cb { min-height: 44px; } .mt-exam { width: 100%; } }
+.th-hint { margin: .1rem 0 .2rem; font-size: .8rem; color: var(--muted); }
+.th-first { margin: 0 0 1rem; padding: 1rem 1.1rem; border-radius: var(--radius); background: var(--accent-soft); }
+.th-first p { margin: 0 0 .7rem; }
+.th-first .row { flex-wrap: wrap; }
+.th-addl { margin: .4rem 0 .6rem; padding: .8rem .9rem; border-radius: 12px; border: 1px dashed var(--line-strong); font-size: .9rem; }
+.th-addl select { flex: 1; min-width: 0; font: inherit; padding: .4rem .5rem; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--bg); color: var(--ink); }
+.th-addl .ch-row { margin-top: .4rem; align-items: center; }
