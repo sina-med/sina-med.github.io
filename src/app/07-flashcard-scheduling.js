@@ -39,7 +39,7 @@
     var span = first === null ? 0 : d - first + 1;
     return '<div class="hm"><div class="hm-scroll"><div class="hm-months">' + months + '</div><div class="hm-grid">' + cols + "</div></div>" +
       '<p class="hm-tip" aria-live="polite">' + (tot ? "Tap a day to see its count." : "Each square is a day. It fills in as you study.") + "</p>" +
-      '<div class="hm-stats"><div><b>' + (act ? Math.round(tot / act) : 0) + '</b><span>daily average</span></div><div><b>' + (span ? Math.round(act / span * 100) : 0) + '%</b><span>days studied</span></div><div><b>' + best + '</b><span>longest streak</span></div><div><b>' + cur + '</b><span>current streak</span></div></div>' +
+      '<div class="hm-stats"><div><b>' + (act ? Math.round(tot / act) : 0) + '</b><span>daily average</span></div><div><b>' + (span ? Math.round(act / span * 100) : 0) + '%</b><span>days studied</span></div><div><b>' + best + '</b><span>longest flashcard streak</span></div><div><b>' + cur + '</b><span>current flashcard streak</span></div></div>' +
       '<div class="hm-key" aria-hidden="true">Less <i class="hm-0"></i><i class="hm-1"></i><i class="hm-2"></i><i class="hm-3"></i><i class="hm-4"></i> More</div></div>';
   }
   function heatWire(root) {

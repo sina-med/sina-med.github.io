@@ -119,10 +119,13 @@
         this.parentNode.hidden = true;
         examIntro(document.getElementById("paperq"), { id: x.id + (onlyMid ? ":mid" : ""), paper: !onlyMid, mcqs: qlist().map(function (c) { c._lid = x.id; return c; }) }, function () { paperView(id); });
       };
+      /* an unfinished exam on this paper (after a reload or a swipe back): open straight on "Resume the exam" */
+      if (examSaved({ id: x.id, mcqs: qlist() })) document.getElementById("exam-btn").click();
     }
   }
 
   function notFound() {
-    setView('<div class="wrap"><h1>Not built yet</h1><p>This lecture is on the list, but its page is not ready. <a href="#/">Back to the home page</a>.</p></div>', "Not ready");
+    var lec = /^#\/lecture\//.test(location.hash);
+    setView('<div class="wrap"><h1>' + (lec ? "Not built yet" : "Page not found") + '</h1><p>' + (lec ? "This lecture is on the list, but its page is not ready." : "This page does not exist or is not open yet.") + ' <a href="#/">Back to the home page</a>.</p></div>', lec ? "Not ready" : "Not found");
   }
 
