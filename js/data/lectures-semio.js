@@ -102,7 +102,7 @@ SINA.lectures["semio-resp-symptoms"] = {
   {
    "q": "Which is a cough receptor zone outside the chest?",
    "options": [
-    "The retina",
+    "The retina of the eye",
     "The ear canal",
     "The spleen",
     "The kidney"
@@ -117,10 +117,10 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Wrong: The retina is not a cough zone.",
+    "Wrong: the retina has no cough receptors; it is part of the eye, served by the optic nerve.",
     "Correct: The ear canal (vagus branch) can trigger cough.",
-    "Wrong: The spleen is not a cough zone.",
-    "Wrong: The kidney is not a cough zone."
+    "Wrong: an abdominal organ with no cough receptors (the stomach and oesophagus are on the list, the spleen is not).",
+    "Wrong: a retroperitoneal organ, far from the vagal cough pathway."
    ],
    "refs": [
     {
@@ -253,9 +253,9 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Wrong: Too short.",
+    "Wrong: two weeks of dry cough is an acute cough; the definition needs a productive cough 3 months a year, 2 years running.",
     "Wrong: One episode of blood is haemoptysis.",
-    "Wrong: Not the definition.",
+    "Wrong: a night cough points to GERD or asthma, not to chronic bronchitis.",
     "Correct: Productive cough 3 months a year for 2 consecutive years."
    ],
    "refs": [
@@ -321,10 +321,10 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Wrong: Too low.",
+    "Wrong: 10 mL a day is a modest expectoration; excessive starts above 30 mL.",
     "Wrong: Over 30 mL is excessive expectoration.",
     "Correct: Bronchorrhoea is over 100 mL/day.",
-    "Wrong: Too high a threshold."
+    "Wrong: there is no 500 mL threshold; bronchorrhoea starts above 100 mL a day."
    ],
    "refs": [
     {
@@ -342,7 +342,7 @@ SINA.lectures["semio-resp-symptoms"] = {
    "options": [
     "Asthma",
     "Pulmonary oedema",
-    "Allergy",
+    "An allergic reaction",
     "Anaerobic infection"
    ],
    "answer": 3,
@@ -357,7 +357,7 @@ SINA.lectures["semio-resp-symptoms"] = {
    "notes": [
     "Wrong: Asthma gives pearly sputum.",
     "Wrong: Oedema gives frothy pink sputum.",
-    "Wrong: Allergy does not cause a foul odour.",
+    "Wrong: an allergy gives clear sputum, not a foul odour.",
     "Correct: Anaerobes produce foul-smelling sputum."
    ],
    "refs": [
@@ -376,7 +376,7 @@ SINA.lectures["semio-resp-symptoms"] = {
    "options": [
     "Frothy, pink sputum",
     "Pearly sputum",
-    "Chocolate sputum",
+    "Chocolate-brown sputum",
     "Purulent sputum"
    ],
    "answer": 0,
@@ -627,10 +627,10 @@ SINA.lectures["semio-resp-symptoms"] = {
     }
    ],
    "notes": [
-    "Wrong: Too low.",
-    "Wrong: Too high.",
+    "Wrong: far below the share with no cause found, which is about 15 percent.",
+    "Wrong: most hemoptyses have a cause, such as cancer, tuberculosis or bronchiectasis.",
     "Correct: About 15% have no cause found.",
-    "Wrong: Far too high."
+    "Wrong: a cause is found in most patients; only about 15 percent stay unexplained."
    ],
    "refs": [
     {
@@ -800,7 +800,7 @@ SINA.lectures["semio-resp-symptoms"] = {
     "Correct: About 16 breaths per minute is normal.",
     "Wrong: Too slow (bradypnoea).",
     "Wrong: Too fast (polypnoea).",
-    "Wrong: Too fast."
+    "Wrong: 40 a minute is marked polypnoea in an adult (above 20 is fast)."
    ],
    "refs": [
     {
@@ -904,8 +904,8 @@ SINA.lectures["semio-resp-symptoms"] = {
    "notes": [
     "Correct: Violent coughing can break ribs.",
     "Correct: Coughing can rupture bullae.",
-    "Wrong: Not a classic complication.",
-    "Wrong: Not a classic complication."
+    "Wrong: a cough raises chest pressure only for a moment; the lecture lists syncope, rib fracture, pneumothorax, incontinence and hernia.",
+    "Wrong: coughing does not cause anaemia, even when it lasts for months."
    ],
    "refs": [
     {
@@ -993,80 +993,45 @@ SINA.lectures["semio-resp-symptoms"] = {
    ]
   },
   {
-   "q": "Which are bronchopulmonary causes of hemoptysis? (choose all)",
+   "q": "Most massive hemoptysis comes from the bronchial arteries, not the pulmonary arteries. Why?",
    "options": [
-    "Valvular heart disease",
-    "Bronchial cancer",
-    "Rhinosinusitis",
-    "Pulmonary tuberculosis"
+    "They carry blood at systemic (aortic) pressure",
+    "They carry the deoxygenated blood used for gas exchange",
+    "The pulmonary arteries receive only a small part of the cardiac output",
+    "Their walls are thinner than those of any other artery"
    ],
-   "answers": [
-    1,
-    3
-   ],
-   "why": "Cancer and tuberculosis bleed from the lung itself. Valve disease can cause hemoptysis, but it is a cardiovascular cause; blood from the nose or sinuses is not hemoptysis at all. Asked in a semiology mock and again in the 2025 final.",
+   "answer": 0,
+   "why": "The bronchial arteries branch from the aorta and nourish the lung tissue, so they bleed at systemic pressure. The pulmonary arteries carry the whole cardiac output for gas exchange, but at a low pressure of about 20/8 mmHg.",
    "notes": [
-    "Wrong: a cause of hemoptysis, but cardiovascular, not bronchopulmonary.",
-    "Correct: a leading cause.",
-    "Wrong: nasal bleeding is excluded from hemoptysis.",
-    "Correct: a leading cause."
+    "Correct: aortic branches bleed at systemic pressure.",
+    "Wrong: gas exchange is the job of the pulmonary vessels; bronchial vessels feed the lung tissue.",
+    "Wrong: the pulmonary circulation receives the whole cardiac output, at low pressure.",
+    "Wrong: wall thickness is not the reason; the pressure they carry is."
    ],
-   "slides": [
-    {
-     "src": "files/slides/semio-resp-symptoms/44.jpg",
-     "lec": "Respiratory clinical symptoms",
-     "n": 44
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Hemoptysis",
-     "u": "https://en.wikipedia.org/wiki/Hemoptysis"
-    },
-    {
-     "t": "MSD Manual Professional: Hemoptysis",
-     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/hemoptysis"
-    }
+   "links": [
+    "anat1-respiratory",
+    "physio1-pulmonary-vascular"
    ]
   },
   {
-   "q": "Which are causes of an acute cough? (choose all)",
+   "q": "A patient with asthma starts propranolol for palpitations. Within days the night cough and wheeze get worse. What is the mechanism?",
    "options": [
-    "Pneumonia",
-    "Exacerbation of asthma",
-    "Pneumothorax",
-    "Chronic bronchitis",
-    "Bronchiectasis"
+    "Blocking β2 receptors stops the bronchi from relaxing",
+    "Blocking cardiac β1 receptors lowers output and floods the lungs",
+    "Propranolol raises bradykinin, like an ACE inhibitor",
+    "A slower heart rate lets mucus build up in the airways"
    ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "why": "Acute cough (under 3 weeks): infections, asthma exacerbation, pneumothorax, pleurisy, left heart failure, pulmonary embolism. Chronic bronchitis and bronchiectasis give a chronic cough. Asked in three past papers.",
+   "answer": 0,
+   "why": "Propranolol is a non-selective beta blocker. Bronchial smooth muscle relaxes through β2 receptors, the target of salbutamol, so blocking them causes bronchospasm in asthma. An ACE inhibitor causes a dry cough through bradykinin, a different mechanism.",
    "notes": [
-    "Correct: an acute infection.",
-    "Correct: an acute flare.",
-    "Correct: sudden onset.",
-    "Wrong: chronic by definition.",
-    "Wrong: a chronic morning cough."
+    "Correct: β2 receptors relax bronchial smooth muscle; salbutamol works on them.",
+    "Wrong: a beta blocker does not cause pulmonary oedema at usual doses in a healthy heart.",
+    "Wrong: bradykinin builds up with ACE inhibitors, not beta blockers.",
+    "Wrong: heart rate does not control mucus clearance."
    ],
-   "slides": [
-    {
-     "src": "files/slides/semio-resp-symptoms/14.jpg",
-     "lec": "Respiratory clinical symptoms",
-     "n": 14
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Cough",
-     "u": "https://en.wikipedia.org/wiki/Cough"
-    },
-    {
-     "t": "MSD Manual Professional: Cough in adults",
-     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/cough-in-adults"
-    }
+   "links": [
+    "pharma-asthma",
+    "physio1-heart"
    ]
   },
   {
@@ -1216,7 +1181,7 @@ SINA.lectures["semio-resp-symptoms"] = {
    "q": "A patient coughs up about 600 mL of bright red, frothy blood over 24 hours. How do you classify it?",
    "options": [
     "Low abundance, can wait",
-    "Medium abundance",
+    "Medium abundance, monitor on the ward",
     "High abundance, and an emergency",
     "Haematemesis"
    ],
@@ -1224,7 +1189,7 @@ SINA.lectures["semio-resp-symptoms"] = {
    "why": "Slide 40: over 500 mL at once or in 24 hours is high abundance. Every hemoptysis is an emergency, whatever the amount; bright red frothy blood with cough is hemoptysis, not haematemesis.",
    "notes": [
     "Wrong: low is under 50 mL, and no hemoptysis can wait.",
-    "Wrong: medium is 300 to 500 mL.",
+    "Wrong: medium is 300 to 500 mL, and every hemoptysis is an emergency.",
     "Correct: over 500 mL.",
     "Wrong: frothy bright blood with cough is hemoptysis."
    ],
@@ -1278,6 +1243,26 @@ SINA.lectures["semio-resp-symptoms"] = {
      "t": "MSD Manual Professional: Chest pain",
      "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
     }
+   ]
+  },
+  {
+   "q": "A child inhales a peanut and starts coughing. Why does it most often lodge in the right main bronchus?",
+   "options": [
+    "It is wider, shorter and more vertical than the left",
+    "It is longer and runs more horizontally under the aortic arch",
+    "It has only two lobar branches, which trap objects",
+    "It is narrower, so objects wedge in it more easily"
+   ],
+   "answer": 0,
+   "why": "The right main bronchus is wider, shorter and more in line with the trachea, so an inhaled object falls into it. The left main bronchus is longer and more horizontal and passes under the aortic arch. The right bronchus has three lobar branches, the left two.",
+   "notes": [
+    "Correct: wide, short and nearly in line with the trachea.",
+    "Wrong: that describes the left main bronchus.",
+    "Wrong: the right main bronchus gives three lobar bronchi; the left gives two.",
+    "Wrong: it is the wider of the two, not the narrower."
+   ],
+   "links": [
+    "anat1-respiratory"
    ]
   }
  ],
@@ -1558,7 +1543,7 @@ SINA.lectures["semio-resp-exam"] = {
     "Wrong: You need full light.",
     "Correct: Bare chest in full light, seated or standing.",
     "Wrong: Clothes hide the signs.",
-    "Wrong: Not the standard position."
+    "Wrong: the patient sits or stands; lying prone hides the front of the chest."
    ],
    "refs": [
     {
@@ -1691,9 +1676,9 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Wrong: Not the tripod.",
-    "Wrong: Not the tripod.",
-    "Wrong: Not the tripod.",
+    "Wrong: lying flat makes breathlessness worse in severe lung disease.",
+    "Wrong: raising the arms is not the tripod; the hands rest on the knees to fix the shoulders.",
+    "Wrong: crossed arms give no support; in the tripod the hands brace on the knees so the accessory muscles can lift the ribs.",
     "Correct: Leaning forward, hands on knees, to use accessory muscles."
    ],
    "refs": [
@@ -1759,10 +1744,10 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Wrong: Not caused by acute anaemia.",
-    "Wrong: Not caused by fractures.",
+    "Wrong: clubbing needs a long-standing cause; an acute anaemia does not produce it.",
+    "Wrong: a fracture does not change the shape of the nails.",
     "Correct: Long-standing hypoxaemia causes clubbing.",
-    "Wrong: Not linked to vitamin C."
+    "Wrong: vitamin C has no link to clubbing (a lack of it causes scurvy)."
    ],
    "refs": [
     {
@@ -1793,9 +1778,9 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Wrong: A normal angle is under 180 degrees.",
-    "Wrong: Not the threshold.",
-    "Wrong: A normal angle is under 180 degrees.",
+    "Wrong: any angle under 180 degrees is normal; the usual nail-fold angle is about 160 degrees.",
+    "Wrong: 120 degrees is not a threshold; clubbing starts at 180 degrees.",
+    "Wrong: about 160 degrees is the normal angle, so under 160 is not clubbing.",
     "Correct: 180 degrees or more means clubbing."
    ],
    "refs": [
@@ -1829,7 +1814,7 @@ SINA.lectures["semio-resp-exam"] = {
    "notes": [
     "Correct: Painful clubbing with periostitis.",
     "Wrong: Simple clubbing is painless.",
-    "Wrong: Not the difference.",
+    "Wrong: pale nails point to anaemia, not to osteoarthropathy.",
     "Wrong: Spoon nails are koilonychia."
    ],
    "refs": [
@@ -2031,9 +2016,9 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Wrong: Not only expiration.",
+    "Wrong: vesicular breathing is mainly inspiratory.",
     "Correct: Heard in inspiration and early expiration.",
-    "Wrong: Not at the end.",
+    "Wrong: the end of expiration is almost silent over a normal lung.",
     "Wrong: It is the normal sound."
    ],
    "refs": [
@@ -2065,10 +2050,10 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Wrong: Not the bases.",
-    "Wrong: Not the axilla.",
+    "Wrong: over the lung bases you hear vesicular breathing.",
+    "Wrong: over the axilla you hear vesicular breathing.",
     "Correct: Tracheal breathing is heard over the neck.",
-    "Wrong: Not the abdomen."
+    "Wrong: the abdomen is examined for bowel sounds, not breath sounds."
    ],
    "refs": [
     {
@@ -2086,7 +2071,7 @@ SINA.lectures["semio-resp-exam"] = {
    "options": [
     "Asthma",
     "Pneumothorax",
-    "Laryngeal spasm",
+    "Spasm of the larynx",
     "Fibrosis or oedema"
    ],
    "answer": 3,
@@ -2101,7 +2086,7 @@ SINA.lectures["semio-resp-exam"] = {
    "notes": [
     "Wrong: Asthma gives wheeze.",
     "Wrong: Pneumothorax abolishes sounds.",
-    "Wrong: Spasm gives stridor.",
+    "Wrong: laryngeal spasm gives stridor, not crackles.",
     "Correct: Fine velcro crackles suggest fibrosis or fluid."
    ],
    "refs": [
@@ -2121,7 +2106,7 @@ SINA.lectures["semio-resp-exam"] = {
     "Rice krispies",
     "A foot in fresh snow",
     "Velcro tearing",
-    "A crowing rooster"
+    "A rooster crowing loudly"
    ],
    "answer": 1,
    "why": "A pleural rub, heard at the end of inspiration from inflamed pleura, sounds like a foot creaking in fresh snow.",
@@ -2269,9 +2254,9 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "Wrong: Not relevant.",
-    "Wrong: Not relevant.",
-    "Wrong: Not the key point.",
+    "Wrong: eyesight has nothing to do with a pleural effusion.",
+    "Wrong: reflexes are not part of it; you look for other serous effusions and for meningeal signs.",
+    "Wrong: skin colour alone is too little; report pericarditis, ascites and meningeal signs.",
     "Correct: Look for other serous effusions."
    ],
    "refs": [
@@ -2505,77 +2490,43 @@ SINA.lectures["semio-resp-exam"] = {
    ]
   },
   {
-   "q": "Which are signs of Pierre Marie hypertrophic osteoarthropathy? (choose all)",
+   "q": "A smoker has a barrel chest and diffuse hyperresonance. Which lung volume change explains the barrel shape?",
    "options": [
-    "Painful nail clubbing",
-    "Hypertrophy of the extremities",
-    "Chest pain",
-    "Fever"
+    "A raised residual volume and FRC from air trapping",
+    "A lower residual volume because the lungs are stiff",
+    "A smaller total lung capacity as the alveoli scar and stiffen",
+    "A normal FRC with a very low tidal volume"
    ],
-   "answers": [
-    0,
-    1
-   ],
-   "why": "Slide 24: painful clubbing, enlarged extremities with effusions, vasomotor changes, joint pain and periostitis of the long bones, hereditary or paraneoplastic. Asked in a semiology mock and again in the 2025 final.",
+   "answer": 0,
+   "why": "In COPD the airways close early in expiration and trap air, so the residual volume and the functional residual capacity rise. The chest stays expanded, which gives the barrel shape and the hyperresonance.",
    "notes": [
-    "Correct: painful, unlike simple clubbing.",
-    "Correct: hypertrophic extremities.",
-    "Wrong: not part of the syndrome.",
-    "Wrong: not part of the syndrome."
+    "Correct: trapped air raises RV and FRC and holds the chest expanded.",
+    "Wrong: stiff lungs (fibrosis) lower the volumes; emphysema does the opposite.",
+    "Wrong: that is a restrictive pattern, as in fibrosis.",
+    "Wrong: FRC is raised, not normal, in air trapping."
    ],
-   "slides": [
-    {
-     "src": "files/slides/semio-resp-exam/24.jpg",
-     "lec": "Respiratory clinical examination",
-     "n": 24
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Hypertrophic osteoarthropathy",
-     "u": "https://en.wikipedia.org/wiki/Hypertrophic_osteoarthropathy"
-    },
-    {
-     "t": "Wikipedia: Nail clubbing",
-     "u": "https://en.wikipedia.org/wiki/Nail_clubbing"
-    }
+   "links": [
+    "physio1-lung-volumes"
    ]
   },
   {
-   "q": "Which are signs of Horner's syndrome? (choose all)",
+   "q": "Why can a tumour at the lung apex cause Horner's syndrome?",
    "options": [
-    "Pleurisy",
-    "Digital clubbing",
-    "Ptosis",
-    "Miosis"
+    "It reaches the sympathetic chain above the first rib",
+    "It compresses the oculomotor nerve as it leaves the neck",
+    "It secretes a hormone that shrinks the pupil and stops sweating",
+    "It invades the phrenic nerve, which carries the eye's sympathetic fibres"
    ],
-   "answers": [
-    2,
-    3
-   ],
-   "why": "Slide 29: miosis, ptosis with apparent enophthalmos, and loss of sweating on the same side. From a semiology mock.",
+   "answer": 0,
+   "why": "The lung apex rises above the first rib into the root of the neck, next to the cervical sympathetic chain and stellate ganglion. A tumour there (Pancoast-Tobias) cuts the sympathetic supply to the face: ptosis, miosis and anhidrosis on the same side.",
    "notes": [
-    "Wrong: not an eye sign.",
-    "Wrong: a nail sign.",
-    "Correct: drooping eyelid.",
-    "Correct: small pupil."
+    "Correct: the apex sits above rib 1, beside the sympathetic chain.",
+    "Wrong: the oculomotor nerve stays inside the skull and orbit; it is not in the neck.",
+    "Wrong: Horner's comes from nerve damage, not from a hormone.",
+    "Wrong: the phrenic nerve supplies the diaphragm; it carries no sympathetic fibres to the eye."
    ],
-   "slides": [
-    {
-     "src": "files/slides/semio-resp-exam/29.jpg",
-     "lec": "Respiratory clinical examination",
-     "n": 29
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Horner's syndrome",
-     "u": "https://en.wikipedia.org/wiki/Horner%27s_syndrome"
-    },
-    {
-     "t": "Wikipedia: Pancoast tumor",
-     "u": "https://en.wikipedia.org/wiki/Pancoast_tumor"
-    }
+   "links": [
+    "anat1-respiratory"
    ]
   },
   {
@@ -2628,7 +2579,7 @@ SINA.lectures["semio-resp-exam"] = {
    "q": "Over the right lower chest you find dullness, reduced tactile fremitus and absent breath sounds. What is the most likely syndrome?",
    "options": [
     "Consolidation",
-    "Pneumothorax",
+    "Tension pneumothorax",
     "Pleural effusion",
     "Emphysema"
    ],
@@ -2636,7 +2587,7 @@ SINA.lectures["semio-resp-exam"] = {
    "why": "Fluid between the pleural layers is dull and blocks vibrations and sound (slides 31, 35 and 42). Consolidation is also dull, but it increases fremitus and gives bronchial breathing.",
    "notes": [
     "Wrong: fremitus would be increased.",
-    "Wrong: it would be hyperresonant.",
+    "Wrong: air would be hyperresonant, not dull.",
     "Correct: dull, fremitus and sounds reduced.",
     "Wrong: diffusely hyperresonant."
    ],
@@ -2667,9 +2618,9 @@ SINA.lectures["semio-resp-exam"] = {
    "q": "A febrile patient has dullness, increased tactile fremitus, bronchial breathing and coarse crackles at the left base. What is it?",
    "options": [
     "Pleural effusion",
-    "Consolidation, such as pneumonia",
+    "Consolidation (pneumonia)",
     "Pneumothorax",
-    "Pulmonary fibrosis"
+    "Pulmonary fibrosis of the bases"
    ],
    "answer": 1,
    "why": "Slide 42: consolidation is dull with bronchial breathing, coarse crackles and increased vocal resonance; solid lung transmits vibrations better.",
@@ -2700,6 +2651,26 @@ SINA.lectures["semio-resp-exam"] = {
      "t": "Wikipedia: Crackles",
      "u": "https://en.wikipedia.org/wiki/Crackles"
     }
+   ]
+  },
+  {
+   "q": "A man with COPD has central cyanosis, clubbing and a raised PaCO₂. What oxygen saturation should you aim for?",
+   "options": [
+    "88 to 92 percent",
+    "92 to 96 percent",
+    "100 percent, on high-flow oxygen",
+    "Under 85 percent, to keep the drive to breathe"
+   ],
+   "answer": 0,
+   "why": "In patients at risk of CO₂ retention, such as COPD, the target is 88 to 92 percent; for other patients it is 92 to 96 percent. Too much oxygen can worsen the hypercapnia.",
+   "notes": [
+    "Correct: the target when there is a risk of CO₂ retention.",
+    "Wrong: the usual target for patients without CO₂ retention.",
+    "Wrong: too much oxygen can worsen the CO₂ retention.",
+    "Wrong: too low: that leaves the tissues hypoxic."
+   ],
+   "links": [
+    "fa-respiratory"
    ]
   }
  ],
@@ -2987,7 +2958,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   {
    "q": "Which way does the trachea move in a large effusion?",
    "options": [
-    "Toward the effusion",
+    "Toward the side of the effusion",
     "It does not move",
     "Away from the effusion",
     "Upward"
@@ -3010,7 +2981,7 @@ SINA.lectures["semio-resp-syndromes"] = {
     "Wrong: Movement toward the lesion is retraction (collapse).",
     "Wrong: A large effusion pushes it.",
     "Correct: Fluid pushes the mediastinum away.",
-    "Wrong: Not upward."
+    "Wrong: an effusion pushes the mediastinum sideways, away from it, not upward."
    ],
    "refs": [
     {
@@ -3028,7 +2999,7 @@ SINA.lectures["semio-resp-syndromes"] = {
    "options": [
     "Below the upper rib",
     "Through the sternum",
-    "Through the axilla",
+    "Second space, midclavicular line",
     "Above the lower rib"
    ],
    "answer": 3,
@@ -3043,7 +3014,7 @@ SINA.lectures["semio-resp-syndromes"] = {
    "notes": [
     "Wrong: The vessels and nerve run under each rib.",
     "Wrong: Not through the sternum.",
-    "Wrong: Not the standard site.",
+    "Wrong: that is where a tension pneumothorax is decompressed (air rises); fluid is drained in the zone of complete dullness.",
     "Correct: Above the lower rib avoids the intercostal bundle."
    ],
    "refs": [
@@ -3077,8 +3048,8 @@ SINA.lectures["semio-resp-syndromes"] = {
    "notes": [
     "Wrong: Under 30 g/L is a transudate.",
     "Correct: Over 30 g/L is an exudate.",
-    "Wrong: Not the threshold.",
-    "Wrong: Not the threshold."
+    "Wrong: the cut-off between transudate and exudate is 30 g/L, not 10.",
+    "Wrong: the cut-off between transudate and exudate is 30 g/L."
    ],
    "refs": [
     {
@@ -3428,7 +3399,7 @@ SINA.lectures["semio-resp-syndromes"] = {
     "Correct: A blocked bronchus collapses the lung behind it.",
     "Wrong: Pneumonia is not retracted.",
     "Wrong: An infarct is not retracted.",
-    "Wrong: Not the classic cause."
+    "Wrong: tuberculous pneumonia fills the lung without volume loss, so it is not retracted."
    ],
    "refs": [
     {
@@ -3461,8 +3432,8 @@ SINA.lectures["semio-resp-syndromes"] = {
    "notes": [
     "Wrong: Moving away is a space-occupying lesion.",
     "Correct: Volume loss pulls structures toward it.",
-    "Wrong: They move.",
-    "Wrong: Not only downward."
+    "Wrong: volume loss always pulls the neighbouring structures.",
+    "Wrong: the shift is toward the lesion in any direction, for example the trachea toward a collapsed upper lobe."
    ],
    "refs": [
     {
@@ -3665,8 +3636,8 @@ SINA.lectures["semio-resp-syndromes"] = {
    "notes": [
     "Correct: A clot or tumour blocks the SVC.",
     "Wrong: An effusion does not block the SVC.",
-    "Wrong: Asthma does not.",
-    "Wrong: A pneumothorax does not."
+    "Wrong: asthma narrows the bronchi; it does not block the superior vena cava.",
+    "Wrong: a pneumothorax collapses the lung but does not block the superior vena cava."
    ],
    "refs": [
     {
@@ -3682,7 +3653,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   {
    "q": "Which is a late sign of SVC syndrome?",
    "options": [
-    "Lower limb oedema",
+    "Oedema of both lower limbs",
     "Tense ascites",
     "Hepatomegaly",
     "Face and neck oedema"
@@ -3859,41 +3830,24 @@ SINA.lectures["semio-resp-syndromes"] = {
    ]
   },
   {
-   "q": "Which are physical signs of a consolidation syndrome? (choose all)",
+   "q": "A patient with lobar pneumonia stays hypoxaemic even on high-flow oxygen. Which mechanism explains this?",
    "options": [
-    "Hyperresonance",
-    "Dullness",
-    "Increased tactile fremitus",
-    "Increased bronchial breath sounds"
+    "Blood perfuses alveoli full of exudate: a shunt",
+    "Alveoli are ventilated but not perfused, as in embolism",
+    "Hypoventilation from a weak respiratory drive",
+    "A thickened membrane that slows diffusion"
    ],
-   "answers": [
-    1,
-    2,
-    3
-   ],
-   "why": "Slide 37: increased fremitus, dullness, bronchial breathing and crackles. Asked in a semiology mock and the 2025 final; the mock's key left out bronchial breath sounds, but the final and the lecture include them.",
+   "answer": 0,
+   "why": "Consolidated alveoli are full of exudate, so blood crosses them without meeting any air: a shunt. Extra oxygen cannot reach those alveoli, so a shunt responds poorly to oxygen, unlike a low V/Q mismatch.",
    "notes": [
-    "Wrong: air gives hyperresonance.",
-    "Correct: solid lung is dull.",
-    "Correct: solid lung transmits vibrations.",
-    "Correct: bronchial breathing over consolidated lung."
+    "Correct: perfused but unventilated alveoli: a shunt, which oxygen barely corrects.",
+    "Wrong: that is high V/Q (dead space), the pattern of pulmonary embolism.",
+    "Wrong: hypoventilation responds well to oxygen and raises the CO₂.",
+    "Wrong: a diffusion problem improves with oxygen; consolidation is a shunt."
    ],
-   "slides": [
-    {
-     "src": "files/slides/semio-resp-syndromes/37.jpg",
-     "lec": "Thoracic syndromes",
-     "n": 37
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Pneumonia",
-     "u": "https://en.wikipedia.org/wiki/Pneumonia"
-    },
-    {
-     "t": "Wikipedia: Air bronchogram",
-     "u": "https://en.wikipedia.org/wiki/Air_bronchogram"
-    }
+   "links": [
+    "physio1-pulmonary-vascular",
+    "fa-respiratory"
    ]
   },
   {
@@ -3935,45 +3889,23 @@ SINA.lectures["semio-resp-syndromes"] = {
    ]
   },
   {
-   "q": "According to the lecture, which are roles of thoracentesis? (choose all)",
+   "q": "A patient with heart failure has bilateral pleural effusions with a low protein level. What produced the fluid?",
    "options": [
-    "Confirm the pleural effusion",
-    "Obtain fluid for analysis",
-    "Show the pleural opacity",
-    "Find the cause of the pleurisy on its own"
+    "Raised capillary hydrostatic pressure: a transudate",
+    "More permeable capillaries from inflammation: an exudate",
+    "Low oncotic pressure from a protein-losing kidney",
+    "Lymphatic obstruction by a tumour: a chylous effusion"
    ],
-   "answers": [
-    0,
-    1
-   ],
-   "why": "Slide 13: thoracentesis confirms the effusion, shows the fluid's appearance and gives samples; the cause is confirmed by pleural biopsy or thoracoscopy (slide 17). Past keys disagree here: the 2025 final also accepted \"confirm the etiology\", the mock did not.",
+   "answer": 0,
+   "why": "Congestion raises the hydrostatic pressure in the capillaries and pushes a protein-poor fluid out: a transudate (under 30 g/L on the semiology slides). Inflammation makes vessels leaky and gives a protein-rich exudate.",
    "notes": [
-    "Correct: it confirms the fluid.",
-    "Correct: samples for tests.",
-    "Wrong: the X-ray shows the opacity.",
-    "Wrong: biopsy or thoracoscopy confirm the cause."
+    "Correct: back pressure from the failing heart pushes protein-poor fluid out.",
+    "Wrong: that gives a protein-rich exudate, as in infection or cancer.",
+    "Wrong: also a transudate, but here the cause is heart failure, not the kidney.",
+    "Wrong: lymphatic obstruction gives a milky chylous effusion, not this."
    ],
-   "slides": [
-    {
-     "src": "files/slides/semio-resp-syndromes/13.jpg",
-     "lec": "Thoracic syndromes",
-     "n": 13
-    },
-    {
-     "src": "files/slides/semio-resp-syndromes/17.jpg",
-     "lec": "Thoracic syndromes",
-     "n": 17
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Thoracentesis",
-     "u": "https://en.wikipedia.org/wiki/Thoracentesis"
-    },
-    {
-     "t": "MSD Manual Professional: Pleural effusion",
-     "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
-    }
+   "links": [
+    "pathanat-vascular"
    ]
   },
   {
@@ -4123,6 +4055,47 @@ SINA.lectures["semio-resp-syndromes"] = {
      "t": "Wikipedia: Horner's syndrome",
      "u": "https://en.wikipedia.org/wiki/Horner%27s_syndrome"
     }
+   ]
+  },
+  {
+   "q": "A pink puffer has panlobular emphysema. How is his lung compliance changed?",
+   "options": [
+    "Increased, because elastic tissue is destroyed",
+    "Decreased, because the lungs are stiff",
+    "Unchanged, because only the airways are affected",
+    "Decreased, because fluid fills the alveoli"
+   ],
+   "answer": 0,
+   "why": "Compliance is the change in volume per change in pressure. Emphysema destroys the elastic alveolar walls, so the lungs stretch easily (high compliance) but recoil poorly, which traps air. Fibrosis, ARDS and oedema lower compliance.",
+   "notes": [
+    "Correct: lost elastic tissue makes the lung easy to inflate but poor at recoil.",
+    "Wrong: stiff lungs are fibrosis, the opposite of emphysema.",
+    "Wrong: emphysema destroys the alveolar walls, not only the airways.",
+    "Wrong: fluid in the alveoli is oedema or ARDS, which lowers compliance."
+   ],
+   "links": [
+    "fa-respiratory",
+    "physio1-lung-volumes"
+   ]
+  },
+  {
+   "q": "Why does superior vena cava obstruction swell the face, neck and arms but not the legs?",
+   "options": [
+    "The SVC drains the head, neck and upper limbs",
+    "The SVC drains the legs, but gravity hides the swelling",
+    "The legs drain through the azygos vein, which is never blocked",
+    "Leg oedema needs heart failure, which SVC syndrome never causes"
+   ],
+   "answer": 0,
+   "why": "The SVC forms from the two brachiocephalic veins (internal jugular plus subclavian on each side) and also receives the azygos vein. The legs drain to the inferior vena cava, so they are spared.",
+   "notes": [
+    "Correct: its tributaries are the brachiocephalic veins from the head, neck and arms.",
+    "Wrong: the legs drain through the inferior vena cava.",
+    "Wrong: the azygos drains the chest wall into the SVC; the legs use the IVC.",
+    "Wrong: the reason is anatomical: the legs drain to the IVC."
+   ],
+   "links": [
+    "anat1-aorta"
    ]
   }
  ],
@@ -4720,9 +4693,9 @@ SINA.lectures["semio-cv-intro"] = {
     }
    ],
    "notes": [
-    "Wrong: Too small a rise.",
+    "Wrong: the lecture's cut-off is 4 cm; a 1 cm rise is normal.",
     "Correct: A sustained rise over 4 cm is positive.",
-    "Wrong: Too high a threshold.",
+    "Wrong: a 10 cm cut-off would miss most raised venous pressures; the lecture uses 4 cm.",
     "Wrong: A visible vein alone is not enough."
    ],
    "refs": [
@@ -4741,7 +4714,7 @@ SINA.lectures["semio-cv-intro"] = {
    "options": [
     "The face only",
     "The chest wall",
-    "The scalp and neck",
+    "The scalp, face and neck",
     "Areas below the heart"
    ],
    "answer": 3,
@@ -4934,7 +4907,7 @@ SINA.lectures["semio-cv-intro"] = {
    "options": [
     "Blood cultures",
     "A fasting lipid profile",
-    "Thyroid function",
+    "Thyroid function tests (TSH)",
     "A chest X-ray"
    ],
    "answer": 1,
@@ -5040,7 +5013,7 @@ SINA.lectures["semio-cv-intro"] = {
     "Osler nodes",
     "Janeway lesions",
     "Roth spots",
-    "Clubbing"
+    "Digital clubbing"
    ],
    "answer": 1,
    "why": "Janeway lesions are painless red macules on the palms and soles; Osler nodes are the painful ones (slide 14).",
@@ -5112,9 +5085,9 @@ SINA.lectures["semio-cv-intro"] = {
    "q": "A patient lies at 45 degrees, head turned left. After pressure on the liver, the top of the right internal jugular pulsation stays 6 cm above the sternal angle. How do you read this?",
    "options": [
     "Normal, because it is under 8 cm",
-    "Positive: raised central venous pressure, as in right heart failure",
+    "Positive: raised CVP, as in right heart failure",
     "A sign of dehydration",
-    "Meaningless unless measured on the left side"
+    "Meaningless unless confirmed on the left external jugular"
    ],
    "answer": 1,
    "why": "Slide 19: a sustained rise of more than 4 cm above the sternal angle is positive, pointing to raised CVP and right heart failure.",
@@ -5255,10 +5228,10 @@ SINA.lectures["semio-cv-intro"] = {
   {
    "q": "A breathless patient with haemoglobin 6 g/dL is not cyanosed. Why does this not reassure you?",
    "options": [
-    "Anaemia always causes cyanosis",
-    "Cyanosis needs enough deoxygenated haemoglobin, so in severe anaemia it appears only at very low saturation",
+    "Anaemia always causes cyanosis, so its absence rules out hypoxia",
+    "Cyanosis needs enough deoxygenated Hb, so it shows late",
     "Cyanosis is only seen in the tongue",
-    "Low haemoglobin raises oxygen saturation"
+    "Low haemoglobin raises the oxygen saturation, protecting the patient"
    ],
    "answer": 1,
    "why": "Slide 12: at Hb 10 g/dL cyanosis appears only at about 70 percent saturation; with even less haemoglobin, a patient can be severely hypoxic without looking blue, and cyanosis then means critical illness.",
@@ -5322,6 +5295,26 @@ SINA.lectures["semio-cv-intro"] = {
      "t": "MSD Manual Professional: Infective endocarditis",
      "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/endocarditis/infective-endocarditis"
     }
+   ]
+  },
+  {
+   "q": "Haemoglobin 7.5 g/dL, SaO₂ 100 percent. About how much oxygen does each decilitre of arterial blood carry?",
+   "options": [
+    "About 10 mL, half the normal amount",
+    "About 20 mL, since saturation is full",
+    "About 7.5 mL, one per gram of Hb",
+    "About 30 mL, because the pulse is fast"
+   ],
+   "answer": 0,
+   "why": "CaO₂ = 1.34 × Hb × SaO₂ = 1.34 × 7.5 × 1.0 ≈ 10 mL per dL, about half the normal 20. A normal saturation, or no cyanosis, does not mean enough oxygen is reaching the tissues in anaemia.",
+   "notes": [
+    "Correct: 1.34 × 7.5 × 1.0 ≈ 10 mL/dL.",
+    "Wrong: 20 mL needs a normal Hb of about 15 g/dL.",
+    "Wrong: each gram of haemoglobin carries 1.34 mL, not 1 mL.",
+    "Wrong: heart rate changes oxygen delivery, not the oxygen content of each decilitre."
+   ],
+   "links": [
+    "fa-cardiovascular"
    ]
   }
  ],
@@ -5579,8 +5572,8 @@ SINA.lectures["semio-cv-lhf"] = {
    ],
    "notes": [
     "Wrong: The subtraction is the other way round.",
-    "Wrong: This gives nothing meaningful.",
-    "Wrong: This gives nothing meaningful.",
+    "Wrong: heart rate times stroke volume (not EDV) gives cardiac output.",
+    "Wrong: no such formula; stroke volume is a difference of two volumes.",
     "Correct: Volume at the end of filling minus volume left after ejection."
    ],
    "refs": [
@@ -5648,7 +5641,7 @@ SINA.lectures["semio-cv-lhf"] = {
    "notes": [
     "Wrong: 20% is severe systolic failure.",
     "Wrong: 40% or less is systolic failure.",
-    "Wrong: 95% is not a normal value.",
+    "Wrong: the ventricle never empties almost completely; normal is about 64 to 70 percent.",
     "Correct: Normal is about 64 to 70%."
    ],
    "refs": [
@@ -5683,7 +5676,7 @@ SINA.lectures["semio-cv-lhf"] = {
     "Correct: Contraction is preserved, so the EF stays normal.",
     "Wrong: A low EF is systolic failure.",
     "Wrong: Zero is impossible in a living patient.",
-    "Wrong: Not a realistic value."
+    "Wrong: an ejection fraction above 95 percent does not occur; in diastolic failure it is normal."
    ],
    "refs": [
     {
@@ -5715,7 +5708,7 @@ SINA.lectures["semio-cv-lhf"] = {
    ],
    "notes": [
     "Wrong: The opposite: less filling, weaker contraction.",
-    "Wrong: This is not Frank-Starling.",
+    "Wrong: Frank-Starling links filling to the force of contraction, not heart rate to output.",
     "Correct: More stretch gives a stronger contraction.",
     "Wrong: Valve closure is unrelated."
    ],
@@ -5886,7 +5879,7 @@ SINA.lectures["semio-cv-lhf"] = {
    "notes": [
     "Wrong: This is exertional dyspnoea.",
     "Wrong: Sitting relieves breathlessness in heart failure.",
-    "Wrong: Snoring is unrelated.",
+    "Wrong: snoring is an upper-airway noise during sleep, not breathlessness.",
     "Correct: Waking up breathless 1 to 2 hours after falling asleep."
    ],
    "refs": [
@@ -6014,41 +6007,23 @@ SINA.lectures["semio-cv-lhf"] = {
    ]
   },
   {
-   "q": "Which are possible causes of left heart failure? (choose all)",
+   "q": "A breathless 70-year-old has crackles at both lung bases. Which blood test best supports heart failure as the cause?",
    "options": [
-    "Mitral regurgitation",
-    "Aortic stenosis",
-    "Long-standing systemic hypertension",
-    "Chronic hypoxic lung disease"
+    "BNP or NT-proBNP",
+    "Troponin C",
+    "C-reactive protein",
+    "D-dimer"
    ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "why": "Valve disease, hypertension and aortic stenosis overload the left ventricle (slides 21 and 23). Chronic hypoxic lung disease strains the right ventricle: cor pulmonale. From a past semiology mock.",
+   "answer": 0,
+   "why": "The ventricles release BNP when they are stretched, so BNP and NT-proBNP support chronic heart failure. NT-proBNP is also raised in renal failure, so read it with the kidney function.",
    "notes": [
-    "Correct: valve disease overloads the left ventricle.",
-    "Correct: pressure overload, a cause of diastolic failure.",
-    "Correct: hypertrophy, then weakness.",
-    "Wrong: it causes right heart failure."
+    "Correct: released by stretched ventricles; the marker of heart failure.",
+    "Wrong: troponin C is not cardiac-specific; troponin I or T is used for infarction.",
+    "Wrong: CRP marks inflammation or long-term cardiovascular risk, not heart failure.",
+    "Wrong: D-dimer is used to rule out a clot, such as pulmonary embolism."
    ],
-   "slides": [
-    {
-     "src": "files/slides/semio-cv-lhf/19.jpg",
-     "lec": "Left heart failure",
-     "n": 21
-    }
-   ],
-   "refs": [
-    {
-     "t": "MSD Manual Professional: Overview of heart failure",
-     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
-    },
-    {
-     "t": "Wikipedia: Heart failure",
-     "u": "https://en.wikipedia.org/wiki/Heart_failure"
-    }
+   "links": [
+    "biochem-cardiac"
    ]
   },
   {
@@ -6204,8 +6179,8 @@ SINA.lectures["semio-cv-lhf"] = {
   {
    "q": "A 66-year-old wakes about 2 hours after falling asleep, gasping with a feeling of drowning, and sits on the edge of the bed to recover. What is this symptom?",
    "options": [
-    "Orthopnoea",
-    "Sleep apnoea",
+    "Orthopnoea from lying flat",
+    "Obstructive sleep apnoea with snoring",
     "Paroxysmal nocturnal dyspnoea",
     "A panic attack"
    ],
@@ -6238,9 +6213,9 @@ SINA.lectures["semio-cv-lhf"] = {
   {
    "q": "A man with left heart failure now sleeps on three pillows because lying flat makes him breathless. Why does lying flat worsen it?",
    "options": [
-    "It lowers venous return to the heart",
-    "It increases venous return, raising pulmonary venous pressure",
-    "It stops the diaphragm from moving",
+    "It lowers venous return, so the lungs hold less blood",
+    "It raises venous return and pulmonary venous pressure",
+    "It pushes the abdomen up and stops the diaphragm moving",
     "It slows the heart rate"
    ],
    "answer": 1,
@@ -6248,7 +6223,7 @@ SINA.lectures["semio-cv-lhf"] = {
    "notes": [
     "Wrong: it does the opposite.",
     "Correct: more blood returns to a heart that can't pump it forward.",
-    "Wrong: the diaphragm still moves.",
+    "Wrong: the diaphragm still moves; the problem is the extra blood returning to the chest.",
     "Wrong: heart rate is not the mechanism."
    ],
    "slides": [
@@ -6272,8 +6247,8 @@ SINA.lectures["semio-cv-lhf"] = {
   {
    "q": "A patient is anxious, sweating and cannot finish sentences. He coughs up pink, frothy sputum and has crackles over both lungs. What is the most likely diagnosis?",
    "options": [
-    "Acute pulmonary oedema from left heart failure",
-    "Pneumonia",
+    "Acute pulmonary oedema",
+    "Lobar pneumonia with a parapneumonic effusion",
     "An asthma attack",
     "Isolated right heart failure"
    ],
@@ -6281,7 +6256,7 @@ SINA.lectures["semio-cv-lhf"] = {
    "why": "Slide 23: bloody froth, breathlessness, trouble speaking in full sentences, anxiety and sweating are the picture of acute pulmonary oedema.",
    "notes": [
     "Correct: the full picture of pulmonary oedema.",
-    "Wrong: pneumonia gives fever and localised signs.",
+    "Wrong: pneumonia gives fever and localised signs, not frothy sputum and crackles on both sides.",
     "Wrong: asthma wheezes; frothy pink sputum is not typical.",
     "Wrong: right heart failure does not flood the lungs."
    ],
@@ -6306,9 +6281,9 @@ SINA.lectures["semio-cv-lhf"] = {
   {
    "q": "Why does activation of the renin-angiotensin-aldosterone system worsen congestion in heart failure?",
    "options": [
-    "It retains salt and water, raising preload beyond what the weak ventricle can pump",
+    "It retains salt and water, raising preload further",
     "It lowers preload",
-    "It dilates the coronary arteries",
+    "It dilates the coronary arteries to feed the thick muscle",
     "It restores a normal ejection fraction"
    ],
    "answer": 0,
@@ -6316,7 +6291,7 @@ SINA.lectures["semio-cv-lhf"] = {
    "notes": [
     "Correct: more volume, more congestion.",
     "Wrong: it raises preload.",
-    "Wrong: it constricts vessels.",
+    "Wrong: angiotensin II constricts vessels; it does not dilate them.",
     "Wrong: it does not fix the pump."
    ],
    "slides": [
@@ -6372,6 +6347,69 @@ SINA.lectures["semio-cv-lhf"] = {
      "t": "Wikipedia: Pulmonary edema",
      "u": "https://en.wikipedia.org/wiki/Pulmonary_edema"
     }
+   ]
+  },
+  {
+   "q": "A patient with heart failure has a resting heart rate of 110. Which compensation is this, and through which receptor?",
+   "options": [
+    "Sympathetic noradrenaline acting on β1 receptors",
+    "Vagal acetylcholine acting on muscarinic receptors",
+    "Atrial natriuretic peptide acting on the SA node",
+    "Thyroid hormone released by the failing heart"
+   ],
+   "answer": 0,
+   "why": "A falling output activates the sympathetic system. Noradrenaline on β1 receptors raises the heart rate and the force of contraction to keep the output up, at the cost of more oxygen demand.",
+   "notes": [
+    "Correct: β1 stimulation raises rate and force.",
+    "Wrong: vagal tone slows the heart.",
+    "Wrong: ANP from the atria causes natriuresis; it does not drive the rate.",
+    "Wrong: the heart does not make thyroid hormone."
+   ],
+   "links": [
+    "physio1-heart"
+   ]
+  },
+  {
+   "q": "Pink frothy sputum is not always from the heart. Which causes of pulmonary oedema are non-cardiac? (choose all)",
+   "options": [
+    "Acute respiratory distress syndrome (ARDS)",
+    "High altitude",
+    "Left heart failure",
+    "Mitral regurgitation"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Pulmonary oedema can come from left heart failure (high hydrostatic pressure) or from leaky capillaries, as in ARDS and high altitude. Left heart failure and left-sided valve disease are cardiac causes.",
+   "notes": [
+    "Correct: leaky alveolar capillaries, not high pressure.",
+    "Correct: non-cardiac oedema at altitude.",
+    "Wrong: the commonest cardiac cause.",
+    "Wrong: a cardiac cause: it raises left atrial pressure."
+   ],
+   "links": [
+    "pathanat-vascular"
+   ]
+  },
+  {
+   "q": "In systolic heart failure the left ventricle is dilated. By Laplace's law, what does the larger radius do?",
+   "options": [
+    "Raises wall tension, so the muscle needs more oxygen",
+    "Lowers wall tension, which protects the muscle",
+    "Has no effect, because tension depends only on pressure",
+    "Lowers the pressure, so the stroke volume rises"
+   ],
+   "answer": 0,
+   "why": "Laplace: wall tension T = P × r. A dilated ventricle has a larger radius, so each beat needs more wall tension for the same pressure; oxygen demand rises and the failing muscle weakens further.",
+   "notes": [
+    "Correct: T = P × r: a larger radius means more tension.",
+    "Wrong: tension rises with the radius; it does not fall.",
+    "Wrong: tension depends on both pressure and radius.",
+    "Wrong: dilation does not lower the pressure or raise the stroke volume."
+   ],
+   "links": [
+    "physics1-circulation"
    ]
   }
  ],
@@ -6525,7 +6563,7 @@ SINA.lectures["semio-cv-rhf"] = {
    "q": "What is the most common cause of right heart failure?",
    "options": [
     "Left heart failure",
-    "Pneumonia",
+    "Community-acquired pneumonia",
     "Anaemia",
     "Hyperthyroidism"
    ],
@@ -6545,9 +6583,9 @@ SINA.lectures["semio-cv-rhf"] = {
    ],
    "notes": [
     "Correct: Left heart failure raises lung pressure and then strains the right heart.",
-    "Wrong: Pneumonia is not the most common cause.",
-    "Wrong: Anaemia is not the most common cause.",
-    "Wrong: Hyperthyroidism is not the most common cause."
+    "Wrong: pneumonia can strain the right heart for a while, but left heart failure is by far the commonest cause.",
+    "Wrong: anaemia causes high-output failure, not the usual right heart failure.",
+    "Wrong: hyperthyroidism causes high-output failure, rarely isolated right heart failure."
    ],
    "refs": [
     {
@@ -6613,7 +6651,7 @@ SINA.lectures["semio-cv-rhf"] = {
    ],
    "notes": [
     "Wrong: Right to left comes later (Eisenmenger).",
-    "Wrong: Not initially.",
+    "Wrong: at first the flow goes one way, from the high-pressure left side.",
     "Correct: High left pressure pushes blood to the right side.",
     "Wrong: A defect lets blood shunt."
    ],
@@ -6852,8 +6890,8 @@ SINA.lectures["semio-cv-rhf"] = {
    "notes": [
     "Correct: Lying down, fluid moves to the sacrum.",
     "Wrong: Ankles are where oedema collects when standing.",
-    "Wrong: The face is not the main site.",
-    "Wrong: The hands are not the main site."
+    "Wrong: a swollen face suggests kidney disease or a blocked superior vena cava, not dependent oedema.",
+    "Wrong: the hands are not the lowest part of a patient lying down."
    ],
    "refs": [
     {
@@ -6938,7 +6976,7 @@ SINA.lectures["semio-cv-rhf"] = {
    "q": "Which GI symptoms occur in right heart failure?",
    "options": [
     "Haematemesis",
-    "Bloody dysentery",
+    "Bloody diarrhoea (dysentery)",
     "Fatty steatorrhoea",
     "Anorexia, GI distress"
    ],
@@ -7003,177 +7041,86 @@ SINA.lectures["semio-cv-rhf"] = {
    ]
   },
   {
-   "q": "Which cause right heart failure? (choose all)",
+   "q": "In COPD, hypoxia narrows the pulmonary arterioles and leads to cor pulmonale. What starts this constriction in the smooth muscle?",
    "options": [
-    "Left heart failure",
-    "COPD",
-    "Hyperlipidaemia alone",
-    "Migraine"
+    "Hypoxia closes O₂-sensitive K⁺ channels and depolarises the cell",
+    "Hypoxia opens K⁺ channels and hyperpolarises the cell",
+    "Hypoxia releases nitric oxide from the endothelium, which contracts the muscle",
+    "Hypoxia activates β2 receptors on the arterioles"
+   ],
+   "answer": 0,
+   "why": "Hypoxic pulmonary vasoconstriction: hypoxia closes oxygen-sensitive K⁺ channels, the cell depolarises and Ca²⁺ enters, so the arteriole contracts. Locally it sends blood to ventilated alveoli; when the whole lung is hypoxic for years it causes pulmonary hypertension and right heart failure.",
+   "notes": [
+    "Correct: K⁺ channels close, the cell depolarises and Ca²⁺ enters.",
+    "Wrong: hyperpolarisation would relax the muscle.",
+    "Wrong: nitric oxide relaxes smooth muscle; it does not contract it.",
+    "Wrong: β2 stimulation relaxes smooth muscle."
+   ],
+   "links": [
+    "physio1-pulmonary-vascular"
+   ]
+  },
+  {
+   "q": "Which mechanisms produce the oedema of right heart failure? (choose all)",
+   "options": [
+    "Raised venous and capillary hydrostatic pressure",
+    "Salt and water retention by the renin-angiotensin-aldosterone system",
+    "Lymphatic obstruction, as in filariasis",
+    "Leaky capillaries from acute inflammation"
    ],
    "answers": [
     0,
     1
    ],
-   "why": "Left heart failure, septal defects and chronic lung disease.",
-   "slides": [
-    {
-     "src": "files/slides/semio-cv-rhf/06.jpg",
-     "lec": "Right heart failure",
-     "n": 6
-    },
-    {
-     "src": "files/slides/semio-cv-rhf/09.jpg",
-     "lec": "Right heart failure",
-     "n": 10
-    }
-   ],
+   "why": "Two of the five causes of oedema act here: back pressure from the failing right ventricle raises the hydrostatic pressure in the capillaries, and the kidneys, sensing low flow, retain salt and water through the RAAS. The oedema pits on pressure.",
    "notes": [
-    "Correct: Left heart failure is the commonest cause.",
-    "Correct: COPD causes cor pulmonale.",
-    "Wrong: Hyperlipidaemia is not a direct cause.",
-    "Wrong: Migraine is unrelated."
+    "Correct: the congested veins raise the capillary pressure and push fluid out.",
+    "Correct: low renal flow activates the RAAS, which retains salt and water.",
+    "Wrong: lymphatic oedema does not pit; filariasis causes elephantiasis.",
+    "Wrong: inflammatory oedema is an exudate; heart failure oedema is a transudate."
    ],
-   "refs": [
-    {
-     "t": "MSD Manual Professional: Overview of heart failure",
-     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
-    },
-    {
-     "t": "Wikipedia: Heart failure",
-     "u": "https://en.wikipedia.org/wiki/Heart_failure"
-    }
+   "links": [
+    "pathanat-vascular"
    ]
   },
   {
-   "q": "Which signs can be found in isolated right heart failure, without left heart failure? (choose all)",
+   "q": "Why is the right internal jugular vein the one used to judge right atrial pressure?",
    "options": [
-    "Enlarged liver and spleen",
-    "Pulmonary oedema",
-    "Ascites",
-    "Dependent oedema"
+    "It drains in a straight line to the right atrium via the SVC",
+    "It is the only neck vein that has valves pulsing with the heart",
+    "The left internal jugular drains into the coronary sinus instead",
+    "It lies on top of the carotid, whose pulse lifts the vein"
    ],
-   "answers": [
-    0,
-    2,
-    3
-   ],
-   "why": "Right heart failure backs blood up into the body: hepatosplenomegaly, ascites and dependent oedema (slides 15, 16 and 20). Pulmonary oedema belongs to left heart failure. This question appeared in a past semiology mock, with its mirror question on left heart failure asked twice.",
+   "answer": 0,
+   "why": "The right internal jugular joins the subclavian vein to form the right brachiocephalic vein, which runs straight down into the superior vena cava and the right atrium. The left brachiocephalic vein crosses behind the manubrium, so the left side reflects the atrium less directly.",
    "notes": [
-    "Correct: systemic venous congestion.",
-    "Wrong: a left heart failure sign.",
-    "Correct: fluid in the peritoneum.",
-    "Correct: fluid in the lowest parts of the body."
+    "Correct: a straight column of blood down to the right atrium.",
+    "Wrong: the reading comes from the column of blood, not from valves.",
+    "Wrong: both internal jugulars drain into brachiocephalic veins and the SVC; the coronary sinus drains the heart's own veins.",
+    "Wrong: the carotid pulse is arterial and must not be confused with the venous one."
    ],
-   "slides": [
-    {
-     "src": "files/slides/semio-cv-rhf/14.jpg",
-     "lec": "Right heart failure",
-     "n": 15
-    },
-    {
-     "src": "files/slides/semio-cv-rhf/19.jpg",
-     "lec": "Right heart failure",
-     "n": 20
-    }
-   ],
-   "refs": [
-    {
-     "t": "MSD Manual Professional: Overview of heart failure",
-     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
-    },
-    {
-     "t": "Wikipedia: Heart failure",
-     "u": "https://en.wikipedia.org/wiki/Heart_failure"
-    }
+   "links": [
+    "anat1-aorta"
    ]
   },
   {
-   "q": "Which can cause right heart failure? (choose all)",
+   "q": "A patient with a large pericardial effusion has low blood pressure, distended neck veins and cold hands. Which type of shock is this?",
    "options": [
-    "Chronic hypoxic lung disease",
-    "Severe left heart failure",
-    "A left-to-right shunt such as an atrial septal defect",
-    "Severe pulmonary hypertension",
-    "Mild systemic hypertension"
+    "Obstructive shock",
+    "Cardiogenic shock from a weak muscle",
+    "Hypovolaemic shock",
+    "Distributive (septic) shock"
    ],
-   "answers": [
-    0,
-    1,
-    2,
-    3
-   ],
-   "why": "The lecture's causes: left heart failure (the commonest), septal defects and chronic lung disease through pulmonary hypertension (cor pulmonale). Mild systemic hypertension loads the left heart. Asked in two past mocks; one asked for \"direct\" causes and left out left heart failure, which acts through raised pulmonary pressure.",
+   "answer": 0,
+   "why": "Tamponade stops the heart from filling: an obstructive shock, like tension pneumothorax and pulmonary embolism. The neck veins are distended because blood cannot enter the right heart; in hypovolaemic shock they are flat.",
    "notes": [
-    "Correct: hypoxic vasoconstriction, then cor pulmonale.",
-    "Correct: the commonest cause, through pulmonary pressure.",
-    "Correct: the shunt overloads the right side.",
-    "Correct: the right ventricle pumps against it.",
-    "Wrong: systemic pressure loads the left ventricle."
+    "Correct: the fluid stops the heart from filling, as in tamponade.",
+    "Wrong: the muscle itself is not failing here; the filling is blocked.",
+    "Wrong: hypovolaemia gives flat neck veins, not distended ones.",
+    "Wrong: septic shock gives warm, dilated vessels early on, not distended neck veins."
    ],
-   "slides": [
-    {
-     "src": "files/slides/semio-cv-rhf/04.jpg",
-     "lec": "Right heart failure",
-     "n": 4
-    },
-    {
-     "src": "files/slides/semio-cv-rhf/06.jpg",
-     "lec": "Right heart failure",
-     "n": 6
-    },
-    {
-     "src": "files/slides/semio-cv-rhf/16.jpg",
-     "lec": "Right heart failure",
-     "n": 17
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Pulmonary heart disease (cor pulmonale)",
-     "u": "https://en.wikipedia.org/wiki/Pulmonary_heart_disease"
-    },
-    {
-     "t": "Wikipedia: Atrial septal defect",
-     "u": "https://en.wikipedia.org/wiki/Atrial_septal_defect"
-    }
-   ]
-  },
-  {
-   "q": "Which signs can be found in biventricular (right and left) heart failure? (choose all)",
-   "options": [
-    "Dependent oedema",
-    "Crackles at the lung bases",
-    "Enlarged liver and spleen",
-    "Wheezing"
-   ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "why": "Both sides fail, so both congestion patterns appear: crackles from the lungs and oedema and hepatosplenomegaly from the body (slide 20). Wheezing is an airway sign and is not in the lecture's table. From a past semiology mock.",
-   "notes": [
-    "Correct: from right heart failure.",
-    "Correct: from left heart failure.",
-    "Correct: from right heart failure.",
-    "Wrong: an airway sign, not in the table."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/semio-cv-rhf/19.jpg",
-     "lec": "Right heart failure",
-     "n": 20
-    }
-   ],
-   "refs": [
-    {
-     "t": "MSD Manual Professional: Overview of heart failure",
-     "u": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
-    },
-    {
-     "t": "Wikipedia: Heart failure",
-     "u": "https://en.wikipedia.org/wiki/Heart_failure"
-    }
+   "links": [
+    "fa-cardiovascular"
    ]
   },
   {
@@ -7213,18 +7160,18 @@ SINA.lectures["semio-cv-rhf"] = {
   {
    "q": "The same COPD patient has a haematocrit of 58 percent. What explains it?",
    "options": [
-    "Chronic hypoxia drives red cell production",
-    "Iron overload",
+    "Hypoxia drives red cell production",
+    "Iron overload from repeated transfusions",
     "Acute bleeding",
-    "Liver congestion"
+    "Haemoconcentration from liver congestion"
    ],
    "answer": 0,
    "why": "Slide 13: chronic hypoxia causes polycythaemia, along with inflammation and endothelial dysfunction.",
    "notes": [
     "Correct: hypoxia raises erythropoietin and red cells.",
-    "Wrong: not the mechanism here.",
+    "Wrong: iron overload does not raise the red cell count.",
     "Wrong: bleeding lowers the haematocrit.",
-    "Wrong: not a cause of polycythaemia."
+    "Wrong: a congested liver does not make red cells; the count rises because the kidneys sense hypoxia."
    ],
    "slides": [
     {
@@ -7317,18 +7264,18 @@ SINA.lectures["semio-cv-rhf"] = {
   {
    "q": "A patient with right heart failure has poor appetite, nausea, abdominal fullness and weight gain. What explains these?",
    "options": [
-    "Venous congestion of the liver and gut, with fluid retention",
-    "A peptic ulcer",
+    "Congestion of the liver and gut",
+    "A peptic ulcer from stress and NSAIDs",
     "Pulmonary oedema",
-    "Dehydration"
+    "Dehydration from diuretics"
    ],
    "answer": 0,
    "why": "Slide 20: anorexia, GI distress and weight gain come from systemic venous congestion and retained fluid.",
    "notes": [
     "Correct: the congested gut and liver cause the symptoms.",
-    "Wrong: not the heart failure mechanism.",
+    "Wrong: an ulcer causes epigastric pain, not weight gain with fluid retention.",
     "Wrong: a left heart failure sign.",
-    "Wrong: the patient is fluid overloaded."
+    "Wrong: the patient is fluid overloaded and gaining weight, not dry."
    ],
    "slides": [
     {
@@ -7352,7 +7299,7 @@ SINA.lectures["semio-cv-rhf"] = {
    "q": "An older patient with lung disease becomes restless and confused with a headache; later he has a fast pulse, fast breathing and blue lips. What is happening?",
    "options": [
     "Worsening hypoxia",
-    "Hypoglycaemia",
+    "Hypoglycaemia from poor intake",
     "A panic attack",
     "Dehydration"
    ],
@@ -7385,8 +7332,8 @@ SINA.lectures["semio-cv-rhf"] = {
   {
    "q": "A 35-year-old with an unrepaired atrial septal defect develops a raised JVP and ankle oedema. What is the mechanism?",
    "options": [
-    "A right-to-left shunt since birth",
-    "Years of left-to-right shunting that overload the right heart",
+    "A right-to-left shunt present since birth, causing cyanosis",
+    "Left-to-right shunting that overloads the right heart",
     "Left ventricular hypertrophy",
     "Infection of the valve"
    ],
@@ -7554,7 +7501,7 @@ SINA.lectures["semio-cv-angina"] = {
    "q": "What does angina pectoris mean in Latin?",
    "options": [
     "Strangling of the chest",
-    "Pain of the heart",
+    "Pain coming from the heart muscle",
     "Burning of the chest",
     "Death of the heart"
    ],
@@ -7678,7 +7625,7 @@ SINA.lectures["semio-cv-angina"] = {
   {
    "q": "Which layer suffers ischaemia in stable angina?",
    "options": [
-    "The epicardium",
+    "The outer epicardium",
     "All layers",
     "The pericardium",
     "The subendocardium"
@@ -7731,7 +7678,7 @@ SINA.lectures["semio-cv-angina"] = {
   {
    "q": "What causes unstable angina?",
    "options": [
-    "Coronary spasm",
+    "Coronary artery spasm",
     "Aortic stenosis",
     "A clot on a plaque",
     "Anaemia"
@@ -7824,7 +7771,7 @@ SINA.lectures["semio-cv-angina"] = {
     "Exertion triggers stable angina.",
     "Meals are not the trigger.",
     "Spasm occurs at rest, often at night.",
-    "Not seasonal."
+    "The triggers are stress, smoking and cocaine, not the season."
    ]
   },
   {
@@ -7879,7 +7826,7 @@ SINA.lectures["semio-cv-angina"] = {
    "q": "What is the sublingual treatment of angina?",
    "options": [
     "Aspirin",
-    "Warfarin",
+    "Low-molecular-weight heparin",
     "Nitroglycerin",
     "Furosemide"
    ],
@@ -7899,7 +7846,7 @@ SINA.lectures["semio-cv-angina"] = {
    ],
    "notes": [
     "Aspirin is swallowed, as an antiplatelet.",
-    "Warfarin is an oral anticoagulant.",
+    "An anticoagulant injected under the skin, not a sublingual drug.",
     "Sublingual nitroglycerin dilates the vessels quickly.",
     "Furosemide is a diuretic."
    ]
@@ -7956,8 +7903,50 @@ SINA.lectures["semio-cv-angina"] = {
    "notes": [
     "Nitrates dilate the vessels.",
     "Beta blockers lower oxygen demand.",
-    "Antibiotics are not used.",
-    "Laxatives are not used."
+    "Antibiotics treat infection, not ischaemia.",
+    "Laxatives have no effect on the coronary arteries."
+   ]
+  },
+  {
+   "q": "A man has 40 minutes of chest pain at rest, ST depression, and a high-sensitivity troponin that is raised and rising. What is the diagnosis?",
+   "options": [
+    "Stable angina, since the ST is not raised",
+    "Unstable angina, since there is no ST elevation",
+    "Myocardial infarction without ST elevation",
+    "Prinzmetal angina from coronary spasm"
+   ],
+   "answer": 2,
+   "why": "Angina is ischaemia without muscle death. A rising troponin means myocardial necrosis, so this is a myocardial infarction (NSTEMI), even without ST elevation. High-sensitivity troponin rises from about 2 hours.",
+   "notes": [
+    "Stable angina comes on with effort and settles with rest.",
+    "Unstable angina has no necrosis, so troponin stays normal.",
+    "A rising troponin means muscle has died.",
+    "Prinzmetal angina gives ST elevation during the spasm."
+   ],
+   "links": [
+    "biochem-cardiac",
+    "physio1-ecg"
+   ]
+  },
+  {
+   "q": "During an angina attack the ECG changes in DII, DIII and aVF. Which wall and artery are most likely involved?",
+   "options": [
+    "Inferior wall, right coronary",
+    "Anteroseptal wall, left anterior descending",
+    "Lateral wall, circumflex artery",
+    "Apex, through the great cardiac vein"
+   ],
+   "answer": 0,
+   "why": "DII, DIII and aVF look at the inferior wall, usually supplied by the right coronary artery through the posterior descending artery. V1 to V3 are anteroseptal (LAD); DI, aVL, V5 and V6 are lateral (circumflex).",
+   "notes": [
+    "The inferior leads; usually the right coronary artery.",
+    "Anteroseptal changes appear in V1 to V3.",
+    "Lateral changes appear in DI, aVL, V5 and V6.",
+    "Veins do not cause ischaemia; arteries do."
+   ],
+   "links": [
+    "physio1-ecg",
+    "anat1-heart"
    ]
   }
  ],
@@ -8136,10 +8125,10 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     }
    ],
    "notes": [
-    "Far too low.",
+    "Far too low; there were 33.5 million cases already in 2010.",
     "Almost 59 million in 2019.",
-    "Far too high.",
-    "Far too low."
+    "Far too high; the 2019 figure was almost 59 million.",
+    "Far too low; there were 33.5 million cases already in 2010."
    ]
   },
   {
@@ -8210,8 +8199,8 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "notes": [
     "Too long; this is a wide QRS.",
     "Normal QRS is 0.08 to 0.12 s.",
-    "Far too long.",
-    "Too short."
+    "Half a second or more would be an extremely wide QRS.",
+    "0.01 to 0.02 s is far shorter than any real QRS."
    ]
   },
   {
@@ -8259,7 +8248,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     "Flutter is an organised circuit at 250 to 350.",
     "This is a normal sinus rate.",
     "This is AFib.",
-    "Too slow."
+    "Under 50 a minute is a bradycardia, not an atrial flutter rate."
    ]
   },
   {
@@ -8304,9 +8293,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     }
    ],
    "notes": [
-    "Not the main site.",
-    "Not the main site.",
-    "Not the main site.",
+    "The ventricles keep contracting, so blood does not stagnate there.",
+    "Clots on a valve suggest endocarditis, not atrial fibrillation.",
+    "The coronary sinus drains the heart's veins; it is not where these clots form.",
     "Blood stagnates in the left atrial appendage."
    ]
   },
@@ -8334,9 +8323,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    ],
    "notes": [
     "About five-fold.",
-    "It clearly raises the risk.",
-    "More than that.",
-    "Far too high."
+    "Atrial fibrillation clearly raises the risk of stroke.",
+    "The rise is about five-fold, more than double.",
+    "Fifty-fold is far too high; it is about five-fold."
    ]
   },
   {
@@ -8357,10 +8346,10 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     }
    ],
    "notes": [
-    "Not the classic link.",
-    "Not the classic link.",
+    "Pulmonary valve disease is right-sided and rarely causes atrial fibrillation.",
+    "Tricuspid disease enlarges the right atrium, but mitral disease is the classic link.",
     "Mitral disease enlarges the left atrium.",
-    "Not the main link."
+    "Aortic regurgitation loads the ventricle; mitral disease stretches the left atrium."
    ]
   },
   {
@@ -8381,10 +8370,10 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     }
    ],
    "notes": [
-    "Spasm is unrelated.",
+    "Coronary spasm causes Prinzmetal angina, not atrial fibrillation.",
     "Pressure overload stretches and scars the atria.",
-    "No valve rupture.",
-    "Not pericarditis."
+    "High blood pressure does not rupture valves.",
+    "Pericarditis is inflammation of the pericardium, not an effect of high pressure."
    ]
   },
   {
@@ -8406,8 +8395,8 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    ],
    "notes": [
     "AFib is far more common.",
-    "Reversed.",
-    "Too high.",
+    "That turns it round; atrial fibrillation is the commoner one.",
+    "100 to 1 overstates it; the lecture gives about 9 to 1.",
     "About 9 AFib cases for each flutter case."
    ]
   },
@@ -8429,10 +8418,10 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     }
    ],
    "notes": [
-    "Not cardiac.",
-    "Not cardiac.",
+    "An abdominal operation, unrelated to the heart's rhythm.",
+    "A throat operation, unrelated to atrial fibrillation.",
     "Ablation destroys the abnormal pathways.",
-    "Not cardiac."
+    "Removing the spleen does not treat atrial fibrillation."
    ]
   },
   {
@@ -8460,6 +8449,46 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     "Mitral disease enlarges the left atrium.",
     "Asthma is not a classic cause.",
     "Migraine is unrelated."
+   ]
+  },
+  {
+   "q": "A patient with atrial fibrillation takes warfarin to prevent stroke. Which clotting factors does it lower?",
+   "options": [
+    "II, VII, IX and X",
+    "V and VIII",
+    "XI and XII only",
+    "Fibrinogen and XIII"
+   ],
+   "answer": 0,
+   "why": "Warfarin blocks vitamin K, so the liver makes less of the vitamin K-dependent factors II, VII, IX and X (and proteins C and S). Its effect is followed with the prothrombin time (INR).",
+   "notes": [
+    "The vitamin K-dependent factors.",
+    "V and VIII are labile cofactors, not vitamin K-dependent.",
+    "The contact factors are not vitamin K-dependent.",
+    "Fibrinogen and XIII do not depend on vitamin K."
+   ],
+   "links": [
+    "hemato1-coagulation"
+   ]
+  },
+  {
+   "q": "In atrial fibrillation the atria fire 350 to 600 times a minute. Why is the ventricular rate much lower?",
+   "options": [
+    "The AV node lets only part of the impulses through",
+    "The SA node keeps pacing the ventricles",
+    "Purkinje fibres beat at 30 a minute and override the atria",
+    "The atria stop sending any impulses"
+   ],
+   "answer": 0,
+   "why": "The AV node delays conduction (about 0.1 s) and cannot pass every impulse, so it filters the chaotic atrial activity. The ventricles beat fast and irregularly, but far below the atrial rate.",
+   "notes": [
+    "The AV node filters the impulses.",
+    "In atrial fibrillation the SA node no longer controls the rhythm.",
+    "Purkinje fibres only take over when conduction is blocked.",
+    "The atria fire chaotically, not at all slowly."
+   ],
+   "links": [
+    "physio1-heart"
    ]
   }
  ],
@@ -8620,9 +8649,9 @@ SINA.lectures["semio-cv-revision"] = {
    ],
    "notes": [
     "Flow = pressure difference / resistance.",
-    "Inverted.",
-    "Multiplying is wrong.",
-    "Adding is wrong."
+    "Inverted: more resistance would then give more flow.",
+    "Flow falls when resistance rises, so resistance divides.",
+    "Pressure and resistance are not added together."
    ]
   },
   {
@@ -8646,7 +8675,7 @@ SINA.lectures["semio-cv-revision"] = {
     "Flow falls, not rises.",
     "Higher R with the same ΔP gives less flow.",
     "Pressure is held constant.",
-    "Flow changes."
+    "At the same pressure, more resistance always lowers flow."
    ]
   },
   {
@@ -8708,17 +8737,17 @@ SINA.lectures["semio-cv-revision"] = {
    "answer": 1,
    "why": "Impaired NO, oxidative stress, inflammation and leucocyte adhesion drive atherosclerosis, plaque rupture and atherothrombosis.",
    "notes": [
-    "Not only valve calcification.",
+    "The main result is atherosclerosis of the arteries, not only valve calcification.",
     "Less NO and more inflammation drive atherosclerosis and thrombosis.",
-    "Not pericarditis.",
-    "Not anaemia."
+    "Pericarditis is inflammation of the pericardium, not of the endothelium.",
+    "Anaemia is a blood disorder, not a disease of the vessel wall."
    ]
   },
   {
    "q": "What is the leading cause of death worldwide?",
    "options": [
     "Cancer of all types",
-    "Infectious disease",
+    "Infectious and parasitic disease",
     "Road trauma",
     "Cardiovascular disease"
    ],
@@ -8733,8 +8762,8 @@ SINA.lectures["semio-cv-revision"] = {
    ],
    "notes": [
     "Cancer is second worldwide.",
-    "Infections are lower.",
-    "Trauma is lower.",
+    "Infections cause fewer deaths worldwide than cardiovascular disease.",
+    "Road trauma causes far fewer deaths.",
     "Cardiovascular disease kills the most."
    ]
   },
@@ -8758,8 +8787,8 @@ SINA.lectures["semio-cv-revision"] = {
    "notes": [
     "Cancer kills about twice as many in rich countries.",
     "Second in high-income countries.",
-    "Lower.",
-    "Lower."
+    "Infections kill fewer people than cancer in high-income countries.",
+    "Trauma kills fewer people than cancer or cardiovascular disease."
    ]
   },
   {
@@ -8780,10 +8809,10 @@ SINA.lectures["semio-cv-revision"] = {
     }
    ],
    "notes": [
-    "Too low.",
-    "Too low.",
+    "Far too low; over 70 percent is due to modifiable factors.",
+    "Too low; the PURE study puts it above 70 percent.",
     "Over 70% is due to modifiable factors.",
-    "Too low."
+    "Too low; over 70 percent is due to modifiable factors."
    ]
   },
   {
@@ -8814,7 +8843,7 @@ SINA.lectures["semio-cv-revision"] = {
    "q": "Which drive mortality in low-income but not high-income countries?",
    "options": [
     "Diet and air pollution",
-    "Tobacco and alcohol",
+    "Tobacco smoking and alcohol use",
     "Cholesterol alone",
     "Obesity on its own"
    ],
@@ -8830,8 +8859,8 @@ SINA.lectures["semio-cv-revision"] = {
    "notes": [
     "Diet and household air pollution weigh more in poor countries.",
     "These matter everywhere.",
-    "Not the difference.",
-    "Not the difference."
+    "Cholesterol matters everywhere, not only in low-income countries.",
+    "Obesity weighs at least as much in high-income countries."
    ]
   },
   {
@@ -8855,7 +8884,7 @@ SINA.lectures["semio-cv-revision"] = {
     "Stable gives ST depression.",
     "Unstable gives ST depression.",
     "Spasm causes transmural ischaemia: ST elevation.",
-    "Not the classic answer."
+    "Microvascular angina usually gives ST depression, if anything."
    ]
   },
   {
@@ -8878,8 +8907,8 @@ SINA.lectures["semio-cv-revision"] = {
    "notes": [
     "Systolic chambers are stretched and thin.",
     "Diastolic chambers are stiff and thick.",
-    "Not the definition.",
-    "High-output failure is different."
+    "Stiff, thick chambers describe diastolic failure, on either side.",
+    "High-output failure comes from extra demand, as in anaemia or hyperthyroidism."
    ]
   },
   {
@@ -9340,7 +9369,7 @@ SINA.lectures["semio-cv-onsite"] = {
   {
    "q": "When is the murmur of mitral regurgitation heard?",
    "options": [
-    "Continuously",
+    "Continuously, through systole and diastole",
     "Diastole",
     "Systole, all the way from S1 to S2",
     "Only at the end of diastole"
@@ -9388,7 +9417,7 @@ SINA.lectures["semio-cv-onsite"] = {
   {
    "q": "What shape is the murmur of aortic stenosis on the slide's tracing?",
    "options": [
-    "Falling after S2",
+    "Falling away in diastole, after S2",
     "Only at S1",
     "Flat all through diastole",
     "Rising then falling in systole"
@@ -9479,6 +9508,27 @@ SINA.lectures["semio-cv-onsite"] = {
     "The right ventricle is in front.",
     "Right border.",
     "The left atrium sits on the left, below the pulmonary artery."
+   ]
+  },
+  {
+   "q": "Why does a narrowed (stenotic) valve make a murmur?",
+   "options": [
+    "Blood speeds up through it and the flow turns turbulent",
+    "Blood slows down through it, so the flow becomes laminar",
+    "The valve leaflets click shut more loudly",
+    "The pressure beyond the valve rises sharply"
+   ],
+   "answer": 0,
+   "why": "At a narrowing the velocity rises (Bernoulli) and the pressure falls; high velocity raises the Reynolds number, so laminar flow becomes turbulent, which is heard as a murmur and felt as a thrill.",
+   "notes": [
+    "Faster flow becomes turbulent, which is audible.",
+    "Blood speeds up in a stenosis; laminar flow is silent.",
+    "Closure sounds are S1 and S2, not murmurs.",
+    "Pressure falls where the velocity rises."
+   ],
+   "links": [
+    "physics1-circulation",
+    "physio1-cardiac-cycle"
    ]
   }
  ],

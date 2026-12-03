@@ -316,8 +316,17 @@
   })();
   /* the reasoning behind the answer; questions without option notes already show it under the correct option */
   function whyHTML(q) {
-    if (!q.why || !(q.notes && q.notes.some(function (x) { return x; })) || q.notes.indexOf(q.why) > -1) return "";
-    return '<div class="q-why"><p class="q-why-h">How it works</p><p>' + esc(q.why) + "</p></div>";
+    if (!q.why || !(q.notes && q.notes.some(function (x) { return x; })) || q.notes.indexOf(q.why) > -1) return linksHTML(q);
+    return '<div class="q-why"><p class="q-why-h">How it works</p><p>' + esc(q.why) + "</p></div>" + linksHTML(q);
+  }
+  /* questions that tie this lecture to other classes: links to the lectures they draw on */
+  function linksHTML(q) {
+    var ls = (q.links || []).filter(function (id) { return S.lectures[id]; });
+    if (!ls.length) return "";
+    return '<div class="q-refs q-links"><p class="q-refs-h">Links to other classes</p><ul>' + ls.map(function (id) {
+      var l = S.lectures[id], sub = (S.subjects || []).filter(function (s) { return s.id === l.subject; })[0];
+      return '<li><a href="#/lecture/' + esc(id) + '">' + (sub ? esc(sub.name) + ": " : "") + esc(l.title) + "</a></li>";
+    }).join("") + "</ul></div>";
   }
   /* outside sources for answers that go beyond the lecture slides */
   function refsHTML(q) {
