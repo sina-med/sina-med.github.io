@@ -88,7 +88,9 @@
     var count = store.get("sina:qcount", "20"), ML = midLecs(s), midOnly = false;
     function hasMid(ids) { return ids.some(function (id) { return ML[id]; }); }
     var with3d = store.get("sina:m3dq", true), has3d = s.groups.some(function (g) { return g.items.some(function (it) { return S.lectures[it.id] && (S.lectures[it.id].mcqs || []).some(function (q) { return q.m3d; }); }); });
-    function qsOf(id) { return (S.lectures[id].mcqs || []).filter(function (q) { return !(midOnly && ML[id] && qOffMid(id, q)) && !(q.m3d && !with3d); }); }
+    /* a lecture's questions: its own, then the past-paper questions on it that came up in 2 or more exams */
+    function lecQs(id) { return (S.lectures[id].mcqs || []).concat((S.repeatByLec || {})[id] || []); }
+    function qsOf(id) { return lecQs(id).filter(function (q) { return !(midOnly && ML[id] && qOffMid(id, q)) && !(q.m3d && !with3d); }); }
     /* a question shared by two lectures (e.g. one labelled picture for both ear lectures) counts once */
     function uniq(ids) { var seen = new Set(), out = []; ids.forEach(function (id) { qsOf(id).forEach(function (q) { if (!seen.has(q)) { seen.add(q); out.push(q); } }); }); return out; }
     function nQ(ids) { return uniq(ids).length; }
@@ -178,7 +180,7 @@
       var pool = [], seenQ = new Set();
       picked.forEach(function (id) {
         var L = S.lectures[id], fig = L.visual && L.visual.figure;
-        (L.mcqs || []).forEach(function (q) {
+        lecQs(id).forEach(function (q) {
           if (q.target && !fig) return;
           if (seenQ.has(q)) return; seenQ.add(q);
           if (q.m3d && !with3d) return;

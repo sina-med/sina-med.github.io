@@ -43,6 +43,20 @@
     }).join("") + "</section>";
   }
 
+  /* a past-paper question asked in 2 or more exams: "Came up 3 times, in 4 papers" and an arrow that opens the papers
+     (data from js/data/repeats.js, made by scripts/build-repeats.js; shuffled copies keep their key in _k) */
+  function repeatHTML(q) {
+    var r = (S.repeatSeen || {})[q._k || qKey(q)], N = S.repeatNames || {};
+    if (!r) return "";
+    var np = r.p.length;
+    return '<span class="qrep"><span class="qrep-t">Came up ' + r.n + " times, in " + np + " paper" + (np > 1 ? "s" : "") + '</span><button class="qrep-b" type="button" aria-expanded="false" aria-label="Show the ' + np + ' papers" title="Show the papers"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+      '<span class="qrep-l" hidden>' + r.p.map(function (id) { return '<a href="#/paper/' + esc(id) + '">' + esc(N[id] || id) + "</a>"; }).join("") + "</span></span>";
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".qrep-b"); if (!b) return;
+    var l = b.parentNode.querySelector(".qrep-l"), on = l.hidden;
+    l.hidden = !on; b.setAttribute("aria-expanded", String(on));
+  });
   function questionsPanel(p, lec, resume) {
     var drafts = {};
     var all = lec.mcqs, qs = all, fullRun = true, i = 0, score = 0, wrong = [], done = [], marked = {}, key = "sina:best:" + lec.id, LET = "abcdefgh", streak = 0;
@@ -112,7 +126,7 @@
       var pic = qph ? qph : (q.target && qfig)
         ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "q" + i }) + "</div>"
         : "";
-      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + '<p class="qhead">' + (q.src ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + flameHTML(streak, false) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
+      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + '<p class="qhead">' + (q.src ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + (multi ? '<button class="btn primary" id="chk" type="button">Check my answer</button>' : "") + '<div id="fb"></div>';
       centerTarget(p); m3dMount(p, q);
       var opts = p.querySelectorAll(".opt");
