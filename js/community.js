@@ -20,7 +20,7 @@
   var SDK = "https://www.gstatic.com/firebasejs/10.14.1/";
   /* Firebase App Check: with a reCAPTCHA v3 site key here, the database only answers requests that come from this website.
      Empty = off. Setup: community/APP-CHECK.md. On localhost a debug token is printed in the console for the Firebase console. */
-  var APPCHECK_SITE_KEY = "";
+  var APPCHECK_SITE_KEY = "6LdK_z0uAAAAAO9WJc20QLlE9CvVZ5Mfi60MNlFX";
   var ROOMS = { global: "Global", y1: "1st year", y2: "2nd year" };
   var MAX = 500, KEEP = 80, TKEEP = 200;
 
@@ -53,14 +53,25 @@
   /* ---------- Firebase, loaded only when configured ---------- */
   var fb = null, db = null, uid = null, readyP = null;
   function script(src) { return new Promise(function (ok, no) { var s = document.createElement("script"); s.src = src; s.async = true; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); }
+  /* a retry after a failed connection reuses what is already loaded: the scripts load once, Firebase and App Check start once
+     (starting App Check twice makes reCAPTCHA throw "already rendered") */
+  var sdkP = null, acOn = false;
+  function loadSdk() {
+    if (sdkP) return sdkP;
+    sdkP = script(SDK + "firebase-app-compat.js")
+      .then(function () { return Promise.all([script(SDK + "firebase-auth-compat.js"), script(SDK + "firebase-database-compat.js")].concat(APPCHECK_SITE_KEY ? [script(SDK + "firebase-app-check-compat.js")] : [])); });
+    sdkP.catch(function () { sdkP = null; });
+    return sdkP;
+  }
   function ready() {
     if (!FIREBASE) return Promise.reject(new Error("off"));
     if (readyP) return readyP;
-    readyP = script(SDK + "firebase-app-compat.js")
-      .then(function () { return Promise.all([script(SDK + "firebase-auth-compat.js"), script(SDK + "firebase-database-compat.js")].concat(APPCHECK_SITE_KEY ? [script(SDK + "firebase-app-check-compat.js")] : [])); })
+    readyP = loadSdk()
       .then(function () {
-        fb = window.firebase; fb.initializeApp(FIREBASE);
-        if (APPCHECK_SITE_KEY && fb.appCheck) {
+        fb = window.firebase;
+        if (!fb.apps.length) fb.initializeApp(FIREBASE);
+        if (APPCHECK_SITE_KEY && fb.appCheck && !acOn) {
+          acOn = true;
           if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) self.FIREBASE_APPCHECK_DEBUG_TOKEN = true;
           try { fb.appCheck().activate(new fb.appCheck.ReCaptchaV3Provider(APPCHECK_SITE_KEY), true); } catch (e) {}
         }
