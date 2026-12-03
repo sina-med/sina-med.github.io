@@ -3,6 +3,10 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "3 December 2026", items: [
+    "Added: 24 cardiovascular and respiratory semiology questions that tie in other classes (physiology, anatomy, clinical biochemistry, First Aid, pathology, haematology, pharmacology, biophysics). Each lists the lectures it draws on, with links.",
+    "Changed: 11 lecture questions in cardiovascular and respiratory semiology repeated a past-paper question shown in the same tab; they are replaced by new cross-class questions.",
+    "Changed: cardiovascular and respiratory semiology options rewritten so the right answer is no longer often the longest one (from 37 percent of questions to 18 percent); progress kept.",
+    "Changed: clearer explanations on 102 options in cardiovascular and respiratory semiology, where they only said \"too low\" or \"not the main site\"; all 244 questions rechecked.",
     "Added: Repeated questions, renal and urological semiology: 10 questions from the mocks, each with the papers it came up in.",
     "Added: past-paper questions asked in 2 or more exams now show \"Came up N times, in N papers\", wherever they come up. Tap the arrow to see the papers and open one. The 81 repeated questions are also in their lectures' questions, in 29 lectures.",
     "Added: Repeated questions quizzes: the past-paper questions asked in 2 or more exams, most frequent first, each showing how many times it came up and in which exams. Cardiovascular and respiratory semiology (31), gastrointestinal and endocrine semiology (24), Vital Functions & First Aid (13), Anatomy 2 (7) and Embryology (3). Each is first in its subject's past papers. Other subjects have too few repeats for a quiz yet.",
