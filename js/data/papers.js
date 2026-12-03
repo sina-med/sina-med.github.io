@@ -16852,14 +16852,31 @@ SINA.papers = [
   ]
  },
  {
-  "id": "semio-resp-retake",
+  "id": "semio-cr-jan-2023",
   "subject": "semio",
-  "title": "Cardiovascular and respiratory semiology, retake",
-  "year": "Year 2",
-  "note": "Questions 11 to 25 of a retake with five options (A to E): valvular murmurs, hypertension risk factors, acute and chronic cough, dyspnea, chest X-ray reading, COPD versus asthma versus fibrosis. Some answers are circled on the scan.",
+  "title": "Cardiovascular and respiratory semiology, 1st session (January)",
+  "year": "2023",
+  "note": "25 MCQs with five options (A to E), Pr. Dinh Xuan: acute and chronic cough, dyspnoea, chest X-ray reading, asthma versus COPD versus fibrosis, then heart failure signs and causes, pulmonary oedema, arrhythmias, murmurs, hypertension. No key on the paper: key written by Sina from the lectures and the keyed mocks.",
   "links": [
    {
     "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1qNzy3XfCcUNaGh1RqG5R-VppymkShfE4/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
+  "id": "semio-resp-retake",
+  "subject": "semio",
+  "title": "Cardiovascular and respiratory semiology, 2nd session",
+  "year": "2023",
+  "note": "25 MCQs with five options (A to E): heart failure signs and causes, pulmonary oedema, arrhythmias, murmurs, hypertension, then chronic and acute cough, dyspnoea, chest X-ray reading, COPD and asthma versus fibrosis. The scan has a student's pen marks; the key here was written by Sina from the lectures.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/13-a6URVfKu62jUQ-0N3vrstAupZyu6P_/view?usp=drivesdk"
+   },
+   {
+    "label": "Earlier scan (questions 11 to 25)",
     "url": "https://drive.google.com/file/d/1VRbhZ4PNlVYt2NYCtnIjj79wB7epC6FJ/view?usp=drivesdk"
    }
   ]
