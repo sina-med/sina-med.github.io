@@ -13479,6 +13479,19 @@ SINA.papers = [
   ]
  },
  {
+  "id": "semio-cardio-tuan",
+  "subject": "semio",
+  "title": "Cardiovascular semiology MCQs (Pr. Tuan)",
+  "year": "Year 2",
+  "note": "8 MCQs from the lecture slides: signs to look for in cardiovascular risk, Roth spots, painful signs, right, left and biventricular heart failure, acute pulmonary oedema, causes of right heart failure. Key written by Sina from the lectures.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1Wu-ueoyn91gYO2ULt71lfqFtIpSHY_g9/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
   "id": "semio-mock-resp-correction",
   "subject": "semio",
   "title": "Semiology mock test with correction: respiratory, cardiovascular, digestive and endocrine",

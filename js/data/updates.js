@@ -2,6 +2,9 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "3 December 2026", items: [
+    "Added: Pr. Tuan's cardiovascular semiology MCQs as a past-paper quiz (8 questions, key by Sina), plus 2 new questions on Roth spots and acute pulmonary oedema."
+  ] },
   { date: "2 December 2026", items: [
     "Added: questions for the 8 December midterms, cardiovascular and respiratory semiology and First Aid (protection, alert, bleeding): clinical cases, pictures and questions that came back in past papers, each with sources.",
     "Changed: Cardiovascular semiology 1 to 6 now link to the 2026-2027 slides.",
