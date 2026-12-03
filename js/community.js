@@ -18,6 +18,9 @@
     projectId: "…", appId: "…"
   }; */
   var SDK = "https://www.gstatic.com/firebasejs/10.14.1/";
+  /* Firebase App Check: with a reCAPTCHA v3 site key here, the database only answers requests that come from this website.
+     Empty = off. Setup: community/APP-CHECK.md. On localhost a debug token is printed in the console for the Firebase console. */
+  var APPCHECK_SITE_KEY = "";
   var ROOMS = { global: "Global", y1: "1st year", y2: "2nd year" };
   var MAX = 500, KEEP = 80, TKEEP = 200;
 
@@ -54,9 +57,14 @@
     if (!FIREBASE) return Promise.reject(new Error("off"));
     if (readyP) return readyP;
     readyP = script(SDK + "firebase-app-compat.js")
-      .then(function () { return Promise.all([script(SDK + "firebase-auth-compat.js"), script(SDK + "firebase-database-compat.js")]); })
+      .then(function () { return Promise.all([script(SDK + "firebase-auth-compat.js"), script(SDK + "firebase-database-compat.js")].concat(APPCHECK_SITE_KEY ? [script(SDK + "firebase-app-check-compat.js")] : [])); })
       .then(function () {
-        fb = window.firebase; fb.initializeApp(FIREBASE); db = fb.database();
+        fb = window.firebase; fb.initializeApp(FIREBASE);
+        if (APPCHECK_SITE_KEY && fb.appCheck) {
+          if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) self.FIREBASE_APPCHECK_DEBUG_TOKEN = true;
+          try { fb.appCheck().activate(new fb.appCheck.ReCaptchaV3Provider(APPCHECK_SITE_KEY), true); } catch (e) {}
+        }
+        db = fb.database();
         /* keep a moderator who signed in earlier on this device; everyone else gets an invisible anonymous ID */
         return new Promise(function (ok) { var stop = fb.auth().onAuthStateChanged(function (u) { stop(); ok(u); }); });
       })
@@ -286,8 +294,11 @@
   function report(path, m) {
     if (!confirm("Report this message to the moderator?")) return;
     ready().then(function () {
-      return db.ref("reports").push({ by: uid, at: path, n: String(m.n || "").slice(0, 24), x: gist(m.x).slice(0, 200), t: fb.database.ServerValue.TIMESTAMP });
-    }).then(function () { toast("Reported. Thank you, the moderator will look at it."); }, function () { alert("Could not send the report. Try again later."); });
+      var now = fb.database.ServerValue.TIMESTAMP, up = {};
+      up["reports/" + db.ref("reports").push().key] = { by: uid, at: path, n: String(m.n || "").slice(0, 24), x: gist(m.x).slice(0, 200), t: now };
+      up["lastRep/" + uid] = now;   /* the rules allow one report every 30 seconds */
+      return db.ref().update(up);
+    }).then(function () { toast("Reported. Thank you, the moderator will look at it."); }, function () { alert("Could not send the report. Wait a minute and try again."); });
   }
 
   /* ---------- a list of messages (a room, or a thread), live ----------
@@ -572,8 +583,7 @@
         }
         if (drawn) return; drawn = true; form.hidden = false;
         var S, C = composer({ form: form, base: base, room: room, label: "this thread",
-          extra: function (up, now) { up["threads/" + room + "/" + tid + "/lt"] = now; },
-          sent: function () { tref.child("c").transaction(function (c) { return (+c || 0) + 1; }).catch(function () {}); } });
+          extra: function (up, now) { up["threads/" + room + "/" + tid + "/lt"] = now; up["threads/" + room + "/" + tid + "/c"] = fb.database.ServerValue.increment(1); } });
         S = stream({ base: base, list: document.getElementById("ch-list"), keep: TKEEP, top: true, empty: "No posts yet.", onReply: C.reply });
       };
       tref.on("value", fn, function () { hd.innerHTML = '<h2 class="th-h">Threads are not switched on yet.</h2>'; });
