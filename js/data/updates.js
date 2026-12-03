@@ -3,6 +3,7 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "3 December 2026", items: [
+    "Added: past-paper questions asked in 2 or more exams now show \"Came up N times, in N papers\", wherever they come up. Tap the arrow to see the papers and open one. The 81 repeated questions are also in their lectures' questions, in 29 lectures.",
     "Added: Repeated questions quizzes: the past-paper questions asked in 2 or more exams, most frequent first, each showing how many times it came up and in which exams. Cardiovascular and respiratory semiology (31), gastrointestinal and endocrine semiology (24), Vital Functions & First Aid (13), Anatomy 2 (7) and Embryology (3). Each is first in its subject's past papers. Other subjects have too few repeats for a quiz yet.",
     "Added: the January 2023 cardiovascular and respiratory semiology exam and the full 2023 retake as quizzes (25 questions each, key by Sina).",
     "Added: semiology past-paper questions now name their lecture (174 questions linked), so cardiovascular and respiratory past-paper questions count toward the 8 December midterm and the rest are marked as not on it.",
