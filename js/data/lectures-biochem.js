@@ -38403,3 +38403,1352 @@ SINA.lectures["biochem-thyroid"] = {
  ],
  "verified": "30 Oct 2026"
 };
+
+SINA.lectures["biochem-tutorial-1"] = {
+ "id": "biochem-tutorial-1",
+ "subject": "biochem",
+ "group": "Tutorials",
+ "title": "Tutorial 1: preanalytical phase",
+ "sourceFile": "Tutorial 1 2026-2027.pdf (Clinical Biochemistry, Pr. F.Z. Lahlou)",
+ "sourceUrl": "https://drive.google.com/file/d/1Ig4nXkxKHD6pTCZiPM-LVo3_I7HqzORr/view",
+ "sourcePdf": "files/src/biochem-tutorial-1.pdf",
+ "buildNote": "<strong>Built from the tutorial sheet.</strong> The sheet gives questions without written answers; the answers here follow the Preanalytical phase lecture. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "What the tutorial covers",
+   "html": "<p>Everything that happens to a sample <strong>before</strong> it is analysed: the request form, the tubes and their order, sampling errors, and storage and transport. Most lab errors happen in this phase.</p>"
+  },
+  {
+   "id": "s1",
+   "title": "The request form",
+   "html": "<p>A complete form identifies the <strong>patient</strong> (name, age, sex), the <strong>prescriber</strong> and contact, the <strong>tests</strong>, the <strong>clinical context and treatments</strong>, and the <strong>date and time</strong> of sampling. A well-written form avoids wrong tests, wrong patients and misread results, and lets the lab call the doctor about a critical value.</p>"
+  },
+  {
+   "id": "s2",
+   "title": "Tubes and order of draw",
+   "html": "<ul><li>Blood culture first, then <strong>citrate</strong> (coagulation), then <strong>dry or gel tube</strong> (serum), <strong>heparin</strong> (plasma chemistry), <strong>EDTA</strong> (blood count), <strong>fluoride–oxalate</strong> (glucose).</li><li>The order stops one tube's additive contaminating the next (for example EDTA carry-over falsely raising potassium and lowering calcium).</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Errors and variability",
+   "html": "<ul><li>Sampling errors: wrong patient or tube, long tourniquet, <strong>haemolysis</strong>, sampling from the arm of a drip, wrong timing.</li><li>Variability factors: <strong>biological</strong> (age, sex, posture, fasting, exercise, circadian rhythm, drugs) and <strong>analytical</strong>.</li><li>Storage and transport depend on the <strong>analyte</strong>, the <strong>time to analysis</strong>, <strong>temperature</strong> and light.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "The clinical case",
+   "html": "<p>A 65-year-old woman on a <strong>thiazide</strong> had blood drawn to check potassium; the doctor left the tube in his car until the next day. Results: urea 11.8 mmol/L, Na 130 mmol/L, <strong>K 6.7 mmol/L</strong>. Thiazides tend to <strong>lower</strong> potassium, so 6.7 is unexpected: a delayed, unspun sample leaks potassium out of the red cells (<strong>pseudo-hyperkalaemia</strong>). The biochemist calls because 6.7 is a <strong>critical value</strong> that cannot be trusted: the patient must be re-sampled and true hyperkalaemia ruled out.</p>"
+  }
+ ],
+ "exam": [
+  "Most lab errors are preanalytical.",
+  "Request form: patient identity, prescriber, tests, clinical context and drugs, date and time.",
+  "Order of draw: blood culture, citrate, serum, heparin, EDTA, fluoride.",
+  "EDTA carry-over: falsely high K⁺, falsely low Ca²⁺.",
+  "Delayed, unspun sample → K⁺ leaks from red cells → pseudo-hyperkalaemia.",
+  "Sampling equipment must carry CE marking and be used within its limits.",
+  "The patient must respect preparation rules (fasting, rest)."
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "q": "Which information belongs on a biological analysis request form? (choose all)",
+   "options": [
+    "Patient identity, age and sex",
+    "Prescriber's name and contact",
+    "Clinical context and current drugs",
+    "The patient's blood group by default"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "The form must identify the patient and prescriber, list the tests, give the clinical context and treatments, and the date and time of sampling.",
+   "notes": [
+    "Avoids mix-ups.",
+    "So the lab can call back.",
+    "Helps interpretation.",
+    "Only when that test is requested."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-1/02.jpg",
+     "lec": "Tutorial 1: preanalytical phase",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "q": "Why does a well-written request form matter?",
+   "options": [
+    "It prevents identification and interpretation errors",
+    "It lets the analyser run the sample faster",
+    "It replaces the doctor's clinical examination entirely",
+    "It removes the need for quality control"
+   ],
+   "answer": 0,
+   "why": "A complete form reduces wrong-patient errors, wrong tests and misread results, and lets the biochemist reach the doctor.",
+   "notes": [
+    "Preanalytical quality.",
+    "No effect on the machine.",
+    "No.",
+    "Quality control is still needed."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-1/02.jpg",
+     "lec": "Tutorial 1: preanalytical phase",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "q": "In the order of draw, which tube comes right after blood cultures?",
+   "options": [
+    "Citrate (coagulation)",
+    "EDTA (blood count)",
+    "Fluoride (glucose)",
+    "Heparin (plasma chemistry)"
+   ],
+   "answer": 0,
+   "why": "Order: blood culture, citrate, serum (dry or gel), heparin, EDTA, fluoride–oxalate.",
+   "notes": [
+    "Second.",
+    "Near the end; its EDTA would contaminate others.",
+    "Last.",
+    "After the serum tube."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-1/03.jpg",
+     "lec": "Tutorial 1: preanalytical phase",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "q": "Contamination of a chemistry tube by EDTA falsely gives:",
+   "options": [
+    "High potassium and low calcium",
+    "Low potassium and high calcium",
+    "High glucose",
+    "Low sodium only"
+   ],
+   "answer": 0,
+   "why": "K₂EDTA adds potassium and chelates calcium, so carry-over gives a falsely high K⁺ and low Ca²⁺. This is why EDTA is drawn late.",
+   "notes": [
+    "Classic artefact.",
+    "Reversed.",
+    "Not an EDTA effect.",
+    "Not the main effect."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-1/03.jpg",
+     "lec": "Tutorial 1: preanalytical phase",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "q": "A woman on a thiazide has K⁺ 6.7 mmol/L in a sample left in a car overnight. The most likely explanation is:",
+   "options": [
+    "Potassium leaked out of red cells",
+    "Thiazide-induced hyperkalaemia",
+    "Acute kidney injury from dehydration",
+    "Hyperaldosteronism from the diuretic treatment"
+   ],
+   "answer": 0,
+   "why": "A delayed, unspun sample lets potassium leak from red cells: pseudo-hyperkalaemia. Thiazides usually lower potassium.",
+   "notes": [
+    "Preanalytical artefact.",
+    "Thiazides cause hypokalaemia.",
+    "Would not explain the storage problem.",
+    "Lowers potassium."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-1/04.jpg",
+     "lec": "Tutorial 1: preanalytical phase",
+     "n": 4
+    }
+   ],
+   "links": [
+    "biochem-water"
+   ]
+  },
+  {
+   "q": "Why did the biochemist call the doctor straight away?",
+   "options": [
+    "A critical K⁺ value needs re-sampling",
+    "To ask for a new request form",
+    "To report that every result is within normal range",
+    "To cancel the urea result"
+   ],
+   "answer": 0,
+   "why": "A potassium of 6.7 is a critical value; it may be an artefact, but true hyperkalaemia is dangerous, so a fresh sample is needed at once.",
+   "notes": [
+    "Patient safety.",
+    "Not the reason.",
+    "The result is abnormal.",
+    "Not the reason."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-1/04.jpg",
+     "lec": "Tutorial 1: preanalytical phase",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "q": "Concerning sampling equipment: (choose all)",
+   "options": [
+    "It must carry a CE marking",
+    "It must be used within its limits",
+    "It has no required standard",
+    "It is made of multi-use containers"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Sampling equipment must be CE-marked and used respecting its conditions and limits; it is single-use and standardised.",
+   "notes": [
+    "Regulatory requirement.",
+    "Conditions of use.",
+    "False: standards apply.",
+    "False: single-use."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-1/05.jpg",
+     "lec": "Tutorial 1: preanalytical phase",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "q": "The preanalytical phase:",
+   "options": [
+    "Requires precautions by the patient",
+    "Depends only on the quality of the sampling equipment",
+    "Is easy to manage and rarely causes errors",
+    "Does not involve the request form"
+   ],
+   "answer": 0,
+   "why": "Patient preparation (fasting, rest, timing) is part of the preanalytical phase, along with the form, sampling, transport and storage.",
+   "notes": [
+    "Fasting, rest, timing.",
+    "Many other factors.",
+    "It is the main source of errors.",
+    "The form is part of it."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-1/05.jpg",
+     "lec": "Tutorial 1: preanalytical phase",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "q": "Which are variability factors of biological results? (choose all)",
+   "options": [
+    "Posture and exercise",
+    "Fasting state and time of day",
+    "Drugs",
+    "The colour of the request form"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Biological variability includes age, sex, posture, exercise, fasting, circadian rhythm and drugs.",
+   "notes": [
+    "Change plasma volume and muscle markers.",
+    "Glucose, lipids, cortisol.",
+    "Many interferences.",
+    "Irrelevant."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-1/03.jpg",
+     "lec": "Tutorial 1: preanalytical phase",
+     "n": 3
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "What must a request form contain?",
+   "back": "Patient identity, prescriber and contact, tests, clinical context and drugs, date and time."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Order of draw?",
+   "back": "Blood culture, citrate, serum, heparin, EDTA, fluoride."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "EDTA carry-over effect?",
+   "back": "Falsely high K⁺, falsely low Ca²⁺."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Sample left overnight unspun?",
+   "back": "K⁺ leaks from red cells: pseudo-hyperkalaemia."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Factors for storage and transport?",
+   "back": "Analyte, time to analysis, temperature, light."
+  }
+ ],
+ "deeper": [],
+ "resources": [
+  {
+   "title": "Preanalytical errors (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557614/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "Preanalytical errors (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557614/"
+  }
+ ],
+ "verified": "5 Dec 2026"
+};
+
+SINA.lectures["biochem-tutorial-2"] = {
+ "id": "biochem-tutorial-2",
+ "subject": "biochem",
+ "group": "Tutorials",
+ "title": "Tutorial 2: thyroid hormones",
+ "sourceFile": "Tutorial 2 + correction 2026-2027.pdf (Clinical Biochemistry, Pr. F.Z. Lahlou)",
+ "sourceUrl": "https://drive.google.com/file/d/15_78otAM7P88J_lKyh7YCq-VyAaOhivk/view",
+ "sourcePdf": "files/src/biochem-tutorial-2.pdf",
+ "buildNote": "<strong>Built from the tutorial and its correction.</strong> The answers to the final application MCQs are not in the correction; they follow the Thyroid hormones lecture. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "What the tutorial covers",
+   "html": "<p>Five cases that train you to read <strong>FT4, FT3 and TSH</strong> together and link symptoms to the metabolic effects of thyroid hormones.</p><ul><li><strong>Low FT4 + high TSH</strong>: primary (peripheral) hypothyroidism.</li><li><strong>Low FT4 + low or normal TSH</strong>: central hypothyroidism (pituitary or hypothalamus).</li><li><strong>High FT4 + low TSH</strong>: primary hyperthyroidism.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Case 1: central hypothyroidism",
+   "html": "<p>A 50-year-old woman: hypotension, weight gain, cold intolerance, constipation, cholesterol 400 mg/dL; FT3 and FT4 low, <strong>TSH low</strong> → <strong>central</strong> hypothyroidism (primary is excluded). Cholesterol rises because metabolism slows and unused <strong>acetyl-CoA</strong> is diverted to cholesterol synthesis. The <strong>TRH test</strong> finds the level: TSH rises after TRH → <strong>tertiary</strong> (hypothalamic); TSH does not rise → <strong>secondary</strong> (pituitary).</p>"
+  },
+  {
+   "id": "s2",
+   "title": "Case 2: hyperthyroidism explained",
+   "html": "<p>A 20-year-old with goitre, tachycardia, tremor, heat intolerance, sweating, proptosis, fatigue and low weight; high FT4, low TSH. Each sign has a reason: goitre (overactive gland), tachycardia (more O₂ use, pulse and systolic pressure), tremor (nervous stimulation), <strong>heat intolerance</strong> (uncoupling of oxidative phosphorylation: energy released as heat, not ATP), sweating (heat loss), fatigue (less ATP), weight loss (lipolysis).</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Case 3: congenital hypothyroidism",
+   "html": "<p>An 8-year-old with dwarfism and school failure: <strong>low T4, high TSH</strong> (agenesis or ectopic thyroid). Thyroid hormone drives <strong>GH</strong> transcription and bone maturation (hence disharmonious dwarfism) and brain development and myelination (hence <strong>cretinism</strong>). This is why newborns are screened.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Case 4: Graves disease",
+   "html": "<p>A young smoker 3 months after childbirth, with vitiligo: weight loss, tremor, heat, irritability, tachycardia 130, large bruit-bearing goitre, eyelid oedema and proptosis. FT4 high, TSH &lt; 0.02 → primary hyperthyroidism; most likely <strong>Graves disease</strong>, confirmed by <strong>anti-TSH receptor antibodies</strong> (47 U/L, normal &lt; 1). Contributing factors: female sex, <strong>smoking</strong>, autoimmune background, <strong>recent childbirth</strong>.</p>"
+  },
+  {
+   "id": "s5",
+   "title": "Case 5: amiodarone",
+   "html": "<p><strong>Amiodarone</strong> contains iodine and can cause hypo- or hyperthyroidism. Check TSH <strong>before</strong> starting, <strong>every 6 months</strong> during treatment, and <strong>up to 1 year after stopping</strong>. After 18 months, weight loss and TSH &lt; 0.02 with high FT4: amiodarone-induced hyperthyroidism → <strong>stop amiodarone</strong> and use another anti-arrhythmic.</p>"
+  }
+ ],
+ "exam": [
+  "Low FT4 + high TSH = primary hypothyroidism; low FT4 + low TSH = central.",
+  "TRH test: TSH rises = tertiary (hypothalamic); no rise = secondary (pituitary).",
+  "Hypothyroidism raises cholesterol (acetyl-CoA diverted to synthesis).",
+  "Heat intolerance in hyperthyroidism: uncoupling of oxidative phosphorylation.",
+  "Congenital hypothyroidism: low T4, high TSH; dwarfism and cretinism.",
+  "Graves: young woman, goitre, proptosis; anti-TSH receptor antibodies.",
+  "Graves risk factors: female sex, smoking, autoimmunity, postpartum.",
+  "Amiodarone: TSH before, every 6 months, and up to 1 year after stopping.",
+  "Hashimoto: anti-thyroglobulin (and anti-TPO) antibodies."
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "q": "Low FT3, low FT4 and low TSH point to:",
+   "options": [
+    "Central hypothyroidism",
+    "Primary hypothyroidism",
+    "Primary hyperthyroidism",
+    "Subclinical hypothyroidism"
+   ],
+   "answer": 0,
+   "why": "With low hormones, TSH should rise; a low TSH means the pituitary or hypothalamus is at fault. Primary hypothyroidism is excluded.",
+   "notes": [
+    "Pituitary or hypothalamus.",
+    "TSH would be high.",
+    "FT4 would be high.",
+    "FT4 would be normal, TSH high."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/02.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 2
+    },
+    {
+     "src": "files/slides/biochem-tutorial-2/03.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 3
+    }
+   ],
+   "links": [
+    "semio-endo-thyroid"
+   ]
+  },
+  {
+   "q": "Why does hypothyroidism raise cholesterol?",
+   "options": [
+    "Unused acetyl-CoA goes to cholesterol",
+    "Thyroid hormone is made from cholesterol",
+    "TSH stimulates HMG-CoA reductase",
+    "The diet changes"
+   ],
+   "answer": 0,
+   "why": "A lower metabolic rate means less acetyl-CoA enters the Krebs cycle; the excess is diverted to cholesterol synthesis.",
+   "notes": [
+    "Tutorial explanation.",
+    "Thyroid hormones come from tyrosine and iodine.",
+    "Not the mechanism given.",
+    "Not the mechanism."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/03.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "q": "In the TRH test, TSH rises after TRH. The hypothyroidism is:",
+   "options": [
+    "Tertiary (hypothalamic)",
+    "Secondary (pituitary)",
+    "Primary (destruction of the thyroid)",
+    "Peripheral resistance to thyroid hormone"
+   ],
+   "answer": 0,
+   "why": "If the pituitary responds to TRH, the defect is above it, in the hypothalamus. No rise means a pituitary (secondary) defect.",
+   "notes": [
+    "Pituitary works; TRH was missing.",
+    "TSH would not rise.",
+    "TSH would already be high.",
+    "Not tested this way."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/03.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 3
+    },
+    {
+     "src": "files/slides/biochem-tutorial-2/04.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "q": "Why do hyperthyroid patients feel too hot?",
+   "options": [
+    "Uncoupled oxidative phosphorylation",
+    "Fever from infection",
+    "More ATP is stored",
+    "Vasoconstriction of the skin that traps body heat"
+   ],
+   "answer": 0,
+   "why": "Excess thyroid hormone uncouples oxidative phosphorylation: the energy is released as heat instead of stored as ATP.",
+   "notes": [
+    "Energy lost as heat.",
+    "No infection.",
+    "Less ATP, hence fatigue.",
+    "The skin is warm and sweaty."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/06.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "q": "A 20-year-old has goitre, tachycardia, tremor, sweating and proptosis with high FT4 and low TSH. The diagnosis is:",
+   "options": [
+    "Peripheral (primary) hyperthyroidism",
+    "Central hyperthyroidism",
+    "Primary hypothyroidism",
+    "Generalised resistance to thyroid hormone action"
+   ],
+   "answer": 0,
+   "why": "High FT4 with a suppressed TSH (negative feedback) is primary hyperthyroidism.",
+   "notes": [
+    "Negative feedback suppresses TSH.",
+    "TSH would be high or normal.",
+    "FT4 would be low.",
+    "TSH would not be suppressed."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/05.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biochem-tutorial-2/06.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "q": "An 8-year-old has dwarfism and repeated school failure. Which results fit congenital hypothyroidism?",
+   "options": [
+    "Low T4, high TSH",
+    "High T4, low TSH",
+    "Low T4, low TSH",
+    "Normal T4, normal TSH"
+   ],
+   "answer": 0,
+   "why": "Thyroid agenesis or ectopy gives primary hypothyroidism: low T4, high TSH.",
+   "notes": [
+    "Primary, congenital.",
+    "Hyperthyroidism.",
+    "Central.",
+    "Normal."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/07.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 7
+    },
+    {
+     "src": "files/slides/biochem-tutorial-2/08.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "q": "Why does congenital hypothyroidism cause dwarfism and cretinism? (choose all)",
+   "options": [
+    "Thyroid hormone drives GH and bone maturation",
+    "It drives brain development and myelination",
+    "It blocks insulin",
+    "It suppresses cortisol"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Thyroid hormone activates GH transcription and bone mineralisation (growth) and neuron formation, brain maturation and myelination (mind).",
+   "notes": [
+    "Disharmonious dwarfism.",
+    "Cretinism.",
+    "Not the mechanism.",
+    "Not the mechanism."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/08.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "q": "A young woman 3 months postpartum, a smoker with vitiligo, has hyperthyroidism and proptosis. Which test confirms the likely cause?",
+   "options": [
+    "Anti-TSH receptor antibodies",
+    "Anti-thyroglobulin antibodies",
+    "TRH test",
+    "Calcitonin"
+   ],
+   "answer": 0,
+   "why": "Graves disease is the most common cause of hyperthyroidism in young women; anti-TSH receptor antibodies confirm it.",
+   "notes": [
+    "Graves disease.",
+    "Hashimoto.",
+    "For central hypothyroidism.",
+    "Medullary thyroid cancer."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/09.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 9
+    },
+    {
+     "src": "files/slides/biochem-tutorial-2/10.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 10
+    }
+   ],
+   "links": [
+    "semio-endo-thyroid"
+   ]
+  },
+  {
+   "q": "Which factors favour Graves disease in this patient? (choose all)",
+   "options": [
+    "Smoking",
+    "Recent childbirth",
+    "Autoimmune background (vitiligo)",
+    "Older age"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Female sex, smoking, an autoimmune context and the postpartum period all contributed.",
+   "notes": [
+    "Also worsens eye disease.",
+    "Postpartum immune rebound.",
+    "Autoimmunity clusters.",
+    "She is young."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/10.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "q": "When should TSH be checked in a patient on amiodarone? (choose all)",
+   "options": [
+    "Before starting",
+    "Every 6 months during treatment",
+    "Up to 1 year after stopping",
+    "Only during the first 2 years"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Amiodarone is rich in iodine; thyroid problems can appear at any time and even after stopping, so TSH is checked before, every 6 months, and for a year after.",
+   "notes": [
+    "Baseline.",
+    "Surveillance.",
+    "Long half-life.",
+    "False: risk persists."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/11.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 11
+    },
+    {
+     "src": "files/slides/biochem-tutorial-2/12.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 12
+    }
+   ],
+   "links": [
+    "semio-cv-arrhythmia"
+   ]
+  },
+  {
+   "q": "After 18 months of amiodarone: weight loss, TSH < 0.02, FT4 56 pg/mL. What do you do?",
+   "options": [
+    "Stop amiodarone and use another drug",
+    "Double the dose",
+    "Add levothyroxine",
+    "Change nothing and recheck TSH in one year"
+   ],
+   "answer": 0,
+   "why": "This is amiodarone-induced hyperthyroidism; amiodarone must be stopped and replaced with another anti-arrhythmic.",
+   "notes": [
+    "Remove the cause.",
+    "Worsens it.",
+    "For hypothyroidism.",
+    "Unsafe."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/12.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "q": "Concerning circulating iodide: (choose all)",
+   "options": [
+    "It is oxidised by thyroid peroxidase",
+    "It becomes organic iodine in the thyrocyte",
+    "It enters by passive transport",
+    "It does not come from food"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Iodide comes from food, is actively taken up (Na⁺/I⁻ symporter), oxidised by thyroid peroxidase and bound to thyroglobulin as organic iodine.",
+   "notes": [
+    "TPO.",
+    "Organification.",
+    "It is active transport.",
+    "Food is the source."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/13.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 13
+    }
+   ]
+  },
+  {
+   "q": "Which test points to Hashimoto's disease?",
+   "options": [
+    "Anti-thyroglobulin antibodies",
+    "Anti-TSH receptor antibodies",
+    "A low FT3 level on its own",
+    "A low FT4 level on its own"
+   ],
+   "answer": 0,
+   "why": "Hashimoto's thyroiditis is marked by anti-thyroglobulin (and anti-TPO) antibodies; anti-TSH receptor antibodies mark Graves.",
+   "notes": [
+    "With anti-TPO.",
+    "Graves.",
+    "Not diagnostic alone.",
+    "Not diagnostic alone."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-2/13.jpg",
+     "lec": "Tutorial 2: thyroid hormones",
+     "n": 13
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Low FT4 + low TSH?",
+   "back": "Central hypothyroidism."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "TRH test interpretation?",
+   "back": "TSH rises: tertiary (hypothalamic). No rise: secondary (pituitary)."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Why high cholesterol in hypothyroidism?",
+   "back": "Less acetyl-CoA oxidised; excess goes to cholesterol."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Why heat intolerance in hyperthyroidism?",
+   "back": "Uncoupling of oxidative phosphorylation."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Congenital hypothyroidism labs and effects?",
+   "back": "Low T4, high TSH; dwarfism (GH, bone) and cretinism (brain)."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Graves confirmation?",
+   "back": "Anti-TSH receptor antibodies."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Amiodarone TSH monitoring?",
+   "back": "Before, every 6 months, and up to 1 year after stopping."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Hashimoto antibodies?",
+   "back": "Anti-thyroglobulin and anti-TPO."
+  }
+ ],
+ "deeper": [],
+ "resources": [
+  {
+   "title": "Thyroid function tests (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546596/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "Thyroid function tests (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546596/"
+  }
+ ],
+ "verified": "5 Dec 2026"
+};
+
+SINA.lectures["biochem-tutorial-3"] = {
+ "id": "biochem-tutorial-3",
+ "subject": "biochem",
+ "group": "Tutorials",
+ "title": "Tutorial 3: steroid hormones",
+ "sourceFile": "Tutorial 3 + correction 2025-2026.pdf (Clinical Biochemistry, Pr. F.Z. Lahlou)",
+ "sourceUrl": "https://drive.google.com/file/d/1tykixj47BagwjzA6X7Y40bz3pxHmiRYa/view",
+ "sourcePdf": "files/src/biochem-tutorial-3.pdf",
+ "buildNote": "<strong>Built from the tutorial and its correction</strong> (2025-2026 edition). Answers to the final application MCQs are not in the correction; they follow the Steroid hormones lecture. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "What the tutorial covers",
+   "html": "<p>Five cases on the adrenal and sex steroids: <strong>Cushing</strong> (too much cortisol), <strong>Addison</strong> (too little), <strong>21-hydroxylase deficiency</strong>, <strong>corticosteroids after a transplant</strong>, and <strong>hormone therapy for breast cancer</strong>.</p>"
+  },
+  {
+   "id": "s1",
+   "title": "Case 1: hypercortisolism",
+   "html": "<p>Obesity of the face and trunk, hypertension, diabetes and thin limbs → <strong>hypercortisolism</strong>. Fat is redistributed to the face and back (buffalo hump); hypertension from mineralocorticoid effects (Na⁺ and water retention); diabetes from cortisol's <strong>hyperglycaemic</strong> effect; muscle wasting from its <strong>proteolytic</strong> effect. Tests: <strong>plasma cortisol</strong>, <strong>24-h urinary free cortisol</strong>, <strong>ACTH</strong> and the ionogram.</p>"
+  },
+  {
+   "id": "s2",
+   "title": "Case 2: Addison disease",
+   "html": "<p>Hyperpigmentation, intense fatigue and low blood pressure → <strong>primary adrenal insufficiency</strong> (tuberculosis or autoimmune destruction). <strong>Cortisol low, aldosterone low, ACTH high</strong>; <strong>Na⁺ low, K⁺ high</strong> (low aldosterone, which also explains the hypotension); urinary 17-ketosteroids and 17-hydroxysteroids low. Pigmentation: ACTH and <strong>α-MSH</strong> come from the same precursor (POMC), so high ACTH darkens the skin.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Case 3: 21-hydroxylase deficiency",
+   "html": "<p>A 15-year-old girl with amenorrhoea, hirsutism and enlarged external genitalia, uterus present → <strong>congenital adrenal hyperplasia</strong> (21-hydroxylase deficiency). Cortisol and aldosterone cannot be made; low cortisol raises <strong>ACTH</strong>, which enlarges the adrenal cortex and pushes precursors into <strong>adrenal androgens</strong>. Diagnosis: high <strong>17-hydroxyprogesterone</strong> (the precursor upstream of the block), confirmed by genetics. Advice: genetic counselling for future pregnancies.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Case 4: steroids after transplant",
+   "html": "<p>Low-dose glucocorticoids are kept for life after a kidney transplant to prevent <strong>rejection</strong>: they reduce lymphoid tissue (lymphocytes, plasma cells, antibodies). Side effect to watch: <strong>hyperglycaemia</strong>, from hepatic gluconeogenesis and lower peripheral glucose uptake.</p>"
+  },
+  {
+   "id": "s5",
+   "title": "Case 5: breast cancer and oestrogen",
+   "html": "<p>About <strong>70%</strong> of breast cancers carry <strong>oestrogen receptors</strong> (the biopsy looks for them). Removing ovarian oestrogen (oophorectomy, now abandoned) slows them. Today: <strong>SERMs</strong> (block the receptor), <strong>aromatase inhibitors</strong> (stop androgens turning into oestrogen; after menopause aromatase is the main source), <strong>LH-RH analogues</strong> (an artificial menopause), progestins or androgens.</p>"
+  }
+ ],
+ "exam": [
+  "Cushing: central obesity, hypertension, diabetes, muscle wasting (proteolysis).",
+  "Cushing tests: plasma cortisol, 24-h urinary free cortisol, ACTH, ionogram.",
+  "Addison: cortisol ↓, aldosterone ↓, ACTH ↑, Na⁺ ↓, K⁺ ↑; hyperpigmentation.",
+  "Pigmentation: ACTH and α-MSH share the POMC precursor.",
+  "21-hydroxylase deficiency: cortisol and aldosterone ↓, ACTH ↑, androgens ↑; 17-OHP ↑.",
+  "Transplant: glucocorticoids are immunosuppressive; watch blood glucose.",
+  "About 70% of breast cancers are oestrogen-receptor positive.",
+  "Aromatase converts androgens (testosterone) to oestrogens (estradiol)."
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "q": "A 40-year-old has obesity of the face and trunk, hypertension, diabetes and thin limbs. This suggests:",
+   "options": [
+    "Hypercortisolism",
+    "Hyperaldosteronism",
+    "Hypocortisolism",
+    "Hyperthyroidism"
+   ],
+   "answer": 0,
+   "why": "Central obesity, hypertension, diabetes and muscle wasting are the picture of hypercortisolism (Cushing).",
+   "notes": [
+    "Cushing syndrome.",
+    "Hypertension and low K⁺, but no central obesity.",
+    "Weight loss, low BP.",
+    "Weight loss."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/02.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 2
+    },
+    {
+     "src": "files/slides/biochem-tutorial-3/03.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 3
+    }
+   ],
+   "links": [
+    "semio-endo-adrenal"
+   ]
+  },
+  {
+   "q": "Muscle wasting of the limbs in Cushing is a direct consequence of:",
+   "options": [
+    "Cortisol's proteolytic effect",
+    "Cortisol's hyperglycaemic effect",
+    "Vitamin K deficiency",
+    "Hyperthyroid nitrogen loss"
+   ],
+   "answer": 0,
+   "why": "Glucocorticoids increase protein (nitrogen) catabolism, causing muscle wasting and fatigability.",
+   "notes": [
+    "Protein breakdown.",
+    "Explains the diabetes.",
+    "Not related.",
+    "Not this patient."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/02.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 2
+    },
+    {
+     "src": "files/slides/biochem-tutorial-3/03.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "q": "Which tests support the diagnosis of hypercortisolism? (choose all)",
+   "options": [
+    "Plasma cortisol",
+    "24-h urinary free cortisol",
+    "ACTH",
+    "FT3, FT4, TSH"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Cortisol in blood and urine confirms the excess; ACTH tells whether it is ACTH-dependent; the ionogram helps. Thyroid tests are not needed.",
+   "notes": [
+    "Raised.",
+    "Integrated over 24 h.",
+    "Finds the cause.",
+    "Not for Cushing."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/05.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biochem-tutorial-3/06.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "q": "A young man has hyperpigmentation, intense fatigue and low blood pressure. The likely diagnosis is:",
+   "options": [
+    "Addison disease",
+    "Cushing syndrome",
+    "Conn syndrome",
+    "Secondary adrenal insufficiency"
+   ],
+   "answer": 0,
+   "why": "Primary adrenal insufficiency: low cortisol and aldosterone, high ACTH (hence pigmentation).",
+   "notes": [
+    "Primary hypocorticism.",
+    "Opposite.",
+    "Hypertension instead.",
+    "ACTH low: no pigmentation."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/07.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 7
+    },
+    {
+     "src": "files/slides/biochem-tutorial-3/08.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 8
+    }
+   ],
+   "links": [
+    "semio-endo-adrenal"
+   ]
+  },
+  {
+   "q": "Which results fit Addison disease? (choose all)",
+   "options": [
+    "High ACTH",
+    "Low sodium, high potassium",
+    "Low aldosterone",
+    "High cortisol"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Adrenal destruction lowers cortisol and aldosterone; ACTH rises; low aldosterone gives low Na⁺, high K⁺ and hypotension.",
+   "notes": [
+    "No feedback.",
+    "Mineralocorticoid loss.",
+    "Destroyed cortex.",
+    "Cortisol is low."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/08.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "q": "Why does Addison disease darken the skin?",
+   "options": [
+    "ACTH and α-MSH share one precursor",
+    "Cortisol stimulates melanocytes",
+    "Aldosterone excess acting on skin melanocytes",
+    "Iron deposits in the skin from repeated transfusions"
+   ],
+   "answer": 0,
+   "why": "ACTH and α-MSH both come from pro-opiomelanocortin (POMC); high ACTH stimulates melanocytes.",
+   "notes": [
+    "POMC.",
+    "Cortisol is low.",
+    "Aldosterone is low.",
+    "That is haemochromatosis."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/08.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 8
+    },
+    {
+     "src": "files/slides/biochem-tutorial-3/09.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "q": "A 15-year-old girl with amenorrhoea, hirsutism and enlarged external genitalia. Which assay diagnoses the likely disease?",
+   "options": [
+    "17-hydroxyprogesterone",
+    "Free urinary cortisol",
+    "Plasma aldosterone level",
+    "TSH and free thyroxine (FT4)"
+   ],
+   "answer": 0,
+   "why": "21-hydroxylase deficiency blocks cortisol and aldosterone synthesis; the precursor 17-OHP accumulates and is the diagnostic marker.",
+   "notes": [
+    "Upstream of the block.",
+    "Cortisol is low anyway.",
+    "Low; not the best marker.",
+    "Not related."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/11.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 11
+    },
+    {
+     "src": "files/slides/biochem-tutorial-3/12.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 12
+    },
+    {
+     "src": "files/slides/biochem-tutorial-3/13.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 13
+    }
+   ]
+  },
+  {
+   "q": "In 21-hydroxylase deficiency, why are adrenal androgens high?",
+   "options": [
+    "ACTH rises and precursors go to androgens",
+    "The ovaries over-produce androgens",
+    "Cortisol stimulates androgen synthesis",
+    "Excess aldosterone is converted into testosterone"
+   ],
+   "answer": 0,
+   "why": "Low cortisol removes negative feedback, ACTH rises and drives the adrenal; the blocked pathway diverts precursors to androgens.",
+   "notes": [
+    "Adrenal hyperplasia.",
+    "The source is adrenal.",
+    "Cortisol is low.",
+    "No such conversion."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/12.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "q": "Why does a kidney transplant patient take corticosteroids?",
+   "options": [
+    "To prevent graft rejection",
+    "To treat hypoglycaemia",
+    "To raise blood pressure after the operation",
+    "To replace the aldosterone of the removed kidney"
+   ],
+   "answer": 0,
+   "why": "Low-dose glucocorticoids are immunosuppressive: they reduce lymphocytes, plasma cells and antibodies.",
+   "notes": [
+    "Immunosuppression.",
+    "They raise glucose; that is a side effect.",
+    "Not the aim.",
+    "Not the aim."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/14.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 14
+    },
+    {
+     "src": "files/slides/biochem-tutorial-3/15.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 15
+    }
+   ]
+  },
+  {
+   "q": "Why do glucocorticoids raise blood glucose? (choose all)",
+   "options": [
+    "More hepatic gluconeogenesis",
+    "Less peripheral glucose uptake",
+    "More insulin secretion",
+    "More glycogen breakdown in muscle only"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "They make the liver form glucose from protein and reduce glucose uptake by tissues.",
+   "notes": [
+    "From amino acids.",
+    "Insulin resistance.",
+    "They do not increase insulin.",
+    "Not the mechanism given."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/15.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 15
+    }
+   ]
+  },
+  {
+   "q": "About what proportion of breast cancers are oestrogen-receptor positive?",
+   "options": [
+    "70%",
+    "10%",
+    "30%",
+    "100%"
+   ],
+   "answer": 0,
+   "why": "About 70% of breast cancers carry oestrogen receptors and are hormone-dependent.",
+   "notes": [
+    "Hormone-dependent.",
+    "Too low.",
+    "Too low.",
+    "Not all."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/17.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 17
+    }
+   ]
+  },
+  {
+   "q": "Aromatase inhibitors work by:",
+   "options": [
+    "Blocking androgen-to-oestrogen conversion",
+    "Blocking the oestrogen receptor",
+    "Suppressing pituitary secretion of LH and FSH",
+    "Destroying the ovaries as an oophorectomy would"
+   ],
+   "answer": 0,
+   "why": "Aromatase converts androgens to oestrogens (the main source after menopause); inhibitors block it. SERMs block the receptor; LH-RH analogues suppress LH/FSH.",
+   "notes": [
+    "Anti-aromatase.",
+    "SERMs.",
+    "LH-RH analogues.",
+    "That was oophorectomy."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/18.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 18
+    },
+    {
+     "src": "files/slides/biochem-tutorial-3/17.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 17
+    }
+   ]
+  },
+  {
+   "q": "Which hormones are steroids? (choose all)",
+   "options": [
+    "Glucocorticoids",
+    "Mineralocorticoids",
+    "Androgens",
+    "Catecholamines"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Glucocorticoids, mineralocorticoids, androgens and oestrogens are steroids made from cholesterol; catecholamines come from tyrosine.",
+   "notes": [
+    "Cortisol.",
+    "Aldosterone.",
+    "Testosterone.",
+    "Amino-acid derived."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/19.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 19
+    }
+   ]
+  },
+  {
+   "q": "Concerning estradiol (E2): (choose all)",
+   "options": [
+    "It is made from testosterone",
+    "It protects bone against osteoporosis",
+    "It is the main oestrogen after menopause",
+    "It is the placenta's main oestrogen"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Aromatase turns testosterone into estradiol, which protects bone. After menopause estrone predominates; the placenta mainly makes estriol.",
+   "notes": [
+    "By aromatase.",
+    "Hence postmenopausal osteoporosis.",
+    "Estrone predominates then.",
+    "Estriol."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-3/19.jpg",
+     "lec": "Tutorial 3: steroid hormones",
+     "n": 19
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Signs of hypercortisolism?",
+   "back": "Central obesity, hypertension, diabetes, muscle wasting."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Tests for Cushing?",
+   "back": "Plasma cortisol, 24-h urinary free cortisol, ACTH, ionogram."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Addison biology?",
+   "back": "Cortisol ↓, aldosterone ↓, ACTH ↑, Na⁺ ↓, K⁺ ↑."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Why pigmentation in Addison?",
+   "back": "High ACTH; ACTH and α-MSH share POMC."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "21-hydroxylase deficiency marker?",
+   "back": "17-hydroxyprogesterone ↑."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Why steroids after transplant?",
+   "back": "Immunosuppression to prevent rejection; watch glucose."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Share of ER-positive breast cancers?",
+   "back": "About 70%."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Aromatase inhibitors vs SERMs?",
+   "back": "Aromatase inhibitors block oestrogen synthesis; SERMs block the receptor."
+  }
+ ],
+ "deeper": [],
+ "resources": [
+  {
+   "title": "Congenital adrenal hyperplasia (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448098/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "Congenital adrenal hyperplasia (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448098/"
+  }
+ ],
+ "verified": "5 Dec 2026"
+};

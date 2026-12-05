@@ -5,7 +5,7 @@ SINA.lectures["semio-gi-constipation"] = {
  "group": "Digestive",
  "title": "Constipation",
  "sourceFile": "constipation.pdf (Digestive semiology, Pr. Wafaa Khannoussi and Dr Afafe Taiymi)",
- "sourceUrl": "https://drive.google.com/file/d/1bHsRD8ZAGBsCRqGVZtIzEuQY1ZwDV10g/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1fXb1EpzH_S8s8RP45rtq0eC2d6CsZ2xo/view",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {

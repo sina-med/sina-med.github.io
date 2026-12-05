@@ -13,6 +13,7 @@ const ROOT = path.join(__dirname, ".."), DATA = path.join(ROOT, "js", "data");
 const ctx = vm.createContext({ console, localStorage: {} }); ctx.window = ctx;
 for (const f of fs.readdirSync(DATA).filter(x => x.endsWith(".js") && x !== "repeats.js")) { try { vm.runInContext(fs.readFileSync(path.join(DATA, f), "utf8"), ctx); } catch (e) {} }
 const S = ctx.SINA;
+const NOTES = JSON.parse(fs.readFileSync(path.join(__dirname, "repeat-notes.json"), "utf8"));
 (S.papers || []).forEach(p => { const q = S.paperQs && S.paperQs[p.id]; if (q && !(p.questions && p.questions.length)) p.questions = q; });
 
 /* semiology is one subject with two midterm blocks: one quiz per block */
@@ -154,6 +155,9 @@ function build(set, show) {
     const info = { n: r.exams.length, p: papers };
     r.g.members.forEach(m => seen[qKey(m.q)] = info);
     const q = JSON.parse(JSON.stringify(r.best.q));
+    /* a note under every option (scripts/repeat-notes.json, keyed by stem and options), for questions without their own */
+    const nt = NOTES[q.q + "|" + (q.options || []).join("|")];
+    if (nt && !(q.notes && q.notes.filter(Boolean).length === q.options.length)) q.notes = nt;
     seen[qKey(q)] = info;
     /* the lecture most members are linked to, for that lecture's MCQs */
     const c = {}; r.g.members.forEach(m => { if (m.lec && set.lectures(m.lec)) c[m.lec] = (c[m.lec] || 0) + 1; });

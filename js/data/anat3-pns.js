@@ -5,7 +5,7 @@ SINA.lectures["anat3-pns"] = {
  "group": "Neuroanatomy",
  "title": "Anatomy of the peripheral nervous system",
  "sourceFile": "The peripheral nervous system.pdf (Anatomy 3, Neuroanatomy lecture 12, Prof. F. Fliyou, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1MzLoZKnGq-_bZ5ShS4LiM6j9_KA6JEP3/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1Jy25BbEJtvwYztKU4kjVRDM_fN2fz8-e/view",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Prof. Fliyou's lecture: the organisation of the PNS, the twelve cranial nerves with the olfactory, visual, oculomotor, trigeminal and facial pathways, the spinal nerves and plexuses, the sciatic nerve, the somatic system and reflexes, and the autonomic system with its two divisions and clinical correlations. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
  "summary": [
   {

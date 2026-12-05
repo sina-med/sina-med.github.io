@@ -5,7 +5,7 @@ SINA.lectures["semio-endo-thyroid"] = {
  "group": "Endocrine",
  "title": "Thyroid semiology",
  "sourceFile": "thyroid semiology 2026.pdf, converted from the PowerPoint (Endocrinology semiology, Pr. Ioana Hristov, 2026-2027)",
- "sourceUrl": "https://drive.google.com/file/d/1VzCxUJLPS-sg8R-ysTdkpH7EDe7Ylvvg/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/11HyHeZgVdBm0rMrB-rBhWRXpxgj9LoY0/view",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {

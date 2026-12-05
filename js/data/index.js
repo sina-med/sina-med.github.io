@@ -36,7 +36,9 @@ SINA.subjects = [
         { id: "anat3-diencephalon", title: "Anatomy of the diencephalon" },
         { id: "anat3-ventricles", title: "Anatomy of the ventricles and CSF" },
         { id: "anat3-descending-tracts", title: "Anatomy of the descending tracts" },
-        { id: "anat3-pns", title: "The peripheral nervous system" }
+        { id: "anat3-pns", title: "The peripheral nervous system" },
+        { id: "anat3-skull-tutorial", title: "Neuroanatomy tutorial: osteology of the skull" },
+        { id: "anat3-ascending-tracts", title: "Functional anatomy: the ascending tracts" }
       ]}
     ]},
   { id: "physio", name: "Physiology", semester: "S3", status: "live",
@@ -52,7 +54,8 @@ SINA.subjects = [
       ]},
       { name: "Muscle", items: [
         { id: "physio-muscle-1", title: "Muscle physiology, part I: skeletal muscle structure" },
-        { id: "physio-muscle-2", title: "Muscle physiology, part II" }
+        { id: "physio-muscle-2", title: "Muscle physiology, part II" },
+        { id: "physio-muscle-workshop", title: "Muscle physiology workshop" }
       ]},
       { name: "Special senses", items: [
         { id: "physio-vision", title: "Physiology of vision" },
@@ -65,7 +68,8 @@ SINA.subjects = [
         { id: "physio-renal-gfr", title: "Renal physiology 3: glomerular filtration" },
         { id: "physio-renal-gfr-reg", title: "Renal physiology 4: regulation of GFR" },
         { id: "physio-renal-reabs", title: "Renal physiology 5: tubular reabsorption" },
-        { id: "physio-renal-acidbase", title: "Renal physiology 6: acid-base balance" }
+        { id: "physio-renal-acidbase", title: "Renal physiology 6: acid-base balance" },
+        { id: "physio-renal-onsite", title: "Renal physiology 7: on-site revision (GFR control and RAAS)" }
       ]},
       { name: "Bioenergetics", items: [
         { id: "physio-bioen-intro", title: "Bioenergetics 1: introduction" },
@@ -103,7 +107,8 @@ SINA.subjects = [
         { id: "semio-gi-diarrhoea", title: "Diarrhoea" },
         { id: "semio-gi-dysphagia", title: "Dysphagia" },
         { id: "semio-gi-gerd", title: "Gastro-oesophageal reflux disease" },
-        { id: "semio-gi-bleeding", title: "Gastrointestinal bleeding" }
+        { id: "semio-gi-bleeding", title: "Gastrointestinal bleeding" },
+        { id: "semio-gi-ascites", title: "Ascites" }
       ]},
       { name: "Endocrine", items: [
         { id: "semio-endo-pituitary", title: "Pituitary semiology" },
@@ -137,6 +142,11 @@ SINA.subjects = [
         { id: "biochem-iron", title: "Iron balance" },
         { id: "biochem-water", title: "Hydro-electrolytic balance" },
         { id: "biochem-acid-base", title: "Acid-base balance" }
+      ]},
+      { name: "Tutorials", items: [
+        { id: "biochem-tutorial-1", title: "Tutorial 1: preanalytical phase" },
+        { id: "biochem-tutorial-2", title: "Tutorial 2: thyroid hormones" },
+        { id: "biochem-tutorial-3", title: "Tutorial 3: steroid hormones" }
       ]}
     ] },
   { id: "firstaid", name: "Vital Functions & First Aid", aliases: ["First Aid", "First Aid and Vital Functions", "Vital Functions and First Aid"], semester: "S3", status: "live",
@@ -824,6 +834,8 @@ SINA.midterms = [
   "part": false,
   "auto": false
  },
+ {"id":"anat3-midterm","program":"y2-anglo","subject":"anat3","subjects":["anat3"],"title":"Neuroanatomy tutorial","date":"2026-12-08","groups":[{"name":"Neuroanatomy","items":["anat3-skull-tutorial"],"tbc":false}],"notes":{},"tbc":false,"part":false,"auto":false},
+ {"id":"firstaid-midterm","program":"y2-anglo","subject":"firstaid","subjects":["firstaid"],"title":"First Aid: protection, alert and bleeding","date":"2026-12-08","groups":[{"name":"First aid","items":["fa-protection","fa-bleeding"],"tbc":false}],"notes":{},"tbc":false,"part":false,"auto":false},
  {
   "id": "biochem1-midterm",
   "program": "y1-anglo",

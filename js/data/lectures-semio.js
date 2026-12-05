@@ -13540,7 +13540,7 @@ SINA.lectures["semio-gi-constipation"] = {
  "group": "Digestive",
  "title": "Constipation",
  "sourceFile": "constipation.pdf (Digestive semiology, Pr. Wafaa Khannoussi and Dr Afafe Taiymi)",
- "sourceUrl": "https://drive.google.com/file/d/1bHsRD8ZAGBsCRqGVZtIzEuQY1ZwDV10g/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1fXb1EpzH_S8s8RP45rtq0eC2d6CsZ2xo/view",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -15185,7 +15185,7 @@ SINA.lectures["semio-gi-vomiting"] = {
  "group": "Digestive",
  "title": "Nausea and vomiting",
  "sourceFile": "Nausea - Vomiting (Digestive semiology, Pr Afafe Taiymi, 2026-2027)",
- "sourceUrl": "",
+ "sourceUrl": "https://drive.google.com/file/d/1F6Ws5JtdAShoa1jQbVx8C_HD98OgL52l/view",
  "sourcePdf": "files/src/semio-gi-vomiting.pdf",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
@@ -17495,7 +17495,7 @@ SINA.lectures["semio-gi-dysentery"] = {
  "group": "Digestive",
  "title": "Dysentery",
  "sourceFile": "Dysentery.pdf (Digestive semiology, Pr. Wafaa Khannoussi and Dr Afafe Taiymi)",
- "sourceUrl": "https://drive.google.com/file/d/1liY7Y4Ya9noG8C5ZtUCuXZWakXcYAtfv/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/18izfuwfzH7nr2nLIHDNETo1oD6lDfmdS/view",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -17927,7 +17927,7 @@ SINA.lectures["semio-endo-thyroid"] = {
  "group": "Endocrine",
  "title": "Thyroid semiology",
  "sourceFile": "thyroid semiology 2026.pdf, converted from the PowerPoint (Endocrinology semiology, Pr. Ioana Hristov, 2026-2027)",
- "sourceUrl": "https://drive.google.com/file/d/1VzCxUJLPS-sg8R-ysTdkpH7EDe7Ylvvg/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/11HyHeZgVdBm0rMrB-rBhWRXpxgj9LoY0/view",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -20329,7 +20329,7 @@ SINA.lectures["semio-endo-adrenal"] = {
  "group": "Endocrine",
  "title": "Adrenal semiology",
  "sourceFile": "adrenal semiology 2026.pdf, converted from the PowerPoint (Endocrinology semiology, Pr. Ioana Hristov, 2026-2027)",
- "sourceUrl": "https://drive.google.com/file/d/1pV8XvGK4a7A5SJ5Zp3Z_8mB6cEqQaJx0/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/14F7_v1zXLalF6WX8bRmtJGLi7xLrbudN/view",
  "buildNote": "<strong>Partial page.</strong> Most slides in this 28 MB PowerPoint are images, so only the readable text is covered: Cushing's syndrome, its ACTH-based classification, and adrenal and catecholamine imaging. A PDF export of the slides would let this page be completed. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -29465,7 +29465,7 @@ SINA.lectures["semio-endo-pituitary"] = {
  "group": "Endocrine",
  "title": "Pituitary semiology",
  "sourceFile": "PITUITARY FINAL SEMIOLOGY 2026.pdf, converted from the PowerPoint (Endocrinology semiology, Pr. Ioana Hristov, 2026-2027)",
- "sourceUrl": "https://drive.google.com/file/d/1lst4CVyUoMqPc44-Y4aLt79WXyoUu2sm/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1svx1kcxy4-uuWnmsACIvshSbZJHIZhi9/view",
  "sourcePdf": "files/src/semio-endo-pituitary.pdf",
  "buildNote": "<strong>Built from the lecture slides.</strong> On the 10 November midterm: acromegaly, prolactinoma and pituitary mass effect only. If your professor says something different, trust your professor.",
  "summary": [
@@ -32304,7 +32304,7 @@ SINA.lectures["semio-endo-diabetes"] = {
  "group": "Endocrine",
  "title": "Diabetes semiology",
  "sourceFile": "DIABETES SEMIOLOGY 2026.pdf, converted from the PowerPoint (Endocrinology semiology, Pr. Ioana Hristov, 2026-2027)",
- "sourceUrl": "https://drive.google.com/file/d/11uvui5y90UA34VC9GRAY9zA3enYF4vgU/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1tJ1zyBDz64gj4fWqbHhIA4OiVADSwJVT/view",
  "sourcePdf": "files/src/semio-endo-diabetes.pdf",
  "buildNote": "<strong>Built from the lecture slides.</strong> On the 10 November midterm: only the symptoms that reveal diabetes. If your professor says something different, trust your professor.",
  "summary": [
@@ -35890,4 +35890,3137 @@ SINA.lectures["semio-endo-diabetes"] = {
   }
  ],
  "verified": "4 Nov 2026"
+};
+
+SINA.lectures["semio-endo-parathyroid"] = {
+ "id": "semio-endo-parathyroid",
+ "subject": "semio",
+ "group": "Endocrine",
+ "title": "Parathyroid semiology",
+ "sourceFile": "parathyroid semiology 2026.pdf (Endocrinology semiology, Pr. Ioana Hristov, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1-nKxYlCm2FnWVRH5r0-nev2Lk9HGXRL1/view",
+ "sourcePdf": "files/src/semio-endo-parathyroid.pdf",
+ "buildNote": "<strong>Built from the lecture slides</strong>, most of which are pictures; their text was read by text recognition and checked by hand. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The big picture",
+   "html": "<p>PTH keeps blood calcium up. When calcium falls, PTH rises and: pulls calcium out of <strong>bone</strong>, makes the <strong>kidney</strong> keep calcium (and lose phosphate), and activates <strong>vitamin D</strong> so the gut absorbs more calcium.</p><p>Too much PTH (<strong>hyperparathyroidism</strong>) gives high calcium; too little (<strong>hypoparathyroidism</strong>) gives low calcium and tetany.</p>"
+  },
+  {
+   "id": "s1",
+   "title": "Hyperparathyroidism: three kinds",
+   "html": "<ul><li><strong>Primary</strong>: the gland itself over-secretes. <strong>Adenoma ~90%</strong>, hyperplasia ~10% (think <strong>MEN</strong> when all 4 glands are big), carcinoma exceptional. Usual onset 50–60, <strong>3 times more common in women</strong>, lifetime incidence about 1 in 80. Often <strong>asymptomatic</strong>, found on a blood test.</li><li><strong>Secondary</strong>: a normal gland reacting to low calcium: <strong>chronic kidney disease</strong> or <strong>vitamin D deficiency</strong>.</li><li><strong>Tertiary</strong>: long-standing secondary disease that becomes autonomous hyperplasia.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Primary hyperparathyroidism: what you see",
+   "html": "<p>In order of frequency: an <strong>incidental high calcium</strong>, then <strong>kidney</strong> signs, then <strong>bone</strong> signs, then symptoms of hypercalcaemia.</p><ul><li><strong>Kidney</strong>: polyuria–polydipsia, renal colic, <strong>multiple, bilateral, recurrent stones</strong>, nephrocalcinosis, renal impairment.</li><li><strong>Bone</strong>: pain in spine, pelvis and ribs, osteoporosis, pathological fractures, <strong>brown tumours</strong> (osteoclast proliferation) in the jaw and long bones.</li><li>Remember <strong>bones, stones, abdominal groans and psychic moans</strong>: depression, confusion, abdominal pain, constipation, nausea, pancreatitis, muscle weakness; long-term more stroke, heart failure and some cancers.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Primary hyperparathyroidism: the work-up",
+   "html": "<ul><li><strong>Calcium</strong>: fasting, confirmed on <strong>three samples</strong>, <strong>corrected for albumin</strong>.</li><li><strong>PTH (1-84)</strong>: high (80%) or <strong>inappropriately normal</strong> for the high calcium (20%).</li><li>The pattern: <strong>high PTH, high calcium, low phosphate, high urinary calcium</strong>.</li><li>Differential: <strong>familial hypocalciuric hypercalcaemia</strong> (low urinary calcium), <strong>malignancy</strong> and <strong>milk-alkali</strong> (both with a <strong>low PTH</strong>), vitamin D deficiency (low or normal calcium).</li><li><strong>Locate</strong> the gland only once the diagnosis is made: neck <strong>ultrasound</strong> (oval hypoechoic mass behind the thyroid), <strong>99mTc-sestamibi scintigraphy</strong> (ectopic adenoma), CT (mediastinal ectopia), MRI for difficult cases. Treatment: <strong>parathyroidectomy</strong>.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Secondary hyperparathyroidism",
+   "html": "<p>In <strong>CKD</strong> the kidney cannot excrete phosphate or activate vitamin D; FGF-23 rises, calcium tends to fall, and the glands become <strong>hyperplastic</strong> (diffuse, then nodular). Blood: <strong>very high PTH</strong>, calcium low or normal, <strong>phosphate high</strong>. Severe vascular calcification in the skin gives <strong>calciphylaxis</strong> ulcers. In <strong>vitamin D deficiency</strong>, phosphate is low.</p>"
+  },
+  {
+   "id": "s5",
+   "title": "Hypoparathyroidism",
+   "html": "<ul><li>Low or absent PTH → <strong>hypocalcaemia + hyperphosphataemia</strong>.</li><li>Cause: <strong>post-surgical</strong> by far the most common (<strong>thyroid</strong> or parathyroid surgery); also infiltration, neonatal and genetic forms.</li><li><strong>Tetany</strong>: tingling of fingers, toes and lips, then painful cramps, <strong>carpopedal spasm</strong>, opisthotonos; smooth muscle too: <strong>laryngospasm with stridor</strong>, bronchospasm. Can cause <strong>seizures</strong>: life-threatening.</li><li>Latent tetany: <strong>Chvostek</strong> (tap the facial nerve) and <strong>Trousseau</strong> (cuff) signs; <strong>long QT</strong> on ECG.</li><li>Blood: low calcium, <strong>low or inappropriately normal PTH</strong>, high phosphate, low urinary calcium (&lt;100 mg/24 h).</li></ul>"
+  }
+ ],
+ "exam": [
+  "PTH raises calcium: bone resorption, renal calcium reabsorption (phosphate loss), vitamin D activation.",
+  "Primary HPT: adenoma ~90%, hyperplasia ~10% (MEN), carcinoma rare; women ×3, age 50–60.",
+  "Most often an incidental hypercalcaemia; then kidney, then bone signs.",
+  "Kidney: polyuria–polydipsia, multiple bilateral recurrent stones, nephrocalcinosis.",
+  "Bone: pain, osteoporosis, fractures, brown tumours (osteoclasts), e.g. in the jaw.",
+  "Calcium: fasting, 3 times, corrected for albumin.",
+  "Primary HPT: high PTH (or inappropriately normal), high calcium, low phosphate, high calciuria.",
+  "FHH: low calciuria. Malignancy and milk-alkali: low PTH.",
+  "Localisation after biochemical diagnosis: ultrasound, sestamibi scintigraphy, CT, MRI.",
+  "Secondary HPT: CKD or vitamin D deficiency; CKD gives high phosphate; calciphylaxis.",
+  "Tertiary HPT: autonomous hyperplasia after long secondary HPT.",
+  "Hypoparathyroidism: low calcium, high phosphate, low or inappropriate PTH, low calciuria.",
+  "Main cause: thyroid or parathyroid surgery.",
+  "Tetany: paraesthesia, carpopedal spasm, laryngospasm; Chvostek, Trousseau, long QT."
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Primary HPT</strong>: Ca ↑, PTH ↑ (or not suppressed), P ↓, calciuria ↑."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Secondary HPT in CKD</strong>: PTH ↑↑, Ca ↓ or normal, P ↑."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Hypoparathyroidism</strong>: Ca ↓, P ↑, PTH ↓ — usually after thyroid surgery."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Stones, bones, groans, moans.</strong>"
+  }
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "q": "Which effects does PTH have when blood calcium falls? (choose all)",
+   "options": [
+    "Releases calcium from bone",
+    "Increases renal calcium reabsorption",
+    "Activates vitamin D",
+    "Increases renal phosphate reabsorption"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "PTH raises calcium through bone, kidney and vitamin D (which boosts gut absorption); it makes the kidney lose phosphate, not keep it.",
+   "notes": [
+    "Bone resorption.",
+    "Less calcium lost in urine.",
+    "So the gut absorbs more calcium.",
+    "PTH is phosphaturic: phosphate reabsorption falls."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/05.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 5
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/08.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 8
+    }
+   ],
+   "links": [
+    "biochem-calcium"
+   ]
+  },
+  {
+   "q": "What is the most common cause of primary hyperparathyroidism?",
+   "options": [
+    "Single parathyroid adenoma",
+    "Parathyroid carcinoma",
+    "Hyperplasia of all four glands",
+    "Chronic kidney disease"
+   ],
+   "answer": 0,
+   "why": "Adenoma accounts for about 90% of primary hyperparathyroidism; hyperplasia about 10%; carcinoma is exceptional.",
+   "notes": [
+    "About 90%.",
+    "Exceptional.",
+    "About 10%; think of MEN.",
+    "Causes secondary, not primary, disease."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/07.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 7
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/06.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "q": "Hyperplasia of all four parathyroid glands should make you look for:",
+   "options": [
+    "Multiple endocrine neoplasia",
+    "Vitamin D intoxication",
+    "Autoimmune hypothyroidism",
+    "Papillary thyroid carcinoma"
+   ],
+   "answer": 0,
+   "why": "Four-gland hyperplasia is the pattern of MEN syndromes; the slide flags MEN beside hyperplasia.",
+   "notes": [
+    "Familial; screen for other tumours.",
+    "Lowers PTH instead.",
+    "Not linked to four-gland hyperplasia.",
+    "Not the classic association."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/06.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "q": "Primary hyperparathyroidism is most often discovered by:",
+   "options": [
+    "An incidental high calcium",
+    "Renal colic from a stone",
+    "A pathological fracture",
+    "An episode of acute pancreatitis"
+   ],
+   "answer": 0,
+   "why": "In order of frequency: incidental hypercalcaemia, then kidney signs, then bone signs, then hypercalcaemia symptoms.",
+   "notes": [
+    "The commonest way.",
+    "Second most common.",
+    "Less common now.",
+    "A rare hypercalcaemia complication."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/09.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 9
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/07.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 7
+    }
+   ]
+  },
+  {
+   "q": "Which kidney features suggest hyperparathyroidism? (choose all)",
+   "options": [
+    "Multiple, bilateral, recurrent stones",
+    "Nephrocalcinosis",
+    "Polyuria and polydipsia",
+    "Nephrotic syndrome"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "High calcium in the urine forms repeated stones and calcifies the kidney; hypercalcaemia also blunts urine concentration (polyuria–polydipsia).",
+   "notes": [
+    "Typical stone pattern.",
+    "Calcium deposits in the kidney.",
+    "Hypercalcaemia impairs concentration.",
+    "Heavy proteinuria is not a feature."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/10.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "q": "A brown tumour of the jaw in hyperparathyroidism is made of:",
+   "options": [
+    "Proliferating osteoclasts",
+    "Metastatic carcinoma cells",
+    "Ectopic parathyroid tissue",
+    "Calcified tophi"
+   ],
+   "answer": 0,
+   "why": "Brown tumours are bone swellings (jaw, long bones) formed by a proliferation of osteoclasts driven by PTH.",
+   "notes": [
+    "Osteoclast proliferation, not cancer.",
+    "Not a metastasis.",
+    "The gland stays in the neck or mediastinum.",
+    "Tophi belong to gout."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/11.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 11
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/20.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 20
+    }
+   ]
+  },
+  {
+   "q": "How should hypercalcaemia be confirmed?",
+   "options": [
+    "Fasting, 3 times, albumin-corrected",
+    "One random sample is enough",
+    "24-hour urinary calcium only",
+    "Ionised calcium measured after a meal"
+   ],
+   "answer": 0,
+   "why": "Calcium must be fasting, checked three times on three days, and adjusted to albumin.",
+   "notes": [
+    "Three samples, albumin-adjusted.",
+    "One value is not enough.",
+    "Urine helps the differential, not the confirmation.",
+    "Fasting is required."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/13.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 13
+    }
+   ],
+   "links": [
+    "biochem-calcium"
+   ]
+  },
+  {
+   "q": "Which biological pattern fits primary hyperparathyroidism?",
+   "options": [
+    "High PTH, high Ca, low P, high calciuria",
+    "High PTH, low Ca, high P, low calciuria",
+    "Low PTH, high Ca, high P, high calciuria",
+    "Low PTH, low Ca, high P, low calciuria"
+   ],
+   "answer": 0,
+   "why": "Autonomous PTH raises calcium, wastes phosphate and spills calcium into the urine.",
+   "notes": [
+    "Primary hyperparathyroidism.",
+    "Secondary HPT in CKD.",
+    "PTH-independent hypercalcaemia (e.g. vitamin D excess).",
+    "Hypoparathyroidism."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/16.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "q": "In primary hyperparathyroidism, a PTH in the normal range is:",
+   "options": [
+    "Inappropriate for the high calcium",
+    "Reassuring, so not the parathyroid",
+    "Proof of vitamin D deficiency",
+    "Proof of malignancy"
+   ],
+   "answer": 0,
+   "why": "High calcium should suppress PTH. A \"normal\" PTH with high calcium (about 20% of cases) is inappropriate and still points to the parathyroid.",
+   "notes": [
+    "It should be suppressed.",
+    "That is the trap.",
+    "Vitamin D deficiency gives low or normal calcium.",
+    "Malignancy suppresses PTH."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/14.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 14
+    }
+   ]
+  },
+  {
+   "q": "High calcium with low urinary calcium and mildly high PTH suggests:",
+   "options": [
+    "Familial hypocalciuric hypercalcaemia",
+    "Primary hyperparathyroidism",
+    "Milk-alkali syndrome",
+    "Humoral hypercalcaemia of malignancy"
+   ],
+   "answer": 0,
+   "why": "FHH mimics primary HPT but urinary calcium is low; it needs no surgery.",
+   "notes": [
+    "Low calciuria is the clue.",
+    "Calciuria is high.",
+    "PTH is low.",
+    "PTH is low."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/15.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 15
+    }
+   ]
+  },
+  {
+   "q": "Which hypercalcaemias have a low PTH? (choose all)",
+   "options": [
+    "Hypercalcaemia of malignancy",
+    "Milk-alkali syndrome",
+    "Primary hyperparathyroidism",
+    "Familial hypocalciuric hypercalcaemia"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "When the parathyroid is not the cause, high calcium suppresses PTH.",
+   "notes": [
+    "Suppressed PTH.",
+    "Suppressed PTH.",
+    "PTH high or inappropriately normal.",
+    "PTH normal or mildly high."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/15.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 15
+    }
+   ]
+  },
+  {
+   "q": "When should you image the parathyroids?",
+   "options": [
+    "After the biochemical diagnosis",
+    "Before any calcium is measured",
+    "Instead of measuring PTH",
+    "Only when calcium comes back normal"
+   ],
+   "answer": 0,
+   "why": "Diagnosis is biological; imaging (ultrasound, sestamibi, CT, MRI) only localises the gland before surgery.",
+   "notes": [
+    "Imaging localises; it does not diagnose.",
+    "Biology comes first.",
+    "PTH is essential.",
+    "Normal calcium is not an indication."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/07.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 7
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/17.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 17
+    }
+   ]
+  },
+  {
+   "q": "Which test best finds an ectopic parathyroid adenoma?",
+   "options": [
+    "99mTc-sestamibi scintigraphy",
+    "Plain chest X-ray",
+    "Thyroid uptake scan with iodine",
+    "Abdominal ultrasound"
+   ],
+   "answer": 0,
+   "why": "Sestamibi scintigraphy shows hyperfunctioning (including ectopic) parathyroid tissue; CT helps for mediastinal sites.",
+   "notes": [
+    "Shows ectopic adenomas.",
+    "Too insensitive.",
+    "Images the thyroid, not the parathyroids.",
+    "Wrong region."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/17.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 17
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/18.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 18
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/19.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 19
+    }
+   ]
+  },
+  {
+   "q": "A 24-year-old woman has a maxillary tumour, kidney stones, abdominal pain, calcium 12.0 mg/dl, PTH 2900 pg/ml and phosphate 1.8 mg/dl. The likely diagnosis is:",
+   "options": [
+    "Primary hyperparathyroidism",
+    "Secondary hyperparathyroidism",
+    "Hypoparathyroidism",
+    "Humoral hypercalcaemia of malignancy"
+   ],
+   "answer": 0,
+   "why": "High calcium, very high PTH and low phosphate with stones and a jaw bone lesion: primary HPT with a brown tumour. In someone this young, think of MEN or carcinoma.",
+   "notes": [
+    "Stones, bones, groans.",
+    "Calcium would be low or normal.",
+    "Calcium would be low.",
+    "PTH would be suppressed."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/20.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 20
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/11.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 11
+    }
+   ]
+  },
+  {
+   "q": "What are the causes of secondary hyperparathyroidism? (choose all)",
+   "options": [
+    "Chronic kidney disease",
+    "Vitamin D deficiency",
+    "Parathyroid adenoma",
+    "Parathyroid carcinoma"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Secondary HPT is a normal gland reacting to a low calcium drive: end-stage kidney disease or vitamin D deficiency.",
+   "notes": [
+    "Phosphate retention, low active vitamin D.",
+    "Less calcium absorbed.",
+    "Primary HPT.",
+    "Primary HPT."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/21.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 21
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/06.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "q": "A 72-year-old on haemodialysis for 15 years has calcium 10.2 mg/dl, PTH 1800 pg/ml and phosphate 5.3 mg/dl. Which feature points to secondary rather than primary hyperparathyroidism?",
+   "options": [
+    "The high phosphate",
+    "The very high PTH",
+    "The calcium level",
+    "His age, over 70 years"
+   ],
+   "answer": 0,
+   "why": "In CKD the kidney cannot excrete phosphate, so secondary HPT runs with high phosphate; primary HPT lowers phosphate.",
+   "notes": [
+    "Phosphate retention of CKD.",
+    "High in both.",
+    "Normal-high in both here.",
+    "Not discriminating."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/24.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 24
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/22.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 22
+    }
+   ],
+   "links": [
+    "biochem-renal"
+   ]
+  },
+  {
+   "q": "Calciphylaxis skin lesions are typical of:",
+   "options": [
+    "Secondary HPT in dialysis patients",
+    "Primary HPT from an adenoma",
+    "Hypoparathyroidism",
+    "Familial hypocalciuric hypercalcaemia"
+   ],
+   "answer": 0,
+   "why": "Long-standing CKD with high calcium–phosphate product calcifies small vessels and causes painful necrotic skin ulcers.",
+   "notes": [
+    "CKD, high phosphate.",
+    "Not the usual setting.",
+    "Low calcium does not do this.",
+    "Benign condition."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/24.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 24
+    }
+   ]
+  },
+  {
+   "q": "What is tertiary hyperparathyroidism?",
+   "options": [
+    "Autonomous glands after long secondary HPT",
+    "A third adenoma appearing after neck surgery",
+    "PTH secretion by a lung tumour",
+    "Hypercalcaemia from vitamin D excess"
+   ],
+   "answer": 0,
+   "why": "After years of secondary stimulation, the hyperplastic glands secrete on their own, even when the cause is corrected.",
+   "notes": [
+    "Secondary becomes autonomous.",
+    "Not the definition.",
+    "That is PTHrP from a tumour.",
+    "PTH would be low."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/06.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 6
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/23.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 23
+    }
+   ]
+  },
+  {
+   "q": "Which biological pattern fits hypoparathyroidism?",
+   "options": [
+    "Low Ca, high P, low PTH",
+    "Low Ca, low P, high PTH",
+    "High Ca, low P, high PTH",
+    "High Ca, high P, low PTH"
+   ],
+   "answer": 0,
+   "why": "Without PTH, calcium falls and phosphate rises (no phosphaturic effect); PTH is low or inappropriately normal and calciuria is low.",
+   "notes": [
+    "Hypoparathyroidism.",
+    "Vitamin D deficiency with secondary HPT.",
+    "Primary HPT.",
+    "Vitamin D excess."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/31.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 31
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/32.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 32
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/26.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 26
+    }
+   ]
+  },
+  {
+   "q": "The most common cause of hypoparathyroidism is:",
+   "options": [
+    "Thyroid or parathyroid surgery",
+    "Autoimmune destruction",
+    "Infiltration by granulomas",
+    "Genetic defects of the PTH gene"
+   ],
+   "answer": 0,
+   "why": "Post-surgical damage or removal of the glands is by far the most common cause.",
+   "notes": [
+    "The glands sit behind the thyroid.",
+    "Possible but less common here.",
+    "Listed as other acquired causes.",
+    "Rare."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/30.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 30
+    }
+   ],
+   "links": [
+    "anat3-thyroid"
+   ]
+  },
+  {
+   "q": "Which signs belong to a tetany crisis? (choose all)",
+   "options": [
+    "Tingling of fingers and lips",
+    "Carpopedal spasm",
+    "Laryngospasm with stridor",
+    "Flaccid paralysis"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Low calcium makes nerves over-excitable: paraesthesia, painful tonic contractions (carpopedal spasm) and smooth-muscle spasm such as laryngospasm.",
+   "notes": [
+    "Often the first symptom.",
+    "Painful tonic contraction.",
+    "Smooth muscle involvement; can be dangerous.",
+    "Hypocalcaemia causes spasm, not flaccidity."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/27.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 27
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/28.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 28
+    }
+   ]
+  },
+  {
+   "q": "Which signs reveal latent tetany? (choose all)",
+   "options": [
+    "Chvostek sign",
+    "Trousseau sign",
+    "Babinski sign",
+    "Kernig sign"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Tapping the facial nerve (Chvostek) or inflating a cuff (Trousseau) shows neuromuscular excitability. Hypocalcaemia also lengthens the QT.",
+   "notes": [
+    "Facial twitch on tapping.",
+    "Carpal spasm under a cuff.",
+    "Pyramidal tract sign.",
+    "Meningeal sign."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/29.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 29
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/33.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 33
+    }
+   ]
+  },
+  {
+   "q": "Which ECG change goes with hypocalcaemia?",
+   "options": [
+    "Long QT interval",
+    "Short QT interval",
+    "Peaked T waves",
+    "Delta wave"
+   ],
+   "answer": 0,
+   "why": "Low calcium lengthens the QT interval (high calcium shortens it).",
+   "notes": [
+    "Prolonged ST segment.",
+    "Hypercalcaemia.",
+    "Hyperkalaemia.",
+    "Pre-excitation."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-parathyroid/33.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 33
+    }
+   ],
+   "links": [
+    "physio1-ecg"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "How does PTH raise calcium?",
+   "back": "Bone resorption, renal calcium reabsorption, vitamin D activation (gut absorption); it also makes the kidney lose phosphate."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Causes of primary hyperparathyroidism?",
+   "back": "Adenoma ~90%, hyperplasia ~10% (MEN), carcinoma exceptional."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "How is primary HPT usually found?",
+   "back": "As an incidental high calcium on a blood test."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Biology of primary HPT?",
+   "back": "High calcium, high or inappropriately normal PTH, low phosphate, high calciuria."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "How do you confirm hypercalcaemia?",
+   "back": "Fasting, three samples on three days, corrected for albumin."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "What distinguishes FHH from primary HPT?",
+   "back": "Low urinary calcium in FHH."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Imaging for a parathyroid adenoma?",
+   "back": "After the biochemical diagnosis: ultrasound, sestamibi scintigraphy, CT for mediastinal ectopia, MRI."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "What is a brown tumour?",
+   "back": "A bone swelling made of proliferating osteoclasts, e.g. in the jaw."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Secondary HPT: causes and biology?",
+   "back": "CKD or vitamin D deficiency. In CKD: PTH very high, calcium low or normal, phosphate high."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Tertiary HPT?",
+   "back": "Autonomous hyperplasia after long-standing secondary HPT."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "Biology of hypoparathyroidism?",
+   "back": "Low calcium, high phosphate, low or inappropriate PTH, low calciuria."
+  },
+  {
+   "id": "x11",
+   "type": "text",
+   "front": "Main cause of hypoparathyroidism?",
+   "back": "Thyroid or parathyroid surgery."
+  },
+  {
+   "id": "x12",
+   "type": "text",
+   "front": "Signs of latent tetany?",
+   "back": "Chvostek and Trousseau signs; long QT."
+  }
+ ],
+ "deeper": [],
+ "resources": [
+  {
+   "title": "Primary hyperparathyroidism (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441895/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  },
+  {
+   "title": "Hypoparathyroidism (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441899/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "Primary hyperparathyroidism (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441895/"
+  },
+  {
+   "name": "Hypoparathyroidism (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441899/"
+  }
+ ],
+ "verified": "5 Dec 2026"
+};
+
+SINA.lectures["semio-endo-lipids"] = {
+ "id": "semio-endo-lipids",
+ "subject": "semio",
+ "group": "Endocrine",
+ "title": "Dyslipidaemia and hyperuricaemia semiology",
+ "sourceFile": "DYSLIPIDEMIA and HYPERURICEMIA SEMIOLOGY.pdf (Endocrinology semiology, Pr. Ioana Hristov, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1I76nd1Uzkt2es7QBFOtEHCl34GZ_urn4/view",
+ "sourcePdf": "files/src/semio-endo-lipids.pdf",
+ "buildNote": "<strong>Built from the lecture slides</strong>, most of which are pictures; their text was read by text recognition and checked by hand. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The big picture",
+   "html": "<p>A <strong>dyslipidaemia</strong> is any abnormality of lipoprotein metabolism that raises or lowers one or more plasma lipid fractions. It is common (about 4% of people), usually <strong>silent</strong>, and matters because of its complications: <strong>cardiovascular disease</strong> and, for very high triglycerides, <strong>acute pancreatitis</strong>. Diagnosis is clinical orientation plus <strong>biological confirmation</strong>.</p><p><strong>Hyperuricaemia</strong> is a uric acid above <strong>6 mg/dL in women</strong> or <strong>7 mg/dL in men</strong>; it can stay silent or cause gout and uric acid stones.</p>"
+  },
+  {
+   "id": "s1",
+   "title": "Lipoproteins in one table",
+   "html": "<ul><li><strong>Chylomicrons</strong> (from the intestine, apo <strong>B-48</strong>) and <strong>VLDL</strong> (liver) carry mostly <strong>triglycerides</strong>.</li><li><strong>LDL</strong> (from IDL, apo <strong>B-100</strong>) and <strong>HDL</strong> (apo A-I, A-II) carry mostly <strong>cholesterol</strong>. Lp(a) is LDL plus apo(a).</li><li>The <strong>exogenous</strong> pathway (gut) supplies about 25% of cholesterol, the <strong>endogenous</strong> (liver) about 75%.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Fredrickson types",
+   "html": "<ul><li><strong>I</strong>: chylomicrons ↑, triglycerides very high; no added atherosclerosis risk; pancreatitis risk.</li><li><strong>IIa</strong>: LDL ↑, cholesterol high: <strong>high</strong> atherosclerosis risk (familial hypercholesterolaemia).</li><li><strong>IIb</strong>: LDL + VLDL ↑: cholesterol and triglycerides high: <strong>high</strong> risk.</li><li><strong>III</strong>: IDL ↑: moderate risk. <strong>IV</strong>: VLDL ↑: moderate risk. <strong>V</strong>: chylomicrons + VLDL ↑: pancreatitis risk.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "What you can see",
+   "html": "<ul><li>Most patients have <strong>no signs</strong>; the diagnosis comes from screening people at cardiovascular risk or with a family history.</li><li><strong>Eyes</strong>: <strong>corneal arcus</strong> (in a young person, very suggestive of familial hypercholesterolaemia), <strong>xanthelasma</strong>, <strong>lipaemia retinalis</strong> (creamy retinal vessels) in severe hypertriglyceridaemia.</li><li><strong>Skin</strong>: <strong>tendon xanthomas</strong> on extensor tendons of the hands, Achilles and patellar tendons (familial hypercholesterolaemia); <strong>eruptive xanthomas</strong> on buttocks and back (severe hypertriglyceridaemia); <strong>orange palmar creases</strong>.</li><li>Other: tiredness, post-prandial sleepiness, abdominal cramps suggesting <strong>pancreatitis</strong>, hepato-splenomegaly.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "The lab",
+   "html": "<ul><li><strong>Serum aspect test</strong>: fasting 12 h, fridge 4 °C for 6–10 h. <strong>Creamy top layer</strong> = chylomicrons; <strong>diffusely cloudy</strong> = VLDL; <strong>clear</strong> = LDL disorder.</li><li>Lipid panel: total cholesterol, triglycerides, HDL. <strong>Friedewald</strong>: LDL = TC − HDL − TG/5 (g/L), valid only if <strong>TG &lt; 4 g/L</strong>.</li><li>Without risk factors, normal = <strong>LDL &lt; 1.60 g/L</strong>, <strong>TG &lt; 1.50 g/L</strong>, <strong>HDL &gt; 0.40 g/L</strong>. LDL targets depend on the cardiovascular risk class.</li></ul>"
+  },
+  {
+   "id": "s5",
+   "title": "Causes and risk",
+   "html": "<ul><li><strong>Primary</strong>: mostly genetic. <strong>Secondary</strong>: endocrine (<strong>hypothyroidism</strong>, Cushing), liver disease, inflammatory and infectious diseases, drugs (<strong>corticosteroids</strong>, hormones, antivirals).</li><li>Very high triglycerides cause pancreatitis: free fatty acids injure acinar cells and the thick blood causes ischaemia.</li><li>ESC LDL goals by risk: low &lt; 116 mg/dL, moderate &lt; 100, high &lt; 70, very high &lt; 55 (and ≥ 50% reduction).</li></ul>"
+  },
+  {
+   "id": "s6",
+   "title": "Hyperuricaemia and gout",
+   "html": "<ul><li>Uric acid comes from <strong>purines</strong>. <strong>Under-excretion causes 90%</strong> (kidney failure, diuretics, alcohol); <strong>over-production 10%</strong> (purine-rich diet: meat, seafood, beer; tumour lysis; enzyme defects).</li><li>Risk factors: male sex, age, obesity.</li><li>Four stages: <strong>asymptomatic</strong> hyperuricaemia → <strong>acute gouty arthritis</strong> → <strong>intercritical</strong> period → <strong>chronic tophaceous gout</strong>.</li><li>Also <strong>uric acid kidney stones</strong>, which can lead to kidney failure. Tophi on the hands; on X-ray, <strong>punched-out erosions with overhanging edges</strong>.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Dyslipidaemia: often silent; complications are cardiovascular disease and pancreatitis.",
+  "Triglyceride-rich: chylomicrons (B-48) and VLDL. Cholesterol-rich: LDL (B-100) and HDL (A-I).",
+  "Fredrickson IIa = LDL ↑ (high risk); IIb = LDL + VLDL ↑ (high risk); I and V = chylomicrons, pancreatitis.",
+  "Corneal arcus in a young patient suggests familial hypercholesterolaemia.",
+  "Tendon xanthomas (hands, Achilles): familial hypercholesterolaemia. Eruptive xanthomas: severe hypertriglyceridaemia.",
+  "Lipaemia retinalis: severe hypertriglyceridaemia.",
+  "Serum test at 4 °C: creamy layer = chylomicrons; cloudy = VLDL; clear = LDL.",
+  "Friedewald LDL = TC − HDL − TG/5 (g/L), only if TG < 4 g/L.",
+  "Normal without risk factors: LDL < 1.60, TG < 1.50, HDL > 0.40 g/L.",
+  "Secondary causes: hypothyroidism, Cushing, liver disease, corticosteroids.",
+  "Hyperuricaemia: > 6 mg/dL (women), > 7 mg/dL (men); 90% under-excretion.",
+  "Gout stages: asymptomatic, acute arthritis, intercritical, chronic tophaceous; plus uric acid stones."
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Creamy on top</strong> = chylomicrons; <strong>cloudy throughout</strong> = VLDL; <strong>clear</strong> = LDL."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Friedewald</strong> fails when TG ≥ 4 g/L."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Tendon xanthoma or arcus before 45</strong> → think familial hypercholesterolaemia."
+  },
+  {
+   "t": "note",
+   "html": "Hyperuricaemia: <strong>90% under-excretion</strong>."
+  }
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "q": "What are the main complications of dyslipidaemia? (choose all)",
+   "options": [
+    "Cardiovascular disease",
+    "Acute pancreatitis",
+    "Hypothyroidism",
+    "Peptic ulcer"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Dyslipidaemia is usually silent but leads to atherosclerotic cardiovascular events and, with very high triglycerides, acute pancreatitis.",
+   "notes": [
+    "Atherosclerosis.",
+    "Severe hypertriglyceridaemia.",
+    "A cause of secondary dyslipidaemia, not a complication.",
+    "Not related."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/03.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 3
+    },
+    {
+     "src": "files/slides/semio-endo-lipids/15.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-endo-lipids/20.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 20
+    }
+   ]
+  },
+  {
+   "q": "Which lipoproteins carry mostly triglycerides? (choose all)",
+   "options": [
+    "Chylomicrons",
+    "VLDL",
+    "LDL",
+    "HDL"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Chylomicrons (85% TG) and VLDL (55–60% TG) are triglyceride-rich; LDL and HDL are cholesterol-rich.",
+   "notes": [
+    "About 85% triglyceride.",
+    "About 55–60% triglyceride.",
+    "About 60% cholesterol.",
+    "Mainly cholesterol and phospholipid."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/05.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 5
+    }
+   ],
+   "links": [
+    "biochem-lipids"
+   ]
+  },
+  {
+   "q": "Which apolipoprotein is specific to chylomicrons?",
+   "options": [
+    "Apo B-48",
+    "Apo B-100",
+    "Apo A-I",
+    "Apo(a)"
+   ],
+   "answer": 0,
+   "why": "Apo B-48 is made in the intestine and marks chylomicrons; B-100 marks LDL, VLDL and IDL; A-I is on HDL.",
+   "notes": [
+    "Intestinal form.",
+    "Liver-derived particles.",
+    "HDL.",
+    "Lp(a)."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/05.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "q": "Fredrickson type IIb means a rise in:",
+   "options": [
+    "LDL and VLDL",
+    "LDL only",
+    "Chylomicrons only",
+    "IDL only"
+   ],
+   "answer": 0,
+   "why": "Type IIa = LDL; IIb = LDL + VLDL (cholesterol and triglycerides high); I = chylomicrons; III = IDL.",
+   "notes": [
+    "Mixed: cholesterol and TG high.",
+    "Type IIa.",
+    "Type I.",
+    "Type III."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/07.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 7
+    },
+    {
+     "src": "files/slides/semio-endo-lipids/19.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 19
+    }
+   ]
+  },
+  {
+   "q": "Which Fredrickson types carry a high atherosclerosis risk? (choose all)",
+   "options": [
+    "IIa",
+    "IIb",
+    "I",
+    "V"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "The LDL-rich types IIa and IIb carry the highest risk; type I (chylomicrons) does not raise it, and V mainly threatens the pancreas.",
+   "notes": [
+    "LDL ↑.",
+    "LDL + VLDL ↑.",
+    "Chylomicrons: risk not raised.",
+    "Mainly pancreatitis risk."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/07.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 7
+    }
+   ]
+  },
+  {
+   "q": "Corneal arcus in a 25-year-old most suggests:",
+   "options": [
+    "Familial hypercholesterolaemia",
+    "Normal ageing of the cornea",
+    "Severe hypertriglyceridaemia",
+    "Long-standing hyperuricaemia"
+   ],
+   "answer": 0,
+   "why": "Arcus is common in old age, but in a young person it is very suggestive of familial hypercholesterolaemia.",
+   "notes": [
+    "Young age is the clue.",
+    "Expected only in older people.",
+    "Gives lipaemia retinalis instead.",
+    "Not an eye sign of uric acid."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/10.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "q": "Xanthomas on the Achilles tendons and the extensor tendons of the hands suggest:",
+   "options": [
+    "Familial hypercholesterolaemia",
+    "Severe hypertriglyceridaemia",
+    "Chronic tophaceous gout",
+    "Familial hypoparathyroidism"
+   ],
+   "answer": 0,
+   "why": "Tendon xanthomas (hands, Achilles, patellar insertions) are typical of familial hypercholesterolaemia.",
+   "notes": [
+    "LDL deposits in tendons.",
+    "Gives eruptive xanthomas instead.",
+    "Tophi are urate, usually around joints.",
+    "Not related."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/12.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 12
+    },
+    {
+     "src": "files/slides/semio-endo-lipids/13.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 13
+    }
+   ]
+  },
+  {
+   "q": "Small eruptive papules on the buttocks and back appear in:",
+   "options": [
+    "Severe hypertriglyceridaemia",
+    "Familial hypercholesterolaemia",
+    "Isolated low HDL",
+    "Hyperuricaemia"
+   ],
+   "answer": 0,
+   "why": "Eruptive xanthomas are a sign of severe hypertriglyceridaemia.",
+   "notes": [
+    "Eruptive xanthomas.",
+    "Tendon xanthomas instead.",
+    "No skin sign.",
+    "Tophi instead."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/12.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "q": "A creamy appearance of the retinal vessels (lipaemia retinalis) points to:",
+   "options": [
+    "Severe hypertriglyceridaemia",
+    "Familial hypercholesterolaemia",
+    "Diabetic retinopathy",
+    "Hypertensive retinopathy"
+   ],
+   "answer": 0,
+   "why": "Lipaemia retinalis is rare and seen with very high triglycerides.",
+   "notes": [
+    "Milky blood in the retina.",
+    "Gives arcus and xanthelasma.",
+    "Microaneurysms and haemorrhages instead.",
+    "Narrowed arteries, nicking."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/10.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "q": "Fasting serum left at 4 °C overnight shows a creamy top layer over a clear serum. This means excess:",
+   "options": [
+    "Chylomicrons",
+    "VLDL",
+    "LDL",
+    "HDL (high density)"
+   ],
+   "answer": 0,
+   "why": "Chylomicrons float as a creamy layer; VLDL makes the whole serum cloudy; an LDL disorder leaves it clear.",
+   "notes": [
+    "They float to the top.",
+    "Diffusely cloudy serum.",
+    "Serum stays clear.",
+    "Serum stays clear."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/16.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "q": "The Friedewald formula for LDL is valid only if:",
+   "options": [
+    "Triglycerides < 4 g/L",
+    "HDL > 0.40 g/L",
+    "Total cholesterol < 2 g/L",
+    "The patient is not fasting"
+   ],
+   "answer": 0,
+   "why": "LDL = TC − HDL − TG/5 (g/L) assumes a fixed VLDL composition, which fails when triglycerides reach 4 g/L.",
+   "notes": [
+    "Above this, measure LDL directly.",
+    "Not a condition of the formula.",
+    "Not a condition of the formula.",
+    "It needs a fasting sample."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/17.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 17
+    }
+   ],
+   "links": [
+    "biochem-lipids"
+   ]
+  },
+  {
+   "q": "In a patient without cardiovascular risk factors, which panel is normal?",
+   "options": [
+    "LDL 1.40, TG 1.20, HDL 0.50 g/L",
+    "LDL 1.80, TG 1.20, HDL 0.50 g/L",
+    "LDL 1.40, TG 2.10, HDL 0.50 g/L",
+    "LDL 1.40, TG 1.20, HDL 0.30 g/L"
+   ],
+   "answer": 0,
+   "why": "Normal without risk factors: LDL < 1.60 g/L, TG < 1.50 g/L and HDL > 0.40 g/L.",
+   "notes": [
+    "All three within limits.",
+    "LDL above 1.60.",
+    "TG above 1.50.",
+    "HDL below 0.40."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/17.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 17
+    }
+   ]
+  },
+  {
+   "q": "Which are causes of secondary dyslipidaemia? (choose all)",
+   "options": [
+    "Hypothyroidism",
+    "Cushing syndrome",
+    "Corticosteroid treatment",
+    "Hyperthyroidism"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Endocrine diseases (hypothyroidism, Cushing), liver disease, inflammation and drugs such as corticosteroids can raise lipids. Hyperthyroidism tends to lower cholesterol.",
+   "notes": [
+    "Fewer LDL receptors.",
+    "Cortisol excess.",
+    "Highlighted on the slide.",
+    "Lowers cholesterol rather than raising it."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/21.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 21
+    }
+   ],
+   "links": [
+    "semio-endo-thyroid"
+   ]
+  },
+  {
+   "q": "A 76-year-old woman with BMI 36, fasting glucose 1.28 g/L, HbA1c 6.7%, LDL 165 mg/dL and triglycerides 320 mg/dL. Which dyslipidaemia is this?",
+   "options": [
+    "Type IIb",
+    "Type IIa",
+    "Type I",
+    "Type IV"
+   ],
+   "answer": 0,
+   "why": "LDL and triglycerides are both raised: a mixed (type IIb) dyslipidaemia, alongside diabetes and stage II obesity.",
+   "notes": [
+    "Mixed: LDL ↑ and TG ↑.",
+    "Would have normal triglycerides.",
+    "Would be chylomicrons with very high TG.",
+    "Would have normal LDL."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/18.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 18
+    },
+    {
+     "src": "files/slides/semio-endo-lipids/19.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 19
+    }
+   ]
+  },
+  {
+   "q": "What is the LDL goal for a patient at very high cardiovascular risk (ESC 2019)?",
+   "options": [
+    "< 55 mg/dL",
+    "< 116 mg/dL",
+    "< 100 mg/dL",
+    "< 160 mg/dL"
+   ],
+   "answer": 0,
+   "why": "ESC goals: low risk < 116, moderate < 100, high < 70, very high < 55 mg/dL with at least a 50% reduction from baseline.",
+   "notes": [
+    "Very high risk, with at least a 50% LDL reduction.",
+    "Low-risk goal.",
+    "Moderate-risk goal.",
+    "Upper normal without risk factors."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/22.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 22
+    }
+   ]
+  },
+  {
+   "q": "How does severe hypertriglyceridaemia cause pancreatitis? (choose all)",
+   "options": [
+    "FFAs injure acinar cells",
+    "Higher viscosity causes ischaemia",
+    "Gallstones block the duct",
+    "Alcohol toxicity"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Pancreatic lipase releases free fatty acids that act as detergents on acinar cells, and the thick blood slows capillary flow, causing ischaemia.",
+   "notes": [
+    "Detergent effect of FFAs.",
+    "Capillary occlusion.",
+    "Another cause, not this mechanism.",
+    "Another cause, not this mechanism."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/20.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 20
+    }
+   ]
+  },
+  {
+   "q": "Hyperuricaemia is defined as a serum uric acid above:",
+   "options": [
+    "6 mg/dL in women, 7 in men",
+    "4 mg/dL in both sexes",
+    "10 mg/dL in both sexes",
+    "7 mg/dL in women, 6 in men"
+   ],
+   "answer": 0,
+   "why": "Hyperuricaemia: usually > 6 mg/dL in women and > 7 mg/dL in men.",
+   "notes": [
+    "Men have higher values.",
+    "Too low.",
+    "Too high.",
+    "Sexes reversed."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/25.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 25
+    }
+   ]
+  },
+  {
+   "q": "What is the main mechanism of hyperuricaemia?",
+   "options": [
+    "Renal under-excretion",
+    "Purine-rich diet",
+    "Tumour lysis",
+    "Enzyme defects in purine salvage"
+   ],
+   "answer": 0,
+   "why": "About 90% of hyperuricaemia comes from under-excretion (kidney failure, diuretics, alcohol); over-production accounts for about 10%.",
+   "notes": [
+    "About 90%.",
+    "Over-production, about 10%.",
+    "Over-production.",
+    "Over-production, rare."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/27.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 27
+    }
+   ]
+  },
+  {
+   "q": "Which belong to the clinical course of hyperuricaemia? (choose all)",
+   "options": [
+    "Asymptomatic hyperuricaemia",
+    "Acute gouty arthritis",
+    "Chronic tophaceous gout",
+    "Eruptive xanthomas"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "The stages are asymptomatic hyperuricaemia, acute gouty arthritis, the intercritical period and chronic tophaceous gout; uric acid stones can also form.",
+   "notes": [
+    "First stage.",
+    "Second stage.",
+    "Last stage.",
+    "A lipid sign."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/28.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 28
+    },
+    {
+     "src": "files/slides/semio-endo-lipids/29.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 29
+    }
+   ]
+  },
+  {
+   "q": "A hand X-ray shows punched-out erosions with overhanging edges and soft-tissue nodules. The likely diagnosis is:",
+   "options": [
+    "Chronic tophaceous gout",
+    "Rheumatoid arthritis",
+    "Erosive osteoarthritis",
+    "Tendon xanthomas of the hand"
+   ],
+   "answer": 0,
+   "why": "Punched-out erosions with overhanging edges and tophi are the classic picture of chronic tophaceous gout.",
+   "notes": [
+    "Urate tophi erode bone.",
+    "Gives periarticular osteopenia and marginal erosions.",
+    "Gives joint narrowing and osteophytes.",
+    "Lipid deposits in tendons, no erosions."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-lipids/30.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 30
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Main complications of dyslipidaemia?",
+   "back": "Cardiovascular disease and, with very high triglycerides, acute pancreatitis."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Which lipoproteins are triglyceride-rich?",
+   "back": "Chylomicrons (B-48) and VLDL."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Fredrickson IIa vs IIb?",
+   "back": "IIa: LDL ↑. IIb: LDL + VLDL ↑. Both high atherosclerosis risk."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Corneal arcus in a young patient?",
+   "back": "Suggests familial hypercholesterolaemia."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Tendon vs eruptive xanthomas?",
+   "back": "Tendon: familial hypercholesterolaemia. Eruptive: severe hypertriglyceridaemia."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Serum aspect test at 4 °C?",
+   "back": "Creamy top = chylomicrons; cloudy = VLDL; clear = LDL."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Friedewald formula and its limit?",
+   "back": "LDL = TC − HDL − TG/5 (g/L); only if TG < 4 g/L."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Normal lipid panel without risk factors?",
+   "back": "LDL < 1.60, TG < 1.50, HDL > 0.40 g/L."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Secondary causes of dyslipidaemia?",
+   "back": "Hypothyroidism, Cushing, liver disease, inflammation, corticosteroids, hormones, antivirals."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Definition of hyperuricaemia?",
+   "back": "> 6 mg/dL in women, > 7 mg/dL in men."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "Main mechanism of hyperuricaemia?",
+   "back": "Under-excretion (90%)."
+  },
+  {
+   "id": "x11",
+   "type": "text",
+   "front": "Stages of gout?",
+   "back": "Asymptomatic, acute arthritis, intercritical period, chronic tophaceous gout."
+  }
+ ],
+ "deeper": [],
+ "resources": [
+  {
+   "title": "Hyperlipidemia (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559182/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  },
+  {
+   "title": "Gout (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546606/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "Hyperlipidemia (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559182/"
+  },
+  {
+   "name": "Gout (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546606/"
+  }
+ ],
+ "verified": "5 Dec 2026"
+};
+
+SINA.lectures["semio-endo-gonads"] = {
+ "id": "semio-endo-gonads",
+ "subject": "semio",
+ "group": "Endocrine",
+ "title": "Gonadal dysfunction semiology",
+ "sourceFile": "GONADS DYSFUNCTION SEMIOLOGY 2026.pdf (Endocrinology semiology, Pr. Ioana Hristov, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1nSloPWdYGhCf2c9Vw69FKilF0_yoq7lP/view",
+ "sourcePdf": "files/src/semio-endo-gonads.pdf",
+ "buildNote": "<strong>Built from the lecture slides</strong>, most of which are pictures; their text was read by text recognition and checked by hand. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The big picture",
+   "html": "<p>The gonads (testes, ovaries) are under <strong>hypothalamic–pituitary control</strong>: GnRH → LH and FSH → sex steroids and gametes. A gonadal disorder looks different depending on <strong>when</strong> it starts (before birth, before puberty, in adulthood), and a late diagnosis harms growth and fertility.</p><p>The key question is <strong>where the fault is</strong>:</p><ul><li><strong>Primary (hypergonadotropic)</strong>: the gonad fails → <strong>LH and FSH high</strong>, sex steroid low.</li><li><strong>Secondary (hypogonadotropic)</strong>: hypothalamus or pituitary fails → <strong>LH and FSH low or normal</strong>, sex steroid low.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Male hypogonadism: what it looks like",
+   "html": "<p>Failure of the testes to make <strong>androgen, sperm, or both</strong>. By age of onset: in the fetus, ambiguous genitalia or <strong>micropenis</strong>, <strong>cryptorchidism</strong>; before puberty, <strong>absent puberty</strong>; in adults, <strong>infertility and sexual dysfunction</strong>.</p><ul><li>Symptoms: low libido, erectile dysfunction, fatigue, low mood, poor concentration, hot flushes, infertility.</li><li>Signs: less body hair, <strong>gynaecomastia</strong>, <strong>small testes</strong>, less muscle, more fat, anaemia, low bone density.</li><li>Metabolic: insulin resistance, type 2 diabetes, hypertension, dyslipidaemia, truncal obesity.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Male hypogonadism: causes",
+   "html": "<ul><li><strong>Hypothalamic</strong>: <strong>Kallmann syndrome</strong> (GnRH deficiency with <strong>anosmia</strong>, delayed puberty).</li><li><strong>Pituitary</strong>: <strong>hyperprolactinaemia</strong>, empty sella, tumours.</li><li><strong>Testicular</strong>: <strong>cryptorchidism</strong>, <strong>Klinefelter syndrome (47,XXY)</strong>: tall, small firm testes, gynaecomastia, little body hair, learning difficulties; <strong>mumps orchitis</strong>.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Examining the testes",
+   "html": "<ul><li>Check both are palpable, their <strong>volume</strong> (average <strong>15–25 mL</strong>; slight asymmetry is normal), pain, consistency and lumps.</li><li>Normal position: at or below the middle of the scrotum. <strong>Retractile</strong>: high but can be brought down without tension. <strong>Undescended palpable</strong>: comes down only with tension. <strong>Ectopic</strong>: palpable outside the normal path. <strong>Non-palpable</strong>.</li><li>A hard, irregular, enlarged testis suggests <strong>cancer</strong>.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Puberty problems",
+   "html": "<ul><li><strong>Precocious puberty</strong> (before 8 in girls): true (early hypothalamic activation) or pseudo-puberty (steroid excess from tumours or intake).</li><li><strong>Delayed puberty</strong> (none by 14): constitutional delay, hypothalamic–pituitary deficiency (craniopharyngioma, Kallmann, hyperprolactinaemia, low body weight) or primary gonadal failure.</li><li><strong>Turner syndrome (45,X)</strong>: short stature, webbed neck, low-set ears, widely spaced nipples; <strong>ovarian fibrosis</strong> → low oestrogen, <strong>high FSH/LH</strong>, no puberty. Diagnosis by <strong>karyotype</strong>; treated with oestrogen.</li></ul>"
+  },
+  {
+   "id": "s5",
+   "title": "Female hypogonadism after puberty",
+   "html": "<ul><li><strong>Hypo-oestrogenism</strong>: regression of secondary sex characteristics, vaginal dryness and atrophy, low libido, dysuria, urinary infections, stress incontinence.</li><li><strong>Premature ovarian insufficiency</strong>: ovaries stop before <strong>40</strong>; genetic (Turner) or acquired (radiation, chemotherapy, surgery); <strong>low oestrogen, high FSH/LH</strong>; menopausal symptoms and infertility.</li><li>Labs: menopause gives estradiol 0–55 pg/mL, <strong>FSH 25.8–135 mIU/mL</strong> (loss of negative feedback).</li></ul>"
+  },
+  {
+   "id": "s6",
+   "title": "Amenorrhoea and PCOS",
+   "html": "<ul><li><strong>Functional hypothalamic amenorrhoea</strong>: stress, <strong>energy deficit</strong> (weight loss, eating disorder), <strong>excessive exercise</strong>; low estradiol with <strong>low-normal LH and FSH</strong>; a diagnosis of exclusion (female athlete triad).</li><li>Work-up: <strong>rule out pregnancy (βhCG) first</strong>, then cortisol, TSH, <strong>prolactin</strong>, FSH/LH, testosterone and DHEAS.</li><li><strong>PCOS</strong>: hyperandrogenism (hirsutism, acne, alopecia), menstrual irregularity (oligomenorrhoea), polycystic ovaries; insulin resistance, acanthosis nigricans, weight gain.</li><li>In <strong>infertility</strong>, always look for gonadal dysfunction: semen analysis; FSH, LH, prolactin, estradiol/progesterone, testosterone, inhibin B.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Primary (hypergonadotropic) hypogonadism: LH/FSH high, steroid low.",
+  "Secondary (hypogonadotropic): LH/FSH low or normal, steroid low.",
+  "Male hypogonadism: androgen and/or sperm failure; signs depend on age of onset.",
+  "Adult male signs: low libido, ED, small testes, gynaecomastia, less body hair, anaemia, osteoporosis.",
+  "Kallmann: GnRH deficiency + anosmia.",
+  "Klinefelter 47,XXY: tall, small testes, gynaecomastia, primary hypogonadism.",
+  "Normal testis volume 15–25 mL; retractile testis can be brought down without tension.",
+  "Precocious puberty before 8 (girls); delayed puberty if none by 14.",
+  "Turner 45,X: short stature, webbed neck, ovarian fibrosis, high FSH/LH.",
+  "Premature ovarian insufficiency: before 40; low oestrogen, high FSH/LH.",
+  "Functional hypothalamic amenorrhoea: stress, weight loss, exercise; low E2, low-normal LH/FSH.",
+  "Amenorrhoea work-up: βhCG first, then TSH, prolactin, FSH/LH, androgens.",
+  "PCOS: hyperandrogenism, oligomenorrhoea, polycystic ovaries, insulin resistance."
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>LH/FSH high</strong> = gonad failure (Klinefelter, Turner, POI). <strong>LH/FSH low</strong> = hypothalamus or pituitary (Kallmann, prolactinoma, hypothalamic amenorrhoea)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Kallmann</strong> = hypogonadism + <strong>anosmia</strong>."
+  },
+  {
+   "t": "note",
+   "html": "Amenorrhoea: <strong>pregnancy test first</strong>."
+  }
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "q": "Male hypogonadism is failure of the testes to produce:",
+   "options": [
+    "Androgen, sperm, or both",
+    "Sperm only, never hormones",
+    "Testosterone only, never sperm",
+    "Prolactin"
+   ],
+   "answer": 0,
+   "why": "Male hypogonadism is failure to produce androgen, sperm or both.",
+   "notes": [
+    "Either or both.",
+    "Too narrow.",
+    "Too narrow.",
+    "Prolactin is pituitary."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/06.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "q": "In primary (hypergonadotropic) hypogonadism, LH and FSH are:",
+   "options": [
+    "High",
+    "Low",
+    "Normal",
+    "Undetectable"
+   ],
+   "answer": 0,
+   "why": "The gonad fails, the low sex steroids remove negative feedback and the pituitary raises LH and FSH.",
+   "notes": [
+    "Loss of negative feedback.",
+    "Low or normal LH/FSH = secondary.",
+    "Would suggest a central cause.",
+    "Not with a working pituitary."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/19.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 19
+    }
+   ]
+  },
+  {
+   "q": "Low testosterone with low LH and FSH points to a problem in:",
+   "options": [
+    "Hypothalamus or pituitary",
+    "The testes themselves",
+    "The androgen receptor",
+    "The adrenal cortex (zona reticularis)"
+   ],
+   "answer": 0,
+   "why": "Secondary (hypogonadotropic) hypogonadism: the gonads are not stimulated.",
+   "notes": [
+    "Central cause.",
+    "Testicular failure raises LH/FSH.",
+    "Androgen resistance raises LH and testosterone.",
+    "Not the main source of testosterone in men."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/19.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 19
+    },
+    {
+     "src": "files/slides/semio-endo-gonads/11.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 11
+    }
+   ]
+  },
+  {
+   "q": "Which signs suggest male hypogonadism in an adult? (choose all)",
+   "options": [
+    "Gynaecomastia",
+    "Small testes",
+    "Reduced body hair",
+    "Polycythaemia"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Low testosterone reduces body hair and muscle, shrinks the testes and lets oestrogen effects show (gynaecomastia); it causes anaemia rather than polycythaemia.",
+   "notes": [
+    "Oestrogen/androgen imbalance.",
+    "Reduced testicular volume.",
+    "Less shaving.",
+    "Testosterone stimulates red cells; its lack gives mild anaemia."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/10.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 10
+    },
+    {
+     "src": "files/slides/semio-endo-gonads/18.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 18
+    }
+   ]
+  },
+  {
+   "q": "Hypogonadism with an absent sense of smell suggests:",
+   "options": [
+    "Kallmann syndrome",
+    "Klinefelter syndrome",
+    "Turner syndrome",
+    "Mumps orchitis"
+   ],
+   "answer": 0,
+   "why": "Kallmann syndrome is a congenital GnRH deficiency with anosmia and delayed puberty.",
+   "notes": [
+    "GnRH neurons and olfactory neurons migrate together.",
+    "Primary testicular failure; smell is normal.",
+    "Affects girls; ovarian.",
+    "Acquired testicular damage."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/12.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "q": "A tall young man with small firm testes, gynaecomastia and little body hair most likely has:",
+   "options": [
+    "Klinefelter syndrome",
+    "Kallmann syndrome",
+    "Turner syndrome",
+    "A prolactinoma"
+   ],
+   "answer": 0,
+   "why": "Klinefelter (47,XXY) causes testicular fibrosis: primary hypogonadism with tall stature and gynaecomastia.",
+   "notes": [
+    "47,XXY; high LH/FSH.",
+    "Usually anosmia and low LH/FSH.",
+    "45,X, a female karyotype.",
+    "Would not cause tall stature."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/17.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 17
+    },
+    {
+     "src": "files/slides/semio-endo-gonads/14.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 14
+    }
+   ]
+  },
+  {
+   "q": "Which are testicular (primary) causes of male hypogonadism? (choose all)",
+   "options": [
+    "Cryptorchidism",
+    "Klinefelter syndrome",
+    "Mumps orchitis",
+    "Hyperprolactinaemia"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Cryptorchidism, Klinefelter syndrome and mumps orchitis damage the testis itself; hyperprolactinaemia acts on the pituitary–hypothalamus.",
+   "notes": [
+    "Testis.",
+    "Testis.",
+    "Testis.",
+    "Central (secondary) cause."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/14.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 14
+    },
+    {
+     "src": "files/slides/semio-endo-gonads/13.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 13
+    }
+   ]
+  },
+  {
+   "q": "What is the average adult testicular volume?",
+   "options": [
+    "15–25 mL",
+    "2–5 mL",
+    "40–50 mL",
+    "5–8 mL"
+   ],
+   "answer": 0,
+   "why": "Average testicular volume is 15–25 mL; a slight asymmetry is normal.",
+   "notes": [
+    "Normal adult range.",
+    "Prepubertal or atrophic.",
+    "Too large.",
+    "Small, as in hypogonadism."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/16.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "q": "A testis lies in the upper scrotum but can be brought down without tension. It is:",
+   "options": [
+    "Retractile",
+    "Undescended and palpable",
+    "Ectopic",
+    "Non-palpable"
+   ],
+   "answer": 0,
+   "why": "A retractile testis can be temporarily brought into the scrotum without tension; an undescended one comes down only with tension.",
+   "notes": [
+    "Normal variant.",
+    "Comes down only with tension.",
+    "Lies off the normal path.",
+    "Cannot be felt."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/15.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 15
+    }
+   ]
+  },
+  {
+   "q": "Which testicular finding is most worrying for cancer?",
+   "options": [
+    "Hard, irregular, enlarged testis",
+    "Slight asymmetry between the testes",
+    "Volume of 20 mL",
+    "Soft epididymis"
+   ],
+   "answer": 0,
+   "why": "Induration, an irregular surface or an enlarged testis need urology review for cancer.",
+   "notes": [
+    "Needs urgent assessment.",
+    "Normal.",
+    "Normal.",
+    "Normal."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/16.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "q": "Turner syndrome (45,X) gives which hormonal pattern?",
+   "options": [
+    "Low oestrogen, high FSH and LH",
+    "Low oestrogen, low FSH and LH",
+    "High oestrogen, low FSH and LH",
+    "Normal oestrogen, FSH and LH"
+   ],
+   "answer": 0,
+   "why": "Ovarian fibrosis gives primary (hypergonadotropic) hypogonadism: low oestrogen, absent puberty, high FSH/LH.",
+   "notes": [
+    "Primary ovarian failure.",
+    "That would be central.",
+    "Not in Turner.",
+    "Not in Turner."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/22.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 22
+    },
+    {
+     "src": "files/slides/semio-endo-gonads/23.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 23
+    }
+   ]
+  },
+  {
+   "q": "Which features suggest Turner syndrome? (choose all)",
+   "options": [
+    "Short stature",
+    "Webbed neck",
+    "Absent puberty",
+    "Tall stature"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Turner: short stature, webbed neck, low-set ears, widely spaced nipples and absent puberty; diagnosed by karyotype.",
+   "notes": [
+    "Typical.",
+    "Typical.",
+    "From ovarian fibrosis.",
+    "Tall stature fits Klinefelter."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/23.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 23
+    }
+   ]
+  },
+  {
+   "q": "Premature ovarian insufficiency is ovarian failure before age:",
+   "options": [
+    "40",
+    "30",
+    "45",
+    "50"
+   ],
+   "answer": 0,
+   "why": "The ovaries stop working normally before 40; causes include Turner syndrome, radiation, chemotherapy and surgery.",
+   "notes": [
+    "The definition.",
+    "Too young as a cut-off.",
+    "Early menopause range.",
+    "Normal menopause age."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/25.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 25
+    },
+    {
+     "src": "files/slides/semio-endo-gonads/26.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 26
+    }
+   ]
+  },
+  {
+   "q": "After menopause, FSH rises because:",
+   "options": [
+    "Loss of oestrogen negative feedback",
+    "The pituitary is stimulated by prolactin",
+    "Adrenal androgens rise",
+    "Progesterone rises"
+   ],
+   "answer": 0,
+   "why": "Without ovarian oestrogen, there is no negative feedback, so FSH and LH rise (FSH 25.8–135 mIU/mL).",
+   "notes": [
+    "Hypergonadotropic state.",
+    "Not the mechanism.",
+    "Not the mechanism.",
+    "Progesterone stops at menopause."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/30.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 30
+    },
+    {
+     "src": "files/slides/semio-endo-gonads/26.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 26
+    }
+   ]
+  },
+  {
+   "q": "Which symptoms come from low oestrogen after puberty? (choose all)",
+   "options": [
+    "Vaginal dryness",
+    "Reduced libido",
+    "Urinary infections and dysuria",
+    "Hirsutism"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Hypo-oestrogenism thins the vaginal and urinary tissues and lowers libido; hirsutism is a sign of androgen excess.",
+   "notes": [
+    "Atrophy.",
+    "Common.",
+    "Urinary discomfort.",
+    "Androgen excess, as in PCOS."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/24.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 24
+    }
+   ]
+  },
+  {
+   "q": "An 18-year-old ballet student has had no period for 6 months after losing weight while training daily. The most likely diagnosis is:",
+   "options": [
+    "Functional hypothalamic amenorrhoea",
+    "Premature ovarian insufficiency",
+    "Turner syndrome (mosaic form)",
+    "Polycystic ovary syndrome (PCOS)"
+   ],
+   "answer": 0,
+   "why": "Energy deficit, exercise and stress suppress GnRH pulses: low estradiol with low-normal LH and FSH. It remains a diagnosis of exclusion.",
+   "notes": [
+    "Energy deficit and exercise.",
+    "FSH would be high.",
+    "She had a normal menarche.",
+    "No hyperandrogenism here."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/31.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 31
+    },
+    {
+     "src": "files/slides/semio-endo-gonads/33.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 33
+    },
+    {
+     "src": "files/slides/semio-endo-gonads/34.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 34
+    }
+   ]
+  },
+  {
+   "q": "In a woman with secondary amenorrhoea, the first test is:",
+   "options": [
+    "βhCG",
+    "Pituitary MRI",
+    "Karyotype",
+    "Pelvic ultrasound"
+   ],
+   "answer": 0,
+   "why": "Always rule out pregnancy first; then cortisol, TSH, prolactin, FSH/LH and androgens.",
+   "notes": [
+    "Pregnancy test: pregnancy is the commonest cause.",
+    "Only if prolactin or other findings suggest it.",
+    "For primary amenorrhoea or suspected Turner.",
+    "Not the first step."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/35.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 35
+    }
+   ]
+  },
+  {
+   "q": "Which belong to polycystic ovary syndrome? (choose all)",
+   "options": [
+    "Hirsutism and acne",
+    "Oligomenorrhoea",
+    "Insulin resistance",
+    "High FSH with low oestrogen"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "PCOS combines hyperandrogenism, menstrual irregularity and polycystic ovaries, often with insulin resistance and acanthosis nigricans.",
+   "notes": [
+    "Hyperandrogenism.",
+    "70–75% of cases.",
+    "With weight gain and dyslipidaemia.",
+    "That is ovarian insufficiency."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/37.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 37
+    },
+    {
+     "src": "files/slides/semio-endo-gonads/41.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 41
+    }
+   ]
+  },
+  {
+   "q": "Which tests belong to the hormonal evaluation of infertility? (choose all)",
+   "options": [
+    "FSH and LH",
+    "Prolactin",
+    "Inhibin B",
+    "Troponin"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Infertility needs a gonadal work-up: semen analysis, FSH, LH, prolactin, estradiol/progesterone, testosterone and inhibin B.",
+   "notes": [
+    "Gonadotropins.",
+    "Hyperprolactinaemia blocks the axis.",
+    "Marker of Sertoli cell function.",
+    "Cardiac marker."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/39.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 39
+    },
+    {
+     "src": "files/slides/semio-endo-gonads/38.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 38
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Primary vs secondary hypogonadism?",
+   "back": "Primary: gonad fails, LH/FSH high. Secondary: hypothalamus/pituitary, LH/FSH low or normal."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Signs of male hypogonadism?",
+   "back": "Low libido, ED, small testes, gynaecomastia, less body hair and muscle, anaemia, osteoporosis, infertility."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Kallmann syndrome?",
+   "back": "GnRH deficiency with anosmia; delayed puberty; low LH/FSH."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Klinefelter syndrome?",
+   "back": "47,XXY: tall, small firm testes, gynaecomastia, primary hypogonadism."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Normal testicular volume?",
+   "back": "15–25 mL."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Retractile vs undescended testis?",
+   "back": "Retractile comes down without tension; undescended only with tension."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Turner syndrome?",
+   "back": "45,X: short stature, webbed neck, ovarian fibrosis, low oestrogen, high FSH/LH."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Premature ovarian insufficiency?",
+   "back": "Ovarian failure before 40; low oestrogen, high FSH/LH."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Functional hypothalamic amenorrhoea?",
+   "back": "Stress, weight loss, exercise; low E2 with low-normal LH/FSH; diagnosis of exclusion."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "First test in amenorrhoea?",
+   "back": "βhCG."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "PCOS features?",
+   "back": "Hyperandrogenism, oligomenorrhoea, polycystic ovaries, insulin resistance."
+  }
+ ],
+ "deeper": [],
+ "resources": [
+  {
+   "title": "Male hypogonadism (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532933/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  },
+  {
+   "title": "Amenorrhea (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482168/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "Male hypogonadism (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532933/"
+  },
+  {
+   "name": "Amenorrhea (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482168/"
+  }
+ ],
+ "verified": "5 Dec 2026"
+};
+
+SINA.lectures["semio-gi-ascites"] = {
+ "id": "semio-gi-ascites",
+ "subject": "semio",
+ "group": "Digestive",
+ "title": "Ascites",
+ "sourceFile": "Ascites.pdf (Digestive semiology, Pr. Afafe Taiymi, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/10pRIaRjlj0X3PcWd5TJVkAQPde9a_rpS/view",
+ "sourcePdf": "files/src/semio-gi-ascites.pdf",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The big picture",
+   "html": "<p><strong>Ascites</strong> is the pathological accumulation of fluid in the <strong>peritoneal cavity</strong>. The most common cause is <strong>liver cirrhosis</strong>. The diagnosis rests on three things: the <strong>clinical exam</strong> (flank dullness with an upward concavity), <strong>abdominal ultrasound</strong>, and <strong>paracentesis</strong>, the quickest and cheapest way to find the cause.</p>"
+  },
+  {
+   "id": "s1",
+   "title": "Why cirrhosis makes ascites",
+   "html": "<ul><li>Scarred liver → higher resistance → <strong>portal hypertension</strong>.</li><li><strong>Splanchnic vasodilation</strong> → effective arterial volume falls → <strong>RAAS</strong> activation → sodium and water retention.</li><li>Liver failure → less <strong>albumin</strong> → lower oncotic pressure.</li><li>Together with leakier capillaries, fluid moves into the peritoneum.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Symptoms and signs",
+   "html": "<ul><li>Onset usually <strong>progressive</strong> over days to weeks, often after bloating; sudden if something triggers it.</li><li><strong>Anorexia contrasting with weight gain</strong>, dyspnoea (large ascites or pleural effusion), leg oedema, jaundice.</li><li><strong>Inspection</strong>: round, distended, symmetrical abdomen with <strong>bulging flanks</strong>, smooth skin, <strong>everted umbilicus</strong>, hernias, abdominal wall collaterals.</li><li><strong>Percussion</strong>: <strong>flank dullness</strong> with an <strong>upward concavity</strong> and <strong>periumbilical tympany</strong> (gas-filled bowel floats). <strong>Shifting dullness</strong> usually means &gt; 500 mL. <strong>Fluid wave</strong> in large ascites.</li><li>Rectal exam: bulging pouch of Douglas. Look also for the cause: JVD and hepatojugular reflux (heart), signs of liver failure and portal hypertension.</li><li>Grades: <strong>1</strong> = seen only on ultrasound; <strong>2</strong> = moderate, flanks bulge; <strong>3</strong> = large, tense abdomen.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Imaging",
+   "html": "<ul><li><strong>Ultrasound</strong>: the most cost-effective; detects as little as <strong>100 mL</strong>; guides the needle and looks for the cause (liver, portal vein, hepatic veins, kidneys, peritoneal nodules). Required for grade 1, to rule out mimics, and <strong>in women before the first tap</strong>.</li><li><strong>Chest X-ray</strong>: pleural effusion.</li><li><strong>CT</strong>: not routine; useful when malignancy is suspected.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Paracentesis",
+   "html": "<ul><li><strong>Diagnostic</strong> (find the cause, rule out infection) or <strong>therapeutic</strong> (remove large volumes for comfort).</li><li>Sterile technique, patient supine or semi-upright, <strong>left lower quadrant</strong>, 2–4 cm above and medial to the <strong>anterior superior iliac spine</strong>; ultrasound guidance for small or loculated collections.</li><li><strong>Look</strong>: citrine (clear yellow) is usual; <strong>cloudy</strong> = infection; <strong>bloody</strong> = cancer; <strong>milky</strong> = chylous (lymphatic).</li><li><strong>Protein</strong>: <strong>&lt; 25 g/L = transudate</strong>, <strong>&gt; 25 g/L = exudate</strong>. <strong>Triglycerides &gt; 2 g/L</strong> = chylous. <strong>SAAG ≥ 11 g/L</strong> = portal hypertension.</li><li><strong>Neutrophils &gt; 250/mm³</strong> = infection. Culture, TB PCR or culture, <strong>ADA</strong> (TB). <strong>Cytology</strong> is the gold standard for malignant ascites.</li></ul>"
+  },
+  {
+   "id": "s5",
+   "title": "Mimics",
+   "html": "<p>A <strong>full bladder</strong> (central fixed dullness with a <strong>downward</strong> concavity), abdominal masses, large <strong>ovarian cysts</strong>, pregnancy, obesity, and <strong>haemoperitoneum</strong> (trauma, surgery, tumour rupture).</p>"
+  },
+  {
+   "id": "s6",
+   "title": "Causes",
+   "html": "<ul><li><strong>Transudates</strong> (&lt; 25 g/L): <strong>decompensated cirrhosis</strong> (first cause; viral B/C or alcohol; dysmorphic liver on ultrasound), <strong>heart failure</strong> (JVD, hepatojugular reflux; echocardiography), <strong>nephrotic syndrome</strong> (proteinuria &gt; 3 g/24 h, low albumin).</li><li><strong>Exudates</strong> (&gt; 25 g/L): <strong>peritoneal tuberculosis</strong> (young, fever, night sweats, weight loss; citrine, <strong>lymphocyte-rich</strong>; laparoscopy shows granulations; <strong>peritoneal biopsy</strong> confirms) and <strong>peritoneal carcinomatosis</strong> (known cancer; citrine or bloody; neoplastic cells; GI, ovarian or liver primaries; rarely mesothelioma, pseudomyxoma).</li><li>Others: <strong>pancreatic</strong> (duct or cyst rupture; exudate rich in <strong>amylase</strong>), <strong>chylous</strong> (lymphatic blockage: lymphoma, trauma).</li></ul>"
+  }
+ ],
+ "exam": [
+  "Ascites: pathological fluid in the peritoneal cavity; first cause cirrhosis.",
+  "Cirrhosis → portal hypertension + splanchnic vasodilation (RAAS, Na/water retention) + low albumin.",
+  "Anorexia contrasting with weight gain.",
+  "Signs: bulging flanks, everted umbilicus, flank dullness with upward concavity, periumbilical tympany.",
+  "Shifting dullness: usually > 500 mL.",
+  "Grade 1: only on ultrasound; 2: moderate; 3: large, tense.",
+  "Ultrasound detects from 100 mL; systematic in women before the first tap.",
+  "Paracentesis: left lower quadrant, 2–4 cm above and medial to the ASIS.",
+  "Protein < 25 g/L transudate; > 25 g/L exudate.",
+  "SAAG ≥ 11 g/L = portal hypertension.",
+  "Neutrophils > 250/mm³ = infection. Triglycerides > 2 g/L = chylous.",
+  "Cloudy = infection; bloody = cancer; milky = chylous.",
+  "Transudates: cirrhosis, heart failure, nephrotic syndrome.",
+  "Exudates: peritoneal TB (lymphocytes, ADA, biopsy) and carcinomatosis (cytology).",
+  "Mimic: full bladder gives central dullness with a downward concavity."
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Flank dullness, concave upward</strong> = ascites; <strong>central dullness, concave downward</strong> = bladder or mass."
+  },
+  {
+   "t": "note",
+   "html": "<strong>25 g/L</strong> protein splits transudate from exudate. <strong>SAAG ≥ 11 g/L</strong> = portal hypertension."
+  },
+  {
+   "t": "note",
+   "html": "<strong>&gt; 250 neutrophils/mm³</strong> = infected ascites."
+  },
+  {
+   "t": "note",
+   "html": "Young patient, fever, lymphocyte-rich exudate → <strong>peritoneal tuberculosis</strong>."
+  }
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "q": "What is ascites?",
+   "options": [
+    "Abnormal fluid in the peritoneal cavity",
+    "Normal peritoneal fluid",
+    "Infection of the peritoneum",
+    "Gas in the peritoneal cavity"
+   ],
+   "answer": 0,
+   "why": "Ascites is the pathological accumulation of fluid in the peritoneal cavity (the lecture's first pre-course question).",
+   "notes": [
+    "The definition.",
+    "A small amount is normal but is not called ascites.",
+    "That is peritonitis; it can complicate ascites.",
+    "That is pneumoperitoneum."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/07.jpg",
+     "lec": "Ascites",
+     "n": 7
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/04.jpg",
+     "lec": "Ascites",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "q": "What is the most common cause of ascites?",
+   "options": [
+    "Liver cirrhosis",
+    "Heart failure",
+    "Intestinal obstruction",
+    "Peritoneal tuberculosis"
+   ],
+   "answer": 0,
+   "why": "Cirrhosis is the leading cause; peritoneal tuberculosis and carcinomatosis are the other common ones.",
+   "notes": [
+    "First cause.",
+    "A transudative cause, less common.",
+    "Not a cause of ascites.",
+    "A common exudative cause, but not the first."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/07.jpg",
+     "lec": "Ascites",
+     "n": 7
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/05.jpg",
+     "lec": "Ascites",
+     "n": 5
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/40.jpg",
+     "lec": "Ascites",
+     "n": 40
+    }
+   ]
+  },
+  {
+   "q": "Which mechanisms create ascites in cirrhosis? (choose all)",
+   "options": [
+    "Portal hypertension",
+    "RAAS activation",
+    "Low albumin",
+    "Increased albumin synthesis"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Portal hypertension, splanchnic vasodilation with RAAS-driven sodium and water retention, and hypoalbuminaemia combine.",
+   "notes": [
+    "Raised hepatic resistance.",
+    "Sodium and water retention.",
+    "Lower oncotic pressure.",
+    "The failing liver makes less albumin."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/09.jpg",
+     "lec": "Ascites",
+     "n": 9
+    }
+   ],
+   "links": [
+    "biochem-hepatic"
+   ]
+  },
+  {
+   "q": "Which symptom contrast is typical of ascites?",
+   "options": [
+    "Anorexia with weight gain",
+    "Weight loss with polyphagia",
+    "Fever with bradycardia",
+    "Diarrhoea with constipation"
+   ],
+   "answer": 0,
+   "why": "Patients eat less yet gain weight because of the fluid.",
+   "notes": [
+    "Classic.",
+    "Not the pattern.",
+    "Not related.",
+    "Not related."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/10.jpg",
+     "lec": "Ascites",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "q": "Which inspection findings suggest ascites? (choose all)",
+   "options": [
+    "Bulging flanks",
+    "Everted umbilicus",
+    "Abdominal wall collaterals",
+    "Scaphoid abdomen"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "A round, distended, symmetrical abdomen with bulging flanks, smooth skin, an everted umbilicus, hernias and collateral veins.",
+   "notes": [
+    "Fluid falls to the flanks.",
+    "Raised pressure.",
+    "Portal hypertension.",
+    "A hollow abdomen is the opposite."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/12.jpg",
+     "lec": "Ascites",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "q": "On percussion of a supine patient with ascites you expect:",
+   "options": [
+    "Flank dullness, concave upward",
+    "Central dullness, concave downward",
+    "Generalised tympany",
+    "Dullness only in the epigastrium"
+   ],
+   "answer": 0,
+   "why": "Fluid falls to the flanks and gas-filled bowel floats in the middle: flank dullness with an upward concavity and periumbilical tympany.",
+   "notes": [
+    "Plus periumbilical tympany.",
+    "That is a full bladder or a mass.",
+    "That suggests gas, not fluid.",
+    "Not the pattern."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/13.jpg",
+     "lec": "Ascites",
+     "n": 13
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/14.jpg",
+     "lec": "Ascites",
+     "n": 14
+    }
+   ]
+  },
+  {
+   "q": "A positive shifting dullness usually means at least:",
+   "options": [
+    "500 mL of fluid",
+    "100 mL of fluid",
+    "50 mL of fluid",
+    "5 litres of fluid"
+   ],
+   "answer": 0,
+   "why": "When the level of dullness moves as the patient turns, there is usually more than 500 mL.",
+   "notes": [
+    "Clinical threshold.",
+    "Ultrasound threshold.",
+    "Too little to detect.",
+    "Much less is enough."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/13.jpg",
+     "lec": "Ascites",
+     "n": 13
+    }
+   ]
+  },
+  {
+   "q": "How little ascitic fluid can ultrasound detect?",
+   "options": [
+    "About 100 mL",
+    "About 500 mL",
+    "About 1 litre",
+    "About 2 litres"
+   ],
+   "answer": 0,
+   "why": "Ultrasound confirms ascites from about 100 mL, below what the exam can find.",
+   "notes": [
+    "Ultrasound threshold.",
+    "Shifting-dullness threshold.",
+    "Too high.",
+    "Too high."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/19.jpg",
+     "lec": "Ascites",
+     "n": 19
+    }
+   ]
+  },
+  {
+   "q": "Grade 1 ascites is:",
+   "options": [
+    "Seen only on ultrasound",
+    "Moderate, with bulging flanks",
+    "Large, with a tense abdomen",
+    "Bloody fluid"
+   ],
+   "answer": 0,
+   "why": "Grade 1 is detectable only by ultrasound; grade 2 is moderate; grade 3 is large and tense.",
+   "notes": [
+    "Not visible clinically.",
+    "Grade 2.",
+    "Grade 3.",
+    "Grades describe volume."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/18.jpg",
+     "lec": "Ascites",
+     "n": 18
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/19.jpg",
+     "lec": "Ascites",
+     "n": 19
+    }
+   ]
+  },
+  {
+   "q": "In which patients should ultrasound always be done before the first paracentesis?",
+   "options": [
+    "Women",
+    "Men over 60",
+    "Children",
+    "Patients with fever"
+   ],
+   "answer": 0,
+   "why": "In women, ultrasound is systematic before the first tap, to rule out a large ovarian cyst or a pelvic mass.",
+   "notes": [
+    "Rule out ovarian cysts.",
+    "Not singled out.",
+    "Not singled out.",
+    "Not singled out."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/19.jpg",
+     "lec": "Ascites",
+     "n": 19
+    }
+   ]
+  },
+  {
+   "q": "Where is a paracentesis usually performed?",
+   "options": [
+    "Left lower quadrant, near the ASIS",
+    "Right upper quadrant, below the ribs",
+    "Midline, above the umbilicus",
+    "Right lower quadrant, McBurney point"
+   ],
+   "answer": 0,
+   "why": "Left lower quadrant, about 2–4 cm above and medial to the anterior superior iliac spine.",
+   "notes": [
+    "2–4 cm above and medial to the ASIS.",
+    "Liver.",
+    "Not the standard site.",
+    "The caecum is there; the left side is preferred."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/23.jpg",
+     "lec": "Ascites",
+     "n": 23
+    }
+   ]
+  },
+  {
+   "q": "What is the main reason to do a paracentesis in a new ascites?",
+   "options": [
+    "To find the cause",
+    "To relieve dyspnoea",
+    "To treat cirrhosis",
+    "To prevent portal hypertension"
+   ],
+   "answer": 0,
+   "why": "The lecture's third pre-course question: paracentesis is the key test for the cause of ascites and to rule out infection; relief is the aim of therapeutic taps.",
+   "notes": [
+    "Diagnostic paracentesis.",
+    "Therapeutic paracentesis, a different aim.",
+    "It treats a symptom, not the disease.",
+    "It does not change portal pressure."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/22.jpg",
+     "lec": "Ascites",
+     "n": 22
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/06.jpg",
+     "lec": "Ascites",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "q": "Ascitic fluid protein of 32 g/L means:",
+   "options": [
+    "Exudate",
+    "Transudate",
+    "Chylous ascites",
+    "Infected ascites"
+   ],
+   "answer": 0,
+   "why": "Above 25 g/L is an exudate (TB, carcinomatosis); below is a transudate (cirrhosis, heart failure, nephrotic syndrome).",
+   "notes": [
+    "> 25 g/L.",
+    "< 25 g/L.",
+    "Needs TG > 2 g/L.",
+    "Needs > 250 neutrophils/mm³."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/24.jpg",
+     "lec": "Ascites",
+     "n": 24
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/31.jpg",
+     "lec": "Ascites",
+     "n": 31
+    }
+   ]
+  },
+  {
+   "q": "A serum–ascites albumin gradient (SAAG) of 15 g/L suggests:",
+   "options": [
+    "Portal hypertension",
+    "Peritoneal tuberculosis",
+    "Peritoneal carcinomatosis",
+    "Pancreatic ascites"
+   ],
+   "answer": 0,
+   "why": "SAAG ≥ 11 g/L points to portal hypertension (cirrhosis, heart failure).",
+   "notes": [
+    "≥ 11 g/L.",
+    "Low SAAG.",
+    "Low SAAG.",
+    "Low SAAG."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/24.jpg",
+     "lec": "Ascites",
+     "n": 24
+    }
+   ]
+  },
+  {
+   "q": "Infected ascites is diagnosed when neutrophils exceed:",
+   "options": [
+    "250/mm³",
+    "50/mm³",
+    "1000/mm³",
+    "25/mm³"
+   ],
+   "answer": 0,
+   "why": "More than 250 neutrophils/mm³ means infection, even before culture results.",
+   "notes": [
+    "The threshold.",
+    "Too low.",
+    "Too high.",
+    "Too low."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/25.jpg",
+     "lec": "Ascites",
+     "n": 25
+    }
+   ]
+  },
+  {
+   "q": "Match the fluid's look to its meaning. Which are correct? (choose all)",
+   "options": [
+    "Cloudy: infection",
+    "Bloody: cancer",
+    "Milky: lymphatic leak",
+    "Citrine: always tuberculosis"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Cloudy suggests infection, haemorrhagic suggests neoplasia, milky (chylous) a lymphatic origin; citrine is the usual look and fits many causes.",
+   "notes": [
+    "Infection.",
+    "Neoplasia.",
+    "Chylous.",
+    "Citrine is non-specific."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/24.jpg",
+     "lec": "Ascites",
+     "n": 24
+    }
+   ]
+  },
+  {
+   "q": "What is the gold standard for diagnosing malignant ascites?",
+   "options": [
+    "Cytology: tumour cells in the fluid",
+    "Ascitic protein > 25 g/L",
+    "Abdominal CT",
+    "SAAG ≥ 11 g/L"
+   ],
+   "answer": 0,
+   "why": "Finding neoplastic cells in the fluid is the gold standard for malignant ascites.",
+   "notes": [
+    "Pathology of the fluid.",
+    "Only says exudate.",
+    "Orients but does not prove.",
+    "Points to portal hypertension instead."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/25.jpg",
+     "lec": "Ascites",
+     "n": 25
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/37.jpg",
+     "lec": "Ascites",
+     "n": 37
+    }
+   ]
+  },
+  {
+   "q": "A full bladder is told from ascites by:",
+   "options": [
+    "Central dullness, concave downward",
+    "Flank dullness, concave upward",
+    "Periumbilical tympany",
+    "Shifting dullness"
+   ],
+   "answer": 0,
+   "why": "A distended bladder gives a central, fixed dullness with a lower concavity.",
+   "notes": [
+    "Fixed, central.",
+    "That is ascites.",
+    "That is ascites.",
+    "That is ascites."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/27.jpg",
+     "lec": "Ascites",
+     "n": 27
+    }
+   ]
+  },
+  {
+   "q": "Which are transudative causes of ascites? (choose all)",
+   "options": [
+    "Cirrhosis",
+    "Heart failure",
+    "Nephrotic syndrome",
+    "Peritoneal carcinomatosis"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Transudates (protein < 25 g/L): cirrhosis, heart failure and nephrotic syndrome. Carcinomatosis gives an exudate.",
+   "notes": [
+    "First cause.",
+    "With JVD and hepatojugular reflux.",
+    "Proteinuria > 3 g/24 h.",
+    "Exudate."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/32.jpg",
+     "lec": "Ascites",
+     "n": 32
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/33.jpg",
+     "lec": "Ascites",
+     "n": 33
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/34.jpg",
+     "lec": "Ascites",
+     "n": 34
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/35.jpg",
+     "lec": "Ascites",
+     "n": 35
+    }
+   ]
+  },
+  {
+   "q": "A 25-year-old with fever, night sweats and weight loss has an exudative, lymphocyte-rich ascites. The likely cause is:",
+   "options": [
+    "Peritoneal tuberculosis",
+    "Decompensated cirrhosis",
+    "Heart failure",
+    "Nephrotic syndrome"
+   ],
+   "answer": 0,
+   "why": "Young age, TB symptoms and a lymphocyte-rich exudate point to peritoneal tuberculosis; laparoscopy shows granulations and peritoneal biopsy confirms.",
+   "notes": [
+    "Confirm by peritoneal biopsy.",
+    "Transudate.",
+    "Transudate.",
+    "Transudate."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/36.jpg",
+     "lec": "Ascites",
+     "n": 36
+    }
+   ]
+  },
+  {
+   "q": "Which ascitic fluid tests support peritoneal tuberculosis? (choose all)",
+   "options": [
+    "ADA activity",
+    "TB PCR or culture",
+    "Amylase",
+    "Triglycerides"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Adenosine deaminase (ADA) and mycobacterial PCR or culture support TB; amylase points to pancreatic ascites, triglycerides to chylous ascites.",
+   "notes": [
+    "Raised in TB.",
+    "Direct evidence.",
+    "Pancreatic ascites.",
+    "Chylous ascites."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/25.jpg",
+     "lec": "Ascites",
+     "n": 25
+    }
+   ]
+  },
+  {
+   "q": "Exudative ascites rich in amylase suggests:",
+   "options": [
+    "Pancreatic ascites",
+    "Chylous ascites",
+    "Cirrhosis",
+    "Peritoneal tuberculosis"
+   ],
+   "answer": 0,
+   "why": "Rupture of the pancreatic duct or a pseudocyst leaks amylase-rich fluid; CT or MRI confirms.",
+   "notes": [
+    "Duct or cyst rupture.",
+    "Milky, TG-rich.",
+    "Transudate.",
+    "Lymphocyte-rich."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/38.jpg",
+     "lec": "Ascites",
+     "n": 38
+    }
+   ]
+  },
+  {
+   "q": "Which signs point to a cardiac cause of ascites? (choose all)",
+   "options": [
+    "Jugular venous distension",
+    "Hepatojugular reflux",
+    "Lower limb oedema",
+    "Spider angiomas"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Signs of right heart failure: JVD, hepatojugular reflux and leg oedema; spider angiomas suggest liver failure.",
+   "notes": [
+    "Right heart failure.",
+    "Right heart failure.",
+    "Common to several causes.",
+    "Liver failure."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-ascites/29.jpg",
+     "lec": "Ascites",
+     "n": 29
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/34.jpg",
+     "lec": "Ascites",
+     "n": 34
+    },
+    {
+     "src": "files/slides/semio-gi-ascites/17.jpg",
+     "lec": "Ascites",
+     "n": 17
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Define ascites.",
+   "back": "Pathological accumulation of fluid in the peritoneal cavity."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "First cause of ascites?",
+   "back": "Liver cirrhosis."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Three mechanisms in cirrhosis?",
+   "back": "Portal hypertension, splanchnic vasodilation with RAAS (Na/water retention), hypoalbuminaemia."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Percussion of ascites?",
+   "back": "Flank dullness, concave upward; periumbilical tympany; shifting dullness if > 500 mL."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Ultrasound threshold?",
+   "back": "About 100 mL."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Grades of ascites?",
+   "back": "1: ultrasound only; 2: moderate; 3: large, tense."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Paracentesis site?",
+   "back": "Left lower quadrant, 2–4 cm above and medial to the ASIS."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Transudate vs exudate?",
+   "back": "Protein < 25 g/L vs > 25 g/L."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "SAAG meaning?",
+   "back": "≥ 11 g/L suggests portal hypertension."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Infected ascites threshold?",
+   "back": "> 250 neutrophils/mm³."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "Chylous ascites?",
+   "back": "Milky, triglycerides > 2 g/L; lymphatic blockage (lymphoma, trauma)."
+  },
+  {
+   "id": "x11",
+   "type": "text",
+   "front": "Peritoneal TB ascites?",
+   "back": "Exudate, lymphocyte-rich, ADA ↑; biopsy confirms."
+  },
+  {
+   "id": "x12",
+   "type": "text",
+   "front": "Gold standard for malignant ascites?",
+   "back": "Cytology: tumour cells in the fluid."
+  },
+  {
+   "id": "x13",
+   "type": "text",
+   "front": "Bladder vs ascites?",
+   "back": "Bladder: central fixed dullness with downward concavity."
+  }
+ ],
+ "deeper": [],
+ "resources": [
+  {
+   "title": "Ascites (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470482/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  },
+  {
+   "title": "Paracentesis (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK435998/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "Ascites (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470482/"
+  },
+  {
+   "name": "Paracentesis (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK435998/"
+  }
+ ],
+ "verified": "5 Dec 2026"
 };

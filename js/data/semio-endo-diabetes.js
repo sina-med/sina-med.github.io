@@ -5,7 +5,7 @@ SINA.lectures["semio-endo-diabetes"] = {
  "group": "Endocrine",
  "title": "Diabetes semiology",
  "sourceFile": "DIABETES SEMIOLOGY 2026.pdf, converted from the PowerPoint (Endocrinology semiology, Pr. Ioana Hristov, 2026-2027)",
- "sourceUrl": "https://drive.google.com/file/d/11uvui5y90UA34VC9GRAY9zA3enYF4vgU/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1tJ1zyBDz64gj4fWqbHhIA4OiVADSwJVT/view",
  "sourcePdf": "files/src/semio-endo-diabetes.pdf",
  "buildNote": "<strong>Built from the lecture slides.</strong> On the 10 November midterm: only the symptoms that reveal diabetes. If your professor says something different, trust your professor.",
  "summary": [

@@ -36486,7 +36486,7 @@ SINA.lectures["anat3-pns"] = {
  "group": "Neuroanatomy",
  "title": "Anatomy of the peripheral nervous system",
  "sourceFile": "The peripheral nervous system.pdf (Anatomy 3, Neuroanatomy lecture 12, Prof. F. Fliyou, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1MzLoZKnGq-_bZ5ShS4LiM6j9_KA6JEP3/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1Jy25BbEJtvwYztKU4kjVRDM_fN2fz8-e/view",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Prof. Fliyou's lecture: the organisation of the PNS, the twelve cranial nerves with the olfactory, visual, oculomotor, trigeminal and facial pathways, the spinal nerves and plexuses, the sciatic nerve, the somatic system and reflexes, and the autonomic system with its two divisions and clinical correlations. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -42449,4 +42449,1885 @@ SINA.lectures["anat3-neuro-intro"] = {
    "html": "<strong>Spina bifida</strong>: caudal closure failure. <strong>Anencephaly</strong>: cranial closure failure, not survivable."
   }
  ]
+};
+
+SINA.lectures["anat3-skull-tutorial"] = {
+ "id": "anat3-skull-tutorial",
+ "subject": "anat3",
+ "group": "Neuroanatomy",
+ "title": "Neuroanatomy tutorial: osteology of the skull",
+ "sourceFile": "osteology of skull.pdf (Anatomy 3, Neuroanatomy tutorial, Pr. Fadwa Fliyou, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/14nipDAZfl7zaiTe1LkTxJwVpy3ZwEVvN/view",
+ "sourcePdf": "files/src/anat3-skull-tutorial.pdf",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The big picture",
+   "html": "<p>The skull has <strong>22 bones</strong> in two parts: the <strong>neurocranium</strong> (braincase) and the <strong>viscerocranium</strong> (face). This tutorial covers the neurocranium: its <strong>8 bones</strong>, its two surfaces (<strong>endocranial</strong> inside, <strong>exocranial</strong> outside) and why its holes and landmarks matter clinically.</p><p>Think of it as a box with a strong lid (the <strong>calvaria</strong>) and a floor full of holes (the <strong>base</strong>) through which the brain's vessels, the spinal cord and the cranial nerves pass.</p>"
+  },
+  {
+   "id": "s1",
+   "title": "The bones, sutures and fontanelles",
+   "html": "<ul><li>Paired: <strong>2 temporal</strong>, <strong>2 parietal</strong>. Unpaired, midline: <strong>frontal, ethmoid, sphenoid, occipital</strong>.</li><li><strong>Coronal suture</strong>: frontal with both parietals. <strong>Sagittal</strong>: parietal with parietal. <strong>Lambdoid</strong>: occipital with both parietals.</li><li>The base ossifies through cartilage; the vault stays membranous and ossifies from the centre outward, after birth too.</li><li><strong>Anterior (frontal) fontanelle</strong>: coronal + sagittal sutures. <strong>Posterior (occipital) fontanelle</strong>: sagittal + lambdoid.</li><li>Outside the skull: <strong>bregma</strong> = sagittal meets coronal; <strong>lambda</strong> = sagittal meets lambdoid; <strong>pterion</strong> = H-shaped meeting of frontal, parietal, greater wing of sphenoid and temporal squama; <strong>asterion</strong> = parietal, occipital and mastoid.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "The content: brain, meninges, cranial nerves",
+   "html": "<p>The cranial cavity holds the <strong>cerebrum</strong> (telencephalon + diencephalon), <strong>cerebellum</strong> and <strong>brainstem</strong>, wrapped in three meninges: <strong>dura mater</strong> (toughest, lines the skull, forms the venous sinuses, the <strong>falx cerebri</strong> and the <strong>tentorium cerebelli</strong>), <strong>arachnoid</strong> and <strong>pia mater</strong> (thinnest, stuck to the brain). Twelve pairs of cranial nerves leave through foramina in the base.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Inside the vault",
+   "html": "<p>Vault bones are two plates of compact bone with spongy <strong>diploe</strong> between them, crossed by <strong>diploic veins</strong>. On the inner surface: the midline groove of the <strong>superior sagittal sinus</strong>, the pits of the <strong>Pacchioni (arachnoid) granulations</strong> that absorb CSF, and laterally the grooves of the <strong>middle meningeal artery</strong>.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "The three fossae of the inner base",
+   "html": "<ul><li><strong>Anterior fossa</strong>: orbital part of the frontal bone; midline <strong>crista galli</strong> and <strong>foramen cecum</strong> (falx cerebri attaches); <strong>cribriform plate</strong> of the ethmoid under the olfactory bulb; <strong>optic canal</strong> (optic nerve + ophthalmic artery). Ends at the <strong>lesser wings</strong> of the sphenoid.</li><li><strong>Middle fossa</strong> (spheno-temporal): <strong>sella turcica</strong> with the pituitary; five openings each side: <strong>superior orbital fissure</strong> (III, IV, V1, VI, ophthalmic veins, sympathetic fibres), <strong>foramen rotundum</strong> (V2), <strong>foramen ovale</strong> (V3 + accessory meningeal artery), <strong>foramen spinosum</strong> (middle meningeal vessels), <strong>carotid canal</strong> (internal carotid). Ends at the petrous crest.</li><li><strong>Posterior fossa</strong> (temporo-occipital): <strong>clivus</strong>, <strong>foramen magnum</strong> (medulla/spinal cord junction, vertebral arteries, spinal root of XI), internal occipital crest and protuberance, cerebellar fossae; laterally the anterior condylar (hypoglossal) canal, <strong>jugular foramen</strong> and the <strong>internal auditory canal</strong> on the petrous bone; groove of the transverse/lateral sinus.</li></ul>"
+  },
+  {
+   "id": "s5",
+   "title": "The outer base",
+   "html": "<p>Two lines split it in three: the <strong>bizygomatic line</strong> (front) and the <strong>bimastoid line</strong> (back).</p><ul><li><strong>Facial part</strong>: alveolar arch, <strong>hard palate</strong> (horizontal plates of the maxillae and palatine bones), the two <strong>choanae</strong>.</li><li><strong>Middle part</strong> (spheno-temporal): basilar occipital with the <strong>pharyngeal tubercle</strong>; split each side into an anterolateral temporal triangle (glenoid cavity, mastoid process, styloid process, carotid foramen, jugular fossa, foramina ovale and spinosum) and a posteromedial occipital triangle (<strong>occipital condyles</strong>, condylar foramina).</li><li><strong>Posterior part</strong>: foramen magnum, external occipital crest, <strong>external occipital protuberance</strong>.</li></ul>"
+  },
+  {
+   "id": "s6",
+   "title": "Why it matters clinically",
+   "html": "<ul><li>Fontanelles at birth: the midwife feels them to tell the <strong>fetal presentation</strong>; early fusion of sutures = <strong>craniosynostosis</strong>; widened sutures and fontanelles = <strong>hydrocephalus</strong>; a tense anterior fontanelle = raised <strong>intracranial pressure</strong>; <strong>transfontanellar ultrasound</strong> looks at the brain through it.</li><li>A fracture across the middle meningeal artery grooves (the <strong>pterion</strong>) gives an <strong>epidural haematoma</strong>: a neurosurgical emergency.</li><li>The dura sticks to the base, so a base fracture can leak CSF: through the <strong>nose</strong> (anterior fossa) or the <strong>ear</strong> (petrous temporal).</li><li>The pterion is a key <strong>surgical landmark</strong>.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Skull = 22 bones: neurocranium (8 bones) + viscerocranium (face).",
+  "Neurocranium: 2 temporal, 2 parietal (paired); frontal, ethmoid, sphenoid, occipital (unpaired, midline).",
+  "Coronal: frontal + parietals. Sagittal: parietal + parietal. Lambdoid: occipital + parietals.",
+  "Anterior fontanelle = coronal + sagittal; posterior fontanelle = sagittal + lambdoid.",
+  "Bregma = coronal + sagittal; lambda = sagittal + lambdoid; pterion = frontal, parietal, sphenoid, temporal (H); asterion = parietal, occipital, mastoid.",
+  "Diploe = spongy bone between two compact plates, with diploic veins.",
+  "Pacchioni granulations (beside the superior sagittal sinus) absorb CSF.",
+  "Anterior fossa: crista galli, foramen cecum, cribriform plate (olfactory), optic canal (II + ophthalmic artery).",
+  "Superior orbital fissure: III, IV, V1, VI, ophthalmic veins, sympathetic fibres.",
+  "Foramen rotundum: V2. Foramen ovale: V3. Foramen spinosum: middle meningeal vessels. Carotid canal: internal carotid.",
+  "Foramen magnum: medulla/spinal cord junction, vertebral arteries, spinal root of XI.",
+  "Outer base: bizygomatic and bimastoid lines split it into facial, middle and posterior parts.",
+  "Pterion fracture → middle meningeal artery → epidural haematoma (emergency).",
+  "CSF from the nose = anterior fossa fracture; from the ear = petrous temporal fracture.",
+  "Tense anterior fontanelle = raised ICP; early suture fusion = craniosynostosis."
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Rotundum = V2, Ovale = V3, Spinosum = middle meningeal.</strong> In order from front to back: R, O, S."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Superior orbital fissure</strong> carries the eye-movement nerves <strong>III, IV, VI</strong> plus <strong>V1</strong>. The <strong>optic nerve</strong> uses the <strong>optic canal</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Pterion</strong>: thinnest point, middle meningeal artery behind it → <strong>epidural haematoma</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Bregma</strong> = coronal + sagittal (anterior fontanelle). <strong>Lambda</strong> = sagittal + lambdoid (posterior fontanelle)."
+  },
+  {
+   "t": "note",
+   "html": "CSF <strong>rhinorrhoea</strong> = anterior fossa; CSF <strong>otorrhoea</strong> = petrous temporal."
+  }
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "q": "How many bones form the neurocranium?",
+   "options": [
+    "8",
+    "6",
+    "14",
+    "22"
+   ],
+   "answer": 0,
+   "why": "The skull (neurocranium) has 8 bones: 2 temporal, 2 parietal, and the frontal, ethmoid, sphenoid and occipital.",
+   "notes": [
+    "2 temporal + 2 parietal + frontal, ethmoid, sphenoid, occipital.",
+    "Too few: this leaves out a pair.",
+    "That is roughly the facial skeleton, not the braincase.",
+    "22 is the whole skull, face included."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/07.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 7
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/03.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "q": "Which neurocranial bones are paired? (choose all)",
+   "options": [
+    "Temporal",
+    "Parietal",
+    "Sphenoid",
+    "Ethmoid",
+    "Occipital"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Only the temporal and parietal bones come in pairs; the frontal, ethmoid, sphenoid and occipital are single midline bones.",
+   "notes": [
+    "Paired and lateral.",
+    "Paired and lateral.",
+    "Single, in the midline.",
+    "Single, in the midline.",
+    "Single, in the midline."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/07.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 7
+    }
+   ]
+  },
+  {
+   "q": "Which suture joins the frontal bone to the two parietal bones?",
+   "options": [
+    "Coronal suture",
+    "Sagittal suture",
+    "Lambdoid suture",
+    "Squamous suture"
+   ],
+   "answer": 0,
+   "why": "The coronal suture fuses the frontal bone with both parietals.",
+   "notes": [
+    "Frontal with both parietals.",
+    "Joins the two parietals to each other.",
+    "Joins the occipital to the parietals.",
+    "Between parietal and temporal squama; not the one named here."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "q": "The lambdoid suture joins:",
+   "options": [
+    "Occipital and both parietals",
+    "Frontal and both parietal bones",
+    "The two parietals",
+    "Temporal and sphenoid"
+   ],
+   "answer": 0,
+   "why": "Lambdoid: occipital bone to the two parietal bones, shaped like the Greek letter lambda.",
+   "notes": [
+    "Right: occipital with both parietals.",
+    "That is the coronal suture.",
+    "That is the sagittal suture.",
+    "That meeting is part of the pterion, not a named suture here."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "q": "The anterior (frontal) fontanelle lies where:",
+   "options": [
+    "Coronal and sagittal sutures meet",
+    "Sagittal and lambdoid sutures meet",
+    "Parietal, occipital and mastoid meet",
+    "Frontal, parietal, sphenoid, temporal meet"
+   ],
+   "answer": 0,
+   "why": "The frontal fontanelle sits at the junction of the coronal and sagittal sutures (the bregma in the adult).",
+   "notes": [
+    "This becomes the bregma.",
+    "That is the occipital (posterior) fontanelle, later the lambda.",
+    "That is the asterion.",
+    "That is the pterion."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    }
+   ]
+  },
+  {
+   "q": "In the adult, the point where the sagittal suture meets the lambdoid suture is the:",
+   "options": [
+    "Lambda",
+    "Bregma",
+    "Pterion",
+    "Asterion"
+   ],
+   "answer": 0,
+   "why": "Lambda = sagittal meets lambdoid (parieto-occipital); it looks like the letter λ.",
+   "notes": [
+    "Sagittal + lambdoid.",
+    "Bregma is sagittal + coronal.",
+    "Pterion is the H-shaped meeting of four bones on the side.",
+    "Asterion is parietal, occipital and mastoid, behind the temporal fossa."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "q": "Which bones meet at the pterion? (choose all)",
+   "options": [
+    "Frontal",
+    "Parietal",
+    "Greater wing of sphenoid",
+    "Temporal squama",
+    "Occipital"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "The pterion is the H-shaped junction of the frontal, parietal, greater wing of the sphenoid and squamous temporal bones in the temporal fossa.",
+   "notes": [
+    "Part of the H.",
+    "Part of the H.",
+    "Part of the H.",
+    "Part of the H.",
+    "The occipital meets at the asterion, further back."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "q": "A blow to the side of the head fractures the pterion. Which complication is most feared?",
+   "options": [
+    "Epidural haematoma",
+    "Subdural haematoma from torn bridging veins",
+    "CSF leak through the nose",
+    "Pituitary injury in the sella turcica"
+   ],
+   "answer": 0,
+   "why": "The branches of the middle meningeal artery groove the inner skull at the pterion; a fracture tears it and blood collects between bone and dura: an epidural haematoma, a neurosurgical emergency.",
+   "notes": [
+    "From the middle meningeal artery: blood between skull and dura.",
+    "Subdural bleeds come from veins, usually without this fracture pattern.",
+    "Nasal CSF leak points to the anterior fossa.",
+    "The sella is in the midline of the middle fossa, far from the pterion."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/22.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 22
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
+    }
+   ],
+   "links": [
+    "fa-neural"
+   ]
+  },
+  {
+   "q": "What fills the space between the two compact plates of the vault bones?",
+   "options": [
+    "Diploe crossed by diploic veins",
+    "Dura mater with venous sinuses",
+    "Arachnoid granulations",
+    "Cartilage that ossifies after birth"
+   ],
+   "answer": 0,
+   "why": "Vault bones are two compact plates with spongy bone (diploe) between them, crossed by diploic veins.",
+   "notes": [
+    "Spongy bone with diploic veins.",
+    "The dura lines the inner surface; it is not inside the bone.",
+    "These sit in pits on the inner surface.",
+    "The vault is membranous, not cartilaginous; the base goes through cartilage."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "q": "What do the Pacchioni granulations on the inner vault do?",
+   "options": [
+    "Absorb cerebrospinal fluid",
+    "Produce cerebrospinal fluid",
+    "Drain the diploic veins",
+    "Anchor the falx cerebri"
+   ],
+   "answer": 0,
+   "why": "The arachnoid (Pacchioni) granulations sit in pits beside the superior sagittal sinus and return CSF to the venous blood.",
+   "notes": [
+    "CSF absorption into the sinus.",
+    "CSF is made by the choroid plexuses in the ventricles.",
+    "Diploic veins run inside the bone.",
+    "The falx attaches to the crista galli and foramen cecum."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
+    }
+   ],
+   "links": [
+    "anat3-ventricles"
+   ]
+  },
+  {
+   "q": "Which grooves run in the midline of the inner surface of the calvaria?",
+   "options": [
+    "Superior sagittal sinus",
+    "Middle meningeal artery",
+    "Transverse sinus",
+    "Sigmoid sinus"
+   ],
+   "answer": 0,
+   "why": "The midline groove is the superior sagittal sinus; the middle meningeal artery grooves are lateral.",
+   "notes": [
+    "Midline, front to back.",
+    "These grooves are lateral.",
+    "On the occipital squama, posterior fossa.",
+    "Posterior fossa, behind the petrous bone."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "q": "The olfactory bulb rests on which part of the anterior cranial fossa?",
+   "options": [
+    "Cribriform plate of the ethmoid",
+    "Orbital part of the frontal bone",
+    "Lesser wing of the sphenoid",
+    "Sella turcica"
+   ],
+   "answer": 0,
+   "why": "On each side of the crista galli lies the cribriform plate of the ethmoid; the olfactory nerves pass through it to the bulb.",
+   "notes": [
+    "Its holes carry the olfactory nerves.",
+    "Forms most of the fossa floor, lateral to the ethmoid.",
+    "Marks the back edge of the anterior fossa.",
+    "The sella is in the middle fossa and holds the pituitary."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/11.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 11
+    }
+   ],
+   "links": [
+    "anat3-nasal-cavity"
+   ]
+  },
+  {
+   "q": "Which structures pass through the optic canal? (choose all)",
+   "options": [
+    "Optic nerve",
+    "Ophthalmic artery",
+    "Ophthalmic veins",
+    "Oculomotor nerve"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "The optic canal carries the optic nerve and the ophthalmic artery; the ophthalmic veins and the oculomotor nerve use the superior orbital fissure.",
+   "notes": [
+    "Cranial nerve II.",
+    "Branch of the internal carotid.",
+    "Superior orbital fissure.",
+    "Superior orbital fissure."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "links": [
+    "anat3-orbit"
+   ]
+  },
+  {
+   "q": "Which nerves pass through the superior orbital fissure? (choose all)",
+   "options": [
+    "Oculomotor (III)",
+    "Trochlear (IV)",
+    "Ophthalmic (V1)",
+    "Abducens (VI)",
+    "Optic (II)"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": "The superior orbital fissure carries III, IV, V1 and VI, plus the ophthalmic veins and sympathetic fibres. The optic nerve has its own canal.",
+   "notes": [
+    "Eye movements.",
+    "Superior oblique.",
+    "First branch of the trigeminal.",
+    "Lateral rectus.",
+    "Optic canal."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "links": [
+    "anat3-eye-innervation"
+   ]
+  },
+  {
+   "q": "The maxillary nerve (V2) leaves the middle cranial fossa through the:",
+   "options": [
+    "Foramen rotundum",
+    "Foramen ovale",
+    "Foramen spinosum",
+    "Superior orbital fissure"
+   ],
+   "answer": 0,
+   "why": "Foramen rotundum = V2. Foramen ovale = V3. Foramen spinosum = middle meningeal vessels.",
+   "notes": [
+    "V2, the superior maxillary nerve.",
+    "Carries V3, the mandibular nerve.",
+    "Carries the middle meningeal vessels.",
+    "Carries V1, not V2."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "q": "What passes through the foramen ovale?",
+   "options": [
+    "Mandibular nerve (V3)",
+    "Maxillary nerve (V2)",
+    "Middle meningeal artery",
+    "Internal carotid artery"
+   ],
+   "answer": 0,
+   "why": "The foramen ovale carries the mandibular nerve (V3) and a small accessory meningeal artery.",
+   "notes": [
+    "Plus the accessory meningeal artery.",
+    "Foramen rotundum.",
+    "Foramen spinosum.",
+    "Carotid canal."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    }
+   ]
+  },
+  {
+   "q": "The middle meningeal vessels enter the skull through the:",
+   "options": [
+    "Foramen spinosum",
+    "Foramen ovale",
+    "Jugular foramen",
+    "Foramen magnum (occipital)"
+   ],
+   "answer": 0,
+   "why": "The foramen spinosum carries the middle meningeal vessels and the meningeal branch of the mandibular nerve.",
+   "notes": [
+    "With the meningeal branch of V3.",
+    "Carries V3 and the accessory meningeal artery.",
+    "Posterior fossa; venous drainage and lower cranial nerves.",
+    "Carries the vertebral arteries and the medulla."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "q": "Which gland sits in the sella turcica?",
+   "options": [
+    "Pituitary gland",
+    "Pineal gland",
+    "Thyroid gland",
+    "Lacrimal gland"
+   ],
+   "answer": 0,
+   "why": "The sella turcica, in the midline of the middle fossa, houses the pituitary gland.",
+   "notes": [
+    "Hypophyseal fossa.",
+    "Part of the epithalamus, above the midbrain, not in bone.",
+    "In the neck.",
+    "In the orbit."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "links": [
+    "semio-endo-pituitary"
+   ]
+  },
+  {
+   "q": "Which structures pass through the foramen magnum? (choose all)",
+   "options": [
+    "Vertebral arteries",
+    "Junction of medulla and spinal cord",
+    "Spinal root of the accessory nerve (XI)",
+    "Internal carotid arteries"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Through the foramen magnum pass the vertebral arteries, the medulla–spinal cord junction and the spinal part of the accessory nerve (XI).",
+   "notes": [
+    "They join to form the basilar artery.",
+    "The brainstem continues as the spinal cord.",
+    "It rises from the cervical cord into the skull.",
+    "They use the carotid canal."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    }
+   ],
+   "links": [
+    "anat3-brainstem",
+    "anat3-spinal-cord"
+   ]
+  },
+  {
+   "q": "The clivus is formed by:",
+   "options": [
+    "Basilar occipital + sphenoid body",
+    "Petrous temporal and occipital squama",
+    "The two lesser wings of the sphenoid",
+    "Ethmoid and frontal bones"
+   ],
+   "answer": 0,
+   "why": "In the posterior fossa midline, the basilar part of the occipital bone fuses with the sphenoid body to form the clivus (basilar groove), on which the brainstem lies.",
+   "notes": [
+    "The brainstem rests on it.",
+    "These bound the fossa but do not form the clivus.",
+    "They are in the anterior fossa.",
+    "Anterior fossa bones."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "q": "The internal auditory canal opens on which surface?",
+   "options": [
+    "Posterior surface of the petrous temporal",
+    "Anterior surface of the petrous temporal",
+    "Greater wing of the sphenoid bone",
+    "Squama of the occipital bone"
+   ],
+   "answer": 0,
+   "why": "In the posterior fossa, the posterior surface of the petrous temporal bone carries the internal auditory canal, the arcuate fossa and the vestibular aqueduct.",
+   "notes": [
+    "Faces the posterior fossa.",
+    "Faces the middle fossa.",
+    "Middle fossa, lateral part.",
+    "Carries the cerebellar fossae and the transverse sinus groove."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "links": [
+    "anat3-ear-2"
+   ]
+  },
+  {
+   "q": "Which lines divide the outer surface of the skull base into three parts?",
+   "options": [
+    "Bizygomatic and bimastoid lines",
+    "Superior and inferior temporal lines",
+    "Coronal and lambdoid sutures",
+    "Bizygomatic and bitemporal lines"
+   ],
+   "answer": 0,
+   "why": "The bizygomatic line in front and the bimastoid line behind split the outer base into facial, middle and posterior parts.",
+   "notes": [
+    "Front: bizygomatic; back: bimastoid.",
+    "These bound and cross the temporal fossa on the side of the vault.",
+    "Sutures of the vault, not the base.",
+    "There is no bitemporal dividing line."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/17.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 17
+    }
+   ]
+  },
+  {
+   "q": "The hard palate is formed by:",
+   "options": [
+    "Maxillae and palatine bones",
+    "Maxillae and the sphenoid bone",
+    "Palatine bones and vomer",
+    "Ethmoid and maxillae"
+   ],
+   "answer": 0,
+   "why": "The hard palate is the union of the horizontal plates of the two maxillae and the two palatine bones.",
+   "notes": [
+    "Horizontal plates of both.",
+    "The sphenoid lies behind, with the pterygoid processes.",
+    "The vomer is the nasal septum.",
+    "The ethmoid is above, in the nasal cavity."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/18.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 18
+    }
+   ],
+   "links": [
+    "anat3-oral-cavity"
+   ]
+  },
+  {
+   "q": "The occipital condyles are found in which part of the outer skull base?",
+   "options": [
+    "Posteromedial (occipital) triangle",
+    "Anterolateral (temporal) triangle",
+    "Facial part, in front of the bizygomatic line",
+    "Behind the bimastoid line"
+   ],
+   "answer": 0,
+   "why": "The posteromedial occipital triangle holds the lateral masses of the occipital bone with the condyles and the condylar foramina.",
+   "notes": [
+    "With the anterior and posterior condylar foramina.",
+    "Has the glenoid cavity, mastoid and styloid processes.",
+    "In front of the bizygomatic line: palate and choanae.",
+    "Has the foramen magnum and the external occipital protuberance."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/20.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 20
+    }
+   ]
+  },
+  {
+   "q": "A newborn has a bulging, tense anterior fontanelle. This suggests:",
+   "options": [
+    "Raised intracranial pressure",
+    "Craniosynostosis",
+    "Dehydration",
+    "Normal closure of the fontanelle"
+   ],
+   "answer": 0,
+   "why": "The tension of the anterior fontanelle reflects intracranial pressure; a tense, bulging fontanelle suggests it is raised (for example in hydrocephalus or meningitis).",
+   "notes": [
+    "Tension follows ICP.",
+    "That is early fusion of sutures, not a bulging fontanelle.",
+    "Dehydration gives a sunken fontanelle.",
+    "Closure makes the fontanelle disappear, not bulge."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/22.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 22
+    }
+   ],
+   "links": [
+    "fa-neural"
+   ]
+  },
+  {
+   "q": "Premature fusion of the cranial sutures is called:",
+   "options": [
+    "Craniosynostosis",
+    "Hydrocephalus",
+    "Anencephaly",
+    "Microcephaly"
+   ],
+   "answer": 0,
+   "why": "Early closure of sutures is craniosynostosis; hydrocephalus does the opposite, widening the sutures and fontanelles.",
+   "notes": [
+    "Sutures close too early.",
+    "Separates sutures and widens fontanelles.",
+    "A neural tube defect, not a suture problem.",
+    "A small brain; the sutures close because the brain does not grow."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/22.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 22
+    }
+   ]
+  },
+  {
+   "q": "After a car crash, clear fluid drips from the patient's nose. Which part of the skull base is most likely fractured?",
+   "options": [
+    "Anterior cranial fossa",
+    "Petrous part of the temporal bone",
+    "Occipital squama",
+    "Vault at the bregma"
+   ],
+   "answer": 0,
+   "why": "The dura sticks to the skull base. A fracture of the anterior fossa (cribriform plate) leaks CSF into the nose; a petrous temporal fracture leaks it through the ear.",
+   "notes": [
+    "Cribriform plate over the nasal cavity.",
+    "Would leak CSF from the ear.",
+    "No route to the nose.",
+    "The vault does not open into the nose."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/22.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 22
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "links": [
+    "anat3-nasal-cavity"
+   ]
+  },
+  {
+   "q": "Which dural fold separates the cerebrum from the cerebellum and brainstem?",
+   "options": [
+    "Tentorium cerebelli",
+    "Falx cerebri",
+    "Falx cerebelli",
+    "Diaphragma sellae (sellar roof)"
+   ],
+   "answer": 0,
+   "why": "The tentorium cerebelli divides the supratentorial space (cerebrum) from the infratentorial space (cerebellum and brainstem).",
+   "notes": [
+    "Supra- vs infratentorial.",
+    "Separates the two cerebral hemispheres.",
+    "Small fold between the cerebellar hemispheres.",
+    "Roof over the pituitary."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/08.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "q": "Which meninx is closest to the brain surface?",
+   "options": [
+    "Pia mater",
+    "Arachnoid mater",
+    "Dura mater",
+    "Pericranium"
+   ],
+   "answer": 0,
+   "why": "From outside in: dura, arachnoid, pia. The pia is the thinnest and is attached directly to the brain.",
+   "notes": [
+    "Innermost and thinnest.",
+    "Middle layer.",
+    "Outermost and toughest.",
+    "The periosteum on the outside of the skull, not a meninx."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/08.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 8
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/07.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 7
+    }
+   ],
+   "links": [
+    "anat3-spinal-cord"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "How many bones does the whole skull have, and how many form the neurocranium?",
+   "back": "22 in all; 8 in the neurocranium."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Name the paired and unpaired bones of the neurocranium.",
+   "back": "Paired: temporal, parietal. Unpaired: frontal, ethmoid, sphenoid, occipital."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Coronal, sagittal and lambdoid sutures join which bones?",
+   "back": "Coronal: frontal + parietals. Sagittal: parietal + parietal. Lambdoid: occipital + parietals."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Where are the anterior and posterior fontanelles?",
+   "back": "Anterior: coronal meets sagittal. Posterior: sagittal meets lambdoid."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Bregma, lambda, pterion, asterion?",
+   "back": "Bregma: coronal + sagittal. Lambda: sagittal + lambdoid. Pterion: frontal, parietal, sphenoid, temporal (H). Asterion: parietal, occipital, mastoid."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "What is the diploe?",
+   "back": "Spongy bone between the two compact plates of the vault bones, crossed by diploic veins."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "What do Pacchioni granulations do?",
+   "back": "Absorb CSF into the superior sagittal sinus."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "What passes through the superior orbital fissure?",
+   "back": "III, IV, V1, VI, the ophthalmic veins and sympathetic fibres."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Foramen rotundum, ovale and spinosum carry?",
+   "back": "Rotundum: V2. Ovale: V3 (+ accessory meningeal artery). Spinosum: middle meningeal vessels."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "What passes through the foramen magnum?",
+   "back": "The medulla/spinal cord junction, the vertebral arteries and the spinal root of XI."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "What is the clivus?",
+   "back": "Basilar occipital fused to the sphenoid body, in the posterior fossa midline."
+  },
+  {
+   "id": "x11",
+   "type": "text",
+   "front": "Which two lines divide the outer skull base?",
+   "back": "The bizygomatic line in front and the bimastoid line behind."
+  },
+  {
+   "id": "x12",
+   "type": "text",
+   "front": "Why is the pterion dangerous?",
+   "back": "The middle meningeal artery runs behind it; a fracture can cause an epidural haematoma."
+  },
+  {
+   "id": "x13",
+   "type": "text",
+   "front": "CSF from the nose vs from the ear?",
+   "back": "Nose: anterior fossa fracture. Ear: petrous temporal fracture."
+  }
+ ],
+ "deeper": [],
+ "resources": [
+  {
+   "title": "The skull (TeachMeAnatomy)",
+   "url": "https://teachmeanatomy.info/head/osteology/skull/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  },
+  {
+   "title": "Cranial foramina (Kenhub)",
+   "url": "https://www.kenhub.com/en/library/anatomy/foramina-of-the-skull",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "The skull (TeachMeAnatomy)",
+   "url": "https://teachmeanatomy.info/head/osteology/skull/"
+  },
+  {
+   "name": "Cranial foramina (Kenhub)",
+   "url": "https://www.kenhub.com/en/library/anatomy/foramina-of-the-skull"
+  }
+ ],
+ "verified": "5 Dec 2026"
+};
+
+SINA.lectures["anat3-ascending-tracts"] = {
+ "id": "anat3-ascending-tracts",
+ "subject": "anat3",
+ "group": "Neuroanatomy",
+ "title": "Functional anatomy: the ascending tracts",
+ "sourceFile": "anatomy of ascending tracts.pdf (Anatomy 3, Neuroanatomy lecture 11, Prof. F. Fliyou)",
+ "sourceUrl": "https://drive.google.com/file/d/11_bCeuPzyOxzuIykJDEfB8DhOjYBy9pA/view",
+ "sourcePdf": "files/src/anat3-ascending-tracts.pdf",
+ "buildNote": "<strong>Built from the lecture slides.</strong> Slide 9 lists the fasciculus gracilis as \"T6 and above\" and the cuneatus as \"below T6\"; that is reversed, and this page uses the standard version (gracilis: below T6, lower limb; cuneatus: T6 and above, upper limb). If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The big picture",
+   "html": "<p>Ascending tracts are bundles of fibres that carry sensation from the body up to the <strong>brainstem, cerebellum and cortex</strong>. They come in two families:</p><ul><li><strong>Conscious</strong>: the <strong>dorsal column–medial lemniscus (DCML)</strong> pathway and the <strong>anterolateral (spinothalamic) system</strong>. You feel what they carry.</li><li><strong>Unconscious</strong>: the <strong>spinocerebellar</strong> tracts (plus spinotectal, spinoreticular, spino-olivary). They feed the cerebellum and brainstem for coordination and reflexes.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Types of sensation",
+   "html": "<ul><li><strong>Exteroceptive</strong>: skin and mucosa (touch, pressure, pain, temperature).</li><li><strong>Proprioceptive</strong>: muscles, tendons, joints (position, movement, vibration).</li><li><strong>Interoceptive</strong>: viscera (visceral pain, fullness, hunger).</li><li><strong>Special senses</strong> (vision, hearing, taste, smell) travel in cranial nerves, not spinal tracts.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Three neurons, one crossing",
+   "html": "<p>Conscious pathways use <strong>three neurons</strong>: 1st in the <strong>dorsal root ganglion</strong>; 2nd in the <strong>spinal cord or medulla</strong>, whose axon <strong>crosses</strong> and rises to the thalamus; 3rd in the <strong>thalamus (VPL)</strong>, projecting through the <strong>internal capsule</strong> to the <strong>postcentral gyrus</strong>. So each side of the body is felt by the opposite hemisphere.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "DCML: fine touch, vibration, proprioception",
+   "html": "<ul><li>1st neuron ascends <strong>on the same side</strong> in the dorsal columns: <strong>fasciculus gracilis</strong> (lower limb, below T6, medial) and <strong>fasciculus cuneatus</strong> (upper limb, T6 and above, lateral).</li><li>2nd neuron in the <strong>nucleus gracilis and cuneatus</strong> of the <strong>medulla</strong>; axons cross (internal arcuate fibres) and form the <strong>medial lemniscus</strong>.</li><li>3rd neuron in the <strong>VPL</strong> of the thalamus → internal capsule → primary somatosensory cortex.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Anterolateral system: pain, temperature, crude touch",
+   "html": "<ul><li><strong>Lateral spinothalamic</strong>: pain and temperature. <strong>Anterior spinothalamic</strong>: crude touch and pressure.</li><li>1st neuron synapses in the <strong>dorsal horn</strong> (substantia gelatinosa).</li><li>2nd neuron crosses <strong>at once</strong> in the <strong>anterior white commissure</strong>, then rises in the anterolateral column.</li><li>3rd neuron in the VPL → internal capsule → somatosensory cortex.</li></ul>"
+  },
+  {
+   "id": "s5",
+   "title": "Spinocerebellar tracts: unconscious proprioception",
+   "html": "<ul><li><strong>Posterior</strong>: from <strong>Clarke's column (T1–L2)</strong>; lower limb; ipsilateral; enters by the <strong>inferior</strong> cerebellar peduncle.</li><li><strong>Anterior</strong>: lumbar spinal border cells; lower limb; <strong>crosses twice</strong> (cord, then cerebellum) so ends ipsilateral; enters by the <strong>superior</strong> peduncle.</li><li><strong>Cuneocerebellar</strong>: upper-limb version of the posterior tract; via the <strong>accessory cuneate nucleus</strong>; inferior peduncle.</li><li><strong>Rostral</strong>: upper-limb version of the anterior tract; inferior and superior peduncles.</li></ul><p>In the cerebellum, <strong>Purkinje cells</strong> compare the intended movement (from the cortex via pontocerebellar fibres) with the actual one, and the deep nuclei send corrections through the <strong>superior peduncle</strong> to the <strong>red nucleus</strong> and the <strong>thalamus (VL)</strong>.</p>"
+  },
+  {
+   "id": "s6",
+   "title": "The other unconscious tracts",
+   "html": "<ul><li><strong>Spinotectal</strong>: crosses, ends in the <strong>superior colliculus</strong>; turns eyes and head toward a painful stimulus.</li><li><strong>Spinoreticular</strong>: mostly <strong>uncrossed</strong>, ends in the reticular formation; emotional and arousal side of pain.</li><li><strong>Spino-olivary</strong>: crosses, ends in the <strong>inferior olivary nucleus</strong>, then cerebellum via the inferior peduncle; motor learning.</li></ul>"
+  },
+  {
+   "id": "s7",
+   "title": "Lesions",
+   "html": "<ul><li><strong>DCML lesion</strong>: <strong>ipsilateral</strong> loss of proprioception, vibration and fine touch (below the lesion, in the cord). Example: <strong>tabes dorsalis</strong> (neurosyphilis) → sensory ataxia.</li><li><strong>Anterolateral lesion</strong>: <strong>contralateral</strong> loss of pain and temperature. <strong>Syringomyelia</strong> damages the crossing fibres in the anterior white commissure → <strong>bilateral</strong> pain and temperature loss in a cape-like band.</li><li><strong>Brown-Séquard</strong> (hemisection): ipsilateral loss of touch, vibration and proprioception; contralateral loss of pain and temperature.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Conscious tracts: DCML and anterolateral (spinothalamic). Unconscious: spinocerebellar, spinotectal, spinoreticular, spino-olivary.",
+  "Three neurons: dorsal root ganglion → cord or medulla (crosses) → thalamus VPL → postcentral gyrus.",
+  "DCML: fine touch, vibration, proprioception; crosses in the medulla (nucleus gracilis and cuneatus) → medial lemniscus.",
+  "Gracilis: lower limb, below T6, medial. Cuneatus: upper limb, T6 and above, lateral.",
+  "Lateral spinothalamic: pain and temperature. Anterior spinothalamic: crude touch and pressure.",
+  "Spinothalamic 2nd neuron in the dorsal horn crosses at once in the anterior white commissure.",
+  "Posterior spinocerebellar: Clarke's column T1–L2, lower limb, ipsilateral, inferior peduncle.",
+  "Anterior spinocerebellar: crosses twice, ends ipsilateral, superior peduncle.",
+  "Cuneocerebellar: upper limb, accessory cuneate nucleus, inferior peduncle.",
+  "Spinotectal → superior colliculus; spinoreticular → reticular formation (mostly uncrossed); spino-olivary → inferior olive.",
+  "DCML lesion in the cord: ipsilateral deficit. Spinothalamic lesion: contralateral deficit.",
+  "Tabes dorsalis: dorsal columns, sensory ataxia. Syringomyelia: bilateral pain and temperature loss.",
+  "Brown-Séquard: ipsilateral touch/vibration/proprioception loss + contralateral pain/temperature loss."
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>DCML crosses in the medulla; spinothalamic crosses in the cord</strong> at the level of entry. That is why Brown-Séquard splits the deficits."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Gracilis = legs (medial), cuneatus = arms (lateral).</strong>"
+  },
+  {
+   "t": "note",
+   "html": "<strong>Spinocerebellar tracts end on the same side</strong> (the anterior one crosses twice)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Syringomyelia</strong> = bilateral pain and temperature loss, touch spared (dissociated sensory loss)."
+  }
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "q": "Which ascending pathways carry conscious sensation? (choose all)",
+   "options": [
+    "Dorsal column–medial lemniscus",
+    "Anterolateral (spinothalamic) system",
+    "Posterior spinocerebellar tract",
+    "Spino-olivary tract"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Conscious tracts are the DCML pathway and the anterolateral system; the spinocerebellar and spino-olivary tracts carry information that never reaches consciousness.",
+   "notes": [
+    "Fine touch, vibration, proprioception.",
+    "Pain, temperature, crude touch.",
+    "Unconscious proprioception for the cerebellum.",
+    "Unconscious; feeds the cerebellum via the olive."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/07.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 7
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/03.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "q": "Where is the cell body of the first-order neuron of an ascending sensory pathway?",
+   "options": [
+    "Dorsal root ganglion",
+    "Dorsal horn of the cord",
+    "Thalamus",
+    "Nucleus gracilis"
+   ],
+   "answer": 0,
+   "why": "The first neuron sits in the dorsal root ganglion and receives information from receptors in skin, muscles or joints.",
+   "notes": [
+    "Outside the cord, on the dorsal root.",
+    "2nd-order neuron of the spinothalamic tract.",
+    "3rd-order neuron.",
+    "2nd-order neuron of the DCML."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/05.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "q": "Third-order neurons of the conscious pathways project to which gyrus?",
+   "options": [
+    "Postcentral gyrus",
+    "Precentral gyrus",
+    "Superior temporal gyrus",
+    "Cingulate gyrus"
+   ],
+   "answer": 0,
+   "why": "From the VPL of the thalamus, fibres go through the internal capsule to the primary somatosensory cortex in the postcentral gyrus of the parietal lobe.",
+   "notes": [
+    "Primary somatosensory cortex.",
+    "Primary motor cortex.",
+    "Hearing.",
+    "Limbic system."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/05.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/09.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 9
+    }
+   ],
+   "links": [
+    "physio-pain"
+   ]
+  },
+  {
+   "q": "The dorsal column–medial lemniscus pathway carries:",
+   "options": [
+    "Fine touch, vibration and proprioception",
+    "Pain and temperature only",
+    "Crude touch and pressure",
+    "Motor commands to skeletal muscle"
+   ],
+   "answer": 0,
+   "why": "This is the lecture's own review question: the DCML carries fine touch, vibration and conscious proprioception.",
+   "notes": [
+    "Discriminative sensations.",
+    "Lateral spinothalamic tract.",
+    "Anterior spinothalamic tract.",
+    "Descending tracts, not ascending."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/09.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 9
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/36.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 36
+    }
+   ]
+  },
+  {
+   "q": "Where do the second-order neurons of the DCML pathway lie?",
+   "options": [
+    "Nucleus gracilis and cuneatus (medulla)",
+    "Clarke's column (T1–L2)",
+    "Substantia gelatinosa of the dorsal horn",
+    "Red nucleus"
+   ],
+   "answer": 0,
+   "why": "First-order axons rise on the same side in the dorsal columns and synapse in the nucleus gracilis and cuneatus of the medulla; the second-order axons cross and form the medial lemniscus.",
+   "notes": [
+    "Then cross to form the medial lemniscus.",
+    "Origin of the posterior spinocerebellar tract.",
+    "Where pain fibres synapse in the dorsal horn.",
+    "A midbrain motor nucleus."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/09.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 9
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/36.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 36
+    }
+   ]
+  },
+  {
+   "q": "Proprioception from the lower limb in the DCML pathway travels in the:",
+   "options": [
+    "Fasciculus gracilis",
+    "Fasciculus cuneatus",
+    "Lateral spinothalamic tract",
+    "Anterior spinothalamic tract"
+   ],
+   "answer": 0,
+   "why": "Gracilis (medial) carries the lower limb and lower trunk, below T6; cuneatus (lateral) carries the upper limb, T6 and above. Slide 9 swaps the levels; the limbs are right.",
+   "notes": [
+    "Lower limb, medial in the dorsal column.",
+    "Upper limb and upper trunk.",
+    "Pain and temperature.",
+    "Crude touch."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/09.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 9
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/08.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "q": "The DCML fibres cross the midline in the:",
+   "options": [
+    "Medulla oblongata",
+    "Spinal cord at entry",
+    "Midbrain",
+    "Thalamus"
+   ],
+   "answer": 0,
+   "why": "Second-order DCML axons leave the nucleus gracilis and cuneatus and cross in the medulla to form the medial lemniscus.",
+   "notes": [
+    "As internal arcuate fibres.",
+    "That is the spinothalamic crossing.",
+    "Already crossed by then.",
+    "The 3rd neuron starts here; no crossing."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/09.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "q": "The spinothalamic tract crosses at which level?",
+   "options": [
+    "Spinal cord, at entry",
+    "Medulla oblongata",
+    "Pons",
+    "Midbrain tectum"
+   ],
+   "answer": 0,
+   "why": "The lecture's review answer: second-order axons in the dorsal horn cross immediately in the anterior white commissure.",
+   "notes": [
+    "In the anterior white commissure.",
+    "That is where the DCML crosses.",
+    "No crossing there for this tract.",
+    "No crossing there for this tract."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/11.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 11
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/36.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 36
+    }
+   ]
+  },
+  {
+   "q": "Pain and temperature are carried by the:",
+   "options": [
+    "Lateral spinothalamic tract",
+    "Anterior spinothalamic tract",
+    "Dorsal columns",
+    "Posterior spinocerebellar tract"
+   ],
+   "answer": 0,
+   "why": "Lateral spinothalamic: pain and temperature. Anterior spinothalamic: crude touch and pressure.",
+   "notes": [
+    "Pain and temperature.",
+    "Crude touch and pressure.",
+    "Fine touch, vibration, proprioception.",
+    "Unconscious proprioception."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/10.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 10
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/36.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 36
+    }
+   ],
+   "links": [
+    "physio-pain"
+   ]
+  },
+  {
+   "q": "In the spinothalamic pathway, the first-order neuron synapses in the:",
+   "options": [
+    "Dorsal horn (substantia gelatinosa)",
+    "Nucleus gracilis of the medulla",
+    "Thalamus (VPL)",
+    "Ventral horn"
+   ],
+   "answer": 0,
+   "why": "Pain fibres synapse in the dorsal horn, in the substantia gelatinosa, on the second-order neuron that then crosses.",
+   "notes": [
+    "Then the 2nd neuron crosses.",
+    "DCML, in the medulla.",
+    "Third-order neuron.",
+    "Motor neurons."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/11.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 11
+    }
+   ]
+  },
+  {
+   "q": "Where does the posterior spinocerebellar tract begin?",
+   "options": [
+    "Clarke's column (T1–L2)",
+    "Spinal border cells of the lumbar cord",
+    "Accessory cuneate nucleus",
+    "Inferior olivary nucleus"
+   ],
+   "answer": 0,
+   "why": "The posterior spinocerebellar tract starts in Clarke's column (T1–L2), carries lower-limb proprioception and rises on the same side to the inferior cerebellar peduncle.",
+   "notes": [
+    "Nucleus dorsalis, T1–L2.",
+    "Origin of the anterior spinocerebellar tract.",
+    "Origin of the cuneocerebellar tract.",
+    "Relay of the spino-olivary tract."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/14.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 14
+    }
+   ]
+  },
+  {
+   "q": "The posterior spinocerebellar tract carries proprioception from the:",
+   "options": [
+    "Lower limb",
+    "Upper limb",
+    "Both limbs",
+    "Trunk only"
+   ],
+   "answer": 0,
+   "why": "Review question from the lecture: the posterior spinocerebellar tract carries lower-limb proprioception. Its upper-limb equivalent is the cuneocerebellar tract.",
+   "notes": [
+    "From Clarke's column.",
+    "That is the cuneocerebellar tract.",
+    "Each limb has its own tracts.",
+    "Not limited to the trunk."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/14.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 14
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/36.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 36
+    }
+   ]
+  },
+  {
+   "q": "Which spinocerebellar tract crosses twice and enters by the superior cerebellar peduncle?",
+   "options": [
+    "Anterior spinocerebellar",
+    "Posterior spinocerebellar",
+    "Cuneocerebellar",
+    "Spino-olivary"
+   ],
+   "answer": 0,
+   "why": "The anterior spinocerebellar tract crosses in the cord and again in the cerebellum, so it ends on the same side; it enters by the superior peduncle.",
+   "notes": [
+    "Double crossing, superior peduncle.",
+    "Uncrossed, inferior peduncle.",
+    "Uncrossed, inferior peduncle.",
+    "Crosses once, inferior peduncle via the olive."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/15.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/13.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 13
+    }
+   ]
+  },
+  {
+   "q": "The cuneocerebellar tract relays in the:",
+   "options": [
+    "Accessory cuneate nucleus",
+    "Nucleus cuneatus",
+    "Clarke's column",
+    "Superior colliculus of the midbrain"
+   ],
+   "answer": 0,
+   "why": "Upper-limb proprioceptive fibres rise in the fasciculus cuneatus and synapse in the accessory cuneate nucleus, lateral to the cuneate nucleus; they enter the cerebellum by the inferior peduncle.",
+   "notes": [
+    "Lateral to the cuneate nucleus.",
+    "That nucleus relays the conscious DCML pathway.",
+    "Clarke's column serves the lower limb.",
+    "End of the spinotectal tract."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/16.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "q": "In the cerebellum, which cells compare the intended movement with the actual movement?",
+   "options": [
+    "Purkinje cells",
+    "Granule cells of the dentate nucleus",
+    "Betz cells",
+    "Pyramidal cells of the thalamus"
+   ],
+   "answer": 0,
+   "why": "Purkinje cells integrate spinocerebellar input with motor commands from the cortex (via pontocerebellar fibres), detect errors and inhibit the deep nuclei to shape the correction.",
+   "notes": [
+    "Cerebellar cortex.",
+    "The dentate is a deep nucleus without granule cells.",
+    "Giant pyramidal cells of the motor cortex.",
+    "Not a thalamic cell type."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/18.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 18
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/19.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 19
+    }
+   ],
+   "links": [
+    "physio-myotatic"
+   ]
+  },
+  {
+   "q": "Where does the spinotectal tract end?",
+   "options": [
+    "Superior colliculus",
+    "Inferior colliculus",
+    "Inferior olivary nucleus",
+    "Reticular formation"
+   ],
+   "answer": 0,
+   "why": "The spinotectal tract crosses in the cord and ends in the superior colliculus, helping turn the eyes and head toward a painful stimulus.",
+   "notes": [
+    "Midbrain tectum.",
+    "Auditory relay.",
+    "End of the spino-olivary tract.",
+    "End of the spinoreticular tract."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/27.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 27
+    }
+   ]
+  },
+  {
+   "q": "Which tract mostly does not cross and serves the emotional and arousal side of pain?",
+   "options": [
+    "Spinoreticular",
+    "Lateral spinothalamic",
+    "Spinotectal",
+    "Spino-olivary"
+   ],
+   "answer": 0,
+   "why": "Most spinoreticular fibres stay on the same side and end in the brainstem reticular formation, adding the arousal and emotional part of pain.",
+   "notes": [
+    "Mostly ipsilateral.",
+    "Crosses; localises pain.",
+    "Crosses; orienting reflexes.",
+    "Crosses; motor learning."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/28.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 28
+    }
+   ]
+  },
+  {
+   "q": "A lesion of the left dorsal columns in the thoracic cord causes:",
+   "options": [
+    "Left leg: vibration and position sense lost",
+    "Right leg: pain and temperature lost",
+    "Right leg: vibration and position sense lost",
+    "Both legs: pain and temperature lost"
+   ],
+   "answer": 0,
+   "why": "DCML fibres rise on the same side in the cord and cross only in the medulla, so a cord lesion gives an ipsilateral loss below it.",
+   "notes": [
+    "Ipsilateral, below the lesion.",
+    "That would be a left spinothalamic lesion.",
+    "The fibres have not crossed yet.",
+    "That is syringomyelia."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/33.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 33
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/09.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "q": "A lesion of the right spinothalamic tract causes loss of pain sensation:",
+   "options": [
+    "On the left side",
+    "On the right side",
+    "On both sides",
+    "Only in the face"
+   ],
+   "answer": 0,
+   "why": "Spinothalamic fibres cross at the level of entry, so the right tract carries the left side of the body; the lecture's true/false statement saying \"right side\" is false.",
+   "notes": [
+    "Contralateral.",
+    "This is the lecture's false statement.",
+    "Bilateral loss needs damage at the crossing (syringomyelia).",
+    "The face uses the trigeminal system."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/34.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 34
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/37.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 37
+    }
+   ]
+  },
+  {
+   "q": "Syringomyelia damages crossing fibres around the central canal. What is the typical deficit?",
+   "options": [
+    "Bilateral loss of pain and temperature",
+    "Ipsilateral loss of proprioception",
+    "Contralateral loss of fine touch",
+    "Sensory ataxia from the dorsal columns"
+   ],
+   "answer": 0,
+   "why": "A cavity in the central canal damages the fibres crossing in the anterior white commissure, so pain and temperature are lost on both sides at those levels while touch is spared.",
+   "notes": [
+    "Dissociated sensory loss.",
+    "Dorsal column lesion.",
+    "Fine touch is not crossing in the cord.",
+    "That is tabes dorsalis."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/34.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 34
+    }
+   ]
+  },
+  {
+   "q": "Tabes dorsalis (neurosyphilis) damages the dorsal columns. The main sign is:",
+   "options": [
+    "Sensory ataxia",
+    "Loss of pain on the opposite side",
+    "Spastic paralysis",
+    "Loss of smell"
+   ],
+   "answer": 0,
+   "why": "Loss of conscious proprioception from the dorsal columns makes walking unsteady, worse with the eyes closed: sensory ataxia.",
+   "notes": [
+    "Patients rely on vision to walk.",
+    "That would be a spinothalamic lesion.",
+    "That is a corticospinal (descending) lesion.",
+    "Olfaction uses a cranial nerve."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/33.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 33
+    }
+   ]
+  },
+  {
+   "q": "Right hemisection of the spinal cord at T10 (Brown-Séquard) causes: (choose all)",
+   "options": [
+    "Right loss of vibration and proprioception",
+    "Left loss of pain and temperature",
+    "Left loss of vibration and proprioception",
+    "Right loss of pain and temperature"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "The DCML has not crossed yet in the cord (ipsilateral deficit) and the spinothalamic tract already has (contralateral deficit).",
+   "notes": [
+    "DCML: ipsilateral.",
+    "Spinothalamic: contralateral.",
+    "Wrong side for the DCML.",
+    "Wrong side for the spinothalamic tract."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/35.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 35
+    }
+   ]
+  },
+  {
+   "q": "Special senses such as hearing and taste reach the brain through:",
+   "options": [
+    "Cranial nerves",
+    "The spinothalamic tracts",
+    "The dorsal columns",
+    "The spinocerebellar tracts"
+   ],
+   "answer": 0,
+   "why": "Special sensations (vision, hearing, taste, smell) travel in cranial nerves, not in spinal tracts.",
+   "notes": [
+    "Not spinal pathways.",
+    "General sensations only.",
+    "General sensations only.",
+    "Unconscious proprioception."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/04.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 4
+    }
+   ],
+   "links": [
+    "physio-taste-smell"
+   ]
+  },
+  {
+   "q": "All ascending tracts cross to the opposite side.",
+   "options": [
+    "False",
+    "True"
+   ],
+   "answer": 0,
+   "why": "False (lecture true/false item). The spinocerebellar tracts end on the same side, and most spinoreticular fibres never cross.",
+   "notes": [
+    "Spinocerebellar and spinoreticular fibres end ipsilaterally.",
+    "Some tracts do not cross."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/37.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 37
+    },
+    {
+     "src": "files/slides/anat3-ascending-tracts/13.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 13
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Name the conscious and unconscious ascending tracts.",
+   "back": "Conscious: DCML, anterolateral (spinothalamic). Unconscious: spinocerebellar, spinotectal, spinoreticular, spino-olivary."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Where are the three neurons of a conscious sensory pathway?",
+   "back": "1st: dorsal root ganglion. 2nd: cord or medulla (crosses). 3rd: thalamus VPL → postcentral gyrus."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "What does the DCML carry, and where does it cross?",
+   "back": "Fine touch, vibration, proprioception; crosses in the medulla to form the medial lemniscus."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Gracilis vs cuneatus?",
+   "back": "Gracilis: lower limb, below T6, medial. Cuneatus: upper limb, T6 and above, lateral."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Lateral vs anterior spinothalamic?",
+   "back": "Lateral: pain and temperature. Anterior: crude touch and pressure."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Where does the spinothalamic tract cross?",
+   "back": "In the anterior white commissure, soon after entering the cord."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Posterior spinocerebellar tract?",
+   "back": "Clarke's column T1–L2, lower limb, ipsilateral, inferior peduncle."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Anterior spinocerebellar tract?",
+   "back": "Lumbar border cells, crosses twice, ends ipsilateral, superior peduncle."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Cuneocerebellar tract?",
+   "back": "Upper limb, accessory cuneate nucleus, inferior peduncle."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Spinotectal, spinoreticular, spino-olivary end where?",
+   "back": "Superior colliculus; reticular formation; inferior olivary nucleus."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "Brown-Séquard deficits?",
+   "back": "Ipsilateral loss of touch, vibration, proprioception; contralateral loss of pain and temperature."
+  },
+  {
+   "id": "x11",
+   "type": "text",
+   "front": "Syringomyelia?",
+   "back": "Central cavity damages crossing fibres: bilateral pain and temperature loss, touch spared."
+  }
+ ],
+ "deeper": [],
+ "resources": [
+  {
+   "title": "Ascending tracts (TeachMeAnatomy)",
+   "url": "https://teachmeanatomy.info/neuroanatomy/pathways/ascending-tracts-sensory/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  },
+  {
+   "title": "Spinal cord pathways (Kenhub)",
+   "url": "https://www.kenhub.com/en/library/anatomy/ascending-and-descending-pathways-of-the-spinal-cord",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "Ascending tracts (TeachMeAnatomy)",
+   "url": "https://teachmeanatomy.info/neuroanatomy/pathways/ascending-tracts-sensory/"
+  },
+  {
+   "name": "Spinal cord pathways (Kenhub)",
+   "url": "https://www.kenhub.com/en/library/anatomy/ascending-and-descending-pathways-of-the-spinal-cord"
+  }
+ ],
+ "verified": "5 Dec 2026"
 };

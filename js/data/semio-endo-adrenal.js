@@ -5,7 +5,7 @@ SINA.lectures["semio-endo-adrenal"] = {
  "group": "Endocrine",
  "title": "Adrenal semiology",
  "sourceFile": "adrenal semiology 2026.pdf, converted from the PowerPoint (Endocrinology semiology, Pr. Ioana Hristov, 2026-2027)",
- "sourceUrl": "https://drive.google.com/file/d/1pV8XvGK4a7A5SJ5Zp3Z_8mB6cEqQaJx0/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/14F7_v1zXLalF6WX8bRmtJGLi7xLrbudN/view",
  "buildNote": "<strong>Partial page.</strong> Most slides in this 28 MB PowerPoint are images, so only the readable text is covered: Cushing's syndrome, its ACTH-based classification, and adrenal and catecholamine imaging. A PDF export of the slides would let this page be completed. If your professor says something different, trust your professor.",
  "summary": [
   {
