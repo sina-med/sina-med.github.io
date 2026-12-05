@@ -1,0 +1,497 @@
+{
+ "Indicate the clinical signs that must be sought in a patient at risk for cardiovascular diseases:|Xanthelasmas|Roth's spots|Osler nodes|Jugular venous distention|None of the above": [
+  "Yellow eyelid plaques: a sign of high cholesterol, a cardiovascular risk factor.",
+  "Retinal haemorrhages with a pale centre: a sign of infective endocarditis.",
+  "Painful pads on fingers and toes: a sign of infective endocarditis.",
+  "Raised jugular pressure: a sign of right heart failure.",
+  "Wrong: all four are looked for."
+ ],
+ "Indicate the correct propositions regarding the clinical signs that can be found in a patient with isolated left heart failure (without associated right heart failure):|Enlarged liver and spleen|Ascites|Pulmonary edema|Crackling lung sounds": [
+  "Liver and spleen congestion comes from right heart failure.",
+  "Ascites comes from right heart failure (venous congestion of the abdomen).",
+  "Blood backs up into the lungs behind a failing left ventricle.",
+  "Fluid in the alveoli gives crackles at both bases."
+ ],
+ "Indicate the possible causes of right heart failure:|Chronic hypoxic lung disease|Left to right shunt|Severe left heart failure|Mild systemic hypertension|Severe pulmonary hypertension": [
+  "Hypoxia narrows the pulmonary vessels and overloads the right ventricle (cor pulmonale).",
+  "Extra blood is pumped through the lungs and the right heart.",
+  "The most common cause: pressure backs up through the lungs to the right ventricle.",
+  "Mild hypertension loads the left ventricle, not the right.",
+  "The right ventricle must pump against a high pressure."
+ ],
+ "Indicate the correct propositions regarding the clinical signs that can be found in a patient with isolated right heart failure (without associated left heart failure):|Enlarged liver and spleen|Pulmonary edema|Ascites|Dependent edema": [
+  "Venous blood backs up into the liver and spleen.",
+  "Pulmonary oedema needs left heart failure.",
+  "Raised venous pressure pushes fluid into the abdomen.",
+  "Raised venous pressure gives ankle and sacral oedema."
+ ],
+ "Indicate the correct propositions regarding the clinical signs that can be found in a patient with biventricular (right & left heart failure):|Wheezing|Dependent edema|Crackling lung sounds|Enlarged liver and spleen": [
+  "Wheezing points to the airways (asthma, COPD); it is not a typical heart failure sign.",
+  "From the right-sided failure.",
+  "From the left-sided failure.",
+  "From the right-sided failure."
+ ],
+ "Dyspnea (shortness of breath) is a common feature of:|Asthma|Chronic obstructive pulmonary disease (COPD)|Pulmonary fibrosis|Pulmonary edema|None of the above": [
+  "Narrowed airways.",
+  "Narrowed airways and destroyed alveoli.",
+  "Stiff lungs that are hard to expand.",
+  "Fluid-filled alveoli.",
+  "Wrong: all four cause dyspnoea."
+ ],
+ "Dyspnea (shortness of breath) can also be seen in patients with:|Fever|Moderate pain|Panic attack|Hypoxia|Hypercapnia": [
+  "Fever raises oxygen demand and breathing.",
+  "Moderate pain speeds breathing a little but is not counted as a cause.",
+  "Anxiety drives fast, deep breathing.",
+  "Low oxygen stimulates the respiratory centres.",
+  "High CO₂ is the strongest drive to breathe."
+ ],
+ "Indicate the correct propositions regarding the clinical signs that can be found in a patient with acute pulmonary edema related to severe left heart failure:|Orthopnea|Paroxysmal nocturnal dyspnea|Cough with frothy sputum|Anxiety or restlessness|None of the above": [
+  "Lying flat sends more blood to the congested lungs.",
+  "Waking breathless at night as fluid shifts back into the circulation.",
+  "Oedema fluid in the airways, often pink-tinged.",
+  "Air hunger causes intense anxiety.",
+  "Wrong: all four are found."
+ ],
+ "Indicate the risks factors associated with essential (primary) hypertension:|Old age|Obesity|Salt-heavy diet|Sedentary lifestyle|None of the above": [
+  "Arteries stiffen with age.",
+  "Obesity raises cardiac output and sympathetic tone.",
+  "Salt expands blood volume.",
+  "Inactivity adds to weight and stiff arteries.",
+  "Wrong: all four are risk factors."
+ ],
+ "Indicate the possible causes of left heart failure:|Long standing systemic hypertension|Aortic stenosis|Chronic hypoxic lung disease|Insufficiency of mitral valve|Pulmonary hypertension": [
+  "Pressure overload of the left ventricle.",
+  "Pressure overload: the ventricle pumps against a narrow valve.",
+  "Lung disease strains the right ventricle (cor pulmonale).",
+  "Volume overload: blood leaks back and must be pumped again.",
+  "Pulmonary hypertension strains the right ventricle."
+ ],
+ "Indicate the possible causes of pulmonary edema due to cardiovascular diseases:|Left heart failure|Severe aortic stenosis|Drugs toxicity|Insufficiency of mitral valve|Long standing systemic hypertension": [
+  "High left-sided pressure is passed back to the lung capillaries.",
+  "The left ventricle fails behind the narrow valve.",
+  "Drugs damage the capillaries: a non-cardiogenic oedema.",
+  "Leaking mitral valve raises left atrial pressure.",
+  "Leads to left heart failure over time."
+ ],
+ "Indicate the symptoms that must prompt you to hospitalize patients with acute dyspnea:|Cyanosis|Pursed lips breathing|Intercostal retractions (use of intercostal muscles when breathing)|Tripod position breathing|None of the above": [
+  "Low oxygen in the blood: a sign of severity.",
+  "A COPD patient's habit that eases breathing; not an alarm sign by itself.",
+  "Use of accessory muscles: respiratory distress.",
+  "Leaning forward on the arms to use accessory muscles: respiratory distress.",
+  "Wrong: several are alarm signs."
+ ],
+ "You can conclude to the existence of a chronic cough when the patient has been coughing for the last:|2 weeks|3 weeks|4 weeks|8 weeks|12 weeks": [
+  "Still acute (under 3 weeks).",
+  "The upper limit of acute cough.",
+  "Subacute (3 to 8 weeks).",
+  "Chronic cough lasts more than 8 weeks.",
+  "Also chronic, but the threshold is 8 weeks."
+ ],
+ "Indicate the most common causes of acute cough:|Upper respiratory infection|Post-viral cough|Acute bronchitis|Chronic obstructive pulmonary disease (COPD)|Cough-variant asthma": [
+  "The most common cause: a cold.",
+  "Lingers 3 to 8 weeks: subacute.",
+  "A common cause of short-lived cough.",
+  "Gives chronic cough.",
+  "Gives chronic cough."
+ ],
+ "You can conclude to the existence of an acute cough when the patient has been coughing for less than:|1 week|2 weeks|3 weeks|4 weeks|8 weeks": [
+  "Too short a threshold.",
+  "Too short a threshold.",
+  "Acute cough lasts under 3 weeks.",
+  "Already subacute.",
+  "8 weeks is the limit of chronic cough."
+ ],
+ "The etiologies of an acute cough are:|Exacerbation of asthma|Pneumothorax|Bronchiectasis|Chronic bronchitis": [
+  "Sudden worsening gives a new cough.",
+  "Sudden onset with chest pain and cough.",
+  "A chronic disease with daily sputum.",
+  "Chronic by definition."
+ ],
+ "The roles of thoracentesis are:|Confirm the pleural effusion.|Confirm the etiology of pleurisy.|Obtain samples for pleural fluid analysis.|Show pleural opacity.": [
+  "Fluid drawn out proves the effusion.",
+  "Fluid analysis finds the cause.",
+  "Biochemistry, cytology and microbiology.",
+  "That is what the X-ray shows, not the tap."
+ ],
+ "The bronchopulmonary etiologies of hemoptysis are:|Bronchial cancer|Pulmonary tuberculosis|Valvulopathies|Rhinosinusitis": [
+  "A classic cause, especially in smokers.",
+  "A classic cause, especially with cavities.",
+  "A cardiac cause (mitral stenosis), not bronchopulmonary.",
+  "Upper airway bleeding: a false haemoptysis."
+ ],
+ "Physical signs of consolidation syndrome are:|Increase in bronchial breath sounds|Hyperresonance|Increase in tactile fremitus|Dullness.": [
+  "Solid lung carries bronchial breath sounds to the chest wall.",
+  "Hyperresonance points to air (pneumothorax, emphysema).",
+  "Solid lung transmits vibration better.",
+  "Solid lung is dull to percussion."
+ ],
+ "Clinical signs of hypertrophic osteoarthropathy (Pierre Marie) are:|Painful nail clubbing|Fever|Hypertrophy of extremities|Chest pain": [
+  "Clubbing that can be painful.",
+  "Not a feature of the syndrome.",
+  "Swollen, painful ends of the long bones.",
+  "Not a feature of the syndrome."
+ ],
+ "Roth's spots are:|Red ring surrounding a white center|Dermatologic sign|Classic sign of infective endocarditis|Frequently seen, especially in young children with dark skin": [
+  "Retinal haemorrhage with a pale centre.",
+  "They are seen in the retina, not the skin.",
+  "Classic sign of infective endocarditis.",
+  "They are uncommon and not linked to children or skin colour."
+ ],
+ "Indicate painful cardiovascular signs:|Xanthelasmas|Roth's spots|Osler nodes|Janeway lesions": [
+  "Painless eyelid plaques.",
+  "Retinal spots: painless.",
+  "Osler nodes are painful.",
+  "Janeway lesions are painless."
+ ],
+ "Indicate the lung diseases which are most likely associated with chronic cough in elderly patients (over 60 years old):|Asthma|COPD|Idiopathic pulmonary fibrosis|Tobacco-related lung cancer|Cystic fibrosis": [
+  "Usually starts in childhood or young adults.",
+  "A disease of older smokers.",
+  "A disease of older adults.",
+  "A disease of older smokers.",
+  "Diagnosed in childhood."
+ ],
+ "Indicate the lung diseases which can be associated with chronic cough in young patients (less than 12 years old):|Asthma|COPD|Idiopathic pulmonary fibrosis|Tobacco-related lung cancer|Cystic fibrosis": [
+  "The most common cause in children.",
+  "A disease of older smokers.",
+  "A disease of older adults.",
+  "A disease of older smokers.",
+  "Genetic; starts in childhood."
+ ],
+ "Indicate the most common causes of chronic cough:|Chronic sinusitis|Allergic rhinitis|Acute bronchitis|Chronic obstructive pulmonary disease (COPD)|Cough-variant asthma": [
+  "Postnasal drip.",
+  "Postnasal drip.",
+  "Acute by definition.",
+  "A common chronic cause in smokers.",
+  "Asthma whose only symptom is cough."
+ ],
+ "Indicate the correct propositions regarding the frontal view of a Chest X-ray with acceptable quality and normal lung image:|No excess rotation of the patient|Fine markings of the pulmonary vessels visible at the lung periphery|Right hemidiaphragm being in a higher position than the left hemidiaphragm|Presence of air in the pleura (pneumothorax)|A cardiothoracic ratio > 50%": [
+  "A sign of good quality.",
+  "A sign of normal lung.",
+  "Normal: the liver pushes the right dome up.",
+  "Abnormal.",
+  "Abnormal: an enlarged heart."
+ ],
+ "Indicate the correct propositions regarding the frontal view of a Chest X-ray with acceptable quality and abnormal lung image:|Presence of air in the pleura (pneumothorax)|Presence of air in the mediastinum (pneumomediastinum)|Left hemidiaphragm being in a higher position than the right hemidiaphragm|A cardiothoracic ratio = 45%|Presence of liquid in the pleura (pleural effusion)": [
+  "Abnormal: air in the pleura.",
+  "Abnormal: air in the mediastinum.",
+  "Abnormal: the right dome is normally higher.",
+  "Normal (under 50%).",
+  "Abnormal: fluid in the pleura."
+ ],
+ "Indicate the clinical symptoms or radiological characteristics which can be found in patients with either asthma OR chronic obstructive pulmonary disease (COPD) OR pulmonary fibrosis:|Dyspnea|Chronic cough|Wheezing|Production of sputum|Lung hyperinflation seen on Chest X-ray": [
+  "Found in all three.",
+  "Found in all three.",
+  "Asthma and COPD.",
+  "COPD and some asthma.",
+  "Asthma and COPD."
+ ],
+ "Indicate the correct propositions regarding the semiology of arrhythmias:|Arrhythmias are the uncoordinated atrial and ventricular contractions caused by a defect in the conduction system.|A fibrillation is a rapid and irregular (usually out of phase) contraction where the SA node is no longer controlling heart rate.|An atrial fibrillation never causes clotting of the blood in the atrium.|A ventricular fibrillation is a life threatening condition.|Damage to the AV node results in a heart block.": [
+  "The lecture's definition.",
+  "The lecture's definition.",
+  "False: stagnant blood in the atria forms clots (stroke risk).",
+  "It stops effective pumping.",
+  "Conduction to the ventricles is blocked."
+ ],
+ "Indicate the correct propositions regarding the semiology of heart sounds and heart valvular diseases:|Blood flow should be silent if it is smoothly flowing through the heart chambers and valves.|If the blood hits anything that obstructs it, it will become turbulent and generate sound that can be heard with a stethoscope.|Most causes of heart murmurs result from valve problems in both adults and pediatric patients.|An incompetent (or insufficient or leaky) valve is defined by a valve that is narrowed and does not fully open, impeding blood move forward through the valve.|A stenotic valve is defined by a valve that does not close completely, letting blood move backward through the valve.": [
+  "Laminar flow is silent.",
+  "Turbulence makes a murmur.",
+  "As the lecture says.",
+  "False: that defines a stenotic valve.",
+  "False: that defines an incompetent valve."
+ ],
+ "Indicate the correct propositions regarding the abnormal heart sounds due to valvular diseases:|Mitral valve insufficiency is characterized by the regurgitation of blood flow from the left ventricle to the left atrium, and results in heart murmur during the systolic phase.|Mitral stenosis is characterized by a heart murmur during the diastolic phase.|Aortic stenosis is characterized by a heart murmur during the systolic phase.|Aortic insufficiency is characterized by a heart murmur during the diastolic phase.|None of the above is true.": [
+  "Blood leaks back while the ventricle contracts.",
+  "The valve is open in diastole; flow through a narrow valve.",
+  "The valve is open in systole.",
+  "Blood leaks back while the ventricle relaxes.",
+  "Wrong: all four are true."
+ ],
+ "The following are false about prolactinoma.|It is never associated with optic chiasm compression.|Clinical manifestation includes gynecomastia.|It is an adrenal tumor.|It causes galactorrhea.": [
+  "False: a macroadenoma can compress the chiasm.",
+  "True: in men it can cause gynaecomastia.",
+  "False: it is a pituitary tumour.",
+  "True: a classic sign."
+ ],
+ "Clinical features in Cushing disease include:|Moon face|Muscle atrophy (limbs)|Purple striae|Weight loss": [
+  "Fat redistributed to the face.",
+  "Cortisol breaks down muscle protein.",
+  "Thin skin stretched by fat.",
+  "Patients gain weight."
+ ],
+ "Pheochromocytoma is characterized by:|Exophthalmia|Headaches|Paroxysmal hypertension|Perspiration": [
+  "A sign of Graves disease.",
+  "Part of the classic triad.",
+  "Catecholamine surges.",
+  "Sweating: part of the triad."
+ ],
+ "About Basedow-Graves disease, the following are false:|It is an autoimmune disease caused by anti-TSH receptor antibodies (TRAb)|Clinical features include: exophthalmia, goiter, tachycardia and weight loss|Investigations include: TSH, fT4, TRAb, Thyroid ultrasound|Clinical features include stretch marks, dry skin, alopecia": [
+  "True.",
+  "True.",
+  "True.",
+  "False: stretch marks are Cushing; dry skin and hair loss are hypothyroidism."
+ ],
+ "Diabetes mellitus has the following diagnosis criteria:|Any value for glycemia >1.5 g/L|A1c >=6.5%|A1c|Two values for fasting glycaemia> 1.26 g/L": [
+  "Not a criterion: a random value needs to be ≥ 2 g/L with symptoms.",
+  "A diagnostic criterion.",
+  "Incomplete option: no threshold given.",
+  "A diagnostic criterion."
+ ],
+ "With regard to heartburn, all the following statements are true, EXCEPT:|It should be differentiated from cardiac chest pain|The most likely diagnosis is GERD|Heartburn is a burning retrosternal discomfort that increases on lying down or bending forward|It is usually associated with dysphagia and weight loss": [
+  "True: cardiac pain must be excluded.",
+  "True.",
+  "True: the typical description.",
+  "False: these are alarm features, not the usual picture."
+ ],
+ "Chronic liver disease is suggested by all the following on physical examination, EXCEPT:|Palmar erythema and spider naevi|Ascites|A large palpable gallbladder|Jaundice": [
+  "Signs of chronic liver disease.",
+  "Sign of portal hypertension.",
+  "Points to bile duct obstruction, not chronic liver disease.",
+  "Can come from chronic liver disease."
+ ],
+ "The clinical and imaging findings in small bowel obstruction include all the following, EXCEPT:|Hypoactive bowel sounds|Abdominal pain and vomiting|Dilated bowel loops on a plain abdominal X-ray|Constipation with no passage of flatus": [
+  "False: bowel sounds are loud and tinkling early on.",
+  "True.",
+  "True.",
+  "True."
+ ],
+ "With regard to lower GI bleeding, all the following statements are true, EXCEPT:|It should be differentiated from coughing blood or epistaxis|Haematochezia means vomiting coffee-ground (old digested) blood|Consider sending blood for a complete blood count and coagulation profile|Ask about alcohol and NSAID use": [
+  "True: the blood must come from the gut.",
+  "False: haematochezia is fresh red blood per rectum.",
+  "True: check anaemia and clotting.",
+  "True: alcohol and NSAIDs are risks."
+ ],
+ "The following are true about Cushing disease.|It is caused by cortisol-producing adrenal adenoma.|The diagnosis is confirmed by high cortisol and low ACTH.|It is ACTH dependent.|It can have a pituitary or ectopic etiology.": [
+  "False: an adrenal adenoma is Cushing syndrome, ACTH-independent.",
+  "False: that profile is adrenal; the disease has high ACTH.",
+  "True: driven by pituitary ACTH.",
+  "Accepted by the key: pituitary or ectopic ACTH."
+ ],
+ "Possible complications of hypothyroidism include:|Nephropathy|Myxedema coma|Retinopathy|Myxedema cardiomyopathy": [
+  "A complication of diabetes.",
+  "The life-threatening complication.",
+  "Heart muscle damage and pericardial effusion.",
+  "A complication of diabetes."
+ ],
+ "Hypocalcemia clinical signs include:|Polydipsia|Chvostek sign (contraction of the facial muscle when tapping the facial nerve)|Polyuria|Paresthesias (fingertips/perioral).": [
+  "Sign of high glucose or high calcium.",
+  "Neuromuscular irritability from low calcium.",
+  "Sign of high glucose or high calcium.",
+  "Tingling from low calcium."
+ ],
+ "Female hypogonadism symptoms are:|Diplopia|Functional urinary discomfort|Vaginal dryness and atrophy|Paroxysmal hypertension.": [
+  "Points to a pituitary mass, not hypogonadism itself.",
+  "Not a symptom of low oestrogen.",
+  "Low oestrogen thins the vaginal tissue.",
+  "Points to phaeochromocytoma."
+ ],
+ "The Peripheral Artery Disease (PAD) clinical signs are:|Numbness|Cold feet|Loss of tactile sensitivity|Weak peripheral pulse": [
+  "Poor blood flow to the limb.",
+  "Poor blood flow to the limb.",
+  "A sign of neuropathy, not PAD.",
+  "Narrowed arteries weaken the pulse."
+ ],
+ "The following are true about male secondary hypogonadism:|It can be caused by a pituitary adenoma|The hormonal profile shows low Testosterone and high LH, FSH|It can be caused by Klinefelter syndrome|The hormonal profile shows low Testosterone and low FSH, LH": [
+  "Pituitary cause: secondary.",
+  "That is primary (testicular) hypogonadism.",
+  "Testicular cause: primary.",
+  "Low gonadotropins define secondary hypogonadism."
+ ],
+ "Addison's disease:|Characterized by excess of cortisol|Characterized by low ACTH and high cortisol|Is an autoimmune disease|It's a cause of adrenal insufficiency": [
+  "False: cortisol is low.",
+  "False: ACTH is high, cortisol low.",
+  "True: the most common cause.",
+  "True: primary adrenal insufficiency."
+ ],
+ "Hyperparathyroidism:|Tetanic crisis|Usually asymptomatic|Recurrent kidney stones|Seizures": [
+  "A sign of low calcium.",
+  "Usually found by chance.",
+  "High calcium in the urine.",
+  "A sign of low calcium."
+ ],
+ "Pheochromocytoma is characterized by:|Paroxysmal hypertension|Cephalea|Pituitary adenoma|Hyperglycemia": [
+  "Catecholamine surges.",
+  "Headache: part of the triad.",
+  "It is an adrenal medulla tumour.",
+  "Catecholamines raise glucose."
+ ],
+ "Hyperthyroidism:|Weight loss|Heat intolerance and sweating|Dry skin|Gynecomastia": [
+  "Higher metabolism.",
+  "Heat produced, then lost by sweating.",
+  "A sign of hypothyroidism.",
+  "Can occur in men."
+ ],
+ "Type 1 diabetes mellitus:|Frequent severe hyperglycemia at diagnosis|Autoimmune disease|The only treatment option is insulin|Patients are usually obese": [
+  "Often marked, sometimes ketoacidosis.",
+  "Destruction of beta cells.",
+  "Insulin is lifelong.",
+  "Usually normal weight or thin."
+ ],
+ "Which is true about hyperglycemia:|Weight loss|Gynecomastia|Hyperpigmentation|Polyuria": [
+  "Fat and muscle broken down without insulin.",
+  "Not caused by high glucose.",
+  "A sign of Addison disease.",
+  "Osmotic diuresis."
+ ],
+ "About acromegaly:|Characterized by acrofacial dysmorphism|TSH is high and FT4 is low|High growth hormones in adults|Include moon face and purple striae": [
+  "Large hands, feet and coarse face.",
+  "That is hypothyroidism.",
+  "GH excess after growth plates close.",
+  "Those are signs of Cushing."
+ ],
+ "Diabetes mellitus has the following diagnostic criteria:|Any value for glycemia > 140 mg/dl|HbA1c > = 6.5%|TTGO test 2h value test >200 mg/dl|Two values for fasting glycaemia > 1.26 g/L": [
+  "Not a criterion.",
+  "A diagnostic criterion.",
+  "A diagnostic criterion (OGTT).",
+  "A diagnostic criterion."
+ ],
+ "Manifestations of prolactinoma:|Renal lithiasis|Infertility|Gynecomastia|Exophthalmos": [
+  "A sign of high calcium.",
+  "Prolactin suppresses the gonads.",
+  "Can occur in men.",
+  "A sign of Graves disease."
+ ],
+ "Indicate the type of urinary calculi (urolithiasis) that are frequently associated with pain:|Medium size stones located in the renal pelvis|Microscopic stone located in the bladder whose diameter is smaller than the urethral lumen|Stones located in the ureter triggering spasms of the lining smooth muscle|Stones associated with hematuria": [
+  "Stones sitting in the pelvis are often silent.",
+  "Small enough to pass without pain.",
+  "The ureter spasms around the stone: renal colic.",
+  "Haematuria does not by itself mean pain."
+ ],
+ "Indicate the risks factors of complicated urinary tract infection:|Urolithiasis (urinary calculi)|Asthma|Pregnancy|Diabetes mellitus": [
+  "Obstruction and a nest for bacteria.",
+  "Not a risk factor.",
+  "Urinary stasis and anatomical changes.",
+  "Glucose in urine and weaker immunity."
+ ],
+ "Indicate the symptom(s) that can be found in a patient with urinary calculi (urolithiasis):|Fever and chills (if associated with infection)|Polyuria (abnormally large production of urine)|Hematuria|Sharp, sudden, and severe pain in the lower back": [
+  "When infection is present.",
+  "Not a stone symptom.",
+  "The stone injures the lining.",
+  "Renal colic."
+ ],
+ "Indicate the possible cause(s) of hematuria:|Gastric cancer|Urinary tract infection|Gallbladder stones|Prostate cancer": [
+  "Digestive, not urinary.",
+  "Inflamed urinary lining bleeds.",
+  "Gallstones are not urinary.",
+  "Tumour bleeds into the urinary tract."
+ ],
+ "Indicate the conditions that must be considered as ABNORMAL:|Glucosuria|Natriuria|Calciuria (less than 1 mmol/24h)|Hematuria": [
+  "Glucose should not be in urine.",
+  "Sodium in urine is normal.",
+  "A low urinary calcium is not counted as abnormal here.",
+  "Blood should not be in urine."
+ ],
+ "Indicate the correct proposal(s). Urinary incontinence is:|very rare and only affects less than 5% of elderly people (> 60 years-old)|an intentional and voluntary discharge of urine|commonly referred to as bladder weakness|a condition whose prevalence increases with age in both women and men": [
+  "False: it is common in the elderly.",
+  "False: it is involuntary.",
+  "The common name.",
+  "True: more common with age in both sexes."
+ ],
+ "Indicate the correct answer. End-stage renal failure is defined by glomerular filtration rate below:|90%|60%|15%|30%": [
+  "Normal or near normal.",
+  "Stage 3 begins.",
+  "End-stage: under 15 mL/min.",
+  "Stage 4 begins."
+ ],
+ "All the following tests, except one, must be performed in case of prostate dysfunction. Check the useless test (one answer):|Measurements of prostate specific antigen (PSA)|Sperm count test|Search for hematuria|Urine analysis looking for the presence of bacteria": [
+  "Screens for prostate cancer.",
+  "Useless here: fertility test.",
+  "Prostate disease can bleed.",
+  "Looks for prostatitis or infection."
+ ],
+ "Indicate the risk factors of urinary calculi (urolithiasis):|Beer potomania (excessive intake of beer).|High uric acid in the blood|Hypocalcemia|Repeated urinary tract infections": [
+  "Large volumes of beer raise uric acid and oxalate.",
+  "Uric acid stones.",
+  "High calcium, not low, is a risk.",
+  "Infection stones (struvite)."
+ ],
+ "Indicate the (symptom)s that can be found in patients with benign prostate hyperplasia:|Sudden and immediate urge to urinate (urinary urgency)|Strong urinary stream|Nocturia (urinating frequently at night)|Polyuria": [
+  "Irritative symptom.",
+  "The stream is weak.",
+  "Waking at night to pass urine, from incomplete emptying.",
+  "Not a BPH symptom: frequency without more urine."
+ ],
+ "The Contents of inguinal canal :|The spermatic cord and its contents in men,|The round ligament of the uterus in women,|Genital branch of the genitofemoral nerve in both men and women|The ilio-inguinal nerve|All the above": [
+  "In men.",
+  "In women.",
+  "In both sexes.",
+  "Runs through the canal and out the superficial ring.",
+  "All four are contents."
+ ],
+ "The blood supply to the jejunum and ileum originates from which vessel:|Inferior mesenteric artery|Gastroduodenal artery|Superior mesenteric artery|Celiac trunk|Sigmoid arteries": [
+  "Supplies the left colon.",
+  "Branch of the hepatic artery to duodenum and pancreas.",
+  "Jejunal and ileal branches.",
+  "Supplies foregut organs.",
+  "Branches of the inferior mesenteric artery."
+ ],
+ "The portal vein is formed from confluence of which veins?|Splenic vein and inferior mesenteric vein|Splenic vein and superior mesenteric vein|Splenic vein and gastric vein|Superior mesenteric vein and inferior mesenteric vein|None of the above": [
+  "The IMV usually drains into the splenic vein.",
+  "Behind the neck of the pancreas.",
+  "The left gastric vein drains into the portal vein.",
+  "The IMV joins the splenic vein.",
+  "Wrong: B is correct."
+ ],
+ "All of the following statements about the splenic artery are true except:|Has a tortuous course|Is a branch of the coeliac trunk|It has branches that anastomose freely within the spleen|Supplies the greater curvature of stomach|Courses along the superior border of spleen": [
+  "True: it is tortuous.",
+  "True.",
+  "Its branches inside the spleen are end arteries, so read strictly this is also false.",
+  "The keyed exception, though its short gastric and left gastro-omental branches do reach the greater curvature.",
+  "It runs along the upper border of the pancreas."
+ ],
+ "Which veins drain directly into the inferior mesenteric vein?|Left colic vein and sigmoid veins|Right colic vein and ileocolic vein|Middle colic vein and sigmoid veins|Superior rectal vein and right colic vein": [
+  "Left colic and sigmoid veins.",
+  "Drain into the superior mesenteric vein.",
+  "Middle colic drains into the SMV.",
+  "Right colic drains into the SMV."
+ ],
+ "Which colic veins drain directly into the superior mesenteric vein?|Left colic vein and sigmoid veins|Left colic vein and middle colic vein|Right colic vein and superior rectal vein|Middle colic vein and ileocolic vein": [
+  "Drain into the inferior mesenteric vein.",
+  "Left colic drains into the IMV.",
+  "Both are wrong.",
+  "Both drain into the SMV."
+ ],
+ "Which organs are in contact with the inferior (visceral) surface of the liver?|Left kidney and spleen|Stomach and spleen only|Pancreatic head and transverse colon only|Duodenum, right colon (hepatic flexure), and right kidney": [
+  "Left side.",
+  "The spleen does not touch the liver surface.",
+  "The word only makes it wrong: the duodenum and right kidney touch it too.",
+  "All touch the visceral surface."
+ ],
+ "The inner cell mass of the blastocyst is destined to become the|Embryo|Trophoblast|Chorionic villi|Placenta|Amionon": [
+  "The inner cell mass (embryoblast).",
+  "The outer cell layer.",
+  "From the trophoblast.",
+  "Largely from the trophoblast.",
+  "Membrane from the epiblast."
+ ],
+ "Cleavage produces daughter cells called:|Trophoblasts|Blastocysts|Morulae|Blastomeres|Embryoblast": [
+  "The outer cells of the blastocyst.",
+  "A stage, not a cell type.",
+  "A stage of 16 or more cells.",
+  "The cells produced by cleavage.",
+  "The inner cell mass."
+ ],
+ "With a light microscope the zona pellucida appears as a translucent membrane surrounding the:|Placenta|Oocyte / early conceptus|Endometrium|Trophoblast": [
+  "Not related.",
+  "Surrounds the oocyte and early embryo.",
+  "Not related.",
+  "Inside the zona."
+ ],
+ "Taste from the anterior two thirds of the tongue is carried by:|Vagus|Chorda tympani (VII)|Lingual nerve (V3) fibres of its own|Glossopharyngeal nerve": [
+  "Taste from the epiglottis region.",
+  "Joins the lingual nerve.",
+  "Lingual nerve carries general sensation.",
+  "Taste from the posterior third."
+ ],
+ "The myelinating cell of the central nervous system is the:|Schwann cell|Microglia|Astrocyte|Oligodendrocyte": [
+  "Myelinates the peripheral nervous system.",
+  "Immune cells of the brain.",
+  "Support cells.",
+  "Myelinates the central nervous system."
+ ],
+ "The intrinsic pathway:|It is explored by prothrombin time|Is the physiological pathway for initiation of coagulation in vivo|Starts with the activation of contact factors|It is the shortest and fastest pathway of coagulation": [
+  "False: explored by the aPTT.",
+  "False: the extrinsic pathway starts it in vivo.",
+  "True: factor XII and partners.",
+  "False: it is the slower pathway."
+ ]
+}

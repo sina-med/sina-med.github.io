@@ -5,7 +5,7 @@ SINA.lectures["semio-endo-pituitary"] = {
  "group": "Endocrine",
  "title": "Pituitary semiology",
  "sourceFile": "PITUITARY FINAL SEMIOLOGY 2026.pdf, converted from the PowerPoint (Endocrinology semiology, Pr. Ioana Hristov, 2026-2027)",
- "sourceUrl": "https://drive.google.com/file/d/1lst4CVyUoMqPc44-Y4aLt79WXyoUu2sm/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1svx1kcxy4-uuWnmsACIvshSbZJHIZhi9/view",
  "sourcePdf": "files/src/semio-endo-pituitary.pdf",
  "buildNote": "<strong>Built from the lecture slides.</strong> On the 10 November midterm: acromegaly, prolactinoma and pituitary mass effect only. If your professor says something different, trust your professor.",
  "summary": [

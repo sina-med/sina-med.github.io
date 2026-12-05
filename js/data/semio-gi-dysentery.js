@@ -5,7 +5,7 @@ SINA.lectures["semio-gi-dysentery"] = {
  "group": "Digestive",
  "title": "Dysentery",
  "sourceFile": "Dysentery.pdf (Digestive semiology, Pr. Wafaa Khannoussi and Dr Afafe Taiymi)",
- "sourceUrl": "https://drive.google.com/file/d/1liY7Y4Ya9noG8C5ZtUCuXZWakXcYAtfv/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/18izfuwfzH7nr2nLIHDNETo1oD6lDfmdS/view",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {

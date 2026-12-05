@@ -2,6 +2,12 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "5 December 2026", items: [
+    "Added: the missing lectures from the Drive: the neuroanatomy skull tutorial and ascending tracts, parathyroid, dyslipidaemia and gonad semiology, ascites, the renal on-site revision, the muscle workshop and the three clinical biochemistry tutorials, each with a summary, questions and a PDF to download.",
+    "Changed: the 8 December midterm is now the neuroanatomy tutorial (osteology of the skull) with First Aid; cardiovascular and respiratory semiology is no longer on it.",
+    "Changed: every option of the repeated past-paper questions now has its own explanation.",
+    "Added: 17 new Clinidle patients, 10 for the 1st year and 7 for the 2nd year."
+  ] },
   { date: "3 December 2026", items: [
     "Added: repeated past-paper questions. Each subject with repeats has a quiz of the questions asked in 2 or more exams, and these questions show how many times they came up, with links to the papers, also inside their lectures' questions.",
     "Added: more past papers as quizzes, and past-paper questions in most subjects now name their lecture, so they count toward the right midterm.",

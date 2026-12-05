@@ -5,7 +5,7 @@ SINA.lectures["semio-gi-vomiting"] = {
  "group": "Digestive",
  "title": "Nausea and vomiting",
  "sourceFile": "Nausea - Vomiting (Digestive semiology, Pr Afafe Taiymi, 2026-2027)",
- "sourceUrl": "",
+ "sourceUrl": "https://drive.google.com/file/d/1F6Ws5JtdAShoa1jQbVx8C_HD98OgL52l/view",
  "sourcePdf": "files/src/semio-gi-vomiting.pdf",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [

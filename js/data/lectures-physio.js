@@ -26919,3 +26919,1473 @@ SINA.lectures["physio-bioen-revision"] = {
  ],
  "verified": "1 Nov 2026"
 };
+
+SINA.lectures["physio-renal-onsite"] = {
+ "id": "physio-renal-onsite",
+ "subject": "physio",
+ "group": "Renal physiology",
+ "title": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+ "sourceFile": "Renal Physiology 7 (On site Revision).pdf (Kidney Physiology, S3, 2025-2026)",
+ "sourceUrl": "https://drive.google.com/file/d/17BT2SC3EEfgEg0h9qLh0fwgqqH3uP7tZ/view",
+ "sourcePdf": "files/src/physio-renal-onsite.pdf",
+ "buildNote": "<strong>Built from the revision slides</strong>, most of which are figures; their text was read by text recognition and checked by hand. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The big picture",
+   "html": "<p>This revision ties together two control loops: how the kidney keeps its own <strong>GFR</strong> steady (<strong>tubuloglomerular feedback</strong> at the juxtaglomerular apparatus), and how it defends <strong>blood pressure and volume</strong> for the whole body (the <strong>renin–angiotensin–aldosterone system</strong>, balanced by <strong>ANP/BNP</strong> and <strong>ADH</strong>).</p>"
+  },
+  {
+   "id": "s1",
+   "title": "The juxtaglomerular apparatus",
+   "html": "<ul><li>Where the end of the nephron loop (start of the distal tubule) touches the <strong>afferent and efferent arterioles</strong> at the vascular pole.</li><li><strong>Macula densa</strong>: tall, closely packed tubule cells; <strong>chemoreceptors</strong> for the <strong>NaCl</strong> in the filtrate.</li><li><strong>Granular (juxtaglomerular) cells</strong>: modified smooth muscle around the afferent arteriole; <strong>mechanoreceptors</strong> for blood pressure; they store <strong>renin</strong>.</li><li><strong>Mesangial cells</strong>: turn ATP into adenosine and can contract to limit filtration.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Tubuloglomerular feedback",
+   "html": "<ol><li>GFR rises → more <strong>NaCl</strong> reaches the macula densa.</li><li>Macula densa absorbs more NaCl and secretes <strong>ATP</strong>.</li><li>Mesangial cells turn ATP into <strong>adenosine</strong>.</li><li>Adenosine makes the granular cells <strong>contract</strong> → <strong>afferent arteriole constricts</strong> (mesangial cells may contract too).</li><li>GFR falls back to normal.</li></ol><p>When GFR falls, the reverse happens: the afferent arteriole and mesangial cells relax, flow rises, GFR returns to normal. It is <strong>negative feedback</strong>.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "RAAS step by step",
+   "html": "<ol><li>Blood pressure drops → carotid and aortic <strong>baroreceptors</strong> activate the sympathetic system; the granular cells also sense less stretch, and less NaCl reaches the macula densa.</li><li>Granular cells release <strong>renin</strong>.</li><li>Renin turns liver-made <strong>angiotensinogen</strong> (453 aa) into <strong>angiotensin I</strong> (10 aa).</li><li><strong>ACE</strong> in the lungs and kidney endothelium turns it into <strong>angiotensin II</strong> (8 aa).</li><li>Angiotensin II: <strong>vasoconstriction</strong>, <strong>aldosterone</strong> (adrenal cortex → Na⁺ and water reabsorption in the cortical collecting duct), <strong>ADH</strong> and <strong>thirst</strong> (hypothalamus), more sympathetic outflow. Result: blood pressure and volume rise.</li></ol>"
+  },
+  {
+   "id": "s4",
+   "title": "What drives renin and aldosterone",
+   "html": "<table><tr><th>Stimulus</th><th>Renin</th><th>Angiotensin II</th><th>Aldosterone</th></tr><tr><td>↓ Blood volume</td><td>↑</td><td>↑</td><td>↑</td></tr><tr><td>↑ Blood volume</td><td>↓</td><td>↓</td><td>↓</td></tr><tr><td>↑ K⁺</td><td>none</td><td>unchanged</td><td>↑ (direct on adrenal cortex)</td></tr><tr><td>↑ Sympathetic</td><td>↑</td><td>↑</td><td>↑</td></tr></table><p>Sympathetic: <strong>α</strong>-adrenergic constricts the afferent arterioles; <strong>β</strong>-adrenergic stimulates renin secretion directly.</p>"
+  },
+  {
+   "id": "s5",
+   "title": "The counterweights: ANP/BNP and ADH",
+   "html": "<ul><li><strong>ANP</strong> (atria) and <strong>BNP</strong> (ventricles) are released when the heart is <strong>stretched</strong> by high volume. They dilate the afferent and constrict the efferent arteriole (<strong>GFR ↑</strong>), reduce Na⁺ reabsorption, lower renin, angiotensin II and aldosterone, and cause <strong>natriuresis and diuresis</strong>: volume and pressure fall.</li><li><strong>ADH (vasopressin)</strong> is released when <strong>osmolarity rises</strong> or <strong>volume falls</strong> (osmoreceptors and baroreceptors). It makes the kidney retain water, causes vasoconstriction and increases thirst.</li></ul>"
+  }
+ ],
+ "exam": [
+  "JGA = macula densa + granular cells + mesangial cells, at the vascular pole.",
+  "Macula densa: chemoreceptor for NaCl. Granular cells: mechanoreceptors, store renin.",
+  "High GFR → more NaCl → macula densa ATP → adenosine → afferent constriction → GFR back down.",
+  "Low GFR → afferent dilation → GFR back up (negative feedback).",
+  "Renin: angiotensinogen (liver) → angiotensin I; ACE (lungs, endothelium) → angiotensin II.",
+  "Angiotensin II: vasoconstriction, aldosterone, ADH, thirst, sympathetic ↑.",
+  "Aldosterone: Na⁺ and water reabsorption in the cortical collecting duct.",
+  "↑ K⁺ raises aldosterone directly, without renin.",
+  "Sympathetic: α constricts afferent arterioles; β releases renin.",
+  "ANP/BNP: released by cardiac stretch; GFR ↑, renin/aldosterone ↓, natriuresis.",
+  "ADH: released for high osmolarity or low volume; water retention, thirst."
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Macula densa senses NaCl; granular cells sense pressure and make renin.</strong>"
+  },
+  {
+   "t": "note",
+   "html": "<strong>Adenosine constricts the afferent arteriole</strong> in tubuloglomerular feedback."
+  },
+  {
+   "t": "note",
+   "html": "<strong>High K⁺</strong> stimulates aldosterone directly; renin unchanged."
+  },
+  {
+   "t": "note",
+   "html": "<strong>ANP</strong> does the opposite of RAAS."
+  }
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "q": "Which cells of the juxtaglomerular apparatus sense the NaCl content of the filtrate?",
+   "options": [
+    "Macula densa cells",
+    "Granular (juxtaglomerular) cells",
+    "Mesangial cells",
+    "Podocytes"
+   ],
+   "answer": 0,
+   "why": "The macula densa cells of the distal tubule are chemoreceptors for NaCl.",
+   "notes": [
+    "Chemoreceptors in the tubule wall.",
+    "Mechanoreceptors that make renin.",
+    "Convert ATP to adenosine; can contract.",
+    "Part of the filtration barrier."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/03.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 3
+    },
+    {
+     "src": "files/slides/physio-renal-onsite/05.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "q": "Granular (juxtaglomerular) cells are:",
+   "options": [
+    "Modified smooth muscle storing renin",
+    "Tubular cells that sense NaCl in the filtrate",
+    "Endothelial cells making ACE",
+    "Podocytes of Bowman's capsule"
+   ],
+   "answer": 0,
+   "why": "Granular cells are modified smooth muscle cells around the afferent arteriole; they sense pressure and secrete renin.",
+   "notes": [
+    "Mechanoreceptors.",
+    "That is the macula densa.",
+    "ACE is mainly in lung endothelium.",
+    "Podocytes are filtration cells."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/04.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 4
+    },
+    {
+     "src": "files/slides/physio-renal-onsite/07.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 7
+    }
+   ]
+  },
+  {
+   "q": "When GFR rises, what does the macula densa release?",
+   "options": [
+    "ATP",
+    "Renin",
+    "Nitric oxide only",
+    "Aldosterone"
+   ],
+   "answer": 0,
+   "why": "More NaCl absorption makes the macula densa secrete ATP; mesangial cells convert it to adenosine, which constricts the afferent arteriole.",
+   "notes": [
+    "Then converted to adenosine.",
+    "Comes from granular cells.",
+    "Not the mediator taught here.",
+    "Adrenal cortex."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/05.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio-renal-onsite/02.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "q": "In tubuloglomerular feedback, adenosine causes:",
+   "options": [
+    "Constriction of the afferent arteriole",
+    "Dilation of the afferent arteriole",
+    "Constriction of the efferent arteriole",
+    "Renin release"
+   ],
+   "answer": 0,
+   "why": "Adenosine stimulates the granular cells to contract, constricting the afferent arteriole and lowering GFR back to normal.",
+   "notes": [
+    "GFR falls back.",
+    "That happens when GFR is low.",
+    "Would raise GFR.",
+    "Adenosine inhibits renin in this loop."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/05.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio-renal-onsite/02.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "q": "Order the tubuloglomerular feedback after a rise in GFR:",
+   "options": [
+    "NaCl ↑ → ATP → adenosine → afferent constriction",
+    "NaCl ↑ → renin → angiotensin II → afferent dilation",
+    "NaCl ↓ → ATP → efferent constriction",
+    "NaCl ↑ → aldosterone → GFR ↑"
+   ],
+   "answer": 0,
+   "why": "More NaCl at the macula densa → ATP → adenosine (mesangial cells) → granular cell contraction → afferent constriction → GFR normal.",
+   "notes": [
+    "Negative feedback.",
+    "Not this loop.",
+    "Wrong direction.",
+    "Not this loop."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/05.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "q": "If GFR falls, the juxtaglomerular apparatus:",
+   "options": [
+    "Relaxes the afferent arteriole",
+    "Constricts the afferent arteriole",
+    "Blocks renin release",
+    "Constricts mesangial cells"
+   ],
+   "answer": 0,
+   "why": "The macula densa relaxes the afferent arteriole and mesangial cells; blood flow and GFR rise back to normal.",
+   "notes": [
+    "More flow, more filtration.",
+    "That lowers GFR further.",
+    "Low GFR favours renin.",
+    "They relax."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/06.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "q": "Where is angiotensinogen made?",
+   "options": [
+    "Liver",
+    "Kidney",
+    "Lungs",
+    "Adrenal cortex"
+   ],
+   "answer": 0,
+   "why": "Angiotensinogen is a liver-made plasma protein (453 amino acids), cut by renin to angiotensin I.",
+   "notes": [
+    "Plasma protein.",
+    "The kidney makes renin.",
+    "The lungs supply ACE.",
+    "Makes aldosterone."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/09.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 9
+    },
+    {
+     "src": "files/slides/physio-renal-onsite/10.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "q": "Which enzyme turns angiotensin I into angiotensin II?",
+   "options": [
+    "ACE",
+    "Renin",
+    "Aminopeptidase A",
+    "Aldosterone synthase"
+   ],
+   "answer": 0,
+   "why": "ACE, mainly on lung (and kidney) endothelium, converts angiotensin I (10 aa) into angiotensin II (8 aa).",
+   "notes": [
+    "Angiotensin-converting enzyme, target of ACE inhibitors.",
+    "Angiotensinogen → angiotensin I.",
+    "Angiotensin II → angiotensin III.",
+    "Makes aldosterone in the adrenal."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/09.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 9
+    },
+    {
+     "src": "files/slides/physio-renal-onsite/14.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 14
+    }
+   ],
+   "links": [
+    "semio-cv-lhf"
+   ]
+  },
+  {
+   "q": "Which are effects of angiotensin II? (choose all)",
+   "options": [
+    "Vasoconstriction",
+    "Aldosterone secretion",
+    "ADH release and thirst",
+    "Natriuresis"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Angiotensin II constricts arterioles, stimulates aldosterone, ADH and thirst and boosts sympathetic outflow; natriuresis is ANP's job.",
+   "notes": [
+    "Raises pressure.",
+    "Na⁺ retention.",
+    "Via the hypothalamus.",
+    "ANP effect."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/10.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physio-renal-onsite/14.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 14
+    },
+    {
+     "src": "files/slides/physio-renal-onsite/16.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "q": "Where does aldosterone act to retain sodium and water?",
+   "options": [
+    "Cortical collecting duct",
+    "Proximal convoluted tubule",
+    "Glomerulus",
+    "Thin descending limb"
+   ],
+   "answer": 0,
+   "why": "Aldosterone increases Na⁺ (and water) reabsorption in the cortical collecting ducts.",
+   "notes": [
+    "Principal cells.",
+    "Most Na⁺ is reabsorbed here, but not aldosterone-dependent.",
+    "Filters; no reabsorption.",
+    "Water-permeable segment."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/11.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 11
+    }
+   ]
+  },
+  {
+   "q": "A rise in plasma K⁺ affects the RAAS how?",
+   "options": [
+    "Aldosterone ↑, renin unchanged",
+    "Renin ↑ and aldosterone ↑",
+    "Renin ↓ and aldosterone ↓",
+    "Angiotensin II ↑ but aldosterone unchanged"
+   ],
+   "answer": 0,
+   "why": "High K⁺ stimulates the adrenal cortex directly: aldosterone rises while renin and angiotensin II do not change.",
+   "notes": [
+    "Direct on the adrenal.",
+    "That is low blood volume.",
+    "That is high blood volume.",
+    "Angiotensin II is unchanged."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/20.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 20
+    },
+    {
+     "src": "files/slides/physio-renal-onsite/19.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 19
+    }
+   ]
+  },
+  {
+   "q": "Increased blood volume:",
+   "options": [
+    "Lowers renin, angiotensin II, aldosterone",
+    "Raises renin but lowers aldosterone",
+    "Raises aldosterone through a direct effect",
+    "Has no effect on renin secretion"
+   ],
+   "answer": 0,
+   "why": "High volume inhibits the baroreceptors and delivers more Na⁺ to the macula densa, so renin, angiotensin II and aldosterone all fall.",
+   "notes": [
+    "Whole axis down.",
+    "Opposite.",
+    "That is high K⁺.",
+    "It inhibits renin."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/18.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 18
+    }
+   ]
+  },
+  {
+   "q": "How does sympathetic activity raise renin?",
+   "options": [
+    "β-adrenergic action on granular cells",
+    "α-adrenergic dilation of afferent arterioles",
+    "Direct action on the adrenal cortex",
+    "Inhibition of the macula densa"
+   ],
+   "answer": 0,
+   "why": "β-adrenergic stimulation releases renin directly; α-adrenergic stimulation constricts the afferent arterioles.",
+   "notes": [
+    "Direct renin release.",
+    "α constricts, not dilates.",
+    "That is K⁺.",
+    "Not the mechanism."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/20.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 20
+    }
+   ]
+  },
+  {
+   "q": "Which stimuli increase renin secretion? (choose all)",
+   "options": [
+    "Low blood pressure",
+    "Less NaCl at the macula densa",
+    "Sympathetic activity",
+    "High plasma volume"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Less stretch of the granular cells, less NaCl at the macula densa and renal sympathetic activity all release renin.",
+   "notes": [
+    "Baroreceptor.",
+    "Macula densa signal.",
+    "β-adrenergic.",
+    "Inhibits renin."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/11.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio-renal-onsite/09.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "q": "What triggers ANP release?",
+   "options": [
+    "Stretch of the cardiac atria",
+    "Low circulating blood volume",
+    "High plasma K⁺",
+    "Angiotensin II"
+   ],
+   "answer": 0,
+   "why": "ANP comes from atria distended by high plasma volume.",
+   "notes": [
+    "High volume.",
+    "That triggers RAAS.",
+    "Triggers aldosterone.",
+    "Not the trigger."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/12.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-renal-onsite/13.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 13
+    }
+   ],
+   "links": [
+    "biochem-cardiac"
+   ]
+  },
+  {
+   "q": "Which are effects of ANP? (choose all)",
+   "options": [
+    "Afferent dilation, efferent constriction",
+    "Higher GFR and natriuresis",
+    "Lower renin and aldosterone",
+    "Increased Na⁺ reabsorption"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "ANP raises GFR by arteriolar changes, reduces Na⁺ reabsorption and the RAAS, giving natriuresis, diuresis and lower blood pressure.",
+   "notes": [
+    "Raises filtration pressure.",
+    "Volume falls.",
+    "Opposes RAAS.",
+    "It reduces it."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/12.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-renal-onsite/13.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 13
+    }
+   ]
+  },
+  {
+   "q": "What triggers ADH (vasopressin) release? (choose all)",
+   "options": [
+    "High osmolarity",
+    "Low blood volume",
+    "Low osmolarity",
+    "Atrial stretch"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Osmoreceptors (high osmolarity) and baroreceptors (low volume) release ADH, which retains water and raises thirst.",
+   "notes": [
+    "Osmoreceptors.",
+    "Baroreceptors.",
+    "Suppresses ADH.",
+    "Releases ANP."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/15.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 15
+    }
+   ]
+  },
+  {
+   "q": "Angiotensin II is converted by aminopeptidase A into:",
+   "options": [
+    "Angiotensin III",
+    "Angiotensin I",
+    "Angiotensinogen",
+    "Aldosterone"
+   ],
+   "answer": 0,
+   "why": "Aminopeptidase A cleaves angiotensin II to angiotensin III, which also stimulates aldosterone.",
+   "notes": [
+    "Next step in the cascade.",
+    "That is upstream.",
+    "That is the precursor.",
+    "A steroid, not a peptide."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-onsite/14.jpg",
+     "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
+     "n": 14
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "What makes up the juxtaglomerular apparatus?",
+   "back": "Macula densa, granular (JG) cells and mesangial cells, at the vascular pole."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Macula densa vs granular cells?",
+   "back": "Macula densa: NaCl chemoreceptor. Granular cells: pressure mechanoreceptors that store renin."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Tubuloglomerular feedback when GFR rises?",
+   "back": "More NaCl → ATP → adenosine → afferent constriction → GFR back to normal."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "The RAAS cascade?",
+   "back": "Renin: angiotensinogen → Ang I. ACE: Ang I → Ang II. Ang II → aldosterone, vasoconstriction, ADH, thirst."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Where does aldosterone act?",
+   "back": "Cortical collecting duct: Na⁺ and water reabsorption."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Effect of high K⁺?",
+   "back": "Aldosterone ↑ directly; renin and Ang II unchanged."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Sympathetic effects on the kidney?",
+   "back": "α: afferent constriction. β: renin release."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "ANP trigger and effects?",
+   "back": "Atrial stretch; GFR ↑, Na⁺ reabsorption ↓, RAAS ↓, natriuresis."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "ADH triggers?",
+   "back": "High osmolarity, low volume."
+  }
+ ],
+ "deeper": [],
+ "resources": [
+  {
+   "title": "Renin–angiotensin system (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470410/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  },
+  {
+   "title": "Physiology, juxtaglomerular apparatus (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK558938/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "Renin–angiotensin system (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470410/"
+  },
+  {
+   "name": "Physiology, juxtaglomerular apparatus (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK558938/"
+  }
+ ],
+ "verified": "5 Dec 2026"
+};
+
+SINA.lectures["physio-muscle-workshop"] = {
+ "id": "physio-muscle-workshop",
+ "subject": "physio",
+ "group": "Muscle",
+ "title": "Muscle physiology workshop",
+ "sourceFile": "Covasa_Muscle Physiology Workshop.pdf and Muscle Physiology workshop questions.docx (Neuromuscular Physiology, Prof. M. Covasa)",
+ "sourceUrl": "https://drive.google.com/file/d/1t_GzCayOjow1HQYUK7OfRRXTGgQ85Q2j/view",
+ "sourcePdf": "files/src/physio-muscle-workshop.pdf",
+ "buildNote": "<strong>Built from the workshop slides and question sheet.</strong> Slides that only show figures are covered in outline. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The big picture",
+   "html": "<p>The workshop walks through muscle from the gym to the molecule: which arm muscles lift a dumbbell, how a sarcomere shortens, how motor neurons and acetylcholine control force, which fibres and fuels each type of exercise uses, and what training changes in muscle.</p>"
+  },
+  {
+   "id": "s1",
+   "title": "Elbow flexors at the gym",
+   "html": "<ul><li><strong>Brachialis</strong>: flexes the elbow <strong>always</strong>, whatever the forearm position.</li><li><strong>Biceps brachii</strong>: flexes the elbow (strongest when <strong>supinated</strong>, weakest when pronated), <strong>supinates</strong> the forearm, weakly flexes the shoulder.</li><li><strong>Brachioradialis</strong>: flexes the elbow in the <strong>neutral</strong> position; brings a pronated or supinated forearm halfway back.</li><li><strong>Triceps brachii</strong>: the main elbow <strong>extensor</strong>.</li><li>Biceps curl (supinated): biceps + brachialis. Reverse curl (pronated): mainly <strong>brachialis</strong>. Hammer curl (neutral): brachialis + <strong>brachioradialis</strong>.</li><li><strong>Lowering</strong> the weight uses the <strong>same flexors in eccentric contraction</strong>. Hammering a nail: flexors raise the hammer, the <strong>triceps</strong> drives it down with force.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "From fibre to filament",
+   "html": "<p>Muscle → fascicle → <strong>myofibre</strong> → <strong>myofibrils</strong> → <strong>sarcomeres</strong> (Z line to Z line) of thick (<strong>myosin</strong>) and thin (<strong>actin</strong>) filaments. A band = myosin length; I band = actin only; H band = myosin only; M line in the middle.</p><p><strong>Maximal tension</strong> comes at the resting length where thick and thin filaments overlap best; if the sarcomere is over-stretched, fewer cross-bridges form and tension falls.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Motor neurons and the neuromuscular junction",
+   "html": "<ul><li>A <strong>motor unit</strong> = one motor neuron + all the fibres it supplies.</li><li>The action potential opens <strong>voltage-gated Ca²⁺ channels</strong> in the terminal → ACh exocytosis → ACh opens <strong>nicotinic receptors</strong> (pentamers; α subunits bind ACh) → end-plate potential → voltage-gated Na⁺ channels → muscle action potential. <strong>Acetylcholinesterase</strong> ends the signal.</li><li>Disease: <strong>Lambert-Eaton</strong> (antibodies to presynaptic Ca²⁺ channels), <strong>myasthenia gravis</strong> (antibodies to nicotinic receptors).</li><li>Drugs and toxins: <strong>botulinum toxin</strong> blocks vesicle fusion; <strong>curare</strong> blocks the receptor (non-depolarising); <strong>succinylcholine</strong> is an agonist (depolarising); <strong>AChE inhibitors</strong> treat myasthenia but, as <strong>organophosphates</strong> and nerve agents (<strong>sarin</strong>), are poisons.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Excitation–contraction and force",
+   "html": "<ul><li>The action potential runs down the T tubules; the <strong>DHP receptor</strong> (voltage sensor) opens the <strong>ryanodine receptor</strong>; Ca²⁺ leaves the sarcoplasmic reticulum, binds <strong>troponin</strong>, tropomyosin moves and myosin binds actin. <strong>SERCA</strong> pumps Ca²⁺ back (ATP) for relaxation.</li><li>One action potential = one <strong>twitch</strong>. The AP ends long before the twitch, so a second AP can add to it: a train of APs keeps Ca²⁺ high and gives a sustained contraction (<strong>tetanus</strong>).</li><li>Force is graded by <strong>firing frequency</strong> and by <strong>recruiting</strong> more motor units, small (slow, type I) first, large (fast, type II) last: a pencil needs a few small units, a heavy weight brings in the large ones.</li><li><strong>Smooth muscle</strong> uses Ca²⁺–<strong>calmodulin</strong> → <strong>myosin light-chain kinase</strong> instead of troponin.</li></ul>"
+  },
+  {
+   "id": "s5",
+   "title": "Proprioceptors",
+   "html": "<ul><li><strong>Muscle spindles</strong>: intrafusal fibres (nuclear <strong>chain</strong> = static length; nuclear <strong>bag</strong> = length and velocity), sensory annulospiral and flower-spray endings, <strong>γ motor neurons</strong> to the intrafusal fibres (α to extrafusal fibres).</li><li><strong>Golgi tendon organs</strong>: in the tendon region, sense <strong>tension</strong>, inhibitory via <strong>Ib</strong> fibres; they work with spindles to smooth movement (not as simple \"safety valves\").</li></ul>"
+  },
+  {
+   "id": "s6",
+   "title": "Fibres and fuels",
+   "html": "<table><tr><th></th><th>Type I</th><th>Type IIa</th><th>Type IIb</th></tr><tr><td>Speed</td><td>Slow</td><td>Intermediate</td><td>Fast</td></tr><tr><td>Metabolism</td><td>Oxidative</td><td>Oxidative-glycolytic</td><td>Glycolytic</td></tr><tr><td>Use</td><td>Hours</td><td>&lt; 30 min</td><td>&lt; 5 min</td></tr><tr><td>Fatigue resistance</td><td>High</td><td>Intermediate</td><td>Low</td></tr><tr><td>Diameter</td><td>Small</td><td>Medium</td><td>Large</td></tr></table><ul><li><strong>100 m sprint</strong>: type II; stored ATP (1–5 s) → <strong>creatine-P</strong> (~10 s) → muscle glycogen → anaerobic glycolysis (<strong>lactate</strong>; low pH contributes to fatigue).</li><li><strong>Start of a long jog</strong>: type I; ATP, creatine-P, muscle glycogen until blood flow rises; within 15–30 min a shift to oxidising glucose and fatty acids.</li><li><strong>End of a long jog</strong>: <strong>fatty acids</strong> from adipose lipolysis dominate, plus hepatic glycogenolysis and gluconeogenesis (lactate, glycerol).</li></ul>"
+  },
+  {
+   "id": "s7",
+   "title": "Fatigue, carbohydrate loading, training",
+   "html": "<ul><li><strong>Fatigue</strong>: ATP used faster than made; low pH and low glycogen add to it.</li><li><strong>Hitting the wall</strong>: muscle glycogen runs out. Even when burning fat, muscle needs glucose → pyruvate → <strong>oxaloacetate</strong> (pyruvate carboxylase) to keep the TCA cycle oxidising acetyl-CoA: \"fats burn in the flame of carbohydrates\". <strong>Carbohydrate loading</strong> fills glycogen stores and raises stamina.</li><li><strong>Strength training</strong> (75–90% of maximal force): few biochemical changes, fibre <strong>hypertrophy</strong> (more structural and sarcomeric proteins).</li><li><strong>Aerobic training</strong> (15–20% of maximal force): more and larger <strong>mitochondria</strong>, glycogen, <strong>myoglobin</strong>, capillaries, oxidative enzymes, <strong>GLUT4</strong> and hexokinase: better fat oxidation and blood glucose control.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Brachialis flexes the elbow in every forearm position.",
+  "Biceps: elbow flexion (strongest supinated) + supination. Brachioradialis: flexion in neutral.",
+  "Reverse curl: mainly brachialis. Hammer curl: brachialis + brachioradialis.",
+  "Lowering a weight: same flexors, eccentric contraction.",
+  "Maximal tension at optimal filament overlap.",
+  "Motor unit = one motor neuron + its fibres.",
+  "NMJ: Ca²⁺ entry → ACh release → nicotinic receptor → end-plate potential → muscle AP; AChE ends it.",
+  "LEMS: presynaptic Ca²⁺ channel antibodies. Myasthenia: nAChR antibodies.",
+  "Botulinum blocks ACh release; curare blocks nAChR; succinylcholine depolarises; organophosphates inhibit AChE.",
+  "E–C coupling: DHP receptor → ryanodine receptor → Ca²⁺ → troponin; SERCA for relaxation.",
+  "Summation and tetanus from AP trains; recruitment from small to large units.",
+  "Smooth muscle: Ca²⁺–calmodulin → MLCK.",
+  "Spindles sense length (γ efferents); Golgi tendon organs sense tension (Ib, inhibitory).",
+  "Sprint: type II, ATP → creatine-P → anaerobic glycolysis. Endurance: type I, fatty acids.",
+  "Hitting the wall: muscle glycogen depletion; carbohydrate loading delays it.",
+  "Aerobic training: mitochondria, myoglobin, capillaries, GLUT4. Strength training: hypertrophy."
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Brachialis = the workhorse</strong>: elbow flexion in every position."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Myasthenia</strong> = postsynaptic nAChR antibodies; <strong>Lambert-Eaton</strong> = presynaptic Ca²⁺ channel antibodies."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Fats burn in the flame of carbohydrates</strong>: oxaloacetate comes from pyruvate."
+  },
+  {
+   "t": "note",
+   "html": "Sprint: <strong>creatine-P</strong> for ~10 s after stored ATP."
+  }
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "q": "Which muscle flexes the elbow in every forearm position?",
+   "options": [
+    "Brachialis",
+    "Biceps brachii",
+    "Brachioradialis",
+    "Triceps brachii"
+   ],
+   "answer": 0,
+   "why": "The brachialis flexes the elbow always, whatever the forearm position.",
+   "notes": [
+    "\"Always. No exceptions.\"",
+    "Strongest supinated, weakest pronated.",
+    "Mainly in the neutral position.",
+    "Extends the elbow."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/04.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 4
+    }
+   ],
+   "links": [
+    "anat1-arm"
+   ]
+  },
+  {
+   "q": "In a reverse biceps curl (pronated grip), the main elbow flexor is:",
+   "options": [
+    "Brachialis",
+    "Biceps brachii",
+    "Triceps brachii",
+    "Deltoid"
+   ],
+   "answer": 0,
+   "why": "Pronation puts the biceps at its weakest, so the brachialis does most of the work.",
+   "notes": [
+    "Primary action.",
+    "Minor; it tries to supinate.",
+    "Extensor.",
+    "Acts on the shoulder."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/08.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physio-muscle-workshop/04.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "q": "In a hammer curl (neutral grip), the main flexors are: (choose all)",
+   "options": [
+    "Brachialis",
+    "Brachioradialis",
+    "Biceps brachii",
+    "Triceps brachii"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "why": "Hammer curl: brachialis and brachioradialis, with minor help from the biceps.",
+   "notes": [
+    "Always.",
+    "Strongest in neutral.",
+    "Minor in neutral.",
+    "Extensor."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/10.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "q": "Which muscles lower the dumbbell in a controlled biceps curl?",
+   "options": [
+    "The flexors, contracting eccentrically",
+    "The triceps, contracting concentrically",
+    "No muscle: gravity alone",
+    "The deltoid"
+   ],
+   "answer": 0,
+   "why": "Lowering under control uses the same elbow flexors, now lengthening while active (eccentric contraction).",
+   "notes": [
+    "Same muscles, eccentric.",
+    "The triceps is used to strike with force, as with a hammer.",
+    "Without muscle control, the arm drops.",
+    "Acts on the shoulder."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/12.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-muscle-workshop/14.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 14
+    }
+   ]
+  },
+  {
+   "q": "Where does maximal tension of a sarcomere occur?",
+   "options": [
+    "At the length of best filament overlap",
+    "When the sarcomere is fully stretched",
+    "When the sarcomere is maximally shortened",
+    "When calcium is pumped out of the cytosol"
+   ],
+   "answer": 0,
+   "why": "Maximal tension needs the most cross-bridges, which form at the resting length where thick and thin filaments overlap best.",
+   "notes": [
+    "Optimal overlap.",
+    "Fewer cross-bridges.",
+    "Filaments collide; tension falls.",
+    "No calcium, no contraction."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/30.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 30
+    }
+   ]
+  },
+  {
+   "q": "A motor unit is:",
+   "options": [
+    "One motor neuron and its fibres",
+    "One muscle fibre and its nerve endings",
+    "All the motor neurons of one muscle",
+    "One sarcomere and its Z lines"
+   ],
+   "answer": 0,
+   "why": "A motor unit is one neuron plus all the muscle fibres it innervates.",
+   "notes": [
+    "The definition.",
+    "Too small.",
+    "That is the motor pool.",
+    "That is a sarcomere."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/33.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 33
+    }
+   ]
+  },
+  {
+   "q": "At the neuromuscular junction, what triggers ACh release?",
+   "options": [
+    "Ca²⁺ entry via voltage-gated channels",
+    "Na⁺ entry through nicotinic receptors",
+    "Acetylcholinesterase activity",
+    "Ryanodine receptor opening"
+   ],
+   "answer": 0,
+   "why": "The arriving action potential opens voltage-gated Ca²⁺ channels; Ca²⁺ triggers vesicle fusion and ACh exocytosis.",
+   "notes": [
+    "Presynaptic Ca²⁺.",
+    "That is postsynaptic.",
+    "That ends the signal.",
+    "That is in the muscle fibre."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/34.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 34
+    }
+   ]
+  },
+  {
+   "q": "Myasthenia gravis is caused by antibodies against:",
+   "options": [
+    "Postsynaptic nicotinic ACh receptors",
+    "Presynaptic voltage-gated Ca²⁺ channels",
+    "Acetylcholinesterase",
+    "Ryanodine receptors"
+   ],
+   "answer": 0,
+   "why": "Myasthenia gravis: antibodies against postsynaptic nAChR. Lambert-Eaton: antibodies against presynaptic Ca²⁺ channels.",
+   "notes": [
+    "Fewer working receptors.",
+    "That is Lambert-Eaton.",
+    "Not the target.",
+    "Not the target."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/36.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 36
+    }
+   ]
+  },
+  {
+   "q": "Contrast a nicotinic receptor blocker (curare) with an AChE inhibitor at the NMJ:",
+   "options": [
+    "Curare blocks; AChE inhibitors boost ACh",
+    "Both block transmission the same way",
+    "Curare boosts; AChE inhibitors block",
+    "Both increase presynaptic ACh release"
+   ],
+   "answer": 0,
+   "why": "Curare is a non-depolarising antagonist that stops ACh acting; AChE inhibitors stop ACh breakdown so it acts longer (useful in myasthenia, toxic as organophosphates or sarin).",
+   "notes": [
+    "Opposite effects.",
+    "Opposite effects.",
+    "Reversed.",
+    "Neither changes release."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/36.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 36
+    }
+   ]
+  },
+  {
+   "q": "Which agents act on the neuromuscular junction? (choose all)",
+   "options": [
+    "Botulinum toxin blocks ACh release",
+    "Succinylcholine is a depolarising agonist",
+    "Organophosphates inhibit AChE",
+    "Curare is an ACh agonist"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Botulinum blocks vesicle fusion; succinylcholine is a depolarising agonist; organophosphates and sarin inhibit AChE. Curare is an antagonist.",
+   "notes": [
+    "Presynaptic block.",
+    "Depolarising relaxant.",
+    "Toxic AChE inhibition.",
+    "Curare is an antagonist."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/36.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 36
+    }
+   ]
+  },
+  {
+   "q": "Which receptor releases Ca²⁺ from the sarcoplasmic reticulum in skeletal muscle?",
+   "options": [
+    "Ryanodine receptor",
+    "DHP receptor alone",
+    "Nicotinic receptor",
+    "IP3 receptor"
+   ],
+   "answer": 0,
+   "why": "The voltage-sensing DHP receptor in the T tubule opens the ryanodine receptor of the sarcoplasmic reticulum, releasing Ca²⁺.",
+   "notes": [
+    "SR Ca²⁺ channel.",
+    "Voltage sensor that opens the RyR.",
+    "At the end plate.",
+    "Smooth muscle and other cells."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/37.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 37
+    },
+    {
+     "src": "files/slides/physio-muscle-workshop/38.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 38
+    }
+   ]
+  },
+  {
+   "q": "What pumps Ca²⁺ back into the sarcoplasmic reticulum for relaxation?",
+   "options": [
+    "SERCA",
+    "Na⁺/K⁺ ATPase",
+    "Ryanodine receptor",
+    "Troponin C"
+   ],
+   "answer": 0,
+   "why": "SERCA uses ATP to pump Ca²⁺ back into the SR so the muscle relaxes.",
+   "notes": [
+    "ATP-dependent.",
+    "Restores membrane gradients.",
+    "Releases Ca²⁺.",
+    "Binds Ca²⁺."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/38.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 38
+    }
+   ]
+  },
+  {
+   "q": "Why can action potentials summate into tetanus?",
+   "options": [
+    "The AP ends long before the twitch",
+    "The twitch ends before the AP",
+    "Each AP lasts longer than a twitch",
+    "The refractory period outlasts the twitch"
+   ],
+   "answer": 0,
+   "why": "The muscle AP is brief compared with the twitch, so a second AP can come after the refractory period but before relaxation; a train keeps Ca²⁺ high (tetanus).",
+   "notes": [
+    "Basis of summation.",
+    "Reversed.",
+    "Reversed.",
+    "Then no summation would be possible."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/39.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 39
+    },
+    {
+     "src": "files/slides/physio-muscle-workshop/40.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 40
+    }
+   ]
+  },
+  {
+   "q": "Picking up a pencil versus a 20 lb weight: how is force graded?",
+   "options": [
+    "More, larger units are recruited",
+    "Each fibre contracts harder in all-or-none",
+    "Only type I fibres are used for heavy loads",
+    "Fibres contract more slowly for heavy loads"
+   ],
+   "answer": 0,
+   "why": "Small, slow motor units are recruited first; heavy loads add larger fast units and higher firing rates.",
+   "notes": [
+    "Size principle.",
+    "A fibre's twitch is all-or-none.",
+    "Type II units are added for heavy loads.",
+    "Not how force rises."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/51.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 51
+    },
+    {
+     "src": "files/slides/physio-muscle-workshop/50.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 50
+    }
+   ]
+  },
+  {
+   "q": "How does smooth muscle contraction differ from skeletal muscle?",
+   "options": [
+    "Ca²⁺–calmodulin activates MLCK",
+    "Ca²⁺ binds troponin C on actin",
+    "It has no myosin filaments",
+    "It needs no Ca²⁺ at all"
+   ],
+   "answer": 0,
+   "why": "In smooth muscle, Ca²⁺ binds calmodulin, which activates myosin light-chain kinase; skeletal muscle uses troponin–tropomyosin.",
+   "notes": [
+    "Myosin-based regulation.",
+    "That is striated muscle.",
+    "Myosin is present.",
+    "Ca²⁺ is required."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/80.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 80
+    },
+    {
+     "src": "files/slides/physio-muscle-workshop/79.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 79
+    }
+   ]
+  },
+  {
+   "q": "Which receptor senses muscle tension and inhibits the muscle via Ib fibres?",
+   "options": [
+    "Golgi tendon organ",
+    "Nuclear bag fibre",
+    "Nuclear chain fibre",
+    "Pacinian corpuscle"
+   ],
+   "answer": 0,
+   "why": "Golgi tendon organs, at the muscle–tendon junction, sense tension and act through inhibitory Ib fibres.",
+   "notes": [
+    "Tension sensor.",
+    "Spindle: length and velocity.",
+    "Spindle: static length.",
+    "Vibration in the skin."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/64.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 64
+    }
+   ]
+  },
+  {
+   "q": "Which motor neurons supply intrafusal fibres of the muscle spindle?",
+   "options": [
+    "Gamma motor neurons",
+    "Alpha motor neurons",
+    "Ib afferents",
+    "Preganglionic sympathetic"
+   ],
+   "answer": 0,
+   "why": "Gamma motor neurons supply intrafusal fibres; alpha motor neurons supply extrafusal fibres.",
+   "notes": [
+    "Set spindle sensitivity.",
+    "Extrafusal.",
+    "Sensory, from tendon organs.",
+    "Not to spindles."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/61.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 61
+    }
+   ],
+   "links": [
+    "physio-myotatic"
+   ]
+  },
+  {
+   "q": "Which fibre type is slow, oxidative and resistant to fatigue?",
+   "options": [
+    "Type I",
+    "Type IIa",
+    "Type IIb",
+    "All three equally"
+   ],
+   "answer": 0,
+   "why": "Type I fibres are slow-oxidative, small, rich in capillaries and mitochondria, and can work for hours.",
+   "notes": [
+    "Endurance fibres.",
+    "Intermediate.",
+    "Fast-glycolytic, fatigue quickly.",
+    "They differ."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/67.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 67
+    }
+   ]
+  },
+  {
+   "q": "In a 100 m sprint, after stored ATP, the next energy source (about 10 s) is:",
+   "options": [
+    "Creatine phosphate",
+    "Fatty acids from adipose tissue",
+    "Hepatic glycogen",
+    "Ketone bodies"
+   ],
+   "answer": 0,
+   "why": "Stored ATP lasts 1–5 s; creatine-P powers the next ~10 s; then muscle glycogen through anaerobic glycolysis.",
+   "notes": [
+    "Fast, no O₂ needed.",
+    "Endurance fuel.",
+    "Too slow to reach muscle.",
+    "Not used in a sprint."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/68.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 68
+    }
+   ]
+  },
+  {
+   "q": "At the end of a 2-hour medium-intensity jog, the main fuel is:",
+   "options": [
+    "Fatty acids from adipose lipolysis",
+    "Creatine phosphate in the fibres",
+    "Stored ATP",
+    "Lactate from anaerobic glycolysis"
+   ],
+   "answer": 0,
+   "why": "As endurance exercise continues, blood-borne fatty acids become the main source of ATP, with hepatic glucose from glycogenolysis and gluconeogenesis.",
+   "notes": [
+    "Predominant late fuel.",
+    "Used up in seconds.",
+    "Used up in seconds.",
+    "Early anaerobic phase."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/70.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 70
+    },
+    {
+     "src": "files/slides/physio-muscle-workshop/69.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 69
+    }
+   ]
+  },
+  {
+   "q": "Why do endurance athletes \"hit the wall\" when muscle glycogen runs out?",
+   "options": [
+    "The TCA cycle lacks oxaloacetate",
+    "Fatty acids become toxic to fibres",
+    "Creatine phosphate is exhausted",
+    "Blood glucose rises far too high"
+   ],
+   "answer": 0,
+   "why": "Glucose gives pyruvate, which refills oxaloacetate (pyruvate carboxylase); without it, acetyl-CoA from fat cannot be oxidised fast enough. Fats burn in the flame of carbohydrates.",
+   "notes": [
+    "Pyruvate → OAA.",
+    "Not the mechanism.",
+    "That limits sprinting, not endurance.",
+    "It tends to fall."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/74.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 74
+    },
+    {
+     "src": "files/slides/physio-muscle-workshop/73.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 73
+    }
+   ],
+   "links": [
+    "biochem1-carb-metabolism"
+   ]
+  },
+  {
+   "q": "Which changes does aerobic (endurance) training produce in muscle? (choose all)",
+   "options": [
+    "More mitochondria",
+    "More myoglobin and capillaries",
+    "More GLUT4 and hexokinase",
+    "Large fibre hypertrophy"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "why": "Endurance training adds mitochondria, myoglobin, capillaries, glycogen, oxidative enzymes, GLUT4 and hexokinase; hypertrophy is the hallmark of strength training.",
+   "notes": [
+    "More oxidative capacity.",
+    "Better O₂ delivery and storage.",
+    "Better glucose uptake.",
+    "Strength training."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/76.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 76
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Which elbow flexor works in every position?",
+   "back": "Brachialis."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Main flexors: biceps curl, reverse curl, hammer curl?",
+   "back": "Biceps curl: biceps + brachialis. Reverse: brachialis. Hammer: brachialis + brachioradialis."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Lowering a weight uses?",
+   "back": "The same flexors in eccentric contraction."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Motor unit?",
+   "back": "One motor neuron and all the fibres it innervates."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "NMJ sequence?",
+   "back": "AP → Ca²⁺ entry → ACh release → nAChR → end-plate potential → muscle AP; AChE ends it."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Myasthenia vs Lambert-Eaton?",
+   "back": "Myasthenia: nAChR antibodies. LEMS: presynaptic Ca²⁺ channel antibodies."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Curare vs succinylcholine?",
+   "back": "Curare: non-depolarising antagonist. Succinylcholine: depolarising agonist."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "E–C coupling?",
+   "back": "DHP receptor → ryanodine receptor → Ca²⁺ → troponin; SERCA for relaxation."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Smooth muscle regulation?",
+   "back": "Ca²⁺–calmodulin activates MLCK."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Spindle vs Golgi tendon organ?",
+   "back": "Spindle: length (γ efferents). GTO: tension (Ib, inhibitory)."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "Fuel sequence in a sprint?",
+   "back": "Stored ATP (1–5 s) → creatine-P (~10 s) → anaerobic glycolysis."
+  },
+  {
+   "id": "x11",
+   "type": "text",
+   "front": "Main fuel late in endurance exercise?",
+   "back": "Fatty acids from adipose lipolysis."
+  },
+  {
+   "id": "x12",
+   "type": "text",
+   "front": "Why hit the wall?",
+   "back": "Muscle glycogen depleted; no pyruvate to refill oxaloacetate for the TCA cycle."
+  },
+  {
+   "id": "x13",
+   "type": "text",
+   "front": "Aerobic vs strength training?",
+   "back": "Aerobic: mitochondria, myoglobin, capillaries, GLUT4. Strength: hypertrophy."
+  }
+ ],
+ "deeper": [],
+ "resources": [
+  {
+   "title": "Neuromuscular junction (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470413/",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  },
+  {
+   "title": "Skeletal muscle fibre types (Kenhub)",
+   "url": "https://www.kenhub.com/en/library/anatomy/skeletal-muscle-histology",
+   "kind": "Website",
+   "why": "",
+   "note": ""
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "Neuromuscular junction (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470413/"
+  },
+  {
+   "name": "Skeletal muscle fibre types (Kenhub)",
+   "url": "https://www.kenhub.com/en/library/anatomy/skeletal-muscle-histology"
+  }
+ ],
+ "verified": "5 Dec 2026"
+};
