@@ -1,5 +1,20 @@
 /* Clinidle cases with a pathology slide stage: a stage with "slide" shows real photomicrographs (Wikimedia Commons, credited per image).
    Images are revealed as the player makes wrong guesses. Added after the main set; case 18 is the first of these. */
+
+/* Answers added for the longer slide cases (7 December 2026). */
+(function (W) {
+  W.lists.test.push(["Anti-TPO antibodies", ["anti-TPO", "TPO antibodies", "thyroid peroxidase antibodies", "antithyroid antibodies"], "Blood"], ["CT chest, abdomen and pelvis", ["CT CAP", "CT TAP", "staging CT", "thoraco-abdomino-pelvic CT", "body CT"], "Imaging"]);
+  W.attr.test.v["Anti-TPO antibodies"] = ["Blood", "No", "Thyroid"];
+  W.attr.test.v["CT chest, abdomen and pelvis"] = ["Imaging", "No", "Whole body"];
+  W.attr.test.near.push(["Abdomen", "Whole body"], ["Chest", "Whole body"]);
+  W.lists.edrug.push(["Levothyroxine", ["L-thyroxine", "thyroxine", "T4", "Levothyrox", "Euthyrox"], "Hormone"]);
+  W.attr.edrug.v["Levothyroxine"] = ["Hormone", "Oral", "No"];
+  W.attr.edrug.near.push(["IM", "Oral"]);
+  W.lists.dx.push(["Anal fistula", ["perianal fistula", "fistula in ano", "fistula"], "Digestive"], ["Vitamin B12 deficiency", ["B12 deficiency", "cobalamin deficiency", "low B12"], "Blood"]);
+  W.attr.dx.v["Anal fistula"] = ["Digestive", "Inflammatory", "Chronic"];
+  W.attr.dx.v["Vitamin B12 deficiency"] = ["Blood", "Deficiency", "Chronic"];
+  W.added.push("Anal fistula");
+})(SINA.wardle);
 SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
  {
   "title": "Tired and cold",
@@ -33,7 +48,8 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
   "takeaways": [
    "High TSH with low free T4 is primary hypothyroidism.",
    "In iodine-sufficient countries, Hashimoto's is the commonest cause.",
-   "Histology: lymphoid follicles with germinal centres and Hürthle cells."
+   "Histology: lymphoid follicles with germinal centres and Hürthle cells.",
+   "Anti-TPO antibodies give the cause; levothyroxine replaces T4, adjusted on TSH."
   ],
   "stages": [
    {
@@ -74,6 +90,48 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
      [
       "pathanat",
       "Pathological anatomy",
+      2
+     ]
+    ]
+   },
+   {
+    "id": "d",
+    "label": "Cause",
+    "list": "test",
+    "q": "Which blood test points to the cause?",
+    "ev": "Primary hypothyroidism is confirmed. She has had no neck surgery and no radioactive iodine, and she takes no amiodarone or lithium.",
+    "hints": [
+     "It is a blood test.",
+     "It looks for antibodies, not hormones.",
+     "The antibodies attack an enzyme the gland needs to make its hormones.",
+     "Your lecture pairs it with anti-thyroglobulin as the test for the cause of hypothyroidism.",
+     "Antibodies against thyroid peroxidase."
+    ],
+    "answer": "Anti-TPO antibodies",
+    "key": 2,
+    "why": "Anti-TPO and anti-thyroglobulin antibodies are the tests for the cause of hypothyroidism; strongly positive anti-TPO points to Hashimoto's. TSH receptor antibodies are the marker of Graves' disease instead.",
+    "contenders": [
+     [
+      "Anti-TPO antibodies",
+      "Autoimmune attack on the gland."
+     ],
+     [
+      "TSH and FT4",
+      "Already done: they show the pattern, not the cause."
+     ],
+     [
+      "Thyroid scintigraphy",
+      "Maps uptake, mainly for hyperthyroidism."
+     ],
+     [
+      "Fine-needle aspiration",
+      "For a suspicious nodule."
+     ]
+    ],
+    "src": [
+     [
+      "semio-endo-thyroid",
+      "Thyroid semiology",
       2
      ]
     ]
@@ -187,6 +245,49 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
       }
      ]
     }
+   },
+   {
+    "id": "e",
+    "label": "Treatment",
+    "list": "edrug",
+    "q": "Which treatment?",
+    "ev": "The diagnosis is confirmed. She asks whether the treatment will be for life.",
+    "hints": [
+     "It is taken by mouth, once a day.",
+     "It is a hormone.",
+     "It replaces what the gland can no longer make.",
+     "The dose is adjusted on the TSH.",
+     "Synthetic T4."
+    ],
+    "answer": "Levothyroxine",
+    "key": 2,
+    "why": "Levothyroxine replaces the missing T4, usually for life, and the dose is adjusted until TSH is back in range.",
+    "contenders": [
+     [
+      "Levothyroxine",
+      "Replaces T4."
+     ],
+     [
+      "IV hydrocortisone",
+      "For adrenal insufficiency."
+     ],
+     [
+      "Beta-blocker",
+      "Eases the symptoms of hyperthyroidism, not hypothyroidism."
+     ],
+     [
+      "IV insulin",
+      "For diabetic emergencies."
+     ]
+    ],
+    "src": [
+     [
+      "semio-endo-thyroid",
+      "Thyroid semiology",
+      2
+     ]
+    ],
+    "enrich": "TSH is rechecked 6 to 8 weeks after each dose change, because T4 lasts about a week in the blood and takes weeks to settle."
    }
   ],
   "n": 18
@@ -218,11 +319,12 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
    ]
   ],
   "line": "Belly swelling for three months. About a litre of wine a day for 25 years. Spider naevi on the chest.",
-  "dx": "Alcoholic cirrhosis, with a risk of hepatocellular carcinoma",
-  "outcome": "Diuretics and alcohol cessation. He joined six-monthly ultrasound surveillance for liver cancer.",
+  "dx": "Alcoholic cirrhosis, with bleeding oesophageal varices and then hepatocellular carcinoma",
+  "outcome": "The varices were banded and the bleeding stopped. He stopped drinking and started diuretics, and six-monthly ultrasound surveillance later found the liver cancer.",
   "takeaways": [
    "Cirrhosis is diffuse fibrosis with regenerative nodules.",
    "Trichrome stains collagen blue.",
+   "Haematemesis in cirrhosis: think varices. Resuscitate, then endoscopy and band ligation.",
    "Cirrhosis of any cause is the main risk for hepatocellular carcinoma."
   ],
   "stages": [
@@ -330,6 +432,95 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
     }
    },
    {
+    "id": "d",
+    "label": "Bleed",
+    "list": "dx",
+    "q": "What is bleeding?",
+    "ev": "Two months later he vomits a large amount of bright red blood. HR 118, BP 92/56.",
+    "hints": [
+     "The blood comes from above the angle of Treitz.",
+     "He has portal hypertension from the cirrhosis.",
+     "Blood is diverted through veins that link the portal and systemic circulations.",
+     "The swollen veins sit in the lower oesophagus.",
+     "Endoscopy treats them with rubber bands."
+    ],
+    "answer": "Oesophageal varices",
+    "key": 2,
+    "why": "Portal hypertension opens collaterals between the portal and systemic veins; in the lower oesophagus they swell into varices that can bleed massively. Variceal bleeds carry a worse prognosis than most other upper GI bleeds.",
+    "contenders": [
+     [
+      "Oesophageal varices",
+      "Cirrhosis with portal hypertension."
+     ],
+     [
+      "Bleeding peptic ulcer",
+      "The commonest upper cause overall, but cirrhosis points to varices."
+     ],
+     [
+      "Mallory-Weiss tear",
+      "Follows repeated retching."
+     ],
+     [
+      "Gastritis",
+      "Usually oozes rather than pours."
+     ]
+    ],
+    "src": [
+     [
+      "semio-gi-bleeding",
+      "Gastrointestinal bleeding",
+      2
+     ],
+     [
+      "semio-gi-ascites",
+      "Ascites",
+      2
+     ]
+    ]
+   },
+   {
+    "id": "e",
+    "label": "Endoscopy",
+    "list": "test",
+    "q": "Which test finds the source and can treat it?",
+    "ev": "Two large IV lines are in, fluids are running and his pressure is back to 104/64.",
+    "hints": [
+     "It is done once he is stable.",
+     "It finds the source in over 90 percent of upper bleeds.",
+     "It can treat the source during the same procedure.",
+     "Rubber bands can be placed on the bleeding veins.",
+     "A camera passed through the mouth."
+    ],
+    "answer": "Upper GI endoscopy",
+    "key": 2,
+    "why": "After resuscitation, upper GI endoscopy is first line in any upper bleed: it finds the source in over 90 percent and treats varices by band ligation.",
+    "contenders": [
+     [
+      "Upper GI endoscopy",
+      "Finds and treats."
+     ],
+     [
+      "Abdominal CT",
+      "Cannot treat."
+     ],
+     [
+      "Colonoscopy",
+      "Looks at the lower GI tract."
+     ],
+     [
+      "Liver tests",
+      "Measure the liver, not the bleed."
+     ]
+    ],
+    "src": [
+     [
+      "semio-gi-bleeding",
+      "Gastrointestinal bleeding",
+      2
+     ]
+    ]
+   },
+   {
     "id": "c",
     "label": "Complication",
     "list": "dx",
@@ -368,6 +559,11 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
       "pathanat",
       "Pathological anatomy",
       2
+     ],
+     [
+      "pathanat-carcinogenesis",
+      "Carcinogenesis and the hallmarks of cancer",
+      2
      ]
     ]
    }
@@ -401,14 +597,58 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
    ]
   ],
   "line": "Eight months of diarrhoea, cramping pain in the right lower abdomen and 7 kg weight loss. An anal fissure last year.",
-  "dx": "Crohn's disease",
-  "outcome": "Ileocolonic Crohn's disease. He started induction therapy and stopped smoking.",
+  "dx": "Crohn's disease, with a perianal fistula and, after surgery, vitamin B12 deficiency",
+  "outcome": "Ileocolonic Crohn's disease. He started induction therapy and stopped smoking. The fistula was drained, and after an ileal resection years later he needs B12 injections for life.",
   "takeaways": [
    "Crohn's is patchy and transmural, from mouth to anus.",
    "Non-caseating granulomas are the classic finding.",
+   "Transmural disease gives fistulas; terminal ileum disease or resection leads to B12 deficiency.",
    "Ulcerative colitis is continuous, and it is limited to the mucosa."
   ],
   "stages": [
+   {
+    "id": "c",
+    "label": "Stools",
+    "list": "dmech",
+    "q": "Which type of diarrhoea?",
+    "ev": "His stools are bulky, pale and greasy, and hard to flush away.",
+    "hints": [
+     "The stools leave an oily film in the toilet.",
+     "He loses weight even though he eats normally.",
+     "Food reaches the bowel but is not taken up.",
+     "Your lecture lists coeliac disease, Crohn's disease and pancreatic insufficiency as causes.",
+     "Steatorrhoea."
+    ],
+    "answer": "Malabsorptive diarrhoea",
+    "key": 2,
+    "why": "Bulky, pale, greasy stools with weight loss mean malabsorption. In Crohn's disease the diseased terminal ileum no longer takes up bile acids, so fat is poorly absorbed.",
+    "contenders": [
+     [
+      "Malabsorptive diarrhoea",
+      "Greasy, pale stools and weight loss."
+     ],
+     [
+      "Invasive diarrhoea",
+      "Blood, mucus and fever."
+     ],
+     [
+      "Secretory diarrhoea",
+      "Profuse and watery, continues when fasting."
+     ],
+     [
+      "Motor diarrhoea",
+      "Food debris after meals, no weight loss."
+     ]
+    ],
+    "src": [
+     [
+      "semio-gi-diarrhoea",
+      "Diarrhoea",
+      2
+     ]
+    ],
+    "enrich": "Bile acids are reabsorbed in the terminal ileum; when it is diseased or removed, fat absorption fails."
+   },
    {
     "id": "a",
     "label": "Endoscopy",
@@ -512,6 +752,91 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
       }
      ]
     }
+   },
+   {
+    "id": "d",
+    "label": "Complication",
+    "list": "dx",
+    "q": "What is this new problem?",
+    "ev": "A year later he has a painful, red swelling beside the anus that now discharges pus onto his underwear.",
+    "hints": [
+     "His disease goes through the whole thickness of the bowel wall.",
+     "Deep ulcers can burrow out of the bowel.",
+     "An abnormal channel has formed.",
+     "It links the anal canal to the skin around the anus.",
+     "It often starts as a perianal abscess."
+    ],
+    "answer": "Anal fistula",
+    "key": 2,
+    "why": "Crohn's inflammation is transmural, so deep ulcers can tunnel through the wall and open onto the skin: a perianal fistula, often after an abscess. Ulcerative colitis stays in the mucosa and rarely does this.",
+    "contenders": [
+     [
+      "Anal fistula",
+      "A track from the anal canal to the skin."
+     ],
+     [
+      "Anal fissure",
+      "A tear in the lining, with no pus track."
+     ],
+     [
+      "Haemorrhoids",
+      "Swollen vascular cushions that bleed, without pus."
+     ],
+     [
+      "Colorectal cancer",
+      "A mass, not an infected track."
+     ]
+    ],
+    "src": [
+     [
+      "semio-gi-bleeding",
+      "Gastrointestinal bleeding",
+      2
+     ]
+    ],
+    "enrich": "Transmural inflammation explains the fistulas, abscesses and strictures of Crohn's disease."
+   },
+   {
+    "id": "e",
+    "label": "Years later",
+    "list": "dx",
+    "q": "Why is he anaemic now?",
+    "ev": "Ten years on, 60 cm of his terminal ileum has been removed. He is tired and pale, with pins and needles in both feet. MCV 112 fL.",
+    "hints": [
+     "The red cells are large.",
+     "His nerves are affected too.",
+     "A vitamin is no longer absorbed.",
+     "It binds intrinsic factor and is taken up in the terminal ileum.",
+     "It is replaced by injection."
+    ],
+    "answer": "Vitamin B12 deficiency",
+    "key": 3,
+    "why": "B12 bound to intrinsic factor is absorbed in the terminal ileum; without that segment, B12 falls, giving a large-cell anaemia and nerve damage. Pernicious anaemia is the same deficiency from autoimmune loss of intrinsic factor, with a normal ileum.",
+    "contenders": [
+     [
+      "Vitamin B12 deficiency",
+      "Ileum removed, so B12 is not absorbed."
+     ],
+     [
+      "Pernicious anaemia",
+      "Same deficiency, but from autoimmune gastritis."
+     ],
+     [
+      "Iron-deficiency anaemia",
+      "Small red cells, not large."
+     ],
+     [
+      "Haemolytic anaemia",
+      "Red cells destroyed; no nerve damage."
+     ]
+    ],
+    "src": [
+     [
+      "physio1-gastric-secretion",
+      "Gastric secretion",
+      1
+     ]
+    ]
    }
   ],
   "n": 20
@@ -548,9 +873,94 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
   "takeaways": [
    "Iron-deficiency anaemia in an older man needs a colonoscopy.",
    "Most colorectal cancers arise from adenomas.",
-   "Histology: crowded, irregular malignant glands."
+   "Histology: crowded, irregular malignant glands.",
+   "Stage with CT of the chest, abdomen and pelvis before surgery."
   ],
   "stages": [
+   {
+    "id": "c",
+    "label": "Bleeding",
+    "list": "bleed",
+    "q": "Where is the bleeding from?",
+    "ev": "The blood is dark red and mixed into the stool. He has not vomited blood, and his stools are never black.",
+    "hints": [
+     "No haematemesis.",
+     "No melaena.",
+     "The blood is still red, so it has not travelled far.",
+     "It is mixed into the stool, not just on the paper.",
+     "Below the angle of Treitz."
+    ],
+    "answer": "Lower GI bleeding",
+    "key": 2,
+    "why": "Red blood per anus without haematemesis or melaena points to the colon, rectum or anus. A massive upper bleed with fast transit can look the same, but he is stable.",
+    "contenders": [
+     [
+      "Lower GI bleeding",
+      "Red blood, no melaena."
+     ],
+     [
+      "Upper GI bleeding",
+      "Haematemesis or melaena."
+     ],
+     [
+      "Small bowel bleeding",
+      "Usually occult or dark."
+     ],
+     [
+      "Swallowed epistaxis",
+      "Blood from the nose."
+     ]
+    ],
+    "src": [
+     [
+      "semio-gi-bleeding",
+      "Gastrointestinal bleeding",
+      2
+     ]
+    ]
+   },
+   {
+    "id": "d",
+    "label": "Blood count",
+    "list": "dx",
+    "q": "What kind of anaemia?",
+    "ev": "Haemoglobin 9 g/dL, MCV 71 fL, ferritin 6 µg/L.",
+    "hints": [
+     "The haemoglobin is low.",
+     "The red cells are small.",
+     "The iron stores are empty.",
+     "Slow, chronic blood loss drains iron.",
+     "A microcytic anaemia with a low ferritin."
+    ],
+    "answer": "Iron-deficiency anaemia",
+    "key": 2,
+    "why": "Chronic blood loss empties the iron stores, giving a microcytic anaemia with a low ferritin. In an older man it means a bowel source until proven otherwise.",
+    "contenders": [
+     [
+      "Iron-deficiency anaemia",
+      "Small cells, low ferritin."
+     ],
+     [
+      "Vitamin B12 deficiency",
+      "Large cells."
+     ],
+     [
+      "Haemolytic anaemia",
+      "Red cells destroyed, not lost."
+     ],
+     [
+      "Pernicious anaemia",
+      "Large cells, autoimmune."
+     ]
+    ],
+    "src": [
+     [
+      "semio-gi-bleeding",
+      "Gastrointestinal bleeding",
+      2
+     ]
+    ]
+   },
    {
     "id": "a",
     "label": "Endoscopy",
@@ -632,6 +1042,11 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
       "pathanat",
       "Pathological anatomy",
       2
+     ],
+     [
+      "pathanat-carcinogenesis",
+      "Carcinogenesis and the hallmarks of cancer",
+      2
      ]
     ],
     "slide": {
@@ -646,6 +1061,49 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
       }
      ]
     }
+   },
+   {
+    "id": "e",
+    "label": "Staging",
+    "list": "test",
+    "q": "Which scan looks for spread before surgery?",
+    "ev": "The cancer is confirmed. Before the operation, the team needs to know whether it has spread.",
+    "hints": [
+     "It is imaging, not a blood test.",
+     "It must cover the liver, the commonest site of spread.",
+     "It must cover the lungs too.",
+     "It uses X-rays and contrast.",
+     "One scan of three body regions."
+    ],
+    "answer": "CT chest, abdomen and pelvis",
+    "key": 2,
+    "why": "Staging needs the liver, lungs and nodes, so CT of the chest, abdomen and pelvis. Metastasis is the only indisputable criterion of malignancy, and finding it changes the plan.",
+    "contenders": [
+     [
+      "CT chest, abdomen and pelvis",
+      "Liver, lungs and nodes in one scan."
+     ],
+     [
+      "Abdominal CT",
+      "Misses the lungs."
+     ],
+     [
+      "Chest X-ray",
+      "Misses small lung metastases and the liver."
+     ],
+     [
+      "Faecal occult blood test",
+      "Screening, not staging."
+     ]
+    ],
+    "src": [
+     [
+      "pathanat-onco-intro",
+      "Neoplasia: introduction to tumours",
+      2
+     ]
+    ],
+    "enrich": "The colon drains to the portal vein, which is why the liver is the first place colorectal cancer spreads to."
    }
   ],
   "n": 21
@@ -677,20 +1135,107 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
    ]
   ],
   "line": "Crushing central chest pain for 40 minutes, with sweating and nausea. He smokes 30 a day.",
-  "dx": "Acute myocardial infarction",
+  "dx": "Anterior STEMI from the left anterior descending artery, then a free-wall rupture with tamponade",
   "outcome": "He died on day 3 from a ventricular rupture. The autopsy confirmed a three-day-old infarct.",
   "takeaways": [
+   "ST elevation in V1 to V5: anterior wall, left anterior descending artery.",
    "Troponin rises 3 to 6 hours after the infarct.",
    "Histology dates the infarct: neutrophils at day 1 to 3.",
-   "Rupture is most likely around day 3 to 7."
+   "Collapse with full neck veins around day 3 to 7: rupture and tamponade."
   ],
   "stages": [
    {
-    "id": "a",
+    "id": "e",
+    "label": "ECG",
+    "list": "wall",
+    "ecg": true,
+    "q": "Which wall of the heart is involved?",
+    "ev": "12-lead ECG, recorded 10 minutes after arrival.",
+    "hints": [
+     "Find the leads where the ST segment is raised.",
+     "Five chest leads share the raised ST: V1 to V5.",
+     "aVF shows the opposite: ST depression.",
+     "DI, aVL and V6 are not raised, so it is not the lateral wall.",
+     "Your ECG lecture gives V1 to V5 as this territory."
+    ],
+    "answer": "Anterior",
+    "key": 1,
+    "why": "ST raised in V1 to V5 is the anterior territory. V1 to V3 alone would be anteroseptal, and V3 to V4 alone apical. The depression in the inferior leads is the mirror image.",
+    "contenders": [
+     [
+      "Anterior",
+      "V1 to V5 raised."
+     ],
+     [
+      "Anteroseptal",
+      "Only V1 to V3."
+     ],
+     [
+      "Apical",
+      "Only V3 and V4."
+     ],
+     [
+      "Inferior",
+      "DII, DIII and aVF would be raised; they are depressed."
+     ]
+    ],
+    "src": [
+     [
+      "physio1-ecg",
+      "Electrocardiography (ECG)",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "r",
+    "label": "Artery",
+    "list": "artery",
+    "q": "Which artery is most likely blocked?",
+    "ev": "He is grey and sweating, and his pressure is 100/62.",
+    "hints": [
+     "It supplies the front of the left ventricle and most of the septum.",
+     "It is a branch of the left coronary artery.",
+     "It runs in the anterior interventricular groove.",
+     "It gives diagonal and septal branches.",
+     "It is nicknamed the widow-maker."
+    ],
+    "answer": "Left anterior descending",
+    "key": 2,
+    "why": "The left anterior descending artery runs in the anterior interventricular groove and supplies the anterior wall and most of the septum, the area seen by V1 to V5.",
+    "contenders": [
+     [
+      "Left anterior descending",
+      "Anterior wall and septum."
+     ],
+     [
+      "Right coronary artery",
+      "Inferior wall: DII, DIII, aVF."
+     ],
+     [
+      "Circumflex artery",
+      "Lateral wall: DI, aVL, V5, V6."
+     ],
+     [
+      "Left main stem",
+      "Anterior and lateral walls together, often with shock."
+     ]
+    ],
+    "src": [
+     [
+      "anat1-heart",
+      "Thorax part 5: the heart",
+      1
+     ]
+    ],
+    "enrich": "A blocked proximal LAD puts a large share of the left ventricle at risk."
+   },
+   {
+    "id": "t",
     "label": "Blood test",
     "list": "test",
     "q": "Which test confirms myocardial injury?",
-    "ev": "The ECG shows ST elevation in the anterior leads.",
+    "ev": "Before he leaves for the cath lab, blood is taken to confirm that heart muscle is dying.",
     "hints": [
      "It is a blood test.",
      "It is released from damaged heart muscle.",
@@ -726,6 +1271,49 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
       2
      ]
     ]
+   },
+   {
+    "id": "d",
+    "label": "Day 3",
+    "list": "dx",
+    "q": "Why has he collapsed?",
+    "ev": "On day 3 he suddenly collapses. BP 70/40, his neck veins are full and his heart sounds are muffled. The monitor still shows a rhythm.",
+    "hints": [
+     "The pressure is low but the neck veins are full.",
+     "The heart sounds are distant.",
+     "Something is squeezing the heart from outside.",
+     "Blood fills the pericardial sac.",
+     "The softened, dead wall has torn."
+    ],
+    "answer": "Cardiac tamponade",
+    "key": 2,
+    "why": "Around days 3 to 7 the dead wall is at its weakest: neutrophils are digesting it and no scar has formed yet. A free-wall rupture fills the pericardium with blood and stops the heart from filling.",
+    "contenders": [
+     [
+      "Cardiac tamponade",
+      "Low pressure, full neck veins, muffled sounds."
+     ],
+     [
+      "Cardiogenic shock",
+      "Pump failure, with crackles in the lungs; heart sounds not muffled."
+     ],
+     [
+      "Pulmonary embolism",
+      "Possible after bed rest, but heart sounds stay clear."
+     ],
+     [
+      "Acute pericarditis",
+      "Pain and a rub, without collapse."
+     ]
+    ],
+    "src": [
+     [
+      "pathanat-cell-death",
+      "Cell death: necrosis and apoptosis",
+      2
+     ]
+    ],
+    "enrich": "Beck's triad of tamponade: low blood pressure, raised jugular venous pressure and muffled heart sounds."
    },
    {
     "id": "b",
@@ -790,6 +1378,67 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
     }
    }
   ],
-  "n": 22
+  "n": 22,
+  "ecg": {
+   "leads": [
+    [
+     "V1",
+     8,
+     8
+    ],
+    [
+     "V2",
+     16,
+     12
+    ],
+    [
+     "V3",
+     16,
+     18
+    ],
+    [
+     "V4",
+     12,
+     24
+    ],
+    [
+     "V5",
+     6,
+     26
+    ],
+    [
+     "aVF",
+     -4,
+     18
+    ]
+   ],
+   "notes": {
+    "V1": [
+     "ST ↑ 2 mm",
+     "up"
+    ],
+    "V2": [
+     "ST ↑ 4 mm",
+     "up"
+    ],
+    "V3": [
+     "ST ↑ 4 mm",
+     "up"
+    ],
+    "V4": [
+     "ST ↑ 3 mm",
+     "up"
+    ],
+    "V5": [
+     "ST ↑ 1.5 mm",
+     "up"
+    ],
+    "aVF": [
+     "ST ↓ 1 mm",
+     "down"
+    ]
+   },
+   "caption": "Sinus 104/min · narrow QRS · DII and DIII like aVF · DI, aVL and V6 normal · illustrative trace"
+  }
  }
 ]);
