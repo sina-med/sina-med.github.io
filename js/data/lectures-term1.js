@@ -32,7 +32,7 @@ SINA.lectures["term1-intro"] = {
   {
    "id": "s4",
    "title": "Prefixes",
-   "html": "<p><strong>ab-</strong> away from (abnormal); <strong>ad-</strong> toward (addiction); <strong>dys-</strong> bad, difficult, painful (dysfunctional); <strong>eu-</strong> good, normal (eupnoea: normal breathing); <strong>hyper-</strong> excessive, increased (hypertension); <strong>hypo-</strong> deficient, decreased (hypotension); <strong>inter-</strong> between (interstitial); <strong>intra-</strong> within (intramuscular); <strong>sub-</strong> under (subcostal); <strong>super-, supra-</strong> above (supracostal); <strong>peri-</strong> around; <strong>pre-</strong> before (prenatal: before birth); <strong>endo-</strong> within; <strong>exo-</strong> out of.</p><p>Also useful: a <strong>symptom</strong> (e.g. pain) is felt by the patient; a <strong>sign</strong> (e.g. fever) is observed; a <strong>syndrome</strong> is a set of signs and symptoms. Abdominal regions: <strong>epigastric</strong> (above the stomach), <strong>umbilical</strong> (navel), <strong>hypochondriac</strong> (under the ribs), <strong>iliac</strong> (hip bone), <strong>hypogastric</strong> (below the stomach).</p>"
+   "html": "<p><strong>ab-</strong> away from (abnormal); <strong>ad-</strong> toward (addiction); <strong>dys-</strong> bad, difficult, painful (dysfunctional); <strong>eu-</strong> good, normal (eupnoea: normal breathing); <strong>hyper-</strong> excessive, increased (hypertension); <strong>hypo-</strong> deficient, decreased (hypotension); <strong>inter-</strong> between (interstitial); <strong>intra-</strong> within (intramuscular); <strong>sub-</strong> under (subcostal); <strong>super-, supra-</strong> above (supracostal); <strong>peri-</strong> around; <strong>pre-</strong> before (prenatal: before birth); <strong>endo-</strong> within; <strong>exo-</strong> out of.</p><p>Also useful: a <strong>symptom</strong> (e.g. pain) is felt by the patient; a <strong>sign</strong> (e.g. a rash) is observed; a <strong>syndrome</strong> is a set of signs and symptoms. Abdominal regions: <strong>epigastric</strong> (above the stomach), <strong>umbilical</strong> (navel), <strong>hypochondriac</strong> (under the ribs), <strong>iliac</strong> (hip bone), <strong>hypogastric</strong> (below the stomach).</p>"
   }
  ],
  "exam": [
@@ -46,7 +46,7 @@ SINA.lectures["term1-intro"] = {
   "-rrhage bleeding; -rrhaphy suturing; -rrhea flow; -rrhexis rupture.",
   "hyper- increased; hypo- decreased; dys- bad; eu- good.",
   "Colours: cyan/o blue, erythr/o red, leuk/o white, melan/o black.",
-  "Symptom = felt (pain); sign = observed (fever); syndrome = set of both."
+  "Symptom = felt (pain); sign = observed (e.g. a rash); syndrome = set of both."
  ],
  "visual": {
   "kind": "model",
@@ -552,8 +552,14 @@ SINA.lectures["term1-intro"] = {
     "Prognosis",
     "Sign"
    ],
-   "answer": 3,
-   "why": "A sign can be observed and measured.",
+   "answer": 0,
+   "notes": [
+    "The answer circled in the lecture (slide 21).",
+    "A syndrome is a set of signs and symptoms.",
+    "A prognosis is the expected course of a disease.",
+    "Many textbooks call fever a sign because it can be measured, but the lecture's answer is symptom."
+   ],
+   "why": "Slide 21 (exercise 1.52) circles “symptom” as the answer. Textbooks often class fever as a sign because it is measured; follow the lecture for the exam.",
    "slides": [
     {
      "src": "files/slides/term1-intro/20.jpg",
@@ -741,7 +747,7 @@ SINA.lectures["term1-intro"] = {
    "id": "x10",
    "type": "text",
    "front": "Sign vs symptom vs syndrome?",
-   "back": "Symptom: felt by the patient (pain). Sign: observed (fever). Syndrome: a set of signs and symptoms."
+   "back": "Symptom: felt by the patient (pain). Sign: observed (e.g. a rash). Syndrome: a set of signs and symptoms."
   },
   {
    "id": "x11",

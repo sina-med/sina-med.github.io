@@ -10974,12 +10974,22 @@ SINA.lectures["biochem-hepatic"] = {
    "q": "Drugs that raise GGT include:",
    "options": [
     "Insulin",
-    "Iron",
-    "Phenobarbital and paracetamol",
+    "Phenobarbital",
+    "Paracetamol",
     "Vitamin K"
    ],
-   "answer": 2,
-   "why": "Slide 34: “certain medications such as phenobarbital, paracetamol”",
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Not given as a cause of raised GGT in the lecture.",
+    "Named on slide 34 as a medication that raises GGT.",
+    "Named on slide 34 as a medication that raises GGT.",
+    "Not given as a cause of raised GGT in the lecture."
+   ],
+   "why": "Slide 34: “certain medications such as phenobarbital, paracetamol” raise GGT, alongside alcohol.",
    "x": 1,
    "slides": [
     {
