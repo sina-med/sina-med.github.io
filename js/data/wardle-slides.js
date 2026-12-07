@@ -319,12 +319,12 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
    ]
   ],
   "line": "Belly swelling for three months. About a litre of wine a day for 25 years. Spider naevi on the chest.",
-  "dx": "Alcoholic cirrhosis, with bleeding oesophageal varices and then hepatocellular carcinoma",
-  "outcome": "The varices were banded and the bleeding stopped. He stopped drinking and started diuretics, and six-monthly ultrasound surveillance later found the liver cancer.",
+  "dx": "Alcoholic cirrhosis with ascites, then infected ascites and hepatocellular carcinoma",
+  "outcome": "The tap showed a clear transudate with a SAAG of 19 g/L. He stopped drinking and started diuretics, the infection was treated with antibiotics, and six-monthly ultrasound surveillance later found the liver cancer.",
   "takeaways": [
-   "Cirrhosis is diffuse fibrosis with regenerative nodules.",
-   "Trichrome stains collagen blue.",
-   "Haematemesis in cirrhosis: think varices. Resuscitate, then endoscopy and band ligation.",
+   "Cirrhosis is diffuse fibrosis with regenerative nodules; trichrome stains collagen blue.",
+   "New ascites: always tap. SAAG of 11 g/L or more means portal hypertension.",
+   "Ascitic neutrophils over 250/mm³ mean infection.",
    "Cirrhosis of any cause is the main risk for hepatocellular carcinoma."
   ],
   "stages": [
@@ -433,44 +433,39 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
    },
    {
     "id": "d",
-    "label": "Bleed",
-    "list": "dx",
-    "q": "What is bleeding?",
-    "ev": "Two months later he vomits a large amount of bright red blood. HR 118, BP 92/56.",
+    "label": "Tap",
+    "list": "test",
+    "q": "Which test tells you what the fluid is?",
+    "ev": "This is his first episode of ascites, and nobody has sampled the fluid yet.",
     "hints": [
-     "The blood comes from above the angle of Treitz.",
-     "He has portal hypertension from the cirrhosis.",
-     "Blood is diverted through veins that link the portal and systemic circulations.",
-     "The swollen veins sit in the lower oesophagus.",
-     "Endoscopy treats them with rubber bands."
+     "It samples the fluid itself.",
+     "A needle goes into the abdomen.",
+     "In the left lower quadrant, above and medial to the anterior superior iliac spine.",
+     "It measures protein, cells and the serum-ascites albumin gradient (SAAG).",
+     "A diagnostic paracentesis."
     ],
-    "answer": "Oesophageal varices",
-    "key": 2,
-    "why": "Portal hypertension opens collaterals between the portal and systemic veins; in the lower oesophagus they swell into varices that can bleed massively. Variceal bleeds carry a worse prognosis than most other upper GI bleeds.",
+    "answer": "Diagnostic paracentesis",
+    "key": 3,
+    "why": "Every new ascites is tapped. Protein under 25 g/L is a transudate, a SAAG of 11 g/L or more means portal hypertension, and neutrophils over 250/mm³ mean infection.",
     "contenders": [
      [
-      "Oesophageal varices",
-      "Cirrhosis with portal hypertension."
+      "Diagnostic paracentesis",
+      "Samples the fluid."
      ],
      [
-      "Bleeding peptic ulcer",
-      "The commonest upper cause overall, but cirrhosis points to varices."
+      "Abdominal ultrasound",
+      "Already done: shows the fluid, not what it is."
      ],
      [
-      "Mallory-Weiss tear",
-      "Follows repeated retching."
+      "Abdominal CT",
+      "Not routine; for a suspected cancer."
      ],
      [
-      "Gastritis",
-      "Usually oozes rather than pours."
+      "Liver tests",
+      "Blood, not ascitic fluid."
      ]
     ],
     "src": [
-     [
-      "semio-gi-bleeding",
-      "Gastrointestinal bleeding",
-      2
-     ],
      [
       "semio-gi-ascites",
       "Ascites",
@@ -480,45 +475,46 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
    },
    {
     "id": "e",
-    "label": "Endoscopy",
-    "list": "test",
-    "q": "Which test finds the source and can treat it?",
-    "ev": "Two large IV lines are in, fluids are running and his pressure is back to 104/64.",
+    "label": "Fever",
+    "list": "dx",
+    "q": "What has happened to the fluid?",
+    "ev": "A month later he has a fever and a tender belly. A new tap is cloudy, with 620 neutrophils/mm³.",
     "hints": [
-     "It is done once he is stable.",
-     "It finds the source in over 90 percent of upper bleeds.",
-     "It can treat the source during the same procedure.",
-     "Rubber bands can be placed on the bleeding veins.",
-     "A camera passed through the mouth."
+     "He has a fever.",
+     "The whole belly is tender.",
+     "The fluid is cloudy.",
+     "Neutrophils are over 250/mm³.",
+     "No perforation or abscess is found: the fluid was infected on its own."
     ],
-    "answer": "Upper GI endoscopy",
-    "key": 2,
-    "why": "After resuscitation, upper GI endoscopy is first line in any upper bleed: it finds the source in over 90 percent and treats varices by band ligation.",
+    "answer": "Spontaneous bacterial peritonitis",
+    "key": 3,
+    "why": "Over 250 neutrophils/mm³ in ascitic fluid means infection. With no surgical source, it is spontaneous bacterial peritonitis, a common and dangerous complication of cirrhotic ascites.",
     "contenders": [
      [
-      "Upper GI endoscopy",
-      "Finds and treats."
+      "Spontaneous bacterial peritonitis",
+      "Infected ascites, no surgical source."
      ],
      [
-      "Abdominal CT",
-      "Cannot treat."
+      "Peritonitis",
+      "Secondary peritonitis has a source, such as a perforation."
      ],
      [
-      "Colonoscopy",
-      "Looks at the lower GI tract."
+      "Hepatic encephalopathy",
+      "Confusion, not a tender belly."
      ],
      [
-      "Liver tests",
-      "Measure the liver, not the bleed."
+      "Acute pancreatitis",
+      "Pain to the back, high lipase."
      ]
     ],
     "src": [
      [
-      "semio-gi-bleeding",
-      "Gastrointestinal bleeding",
+      "semio-gi-ascites",
+      "Ascites",
       2
      ]
-    ]
+    ],
+    "enrich": "Spontaneous bacterial peritonitis is usually caused by gut bacteria crossing into the fluid, most often E. coli."
    },
    {
     "id": "c",
