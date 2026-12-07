@@ -22399,7 +22399,7 @@ SINA.lectures["anat3-sinuses"] = {
   {
    "id": "openings",
    "title": "Where each sinus opens",
-   "html": "<p>An <strong>ostium</strong> is the opening of a sinus into the nasal cavity. The <strong>ethmoidal infundibulum</strong> is a channel in the middle meatus that several ostia open into.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Sinus</th><th scope='col'>Opening</th><th scope='col'>Location</th><th scope='col'>Constancy</th></tr></thead><tbody><tr><th scope='row'>Maxillary</th><td>Maxillary ostium</td><td>Middle meatus via the ethmoidal infundibulum</td><td>Constant</td></tr><tr><th scope='row'>Maxillary</th><td>Accessory maxillary ostium</td><td>Middle meatus</td><td>Inconstant</td></tr><tr><th scope='row'>Frontal</th><td>Frontonasal duct, frontal ostium</td><td>Frontal recess of the middle meatus</td><td>Constant</td></tr><tr><th scope='row'>Frontal</th><td></td><td>Middle meatus via the ethmoidal infundibulum</td><td>Inconstant</td></tr><tr><th scope='row'>Ethmoidal, posterior cells</th><td>Ostia of the posterior ethmoidal air cells</td><td>Superior meatus</td><td>Constant</td></tr><tr><th scope='row'>Ethmoidal, middle cells</th><td>Ostia of the middle ethmoidal air cells</td><td>Middle meatus</td><td>Constant</td></tr><tr><th scope='row'>Ethmoidal, anterior cells</th><td>Ostia of the anterior ethmoidal air cells</td><td>Middle meatus via the ethmoidal infundibulum, or via the frontal recess</td><td>Inconstant</td></tr><tr><th scope='row'>Sphenoidal</th><td>Sphenoidal ostium</td><td>Spheno-ethmoidal recess</td><td>Constant</td></tr><tr><th scope='row'>Not a sinus</th><td>Nasolacrimal duct</td><td>Inferior meatus</td><td></td></tr></tbody></table></div><p>The middle meatus is the busiest channel: maxillary, frontal and anterior and middle ethmoidal openings all reach it. The posterior ethmoidal cells use the superior meatus, and the sphenoid uses the spheno-ethmoidal recess above the superior concha (the nasal cavity lecture lists it with the superior meatus region; give the recess). No sinus opens into the inferior meatus, which takes only the nasolacrimal duct.</p>"
+   "html": "<p>An <strong>ostium</strong> is the opening of a sinus into the nasal cavity. The <strong>ethmoidal infundibulum</strong> is a channel in the middle meatus that several ostia open into.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Sinus</th><th scope='col'>Opening</th><th scope='col'>Location</th><th scope='col'>Constancy</th></tr></thead><tbody><tr><th scope='row'>Maxillary</th><td>Maxillary ostium</td><td>Middle meatus via the ethmoidal infundibulum</td><td>Constant</td></tr><tr><th scope='row'>Maxillary</th><td>Accessory maxillary ostium</td><td>Middle meatus</td><td>Inconstant</td></tr><tr><th scope='row'>Frontal</th><td>Frontonasal duct, frontal ostium</td><td>Frontal recess of the middle meatus</td><td>Constant</td></tr><tr><th scope='row'>Frontal</th><td></td><td>Middle meatus via the ethmoidal infundibulum</td><td>Inconstant</td></tr><tr><th scope='row'>Ethmoidal, posterior cells</th><td>Ostia of the posterior ethmoidal air cells</td><td>Superior meatus</td><td>Constant</td></tr><tr><th scope='row'>Ethmoidal, middle cells</th><td>Ostia of the middle ethmoidal air cells</td><td>Middle meatus</td><td>Constant</td></tr><tr><th scope='row'>Ethmoidal, anterior cells</th><td>Ostia of the anterior ethmoidal air cells</td><td>Middle meatus via the ethmoidal infundibulum, or via the frontal recess</td><td>Inconstant</td></tr><tr><th scope='row'>Sphenoidal</th><td>Sphenoidal ostium</td><td>Spheno-ethmoidal recess</td><td>Constant</td></tr><tr><th scope='row'>Not a sinus</th><td>Nasolacrimal duct</td><td>Inferior meatus</td><td></td></tr></tbody></table></div><p>The middle meatus is the busiest channel: maxillary, frontal and anterior and middle ethmoidal openings all reach it. The posterior ethmoidal cells use the superior meatus, and the sphenoid uses the spheno-ethmoidal recess above the superior concha. No sinus opens into the inferior meatus, which takes only the nasolacrimal duct.</p>"
   }
  ],
  "exam": [
@@ -24291,7 +24291,7 @@ SINA.lectures["anat3-sinuses"] = {
     3
    ],
    "multi": true,
-   "why": "Middle meatus: maxillary, frontal and anterior (and middle) ethmoidal cells. The posterior cells drain to the superior meatus. The mock has no printed key; this key follows the lecture's opening table.",
+   "why": "Middle meatus: maxillary, frontal and anterior (and middle) ethmoidal cells. The posterior cells drain to the superior meatus.",
    "notes": [
     "The posterior ethmoidal cells open into the superior meatus.",
     "",
@@ -24360,7 +24360,7 @@ SINA.lectures["anat3-sinuses"] = {
     3
    ],
    "multi": true,
-   "why": "True: the sphenoidal ostium is in the spheno-ethmoidal recess above the superior concha, and the maxillary ostium is in the middle meatus. The mock has no printed key; this key follows the lecture.",
+   "why": "True: the sphenoidal ostium is in the spheno-ethmoidal recess above the superior concha, and the maxillary ostium is in the middle meatus.",
    "notes": [
     "The frontal sinuses are the most superior sinuses, in the frontal bone; the maxillary sinuses lie beside the nasal cavity.",
     "The septum is usually off the midline; 'always' makes it false.",
@@ -25497,7 +25497,7 @@ SINA.lectures["anat3-sinuses"] = {
   },
   {
    "t": "note",
-   "html": "Sphenoid opening: this lecture says <strong>sphenoethmoidal recess</strong>; the nasal cavity lecture lists it with the superior meatus region. The recess lies <strong>above the superior concha</strong>; give 'sphenoethmoidal recess' unless your professor says otherwise."
+   "html": "Sphenoid opening: the <strong>sphenoethmoidal recess</strong>, which lies <strong>above the superior concha</strong>. The nasal cavity lecture gives the same answer."
   },
   {
    "t": "clinic",
@@ -50912,7 +50912,7 @@ SINA.lectures["anat3-spinal-cord"] = {
     "The interpedicular space",
     "The subdural space"
    ],
-   "why": "The epidural space, outside the dura, holds fat and the venous plexus; CSF is in the subarachnoid space. The lecturer printed this question without a key.",
+   "why": "The epidural space, outside the dura, holds fat and the venous plexus; CSF is in the subarachnoid space.",
    "slides": [
     {
      "src": "files/slides/anat3-spinal-cord/39.jpg",
@@ -78761,7 +78761,7 @@ SINA.lectures["anat3-ventricles"] = {
        3
       ],
       "multi": true,
-      "why": "Shunt and ETV.",
+      "why": "The lecture names two treatments: a ventriculoperitoneal shunt, which drains CSF out of the head to the peritoneum, and endoscopic third ventriculostomy, which opens the floor of the third ventricle so CSF bypasses the block. Repeated lumbar punctures and antibiotics do not treat the hydrocephalus itself.",
       "notes": [
        "Not named.",
        "Treats meningitis.",
@@ -80367,7 +80367,7 @@ SINA.lectures["anat3-ventricles"] = {
     "Lateral apertures of Luschka"
    ],
    "answer": 1,
-   "why": "CSF passes through the arachnoid granulations into the dural venous sinuses, mainly the superior sagittal sinus. (The printed option spells Pacchioni as 'Paccioni'.)",
+   "why": "CSF passes through the arachnoid granulations into the dural venous sinuses, mainly the superior sagittal sinus.",
    "notes": [
     "Magendie is how CSF enters the subarachnoid space, not how it leaves.",
     "",
@@ -98460,7 +98460,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
     3
    ],
    "multi": true,
-   "why": "Behind, the frontal meets the parietals at the coronal suture; below and behind, the wings of the sphenoid. The key prints both B and C, and both are right.",
+   "why": "Behind, the frontal meets the parietals at the coronal suture; below and behind, the wings of the sphenoid. Pr Rghioui's key gives both the parietal bones and the sphenoid wings, and both are right.",
    "notes": [
     "",
     "The malar, zygomatic, bones meet it laterally at the outer orbit, not behind.",
@@ -100456,7 +100456,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
     3
    ],
    "multi": true,
-   "why": "Its parts are the squama, petrous pyramid and tympanic bone, with the mastoid process. The squama and the front of the petrous bone floor the middle fossa; the back of the petrous bone faces the posterior fossa. The carotid canal carries the internal carotid artery. 'Exclusively the facial nerve' is false: the internal auditory canal also carries VIII, and the carotid canal the artery. The mock printed no key.",
+   "why": "Its parts are the squama, petrous pyramid and tympanic bone, with the mastoid process. The squama and the front of the petrous bone floor the middle fossa; the back of the petrous bone faces the posterior fossa. The carotid canal carries the internal carotid artery. 'Exclusively the facial nerve' is false: the internal auditory canal also carries VIII, and the carotid canal the artery.",
    "notes": [
     "",
     "",
@@ -100504,7 +100504,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
     2
    ],
    "multi": true,
-   "why": "Coronal in front, sagittal medially, lambdoid behind; the middle meningeal grooves mark its inner surface and the superior temporal line its outer surface. The mock printed no key.",
+   "why": "Coronal in front, sagittal medially, lambdoid behind; the middle meningeal grooves mark its inner surface and the superior temporal line its outer surface.",
    "notes": [
     "",
     "",
@@ -101357,7 +101357,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
     4
    ],
    "multi": true,
-   "why": "The lateral surface is centred on the temporal fossa and shows the pterion, the H-shaped meeting of sphenoid, frontal, parietal and temporal, and the asterion behind it. The mock printed no key; this one follows the tutorial.",
+   "why": "The lateral surface is centred on the temporal fossa and shows the pterion, the H-shaped meeting of sphenoid, frontal, parietal and temporal, and the asterion behind it.",
    "notes": [
     "",
     "The inion is on the posterior surface.",
@@ -101431,7 +101431,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
     4
    ],
    "multi": true,
-   "why": "Seen from behind, the vault is the occipital squama with the back of the two parietals; it shows the external occipital protuberance, which is the inion. The mock printed no key; this key reads 'occipital bone' as its squama.",
+   "why": "Seen from behind, the vault is the occipital squama with the back of the two parietals; it shows the external occipital protuberance, which is the inion. Here 'occipital bone' means its squama.",
    "notes": [
     "",
     "",
@@ -101503,7 +101503,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
     4
    ],
    "multi": true,
-   "why": "From above you see the frontal squama, both parietals and the top of the occipital squama, with the coronal, sagittal and lambdoid sutures. It is convex, not concave. The mock printed no key.",
+   "why": "From above you see the frontal squama, both parietals and the top of the occipital squama, with the coronal, sagittal and lambdoid sutures. It is convex, not concave.",
    "notes": [
     "The pterion is on the lateral surface.",
     "",
@@ -101599,7 +101599,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
     3
    ],
    "multi": true,
-   "why": "The anterior surface is the frontal squama, smooth and convex, centred by the glabella, its midline relief, and showing the nasion and the frontal bumps (eminences). The mock printed no key; this key matches the parallel items, where the lateral surface is centred on the temporal fossa and the posterior on the occipital squama.",
+   "why": "The anterior surface is the frontal squama, smooth and convex, centred by the glabella, its midline relief, and showing the nasion and the frontal bumps (eminences).",
    "notes": [
     "",
     "The outer vault is smooth and convex.",
