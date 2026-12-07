@@ -74,7 +74,7 @@
       return ans.map(function (n) { return LET[n] + ". " + q.options[n]; }).join(" and ");
     }
     function feedback(q, ok, skipped, pts) {
-      return whyHTML(q) + slidesHTML(q) + refsHTML(q) + '<p class="rep-line"><button type="button" class="linkbtn" id="rep">Report a mistake in this question</button></p>';
+      return whyHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<p class="rep-line"><button type="button" class="linkbtn" id="rep">Report a mistake in this question</button></p>';
     }
     function render() {
       if (i >= qs.length) {
@@ -109,7 +109,7 @@
             this.textContent = "Hide my wrong answers";
             box.innerHTML = '<h2 class="rev-h">Your wrong answers</h2>' + missed.map(function (w) {
               var q = w.q, ans = q.answers || [q.answer];
-              return '<div class="rev-item"><p class="qhead">Question ' + w.n + '</p>' + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, q._fig || (lec.visual && lec.visual.figure))) + "</p>" + (q.flow ? flowHTML(q, true) : q.occ ? occHTML(q, true) : "") +
+              return '<div class="rev-item"><p class="qhead">Question ' + w.n + originHTML(q) + '</p>' + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, q._fig || (lec.visual && lec.visual.figure))) + "</p>" + (q.flow ? flowHTML(q, true) : q.occ ? occHTML(q, true) : "") +
                 q.options.map(function (o, n) {
                   var om = optMark(ans, w.chosen || [], n), cls = om.cls, tag = om.tag;
                   return '<div class="opt static' + cls + '"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span>" + tag + (optNote(q, n) ? '<span class="onote">' + esc(optNote(q, n)) + "</span>" : "") + "</div>";
@@ -126,7 +126,7 @@
       var pic = qph ? qph : (q.target && qfig)
         ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "q" + i }) + "</div>"
         : "";
-      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + '<p class="qhead">' + (q.src ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
+      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + (multi ? '<button class="btn primary" id="chk" type="button">Check my answer</button>' : "") + '<div id="fb"></div>';
       centerTarget(p); m3dMount(p, q);
       var opts = p.querySelectorAll(".opt");
@@ -136,6 +136,7 @@
         var fresh = !done[i];
         if (fresh) {
           done[i] = { chosen: chosen, ok: ok, pts: pts, skipped: !!skipped }; trackAnswer(q, lec.id, ok);
+          if (!skipped && !smartBeta) missRecord(q, chosen, ok, q._lid || lec.id);
           /* Smart MCQ beta hook (js/smart-beta.js listens only when the beta is switched on) */
           try { document.dispatchEvent(new CustomEvent("sina:answer", { detail: { q: q, lec: lec.id, chosen: chosen.slice(), ok: ok, skipped: !!skipped } })); } catch (e) {}
           var was = streak; streak = ok ? streak + 1 : 0;
@@ -148,11 +149,13 @@
           var on = optNote(q, n); if (on) x.insertAdjacentHTML("beforeend", '<span class="onote">' + (/^(correct|wrong)\b/i.test(on) ? "" : ans.indexOf(n) > -1 ? "Correct. " : "Wrong. ") + esc(on) + "</span>");
         });
         var c = p.querySelector("#chk"); if (c) c.remove();
+        if (q.origin && !p.querySelector(".qhead .qorigin")) p.querySelector(".qhead").insertAdjacentHTML("beforeend", originHTML(q));
         if (fresh && !skipped) answerFx(opts, ans, chosen, ok);
         var ot = p.querySelector(".otile.q"); if (ot) { ot.classList.add("show"); ot.textContent = ""; }
         if (q.flow) { var fq = p.querySelector(".flowq"); if (fq) fq.outerHTML = flowHTML(q, true); }
         document.getElementById("fb").innerHTML = feedback(q, ok, skipped, (done[i] || {}).pts);
         if (!skipped) followMount(document.getElementById("fb"), q);
+        if (!skipped && !ok) drillMount(document.getElementById("fb"), q, chosen, q._lid || lec.id, function () { p.querySelector("#fwd").click(); });
         p.querySelector("#rep").onclick = function () { reportMistake(q, lec.id); };
         /* optional written reasoning (js/reason.js): adds its box to the feedback, never touches score or progress */
         try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, quiz: lec.id, ok: ok, skipped: !!skipped, fresh: fresh, el: document.getElementById("fb") } })); } catch (e) {}

@@ -259,6 +259,8 @@
     var ans = q.answers || [q.answer];
     c.options = perm.map(function (j) { return q.options[j]; });
     if (q.notes) c.notes = perm.map(function (j) { return q.notes[j]; });
+    if (q.miss) c.miss = perm.map(function (j) { return q.miss[j]; });
+    var df = drillFollow(q); if (df) { var nf = {}; Object.keys(df).forEach(function (j) { nf[perm.indexOf(+j)] = df[j]; }); if (q.followUps) c.followUps = nf; else c.follow = nf; }
     var na = ans.map(function (a) { return perm.indexOf(a); }).sort(function (a, b) { return a - b; });
     if (q.answers) c.answers = na; else c.answer = na[0];
     c._k = q._k || qKey(q);

@@ -1489,7 +1489,7 @@
         }).join("") + "</div>";
       });
       h += '<div class="start-bar"><label class="pick"><span>Questions</span><select id="qcount"></select></label><input id="qcustom" class="qcustom" type="number" inputmode="numeric" min="1" step="1" aria-label="Number of questions" hidden>' +
-        '<button class="btn primary" id="qstart" type="button">Start</button><button class="btn" id="qexam" type="button">Exam mode</button>' + (spotTasks(lecs.map(function (l) { return l.id || l; })).length ? '<button class="btn" id="qspot" type="button">Spotter: tap the structure</button>' : "") + (casesOf(lecs.map(function (l) { return l.id || l; })).length ? '<button class="btn" id="qcase" type="button">Clinical cases</button>' : "") + '<span class="qsel" id="qsel" hidden></span></div>';
+        '<button class="btn primary" id="qstart" type="button">Start</button><button class="btn" id="qexam" type="button">Exam mode</button><button class="btn" id="qmiss" type="button" hidden></button>' + (spotTasks(lecs.map(function (l) { return l.id || l; })).length ? '<button class="btn" id="qspot" type="button">Spotter: tap the structure</button>' : "") + (casesOf(lecs.map(function (l) { return l.id || l; })).length ? '<button class="btn" id="qcase" type="button">Clinical cases</button>' : "") + '<span class="qsel" id="qsel" hidden></span></div>';
       p.innerHTML = h;
       var boxes = p.querySelectorAll(".lchk");
       function sync() {
@@ -1509,6 +1509,7 @@
         p.querySelector("#qstart").disabled = !picked.length; p.querySelector("#qexam").disabled = !picked.length;
         var qs2 = p.querySelector("#qspot"); if (qs2) qs2.disabled = !spotTasks(picked).length;
         var qc2 = p.querySelector("#qcase"); if (qc2) qc2.disabled = !casesOf(picked).length;
+        var nm = missedDue(picked, lecQs).length, qm = p.querySelector("#qmiss"); qm.hidden = !nm; qm.textContent = "Review missed (" + nm + ")";
       }
       boxes.forEach(function (b) { b.addEventListener("change", sync); });
       var m3c = p.querySelector("#m3dq"); if (m3c) m3c.addEventListener("change", function () { with3d = m3c.checked; store.set("sina:m3dq", with3d); sync(); });
@@ -1537,6 +1538,7 @@
       });
       p.querySelector("#qstart").addEventListener("click", function () { start(false); });
       p.querySelector("#qexam").addEventListener("click", function () { start(true); });
+      p.querySelector("#qmiss").addEventListener("click", startMissed);
       var qsp = p.querySelector("#qspot"); if (qsp) qsp.addEventListener("click", function () {
         store.set(key, picked);
         p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">&larr; Change lectures</button><span class="meta">Spotter · ' + esc(picked.length === 1 ? lectureTitle(picked[0]) : picked.length + " lectures") + '</span></div><div id="quiz"></div>';
@@ -1556,6 +1558,14 @@
       p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">&larr; Change lectures</button><span class="meta">Clinical cases</span></div><div id="quiz"></div>';
       p.querySelector("#qback").addEventListener("click", picker);
       questionsPanel(p.querySelector("#quiz"), { id: "cases:" + picked.slice().sort().join("+"), mcqs: pool }); window.scrollTo(0, 0);
+    }
+    /* questions answered wrong that are due again (sina:missq, spaced like the flashcards) */
+    function startMissed() {
+      store.set(key, picked);
+      var pool = missedDue(picked, lecQs); if (!pool.length) { picker(); return; }
+      p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">&larr; Change lectures</button><span class="meta">Review missed questions</span></div><div id="quiz"></div>';
+      p.querySelector("#qback").addEventListener("click", picker);
+      questionsPanel(p.querySelector("#quiz"), { id: "missed:" + picked.slice().sort().join("+"), _title: "Review missed questions", mcqs: pool }); window.scrollTo(0, 0);
     }
     function start(exam) {
       store.set(key, picked);
@@ -1598,6 +1608,8 @@
         tb.addEventListener("click", function () { with3d = !with3d; store.set("sina:m3dq", with3d); start(exam); });
         qt3.insertBefore(tb, qt3.querySelector(".meta"));
       }
+      var nMiss = missedDue(picked, lecQs).length;
+      if (nMiss && !exam) { var qtm = p.querySelector(".quiz-top"), mb2 = document.createElement("button"); mb2.className = "btn small-btn"; mb2.type = "button"; mb2.textContent = "Review missed (" + nMiss + ")"; mb2.addEventListener("click", startMissed); qtm.insertBefore(mb2, qtm.querySelector(".meta")); }
       var set = { id: "mix:" + picked.slice().sort().join("+") + ":" + count + (with3d ? "" : ":no3d"), mcqs: pool };
       if (exam) examIntro(p.querySelector("#quiz"), set, picker); else questionsPanel(p.querySelector("#quiz"), set);
       window.scrollTo(0, 0);
@@ -1799,7 +1811,7 @@
     var h = '<div class="lang-row"><div class="lang-tog" role="group" aria-label="Summary language"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="fr" aria-pressed="false">Français</button></div><span class="lang-msg" aria-live="polite"></span></div>' +
       '<div id="sum-body"><p class="buildnote">' + ICON.info + "Built from the lecture slides. If your professor says otherwise, trust your professor.</p>";
     if (lec.summary.length > 3) h += '<details class="toc"><summary>On this page</summary><ol>' + lec.summary.map(function (s, i) { return '<li><button type="button" data-to="sec-' + i + '">' + esc(s.title) + "</button></li>"; }).join("") + '<li><button type="button" data-to="sec-key">Key points</button></li></ol></details>';
-    lec.summary.forEach(function (s, i) { h += '<h2 id="sec-' + i + '">' + esc(s.title) + "</h2>" + s.html; });
+    lec.summary.forEach(function (s, i) { h += '<h2 id="sec-' + i + '">' + esc(s.title) + "</h2>" + s.html + sumClipsHTML(s); });
     h += "<h2 id='sec-key'>Key points</h2><ul class='exam-list'>" + lec.exam.map(function (e) { return "<li>" + esc(e) + "</li>"; }).join("") + "</ul>";
     h += (lec.sources && lec.sources.length)
       ? '<div class="foot"><p>Facts on this page were checked against these references (last check ' + esc(lec.verified) + "). Student flashcard sets were used only as a secondary consistency check.</p><ul class='sources'>" + lec.sources.map(function (s) { return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + "</a></li>"; }).join("") + "</ul></div>"
@@ -2076,6 +2088,8 @@
     var ans = q.answers || [q.answer];
     c.options = perm.map(function (j) { return q.options[j]; });
     if (q.notes) c.notes = perm.map(function (j) { return q.notes[j]; });
+    if (q.miss) c.miss = perm.map(function (j) { return q.miss[j]; });
+    var df = drillFollow(q); if (df) { var nf = {}; Object.keys(df).forEach(function (j) { nf[perm.indexOf(+j)] = df[j]; }); if (q.followUps) c.followUps = nf; else c.follow = nf; }
     var na = ans.map(function (a) { return perm.indexOf(a); }).sort(function (a, b) { return a - b; });
     if (q.answers) c.answers = na; else c.answer = na[0];
     c._k = q._k || qKey(q);
@@ -2242,7 +2256,7 @@
       return ans.map(function (n) { return LET[n] + ". " + q.options[n]; }).join(" and ");
     }
     function feedback(q, ok, skipped, pts) {
-      return whyHTML(q) + slidesHTML(q) + refsHTML(q) + '<p class="rep-line"><button type="button" class="linkbtn" id="rep">Report a mistake in this question</button></p>';
+      return whyHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<p class="rep-line"><button type="button" class="linkbtn" id="rep">Report a mistake in this question</button></p>';
     }
     function render() {
       if (i >= qs.length) {
@@ -2277,7 +2291,7 @@
             this.textContent = "Hide my wrong answers";
             box.innerHTML = '<h2 class="rev-h">Your wrong answers</h2>' + missed.map(function (w) {
               var q = w.q, ans = q.answers || [q.answer];
-              return '<div class="rev-item"><p class="qhead">Question ' + w.n + '</p>' + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, q._fig || (lec.visual && lec.visual.figure))) + "</p>" + (q.flow ? flowHTML(q, true) : q.occ ? occHTML(q, true) : "") +
+              return '<div class="rev-item"><p class="qhead">Question ' + w.n + originHTML(q) + '</p>' + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, q._fig || (lec.visual && lec.visual.figure))) + "</p>" + (q.flow ? flowHTML(q, true) : q.occ ? occHTML(q, true) : "") +
                 q.options.map(function (o, n) {
                   var om = optMark(ans, w.chosen || [], n), cls = om.cls, tag = om.tag;
                   return '<div class="opt static' + cls + '"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span>" + tag + (optNote(q, n) ? '<span class="onote">' + esc(optNote(q, n)) + "</span>" : "") + "</div>";
@@ -2294,7 +2308,7 @@
       var pic = qph ? qph : (q.target && qfig)
         ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "q" + i }) + "</div>"
         : "";
-      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + '<p class="qhead">' + (q.src ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
+      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + (multi ? '<button class="btn primary" id="chk" type="button">Check my answer</button>' : "") + '<div id="fb"></div>';
       centerTarget(p); m3dMount(p, q);
       var opts = p.querySelectorAll(".opt");
@@ -2304,6 +2318,7 @@
         var fresh = !done[i];
         if (fresh) {
           done[i] = { chosen: chosen, ok: ok, pts: pts, skipped: !!skipped }; trackAnswer(q, lec.id, ok);
+          if (!skipped && !smartBeta) missRecord(q, chosen, ok, q._lid || lec.id);
           /* Smart MCQ beta hook (js/smart-beta.js listens only when the beta is switched on) */
           try { document.dispatchEvent(new CustomEvent("sina:answer", { detail: { q: q, lec: lec.id, chosen: chosen.slice(), ok: ok, skipped: !!skipped } })); } catch (e) {}
           var was = streak; streak = ok ? streak + 1 : 0;
@@ -2316,11 +2331,13 @@
           var on = optNote(q, n); if (on) x.insertAdjacentHTML("beforeend", '<span class="onote">' + (/^(correct|wrong)\b/i.test(on) ? "" : ans.indexOf(n) > -1 ? "Correct. " : "Wrong. ") + esc(on) + "</span>");
         });
         var c = p.querySelector("#chk"); if (c) c.remove();
+        if (q.origin && !p.querySelector(".qhead .qorigin")) p.querySelector(".qhead").insertAdjacentHTML("beforeend", originHTML(q));
         if (fresh && !skipped) answerFx(opts, ans, chosen, ok);
         var ot = p.querySelector(".otile.q"); if (ot) { ot.classList.add("show"); ot.textContent = ""; }
         if (q.flow) { var fq = p.querySelector(".flowq"); if (fq) fq.outerHTML = flowHTML(q, true); }
         document.getElementById("fb").innerHTML = feedback(q, ok, skipped, (done[i] || {}).pts);
         if (!skipped) followMount(document.getElementById("fb"), q);
+        if (!skipped && !ok) drillMount(document.getElementById("fb"), q, chosen, q._lid || lec.id, function () { p.querySelector("#fwd").click(); });
         p.querySelector("#rep").onclick = function () { reportMistake(q, lec.id); };
         /* optional written reasoning (js/reason.js): adds its box to the feedback, never touches score or progress */
         try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, quiz: lec.id, ok: ok, skipped: !!skipped, fresh: fresh, el: document.getElementById("fb") } })); } catch (e) {}
@@ -3219,7 +3236,7 @@
   }
   /* a short follow-up on the same patient, shown once the main question is answered (not scored) */
   function followMount(box, q) {
-    var f = q.follow; if (!f || !box) return;
+    var f = q.follow; if (!f || !f.options || !box) return;   /* the per-option drill-down shape is handled by drillMount */
     var ord = f.options.map(function (o, n) { return n; }); for (var k = ord.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)), t = ord[k]; ord[k] = ord[j]; ord[j] = t; }
     var L2 = "ABCDEFGH", w = document.createElement("div"); w.className = "follow";
     w.innerHTML = '<p class="fu-h">Follow-up <span>same patient, not scored</span></p><p class="fu-q">' + esc(f.q) + "</p>" +
@@ -3270,7 +3287,7 @@
       var pic = qph || (q.target && qfig ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "x" + i }) + "</div>" : "");
       p.innerHTML = '<div class="exam-bar"><span class="exam-time" id="xt">' + fmt((end - Date.now()) / 1000) + '</span><span class="meta"></span><button class="btn small primary" id="xsub">Submit</button></div>' +
         '<div class="exam-grid">' + qs.map(function (_, k) { return '<button class="xg' + (k === i ? " cur" : "") + (sel[k].length ? " done" : "") + '" data-k="' + k + '">' + (k + 1) + "</button>"; }).join("") + "</div>" +
-        (q._off || q.src || repeatHTML(q) ? '<p class="qhead">' + (q.src ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q.seen ? '<span class="qfrom">' + esc(q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + repeatHTML(q) + "</p>" : "") + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
+        (q._off || (q.src && srcSection(q, set.id) < 0) || repeatHTML(q) ? '<p class="qhead">' + (q.src && srcSection(q, set.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q.seen ? '<span class="qfrom">' + esc(q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + repeatHTML(q) + "</p>" : "") + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         q.options.map(function (o, k) { var on = sel[i].indexOf(k) > -1; return '<button class="opt' + (on ? " picked" : "") + '" data-n="' + k + '" aria-pressed="' + on + '"><span class="letter">' + LET[k].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") +
         '<div class="qnav"><button class="btn" id="xp"' + (i ? "" : " disabled") + '>&larr; Previous</button><button class="btn" id="xn">' + (i + 1 < n ? "Next &rarr;" : "Review and submit") + "</button></div>";
       centerTarget(p); m3dMount(p, q);
@@ -3656,6 +3673,142 @@
       nx.onclick = function () { if (!done) { finishSpot(null, null); return; } i++; render(); };
     }
     render();
+  }
+
+  /* ---------- Exam Prep fields on lecture questions (tools/exam-prep/SCHEMA.md); every one is optional ---------- */
+  /* followUps: { "<option index>": [mcq, ...] }. q.follow is the older single same-patient question { q, options, answer } (followMount);
+     a follow in the per-option shape is still read as a fallback */
+  function drillFollow(q) { var f = q && (q.followUps || q.follow); return f && typeof f === "object" && !f.options ? f : null; }
+  /* the summary section that teaches a question: sec (an id from the lecture's summary), else src if it names a section.
+     src is otherwise the visible source label (paper name), shown before answering as before. */
+  function secOf(q, lid, id) {
+    var L = id && S.lectures[q._lid || lid], secs = (L && L.summary) || [];
+    for (var k = 0; k < secs.length; k++) if (secs[k].id && secs[k].id === id) return k;
+    return -1;
+  }
+  function srcSection(q, lid) { return q && q.src ? secOf(q, lid, q.src) : -1; }
+  function secSection(q, lid) { var k = q && q.sec ? secOf(q, lid, q.sec) : -1; return k > -1 ? k : srcSection(q, lid); }
+  /* where a question came from (past exam, lecturer's test, mock): shown only once it is answered, in the look of "Came up N times" */
+  function originHTML(q) {
+    var o = q && q.origin; if (!o || !o.label) return "";
+    return '<span class="qrep qorigin"><span class="qrep-t">' + esc(o.label) + "</span></span>";
+  }
+  function ytId(url) {
+    var m = /(?:youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([\w-]{11})/.exec(String(url || ""));
+    return m ? m[1] : "";
+  }
+  function clipT(s) { s = Math.max(0, Math.round(+s || 0)); return Math.floor(s / 60) + ":" + ("0" + s % 60).slice(-2); }
+  function clipRange(c) { return clipT(c.start) + (c.end ? "-" + clipT(c.end) : ""); }
+  function clipWatchURL(c) {
+    var id = ytId(c.url);
+    return id ? "https://www.youtube.com/watch?v=" + id + (c.start ? "&t=" + Math.round(+c.start) + "s" : "") : c.url;
+  }
+  /* after answering: the summary section that teaches it, and a short video for concepts flagged difficult */
+  function prepLinksHTML(q, lid) {
+    var out = [], k = secSection(q, lid), L = S.lectures[q._lid || lid];
+    if (k > -1) out.push('<li><a href="#/lecture/' + esc(L.id) + "/summary/" + k + '">Read this in the summary: ' + esc(L.summary[k].title) + "</a></li>");
+    if (q.clip && q.clip.url) out.push('<li><a href="' + esc(clipWatchURL(q.clip)) + '" target="_blank" rel="noopener">Watch the explanation (' + clipRange(q.clip) + ")</a></li>");
+    return out.length ? '<div class="q-refs q-prep"><ul>' + out.join("") + "</ul></div>" : "";
+  }
+  /* summary sections with clips: a trimmed YouTube embed that loads only when tapped (privacy-enhanced youtube-nocookie.com, allowed by the CSP) */
+  function sumClipsHTML(sec) {
+    return (sec.clips || []).map(function (c) {
+      var id = ytId(c.url); if (!id) return c.url ? '<p class="yclip-l"><a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.caption || "Watch the video") + "</a></p>" : "";
+      return '<figure class="yclip"><div class="yclip-f" data-yt="' + id + '" data-s="' + Math.round(+c.start || 0) + '" data-e="' + Math.round(+c.end || 0) + '" data-title="' + esc(c.caption || "Video") + '"><button class="btn primary yclip-play" type="button">Play the clip (' + clipRange(c) + ")</button></div>" +
+        "<figcaption>" + (c.caption ? esc(c.caption) + " " : "") + '<a href="' + esc(clipWatchURL(c)) + '" target="_blank" rel="noopener">Open on YouTube</a></figcaption></figure>';
+    }).join("");
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".yclip-play"); if (!b) return;
+    var f = b.parentNode, d = f.dataset;
+    f.innerHTML = '<iframe title="' + esc(d.title) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/' + esc(d.yt) + "?autoplay=1&rel=0&start=" + (+d.s || 0) + (+d.e ? "&end=" + d.e : "") + '"></iframe>';
+  });
+
+  /* ---------- weak concepts: questions answered wrong, with their misconception tags (sina:missq, synced with the account)
+     entry = { l: lecture id, m: [misconception tags], t: [concept tags], s: srsNext entry }. Only questions that carry tags or miss are kept. */
+  var MISSQ = "sina:missq";
+  function missRecord(q, chosen, ok, lid) {
+    if (!q || !(q.miss || q.tags) || !lid || /^mix:[^:+]+:smart$/.test(lid)) return;
+    var Q = store.get(MISSQ, {}), k = q._k || qKey(q), e = Q[k], ans = q.answers || [q.answer];
+    if (ok) {
+      if (!e) return;
+      e.s = srsNext(e.s, 3);
+      if (e.s[1] >= 30) delete Q[k];   /* known for a month: off the list */
+    } else {
+      e = Q[k] || (Q[k] = { l: lid, m: [], t: q.tags || [] });
+      chosen.forEach(function (n) { var m = (q.miss || [])[n]; if (ans.indexOf(n) < 0 && m && e.m.indexOf(m) < 0) e.m.push(m); });
+      e.s = srsNext(e.s, 1);
+    }
+    store.set(MISSQ, Q);
+  }
+  /* a wrong follow-up adds its misconception to the main question's entry */
+  function missTag(k, tag) {
+    if (!tag) return;
+    var Q = store.get(MISSQ, {}), e = Q[k]; if (!e || e.m.indexOf(tag) > -1) return;
+    e.m.push(tag); store.set(MISSQ, Q);
+  }
+  /* missed questions of these lectures that are due today, ready to quiz (copies, options mixed) */
+  function missedDue(ids, lecQs) {
+    var Q = store.get(MISSQ, {}), d = dayNo(), out = [], seen = {};
+    ids.forEach(function (id) {
+      var L = S.lectures[id]; if (!L) return;
+      var fig = L.visual && L.visual.figure;
+      lecQs(id).forEach(function (q) {
+        var k = qKey(q), e = Q[k];
+        if (!e || seen[k] || !e.s || e.s[0] > d || (q.target && !fig)) return;
+        seen[k] = 1;
+        var c = {}; for (var x in q) c[x] = q[x];
+        c._fig = fig; c._lid = id; c._from = ids.length > 1 ? lectureTitle(id) : ""; out.push(shuffleQ(c));
+      });
+    });
+    return out;
+  }
+
+  /* ---------- drill-down: a wrong pick with follow-ups gets up to 3 short questions on that misconception (not scored) ---------- */
+  function drillMount(box, q, chosen, lid, next) {
+    var f = drillFollow(q); if (!f || !box) return;
+    var ans = q.answers || [q.answer], wi = -1;
+    chosen.some(function (n) { if (ans.indexOf(n) < 0 && f[n] && f[n].length) { wi = n; return true; } });
+    if (wi < 0) return;
+    var chain = f[wi].slice(0, 3), mis = (q.miss || [])[wi] || "", key = q._k || qKey(q), step = 0, LET = "abcdefgh";
+    var w = document.createElement("div"); w.className = "follow drill";
+    w.innerHTML = '<p class="fu-h">' + "Practise this point" + " <span>up to " + chain.length + " short question" + (chain.length > 1 ? "s" : "") + ", not scored</span></p>" +
+      '<button class="btn primary" type="button" data-dr="go">Drill this</button>';
+    box.appendChild(w);
+    w.querySelector("[data-dr=go]").onclick = show;
+    function show() {
+      var fq = shuffleQ(chain[step]), fa = fq.answers || [fq.answer], one = fa.length === 1;
+      w.innerHTML = '<p class="fu-h">Follow-up ' + (step + 1) + " of up to " + chain.length + " <span>not scored</span></p>" +
+        '<p class="qtext fu-q">' + esc(fq.q) + "</p>" + (one ? "" : '<p class="src">Select all that apply</p>') +
+        fq.options.map(function (o, n) { return '<button class="opt" type="button" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") +
+        '<button class="btn primary" type="button" data-dr="chk">Check my answer</button><div class="fu-fb"></div>';
+      var opts = w.querySelectorAll(".opt");
+      opts.forEach(function (b) { b.addEventListener("click", function () {
+        var on = b.getAttribute("aria-pressed") !== "true";
+        if (on && one) opts.forEach(function (x) { x.setAttribute("aria-pressed", "false"); x.classList.remove("picked"); });
+        b.setAttribute("aria-pressed", String(on)); b.classList.toggle("picked", on);
+      }); });
+      w.querySelector("[data-dr=chk]").onclick = function () {
+        var picked = []; opts.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") picked.push(+b.dataset.n); });
+        if (!picked.length) return;
+        var ok = picked.length === fa.length && picked.every(function (n) { return fa.indexOf(n) > -1; });
+        opts.forEach(function (x) {
+          var n = +x.dataset.n; x.disabled = true; x.classList.remove("picked");
+          if (fa.indexOf(n) > -1) x.classList.add("correct"); else if (picked.indexOf(n) > -1) x.classList.add("wrong");
+          var on = optNote(fq, n); if (on) x.insertAdjacentHTML("beforeend", '<span class="onote">' + (/^(correct|wrong)\b/i.test(on) ? "" : fa.indexOf(n) > -1 ? "Correct. " : "Wrong. ") + esc(on) + "</span>");
+        });
+        this.remove();
+        if (!ok) picked.forEach(function (n) { if (fa.indexOf(n) < 0) missTag(key, (fq.miss || [])[n] || mis); });
+        var more = !ok && step + 1 < chain.length;
+        w.querySelector(".fu-fb").innerHTML = whyHTML(fq) + slidesHTML(fq) +
+          '<p class="fu-end">' + (ok ? "Right. Back to the main questions." : more ? "Not yet. One more on the same idea." : "That was the last follow-up. It is on your missed list and will come back.") + "</p>" +
+          '<div class="row">' + (more ? '<button class="btn primary" type="button" data-dr="more">Next follow-up</button>' : "") + '<button class="btn' + (more ? "" : " primary") + '" type="button" data-dr="next">Next question &rarr;</button></div>';
+        var m = w.querySelector("[data-dr=more]"); if (m) m.onclick = function () { step++; show(); };
+        w.querySelector("[data-dr=next]").onclick = next;
+        (m || w.querySelector("[data-dr=next]")).focus({ preventScroll: true });
+      };
+      w.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
   }
   /* ---------- animation helpers ---------- */
   var REDUCE = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;

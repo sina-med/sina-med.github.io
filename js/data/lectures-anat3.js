@@ -10836,29 +10836,24 @@ SINA.lectures["anat3-sinuses"] = {
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows the lecture: the nasal cavity and its lateral wall, then each of the four paranasal sinuses with its relations, nerve and blood supply, and finally the full table of where each one opens. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
  "summary": [
   {
-   "id": "big",
-   "title": "The big picture",
-   "html": "<p>Four air-filled sinuses sit in the bones around the nose, and every one of them drains back into the nasal cavity. If you learn nothing else, learn <strong>where each one opens</strong>, because that single fact explains sinusitis, why infection spreads, and half the exam questions.</p><p>The shortcut: the <strong>middle meatus</strong> is the busy one. Maxillary, frontal and the anterior and middle ethmoidal cells all drain there.</p>"
-  },
-  {
    "id": "nasal",
    "title": "The nasal cavity",
-   "html": "<ul><li>The uppermost parts of the respiratory tract, containing the olfactory receptors.</li><li>Elongated wedge-shaped spaces with a large inferior base and a narrow superior apex.</li><li>The skeletal framework consists mainly of bone and cartilage.</li><li><strong>Nares:</strong> the external opening of the nose. <strong>Choanae:</strong> open into the nasopharynx.</li></ul><p><strong>External nose.</strong> Nasal bone, frontal process of the maxilla, lateral process of the septal cartilage, superior margin of the septal cartilage, major alar cartilage and minor alar cartilages, with the lacrimal bone and nasolacrimal groove behind.</p><p><strong>Lateral wall.</strong> The conchae divide each nasal cavity into four air channels:</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Channel</th><th scope='col'>Where it lies</th></tr></thead><tbody><tr><th scope='row'>Inferior nasal meatus</th><td>Between the inferior concha and the nasal floor</td></tr><tr><th scope='row'>Middle nasal meatus</th><td>Between the inferior and middle conchae</td></tr><tr><th scope='row'>Superior nasal meatus</th><td>Between the middle and superior conchae</td></tr><tr><th scope='row'>Spheno-ethmoidal recess</th><td>Between the superior concha and the nasal roof</td></tr></tbody></table></div>"
+   "html": "<p>The <strong>nasal cavities</strong> are the uppermost parts of the respiratory tract and hold the olfactory receptors. Each is an elongated wedge-shaped space with a large inferior base and a narrow superior apex, on a skeletal framework made mainly of bone and cartilage. The <strong>nares</strong> are the external openings of the nose; the <strong>choanae</strong> open at the back into the nasopharynx.</p><p><strong>External nose</strong>: nasal bone, frontal process of the maxilla, lateral process and superior margin of the septal cartilage, major alar cartilage and minor alar cartilages. The lacrimal bone and nasolacrimal groove lie behind.</p><p><strong>Lateral wall</strong>. The <strong>conchae</strong> are bony shelves hanging from the lateral wall; the inferior, middle and superior conchae divide each nasal cavity into four air channels. A <strong>meatus</strong> is the channel under a concha, and each meatus takes the name of the concha that roofs it.</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Channel</th><th scope='col'>Where it lies</th></tr></thead><tbody><tr><th scope='row'>Inferior nasal meatus</th><td>Between the inferior concha and the nasal floor</td></tr><tr><th scope='row'>Middle nasal meatus</th><td>Between the inferior and middle conchae</td></tr><tr><th scope='row'>Superior nasal meatus</th><td>Between the middle and superior conchae</td></tr><tr><th scope='row'>Spheno-ethmoidal recess</th><td>Between the superior concha and the nasal roof</td></tr></tbody></table></div>"
   },
   {
    "id": "sinuses",
    "title": "The paranasal sinuses",
-   "html": "<p>Invaginations from the nasal cavity that drain into spaces associated with the lateral nasal wall. There are <strong>four</strong> paranasal air sinuses: the ethmoidal cells, sphenoidal, maxillary and frontal sinuses.</p><p><strong>Functions:</strong> they make the skull lighter and add resonance to the voice. <strong>Infection causes sinusitis.</strong></p><p><strong>Development:</strong> rudimentary or even absent at birth; enlarge rapidly at the age of 6 to 7 years, then again after puberty. They increase in size through enlargement of the bones from birth to adult life, and resorption of bone in old age. All are lined by respiratory epithelium.</p>"
+   "html": "<p>The <strong>paranasal sinuses</strong> are air-filled invaginations from the nasal cavity into the surrounding bones, and each drains back into a space on the lateral nasal wall. There are <strong>four</strong>: the ethmoidal cells and the sphenoidal, maxillary and frontal sinuses. All are lined by <strong>respiratory epithelium</strong>.</p><p><strong>Functions</strong>: they make the skull lighter and add resonance to the voice. Infection of their lining is <strong>sinusitis</strong>.</p><p><strong>Growth</strong>: rudimentary or even absent at birth, they enlarge rapidly at 6 to 7 years and again after puberty. They grow as the bones enlarge from birth to adult life, and enlarge further in old age as bone is resorbed.</p>"
   },
   {
    "id": "each",
    "title": "Sinus by sinus",
-   "html": "<h3>Frontal sinuses</h3><ul><li>One on each side. Variable in size and the most superior of the sinuses, averaging <strong>2.5 cm</strong>. Each is triangular in shape.</li><li>Rudimentary at birth and usually well developed by the age of 7 or 8.</li><li>Drains onto the lateral wall of the <strong>middle meatus</strong> via the frontonasal duct.</li><li><strong>Nerves:</strong> branches of the supraorbital and supratrochlear nerves from the ophthalmic nerve (V1). <strong>Blood:</strong> branches of the anterior ethmoidal, supraorbital and supratrochlear arteries.</li></ul><h3>Ethmoidal sinus</h3><ul><li>Composed of three sets of ethmoidal air cells: <strong>anterior, middle and posterior</strong>, with 3 to 18 cells on each side.</li><li>The thin-walled, bony, honeycombed spaces collectively form the <strong>ethmoidal labyrinth</strong>, between the orbits and the nasal fossae. It may invade any of the other three sinuses.</li><li><strong>Ethmoid bulla:</strong> the middle ethmoid air cells produce this swelling on the lateral wall of the middle meatus.</li><li><strong>Nerves:</strong> the anterior and posterior ethmoidal branches of the nasociliary nerve (V1), and the maxillary nerve (V2) via orbital branches from the pterygopalatine ganglion. <strong>Blood:</strong> branches of the anterior and posterior ethmoidal arteries. <strong>Lymph:</strong> submandibular nodes (anterior and middle cells), retropharyngeal nodes (posterior cells).</li></ul><h3>Maxillary sinuses</h3><ul><li>One on each side, the <strong>largest</strong> of the paranasal sinuses, about 3.5 x 2.5 x 3.5 cm. It completely fills the body of the maxilla and is pyramidal in shape.</li><li><strong>Roof:</strong> the inferior orbital margin. <strong>Floor:</strong> the alveolus of the maxilla. <strong>Base:</strong> the lateral wall of the nose. <strong>Apex:</strong> the zygomatic process of the maxilla.</li><li><strong>Nerves:</strong> the infraorbital and alveolar branches of the maxillary nerve (V2). <strong>Blood:</strong> branches from the infraorbital and superior alveolar branches of the maxillary arteries. <strong>Lymph:</strong> the submandibular nodes.</li></ul><h3>Sphenoidal sinuses</h3><ul><li>Two large, irregularly shaped cavities separated by a septum.</li><li><strong>Superior:</strong> the hypophyseal fossa, pituitary gland and optic chiasma. <strong>Inferior:</strong> the nasopharynx and pterygoid canal. <strong>Medial:</strong> the other sphenoid bone. <strong>Lateral:</strong> the cavernous sinus, internal carotid artery and cranial nerves III, IV, V1, V2 and VI.</li><li><strong>Nerves:</strong> a branch of the ophthalmic nerve (V1) and the maxillary nerve (V2). <strong>Blood:</strong> branches of the pharyngeal arteries from the maxillary arteries.</li></ul>"
+   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Frontal</th><th scope='col'>Ethmoidal</th><th scope='col'>Maxillary</th><th scope='col'>Sphenoidal</th></tr></thead><tbody><tr><th scope='row'>Number and shape</th><td>One each side, triangular</td><td>Three sets of air cells, anterior, middle and posterior; 3 to 18 cells each side</td><td>One each side, pyramidal</td><td>Two large, irregular cavities separated by a septum</td></tr><tr><th scope='row'>Size</th><td>Variable, average 2.5 cm; the most superior sinus</td><td>Small cells</td><td>The <strong>largest</strong>, about 3.5 x 2.5 x 3.5 cm; fills the body of the maxilla</td><td>Large</td></tr><tr><th scope='row'>Nerves</th><td>Supraorbital and supratrochlear nerves, from V1</td><td>Anterior and posterior ethmoidal branches of the nasociliary nerve (V1); V2 by orbital branches from the pterygopalatine ganglion</td><td>Infraorbital and alveolar branches of V2</td><td>A branch of V1 and V2</td></tr><tr><th scope='row'>Arteries</th><td>Anterior ethmoidal, supraorbital, supratrochlear</td><td>Anterior and posterior ethmoidal</td><td>Infraorbital and superior alveolar branches of the maxillary arteries</td><td>Pharyngeal branches of the maxillary arteries</td></tr><tr><th scope='row'>Lymph</th><td>Not given</td><td>Submandibular nodes for anterior and middle cells; retropharyngeal nodes for posterior cells</td><td>Submandibular nodes</td><td>Not given</td></tr></tbody></table></div><p><strong>Frontal sinus</strong>: rudimentary at birth, usually well developed by 7 or 8 years. It drains onto the lateral wall of the middle meatus through the <strong>frontonasal duct</strong>.</p><p><strong>Ethmoidal sinus</strong>: its thin-walled, honeycombed cells together form the <strong>ethmoidal labyrinth</strong>, between the orbits and the nasal fossae, and they may invade any of the other three sinuses. The middle cells bulge the lateral wall of the middle meatus as the <strong>ethmoid bulla</strong>.</p><p><strong>Maxillary sinus</strong>, walls of the pyramid: <strong>roof</strong> the floor of the orbit (the slide words it 'the inferior orbital margin'; the 2023-24 midterm says 'the floor of the orbit'); <strong>floor</strong> the alveolus of the maxilla; <strong>base</strong> the lateral wall of the nose; <strong>apex</strong> the zygomatic process of the maxilla.</p><p><strong>Sphenoidal sinus</strong>, relations: <strong>above</strong>, the hypophyseal fossa, pituitary gland and optic chiasma; <strong>below</strong>, the nasopharynx and pterygoid canal; <strong>medially</strong>, the other sphenoidal sinus; <strong>laterally</strong>, the cavernous sinus, internal carotid artery and cranial nerves III, IV, V1, V2 and VI. The dividing septum is usually off the midline, so the two cavities are rarely equal; past papers mark 'always midline' as false.</p>"
   },
   {
    "id": "openings",
    "title": "Where each sinus opens",
-   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Sinus</th><th scope='col'>Opening</th><th scope='col'>Location</th><th scope='col'>Constancy</th></tr></thead><tbody><tr><th scope='row'>Maxillary</th><td>Maxillary ostium</td><td>Middle meatus via the ethmoidal infundibulum</td><td>Constant</td></tr><tr><th scope='row'>Maxillary</th><td>Accessory maxillary ostium</td><td>Middle meatus</td><td>Inconstant</td></tr><tr><th scope='row'>Frontal</th><td>Frontonasal duct, frontal ostium</td><td>Frontal recess of the middle meatus</td><td>Constant</td></tr><tr><th scope='row'>Frontal</th><td></td><td>Middle meatus via the ethmoidal infundibulum</td><td>Inconstant</td></tr><tr><th scope='row'>Ethmoidal, posterior cells</th><td>Ostia of the posterior ethmoidal air cells</td><td>Superior meatus</td><td>Constant</td></tr><tr><th scope='row'>Ethmoidal, middle cells</th><td>Ostia of the middle ethmoidal air cells</td><td>Middle meatus</td><td>Constant</td></tr><tr><th scope='row'>Ethmoidal, anterior cells</th><td>Ostia of the anterior ethmoidal air cells</td><td>Middle meatus via the ethmoidal infundibulum, or via the frontal recess</td><td>Inconstant</td></tr><tr><th scope='row'>Sphenoidal</th><td>Sphenoidal ostium</td><td>Spheno-ethmoidal recess</td><td>Constant</td></tr></tbody></table></div>"
+   "html": "<p>An <strong>ostium</strong> is the opening of a sinus into the nasal cavity. The <strong>ethmoidal infundibulum</strong> is a channel in the middle meatus that several ostia open into.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Sinus</th><th scope='col'>Opening</th><th scope='col'>Location</th><th scope='col'>Constancy</th></tr></thead><tbody><tr><th scope='row'>Maxillary</th><td>Maxillary ostium</td><td>Middle meatus via the ethmoidal infundibulum</td><td>Constant</td></tr><tr><th scope='row'>Maxillary</th><td>Accessory maxillary ostium</td><td>Middle meatus</td><td>Inconstant</td></tr><tr><th scope='row'>Frontal</th><td>Frontonasal duct, frontal ostium</td><td>Frontal recess of the middle meatus</td><td>Constant</td></tr><tr><th scope='row'>Frontal</th><td></td><td>Middle meatus via the ethmoidal infundibulum</td><td>Inconstant</td></tr><tr><th scope='row'>Ethmoidal, posterior cells</th><td>Ostia of the posterior ethmoidal air cells</td><td>Superior meatus</td><td>Constant</td></tr><tr><th scope='row'>Ethmoidal, middle cells</th><td>Ostia of the middle ethmoidal air cells</td><td>Middle meatus</td><td>Constant</td></tr><tr><th scope='row'>Ethmoidal, anterior cells</th><td>Ostia of the anterior ethmoidal air cells</td><td>Middle meatus via the ethmoidal infundibulum, or via the frontal recess</td><td>Inconstant</td></tr><tr><th scope='row'>Sphenoidal</th><td>Sphenoidal ostium</td><td>Spheno-ethmoidal recess</td><td>Constant</td></tr><tr><th scope='row'>Not a sinus</th><td>Nasolacrimal duct</td><td>Inferior meatus</td><td></td></tr></tbody></table></div><p>The middle meatus is the busiest channel: maxillary, frontal and anterior and middle ethmoidal openings all reach it. The posterior ethmoidal cells use the superior meatus, and the sphenoid uses the spheno-ethmoidal recess above the superior concha (the nasal cavity lecture lists it with the superior meatus region; give the recess). No sinus opens into the inferior meatus, which takes only the nasolacrimal duct.</p>"
   }
  ],
  "exam": [
@@ -10868,7 +10863,7 @@ SINA.lectures["anat3-sinuses"] = {
   "Sinuses are rudimentary at birth, enlarge at 6 to 7 years, then after puberty; lined by respiratory epithelium.",
   "Frontal sinus: average 2.5 cm, triangular, drains to the middle meatus via the frontonasal duct, supplied by V1.",
   "Ethmoidal: three sets of cells, 3 to 18 per side; ethmoid bulla from the middle cells; V1 and V2 supply.",
-  "Maxillary: the largest, 3.5 x 2.5 x 3.5 cm; roof the inferior orbital margin, floor the alveolus, base the lateral nasal wall, apex the zygomatic process; V2 supply.",
+  "Maxillary: the largest, 3.5 x 2.5 x 3.5 cm; roof the floor of the orbit, floor the alveolus, base the lateral nasal wall, apex the zygomatic process; V2 supply.",
   "Sphenoidal: pituitary and optic chiasma above, cavernous sinus and CN III, IV, V1, V2, VI laterally.",
   "Openings: maxillary, frontal and anterior/middle ethmoidal to the middle meatus; posterior ethmoidal to the superior meatus; sphenoidal to the spheno-ethmoidal recess.",
   "The nasolacrimal duct opens into the inferior meatus."
@@ -11268,274 +11263,337 @@ SINA.lectures["anat3-sinuses"] = {
  },
  "mcqs": [
   {
-   "q": "What is the shape of the nasal cavity?",
-   "options": [
-    "An elongated wedge",
-    "A sphere with a single opening",
-    "A flat sheet between the orbits",
-    "A cone with its base at the roof"
-   ],
-   "answer": 0,
-   "why": "The nasal cavities are the uppermost parts of the respiratory tract and contain the olfactory receptors. They are elongated wedge-shaped spaces with a large inferior base and a narrow superior apex.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-sinuses/02.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 2
-    }
-   ]
-  },
-  {
-   "q": "What are the nares and the choanae?",
-   "options": [
-    "The nares open into the pharynx; the choanae onto the face",
-    "Nares outside, choanae to the nasopharynx",
-    "Both are openings of the maxillary sinus",
-    "Both are parts of the nasal septum"
-   ],
-   "answer": 1,
-   "why": "The skeletal framework consists mainly of bone and cartilage. Nares: the external opening of the nose. Choanae: open into the nasopharynx.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-sinuses/02.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 2
-    }
-   ]
-  },
-  {
    "q": "Into how many air channels do the conchae divide each nasal cavity?",
    "options": [
-    "Two",
-    "Three",
     "Four",
-    "Five"
+    "Five",
+    "Three",
+    "Two"
    ],
-   "answer": 2,
-   "why": "The conchae divide each nasal cavity into four air channels: the inferior, middle and superior meatuses and the spheno-ethmoidal recess.",
+   "why": "The three conchae bound four air channels: the inferior, middle and superior meatuses and the spheno-ethmoidal recess above the superior concha.",
    "slides": [
     {
      "src": "files/slides/anat3-sinuses/06.jpg",
      "lec": "Nose and paranasal sinuses",
      "n": 6
     }
-   ]
+   ],
+   "answer": 0,
+   "notes": [
+    "",
+    "Three conchae can bound only four channels, not five.",
+    "Three counts the meatuses and forgets the spheno-ethmoidal recess.",
+    "Two channels would leave out the superior meatus and the recess."
+   ],
+   "tags": [
+    "nasal cavity - air channels"
+   ],
+   "level": "recall",
+   "sec": "nasal",
+   "miss": [
+    null,
+    "channel-count",
+    "recess-forgotten",
+    "channel-count"
+   ],
+   "whyNot": [
+    null,
+    "Three conchae can bound only four channels, not five.",
+    "Three counts the meatuses and forgets the spheno-ethmoidal recess.",
+    "Two channels would leave out the superior meatus and the recess."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Which air channel lies between the superior concha and the nasal roof?",
+      "options": [
+       "Frontal recess",
+       "Spheno-ethmoidal recess",
+       "Middle meatus",
+       "Superior meatus"
+      ],
+      "answer": 1,
+      "why": "The spheno-ethmoidal recess is the fourth channel, above the superior concha; the sphenoidal sinus opens into it.",
+      "notes": [
+       "The frontal recess is part of the middle meatus.",
+       "",
+       "The middle meatus lies under the middle concha.",
+       "The superior meatus lies under the superior concha."
+      ],
+      "tags": [
+       "nasal cavity - spheno-ethmoidal recess"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Where is the middle nasal meatus?",
    "options": [
-    "Between the inferior concha and the nasal floor",
     "Between the middle and superior conchae",
+    "Between the inferior concha and the nasal floor",
     "Between the superior concha and the nasal roof",
     "Between the inferior and middle conchae"
    ],
-   "answer": 3,
-   "why": "Inferior meatus: between the inferior concha and the nasal floor. Middle meatus: between the inferior and middle conchae. Superior meatus: between the middle and superior conchae. Spheno-ethmoidal recess: between the superior concha and the nasal roof.",
+   "why": "Each meatus lies under the concha of the same name, so the middle meatus is between the middle concha above and the inferior concha below.",
    "slides": [
     {
      "src": "files/slides/anat3-sinuses/06.jpg",
      "lec": "Nose and paranasal sinuses",
      "n": 6
     }
-   ]
-  },
-  {
-   "q": "How many paranasal air sinuses are there?",
-   "options": [
-    "Two",
-    "Four",
-    "Three",
-    "Six"
-   ],
-   "answer": 1,
-   "why": "There are four paranasal air sinuses: the ethmoidal cells, sphenoidal, maxillary and frontal sinuses. They are invaginations from the nasal cavity that drain into spaces associated with the lateral nasal wall.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-sinuses/08.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 8
-    }
-   ]
-  },
-  {
-   "q": "What are the stated functions of the paranasal sinuses?",
-   "options": [
-    "Warming the blood and filtering it",
-    "Producing mucus for the whole airway",
-    "Supporting the eyeball in the orbit",
-    "Lightening the skull"
    ],
    "answer": 3,
-   "why": "The lecture gives two: they make the skull lighter and add resonance to the voice. Infection causes sinusitis.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-sinuses/08.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 8
-    }
-   ]
-  },
-  {
-   "q": "At what age do the sinuses enlarge rapidly?",
-   "options": [
-    "At 6 to 7 years",
-    "At birth",
-    "At 2 to 3 years only",
-    "Only after the age of 60"
+   "notes": [
+    "That is the superior meatus.",
+    "That is the inferior meatus.",
+    "That is the spheno-ethmoidal recess.",
+    ""
    ],
-   "answer": 0,
-   "why": "The sinuses are rudimentary or even absent at birth, enlarge rapidly at the age of 6 to 7 years, then again after puberty. They increase in size through enlargement of the bones from birth to adult life, and resorption of bone in old age.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-sinuses/11.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 11
-    }
-   ]
-  },
-  {
-   "q": "What lines the paranasal sinuses?",
-   "options": [
-    "Stratified squamous epithelium",
-    "Cuboidal epithelium only",
-    "Respiratory epithelium",
-    "Cartilage"
+   "tags": [
+    "nasal cavity - meatuses"
    ],
-   "answer": 2,
-   "why": "The sinuses are lined by a respiratory epithelium, continuous with the lining of the nasal cavity.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-sinuses/11.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 11
-    }
-   ]
-  },
-  {
-   "q": "What is the average size of a frontal sinus?",
-   "options": [
-    "About 0.5 cm",
-    "About 5 cm",
-    "About 10 cm",
-    "About 2.5 cm"
+   "level": "recall",
+   "sec": "nasal",
+   "miss": [
+    "meatus-above-its-concha",
+    "meatus-level-swap",
+    "recess-vs-meatus",
+    null
    ],
-   "answer": 3,
-   "why": "There is one frontal sinus on each side. They are variable in size and are the most superior of the sinuses, with an average size of 2.5 cm, and each is triangular in shape.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-sinuses/12.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 12
-    }
-   ]
+   "whyNot": [
+    "That is the superior meatus.",
+    "That is the inferior meatus.",
+    "That is the spheno-ethmoidal recess.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which concha roofs the superior meatus?",
+      "options": [
+       "Middle concha",
+       "The nasal roof",
+       "Superior concha",
+       "Inferior concha"
+      ],
+      "answer": 2,
+      "why": "A meatus is named after the concha above it: the superior meatus sits under the superior concha, between it and the middle concha.",
+      "notes": [
+       "The middle concha roofs the middle meatus.",
+       "The nasal roof is above the spheno-ethmoidal recess.",
+       "",
+       "The inferior concha roofs the inferior meatus."
+      ],
+      "tags": [
+       "nasal cavity - meatuses"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "What lies between the inferior concha and the nasal floor?",
+      "options": [
+       "Inferior meatus",
+       "Nasolacrimal groove",
+       "Middle meatus",
+       "Choana"
+      ],
+      "answer": 0,
+      "why": "The inferior meatus is the lowest channel, under the inferior concha; the nasolacrimal duct opens into it.",
+      "notes": [
+       "",
+       "The nasolacrimal groove and canal carry the duct that opens into the inferior meatus; it is not the channel itself.",
+       "The middle meatus is above the inferior concha.",
+       "The choanae open into the nasopharynx."
+      ],
+      "tags": [
+       "nasal cavity - meatuses"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Where does the frontal sinus drain?",
    "options": [
-    "Into the middle meatus",
+    "Into the inferior meatus",
     "Into the superior meatus",
-    "Into the spheno-ethmoidal recess",
-    "Into the inferior meatus"
+    "Into the middle meatus",
+    "Into the spheno-ethmoidal recess"
    ],
-   "answer": 0,
-   "why": "The frontal sinus is rudimentary at birth and usually well developed by the age of 7 or 8. It drains onto the lateral wall of the middle meatus via the frontonasal duct.",
+   "why": "The frontal sinus drains onto the lateral wall of the middle meatus through the frontonasal duct, at the frontal recess.",
    "slides": [
     {
      "src": "files/slides/anat3-sinuses/12.jpg",
      "lec": "Nose and paranasal sinuses",
      "n": 12
     }
-   ]
-  },
-  {
-   "q": "Which nerves supply the frontal sinus?",
-   "options": [
-    "Branches of the maxillary nerve",
-    "The facial nerve",
-    "The supraorbital nerve",
-    "The olfactory nerve"
    ],
    "answer": 2,
-   "why": "The frontal sinus is supplied by branches of the supraorbital nerve and supratrochlear nerve from the ophthalmic nerve (V1). Its blood supply comes from branches of the anterior ethmoidal, supraorbital and supratrochlear arteries.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-sinuses/13.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 13
-    }
-   ]
-  },
-  {
-   "q": "How many sets of ethmoidal air cells are there?",
-   "options": [
-    "Two: anterior and posterior only, no middle",
-    "Three: anterior, middle and posterior",
-    "Four",
-    "One continuous cavity"
+   "notes": [
+    "The inferior meatus takes the nasolacrimal duct, no sinus.",
+    "The superior meatus takes the posterior ethmoidal cells.",
+    "",
+    "The spheno-ethmoidal recess takes the sphenoidal sinus."
    ],
-   "answer": 1,
-   "why": "The ethmoidal sinus is composed of three sets of ethmoidal air cells: anterior, middle and posterior. There are 3 to 18 ethmoid air cells on each side.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-sinuses/14.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 14
-    }
-   ]
+   "tags": [
+    "frontal sinus - opening"
+   ],
+   "level": "recall",
+   "sec": "openings",
+   "miss": [
+    "sinus-to-inferior-meatus",
+    "highest-sinus-highest-opening",
+    null,
+    "frontal-to-recess"
+   ],
+   "whyNot": [
+    "The inferior meatus takes the nasolacrimal duct, no sinus.",
+    "The superior meatus takes the posterior ethmoidal cells.",
+    null,
+    "The spheno-ethmoidal recess takes the sphenoidal sinus."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What opens into the inferior meatus?",
+      "options": [
+       "Sphenoidal ostium",
+       "Maxillary ostium",
+       "Frontonasal duct",
+       "Nasolacrimal duct"
+      ],
+      "answer": 3,
+      "why": "The nasolacrimal duct is the only opening in the inferior meatus; no sinus drains there.",
+      "notes": [
+       "The sphenoidal ostium is in the spheno-ethmoidal recess.",
+       "The maxillary ostium is in the middle meatus.",
+       "The frontonasal duct ends in the middle meatus.",
+       ""
+      ],
+      "tags": [
+       "nasal cavity - nasolacrimal duct"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which sinus drains into the superior meatus?",
+      "options": [
+       "Frontal sinus",
+       "Posterior ethmoidal cells",
+       "Maxillary sinus",
+       "Sphenoidal sinus"
+      ],
+      "answer": 1,
+      "why": "Only the posterior ethmoidal cells open into the superior meatus; the frontal sinus, though highest, drains down into the middle meatus.",
+      "notes": [
+       "The frontal sinus drains to the middle meatus.",
+       "",
+       "The maxillary sinus opens into the middle meatus.",
+       "The sphenoid opens into the spheno-ethmoidal recess."
+      ],
+      "tags": [
+       "paranasal sinuses - openings"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "What is the ethmoid bulla?",
    "options": [
+    "A swelling of the meatus wall",
     "A bony spur of the nasal septum",
     "The opening of the maxillary sinus",
-    "A thickening of the inferior concha",
-    "A swelling of the meatus wall"
+    "A thickening of the inferior concha"
    ],
-   "answer": 3,
-   "why": "The thin-walled, bony, honeycombed spaces collectively form the ethmoidal labyrinth, located between the orbits and the nasal fossae. The ethmoid bulla is produced by the middle ethmoid air cells and swells the lateral wall of the middle meatus.",
+   "why": "The middle ethmoidal cells bulge the lateral wall of the middle meatus; that swelling is the ethmoid bulla.",
    "slides": [
     {
      "src": "files/slides/anat3-sinuses/14.jpg",
      "lec": "Nose and paranasal sinuses",
      "n": 14
     }
-   ]
-  },
-  {
-   "q": "Which nerves supply the ethmoidal sinus?",
-   "options": [
-    "The supraorbital and supratrochlear nerves only",
-    "The infraorbital and alveolar nerves only",
-    "The nasociliary nerve and V2",
-    "The olfactory nerve"
-   ],
-   "answer": 2,
-   "why": "It is innervated by the anterior and posterior ethmoidal branches of the nasociliary nerve from the ophthalmic nerve (V1), and by the maxillary nerve (V2) via orbital branches from the pterygopalatine ganglion.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-sinuses/15.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 15
-    }
-   ]
-  },
-  {
-   "q": "Where does the ethmoidal sinus drain its lymph?",
-   "options": [
-    "Submandibular nodes",
-    "Submental nodes only",
-    "Preauricular nodes only",
-    "Occipital nodes"
    ],
    "answer": 0,
-   "why": "Primary lymphatic drainage: submandibular lymph nodes for the anterior and middle ethmoid sinuses, and retropharyngeal lymph nodes for the posterior ethmoid sinus.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-sinuses/15.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 15
-    }
-   ]
+   "notes": [
+    "",
+    "The bulla is on the lateral wall, not the septum.",
+    "The maxillary ostium opens into the middle meatus through the ethmoidal infundibulum; the bulla is a swelling of air cells.",
+    "The bulla is made by ethmoid air cells, not by a concha."
+   ],
+   "tags": [
+    "ethmoidal sinus - ethmoid bulla"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    null,
+    "bulla-on-septum",
+    "bulla-is-ostium",
+    "bulla-is-concha"
+   ],
+   "whyNot": [
+    null,
+    "The bulla is on the lateral wall, not the septum.",
+    "The maxillary ostium opens into the middle meatus through the ethmoidal infundibulum; the bulla is a swelling of air cells.",
+    "The bulla is made by ethmoid air cells, not by a concha."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Which air cells produce the ethmoid bulla?",
+      "options": [
+       "Posterior ethmoidal cells",
+       "Anterior ethmoidal cells",
+       "Middle ethmoidal cells",
+       "Sphenoidal cells"
+      ],
+      "answer": 2,
+      "why": "The middle ethmoidal cells push the lateral wall of the middle meatus into a swelling, the bulla.",
+      "notes": [
+       "The posterior cells drain to the superior meatus.",
+       "The anterior cells open into the middle meatus but do not make the bulla.",
+       "",
+       "The sphenoid is a separate sinus, not ethmoidal cells."
+      ],
+      "tags": [
+       "ethmoidal sinus - ethmoid bulla"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Where is the ethmoid bulla?",
+      "options": [
+       "On the lateral wall of the middle meatus",
+       "On the nasal septum",
+       "In the roof of the spheno-ethmoidal recess",
+       "On the lateral wall of the inferior meatus"
+      ],
+      "answer": 0,
+      "why": "It is a swelling of the lateral wall of the middle meatus, made by the middle ethmoidal cells.",
+      "notes": [
+       "",
+       "The septum is the medial wall.",
+       "The recess lies above the superior concha.",
+       "The inferior meatus has only the nasolacrimal duct."
+      ],
+      "tags": [
+       "ethmoidal sinus - ethmoid bulla"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which is the largest paranasal sinus?",
@@ -11545,85 +11603,345 @@ SINA.lectures["anat3-sinuses"] = {
     "The sphenoidal sinus",
     "The ethmoidal sinus"
    ],
-   "answer": 1,
-   "why": "There is one on each side, and it is the largest of the paranasal sinuses, about 3.5 x 2.5 x 3.5 cm. It completely fills the body of the maxilla and is pyramidal in shape.",
+   "why": "The maxillary sinus, about 3.5 x 2.5 x 3.5 cm, fills the whole body of the maxilla and is the largest paranasal sinus.",
    "slides": [
     {
      "src": "files/slides/anat3-sinuses/18.jpg",
      "lec": "Nose and paranasal sinuses",
      "n": 18
     }
-   ]
+   ],
+   "answer": 1,
+   "notes": [
+    "The frontal averages 2.5 cm.",
+    "",
+    "The sphenoidal cavities are large, but the lecture names the maxillary as the largest.",
+    "The ethmoidal sinus is 3 to 18 small cells per side, not one big cavity."
+   ],
+   "tags": [
+    "maxillary sinus - size"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    "frontal-largest",
+    null,
+    "sphenoid-largest",
+    "ethmoid-one-cavity"
+   ],
+   "whyNot": [
+    "The frontal averages 2.5 cm.",
+    null,
+    "The sphenoidal cavities are large, but the lecture names the maxillary as the largest.",
+    "The ethmoidal sinus is 3 to 18 small cells per side, not one big cavity."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What is the average size of a frontal sinus?",
+      "options": [
+       "About 5 cm",
+       "About 2.5 cm",
+       "About 0.5 cm",
+       "About 10 cm"
+      ],
+      "answer": 1,
+      "why": "Frontal sinuses are variable but average 2.5 cm; the maxillary is bigger, about 3.5 x 2.5 x 3.5 cm.",
+      "notes": [
+       "Bigger than the lecture's average.",
+       "",
+       "Too small.",
+       "Far too large."
+      ],
+      "tags": [
+       "frontal sinus - size"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which sinus completely fills the body of the maxilla?",
+      "options": [
+       "Posterior ethmoidal cells",
+       "Frontal sinus",
+       "Ethmoidal labyrinth",
+       "Maxillary sinus"
+      ],
+      "answer": 3,
+      "why": "The maxillary sinus fills the body of the maxilla, which is why it is the largest.",
+      "notes": [
+       "Small cells in the ethmoid, opening into the superior meatus.",
+       "The frontal is a 2.5 cm triangle in the frontal bone.",
+       "The labyrinth is many small cells.",
+       ""
+      ],
+      "tags": [
+       "maxillary sinus - size"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Why is the ethmoidal sinus not counted as one large cavity?",
+      "options": [
+       "It lies only on one side",
+       "It disappears in adult life",
+       "It is 3 to 18 small air cells",
+       "It is filled by the middle concha"
+      ],
+      "answer": 2,
+      "why": "The ethmoidal sinus is a labyrinth of small thin-walled cells, in three sets, between the orbits and the nasal fossae.",
+      "notes": [
+       "It is on both sides.",
+       "It is present in adults.",
+       "",
+       "The concha is on the nasal wall, not inside the sinus."
+      ],
+      "tags": [
+       "ethmoidal sinus - air cells"
+      ],
+      "level": "understanding"
+     },
+     {
+      "q": "Why is the maxillary sinus the largest paranasal sinus?",
+      "options": [
+       "It completely fills the body of the maxilla",
+       "It opens into all three meatuses",
+       "It includes the middle ethmoidal cells",
+       "It extends into the frontal bone"
+      ],
+      "answer": 0,
+      "why": "It occupies the whole body of the maxilla, about 3.5 x 2.5 x 3.5 cm.",
+      "notes": [
+       "",
+       "It opens only into the middle meatus.",
+       "The ethmoidal cells are a separate sinus.",
+       "It stays in the maxilla."
+      ],
+      "tags": [
+       "maxillary sinus - size"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
   },
   {
    "q": "What forms the roof of the maxillary sinus?",
    "options": [
-    "The alveolus of the maxilla",
     "The lateral wall of the nose",
-    "The inferior orbital margin",
-    "The zygomatic process of the maxilla"
+    "The alveolus of the maxilla",
+    "The zygomatic process of the maxilla",
+    "The floor of the orbit"
    ],
-   "answer": 2,
-   "why": "The maxillary sinus is pyramidal: roof, the inferior orbital margin; floor, the alveolus of the maxilla; base, the lateral wall of the nose; apex, the zygomatic process of the maxilla.",
+   "why": "Roof: the floor of the orbit; the slide words it 'the inferior orbital margin', and the 2023-24 midterm says 'the roof of maxillary sinus is the floor of the orbit'. Floor: the alveolus. Base: the lateral nasal wall. Apex: the zygomatic process.",
    "slides": [
     {
      "src": "files/slides/anat3-sinuses/18.jpg",
      "lec": "Nose and paranasal sinuses",
      "n": 18
     }
-   ]
-  },
-  {
-   "q": "Which nerve innervates the maxillary sinus?",
-   "options": [
-    "The ophthalmic nerve",
-    "The mandibular nerve",
-    "The facial nerve",
-    "The maxillary nerve"
    ],
    "answer": 3,
-   "why": "It is innervated by the infraorbital and alveolar branches of the maxillary nerve (V2), receives blood through branches from the infraorbital and superior alveolar branches of the maxillary arteries, and drains its lymph to the submandibular nodes.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-sinuses/19.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 19
-    },
-    {
-     "src": "files/slides/anat3-sinuses/20.jpg",
-     "lec": "Nose and paranasal sinuses",
-     "n": 20
-    }
-   ]
+   "notes": [
+    "The lateral wall of the nose is the base.",
+    "The alveolus of the maxilla is the floor.",
+    "The zygomatic process is the apex.",
+    ""
+   ],
+   "tags": [
+    "maxillary sinus - walls"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    "base-vs-roof",
+    "roof-floor-swap",
+    "apex-vs-roof",
+    null
+   ],
+   "whyNot": [
+    "The lateral wall of the nose is the base.",
+    "The alveolus of the maxilla is the floor.",
+    "The zygomatic process is the apex.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What forms the base of the maxillary pyramid?",
+      "options": [
+       "The zygomatic process",
+       "The lateral wall of the nose",
+       "The floor of the orbit",
+       "The alveolus of the maxilla"
+      ],
+      "answer": 1,
+      "why": "The base of the pyramid faces medially as the lateral nasal wall; the apex points laterally to the zygomatic process.",
+      "notes": [
+       "That is the apex.",
+       "",
+       "That is the roof.",
+       "That is the floor."
+      ],
+      "tags": [
+       "maxillary sinus - walls"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "What forms the floor of the maxillary sinus?",
+      "options": [
+       "The lateral wall of the nose",
+       "The zygomatic process",
+       "The floor of the orbit",
+       "The alveolus of the maxilla"
+      ],
+      "answer": 3,
+      "why": "The floor is the alveolus, which carries the upper teeth; the orbit is above, as the roof.",
+      "notes": [
+       "That is the base.",
+       "That is the apex.",
+       "That is the roof.",
+       ""
+      ],
+      "tags": [
+       "maxillary sinus - walls"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "The apex of the maxillary sinus points toward:",
+      "options": [
+       "The zygomatic process of the maxilla",
+       "The alveolus",
+       "The orbit",
+       "The nasal septum"
+      ],
+      "answer": 0,
+      "why": "The pyramid's apex is lateral, in the zygomatic process.",
+      "notes": [
+       "",
+       "The alveolus is the floor.",
+       "The orbit is the roof.",
+       "The base faces the nose, not the septum."
+      ],
+      "tags": [
+       "maxillary sinus - walls"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which structures lie superior to the sphenoidal sinus?",
    "options": [
     "The nasopharynx and pterygoid canal",
+    "The nasal septum only",
     "The pituitary and optic chiasma",
-    "The cavernous sinus and internal carotid artery",
-    "The nasal septum only"
+    "The cavernous sinus and internal carotid artery"
    ],
-   "answer": 1,
-   "why": "Relations: superior, the hypophyseal fossa, pituitary gland and optic chiasma; inferior, the nasopharynx and pterygoid canal; medial, the other sphenoid bone; lateral, the cavernous sinus, internal carotid artery and cranial nerves III, IV, V1, V2 and VI.",
+   "why": "Above the sphenoidal sinus: the hypophyseal fossa with the pituitary, and the optic chiasma. Below: nasopharynx and pterygoid canal. Laterally: cavernous sinus, internal carotid and CN III, IV, V1, V2, VI.",
    "slides": [
     {
      "src": "files/slides/anat3-sinuses/22.jpg",
      "lec": "Nose and paranasal sinuses",
      "n": 22
     }
-   ]
+   ],
+   "answer": 2,
+   "notes": [
+    "Those lie below it.",
+    "Medially lies the other sphenoidal sinus; the septum is not listed as a relation.",
+    "",
+    "Those lie lateral to it."
+   ],
+   "tags": [
+    "sphenoidal sinus - relations"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    "sphenoid-below-vs-above",
+    "sphenoid-medial",
+    null,
+    "sphenoid-lateral-vs-above"
+   ],
+   "whyNot": [
+    "Those lie below it.",
+    "Medially lies the other sphenoidal sinus; the septum is not listed as a relation.",
+    null,
+    "Those lie lateral to it."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which structures lie below the sphenoidal sinus?",
+      "options": [
+       "The pituitary and optic chiasma",
+       "The frontal sinus",
+       "The nasopharynx and pterygoid canal",
+       "The cavernous sinus and internal carotid"
+      ],
+      "answer": 2,
+      "why": "The sinus sits above the nasopharynx; the pterygoid canal runs below it.",
+      "notes": [
+       "Those are above.",
+       "The frontal sinus is far in front, in the frontal bone.",
+       "",
+       "Those are lateral."
+      ],
+      "tags": [
+       "sphenoidal sinus - relations"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which structures lie lateral to the sphenoidal sinus? (choose all)",
+      "options": [
+       "Nasopharynx",
+       "Internal carotid artery",
+       "Optic chiasma",
+       "Cavernous sinus"
+      ],
+      "answers": [
+       1,
+       3
+      ],
+      "multi": true,
+      "why": "Laterally: the cavernous sinus with the internal carotid and CN III, IV, V1, V2, VI. The chiasma is above, the nasopharynx below.",
+      "notes": [
+       "Below.",
+       "",
+       "Above.",
+       ""
+      ],
+      "tags": [
+       "sphenoidal sinus - relations"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Where does the sphenoidal sinus open?",
    "options": [
     "Into the spheno-ethmoidal recess",
-    "Into the middle nasal meatus, in front",
     "Into the inferior meatus",
-    "Into the superior meatus"
+    "Into the superior meatus",
+    "Into the middle nasal meatus, in front"
    ],
-   "answer": 0,
-   "why": "The sphenoidal sinus opens at the sphenoidal ostium into the spheno-ethmoidal recess, above the superior concha.",
+   "why": "The sphenoidal ostium opens into the spheno-ethmoidal recess, above the superior concha.",
    "slides": [
     {
      "src": "files/slides/anat3-sinuses/06.jpg",
@@ -11635,19 +11953,91 @@ SINA.lectures["anat3-sinuses"] = {
      "lec": "Nose and paranasal sinuses",
      "n": 24
     }
-   ]
+   ],
+   "answer": 0,
+   "notes": [
+    "",
+    "The inferior meatus takes the nasolacrimal duct.",
+    "The superior meatus takes the posterior ethmoidal cells; the recess is above the superior concha.",
+    "The middle meatus takes the maxillary, frontal and anterior and middle ethmoidal openings."
+   ],
+   "tags": [
+    "sphenoidal sinus - opening"
+   ],
+   "level": "recall",
+   "sec": "openings",
+   "miss": [
+    null,
+    "sinus-to-inferior-meatus",
+    "recess-vs-superior-meatus",
+    "sphenoid-to-middle-meatus"
+   ],
+   "whyNot": [
+    null,
+    "The inferior meatus takes the nasolacrimal duct.",
+    "The superior meatus takes the posterior ethmoidal cells; the recess is above the superior concha.",
+    "The middle meatus takes the maxillary, frontal and anterior and middle ethmoidal openings."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Where is the spheno-ethmoidal recess?",
+      "options": [
+       "In the nasopharynx",
+       "Between the superior concha and the nasal roof",
+       "Between the inferior and middle conchae",
+       "Between the middle and superior conchae"
+      ],
+      "answer": 1,
+      "why": "The recess is the channel above the superior concha. The space between the middle and superior conchae is the superior meatus, used by the posterior ethmoidal cells.",
+      "notes": [
+       "The recess is in the nasal cavity, above the choanae.",
+       "",
+       "That is the middle meatus.",
+       "That is the superior meatus."
+      ],
+      "tags": [
+       "nasal cavity - spheno-ethmoidal recess"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which openings reach the middle meatus? (choose all)",
+      "options": [
+       "Maxillary ostium",
+       "Nasolacrimal duct",
+       "Frontonasal duct",
+       "Sphenoidal ostium"
+      ],
+      "answers": [
+       0,
+       2
+      ],
+      "multi": true,
+      "why": "Maxillary, frontal and anterior and middle ethmoidal openings reach the middle meatus. The sphenoid opens into the recess, the nasolacrimal duct into the inferior meatus.",
+      "notes": [
+       "",
+       "Inferior meatus.",
+       "",
+       "Spheno-ethmoidal recess."
+      ],
+      "tags": [
+       "paranasal sinuses - openings"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which sinuses drain into the middle meatus? (choose all)",
    "options": [
     "Maxillary sinus",
-    "Frontal sinus",
+    "Posterior ethmoidal cells",
     "Sphenoidal sinus",
-    "Posterior ethmoidal cells"
-   ],
-   "answers": [
-    0,
-    1
+    "Frontal sinus"
    ],
    "why": "Middle meatus: the maxillary sinus (via the ethmoidal infundibulum), the frontal sinus (via the frontonasal duct) and the anterior and middle ethmoidal cells. The sphenoidal sinus opens into the spheno-ethmoidal recess; the posterior ethmoidal cells into the superior meatus.",
    "slides": [
@@ -11656,19 +12046,96 @@ SINA.lectures["anat3-sinuses"] = {
      "lec": "Nose and paranasal sinuses",
      "n": 24
     }
-   ]
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "notes": [
+    "",
+    "The posterior ethmoidal cells open into the superior meatus.",
+    "The sphenoidal sinus opens into the spheno-ethmoidal recess.",
+    ""
+   ],
+   "tags": [
+    "paranasal sinuses - openings",
+    "middle meatus"
+   ],
+   "level": "recall",
+   "sec": "openings",
+   "miss": [
+    null,
+    "posterior-ethmoid-to-middle-meatus",
+    "sphenoid-to-middle-meatus",
+    null
+   ],
+   "whyNot": [
+    null,
+    "The posterior ethmoidal cells open into the superior meatus.",
+    "The sphenoidal sinus opens into the spheno-ethmoidal recess.",
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which ethmoidal cells open into the middle meatus? (choose all)",
+      "options": [
+       "None of the ethmoidal cells",
+       "Middle cells",
+       "Anterior cells",
+       "Posterior cells"
+      ],
+      "answers": [
+       1,
+       2
+      ],
+      "multi": true,
+      "why": "Anterior cells (via the infundibulum or frontal recess, inconstant) and middle cells open into the middle meatus; posterior cells open into the superior meatus.",
+      "notes": [
+       "Two sets do.",
+       "",
+       "",
+       "They open into the superior meatus."
+      ],
+      "tags": [
+       "ethmoidal sinus - openings"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Where does the sphenoidal ostium open?",
+      "options": [
+       "Inferior meatus",
+       "Superior meatus",
+       "Middle meatus",
+       "Spheno-ethmoidal recess"
+      ],
+      "answer": 3,
+      "why": "The sphenoidal sinus is the only sinus that opens into the spheno-ethmoidal recess.",
+      "notes": [
+       "Nasolacrimal duct.",
+       "Posterior ethmoidal cells.",
+       "Maxillary, frontal, anterior and middle ethmoidal.",
+       ""
+      ],
+      "tags": [
+       "sphenoidal sinus - opening"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which are relations of the sphenoidal sinus laterally? (choose all)",
    "options": [
-    "The cavernous sinus",
-    "The internal carotid artery",
     "The pituitary gland",
-    "The nasopharynx"
-   ],
-   "answers": [
-    0,
-    1
+    "The nasopharynx",
+    "The internal carotid artery",
+    "The cavernous sinus"
    ],
    "why": "Laterally: the cavernous sinus, internal carotid artery and cranial nerves III, IV, V1, V2 and VI. The pituitary gland lies superiorly and the nasopharynx inferiorly.",
    "slides": [
@@ -11677,19 +12144,72 @@ SINA.lectures["anat3-sinuses"] = {
      "lec": "Nose and paranasal sinuses",
      "n": 22
     }
-   ]
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "notes": [
+    "The pituitary gland lies above, in the hypophyseal fossa.",
+    "The nasopharynx lies below.",
+    "",
+    ""
+   ],
+   "tags": [
+    "sphenoidal sinus - relations"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    "sphenoid-above-vs-lateral",
+    "sphenoid-below-vs-lateral",
+    null,
+    null
+   ],
+   "whyNot": [
+    "The pituitary gland lies above, in the hypophyseal fossa.",
+    "The nasopharynx lies below.",
+    null,
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which structures lie above the sphenoidal sinus? (choose all)",
+      "options": [
+       "Pterygoid canal",
+       "Internal carotid artery",
+       "Optic chiasma",
+       "Pituitary gland"
+      ],
+      "answers": [
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "Above: the hypophyseal fossa with the pituitary, and the optic chiasma. The carotid is lateral; the pterygoid canal is below.",
+      "notes": [
+       "Below.",
+       "Lateral.",
+       "",
+       ""
+      ],
+      "tags": [
+       "sphenoidal sinus - relations"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which arteries supply the maxillary sinus? (choose all)",
    "options": [
-    "Infraorbital artery",
-    "Superior alveolar arteries",
     "Supratrochlear artery",
+    "Superior alveolar arteries",
+    "Infraorbital artery",
     "Anterior ethmoidal artery"
-   ],
-   "answers": [
-    0,
-    1
    ],
    "why": "The maxillary sinus receives blood through branches from the infraorbital and superior alveolar branches of the maxillary arteries. The supratrochlear and anterior ethmoidal arteries supply the frontal and ethmoidal sinuses.",
    "slides": [
@@ -11703,19 +12223,100 @@ SINA.lectures["anat3-sinuses"] = {
      "lec": "Nose and paranasal sinuses",
      "n": 15
     }
-   ]
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "The supratrochlear artery supplies the frontal sinus.",
+    "",
+    "",
+    "The anterior ethmoidal artery supplies the frontal and ethmoidal sinuses."
+   ],
+   "tags": [
+    "maxillary sinus - arteries"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    "frontal-vessels-to-maxillary",
+    null,
+    null,
+    "ethmoidal-vessels-to-maxillary"
+   ],
+   "whyNot": [
+    "The supratrochlear artery supplies the frontal sinus.",
+    null,
+    null,
+    "The anterior ethmoidal artery supplies the frontal and ethmoidal sinuses."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which arteries supply the frontal sinus? (choose all)",
+      "options": [
+       "Supraorbital artery",
+       "Anterior ethmoidal artery",
+       "Infraorbital artery",
+       "Supratrochlear artery"
+      ],
+      "answers": [
+       0,
+       1,
+       3
+      ],
+      "multi": true,
+      "why": "Frontal sinus: anterior ethmoidal, supraorbital and supratrochlear arteries. The infraorbital supplies the maxillary sinus.",
+      "notes": [
+       "",
+       "",
+       "Maxillary sinus.",
+       ""
+      ],
+      "tags": [
+       "frontal sinus - arteries"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which arteries supply the ethmoidal sinus? (choose all)",
+      "options": [
+       "Anterior ethmoidal artery",
+       "Pharyngeal branches of the maxillary artery",
+       "Superior alveolar arteries",
+       "Posterior ethmoidal artery"
+      ],
+      "answers": [
+       0,
+       3
+      ],
+      "multi": true,
+      "why": "Ethmoidal sinus: anterior and posterior ethmoidal arteries. Superior alveolar arteries go to the maxillary sinus, pharyngeal branches to the sphenoid.",
+      "notes": [
+       "",
+       "Sphenoidal sinus.",
+       "Maxillary sinus.",
+       ""
+      ],
+      "tags": [
+       "ethmoidal sinus - arteries"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which air channels does the lateral nasal wall contain? (choose all)",
    "options": [
     "Inferior nasal meatus",
-    "Spheno-ethmoidal recess",
     "Ethmoidal labyrinth",
+    "Spheno-ethmoidal recess",
     "Pterygopalatine fossa"
-   ],
-   "answers": [
-    0,
-    1
    ],
    "why": "The conchae divide each nasal cavity into four air channels: the inferior, middle and superior meatuses and the spheno-ethmoidal recess. The ethmoidal labyrinth is the honeycomb of air cells in the ethmoid bone, and the pterygopalatine fossa lies outside the nasal cavity.",
    "slides": [
@@ -11724,31 +12325,130 @@ SINA.lectures["anat3-sinuses"] = {
      "lec": "Nose and paranasal sinuses",
      "n": 6
     }
-   ]
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "",
+    "The ethmoidal labyrinth is the honeycomb of ethmoidal air cells, a sinus, not an air channel.",
+    "",
+    "The pterygopalatine fossa lies outside the nasal cavity."
+   ],
+   "tags": [
+    "nasal cavity - air channels"
+   ],
+   "level": "recall",
+   "sec": "nasal",
+   "miss": [
+    null,
+    "labyrinth-is-channel",
+    null,
+    "fossa-in-nasal-wall"
+   ],
+   "whyNot": [
+    null,
+    "The ethmoidal labyrinth is the honeycomb of ethmoidal air cells, a sinus, not an air channel.",
+    null,
+    "The pterygopalatine fossa lies outside the nasal cavity."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "What is the ethmoidal labyrinth?",
+      "options": [
+       "The ethmoidal air cells",
+       "The bony roof of the inferior meatus",
+       "The channel above the superior concha, at the roof",
+       "The opening of the maxillary sinus in the middle meatus"
+      ],
+      "answer": 0,
+      "why": "The thin-walled ethmoidal cells together form the labyrinth; it is a sinus, not an air channel of the nasal cavity.",
+      "notes": [
+       "",
+       "That is the inferior concha.",
+       "That is the spheno-ethmoidal recess.",
+       "That is the maxillary ostium, in the middle meatus."
+      ],
+      "tags": [
+       "ethmoidal sinus - labyrinth"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which structure is at the arrow?",
    "target": "sphenoid-sinus",
    "options": [
-    "Sphenoid sinus",
+    "Maxillary sinus",
     "Inferior concha",
     "Middle concha",
-    "Maxillary sinus"
+    "Sphenoid sinus"
    ],
-   "answer": 0,
-   "why": "The arrow points to the sphenoid sinus. The fully labelled diagram is on the Visual tab."
+   "why": "The arrow points to the sphenoid sinus. The fully labelled diagram is on the Visual tab.",
+   "answer": 3,
+   "notes": [
+    "The maxillary sinus is the cavity drawn below the inferior meatus in this schematic.",
+    "The inferior concha is the lowest and longest shelf, above the inferior meatus.",
+    "The middle concha is the middle shelf, above the middle meatus.",
+    ""
+   ],
+   "tags": [
+    "identification - sphenoid sinus"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    "id-sphenoid-sinus-as-maxillary-sinus",
+    "id-sphenoid-sinus-as-inferior-concha",
+    "id-sphenoid-sinus-as-middle-concha",
+    null
+   ],
+   "whyNot": [
+    "The maxillary sinus is the cavity drawn below the inferior meatus in this schematic.",
+    "The inferior concha is the lowest and longest shelf, above the inferior meatus.",
+    "The middle concha is the middle shelf, above the middle meatus.",
+    null
+   ]
   },
   {
    "q": "Which structure is at the arrow?",
    "target": "frontal-sinus",
    "options": [
-    "Superior concha",
+    "Sphenoid sinus",
     "Frontal sinus",
     "Nasolacrimal duct",
-    "Sphenoid sinus"
+    "Superior concha"
    ],
+   "why": "The arrow points to the frontal sinus. The fully labelled diagram is on the Visual tab.",
    "answer": 1,
-   "why": "The arrow points to the frontal sinus. The fully labelled diagram is on the Visual tab."
+   "notes": [
+    "The sphenoid sinus is the cavity at the back, above the nasopharynx.",
+    "",
+    "The nasolacrimal duct is the line running down into the inferior meatus.",
+    "The superior concha is the highest and smallest shelf on the lateral wall."
+   ],
+   "tags": [
+    "identification - frontal sinus"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    "id-frontal-sinus-as-sphenoid-sinus",
+    null,
+    "id-frontal-sinus-as-nasolacrimal-duct",
+    "id-frontal-sinus-as-superior-concha"
+   ],
+   "whyNot": [
+    "The sphenoid sinus is the cavity at the back, above the nasopharynx.",
+    null,
+    "The nasolacrimal duct is the line running down into the inferior meatus.",
+    "The superior concha is the highest and smallest shelf on the lateral wall."
+   ]
   },
   {
    "q": "Which structure is at the arrow?",
@@ -11759,32 +12459,1232 @@ SINA.lectures["anat3-sinuses"] = {
     "Superior concha",
     "Inferior concha"
    ],
+   "why": "The arrow points to the superior concha. The fully labelled diagram is on the Visual tab.",
    "answer": 2,
-   "why": "The arrow points to the superior concha. The fully labelled diagram is on the Visual tab."
+   "notes": [
+    "The frontal sinus is at the front, in the frontal bone above the nasal cavity.",
+    "The superior meatus is the channel under the superior concha.",
+    "",
+    "The inferior concha is the lowest and longest shelf, above the inferior meatus."
+   ],
+   "tags": [
+    "identification - superior concha"
+   ],
+   "level": "recall",
+   "sec": "nasal",
+   "miss": [
+    "id-superior-concha-as-frontal-sinus",
+    "id-superior-concha-as-superior-meatus",
+    null,
+    "id-superior-concha-as-inferior-concha"
+   ],
+   "whyNot": [
+    "The frontal sinus is at the front, in the frontal bone above the nasal cavity.",
+    "The superior meatus is the channel under the superior concha.",
+    null,
+    "The inferior concha is the lowest and longest shelf, above the inferior meatus."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which channel lies directly under the superior concha?",
+      "options": [
+       "Inferior meatus",
+       "Superior meatus",
+       "Spheno-ethmoidal recess",
+       "Middle meatus"
+      ],
+      "answer": 1,
+      "why": "A concha is a shelf; the meatus with its name is the channel under it.",
+      "notes": [
+       "Under the inferior concha.",
+       "",
+       "The recess is above the superior concha.",
+       "Under the middle concha."
+      ],
+      "tags": [
+       "nasal cavity - meatuses"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which structure is at the arrow?",
    "target": "middle-concha",
    "options": [
-    "Nasolacrimal duct",
-    "Superior meatus",
+    "Middle concha",
     "Maxillary sinus",
-    "Middle concha"
+    "Nasolacrimal duct",
+    "Superior meatus"
    ],
-   "answer": 3,
-   "why": "The arrow points to the middle concha. The fully labelled diagram is on the Visual tab."
+   "why": "The arrow points to the middle concha. The fully labelled diagram is on the Visual tab.",
+   "answer": 0,
+   "notes": [
+    "",
+    "The maxillary sinus is the cavity drawn below the inferior meatus in this schematic.",
+    "The nasolacrimal duct is the line running down into the inferior meatus.",
+    "The superior meatus is the channel under the superior concha."
+   ],
+   "tags": [
+    "identification - middle concha"
+   ],
+   "level": "recall",
+   "sec": "nasal",
+   "miss": [
+    null,
+    "id-middle-concha-as-maxillary-sinus",
+    "id-middle-concha-as-nasolacrimal-duct",
+    "id-middle-concha-as-superior-meatus"
+   ],
+   "whyNot": [
+    null,
+    "The maxillary sinus is the cavity drawn below the inferior meatus in this schematic.",
+    "The nasolacrimal duct is the line running down into the inferior meatus.",
+    "The superior meatus is the channel under the superior concha."
+   ],
+   "followUps": {
+    "3": [
+     {
+      "q": "Which channel lies under the middle concha?",
+      "options": [
+       "Inferior meatus",
+       "Superior meatus",
+       "Spheno-ethmoidal recess",
+       "Middle meatus"
+      ],
+      "answer": 3,
+      "why": "The middle meatus is under the middle concha, between it and the inferior concha.",
+      "notes": [
+       "Under the inferior concha.",
+       "Under the superior concha.",
+       "Above the superior concha.",
+       ""
+      ],
+      "tags": [
+       "nasal cavity - meatuses"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which structure is at the arrow?",
    "target": "inferior-concha",
    "options": [
-    "Inferior concha",
     "Middle meatus",
     "Middle concha",
-    "Inferior meatus"
+    "Inferior meatus",
+    "Inferior concha"
    ],
-   "answer": 0,
-   "why": "The arrow points to the inferior concha. The fully labelled diagram is on the Visual tab."
+   "why": "The arrow points to the inferior concha. The fully labelled diagram is on the Visual tab.",
+   "answer": 3,
+   "notes": [
+    "The middle meatus is the channel under the middle concha.",
+    "The middle concha is the middle shelf, above the middle meatus.",
+    "The inferior meatus is the channel under the inferior concha.",
+    ""
+   ],
+   "tags": [
+    "identification - inferior concha"
+   ],
+   "level": "recall",
+   "sec": "nasal",
+   "miss": [
+    "id-inferior-concha-as-middle-meatus",
+    "id-inferior-concha-as-middle-concha",
+    "id-inferior-concha-as-inferior-meatus",
+    null
+   ],
+   "whyNot": [
+    "The middle meatus is the channel under the middle concha.",
+    "The middle concha is the middle shelf, above the middle meatus.",
+    "The inferior meatus is the channel under the inferior concha.",
+    null
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "A concha and a meatus differ in that:",
+      "options": [
+       "Both are openings of sinuses",
+       "A meatus is part of the nasal septum",
+       "A concha is a bony shelf; a meatus is the air channel under it",
+       "A concha is an air channel; a meatus is a bony shelf"
+      ],
+      "answer": 2,
+      "why": "Conchae are shelves hanging from the lateral wall; the channels beneath them are the meatuses.",
+      "notes": [
+       "Sinuses open into meatuses; neither is an ostium.",
+       "Both are on the lateral wall.",
+       "",
+       "Reversed."
+      ],
+      "tags": [
+       "nasal cavity - conchae and meatuses"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Paranasal sinuses:",
+   "options": [
+    "The naso-lacrimal duct opens in the superior nasal meatus",
+    "The frontal sinus ostium opens through the fronto-nasal duct into the middle nasal meatus",
+    "The septum dividing the sphenoid sinus is always midline",
+    "The roof of Maxillary sinus is the floor of the orbit"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "True: the frontal ostium drains through the frontonasal duct into the middle meatus, and the maxillary roof is the floor of the orbit (the slides call it the inferior orbital margin). False: the sphenoidal septum is usually off the midline, and the nasolacrimal duct opens into the inferior meatus.",
+   "notes": [
+    "The nasolacrimal duct opens into the inferior meatus; the superior meatus takes the posterior ethmoidal cells.",
+    "",
+    "'Always' is the trap: the septum is usually off the midline, so the two cavities are rarely equal.",
+    ""
+   ],
+   "tags": [
+    "paranasal sinuses - openings",
+    "maxillary sinus - walls",
+    "sphenoidal sinus - septum"
+   ],
+   "level": "recall",
+   "sec": "openings",
+   "miss": [
+    "nasolacrimal-level",
+    null,
+    "sphenoid-septum-midline",
+    null
+   ],
+   "whyNot": [
+    "The nasolacrimal duct opens into the inferior meatus; the superior meatus takes the posterior ethmoidal cells.",
+    null,
+    "'Always' is the trap: the septum is usually off the midline, so the two cavities are rarely equal.",
+    null
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "anat3-midterm-2324",
+    "label": "Past exam 2023-24"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "The inferior nasal meatus:",
+      "options": [
+       "Lies between the inferior concha and the nasal floor",
+       "Receives the maxillary ostium",
+       "Receives the nasolacrimal duct",
+       "Receives the posterior ethmoidal cells"
+      ],
+      "answers": [
+       0,
+       2
+      ],
+      "multi": true,
+      "why": "The inferior meatus, under the inferior concha, takes only the nasolacrimal duct.",
+      "notes": [
+       "",
+       "The maxillary ostium is in the middle meatus.",
+       "",
+       "They open into the superior meatus."
+      ],
+      "tags": [
+       "nasal cavity - nasolacrimal duct"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "The two sphenoidal sinuses:",
+      "options": [
+       "Open into the superior meatus",
+       "Are separated by a septum",
+       "Are always equal in size",
+       "Lie below the pituitary gland"
+      ],
+      "answers": [
+       1,
+       3
+      ],
+      "multi": true,
+      "why": "Two irregular cavities separated by a septum that is usually off the midline; above them lies the pituitary. They open into the spheno-ethmoidal recess.",
+      "notes": [
+       "They open into the spheno-ethmoidal recess.",
+       "",
+       "The off-midline septum makes them unequal.",
+       ""
+      ],
+      "tags": [
+       "sphenoidal sinus - septum"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which facial sinuses drain at the middle meatus?",
+   "options": [
+    "Posterior ethmoidal cells",
+    "Maxillary sinus",
+    "Anterior ethmoidal cells",
+    "Frontal sinus"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Middle meatus: maxillary, frontal and anterior (and middle) ethmoidal cells. The posterior cells drain to the superior meatus. The mock has no printed key; this key follows the lecture's opening table.",
+   "notes": [
+    "The posterior ethmoidal cells open into the superior meatus.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "paranasal sinuses - openings",
+    "middle meatus"
+   ],
+   "level": "recall",
+   "sec": "openings",
+   "miss": [
+    "posterior-ethmoid-to-middle-meatus",
+    null,
+    null,
+    null
+   ],
+   "whyNot": [
+    "The posterior ethmoidal cells open into the superior meatus.",
+    null,
+    null,
+    null
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "anat3-mock-24-hn",
+    "label": "Mock exam"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Where do the posterior ethmoidal cells open?",
+      "options": [
+       "Superior meatus",
+       "Inferior meatus",
+       "Spheno-ethmoidal recess",
+       "Middle meatus"
+      ],
+      "answer": 0,
+      "why": "Posterior ethmoidal cells: superior meatus, constant. They are the only sinus opening there.",
+      "notes": [
+       "",
+       "Nasolacrimal duct.",
+       "Sphenoidal sinus.",
+       "Anterior and middle cells."
+      ],
+      "tags": [
+       "ethmoidal sinus - openings"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Regarding the Paranasal sinuses:",
+   "options": [
+    "The frontal sinuses lie on the sides of the nasal cavity",
+    "The septum dividing the sphenoid sinus is always midline",
+    "The sphenoid sinus ostium opens in the spheno-ethmoidal recess supero-posterior to the superior concha",
+    "The Maxillary sinus ostium is in the middle nasal meatus"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "True: the sphenoidal ostium is in the spheno-ethmoidal recess above the superior concha, and the maxillary ostium is in the middle meatus. The mock has no printed key; this key follows the lecture.",
+   "notes": [
+    "The frontal sinuses are the most superior sinuses, in the frontal bone; the maxillary sinuses lie beside the nasal cavity.",
+    "The septum is usually off the midline; 'always' makes it false.",
+    "",
+    ""
+   ],
+   "tags": [
+    "paranasal sinuses - openings",
+    "frontal sinus - position"
+   ],
+   "level": "recall",
+   "sec": "openings",
+   "miss": [
+    "frontal-vs-maxillary-position",
+    "sphenoid-septum-midline",
+    null,
+    null
+   ],
+   "whyNot": [
+    "The frontal sinuses are the most superior sinuses, in the frontal bone; the maxillary sinuses lie beside the nasal cavity.",
+    "The septum is usually off the midline; 'always' makes it false.",
+    null,
+    null
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "anat3-mock-24-hn",
+    "label": "Mock exam"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Which sinus has the lateral wall of the nose as its base?",
+      "options": [
+       "Posterior ethmoidal cells",
+       "Sphenoidal sinus",
+       "Frontal sinus",
+       "Maxillary sinus"
+      ],
+      "answer": 3,
+      "why": "The maxillary pyramid lies beside the nasal cavity with its base on the lateral nasal wall; the frontal sinus is above, in the frontal bone.",
+      "notes": [
+       "The ethmoidal cells lie between the orbits and the nasal fossae.",
+       "The sphenoid is behind, above the nasopharynx.",
+       "The frontal is the most superior sinus.",
+       ""
+      ],
+      "tags": [
+       "maxillary sinus - walls"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The nasal cavity:",
+   "options": [
+    "Contains the olfactory receptors",
+    "Has a skeletal framework made only of bone, without any cartilage",
+    "Opens onto the face through the choanae",
+    "Is an elongated wedge-shaped space with a large inferior base"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Wedge-shaped with a large inferior base and narrow apex, it holds the olfactory receptors. The nares open onto the face and the choanae into the nasopharynx; the framework is mainly bone and cartilage.",
+   "notes": [
+    "",
+    "'Only' is wrong: the framework is bone and cartilage.",
+    "The nares open onto the face; the choanae open into the nasopharynx.",
+    ""
+   ],
+   "tags": [
+    "nasal cavity - general"
+   ],
+   "level": "recall",
+   "sec": "nasal",
+   "miss": [
+    null,
+    "framework-bone-only",
+    "nares-choanae-swap",
+    null
+   ],
+   "whyNot": [
+    null,
+    "'Only' is wrong: the framework is bone and cartilage.",
+    "The nares open onto the face; the choanae open into the nasopharynx.",
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "The skeleton of the external nose includes: (choose all)",
+      "options": [
+       "Septal cartilage",
+       "Major alar cartilage",
+       "Zygomatic bone",
+       "Nasal bone"
+      ],
+      "answers": [
+       0,
+       1,
+       3
+      ],
+      "multi": true,
+      "why": "Nasal bone and frontal process of the maxilla, plus the septal and alar cartilages: bone and cartilage together.",
+      "notes": [
+       "",
+       "",
+       "The zygomatic bone is not part of the nose.",
+       ""
+      ],
+      "tags": [
+       "nasal cavity - external nose"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Where do the choanae open?",
+      "options": [
+       "Into the maxillary sinus",
+       "Into the middle meatus",
+       "Into the nasopharynx",
+       "Onto the face"
+      ],
+      "answer": 2,
+      "why": "Nares: the external openings. Choanae: the posterior openings into the nasopharynx.",
+      "notes": [
+       "Sinuses open into the nose, not the reverse.",
+       "The choanae are at the back of the whole cavity.",
+       "",
+       "Those are the nares."
+      ],
+      "tags": [
+       "nasal cavity - nares and choanae"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The paranasal sinuses:",
+   "options": [
+    "Are fully developed at birth",
+    "Are lined by respiratory epithelium",
+    "Are three in number: frontal, maxillary and sphenoidal",
+    "Make the skull lighter and add resonance to the voice"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Four sinuses (ethmoidal, sphenoidal, maxillary, frontal), lined by respiratory epithelium; they lighten the skull and add resonance. They are rudimentary or absent at birth.",
+   "notes": [
+    "They are rudimentary or even absent at birth.",
+    "",
+    "The list drops the ethmoidal cells; there are four.",
+    ""
+   ],
+   "tags": [
+    "paranasal sinuses - general"
+   ],
+   "level": "recall",
+   "sec": "sinuses",
+   "miss": [
+    "developed-at-birth",
+    null,
+    "sinus-count-three",
+    null
+   ],
+   "whyNot": [
+    "They are rudimentary or even absent at birth.",
+    null,
+    "The list drops the ethmoidal cells; there are four.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "At what age do the sinuses first enlarge rapidly?",
+      "options": [
+       "At 6 to 7 years",
+       "At birth",
+       "After 60",
+       "Only after puberty"
+      ],
+      "answer": 0,
+      "why": "Rudimentary at birth, they enlarge rapidly at 6 to 7 years, then again after puberty.",
+      "notes": [
+       "",
+       "They are rudimentary then.",
+       "Old-age enlargement comes from bone resorption, not a growth spurt.",
+       "Puberty is the second growth spurt, not the only one."
+      ],
+      "tags": [
+       "paranasal sinuses - development"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "How many paranasal air sinuses are there?",
+      "options": [
+       "Six",
+       "Four",
+       "Two",
+       "Three"
+      ],
+      "answer": 1,
+      "why": "Four: ethmoidal cells, sphenoidal, maxillary and frontal.",
+      "notes": [
+       "Too many.",
+       "",
+       "Too few.",
+       "Leaves out one, usually the ethmoidal cells."
+      ],
+      "tags": [
+       "paranasal sinuses - general"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Development of the paranasal sinuses:",
+   "options": [
+    "They enlarge rapidly at 6 to 7 years and again after puberty",
+    "They shrink in old age as the bone is resorbed",
+    "They are rudimentary or even absent at birth",
+    "The frontal sinus is usually well developed by 7 or 8 years"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Rudimentary at birth, rapid growth at 6 to 7 years and after puberty, frontal sinus well developed by 7 or 8. In old age bone resorption enlarges them; it does not shrink them.",
+   "notes": [
+    "",
+    "Reversed: resorption of bone in old age enlarges the sinuses.",
+    "",
+    ""
+   ],
+   "tags": [
+    "paranasal sinuses - development"
+   ],
+   "level": "recall",
+   "sec": "sinuses",
+   "miss": [
+    null,
+    "old-age-shrink",
+    null,
+    null
+   ],
+   "whyNot": [
+    null,
+    "Reversed: resorption of bone in old age enlarges the sinuses.",
+    null,
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Why do the sinuses get bigger in old age?",
+      "options": [
+       "The respiratory epithelium thickens",
+       "The ostia close",
+       "New ethmoidal cells form",
+       "The bone around them is resorbed"
+      ],
+      "answer": 3,
+      "why": "From birth to adult life they grow with the bones; in old age bone resorption enlarges them further.",
+      "notes": [
+       "A thicker lining would make the cavity smaller.",
+       "Not given as a cause of size change.",
+       "The lecture gives resorption, not new cells.",
+       ""
+      ],
+      "tags": [
+       "paranasal sinuses - development"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The frontal sinus:",
+   "options": [
+    "Is pyramidal in shape",
+    "Is the most superior sinus, averaging 2.5 cm",
+    "Is supplied by the supraorbital and supratrochlear nerves",
+    "Drains into the superior meatus through the frontonasal duct"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "One each side, triangular, average 2.5 cm, the most superior sinus; it drains into the middle meatus through the frontonasal duct and is supplied by V1 through the supraorbital and supratrochlear nerves.",
+   "notes": [
+    "Pyramidal is the maxillary sinus; the frontal is triangular.",
+    "",
+    "",
+    "One word off: the frontonasal duct ends in the middle meatus."
+   ],
+   "tags": [
+    "frontal sinus - general",
+    "frontal sinus - opening"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    "frontal-vs-maxillary-shape",
+    null,
+    null,
+    "highest-sinus-highest-opening"
+   ],
+   "whyNot": [
+    "Pyramidal is the maxillary sinus; the frontal is triangular.",
+    null,
+    null,
+    "One word off: the frontonasal duct ends in the middle meatus."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Match the shape: which sinus is triangular?",
+      "options": [
+       "Maxillary",
+       "Ethmoidal",
+       "Frontal",
+       "Sphenoidal"
+      ],
+      "answer": 2,
+      "why": "Frontal: triangular. Maxillary: pyramidal. Sphenoidal: irregular.",
+      "notes": [
+       "Pyramidal.",
+       "Many small cells.",
+       "",
+       "Irregular."
+      ],
+      "tags": [
+       "frontal sinus - shape"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "The frontonasal duct ends in:",
+      "options": [
+       "The frontal recess of the middle meatus",
+       "The superior meatus",
+       "The inferior meatus",
+       "The spheno-ethmoidal recess"
+      ],
+      "answer": 0,
+      "why": "The frontal ostium and frontonasal duct reach the frontal recess of the middle meatus (constant); an inconstant route is via the ethmoidal infundibulum.",
+      "notes": [
+       "",
+       "Posterior ethmoidal cells.",
+       "Nasolacrimal duct.",
+       "Sphenoidal sinus."
+      ],
+      "tags": [
+       "frontal sinus - opening"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The ethmoidal sinus:",
+   "options": [
+    "Has three sets of air cells: anterior, middle and posterior",
+    "Drains the lymph of all its cells only to the submandibular nodes",
+    "Is supplied only by the ophthalmic nerve",
+    "Has 3 to 18 cells each side, forming the ethmoidal labyrinth"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Three sets of cells, 3 to 18 per side, forming the labyrinth between the orbits and the nasal fossae. Lymph: submandibular for anterior and middle cells, retropharyngeal for posterior. Nerves: nasociliary (V1) and V2.",
+   "notes": [
+    "",
+    "'Only' drops the retropharyngeal nodes, which take the posterior cells.",
+    "'Only' drops V2, through orbital branches from the pterygopalatine ganglion.",
+    ""
+   ],
+   "tags": [
+    "ethmoidal sinus - general"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    null,
+    "ethmoid-lymph-one-group",
+    "ethmoid-nerve-v1-only",
+    null
+   ],
+   "whyNot": [
+    null,
+    "'Only' drops the retropharyngeal nodes, which take the posterior cells.",
+    "'Only' drops V2, through orbital branches from the pterygopalatine ganglion.",
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Lymph from the posterior ethmoidal cells drains to:",
+      "options": [
+       "Submental nodes",
+       "Submandibular nodes",
+       "Occipital nodes",
+       "Retropharyngeal nodes"
+      ],
+      "answer": 3,
+      "why": "Anterior and middle cells: submandibular. Posterior cells: retropharyngeal.",
+      "notes": [
+       "Not listed.",
+       "Anterior and middle cells.",
+       "Not listed.",
+       ""
+      ],
+      "tags": [
+       "ethmoidal sinus - lymph"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which nerves supply the ethmoidal sinus? (choose all)",
+      "options": [
+       "Infraorbital nerve",
+       "Supratrochlear nerve",
+       "Orbital branches from the pterygopalatine ganglion, V2",
+       "Anterior and posterior ethmoidal branches of the nasociliary nerve"
+      ],
+      "answers": [
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "V1 through the nasociliary nerve and V2 through orbital branches from the pterygopalatine ganglion.",
+      "notes": [
+       "Maxillary sinus.",
+       "Frontal sinus.",
+       "",
+       ""
+      ],
+      "tags": [
+       "ethmoidal sinus - nerves"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Innervation of the paranasal sinuses:",
+   "options": [
+    "Ethmoidal sinus: branches of both V1 and V2",
+    "Frontal sinus: the supraorbital branches of the maxillary nerve",
+    "Maxillary sinus: infraorbital and alveolar branches of V2",
+    "Sphenoidal sinus: supplied by the ophthalmic nerve only"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Maxillary: V2. Frontal: V1 (supraorbital, supratrochlear). Ethmoidal: V1 and V2. Sphenoidal: a branch of V1 and V2.",
+   "notes": [
+    "",
+    "The supraorbital and supratrochlear nerves come from V1, the ophthalmic nerve, not V2.",
+    "",
+    "'Only' drops V2; the sphenoid gets a branch of V1 and V2."
+   ],
+   "tags": [
+    "paranasal sinuses - nerves"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    null,
+    "frontal-nerve-v2",
+    null,
+    "sphenoid-nerve-v1-only"
+   ],
+   "whyNot": [
+    null,
+    "The supraorbital and supratrochlear nerves come from V1, the ophthalmic nerve, not V2.",
+    null,
+    "'Only' drops V2; the sphenoid gets a branch of V1 and V2."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which division of the trigeminal supplies the frontal sinus?",
+      "options": [
+       "None; it is the facial nerve",
+       "V1, ophthalmic",
+       "V3, mandibular",
+       "V2, maxillary"
+      ],
+      "answer": 1,
+      "why": "Supraorbital and supratrochlear nerves, both from V1.",
+      "notes": [
+       "The facial nerve is not listed.",
+       "",
+       "V3 supplies no sinus here.",
+       "V2 supplies the maxillary sinus."
+      ],
+      "tags": [
+       "frontal sinus - nerves"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which sinuses receive both V1 and V2? (choose all)",
+      "options": [
+       "Sphenoidal",
+       "Maxillary",
+       "Frontal",
+       "Ethmoidal"
+      ],
+      "answers": [
+       0,
+       3
+      ],
+      "multi": true,
+      "why": "Ethmoidal and sphenoidal get both; frontal gets V1 only and maxillary V2 only.",
+      "notes": [
+       "",
+       "V2 only.",
+       "V1 only.",
+       ""
+      ],
+      "tags": [
+       "paranasal sinuses - nerves"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The maxillary sinus:",
+   "options": [
+    "Has the floor of the orbit as its floor",
+    "Is triangular in shape",
+    "Is the largest paranasal sinus and fills the body of the maxilla",
+    "Has its apex at the zygomatic process of the maxilla"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Largest, about 3.5 x 2.5 x 3.5 cm, pyramidal, filling the body of the maxilla. Roof: the floor of the orbit (the slide says inferior orbital margin); floor: alveolus; base: lateral nasal wall; apex: zygomatic process.",
+   "notes": [
+    "Roof and floor swapped: the floor of the orbit is the roof, the alveolus is the floor.",
+    "Triangular is the frontal sinus; the maxillary is pyramidal.",
+    "",
+    ""
+   ],
+   "tags": [
+    "maxillary sinus - walls",
+    "maxillary sinus - size"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    "roof-floor-swap",
+    "frontal-vs-maxillary-shape",
+    null,
+    null
+   ],
+   "whyNot": [
+    "Roof and floor swapped: the floor of the orbit is the roof, the alveolus is the floor.",
+    "Triangular is the frontal sinus; the maxillary is pyramidal.",
+    null,
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which wall of the maxillary sinus is related to the upper teeth?",
+      "options": [
+       "The floor",
+       "The apex",
+       "The base",
+       "The roof"
+      ],
+      "answer": 0,
+      "why": "The floor is the alveolus of the maxilla, which carries the upper teeth; the roof is the orbital floor.",
+      "notes": [
+       "",
+       "The apex is the zygomatic process.",
+       "The base faces the nose.",
+       "The roof faces the orbit."
+      ],
+      "tags": [
+       "maxillary sinus - walls"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Relations of the sphenoidal sinus:",
+   "options": [
+    "Laterally: the cavernous sinus with cranial nerves III, IV, V1, V2 and VI",
+    "Inferiorly: the nasopharynx and pterygoid canal",
+    "Superiorly: the hypophyseal fossa, pituitary gland and optic chiasma",
+    "Medially: the cavernous sinus and internal carotid artery"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Above: pituitary and optic chiasma. Below: nasopharynx and pterygoid canal. Laterally: cavernous sinus, internal carotid and CN III, IV, V1, V2, VI. Medially: the other sphenoidal sinus.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Side swapped: the cavernous sinus and carotid are lateral; medially lies the other sphenoidal sinus."
+   ],
+   "tags": [
+    "sphenoidal sinus - relations"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    null,
+    null,
+    null,
+    "sphenoid-lateral-vs-medial"
+   ],
+   "whyNot": [
+    null,
+    null,
+    null,
+    "Side swapped: the cavernous sinus and carotid are lateral; medially lies the other sphenoidal sinus."
+   ],
+   "followUps": {
+    "3": [
+     {
+      "q": "What lies medial to each sphenoidal sinus?",
+      "options": [
+       "The optic chiasma",
+       "The cavernous sinus",
+       "The opposite sphenoidal sinus",
+       "The posterior ethmoidal cells"
+      ],
+      "answer": 2,
+      "why": "The two sinuses face each other across the septum; the cavernous sinus is lateral.",
+      "notes": [
+       "Above.",
+       "Lateral.",
+       "",
+       "Not a medial relation in the lecture; medially lies the partner sinus."
+      ],
+      "tags": [
+       "sphenoidal sinus - relations"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Openings of the paranasal sinuses:",
+   "options": [
+    "The sphenoidal ostium opens into the superior meatus",
+    "The posterior ethmoidal cells open into the superior meatus",
+    "The maxillary ostium opens into the middle meatus",
+    "The accessory maxillary ostium is a constant opening of the sinus"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Constant openings: maxillary ostium (middle meatus via the infundibulum), frontal ostium (frontal recess), posterior ethmoidal (superior meatus), middle ethmoidal (middle meatus), sphenoidal (spheno-ethmoidal recess). The accessory maxillary ostium is inconstant.",
+   "notes": [
+    "The sphenoidal ostium opens into the spheno-ethmoidal recess, above the superior concha.",
+    "",
+    "",
+    "The accessory maxillary ostium is inconstant."
+   ],
+   "tags": [
+    "paranasal sinuses - openings"
+   ],
+   "level": "recall",
+   "sec": "openings",
+   "miss": [
+    "recess-vs-superior-meatus",
+    null,
+    null,
+    "accessory-ostium-constant"
+   ],
+   "whyNot": [
+    "The sphenoidal ostium opens into the spheno-ethmoidal recess, above the superior concha.",
+    null,
+    null,
+    "The accessory maxillary ostium is inconstant."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The spheno-ethmoidal recess receives:",
+      "options": [
+       "The nasolacrimal duct",
+       "The posterior ethmoidal cells",
+       "The frontonasal duct",
+       "The sphenoidal sinus"
+      ],
+      "answer": 3,
+      "why": "Only the sphenoidal ostium opens into the recess; the posterior ethmoidal cells use the superior meatus just below it.",
+      "notes": [
+       "Inferior meatus.",
+       "Superior meatus.",
+       "Middle meatus.",
+       ""
+      ],
+      "tags": [
+       "sphenoidal sinus - opening"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which openings does the lecture call inconstant? (choose all)",
+      "options": [
+       "Posterior ethmoidal ostia",
+       "Anterior ethmoidal ostia",
+       "Accessory maxillary ostium",
+       "Sphenoidal ostium"
+      ],
+      "answers": [
+       1,
+       2
+      ],
+      "multi": true,
+      "why": "Inconstant: the accessory maxillary ostium, the frontal route via the infundibulum and the anterior ethmoidal ostia. The rest are constant.",
+      "notes": [
+       "Constant.",
+       "",
+       "",
+       "Constant."
+      ],
+      "tags": [
+       "paranasal sinuses - openings"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Blood supply of the paranasal sinuses:",
+   "options": [
+    "Sphenoidal: the supratrochlear artery only, with no maxillary branches",
+    "Ethmoidal: anterior and posterior ethmoidal arteries",
+    "Maxillary: anterior and posterior ethmoidal arteries",
+    "Frontal: anterior ethmoidal, supraorbital, supratrochlear"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Ethmoidal: anterior and posterior ethmoidal. Frontal: anterior ethmoidal, supraorbital, supratrochlear. Maxillary: infraorbital and superior alveolar branches of the maxillary artery. Sphenoidal: pharyngeal branches of the maxillary arteries.",
+   "notes": [
+    "The sphenoid gets pharyngeal branches of the maxillary arteries.",
+    "",
+    "The maxillary sinus gets infraorbital and superior alveolar branches of the maxillary artery.",
+    ""
+   ],
+   "tags": [
+    "paranasal sinuses - arteries"
+   ],
+   "level": "recall",
+   "sec": "each",
+   "miss": [
+    "sphenoid-artery",
+    null,
+    "ethmoidal-vessels-to-maxillary",
+    null
+   ],
+   "whyNot": [
+    "The sphenoid gets pharyngeal branches of the maxillary arteries.",
+    null,
+    "The maxillary sinus gets infraorbital and superior alveolar branches of the maxillary artery.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The sphenoidal sinus is supplied by:",
+      "options": [
+       "The anterior ethmoidal artery",
+       "Pharyngeal branches of the maxillary arteries",
+       "The infraorbital artery",
+       "The supratrochlear artery"
+      ],
+      "answer": 1,
+      "why": "Pharyngeal branches of the maxillary arteries.",
+      "notes": [
+       "Frontal and ethmoidal sinuses.",
+       "",
+       "Maxillary sinus.",
+       "Frontal sinus."
+      ],
+      "tags": [
+       "sphenoidal sinus - arteries"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which arteries supply the maxillary sinus? (choose all)",
+      "options": [
+       "Posterior ethmoidal artery",
+       "Infraorbital branches",
+       "Supraorbital artery",
+       "Superior alveolar branches"
+      ],
+      "answers": [
+       1,
+       3
+      ],
+      "multi": true,
+      "why": "Infraorbital and superior alveolar branches of the maxillary arteries; the ethmoidal and supraorbital arteries go to the ethmoidal and frontal sinuses.",
+      "notes": [
+       "Ethmoidal sinus.",
+       "",
+       "Frontal sinus.",
+       ""
+      ],
+      "tags": [
+       "maxillary sinus - arteries"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -11912,7 +13812,7 @@ SINA.lectures["anat3-sinuses"] = {
    "id": "s14",
    "type": "text",
    "front": "Give the four boundaries of the maxillary sinus.",
-   "back": "Roof: the inferior orbital margin. Floor: the alveolus of the maxilla. Base: the lateral wall of the nose. Apex: the zygomatic process of the maxilla."
+   "back": "Roof: the floor of the orbit (the slide says inferior orbital margin). Floor: the alveolus of the maxilla. Base: the lateral wall of the nose. Apex: the zygomatic process of the maxilla."
   },
   {
    "id": "n7",
@@ -12056,6 +13956,21 @@ SINA.lectures["anat3-sinuses"] = {
   {
    "t": "clinic",
    "html": "<strong>Maxillary sinusitis</strong> drains badly (ostium high on the medial wall) and can mimic <strong>upper toothache</strong> (shared V2 supply). <strong>Ethmoid</strong> infection can spread to the orbit through the lamina papyracea."
+  }
+ ],
+ "examProfile": {
+  "weight": 0.28,
+  "target": 30,
+  "styleNote": "Real-midterm style: topic stem ending in a colon, four statements, two or three right. Wrong lines are near-true: a degree word ('always', 'only'), a dropped list item, or one word swapped (meatus, wall, side). Weight from 1 real and 2 mock questions; held at the floor of 30."
+ },
+ "clipSuggestions": [
+  {
+   "section": "openings",
+   "videoUrl": "https://www.youtube.com/results?search_query=Kenhub+paranasal+sinuses",
+   "channel": "Kenhub - Learn Human Anatomy",
+   "start": null,
+   "end": null,
+   "why": "The lateral nasal wall with each ostium is spatial and hard from a table. Kenhub has a paranasal sinuses video; I could not open YouTube, so this is a search link: confirm the video id and pick start and end (unknown)."
   }
  ]
 };
@@ -16082,184 +17997,6 @@ SINA.lectures["anat3-larynx"] = {
    ]
   },
   {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Cricoid cartilage",
-    "Arytenoid cartilages",
-    "Thyroid cartilage",
-    "Thyroid gland"
-   ],
-   "answer": 2,
-   "why": "Thyroid cartilage: the large shield-shaped cartilage with the laryngeal prominence.",
-   "notes": [
-    "Cricoid cartilage is the only complete cartilage ring, below the thyroid cartilage.",
-    "Arytenoid cartilages is the paired pyramids on the back of the cricoid where the vocal ligaments attach.",
-    "The large shield-shaped cartilage with the laryngeal prominence.",
-    "Thyroid gland is the butterfly-shaped gland on the front of the trachea, two lobes joined by an isthmus."
-   ],
-   "m3d": {
-    "m": "larynx",
-    "hl": [
-     "thyroid_c"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ],
-    "ghost": [
-     "thyroid_g"
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Arytenoid cartilages",
-    "Cricoid cartilage",
-    "Thyroid gland",
-    "Thyroid cartilage"
-   ],
-   "answer": 1,
-   "why": "Cricoid cartilage: the only complete cartilage ring, below the thyroid cartilage.",
-   "notes": [
-    "Arytenoid cartilages is the paired pyramids on the back of the cricoid where the vocal ligaments attach.",
-    "The only complete cartilage ring, below the thyroid cartilage.",
-    "Thyroid gland is the butterfly-shaped gland on the front of the trachea, two lobes joined by an isthmus.",
-    "Thyroid cartilage is the large shield-shaped cartilage with the laryngeal prominence."
-   ],
-   "m3d": {
-    "m": "larynx",
-    "hl": [
-     "cricoid"
-    ],
-    "view": [
-     0.5,
-     0,
-     1
-    ],
-    "ghost": [
-     "thyroid_g"
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Epiglottis",
-    "Arytenoid cartilages",
-    "Hyoid bone",
-    "Cricoid cartilage"
-   ],
-   "answer": 1,
-   "why": "Arytenoid cartilages: the paired pyramids on the back of the cricoid where the vocal ligaments attach.",
-   "notes": [
-    "Epiglottis is the leaf-shaped cartilage behind the tongue base.",
-    "The paired pyramids on the back of the cricoid where the vocal ligaments attach.",
-    "Hyoid bone is the U-shaped bone above the larynx.",
-    "Cricoid cartilage is the only complete cartilage ring, below the thyroid cartilage."
-   ],
-   "m3d": {
-    "m": "larynx",
-    "hl": [
-     "aryt"
-    ],
-    "view": [
-     0,
-     0.3,
-     -1
-    ],
-    "focus": true
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Arytenoid cartilages",
-    "Trachea",
-    "Thyroid cartilage",
-    "Epiglottis"
-   ],
-   "answer": 3,
-   "why": "Epiglottis: the leaf-shaped cartilage behind the tongue base.",
-   "notes": [
-    "Arytenoid cartilages is the paired pyramids on the back of the cricoid where the vocal ligaments attach.",
-    "Trachea is the tube of C-shaped cartilage rings below the cricoid.",
-    "Thyroid cartilage is the large shield-shaped cartilage with the laryngeal prominence.",
-    "The leaf-shaped cartilage behind the tongue base."
-   ],
-   "m3d": {
-    "m": "larynx",
-    "hl": [
-     "epig"
-    ],
-    "view": [
-     0,
-     0.3,
-     -1
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Epiglottis",
-    "Trachea",
-    "Arytenoid cartilages",
-    "Hyoid bone"
-   ],
-   "answer": 3,
-   "why": "Hyoid bone: the U-shaped bone above the larynx.",
-   "notes": [
-    "Epiglottis is the leaf-shaped cartilage behind the tongue base.",
-    "Trachea is the tube of C-shaped cartilage rings below the cricoid.",
-    "Arytenoid cartilages is the paired pyramids on the back of the cricoid where the vocal ligaments attach.",
-    "The U-shaped bone above the larynx."
-   ],
-   "m3d": {
-    "m": "larynx",
-    "hl": [
-     "hyoid"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Thyroid cartilage",
-    "Cricoid cartilage",
-    "Trachea",
-    "Hyoid bone"
-   ],
-   "answer": 2,
-   "why": "Trachea: the tube of C-shaped cartilage rings below the cricoid.",
-   "notes": [
-    "Thyroid cartilage is the large shield-shaped cartilage with the laryngeal prominence.",
-    "Cricoid cartilage is the only complete cartilage ring, below the thyroid cartilage.",
-    "The tube of C-shaped cartilage rings below the cricoid.",
-    "Hyoid bone is the U-shaped bone above the larynx."
-   ],
-   "m3d": {
-    "m": "larynx",
-    "hl": [
-     "trachea"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ],
-    "ghost": [
-     "thyroid_g"
-    ]
-   }
-  },
-  {
    "q": "What lies directly behind the larynx?",
    "options": [
     "Hypopharynx",
@@ -19542,34 +21279,6 @@ SINA.lectures["anat3-thyroid"] = {
    ]
   },
   {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Cricoid cartilage",
-    "Hyoid bone",
-    "Thyroid gland",
-    "Trachea"
-   ],
-   "answer": 2,
-   "why": "Thyroid gland: the butterfly-shaped gland on the front of the trachea, two lobes joined by an isthmus.",
-   "notes": [
-    "Cricoid cartilage is the only complete cartilage ring, below the thyroid cartilage.",
-    "Hyoid bone is the U-shaped bone above the larynx.",
-    "The butterfly-shaped gland on the front of the trachea, two lobes joined by an isthmus.",
-    "Trachea is the tube of C-shaped cartilage rings below the cricoid."
-   ],
-   "m3d": {
-    "m": "larynx",
-    "hl": [
-     "thyroid_g"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ]
-   }
-  },
-  {
    "q": "What is the height of each lateral lobe of the thyroid?",
    "options": [
     "About 6 cm",
@@ -22705,163 +24414,6 @@ SINA.lectures["anat3-ear-1"] = {
    ]
   },
   {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Malleus",
-    "Stapes",
-    "Cochlea",
-    "Tympanic membrane"
-   ],
-   "answer": 3,
-   "why": "Tympanic membrane: the eardrum, closing the inner end of the external auditory canal.",
-   "notes": [
-    "Malleus is the outer ossicle, its handle attached to the eardrum.",
-    "Stapes is the smallest ossicle, its footplate in the oval window.",
-    "Cochlea is the snail-shaped hearing organ of the inner ear.",
-    "The eardrum, closing the inner end of the external auditory canal."
-   ],
-   "m3d": {
-    "m": "ear",
-    "hl": [
-     "tm"
-    ],
-    "view": [
-     1,
-     0.2,
-     0.4
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Cochlea",
-    "Malleus",
-    "Stapes",
-    "Facial nerve"
-   ],
-   "answer": 1,
-   "why": "Malleus: the outer ossicle, its handle attached to the eardrum.",
-   "notes": [
-    "Cochlea is the snail-shaped hearing organ of the inner ear.",
-    "The outer ossicle, its handle attached to the eardrum.",
-    "Stapes is the smallest ossicle, its footplate in the oval window.",
-    "Facial nerve (VII) is the nerve running through the temporal bone in its own canal, close to the middle ear."
-   ],
-   "m3d": {
-    "m": "ear",
-    "hl": [
-     "mall"
-    ],
-    "view": [
-     1,
-     0.2,
-     0.4
-    ],
-    "ghost": [
-     "tm"
-    ],
-    "focus": true
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Vestibule and semicircular canals",
-    "Facial nerve",
-    "Incus",
-    "Cochlea"
-   ],
-   "answer": 2,
-   "why": "Incus: the middle ossicle, between malleus and stapes.",
-   "notes": [
-    "Vestibule and semicircular canals is the balance part of the bony labyrinth: the central vestibule and the three looped canals.",
-    "Facial nerve (VII) is the nerve running through the temporal bone in its own canal, close to the middle ear.",
-    "The middle ossicle, between malleus and stapes.",
-    "Cochlea is the snail-shaped hearing organ of the inner ear."
-   ],
-   "m3d": {
-    "m": "ear",
-    "hl": [
-     "incus"
-    ],
-    "view": [
-     1,
-     0.4,
-     0
-    ],
-    "ghost": [
-     "tm"
-    ],
-    "focus": true
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Stapes",
-    "Tympanic membrane",
-    "Malleus",
-    "Incus"
-   ],
-   "answer": 0,
-   "why": "Stapes: the smallest ossicle, its footplate in the oval window.",
-   "notes": [
-    "The smallest ossicle, its footplate in the oval window.",
-    "Tympanic membrane is the eardrum, closing the inner end of the external auditory canal.",
-    "Malleus is the outer ossicle, its handle attached to the eardrum.",
-    "Incus is the middle ossicle, between malleus and stapes."
-   ],
-   "m3d": {
-    "m": "ear",
-    "hl": [
-     "stapes"
-    ],
-    "view": [
-     1,
-     0.4,
-     0.2
-    ],
-    "ghost": [
-     "tm",
-     "mall",
-     "incus"
-    ],
-    "focus": true
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Cochlea",
-    "Vestibule and semicircular canals",
-    "Incus",
-    "Facial nerve"
-   ],
-   "answer": 3,
-   "why": "Facial nerve (VII): the nerve running through the temporal bone in its own canal, close to the middle ear.",
-   "notes": [
-    "Cochlea is the snail-shaped hearing organ of the inner ear.",
-    "Vestibule and semicircular canals is the balance part of the bony labyrinth: the central vestibule and the three looped canals.",
-    "Incus is the middle ossicle, between malleus and stapes.",
-    "The nerve running through the temporal bone in its own canal, close to the middle ear."
-   ],
-   "m3d": {
-    "m": "ear",
-    "hl": [
-     "n7"
-    ],
-    "view": [
-     1,
-     0.2,
-     0.6
-    ],
-    "ghost": [
-     "tm"
-    ]
-   }
-  },
-  {
    "q": "Where is the external ear situated?",
    "options": [
     "Behind the temporomandibular joint, in front of the mastoid",
@@ -24774,68 +26326,6 @@ SINA.lectures["anat3-ear-2"] = {
     "Not at the arrow; this is the duct from the vestibule ending in a sac under the dura.",
     "Not at the arrow; this is the swelling at one end of each canal, holding the crista."
    ]
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Facial nerve",
-    "Incus",
-    "Vestibule and semicircular canals",
-    "Cochlea"
-   ],
-   "answer": 3,
-   "why": "Cochlea: the snail-shaped hearing organ of the inner ear.",
-   "notes": [
-    "Facial nerve (VII) is the nerve running through the temporal bone in its own canal, close to the middle ear.",
-    "Incus is the middle ossicle, between malleus and stapes.",
-    "Vestibule and semicircular canals is the balance part of the bony labyrinth: the central vestibule and the three looped canals.",
-    "The snail-shaped hearing organ of the inner ear."
-   ],
-   "m3d": {
-    "m": "ear",
-    "hl": [
-     "cochlea"
-    ],
-    "view": [
-     1,
-     0.2,
-     0.6
-    ],
-    "ghost": [
-     "tm"
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Vestibule and semicircular canals",
-    "Incus",
-    "Stapes",
-    "Malleus"
-   ],
-   "answer": 0,
-   "why": "Vestibule and semicircular canals: the balance part of the bony labyrinth: the central vestibule and the three looped canals.",
-   "notes": [
-    "The balance part of the bony labyrinth: the central vestibule and the three looped canals.",
-    "Incus is the middle ossicle, between malleus and stapes.",
-    "Stapes is the smallest ossicle, its footplate in the oval window.",
-    "Malleus is the outer ossicle, its handle attached to the eardrum."
-   ],
-   "m3d": {
-    "m": "ear",
-    "hl": [
-     "vest"
-    ],
-    "view": [
-     1,
-     0.2,
-     0.6
-    ],
-    "ghost": [
-     "tm"
-    ]
-   }
   },
   {
    "q": "From what does the bony labyrinth develop?",
@@ -26926,254 +28416,6 @@ SINA.lectures["anat3-spinal-cord"] = {
      "n": 26
     }
    ]
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Anterior horn",
-    "Posterior horn",
-    "Gracile fasciculus",
-    "Posterior spinocerebellar tract"
-   ],
-   "answer": 0,
-   "why": "Anterior (ventral) horn: grey matter with the motor neurons.",
-   "notes": [
-    "Grey matter with the motor neurons.",
-    "Posterior (dorsal) horn is grey matter receiving sensory fibres.",
-    "Gracile fasciculus is the medial part of the dorsal column: fine touch and position sense from the lower body.",
-    "Posterior spinocerebellar tract is unconscious proprioception to the cerebellum, at the edge of the lateral funiculus."
-   ],
-   "m3d": {
-    "m": "cord",
-    "hl": [
-     "ah"
-    ],
-    "view": [
-     0,
-     1,
-     0.45
-    ],
-    "ghost": [
-     "wm"
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Cuneate fasciculus",
-    "Anterior horn",
-    "Lateral spinothalamic tract",
-    "Posterior horn"
-   ],
-   "answer": 3,
-   "why": "Posterior (dorsal) horn: grey matter receiving sensory fibres.",
-   "notes": [
-    "Cuneate fasciculus is the lateral part of the dorsal column: fine touch and position sense from the upper body.",
-    "Anterior (ventral) horn is grey matter with the motor neurons.",
-    "Lateral spinothalamic tract is pain and temperature, in the lateral funiculus.",
-    "Grey matter receiving sensory fibres."
-   ],
-   "m3d": {
-    "m": "cord",
-    "hl": [
-     "ph"
-    ],
-    "view": [
-     0,
-     1,
-     0.45
-    ],
-    "ghost": [
-     "wm"
-    ]
-   }
-  },
-  {
-   "q": "Which tract is highlighted in orange?",
-   "options": [
-    "Cuneate fasciculus",
-    "Lateral spinothalamic tract",
-    "Lateral corticospinal tract",
-    "Posterior spinocerebellar tract"
-   ],
-   "answer": 2,
-   "why": "Lateral corticospinal tract: the main crossed motor tract, in the lateral funiculus.",
-   "notes": [
-    "Cuneate fasciculus is the lateral part of the dorsal column: fine touch and position sense from the upper body.",
-    "Lateral spinothalamic tract is pain and temperature, in the lateral funiculus.",
-    "The main crossed motor tract, in the lateral funiculus.",
-    "Posterior spinocerebellar tract is unconscious proprioception to the cerebellum, at the edge of the lateral funiculus."
-   ],
-   "m3d": {
-    "m": "cord",
-    "hl": [
-     "lcst"
-    ],
-    "view": [
-     0,
-     1,
-     0.45
-    ],
-    "ghost": [
-     "wm"
-    ]
-   }
-  },
-  {
-   "q": "Which tract is highlighted in orange?",
-   "options": [
-    "Posterior spinocerebellar tract",
-    "Gracile fasciculus",
-    "Cuneate fasciculus",
-    "Anterior corticospinal tract"
-   ],
-   "answer": 3,
-   "why": "Anterior corticospinal tract: the uncrossed motor fibres beside the anterior median fissure.",
-   "notes": [
-    "Posterior spinocerebellar tract is unconscious proprioception to the cerebellum, at the edge of the lateral funiculus.",
-    "Gracile fasciculus is the medial part of the dorsal column: fine touch and position sense from the lower body.",
-    "Cuneate fasciculus is the lateral part of the dorsal column: fine touch and position sense from the upper body.",
-    "The uncrossed motor fibres beside the anterior median fissure."
-   ],
-   "m3d": {
-    "m": "cord",
-    "hl": [
-     "acst"
-    ],
-    "view": [
-     0,
-     1,
-     0.45
-    ],
-    "ghost": [
-     "wm"
-    ]
-   }
-  },
-  {
-   "q": "Which tract is highlighted in orange?",
-   "options": [
-    "Gracile fasciculus",
-    "Lateral spinothalamic tract",
-    "Posterior spinocerebellar tract",
-    "Cuneate fasciculus"
-   ],
-   "answer": 1,
-   "why": "Lateral spinothalamic tract: pain and temperature, in the lateral funiculus.",
-   "notes": [
-    "Gracile fasciculus is the medial part of the dorsal column: fine touch and position sense from the lower body.",
-    "Pain and temperature, in the lateral funiculus.",
-    "Posterior spinocerebellar tract is unconscious proprioception to the cerebellum, at the edge of the lateral funiculus.",
-    "Cuneate fasciculus is the lateral part of the dorsal column: fine touch and position sense from the upper body."
-   ],
-   "m3d": {
-    "m": "cord",
-    "hl": [
-     "lst"
-    ],
-    "view": [
-     0,
-     1,
-     0.45
-    ],
-    "ghost": [
-     "wm"
-    ]
-   }
-  },
-  {
-   "q": "Which tract is highlighted in orange?",
-   "options": [
-    "Posterior spinocerebellar tract",
-    "Gracile fasciculus",
-    "Lateral corticospinal tract",
-    "Lateral spinothalamic tract"
-   ],
-   "answer": 1,
-   "why": "Gracile fasciculus: the medial part of the dorsal column: fine touch and position sense from the lower body.",
-   "notes": [
-    "Posterior spinocerebellar tract is unconscious proprioception to the cerebellum, at the edge of the lateral funiculus.",
-    "The medial part of the dorsal column: fine touch and position sense from the lower body.",
-    "Lateral corticospinal tract is the main crossed motor tract, in the lateral funiculus.",
-    "Lateral spinothalamic tract is pain and temperature, in the lateral funiculus."
-   ],
-   "m3d": {
-    "m": "cord",
-    "hl": [
-     "grac"
-    ],
-    "view": [
-     0,
-     1,
-     0.45
-    ],
-    "ghost": [
-     "wm"
-    ]
-   }
-  },
-  {
-   "q": "Which tract is highlighted in orange?",
-   "options": [
-    "Lateral spinothalamic tract",
-    "Lateral corticospinal tract",
-    "Gracile fasciculus",
-    "Cuneate fasciculus"
-   ],
-   "answer": 3,
-   "why": "Cuneate fasciculus: the lateral part of the dorsal column: fine touch and position sense from the upper body.",
-   "notes": [
-    "Lateral spinothalamic tract is pain and temperature, in the lateral funiculus.",
-    "Lateral corticospinal tract is the main crossed motor tract, in the lateral funiculus.",
-    "Gracile fasciculus is the medial part of the dorsal column: fine touch and position sense from the lower body.",
-    "The lateral part of the dorsal column: fine touch and position sense from the upper body."
-   ],
-   "m3d": {
-    "m": "cord",
-    "hl": [
-     "cun"
-    ],
-    "view": [
-     0,
-     1,
-     0.45
-    ],
-    "ghost": [
-     "wm"
-    ]
-   }
-  },
-  {
-   "q": "Which tract is highlighted in orange?",
-   "options": [
-    "Posterior spinocerebellar tract",
-    "Cuneate fasciculus",
-    "Lateral spinothalamic tract",
-    "Gracile fasciculus"
-   ],
-   "answer": 0,
-   "why": "Posterior spinocerebellar tract: unconscious proprioception to the cerebellum, at the edge of the lateral funiculus.",
-   "notes": [
-    "Unconscious proprioception to the cerebellum, at the edge of the lateral funiculus.",
-    "Cuneate fasciculus is the lateral part of the dorsal column: fine touch and position sense from the upper body.",
-    "Lateral spinothalamic tract is pain and temperature, in the lateral funiculus.",
-    "Gracile fasciculus is the medial part of the dorsal column: fine touch and position sense from the lower body."
-   ],
-   "m3d": {
-    "m": "cord",
-    "hl": [
-     "pscb"
-    ],
-    "view": [
-     0,
-     1,
-     0.45
-    ],
-    "ghost": [
-     "wm"
-    ]
-   }
   }
  ],
  "cards": [
@@ -29031,393 +30273,6 @@ SINA.lectures["anat3-brainstem"] = {
      "n": 29
     }
    ]
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Superior colliculus",
-    "Medulla oblongata",
-    "Cerebral peduncle",
-    "Midbrain"
-   ],
-   "answer": 3,
-   "why": "Midbrain: the top part of the brainstem, between diencephalon and pons.",
-   "notes": [
-    "Superior colliculus is the upper pair of bumps on the back of the midbrain: visual reflexes.",
-    "Medulla oblongata is the lowest part of the brainstem, continuous with the spinal cord.",
-    "Cerebral peduncle (crus cerebri) is the thick pillar on the front of the midbrain carrying descending fibres.",
-    "The top part of the brainstem, between diencephalon and pons."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "midbrain"
-    ],
-    "view": [
-     0.9,
-     0.25,
-     -0.7
-    ],
-    "ghost": [
-     "vermis",
-     "cb_ant",
-     "cb_post",
-     "tonsil",
-     "flocc"
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Medulla oblongata",
-    "Pons",
-    "Superior colliculus",
-    "Cerebral peduncle"
-   ],
-   "answer": 1,
-   "why": "Pons: the bulging middle part of the brainstem.",
-   "notes": [
-    "Medulla oblongata is the lowest part of the brainstem, continuous with the spinal cord.",
-    "The bulging middle part of the brainstem.",
-    "Superior colliculus is the upper pair of bumps on the back of the midbrain: visual reflexes.",
-    "Cerebral peduncle (crus cerebri) is the thick pillar on the front of the midbrain carrying descending fibres."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "pons"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Cerebral peduncle",
-    "Midbrain",
-    "Pons",
-    "Medulla oblongata"
-   ],
-   "answer": 3,
-   "why": "Medulla oblongata: the lowest part of the brainstem, continuous with the spinal cord.",
-   "notes": [
-    "Cerebral peduncle (crus cerebri) is the thick pillar on the front of the midbrain carrying descending fibres.",
-    "Midbrain is the top part of the brainstem, between diencephalon and pons.",
-    "Pons is the bulging middle part of the brainstem.",
-    "The lowest part of the brainstem, continuous with the spinal cord."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "medulla"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Medulla oblongata",
-    "Cerebral peduncle",
-    "Superior colliculus",
-    "Inferior colliculus"
-   ],
-   "answer": 1,
-   "why": "Cerebral peduncle (crus cerebri): the thick pillar on the front of the midbrain carrying descending fibres.",
-   "notes": [
-    "Medulla oblongata is the lowest part of the brainstem, continuous with the spinal cord.",
-    "Cerebral peduncle (crus cerebri): the thick pillar on the front of the midbrain carrying descending fibres.",
-    "Superior colliculus is the upper pair of bumps on the back of the midbrain: visual reflexes.",
-    "Inferior colliculus is the lower pair of bumps on the back of the midbrain: auditory pathway."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "peduncle"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Midbrain",
-    "Pons",
-    "Superior colliculus",
-    "Cerebral peduncle"
-   ],
-   "answer": 2,
-   "why": "Superior colliculus: the upper pair of bumps on the back of the midbrain: visual reflexes.",
-   "notes": [
-    "Midbrain is the top part of the brainstem, between diencephalon and pons.",
-    "Pons is the bulging middle part of the brainstem.",
-    "The upper pair of bumps on the back of the midbrain: visual reflexes.",
-    "Cerebral peduncle (crus cerebri) is the thick pillar on the front of the midbrain carrying descending fibres."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "sup_coll"
-    ],
-    "view": [
-     0,
-     0.3,
-     -1
-    ],
-    "ghost": [
-     "vermis",
-     "cb_ant",
-     "cb_post",
-     "tonsil",
-     "flocc"
-    ],
-    "focus": true
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Inferior colliculus",
-    "Midbrain",
-    "Cerebral peduncle",
-    "Superior colliculus"
-   ],
-   "answer": 0,
-   "why": "Inferior colliculus: the lower pair of bumps on the back of the midbrain: auditory pathway.",
-   "notes": [
-    "The lower pair of bumps on the back of the midbrain: auditory pathway.",
-    "Midbrain is the top part of the brainstem, between diencephalon and pons.",
-    "Cerebral peduncle (crus cerebri) is the thick pillar on the front of the midbrain carrying descending fibres.",
-    "Superior colliculus is the upper pair of bumps on the back of the midbrain: visual reflexes."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "inf_coll"
-    ],
-    "view": [
-     0,
-     0.3,
-     -1
-    ],
-    "ghost": [
-     "vermis",
-     "cb_ant",
-     "cb_post",
-     "tonsil",
-     "flocc"
-    ],
-    "focus": true
-   }
-  },
-  {
-   "q": "Which cranial nerve is highlighted in orange?",
-   "options": [
-    "Oculomotor nerve",
-    "Optic nerve",
-    "Trigeminal nerve",
-    "Facial nerve"
-   ],
-   "answer": 0,
-   "why": "Oculomotor nerve (III): leaves the midbrain between the cerebral peduncles.",
-   "notes": [
-    "Leaves the midbrain between the cerebral peduncles.",
-    "Optic nerve (II) is runs from the eye to the optic chiasm.",
-    "Trigeminal nerve (V) is the large nerve leaving the side of the pons.",
-    "Facial nerve (VII) is leaves at the cerebellopontine angle, with VIII."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "n3"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ]
-   }
-  },
-  {
-   "q": "Which cranial nerve is highlighted in orange?",
-   "options": [
-    "Glossopharyngeal nerve",
-    "Vagus nerve",
-    "Hypoglossal nerve",
-    "Trigeminal nerve"
-   ],
-   "answer": 3,
-   "why": "Trigeminal nerve (V): the large nerve leaving the side of the pons.",
-   "notes": [
-    "Glossopharyngeal nerve (IX) is leaves the medulla behind the olive, above the vagus.",
-    "Vagus nerve (X) is leaves the medulla behind the olive, below IX.",
-    "Hypoglossal nerve (XII) is leaves the medulla between the pyramid and the olive.",
-    "The large nerve leaving the side of the pons."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "n5"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ]
-   }
-  },
-  {
-   "q": "Which cranial nerve is highlighted in orange?",
-   "options": [
-    "Hypoglossal nerve",
-    "Abducens nerve",
-    "Facial nerve",
-    "Optic nerve"
-   ],
-   "answer": 1,
-   "why": "Abducens nerve (VI): leaves at the pontomedullary junction, near the midline.",
-   "notes": [
-    "Hypoglossal nerve (XII) is leaves the medulla between the pyramid and the olive.",
-    "Leaves at the pontomedullary junction, near the midline.",
-    "Facial nerve (VII) is leaves at the cerebellopontine angle, with VIII.",
-    "Optic nerve (II) is runs from the eye to the optic chiasm."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "n6"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ]
-   }
-  },
-  {
-   "q": "Which cranial nerve is highlighted in orange?",
-   "options": [
-    "Facial nerve",
-    "Glossopharyngeal nerve",
-    "Oculomotor nerve",
-    "Optic nerve"
-   ],
-   "answer": 0,
-   "why": "Facial nerve (VII): leaves at the cerebellopontine angle, with VIII.",
-   "notes": [
-    "Leaves at the cerebellopontine angle, with VIII.",
-    "Glossopharyngeal nerve (IX) is leaves the medulla behind the olive, above the vagus.",
-    "Oculomotor nerve (III) is leaves the midbrain between the cerebral peduncles.",
-    "Optic nerve (II) is runs from the eye to the optic chiasm."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "n7"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ]
-   }
-  },
-  {
-   "q": "Which cranial nerve is highlighted in orange?",
-   "options": [
-    "Optic nerve",
-    "Oculomotor nerve",
-    "Glossopharyngeal nerve",
-    "Vagus nerve"
-   ],
-   "answer": 2,
-   "why": "Glossopharyngeal nerve (IX): leaves the medulla behind the olive, above the vagus.",
-   "notes": [
-    "Optic nerve (II) is runs from the eye to the optic chiasm.",
-    "Oculomotor nerve (III) is leaves the midbrain between the cerebral peduncles.",
-    "Leaves the medulla behind the olive, above the vagus.",
-    "Vagus nerve (X) is leaves the medulla behind the olive, below IX."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "n9"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ]
-   }
-  },
-  {
-   "q": "Which cranial nerve is highlighted in orange?",
-   "options": [
-    "Facial nerve",
-    "Abducens nerve",
-    "Hypoglossal nerve",
-    "Vagus nerve"
-   ],
-   "answer": 3,
-   "why": "Vagus nerve (X): leaves the medulla behind the olive, below IX.",
-   "notes": [
-    "Facial nerve (VII) is leaves at the cerebellopontine angle, with VIII.",
-    "Abducens nerve (VI) is leaves at the pontomedullary junction, near the midline.",
-    "Hypoglossal nerve (XII) is leaves the medulla between the pyramid and the olive.",
-    "Leaves the medulla behind the olive, below IX."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "n10"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ]
-   }
-  },
-  {
-   "q": "Which cranial nerve is highlighted in orange?",
-   "options": [
-    "Hypoglossal nerve",
-    "Abducens nerve",
-    "Vagus nerve",
-    "Oculomotor nerve"
-   ],
-   "answer": 0,
-   "why": "Hypoglossal nerve (XII): leaves the medulla between the pyramid and the olive.",
-   "notes": [
-    "Leaves the medulla between the pyramid and the olive.",
-    "Abducens nerve (VI) is leaves at the pontomedullary junction, near the midline.",
-    "Vagus nerve (X) is leaves the medulla behind the olive, below IX.",
-    "Oculomotor nerve (III) is leaves the midbrain between the cerebral peduncles."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "n12"
-    ],
-    "view": [
-     0,
-     0.05,
-     1
-    ]
-   }
   }
  ],
  "cards": [
@@ -31418,1352 +32273,6 @@ SINA.lectures["anat3-cerebrum"] = {
      "n": 35
     }
    ]
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Superior frontal gyrus",
-    "Superior temporal gyrus",
-    "Paracentral lobule",
-    "Middle temporal gyrus"
-   ],
-   "answer": 0,
-   "why": "Superior frontal gyrus: the top gyrus of the frontal lobe, running front to back beside the longitudinal fissure.",
-   "notes": [
-    "The top gyrus of the frontal lobe, running front to back beside the longitudinal fissure.",
-    "Superior temporal gyrus is the top gyrus of the temporal lobe, under the lateral sulcus; its back part holds Wernicke's area.",
-    "Paracentral lobule is the medial continuation of the precentral and postcentral gyri (leg area).",
-    "Middle temporal gyrus is the middle gyrus of the lateral temporal lobe."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "sfg"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Paracentral lobule",
-    "Insula",
-    "Superior temporal gyrus",
-    "Middle frontal gyrus"
-   ],
-   "answer": 3,
-   "why": "Middle frontal gyrus: the middle horizontal gyrus of the lateral frontal lobe.",
-   "notes": [
-    "Paracentral lobule is the medial continuation of the precentral and postcentral gyri (leg area).",
-    "Insula is the cortex hidden deep in the lateral sulcus, covered by the opercula.",
-    "Superior temporal gyrus is the top gyrus of the temporal lobe, under the lateral sulcus; its back part holds Wernicke's area.",
-    "The middle horizontal gyrus of the lateral frontal lobe."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "mfg"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Middle frontal gyrus",
-    "Postcentral gyrus",
-    "Triangular part of the inferior frontal gyrus",
-    "Opercular part of the inferior frontal gyrus"
-   ],
-   "answer": 3,
-   "why": "Opercular part of the inferior frontal gyrus: the back part of the inferior frontal gyrus; with the triangular part it forms Broca's area (dominant side).",
-   "notes": [
-    "Middle frontal gyrus is the middle horizontal gyrus of the lateral frontal lobe.",
-    "Postcentral gyrus is the gyrus just behind the central sulcus: the primary somatosensory cortex.",
-    "Triangular part of the inferior frontal gyrus is the middle, triangle-shaped part of the inferior frontal gyrus, in front of the opercular part.",
-    "The back part of the inferior frontal gyrus; with the triangular part it forms Broca's area (dominant side)."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "ifg_op"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Paracentral lobule",
-    "Insula",
-    "Triangular part of the inferior frontal gyrus",
-    "Opercular part of the inferior frontal gyrus"
-   ],
-   "answer": 2,
-   "why": "Triangular part of the inferior frontal gyrus: the middle, triangle-shaped part of the inferior frontal gyrus, part of Broca's area.",
-   "notes": [
-    "Paracentral lobule is the medial continuation of the precentral and postcentral gyri (leg area).",
-    "Insula is the cortex hidden deep in the lateral sulcus, covered by the opercula.",
-    "The middle, triangle-shaped part of the inferior frontal gyrus, part of Broca's area.",
-    "Opercular part of the inferior frontal gyrus is the back part of the inferior frontal gyrus; with the triangular part it forms Broca's area (dominant side)."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "ifg_tri"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Inferior temporal gyrus",
-    "Precentral gyrus",
-    "Parahippocampal gyrus",
-    "Precuneus"
-   ],
-   "answer": 1,
-   "why": "Precentral gyrus: the gyrus just in front of the central sulcus: the primary motor cortex.",
-   "notes": [
-    "Inferior temporal gyrus is the lowest gyrus of the lateral temporal lobe.",
-    "The gyrus just in front of the central sulcus: the primary motor cortex.",
-    "Parahippocampal gyrus is the medial temporal gyrus on the inferior surface, ending in front in the uncus.",
-    "Precuneus is the medial parietal area in front of the parieto-occipital sulcus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "precg"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Transverse temporal gyri",
-    "Postcentral gyrus",
-    "Inferior temporal gyrus",
-    "Fusiform gyrus"
-   ],
-   "answer": 1,
-   "why": "Postcentral gyrus: the gyrus just behind the central sulcus: the primary somatosensory cortex.",
-   "notes": [
-    "Transverse temporal gyri (Heschl) is the gyri on the upper surface of the temporal lobe, inside the lateral sulcus: the primary auditory cortex.",
-    "The gyrus just behind the central sulcus: the primary somatosensory cortex.",
-    "Inferior temporal gyrus is the lowest gyrus of the lateral temporal lobe.",
-    "Fusiform (lateral occipitotemporal) gyrus is the gyrus on the inferior surface between the inferior temporal and parahippocampal gyri."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "postcg"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Cuneus",
-    "Precuneus",
-    "Superior parietal lobule",
-    "Triangular part of the inferior frontal gyrus"
-   ],
-   "answer": 2,
-   "why": "Superior parietal lobule: the parietal area above the intraparietal sulcus.",
-   "notes": [
-    "Cuneus is the wedge of medial occipital cortex between the calcarine and parieto-occipital sulci.",
-    "Precuneus is the medial parietal area in front of the parieto-occipital sulcus.",
-    "The parietal area above the intraparietal sulcus.",
-    "Triangular part of the inferior frontal gyrus is the middle, triangle-shaped part of the inferior frontal gyrus, part of Broca's area."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "spl"
-    ],
-    "view": [
-     0.6,
-     0.8,
-     -0.3
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Postcentral gyrus",
-    "Lingual gyrus",
-    "Supramarginal gyrus",
-    "Cingulate gyrus"
-   ],
-   "answer": 2,
-   "why": "Supramarginal gyrus: the parietal gyrus arching around the end of the lateral sulcus.",
-   "notes": [
-    "Postcentral gyrus is the gyrus just behind the central sulcus: the primary somatosensory cortex.",
-    "Lingual gyrus is the medial occipital gyrus below the calcarine sulcus.",
-    "The parietal gyrus arching around the end of the lateral sulcus.",
-    "Cingulate gyrus is the gyrus arching around the corpus callosum on the medial surface (limbic lobe)."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "smg"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Temporal pole",
-    "Angular gyrus",
-    "Superior temporal gyrus",
-    "Cingulate gyrus"
-   ],
-   "answer": 1,
-   "why": "Angular gyrus: the parietal gyrus arching around the end of the superior temporal sulcus.",
-   "notes": [
-    "Temporal pole is the front tip of the temporal lobe.",
-    "The parietal gyrus arching around the end of the superior temporal sulcus.",
-    "Superior temporal gyrus is the top gyrus of the temporal lobe, under the lateral sulcus; its back part holds Wernicke's area.",
-    "Cingulate gyrus is the gyrus arching around the corpus callosum on the medial surface (limbic lobe)."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "ag"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Insula",
-    "Supramarginal gyrus",
-    "Temporal pole",
-    "Superior temporal gyrus"
-   ],
-   "answer": 3,
-   "why": "Superior temporal gyrus: the top gyrus of the temporal lobe, under the lateral sulcus; its back part holds Wernicke's area.",
-   "notes": [
-    "Insula is the cortex hidden deep in the lateral sulcus, covered by the opercula.",
-    "Supramarginal gyrus is the parietal gyrus arching around the end of the lateral sulcus.",
-    "Temporal pole is the front tip of the temporal lobe.",
-    "The top gyrus of the temporal lobe, under the lateral sulcus; its back part holds Wernicke's area."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "stg"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Middle temporal gyrus",
-    "Cuneus",
-    "Insula",
-    "Gyrus rectus"
-   ],
-   "answer": 0,
-   "why": "Middle temporal gyrus: the middle gyrus of the lateral temporal lobe.",
-   "notes": [
-    "The middle gyrus of the lateral temporal lobe.",
-    "Cuneus is the wedge of medial occipital cortex between the calcarine and parieto-occipital sulci.",
-    "Insula is the cortex hidden deep in the lateral sulcus, covered by the opercula.",
-    "Gyrus rectus (straight gyrus) is the straight gyrus on the orbital surface, beside the midline."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "mtg"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Inferior temporal gyrus",
-    "Superior temporal gyrus",
-    "Temporal pole",
-    "Insula"
-   ],
-   "answer": 0,
-   "why": "Inferior temporal gyrus: the lowest gyrus of the lateral temporal lobe.",
-   "notes": [
-    "The lowest gyrus of the lateral temporal lobe.",
-    "Superior temporal gyrus is the top gyrus of the temporal lobe, under the lateral sulcus; its back part holds Wernicke's area.",
-    "Temporal pole is the front tip of the temporal lobe.",
-    "Insula is the cortex hidden deep in the lateral sulcus, covered by the opercula."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "itg"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Paracentral lobule",
-    "Triangular part of the inferior frontal gyrus",
-    "Temporal pole",
-    "Lingual gyrus"
-   ],
-   "answer": 2,
-   "why": "Temporal pole: the front tip of the temporal lobe.",
-   "notes": [
-    "Paracentral lobule is the medial continuation of the precentral and postcentral gyri (leg area).",
-    "Triangular part of the inferior frontal gyrus is the middle, triangle-shaped part of the inferior frontal gyrus, part of Broca's area.",
-    "The front tip of the temporal lobe.",
-    "Lingual gyrus is the medial occipital gyrus below the calcarine sulcus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "tpole"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Lateral occipital gyri",
-    "Triangular part of the inferior frontal gyrus",
-    "Cuneus",
-    "Insula"
-   ],
-   "answer": 0,
-   "why": "Lateral occipital gyri: the gyri on the lateral surface of the occipital lobe, at the back of the hemisphere.",
-   "notes": [
-    "The gyri on the lateral surface of the occipital lobe, at the back of the hemisphere.",
-    "Triangular part of the inferior frontal gyrus is the middle, triangle-shaped part of the inferior frontal gyrus, part of Broca's area.",
-    "Cuneus is the wedge of medial occipital cortex between the calcarine and parieto-occipital sulci.",
-    "Insula is the cortex hidden deep in the lateral sulcus, covered by the opercula."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "oc_lat"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Inferior temporal gyrus",
-    "Angular gyrus",
-    "Insula",
-    "Superior parietal lobule"
-   ],
-   "answer": 2,
-   "why": "Insula: the cortex hidden deep in the lateral sulcus, covered by the opercula.",
-   "notes": [
-    "Inferior temporal gyrus is the lowest gyrus of the lateral temporal lobe.",
-    "Angular gyrus is the parietal gyrus arching around the end of the superior temporal sulcus.",
-    "The cortex hidden deep in the lateral sulcus, covered by the opercula.",
-    "Superior parietal lobule is the parietal area above the intraparietal sulcus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "insula"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ],
-    "ghost": [
-     "ifg_op",
-     "ifg_tri",
-     "ifg_orb",
-     "precg",
-     "postcg",
-     "smg",
-     "stg",
-     "lat",
-     "mfg",
-     "ag",
-     "mtg",
-     "tpole",
-     "fr_sulci",
-     "pa_sulci",
-     "te_sulci",
-     "cs",
-     "sfg",
-     "spl",
-     "itg",
-     "oc_lat",
-     "orb"
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Parahippocampal gyrus",
-    "Opercular part of the inferior frontal gyrus",
-    "Postcentral gyrus",
-    "Transverse temporal gyri"
-   ],
-   "answer": 3,
-   "why": "Transverse temporal gyri (Heschl): the gyri on the upper surface of the temporal lobe, inside the lateral sulcus: the primary auditory cortex.",
-   "notes": [
-    "Parahippocampal gyrus is the medial temporal gyrus on the inferior surface, ending in front in the uncus.",
-    "Opercular part of the inferior frontal gyrus is the back part of the inferior frontal gyrus; with the triangular part it forms Broca's area (dominant side).",
-    "Postcentral gyrus is the gyrus just behind the central sulcus: the primary somatosensory cortex.",
-    "Transverse temporal gyri (Heschl): the gyri on the upper surface of the temporal lobe, inside the lateral sulcus: the primary auditory cortex."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "heschl"
-    ],
-    "view": [
-     0.6,
-     0.8,
-     0.2
-    ],
-    "ghost": [
-     "ifg_op",
-     "ifg_tri",
-     "ifg_orb",
-     "precg",
-     "postcg",
-     "smg",
-     "stg",
-     "lat",
-     "mfg",
-     "ag",
-     "mtg",
-     "tpole",
-     "fr_sulci",
-     "pa_sulci",
-     "te_sulci",
-     "cs",
-     "sfg",
-     "spl",
-     "itg",
-     "oc_lat",
-     "orb"
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Parahippocampal gyrus",
-    "Transverse temporal gyri",
-    "Cingulate gyrus",
-    "Precentral gyrus"
-   ],
-   "answer": 2,
-   "why": "Cingulate gyrus: the gyrus arching around the corpus callosum on the medial surface (limbic lobe).",
-   "notes": [
-    "Parahippocampal gyrus is the medial temporal gyrus on the inferior surface, ending in front in the uncus.",
-    "Transverse temporal gyri (Heschl) is the gyri on the upper surface of the temporal lobe, inside the lateral sulcus: the primary auditory cortex.",
-    "The gyrus arching around the corpus callosum on the medial surface (limbic lobe).",
-    "Precentral gyrus is the gyrus just in front of the central sulcus: the primary motor cortex."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "cing"
-    ],
-    "view": [
-     -1,
-     0.1,
-     0.05
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Postcentral gyrus",
-    "Paracentral lobule",
-    "Temporal pole",
-    "Corpus callosum"
-   ],
-   "answer": 3,
-   "why": "Corpus callosum: the large arched band of white matter joining the two hemispheres.",
-   "notes": [
-    "Postcentral gyrus is the gyrus just behind the central sulcus: the primary somatosensory cortex.",
-    "Paracentral lobule is the medial continuation of the precentral and postcentral gyri (leg area).",
-    "Temporal pole is the front tip of the temporal lobe.",
-    "The large arched band of white matter joining the two hemispheres."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "cc"
-    ],
-    "view": [
-     -1,
-     0.1,
-     0.05
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Triangular part of the inferior frontal gyrus",
-    "Lingual gyrus",
-    "Temporal pole",
-    "Precuneus"
-   ],
-   "answer": 3,
-   "why": "Precuneus: the medial parietal area in front of the parieto-occipital sulcus.",
-   "notes": [
-    "Triangular part of the inferior frontal gyrus is the middle, triangle-shaped part of the inferior frontal gyrus, part of Broca's area.",
-    "Lingual gyrus is the medial occipital gyrus below the calcarine sulcus.",
-    "Temporal pole is the front tip of the temporal lobe.",
-    "The medial parietal area in front of the parieto-occipital sulcus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "precun"
-    ],
-    "view": [
-     -1,
-     0.1,
-     0.05
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Supramarginal gyrus",
-    "Angular gyrus",
-    "Cuneus",
-    "Opercular part of the inferior frontal gyrus"
-   ],
-   "answer": 2,
-   "why": "Cuneus: the wedge of medial occipital cortex between the calcarine and parieto-occipital sulci.",
-   "notes": [
-    "Supramarginal gyrus is the parietal gyrus arching around the end of the lateral sulcus.",
-    "Angular gyrus is the parietal gyrus arching around the end of the superior temporal sulcus.",
-    "The wedge of medial occipital cortex between the calcarine and parieto-occipital sulci.",
-    "Opercular part of the inferior frontal gyrus is the back part of the inferior frontal gyrus; with the triangular part it forms Broca's area (dominant side)."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "cuneus"
-    ],
-    "view": [
-     -1,
-     0.1,
-     0.05
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Lingual gyrus",
-    "Postcentral gyrus",
-    "Precentral gyrus",
-    "Triangular part of the inferior frontal gyrus"
-   ],
-   "answer": 0,
-   "why": "Lingual gyrus: the medial occipital gyrus below the calcarine sulcus.",
-   "notes": [
-    "The medial occipital gyrus below the calcarine sulcus.",
-    "Postcentral gyrus is the gyrus just behind the central sulcus: the primary somatosensory cortex.",
-    "Precentral gyrus is the gyrus just in front of the central sulcus: the primary motor cortex.",
-    "Triangular part of the inferior frontal gyrus is the middle, triangle-shaped part of the inferior frontal gyrus, part of Broca's area."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "lingual"
-    ],
-    "view": [
-     -1,
-     0.1,
-     0.05
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Supramarginal gyrus",
-    "Paracentral lobule",
-    "Transverse temporal gyri",
-    "Triangular part of the inferior frontal gyrus"
-   ],
-   "answer": 1,
-   "why": "Paracentral lobule: the medial continuation of the precentral and postcentral gyri (leg area).",
-   "notes": [
-    "Supramarginal gyrus is the parietal gyrus arching around the end of the lateral sulcus.",
-    "The medial continuation of the precentral and postcentral gyri (leg area).",
-    "Transverse temporal gyri (Heschl) is the gyri on the upper surface of the temporal lobe, inside the lateral sulcus: the primary auditory cortex.",
-    "Triangular part of the inferior frontal gyrus is the middle, triangle-shaped part of the inferior frontal gyrus, part of Broca's area."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "paracentral"
-    ],
-    "view": [
-     -1,
-     0.1,
-     0.05
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Cuneus",
-    "Cingulate gyrus",
-    "Insula",
-    "Parahippocampal gyrus"
-   ],
-   "answer": 3,
-   "why": "Parahippocampal gyrus: the medial temporal gyrus on the inferior surface, ending in front in the uncus.",
-   "notes": [
-    "Cuneus is the wedge of medial occipital cortex between the calcarine and parieto-occipital sulci.",
-    "Cingulate gyrus is the gyrus arching around the corpus callosum on the medial surface (limbic lobe).",
-    "Insula is the cortex hidden deep in the lateral sulcus, covered by the opercula.",
-    "The medial temporal gyrus on the inferior surface, ending in front in the uncus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "parahipp"
-    ],
-    "view": [
-     0,
-     -1,
-     0.2
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Fusiform gyrus",
-    "Paracentral lobule",
-    "Temporal pole",
-    "Triangular part of the inferior frontal gyrus"
-   ],
-   "answer": 0,
-   "why": "Fusiform (lateral occipitotemporal) gyrus: the gyrus on the inferior surface between the inferior temporal and parahippocampal gyri.",
-   "notes": [
-    "Fusiform (lateral occipitotemporal) gyrus: on the inferior surface between the inferior temporal and parahippocampal gyri.",
-    "Paracentral lobule is the medial continuation of the precentral and postcentral gyri (leg area).",
-    "Temporal pole is the front tip of the temporal lobe.",
-    "Triangular part of the inferior frontal gyrus is the middle, triangle-shaped part of the inferior frontal gyrus, part of Broca's area."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "fusiform"
-    ],
-    "view": [
-     0,
-     -1,
-     0.2
-    ]
-   }
-  },
-  {
-   "q": "Which gyrus or area is highlighted in orange?",
-   "options": [
-    "Gyrus rectus",
-    "Middle frontal gyrus",
-    "Fusiform gyrus",
-    "Cuneus"
-   ],
-   "answer": 0,
-   "why": "Gyrus rectus (straight gyrus): the straight gyrus on the orbital surface, beside the midline.",
-   "notes": [
-    "The straight gyrus on the orbital surface, beside the midline.",
-    "Middle frontal gyrus is the middle horizontal gyrus of the lateral frontal lobe.",
-    "Fusiform (lateral occipitotemporal) gyrus is the gyrus on the inferior surface between the inferior temporal and parahippocampal gyri.",
-    "Cuneus is the wedge of medial occipital cortex between the calcarine and parieto-occipital sulci."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "rectus"
-    ],
-    "view": [
-     0,
-     -1,
-     0.2
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Caudate nucleus",
-    "Amygdala",
-    "Putamen",
-    "Globus pallidus"
-   ],
-   "answer": 0,
-   "why": "Caudate nucleus: the C-shaped nucleus curving along the lateral ventricle.",
-   "notes": [
-    "The C-shaped nucleus curving along the lateral ventricle.",
-    "Amygdala is the almond-shaped nucleus in front of the hippocampus, at the tip of the temporal horn: emotion.",
-    "Putamen is the outer part of the lentiform nucleus.",
-    "Globus pallidus is the inner part of the lentiform nucleus, medial to the putamen."
-   ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "caud"
-    ],
-    "view": [
-     1,
-     0.3,
-     0.6
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Amygdala",
-    "Putamen",
-    "Globus pallidus",
-    "Fornix"
-   ],
-   "answer": 1,
-   "why": "Putamen: the outer part of the lentiform nucleus.",
-   "notes": [
-    "Amygdala is the almond-shaped nucleus in front of the hippocampus, at the tip of the temporal horn: emotion.",
-    "The outer part of the lentiform nucleus.",
-    "Globus pallidus is the inner part of the lentiform nucleus, medial to the putamen.",
-    "Fornix is the arched fibre tract from the hippocampus to the mammillary bodies."
-   ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "put"
-    ],
-    "view": [
-     1,
-     0.3,
-     0.6
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Caudate nucleus",
-    "Amygdala",
-    "Globus pallidus",
-    "Putamen"
-   ],
-   "answer": 2,
-   "why": "Globus pallidus: the inner part of the lentiform nucleus, medial to the putamen.",
-   "notes": [
-    "Caudate nucleus is the C-shaped nucleus curving along the lateral ventricle.",
-    "Amygdala is the almond-shaped nucleus in front of the hippocampus, at the tip of the temporal horn: emotion.",
-    "The inner part of the lentiform nucleus, medial to the putamen.",
-    "Putamen is the outer part of the lentiform nucleus."
-   ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "gp"
-    ],
-    "view": [
-     1,
-     0.3,
-     0.6
-    ],
-    "ghost": [
-     "put"
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Globus pallidus",
-    "Amygdala",
-    "Fornix",
-    "Hippocampus"
-   ],
-   "answer": 3,
-   "why": "Hippocampus: the curved structure in the floor of the temporal horn: memory.",
-   "notes": [
-    "Globus pallidus is the inner part of the lentiform nucleus, medial to the putamen.",
-    "Amygdala is the almond-shaped nucleus in front of the hippocampus, at the tip of the temporal horn: emotion.",
-    "Fornix is the arched fibre tract from the hippocampus to the mammillary bodies.",
-    "The curved structure in the floor of the temporal horn: memory."
-   ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "hipp"
-    ],
-    "view": [
-     1,
-     -0.2,
-     0.3
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Hippocampus",
-    "Amygdala",
-    "Globus pallidus",
-    "Putamen"
-   ],
-   "answer": 1,
-   "why": "Amygdala: the almond-shaped nucleus in front of the hippocampus, at the tip of the temporal horn: emotion.",
-   "notes": [
-    "Hippocampus is the curved structure in the floor of the temporal horn: memory.",
-    "The almond-shaped nucleus in front of the hippocampus, at the tip of the temporal horn: emotion.",
-    "Globus pallidus is the inner part of the lentiform nucleus, medial to the putamen.",
-    "Putamen is the outer part of the lentiform nucleus."
-   ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "amyg"
-    ],
-    "view": [
-     1,
-     -0.2,
-     0.3
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Globus pallidus",
-    "Hippocampus",
-    "Fornix",
-    "Putamen"
-   ],
-   "answer": 2,
-   "why": "Fornix: the arched fibre tract from the hippocampus to the mammillary bodies.",
-   "notes": [
-    "Globus pallidus is the inner part of the lentiform nucleus, medial to the putamen.",
-    "Hippocampus is the curved structure in the floor of the temporal horn: memory.",
-    "The arched fibre tract from the hippocampus to the mammillary bodies.",
-    "Putamen is the outer part of the lentiform nucleus."
-   ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "fornix"
-    ],
-    "view": [
-     1,
-     0.3,
-     0.2
-    ],
-    "ghost": [
-     "caud",
-     "put",
-     "gp",
-     "latv"
-    ]
-   }
-  },
-  {
-   "q": "Which lobe is highlighted in orange?",
-   "options": [
-    "Parietal lobe",
-    "Temporal lobe",
-    "Frontal lobe",
-    "Occipital lobe"
-   ],
-   "answer": 2,
-   "why": "Frontal lobe: in front of the central sulcus and above the lateral sulcus.",
-   "notes": [
-    "The parietal lobe lies behind the central sulcus, above the lateral sulcus, in front of the parieto-occipital sulcus.",
-    "The temporal lobe lies below the lateral sulcus.",
-    "The frontal lobe lies in front of the central sulcus and above the lateral sulcus.",
-    "The occipital lobe lies at the back, behind the parieto-occipital sulcus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "sfg",
-     "mfg",
-     "ifg_op",
-     "ifg_tri",
-     "ifg_orb",
-     "precg",
-     "orb",
-     "rectus",
-     "fr_sulci"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which lobe is highlighted in orange?",
-   "options": [
-    "Temporal lobe",
-    "Parietal lobe",
-    "Occipital lobe",
-    "Frontal lobe"
-   ],
-   "answer": 1,
-   "why": "Parietal lobe: behind the central sulcus, above the lateral sulcus, in front of the parieto-occipital sulcus.",
-   "notes": [
-    "The temporal lobe lies below the lateral sulcus.",
-    "The parietal lobe lies behind the central sulcus, above the lateral sulcus, in front of the parieto-occipital sulcus.",
-    "The occipital lobe lies at the back, behind the parieto-occipital sulcus.",
-    "The frontal lobe lies in front of the central sulcus and above the lateral sulcus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "postcg",
-     "spl",
-     "smg",
-     "ag",
-     "precun",
-     "paracentral",
-     "pa_sulci"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which lobe is highlighted in orange?",
-   "options": [
-    "Parietal lobe",
-    "Occipital lobe",
-    "Frontal lobe",
-    "Temporal lobe"
-   ],
-   "answer": 3,
-   "why": "Temporal lobe: below the lateral sulcus.",
-   "notes": [
-    "The parietal lobe lies behind the central sulcus, above the lateral sulcus, in front of the parieto-occipital sulcus.",
-    "The occipital lobe lies at the back, behind the parieto-occipital sulcus.",
-    "The frontal lobe lies in front of the central sulcus and above the lateral sulcus.",
-    "The temporal lobe lies below the lateral sulcus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "stg",
-     "mtg",
-     "itg",
-     "tpole",
-     "heschl",
-     "fusiform",
-     "parahipp",
-     "te_sulci"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which lobe is highlighted in orange?",
-   "options": [
-    "Parietal lobe",
-    "Frontal lobe",
-    "Temporal lobe",
-    "Occipital lobe"
-   ],
-   "answer": 3,
-   "why": "Occipital lobe: at the back, behind the parieto-occipital sulcus.",
-   "notes": [
-    "The parietal lobe lies behind the central sulcus, above the lateral sulcus, in front of the parieto-occipital sulcus.",
-    "The frontal lobe lies in front of the central sulcus and above the lateral sulcus.",
-    "The temporal lobe lies below the lateral sulcus.",
-    "The occipital lobe lies at the back, behind the parieto-occipital sulcus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "cuneus",
-     "lingual",
-     "oc_lat",
-     "calc",
-     "oc_sulci"
-    ],
-    "view": [
-     -1,
-     0.1,
-     0.05
-    ]
-   }
-  },
-  {
-   "q": "Which functional area is highlighted in orange?",
-   "options": [
-    "Primary somatosensory cortex",
-    "Primary motor cortex",
-    "Primary visual cortex",
-    "Primary auditory cortex"
-   ],
-   "answer": 1,
-   "why": "The precentral gyrus, in front of the central sulcus, is the primary motor cortex (motor strip).",
-   "notes": [
-    "Primary somatosensory cortex lies in the postcentral gyrus.",
-    "Primary motor cortex lies in the precentral gyrus.",
-    "Primary visual cortex lies in the banks of the calcarine sulcus.",
-    "Primary auditory cortex lies in the transverse temporal gyri (Heschl)."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "precg"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which functional area is highlighted in orange?",
-   "options": [
-    "Primary motor cortex",
-    "Primary auditory cortex",
-    "Primary somatosensory cortex",
-    "Broca's area"
-   ],
-   "answer": 2,
-   "why": "The postcentral gyrus, behind the central sulcus, is the primary sensory cortex for touch, pain and temperature.",
-   "notes": [
-    "Primary motor cortex lies in the precentral gyrus.",
-    "Primary auditory cortex lies in the transverse temporal gyri (Heschl).",
-    "Primary somatosensory cortex lies in the postcentral gyrus.",
-    "Broca's area (speech production) lies in the opercular and triangular parts of the inferior frontal gyrus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "postcg"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which functional area is highlighted in orange?",
-   "options": [
-    "Primary auditory cortex",
-    "Primary motor cortex",
-    "Primary visual cortex",
-    "Broca's area"
-   ],
-   "answer": 2,
-   "why": "The banks of the calcarine sulcus, between cuneus and lingual gyrus, hold the primary visual cortex.",
-   "notes": [
-    "Primary auditory cortex lies in the transverse temporal gyri (Heschl).",
-    "Primary motor cortex lies in the precentral gyrus.",
-    "Primary visual cortex lies in the banks of the calcarine sulcus.",
-    "Broca's area (speech production) lies in the opercular and triangular parts of the inferior frontal gyrus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "cuneus",
-     "lingual",
-     "calc"
-    ],
-    "view": [
-     -1,
-     0.1,
-     0.05
-    ]
-   }
-  },
-  {
-   "q": "Which functional area is highlighted in orange?",
-   "options": [
-    "Primary motor cortex",
-    "Primary auditory cortex",
-    "Broca's area",
-    "Primary somatosensory cortex"
-   ],
-   "answer": 1,
-   "why": "The transverse temporal gyri (Heschl) are the primary auditory cortex.",
-   "notes": [
-    "Primary motor cortex lies in the precentral gyrus.",
-    "Primary auditory cortex lies in the transverse temporal gyri (Heschl).",
-    "Broca's area (speech production) lies in the opercular and triangular parts of the inferior frontal gyrus.",
-    "Primary somatosensory cortex lies in the postcentral gyrus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "heschl"
-    ],
-    "view": [
-     0.6,
-     0.8,
-     0.2
-    ],
-    "ghost": [
-     "ifg_op",
-     "ifg_tri",
-     "ifg_orb",
-     "precg",
-     "postcg",
-     "smg",
-     "stg",
-     "lat",
-     "mfg",
-     "ag",
-     "mtg",
-     "tpole",
-     "fr_sulci",
-     "pa_sulci",
-     "te_sulci",
-     "cs",
-     "sfg",
-     "spl",
-     "itg",
-     "oc_lat",
-     "orb"
-    ]
-   }
-  },
-  {
-   "q": "Which functional area is highlighted in orange?",
-   "options": [
-    "Broca's area",
-    "Primary motor cortex",
-    "Primary somatosensory cortex",
-    "Primary visual cortex"
-   ],
-   "answer": 0,
-   "why": "The opercular and triangular parts of the inferior frontal gyrus form Broca's area on the dominant side.",
-   "notes": [
-    "Broca's area (speech production) lies in the opercular and triangular parts of the inferior frontal gyrus.",
-    "Primary motor cortex lies in the precentral gyrus.",
-    "Primary somatosensory cortex lies in the postcentral gyrus.",
-    "Primary visual cortex lies in the banks of the calcarine sulcus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "ifg_op",
-     "ifg_tri"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which sulcus lies between the highlighted gyri?",
-   "options": [
-    "Central sulcus",
-    "Parieto-occipital sulcus",
-    "Cingulate sulcus",
-    "Lateral sulcus"
-   ],
-   "answer": 0,
-   "why": "The central sulcus separates the precentral gyrus (motor) in front from the postcentral gyrus (sensory) behind.",
-   "notes": [
-    "The central sulcus separates the precentral gyrus (motor) in front from the postcentral gyrus (sensory) behind.",
-    "The parieto-occipital sulcus separates the parietal and occipital lobes on the medial surface.",
-    "The cingulate sulcus runs above the cingulate gyrus on the medial surface.",
-    "The lateral sulcus (Sylvius) separates the temporal lobe from the frontal and parietal lobes."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "precg",
-     "postcg"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
-  },
-  {
-   "q": "Which sulcus lies between the highlighted gyri?",
-   "options": [
-    "Calcarine sulcus",
-    "Central sulcus",
-    "Lateral sulcus",
-    "Parieto-occipital sulcus"
-   ],
-   "answer": 0,
-   "why": "The calcarine sulcus runs between the cuneus above and the lingual gyrus below; its banks are the primary visual cortex.",
-   "notes": [
-    "The calcarine sulcus runs between the cuneus above and the lingual gyrus below; its banks are the primary visual cortex.",
-    "The central sulcus (Rolando) separates the frontal and parietal lobes on the lateral surface.",
-    "The lateral sulcus (Sylvius) separates the temporal lobe from the frontal and parietal lobes.",
-    "The parieto-occipital sulcus separates the parietal and occipital lobes on the medial surface."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "cuneus",
-     "lingual"
-    ],
-    "view": [
-     -1,
-     0.1,
-     0.05
-    ]
-   }
-  },
-  {
-   "q": "Which sulcus lies between the highlighted gyri?",
-   "options": [
-    "Intraparietal sulcus",
-    "Calcarine sulcus",
-    "Cingulate sulcus",
-    "Parieto-occipital sulcus"
-   ],
-   "answer": 3,
-   "why": "The parieto-occipital sulcus separates the precuneus (parietal) from the cuneus (occipital).",
-   "notes": [
-    "The intraparietal sulcus divides the superior from the inferior parietal lobule.",
-    "The calcarine sulcus runs on the medial occipital lobe between cuneus and lingual gyrus.",
-    "The cingulate sulcus runs above the cingulate gyrus on the medial surface.",
-    "The parieto-occipital sulcus separates the precuneus (parietal) from the cuneus (occipital)."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "precun",
-     "cuneus"
-    ],
-    "view": [
-     -1,
-     0.1,
-     0.05
-    ]
-   }
-  },
-  {
-   "q": "Which sulcus lies between the highlighted gyri?",
-   "options": [
-    "Lateral sulcus",
-    "Parieto-occipital sulcus",
-    "Intraparietal sulcus",
-    "Calcarine sulcus"
-   ],
-   "answer": 0,
-   "why": "The lateral sulcus separates the superior temporal gyrus below from the frontal and parietal gyri above.",
-   "notes": [
-    "The lateral sulcus (Sylvius) separates the superior temporal gyrus below from the frontal and parietal gyri above.",
-    "The parieto-occipital sulcus separates the parietal and occipital lobes on the medial surface.",
-    "The intraparietal sulcus divides the superior from the inferior parietal lobule.",
-    "The calcarine sulcus runs on the medial occipital lobe between cuneus and lingual gyrus."
-   ],
-   "m3d": {
-    "m": "cerebrum",
-    "hl": [
-     "stg",
-     "ifg_op",
-     "ifg_tri",
-     "postcg",
-     "precg",
-     "smg"
-    ],
-    "view": [
-     1,
-     0.15,
-     0.25
-    ]
-   }
   }
  ],
  "cards": [
@@ -34646,268 +34155,6 @@ SINA.lectures["anat3-diencephalon"] = {
      "n": 10
     }
    ]
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Thalamus",
-    "Optic chiasm",
-    "Mammillary bodies",
-    "Pineal gland"
-   ],
-   "answer": 0,
-   "why": "Thalamus: the large paired grey mass of the diencephalon, the sensory relay.",
-   "notes": [
-    "The large paired grey mass of the diencephalon, the sensory relay.",
-    "Optic chiasm is where the optic nerves meet and partly cross, in front of the hypothalamus.",
-    "Mammillary bodies is the pair of round swellings behind the infundibulum (hypothalamus).",
-    "Pineal gland is the small midline gland above the superior colliculi; secretes melatonin."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "thal"
-    ],
-    "view": [
-     0,
-     0.3,
-     -1
-    ],
-    "ghost": [
-     "vermis",
-     "cb_ant",
-     "cb_post",
-     "tonsil",
-     "flocc"
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Lateral geniculate body",
-    "Pineal gland",
-    "Thalamus",
-    "Optic chiasm"
-   ],
-   "answer": 1,
-   "why": "Pineal gland: the small midline gland above the superior colliculi; secretes melatonin.",
-   "notes": [
-    "Lateral geniculate body is the thalamic relay for vision.",
-    "The small midline gland above the superior colliculi; secretes melatonin.",
-    "Thalamus is the large paired grey mass of the diencephalon, the sensory relay.",
-    "Optic chiasm is where the optic nerves meet and partly cross, in front of the hypothalamus."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "pineal"
-    ],
-    "view": [
-     0,
-     0.3,
-     -1
-    ],
-    "ghost": [
-     "vermis",
-     "cb_ant",
-     "cb_post",
-     "tonsil",
-     "flocc"
-    ],
-    "focus": true
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Pineal gland",
-    "Thalamus",
-    "Lateral geniculate body",
-    "Mammillary bodies"
-   ],
-   "answer": 2,
-   "why": "Lateral geniculate body: the thalamic relay for vision.",
-   "notes": [
-    "Pineal gland is the small midline gland above the superior colliculi; secretes melatonin.",
-    "Thalamus is the large paired grey mass of the diencephalon, the sensory relay.",
-    "The thalamic relay for vision.",
-    "Mammillary bodies is the pair of round swellings behind the infundibulum (hypothalamus)."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "lgb"
-    ],
-    "view": [
-     0.8,
-     0.3,
-     -0.6
-    ],
-    "ghost": [
-     "vermis",
-     "cb_ant",
-     "cb_post",
-     "tonsil",
-     "flocc"
-    ],
-    "focus": true
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Pineal gland",
-    "Optic chiasm",
-    "Thalamus",
-    "Mammillary bodies"
-   ],
-   "answer": 3,
-   "why": "Mammillary bodies: the pair of round swellings behind the infundibulum (hypothalamus).",
-   "notes": [
-    "Pineal gland is the small midline gland above the superior colliculi; secretes melatonin.",
-    "Optic chiasm is where the optic nerves meet and partly cross, in front of the hypothalamus.",
-    "Thalamus is the large paired grey mass of the diencephalon, the sensory relay.",
-    "The pair of round swellings behind the infundibulum (hypothalamus)."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "mamm"
-    ],
-    "view": [
-     0,
-     -0.6,
-     1
-    ],
-    "focus": true
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Optic chiasm",
-    "Mammillary bodies",
-    "Lateral geniculate body",
-    "Pineal gland"
-   ],
-   "answer": 0,
-   "why": "Optic chiasm: where the optic nerves meet and partly cross, in front of the hypothalamus.",
-   "notes": [
-    "Where the optic nerves meet and partly cross, in front of the hypothalamus.",
-    "Mammillary bodies is the pair of round swellings behind the infundibulum (hypothalamus).",
-    "Lateral geniculate body is the thalamic relay for vision.",
-    "Pineal gland is the small midline gland above the superior colliculi; secretes melatonin."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "chiasm"
-    ],
-    "view": [
-     0,
-     -0.6,
-     1
-    ],
-    "focus": true
-   }
-  },
-  {
-   "q": "Which cranial nerve is highlighted in orange?",
-   "options": [
-    "Abducens nerve",
-    "Glossopharyngeal nerve",
-    "Optic nerve",
-    "Vagus nerve"
-   ],
-   "answer": 2,
-   "why": "Optic nerve (II): runs from the eye to the optic chiasm.",
-   "notes": [
-    "Abducens nerve (VI) is leaves at the pontomedullary junction, near the midline.",
-    "Glossopharyngeal nerve (IX) is leaves the medulla behind the olive, above the vagus.",
-    "Runs from the eye to the optic chiasm.",
-    "Vagus nerve (X) is leaves the medulla behind the olive, below IX."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "n2"
-    ],
-    "view": [
-     0,
-     -0.6,
-     1
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Thalamus",
-    "Hypothalamus",
-    "Caudate nucleus",
-    "Cerebral aqueduct"
-   ],
-   "answer": 0,
-   "why": "Thalamus: the large paired grey mass on either side of the third ventricle.",
-   "notes": [
-    "The large paired grey mass on either side of the third ventricle.",
-    "Hypothalamus is the region below the thalamus, forming the floor of the third ventricle.",
-    "Caudate nucleus is the C-shaped nucleus curving along the lateral ventricle.",
-    "Cerebral aqueduct is the narrow channel through the midbrain from the third to the fourth ventricle."
-   ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "thal"
-    ],
-    "view": [
-     1,
-     0.3,
-     0.4
-    ],
-    "ghost": [
-     "caud",
-     "put",
-     "gp",
-     "latv"
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Hypothalamus",
-    "Thalamus",
-    "Putamen",
-    "Caudate nucleus"
-   ],
-   "answer": 0,
-   "why": "Hypothalamus: the region below the thalamus, forming the floor of the third ventricle.",
-   "notes": [
-    "The region below the thalamus, forming the floor of the third ventricle.",
-    "Thalamus is the large paired grey mass on either side of the third ventricle.",
-    "Putamen is the outer part of the lentiform nucleus.",
-    "Caudate nucleus is the C-shaped nucleus curving along the lateral ventricle."
-   ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "hypo"
-    ],
-    "view": [
-     1,
-     -0.1,
-     0.4
-    ],
-    "ghost": [
-     "caud",
-     "put",
-     "gp",
-     "latv"
-    ],
-    "focus": true
-   }
   }
  ],
  "cards": [
@@ -37779,29 +37026,19 @@ SINA.lectures["anat3-ventricles"] = {
  "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
  "summary": [
   {
-   "id": "s0",
-   "title": "The big picture",
-   "html": "<p>The brain is hollow. Inside it is a connected set of cavities, the <strong>ventricles</strong>, filled with <strong>cerebrospinal fluid (CSF)</strong>. The same fluid also surrounds the brain and spinal cord in the <strong>subarachnoid space</strong>.</p><p>Learn it as a one-way pipe: <strong>made</strong> by the choroid plexus, <strong>flows</strong> lateral ventricles → foramina of Monro → third ventricle → aqueduct → fourth ventricle → foramina of Magendie and Luschka → subarachnoid space, and is <strong>absorbed</strong> by the arachnoid granulations into the venous sinuses. Block the pipe anywhere and the ventricles upstream swell: <strong>hydrocephalus</strong>.</p>"
-  },
-  {
-   "id": "s1",
-   "title": "What the lecture asks you to do",
-   "html": "<ul><li>Describe the anatomy and location of the cerebral ventricles.</li><li>Identify the main landmarks (walls) of each ventricle.</li><li>Explain how the ventricles connect with the subarachnoid space.</li><li>Describe CSF production, circulation, absorption and functions.</li><li>Explain the basic mechanisms of hydrocephalus and its consequences.</li><li>Recognise the anatomy behind lumbar puncture and ventricular drainage.</li></ul>"
-  },
-  {
    "id": "s2",
    "title": "The ventricular system",
-   "html": "<p>Four ventricles in a communicating network inside the brain parenchyma: <strong>2 lateral ventricles</strong>, the <strong>third ventricle</strong>, the <strong>cerebral aqueduct</strong> and the <strong>fourth ventricle</strong>.</p><p><strong>Embryology</strong>: the cavity of the neural tube becomes the ventricles as the brain vesicles form. By the <strong>sixth week</strong>:</p><table><tr><th>Brain vesicle</th><th>Cavity</th></tr><tr><td>Cerebral hemispheres</td><td>Lateral ventricles</td></tr><tr><td>Diencephalon</td><td>Third ventricle (joined to the lateral ventricles by the foramina of Monro)</td></tr><tr><td>Mesencephalon (midbrain)</td><td>Cerebral aqueduct, which stays a narrow channel</td></tr><tr><td>Hindbrain</td><td>Fourth ventricle</td></tr></table>"
+   "html": "<p>The <strong>ventricles</strong> are connected cavities inside the brain, filled with <strong>cerebrospinal fluid (CSF)</strong>; the same fluid surrounds the brain and spinal cord in the <strong>subarachnoid space</strong>. The lecture counts four parts in one communicating network: the <strong>2 lateral ventricles</strong>, the <strong>third ventricle</strong>, the <strong>cerebral aqueduct</strong> and the <strong>fourth ventricle</strong>.</p><p>CSF moves one way. The choroid plexus makes it; it flows lateral ventricles → foramina of Monro → third ventricle → aqueduct → fourth ventricle → apertures of Magendie and Luschka → subarachnoid space; the arachnoid granulations return it to the venous sinuses. A block anywhere dilates the ventricles upstream of it: <strong>hydrocephalus</strong>.</p><p><strong>Embryology</strong>: the cavity of the neural tube becomes the ventricles as the brain vesicles form. By the <strong>sixth week</strong>:</p><table><tr><th>Brain vesicle</th><th>Cavity</th></tr><tr><td>Cerebral hemispheres</td><td>Lateral ventricles</td></tr><tr><td>Diencephalon</td><td>Third ventricle (joined to the lateral ventricles by the foramina of Monro)</td></tr><tr><td>Mesencephalon (midbrain)</td><td>Cerebral aqueduct, which stays a narrow channel</td></tr><tr><td>Hindbrain</td><td>Fourth ventricle</td></tr></table>"
   },
   {
    "id": "s3",
    "title": "Lateral ventricles",
-   "html": "<p>Paired, <strong>C-shaped</strong> CSF spaces in the cerebral hemispheres, each joined to the third ventricle by the <strong>interventricular foramen of Monro</strong>. Each has <strong>three horns</strong> (frontal, temporal, occipital), a <strong>body</strong> and an <strong>atrium</strong> where they meet.</p><table><tr><th>Part</th><th>Roof</th><th>Floor</th><th>Medial wall</th><th>Lateral wall</th></tr><tr><td><strong>Frontal (anterior) horn</strong>: in the frontal lobe, in front of the foramen of Monro</td><td>Genu of the corpus callosum (also the anterior wall)</td><td>Rostrum of the corpus callosum</td><td><strong>Septum pellucidum</strong>; columns of the fornix below</td><td><strong>Head of the caudate nucleus</strong></td></tr><tr><td><strong>Body</strong>: from the foramen of Monro back to the atrium</td><td>Body of the corpus callosum</td><td>Thalamus</td><td>Septum pellucidum (above) and body of the fornix (below)</td><td>Caudate nucleus and thalamus</td></tr><tr><td><strong>Atrium</strong>: triangular, joins body, temporal and occipital horns</td><td>Body and splenium of the corpus callosum; tapetum</td><td>Collateral trigone (continuation of the collateral eminence)</td><td><strong>Calcar avis</strong> (from the calcarine fissure) and bulb of the corpus callosum (forceps major)</td><td>Tapetum</td></tr><tr><td><strong>Temporal (inferior) horn</strong>: the <strong>longest and largest</strong>; ends at the <strong>amygdala</strong></td><td>Thalamus, tail of the caudate, tapetum</td><td>Collateral eminence and <strong>hippocampus</strong></td><td>Choroidal fissure runs along it</td><td>Tapetum (separates it from the optic radiations)</td></tr><tr><td><strong>Occipital (posterior) horn</strong>: curves back from the atrium; size varies</td><td>Tapetum</td><td>Collateral trigone</td><td>Bulb of the corpus callosum and calcar avis</td><td>Tapetum (separates it from the optic radiations)</td></tr></table><p>The <strong>tapetum</strong> is a sheet of crossing fibres from the splenium of the corpus callosum. The striothalamic sulcus separates the caudate tail from the thalamus.</p>"
+   "html": "<p>Paired, <strong>C-shaped</strong> CSF spaces in the cerebral hemispheres, each joined to the third ventricle by the <strong>interventricular foramen of Monro</strong>. Each has <strong>three horns</strong> (frontal, temporal, occipital), a <strong>body</strong> and an <strong>atrium</strong> where they meet.</p><table><tr><th>Part</th><th>Roof</th><th>Floor</th><th>Medial wall</th><th>Lateral wall</th></tr><tr><td><strong>Frontal (anterior) horn</strong>: in the frontal lobe, in front of the foramen of Monro</td><td>Genu of the corpus callosum (also the anterior wall)</td><td>Rostrum of the corpus callosum</td><td><strong>Septum pellucidum</strong>; columns of the fornix below</td><td><strong>Head of the caudate nucleus</strong></td></tr><tr><td><strong>Body</strong>: from the foramen of Monro back to the atrium</td><td>Body of the corpus callosum</td><td>Thalamus</td><td>Septum pellucidum (above) and body of the fornix (below)</td><td>Caudate nucleus and thalamus</td></tr><tr><td><strong>Atrium</strong>: triangular, joins body, temporal and occipital horns</td><td>Body and splenium of the corpus callosum; tapetum</td><td>Collateral trigone (continuation of the collateral eminence)</td><td><strong>Calcar avis</strong> (from the calcarine fissure) and bulb of the corpus callosum (forceps major)</td><td>Tapetum</td></tr><tr><td><strong>Temporal (inferior) horn</strong>: the <strong>longest and largest horn</strong>; ends at the <strong>amygdala</strong></td><td>Thalamus, tail of the caudate, tapetum</td><td>Collateral eminence and <strong>hippocampus</strong></td><td>Choroidal fissure runs along it</td><td>Tapetum (separates it from the optic radiations)</td></tr><tr><td><strong>Occipital (posterior) horn</strong>: curves back from the atrium; size varies</td><td>Tapetum</td><td>Collateral trigone</td><td>Bulb of the corpus callosum and calcar avis</td><td>Tapetum (separates it from the optic radiations)</td></tr></table><p>The <strong>septum pellucidum</strong> is the thin midline sheet between the two frontal horns. The <strong>tapetum</strong> is a sheet of crossing fibres from the splenium of the corpus callosum. The <strong>striothalamic sulcus</strong> runs between the body of the caudate nucleus and the thalamus.</p>"
   },
   {
    "id": "s4",
    "title": "Third ventricle",
-   "html": "<p>A <strong>median cleft between the two thalami</strong>. It opens into the lateral ventricles by the foramina of Monro and into the fourth ventricle by the <strong>aqueduct of Sylvius</strong>, just below the posterior commissure. Choroid plexus lies along its roof.</p><table><tr><th>Wall</th><th>Formed by</th></tr><tr><td>Lateral walls</td><td><strong>Thalami</strong>; the <strong>hypothalamic sulcus</strong> separates them from the hypothalamus (in front) and subthalamus (behind)</td></tr><tr><td>Anterior wall (top to bottom)</td><td>Columns of the fornix, <strong>anterior commissure</strong>, <strong>lamina terminalis</strong></td></tr><tr><td>Posterior wall (top to bottom)</td><td>Habenular commissure, <strong>pineal gland</strong>, <strong>posterior commissure</strong></td></tr><tr><td>Roof</td><td>Choroidal fissure and bodies of the fornix</td></tr><tr><td>Floor (front to back)</td><td><strong>Optic chiasm</strong>, <strong>infundibulum</strong> of the pituitary, <strong>tuber cinereum</strong>, <strong>mammillary bodies</strong></td></tr></table><p>The tuber cinereum is the part of the hypothalamus in the floor between the optic chiasm and the mammillary bodies.</p>"
+   "html": "<p>A <strong>median cleft between the two thalami</strong>. It opens into the lateral ventricles by the foramina of Monro and into the fourth ventricle by the <strong>aqueduct of Sylvius</strong>, just below the posterior commissure. Choroid plexus lies along its roof.</p><table><tr><th>Wall</th><th>Formed by</th></tr><tr><td>Lateral walls</td><td><strong>Thalami</strong>; the <strong>hypothalamic sulcus</strong> separates them from the hypothalamus (in front) and subthalamus (behind)</td></tr><tr><td>Anterior wall (top to bottom)</td><td>Columns of the fornix, <strong>anterior commissure</strong>, <strong>lamina terminalis</strong></td></tr><tr><td>Posterior wall (top to bottom)</td><td>Habenular commissure, <strong>pineal gland</strong>, <strong>posterior commissure</strong></td></tr><tr><td>Roof</td><td>Tela choroidea carrying the choroid plexus, under the bodies of the fornix</td></tr><tr><td>Floor (front to back)</td><td><strong>Optic chiasm</strong>, <strong>infundibulum</strong> of the pituitary, <strong>tuber cinereum</strong>, <strong>mammillary bodies</strong></td></tr></table><p>The tuber cinereum is the part of the hypothalamus in the floor between the optic chiasm and the mammillary bodies.</p>"
   },
   {
    "id": "s5",
@@ -37811,12 +37048,12 @@ SINA.lectures["anat3-ventricles"] = {
   {
    "id": "s6",
    "title": "The choroid plexus",
-   "html": "<ul><li>A network of capillaries lined by specialised (ependymal) cells.</li><li>Lines all the ventricles <strong>except the frontal and occipital horns</strong> of the lateral ventricles and the <strong>cerebral aqueduct</strong>.</li><li>The <strong>main source of CSF</strong>, about <strong>500 mL a day</strong>.</li><li>Forms the <strong>blood-CSF barrier</strong>.</li></ul>"
+   "html": "<p>The <strong>choroid plexus</strong> is a network of capillaries covered by specialised ependymal cells. It is the <strong>main source of CSF</strong>, about <strong>500 mL a day</strong>, and forms the <strong>blood-CSF barrier</strong>, which separates blood from CSF.</p><p>It lines all the ventricles <strong>except the frontal and occipital horns</strong> of the lateral ventricles and the <strong>cerebral aqueduct</strong>. The lateral ventricles, the largest cavities with the most plexus, make most of the CSF.</p>"
   },
   {
    "id": "s7",
    "title": "Meninges and cisterns",
-   "html": "<table><tr><th>Layer</th><th>Key facts</th></tr><tr><td><strong>Dura mater</strong> (outer, against the skull)</td><td>Tough, fibrous, does not stretch. Divides the cranial cavity with the <strong>falx cerebri</strong> and <strong>tentorium cerebelli</strong>. The <strong>dural venous sinuses</strong> lie between its two layers and drain into the <strong>internal jugular veins</strong>.</td></tr><tr><td><strong>Arachnoid mater</strong> (middle)</td><td><strong>Avascular</strong>. Its projections into the dura, the <strong>arachnoid granulations (of Pacchioni)</strong>, return CSF to the venous sinuses.</td></tr><tr><td><strong>Pia mater</strong> (inner)</td><td>Very thin, stuck to the brain and cord; the <strong>only layer that follows the gyri and fissures</strong>.</td></tr></table><p><strong>Spaces</strong>: epidural (skull to dura), subdural (dura to arachnoid), <strong>subarachnoid</strong> (arachnoid to pia, <strong>filled with CSF</strong>).</p><p><strong>Cisterns</strong> are places where the subarachnoid space widens. They are connected, so keeping them open is essential for CSF flow, and some carry vessels and cranial nerves. Lecture list: cisterna magna, Sylvian, cerebellomedullary, lamina terminalis, velum interpositum, suprasellar (chiasmatic), carotid, perimesencephalic, superior cerebellar, prepontine, cerebellopontine and premedullary cisterns.</p>"
+   "html": "<table><tr><th>Layer</th><th>Key facts</th></tr><tr><td><strong>Dura mater</strong> (outer, against the skull)</td><td>Tough, fibrous, does not stretch. Divides the cranial cavity with folds: the <strong>falx cerebri</strong>, the <strong>tentorium cerebelli</strong> and the <strong>diaphragma sellae</strong> over the pituitary fossa. The <strong>dural venous sinuses</strong> lie between its two layers and drain into the <strong>internal jugular veins</strong>.</td></tr><tr><td><strong>Arachnoid mater</strong> (middle)</td><td><strong>Avascular</strong>. Its projections into the dura, the <strong>arachnoid granulations (of Pacchioni)</strong>, return CSF to the venous sinuses.</td></tr><tr><td><strong>Pia mater</strong> (inner)</td><td>Very thin, stuck to the brain and cord; the <strong>only layer that follows the gyri and fissures</strong>.</td></tr></table><p><strong>Spaces</strong>: epidural (skull to dura), subdural (dura to arachnoid), <strong>subarachnoid</strong> (arachnoid to pia, <strong>filled with CSF</strong>).</p><p><strong>Cisterns</strong> are places where the subarachnoid space widens. They are connected, so keeping them open is essential for CSF flow, and some carry vessels and cranial nerves. Lecture list: cisterna magna (the cerebellomedullary cistern; one cistern under two names), Sylvian, lamina terminalis, velum interpositum, suprasellar (chiasmatic), carotid, perimesencephalic, superior cerebellar, prepontine, cerebellopontine and premedullary cisterns.</p>"
   },
   {
    "id": "s8",
@@ -37862,8 +37099,8 @@ SINA.lectures["anat3-ventricles"] = {
       "Choroid plexus",
       "(makes CSF)"
      ],
-     "lx": 100.0,
-     "ly": 58.0
+     "lx": 100,
+     "ly": 58
     },
     "lat": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"205\" y=\"30\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -37871,8 +37108,8 @@ SINA.lectures["anat3-ventricles"] = {
       "Lateral",
       "ventricles"
      ],
-     "lx": 285.0,
-     "ly": 58.0
+     "lx": 285,
+     "ly": 58
     },
     "monro": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"385\" y=\"30\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -37880,8 +37117,8 @@ SINA.lectures["anat3-ventricles"] = {
       "Foramina",
       "of Monro"
      ],
-     "lx": 465.0,
-     "ly": 58.0
+     "lx": 465,
+     "ly": 58
     },
     "third": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"565\" y=\"30\" width=\"170\" height=\"60\" rx=\"10\"/>",
@@ -37889,8 +37126,8 @@ SINA.lectures["anat3-ventricles"] = {
       "Third",
       "ventricle"
      ],
-     "lx": 650.0,
-     "ly": 58.0
+     "lx": 650,
+     "ly": 58
     },
     "aq": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"565\" y=\"170\" width=\"170\" height=\"60\" rx=\"10\"/>",
@@ -37898,8 +37135,8 @@ SINA.lectures["anat3-ventricles"] = {
       "Cerebral aqueduct",
       "(of Sylvius)"
      ],
-     "lx": 650.0,
-     "ly": 198.0
+     "lx": 650,
+     "ly": 198
     },
     "fourth": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"385\" y=\"170\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -37907,8 +37144,8 @@ SINA.lectures["anat3-ventricles"] = {
       "Fourth",
       "ventricle"
      ],
-     "lx": 465.0,
-     "ly": 198.0
+     "lx": 465,
+     "ly": 198
     },
     "apert": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d9ecec\" x=\"195\" y=\"170\" width=\"170\" height=\"60\" rx=\"10\"/>",
@@ -37916,8 +37153,8 @@ SINA.lectures["anat3-ventricles"] = {
       "Magendie (1) and",
       "Luschka (2)"
      ],
-     "lx": 280.0,
-     "ly": 198.0
+     "lx": 280,
+     "ly": 198
     },
     "sas": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2d7cf\" x=\"15\" y=\"170\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -37925,8 +37162,8 @@ SINA.lectures["anat3-ventricles"] = {
       "Subarachnoid space",
       "and cisterns"
      ],
-     "lx": 95.0,
-     "ly": 198.0
+     "lx": 95,
+     "ly": 198
     },
     "gran": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"15\" y=\"320\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -37934,8 +37171,8 @@ SINA.lectures["anat3-ventricles"] = {
       "Arachnoid granulations",
       "(Pacchioni)"
      ],
-     "lx": 115.0,
-     "ly": 348.0
+     "lx": 115,
+     "ly": 348
     },
     "sss": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"245\" y=\"320\" width=\"170\" height=\"60\" rx=\"10\"/>",
@@ -37943,16 +37180,16 @@ SINA.lectures["anat3-ventricles"] = {
       "Superior sagittal",
       "sinus → IJV"
      ],
-     "lx": 330.0,
-     "ly": 348.0
+     "lx": 330,
+     "ly": 348
     }
    },
    "arrows": {
     "cp": [
      {
       "t": [
-       15.0,
-       38.0
+       15,
+       38
       ],
       "d": [
        -70,
@@ -37964,8 +37201,8 @@ SINA.lectures["anat3-ventricles"] = {
     "lat": [
      {
       "t": [
-       205.0,
-       38.0
+       205,
+       38
       ],
       "d": [
        -70,
@@ -37977,8 +37214,8 @@ SINA.lectures["anat3-ventricles"] = {
     "monro": [
      {
       "t": [
-       385.0,
-       38.0
+       385,
+       38
       ],
       "d": [
        -70,
@@ -37990,8 +37227,8 @@ SINA.lectures["anat3-ventricles"] = {
     "third": [
      {
       "t": [
-       565.0,
-       38.0
+       565,
+       38
       ],
       "d": [
        -70,
@@ -38003,8 +37240,8 @@ SINA.lectures["anat3-ventricles"] = {
     "aq": [
      {
       "t": [
-       565.0,
-       178.0
+       565,
+       178
       ],
       "d": [
        -70,
@@ -38016,8 +37253,8 @@ SINA.lectures["anat3-ventricles"] = {
     "fourth": [
      {
       "t": [
-       385.0,
-       178.0
+       385,
+       178
       ],
       "d": [
        -70,
@@ -38029,8 +37266,8 @@ SINA.lectures["anat3-ventricles"] = {
     "apert": [
      {
       "t": [
-       195.0,
-       178.0
+       195,
+       178
       ],
       "d": [
        -70,
@@ -38042,8 +37279,8 @@ SINA.lectures["anat3-ventricles"] = {
     "sas": [
      {
       "t": [
-       15.0,
-       178.0
+       15,
+       178
       ],
       "d": [
        -70,
@@ -38055,8 +37292,8 @@ SINA.lectures["anat3-ventricles"] = {
     "gran": [
      {
       "t": [
-       15.0,
-       328.0
+       15,
+       328
       ],
       "d": [
        -70,
@@ -38068,8 +37305,8 @@ SINA.lectures["anat3-ventricles"] = {
     "sss": [
      {
       "t": [
-       245.0,
-       328.0
+       245,
+       328
       ],
       "d": [
        -70,
@@ -38083,39 +37320,14 @@ SINA.lectures["anat3-ventricles"] = {
  },
  "mcqs": [
   {
-   "q": "Which structure connects the lateral ventricles to the third ventricle?",
-   "options": [
-    "Cerebral aqueduct",
-    "Foramen of Monro",
-    "Foramen of Luschka",
-    "Foramen of Magendie"
-   ],
-   "answer": 1,
-   "why": "The interventricular foramina of Monro.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-ventricles/11.jpg",
-     "lec": "Ventricles and CSF",
-     "n": 11
-    }
-   ],
-   "notes": [
-    "Joins third and fourth ventricles.",
-    "The interventricular foramen of Monro.",
-    "A lateral exit of the fourth ventricle.",
-    "The median exit of the fourth ventricle."
-   ]
-  },
-  {
    "q": "The third ventricle lies:",
    "options": [
-    "Between the cerebral hemispheres",
+    "Between the two thalami",
     "Behind the cerebellum",
     "Inside the midbrain",
-    "Between the two thalami"
+    "Between the cerebral hemispheres"
    ],
-   "answer": 3,
-   "why": "A median cleft in the diencephalon.",
+   "why": "The third ventricle is a median cleft between the two thalami, the cavity of the diencephalon.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/24.jpg",
@@ -38124,22 +37336,87 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "Those hold the lateral ventricles.",
-    "That is the fourth ventricle region.",
-    "That holds the aqueduct.",
-    "A slit between the two thalami."
-   ]
+    "",
+    "The fourth ventricle is in front of the cerebellum, behind the brainstem.",
+    "The midbrain holds the aqueduct.",
+    "The hemispheres hold the lateral ventricles."
+   ],
+   "answer": 0,
+   "tags": [
+    "third ventricle - position"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "third-vs-fourth",
+    "third-vs-aqueduct",
+    "third-vs-lateral"
+   ],
+   "whyNot": [
+    null,
+    "The fourth ventricle is in front of the cerebellum, behind the brainstem.",
+    "The midbrain holds the aqueduct.",
+    "The hemispheres hold the lateral ventricles."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Where is the fourth ventricle?",
+      "options": [
+       "In the temporal lobe, above the hippocampus",
+       "Inside the midbrain, below the pineal",
+       "Between the two thalami, above the midbrain",
+       "Behind the brainstem, in front of the cerebellum"
+      ],
+      "answer": 3,
+      "why": "A tent-shaped cavity behind the pons and upper medulla and in front of the cerebellum.",
+      "notes": [
+       "That is the temporal horn.",
+       "That is the aqueduct.",
+       "That is the third ventricle.",
+       ""
+      ],
+      "tags": [
+       "fourth ventricle - position"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Through which part of the brain does the cerebral aqueduct run?",
+      "options": [
+       "Midbrain",
+       "Pons",
+       "Medulla",
+       "Diencephalon"
+      ],
+      "answer": 0,
+      "why": "The aqueduct of Sylvius is the narrow cavity of the midbrain, from the third to the fourth ventricle.",
+      "notes": [
+       "",
+       "The pons faces the fourth ventricle floor.",
+       "The upper medulla faces the fourth ventricle floor.",
+       "The diencephalon surrounds the third ventricle."
+      ],
+      "tags": [
+       "ventricles - cerebral aqueduct"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "The fourth ventricle opens into the subarachnoid space through:",
    "options": [
     "The paired foramina of Monro",
-    "The central canal of the spinal cord",
     "The aqueduct of Sylvius in the midbrain",
+    "The central canal of the spinal cord",
     "The foramina of Luschka and Magendie"
    ],
-   "answer": 3,
-   "why": "One median (Magendie) and two lateral (Luschka) apertures.",
+   "why": "One median aperture (Magendie, to the cisterna magna) and two lateral apertures (Luschka, to the cerebellopontine cisterns).",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/34.jpg",
@@ -38148,22 +37425,87 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "Monro is between lateral and third ventricles.",
-    "It continues downward, not out.",
-    "It enters the fourth ventricle.",
-    "Luschka (lateral) and Magendie (median) apertures."
-   ]
+    "Monro joins the lateral and third ventricles.",
+    "The aqueduct brings CSF into the fourth ventricle.",
+    "The central canal continues down from the obex; it does not open into the subarachnoid space.",
+    ""
+   ],
+   "answer": 3,
+   "tags": [
+    "fourth ventricle - exits"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "monro-as-exit",
+    "aqueduct-as-exit",
+    "central-canal-as-exit",
+    null
+   ],
+   "whyNot": [
+    "Monro joins the lateral and third ventricles.",
+    "The aqueduct brings CSF into the fourth ventricle.",
+    "The central canal continues down from the obex; it does not open into the subarachnoid space.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What do the foramina of Monro connect?",
+      "options": [
+       "The lateral ventricle and the subarachnoid space",
+       "The lateral ventricles and the third ventricle",
+       "The third and fourth ventricles",
+       "The fourth ventricle and the subarachnoid space"
+      ],
+      "answer": 1,
+      "why": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle.",
+      "notes": [
+       "No direct connection exists.",
+       "",
+       "That is the aqueduct.",
+       "That is Magendie and Luschka."
+      ],
+      "tags": [
+       "ventricles - foramina of Monro"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which way does CSF run in the aqueduct?",
+      "options": [
+       "From the fourth to the third ventricle",
+       "From the fourth ventricle to the subarachnoid space",
+       "From the lateral to the third ventricle",
+       "From the third to the fourth ventricle"
+      ],
+      "answer": 3,
+      "why": "Flow is one way, rostral to caudal: third ventricle → aqueduct → fourth ventricle.",
+      "notes": [
+       "Backwards.",
+       "That is Magendie and Luschka.",
+       "That is Monro.",
+       ""
+      ],
+      "tags": [
+       "CSF - flow"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "The cerebral aqueduct connects:",
    "options": [
-    "The lateral ventricles and the third ventricle",
     "The fourth ventricle and the subarachnoid space",
+    "The lateral ventricles and the third ventricle",
     "The third and fourth ventricles",
     "The lateral ventricle and the subarachnoid space"
    ],
-   "answer": 2,
-   "why": "It runs through the midbrain.",
+   "why": "The aqueduct of Sylvius runs through the midbrain from the third to the fourth ventricle.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/28.jpg",
@@ -38172,22 +37514,87 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "That is Monro.",
     "That is Luschka and Magendie.",
-    "It joins the third and fourth ventricles.",
-    "Not a direct connection."
-   ]
+    "That is the foramen of Monro.",
+    "",
+    "No direct connection exists."
+   ],
+   "answer": 2,
+   "tags": [
+    "ventricles - cerebral aqueduct"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "aqueduct-vs-apertures",
+    "aqueduct-vs-monro",
+    null,
+    "invented-connection"
+   ],
+   "whyNot": [
+    "That is Luschka and Magendie.",
+    "That is the foramen of Monro.",
+    null,
+    "No direct connection exists."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What do the apertures of Magendie and Luschka connect?",
+      "options": [
+       "The third and fourth ventricles",
+       "The lateral and third ventricles",
+       "The fourth ventricle and the subarachnoid space",
+       "The subarachnoid space and the venous sinuses"
+      ],
+      "answer": 2,
+      "why": "They are the exits of the fourth ventricle: Magendie to the cisterna magna, Luschka to the cerebellopontine cisterns.",
+      "notes": [
+       "Aqueduct.",
+       "Monro.",
+       "",
+       "Arachnoid granulations."
+      ],
+      "tags": [
+       "fourth ventricle - exits"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "What do the foramina of Monro connect?",
+      "options": [
+       "The lateral ventricles and the third ventricle",
+       "The lateral ventricle and the subarachnoid space",
+       "The fourth ventricle and the subarachnoid space",
+       "The third and fourth ventricles"
+      ],
+      "answer": 0,
+      "why": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle.",
+      "notes": [
+       "",
+       "No direct connection exists.",
+       "That is Magendie and Luschka.",
+       "That is the aqueduct."
+      ],
+      "tags": [
+       "ventricles - foramina of Monro"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "CSF is absorbed mainly through:",
    "options": [
-    "The choroid plexus",
+    "The arachnoid granulations",
+    "The choroid plexus of the ventricles",
     "The central canal",
-    "The ependyma of the aqueduct",
-    "The arachnoid villi and granulations"
+    "The ependyma of the aqueduct"
    ],
-   "answer": 3,
-   "why": "Into the dural venous sinuses, mainly the superior sagittal sinus.",
+   "why": "Arachnoid villi and granulations (of Pacchioni) project into the dural venous sinuses, mainly the superior sagittal sinus, and return CSF to the blood.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/49.jpg",
@@ -38196,22 +37603,64 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "It produces CSF.",
-    "Not absorption.",
-    "Not absorption.",
-    "Arachnoid villi and granulations into the sinuses."
-   ]
+    "",
+    "The choroid plexus makes CSF; it does not absorb it.",
+    "The central canal is a downward continuation of the fourth ventricle.",
+    "The aqueduct is a channel with no choroid plexus and no absorbing role."
+   ],
+   "answer": 0,
+   "tags": [
+    "CSF - absorption"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    null,
+    "production-vs-absorption",
+    "central-canal-absorbs",
+    "aqueduct-absorbs"
+   ],
+   "whyNot": [
+    null,
+    "The choroid plexus makes CSF; it does not absorb it.",
+    "The central canal is a downward continuation of the fourth ventricle.",
+    "The aqueduct is a channel with no choroid plexus and no absorbing role."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which pairing is correct?",
+      "options": [
+       "Arachnoid granulations make CSF; the choroid plexus absorbs it",
+       "The choroid plexus makes CSF; arachnoid granulations absorb it",
+       "Both absorb CSF",
+       "Both make CSF"
+      ],
+      "answer": 1,
+      "why": "Production: choroid plexus. Absorption: arachnoid villi and granulations into the venous sinuses.",
+      "notes": [
+       "Reversed.",
+       "",
+       "The plexus produces.",
+       "The granulations absorb."
+      ],
+      "tags": [
+       "CSF - production vs absorption"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "Which part of the lateral ventricle is the longest and largest?",
+   "q": "Which horn of the lateral ventricle is the longest and largest?",
    "options": [
-    "The frontal horn",
-    "The body",
+    "The occipital horn",
     "The temporal horn",
-    "The occipital horn"
+    "None; the three horns are equal",
+    "The frontal horn"
    ],
-   "answer": 2,
-   "why": "It ends at the amygdala.",
+   "why": "The temporal (inferior) horn is the longest and largest horn; it ends at the amygdala, with the hippocampus in its floor.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/19.jpg",
@@ -38220,22 +37669,64 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "Shorter.",
-    "Not the largest in this lecture.",
-    "The temporal horn is described as longest and largest.",
-    "Variable and smaller."
-   ]
+    "The occipital horn varies in size.",
+    "",
+    "The lecture singles out the temporal horn.",
+    "The frontal horn is shorter, in front of the foramen of Monro."
+   ],
+   "answer": 1,
+   "tags": [
+    "lateral ventricle - temporal horn"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "occipital-horn-largest",
+    null,
+    "horns-equal",
+    "frontal-horn-largest"
+   ],
+   "whyNot": [
+    "The occipital horn varies in size.",
+    null,
+    "The lecture singles out the temporal horn.",
+    "The frontal horn is shorter, in front of the foramen of Monro."
+   ],
+   "followUps": {
+    "3": [
+     {
+      "q": "Which horn of the lateral ventricle ends at the amygdala?",
+      "options": [
+       "None; it is the atrium",
+       "Frontal horn",
+       "Occipital horn",
+       "Temporal horn"
+      ],
+      "answer": 3,
+      "why": "The temporal horn, the longest and largest, runs forward in the temporal lobe and ends at the amygdala.",
+      "notes": [
+       "The atrium joins the horns.",
+       "The frontal horn is in front of Monro.",
+       "It curves back from the atrium.",
+       ""
+      ],
+      "tags": [
+       "lateral ventricle - temporal horn"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "The medial wall of the frontal horn is formed by:",
    "options": [
-    "The tapetum",
     "The head of the caudate nucleus",
     "The thalamus",
+    "The tapetum",
     "The septum pellucidum"
    ],
-   "answer": 3,
-   "why": "The head of the caudate forms the lateral wall.",
+   "why": "Frontal horn: septum pellucidum medially (fornix columns below), head of the caudate laterally, genu of the corpus callosum in front and above, rostrum below.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/13.jpg",
@@ -38244,22 +37735,64 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
+    "The head of the caudate forms the lateral wall.",
+    "The thalamus is the floor of the body.",
     "The tapetum lines the temporal and occipital horns.",
-    "Forms the lateral wall.",
-    "Lines the body.",
-    "The septum pellucidum forms the medial wall."
-   ]
+    ""
+   ],
+   "answer": 3,
+   "tags": [
+    "lateral ventricle - frontal horn walls"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "medial-lateral-swap",
+    "thalamus-in-frontal-horn",
+    "tapetum-in-frontal-horn",
+    null
+   ],
+   "whyNot": [
+    "The head of the caudate forms the lateral wall.",
+    "The thalamus is the floor of the body.",
+    "The tapetum lines the temporal and occipital horns.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What forms the lateral wall of the frontal horn?",
+      "options": [
+       "The head of the caudate nucleus",
+       "The septum pellucidum",
+       "The genu of the corpus callosum",
+       "The calcar avis"
+      ],
+      "answer": 0,
+      "why": "The caudate head bulges into the frontal horn laterally; the septum pellucidum is medial.",
+      "notes": [
+       "",
+       "Medial wall.",
+       "Roof and anterior wall.",
+       "Medial wall of the occipital horn and atrium."
+      ],
+      "tags": [
+       "lateral ventricle - frontal horn walls"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "From front to back, the floor of the third ventricle is formed by:",
    "options": [
-    "Mammillary bodies, tuber cinereum, infundibulum, optic chiasm",
     "Infundibulum, optic chiasm, mammillary bodies, tuber cinereum",
-    "Lamina terminalis, pineal gland, posterior commissure, habenula",
-    "Optic chiasm, infundibulum, tuber cinereum, mammillary bodies"
+    "Mammillary bodies, tuber cinereum, infundibulum, optic chiasm",
+    "Optic chiasm, infundibulum, tuber cinereum, mammillary bodies",
+    "Lamina terminalis, pineal gland, posterior commissure, habenula"
    ],
-   "answer": 3,
-   "why": "",
+   "why": "Floor of the third ventricle, front to back: optic chiasm, infundibulum of the pituitary, tuber cinereum, mammillary bodies.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/26.jpg",
@@ -38268,22 +37801,87 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "Reversed.",
-    "Wrong order.",
-    "That is the back wall area.",
-    "Optic chiasm, infundibulum, tuber cinereum, mammillary bodies."
-   ]
+    "Order scrambled: the chiasm is first, the mammillary bodies last.",
+    "Reversed: that is back to front.",
+    "",
+    "Those are walls: lamina terminalis in front, pineal and commissures behind."
+   ],
+   "answer": 2,
+   "tags": [
+    "third ventricle - floor"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "floor-order-scrambled",
+    "floor-order-reversed",
+    null,
+    "walls-vs-floor"
+   ],
+   "whyNot": [
+    "Order scrambled: the chiasm is first, the mammillary bodies last.",
+    "Reversed: that is back to front.",
+    null,
+    "Those are walls: lamina terminalis in front, pineal and commissures behind."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which floor structure of the third ventricle is the most anterior?",
+      "options": [
+       "Tuber cinereum",
+       "Mammillary bodies",
+       "Optic chiasm",
+       "Infundibulum"
+      ],
+      "answer": 2,
+      "why": "Front to back: optic chiasm, infundibulum, tuber cinereum, mammillary bodies.",
+      "notes": [
+       "Third.",
+       "Most posterior.",
+       "",
+       "Second."
+      ],
+      "tags": [
+       "third ventricle - floor"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What forms the posterior wall of the third ventricle, top to bottom?",
+      "options": [
+       "Optic chiasm, infundibulum, tuber cinereum",
+       "Habenular commissure, pineal gland, posterior commissure",
+       "Thalamus, hypothalamus, subthalamus",
+       "Columns of the fornix, anterior commissure, lamina terminalis"
+      ],
+      "answer": 1,
+      "why": "Posterior wall: habenular commissure, pineal gland, posterior commissure; the aqueduct opens just below the posterior commissure.",
+      "notes": [
+       "Floor.",
+       "",
+       "Parts of the diencephalon.",
+       "Anterior wall."
+      ],
+      "tags": [
+       "third ventricle - walls"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "The floor of the fourth ventricle is called:",
    "options": [
-    "The tela choroidea",
-    "The medullary velum",
     "The rhomboid fossa",
-    "The obex"
+    "The obex",
+    "The tela choroidea",
+    "The medullary velum"
    ],
-   "answer": 2,
-   "why": "Diamond-shaped, on the back of the pons and upper medulla.",
+   "why": "The floor is the rhomboid fossa, a diamond-shaped depression on the back of the pons and upper half of the medulla.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/30.jpg",
@@ -38292,22 +37890,64 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "Part of the roof.",
-    "Roof.",
-    "The diamond-shaped rhomboid fossa.",
-    "Its lower tip."
-   ]
+    "",
+    "The obex is the caudal tip.",
+    "The tela choroidea carries the choroid plexus along the roof.",
+    "The superior and inferior medullary vela form the roof."
+   ],
+   "answer": 0,
+   "tags": [
+    "fourth ventricle - floor"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    null,
+    "tip-vs-floor",
+    "roof-vs-floor",
+    "roof-vs-floor"
+   ],
+   "whyNot": [
+    null,
+    "The obex is the caudal tip.",
+    "The tela choroidea carries the choroid plexus along the roof.",
+    "The superior and inferior medullary vela form the roof."
+   ],
+   "followUps": {
+    "3": [
+     {
+      "q": "What forms the roof of the fourth ventricle?",
+      "options": [
+       "The thalami",
+       "The corpus callosum",
+       "The rhomboid fossa",
+       "The superior and inferior medullary vela"
+      ],
+      "answer": 3,
+      "why": "Roof: the medullary vela over the cerebellum, with the tela choroidea and choroid plexus. Floor: the rhomboid fossa.",
+      "notes": [
+       "Third ventricle walls.",
+       "Lateral ventricle roof.",
+       "Floor.",
+       ""
+      ],
+      "tags": [
+       "fourth ventricle - roof"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "In the floor of the fourth ventricle, motor nuclei lie:",
    "options": [
-    "Medial to the sulcus limitans",
     "Lateral to the sulcus limitans",
     "In the vestibular area",
-    "In the roof"
+    "In the roof",
+    "Medial to the sulcus limitans"
    ],
-   "answer": 0,
-   "why": "Medial eminence = motor; vestibular area = sensory.",
+   "why": "Motor nuclei lie medial to the sulcus limitans in the medial eminence; sensory nuclei lie lateral, in the vestibular area.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/32.jpg",
@@ -38316,22 +37956,64 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "Motor (basal plate) nuclei lie medial.",
-    "Sensory nuclei lie lateral.",
-    "Sensory (VIII).",
-    "Not in the roof."
-   ]
+    "Lateral to the sulcus limitans are the sensory nuclei.",
+    "The vestibular area is sensory and lateral.",
+    "The nuclei are in the floor, not the roof.",
+    ""
+   ],
+   "answer": 3,
+   "tags": [
+    "fourth ventricle - sulcus limitans"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "motor-sensory-swap",
+    "vestibular-area-motor",
+    "nuclei-in-roof",
+    null
+   ],
+   "whyNot": [
+    "Lateral to the sulcus limitans are the sensory nuclei.",
+    "The vestibular area is sensory and lateral.",
+    "The nuclei are in the floor, not the roof.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What lies lateral to the sulcus limitans?",
+      "options": [
+       "Sensory nuclei in the vestibular area",
+       "The obex",
+       "Motor nuclei in the medial eminence",
+       "The median sulcus"
+      ],
+      "answer": 0,
+      "why": "Sensory is lateral (vestibular area); motor is medial (medial eminence).",
+      "notes": [
+       "",
+       "The caudal tip.",
+       "Medial.",
+       "The midline groove."
+      ],
+      "tags": [
+       "fourth ventricle - sulcus limitans"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Choroid plexus is normally absent from:",
    "options": [
     "The body of the lateral ventricle",
     "The cerebral aqueduct",
-    "The third ventricle",
-    "The fourth ventricle"
+    "The fourth ventricle",
+    "The third ventricle"
    ],
-   "answer": 1,
-   "why": "Also absent from the frontal and occipital horns.",
+   "why": "No choroid plexus in the cerebral aqueduct, nor in the frontal and occipital horns of the lateral ventricles.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/36.jpg",
@@ -38340,22 +38022,68 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "Present.",
-    "The aqueduct has no choroid plexus.",
-    "Present.",
-    "Present."
-   ]
+    "The body of the lateral ventricle has choroid plexus.",
+    "",
+    "The fourth ventricle has choroid plexus along its roof.",
+    "The third ventricle has choroid plexus along its roof."
+   ],
+   "answer": 1,
+   "tags": [
+    "choroid plexus - distribution"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "miss": [
+    "plexus-absent-body",
+    null,
+    "plexus-absent-fourth",
+    "plexus-absent-third"
+   ],
+   "whyNot": [
+    "The body of the lateral ventricle has choroid plexus.",
+    null,
+    "The fourth ventricle has choroid plexus along its roof.",
+    "The third ventricle has choroid plexus along its roof."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which parts of the lateral ventricle have no choroid plexus? (choose all)",
+      "options": [
+       "Temporal horn",
+       "Occipital horn",
+       "Frontal horn",
+       "Body"
+      ],
+      "answers": [
+       1,
+       2
+      ],
+      "multi": true,
+      "why": "The frontal and occipital horns lack choroid plexus; the body, atrium and temporal horn have it.",
+      "notes": [
+       "It has plexus.",
+       "",
+       "",
+       "It has plexus."
+      ],
+      "tags": [
+       "choroid plexus - distribution"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "The total volume of CSF in an adult is about:",
    "options": [
-    "15 mL",
-    "150 mL",
+    "1500 mL",
     "500 mL",
-    "1500 mL"
+    "150 mL",
+    "15 mL"
    ],
-   "answer": 1,
-   "why": "About 125 mL subarachnoid and 25 mL ventricular; about 500 mL is made each day.",
+   "why": "About 150 mL: 125 mL in the subarachnoid spaces and 25 mL in the ventricles. About 500 mL is made each day, so CSF is renewed several times a day.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/45.jpg",
@@ -38364,22 +38092,64 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "Too little.",
-    "About 150 mL.",
-    "That is daily production.",
-    "Far too much."
-   ]
+    "Far too much.",
+    "500 mL is the daily production.",
+    "",
+    "Too little."
+   ],
+   "answer": 2,
+   "tags": [
+    "CSF - volume"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "volume-too-high",
+    "volume-vs-production",
+    null,
+    "volume-too-low"
+   ],
+   "whyNot": [
+    "Far too much.",
+    "500 mL is the daily production.",
+    null,
+    "Too little."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "About how much CSF is made each day?",
+      "options": [
+       "About 150 mL",
+       "About 25 mL",
+       "About 500 mL",
+       "About 5 L"
+      ],
+      "answer": 2,
+      "why": "400 to 600 mL a day, about 500, against about 150 mL present at once.",
+      "notes": [
+       "Volume present at one time.",
+       "Ventricular volume.",
+       "",
+       "Far too much."
+      ],
+      "tags": [
+       "CSF - production"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which meningeal layer is the only one to follow the gyri and fissures?",
    "options": [
     "Pia mater",
-    "Arachnoid mater",
+    "Ependyma",
     "Dura mater",
-    "Ependyma"
+    "Arachnoid mater"
    ],
-   "answer": 0,
-   "why": "",
+   "why": "The pia is very thin and stuck to the brain and cord; it is the only meningeal layer that follows the gyri and fissures.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/43.jpg",
@@ -38388,46 +38158,64 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "The pia dips into every sulcus.",
-    "It bridges sulci.",
-    "It lines the skull.",
-    "Not a meningeal layer."
-   ]
-  },
-  {
-   "q": "CSF is found in the:",
-   "options": [
-    "Subarachnoid space",
-    "Subdural space",
-    "Epidural space",
-    "Space between the two layers of dura"
+    "",
+    "Ependymal cells cover the choroid plexus; they are not a meningeal layer.",
+    "The dura lines the skull; only its folds dip between large parts of the brain.",
+    "The arachnoid bridges over the sulci."
    ],
    "answer": 0,
-   "why": "The dural venous sinuses lie between the dural layers.",
-   "slides": [
-    {
-     "src": "files/slides/anat3-ventricles/39.jpg",
-     "lec": "Ventricles and CSF",
-     "n": 39
-    }
+   "tags": [
+    "meninges - pia"
    ],
-   "notes": [
-    "CSF circulates in the subarachnoid space.",
-    "Potential space.",
-    "Fat, not CSF.",
-    "Holds the venous sinuses."
-   ]
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    null,
+    "ependyma-is-meninx",
+    "dura-follows-gyri",
+    "arachnoid-follows-gyri"
+   ],
+   "whyNot": [
+    null,
+    "Ependymal cells cover the choroid plexus; they are not a meningeal layer.",
+    "The dura lines the skull; only its folds dip between large parts of the brain.",
+    "The arachnoid bridges over the sulci."
+   ],
+   "followUps": {
+    "3": [
+     {
+      "q": "Which meningeal layer is avascular?",
+      "options": [
+       "Pia mater",
+       "None",
+       "Dura mater",
+       "Arachnoid mater"
+      ],
+      "answer": 3,
+      "why": "The arachnoid is avascular; its granulations return CSF to the venous sinuses.",
+      "notes": [
+       "The pia is thin and stuck to the brain.",
+       "The arachnoid is.",
+       "The dura carries the venous sinuses.",
+       ""
+      ],
+      "tags": [
+       "meninges - arachnoid"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "The tapetum separates the temporal and occipital horns from:",
    "options": [
+    "The tail of the caudate nucleus",
+    "The amygdala",
     "The hippocampus",
-    "The optic radiations",
-    "The caudate nucleus",
-    "The amygdala"
+    "The optic radiations"
    ],
-   "answer": 1,
-   "why": "It forms their lateral wall.",
+   "why": "The tapetum, a sheet of crossing fibres from the splenium of the corpus callosum, forms the lateral wall of the temporal and occipital horns and separates them from the optic radiations.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/22.jpg",
@@ -38441,22 +38229,64 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "Not this.",
-    "The tapetum lies between the horns and the optic radiations.",
-    "Not this.",
-    "Not this."
-   ]
+    "The caudate tail lies in the roof of the temporal horn; the tapetum is lateral.",
+    "The amygdala is where the temporal horn ends.",
+    "The hippocampus is in the floor of the temporal horn.",
+    ""
+   ],
+   "answer": 3,
+   "tags": [
+    "lateral ventricle - tapetum"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "tapetum-vs-caudate",
+    "tapetum-vs-amygdala",
+    "tapetum-vs-hippocampus",
+    null
+   ],
+   "whyNot": [
+    "The caudate tail lies in the roof of the temporal horn; the tapetum is lateral.",
+    "The amygdala is where the temporal horn ends.",
+    "The hippocampus is in the floor of the temporal horn.",
+    null
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "What is the tapetum?",
+      "options": [
+       "Fibres of the fornix crus",
+       "Splenial fibres of the corpus callosum",
+       "Part of the caudate tail",
+       "Fibres of the optic radiation"
+      ],
+      "answer": 1,
+      "why": "Tapetum: a sheet of crossing fibres from the splenium of the corpus callosum that lines the temporal and occipital horns.",
+      "notes": [
+       "The fornix is a separate tract; the tapetum comes from the splenium.",
+       "",
+       "The caudate tail is grey matter in the roof of the temporal horn.",
+       "The tapetum separates the horns from the optic radiations."
+      ],
+      "tags": [
+       "lateral ventricle - tapetum"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "A tumour blocks the cerebral aqueduct. This causes:",
    "options": [
-    "Communicating hydrocephalus with all four ventricles dilated",
+    "Communicating hydrocephalus with all four ventricles dilated equally",
+    "Non-communicating hydrocephalus; lateral and third ventricles dilate",
     "Dilation of the fourth ventricle only",
-    "Non-communicating hydrocephalus with the lateral and third ventricles dilated",
     "No change because CSF exits through Luschka"
    ],
-   "answer": 2,
-   "why": "Ventricles upstream of the block dilate; the fourth is downstream.",
+   "why": "Ventricles upstream of the block dilate (lateral and third); the fourth is downstream and stays normal. A block inside the system is non-communicating.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/28.jpg",
@@ -38470,22 +38300,87 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "The fourth ventricle stays normal.",
-    "It lies below the block.",
-    "Blocked flow dilates the ventricles above it.",
-    "Those openings are below the block."
-   ]
+    "The fourth ventricle stays normal, and a block makes it non-communicating.",
+    "",
+    "The fourth ventricle is below the block.",
+    "Luschka is below the block, so CSF never reaches it."
+   ],
+   "answer": 1,
+   "tags": [
+    "hydrocephalus - aqueductal block"
+   ],
+   "level": "application",
+   "sec": "s9",
+   "miss": [
+    "block-is-communicating",
+    null,
+    "downstream-dilates",
+    "exit-bypasses-block"
+   ],
+   "whyNot": [
+    "The fourth ventricle stays normal, and a block makes it non-communicating.",
+    null,
+    "The fourth ventricle is below the block.",
+    "Luschka is below the block, so CSF never reaches it."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which pattern points to communicating hydrocephalus?",
+      "options": [
+       "All four ventricles enlarged",
+       "Lateral and third ventricles large, fourth normal",
+       "Only the fourth ventricle large",
+       "Only one lateral ventricle large"
+      ],
+      "answer": 0,
+      "why": "With the pathway open, all ventricles enlarge; the cause is poor absorption or overproduction.",
+      "notes": [
+       "",
+       "Aqueduct block.",
+       "Block below the fourth ventricle exits.",
+       "Block at one foramen of Monro."
+      ],
+      "tags": [
+       "hydrocephalus - types"
+      ],
+      "level": "application"
+     }
+    ],
+    "2": [
+     {
+      "q": "When the aqueduct is blocked, which ventricles dilate?",
+      "options": [
+       "All four",
+       "None",
+       "Lateral and third",
+       "Fourth only"
+      ],
+      "answer": 2,
+      "why": "Everything upstream of a block dilates.",
+      "notes": [
+       "The fourth is downstream.",
+       "CSF keeps being made.",
+       "",
+       "Downstream."
+      ],
+      "tags": [
+       "hydrocephalus - aqueductal block"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   },
   {
    "q": "Communicating hydrocephalus is caused by:",
    "options": [
-    "Obstruction of the cerebral aqueduct by a tumour",
     "Inadequate absorption or overproduction of CSF",
+    "Blockage of the median aperture of Magendie",
     "Stenosis of one interventricular foramen of Monro",
-    "Blockage of the median aperture of Magendie"
+    "Obstruction of the cerebral aqueduct by a tumour"
    ],
-   "answer": 1,
-   "why": "The pathway between ventricles stays open.",
+   "why": "Communicating: the pathway between ventricles stays open, and the cause is poor absorption or, rarely, overproduction.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/54.jpg",
@@ -38494,22 +38389,64 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "That is non-communicating.",
-    "Poor absorption or too much production.",
-    "Non-communicating.",
-    "Non-communicating."
-   ]
+    "",
+    "A block at Magendie is non-communicating.",
+    "A block at Monro is non-communicating.",
+    "A block in the aqueduct is non-communicating."
+   ],
+   "answer": 0,
+   "tags": [
+    "hydrocephalus - types"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    null,
+    "block-is-communicating",
+    "block-is-communicating",
+    "block-is-communicating"
+   ],
+   "whyNot": [
+    null,
+    "A block at Magendie is non-communicating.",
+    "A block at Monro is non-communicating.",
+    "A block in the aqueduct is non-communicating."
+   ],
+   "followUps": {
+    "3": [
+     {
+      "q": "In non-communicating hydrocephalus, CSF:",
+      "options": [
+       "Flows normally with no change in the ventricles",
+       "Is absorbed poorly through scarred arachnoid granulations",
+       "Is overproduced by a choroid plexus papilloma",
+       "Is blocked inside the ventricular system"
+      ],
+      "answer": 3,
+      "why": "Non-communicating means obstructive: the block is inside the ventricular system.",
+      "notes": [
+       "Then there would be no hydrocephalus.",
+       "Poor absorption with an open pathway is communicating.",
+       "Overproduction is communicating.",
+       ""
+      ],
+      "tags": [
+       "hydrocephalus - types"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Endoscopic third ventriculostomy creates an opening:",
    "options": [
-    "In the floor of the third ventricle to the interpeduncular cistern",
     "In the septum pellucidum",
     "Between the fourth ventricle and the cisterna magna",
-    "From the lateral ventricle to the peritoneum"
+    "In the third ventricle floor, into the interpeduncular cistern",
+    "From the lateral ventricle to the peritoneal cavity through a tube"
    ],
-   "answer": 0,
-   "why": "The lateral ventricle to peritoneum route is a shunt, not ETV.",
+   "why": "ETV opens the floor of the third ventricle so CSF reaches the interpeduncular cistern and bypasses a block below.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/56.jpg",
@@ -38523,22 +38460,87 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "A hole in the floor to the interpeduncular cistern bypasses the aqueduct.",
-    "Not this.",
-    "Not this.",
-    "That is a shunt."
-   ]
+    "Not part of ETV.",
+    "That is the natural route of Magendie; ETV works at the third ventricle.",
+    "",
+    "That is a ventriculoperitoneal shunt."
+   ],
+   "answer": 2,
+   "tags": [
+    "hydrocephalus - ETV"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "etv-septum",
+    "etv-fourth",
+    null,
+    "etv-vs-shunt"
+   ],
+   "whyNot": [
+    "Not part of ETV.",
+    "That is the natural route of Magendie; ETV works at the third ventricle.",
+    null,
+    "That is a ventriculoperitoneal shunt."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Why does ETV relieve an aqueductal block?",
+      "options": [
+       "It bypasses the block via the third-ventricle floor",
+       "It drains the fourth ventricle into the cisterna magna",
+       "It widens the aqueduct with a balloon",
+       "It increases absorption by the granulations"
+      ],
+      "answer": 0,
+      "why": "The hole in the third-ventricle floor opens into the interpeduncular cistern, upstream of the aqueduct, so CSF skips the block.",
+      "notes": [
+       "",
+       "The fourth ventricle is below the block and gets no CSF.",
+       "ETV makes a new opening; it does not dilate the aqueduct.",
+       "It does not change absorption."
+      ],
+      "tags": [
+       "hydrocephalus - ETV"
+      ],
+      "level": "understanding"
+     }
+    ],
+    "3": [
+     {
+      "q": "What does a ventriculoperitoneal shunt do?",
+      "options": [
+       "Opens the floor of the third ventricle",
+       "Drains CSF to the peritoneal cavity",
+       "Widens the aqueduct",
+       "Removes the choroid plexus"
+      ],
+      "answer": 1,
+      "why": "A shunt drains CSF elsewhere, usually the peritoneum; ETV makes an opening inside the brain.",
+      "notes": [
+       "ETV.",
+       "",
+       "Not named.",
+       "Not named."
+      ],
+      "tags": [
+       "hydrocephalus - shunt"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "In adults, lumbar puncture is usually done at:",
    "options": [
-    "L3-L4 or L4-L5",
     "T12-L1 or L1-L2",
+    "S1-S2 or S2-S3",
     "T11-T12 or T12-L1",
-    "S1-S2 or S2-S3"
+    "L3-L4 or L4-L5"
    ],
-   "answer": 0,
-   "why": "The cord ends at about L1-L2.",
+   "why": "The adult cord ends at about L1-L2, but the lumbar subarachnoid space continues below, so the needle goes in at L3-L4 or L4-L5.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/60.jpg",
@@ -38547,22 +38549,64 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "Below the end of the cord.",
-    "Too high; near the cord's end.",
-    "Too high.",
-    "Too low."
-   ]
+    "Too high: the cord ends about L1-L2.",
+    "Below the lumbar levels the lecture gives.",
+    "Too high: above the end of the cord.",
+    ""
+   ],
+   "answer": 3,
+   "tags": [
+    "lumbar puncture - level"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "lp-at-cord-end",
+    "lp-too-low",
+    "lp-too-high",
+    null
+   ],
+   "whyNot": [
+    "Too high: the cord ends about L1-L2.",
+    "Below the lumbar levels the lecture gives.",
+    "Too high: above the end of the cord.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Where does the adult spinal cord end?",
+      "options": [
+       "About T10",
+       "About S2",
+       "About L4-L5",
+       "About L1-L2"
+      ],
+      "answer": 3,
+      "why": "About L1-L2, which is why the tap is made lower, at L3-L4 or L4-L5.",
+      "notes": [
+       "Too high.",
+       "Too low.",
+       "That is where the needle goes.",
+       ""
+      ],
+      "tags": [
+       "lumbar puncture - level"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "A rare cause of hydrocephalus by overproduction of CSF is:",
    "options": [
-    "Aqueductal stenosis",
-    "Subarachnoid haemorrhage",
+    "Meningitis scarring the granulations",
     "Choroid plexus papilloma",
-    "Meningitis scarring the granulations"
+    "Aqueductal stenosis",
+    "Subarachnoid haemorrhage"
    ],
-   "answer": 2,
-   "why": "The others impair flow or absorption.",
+   "why": "A choroid plexus papilloma is the rare cause of overproduction. The others obstruct flow or affect absorption.",
    "slides": [
     {
      "src": "files/slides/anat3-ventricles/53.jpg",
@@ -38571,47 +38615,266 @@ SINA.lectures["anat3-ventricles"] = {
     }
    ],
    "notes": [
-    "Obstruction.",
-    "Poor absorption.",
-    "Papillomas overproduce CSF.",
-    "Poor absorption."
-   ]
+    "Scarring impairs absorption.",
+    "",
+    "Aqueductal stenosis obstructs flow.",
+    "A haemorrhage fills the cisterns with blood; it does not overproduce CSF."
+   ],
+   "answer": 1,
+   "tags": [
+    "hydrocephalus - causes"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "meningitis-overproduces",
+    null,
+    "stenosis-overproduces",
+    "sah-overproduces"
+   ],
+   "whyNot": [
+    "Scarring impairs absorption.",
+    null,
+    "Aqueductal stenosis obstructs flow.",
+    "A haemorrhage fills the cisterns with blood; it does not overproduce CSF."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "In non-communicating hydrocephalus, CSF:",
+      "options": [
+       "Flows normally with no change in the ventricles",
+       "Is overproduced by a choroid plexus papilloma",
+       "Is blocked inside the ventricular system",
+       "Is absorbed poorly through scarred arachnoid granulations"
+      ],
+      "answer": 2,
+      "why": "Non-communicating means obstructive: the block is inside the ventricular system.",
+      "notes": [
+       "Then there would be no hydrocephalus.",
+       "Overproduction is communicating.",
+       "",
+       "Poor absorption with an open pathway is communicating."
+      ],
+      "tags": [
+       "hydrocephalus - types"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which element is at the arrow?",
    "target": "cp",
    "options": [
-    "Superior sagittal sinus",
     "Choroid plexus",
-    "Third ventricle",
-    "Cerebral aqueduct"
+    "Cerebral aqueduct",
+    "Superior sagittal sinus",
+    "Third ventricle"
    ],
-   "answer": 1,
    "why": "The arrow points to: Choroid plexus. Capillary network lined by ependymal cells; makes most of the CSF (about 500 mL a day) and forms the blood-CSF barrier.",
    "notes": [
+    "",
+    "Not at the arrow; this is the narrow channel through the midbrain from the third to the fourth ventricle.",
     "Not at the arrow; this is the venous sinus along the top of the falx, where CSF drains.",
-    "This is at the arrow: the vascular tufts in the ventricles that make CSF.",
-    "Not at the arrow; this is the narrow midline cavity between the two thalami.",
-    "Not at the arrow; this is the narrow channel through the midbrain from the third to the fourth ventricle."
-   ]
+    "Not at the arrow; this is the narrow midline cavity between the two thalami."
+   ],
+   "answer": 0,
+   "tags": [
+    "identification - choroid plexus"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "miss": [
+    null,
+    "id-choroid-plexus-as-cerebral-aqueduct",
+    "id-choroid-plexus-as-superior-sagittal-sinus",
+    "id-choroid-plexus-as-third-ventricle"
+   ],
+   "whyNot": [
+    null,
+    "Not at the arrow; this is the narrow channel through the midbrain from the third to the fourth ventricle.",
+    "Not at the arrow; this is the venous sinus along the top of the falx, where CSF drains.",
+    "Not at the arrow; this is the narrow midline cavity between the two thalami."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Through which part of the brain does the cerebral aqueduct run?",
+      "options": [
+       "Midbrain",
+       "Pons",
+       "Medulla",
+       "Diencephalon"
+      ],
+      "answer": 0,
+      "why": "The aqueduct of Sylvius is the narrow cavity of the midbrain, from the third to the fourth ventricle.",
+      "notes": [
+       "",
+       "The pons faces the fourth ventricle floor.",
+       "The upper medulla faces the fourth ventricle floor.",
+       "The diencephalon surrounds the third ventricle."
+      ],
+      "tags": [
+       "ventricles - cerebral aqueduct"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What is the superior sagittal sinus?",
+      "options": [
+       "A CSF cistern above the corpus callosum",
+       "A midline CSF cavity between the hemispheres",
+       "An arachnoid channel draining CSF to the jugular",
+       "A dural venous sinus receiving most absorbed CSF"
+      ],
+      "answer": 3,
+      "why": "It is a dural venous sinus; arachnoid granulations project into it and return CSF to the blood.",
+      "notes": [
+       "It holds venous blood, not CSF; cisterns are widenings of the subarachnoid space.",
+       "It is a venous channel in the dura, not a CSF cavity.",
+       "It is a venous sinus between the dural layers, not an arachnoid channel.",
+       ""
+      ],
+      "tags": [
+       "CSF - absorption"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What forms the lateral walls of the third ventricle?",
+      "options": [
+       "The caudate nuclei",
+       "The thalami",
+       "The cerebellar peduncles",
+       "The septum pellucidum"
+      ],
+      "answer": 1,
+      "why": "The third ventricle is a median cleft between the two thalami.",
+      "notes": [
+       "The caudate is in the lateral ventricle walls.",
+       "",
+       "Side walls of the fourth ventricle.",
+       "Medial wall of the frontal horn."
+      ],
+      "tags": [
+       "third ventricle - walls"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which element is at the arrow?",
    "target": "lat",
    "options": [
+    "Superior sagittal sinus",
     "Foramina of Monro",
     "Cerebral aqueduct",
-    "Superior sagittal sinus",
     "Lateral ventricles"
    ],
-   "answer": 3,
    "why": "The arrow points to: Lateral ventricles. Paired C-shaped cavities in the hemispheres: frontal, temporal and occipital horns, body and atrium.",
    "notes": [
+    "Not at the arrow; this is the venous sinus along the top of the falx, where CSF drains.",
     "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle.",
     "Not at the arrow; this is the narrow channel through the midbrain from the third to the fourth ventricle.",
+    ""
+   ],
+   "answer": 3,
+   "tags": [
+    "identification - lateral ventricles"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "id-lateral-ventricles-as-superior-sagittal-sinus",
+    "id-lateral-ventricles-as-foramina-of-monro",
+    "id-lateral-ventricles-as-cerebral-aqueduct",
+    null
+   ],
+   "whyNot": [
     "Not at the arrow; this is the venous sinus along the top of the falx, where CSF drains.",
-    "This is at the arrow: the paired C-shaped cavities in the hemispheres."
-   ]
+    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle.",
+    "Not at the arrow; this is the narrow channel through the midbrain from the third to the fourth ventricle.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What is the superior sagittal sinus?",
+      "options": [
+       "A CSF cistern above the corpus callosum",
+       "An arachnoid channel draining CSF to the jugular",
+       "A dural venous sinus receiving most absorbed CSF",
+       "A midline CSF cavity between the hemispheres"
+      ],
+      "answer": 2,
+      "why": "It is a dural venous sinus; arachnoid granulations project into it and return CSF to the blood.",
+      "notes": [
+       "It holds venous blood, not CSF; cisterns are widenings of the subarachnoid space.",
+       "It is a venous sinus between the dural layers, not an arachnoid channel.",
+       "",
+       "It is a venous channel in the dura, not a CSF cavity."
+      ],
+      "tags": [
+       "CSF - absorption"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "What do the foramina of Monro connect?",
+      "options": [
+       "The lateral ventricles and the third ventricle",
+       "The fourth ventricle and the subarachnoid space",
+       "The lateral ventricle and the subarachnoid space",
+       "The third and fourth ventricles"
+      ],
+      "answer": 0,
+      "why": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle.",
+      "notes": [
+       "",
+       "That is Magendie and Luschka.",
+       "No direct connection exists.",
+       "That is the aqueduct."
+      ],
+      "tags": [
+       "ventricles - foramina of Monro"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Through which part of the brain does the cerebral aqueduct run?",
+      "options": [
+       "Medulla",
+       "Diencephalon",
+       "Pons",
+       "Midbrain"
+      ],
+      "answer": 3,
+      "why": "The aqueduct of Sylvius is the narrow cavity of the midbrain, from the third to the fourth ventricle.",
+      "notes": [
+       "The upper medulla faces the fourth ventricle floor.",
+       "The diencephalon surrounds the third ventricle.",
+       "The pons faces the fourth ventricle floor.",
+       ""
+      ],
+      "tags": [
+       "ventricles - cerebral aqueduct"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which element is at the arrow?",
@@ -38622,68 +38885,420 @@ SINA.lectures["anat3-ventricles"] = {
     "Foramina of Monro",
     "Superior sagittal sinus"
    ],
-   "answer": 2,
    "why": "The arrow points to: Foramina of Monro. The interventricular foramina joining each lateral ventricle to the third ventricle.",
    "notes": [
     "Not at the arrow; this is the paired C-shaped cavities in the hemispheres.",
     "Not at the arrow; this is the cavity between the brainstem and cerebellum.",
-    "This is at the arrow: the openings from each lateral ventricle into the third ventricle.",
+    "",
     "Not at the arrow; this is the venous sinus along the top of the falx, where CSF drains."
-   ]
+   ],
+   "answer": 2,
+   "tags": [
+    "identification - foramina of monro"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "id-foramina-of-monro-as-lateral-ventricles",
+    "id-foramina-of-monro-as-fourth-ventricle",
+    null,
+    "id-foramina-of-monro-as-superior-sagittal-sinus"
+   ],
+   "whyNot": [
+    "Not at the arrow; this is the paired C-shaped cavities in the hemispheres.",
+    "Not at the arrow; this is the cavity between the brainstem and cerebellum.",
+    null,
+    "Not at the arrow; this is the venous sinus along the top of the falx, where CSF drains."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What shape is each lateral ventricle?",
+      "options": [
+       "Diamond-shaped",
+       "Tent-shaped",
+       "C-shaped",
+       "A straight narrow channel"
+      ],
+      "answer": 2,
+      "why": "Paired C-shaped spaces in the hemispheres, with three horns, a body and an atrium.",
+      "notes": [
+       "The rhomboid fossa, floor of the fourth.",
+       "Fourth ventricle.",
+       "",
+       "The aqueduct."
+      ],
+      "tags": [
+       "lateral ventricle - shape"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Where is the fourth ventricle?",
+      "options": [
+       "Behind the brainstem, in front of the cerebellum",
+       "In the temporal lobe, above the hippocampus",
+       "Between the two thalami, above the midbrain",
+       "Inside the midbrain, below the pineal"
+      ],
+      "answer": 0,
+      "why": "A tent-shaped cavity behind the pons and upper medulla and in front of the cerebellum.",
+      "notes": [
+       "",
+       "That is the temporal horn.",
+       "That is the third ventricle.",
+       "That is the aqueduct."
+      ],
+      "tags": [
+       "fourth ventricle - position"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What is the superior sagittal sinus?",
+      "options": [
+       "A CSF cistern above the corpus callosum",
+       "A dural venous sinus receiving most absorbed CSF",
+       "A midline CSF cavity between the hemispheres",
+       "An arachnoid channel draining CSF to the jugular"
+      ],
+      "answer": 1,
+      "why": "It is a dural venous sinus; arachnoid granulations project into it and return CSF to the blood.",
+      "notes": [
+       "It holds venous blood, not CSF; cisterns are widenings of the subarachnoid space.",
+       "",
+       "It is a venous channel in the dura, not a CSF cavity.",
+       "It is a venous sinus between the dural layers, not an arachnoid channel."
+      ],
+      "tags": [
+       "CSF - absorption"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which element is at the arrow?",
    "target": "third",
    "options": [
-    "Foramina of Monro",
+    "Third ventricle",
     "Superior sagittal sinus",
     "Arachnoid granulations",
-    "Third ventricle"
+    "Foramina of Monro"
    ],
-   "answer": 3,
    "why": "The arrow points to: Third ventricle. Median cleft between the two thalami, in the diencephalon.",
    "notes": [
-    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle.",
+    "",
     "Not at the arrow; this is the venous sinus along the top of the falx, where CSF drains.",
     "Not at the arrow; this is the tufts pushing into the sinus that absorb CSF.",
-    "This is at the arrow: the narrow midline cavity between the two thalami."
-   ]
+    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle."
+   ],
+   "answer": 0,
+   "tags": [
+    "identification - third ventricle"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "id-third-ventricle-as-superior-sagittal-sinus",
+    "id-third-ventricle-as-arachnoid-granulations",
+    "id-third-ventricle-as-foramina-of-monro"
+   ],
+   "whyNot": [
+    null,
+    "Not at the arrow; this is the venous sinus along the top of the falx, where CSF drains.",
+    "Not at the arrow; this is the tufts pushing into the sinus that absorb CSF.",
+    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "What is the superior sagittal sinus?",
+      "options": [
+       "An arachnoid channel draining CSF to the jugular",
+       "A CSF cistern above the corpus callosum",
+       "A midline CSF cavity between the hemispheres",
+       "A dural venous sinus receiving most absorbed CSF"
+      ],
+      "answer": 3,
+      "why": "It is a dural venous sinus; arachnoid granulations project into it and return CSF to the blood.",
+      "notes": [
+       "It is a venous sinus between the dural layers, not an arachnoid channel.",
+       "It holds venous blood, not CSF; cisterns are widenings of the subarachnoid space.",
+       "It is a venous channel in the dura, not a CSF cavity.",
+       ""
+      ],
+      "tags": [
+       "CSF - absorption"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What do the arachnoid granulations do?",
+      "options": [
+       "Form the blood-CSF barrier",
+       "Join the third and fourth ventricles",
+       "Return CSF to the venous sinuses",
+       "Make CSF"
+      ],
+      "answer": 2,
+      "why": "Arachnoid projections into the dura (Pacchioni granulations) return CSF to the dural venous sinuses, mainly the superior sagittal sinus.",
+      "notes": [
+       "Choroid plexus.",
+       "Aqueduct.",
+       "",
+       "Choroid plexus."
+      ],
+      "tags": [
+       "CSF - absorption"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What do the foramina of Monro connect?",
+      "options": [
+       "The lateral ventricles and the third ventricle",
+       "The fourth ventricle and the subarachnoid space",
+       "The lateral ventricle and the subarachnoid space",
+       "The third and fourth ventricles"
+      ],
+      "answer": 0,
+      "why": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle.",
+      "notes": [
+       "",
+       "That is Magendie and Luschka.",
+       "No direct connection exists.",
+       "That is the aqueduct."
+      ],
+      "tags": [
+       "ventricles - foramina of Monro"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which element is at the arrow?",
    "target": "aq",
    "options": [
+    "Foramina of Monro",
     "Cerebral aqueduct",
     "Superior sagittal sinus",
-    "Subarachnoid space",
-    "Foramina of Monro"
+    "Subarachnoid space"
    ],
-   "answer": 0,
    "why": "The arrow points to: Cerebral aqueduct. Narrow channel through the midbrain, no choroid plexus; a common site of obstruction.",
    "notes": [
-    "This is at the arrow: the narrow channel through the midbrain from the third to the fourth ventricle.",
+    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle.",
+    "",
     "Not at the arrow; this is the venous sinus along the top of the falx, where CSF drains.",
-    "Not at the arrow; this is the CSF-filled space around the brain and cord.",
-    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle."
-   ]
+    "Not at the arrow; this is the CSF-filled space around the brain and cord."
+   ],
+   "answer": 1,
+   "tags": [
+    "identification - cerebral aqueduct"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "id-cerebral-aqueduct-as-foramina-of-monro",
+    null,
+    "id-cerebral-aqueduct-as-superior-sagittal-sinus",
+    "id-cerebral-aqueduct-as-subarachnoid-space"
+   ],
+   "whyNot": [
+    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle.",
+    null,
+    "Not at the arrow; this is the venous sinus along the top of the falx, where CSF drains.",
+    "Not at the arrow; this is the CSF-filled space around the brain and cord."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What do the foramina of Monro connect?",
+      "options": [
+       "The third and fourth ventricles",
+       "The lateral ventricles and the third ventricle",
+       "The fourth ventricle and the subarachnoid space",
+       "The lateral ventricle and the subarachnoid space"
+      ],
+      "answer": 1,
+      "why": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle.",
+      "notes": [
+       "That is the aqueduct.",
+       "",
+       "That is Magendie and Luschka.",
+       "No direct connection exists."
+      ],
+      "tags": [
+       "ventricles - foramina of Monro"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What is the superior sagittal sinus?",
+      "options": [
+       "A midline CSF cavity between the hemispheres",
+       "A CSF cistern above the corpus callosum",
+       "An arachnoid channel draining CSF to the jugular",
+       "A dural venous sinus receiving most absorbed CSF"
+      ],
+      "answer": 3,
+      "why": "It is a dural venous sinus; arachnoid granulations project into it and return CSF to the blood.",
+      "notes": [
+       "It is a venous channel in the dura, not a CSF cavity.",
+       "It holds venous blood, not CSF; cisterns are widenings of the subarachnoid space.",
+       "It is a venous sinus between the dural layers, not an arachnoid channel.",
+       ""
+      ],
+      "tags": [
+       "CSF - absorption"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Between which layers is the subarachnoid space?",
+      "options": [
+       "Arachnoid and pia",
+       "Dura and arachnoid",
+       "Skull and dura",
+       "The two layers of dura"
+      ],
+      "answer": 0,
+      "why": "The subarachnoid space lies between arachnoid and pia and is filled with CSF.",
+      "notes": [
+       "",
+       "Subdural space.",
+       "Epidural space.",
+       "Venous sinuses lie there."
+      ],
+      "tags": [
+       "meninges - spaces"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which element is at the arrow?",
    "target": "fourth",
    "options": [
-    "Choroid plexus",
-    "Fourth ventricle",
+    "Foramina of Monro",
     "Superior sagittal sinus",
-    "Foramina of Monro"
+    "Choroid plexus",
+    "Fourth ventricle"
    ],
-   "answer": 1,
    "why": "The arrow points to: Fourth ventricle. Tent-shaped cavity behind the pons and medulla, in front of the cerebellum.",
    "notes": [
-    "Not at the arrow; this is the vascular tufts in the ventricles that make CSF.",
-    "This is at the arrow: the cavity between the brainstem and cerebellum.",
+    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle.",
     "Not at the arrow; this is the venous sinus along the top of the falx, where CSF drains.",
-    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle."
-   ]
+    "Not at the arrow; this is the vascular tufts in the ventricles that make CSF.",
+    ""
+   ],
+   "answer": 3,
+   "tags": [
+    "identification - fourth ventricle"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "id-fourth-ventricle-as-foramina-of-monro",
+    "id-fourth-ventricle-as-superior-sagittal-sinus",
+    "id-fourth-ventricle-as-choroid-plexus",
+    null
+   ],
+   "whyNot": [
+    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle.",
+    "Not at the arrow; this is the venous sinus along the top of the falx, where CSF drains.",
+    "Not at the arrow; this is the vascular tufts in the ventricles that make CSF.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What do the foramina of Monro connect?",
+      "options": [
+       "The lateral ventricle and the subarachnoid space",
+       "The fourth ventricle and the subarachnoid space",
+       "The lateral ventricles and the third ventricle",
+       "The third and fourth ventricles"
+      ],
+      "answer": 2,
+      "why": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle.",
+      "notes": [
+       "No direct connection exists.",
+       "That is Magendie and Luschka.",
+       "",
+       "That is the aqueduct."
+      ],
+      "tags": [
+       "ventricles - foramina of Monro"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "What is the superior sagittal sinus?",
+      "options": [
+       "A midline CSF cavity between the hemispheres",
+       "A dural venous sinus receiving most absorbed CSF",
+       "An arachnoid channel draining CSF to the jugular",
+       "A CSF cistern above the corpus callosum"
+      ],
+      "answer": 1,
+      "why": "It is a dural venous sinus; arachnoid granulations project into it and return CSF to the blood.",
+      "notes": [
+       "It is a venous channel in the dura, not a CSF cavity.",
+       "",
+       "It is a venous sinus between the dural layers, not an arachnoid channel.",
+       "It holds venous blood, not CSF; cisterns are widenings of the subarachnoid space."
+      ],
+      "tags": [
+       "CSF - absorption"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What does the choroid plexus do?",
+      "options": [
+       "Covers the brain surface",
+       "Absorbs CSF into the sinuses",
+       "Joins the ventricles",
+       "Makes most of the CSF"
+      ],
+      "answer": 3,
+      "why": "The choroid plexus makes about 500 mL of CSF a day and forms the blood-CSF barrier.",
+      "notes": [
+       "Pia mater.",
+       "Arachnoid granulations.",
+       "The foramina and aqueduct do that.",
+       ""
+      ],
+      "tags": [
+       "choroid plexus - function"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which element is at the arrow?",
@@ -38691,110 +39306,437 @@ SINA.lectures["anat3-ventricles"] = {
    "options": [
     "Magendie and Luschka",
     "Third ventricle",
-    "Choroid plexus",
-    "Cerebral aqueduct"
+    "Cerebral aqueduct",
+    "Choroid plexus"
    ],
-   "answer": 0,
    "why": "The arrow points to: Magendie and Luschka. The median aperture (Magendie, to the cisterna magna) and two lateral apertures (Luschka, to the cerebellopontine cisterns).",
    "notes": [
-    "This is at the arrow: the outlets of the fourth ventricle into the subarachnoid space.",
+    "",
     "Not at the arrow; this is the narrow midline cavity between the two thalami.",
-    "Not at the arrow; this is the vascular tufts in the ventricles that make CSF.",
-    "Not at the arrow; this is the narrow channel through the midbrain from the third to the fourth ventricle."
-   ]
+    "Not at the arrow; this is the narrow channel through the midbrain from the third to the fourth ventricle.",
+    "Not at the arrow; this is the vascular tufts in the ventricles that make CSF."
+   ],
+   "answer": 0,
+   "tags": [
+    "identification - magendie and luschka"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    null,
+    "id-magendie-and-luschka-as-third-ventricle",
+    "id-magendie-and-luschka-as-cerebral-aqueduct",
+    "id-magendie-and-luschka-as-choroid-plexus"
+   ],
+   "whyNot": [
+    null,
+    "Not at the arrow; this is the narrow midline cavity between the two thalami.",
+    "Not at the arrow; this is the narrow channel through the midbrain from the third to the fourth ventricle.",
+    "Not at the arrow; this is the vascular tufts in the ventricles that make CSF."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "What forms the lateral walls of the third ventricle?",
+      "options": [
+       "The septum pellucidum",
+       "The caudate nuclei",
+       "The thalami",
+       "The cerebellar peduncles"
+      ],
+      "answer": 2,
+      "why": "The third ventricle is a median cleft between the two thalami.",
+      "notes": [
+       "Medial wall of the frontal horn.",
+       "The caudate is in the lateral ventricle walls.",
+       "",
+       "Side walls of the fourth ventricle."
+      ],
+      "tags": [
+       "third ventricle - walls"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Through which part of the brain does the cerebral aqueduct run?",
+      "options": [
+       "Midbrain",
+       "Medulla",
+       "Pons",
+       "Diencephalon"
+      ],
+      "answer": 0,
+      "why": "The aqueduct of Sylvius is the narrow cavity of the midbrain, from the third to the fourth ventricle.",
+      "notes": [
+       "",
+       "The upper medulla faces the fourth ventricle floor.",
+       "The pons faces the fourth ventricle floor.",
+       "The diencephalon surrounds the third ventricle."
+      ],
+      "tags": [
+       "ventricles - cerebral aqueduct"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What does the choroid plexus do?",
+      "options": [
+       "Joins the ventricles",
+       "Absorbs CSF into the sinuses",
+       "Covers the brain surface",
+       "Makes most of the CSF"
+      ],
+      "answer": 3,
+      "why": "The choroid plexus makes about 500 mL of CSF a day and forms the blood-CSF barrier.",
+      "notes": [
+       "The foramina and aqueduct do that.",
+       "Arachnoid granulations.",
+       "Pia mater.",
+       ""
+      ],
+      "tags": [
+       "choroid plexus - function"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which element is at the arrow?",
    "target": "sas",
    "options": [
-    "Arachnoid granulations",
     "Foramina of Monro",
-    "Lateral ventricles",
-    "Subarachnoid space"
+    "Arachnoid granulations",
+    "Subarachnoid space",
+    "Lateral ventricles"
    ],
-   "answer": 3,
    "why": "The arrow points to: Subarachnoid space. Between arachnoid and pia; holds most of the CSF and widens into cisterns.",
    "notes": [
-    "Not at the arrow; this is the tufts pushing into the sinus that absorb CSF.",
     "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle.",
-    "Not at the arrow; this is the paired C-shaped cavities in the hemispheres.",
-    "This is at the arrow: the CSF-filled space around the brain and cord."
-   ]
+    "Not at the arrow; this is the tufts pushing into the sinus that absorb CSF.",
+    "",
+    "Not at the arrow; this is the paired C-shaped cavities in the hemispheres."
+   ],
+   "answer": 2,
+   "tags": [
+    "identification - subarachnoid space"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    "id-subarachnoid-space-as-foramina-of-monro",
+    "id-subarachnoid-space-as-arachnoid-granulations",
+    null,
+    "id-subarachnoid-space-as-lateral-ventricles"
+   ],
+   "whyNot": [
+    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle.",
+    "Not at the arrow; this is the tufts pushing into the sinus that absorb CSF.",
+    null,
+    "Not at the arrow; this is the paired C-shaped cavities in the hemispheres."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What do the foramina of Monro connect?",
+      "options": [
+       "The lateral ventricle and the subarachnoid space",
+       "The lateral ventricles and the third ventricle",
+       "The fourth ventricle and the subarachnoid space",
+       "The third and fourth ventricles"
+      ],
+      "answer": 1,
+      "why": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle.",
+      "notes": [
+       "No direct connection exists.",
+       "",
+       "That is Magendie and Luschka.",
+       "That is the aqueduct."
+      ],
+      "tags": [
+       "ventricles - foramina of Monro"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "What do the arachnoid granulations do?",
+      "options": [
+       "Join the third and fourth ventricles",
+       "Make CSF",
+       "Return CSF to the venous sinuses",
+       "Form the blood-CSF barrier"
+      ],
+      "answer": 2,
+      "why": "Arachnoid projections into the dura (Pacchioni granulations) return CSF to the dural venous sinuses, mainly the superior sagittal sinus.",
+      "notes": [
+       "Aqueduct.",
+       "Choroid plexus.",
+       "",
+       "Choroid plexus."
+      ],
+      "tags": [
+       "CSF - absorption"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What shape is each lateral ventricle?",
+      "options": [
+       "C-shaped",
+       "Tent-shaped",
+       "Diamond-shaped",
+       "A straight narrow channel"
+      ],
+      "answer": 0,
+      "why": "Paired C-shaped spaces in the hemispheres, with three horns, a body and an atrium.",
+      "notes": [
+       "",
+       "Fourth ventricle.",
+       "The rhomboid fossa, floor of the fourth.",
+       "The aqueduct."
+      ],
+      "tags": [
+       "lateral ventricle - shape"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which element is at the arrow?",
    "target": "gran",
    "options": [
+    "Third ventricle",
     "Arachnoid granulations",
-    "Foramina of Monro",
     "Cerebral aqueduct",
-    "Third ventricle"
+    "Foramina of Monro"
    ],
-   "answer": 0,
    "why": "The arrow points to: Arachnoid granulations. Arachnoid projections into the dural sinuses (of Pacchioni) through which CSF returns to the blood.",
    "notes": [
-    "This is at the arrow: the tufts pushing into the sinus that absorb CSF.",
-    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle.",
+    "Not at the arrow; this is the narrow midline cavity between the two thalami.",
+    "",
     "Not at the arrow; this is the narrow channel through the midbrain from the third to the fourth ventricle.",
-    "Not at the arrow; this is the narrow midline cavity between the two thalami."
-   ]
+    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle."
+   ],
+   "answer": 1,
+   "tags": [
+    "identification - arachnoid granulations"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "id-arachnoid-granulations-as-third-ventricle",
+    null,
+    "id-arachnoid-granulations-as-cerebral-aqueduct",
+    "id-arachnoid-granulations-as-foramina-of-monro"
+   ],
+   "whyNot": [
+    "Not at the arrow; this is the narrow midline cavity between the two thalami.",
+    null,
+    "Not at the arrow; this is the narrow channel through the midbrain from the third to the fourth ventricle.",
+    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What forms the lateral walls of the third ventricle?",
+      "options": [
+       "The caudate nuclei",
+       "The septum pellucidum",
+       "The cerebellar peduncles",
+       "The thalami"
+      ],
+      "answer": 3,
+      "why": "The third ventricle is a median cleft between the two thalami.",
+      "notes": [
+       "The caudate is in the lateral ventricle walls.",
+       "Medial wall of the frontal horn.",
+       "Side walls of the fourth ventricle.",
+       ""
+      ],
+      "tags": [
+       "third ventricle - walls"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Through which part of the brain does the cerebral aqueduct run?",
+      "options": [
+       "Diencephalon",
+       "Medulla",
+       "Midbrain",
+       "Pons"
+      ],
+      "answer": 2,
+      "why": "The aqueduct of Sylvius is the narrow cavity of the midbrain, from the third to the fourth ventricle.",
+      "notes": [
+       "The diencephalon surrounds the third ventricle.",
+       "The upper medulla faces the fourth ventricle floor.",
+       "",
+       "The pons faces the fourth ventricle floor."
+      ],
+      "tags": [
+       "ventricles - cerebral aqueduct"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What do the foramina of Monro connect?",
+      "options": [
+       "The lateral ventricle and the subarachnoid space",
+       "The third and fourth ventricles",
+       "The fourth ventricle and the subarachnoid space",
+       "The lateral ventricles and the third ventricle"
+      ],
+      "answer": 3,
+      "why": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle.",
+      "notes": [
+       "No direct connection exists.",
+       "That is the aqueduct.",
+       "That is Magendie and Luschka.",
+       ""
+      ],
+      "tags": [
+       "ventricles - foramina of Monro"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which element is at the arrow?",
    "target": "sss",
    "options": [
+    "Foramina of Monro",
     "Magendie and Luschka",
-    "Superior sagittal sinus",
     "Fourth ventricle",
-    "Foramina of Monro"
+    "Superior sagittal sinus"
    ],
-   "answer": 1,
    "why": "The arrow points to: Superior sagittal sinus. Dural venous sinus receiving CSF; the sinuses drain into the internal jugular veins.",
    "notes": [
+    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle.",
     "Not at the arrow; this is the outlets of the fourth ventricle into the subarachnoid space.",
-    "This is at the arrow: the venous sinus along the top of the falx, where CSF drains.",
     "Not at the arrow; this is the cavity between the brainstem and cerebellum.",
-    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle."
-   ]
-  },
-  {
-   "q": "Which structure produces most of the cerebrospinal fluid?",
-   "options": [
-    "Choroid plexus",
-    "Arachnoid granulations",
-    "Pia mater",
-    "Dura mater"
+    ""
    ],
-   "answer": 0,
-   "why": "The choroid plexus is the primary source of CSF, producing about 500 mL per day.",
-   "notes": [
-    "The choroid plexus makes CSF.",
-    "Arachnoid granulations absorb CSF.",
-    "The pia covers the brain surface.",
-    "The dura is the outer protective layer."
+   "answer": 3,
+   "tags": [
+    "identification - superior sagittal sinus"
    ],
-   "slides": [
-    {
-     "src": "files/slides/anat3-ventricles/36.jpg",
-     "lec": "Anatomy of the ventricles and CSF",
-     "n": 36
-    }
-   ]
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "id-superior-sagittal-sinus-as-foramina-of-monro",
+    "id-superior-sagittal-sinus-as-magendie-and-luschka",
+    "id-superior-sagittal-sinus-as-fourth-ventricle",
+    null
+   ],
+   "whyNot": [
+    "Not at the arrow; this is the openings from each lateral ventricle into the third ventricle.",
+    "Not at the arrow; this is the outlets of the fourth ventricle into the subarachnoid space.",
+    "Not at the arrow; this is the cavity between the brainstem and cerebellum.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What do the foramina of Monro connect?",
+      "options": [
+       "The third and fourth ventricles",
+       "The lateral ventricles and the third ventricle",
+       "The fourth ventricle and the subarachnoid space",
+       "The lateral ventricle and the subarachnoid space"
+      ],
+      "answer": 1,
+      "why": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle.",
+      "notes": [
+       "That is the aqueduct.",
+       "",
+       "That is Magendie and Luschka.",
+       "No direct connection exists."
+      ],
+      "tags": [
+       "ventricles - foramina of Monro"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "What do the apertures of Magendie and Luschka connect?",
+      "options": [
+       "The fourth ventricle and the subarachnoid space",
+       "The lateral and third ventricles",
+       "The third and fourth ventricles",
+       "The subarachnoid space and the venous sinuses"
+      ],
+      "answer": 0,
+      "why": "They are the exits of the fourth ventricle: Magendie to the cisterna magna, Luschka to the cerebellopontine cisterns.",
+      "notes": [
+       "",
+       "Monro.",
+       "Aqueduct.",
+       "Arachnoid granulations."
+      ],
+      "tags": [
+       "fourth ventricle - exits"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Where is the fourth ventricle?",
+      "options": [
+       "Between the two thalami, above the midbrain",
+       "In the temporal lobe, above the hippocampus",
+       "Inside the midbrain, below the pineal",
+       "Behind the brainstem, in front of the cerebellum"
+      ],
+      "answer": 3,
+      "why": "A tent-shaped cavity behind the pons and upper medulla and in front of the cerebellum.",
+      "notes": [
+       "That is the third ventricle.",
+       "That is the temporal horn.",
+       "That is the aqueduct.",
+       ""
+      ],
+      "tags": [
+       "fourth ventricle - position"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "About how much CSF does the choroid plexus produce each day?",
    "options": [
     "About 500 mL",
-    "About 50 mL",
     "About 150 mL",
-    "About 2 L"
+    "About 50 mL",
+    "About 2 litres"
    ],
-   "answer": 0,
-   "why": "About 500 mL of CSF is produced each day, although only about 150 mL is present at any time; it is renewed several times a day.",
+   "why": "About 500 mL a day (400 to 600), though only about 150 mL is present at any time; it is renewed several times a day.",
    "notes": [
-    "About 500 mL per day.",
-    "Far too little.",
+    "",
     "That is the volume present at one time.",
+    "Far too little.",
     "Too much."
    ],
    "slides": [
@@ -38803,23 +39745,65 @@ SINA.lectures["anat3-ventricles"] = {
      "lec": "Anatomy of the ventricles and CSF",
      "n": 36
     }
-   ]
+   ],
+   "answer": 0,
+   "tags": [
+    "CSF - production"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "miss": [
+    null,
+    "volume-vs-production",
+    "production-too-low",
+    "production-too-high"
+   ],
+   "whyNot": [
+    null,
+    "That is the volume present at one time.",
+    "Far too little.",
+    "Too much."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "How many times is CSF renewed in 24 hours, per the lecture?",
+      "options": [
+       "Twice",
+       "4 to 5 times",
+       "10 times",
+       "Once"
+      ],
+      "answer": 1,
+      "why": "About 500 mL is made a day against about 150 mL present, so it turns over several times; the lecture says 4 to 5.",
+      "notes": [
+       "Too few.",
+       "",
+       "Too many.",
+       "Too few."
+      ],
+      "tags": [
+       "CSF - renewal"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "What is the correct order of CSF flow?",
    "options": [
+    "Third ventricle, lateral ventricles, foramina of Monro, fourth ventricle, aqueduct, subarachnoid space",
     "Lateral ventricles, foramina of Monro, third ventricle, aqueduct, fourth ventricle, subarachnoid space",
-    "Third ventricle, lateral ventricles, fourth ventricle, aqueduct, subarachnoid space",
-    "Fourth ventricle, aqueduct, third ventricle, lateral ventricles",
-    "Subarachnoid space, lateral ventricles, third ventricle, fourth ventricle"
+    "Subarachnoid space, lateral ventricles, third ventricle, fourth ventricle",
+    "Fourth ventricle, aqueduct, third ventricle, lateral ventricles"
    ],
-   "answer": 0,
-   "why": "CSF flows from the lateral ventricles through Monro to the third, through the aqueduct to the fourth, then out to the subarachnoid space.",
+   "why": "Lateral ventricles → foramina of Monro → third ventricle → aqueduct → fourth ventricle → Magendie and Luschka → subarachnoid space.",
    "notes": [
-    "This is the one-way flow.",
-    "The lateral ventricles come first.",
-    "This is backwards.",
-    "CSF reaches the subarachnoid space last."
+    "The lateral ventricles come first, and the aqueduct is before the fourth ventricle.",
+    "",
+    "The subarachnoid space is reached last.",
+    "Backwards."
    ],
    "slides": [
     {
@@ -38832,51 +39816,88 @@ SINA.lectures["anat3-ventricles"] = {
      "lec": "Anatomy of the ventricles and CSF",
      "n": 28
     }
-   ]
-  },
-  {
-   "q": "Where does CSF go back into the blood?",
-   "options": [
-    "Through the arachnoid granulations into the dural venous sinuses",
-    "Through the choroid plexus into the arteries",
-    "Directly through the pia into the brain tissue",
-    "Through the central canal into the spinal veins"
    ],
-   "answer": 0,
-   "why": "CSF passes into the venous circulation through arachnoid granulations that project into the dural sinuses, especially the superior sagittal sinus.",
-   "notes": [
-    "Arachnoid granulations drain CSF into the sinuses.",
-    "The choroid plexus produces CSF.",
-    "Not the main route.",
-    "Not the main route."
+   "answer": 1,
+   "tags": [
+    "CSF - flow"
    ],
-   "slides": [
-    {
-     "src": "files/slides/anat3-ventricles/49.jpg",
-     "lec": "Anatomy of the ventricles and CSF",
-     "n": 49
-    }
-   ]
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "flow-order",
+    null,
+    "flow-starts-outside",
+    "flow-reversed"
+   ],
+   "whyNot": [
+    "The lateral ventricles come first, and the aqueduct is before the fourth ventricle.",
+    null,
+    "The subarachnoid space is reached last.",
+    "Backwards."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What do the foramina of Monro connect?",
+      "options": [
+       "The fourth ventricle and the subarachnoid space",
+       "The third and fourth ventricles",
+       "The lateral ventricles and the third ventricle",
+       "The lateral ventricle and the subarachnoid space"
+      ],
+      "answer": 2,
+      "why": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle.",
+      "notes": [
+       "That is Magendie and Luschka.",
+       "That is the aqueduct.",
+       "",
+       "No direct connection exists."
+      ],
+      "tags": [
+       "ventricles - foramina of Monro"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What do the apertures of Magendie and Luschka connect?",
+      "options": [
+       "The fourth ventricle and the subarachnoid space",
+       "The subarachnoid space and the venous sinuses",
+       "The lateral and third ventricles",
+       "The third and fourth ventricles"
+      ],
+      "answer": 0,
+      "why": "They are the exits of the fourth ventricle: Magendie to the cisterna magna, Luschka to the cerebellopontine cisterns.",
+      "notes": [
+       "",
+       "Arachnoid granulations.",
+       "Monro.",
+       "Aqueduct."
+      ],
+      "tags": [
+       "fourth ventricle - exits"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which functions does CSF perform?",
    "options": [
-    "Protection of the brain",
-    "Nourishment",
     "Waste removal",
-    "Hormone production"
+    "Hormone production",
+    "Protection of the brain",
+    "Nourishment"
    ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "why": "CSF provides nourishment, waste removal and protection to the brain.",
+   "why": "Lecture functions: mechanical protection, buoyancy, chemical stability with waste removal, and carrying nutrients and neuroactive substances.",
    "notes": [
-    "It cushions the brain.",
-    "It carries nutrients.",
-    "It clears waste.",
-    "CSF does not produce hormones."
+    "",
+    "CSF carries neuroactive substances but does not make hormones.",
+    "",
+    ""
    ],
    "slides": [
     {
@@ -38884,23 +39905,74 @@ SINA.lectures["anat3-ventricles"] = {
      "lec": "Anatomy of the ventricles and CSF",
      "n": 45
     }
-   ]
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "tags": [
+    "CSF - functions"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    null,
+    "csf-makes-hormones",
+    null,
+    null
+   ],
+   "whyNot": [
+    null,
+    "CSF carries neuroactive substances but does not make hormones.",
+    null,
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which are functions of CSF in the lecture? (choose all)",
+      "options": [
+       "Buoyancy",
+       "Producing hormones",
+       "Producing myelin",
+       "Chemical stability"
+      ],
+      "answers": [
+       0,
+       3
+      ],
+      "multi": true,
+      "why": "Protection, buoyancy, chemical stability and transport of nutrients and neuroactive substances.",
+      "notes": [
+       "",
+       "Not a function.",
+       "Not a function.",
+       ""
+      ],
+      "tags": [
+       "CSF - functions"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "What is hydrocephalus?",
    "options": [
-    "Enlarged ventricles from disturbed CSF dynamics",
+    "Infection and inflammation of the meninges and CSF",
     "Bleeding into the subarachnoid space",
-    "Infection and inflammation of the meninges",
-    "A tumour of the choroid plexus only"
+    "A tumour of the choroid plexus only",
+    "Enlarged ventricles from disturbed CSF dynamics"
    ],
-   "answer": 0,
-   "why": "Hydrocephalus is excess CSF building up within the ventricles, enlarging them.",
+   "why": "Hydrocephalus is abnormal enlargement of the ventricles from disturbed CSF dynamics: obstruction, impaired absorption or, rarely, overproduction.",
    "notes": [
-    "The ventricles enlarge with excess CSF.",
-    "That is a subarachnoid haemorrhage.",
     "That is meningitis.",
-    "A papilloma is one rare cause, not the definition."
+    "That is subarachnoid haemorrhage.",
+    "A papilloma is one rare cause, not the definition.",
+    ""
    ],
    "slides": [
     {
@@ -38908,23 +39980,70 @@ SINA.lectures["anat3-ventricles"] = {
      "lec": "Anatomy of the ventricles and CSF",
      "n": 53
     }
-   ]
+   ],
+   "answer": 3,
+   "tags": [
+    "hydrocephalus - definition"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "hydrocephalus-vs-meningitis",
+    "hydrocephalus-vs-sah",
+    "cause-vs-definition",
+    null
+   ],
+   "whyNot": [
+    "That is meningitis.",
+    "That is subarachnoid haemorrhage.",
+    "A papilloma is one rare cause, not the definition.",
+    null
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Which mechanisms cause hydrocephalus? (choose all)",
+      "options": [
+       "Overproduction",
+       "Impaired absorption",
+       "Obstruction of flow",
+       "Effacement of the cisterns by the pia"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "multi": true,
+      "why": "Three mechanisms: obstruction, impaired absorption, and rarely overproduction such as a choroid plexus papilloma.",
+      "notes": [
+       "",
+       "",
+       "",
+       "Not a mechanism in the lecture."
+      ],
+      "tags": [
+       "hydrocephalus - causes"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "How is hydrocephalus commonly treated by diverting CSF away from the brain?",
    "options": [
-    "A ventriculoperitoneal shunt",
-    "Removing the choroid plexus in every patient",
+    "Antibiotics",
     "Lumbar puncture every week",
-    "Antibiotics"
+    "A ventriculoperitoneal shunt",
+    "Removing the choroid plexus in every patient"
    ],
-   "answer": 0,
-   "why": "A shunt diverts excess CSF away from the brain, for example to the peritoneal cavity.",
+   "why": "A shunt diverts CSF elsewhere, usually the peritoneal cavity (ventriculoperitoneal shunt). ETV is the other treatment named.",
    "notes": [
-    "A VP shunt drains CSF to the peritoneum.",
-    "Not a routine treatment.",
+    "Antibiotics treat infection, not hydrocephalus.",
     "Not a long-term treatment.",
-    "Antibiotics treat infection, not hydrocephalus itself."
+    "",
+    "Not a treatment the lecture names."
    ],
    "slides": [
     {
@@ -38932,22 +40051,68 @@ SINA.lectures["anat3-ventricles"] = {
      "lec": "Anatomy of the ventricles and CSF",
      "n": 56
     }
-   ]
+   ],
+   "answer": 2,
+   "tags": [
+    "hydrocephalus - shunt"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "antibiotics",
+    "repeat-lp",
+    null,
+    "plexus-removal"
+   ],
+   "whyNot": [
+    "Antibiotics treat infection, not hydrocephalus.",
+    "Not a long-term treatment.",
+    null,
+    "Not a treatment the lecture names."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which treatments of hydrocephalus does the lecture name? (choose all)",
+      "options": [
+       "Weekly lumbar puncture",
+       "Antibiotics",
+       "Ventriculoperitoneal shunt",
+       "Endoscopic third ventriculostomy"
+      ],
+      "answers": [
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "Shunt and ETV.",
+      "notes": [
+       "Not named.",
+       "Treats meningitis.",
+       "",
+       ""
+      ],
+      "tags": [
+       "hydrocephalus - treatment"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Why is a lumbar puncture done below the second lumbar vertebra in adults?",
    "options": [
     "The spinal cord ends around L1-L2",
-    "CSF is only found below L2",
     "The dura and arachnoid end at L2",
+    "CSF is only found below L2",
     "The vertebral laminae are softer there"
    ],
-   "answer": 0,
-   "why": "The cord ends around L1-L2 but the lumbar subarachnoid space extends below it, so puncture is done at L3-L4 or L4-L5.",
+   "why": "The cord ends around L1-L2 but the lumbar subarachnoid space extends below it, so the puncture at L3-L4 or L4-L5 meets CSF without the cord.",
    "notes": [
-    "Below L2 the needle meets only nerve roots and CSF, so the cord is not injured.",
+    "",
+    "The dural sac continues well below L2, to about S2.",
     "CSF surrounds the whole cord.",
-    "The dural sac continues to about S2.",
     "Not the reason."
    ],
    "slides": [
@@ -38956,23 +40121,65 @@ SINA.lectures["anat3-ventricles"] = {
      "lec": "Anatomy of the ventricles and CSF",
      "n": 60
     }
-   ]
+   ],
+   "answer": 0,
+   "tags": [
+    "lumbar puncture - level"
+   ],
+   "level": "understanding",
+   "sec": "s9",
+   "miss": [
+    null,
+    "dura-ends-l2",
+    "csf-only-below-l2",
+    "soft-laminae"
+   ],
+   "whyNot": [
+    null,
+    "The dural sac continues well below L2, to about S2.",
+    "CSF surrounds the whole cord.",
+    "Not the reason."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Where is CSF found around the spinal cord?",
+      "options": [
+       "In the epidural fat down to S2",
+       "In the subarachnoid space, to below the cord's end",
+       "Inside the central canal of the cord",
+       "In the subdural space around the roots"
+      ],
+      "answer": 1,
+      "why": "CSF surrounds the brain and the whole cord in the subarachnoid space, which continues below the end of the cord.",
+      "notes": [
+       "The epidural space is outside the dura and holds fat, not CSF.",
+       "",
+       "The central canal holds only a small part; most CSF is around the cord.",
+       "The subdural space lies between dura and arachnoid."
+      ],
+      "tags": [
+       "meninges - spaces"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "How is the adult CSF volume of about 150 mL distributed?",
    "options": [
-    "About 125 mL in the subarachnoid spaces and 25 mL in the ventricles",
-    "About 25 mL in the subarachnoid spaces and 125 mL in the ventricles",
     "Equally between ventricles and subarachnoid spaces",
+    "About 125 mL in subarachnoid spaces and 25 mL in the ventricles",
+    "About 25 mL in the subarachnoid spaces and 125 mL in the ventricles",
     "All 150 mL inside the ventricles"
    ],
-   "answer": 0,
-   "why": "125 mL is in the subarachnoid spaces and 25 mL in the ventricles.",
+   "why": "About 125 mL is in the subarachnoid spaces and 25 mL in the ventricles.",
    "notes": [
-    "Most CSF is outside the ventricles.",
-    "Reversed.",
     "Not equal.",
-    "Most is outside the ventricles."
+    "",
+    "Reversed.",
+    "Most CSF is outside the ventricles."
    ],
    "slides": [
     {
@@ -38980,23 +40187,65 @@ SINA.lectures["anat3-ventricles"] = {
      "lec": "Anatomy of the ventricles and CSF",
      "n": 45
     }
-   ]
+   ],
+   "answer": 1,
+   "tags": [
+    "CSF - volume"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "distribution-equal",
+    null,
+    "distribution-reversed",
+    "all-ventricular"
+   ],
+   "whyNot": [
+    "Not equal.",
+    null,
+    "Reversed.",
+    "Most CSF is outside the ventricles."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Where is most of the CSF at any moment?",
+      "options": [
+       "In the subarachnoid spaces",
+       "In the choroid plexus",
+       "In the venous sinuses",
+       "In the ventricles"
+      ],
+      "answer": 0,
+      "why": "125 of 150 mL is in the subarachnoid spaces.",
+      "notes": [
+       "",
+       "The plexus makes it.",
+       "That is absorbed CSF, now blood.",
+       "Only about 25 mL."
+      ],
+      "tags": [
+       "CSF - volume"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Where does the temporal horn of the lateral ventricle end?",
    "options": [
-    "At the amygdala",
-    "At the occipital pole",
     "At the foramen of Monro",
-    "At the septum pellucidum"
+    "At the septum pellucidum",
+    "At the occipital pole",
+    "At the amygdala"
    ],
-   "answer": 0,
-   "why": "The temporal horn runs forward from the atrium below the thalamus and ends at the amygdala.",
+   "why": "The temporal horn runs forward from the atrium in the temporal lobe and ends at the amygdala.",
    "notes": [
-    "It ends at the amygdala.",
-    "That is the occipital horn's direction.",
     "Monro is at the front of the body.",
-    "The septum is medial to the frontal horn."
+    "The septum pellucidum is medial to the frontal horn.",
+    "The occipital horn curves back toward the occipital lobe.",
+    ""
    ],
    "slides": [
     {
@@ -39004,23 +40253,65 @@ SINA.lectures["anat3-ventricles"] = {
      "lec": "Anatomy of the ventricles and CSF",
      "n": 19
     }
-   ]
+   ],
+   "answer": 3,
+   "tags": [
+    "lateral ventricle - temporal horn"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "temporal-vs-body",
+    "temporal-vs-frontal",
+    "temporal-vs-occipital",
+    null
+   ],
+   "whyNot": [
+    "Monro is at the front of the body.",
+    "The septum pellucidum is medial to the frontal horn.",
+    "The occipital horn curves back toward the occipital lobe.",
+    null
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Which horn curves back from the atrium?",
+      "options": [
+       "Temporal horn",
+       "Frontal horn",
+       "Occipital horn",
+       "Body"
+      ],
+      "answer": 2,
+      "why": "The occipital (posterior) horn curves back from the atrium; its size varies.",
+      "notes": [
+       "Runs forward to the amygdala.",
+       "In front of Monro.",
+       "",
+       "Runs from Monro to the atrium."
+      ],
+      "tags": [
+       "lateral ventricle - occipital horn"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "What forms the medial wall of the occipital horn?",
    "options": [
-    "The bulb of the corpus callosum and calcar avis",
+    "The head and body of the caudate nucleus",
     "The tapetum of the corpus callosum",
-    "The septum pellucidum and the fornix",
-    "The head and body of the caudate nucleus"
+    "The bulb of the corpus callosum and calcar avis",
+    "The septum pellucidum and the columns of the fornix"
    ],
-   "answer": 0,
-   "why": "The bulb of the corpus callosum and the calcar avis form its medial wall; the tapetum forms its roof and lateral wall.",
+   "why": "Medial wall of the occipital horn: the bulb of the corpus callosum (forceps major) and the calcar avis; the tapetum forms its roof and lateral wall.",
    "notes": [
-    "Medial wall.",
-    "Roof and lateral wall.",
-    "The septum pellucidum forms the medial wall of the frontal horn.",
-    "The caudate forms the lateral wall of the frontal horn and body."
+    "The caudate is the lateral wall of the frontal horn and body.",
+    "The tapetum is the roof and lateral wall.",
+    "",
+    "The septum pellucidum is the medial wall of the frontal horn."
    ],
    "slides": [
     {
@@ -39028,23 +40319,65 @@ SINA.lectures["anat3-ventricles"] = {
      "lec": "Anatomy of the ventricles and CSF",
      "n": 22
     }
-   ]
+   ],
+   "answer": 2,
+   "tags": [
+    "lateral ventricle - occipital horn walls"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "caudate-in-occipital",
+    "tapetum-medial",
+    null,
+    "frontal-horn-walls-to-occipital"
+   ],
+   "whyNot": [
+    "The caudate is the lateral wall of the frontal horn and body.",
+    "The tapetum is the roof and lateral wall.",
+    null,
+    "The septum pellucidum is the medial wall of the frontal horn."
+   ],
+   "followUps": {
+    "3": [
+     {
+      "q": "What raises the calcar avis in the occipital horn?",
+      "options": [
+       "The caudate tail",
+       "The calcarine fissure",
+       "The hippocampus",
+       "The septum pellucidum"
+      ],
+      "answer": 1,
+      "why": "The calcar avis is the bulge of the calcarine fissure in the medial wall of the occipital horn and atrium.",
+      "notes": [
+       "Roof of the temporal horn.",
+       "",
+       "Temporal horn floor.",
+       "Frontal horn."
+      ],
+      "tags": [
+       "lateral ventricle - occipital horn walls"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "What bounds the third ventricle posteriorly, from top to bottom?",
    "options": [
     "Habenular commissure, pineal gland, posterior commissure",
-    "Optic chiasm, infundibulum, mammillary bodies",
+    "Optic chiasm, infundibulum, tuber cinereum, mammillary bodies",
     "Lamina terminalis, anterior commissure, fornix",
     "Thalamus, hypothalamus, subthalamus"
    ],
-   "answer": 0,
-   "why": "Posteriorly: habenular commissure, pineal gland and posterior commissure.",
+   "why": "Posterior wall, top to bottom: habenular commissure, pineal gland, posterior commissure.",
    "notes": [
-    "Posterior wall, top to bottom.",
-    "These form the floor.",
-    "These are at the front.",
-    "These are the diencephalic parts, not a wall."
+    "",
+    "Those form the floor.",
+    "Those are at the front, in reverse order.",
+    "Those are parts of the diencephalon, not a wall."
    ],
    "slides": [
     {
@@ -39052,23 +40385,65 @@ SINA.lectures["anat3-ventricles"] = {
      "lec": "Anatomy of the ventricles and CSF",
      "n": 26
     }
-   ]
+   ],
+   "answer": 0,
+   "tags": [
+    "third ventricle - walls"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "floor-vs-posterior-wall",
+    "anterior-vs-posterior-wall",
+    "diencephalon-parts"
+   ],
+   "whyNot": [
+    null,
+    "Those form the floor.",
+    "Those are at the front, in reverse order.",
+    "Those are parts of the diencephalon, not a wall."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "What forms the anterior wall of the third ventricle, top to bottom?",
+      "options": [
+       "Lamina terminalis, anterior commissure, columns of the fornix",
+       "Habenular commissure, pineal, posterior commissure",
+       "Optic chiasm, infundibulum, mammillary bodies",
+       "Columns of the fornix, anterior commissure, lamina terminalis"
+      ],
+      "answer": 3,
+      "why": "Top to bottom: fornix columns, anterior commissure, lamina terminalis.",
+      "notes": [
+       "Bottom to top.",
+       "Posterior wall.",
+       "Floor.",
+       ""
+      ],
+      "tags": [
+       "third ventricle - walls"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Besides arachnoid granulations, what else contributes to CSF clearance?",
    "options": [
-    "Meningeal lymphatics and perivascular routes",
-    "The choroid plexus of the lateral ventricles",
+    "The choroid plexus lining the lateral ventricles",
+    "The optic nerve sheath only",
     "The cerebral aqueduct of Sylvius",
-    "The optic nerve sheath only"
+    "Meningeal lymphatics and perivascular routes"
    ],
-   "answer": 0,
-   "why": "CSF clearance is not only through arachnoid granulations; meningeal lymphatics and perivascular routes also contribute.",
+   "why": "Besides the arachnoid villi and granulations, CSF also leaves around spinal nerve roots and by meningeal lymphatics and perivascular routes.",
    "notes": [
-    "These also drain CSF.",
     "The choroid plexus makes CSF.",
+    "Not a route the lecture names.",
     "It is a channel, not a drain.",
-    "Not the route named."
+    ""
    ],
    "slides": [
     {
@@ -39076,229 +40451,1990 @@ SINA.lectures["anat3-ventricles"] = {
      "lec": "Anatomy of the ventricles and CSF",
      "n": 49
     }
-   ]
-  },
-  {
-   "q": "Which part of the ventricular system is highlighted in orange?",
-   "options": [
-    "Lateral ventricle",
-    "Choroid plexus",
-    "Cerebral aqueduct",
-    "Fourth ventricle"
    ],
-   "answer": 0,
-   "why": "Lateral ventricle: the C-shaped ventricle in each hemisphere.",
-   "notes": [
-    "The C-shaped ventricle in each hemisphere.",
-    "Choroid plexus is the vascular tufts in the ventricles that produce CSF.",
-    "Cerebral aqueduct is the narrow channel through the midbrain from the third to the fourth ventricle.",
-    "Fourth ventricle is the ventricle between the brainstem and cerebellum."
+   "answer": 3,
+   "tags": [
+    "CSF - absorption"
    ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "latv"
-    ],
-    "view": [
-     0.7,
-     0.3,
-     1
-    ],
-    "ghost": [
-     "caud",
-     "put",
-     "gp",
-     "thal",
-     "hypo",
-     "hipp",
-     "amyg",
-     "fornix",
-     "cc",
-     "septum",
-     "ac",
-     "red",
-     "mamm",
-     "pineal",
-     "chp"
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "production-vs-absorption",
+    "optic-sheath",
+    "aqueduct-absorbs",
+    null
+   ],
+   "whyNot": [
+    "The choroid plexus makes CSF.",
+    "Not a route the lecture names.",
+    "It is a channel, not a drain.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which pairing is correct?",
+      "options": [
+       "The choroid plexus makes CSF; arachnoid granulations absorb it",
+       "Both absorb CSF",
+       "Both make CSF",
+       "Arachnoid granulations make CSF; the choroid plexus absorbs it"
+      ],
+      "answer": 0,
+      "why": "Production: choroid plexus. Absorption: arachnoid villi and granulations into the venous sinuses.",
+      "notes": [
+       "",
+       "The plexus produces.",
+       "The granulations absorb.",
+       "Reversed."
+      ],
+      "tags": [
+       "CSF - production vs absorption"
+      ],
+      "level": "recall"
+     }
     ]
    }
   },
   {
-   "q": "Which part of the ventricular system is highlighted in orange?",
+   "q": "What is the primary mechanical function of cerebrospinal fluid (CSF)?",
+   "options": [
+    "Brain protection",
+    "Blood filtration",
+    "Nutrient transport",
+    "Neuronal signaling"
+   ],
+   "answer": 0,
+   "why": "Mechanically, CSF cushions and protects the brain, and its buoyancy lowers the brain's effective weight. Nutrient transport is a chemical role.",
+   "notes": [
+    "",
+    "CSF does not filter blood.",
+    "CSF does carry nutrients, but that is a chemical role, not a mechanical one.",
+    "CSF does not carry nerve signals."
+   ],
+   "tags": [
+    "CSF - functions"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    null,
+    "stock-filler",
+    "mechanical-vs-chemical-function",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    "CSF does not filter blood.",
+    "CSF does carry nutrients, but that is a chemical role, not a mechanical one.",
+    "CSF does not carry nerve signals."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "Which CSF function lowers the brain's effective weight?",
+      "options": [
+       "Nutrient transport",
+       "Buoyancy",
+       "Chemical stability",
+       "Waste removal"
+      ],
+      "answer": 1,
+      "why": "Buoyancy is mechanical: the brain floats in CSF.",
+      "notes": [
+       "Chemical role.",
+       "",
+       "Chemical role.",
+       "Chemical role."
+      ],
+      "tags": [
+       "CSF - functions"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Where is cerebrospinal fluid (CSF) produced?",
+   "options": [
+    "Cerebral aqueduct",
+    "Fourth ventricle",
+    "Choroid plexus",
+    "Subarachnoid space"
+   ],
+   "answer": 2,
+   "why": "The choroid plexus, capillaries covered by ependymal cells, makes about 500 mL of CSF a day.",
+   "notes": [
+    "The aqueduct has no choroid plexus.",
+    "The fourth ventricle holds some plexus, but the plexus is what makes CSF.",
+    "",
+    "CSF circulates and is absorbed from the subarachnoid space; it is not made there."
+   ],
+   "tags": [
+    "CSF - production"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "miss": [
+    "aqueduct-has-plexus",
+    "cavity-vs-plexus",
+    null,
+    "production-vs-absorption"
+   ],
+   "whyNot": [
+    "The aqueduct has no choroid plexus.",
+    "The fourth ventricle holds some plexus, but the plexus is what makes CSF.",
+    null,
+    "CSF circulates and is absorbed from the subarachnoid space; it is not made there."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Which parts of the ventricular system have no choroid plexus? (choose all)",
+      "options": [
+       "Cerebral aqueduct",
+       "Fourth ventricle",
+       "Frontal horn",
+       "Third ventricle"
+      ],
+      "answers": [
+       0,
+       2
+      ],
+      "multi": true,
+      "why": "No plexus in the aqueduct or in the frontal and occipital horns.",
+      "notes": [
+       "",
+       "It has plexus along the roof.",
+       "",
+       "It has plexus along the roof."
+      ],
+      "tags": [
+       "choroid plexus - distribution"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which pairing is correct?",
+      "options": [
+       "Both absorb CSF",
+       "Both make CSF",
+       "Arachnoid granulations make CSF; the choroid plexus absorbs it",
+       "The choroid plexus makes CSF; arachnoid granulations absorb it"
+      ],
+      "answer": 3,
+      "why": "Production: choroid plexus. Absorption: arachnoid villi and granulations into the venous sinuses.",
+      "notes": [
+       "The plexus produces.",
+       "The granulations absorb.",
+       "Reversed.",
+       ""
+      ],
+      "tags": [
+       "CSF - production vs absorption"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which ventricle is responsible for producing the majority of cerebrospinal fluid (CSF)?",
    "options": [
     "Third ventricle",
+    "Lateral ventricle",
     "Cerebral aqueduct",
-    "Choroid plexus",
     "Fourth ventricle"
    ],
-   "answer": 0,
-   "why": "Third ventricle: the narrow midline ventricle between the two thalami.",
+   "answer": 1,
+   "why": "The lateral ventricles are the largest cavities and hold the most choroid plexus, so they make most of the CSF.",
    "notes": [
-    "The narrow midline ventricle between the two thalami.",
-    "Cerebral aqueduct is the narrow channel through the midbrain from the third to the fourth ventricle.",
-    "Choroid plexus is the vascular tufts in the ventricles that produce CSF.",
-    "Fourth ventricle is the ventricle between the brainstem and cerebellum."
+    "It has choroid plexus, but far less than the lateral ventricles.",
+    "",
+    "The aqueduct has no choroid plexus.",
+    "It has choroid plexus, but far less than the lateral ventricles."
    ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "v3"
-    ],
-    "view": [
-     0.7,
-     0.3,
-     1
-    ],
-    "ghost": [
-     "caud",
-     "put",
-     "gp",
-     "thal",
-     "hypo",
-     "hipp",
-     "amyg",
-     "fornix",
-     "cc",
-     "septum",
-     "ac",
-     "red",
-     "mamm",
-     "pineal",
-     "chp"
+   "tags": [
+    "CSF - production"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "miss": [
+    "third-makes-most",
+    null,
+    "aqueduct-has-plexus",
+    "fourth-makes-most"
+   ],
+   "whyNot": [
+    "It has choroid plexus, but far less than the lateral ventricles.",
+    null,
+    "The aqueduct has no choroid plexus.",
+    "It has choroid plexus, but far less than the lateral ventricles."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "Does the cerebral aqueduct contain choroid plexus?",
+      "options": [
+       "No, it normally has none",
+       "Only at its upper end",
+       "Only in children",
+       "Yes, along its whole length"
+      ],
+      "answer": 0,
+      "why": "The aqueduct normally has no choroid plexus; it is a narrow channel and a common site of obstruction.",
+      "notes": [
+       "",
+       "Not in the lecture.",
+       "Not in the lecture.",
+       "It has none."
+      ],
+      "tags": [
+       "choroid plexus - distribution"
+      ],
+      "level": "recall"
+     }
     ]
    }
   },
   {
-   "q": "Which part of the ventricular system is highlighted in orange?",
+   "q": "What is the function of the choroid plexus in the ventricles?",
    "options": [
-    "Choroid plexus",
+    "Motor coordination",
+    "Sensory perception",
+    "Memory consolidation",
+    "CSF production"
+   ],
+   "answer": 3,
+   "why": "The choroid plexus is the main source of CSF and forms the blood-CSF barrier.",
+   "notes": [
+    "Not a function of the plexus.",
+    "Not a function of the plexus.",
+    "Not a function of the plexus.",
+    ""
+   ],
+   "tags": [
+    "choroid plexus - function"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "miss": [
+    "stock-filler",
+    "stock-filler",
+    "stock-filler",
+    null
+   ],
+   "whyNot": [
+    "Not a function of the plexus.",
+    "Not a function of the plexus.",
+    "Not a function of the plexus.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   }
+  },
+  {
+   "q": "Which structure connects the lateral ventricles to the third ventricle?",
+   "options": [
+    "Interventricular foramina of Monro",
+    "Aqueduct of Sylvius",
+    "Fourth ventricle",
+    "Cerebral aqueduct"
+   ],
+   "answer": 0,
+   "why": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle. The aqueduct of Sylvius and the cerebral aqueduct are one channel, between the third and fourth ventricles.",
+   "notes": [
+    "",
+    "The aqueduct of Sylvius joins the third and fourth ventricles.",
+    "The fourth ventricle is further down the pathway.",
+    "Another name for the aqueduct of Sylvius: third to fourth ventricle."
+   ],
+   "tags": [
+    "ventricles - foramina of Monro"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "aqueduct-vs-monro",
+    "fourth-as-connector",
+    "aqueduct-vs-monro"
+   ],
+   "whyNot": [
+    null,
+    "The aqueduct of Sylvius joins the third and fourth ventricles.",
+    "The fourth ventricle is further down the pathway.",
+    "Another name for the aqueduct of Sylvius: third to fourth ventricle."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "The aqueduct of Sylvius is another name for:",
+      "options": [
+       "The foramen of Monro",
+       "The cerebral aqueduct",
+       "The median aperture",
+       "The central canal"
+      ],
+      "answer": 1,
+      "why": "Aqueduct of Sylvius and cerebral aqueduct are the same channel, joining the third to the fourth ventricle.",
+      "notes": [
+       "Monro joins lateral and third ventricles.",
+       "",
+       "That is Magendie.",
+       "The central canal continues below the obex."
+      ],
+      "tags": [
+       "ventricles - cerebral aqueduct"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Through which part of the brain does the cerebral aqueduct run?",
+      "options": [
+       "Midbrain",
+       "Pons",
+       "Medulla",
+       "Diencephalon"
+      ],
+      "answer": 0,
+      "why": "The aqueduct of Sylvius is the narrow cavity of the midbrain, from the third to the fourth ventricle.",
+      "notes": [
+       "",
+       "The pons faces the fourth ventricle floor.",
+       "The upper medulla faces the fourth ventricle floor.",
+       "The diencephalon surrounds the third ventricle."
+      ],
+      "tags": [
+       "ventricles - cerebral aqueduct"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Through which part of the brain does the cerebral aqueduct run?",
+      "options": [
+       "Diencephalon",
+       "Pons",
+       "Medulla",
+       "Midbrain"
+      ],
+      "answer": 3,
+      "why": "The aqueduct of Sylvius is the narrow cavity of the midbrain, from the third to the fourth ventricle.",
+      "notes": [
+       "The diencephalon surrounds the third ventricle.",
+       "The pons faces the fourth ventricle floor.",
+       "The upper medulla faces the fourth ventricle floor.",
+       ""
+      ],
+      "tags": [
+       "ventricles - cerebral aqueduct"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the anatomical location of the corpus callosum within the lateral ventricle?",
+   "options": [
+    "Anterior wall",
+    "Roof",
+    "Floor",
+    "Lateral wall"
+   ],
+   "answer": 1,
+   "why": "The corpus callosum roofs the lateral ventricle: genu over the frontal horn, body over the body, body and splenium over the atrium. Its genu is also the anterior wall of the frontal horn and its rostrum the floor of the frontal horn, but the roof is the answer for the ventricle as a whole.",
+   "notes": [
+    "Only the genu forms the anterior wall, and only of the frontal horn.",
+    "",
+    "Only the rostrum floors the frontal horn; the body's floor is the thalamus.",
+    "The lateral walls are the caudate, thalamus and tapetum."
+   ],
+   "tags": [
+    "lateral ventricle - walls"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "genu-only",
+    null,
+    "rostrum-only",
+    "corpus-callosum-lateral"
+   ],
+   "whyNot": [
+    "Only the genu forms the anterior wall, and only of the frontal horn.",
+    null,
+    "Only the rostrum floors the frontal horn; the body's floor is the thalamus.",
+    "The lateral walls are the caudate, thalamus and tapetum."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "What forms the floor of the body of the lateral ventricle?",
+      "options": [
+       "Corpus callosum",
+       "Thalamus",
+       "Tapetum",
+       "Septum pellucidum"
+      ],
+      "answer": 1,
+      "why": "The body: roof corpus callosum, floor thalamus, lateral wall caudate and thalamus.",
+      "notes": [
+       "Roof.",
+       "",
+       "Temporal and occipital horns.",
+       "Medial wall."
+      ],
+      "tags": [
+       "lateral ventricle - body walls"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which ventricle is positioned between the diencephalon and the mesencephalon?",
+   "options": [
+    "Third ventricle",
     "Cerebral aqueduct",
     "Fourth ventricle",
     "Lateral ventricle"
    ],
+   "answer": 0,
+   "why": "The third ventricle is the cavity of the diencephalon; it opens below the posterior commissure into the aqueduct, the cavity of the mesencephalon.",
+   "notes": [
+    "",
+    "The aqueduct is the cavity of the mesencephalon itself, and it is not a ventricle.",
+    "The fourth ventricle is the cavity of the hindbrain.",
+    "The lateral ventricles are in the hemispheres."
+   ],
+   "tags": [
+    "ventricles - embryology"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "aqueduct-vs-third",
+    "fourth-in-diencephalon",
+    "lateral-in-diencephalon"
+   ],
+   "whyNot": [
+    null,
+    "The aqueduct is the cavity of the mesencephalon itself, and it is not a ventricle.",
+    "The fourth ventricle is the cavity of the hindbrain.",
+    "The lateral ventricles are in the hemispheres."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "Which brain vesicle's cavity becomes the cerebral aqueduct?",
+      "options": [
+       "Cerebral hemispheres",
+       "Diencephalon",
+       "Mesencephalon",
+       "Hindbrain"
+      ],
+      "answer": 2,
+      "why": "Hemispheres: lateral ventricles. Diencephalon: third. Mesencephalon: aqueduct. Hindbrain: fourth.",
+      "notes": [
+       "Lateral ventricles.",
+       "Third ventricle.",
+       "",
+       "Fourth ventricle."
+      ],
+      "tags": [
+       "ventricles - embryology"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "How does cerebrospinal fluid (CSF) leave the fourth ventricle and enter the subarachnoid space?",
+   "options": [
+    "Median aperture of Magendie",
+    "Through the cerebral aqueduct",
+    "Lateral apertures of Luschka",
+    "Via the foramen of Monro"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "CSF leaves through the median aperture of Magendie (to the cisterna magna) and the two lateral apertures of Luschka (to the cerebellopontine cisterns). The printed key gives only Magendie; Luschka is equally right, so both are keyed here.",
+   "notes": [
+    "",
+    "The aqueduct brings CSF into the fourth ventricle.",
+    "",
+    "Monro joins the lateral and third ventricles."
+   ],
+   "tags": [
+    "fourth ventricle - exits"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    null,
+    "aqueduct-as-exit",
+    null,
+    "monro-as-exit"
+   ],
+   "whyNot": [
+    null,
+    "The aqueduct brings CSF into the fourth ventricle.",
+    null,
+    "Monro joins the lateral and third ventricles."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "The aqueduct of Sylvius is another name for:",
+      "options": [
+       "The cerebral aqueduct",
+       "The central canal",
+       "The median aperture",
+       "The foramen of Monro"
+      ],
+      "answer": 0,
+      "why": "Aqueduct of Sylvius and cerebral aqueduct are the same channel, joining the third to the fourth ventricle.",
+      "notes": [
+       "",
+       "The central canal continues below the obex.",
+       "That is Magendie.",
+       "Monro joins lateral and third ventricles."
+      ],
+      "tags": [
+       "ventricles - cerebral aqueduct"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What do the foramina of Monro connect?",
+      "options": [
+       "The fourth ventricle and the subarachnoid space",
+       "The lateral ventricle and the subarachnoid space",
+       "The third and fourth ventricles",
+       "The lateral ventricles and the third ventricle"
+      ],
+      "answer": 3,
+      "why": "The interventricular foramina of Monro join each lateral ventricle to the third ventricle.",
+      "notes": [
+       "That is Magendie and Luschka.",
+       "No direct connection exists.",
+       "That is the aqueduct.",
+       ""
+      ],
+      "tags": [
+       "ventricles - foramina of Monro"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which sulcus divides the floor of the fourth ventricle into right and left halves?",
+   "options": [
+    "Superior fovea",
+    "Sulcus limitans",
+    "Median sulcus",
+    "Inferior fovea"
+   ],
    "answer": 2,
-   "why": "Fourth ventricle: the ventricle between the brainstem and cerebellum.",
+   "why": "The median sulcus runs down the midline of the rhomboid fossa; the sulcus limitans then divides each half into motor (medial) and sensory (lateral) areas.",
    "notes": [
-    "Choroid plexus is the vascular tufts in the ventricles that produce CSF.",
-    "Cerebral aqueduct is the narrow channel through the midbrain from the third to the fourth ventricle.",
-    "The ventricle between the brainstem and cerebellum.",
-    "Lateral ventricle is the C-shaped ventricle in each hemisphere."
+    "Not given in the lecture as a dividing line; the median sulcus is the midline groove.",
+    "The sulcus limitans divides each half, not the floor into halves.",
+    "",
+    "Not given in the lecture as a dividing line; the median sulcus is the midline groove."
    ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "v4"
-    ],
-    "view": [
-     0.7,
-     0.3,
-     1
-    ],
-    "ghost": [
-     "caud",
-     "put",
-     "gp",
-     "thal",
-     "hypo",
-     "hipp",
-     "amyg",
-     "fornix",
-     "cc",
-     "septum",
-     "ac",
-     "red",
-     "mamm",
-     "pineal",
-     "chp"
+   "tags": [
+    "fourth ventricle - floor"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "stock-filler",
+    "limitans-vs-median",
+    null,
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Not given in the lecture as a dividing line; the median sulcus is the midline groove.",
+    "The sulcus limitans divides each half, not the floor into halves.",
+    null,
+    "Not given in the lecture as a dividing line; the median sulcus is the midline groove."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "What does the sulcus limitans separate?",
+      "options": [
+       "Pons from medulla",
+       "Right from left half of the floor",
+       "Motor nuclei medially from sensory nuclei laterally",
+       "Roof from floor"
+      ],
+      "answer": 2,
+      "why": "Medial to it: motor nuclei (medial eminence). Lateral: sensory nuclei (vestibular area).",
+      "notes": [
+       "Not in the lecture.",
+       "Median sulcus.",
+       "",
+       "Not a sulcus."
+      ],
+      "tags": [
+       "fourth ventricle - sulcus limitans"
+      ],
+      "level": "recall"
+     }
     ]
    }
   },
   {
-   "q": "Which part of the ventricular system is highlighted in orange?",
+   "q": "What is the role of the arachnoid granulations of Pacchioni?",
    "options": [
-    "Cerebral aqueduct",
-    "Fourth ventricle",
-    "Choroid plexus",
-    "Third ventricle"
+    "Neuronal signaling",
+    "Blood filtration",
+    "CSF production",
+    "CSF re-entry into circulation"
    ],
-   "answer": 0,
-   "why": "Cerebral aqueduct: the narrow channel through the midbrain from the third to the fourth ventricle.",
+   "answer": 3,
+   "why": "The granulations push into the dural venous sinuses and return CSF to the blood.",
    "notes": [
-    "The narrow channel through the midbrain from the third to the fourth ventricle.",
-    "Fourth ventricle is the ventricle between the brainstem and cerebellum.",
-    "Choroid plexus is the vascular tufts in the ventricles that produce CSF.",
-    "Third ventricle is the narrow midline ventricle between the two thalami."
+    "Not a function of the granulations.",
+    "Not a function of the granulations.",
+    "The choroid plexus makes CSF.",
+    ""
    ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "aq"
-    ],
-    "view": [
-     1,
-     0.2,
-     0.2
-    ],
-    "ghost": [
-     "caud",
-     "put",
-     "gp",
-     "thal",
-     "hypo",
-     "hipp",
-     "amyg",
-     "fornix",
-     "cc",
-     "septum",
-     "ac",
-     "red",
-     "mamm",
-     "pineal",
-     "chp"
+   "tags": [
+    "CSF - absorption"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "stock-filler",
+    "stock-filler",
+    "production-vs-absorption",
+    null
+   ],
+   "whyNot": [
+    "Not a function of the granulations.",
+    "Not a function of the granulations.",
+    "The choroid plexus makes CSF.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "Which pairing is correct?",
+      "options": [
+       "Both make CSF",
+       "Arachnoid granulations make CSF; the choroid plexus absorbs it",
+       "Both absorb CSF",
+       "The choroid plexus makes CSF; arachnoid granulations absorb it"
+      ],
+      "answer": 3,
+      "why": "Production: choroid plexus. Absorption: arachnoid villi and granulations into the venous sinuses.",
+      "notes": [
+       "The granulations absorb.",
+       "Reversed.",
+       "The plexus produces.",
+       ""
+      ],
+      "tags": [
+       "CSF - production vs absorption"
+      ],
+      "level": "recall"
+     }
     ]
    }
   },
   {
-   "q": "Which part of the ventricular system is highlighted in orange?",
+   "q": "Which meningeal layer is avascular and covers the surface of the brain?",
    "options": [
-    "Choroid plexus",
-    "Lateral ventricle",
-    "Third ventricle",
-    "Fourth ventricle"
+    "Arachnoid mater",
+    "Dura mater",
+    "Epidural space",
+    "Pia mater"
    ],
    "answer": 0,
-   "why": "Choroid plexus: the vascular tufts in the ventricles that produce CSF.",
+   "why": "The arachnoid is the avascular layer, covering the brain loosely without dipping into the sulci. The printed key gives dura mater, which is wrong: the dura is the vascular outer layer that holds the venous sinuses. The pia lies on the brain surface but carries the pial vessels.",
    "notes": [
-    "The vascular tufts in the ventricles that produce CSF.",
-    "Lateral ventricle is the C-shaped ventricle in each hemisphere.",
-    "Third ventricle is the narrow midline ventricle between the two thalami.",
-    "Fourth ventricle is the ventricle between the brainstem and cerebellum."
+    "",
+    "The dura is the outer layer against the skull and holds the venous sinuses; the printed key gives it, wrongly.",
+    "A space, not a layer.",
+    "The pia lies on the surface but is not avascular: it carries the pial vessels."
    ],
-   "m3d": {
-    "m": "deep",
-    "hl": [
-     "chp"
+   "tags": [
+    "meninges - arachnoid"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    null,
+    "dura-avascular",
+    "space-vs-layer",
+    "pia-avascular"
+   ],
+   "whyNot": [
+    null,
+    "The dura is the outer layer against the skull and holds the venous sinuses; the printed key gives it, wrongly.",
+    "A space, not a layer.",
+    "The pia lies on the surface but is not avascular: it carries the pial vessels."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "Which meningeal layer is avascular?",
+      "options": [
+       "Arachnoid mater",
+       "Dura mater",
+       "All three",
+       "Pia mater"
+      ],
+      "answer": 0,
+      "why": "The arachnoid is the avascular layer. The dura holds the venous sinuses; the pia carries vessels on the brain surface.",
+      "notes": [
+       "",
+       "The dura holds the dural venous sinuses.",
+       "Only the arachnoid is.",
+       "The pia carries the pial vessels."
+      ],
+      "tags": [
+       "meninges - arachnoid"
+      ],
+      "level": "recall"
+     }
     ],
-    "view": [
-     0.7,
-     0.3,
-     1
+    "3": [
+     {
+      "q": "Which layer carries blood vessels directly on the brain surface?",
+      "options": [
+       "Arachnoid mater",
+       "Ependyma",
+       "Pia mater",
+       "Dura mater"
+      ],
+      "answer": 2,
+      "why": "The pia, stuck to the brain, carries the pial vessels; the arachnoid above it is avascular.",
+      "notes": [
+       "Avascular.",
+       "Covers the choroid plexus inside the ventricles.",
+       "",
+       "Lines the skull, away from the brain surface."
+      ],
+      "tags": [
+       "meninges - pia"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the primary function of the dura mater?",
+   "options": [
+    "Blood filtration",
+    "CSF production",
+    "Brain compartmentalization",
+    "Neuronal signaling"
+   ],
+   "answer": 2,
+   "why": "The dura divides the cranial cavity with its folds, the falx cerebri and tentorium cerebelli.",
+   "notes": [
+    "Not a function of the dura.",
+    "The choroid plexus makes CSF.",
+    "",
+    "Not a function of the dura."
+   ],
+   "tags": [
+    "meninges - dura"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    "stock-filler",
+    "production-site",
+    null,
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Not a function of the dura.",
+    "The choroid plexus makes CSF.",
+    null,
+    "Not a function of the dura."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   }
+  },
+  {
+   "q": "Which space is filled with cerebrospinal fluid and located between the arachnoid and pia mater?",
+   "options": [
+    "Subdural space",
+    "Subarachnoid space",
+    "Epidural space",
+    "Interventricular space"
+   ],
+   "answer": 1,
+   "why": "The subarachnoid space, between arachnoid and pia, holds the CSF and widens into cisterns. The same question is in Fliyou test 1.",
+   "notes": [
+    "The subdural space is between dura and arachnoid.",
+    "",
+    "The epidural space is between skull and dura.",
+    "Not a meningeal space."
+   ],
+   "tags": [
+    "meninges - spaces"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    "subdural-csf",
+    null,
+    "epidural-csf",
+    "stock-filler"
+   ],
+   "whyNot": [
+    "The subdural space is between dura and arachnoid.",
+    null,
+    "The epidural space is between skull and dura.",
+    "Not a meningeal space."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Which space lies between the dura and the arachnoid?",
+      "options": [
+       "Epidural",
+       "Subdural",
+       "Subarachnoid",
+       "Cisterna magna"
+      ],
+      "answer": 1,
+      "why": "Skull-dura: epidural. Dura-arachnoid: subdural. Arachnoid-pia: subarachnoid, with CSF.",
+      "notes": [
+       "Skull-dura.",
+       "",
+       "Arachnoid-pia.",
+       "A cistern of the subarachnoid space."
+      ],
+      "tags": [
+       "meninges - spaces"
+      ],
+      "level": "recall"
+     }
     ],
-    "ghost": [
-     "caud",
-     "put",
-     "gp",
-     "thal",
-     "hypo",
-     "hipp",
-     "amyg",
-     "fornix",
-     "cc",
-     "septum",
-     "ac",
-     "red",
-     "mamm",
-     "pineal"
+    "2": [
+     {
+      "q": "Which space lies between the skull and the dura?",
+      "options": [
+       "Subarachnoid",
+       "Interpeduncular",
+       "Epidural",
+       "Subdural"
+      ],
+      "answer": 2,
+      "why": "The epidural space is outermost, skull to dura.",
+      "notes": [
+       "Arachnoid-pia.",
+       "A cistern.",
+       "",
+       "Dura-arachnoid."
+      ],
+      "tags": [
+       "meninges - spaces"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the primary role of the pia mater?",
+   "options": [
+    "CSF production",
+    "Brain compartmentalization",
+    "Blood filtration",
+    "Adheres to brain contours"
+   ],
+   "answer": 3,
+   "why": "The pia is very thin, stuck to the brain and cord, and the only layer that follows the gyri and fissures.",
+   "notes": [
+    "The choroid plexus makes CSF.",
+    "Compartmentalisation is the dura's role.",
+    "Not a function of the pia.",
+    ""
+   ],
+   "tags": [
+    "meninges - pia"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    "production-site",
+    "pia-vs-dura",
+    "stock-filler",
+    null
+   ],
+   "whyNot": [
+    "The choroid plexus makes CSF.",
+    "Compartmentalisation is the dura's role.",
+    "Not a function of the pia.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "What is the main role of the dura mater?",
+      "options": [
+       "Absorbing CSF",
+       "Compartmentalising the cranial cavity with its folds",
+       "Adhering to the brain contours",
+       "Producing CSF"
+      ],
+      "answer": 1,
+      "why": "The tough dura divides the cranial cavity with the falx cerebri and tentorium cerebelli and holds the venous sinuses.",
+      "notes": [
+       "Arachnoid granulations.",
+       "",
+       "Pia.",
+       "Choroid plexus."
+      ],
+      "tags": [
+       "meninges - dura"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the blood-CSF barrier responsible for?",
+   "options": [
+    "Nutrient transport",
+    "Brain protection",
+    "Separating blood from CSF",
+    "CSF production"
+   ],
+   "answer": 2,
+   "why": "The choroid plexus forms the blood-CSF barrier, which separates blood from CSF and keeps its composition tightly controlled.",
+   "notes": [
+    "Nutrient transport is a role of CSF itself.",
+    "Protection is a role of CSF itself.",
+    "",
+    "Production is the plexus's job; the barrier it forms separates blood from CSF."
+   ],
+   "tags": [
+    "choroid plexus - blood-CSF barrier"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "miss": [
+    "csf-function-vs-barrier",
+    "csf-function-vs-barrier",
+    null,
+    "barrier-vs-production"
+   ],
+   "whyNot": [
+    "Nutrient transport is a role of CSF itself.",
+    "Protection is a role of CSF itself.",
+    null,
+    "Production is the plexus's job; the barrier it forms separates blood from CSF."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "3": [
+     {
+      "q": "Which structure forms the blood-CSF barrier?",
+      "options": [
+       "Dura mater",
+       "Pia mater",
+       "Arachnoid granulations",
+       "Choroid plexus"
+      ],
+      "answer": 3,
+      "why": "The choroid plexus both makes CSF and forms the blood-CSF barrier.",
+      "notes": [
+       "Outer covering.",
+       "Follows the brain surface.",
+       "They absorb CSF.",
+       ""
+      ],
+      "tags": [
+       "choroid plexus - blood-CSF barrier"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What happens in communicating hydrocephalus?",
+   "options": [
+    "Blockage of CSF flow",
+    "Abnormal increase in CSF production",
+    "Inadequate CSF absorption",
+    "Increased intracranial pressure"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Communicating hydrocephalus: the pathway is open and the cause is poor absorption or, rarely, overproduction. The printed key gives these two. Raised intracranial pressure usually occurs in both types, so it does not define this one.",
+   "notes": [
+    "A block between ventricles is non-communicating.",
+    "",
+    "",
+    "Raised intracranial pressure usually occurs, but in every type of hydrocephalus; the question asks what defines the communicating type."
+   ],
+   "tags": [
+    "hydrocephalus - types"
+   ],
+   "level": "application",
+   "sec": "s9",
+   "miss": [
+    "block-is-communicating",
+    null,
+    null,
+    "pressure-defines-type"
+   ],
+   "whyNot": [
+    "A block between ventricles is non-communicating.",
+    null,
+    null,
+    "Raised intracranial pressure usually occurs, but in every type of hydrocephalus; the question asks what defines the communicating type."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "In non-communicating hydrocephalus, CSF:",
+      "options": [
+       "Flows normally with no change in the ventricles",
+       "Is blocked inside the ventricular system",
+       "Is overproduced by a choroid plexus papilloma",
+       "Is absorbed poorly through scarred arachnoid granulations"
+      ],
+      "answer": 1,
+      "why": "Non-communicating means obstructive: the block is inside the ventricular system.",
+      "notes": [
+       "Then there would be no hydrocephalus.",
+       "",
+       "Overproduction is communicating.",
+       "Poor absorption with an open pathway is communicating."
+      ],
+      "tags": [
+       "hydrocephalus - types"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which treatment involves creating a new pathway for cerebrospinal fluid flow in non-communicating hydrocephalus?",
+   "options": [
+    "Lumbar puncture",
+    "Cisternal drainage",
+    "Shunt placement",
+    "Endoscopic third ventriculostomy"
+   ],
+   "answer": 3,
+   "why": "ETV opens the floor of the third ventricle into the interpeduncular cistern, a new pathway inside the head. The printed key gives both shunt placement and ETV; a shunt diverts CSF out of the head through an artificial route, while ETV opens a new route inside the ventricular system, so ETV is the answer.",
+   "notes": [
+    "Removes CSF; creates no pathway.",
+    "Not a treatment the lecture names.",
+    "A shunt diverts CSF out of the head to another cavity, usually the peritoneum; ETV is the one that opens a new route inside the ventricular system. The printed key also gives the shunt.",
+    ""
+   ],
+   "tags": [
+    "hydrocephalus - ETV"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "lp-as-treatment",
+    "stock-filler",
+    "shunt-vs-etv",
+    null
+   ],
+   "whyNot": [
+    "Removes CSF; creates no pathway.",
+    "Not a treatment the lecture names.",
+    "A shunt diverts CSF out of the head to another cavity, usually the peritoneum; ETV is the one that opens a new route inside the ventricular system. The printed key also gives the shunt.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "Where does a ventriculoperitoneal shunt send CSF?",
+      "options": [
+       "Into the peritoneal cavity",
+       "Into the superior sagittal sinus",
+       "Into the interpeduncular cistern",
+       "Into the fourth ventricle"
+      ],
+      "answer": 0,
+      "why": "A VP shunt drains CSF from a ventricle to the peritoneal cavity; ETV sends it to the interpeduncular cistern.",
+      "notes": [
+       "",
+       "That is natural absorption.",
+       "ETV.",
+       "That is part of the normal pathway."
+      ],
+      "tags": [
+       "hydrocephalus - shunt"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "How does CSF leave the subarachnoid space and re-enter circulation?",
+   "options": [
+    "Median aperture of Magendie",
+    "Arachnoid granulations of Pacchioni",
+    "Foramen of Monro",
+    "Lateral apertures of Luschka"
+   ],
+   "answer": 1,
+   "why": "CSF passes through the arachnoid granulations into the dural venous sinuses, mainly the superior sagittal sinus. (The printed option spells Pacchioni as 'Paccioni'.)",
+   "notes": [
+    "Magendie is how CSF enters the subarachnoid space, not how it leaves.",
+    "",
+    "Monro is inside the ventricular system.",
+    "Luschka is how CSF enters the subarachnoid space, not how it leaves."
+   ],
+   "tags": [
+    "CSF - absorption"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "entry-vs-exit",
+    null,
+    "monro-as-exit",
+    "entry-vs-exit"
+   ],
+   "whyNot": [
+    "Magendie is how CSF enters the subarachnoid space, not how it leaves.",
+    null,
+    "Monro is inside the ventricular system.",
+    "Luschka is how CSF enters the subarachnoid space, not how it leaves."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "What do the apertures of Magendie and Luschka connect?",
+      "options": [
+       "The subarachnoid space and the venous sinuses",
+       "The third and fourth ventricles",
+       "The fourth ventricle and the subarachnoid space",
+       "The lateral and third ventricles"
+      ],
+      "answer": 2,
+      "why": "They are the exits of the fourth ventricle: Magendie to the cisterna magna, Luschka to the cerebellopontine cisterns.",
+      "notes": [
+       "Arachnoid granulations.",
+       "Aqueduct.",
+       "",
+       "Monro."
+      ],
+      "tags": [
+       "fourth ventricle - exits"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What do the apertures of Magendie and Luschka connect?",
+      "options": [
+       "The subarachnoid space and the venous sinuses",
+       "The lateral and third ventricles",
+       "The third and fourth ventricles",
+       "The fourth ventricle and the subarachnoid space"
+      ],
+      "answer": 3,
+      "why": "They are the exits of the fourth ventricle: Magendie to the cisterna magna, Luschka to the cerebellopontine cisterns.",
+      "notes": [
+       "Arachnoid granulations.",
+       "Monro.",
+       "Aqueduct.",
+       ""
+      ],
+      "tags": [
+       "fourth ventricle - exits"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "What do the arachnoid granulations do?",
+      "options": [
+       "Join the third and fourth ventricles",
+       "Return CSF to the venous sinuses",
+       "Make CSF",
+       "Form the blood-CSF barrier"
+      ],
+      "answer": 1,
+      "why": "Arachnoid projections into the dura (Pacchioni granulations) return CSF to the dural venous sinuses, mainly the superior sagittal sinus.",
+      "notes": [
+       "Aqueduct.",
+       "",
+       "Choroid plexus.",
+       "Choroid plexus."
+      ],
+      "tags": [
+       "CSF - absorption"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "How many times is cerebrospinal fluid (CSF) completely renewed in the average young adult per day?",
+   "options": [
+    "Twice",
+    "Once",
+    "Four to five times",
+    "Ten times"
+   ],
+   "answer": 2,
+   "why": "The lecture says 4 to 5 times in 24 hours: about 500 mL made a day for about 150 mL present.",
+   "notes": [
+    "Too few.",
+    "Too few.",
+    "",
+    "Too many."
+   ],
+   "tags": [
+    "CSF - renewal"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "renewal-low",
+    "renewal-low",
+    null,
+    "renewal-high"
+   ],
+   "whyNot": [
+    "Too few.",
+    "Too few.",
+    null,
+    "Too many."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "Why is far more CSF made in a day than is present at one time?",
+      "options": [
+       "It is made only at night",
+       "Most of it is stored in the choroid plexus",
+       "It is renewed several times a day",
+       "Most of it leaks into the brain tissue"
+      ],
+      "answer": 2,
+      "why": "About 500 mL is made and about 150 mL present, so it turns over several times; it is absorbed into the venous sinuses.",
+      "notes": [
+       "Not in the lecture.",
+       "The plexus makes it, it does not store it.",
+       "",
+       "It is absorbed by the granulations."
+      ],
+      "tags": [
+       "CSF - renewal"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The diaphragma sellae is a fold of which membrane?",
+   "options": [
+    "Dura mater",
+    "Arachnoid mater",
+    "Tentorium cerebelli",
+    "Pia mater"
+   ],
+   "answer": 0,
+   "why": "Like the falx cerebri and tentorium cerebelli, the diaphragma sellae is a fold of the dura; it roofs the pituitary fossa.",
+   "notes": [
+    "",
+    "The arachnoid makes no folds; it is avascular and bridges sulci.",
+    "The tentorium is itself another dural fold, not a membrane layer.",
+    "The pia follows the brain surface and makes no partitions."
+   ],
+   "tags": [
+    "meninges - dural folds"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    null,
+    "arachnoid-folds",
+    "fold-vs-layer",
+    "pia-folds"
+   ],
+   "whyNot": [
+    null,
+    "The arachnoid makes no folds; it is avascular and bridges sulci.",
+    "The tentorium is itself another dural fold, not a membrane layer.",
+    "The pia follows the brain surface and makes no partitions."
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "anat3-fliyou-test2",
+    "label": "Mock exam"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "Which of these are folds of the dura? (choose all)",
+      "options": [
+       "Choroid plexus",
+       "Tentorium cerebelli",
+       "Diaphragma sellae",
+       "Falx cerebri"
+      ],
+      "answers": [
+       1,
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "Falx cerebri, tentorium cerebelli and diaphragma sellae are dural folds; the choroid plexus is a capillary network in the ventricles.",
+      "notes": [
+       "Capillary network, not a fold.",
+       "",
+       "",
+       ""
+      ],
+      "tags": [
+       "meninges - dural folds"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The lateral ventricle communicates with the third ventricle by",
+   "options": [
+    "Jugular foramen",
+    "Foramen ovale",
+    "Aqueduct of Sylvius",
+    "Foramen magnum",
+    "Foramen of Monro"
+   ],
+   "answer": 4,
+   "why": "Each lateral ventricle opens into the third ventricle through an interventricular foramen of Monro.",
+   "notes": [
+    "A skull foramen, not a ventricular opening.",
+    "A skull foramen, not a ventricular opening.",
+    "The aqueduct joins the third and fourth ventricles.",
+    "A skull foramen for the medulla, not a ventricular opening.",
+    ""
+   ],
+   "tags": [
+    "ventricles - foramina of Monro"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "skull-foramen",
+    "skull-foramen",
+    "aqueduct-vs-monro",
+    "skull-foramen",
+    null
+   ],
+   "whyNot": [
+    "A skull foramen, not a ventricular opening.",
+    "A skull foramen, not a ventricular opening.",
+    "The aqueduct joins the third and fourth ventricles.",
+    "A skull foramen for the medulla, not a ventricular opening.",
+    null
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "anat3-mock-50",
+    "label": "Mock exam"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "Through which part of the brain does the cerebral aqueduct run?",
+      "options": [
+       "Midbrain",
+       "Pons",
+       "Medulla",
+       "Diencephalon"
+      ],
+      "answer": 0,
+      "why": "The aqueduct of Sylvius is the narrow cavity of the midbrain, from the third to the fourth ventricle.",
+      "notes": [
+       "",
+       "The pons faces the fourth ventricle floor.",
+       "The upper medulla faces the fourth ventricle floor.",
+       "The diencephalon surrounds the third ventricle."
+      ],
+      "tags": [
+       "ventricles - cerebral aqueduct"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which structure forms the lateral wall of the frontal horn?",
+   "options": [
+    "Thalamus",
+    "Head of caudate",
+    "Septum pellucidum",
+    "Tapetum of the corpus callosum"
+   ],
+   "answer": 1,
+   "why": "The head of the caudate bulges into the frontal horn from the side; the septum pellucidum is the medial wall.",
+   "notes": [
+    "The thalamus is the floor of the body.",
+    "",
+    "Medial wall.",
+    "The tapetum lines the temporal and occipital horns."
+   ],
+   "tags": [
+    "lateral ventricle - frontal horn walls"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "thalamus-in-frontal-horn",
+    null,
+    "medial-lateral-swap",
+    "tapetum-in-frontal-horn"
+   ],
+   "whyNot": [
+    "The thalamus is the floor of the body.",
+    null,
+    "Medial wall.",
+    "The tapetum lines the temporal and occipital horns."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "What forms the medial wall of the frontal horn?",
+      "options": [
+       "Tapetum",
+       "Thalamus",
+       "Septum pellucidum",
+       "Head of the caudate"
+      ],
+      "answer": 2,
+      "why": "Septum pellucidum medially, with the fornix columns below; caudate head laterally.",
+      "notes": [
+       "Temporal and occipital horns.",
+       "Floor of the body.",
+       "",
+       "Lateral wall."
+      ],
+      "tags": [
+       "lateral ventricle - frontal horn walls"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which structure lies in the floor of the temporal horn?",
+   "options": [
+    "Tail of the caudate",
+    "Amygdala",
+    "Hippocampus",
+    "Tapetum"
+   ],
+   "answer": 2,
+   "why": "The temporal horn floor holds the collateral eminence and the hippocampus; the horn ends at the amygdala.",
+   "notes": [
+    "The caudate tail is in the roof.",
+    "The amygdala is where the temporal horn ends.",
+    "",
+    "The tapetum is the lateral wall and part of the roof."
+   ],
+   "tags": [
+    "lateral ventricle - temporal horn"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "caudate-floor",
+    "amygdala-floor",
+    null,
+    "tapetum-floor"
+   ],
+   "whyNot": [
+    "The caudate tail is in the roof.",
+    "The amygdala is where the temporal horn ends.",
+    null,
+    "The tapetum is the lateral wall and part of the roof."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Where does the temporal horn end?",
+      "options": [
+       "At the foramen of Monro",
+       "At the hippocampus",
+       "At the atrium",
+       "At the amygdala"
+      ],
+      "answer": 3,
+      "why": "It runs forward from the atrium and ends at the amygdala; the hippocampus is its floor.",
+      "notes": [
+       "Front of the body.",
+       "Floor.",
+       "That is where it starts.",
+       ""
+      ],
+      "tags": [
+       "lateral ventricle - temporal horn"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which structure forms the lowest part of the anterior wall of the third ventricle?",
+   "options": [
+    "Lamina terminalis",
+    "Posterior commissure",
+    "Columns of the fornix",
+    "Anterior commissure"
+   ],
+   "answer": 0,
+   "why": "Anterior wall, top to bottom: columns of the fornix, anterior commissure, lamina terminalis.",
+   "notes": [
+    "",
+    "Posterior wall.",
+    "Top of the anterior wall.",
+    "Middle part of the anterior wall."
+   ],
+   "tags": [
+    "third ventricle - walls"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "anterior-vs-posterior-wall",
+    "anterior-wall-order",
+    "anterior-wall-order"
+   ],
+   "whyNot": [
+    null,
+    "Posterior wall.",
+    "Top of the anterior wall.",
+    "Middle part of the anterior wall."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Where is the posterior commissure?",
+      "options": [
+       "Bottom of the posterior wall, above the aqueduct",
+       "Back of the floor, behind the mammillary bodies",
+       "Middle of the anterior wall",
+       "Top of the posterior wall, above the pineal"
+      ],
+      "answer": 0,
+      "why": "Posterior wall, top to bottom: habenular commissure, pineal gland, posterior commissure; the aqueduct opens just below.",
+      "notes": [
+       "",
+       "The floor ends at the mammillary bodies.",
+       "That is the anterior commissure.",
+       "That is the habenular commissure."
+      ],
+      "tags": [
+       "third ventricle - walls"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Into which cistern does the median aperture of Magendie open?",
+   "options": [
+    "Interpeduncular cistern",
+    "Suprasellar cistern",
+    "Cerebellopontine cistern",
+    "Cisterna magna"
+   ],
+   "answer": 3,
+   "why": "Magendie (median) opens into the cisterna magna; the two Luschka apertures (lateral) open into the cerebellopontine cisterns.",
+   "notes": [
+    "ETV opens the third ventricle into this cistern.",
+    "A cistern above the sella, not reached by Magendie.",
+    "The lateral apertures of Luschka open there.",
+    ""
+   ],
+   "tags": [
+    "fourth ventricle - exits"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "etv-cistern",
+    "stock-filler",
+    "magendie-luschka-swap",
+    null
+   ],
+   "whyNot": [
+    "ETV opens the third ventricle into this cistern.",
+    "A cistern above the sella, not reached by Magendie.",
+    "The lateral apertures of Luschka open there.",
+    null
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Where do the lateral apertures of Luschka lead?",
+      "options": [
+       "Central canal",
+       "Cerebellopontine cisterns",
+       "Cisterna magna",
+       "Interpeduncular cistern"
+      ],
+      "answer": 1,
+      "why": "Luschka: lateral, to the cerebellopontine cisterns. Magendie: median, to the cisterna magna.",
+      "notes": [
+       "Via the obex.",
+       "",
+       "Magendie.",
+       "ETV."
+      ],
+      "tags": [
+       "fourth ventricle - exits"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which brain vesicle's cavity becomes the cerebral aqueduct?",
+   "options": [
+    "Hindbrain",
+    "Diencephalon",
+    "Mesencephalon",
+    "Cerebral hemispheres"
+   ],
+   "answer": 2,
+   "why": "Hemispheres: lateral ventricles. Diencephalon: third ventricle. Mesencephalon: cerebral aqueduct, which stays narrow. Hindbrain: fourth ventricle.",
+   "notes": [
+    "Fourth ventricle.",
+    "Third ventricle.",
+    "",
+    "Lateral ventricles."
+   ],
+   "tags": [
+    "ventricles - embryology"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "vesicle-mismatch",
+    "vesicle-mismatch",
+    null,
+    "vesicle-mismatch"
+   ],
+   "whyNot": [
+    "Fourth ventricle.",
+    "Third ventricle.",
+    null,
+    "Lateral ventricles."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "The cavity of the diencephalon becomes:",
+      "options": [
+       "The cerebral aqueduct",
+       "The fourth ventricle",
+       "The lateral ventricles",
+       "The third ventricle"
+      ],
+      "answer": 3,
+      "why": "The diencephalon surrounds the third ventricle; its thalami are the side walls.",
+      "notes": [
+       "Mesencephalon.",
+       "Hindbrain.",
+       "Hemispheres.",
+       ""
+      ],
+      "tags": [
+       "ventricles - embryology"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which dural venous sinus receives most of the absorbed CSF?",
+   "options": [
+    "Transverse sinus",
+    "Straight sinus",
+    "Cavernous sinus",
+    "Superior sagittal sinus"
+   ],
+   "answer": 3,
+   "why": "The arachnoid granulations project mainly into the superior sagittal sinus.",
+   "notes": [
+    "Not the sinus the lecture names.",
+    "Not the sinus the lecture names.",
+    "Not the sinus the lecture names; it lies beside the sphenoid.",
+    ""
+   ],
+   "tags": [
+    "CSF - absorption"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "wrong-sinus",
+    "wrong-sinus",
+    "wrong-sinus",
+    null
+   ],
+   "whyNot": [
+    "Not the sinus the lecture names.",
+    "Not the sinus the lecture names.",
+    "Not the sinus the lecture names; it lies beside the sphenoid.",
+    null
+   ]
+  },
+  {
+   "q": "Into which veins do the dural venous sinuses drain?",
+   "options": [
+    "Internal jugular veins",
+    "External jugular veins",
+    "Vertebral veins",
+    "Great cerebral vein"
+   ],
+   "answer": 0,
+   "why": "The dural venous sinuses, between the two layers of dura, drain into the internal jugular veins.",
+   "notes": [
+    "",
+    "Not the lecture's answer: internal, not external.",
+    "Not the route the lecture gives.",
+    "The great cerebral vein drains into the sinuses, not out of them."
+   ],
+   "tags": [
+    "meninges - venous sinuses"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    null,
+    "internal-external-swap",
+    "stock-filler",
+    "direction-reversed"
+   ],
+   "whyNot": [
+    null,
+    "Not the lecture's answer: internal, not external.",
+    "Not the route the lecture gives.",
+    "The great cerebral vein drains into the sinuses, not out of them."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which jugular vein receives the dural venous sinuses?",
+      "options": [
+       "External jugular vein",
+       "None; they drain to the vertebral veins",
+       "Internal jugular vein",
+       "Anterior jugular vein"
+      ],
+      "answer": 2,
+      "why": "The dural venous sinuses drain into the internal jugular veins.",
+      "notes": [
+       "Drains the scalp and face, not the sinuses.",
+       "Not the route the lecture gives.",
+       "",
+       "A small superficial neck vein."
+      ],
+      "tags": [
+       "meninges - venous sinuses"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A mass raises intracranial pressure. What happens to the basal cisterns?",
+   "options": [
+    "They fill with blood",
+    "They are effaced",
+    "They become infected",
+    "They enlarge"
+   ],
+   "answer": 1,
+   "why": "A mass raising intracranial pressure effaces (flattens) the cisterns, which narrows the CSF pathway.",
+   "notes": [
+    "Blood in the cisterns is subarachnoid haemorrhage.",
+    "",
+    "Infection of meninges and CSF is meningitis.",
+    "Raised pressure compresses them; it does not widen them."
+   ],
+   "tags": [
+    "cisterns - clinical"
+   ],
+   "level": "application",
+   "sec": "s9",
+   "miss": [
+    "mass-vs-sah",
+    null,
+    "mass-vs-meningitis",
+    "pressure-enlarges"
+   ],
+   "whyNot": [
+    "Blood in the cisterns is subarachnoid haemorrhage.",
+    null,
+    "Infection of meninges and CSF is meningitis.",
+    "Raised pressure compresses them; it does not widen them."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What fills the cisterns with blood?",
+      "options": [
+       "Subarachnoid haemorrhage",
+       "Hydrocephalus",
+       "Meningitis",
+       "A choroid plexus papilloma"
+      ],
+      "answer": 0,
+      "why": "Subarachnoid haemorrhage fills the cisterns with blood; a mass effaces them; meningitis infects meninges and CSF.",
+      "notes": [
+       "",
+       "Dilated ventricles.",
+       "Infection.",
+       "Overproduction."
+      ],
+      "tags": [
+       "cisterns - clinical"
+      ],
+      "level": "recall"
+     }
     ]
    }
   }
@@ -39544,6 +42680,29 @@ SINA.lectures["anat3-ventricles"] = {
   {
    "t": "clinic",
    "html": "<strong>Lumbar puncture</strong> at <strong>L3-L4 or L4-L5</strong>: the adult cord ends at about <strong>L1-L2</strong>, but the subarachnoid space continues below."
+  }
+ ],
+ "examProfile": {
+  "weight": 2.27,
+  "target": 73,
+  "styleNote": "Rghioui style: a full question, one answer, short options of about three words. Wrong options come from the same list (the other foramen, the other meningeal layer) or from a stock list (blood filtration, neuronal signaling). Mostly recall; CSF production, flow and absorption and the meninges carry the weight."
+ },
+ "clipSuggestions": [
+  {
+   "section": "s3",
+   "videoUrl": "https://www.youtube.com/results?search_query=Ninja+Nerd+ventricular+system+neuroanatomy",
+   "channel": "Ninja Nerd",
+   "start": null,
+   "end": null,
+   "why": "The walls of each part of the lateral ventricle are the hardest table in the lecture and need a 3D view. Ninja Nerd has a neuroanatomy video on the ventricular system; I could not open YouTube, so this is a search link: confirm the video id and choose start and end (unknown)."
+  },
+  {
+   "section": "s8",
+   "videoUrl": "https://www.youtube.com/results?search_query=Armando+Hasudungan+cerebrospinal+fluid",
+   "channel": "Armando Hasudungan",
+   "start": null,
+   "end": null,
+   "why": "CSF production, flow and absorption as one drawn pathway. Armando Hasudungan has drawn CSF videos; search link only, video id, start and end not verified."
   }
  ]
 };
@@ -40721,182 +43880,6 @@ SINA.lectures["anat3-cerebellum"] = {
      "n": 30
     }
    ]
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Superior cerebellar peduncle",
-    "Cerebellar tonsil",
-    "Anterior lobe of the cerebellum",
-    "Posterior lobe of the cerebellar hemisphere"
-   ],
-   "answer": 0,
-   "why": "Superior cerebellar peduncle: the bundle joining the cerebellum to the midbrain; the main cerebellar output.",
-   "notes": [
-    "The bundle joining the cerebellum to the midbrain; the main cerebellar output.",
-    "Cerebellar tonsil is the rounded part of the inferior hemisphere beside the vermis, above the foramen magnum.",
-    "Anterior lobe of the cerebellum is the smaller part of the cerebellar hemisphere in front of the primary fissure.",
-    "Posterior lobe of the cerebellar hemisphere is the large part of the cerebellar hemisphere behind the primary fissure."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "scp"
-    ],
-    "view": [
-     0,
-     0.3,
-     -1
-    ],
-    "ghost": [
-     "vermis",
-     "cb_ant",
-     "cb_post",
-     "tonsil",
-     "flocc"
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Superior cerebellar peduncle",
-    "Vermis",
-    "Cerebellar tonsil",
-    "Flocculus"
-   ],
-   "answer": 1,
-   "why": "Vermis: the midline part of the cerebellum joining the two hemispheres.",
-   "notes": [
-    "Superior cerebellar peduncle is the bundle joining the cerebellum to the midbrain; the main cerebellar output.",
-    "The midline part of the cerebellum joining the two hemispheres.",
-    "Cerebellar tonsil is the rounded part of the inferior hemisphere beside the vermis, above the foramen magnum.",
-    "Flocculus is the small lobule beside the middle cerebellar peduncle, part of the flocculonodular lobe."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "vermis"
-    ],
-    "view": [
-     0,
-     0.3,
-     -1
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Anterior lobe of the cerebellar hemisphere",
-    "Vermis",
-    "Superior cerebellar peduncle",
-    "Posterior lobe of the cerebellar hemisphere"
-   ],
-   "answer": 3,
-   "why": "Posterior lobe of the cerebellar hemisphere: the large part of the cerebellar hemisphere behind the primary fissure.",
-   "notes": [
-    "Anterior lobe of the cerebellar hemisphere is the smaller part in front of the primary fissure.",
-    "Vermis is the midline part of the cerebellum joining the two hemispheres.",
-    "Superior cerebellar peduncle is the bundle joining the cerebellum to the midbrain; the main cerebellar output.",
-    "The large part of the cerebellar hemisphere behind the primary fissure."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "cb_post"
-    ],
-    "view": [
-     0,
-     0.3,
-     -1
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Anterior lobe of the cerebellum",
-    "Posterior lobe of the cerebellar hemisphere",
-    "Cerebellar tonsil",
-    "Vermis"
-   ],
-   "answer": 0,
-   "why": "Anterior lobe of the cerebellum: the smaller part of the cerebellar hemisphere in front of the primary fissure.",
-   "notes": [
-    "The smaller part of the cerebellar hemisphere in front of the primary fissure.",
-    "Posterior lobe of the cerebellar hemisphere is the large part of the cerebellar hemisphere behind the primary fissure.",
-    "Cerebellar tonsil is the rounded part of the inferior hemisphere beside the vermis, above the foramen magnum.",
-    "Vermis is the midline part of the cerebellum joining the two hemispheres."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "cb_ant"
-    ],
-    "view": [
-     0,
-     1,
-     -0.4
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Flocculus",
-    "Posterior lobe of the cerebellar hemisphere",
-    "Vermis",
-    "Cerebellar tonsil"
-   ],
-   "answer": 3,
-   "why": "Cerebellar tonsil: the rounded part of the inferior hemisphere beside the vermis, above the foramen magnum.",
-   "notes": [
-    "Flocculus is the small lobule beside the middle cerebellar peduncle, part of the flocculonodular lobe.",
-    "Posterior lobe of the cerebellar hemisphere is the large part of the cerebellar hemisphere behind the primary fissure.",
-    "Vermis is the midline part of the cerebellum joining the two hemispheres.",
-    "The rounded part of the inferior hemisphere beside the vermis, above the foramen magnum."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "tonsil"
-    ],
-    "view": [
-     0,
-     -0.7,
-     -1
-    ]
-   }
-  },
-  {
-   "q": "Which structure is highlighted in orange?",
-   "options": [
-    "Flocculus",
-    "Vermis",
-    "Superior cerebellar peduncle",
-    "Anterior lobe of the cerebellum"
-   ],
-   "answer": 0,
-   "why": "Flocculus: the small lobule beside the middle cerebellar peduncle, part of the flocculonodular lobe.",
-   "notes": [
-    "The small lobule beside the middle cerebellar peduncle, part of the flocculonodular lobe.",
-    "Vermis is the midline part of the cerebellum joining the two hemispheres.",
-    "Superior cerebellar peduncle is the bundle joining the cerebellum to the midbrain; the main cerebellar output.",
-    "Anterior lobe of the cerebellum is the smaller part of the cerebellar hemisphere in front of the primary fissure."
-   ],
-   "m3d": {
-    "m": "brainstem",
-    "hl": [
-     "flocc"
-    ],
-    "view": [
-     0.5,
-     -0.2,
-     1
-    ],
-    "focus": true
-   }
   }
  ],
  "cards": [

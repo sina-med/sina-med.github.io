@@ -2038,6 +2038,14 @@ div.smb-exp { border-radius: 16px; }
 .fu-h { margin: 0 0 6px; font-weight: 700; color: var(--accent); }
 .fu-h span { font-weight: 400; color: var(--muted); font-size: 0.85rem; margin-left: 6px; }
 .fu-q { font-family: var(--serif); font-size: 1.12rem; line-height: 1.35; margin: 0 0 10px; }
+/* drill-down after a wrong pick (follow-ups on that misconception, not scored) */
+.follow.drill { margin: 12px 0 16px; }
+.fu-end { margin: 10px 0 6px; font-weight: 600; }
+/* a trimmed video under a summary section: loads only when tapped */
+.yclip { margin: 0.6rem 0 1.4rem; }
+.yclip-f { position: relative; aspect-ratio: 16 / 9; background: var(--surface-2); border-radius: 10px; overflow: hidden; display: grid; place-items: center; }
+.yclip-f iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yclip figcaption { margin-top: 0.35rem; font-size: 0.85rem; color: var(--muted); }
 /* returning visitors: no year choice, just a small hint at the bottom once the intro has played */
 .welcome .w-tap { position: fixed; left: 0; right: 0; bottom: calc(22px + env(safe-area-inset-bottom, 0px)); margin: 0; text-align: center; font-size: .66rem; font-weight: 500; letter-spacing: .04em; color: var(--muted); opacity: 0; transition: opacity .6s ease; pointer-events: none; }
 .welcome.ready .w-tap { opacity: 1; animation: wTapPulse 2.4s ease-in-out .6s infinite; }

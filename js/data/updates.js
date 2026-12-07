@@ -3,7 +3,8 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "5 December 2026", items: [
-    "Added: the missing lectures from the Drive: the neuroanatomy skull tutorial and ascending tracts, parathyroid, dyslipidaemia and gonad semiology, ascites, the renal on-site revision, the muscle workshop and the three clinical biochemistry tutorials, each with a summary, questions and a PDF to download.",
+    "Added: the missing lectures from the Drive: the neuroanatomy skull tutorial and ascending tracts, parathyroid, dyslipidaemia and gonad semiology, ascites, the renal on-site revision, the muscle workshop and the three clinical biochemistry tutorials, each with a summary, questions and a PDF to download; and 1st-year organic chemistry: five lectures and the five tutorial series, built from the solutions.",
+    "Added: questions from past papers and mocks now show where they came from after you answer, wrong answers offer follow-up questions on the same mistake, and missed questions come back later under Review missed. Paranasal sinuses and the ventricles are the first lectures rewritten this way.",
     "Changed: the 8 December midterm is now the neuroanatomy tutorial (osteology of the skull) with First Aid; cardiovascular and respiratory semiology is no longer on it.",
     "Changed: every option of the repeated past-paper questions now has its own explanation.",
     "Added: 17 new Clinidle patients, 10 for the 1st year and 7 for the 2nd year."

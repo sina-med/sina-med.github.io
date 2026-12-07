@@ -318,7 +318,7 @@
   }
   /* a short follow-up on the same patient, shown once the main question is answered (not scored) */
   function followMount(box, q) {
-    var f = q.follow; if (!f || !box) return;
+    var f = q.follow; if (!f || !f.options || !box) return;   /* the per-option drill-down shape is handled by drillMount */
     var ord = f.options.map(function (o, n) { return n; }); for (var k = ord.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)), t = ord[k]; ord[k] = ord[j]; ord[j] = t; }
     var L2 = "ABCDEFGH", w = document.createElement("div"); w.className = "follow";
     w.innerHTML = '<p class="fu-h">Follow-up <span>same patient, not scored</span></p><p class="fu-q">' + esc(f.q) + "</p>" +
