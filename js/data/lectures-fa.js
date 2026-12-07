@@ -32,7 +32,7 @@ SINA.lectures["fa-protection"] = {
   {
    "id": "s4",
    "title": "Choking",
-   "html": "<p>Obstruction of the upper airway above the vocal cords by the tongue, broken teeth, dentures or food. <strong>Partial</strong>: the victim can speak or cough forcefully; encourage coughing and monitor. <strong>Complete</strong>: no speech, no air exchange, no cough; the universal choking sign (hands at the neck); untreated it leads to hypoxic cardiac arrest.</p><p><strong>Care</strong>: sweep visible material, remove loose dentures; give <strong>2 to 4 sharp back blows</strong> between the shoulder blades (victim bent forward); then the <strong>Heimlich manoeuvre</strong>: from behind, fist in the upper abdomen just below the ribs, 2 to 3 sudden firm squeezes. Small child: face down or upside down. <strong>Infant</strong>: face down on the forearm, head lower, <strong>5 back blows then 5 chest thrusts</strong>. <strong>Obese or pregnant</strong>: chest thrusts on the breastbone instead of the abdomen. A lying victim can also receive thrusts.</p>"
+   "html": "<p>Obstruction of the upper airway above the vocal cords by the tongue, broken teeth, dentures or food. <strong>Partial</strong>: the victim can speak or cough forcefully; encourage coughing and monitor. <strong>Complete</strong>: no speech, no air exchange, no cough; the universal choking sign (hands at the neck); untreated it leads to hypoxic cardiac arrest.</p><p><strong>Care</strong>: sweep visible material, remove loose dentures; give <strong>2 to 4 sharp back blows</strong> between the shoulder blades (victim bent forward or lying on the side); then the <strong>Heimlich manoeuvre</strong>: from behind, fist in the upper abdomen just below the ribs, 2 to 3 sudden firm squeezes. Small child: face down or upside down. <strong>Infant</strong>: face down on the forearm, head lower, <strong>5 back blows then 5 chest thrusts</strong>. <strong>Obese or pregnant</strong>: chest thrusts on the breastbone instead of the abdomen. A lying victim can also receive thrusts.</p>"
   }
  ],
  "exam": [
@@ -205,7 +205,24 @@ SINA.lectures["fa-protection"] = {
     "Call, wait, then leave"
    ],
    "answer": 1,
-   "why": "First aid is immediate care before professional help arrives.",
+   "why": "Slide 3: first aid uses simple techniques that aim to preserve life, prevent the condition from worsening and promote recovery.",
+   "notes": [
+    "Wrong: that is hospital care, not first aid.",
+    "Correct: preserve life, prevent worsening, promote recovery.",
+    "Wrong: first aid does not diagnose or discharge.",
+    "Wrong: you stay with the victim until help arrives."
+   ],
+   "tags": [
+    "first aid - aims"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    "fa-is-hospital-care",
+    null,
+    "fa-is-diagnosis",
+    "fa-leave-victim"
+   ],
    "slides": [
     {
      "src": "files/slides/fa-protection/03.jpg",
@@ -222,24 +239,211 @@ SINA.lectures["fa-protection"] = {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
+   ]
+  },
+  {
+   "q": "How does the lecture define first aid?",
+   "options": [
+    "Treatment the victim gives themselves in the days that follow an injury or illness",
+    "Care that only trained health professionals may give at the scene of an accident",
+    "Definitive treatment that a doctor gives once the victim has reached the hospital ward",
+    "Immediate care for a person injured or suddenly ill, before professional help arrives"
    ],
+   "answer": 3,
+   "why": "Slide 3: first aid is the immediate care or assistance given to someone who has suffered an injury or sudden illness, before professional medical help arrives.",
    "notes": [
-    "Wrong: that is hospital care, not first aid.",
-    "Correct: preserve life, prevent worsening, promote recovery.",
-    "Wrong: first aid does not diagnose or discharge.",
-    "Wrong: you stay with the victim until help arrives."
+    "Wrong: first aid is given at once, by someone else, before help arrives.",
+    "Wrong: laypersons can give first aid too.",
+    "Wrong: that is hospital care, which comes after first aid.",
+    "Correct: the slide 3 definition."
+   ],
+   "tags": [
+    "first aid - definition"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    "fa-is-self-care",
+    "fa-only-professionals",
+    "fa-is-hospital-care",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/03.jpg",
+     "lec": "Protection and alert",
+     "n": 3
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "Which situations does the lecture list as needing first aid? (choose all)",
+   "options": [
+    "Environmental conditions",
+    "Medical emergencies such as chest pain or acute dyspnoea",
+    "Intoxications and envenomations",
+    "Road traffic trauma and nothing else",
+    "Routine follow-up visits of stable patients"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Slide 4: medical emergencies (chest pain, tachycardia, acute dyspnoea, altered mental status), trauma and injuries, environmental conditions, respiratory issues, intoxications and envenomations.",
+   "notes": [
+    "Correct: listed with trauma and respiratory issues.",
+    "Correct: with tachycardia and altered mental status.",
+    "Correct: listed as other situations.",
+    "Wrong: trauma is only one of five groups.",
+    "Wrong: no immediate care is needed."
+   ],
+   "tags": [
+    "first aid - situations"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    null,
+    null,
+    null,
+    "fa-trauma-only",
+    "fa-non-urgent"
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "Who can be a first responder, according to the lecture?",
+   "options": [
+    "Only doctors and nurses who are on duty at the time",
+    "Only people who hold a valid first aid certificate",
+    "Medical professionals, trained individuals or laypersons",
+    "Only the paramedics who have been sent out by the EMS team"
+   ],
+   "answer": 2,
+   "why": "Slide 6: a first responder may be a medical professional, a trained individual or a layperson.",
+   "notes": [
+    "Wrong: laypersons are first responders too.",
+    "Wrong: untrained laypersons are included; they act within what they know.",
+    "Correct: anyone present can be the first responder.",
+    "Wrong: the EMS arrive after the first responder."
+   ],
+   "tags": [
+    "first responder - who"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "fa-only-professionals",
+    "fa-only-certified",
+    null,
+    "fa-only-ems"
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "Which belong to the role of a first responder? (choose all)",
+   "options": [
+    "Trying any technique, even one never learned",
+    "Giving the victim drugs to calm them down",
+    "Staying calm",
+    "Acting within one's knowledge and training",
+    "Calling for professional help"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Slide 6: stay calm, act within your knowledge and training, call for professional help, and secure the scene before acting.",
+   "notes": [
+    "Wrong: act within your training only.",
+    "Wrong: medication is outside first aid.",
+    "Correct: emotional self-control comes first.",
+    "Correct: do only what you are trained to do.",
+    "Correct: alert the EMS."
+   ],
+   "tags": [
+    "first responder - role"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "fa-beyond-training",
+    "fa-give-drugs",
+    null,
+    null,
+    null
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
    ]
   },
   {
    "q": "What must a first responder do before acting?",
    "options": [
+    "Secure the scene",
     "Move the victim",
-    "Start CPR at once",
     "Give medication",
-    "Secure the scene"
+    "Start CPR at once"
    ],
-   "answer": 3,
-   "why": "Stay calm, act within your training, call for help, and secure the scene first.",
+   "answer": 0,
+   "why": "Slide 6: the first responder secures the scene before acting; an injured rescuer helps no one.",
+   "notes": [
+    "Correct: your safety comes first.",
+    "Wrong: moving them first can add injury.",
+    "Wrong: outside first aid.",
+    "Wrong: check the scene and the victim first."
+   ],
+   "tags": [
+    "first responder - role",
+    "scene safety"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "move-victim-first",
+    "fa-give-drugs",
+    "cpr-before-scene"
+   ],
    "slides": [
     {
      "src": "files/slides/fa-protection/07.jpg",
@@ -256,97 +460,40 @@ SINA.lectures["fa-protection"] = {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
-   ],
-   "notes": [
-    "Wrong: moving them first can add injury.",
-    "Wrong: check the scene and the victim first.",
-    "Wrong: outside first aid.",
-    "Correct: your safety comes first."
    ]
   },
   {
-   "q": "What are the three Cs of emergency care?",
+   "q": "When you size up a scene, which priorities does the lecture set in any significant medical situation?",
    "options": [
-    "Cool, Cover, Carry",
-    "Calm, Clean, Close",
-    "Check, Call, Care",
-    "Count, Compress, Continue"
-   ],
-   "answer": 2,
-   "why": "Check the victim, call EMS, care for the victim.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/13.jpg",
-     "lec": "Protection and alert",
-     "n": 13
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: First aid",
-     "u": "https://en.wikipedia.org/wiki/First_aid"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Wrong: not the lecture's three Cs.",
-    "Wrong: not the lecture's three Cs.",
-    "Correct: Check the victim, Call EMS, Care.",
-    "Wrong: those describe CPR, not the three Cs."
-   ]
-  },
-  {
-   "q": "What does ABCDE stand for?",
-   "options": [
-    "Airway, Blood, Cardiac, Drugs, Eyes, Ears",
-    "Alert, Bleed, Cool, Dress, Evacuate, Exit",
-    "Assess, Bandage, Call, Drive, Exit, Escort",
-    "Airway, Breathing, Circulation, Disability, Exposure"
-   ],
-   "answer": 3,
-   "why": "The primary survey identifies life threats.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/14.jpg",
-     "lec": "Protection and alert",
-     "n": 14
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: ABC (medicine)",
-     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Wrong: blood and drugs are not in ABCDE.",
-    "Wrong: not the primary survey.",
-    "Wrong: not the primary survey.",
-    "Correct: the primary survey."
-   ]
-  },
-  {
-   "q": "What is the Moroccan EMS number?",
-   "options": [
-    "19",
-    "15",
-    "112 only",
-    "911"
+    "Finding out the victim's name and informing the family as early as possible",
+    "Emotional self-control, and the safety of yourself, your team and the victim",
+    "Treating the most visible wound first and then moving the victim to shelter",
+    "Getting the victim to hospital fast and keeping them comfortable on the way there"
    ],
    "answer": 1,
-   "why": "Call 15 with a precise location.",
+   "why": "Slide 7: size up the scene and establish priorities: keep emotional self-control and ensure the safety of yourself, your team and the victim.",
+   "notes": [
+    "Wrong: identity can wait; safety cannot.",
+    "Correct: the two priorities on slide 7.",
+    "Wrong: the most visible injury is not always the most serious.",
+    "Wrong: transport is not the first priority."
+   ],
+   "tags": [
+    "scene safety - priorities"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "identity-first",
+    null,
+    "visible-wound-first",
+    "transport-first"
+   ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/16.jpg",
+     "src": "files/slides/fa-protection/07.jpg",
      "lec": "Protection and alert",
-     "n": 16
+     "n": 7
     }
    ],
    "refs": [
@@ -358,58 +505,211 @@ SINA.lectures["fa-protection"] = {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
-   ],
-   "notes": [
-    "Wrong: not the EMS number taught.",
-    "Correct: the Moroccan EMS number on slide 16.",
-    "Wrong: the lecture teaches 15 for EMS.",
-    "Wrong: the North American number."
    ]
   },
   {
-   "q": "How long should you check for breathing?",
+   "q": "Which are among the lecture's rules on arriving at a scene? (choose all)",
    "options": [
-    "5 minutes",
-    "1 minute",
-    "30 seconds",
-    "Up to 10 seconds"
+    "Eliminate physical dangers to victims and rescuers",
+    "Look over the setting, hazards and victims before rushing in",
+    "Treat the first victim you reach before looking around",
+    "Protect yourself from blood and body fluids",
+    "Do not assume how badly hurt the victims are until examined"
    ],
-   "answer": 3,
-   "why": "Look, listen and feel for normal breathing for no more than 10 s.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/21.jpg",
-     "lec": "Protection and alert",
-     "n": 21
-    }
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Slide 8: do not rush in; eliminate physical dangers; do not assume you know how sick or injured the victims are until you examine them or get a report from a reliable examiner; protect yourself from blood and body fluids.",
+   "notes": [
+    "Correct: rule 2.",
+    "Correct: rule 1.",
+    "Wrong: look over everything before you rush in.",
+    "Correct: rule 4.",
+    "Correct: rule 3: examine them or get a reliable report."
+   ],
+   "tags": [
+    "scene safety - rules"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    "rush-in",
+    null,
+    null
    ],
    "refs": [
     {
-     "t": "Wikipedia: ABC (medicine)",
-     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
     },
     {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
-   ],
-   "notes": [
-    "Wrong: far too long without acting.",
-    "Wrong: too long.",
-    "Wrong: too long.",
-    "Correct: look, listen, feel for at most 10 seconds."
    ]
   },
   {
-   "q": "What should you do to an overturned vehicle on its side?",
+   "q": "What is personal protective equipment for?",
    "options": [
-    "Stabilise it, do not right it",
-    "Push it off the road",
-    "Turn it upright",
-    "Ignore it"
+    "Moving the victim out of danger more quickly",
+    "Calling the EMS from the scene without using hands",
+    "Dressing the victim's wounds directly at the scene",
+    "Protecting the rescuer against specific hazards"
    ],
-   "answer": 0,
-   "why": "Turn off ignitions, block wheels, never right a vehicle on its side.",
+   "answer": 3,
+   "why": "Slide 9: personal protective equipment is clothing or equipment worn to protect against specific health and safety hazards, such as gloves against blood and body fluids.",
+   "notes": [
+    "Wrong: it protects the rescuer.",
+    "Wrong: it protects the rescuer.",
+    "Wrong: it protects the rescuer, it is not a dressing.",
+    "Correct: against blood, fluids and chemicals."
+   ],
+   "tags": [
+    "scene safety - PPE"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "ppe-moves-victim",
+    "ppe-is-phone",
+    "ppe-treats-victim",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/09.jpg",
+     "lec": "Protection and alert",
+     "n": 9
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Personal protective equipment",
+     "u": "https://en.wikipedia.org/wiki/Personal_protective_equipment"
+    },
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    }
+   ]
+  },
+  {
+   "q": "Which step of the sequence is at the arrow?",
+   "target": "secure",
+   "options": [
+    "Primary survey",
+    "Open the airway",
+    "Secure the scene",
+    "Call the emergency services"
+   ],
+   "answer": 2,
+   "why": "The arrow points to: Secure the scene. Look before rushing in, remove dangers, protect yourself with PPE.",
+   "notes": [
+    "Wrong: the survey comes once the scene is safe.",
+    "Wrong: comes during the check.",
+    "Correct: look before rushing in, remove dangers, use PPE.",
+    "Wrong: you call once the scene is safe."
+   ],
+   "tags": [
+    "first aid sequence"
+   ],
+   "level": "recall"
+  },
+  {
+   "q": "Which does the lecture list as scene hazards? (choose all)",
+   "options": [
+    "Confined spaces",
+    "A dry, level, well-lit pavement",
+    "Aggressive or armed people",
+    "Vehicle traffic",
+    "Power lines"
+   ],
+   "answers": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Slides 10 and 11: biohazards and chemicals, fire and fumes, electricity and power lines, rising water, traffic, falling objects, slippery surfaces, sharp edges, explosives, confined spaces, heights, glass, and aggressive or armed people.",
+   "notes": [
+    "Correct: listed on slide 11.",
+    "Wrong: nothing dangerous here.",
+    "Correct: people can be a hazard too.",
+    "Correct: traffic is a scene hazard.",
+    "Correct: electricity is a scene hazard."
+   ],
+   "tags": [
+    "scene safety - hazards"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "hazard-misjudged",
+    null,
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/10.jpg",
+     "lec": "Protection and alert",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "At a road accident, which steps does the lecture list to secure the scene? (choose all)",
+   "options": [
+    "Turn off the ignition of every vehicle involved",
+    "Remove the helmets of all injured motorcyclists",
+    "Keep the engines running so the headlights stay on",
+    "Apply the hand brake and block the wheels of an upright vehicle",
+    "Move all casualties to safety"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Slide 12: switch off all ignitions, move casualties to safety, immobilise an upright vehicle with the hand brake and blocks under the wheels; a vehicle on its side has its own rule (do not right it).",
+   "notes": [
+    "Correct: removes the fire risk.",
+    "Wrong: not a scene-safety step; moving the neck risks a spinal injury.",
+    "Wrong: ignitions go off.",
+    "Correct: immobilises it.",
+    "Correct: listed on slide 12."
+   ],
+   "tags": [
+    "scene safety - road accident"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "move-trauma-victim",
+    "engine-on",
+    null,
+    null
+   ],
    "slides": [
     {
      "src": "files/slides/fa-protection/12.jpg",
@@ -426,29 +726,181 @@ SINA.lectures["fa-protection"] = {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
-   ],
-   "notes": [
-    "Correct: stabilise only if safe and trained; never right it.",
-    "Wrong: moving it risks injury.",
-    "Wrong: righting it can injure the victims.",
-    "Wrong: it can still roll over."
    ]
   },
   {
-   "q": "How is the airway opened in a non-trauma victim?",
+   "q": "A vehicle involved in a crash is lying on its side. What should you do?",
    "options": [
-    "Prone position",
-    "Head tilt with chin lift",
-    "Jaw thrust only",
-    "Neck flexion"
+    "Leave it on its side and stabilise it only if safe and trained",
+    "Push it off the road to clear the traffic behind it",
+    "Start its engine and drive it somewhere safer",
+    "Right it quickly so that the trapped victims can climb out of the doors"
    ],
-   "answer": 1,
-   "why": "Head tilt-chin lift; jaw thrust if cervical injury is suspected.",
+   "answer": 0,
+   "why": "Slide 12: if a vehicle is on its side, do not try to right it; make sure it will not roll with blocks or ropes, only if it is safe and you are trained.",
+   "notes": [
+    "Correct: do not right it; blocks or ropes only if safe and trained.",
+    "Wrong: moving it risks injury.",
+    "Wrong: ignitions must be off.",
+    "Wrong: righting it can injure the victims and rescuers."
+   ],
+   "tags": [
+    "scene safety - road accident"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    null,
+    "move-vehicle",
+    "engine-on",
+    "right-vehicle"
+   ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/27.jpg",
+     "src": "files/slides/fa-protection/12.jpg",
      "lec": "Protection and alert",
-     "n": 27
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "What are the three Cs of emergency care?",
+   "options": [
+    "Cool, Cover, Carry",
+    "Count, Compress, Continue",
+    "Check, Call, Care",
+    "Calm, Clean, Close"
+   ],
+   "answer": 2,
+   "why": "Slide 13: once the scene is safe, follow the three Cs: Check the victim, Call the EMS, Care for the victim.",
+   "notes": [
+    "Wrong: not the lecture's three Cs.",
+    "Wrong: those describe CPR, not the three Cs.",
+    "Correct: Check the victim, Call the EMS, Care for the victim.",
+    "Wrong: not the lecture's three Cs."
+   ],
+   "tags": [
+    "three Cs"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "three-cs",
+    "three-cs-cpr",
+    null,
+    "three-cs"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/13.jpg",
+     "lec": "Protection and alert",
+     "n": 13
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "You arrive first at a night-time car crash. An engine is running, you smell fuel, and one car lies on its side. What is the right order?",
+   "options": [
+    "Drive the undamaged car away first to fetch help from the next town",
+    "Secure the scene first, then check the victims, call 15 and give care",
+    "Call 15, then wait in your own car without checking on anyone",
+    "Pull the victims out of the cars at once, and only then call for help"
+   ],
+   "answer": 1,
+   "why": "Slides 12 and 13: secure the scene first (switch off ignitions, move casualties to safety), then the three Cs: Check, Call, Care.",
+   "notes": [
+    "Wrong: call 15 from the scene; secure it first.",
+    "Correct: secure, then check, call and care.",
+    "Wrong: check the victims once it is safe.",
+    "Wrong: moving victims before the scene is safe risks everyone."
+   ],
+   "tags": [
+    "scene safety - road accident",
+    "three Cs"
+   ],
+   "level": "vignette",
+   "sec": "s2",
+   "miss": [
+    "leave-scene",
+    null,
+    "call-and-wait",
+    "rush-in"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/12.jpg",
+     "lec": "Protection and alert",
+     "n": 12
+    },
+    {
+     "src": "files/slides/fa-protection/13.jpg",
+     "lec": "Protection and alert",
+     "n": 13
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "What is the first examination of the victim called, and what is it for?",
+   "options": [
+    "The medical history, to record the victim's past illnesses",
+    "The secondary survey, to list every injury from head to toe",
+    "The triage tag, to decide which hospital will take the victim",
+    "The primary survey, to find any life threat first using ABCDE"
+   ],
+   "answer": 3,
+   "why": "Slide 14: the first examination is the primary survey; it first identifies any life threat with ABCDE: Airway, Breathing, Circulation, Disability, Exposure/Environment.",
+   "notes": [
+    "Wrong: history comes later.",
+    "Wrong: the first look is for life threats only.",
+    "Wrong: not the first examination.",
+    "Correct: slide 14."
+   ],
+   "tags": [
+    "primary survey - ABCDE"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "history-first",
+    "secondary-first",
+    "triage-first",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/14.jpg",
+     "lec": "Protection and alert",
+     "n": 14
     }
    ],
    "refs": [
@@ -460,24 +912,581 @@ SINA.lectures["fa-protection"] = {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
-   ],
-   "notes": [
-    "Wrong: a face-down victim cannot be assessed.",
-    "Correct: hand on forehead, fingers under the chin.",
-    "Wrong: the jaw thrust is for suspected neck injury.",
-    "Wrong: flexing the neck closes the airway."
    ]
   },
   {
-   "q": "Which position suits an unconscious breathing victim?",
+   "q": "What does the D of ABCDE stand for?",
    "options": [
-    "Flat on the back",
-    "Prone with head down",
-    "Sitting upright",
-    "The recovery position"
+    "Disability: neurological status including neck injury",
+    "Drugs: list all of the patient's regular medications",
+    "Danger: check the scene for hazards before anything else",
+    "Defibrillation: attach the AED pads to the chest at once"
+   ],
+   "answer": 0,
+   "why": "Slide 14: D is Disability, the neurological status including neck injury. A Airway, B Breathing, C Circulation, E Exposure/Environment.",
+   "notes": [
+    "Correct: neurological status, including the neck.",
+    "Wrong: not part of the primary survey letters.",
+    "Wrong: scene safety comes before the ABCDE.",
+    "Wrong: not part of the primary survey letters."
+   ],
+   "tags": [
+    "primary survey - ABCDE"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "abcde-d-drugs",
+    "abcde-d-danger",
+    "abcde-d-defib"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/14.jpg",
+     "lec": "Protection and alert",
+     "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "In the ABCDE primary survey, what does E stand for?",
+   "options": [
+    "Electrocardiogram recording",
+    "Exposure and environment",
+    "Examination of both eyes",
+    "Evacuation to the hospital"
+   ],
+   "answer": 1,
+   "why": "Slide 14: E is Exposure / Environment; D is Disability and neurological status including neck injury.",
+   "notes": [
+    "Wrong: not a first aid step.",
+    "Correct: the last letter of the primary survey.",
+    "Wrong: the pupils belong to D, neurological status.",
+    "Wrong: transport is not a letter of the survey."
+   ],
+   "tags": [
+    "primary survey - ABCDE"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "abcde-e-ecg",
+    null,
+    "abcde-e-eyes",
+    "abcde-e-evac"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/14.jpg",
+     "lec": "Protection and alert",
+     "n": 14
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "Name the step the arrow points to.",
+   "target": "check",
+   "options": [
+    "Open the airway",
+    "Primary survey",
+    "Secure the scene",
+    "Recovery position"
+   ],
+   "answer": 1,
+   "why": "The arrow points to: Primary survey. ABCDE to find life threats first.",
+   "notes": [
+    "Wrong: comes after the check.",
+    "Correct: ABCDE to find life threats first.",
+    "Wrong: comes before the check.",
+    "Wrong: comes after the airway is open."
+   ],
+   "tags": [
+    "first aid sequence"
+   ],
+   "level": "recall"
+  },
+  {
+   "q": "When does the lecture say you should make the first call for help?",
+   "options": [
+    "Only once the victim is in a car",
+    "Only if the victim asks you to",
+    "After 30 minutes of first aid",
+    "As soon as you are able to"
    ],
    "answer": 3,
-   "why": "On the side so vomit or blood drains; the left side in pregnancy.",
+   "why": "Slide 15: make an initial call for help as soon as you are able, with specific information about your location.",
+   "notes": [
+    "Wrong: call early, before transport.",
+    "Wrong: the rescuer decides to call.",
+    "Wrong: a delay costs time for the EMS.",
+    "Correct: an initial call as early as possible."
+   ],
+   "tags": [
+    "alert - when to call"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "call-late",
+    "call-on-request",
+    "call-late",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/15.jpg",
+     "lec": "Protection and alert",
+     "n": 15
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "When you call 15, what information matters most?",
+   "options": [
+    "Your own name, age and medical history first",
+    "Just the word accident, and then hang up quickly",
+    "The exact location, with landmarks, map or GPS",
+    "Nothing at all until first aid is finished"
+   ],
+   "answer": 2,
+   "why": "Slide 15: give specific information about your location: use a map, phone or GPS for exact coordinates, or very specific landmarks and distances.",
+   "notes": [
+    "Wrong: not what the EMS need first.",
+    "Wrong: stay on the line and give details.",
+    "Correct: help must be able to find you.",
+    "Wrong: call early."
+   ],
+   "tags": [
+    "alert - what to say"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "call-content",
+    "call-content",
+    null,
+    "call-late"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/15.jpg",
+     "lec": "Protection and alert",
+     "n": 15
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "What is the Moroccan EMS number?",
+   "options": [
+    "15",
+    "112 only",
+    "19",
+    "911"
+   ],
+   "answer": 0,
+   "why": "Slide 16 gives 15 as the emergency number to call for the EMS in Morocco, so 15 is the answer as taught. Outside the slides: 15 is the Protection Civile line, and the SAMU also answers on 141.",
+   "notes": [
+    "Correct: the Moroccan EMS number on slide 16.",
+    "Wrong: the lecture teaches 15 for the EMS.",
+    "Wrong: 19 is the police.",
+    "Wrong: the North American number."
+   ],
+   "tags": [
+    "alert - EMS number"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "ems-number",
+    "ems-number",
+    "ems-number-us"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/16.jpg",
+     "lec": "Protection and alert",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "Slide 17 names what to check first, to identify life threats and help without delay. Which? (choose all)",
+   "options": [
+    "Blood pressure with a cuff",
+    "Pupil size and reaction",
+    "Responsiveness",
+    "Life-threatening bleeding"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Slide 17: to identify life threats and help without delay, check responsiveness and look for life-threatening bleeding.",
+   "notes": [
+    "Wrong: a later measurement, not on slide 17.",
+    "Wrong: part of D later in the survey, not slide 17.",
+    "Correct: is the victim responsive?",
+    "Correct: stop it at once."
+   ],
+   "tags": [
+    "primary survey - life threats"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "measure-before-threats",
+    "measure-before-threats",
+    null,
+    null
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "A motorcyclist lies unresponsive after a fall but is breathing normally, and the road is safe. What should you do about his neck?",
+   "options": [
+    "Take the helmet off and tilt his head well back to open the airway",
+    "Roll him at once into the recovery position, twisting the neck if needed",
+    "Sit him up against the motorbike so that he can breathe much more easily",
+    "Keep the head and neck still, and move him only if the scene turns unsafe"
+   ],
+   "answer": 3,
+   "why": "Slide 20: after a fall from a height or major trauma, consider a cervical spine injury, apply spinal motion restriction, and do not move the person unless they are in an unsafe situation.",
+   "notes": [
+    "Wrong: tilting moves the neck.",
+    "Wrong: do not move him while the scene is safe.",
+    "Wrong: moving the neck risks a spinal injury.",
+    "Correct: protect the cervical spine."
+   ],
+   "tags": [
+    "primary survey - airway",
+    "cervical spine"
+   ],
+   "level": "vignette",
+   "sec": "s2",
+   "miss": [
+    "head-tilt-in-trauma",
+    "move-trauma-victim",
+    "move-trauma-victim",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/14.jpg",
+     "lec": "Protection and alert",
+     "n": 14
+    },
+    {
+     "src": "files/slides/fa-protection/26.jpg",
+     "lec": "Protection and alert",
+     "n": 26
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "How long should the breathing check last at most?",
+   "options": [
+    "2 seconds",
+    "10 seconds",
+    "1 minute",
+    "30 seconds"
+   ],
+   "answer": 1,
+   "why": "Slide 21: look, listen and feel for normal breathing for a maximum of 10 seconds.",
+   "notes": [
+    "Wrong: too short to judge breathing.",
+    "Correct: at most 10 seconds.",
+    "Wrong: too long without acting.",
+    "Wrong: too long without acting."
+   ],
+   "tags": [
+    "primary survey - breathing"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "breath-check-time",
+    null,
+    "breath-check-time",
+    "breath-check-time"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/21.jpg",
+     "lec": "Protection and alert",
+     "n": 21
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "During the B of the primary survey, what does the lecture tell you to check? (choose all)",
+   "options": [
+    "Oxygen saturation with a pulse oximeter",
+    "Bluish lips, nails or skin",
+    "The victim's blood group",
+    "Wheezing or stridor",
+    "Whether the person is choking"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Slide 21: look, listen, feel; listen for wheeze or stridor; look for swelling of the oral airway; ask whether the person is choking; look for hypoxia (bluish lips, nails or skin); measure saturation with a pulse oximeter.",
+   "notes": [
+    "Correct: if one is available.",
+    "Correct: signs of hypoxia.",
+    "Wrong: not a first aid check.",
+    "Correct: listen for them.",
+    "Correct: ask: are you choking?"
+   ],
+   "tags": [
+    "primary survey - breathing",
+    "hypoxia"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    null,
+    "breath-check-content",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/21.jpg",
+     "lec": "Protection and alert",
+     "n": 21
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "How is adequate breathing assessed in a collapsed patient who seems unresponsive?",
+   "options": [
+    "Ask the patient to count out loud from one up to ten",
+    "Feel the radial pulse for a whole minute and count every beat you feel",
+    "Watch the chest wall rise and fall and listen for upper airway sounds",
+    "Shine a light into both pupils and compare their size"
+   ],
+   "answer": 2,
+   "why": "Slide 22: adequate respiration is assessed by watching the chest wall rise and fall and listening for upper airway sounds.",
+   "notes": [
+    "Wrong: the patient is unresponsive.",
+    "Wrong: that assesses circulation, and takes too long.",
+    "Correct: slide 22.",
+    "Wrong: that is neurological status."
+   ],
+   "tags": [
+    "primary survey - breathing"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    "talk-to-unresponsive",
+    "pulse-for-breathing",
+    null,
+    "pupils-for-breathing"
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "What goes in the box at the arrow?",
+   "target": "call",
+   "options": [
+    "Open the airway",
+    "Call the emergency services",
+    "Primary survey",
+    "Recovery position"
+   ],
+   "answer": 1,
+   "why": "The arrow points to: Call the emergency services. Dial 15 in Morocco and give the exact location.",
+   "notes": [
+    "Wrong: part of care.",
+    "Correct: dial 15 and give the exact location.",
+    "Wrong: that is the check.",
+    "Wrong: part of care."
+   ],
+   "tags": [
+    "first aid sequence"
+   ],
+   "level": "recall"
+  },
+  {
+   "q": "An unconscious victim is breathing adequately and you have turned him into the recovery position. What do you do while waiting for the EMS?",
+   "options": [
+    "Keep checking that he is still breathing",
+    "Give him small sips of water to drink",
+    "Leave him and wait for the EMS by the road",
+    "Sit him up every few minutes to wake him"
+   ],
+   "answer": 0,
+   "why": "Slide 22: after turning the victim into the semiprone or lateral recovery position, keep checking that breathing continues while awaiting the EMS.",
+   "notes": [
+    "Correct: constant checks until the EMS arrive.",
+    "Wrong: never give drinks to an unconscious person.",
+    "Wrong: his breathing can stop; stay and check.",
+    "Wrong: that puts the airway at risk."
+   ],
+   "tags": [
+    "recovery position",
+    "monitoring"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "drink-unconscious",
+    "leave-unconscious",
+    "sit-unconscious"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/35.jpg",
+     "lec": "Protection and alert",
+     "n": 35
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Recovery position",
+     "u": "https://en.wikipedia.org/wiki/Recovery_position"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "These steps put the victim into which position, and when is it used?",
+   "options": [
+    "The recovery position, for an unresponsive victim breathing normally",
+    "The CPR position, for a victim who is not breathing normally",
+    "The shock position, with both legs raised up on a support",
+    "The position for any trauma victim, even with a suspected neck injury"
+   ],
+   "answer": 0,
+   "why": "Slides 22 and 32 to 35: an unresponsive victim who breathes adequately goes on the side (left side in pregnancy) and breathing is checked until the EMS arrive.",
+   "notes": [
+    "Correct: keeps the airway open and drains vomit.",
+    "Wrong: CPR is done on the back.",
+    "Wrong: not what is shown.",
+    "Wrong: suspected spinal injury: don't move unless unsafe."
+   ],
+   "tags": [
+    "recovery position"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    null,
+    "recovery-for-cpr",
+    "recovery-is-shock",
+    "move-trauma-victim"
+   ],
    "slides": [
     {
      "src": "files/slides/fa-protection/35.jpg",
@@ -495,366 +1504,116 @@ SINA.lectures["fa-protection"] = {
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
    ],
-   "notes": [
-    "Wrong: the tongue can fall back.",
-    "Wrong: not a first aid position.",
-    "Wrong: an unconscious victim cannot sit safely.",
-    "Correct: keeps the airway open and lets fluids drain."
-   ]
+   "img": "files/slides/fa-protection/q-recovery.jpg"
   },
   {
-   "q": "Which sign shows complete airway obstruction?",
+   "q": "Why should an unconscious victim not be left lying flat on the back?",
    "options": [
-    "Talking in short sentences",
-    "Loud wheezing",
-    "The victim cannot speak or cough",
-    "Forceful coughing"
-   ],
-   "answer": 2,
-   "why": "Aphonia, no air exchange, no cough; hands grasp the neck.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/39.jpg",
-     "lec": "Protection and alert",
-     "n": 39
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Choking",
-     "u": "https://en.wikipedia.org/wiki/Choking"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Wrong: air is still moving.",
-    "Wrong: noisy breathing means some air exchange.",
-    "Correct: no speech, no cough, no air.",
-    "Wrong: a sign of partial obstruction."
-   ]
-  },
-  {
-   "q": "What do you do for partial airway obstruction?",
-   "options": [
-    "Heimlich immediately",
-    "Lay them flat",
-    "Encourage coughing",
-    "Blind finger sweeps"
-   ],
-   "answer": 2,
-   "why": "If air exchange is adequate, encourage forceful coughing and monitor.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/37.jpg",
-     "lec": "Protection and alert",
-     "n": 37
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Choking",
-     "u": "https://en.wikipedia.org/wiki/Choking"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Wrong: not while the victim can cough.",
-    "Wrong: it does not help.",
-    "Correct: the victim's own cough clears it best.",
-    "Wrong: blind sweeps can push objects deeper."
-   ]
-  },
-  {
-   "q": "How many back blows for a choking infant?",
-   "options": [
-    "None",
-    "Two, then abdominal thrusts",
-    "Ten, then CPR",
-    "Five, then five chest thrusts"
+    "Lying flat on a hard surface lowers the blood pressure far too much",
+    "The back muscles cramp when the victim lies still for too long",
+    "The EMS cannot see the face of a victim who lies on the back",
+    "If they vomit or bleed, the fluid cannot drain and they may choke"
    ],
    "answer": 3,
-   "why": "Infant face down on the forearm, head lower, five back blows then five chest thrusts.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/44.jpg",
-     "lec": "Protection and alert",
-     "n": 44
-    }
+   "why": "Slide 32: turn an unconscious victim on the side so that if vomiting or bleeding occurs, the fluid drains from the mouth and the victim does not choke or drown.",
+   "notes": [
+    "Wrong: not the reason given.",
+    "Wrong: not the reason given.",
+    "Wrong: not the reason given.",
+    "Correct: on the side it drains from the mouth."
+   ],
+   "tags": [
+    "recovery position"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "recovery-reason",
+    "recovery-reason",
+    "recovery-reason",
+    null
    ],
    "refs": [
     {
-     "t": "Wikipedia: Choking",
-     "u": "https://en.wikipedia.org/wiki/Choking"
+     "t": "Wikipedia: Recovery position",
+     "u": "https://en.wikipedia.org/wiki/Recovery_position"
     },
     {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
-   ],
-   "notes": [
-    "Wrong: infants need back blows.",
-    "Wrong: abdominal thrusts are not used in infants.",
-    "Wrong: not the lecture's sequence.",
-    "Correct: 5 back blows, 5 chest thrusts."
    ]
   },
   {
-   "q": "How do you relieve choking in a pregnant woman?",
+   "q": "Which variants of the recovery position does the lecture show? (choose all)",
    "options": [
-    "Chest thrusts",
-    "Abdominal thrusts",
-    "Leg raise",
-    "Back slaps only"
-   ],
-   "answer": 0,
-   "why": "In obese or pregnant victims use chest (sternal) thrusts instead of abdominal thrusts.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/44.jpg",
-     "lec": "Protection and alert",
-     "n": 44
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Choking",
-     "u": "https://en.wikipedia.org/wiki/Choking"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Correct: the hands go on the breastbone.",
-    "Wrong: they would press on the uterus.",
-    "Wrong: does not clear the airway.",
-    "Wrong: back blows first, then chest thrusts."
-   ]
-  },
-  {
-   "q": "Which are scene hazards? (choose all)",
-   "options": [
-    "Power lines",
-    "Vehicle traffic",
-    "A calm bystander",
-    "A clear road"
+    "With the arm straight",
+    "With the upper arm bent",
+    "A prone recovery position",
+    "Sitting upright against a wall"
    ],
    "answers": [
     0,
-    1
+    1,
+    2
    ],
-   "why": "Fire, chemicals, electricity, water, traffic, unstable structures, aggressive people.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/10.jpg",
-     "lec": "Protection and alert",
-     "n": 10
-    }
+   "multi": true,
+   "why": "Slide 34: the recovery position keeps the airway open with the arm bent or straight; a prone recovery position is also shown.",
+   "notes": [
+    "Correct: variant b.",
+    "Correct: variant a.",
+    "Correct: shown on slide 34.",
+    "Wrong: not a recovery position."
+   ],
+   "tags": [
+    "recovery position"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    null,
+    null,
+    "sit-unconscious"
    ],
    "refs": [
     {
-     "t": "Wikipedia: First aid",
-     "u": "https://en.wikipedia.org/wiki/First_aid"
+     "t": "Wikipedia: Recovery position",
+     "u": "https://en.wikipedia.org/wiki/Recovery_position"
     },
     {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
-   ],
-   "notes": [
-    "Correct: electricity is a scene hazard.",
-    "Correct: traffic is a scene hazard.",
-    "Wrong: not a danger.",
-    "Wrong: not a danger."
-   ]
-  },
-  {
-   "q": "A vehicle involved in a crash is lying on its side. What should you do?",
-   "options": [
-    "Right it quickly so the victims can climb out",
-    "Push it off the road to clear the traffic",
-    "Start its engine to move it somewhere safer",
-    "Not try to right it, and stabilise it only if safe and trained"
-   ],
-   "answer": 3,
-   "why": "Righting it is dangerous; block or rope it only if safe and trained.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/12.jpg",
-     "lec": "Protection and alert",
-     "n": 12
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: First aid",
-     "u": "https://en.wikipedia.org/wiki/First_aid"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Wrong: righting it can injure the victims.",
-    "Wrong: moving it risks injury.",
-    "Wrong: never start its engine.",
-    "Correct: do not right it; stabilise only if safe and trained."
-   ]
-  },
-  {
-   "q": "What does the D of ABCDE stand for?",
-   "options": [
-    "Danger: check the scene for hazards first",
-    "Disability: neurological status including neck injury",
-    "Defibrillation: attach the AED at once",
-    "Drugs: list the patient's medications"
-   ],
-   "answer": 1,
-   "why": "E is Exposure/Environment.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/14.jpg",
-     "lec": "Protection and alert",
-     "n": 14
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: ABC (medicine)",
-     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Wrong: scene safety comes before the ABCDE.",
-    "Correct: neurological status, including the neck.",
-    "Wrong: not part of the primary survey letters.",
-    "Wrong: not part of the primary survey letters."
-   ]
-  },
-  {
-   "q": "How long should the breathing check last at most?",
-   "options": [
-    "10 seconds",
-    "2 seconds",
-    "1 minute",
-    "30 seconds"
-   ],
-   "answer": 0,
-   "why": "Look, listen and feel for normal breathing for no more than 10 seconds.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/21.jpg",
-     "lec": "Protection and alert",
-     "n": 21
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: ABC (medicine)",
-     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Correct: at most 10 seconds.",
-    "Wrong: too short to judge breathing.",
-    "Wrong: too long without acting.",
-    "Wrong: too long without acting."
-   ]
-  },
-  {
-   "q": "Why can a supine unconscious victim obstruct their airway?",
-   "options": [
-    "The larynx closes by reflex spasm",
-    "The trachea collapses under its weight",
-    "The epiglottis ruptures and blocks it",
-    "The tongue falls back into the pharynx"
-   ],
-   "answer": 3,
-   "why": "Hence the head tilt/chin lift or jaw thrust.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/24.jpg",
-     "lec": "Protection and alert",
-     "n": 24
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Choking",
-     "u": "https://en.wikipedia.org/wiki/Choking"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Wrong: not the mechanism on the slide.",
-    "Wrong: the trachea is held open by cartilage.",
-    "Wrong: not the mechanism on the slide.",
-    "Correct: the tongue falls back into the pharynx."
-   ]
-  },
-  {
-   "q": "Which airway manoeuvre is preferred when trauma to the neck is suspected?",
-   "options": [
-    "Blind finger sweep",
-    "Jaw thrust",
-    "Head tilt with chin lift",
-    "Back blows"
-   ],
-   "answer": 1,
-   "why": "The jaw thrust opens the airway with less neck movement.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/26.jpg",
-     "lec": "Protection and alert",
-     "n": 26
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: ABC (medicine)",
-     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Wrong: can push the object deeper.",
-    "Correct: opens the airway without moving the neck.",
-    "Wrong: moves the neck.",
-    "Wrong: for choking, not airway opening."
    ]
   },
   {
    "q": "On which side should a pregnant woman be placed in the recovery position?",
    "options": [
-    "Left",
     "Prone",
     "Right",
+    "Left",
     "Supine"
    ],
-   "answer": 0,
-   "why": "The left side keeps the uterus off the inferior vena cava.",
+   "answer": 2,
+   "why": "Slide 35: in pregnancy the recovery position is on the left side, which keeps the uterus off the inferior vena cava.",
+   "notes": [
+    "Wrong: not the position given for pregnancy.",
+    "Wrong: the lecture says the left side.",
+    "Correct: the left side, which takes the uterus off the vena cava.",
+    "Wrong: on the back the tongue can fall back."
+   ],
+   "tags": [
+    "recovery position - pregnancy"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "pregnancy-side",
+    "pregnancy-side",
+    null,
+    "pregnancy-side"
+   ],
    "slides": [
     {
      "src": "files/slides/fa-protection/35.jpg",
@@ -871,29 +1630,45 @@ SINA.lectures["fa-protection"] = {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
-   ],
-   "notes": [
-    "Correct: the left side, which takes the uterus off the vena cava.",
-    "Wrong: not the recovery position.",
-    "Wrong: the lecture says the left side.",
-    "Wrong: on the back the tongue can fall back."
    ]
   },
   {
-   "q": "Which sign shows a partial rather than complete airway obstruction?",
+   "q": "What can block the airway of an unconscious victim? (choose all)",
    "options": [
-    "Hands clutching the neck",
-    "The victim can cough forcefully",
-    "No chest movement",
-    "Aphonia"
+    "Vomit",
+    "Loose dentures",
+    "The epiglottis closing on its own",
+    "The tongue"
    ],
-   "answer": 1,
-   "why": "Encourage coughing and monitor.",
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Slide 24: the tongue falls back into the pharynx; slide 31: blood, vomit, loose dentures and debris must be cleared. The tongue is the commonest cause.",
+   "notes": [
+    "Correct: must be cleared.",
+    "Correct: remove loose dentures.",
+    "Wrong: not a cause given.",
+    "Correct: the commonest cause."
+   ],
+   "tags": [
+    "unresponsive - airway obstruction"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    null,
+    "airway-epiglottis",
+    null
+   ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/37.jpg",
+     "src": "files/slides/fa-protection/24.jpg",
      "lec": "Protection and alert",
-     "n": 37
+     "n": 24
     }
    ],
    "refs": [
@@ -905,222 +1680,108 @@ SINA.lectures["fa-protection"] = {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
-   ],
-   "notes": [
-    "Wrong: the universal choking sign of complete obstruction.",
-    "Correct: a forceful cough means air exchange.",
-    "Wrong: no air exchange: complete obstruction.",
-    "Wrong: loss of voice: complete obstruction."
    ]
   },
   {
-   "q": "How many back blows does the lecture give for an adult choking victim?",
+   "q": "If a patient cannot keep an unobstructed airway, how can it be made patent? (choose all)",
    "options": [
-    "2 to 4",
-    "20",
-    "10",
-    "1"
+    "Sips of water to wet the throat",
+    "Repositioning the head",
+    "A nasopharyngeal airway",
+    "Flexing the neck forward",
+    "An oral airway"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Slides 26 and 29: establish patency by repositioning, a chin lift and/or jaw thrust (asked separately), or an oral or nasopharyngeal airway, which can be improvised as a nasal trumpet.",
+   "notes": [
+    "Wrong: liquid can be aspirated.",
+    "Correct: the first and simplest step.",
+    "Correct: an improvised nasal trumpet is shown.",
+    "Wrong: flexion closes the airway.",
+    "Correct: inserted to hold the tongue forward."
+   ],
+   "tags": [
+    "unresponsive - airway patency"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "drink-unconscious",
+    null,
+    null,
+    "neck-flexion",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/26.jpg",
+     "lec": "Protection and alert",
+     "n": 26
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "Besides an open airway, what must the patient be able to protect against, according to the lecture?",
+   "options": [
+    "Aspiration of gastric contents",
+    "Making too much saliva",
+    "Breathing too fast and deeply",
+    "Breathing in cold outside air"
    ],
    "answer": 0,
-   "why": "Rapid, sharp blows between the shoulder blades.",
+   "why": "Slide 26: a patent airway is essential for ventilation and oxygenation, and the patient must be able to protect against aspiration of gastric contents; the recovery position lets vomit drain.",
+   "notes": [
+    "Correct: stomach contents in the lungs.",
+    "Wrong: not the point on slide 26.",
+    "Wrong: not the point on slide 26.",
+    "Wrong: not the point on slide 26."
+   ],
+   "tags": [
+    "unresponsive - aspiration"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "aspiration",
+    "aspiration",
+    "aspiration"
+   ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/41.jpg",
+     "src": "files/slides/fa-protection/26.jpg",
      "lec": "Protection and alert",
-     "n": 41
+     "n": 26
     }
    ],
    "refs": [
     {
-     "t": "Wikipedia: Choking",
-     "u": "https://en.wikipedia.org/wiki/Choking"
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
     },
     {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
-   ],
-   "notes": [
-    "Correct: 2 to 4 sharp blows between the shoulder blades.",
-    "Wrong: not the lecture's number.",
-    "Wrong: not the lecture's number.",
-    "Wrong: not the lecture's number."
    ]
   },
   {
-   "q": "How should an infant who is choking be managed?",
-   "options": [
-    "Heimlich abdominal thrusts, as for adults",
-    "Abdominal thrusts only, with the infant upright",
-    "Blind finger sweeps until the object comes out",
-    "5 back blows then 5 chest thrusts, head low"
-   ],
-   "answer": 3,
-   "why": "Face down on the forearm with the head supported.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/44.jpg",
-     "lec": "Protection and alert",
-     "n": 44
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Choking",
-     "u": "https://en.wikipedia.org/wiki/Choking"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Wrong: abdominal thrusts are not used in infants.",
-    "Wrong: not the lecture's technique.",
-    "Wrong: can push the object deeper.",
-    "Correct: face down on the forearm, head low."
-   ]
-  },
-  {
-   "q": "For an obese or pregnant choking victim, thrusts are applied:",
-   "options": [
-    "Just above the navel, as for other adults",
-    "To the side of the neck, over the carotid",
-    "To the centre of the chest",
-    "Between the shoulder blades, on the back"
-   ],
-   "answer": 2,
-   "why": "Same motion as chest compressions for CPR.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/46.jpg",
-     "lec": "Protection and alert",
-     "n": 46
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Choking",
-     "u": "https://en.wikipedia.org/wiki/Choking"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Wrong: that is for other adults.",
-    "Wrong: never press on the neck.",
-    "Correct: the centre of the chest, as in CPR.",
-    "Wrong: that is where back blows go."
-   ]
-  },
-  {
-   "q": "Which is NOT one of the three aims of first aid?",
-   "options": [
-    "Make the definitive diagnosis",
-    "Promote recovery",
-    "Preserve life",
-    "Prevent the condition worsening"
-   ],
-   "answer": 0,
-   "why": "Diagnosis belongs to professional care.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/15.jpg",
-     "lec": "Protection and alert",
-     "n": 15
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: First aid",
-     "u": "https://en.wikipedia.org/wiki/First_aid"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "notes": [
-    "Correct: first aid does not make the definitive diagnosis.",
-    "Wrong: an aim of first aid.",
-    "Wrong: an aim of first aid.",
-    "Wrong: an aim of first aid."
-   ]
-  },
-  {
-   "q": "What is personal protective equipment for?",
-   "options": [
-    "Treating the victim's wounds directly",
-    "Moving the victim out of danger",
-    "Protecting the rescuer against specific hazards",
-    "Calling the EMS from the scene"
-   ],
-   "answer": 2,
-   "why": "For example gloves against blood and body fluids.",
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/09.jpg",
-     "lec": "Protection and alert",
-     "n": 9
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Personal protective equipment",
-     "u": "https://en.wikipedia.org/wiki/Personal_protective_equipment"
-    },
-    {
-     "t": "Wikipedia: First aid",
-     "u": "https://en.wikipedia.org/wiki/First_aid"
-    }
-   ],
-   "notes": [
-    "Wrong: it protects the rescuer.",
-    "Wrong: it protects the rescuer.",
-    "Correct: against blood, fluids and chemicals.",
-    "Wrong: it protects the rescuer."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "secure",
-   "options": [
-    "Primary survey",
-    "Open the airway",
-    "Secure the scene",
-    "Call the emergency services"
-   ],
-   "answer": 2,
-   "why": "The arrow points to: Secure the scene. Look before rushing in, remove dangers, protect yourself with PPE."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "check",
-   "options": [
-    "Open the airway",
-    "Primary survey",
-    "Secure the scene",
-    "Recovery position"
-   ],
-   "answer": 1,
-   "why": "The arrow points to: Primary survey. ABCDE to find life threats first."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "call",
-   "options": [
-    "Open the airway",
-    "Call the emergency services",
-    "Primary survey",
-    "Recovery position"
-   ],
-   "answer": 1,
-   "why": "The arrow points to: Call the emergency services. Dial 15 in Morocco and give the exact location."
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "Which action does the arrow mark?",
    "target": "airway",
    "options": [
     "Open the airway",
@@ -1129,53 +1790,144 @@ SINA.lectures["fa-protection"] = {
     "Recovery position"
    ],
    "answer": 0,
-   "why": "The arrow points to: Open the airway. Head tilt with chin lift, or jaw thrust if trauma is suspected."
+   "why": "The arrow points to: Open the airway. Head tilt with chin lift, or jaw thrust if trauma is suspected.",
+   "notes": [
+    "Correct: head tilt with chin lift, or jaw thrust in trauma.",
+    "Wrong: the call is a separate step.",
+    "Wrong: the survey is the check.",
+    "Wrong: comes after the airway is open."
+   ],
+   "tags": [
+    "first aid sequence"
+   ],
+   "level": "recall"
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "recovery",
+   "q": "How are the hands placed for a head tilt with chin lift?",
    "options": [
-    "Recovery position",
-    "Open the airway",
-    "Choking",
-    "Call the emergency services"
+    "One hand lifting under the neck, the other flat on the chest",
+    "One hand on the forehead, the fingertips of the other under the chin",
+    "Both hands behind the angles of the jaw, pushing the whole jaw forward",
+    "Both thumbs pressing the lower lip down to open the mouth"
    ],
-   "answer": 0,
-   "why": "The arrow points to: Recovery position. On the side, so vomit or blood drains; left side in pregnancy."
+   "answer": 1,
+   "why": "Slide 27: place one hand on the forehead and the fingertips of the other under the point of the chin, gently tilt the head back and lift the chin to open the airway.",
+   "notes": [
+    "Wrong: not the lecture's technique.",
+    "Correct: tilt the head back and lift the chin.",
+    "Wrong: that is the jaw thrust.",
+    "Wrong: opening the mouth does not lift the tongue."
+   ],
+   "tags": [
+    "unresponsive - head tilt chin lift"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "neck-lift",
+    null,
+    "jaw-thrust-vs-chin-lift",
+    "mouth-opening"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/27.jpg",
+     "lec": "Protection and alert",
+     "n": 27
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "choking",
+   "q": "Which manoeuvre is shown, and when should you avoid it?",
    "options": [
-    "Call the emergency services",
-    "Open the airway",
-    "Choking",
-    "Secure the scene"
+    "The jaw thrust; avoid it in every victim of a road crash",
+    "The head tilt with chin lift; avoid it if a neck injury is suspected",
+    "The recovery position; avoid it in any pregnant victim",
+    "The Heimlich manoeuvre; avoid it in children under eight"
    ],
-   "answer": 2,
-   "why": "The arrow points to: Choking. Back blows between the shoulder blades, then abdominal thrusts."
+   "answer": 1,
+   "why": "Slide 27 shows the head tilt with chin lift. After a fall or major trauma, suspect the cervical spine and use a jaw thrust or modified jaw thrust instead (slides 20, 28, 30).",
+   "notes": [
+    "Wrong: the jaw thrust is the one used in trauma.",
+    "Correct: tilting the head moves the neck.",
+    "Wrong: this is an airway manoeuvre.",
+    "Wrong: this is an airway manoeuvre."
+   ],
+   "tags": [
+    "unresponsive - head tilt chin lift",
+    "cervical spine"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "jaw-thrust-vs-chin-lift",
+    null,
+    "recovery-is-airway",
+    "heimlich-is-airway"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/27.jpg",
+     "lec": "Protection and alert",
+     "n": 27
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "img": "files/slides/fa-protection/q-headtilt.jpg"
   },
   {
    "q": "Which can you use to open the airway of an unresponsive victim? (choose all)",
    "options": [
-    "Head tilt",
-    "Chin lift",
-    "Chest compressions",
     "Removing a visible foreign object",
-    "Raising the head on a pillow"
+    "Chest compressions",
+    "Chin lift",
+    "Raising the head on a pillow",
+    "Head tilt"
    ],
    "answers": [
     0,
-    1,
-    3
+    2,
+    4
    ],
-   "why": "Slide 27: head tilt with chin lift; slide 41: sweep visible material out without pushing it deeper. Asked in two Vital Functions mocks.",
+   "multi": true,
+   "why": "Slide 27: head tilt with chin lift; slide 41: sweep visible material out without pushing it deeper.",
    "notes": [
-    "Correct: tilts the head back to lift the tongue.",
-    "Correct: lifts the tongue off the pharynx.",
-    "Wrong: they circulate blood, they do not open the airway.",
     "Correct: clears the obstruction.",
-    "Wrong: flexing the neck closes the airway."
+    "Wrong: they circulate blood, they do not open the airway.",
+    "Correct: lifts the tongue off the pharynx.",
+    "Wrong: flexing the neck closes the airway.",
+    "Correct: tilts the head back to lift the tongue."
+   ],
+   "tags": [
+    "unresponsive - head tilt chin lift"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "compressions-open-airway",
+    null,
+    "neck-flexion",
+    null
    ],
    "slides": [
     {
@@ -1201,31 +1953,71 @@ SINA.lectures["fa-protection"] = {
    ]
   },
   {
-   "q": "What can block the airway of an unconscious victim? (choose all)",
+   "q": "How does the lecture tell you to clear blood, vomit or debris from an unresponsive victim's mouth?",
    "options": [
-    "The tongue",
-    "Vomit",
-    "Loose dentures",
-    "The epiglottis closing on its own"
+    "Hold the victim upside down and shake firmly until the mouth is fully clear",
+    "Pour water into the mouth to rinse it, then turn the head to one side",
+    "Leave it in place, since the victim will swallow it in a few minutes",
+    "Sweep the mouth with two fingers, taking care not to push anything deeper"
    ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "why": "Slide 24: the tongue falls back into the pharynx; slide 36 adds broken teeth, dentures and food, and vomit is cleared during the airway check. From a Vital Functions mock.",
+   "answer": 3,
+   "why": "Slide 31: keep the airway clear of blood, vomit, loose dentures and debris by sweeping the mouth with two fingers, taking care not to force objects deeper into the throat.",
    "notes": [
-    "Correct: the commonest cause.",
-    "Correct: must be cleared.",
-    "Correct: remove loose dentures.",
-    "Wrong: not a cause given."
+    "Wrong: not for an adult; only a small choking child is held face down.",
+    "Wrong: liquid can be aspirated.",
+    "Wrong: it can be inhaled; clear it.",
+    "Correct: slide 31."
+   ],
+   "tags": [
+    "unresponsive - clearing the mouth"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "shake-victim",
+    "drink-unconscious",
+    "leave-debris",
+    null
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: ABC (medicine)",
+     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "Where is the obstruction in choking, as the lecture defines it?",
+   "options": [
+    "In the oesophagus, just behind the trachea",
+    "In the alveoli, once the object is inhaled",
+    "In the upper airway, above the vocal cords",
+    "In the small bronchi, deep inside the lungs"
+   ],
+   "answer": 2,
+   "why": "Slide 36: choking is a life-threatening airway problem in which the upper airway, above the vocal cords, is blocked by a foreign object: the tongue, broken teeth, dentures or food.",
+   "notes": [
+    "Wrong: that is the digestive tract.",
+    "Wrong: choking is above the vocal cords.",
+    "Correct: slide 36.",
+    "Wrong: choking is an upper airway problem."
+   ],
+   "tags": [
+    "choking - definition"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "choking-oesophagus",
+    "choking-level",
+    null,
+    "choking-level"
    ],
    "slides": [
-    {
-     "src": "files/slides/fa-protection/24.jpg",
-     "lec": "Protection and alert",
-     "n": 24
-    },
     {
      "src": "files/slides/fa-protection/36.jpg",
      "lec": "Protection and alert",
@@ -1244,57 +2036,31 @@ SINA.lectures["fa-protection"] = {
    ]
   },
   {
-   "q": "Which are signs of a partial airway obstruction? (choose all)",
-   "options": [
-    "The victim can still speak",
-    "Forceful coughing",
-    "The victim cannot speak",
-    "Hands at the throat with no air exchange"
-   ],
-   "answers": [
-    0,
-    1
-   ],
-   "why": "Slide 37: in partial obstruction the victim can phonate and cough forcefully. Not speaking, no air and the universal choking sign mean complete obstruction (slide 39). From a Vital Functions mock.",
-   "notes": [
-    "Correct: air is still moving.",
-    "Correct: a strong cough means air exchange.",
-    "Wrong: complete obstruction.",
-    "Wrong: complete obstruction."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/37.jpg",
-     "lec": "Protection and alert",
-     "n": 37
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Choking",
-     "u": "https://en.wikipedia.org/wiki/Choking"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ]
-  },
-  {
    "q": "A man coughs forcefully after a piece of food goes down the wrong way. He can talk. What should you do?",
    "options": [
-    "Give five back blows at once",
     "Encourage him to keep coughing and watch closely",
-    "Start chest compressions",
-    "Perform abdominal thrusts"
+    "Perform abdominal thrusts until the food comes out",
+    "Start chest compressions while he is still standing",
+    "Give five back blows between his shoulder blades at once"
    ],
-   "answer": 1,
-   "why": "Slide 37: if air exchange is adequate, encourage forceful coughing and monitor. Back blows and thrusts are for complete obstruction. From a Vital Functions mock.",
+   "answer": 0,
+   "why": "Slide 37: if air exchange is adequate, encourage forceful coughing and monitor closely. Back blows and thrusts are for complete obstruction.",
    "notes": [
-    "Wrong: that is for complete obstruction.",
     "Correct: his own cough is the best tool.",
+    "Wrong: that is for complete obstruction.",
     "Wrong: he is breathing; no CPR.",
     "Wrong: that is for complete obstruction."
+   ],
+   "tags": [
+    "choking - partial"
+   ],
+   "level": "vignette",
+   "sec": "s4",
+   "miss": [
+    null,
+    "partial-treated-as-complete",
+    "cpr-conscious",
+    "partial-treated-as-complete"
    ],
    "slides": [
     {
@@ -1315,20 +2081,186 @@ SINA.lectures["fa-protection"] = {
    ]
   },
   {
+   "q": "Which are signs of a partial airway obstruction? (choose all)",
+   "options": [
+    "Forceful coughing",
+    "Hands at the throat with no air exchange",
+    "The victim can still speak",
+    "The victim cannot speak"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Slide 37: in partial obstruction the victim can phonate and cough forcefully. Not speaking, no air and the universal choking sign mean complete obstruction (slide 39).",
+   "notes": [
+    "Correct: a strong cough means air exchange.",
+    "Wrong: complete obstruction.",
+    "Correct: air is still moving.",
+    "Wrong: complete obstruction."
+   ],
+   "tags": [
+    "choking - partial"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "partial-vs-complete",
+    null,
+    "partial-vs-complete"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/37.jpg",
+     "lec": "Protection and alert",
+     "n": 37
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "On the check, how does an unconscious patient with a complete airway obstruction look?",
+   "options": [
+    "Loud snoring with a good rise of the chest",
+    "No chest movement, no sign of air going in",
+    "Wheezing with a normal chest rise and colour",
+    "Gurgling sounds with every breath taken in"
+   ],
+   "answer": 1,
+   "why": "Slide 38: an unconscious patient with a complete airway obstruction shows no chest movement and no other sign of adequate air exchange.",
+   "notes": [
+    "Wrong: air is moving, so the obstruction is not complete.",
+    "Correct: slide 38: no sign of air exchange.",
+    "Wrong: air is moving.",
+    "Wrong: air is moving through fluid."
+   ],
+   "tags": [
+    "choking - complete"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "miss": [
+    "partial-vs-complete",
+    null,
+    "partial-vs-complete",
+    "partial-vs-complete"
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "Identify the step marked by the arrow.",
+   "target": "recovery",
+   "options": [
+    "Recovery position",
+    "Open the airway",
+    "Choking",
+    "Call the emergency services"
+   ],
+   "answer": 0,
+   "why": "The arrow points to: Recovery position. On the side, so vomit or blood drains; left side in pregnancy.",
+   "notes": [
+    "Correct: on the side so vomit or blood drains; left side in pregnancy.",
+    "Wrong: comes before.",
+    "Wrong: a separate branch.",
+    "Wrong: the call is a separate step."
+   ],
+   "tags": [
+    "first aid sequence"
+   ],
+   "level": "recall"
+  },
+  {
+   "q": "What happens if a complete airway obstruction is not relieved?",
+   "options": [
+    "The victim only develops a fever",
+    "Only a sore throat follows later",
+    "The object clears itself in minutes",
+    "Hypoxia leads to cardiac arrest"
+   ],
+   "answer": 3,
+   "why": "Slide 38: failure to relieve a complete airway obstruction leads to hypoxia-induced cardiac arrest.",
+   "notes": [
+    "Wrong: the danger is hypoxia, not infection.",
+    "Wrong: it is life-threatening.",
+    "Wrong: without help it does not.",
+    "Correct: slide 38."
+   ],
+   "tags": [
+    "choking - complete"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "miss": [
+    "choking-self-limiting",
+    "choking-self-limiting",
+    "choking-self-limiting",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/39.jpg",
+     "lec": "Protection and alert",
+     "n": 39
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
    "q": "A diner suddenly stands up holding his neck like this. He cannot speak or cough. What do you do?",
    "options": [
-    "Encourage him to cough",
-    "Give him water",
+    "Encourage him to keep coughing as hard as he can",
+    "Give him a glass of water to wash the food down",
     "Give 2 to 4 sharp back blows, then abdominal thrusts",
-    "Lay him down and wait for the ambulance"
+    "Lay him down flat on his back and wait for the ambulance"
    ],
    "answer": 2,
-   "why": "The universal choking sign with no speech or cough means complete obstruction (slide 39). The lecture's care: 2 to 4 back blows between the shoulder blades, then the Heimlich manoeuvre (slide 41).",
+   "why": "The universal choking sign with no speech or cough means complete obstruction (slide 39). The lecture's care: 2 to 4 back blows between the shoulder blades, then the Heimlich manoeuvre (slides 41 and 42).",
    "notes": [
     "Wrong: he cannot cough: complete obstruction.",
     "Wrong: liquid makes it worse.",
     "Correct: back blows then abdominal thrusts.",
     "Wrong: untreated it leads to hypoxic cardiac arrest."
+   ],
+   "tags": [
+    "choking - complete",
+    "choking - care"
+   ],
+   "level": "vignette",
+   "sec": "s4",
+   "miss": [
+    "complete-treated-as-partial",
+    "water-for-choking",
+    null,
+    "wait-for-ems"
    ],
    "slides": [
     {
@@ -1355,20 +2287,211 @@ SINA.lectures["fa-protection"] = {
    "img": "files/slides/fa-protection/q-choking.jpg"
   },
   {
-   "q": "Why does the rescuer push on the breastbone here instead of the upper abdomen?",
+   "q": "How many back blows does the lecture give for an adult choking victim?",
    "options": [
-    "The victim is pregnant, so chest thrusts replace abdominal thrusts",
-    "Chest thrusts are always used in adults",
-    "He is starting CPR",
-    "Back blows are never used"
+    "Two to four",
+    "One only",
+    "Exactly ten",
+    "Fifteen"
    ],
    "answer": 0,
-   "why": "Slide 46: for obese or pregnant victims, apply the thrusts to the centre of the chest, as for CPR compressions, not the abdomen.",
+   "why": "Slide 41: with an open hand, give two to four rapid, sharp blows on the back between the shoulder blades.",
    "notes": [
-    "Correct: pregnant or obese: chest thrusts.",
-    "Wrong: most adults get abdominal thrusts.",
-    "Wrong: she is conscious and standing.",
-    "Wrong: back blows come first in the lecture."
+    "Correct: rapid, sharp blows between the shoulder blades.",
+    "Wrong: not the lecture's number.",
+    "Wrong: not the lecture's number.",
+    "Wrong: not the lecture's number."
+   ],
+   "tags": [
+    "choking - back blows"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "back-blow-count",
+    "back-blow-count",
+    "back-blow-count"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/41.jpg",
+     "lec": "Protection and alert",
+     "n": 41
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "According to the lecture, back blows may work better if the victim is:",
+   "options": [
+    "Standing straight with the head tilted well back",
+    "Lying flat on the back with the legs raised up",
+    "Bent forward at the waist, or lying on the side",
+    "Sitting upright with both arms raised overhead"
+   ],
+   "answer": 2,
+   "why": "Slide 41: back blows, given with an open hand between the shoulder blades, may be more effective if the victim is lying on the side or bent forward at the waist.",
+   "notes": [
+    "Wrong: gravity should help the object out.",
+    "Wrong: back blows need access to the back.",
+    "Correct: slide 41.",
+    "Wrong: not the position given."
+   ],
+   "tags": [
+    "choking - back blows"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "back-blow-position",
+    "back-blow-position",
+    null,
+    "back-blow-position"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/41.jpg",
+     "lec": "Protection and alert",
+     "n": 41
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
+  },
+  {
+   "q": "Where are the rescuer's clasped hands placed for the Heimlich manoeuvre?",
+   "options": [
+    "Just above the pubic bone, low on the abdomen",
+    "On the lower half of the breastbone",
+    "Between the shoulder blades, on the back",
+    "In the upper abdomen, just below the ribs"
+   ],
+   "answer": 3,
+   "why": "Slide 42: stand behind the victim, encircle them with your arms and clasp your hands in a fist in the upper abdomen just below the ribs.",
+   "notes": [
+    "Wrong: far too low.",
+    "Wrong: that is for obese or pregnant victims.",
+    "Wrong: that is where back blows go.",
+    "Correct: from behind, arms around the victim."
+   ],
+   "tags": [
+    "choking - Heimlich"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "heimlich-site-low",
+    "heimlich-site-chest",
+    "heimlich-site-back",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/41.jpg",
+     "lec": "Protection and alert",
+     "n": 41
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "Wikipedia: Heimlich maneuver",
+     "u": "https://en.wikipedia.org/wiki/Heimlich_maneuver"
+    }
+   ]
+  },
+  {
+   "q": "In the Heimlich bear hug, how many squeezes does the lecture give, and what are they meant to produce?",
+   "options": [
+    "One slow squeeze held for a full minute, to push the object down the gullet",
+    "Two or three sudden, firm squeezes, to force a brisk cough-like exhalation",
+    "Ten strong squeezes, to restart the heart in the same way as CPR does",
+    "Twenty gentle squeezes in a row, to calm the victim and slow the breathing"
+   ],
+   "answer": 1,
+   "why": "Slide 42: squeeze suddenly and firmly two or three times to produce a brisk exhalation, like a cough, that ejects the foreign material.",
+   "notes": [
+    "Wrong: the aim is to expel it, not push it down.",
+    "Correct: slide 42.",
+    "Wrong: the victim's heart is beating; the aim is the airway.",
+    "Wrong: not the lecture's number or aim."
+   ],
+   "tags": [
+    "choking - Heimlich"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "miss": [
+    "heimlich-mechanism",
+    null,
+    "heimlich-is-cpr",
+    "heimlich-mechanism"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/41.jpg",
+     "lec": "Protection and alert",
+     "n": 41
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "Wikipedia: Heimlich maneuver",
+     "u": "https://en.wikipedia.org/wiki/Heimlich_maneuver"
+    }
+   ]
+  },
+  {
+   "q": "According to the lecture, the Heimlich manoeuvre can be performed:",
+   "options": [
+    "Behind a standing victim, or on one lying down",
+    "Only on victims who can still cough",
+    "Only on infants who are younger than one year old",
+    "Only by a doctor with suction at hand"
+   ],
+   "answer": 0,
+   "why": "Slide 42 shows it from behind a standing victim, and slide 46 shows it in a lying victim.",
+   "notes": [
+    "Correct: slides 42 and 46.",
+    "Wrong: a victim who can cough is encouraged to cough.",
+    "Wrong: infants get back blows and chest thrusts.",
+    "Wrong: any first responder can do it."
+   ],
+   "tags": [
+    "choking - Heimlich"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "partial-treated-as-complete",
+    "heimlich-infant",
+    "fa-only-professionals"
    ],
    "slides": [
     {
@@ -1379,31 +2502,153 @@ SINA.lectures["fa-protection"] = {
    ],
    "refs": [
     {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
      "t": "Wikipedia: Heimlich maneuver",
      "u": "https://en.wikipedia.org/wiki/Heimlich_maneuver"
+    }
+   ]
+  },
+  {
+   "q": "How does the lecture adapt the manoeuvre for a small child who is choking?",
+   "options": [
+    "Use only blind finger sweeps, never thrusts or blows",
+    "Sit the child on a chair and give sips of water first",
+    "Hold the child face down or upside down while doing it",
+    "Wait for the child to cough it out alone, however long"
+   ],
+   "answer": 2,
+   "why": "Slide 44: if a small child is choking, perform the manoeuvre while holding the child face down or upside down.",
+   "notes": [
+    "Wrong: blind sweeps push objects deeper.",
+    "Wrong: liquid makes it worse.",
+    "Correct: slide 44.",
+    "Wrong: a complete obstruction needs action."
+   ],
+   "tags": [
+    "choking - child"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "blind-sweep",
+    "water-for-choking",
+    null,
+    "wait-for-ems"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/44.jpg",
+     "lec": "Protection and alert",
+     "n": 44
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
     },
     {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
+   ]
+  },
+  {
+   "q": "Which part of the sequence does the arrow show?",
+   "target": "choking",
+   "options": [
+    "Call the emergency services",
+    "Open the airway",
+    "Choking",
+    "Secure the scene"
    ],
-   "img": "files/slides/fa-protection/q-chestthrust.jpg"
+   "answer": 2,
+   "why": "The arrow points to: Choking. Back blows between the shoulder blades, then abdominal thrusts.",
+   "notes": [
+    "Wrong: the call is a separate step.",
+    "Wrong: a different step.",
+    "Correct: back blows then abdominal thrusts.",
+    "Wrong: comes first, before any care."
+   ],
+   "tags": [
+    "first aid sequence"
+   ],
+   "level": "recall"
+  },
+  {
+   "q": "How should an infant who is choking be managed?",
+   "options": [
+    "Blind finger sweeps until the object comes out",
+    "Heimlich abdominal thrusts, as for adults",
+    "Abdominal thrusts only, with the infant upright",
+    "5 back blows then 5 chest thrusts, head low"
+   ],
+   "answer": 3,
+   "why": "Slide 44: lay the infant face down on your forearm, head lower than the body and supported; give five quick back blows, then turn the infant over and give five quick chest thrusts.",
+   "notes": [
+    "Wrong: can push the object deeper.",
+    "Wrong: abdominal thrusts are not used in infants.",
+    "Wrong: not the lecture's technique.",
+    "Correct: face down on the forearm, head low."
+   ],
+   "tags": [
+    "choking - infant"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "blind-sweep",
+    "heimlich-infant",
+    "heimlich-infant",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/44.jpg",
+     "lec": "Protection and alert",
+     "n": 44
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
+    },
+    {
+     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
+     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ]
   },
   {
    "q": "What is being done to this baby?",
    "options": [
-    "Recovery position for an infant",
-    "Back blows for a choking infant: face down on the forearm, head lower than the body",
-    "Burping after a feed",
-    "Infant CPR"
+    "The recovery position for an infant, lying face down along the forearm",
+    "Back blows for a choking infant: face down, head lower than the body",
+    "Burping a baby after a feed, held face down along the arm",
+    "Infant CPR, with two fingers pressing on the breastbone"
    ],
    "answer": 1,
    "why": "Slide 44: a choking infant is laid face down along the forearm, head low and supported; give 5 back blows, then turn and give 5 chest thrusts.",
    "notes": [
-    "Wrong: that is a side position.",
-    "Correct: 5 back blows, then 5 chest thrusts.",
-    "Wrong: the head is held low on purpose.",
+    "Wrong: the infant is being struck on the back, not rested.",
+    "Correct: then turn and give 5 chest thrusts.",
+    "Wrong: the head is held low on purpose, to expel an object.",
     "Wrong: CPR is done on the back."
+   ],
+   "tags": [
+    "choking - infant"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "miss": [
+    "infant-recovery",
+    null,
+    "infant-burping",
+    "infant-cpr"
    ],
    "slides": [
     {
@@ -1425,112 +2670,43 @@ SINA.lectures["fa-protection"] = {
    "img": "files/slides/fa-protection/q-infant.jpg"
   },
   {
-   "q": "These steps put the victim into which position, and when is it used?",
+   "q": "For an obese or pregnant choking victim, thrusts are applied:",
    "options": [
-    "The recovery position, for an unresponsive victim who is breathing normally",
-    "The CPR position, for a victim who is not breathing",
-    "The shock position, legs raised",
-    "A position for every trauma victim"
+    "To the centre of the chest",
+    "To the side of the neck, over the carotid",
+    "Just above the navel, as for other adults",
+    "Between the shoulder blades, on the back"
    ],
    "answer": 0,
-   "why": "Slide 35: an unresponsive victim who breathes adequately goes on the side (left side in pregnancy) and breathing is checked until EMS arrive.",
+   "why": "Slide 47: for an obese or pregnant victim, sitting or lying, apply the force to the centre of the chest (breastbone) with the same motion as CPR compressions, not the abdomen.",
    "notes": [
-    "Correct: keeps the airway open and drains vomit.",
-    "Wrong: CPR is done on the back.",
-    "Wrong: not what is shown.",
-    "Wrong: suspected spinal injury: don't move unless unsafe."
+    "Correct: on the breastbone, as in CPR.",
+    "Wrong: never press on the neck.",
+    "Wrong: abdominal thrusts would press on the uterus or are ineffective.",
+    "Wrong: that is where back blows go."
+   ],
+   "tags": [
+    "choking - obese or pregnant"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "heimlich-site-neck",
+    "heimlich-site-pregnant",
+    "heimlich-site-back"
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/35.jpg",
+     "src": "files/slides/fa-protection/46.jpg",
      "lec": "Protection and alert",
-     "n": 35
+     "n": 46
     }
    ],
    "refs": [
     {
-     "t": "Wikipedia: Recovery position",
-     "u": "https://en.wikipedia.org/wiki/Recovery_position"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "img": "files/slides/fa-protection/q-recovery.jpg"
-  },
-  {
-   "q": "Which manoeuvre is shown, and when should you avoid it?",
-   "options": [
-    "The jaw thrust; avoid it in trauma",
-    "The head tilt with chin lift; avoid it when a neck injury is suspected",
-    "The recovery position; avoid it in pregnancy",
-    "The Heimlich manoeuvre; avoid it in children"
-   ],
-   "answer": 1,
-   "why": "Slide 27 shows the head tilt with chin lift. After a fall or major trauma, suspect the cervical spine and use a jaw thrust instead (slide 26).",
-   "notes": [
-    "Wrong: the jaw thrust is the one used in trauma.",
-    "Correct: tilting the head moves the neck.",
-    "Wrong: this is an airway manoeuvre.",
-    "Wrong: this is an airway manoeuvre."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/26.jpg",
-     "lec": "Protection and alert",
-     "n": 26
-    },
-    {
-     "src": "files/slides/fa-protection/27.jpg",
-     "lec": "Protection and alert",
-     "n": 27
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: ABC (medicine)",
-     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ],
-   "img": "files/slides/fa-protection/q-headtilt.jpg"
-  },
-  {
-   "q": "You arrive first at a night-time car crash. An engine is running, you smell fuel, and one car lies on its side. What is the right order?",
-   "options": [
-    "Pull the victims out at once, then call",
-    "Right the car to reach the driver",
-    "Make the scene safe (ignitions off, stay clear), then check the victims, call 15 and give care",
-    "Call 15 and wait in your car without checking anyone"
-   ],
-   "answer": 2,
-   "why": "Slides 12 and 13: secure the scene first (switch off ignitions, never right a vehicle on its side), then the three Cs: Check, Call, Care.",
-   "notes": [
-    "Wrong: moving victims before the scene is safe risks everyone.",
-    "Wrong: never right a vehicle on its side.",
-    "Correct: secure, then check, call and care.",
-    "Wrong: check the victims once it is safe."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/12.jpg",
-     "lec": "Protection and alert",
-     "n": 12
-    },
-    {
-     "src": "files/slides/fa-protection/13.jpg",
-     "lec": "Protection and alert",
-     "n": 13
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: First aid",
-     "u": "https://en.wikipedia.org/wiki/First_aid"
+     "t": "Wikipedia: Choking",
+     "u": "https://en.wikipedia.org/wiki/Choking"
     },
     {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
@@ -1539,82 +2715,50 @@ SINA.lectures["fa-protection"] = {
    ]
   },
   {
-   "q": "When you call 15, what information matters most?",
+   "q": "Why does the rescuer push on the breastbone here instead of the upper abdomen?",
    "options": [
-    "The exact location, with landmarks, map or GPS",
-    "Your own medical history",
-    "Only the word \"accident\", then hang up",
-    "Nothing until first aid is finished"
+    "She is pregnant, so chest thrusts replace abdominal thrusts",
+    "Chest thrusts are the standard choice for every choking adult",
+    "He is starting CPR on a conscious choking victim",
+    "Back blows are never used before thrusts in adults"
    ],
    "answer": 0,
-   "why": "Slide 15: call early and give an exact location (map, phone, GPS, landmarks) so help can find you. 15 is the Moroccan EMS number (slide 16).",
+   "why": "Slide 47: for obese or pregnant victims, apply the thrusts to the centre of the chest, as for CPR compressions, not the abdomen.",
    "notes": [
-    "Correct: help must be able to find you.",
-    "Wrong: not needed.",
-    "Wrong: stay on the line and give details.",
-    "Wrong: call early."
+    "Correct: pregnant or obese: chest thrusts.",
+    "Wrong: most adults get abdominal thrusts.",
+    "Wrong: she is conscious and standing.",
+    "Wrong: back blows come first in the lecture."
+   ],
+   "tags": [
+    "choking - obese or pregnant"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "miss": [
+    null,
+    "chest-thrust-all-adults",
+    "cpr-conscious",
+    "skip-back-blows"
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/15.jpg",
+     "src": "files/slides/fa-protection/46.jpg",
      "lec": "Protection and alert",
-     "n": 15
-    },
-    {
-     "src": "files/slides/fa-protection/16.jpg",
-     "lec": "Protection and alert",
-     "n": 16
+     "n": 46
     }
    ],
    "refs": [
     {
-     "t": "Wikipedia: First aid",
-     "u": "https://en.wikipedia.org/wiki/First_aid"
+     "t": "Wikipedia: Heimlich maneuver",
+     "u": "https://en.wikipedia.org/wiki/Heimlich_maneuver"
     },
     {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
-   ]
-  },
-  {
-   "q": "A motorcyclist lies unresponsive after a fall but is breathing normally, and the road is safe. What should you do about his neck?",
-   "options": [
-    "Sit him up to help him breathe",
-    "Keep the head and neck still, use a jaw thrust if the airway needs opening, and do not move him unless the scene becomes unsafe",
-    "Roll him straight into the recovery position",
-    "Remove his helmet and tilt his head back"
    ],
-   "answer": 1,
-   "why": "After a fall or major trauma, suspect a cervical spine injury: spinal motion restriction, a jaw thrust rather than a head tilt, and no moving unless unsafe (slides 14 and 26).",
-   "notes": [
-    "Wrong: moving the neck risks spinal injury.",
-    "Correct: protect the spine.",
-    "Wrong: moving him risks the spine while he breathes.",
-    "Wrong: tilting moves the neck."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/fa-protection/14.jpg",
-     "lec": "Protection and alert",
-     "n": 14
-    },
-    {
-     "src": "files/slides/fa-protection/26.jpg",
-     "lec": "Protection and alert",
-     "n": 26
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: ABC (medicine)",
-     "u": "https://en.wikipedia.org/wiki/ABC_(medicine)"
-    },
-    {
-     "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
-     "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
-    }
-   ]
+   "img": "files/slides/fa-protection/q-chestthrust.jpg"
   }
  ],
  "cards": [
@@ -2526,7 +3670,7 @@ SINA.lectures["fa-bleeding"] = {
   {
    "id": "s2",
    "title": "Care: pressure and packing",
-   "html": "<p>Protect yourself (gloves), call the EMS, then <strong>apply a dressing and press</strong>. For deep wounds, <strong>pack</strong> the wound with gauze to press directly on the bleeding source.</p>"
+   "html": "<p>Protect yourself (gloves), call the EMS, then <strong>apply a dressing and press</strong>. If that is not enough, slide 7 shows <strong>wound packing</strong> to control bleeding.</p>"
   },
   {
    "id": "s3",
@@ -2700,15 +3844,32 @@ SINA.lectures["fa-bleeding"] = {
  },
  "mcqs": [
   {
-   "q": "Above what blood loss may shock occur?",
+   "q": "According to the lecture, what determines the rate of blood loss and the measures needed to control it?",
    "options": [
-    "60 percent",
-    "25 percent",
-    "5 percent",
-    "10 percent"
+    "The type of dressing at hand",
+    "The time of day of the injury",
+    "The victim's age alone",
+    "The severity of the injury"
    ],
-   "answer": 1,
-   "why": "Loss of over 25 percent of blood volume can cause shock.",
+   "answer": 3,
+   "why": "Slide 4: the severity of the injury determines the rate of blood loss and what you must do to control the bleeding; then ask where it is, whether arterial or venous, and how much has been lost.",
+   "notes": [
+    "Wrong: the injury decides, not the kit.",
+    "Wrong: not relevant.",
+    "Wrong: not what the slide says.",
+    "Correct: slide 4."
+   ],
+   "tags": [
+    "bleeding - severity"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "severity-determinant",
+    "severity-determinant",
+    "severity-determinant",
+    null
+   ],
    "slides": [
     {
      "src": "files/slides/fa-bleeding/04.jpg",
@@ -2716,46 +3877,6 @@ SINA.lectures["fa-bleeding"] = {
      "n": 4
     }
    ],
-   "notes": [
-    "Wrong: far more than the shock threshold.",
-    "Correct: over 25 percent of blood volume can cause shock.",
-    "Wrong: too little to cause shock.",
-    "Wrong: too little to cause shock."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Hypovolemic shock",
-     "u": "https://en.wikipedia.org/wiki/Hypovolemic_shock"
-    },
-    {
-     "t": "Wikipedia: Bleeding",
-     "u": "https://en.wikipedia.org/wiki/Bleeding"
-    }
-   ]
-  },
-  {
-   "q": "What is the first step to stop external bleeding?",
-   "options": [
-    "Direct pressure",
-    "A tourniquet",
-    "Ice packs",
-    "Elevation only"
-   ],
-   "answer": 0,
-   "why": "Protect yourself, apply a dressing and press; wound packing for deep wounds.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/12.jpg",
-     "lec": "Bleeding",
-     "n": 12
-    }
-   ],
-   "notes": [
-    "Correct: the last resort, after pressure and packing.",
-    "Wrong: the first step.",
-    "Wrong: not one of the lecture's steps.",
-    "Wrong: pressure is what stops the bleeding."
-   ],
    "refs": [
     {
      "t": "MSD Manual Professional: Approach to the trauma patient",
@@ -2764,717 +3885,41 @@ SINA.lectures["fa-bleeding"] = {
     {
      "t": "Wikipedia: Bleeding",
      "u": "https://en.wikipedia.org/wiki/Bleeding"
-    }
-   ]
-  },
-  {
-   "q": "When is a tourniquet indicated?",
-   "options": [
-    "Nosebleeds",
-    "Massive limb bleeding",
-    "Any small cut",
-    "Head wounds"
-   ],
-   "answer": 1,
-   "why": "Last resort for life-threatening limb bleeding not stopped by pressure.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/08.jpg",
-     "lec": "Bleeding",
-     "n": 8
-    }
-   ],
-   "notes": [
-    "Wrong: pressure is enough.",
-    "Correct: massive, life-threatening limb bleeding.",
-    "Wrong: pressure is enough.",
-    "Wrong: a tourniquet cannot go on the head."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Tourniquet",
-     "u": "https://en.wikipedia.org/wiki/Tourniquet"
-    },
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    }
-   ]
-  },
-  {
-   "q": "How wide should a tourniquet be?",
-   "options": [
-    "1 cm",
-    "7.5 to 10 cm",
-    "Any rope",
-    "20 cm"
-   ],
-   "answer": 1,
-   "why": "Wide, flat and non-stretch; never wire or rope.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/11.jpg",
-     "lec": "Bleeding",
-     "n": 11
-    }
-   ],
-   "notes": [
-    "Wrong: too thin: it crushes the tissue.",
-    "Correct: wide and flat.",
-    "Wrong: never rope.",
-    "Wrong: not the lecture's width."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Tourniquet",
-     "u": "https://en.wikipedia.org/wiki/Tourniquet"
-    },
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    }
-   ]
-  },
-  {
-   "q": "Where is a tourniquet placed?",
-   "options": [
-    "Just above the wound",
-    "On the joint",
-    "On the trunk",
-    "Below the wound"
-   ],
-   "answer": 0,
-   "why": "As close above the wound as possible.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/11.jpg",
-     "lec": "Bleeding",
-     "n": 11
-    }
-   ],
-   "notes": [
-    "Correct: between the wound and the heart.",
-    "Wrong: a joint does not compress the artery well.",
-    "Wrong: only for limbs.",
-    "Wrong: blood comes from above the wound."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Tourniquet",
-     "u": "https://en.wikipedia.org/wiki/Tourniquet"
-    },
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    }
-   ]
-  },
-  {
-   "q": "What must be noted after applying a tourniquet?",
-   "options": [
-    "The time",
-    "The weather",
-    "The victim's name only",
-    "Nothing"
-   ],
-   "answer": 0,
-   "why": "Note the time; if over an hour from care, loosen slowly at 60 minutes while pressing.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/12.jpg",
-     "lec": "Bleeding",
-     "n": 12
-    }
-   ],
-   "notes": [
-    "Correct: the time guides the hospital and the 60-minute rule.",
-    "Wrong: not relevant.",
-    "Wrong: the time is what matters.",
-    "Wrong: the time must be noted."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Tourniquet",
-     "u": "https://en.wikipedia.org/wiki/Tourniquet"
-    },
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    }
-   ]
-  },
-  {
-   "q": "Which commercial tourniquet is named?",
-   "options": [
-    "BVM",
-    "CPR",
-    "CAT",
-    "AED"
-   ],
-   "answer": 2,
-   "why": "Combat Application Tourniquet and SOFT.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/10.jpg",
-     "lec": "Bleeding",
-     "n": 10
-    }
-   ],
-   "notes": [
-    "Wrong: a bag-valve-mask, for ventilation.",
-    "Wrong: cardiopulmonary resuscitation, not a device.",
-    "Correct: the Combat Application Tourniquet.",
-    "Wrong: a defibrillator."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Tourniquet",
-     "u": "https://en.wikipedia.org/wiki/Tourniquet"
-    },
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    }
-   ]
-  },
-  {
-   "q": "Where is a pelvic sling centred?",
-   "options": [
-    "On the iliac crests",
-    "On the knees",
-    "On the umbilicus",
-    "Over the greater trochanters"
-   ],
-   "answer": 3,
-   "why": "Slide it under the buttocks, centre on the trochanters, cross and tighten.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/16.jpg",
-     "lec": "Bleeding",
-     "n": 16
-    }
-   ],
-   "notes": [
-    "Wrong: lower: on the greater trochanters.",
-    "Wrong: far too low.",
-    "Wrong: too high.",
-    "Correct: the bony prominences of the hips."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Pelvic binder",
-     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
-    },
-    {
-     "t": "Wikipedia: Pelvic fracture",
-     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
-    }
-   ]
-  },
-  {
-   "q": "What should be removed before a pelvic sling?",
-   "options": [
-    "Belt, pocket items",
-    "Nothing at all",
-    "The watch",
-    "The shoes"
-   ],
-   "answer": 0,
-   "why": "So objects do not press on the pelvis.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/16.jpg",
-     "lec": "Bleeding",
-     "n": 16
-    }
-   ],
-   "notes": [
-    "Correct: objects in pockets and a belt press on the pelvis.",
-    "Wrong: remove them first.",
-    "Wrong: not the lecture's point.",
-    "Wrong: not the lecture's point."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Pelvic binder",
-     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
-    },
-    {
-     "t": "Wikipedia: Pelvic fracture",
-     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
     }
    ]
   },
   {
    "q": "What must you check besides external bleeding?",
    "options": [
-    "Hair loss",
-    "Temperature only",
-    "Blood group",
-    "Internal bleeding"
+    "The victim's blood group",
+    "Internal bleeding",
+    "The body temperature",
+    "The blood sugar level"
    ],
-   "answer": 3,
-   "why": "Consider internal and external, arterial or venous bleeding.",
+   "answer": 1,
+   "why": "Slide 4: where is the bleeding? Consider and identify internal bleeding as well as external bleeding.",
+   "notes": [
+    "Wrong: a laboratory test, not a first aid check.",
+    "Correct: think of internal as well as external bleeding.",
+    "Wrong: not one of the severity checks on slide 4.",
+    "Wrong: not one of the severity checks on slide 4."
+   ],
+   "tags": [
+    "bleeding - internal"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "check-content",
+    null,
+    "check-content",
+    "check-content"
+   ],
    "slides": [
     {
      "src": "files/slides/fa-bleeding/04.jpg",
      "lec": "Bleeding",
      "n": 4
-    }
-   ],
-   "notes": [
-    "Wrong: not relevant.",
-    "Wrong: not enough.",
-    "Wrong: not a first aid check.",
-    "Correct: think of internal as well as external bleeding."
-   ],
-   "refs": [
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    },
-    {
-     "t": "Wikipedia: Bleeding",
-     "u": "https://en.wikipedia.org/wiki/Bleeding"
-    }
-   ]
-  },
-  {
-   "q": "What are features of a good tourniquet? (choose all)",
-   "options": [
-    "Wide and flat",
-    "Does not stretch",
-    "Thin wire",
-    "Rope"
-   ],
-   "answers": [
-    0,
-    1
-   ],
-   "why": "Firm bandage, belt or strap 7.5 to 10 cm wide.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/11.jpg",
-     "lec": "Bleeding",
-     "n": 11
-    }
-   ],
-   "notes": [
-    "Correct: spreads the pressure.",
-    "Correct: keeps the pressure steady.",
-    "Wrong: cuts the skin.",
-    "Wrong: too narrow, it cuts."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Tourniquet",
-     "u": "https://en.wikipedia.org/wiki/Tourniquet"
-    },
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    }
-   ]
-  },
-  {
-   "q": "Where should you check for hidden bleeding?",
-   "options": [
-    "Only the visible wound on the skin",
-    "Only the limbs, never the trunk",
-    "Inside bulky clothing and underneath the patient",
-    "Only the head and the scalp"
-   ],
-   "answer": 2,
-   "why": "Profuse bleeding can soak into clothing or pool under the victim.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/05.jpg",
-     "lec": "Bleeding",
-     "n": 5
-    }
-   ],
-   "notes": [
-    "Wrong: bleeding can hide.",
-    "Wrong: check the trunk too.",
-    "Correct: check everywhere.",
-    "Wrong: check everywhere, including under the patient."
-   ],
-   "refs": [
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    },
-    {
-     "t": "Wikipedia: Bleeding",
-     "u": "https://en.wikipedia.org/wiki/Bleeding"
-    }
-   ]
-  },
-  {
-   "q": "What is the first step to control external bleeding?",
-   "options": [
-    "Apply a pelvic sling at once",
-    "Apply a tourniquet straight away",
-    "Apply a dressing and direct pressure",
-    "Elevate the limb without pressure"
-   ],
-   "answer": 2,
-   "why": "Escalate to packing, then tourniquet.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/10.jpg",
-     "lec": "Bleeding",
-     "n": 10
-    }
-   ],
-   "notes": [
-    "Wrong: only for pelvic trauma.",
-    "Wrong: the last resort.",
-    "Correct: dressing and pressure first.",
-    "Wrong: pressure is what stops the bleeding."
-   ],
-   "refs": [
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    },
-    {
-     "t": "Wikipedia: Bleeding",
-     "u": "https://en.wikipedia.org/wiki/Bleeding"
-    }
-   ]
-  },
-  {
-   "q": "Which material must never be used as a tourniquet?",
-   "options": [
-    "A folded towel",
-    "A belt",
-    "A wide bandage",
-    "Wire or rope"
-   ],
-   "answer": 3,
-   "why": "Narrow materials cut the skin and crush tissue.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/11.jpg",
-     "lec": "Bleeding",
-     "n": 11
-    }
-   ],
-   "notes": [
-    "Wrong: a towel can be used.",
-    "Wrong: a belt can be used.",
-    "Wrong: a wide bandage works.",
-    "Correct: they cut the skin."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Tourniquet",
-     "u": "https://en.wikipedia.org/wiki/Tourniquet"
-    },
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    }
-   ]
-  },
-  {
-   "q": "Where is a tourniquet placed?",
-   "options": [
-    "Below the wound",
-    "As close above the wound as possible",
-    "Directly over the wound",
-    "At the root of the limb always"
-   ],
-   "answer": 1,
-   "why": "Between the wound and the heart, close to the wound.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/11.jpg",
-     "lec": "Bleeding",
-     "n": 11
-    }
-   ],
-   "notes": [
-    "Wrong: blood comes from above the wound.",
-    "Correct: as close above the wound as possible.",
-    "Wrong: it must be above the wound.",
-    "Wrong: as close as possible to the wound, not always high."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Tourniquet",
-     "u": "https://en.wikipedia.org/wiki/Tourniquet"
-    },
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    }
-   ]
-  },
-  {
-   "q": "How is an improvised tourniquet tightened?",
-   "options": [
-    "By pulling the ends hard",
-    "By inflating it",
-    "By twisting a stick placed on the knot",
-    "By adding more layers"
-   ],
-   "answer": 2,
-   "why": "Then tie or tape the stick so it does not unwind.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/12.jpg",
-     "lec": "Bleeding",
-     "n": 12
-    }
-   ],
-   "notes": [
-    "Wrong: pulling alone is not tight enough.",
-    "Wrong: improvised ones are not inflated.",
-    "Correct: twist the stick until the bleeding stops.",
-    "Wrong: layers do not tighten it."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Tourniquet",
-     "u": "https://en.wikipedia.org/wiki/Tourniquet"
-    },
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    }
-   ]
-  },
-  {
-   "q": "If you are more than an hour from care, after 60 minutes you should:",
-   "options": [
-    "Loosen it slowly while pressing",
-    "Tighten it further to be safe",
-    "Cut it off and apply a new one",
-    "Remove the tourniquet at once"
-   ],
-   "answer": 0,
-   "why": "Retighten if heavy bleeding returns; otherwise leave it loosely in place.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/12.jpg",
-     "lec": "Bleeding",
-     "n": 12
-    }
-   ],
-   "notes": [
-    "Correct: loosen very slowly while pressing on the wound.",
-    "Wrong: that risks more damage.",
-    "Wrong: not the lecture's advice.",
-    "Wrong: loosen slowly, not at once."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Tourniquet",
-     "u": "https://en.wikipedia.org/wiki/Tourniquet"
-    },
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    }
-   ]
-  },
-  {
-   "q": "SOFT stands for:",
-   "options": [
-    "Special Operations Forces Tourniquet",
-    "Surgical Operating Field Tool",
-    "Soft Occlusive Fabric Tourniquet",
-    "Standard Occlusion Field Tourniquet"
-   ],
-   "answer": 0,
-   "why": "The CAT is the Combat Application Tourniquet.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/10.jpg",
-     "lec": "Bleeding",
-     "n": 10
-    }
-   ],
-   "notes": [
-    "Correct: Special Operations Forces Tourniquet.",
-    "Wrong: not the name.",
-    "Wrong: not the name.",
-    "Wrong: not the name."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Tourniquet",
-     "u": "https://en.wikipedia.org/wiki/Tourniquet"
-    },
-    {
-     "t": "MSD Manual Professional: Approach to the trauma patient",
-     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
-    }
-   ]
-  },
-  {
-   "q": "Before applying a pelvic sling you should:",
-   "options": [
-    "Log-roll the patient several times",
-    "Give fluids",
-    "Apply a tourniquet to both legs",
-    "Remove belts and pocket items"
-   ],
-   "answer": 3,
-   "why": "So the sling does not press objects against the pelvis.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/16.jpg",
-     "lec": "Bleeding",
-     "n": 16
-    }
-   ],
-   "notes": [
-    "Wrong: unnecessary movement can worsen the bleeding.",
-    "Wrong: not a first aid step here.",
-    "Wrong: not for pelvic trauma.",
-    "Correct: remove them first."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Pelvic binder",
-     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
-    },
-    {
-     "t": "Wikipedia: Pelvic fracture",
-     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
-    }
-   ]
-  },
-  {
-   "q": "A pelvic sling is tightened by:",
-   "options": [
-    "Cross it in front and pull both ends",
-    "Twisting a stick placed on a knot",
-    "Wrapping it twice around the waist",
-    "Tying it behind the patient's back"
-   ],
-   "answer": 0,
-   "why": "Secure with a knot, clamp or duct tape.",
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/16.jpg",
-     "lec": "Bleeding",
-     "n": 16
-    }
-   ],
-   "notes": [
-    "Correct: cross it in front and pull both ends.",
-    "Wrong: that is how a tourniquet is tightened.",
-    "Wrong: not the lecture's method.",
-    "Wrong: the ends are pulled in front."
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Pelvic binder",
-     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
-    },
-    {
-     "t": "Wikipedia: Pelvic fracture",
-     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
-    }
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "assess",
-   "options": [
-    "Direct pressure",
-    "Protect and call",
-    "Assess severity",
-    "Tourniquet"
-   ],
-   "answer": 2,
-   "why": "The arrow points to: Assess severity. Where, arterial or venous, and whether more than 25% of blood volume is lost (shock)."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "protect",
-   "options": [
-    "Assess severity",
-    "Tourniquet",
-    "Direct pressure",
-    "Protect and call"
-   ],
-   "answer": 3,
-   "why": "The arrow points to: Protect and call. Gloves, then call the EMS."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "pressure",
-   "options": [
-    "Tourniquet",
-    "Protect and call",
-    "Direct pressure",
-    "Wound packing"
-   ],
-   "answer": 2,
-   "why": "The arrow points to: Direct pressure. Apply a dressing and press firmly: the first step."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "pack",
-   "options": [
-    "Pelvic sling",
-    "Wound packing",
-    "Protect and call",
-    "Tourniquet"
-   ],
-   "answer": 1,
-   "why": "The arrow points to: Wound packing. Fill deep wounds with gauze to press on the bleeding source."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "tourniquet",
-   "options": [
-    "Pelvic sling",
-    "Direct pressure",
-    "Wound packing",
-    "Tourniquet"
-   ],
-   "answer": 3,
-   "why": "The arrow points to: Tourniquet. Last resort for life-threatening limb bleeding; note the time."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "sling",
-   "options": [
-    "Protect and call",
-    "Pelvic sling",
-    "Direct pressure",
-    "Wound packing"
-   ],
-   "answer": 1,
-   "why": "The arrow points to: Pelvic sling. Centred on the greater trochanters, crossed in front and tightened."
-  },
-  {
-   "q": "A cyclist has a deep cut on the forearm with steady bleeding. You have gloves on and have called 15. What do you do first?",
-   "options": [
-    "Apply a tourniquet straight away",
-    "Put a dressing on the wound and press firmly",
-    "Rinse the wound and leave it open",
-    "Raise the arm without pressing"
-   ],
-   "answer": 1,
-   "why": "Direct pressure on a dressing comes first; packing and then a tourniquet only if it fails (slide 10). A Vital Functions mock asked which technique to try first: direct pressure.",
-   "notes": [
-    "Wrong: the last resort, for massive limb bleeding.",
-    "Correct: direct pressure stops most bleeding.",
-    "Wrong: the bleeding has to be stopped first.",
-    "Wrong: pressure is what stops the bleeding."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/10.jpg",
-     "lec": "Bleeding",
-     "n": 10
     }
    ],
    "refs": [
@@ -3491,18 +3936,29 @@ SINA.lectures["fa-bleeding"] = {
   {
    "q": "Bright red blood spurts from a thigh wound in time with the pulse. What kind of bleeding is it?",
    "options": [
+    "Arterial",
     "Venous",
     "Capillary",
-    "Arterial",
     "Internal"
    ],
-   "answer": 2,
-   "why": "Slide 4 asks whether the bleeding comes from an artery or a vein: arterial blood is bright red and spurts with each heartbeat, so it is lost fast.",
+   "answer": 0,
+   "why": "Slide 4 asks whether the bleeding comes from an artery or a vein. The signs are standard first aid, not on the slides: arterial blood is bright red and spurts with each heartbeat; venous blood is darker and flows steadily.",
    "notes": [
+    "Correct: bright red and pulsatile.",
     "Wrong: venous blood is darker and flows steadily.",
     "Wrong: capillary bleeding oozes.",
-    "Correct: bright red and pulsatile.",
     "Wrong: this bleeding is visible."
+   ],
+   "tags": [
+    "bleeding - arterial or venous"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    null,
+    "arterial-vs-venous",
+    "arterial-vs-venous",
+    "internal-vs-external"
    ],
    "slides": [
     {
@@ -3523,20 +3979,282 @@ SINA.lectures["fa-bleeding"] = {
    ]
   },
   {
-   "q": "You press on a deep thigh wound but blood keeps soaking through and pouring out. What is the next step in the lecture?",
+   "q": "Above what blood loss may shock occur?",
    "options": [
-    "Pack the wound with gauze to press on the source",
-    "Take the soaked dressing off and start again",
-    "Raise the leg and wait",
-    "Apply a pelvic sling"
+    "10 percent",
+    "60 percent",
+    "25 percent",
+    "5 percent"
+   ],
+   "answer": 2,
+   "why": "Slide 4: a victim who has lost more than 25% of their blood volume, about 1.25 litres of an adult's 5, might suffer from shock.",
+   "notes": [
+    "Wrong: too little to cause shock.",
+    "Wrong: far more than the shock threshold.",
+    "Correct: over 25 percent of blood volume can cause shock.",
+    "Wrong: too little to cause shock."
+   ],
+   "tags": [
+    "bleeding - shock"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "shock-threshold",
+    "shock-threshold",
+    null,
+    "shock-threshold"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/04.jpg",
+     "lec": "Bleeding",
+     "n": 4
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Hypovolemic shock",
+     "u": "https://en.wikipedia.org/wiki/Hypovolemic_shock"
+    },
+    {
+     "t": "Wikipedia: Bleeding",
+     "u": "https://en.wikipedia.org/wiki/Bleeding"
+    }
+   ]
+  },
+  {
+   "q": "A motorcyclist in a thick leather jacket is pale and sweaty with a fast pulse, but you see no wound. What should you do?",
+   "options": [
+    "Give him a sweet drink to raise his blood sugar",
+    "Reassure him: with no wound to see there is no bleeding",
+    "Wait for him to feel better before you decide whether to call the EMS",
+    "Look inside the clothing and under him, and think of internal bleeding"
+   ],
+   "answer": 3,
+   "why": "Slides 4 and 5: feel inside bulky clothing and check underneath the patient, and consider internal bleeding. Pallor, sweating and a fast pulse suggest blood loss.",
+   "notes": [
+    "Wrong: nothing by mouth for an injured victim who may need surgery.",
+    "Wrong: bleeding can be hidden or internal.",
+    "Wrong: call early.",
+    "Correct: hidden and internal bleeding."
+   ],
+   "tags": [
+    "bleeding - hidden",
+    "bleeding - internal"
+   ],
+   "level": "vignette",
+   "sec": "s1",
+   "miss": [
+    "drink-injured",
+    "no-wound-no-bleeding",
+    "call-late",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/04.jpg",
+     "lec": "Bleeding",
+     "n": 4
+    },
+    {
+     "src": "files/slides/fa-bleeding/05.jpg",
+     "lec": "Bleeding",
+     "n": 5
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Hypovolemic shock",
+     "u": "https://en.wikipedia.org/wiki/Hypovolemic_shock"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "Why do you put on gloves before touching a bleeding wound?",
+   "options": [
+    "To keep the wound warm and clean while you press",
+    "To protect yourself from blood and body fluids",
+    "So that you can press harder on the dressing",
+    "Because the victim will usually ask you to"
+   ],
+   "answer": 1,
+   "why": "Slide 6: protect yourself first: gloves against blood and body fluids, then call the EMS and press.",
+   "notes": [
+    "Wrong: the gloves are for the rescuer.",
+    "Correct: protection from blood-borne infection.",
+    "Wrong: not the reason.",
+    "Wrong: it is for your protection."
+   ],
+   "tags": [
+    "bleeding - protect yourself"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "ppe-reason",
+    null,
+    "ppe-reason",
+    "ppe-reason"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/10.jpg",
+     "lec": "Bleeding",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Personal protective equipment",
+     "u": "https://en.wikipedia.org/wiki/Personal_protective_equipment"
+    },
+    {
+     "t": "Wikipedia: First aid",
+     "u": "https://en.wikipedia.org/wiki/First_aid"
+    }
+   ]
+  },
+  {
+   "q": "In the lecture, in what order come the first actions for a bleeding victim?",
+   "options": [
+    "Press on the wound bare-handed, then put gloves on afterwards",
+    "Call the EMS, pack the wound, then apply a dressing and press",
+    "Protect yourself, call the EMS, then apply a dressing and press",
+    "Apply a tourniquet, call the EMS, then put on your own pair of gloves"
+   ],
+   "answer": 2,
+   "why": "Slide 6: protect yourself (gloves), call, then care: apply a dressing and press.",
+   "notes": [
+    "Wrong: protect yourself before touching blood.",
+    "Wrong: pressure comes before packing.",
+    "Correct: slide 6.",
+    "Wrong: the tourniquet is the last resort, and protection comes first."
+   ],
+   "tags": [
+    "bleeding - sequence"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "no-ppe",
+    "pack-before-press",
+    null,
+    "tourniquet-first"
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    },
+    {
+     "t": "Wikipedia: Bleeding",
+     "u": "https://en.wikipedia.org/wiki/Bleeding"
+    }
+   ]
+  },
+  {
+   "q": "In the bleeding flowchart, which step is at the arrow?",
+   "target": "assess",
+   "options": [
+    "Direct pressure",
+    "Protect and call",
+    "Assess severity",
+    "Tourniquet"
+   ],
+   "answer": 2,
+   "why": "The arrow points to: Assess severity. Where, arterial or venous, and whether more than 25% of blood volume is lost (shock).",
+   "notes": [
+    "Wrong: direct pressure is the dressing-and-press box.",
+    "Wrong: protect and call is the gloves-and-EMS box.",
+    "Correct: where, arterial or venous, and how much is lost.",
+    "Wrong: the tourniquet is the last-resort box for limb bleeding."
+   ],
+   "tags": [
+    "bleeding sequence"
+   ],
+   "level": "recall"
+  },
+  {
+   "q": "To stop bleeding, which technique should be tried first?",
+   "options": [
+    "Direct pressure",
+    "Packing",
+    "Tourniquet",
+    "Haemostatic dressing"
    ],
    "answer": 0,
-   "why": "Steps: direct pressure, then packing a deep wound with gauze to press directly on the bleeding source, then a tourniquet for massive limb bleeding.",
+   "why": "Slides 6 and 10: apply a dressing and press; pack a deep wound if that fails; a tourniquet only as a last resort when direct pressure cannot stop the bleeding.",
    "notes": [
-    "Correct: packing presses on the bleeding source.",
-    "Wrong: removing it disturbs the clot.",
+    "Correct: a dressing and firm pressure first.",
+    "Wrong: for a deep wound when pressure fails.",
+    "Wrong: the last resort, for massive limb bleeding.",
+    "Wrong: not taught as the first step in this lecture."
+   ],
+   "tags": [
+    "bleeding - direct pressure"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "pack-before-press",
+    "tourniquet-first",
+    "haemostatic-first"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/10.jpg",
+     "lec": "Bleeding",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    },
+    {
+     "t": "Wikipedia: Bleeding",
+     "u": "https://en.wikipedia.org/wiki/Bleeding"
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "fa-vital-mock-correction",
+    "label": "Vital Functions mock"
+   }
+  },
+  {
+   "q": "You press on a deep thigh wound but blood keeps soaking through and pouring out. What is the next step in the lecture?",
+   "options": [
+    "Raise the leg and wait to see if it stops",
+    "Apply a pelvic sling around the hips",
+    "Take the soaked dressing off and start again with a clean one",
+    "Pack the wound with gauze to press on the source"
+   ],
+   "answer": 3,
+   "why": "Slide 7 shows wound packing to control bleeding when pressure is not enough; then a tourniquet for massive limb bleeding. Packing a deep wound with gauze so it presses on the source is standard first aid.",
+   "notes": [
     "Wrong: waiting lets the victim bleed.",
-    "Wrong: that is for pelvic trauma."
+    "Wrong: that is for pelvic trauma.",
+    "Wrong: removing it disturbs the clot.",
+    "Correct: packing presses on the bleeding source."
+   ],
+   "tags": [
+    "bleeding - wound packing"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "wait-and-see",
+    "pelvic-sling-for-limb",
+    "remove-dressing",
+    null
    ],
    "slides": [
     {
@@ -3557,31 +4275,37 @@ SINA.lectures["fa-bleeding"] = {
    ]
   },
   {
-   "q": "Packing fails on a massively bleeding lower leg and you have no commercial tourniquet. What can you improvise one from?",
+   "q": "When is a tourniquet indicated?",
    "options": [
-    "A shoelace",
-    "A strip of clothing 7.5 to 10 cm wide, tightened with a stick",
-    "Electrical wire",
-    "A thin elastic band"
+    "Nosebleeds",
+    "Any small cut on the hand",
+    "Massive limb bleeding",
+    "Head wounds"
    ],
-   "answer": 1,
-   "why": "Slides 11 and 12: a wide, flat band that does not stretch, wrapped close above the wound and tightened by twisting a stick on the knot. Never wire or rope.",
+   "answer": 2,
+   "why": "Slide 8: apply a tourniquet if the bleeding is massive: massive bleeding from a limb in a life-threatening situation.",
    "notes": [
-    "Wrong: too narrow, it cuts.",
-    "Correct: wide, flat, non-stretch, twisted with a stick.",
-    "Wrong: it cuts into the skin.",
-    "Wrong: it stretches and cuts."
+    "Wrong: pressure is enough.",
+    "Wrong: pressure is enough.",
+    "Correct: massive, life-threatening limb bleeding.",
+    "Wrong: a tourniquet cannot go on the head."
+   ],
+   "tags": [
+    "tourniquet - indication"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "tourniquet-indication",
+    "tourniquet-indication",
+    null,
+    "tourniquet-indication"
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/11.jpg",
+     "src": "files/slides/fa-bleeding/08.jpg",
      "lec": "Bleeding",
-     "n": 11
-    },
-    {
-     "src": "files/slides/fa-bleeding/12.jpg",
-     "lec": "Bleeding",
-     "n": 12
+     "n": 8
     }
    ],
    "refs": [
@@ -3596,20 +4320,233 @@ SINA.lectures["fa-bleeding"] = {
    ]
   },
   {
-   "q": "What is the device marked A, and when is it used?",
+   "q": "According to the lecture, a tourniquet is best applied:",
    "options": [
-    "A pelvic sling, for pelvic fractures",
-    "A blood pressure cuff",
-    "A commercial windlass tourniquet, for massive limb bleeding when pressure fails",
-    "A splint for a broken arm"
+    "By a trained person, in a life-threatening situation",
+    "By anyone at all, as the first step for any bleeding wound",
+    "Only by a surgeon, once the victim is in hospital",
+    "By the victim, before the scene has been secured"
+   ],
+   "answer": 0,
+   "why": "Slide 8: a tourniquet is indicated in a life-threatening situation and is best applied by a trained person.",
+   "notes": [
+    "Correct: slide 8.",
+    "Wrong: direct pressure comes first.",
+    "Wrong: it is a first aid measure at the scene.",
+    "Wrong: the scene is secured first."
+   ],
+   "tags": [
+    "tourniquet - indication"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "tourniquet-first",
+    "fa-only-professionals",
+    "rush-in"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/08.jpg",
+     "lec": "Bleeding",
+     "n": 8
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "How does the lecture define a tourniquet?",
+   "options": [
+    "A loose band that slows the venous return so that a vein can be found",
+    "A band on the skin around a limb, tight enough to stop all blood flow beyond it",
+    "A gauze dressing pushed into a deep wound to fill it and press on the bleeding source",
+    "A sheet tied around the hips at the trochanters to close a broken pelvis"
+   ],
+   "answer": 1,
+   "why": "Slide 10: a tourniquet is a band applied directly on the skin around an extremity so tightly that all blood flow distal to the site is stopped.",
+   "notes": [
+    "Wrong: that is a venepuncture tourniquet, not this one.",
+    "Correct: slide 10.",
+    "Wrong: that is wound packing.",
+    "Wrong: that is a pelvic sling."
+   ],
+   "tags": [
+    "tourniquet - definition"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "tourniquet-partial",
+    null,
+    "tourniquet-vs-packing",
+    "tourniquet-vs-sling"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/10.jpg",
+     "lec": "Bleeding",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "Which commercial tourniquet is named?",
+   "options": [
+    "BVM",
+    "AED",
+    "CPR",
+    "CAT"
+   ],
+   "answer": 3,
+   "why": "Slide 10: rescue teams should carry commercial tourniquets such as the Combat Application Tourniquet (CAT) and the Special Operations Forces Tourniquet (SOFT).",
+   "notes": [
+    "Wrong: a bag-valve-mask, for ventilation.",
+    "Wrong: a defibrillator.",
+    "Wrong: cardiopulmonary resuscitation, not a device.",
+    "Correct: the Combat Application Tourniquet."
+   ],
+   "tags": [
+    "tourniquet - commercial"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "tourniquet-name",
+    "tourniquet-name",
+    "tourniquet-name",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/10.jpg",
+     "lec": "Bleeding",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "Which bleeding-control step does the arrow point to?",
+   "target": "protect",
+   "options": [
+    "Assess severity",
+    "Tourniquet",
+    "Direct pressure",
+    "Protect and call"
+   ],
+   "answer": 3,
+   "why": "The arrow points to: Protect and call. Gloves, then call the EMS.",
+   "notes": [
+    "Wrong: assess severity is the check: where, arterial or venous, how much.",
+    "Wrong: the tourniquet is the last-resort box for limb bleeding.",
+    "Wrong: direct pressure is the dressing-and-press box.",
+    "Correct: gloves, then call the EMS."
+   ],
+   "tags": [
+    "bleeding sequence"
+   ],
+   "level": "recall"
+  },
+  {
+   "q": "SOFT stands for:",
+   "options": [
+    "Standard Occlusion Field Tourniquet Kit",
+    "Soft Occlusive Fabric Tourniquet",
+    "Special Operations Forces Tourniquet",
+    "Surgical Operating Field Tool"
+   ],
+   "answer": 2,
+   "why": "Slide 10: SOFT is the Special Operations Forces Tourniquet; the CAT is the Combat Application Tourniquet.",
+   "notes": [
+    "Wrong: not the name.",
+    "Wrong: not the name.",
+    "Correct: slide 10.",
+    "Wrong: not the name."
+   ],
+   "tags": [
+    "tourniquet - commercial"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "tourniquet-name",
+    "tourniquet-name",
+    null,
+    "tourniquet-name"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/10.jpg",
+     "lec": "Bleeding",
+     "n": 10
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "What is the device marked A?",
+   "options": [
+    "A pelvic sling, used for a broken pelvis after a fall",
+    "A blood pressure cuff, used to measure the pressure",
+    "A commercial tourniquet, tightened with a windlass rod",
+    "A splint, used to hold a broken forearm still"
    ],
    "answer": 2,
    "why": "Slide 8 shows commercial tourniquets; slide 10 names the CAT (Combat Application Tourniquet) and the SOFT. They are for massive, life-threatening limb bleeding, as a last resort.",
    "notes": [
     "Wrong: a pelvic sling goes around the hips.",
     "Wrong: not a cuff.",
-    "Correct: a band with a stick (windlass) that is twisted tight.",
+    "Correct: a band with a rod, or windlass, that is twisted tight.",
     "Wrong: a splint immobilises, it does not compress."
+   ],
+   "tags": [
+    "tourniquet - commercial"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "tourniquet-vs-sling",
+    "tourniquet-is-cuff",
+    null,
+    "tourniquet-is-splint"
    ],
    "slides": [
     {
@@ -3636,26 +4573,45 @@ SINA.lectures["fa-bleeding"] = {
    "img": "files/slides/fa-bleeding/q-tourniquet.jpg"
   },
   {
-   "q": "You put a tourniquet on at 14:10 and the ambulance is 2 hours away. What should you do at 15:10?",
+   "q": "Which materials does the lecture say a tourniquet can be improvised from? (choose all)",
    "options": [
-    "Tighten it further",
-    "Take it off completely",
-    "Loosen it very slowly while pressing on the wound, and retighten it if heavy bleeding returns",
-    "Leave it exactly as it is, whatever happens"
+    "Electrical wire",
+    "Tent material",
+    "A thin elastic band",
+    "Clothing",
+    "Towels"
    ],
-   "answer": 2,
-   "why": "Slide 12: when care is more than an hour away, loosen very slowly at 60 minutes while keeping pressure on the wound; retighten if bleeding is heavy again; if it is manageable, leave the tourniquet loose in place.",
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Slide 10: tourniquets can be improvised from clothing, towels or tent material, made into a wide, flat band that does not stretch.",
    "notes": [
-    "Wrong: not the lecture's advice.",
-    "Wrong: loosen slowly, do not remove.",
-    "Correct: the 60-minute rule.",
-    "Wrong: the lecture loosens it at 60 minutes."
+    "Wrong: wire cuts the skin.",
+    "Correct: slide 10.",
+    "Wrong: it stretches and cuts.",
+    "Correct: slide 10.",
+    "Correct: slide 10."
+   ],
+   "tags": [
+    "tourniquet - improvised"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "tourniquet-material",
+    null,
+    "tourniquet-material",
+    null,
+    null
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/12.jpg",
+     "src": "files/slides/fa-bleeding/10.jpg",
      "lec": "Bleeding",
-     "n": 12
+     "n": 10
     }
    ],
    "refs": [
@@ -3670,71 +4626,47 @@ SINA.lectures["fa-bleeding"] = {
    ]
   },
   {
-   "q": "An adult has about 5 litres of blood. Roughly how much blood loss may already cause shock?",
+   "q": "What are features of a good tourniquet? (choose all)",
    "options": [
-    "About 250 mL",
-    "About 500 mL",
-    "About 1.25 litres",
-    "About 4 litres"
+    "Wide and flat",
+    "Elastic, so it gives",
+    "Narrow, so it digs in",
+    "Does not stretch"
    ],
-   "answer": 2,
-   "why": "Slide 4: losing more than 25 percent of blood volume may cause shock. 25 percent of 5 litres is 1.25 litres.",
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Slide 11: a firm bandage, belt or strap, wide and flat, that will not stretch.",
    "notes": [
-    "Wrong: 5 percent.",
-    "Wrong: 10 percent.",
-    "Correct: 25 percent of 5 litres.",
-    "Wrong: 80 percent; shock comes long before."
+    "Correct: spreads the pressure.",
+    "Wrong: it must not stretch.",
+    "Wrong: narrow bands crush and cut.",
+    "Correct: keeps the pressure steady."
+   ],
+   "tags": [
+    "tourniquet - material"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "tourniquet-material",
+    "tourniquet-material",
+    null
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/04.jpg",
+     "src": "files/slides/fa-bleeding/11.jpg",
      "lec": "Bleeding",
-     "n": 4
+     "n": 11
     }
    ],
    "refs": [
     {
-     "t": "Wikipedia: Hypovolemic shock",
-     "u": "https://en.wikipedia.org/wiki/Hypovolemic_shock"
-    },
-    {
-     "t": "Wikipedia: Bleeding",
-     "u": "https://en.wikipedia.org/wiki/Bleeding"
-    }
-   ]
-  },
-  {
-   "q": "A motorcyclist in a thick leather jacket is pale and sweaty with a fast pulse, but you see no wound. What should you do?",
-   "options": [
-    "Reassure him: no wound means no bleeding",
-    "Look inside the clothing and underneath him, and think of internal bleeding",
-    "Give him something to drink",
-    "Wait for him to feel better before calling"
-   ],
-   "answer": 1,
-   "why": "Slides 4 and 5: check inside bulky clothing and underneath the patient, and consider internal bleeding. Pallor, sweating and a fast pulse suggest blood loss.",
-   "notes": [
-    "Wrong: bleeding can be hidden or internal.",
-    "Correct: hidden and internal bleeding.",
-    "Wrong: nothing by mouth for an injured victim who may need surgery.",
-    "Wrong: call early."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/fa-bleeding/04.jpg",
-     "lec": "Bleeding",
-     "n": 4
-    },
-    {
-     "src": "files/slides/fa-bleeding/05.jpg",
-     "lec": "Bleeding",
-     "n": 5
-    }
-   ],
-   "refs": [
-    {
-     "t": "Wikipedia: Hypovolemic shock",
-     "u": "https://en.wikipedia.org/wiki/Hypovolemic_shock"
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
     },
     {
      "t": "MSD Manual Professional: Approach to the trauma patient",
@@ -3743,71 +4675,204 @@ SINA.lectures["fa-bleeding"] = {
    ]
   },
   {
-   "q": "What is being applied in these photos, and where is it centred?",
+   "q": "Why should tourniquet material be wide and flat?",
    "options": [
-    "An improvised pelvic sling, centred on the greater trochanters",
-    "A tourniquet on the thigh",
-    "A pelvic sling centred on the waist",
-    "A belt to hold the trousers up"
+    "To avoid crushing the tissue",
+    "So it can be washed and reused",
+    "To make it easier to remove",
+    "To let a little blood through"
    ],
    "answer": 0,
-   "why": "Slide 16: the material slides under the buttocks, is centred on the bony prominences of the hips (greater trochanters), crossed in front and tightened by pulling both ends.",
+   "why": "Slide 11: tourniquet material should be wide and flat to prevent crushing tissue.",
    "notes": [
-    "Correct: the greater trochanters.",
-    "Wrong: it goes around the pelvis, not a limb.",
-    "Wrong: too high: the trochanters.",
-    "Wrong: a sling to close the pelvis."
+    "Correct: slide 11.",
+    "Wrong: not the reason given.",
+    "Wrong: not the reason given.",
+    "Wrong: it must stop all distal flow."
+   ],
+   "tags": [
+    "tourniquet - material"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    null,
+    "tourniquet-width-reason",
+    "tourniquet-width-reason",
+    "tourniquet-partial"
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/16.jpg",
+     "src": "files/slides/fa-bleeding/11.jpg",
      "lec": "Bleeding",
-     "n": 16
+     "n": 11
     }
    ],
    "refs": [
     {
-     "t": "Wikipedia: Pelvic binder",
-     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
     },
     {
-     "t": "Wikipedia: Pelvic fracture",
-     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
     }
-   ],
-   "img": "files/slides/fa-bleeding/q-pelvic.jpg"
+   ]
   },
   {
-   "q": "Why is a pelvic sling used after a pelvic injury?",
+   "q": "How wide should a tourniquet be?",
    "options": [
-    "To keep the legs warm",
-    "To close and stabilise the pelvic ring and limit bleeding inside the pelvis",
-    "To replace a tourniquet on the legs",
-    "To make the patient more comfortable when walking"
+    "Any rope will do",
+    "7.5 to 10 cm",
+    "1 cm",
+    "20 cm"
    ],
    "answer": 1,
-   "why": "A broken pelvis can bleed heavily inside; a binder at the level of the trochanters closes the ring and helps control that bleeding.",
+   "why": "Slide 11: use a firm bandage, belt or strap 7.5 to 10 cm (3 to 4 inches) wide that will not stretch.",
    "notes": [
-    "Wrong: not its purpose.",
-    "Correct: stabilise and limit bleeding.",
-    "Wrong: it does not stop limb bleeding.",
-    "Wrong: the patient should not walk."
+    "Wrong: never rope.",
+    "Correct: 3 to 4 inches.",
+    "Wrong: too thin: it crushes the tissue.",
+    "Wrong: not the lecture's width."
+   ],
+   "tags": [
+    "tourniquet - material"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "tourniquet-material",
+    null,
+    "tourniquet-width",
+    "tourniquet-width"
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/16.jpg",
+     "src": "files/slides/fa-bleeding/11.jpg",
      "lec": "Bleeding",
-     "n": 16
+     "n": 11
     }
    ],
    "refs": [
     {
-     "t": "Wikipedia: Pelvic binder",
-     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
     },
     {
-     "t": "Wikipedia: Pelvic fracture",
-     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "What belongs in the bleeding box at the arrow?",
+   "target": "pressure",
+   "options": [
+    "Tourniquet",
+    "Protect and call",
+    "Direct pressure",
+    "Wound packing"
+   ],
+   "answer": 2,
+   "why": "The arrow points to: Direct pressure. Apply a dressing and press firmly: the first step.",
+   "notes": [
+    "Wrong: the tourniquet is the last-resort box for limb bleeding.",
+    "Wrong: protect and call is the gloves-and-EMS box.",
+    "Correct: a dressing and firm pressure first.",
+    "Wrong: wound packing is the gauze-in-a-deep-wound box."
+   ],
+   "tags": [
+    "bleeding sequence"
+   ],
+   "level": "recall"
+  },
+  {
+   "q": "Which material must never be used as a tourniquet?",
+   "options": [
+    "A wide bandage",
+    "A folded towel",
+    "A belt",
+    "Wire or rope"
+   ],
+   "answer": 3,
+   "why": "Slide 11: never use wire, rope or any material that will cut the skin.",
+   "notes": [
+    "Wrong: a wide bandage works.",
+    "Wrong: a towel can be used.",
+    "Wrong: a belt can be used.",
+    "Correct: they cut the skin."
+   ],
+   "tags": [
+    "tourniquet - material"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "tourniquet-material",
+    "tourniquet-material",
+    "tourniquet-material",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/11.jpg",
+     "lec": "Bleeding",
+     "n": 11
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "Where is a tourniquet placed?",
+   "options": [
+    "As close above the wound as possible",
+    "Always high, at the root of the limb",
+    "Below the wound, further from the heart",
+    "Directly over the wound itself"
+   ],
+   "answer": 0,
+   "why": "Slide 11: wrap the bandage snugly around the limb several times, as close above the wound as possible.",
+   "notes": [
+    "Correct: between the wound and the heart.",
+    "Wrong: as close as possible to the wound, not always high.",
+    "Wrong: blood comes from above the wound.",
+    "Wrong: it must be above the wound."
+   ],
+   "tags": [
+    "tourniquet - site"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "tourniquet-site",
+    "tourniquet-site",
+    "tourniquet-site"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/11.jpg",
+     "lec": "Bleeding",
+     "n": 11
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
     }
    ]
   },
@@ -3815,24 +4880,36 @@ SINA.lectures["fa-bleeding"] = {
    "q": "Which are steps of applying an improvised tourniquet? (choose all)",
    "options": [
     "Wrap a wide band several times close above the wound",
+    "Twist the stick until the bleeding stops",
     "Tie a knot, place a stick on it and tie a second knot",
-    "Twist the stick until the bleeding stops, then secure it",
-    "Write down the time",
-    "Place it below the wound"
+    "Leave a finger's gap so some blood still flows past",
+    "Tie it loosely so that the limb can still move"
    ],
    "answers": [
     0,
     1,
-    2,
-    3
+    2
    ],
-   "why": "Slides 11 and 12, in order: wrap, knot, stick, second knot, twist until the bleeding stops, tie or tape the stick, note the time.",
+   "multi": true,
+   "why": "Slides 11 and 12, in order: wrap, overhand knot, stick on the knot, second knot, twist until the bleeding stops, tie or tape the stick, note the time.",
    "notes": [
-    "Correct: close above the wound.",
+    "Correct: then an overhand knot.",
+    "Correct: tight enough to stop the bleeding.",
     "Correct: the stick works as a windlass.",
-    "Correct: then tie or tape the stick.",
-    "Correct: the time must be noted.",
-    "Wrong: it goes above the wound."
+    "Wrong: it must stop all distal flow.",
+    "Wrong: it must be tight."
+   ],
+   "tags": [
+    "tourniquet - how to apply"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    null,
+    null,
+    "tourniquet-partial",
+    "tourniquet-partial"
    ],
    "slides": [
     {
@@ -3858,38 +4935,611 @@ SINA.lectures["fa-bleeding"] = {
    ]
   },
   {
-   "q": "Why do you put on gloves before touching a bleeding wound?",
+   "q": "Once the stick is twisted tight enough, how do you stop the tourniquet unwinding?",
    "options": [
-    "To protect yourself from blood and body fluids",
-    "To keep the wound warm",
-    "To press harder",
-    "Because the victim asks for it"
+    "Add more layers of bandage on top",
+    "Pull the free ends hard every minute",
+    "Tie or tape the stick in place",
+    "Hold the stick by hand for an hour"
    ],
-   "answer": 0,
-   "why": "First aid starts with your own safety: protect yourself with personal protective equipment against blood and body fluids, then call EMS and press.",
+   "answer": 2,
+   "why": "Slides 12 and 13: twist the stick until the bandage is tight enough to stop the bleeding, then tie or tape the stick in place to prevent it from unravelling.",
    "notes": [
-    "Correct: protection from blood-borne infection.",
-    "Wrong: not the reason.",
-    "Wrong: not the reason.",
-    "Wrong: it is for your protection."
+    "Wrong: layers do not hold the stick.",
+    "Wrong: not the lecture's method.",
+    "Correct: slide 12.",
+    "Wrong: tie or tape it so your hands are free."
+   ],
+   "tags": [
+    "tourniquet - how to apply"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "tourniquet-secure",
+    "tourniquet-secure",
+    null,
+    "tourniquet-secure"
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/10.jpg",
+     "src": "files/slides/fa-bleeding/12.jpg",
      "lec": "Bleeding",
-     "n": 10
+     "n": 12
     }
    ],
    "refs": [
     {
-     "t": "Wikipedia: Personal protective equipment",
-     "u": "https://en.wikipedia.org/wiki/Personal_protective_equipment"
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
     },
     {
-     "t": "Wikipedia: First aid",
-     "u": "https://en.wikipedia.org/wiki/First_aid"
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
     }
    ]
+  },
+  {
+   "q": "What must be noted after applying a tourniquet?",
+   "options": [
+    "The victim's blood pressure",
+    "The time it was applied",
+    "The pulse below it",
+    "The width of the band"
+   ],
+   "answer": 1,
+   "why": "Slide 12: note the time the tourniquet was applied; it guides the 60-minute rule and the hospital.",
+   "notes": [
+    "Wrong: not what slide 12 asks you to note.",
+    "Correct: slide 12.",
+    "Wrong: not what slide 12 asks you to note.",
+    "Wrong: chosen before applying, not noted after."
+   ],
+   "tags": [
+    "tourniquet - time"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "tourniquet-time",
+    null,
+    "tourniquet-time",
+    "tourniquet-time"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/12.jpg",
+     "lec": "Bleeding",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "You put a tourniquet on at 14:10 and the ambulance is 2 hours away. What should you do at 15:10?",
+   "options": [
+    "Tighten it a little further, since it has been on an hour",
+    "Take it off completely and rely on the dressing",
+    "Leave it exactly as it is until the ambulance arrives",
+    "Loosen it very slowly while pressing on the wound"
+   ],
+   "answer": 3,
+   "why": "Slide 12: when care is more than an hour away, loosen the tourniquet very slowly at the end of 60 minutes while keeping direct pressure on the wound.",
+   "notes": [
+    "Wrong: not the lecture's advice.",
+    "Wrong: loosen slowly, do not remove.",
+    "Wrong: the lecture loosens it at 60 minutes.",
+    "Correct: the 60-minute rule."
+   ],
+   "tags": [
+    "tourniquet - 60 minutes"
+   ],
+   "level": "vignette",
+   "sec": "s3",
+   "miss": [
+    "tourniquet-tighten",
+    "tourniquet-remove",
+    "tourniquet-leave",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/12.jpg",
+     "lec": "Bleeding",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "Which bleeding action does the arrow mark?",
+   "target": "pack",
+   "options": [
+    "Pelvic sling",
+    "Wound packing",
+    "Protect and call",
+    "Tourniquet"
+   ],
+   "answer": 1,
+   "why": "The arrow points to: Wound packing. Fill deep wounds with gauze to press on the bleeding source.",
+   "notes": [
+    "Wrong: the pelvic sling is the box for pelvic trauma.",
+    "Correct: gauze pressed into a deep wound.",
+    "Wrong: protect and call is the gloves-and-EMS box.",
+    "Wrong: the tourniquet is the last-resort box for limb bleeding."
+   ],
+   "tags": [
+    "bleeding sequence"
+   ],
+   "level": "recall"
+  },
+  {
+   "q": "You are loosening a tourniquet at 60 minutes, pressing on the wound, and heavy bleeding starts again. What now?",
+   "options": [
+    "Retighten the tourniquet",
+    "Add a second one below it",
+    "Remove it and keep pressing",
+    "Raise the limb and wait"
+   ],
+   "answer": 0,
+   "why": "Slide 12: if bleeding is again heavy after loosening, retighten the tourniquet.",
+   "notes": [
+    "Correct: slide 12.",
+    "Wrong: below the wound is useless.",
+    "Wrong: heavy bleeding means retighten.",
+    "Wrong: waiting lets the victim bleed."
+   ],
+   "tags": [
+    "tourniquet - 60 minutes"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "tourniquet-site",
+    "tourniquet-remove",
+    "wait-and-see"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/12.jpg",
+     "lec": "Bleeding",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "After loosening a tourniquet at 60 minutes, the bleeding is now controlled by direct pressure alone. What do you do with the tourniquet?",
+   "options": [
+    "Move it below the wound so that it presses on the dressing as well",
+    "Leave it in place, loose, and retighten it only if severe bleeding starts",
+    "Take it off and throw it away, since the bleeding is now under full control",
+    "Tighten it fully again at once, as a precaution against more bleeding"
+   ],
+   "answer": 1,
+   "why": "Slide 12: if bleeding is manageable with direct pressure alone, leave the tourniquet in place but do not tighten it again unless severe bleeding starts.",
+   "notes": [
+    "Wrong: it stays above the wound.",
+    "Correct: slide 12.",
+    "Wrong: leave it in place in case bleeding restarts.",
+    "Wrong: only if severe bleeding starts."
+   ],
+   "tags": [
+    "tourniquet - 60 minutes"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "tourniquet-site",
+    null,
+    "tourniquet-remove",
+    "tourniquet-tighten"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/12.jpg",
+     "lec": "Bleeding",
+     "n": 12
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Tourniquet",
+     "u": "https://en.wikipedia.org/wiki/Tourniquet"
+    },
+    {
+     "t": "MSD Manual Professional: Approach to the trauma patient",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    }
+   ]
+  },
+  {
+   "q": "Why is a pelvic sling used after a pelvic injury?",
+   "options": [
+    "To replace a tourniquet on both of the legs",
+    "To keep the legs and the lower body warm",
+    "To make the patient more comfortable when walking out to the ambulance",
+    "To close and stabilise the pelvic ring and limit bleeding inside it"
+   ],
+   "answer": 3,
+   "why": "Slide 15: a pelvic sling is used for pelvic trauma. Its purpose is standard first aid, not on the slides: a broken pelvis can bleed heavily inside; a binder at the level of the trochanters closes the ring and helps control that bleeding.",
+   "notes": [
+    "Wrong: it does not stop limb bleeding.",
+    "Wrong: not its purpose.",
+    "Wrong: the patient should not walk.",
+    "Correct: stabilise and limit bleeding."
+   ],
+   "tags": [
+    "pelvic sling - purpose"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "miss": [
+    "tourniquet-vs-sling",
+    "sling-purpose",
+    "sling-purpose",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ]
+  },
+  {
+   "q": "Before applying a pelvic sling you should:",
+   "options": [
+    "Give fluids by mouth",
+    "Log-roll the patient several times",
+    "Remove belts and pocket items",
+    "Apply a tourniquet to both legs"
+   ],
+   "answer": 2,
+   "why": "Slide 16: make sure objects have been removed from the patient's pockets and that any belt has been removed.",
+   "notes": [
+    "Wrong: not a first aid step here.",
+    "Wrong: unnecessary movement can worsen the bleeding.",
+    "Correct: remove them first.",
+    "Wrong: not for pelvic trauma."
+   ],
+   "tags": [
+    "pelvic sling - preparation"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "drink-injured",
+    "sling-prep",
+    null,
+    "tourniquet-vs-sling"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ]
+  },
+  {
+   "q": "What reason does the lecture give for preparing the patient before an improvised pelvic sling is tied?",
+   "options": [
+    "So the sheet does not press objects against the pelvis",
+    "Because metal objects would interfere with the EMS radio signal",
+    "To make the patient lighter and easier to lift later",
+    "So that they can be handed to the police at the scene"
+   ],
+   "answer": 0,
+   "why": "Slide 16: objects in the pockets and a belt are removed so that the pressure of the sheet does not cause discomfort by pressing them against the pelvis.",
+   "notes": [
+    "Correct: slide 16.",
+    "Wrong: not the reason given.",
+    "Wrong: not the reason given.",
+    "Wrong: not the reason given."
+   ],
+   "tags": [
+    "pelvic sling - preparation"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "miss": [
+    null,
+    "sling-prep-reason",
+    "sling-prep-reason",
+    "sling-prep-reason"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ]
+  },
+  {
+   "q": "How is the improvised material first placed under the patient in these photos?",
+   "options": [
+    "Slid gently under the buttocks",
+    "Passed under the knees and pulled up",
+    "Pushed under the lower back by rolling the patient several times",
+    "Wrapped around the waist, above the iliac crests"
+   ],
+   "answer": 0,
+   "why": "Slide 16, photo A: gently slide the improvised material under the patient's buttocks and centre it under the bony prominences of the hips, the greater trochanters.",
+   "notes": [
+    "Correct: then centred on the greater trochanters.",
+    "Wrong: it goes under the buttocks.",
+    "Wrong: slide it, do not roll the patient repeatedly.",
+    "Wrong: too high: it belongs at the trochanters."
+   ],
+   "tags": [
+    "pelvic sling - placement"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "miss": [
+    null,
+    "sling-placement",
+    "sling-prep",
+    "sling-level"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ],
+   "img": "files/slides/fa-bleeding/q-pelvic.jpg"
+  },
+  {
+   "q": "Identify the bleeding step marked by the arrow.",
+   "target": "tourniquet",
+   "options": [
+    "Pelvic sling",
+    "Direct pressure",
+    "Wound packing",
+    "Tourniquet"
+   ],
+   "answer": 3,
+   "why": "The arrow points to: Tourniquet. Last resort for life-threatening limb bleeding; note the time.",
+   "notes": [
+    "Wrong: the pelvic sling is the box for pelvic trauma.",
+    "Wrong: direct pressure is the dressing-and-press box.",
+    "Wrong: wound packing is the gauze-in-a-deep-wound box.",
+    "Correct: last resort for limb bleeding; note the time."
+   ],
+   "tags": [
+    "bleeding sequence"
+   ],
+   "level": "recall"
+  },
+  {
+   "q": "Where is a pelvic sling centred?",
+   "options": [
+    "On the iliac crests",
+    "At the level of the umbilicus",
+    "On the anterior superior iliac spines",
+    "Over the greater trochanters"
+   ],
+   "answer": 3,
+   "why": "Slide 16: centre the sling under the bony prominences of the hips, the greater trochanters.",
+   "notes": [
+    "Wrong: lower: on the greater trochanters.",
+    "Wrong: too high.",
+    "Wrong: too high: the trochanters.",
+    "Correct: the bony prominences of the hips."
+   ],
+   "tags": [
+    "pelvic sling - placement"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "sling-level",
+    "sling-level",
+    "sling-level",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ]
+  },
+  {
+   "q": "A pelvic sling is tightened by:",
+   "options": [
+    "Twisting a stick placed on a knot",
+    "Crossing it in front and pulling both ends",
+    "Wrapping it twice around the waist and tying it off",
+    "Tying it behind the patient's back"
+   ],
+   "answer": 1,
+   "why": "Slide 16, photos B and C: cross the material over the front of the pelvis and tighten the sling by pulling both ends.",
+   "notes": [
+    "Wrong: that is how a tourniquet is tightened.",
+    "Correct: cross it in front and pull both ends.",
+    "Wrong: not the lecture's method.",
+    "Wrong: the ends are crossed in front."
+   ],
+   "tags": [
+    "pelvic sling - tightening"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "sling-vs-tourniquet",
+    null,
+    "sling-placement",
+    "sling-placement"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ]
+  },
+  {
+   "q": "Once tightened, how is an improvised pelvic sling held in place?",
+   "options": [
+    "By a stick twisted on the knot",
+    "By friction alone, nothing more",
+    "With a knot, a clamp or duct tape",
+    "By the patient holding both ends"
+   ],
+   "answer": 2,
+   "why": "Slide 16: tighten the sling by pulling both ends and secure it with a knot, a clamp or duct tape.",
+   "notes": [
+    "Wrong: that is the tourniquet windlass.",
+    "Wrong: it must be secured.",
+    "Correct: slide 16.",
+    "Wrong: the patient is injured; secure it."
+   ],
+   "tags": [
+    "pelvic sling - tightening"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "sling-vs-tourniquet",
+    "sling-secure",
+    null,
+    "sling-secure"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/16.jpg",
+     "lec": "Bleeding",
+     "n": 16
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia: Pelvic binder",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_binder"
+    },
+    {
+     "t": "Wikipedia: Pelvic fracture",
+     "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
+    }
+   ]
+  },
+  {
+   "q": "Which part of the bleeding sequence does the arrow show?",
+   "target": "sling",
+   "options": [
+    "Protect and call",
+    "Pelvic sling",
+    "Direct pressure",
+    "Wound packing"
+   ],
+   "answer": 1,
+   "why": "The arrow points to: Pelvic sling. Centred on the greater trochanters, crossed in front and tightened.",
+   "notes": [
+    "Wrong: protect and call is the gloves-and-EMS box.",
+    "Correct: centred on the greater trochanters.",
+    "Wrong: direct pressure is the dressing-and-press box.",
+    "Wrong: wound packing is the gauze-in-a-deep-wound box."
+   ],
+   "tags": [
+    "bleeding sequence"
+   ],
+   "level": "recall"
   }
  ],
  "cards": [

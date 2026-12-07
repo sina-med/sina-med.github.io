@@ -42463,38 +42463,58 @@ SINA.lectures["anat3-skull-tutorial"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>The skull has <strong>22 bones</strong> in two parts: the <strong>neurocranium</strong> (braincase) and the <strong>viscerocranium</strong> (face). This tutorial covers the neurocranium: its <strong>8 bones</strong>, its two surfaces (<strong>endocranial</strong> inside, <strong>exocranial</strong> outside) and why its holes and landmarks matter clinically.</p><p>Think of it as a box with a strong lid (the <strong>calvaria</strong>) and a floor full of holes (the <strong>base</strong>) through which the brain's vessels, the spinal cord and the cranial nerves pass.</p>"
+   "title": "The skull: parts, bones and surfaces",
+   "html": "<p>The <strong>skull</strong> has <strong>22 bones</strong> in two parts: the <strong>neurocranium</strong> (braincase) and the <strong>viscerocranium</strong> (facial skeleton). It protects the brain, allows mastication and carries a person's identity. The tutorial covers the neurocranium: its description, relations and clinical uses.</p>\n<p>The neurocranium is an ovoid bony box, wider behind, joined to the face at the front of its base. It has two parts. The <strong>calvaria</strong> (vault) is the resistant upper part, whose role is protection. The <strong>base</strong> is the lower part, perforated by the openings for the brain's vessels, the spinal cord and the cranial nerves. The lower medulla oblongata leaves the skull for the vertebral canal through the <strong>foramen magnum</strong> (occipital foramen), at the back of the base.</p>\n<p>On the surface, the boundary between vault and base runs, front to back: orbital arch, outer edge of the orbit, upper edge of the zygoma, anterior edge of the external auditory canal, mastoid process, external occipital protuberance.</p>\n<table><tr><th>Eight neurocranial bones</th><th>Bones</th></tr><tr><td>Paired, lateral</td><td>2 temporal, 2 parietal</td></tr><tr><td>Unpaired, median</td><td>Frontal, ethmoid, sphenoid, occipital</td></tr></table>\n<p>Each bone has an <strong>endocranial</strong> (internal) surface, concave and moulded on the brain, and an <strong>exocranial</strong> (external) surface, which gives the head its shape and is covered by a periosteum, the <strong>pericranium</strong>.</p>"
   },
   {
    "id": "s1",
-   "title": "The bones, sutures and fontanelles",
-   "html": "<ul><li>Paired: <strong>2 temporal</strong>, <strong>2 parietal</strong>. Unpaired, midline: <strong>frontal, ethmoid, sphenoid, occipital</strong>.</li><li><strong>Coronal suture</strong>: frontal with both parietals. <strong>Sagittal</strong>: parietal with parietal. <strong>Lambdoid</strong>: occipital with both parietals.</li><li>The base ossifies through cartilage; the vault stays membranous and ossifies from the centre outward, after birth too.</li><li><strong>Anterior (frontal) fontanelle</strong>: coronal + sagittal sutures. <strong>Posterior (occipital) fontanelle</strong>: sagittal + lambdoid.</li><li>Outside the skull: <strong>bregma</strong> = sagittal meets coronal; <strong>lambda</strong> = sagittal meets lambdoid; <strong>pterion</strong> = H-shaped meeting of frontal, parietal, greater wing of sphenoid and temporal squama; <strong>asterion</strong> = parietal, occipital and mastoid.</li></ul>"
+   "title": "Development, sutures and fontanelles",
+   "html": "<p>The skull starts membranous. The base soon turns into cartilage; the vault stays membranous and ossifies from the centre outward, and this continues after birth. So in the newborn the vault bones are still separated by non-ossified membranous spaces: <strong>sutures</strong> (the lines between two bones) and <strong>fontanelles</strong> (wider membranous gaps where sutures meet).</p>\n<table><tr><th>Suture</th><th>Joins</th><th>Adult meeting points</th></tr><tr><td><strong>Coronal</strong> (fronto-parietal)</td><td>Frontal with both parietals</td><td>Meets the sagittal at the bregma</td></tr><tr><td><strong>Sagittal</strong></td><td>The two parietals</td><td>From bregma to lambda</td></tr><tr><td><strong>Lambdoid</strong> (parieto-occipital)</td><td>Occipital with both parietals</td><td>Meets the sagittal at the lambda</td></tr></table>\n<table><tr><th>Fontanelle</th><th>Where</th><th>Shape</th><th>Usual closure</th></tr><tr><td><strong>Anterior</strong> (frontal, bregmatic)</td><td>Coronal meets sagittal: future bregma</td><td>Diamond, the largest</td><td>About 12-18 months</td></tr><tr><td><strong>Posterior</strong> (occipital, lambdatic)</td><td>Sagittal meets lambdoid: future lambda</td><td>Small triangle</td><td>About 1-2 months</td></tr><tr><td>Anterolateral (sphenoidal), each side</td><td>Future pterion</td><td>Small</td><td>About 6 months</td></tr><tr><td>Posterolateral (mastoid), each side</td><td>Future asterion</td><td>Small</td><td>About 6-18 months</td></tr></table>\n<p>The slides name only the two major fontanelles and their sites; shapes, closure ages and the two lateral fontanelles are standard anatomy added here.</p>"
   },
   {
    "id": "s2",
    "title": "The content: brain, meninges, cranial nerves",
-   "html": "<p>The cranial cavity holds the <strong>cerebrum</strong> (telencephalon + diencephalon), <strong>cerebellum</strong> and <strong>brainstem</strong>, wrapped in three meninges: <strong>dura mater</strong> (toughest, lines the skull, forms the venous sinuses, the <strong>falx cerebri</strong> and the <strong>tentorium cerebelli</strong>), <strong>arachnoid</strong> and <strong>pia mater</strong> (thinnest, stuck to the brain). Twelve pairs of cranial nerves leave through foramina in the base.</p>"
+   "html": "<p>The cranial cavity holds the <strong>brain</strong>: cerebrum, cerebellum and brainstem. The <strong>cerebrum</strong> is the telencephalon (the cerebral hemispheres, each with five lobes: frontal, parietal, temporal, occipital and insula) plus the <strong>diencephalon</strong> (thalamus, hypothalamus, epithalamus).</p>\n<table><tr><th>Meninx, outside in</th><th>Lecture points</th></tr><tr><td><strong>Dura mater</strong></td><td>Toughest; lines the inner skull, forms the walls of the venous sinuses and sends partitions: the <strong>falx cerebri</strong> between the two hemispheres and the <strong>tentorium cerebelli</strong> between the supratentorial cerebrum and the infratentorial cerebellum and brainstem</td></tr><tr><td><strong>Arachnoid mater</strong></td><td>Middle membrane; the vessels that supply the brain run in the subarachnoid space beneath it</td></tr><tr><td><strong>Pia mater</strong></td><td>Innermost and thinnest, attached directly to the brain</td></tr></table>\n<p>Twelve pairs of <strong>cranial nerves</strong> leave the skull through foramina of the base.</p>"
   },
   {
    "id": "s3",
-   "title": "Inside the vault",
-   "html": "<p>Vault bones are two plates of compact bone with spongy <strong>diploe</strong> between them, crossed by <strong>diploic veins</strong>. On the inner surface: the midline groove of the <strong>superior sagittal sinus</strong>, the pits of the <strong>Pacchioni (arachnoid) granulations</strong> that absorb CSF, and laterally the grooves of the <strong>middle meningeal artery</strong>.</p>"
+   "title": "The vault from inside",
+   "html": "<p>The vault is formed in front by the <strong>frontal squama</strong>; laterally by the two <strong>parietals</strong>, the <strong>temporal squama</strong> and the surface of the <strong>greater wing of the sphenoid</strong>; behind by the upper part of the <strong>occipital squama</strong>.</p>\n<p>Vault bones are flat bones with an outer and an inner table of compact bone and spongy bone between them, the <strong>diploe</strong>, crossed by <strong>diploic veins</strong>. They are joined by sutures, which ossify and disappear with growth.</p>\n<p>On the inner surface: in the midline the groove of the <strong>superior sagittal sinus</strong>; either side of it the pits of the <strong>Pacchioni granulations</strong>, which absorb CSF into the sinus; laterally the grooves of the branches of the <strong>middle meningeal artery</strong>.</p>"
   },
   {
    "id": "s4",
    "title": "The three fossae of the inner base",
-   "html": "<ul><li><strong>Anterior fossa</strong>: orbital part of the frontal bone; midline <strong>crista galli</strong> and <strong>foramen cecum</strong> (falx cerebri attaches); <strong>cribriform plate</strong> of the ethmoid under the olfactory bulb; <strong>optic canal</strong> (optic nerve + ophthalmic artery). Ends at the <strong>lesser wings</strong> of the sphenoid.</li><li><strong>Middle fossa</strong> (spheno-temporal): <strong>sella turcica</strong> with the pituitary; five openings each side: <strong>superior orbital fissure</strong> (III, IV, V1, VI, ophthalmic veins, sympathetic fibres), <strong>foramen rotundum</strong> (V2), <strong>foramen ovale</strong> (V3 + accessory meningeal artery), <strong>foramen spinosum</strong> (middle meningeal vessels), <strong>carotid canal</strong> (internal carotid). Ends at the petrous crest.</li><li><strong>Posterior fossa</strong> (temporo-occipital): <strong>clivus</strong>, <strong>foramen magnum</strong> (medulla/spinal cord junction, vertebral arteries, spinal root of XI), internal occipital crest and protuberance, cerebellar fossae; laterally the anterior condylar (hypoglossal) canal, <strong>jugular foramen</strong> and the <strong>internal auditory canal</strong> on the petrous bone; groove of the transverse/lateral sinus.</li></ul>"
+   "html": "<p>The inner base is the floor of the cranial cavity: the skull below a horizontal line through the mid-frontal eminence, the external occipital protuberance and the upper edge of the petrous temporal. It steps down in three fossae.</p>\n<table><tr><th>Fossa</th><th>Limits</th><th>Floor and features</th></tr><tr><td><strong>Anterior</strong></td><td>In front: vertical part of the frontal. Behind: lesser wings of the sphenoid</td><td>Mostly the orbital parts of the frontal. Midline: <strong>crista galli</strong>, to which the falx cerebri attaches, and in front of it the <strong>foramen cecum</strong> (the slide groups both as the falx's attachment; standard texts attach it to the crista galli and frontal crest). Either side: <strong>cribriform plate</strong> of the ethmoid, under the olfactory bulb. Centre-back: lesser wings and front of the sphenoid body with the <strong>optic canal</strong></td></tr><tr><td><strong>Middle</strong> (spheno-temporal)</td><td>Behind: upper and posterior edges of the sphenoid body, <strong>posterior clinoid processes</strong>, crest (ridge) of the <strong>petrous temporal</strong></td><td>Midline: <strong>sella turcica</strong> with the pituitary. Laterally: greater wings of the sphenoid and temporal squama. Five openings each side of the sphenoid body (table below)</td></tr><tr><td><strong>Posterior</strong> (temporo-occipital)</td><td>In front: posterior edge of the petrous temporal. Behind: <strong>occipital squama</strong> with the groove of the transverse sinus</td><td>Midline, front to back: <strong>clivus</strong> (basilar groove: basilar occipital fused to the sphenoid at the sella), foramen magnum, <strong>internal occipital crest</strong> between the two cerebellar fossae, internal occipital protuberance. Sides, inside out: lateral mass of the occipital with the anterior condylar canal, jugular foramen, posterior surface of the petrous bone (internal auditory canal, arcuate fossa, aqueduct of the vestibule); behind, the lateral sinus groove with the mastoid foramen (vertical segment) and posterior condylar foramen (terminal segment)</td></tr></table>\n<table><tr><th>Opening</th><th>What passes</th></tr><tr><td>Cribriform plate</td><td>Olfactory nerves to the olfactory bulb</td></tr><tr><td>Optic canal</td><td>Optic nerve, ophthalmic artery</td></tr><tr><td>Superior orbital fissure</td><td>III, IV, V1, VI, ophthalmic veins, sympathetic fibres</td></tr><tr><td>Foramen rotundum</td><td>Maxillary nerve V2</td></tr><tr><td>Foramen ovale</td><td>Mandibular nerve V3, accessory meningeal artery</td></tr><tr><td>Foramen spinosum</td><td>Middle meningeal vessels, meningeal branch of V3</td></tr><tr><td>Carotid canal</td><td>Internal carotid artery (enters)</td></tr><tr><td>Foramen magnum</td><td>Medulla-spinal cord junction, vertebral arteries, part of XI</td></tr><tr><td>Internal auditory (acoustic) meatus*</td><td>VII, VIII</td></tr><tr><td>Jugular foramen*</td><td>IX, X, XI, start of the internal jugular vein</td></tr><tr><td>Anterior condylar (hypoglossal) canal*</td><td>XII</td></tr><tr><td>Posterior condylar foramen*</td><td>Condylar emissary vein</td></tr><tr><td>Foramen lacerum*</td><td>Closed by cartilage in life; the internal carotid runs above it</td></tr><tr><td>Stylomastoid foramen*, outer base</td><td>Facial nerve VII, leaving the skull</td></tr></table>\n<p>* The slides name these openings (or the processes around them) without their contents; the contents are standard anatomy. Front to back beside the sphenoid body: rotundum, ovale, spinosum.</p>"
+  },
+  {
+   "id": "s7",
+   "title": "The vault from outside",
+   "html": "<p>The outer calvaria is smooth and convex. Midline, front to back: the middle frontal eminence, then the sagittal suture, on which the <strong>obelion</strong> faces the parietal foramina. Laterally: lateral frontal eminence, coronal suture, parietal eminence, lambdoid suture.</p>\n<table><tr><th>Landmark</th><th>Definition</th></tr><tr><td><strong>Bregma</strong></td><td>Sagittal meets coronal; \"the summit of the head\"; site of the anterior fontanelle</td></tr><tr><td><strong>Lambda</strong></td><td>Sagittal meets lambdoid; site of the posterior fontanelle</td></tr><tr><td><strong>Pterion</strong></td><td>H-shaped meeting of parietal, frontal, greater wing of the sphenoid and temporal squama, in the temporal fossa</td></tr><tr><td><strong>Asterion</strong></td><td>Meeting of parietal, occipital and mastoid, behind the temporal fossa</td></tr><tr><td><strong>Inion</strong></td><td>External occipital protuberance</td></tr></table>\n<p>The <strong>temporal fossa</strong> flattens the anterior two-thirds of the side of the vault, below the parietal eminence. It is formed by the parietal, frontal, part of the greater wing of the sphenoid and the temporal squama. Limits: above, the <strong>superior temporal line</strong> of the parietal, continuing forward as the lateral crest of the frontal and the outer orbital process; below, the <strong>zygomatic arch</strong>; in front, the posterior border of the zygomatic bone. The <strong>inferior temporal line</strong> crosses the fossa and continues backwards with the temporal line of the squama.</p>"
   },
   {
    "id": "s5",
    "title": "The outer base",
-   "html": "<p>Two lines split it in three: the <strong>bizygomatic line</strong> (front) and the <strong>bimastoid line</strong> (back).</p><ul><li><strong>Facial part</strong>: alveolar arch, <strong>hard palate</strong> (horizontal plates of the maxillae and palatine bones), the two <strong>choanae</strong>.</li><li><strong>Middle part</strong> (spheno-temporal): basilar occipital with the <strong>pharyngeal tubercle</strong>; split each side into an anterolateral temporal triangle (glenoid cavity, mastoid process, styloid process, carotid foramen, jugular fossa, foramina ovale and spinosum) and a posteromedial occipital triangle (<strong>occipital condyles</strong>, condylar foramina).</li><li><strong>Posterior part</strong>: foramen magnum, external occipital crest, <strong>external occipital protuberance</strong>.</li></ul>"
+   "html": "<p>Two transverse lines split the outer base in three: the <strong>bizygomatic line</strong> in front, passing just behind the pterygoid processes and the nasal fossae, and the <strong>bimastoid line</strong> behind.</p>\n<table><tr><th>Part</th><th>Contents</th></tr><tr><td><strong>Facial</strong>, in front of the bizygomatic line</td><td>Maxillae, zygomatic bones, palatine bones. Front to back: alveolar arch, <strong>hard palate</strong> (horizontal plates of the two maxillae and two palatine bones), the two <strong>choanae</strong>. With the facial mass removed: ethmoid, orbito-nasal frontal and sphenoid; midline nasal notch and spine of the frontal, lower ethmoid, sphenoid body with the openings of the sphenoid sinuses; sides, the orbital parts of the frontal and the lower lesser wings</td></tr><tr><td><strong>Middle</strong>, spheno-temporal</td><td>Midline: basilar occipital with the <strong>pharyngeal tubercle</strong> and the navicular fossa (the French, Rouvière term for a small pit on the basilar part; in English texts the \"scaphoid fossa\" is a different pit, on the pterygoid process). Each side is cut by a line from the pterygoid process to the back edge of the mastoid into two triangles (below)</td></tr><tr><td><strong>Posterior</strong>, temporo-occipital, behind the bimastoid line</td><td>Midline: foramen magnum, <strong>external occipital crest</strong>, <strong>external occipital protuberance</strong> at the end of the crest</td></tr></table>\n<table><tr><th>Triangle</th><th>Bones</th><th>Features</th></tr><tr><td><strong>Anterolateral</strong> (temporal)</td><td>Lower surface of the temporal, posterior angle of the greater wing</td><td>Temporal condyle and <strong>glenoid cavity</strong>; mastoid process, digastric groove, juxta-mastoid eminence; carotid foramen; foramina rotundum (front), ovale and spinosum (back), with the caveat that the foramen rotundum opens into the pterygopalatine fossa and is not seen on the inferior surface, although slide 23 lists it here; jugular fossa and process; <strong>styloid process</strong></td></tr><tr><td><strong>Posteromedial</strong> (occipital)</td><td>Lateral masses of the occipital</td><td><strong>Occipital condyles</strong>, anterior and posterior condylar foramina</td></tr></table>"
   },
   {
    "id": "s6",
-   "title": "Why it matters clinically",
-   "html": "<ul><li>Fontanelles at birth: the midwife feels them to tell the <strong>fetal presentation</strong>; early fusion of sutures = <strong>craniosynostosis</strong>; widened sutures and fontanelles = <strong>hydrocephalus</strong>; a tense anterior fontanelle = raised <strong>intracranial pressure</strong>; <strong>transfontanellar ultrasound</strong> looks at the brain through it.</li><li>A fracture across the middle meningeal artery grooves (the <strong>pterion</strong>) gives an <strong>epidural haematoma</strong>: a neurosurgical emergency.</li><li>The dura sticks to the base, so a base fracture can leak CSF: through the <strong>nose</strong> (anterior fossa) or the <strong>ear</strong> (petrous temporal).</li><li>The pterion is a key <strong>surgical landmark</strong>.</li></ul>"
+   "title": "Clinical applications",
+   "html": "<table><tr><th>Finding or event</th><th>Meaning</th></tr><tr><td>Fontanelles felt by vaginal touch in labour</td><td>The midwife tells the fetal presentation</td></tr><tr><td>Premature closure of sutures</td><td><strong>Craniosynostosis</strong></td></tr><tr><td>Separated sutures, widened fontanelles</td><td><strong>Hydrocephalus</strong></td></tr><tr><td>Tense, bulging anterior fontanelle</td><td>Raised intracranial pressure</td></tr><tr><td>Sunken anterior fontanelle</td><td>Dehydration (standard sign, not on the slides)</td></tr><tr><td>Open anterior fontanelle</td><td>Window for <strong>transfontanellar ultrasound</strong> of the brain</td></tr></table>\n<p>A fracture across the middle meningeal artery grooves, typically at the <strong>pterion</strong>, tears the artery; blood collects between bone and dura: an <strong>epidural haematoma</strong>, a neurosurgical emergency. The pterion is also a key surgical landmark.</p>\n<p>The dura adheres to the inner base, so a base fracture tears it and CSF leaks: through the <strong>nose</strong> with anterior fossa fractures, through the <strong>ear</strong> with fractures of the petrous temporal.</p>"
+  },
+  {
+   "id": "s8",
+   "title": "Pr Rghioui's tests: embryology, growth and imaging",
+   "html": "<p>His tests ask about a skull lecture that is not in the tutorial slides. These are his keyed answers, checked against standard anatomy.</p>\n<ul><li>The neurocranium derives from the <strong>desmocranium</strong>, the membrane of mesenchyme around the brain. Endomeninx and ectomeninx are layers of the primitive meninx, not bone.</li><li>Cartilaginous neurocranium: <strong>parachordal cartilage</strong> gives the basilar occipital up to the dorsum sellae; hypophyseal cartilage the sphenoid body; trabecular cartilages the ethmoid region; occipital sclerotome cartilages the occipital around the foramen magnum.</li><li>Membranous ossification spreads <strong>\"in oil-stain fashion\"</strong>, from a centre outward.</li><li><strong>Neuraxis growth</strong> outpaces ossification, so non-ossified areas remain at birth; he calls them presutures and keys them as the fontanelles.</li><li>Imaging: <strong>high-resolution cranial CT</strong> for main and minor skull structures and morphometry; <strong>brain MRI</strong> for parenchymal abnormalities and corpus callosum defects.</li></ul>"
+  },
+  {
+   "id": "s9",
+   "title": "Pr Rghioui's tests: the bones one by one",
+   "html": "<table><tr><th>Bone</th><th>What his tests key</th></tr><tr><td>Frontal</td><td>Two hemi-frontals fuse along the <strong>metopic suture</strong>, open in fetus and newborn. Forms the roof of the orbit. Frontal sinus in its thickness behind the glabella (his key) and superciliary arches. Behind and below it: parietals and sphenoid wings</td></tr><tr><td>Ethmoid</td><td>Shaped like a balance: <strong>cribriform plate</strong> (beam, under the olfactory bulb), <strong>perpendicular lamina</strong> (stem, in the nasal septum), lateral masses with the ethmoidal cells</td></tr><tr><td>Sphenoid</td><td>In the middle of the skull; <strong>cubic body</strong>; pterygoid processes compared to the <strong>legs of a bat</strong>; fused behind to the basilar occipital, forming the clivus</td></tr><tr><td>Parietal</td><td>Flat and convex, quadrilateral; coronal suture in front, sagittal medially, lambdoid behind; middle meningeal grooves inside, superior temporal line outside. His key: each forms more than a third of the vault</td></tr><tr><td>Temporal</td><td>Squama (<strong>thin bony blade</strong>), <strong>petrous pyramid</strong> (inner ear and carotid canal; base outside, summit inside), <strong>tympanic bone</strong> (most of the bony external acoustic meatus; its lateral third is cartilage), mastoid process. Straddles the middle and posterior fossae</td></tr><tr><td>Occipital</td><td>Foramen magnum bounded in front by the <strong>pars basilaris</strong>, behind by the <strong>squama</strong>; it contains the medulla. Lateral masses carry the <strong>condyles</strong>, which sit on the atlas. <strong>Inion</strong> = external occipital protuberance</td></tr></table>"
+  },
+  {
+   "id": "s10",
+   "title": "Pr Rghioui's tests: arches and surfaces of the vault",
+   "html": "<table><tr><th>Arch</th><th>Course</th></tr><tr><td>Sagittal</td><td>Midline, over the metopic and sagittal sutures; used to evaluate the sutures</td></tr><tr><td>Coronal</td><td>From the bregma along the coronal suture; its anterior branches continue as the fronto-sphenoidal and ethmoido-sphenoidal sutures</td></tr><tr><td>Lambdoid</td><td>From the lambda along the lambdoid suture</td></tr><tr><td>Parieto-squamal</td><td>Along the squamous suture, joining the coronal suture (at the pterion) to the lambdoid suture (at the asterion)</td></tr></table>\n<table><tr><th>Surface of the vault</th><th>Centre and landmarks</th></tr><tr><td>Anterior</td><td>Frontal squama, smooth and convex: glabella, nasion, frontal bumps (eminences)</td></tr><tr><td>Upper</td><td>Frontal squama, parietals, top of the occipital squama; coronal, sagittal and lambdoid sutures</td></tr><tr><td>Lateral</td><td>Centred on the temporal fossa: pterion, asterion; the parietal's outer surface there is his \"temporale surface\"</td></tr><tr><td>Posterior</td><td>Occipital squama and back of the parietals: external occipital protuberance (inion)</td></tr></table>\n<p>His names for the outer base: the bizygomatic and bimastoid lines define the facial, jugular (middle) and occipital parts; the tutorial's anterolateral triangle is his <strong>external antero-triangle</strong> (external auditory canal, glenoid cavity, foramina spinosum and ovale). He keys the styloid process as the structure of the infratemporal (zygomatic) fossa.</p>"
   }
  ],
  "exam": [
@@ -42541,19 +42561,13 @@ SINA.lectures["anat3-skull-tutorial"] = {
   {
    "q": "How many bones form the neurocranium?",
    "options": [
+    "22",
     "8",
     "6",
-    "14",
-    "22"
+    "14"
    ],
-   "answer": 0,
-   "why": "The skull (neurocranium) has 8 bones: 2 temporal, 2 parietal, and the frontal, ethmoid, sphenoid and occipital.",
-   "notes": [
-    "2 temporal + 2 parietal + frontal, ethmoid, sphenoid, occipital.",
-    "Too few: this leaves out a pair.",
-    "That is roughly the facial skeleton, not the braincase.",
-    "22 is the whole skull, face included."
-   ],
+   "answer": 1,
+   "why": "The neurocranium has 8 bones: 2 temporal, 2 parietal, and the frontal, ethmoid, sphenoid and occipital.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/07.jpg",
@@ -42565,53 +42579,677 @@ SINA.lectures["anat3-skull-tutorial"] = {
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 3
     }
-   ]
+   ],
+   "notes": [
+    "22 is the whole skull, face included.",
+    "",
+    "Too few: this leaves out a pair.",
+    "Not a count the lecture gives for any part of the skull."
+   ],
+   "tags": [
+    "neurocranium - number of bones"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    "whole-skull-count",
+    null,
+    "count-ladder",
+    "count-ladder"
+   ],
+   "whyNot": [
+    "22 is the whole skull, face included.",
+    null,
+    "Too few: this leaves out a pair.",
+    "Not a count the lecture gives for any part of the skull."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "How many bones form the whole skull, face included?",
+      "options": [
+       "12",
+       "14",
+       "22",
+       "8"
+      ],
+      "answer": 2,
+      "why": "The skull has 22 bones: 8 in the neurocranium (braincase), the rest in the facial skeleton.",
+      "notes": [
+       "Not a count the lecture gives.",
+       "Not a count the lecture gives.",
+       "",
+       "8 is the neurocranium alone."
+      ],
+      "tags": [
+       "skull - number of bones"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "Which neurocranial bones are paired? (choose all)",
+   "q": "How many bones make up the whole human skull?",
    "options": [
-    "Temporal",
-    "Parietal",
-    "Sphenoid",
-    "Ethmoid",
-    "Occipital"
+    "8",
+    "14",
+    "22",
+    "28"
    ],
-   "answers": [
-    0,
-    1
-   ],
-   "why": "Only the temporal and parietal bones come in pairs; the frontal, ethmoid, sphenoid and occipital are single midline bones.",
-   "notes": [
-    "Paired and lateral.",
-    "Paired and lateral.",
-    "Single, in the midline.",
-    "Single, in the midline.",
-    "Single, in the midline."
-   ],
+   "answer": 2,
+   "why": "The human skull consists of 22 distinct bones, grouped into the neurocranium (8) and the facial skeleton.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/07.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 7
     }
+   ],
+   "notes": [
+    "8 is the neurocranium only.",
+    "Not a count the lecture gives.",
+    "",
+    "Not a count the lecture gives."
+   ],
+   "tags": [
+    "skull - number of bones"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    "neurocranium-count",
+    "count-ladder",
+    null,
+    "count-ladder"
+   ],
+   "whyNot": [
+    "8 is the neurocranium only.",
+    "Not a count the lecture gives.",
+    null,
+    "Not a count the lecture gives."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "How many bones form the neurocranium alone?",
+      "options": [
+       "12",
+       "6",
+       "22",
+       "8"
+      ],
+      "answer": 3,
+      "why": "Eight: 2 temporal, 2 parietal, and the frontal, ethmoid, sphenoid and occipital.",
+      "notes": [
+       "Too many for the braincase.",
+       "Too few: a pair is missing.",
+       "22 is the whole skull, face included.",
+       ""
+      ],
+      "tags": [
+       "neurocranium - number of bones"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which two main parts make up the whole skull, face included?",
+   "options": [
+    "Neurocranium and viscerocranium",
+    "Calvaria and base",
+    "Endocranium and exocranium",
+    "Desmocranium and chondrocranium"
+   ],
+   "answer": 0,
+   "why": "The skull is the braincase (neurocranium) plus the facial skeleton (viscerocranium). Calvaria and base are the two parts of the braincase only.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/07.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 7
+    }
+   ],
+   "notes": [
+    "",
+    "These are the two parts of the neurocranium, not of the whole skull.",
+    "These are its two surfaces, inner and outer.",
+    "These are embryonic stages, not the adult parts."
+   ],
+   "tags": [
+    "skull - parts"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    null,
+    "vault-base-as-skull",
+    "surfaces-as-parts",
+    "embryology-as-parts"
+   ],
+   "whyNot": [
+    null,
+    "These are the two parts of the neurocranium, not of the whole skull.",
+    "These are its two surfaces, inner and outer.",
+    "These are embryonic stages, not the adult parts."
    ]
+  },
+  {
+   "q": "Which neurocranial bones are paired?",
+   "options": [
+    "Parietal",
+    "Sphenoid",
+    "Ethmoid",
+    "Occipital",
+    "Temporal"
+   ],
+   "answers": [
+    0,
+    4
+   ],
+   "multi": true,
+   "why": "Only the temporal and parietal bones come in pairs; the frontal, ethmoid, sphenoid and occipital are single midline bones.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/07.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 7
+    }
+   ],
+   "notes": [
+    "",
+    "Single, in the midline.",
+    "Single, in the midline.",
+    "Single, in the midline.",
+    ""
+   ],
+   "tags": [
+    "neurocranium - paired bones"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    null,
+    "unpaired-bone",
+    "unpaired-bone",
+    "unpaired-bone",
+    null
+   ],
+   "whyNot": [
+    null,
+    "Single, in the midline.",
+    "Single, in the midline.",
+    "Single, in the midline.",
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which neurocranial bone is single and median?",
+      "options": [
+       "Sphenoid",
+       "Parietal",
+       "Zygomatic",
+       "Temporal"
+      ],
+      "answer": 0,
+      "why": "The four median bones are the frontal, ethmoid, sphenoid and occipital.",
+      "notes": [
+       "",
+       "Paired and lateral.",
+       "A facial bone, and paired.",
+       "Paired and lateral."
+      ],
+      "tags": [
+       "neurocranium - unpaired bones"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which neurocranial bone is single and median?",
+      "options": [
+       "Temporal",
+       "Sphenoid",
+       "Zygomatic",
+       "Parietal"
+      ],
+      "answer": 1,
+      "why": "The four median bones are the frontal, ethmoid, sphenoid and occipital.",
+      "notes": [
+       "Paired and lateral.",
+       "",
+       "A facial bone, and paired.",
+       "Paired and lateral."
+      ],
+      "tags": [
+       "neurocranium - unpaired bones"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which neurocranial bone is single and median?",
+      "options": [
+       "Temporal",
+       "Zygomatic",
+       "Parietal",
+       "Sphenoid"
+      ],
+      "answer": 3,
+      "why": "The four median bones are the frontal, ethmoid, sphenoid and occipital.",
+      "notes": [
+       "Paired and lateral.",
+       "A facial bone, and paired.",
+       "Paired and lateral.",
+       ""
+      ],
+      "tags": [
+       "neurocranium - unpaired bones"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which part of the neurocranium is perforated by openings for vessels, the spinal cord and cranial nerves?",
+   "options": [
+    "The diploe",
+    "The temporal fossa",
+    "The calvaria",
+    "The base"
+   ],
+   "answer": 3,
+   "why": "The calvaria is the resistant, protective upper part; the base below is perforated by the openings for brain vessels, the spinal cord and the cranial nerves.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/07.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 7
+    }
+   ],
+   "notes": [
+    "The spongy layer inside vault bones.",
+    "A depression on the outer side of the vault.",
+    "The resistant upper part, whose role is protection.",
+    ""
+   ],
+   "tags": [
+    "skull - calvaria vs base"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    "diploe",
+    "stock-filler",
+    "calvaria-vs-base",
+    null
+   ],
+   "whyNot": [
+    "The spongy layer inside vault bones.",
+    "A depression on the outer side of the vault.",
+    "The resistant upper part, whose role is protection.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What is the diploe?",
+      "options": [
+       "Dura mater lining the inner vault surface",
+       "Periosteum on the outer vault",
+       "Spongy bone between two compact plates",
+       "Cartilage of the skull base"
+      ],
+      "answer": 2,
+      "why": "Vault bones are two compact plates with spongy bone, the diploe, between them, crossed by diploic veins.",
+      "notes": [
+       "The dura lines the bone; it is not inside it.",
+       "That is the pericranium.",
+       "",
+       "The diploe is bone, in the vault."
+      ],
+      "tags": [
+       "vault - diploe"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the periosteum on the exocranial surface called?",
+   "options": [
+    "Diploe",
+    "Pericranium",
+    "Endocranium",
+    "Dura mater"
+   ],
+   "answer": 1,
+   "why": "The external surface of the skull bones is covered by a periosteum called the pericranium.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/07.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 7
+    }
+   ],
+   "notes": [
+    "Spongy bone between the two compact plates.",
+    "",
+    "The inner surface, not a membrane.",
+    "Lines the inner surface of the skull."
+   ],
+   "tags": [
+    "skull surfaces - pericranium"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    "diploe",
+    null,
+    "surfaces-as-parts",
+    "meninx-dura"
+   ],
+   "whyNot": [
+    "Spongy bone between the two compact plates.",
+    null,
+    "The inner surface, not a membrane.",
+    "Lines the inner surface of the skull."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What is the diploe?",
+      "options": [
+       "Spongy bone between two compact plates",
+       "Dura mater lining the inner vault surface",
+       "Cartilage of the skull base",
+       "Periosteum on the outer vault"
+      ],
+      "answer": 0,
+      "why": "Vault bones are two compact plates with spongy bone, the diploe, between them, crossed by diploic veins.",
+      "notes": [
+       "",
+       "The dura lines the bone; it is not inside it.",
+       "The diploe is bone, in the vault.",
+       "That is the pericranium."
+      ],
+      "tags": [
+       "vault - diploe"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which meninx sends the falx cerebri and tentorium cerebelli?",
+      "options": [
+       "Pericranium",
+       "Dura mater",
+       "Arachnoid mater",
+       "Pia mater"
+      ],
+      "answer": 1,
+      "why": "The dura, the toughest and outermost meninx, lines the skull, forms the walls of the venous sinuses and sends the partitions.",
+      "notes": [
+       "Outside the skull; not a meninx.",
+       "",
+       "The middle membrane; it forms no partitions.",
+       "Stuck to the brain surface."
+      ],
+      "tags": [
+       "meninges - dura mater"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Through which opening does the lower medulla oblongata pass into the vertebral canal?",
+   "options": [
+    "Jugular foramen",
+    "Carotid canal",
+    "Foramen magnum",
+    "Foramen ovale"
+   ],
+   "answer": 2,
+   "why": "At the back of the base, the lower medulla passes from the skull into the vertebral canal through the foramen magnum, also called the occipital foramen.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/07.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 7
+    }
+   ],
+   "notes": [
+    "Lateral part of the posterior fossa; not the brainstem's exit.",
+    "The internal carotid artery's entry.",
+    "",
+    "Carries V3, the mandibular nerve."
+   ],
+   "tags": [
+    "foramen magnum - contents"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    "jugular-foramen",
+    "carotid-canal",
+    null,
+    "ovale"
+   ],
+   "whyNot": [
+    "Lateral part of the posterior fossa; not the brainstem's exit.",
+    "The internal carotid artery's entry.",
+    null,
+    "Carries V3, the mandibular nerve."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Where is the jugular foramen in the posterior fossa?",
+      "options": [
+       "On the cribriform plate",
+       "Beside the sphenoid body, in the middle fossa",
+       "In the occipital squama",
+       "Lateral to the occipital lateral mass"
+      ],
+      "answer": 3,
+      "why": "From inside to outside: lateral mass of the occipital with the anterior condylar canal, then the jugular foramen, then the posterior surface of the petrous temporal.",
+      "notes": [
+       "Anterior fossa.",
+       "That is the middle fossa foramina.",
+       "The squama bears the cerebellar fossae.",
+       ""
+      ],
+      "tags": [
+       "posterior fossa - jugular foramen"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which artery enters the skull through the carotid canal?",
+      "options": [
+       "Internal carotid artery",
+       "Vertebral artery",
+       "Middle meningeal artery",
+       "External carotid artery"
+      ],
+      "answer": 0,
+      "why": "The carotid canal, in the petrous temporal, is where the internal carotid artery enters.",
+      "notes": [
+       "",
+       "Foramen magnum.",
+       "Foramen spinosum.",
+       "Stays outside the skull."
+      ],
+      "tags": [
+       "carotid canal - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "The mandibular nerve V3 leaves the middle fossa through the:",
+      "options": [
+       "Foramen rotundum",
+       "Foramen spinosum",
+       "Foramen ovale",
+       "Superior orbital fissure"
+      ],
+      "answer": 2,
+      "why": "Foramen ovale: V3, the inferior maxillary nerve, with a small accessory meningeal artery.",
+      "notes": [
+       "Carries V2, the maxillary nerve.",
+       "Carries the middle meningeal vessels.",
+       "",
+       "Carries V1, III, IV and VI."
+      ],
+      "tags": [
+       "foramen ovale - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which part of the skull stays membranous until it ossifies?",
+   "options": [
+    "The vault",
+    "The petrous bone",
+    "The clivus",
+    "The base"
+   ],
+   "answer": 0,
+   "why": "The skull starts membranous; the base quickly turns into cartilage while the vault stays membranous and ossifies directly.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "",
+    "Part of the base, so it goes through cartilage.",
+    "Part of the base, so it goes through cartilage.",
+    "The base passes through cartilage first."
+   ],
+   "tags": [
+    "skull - development"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "vault-cartilage",
+    "vault-cartilage",
+    "vault-cartilage"
+   ],
+   "whyNot": [
+    null,
+    "Part of the base, so it goes through cartilage.",
+    "Part of the base, so it goes through cartilage.",
+    "The base passes through cartilage first."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which part of the skull passes through a cartilage stage?",
+      "options": [
+       "The vault",
+       "The base",
+       "The frontal squama",
+       "The parietal bones"
+      ],
+      "answer": 1,
+      "why": "Both start membranous; the base soon turns into cartilage, while the vault stays membranous and ossifies directly.",
+      "notes": [
+       "The vault stays membranous until it ossifies.",
+       "",
+       "Vault bone, so membranous.",
+       "Vault bones, so membranous."
+      ],
+      "tags": [
+       "skull - development"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which part of the skull passes through a cartilage stage?",
+      "options": [
+       "The frontal squama",
+       "The vault",
+       "The parietal bones",
+       "The base"
+      ],
+      "answer": 3,
+      "why": "Both start membranous; the base soon turns into cartilage, while the vault stays membranous and ossifies directly.",
+      "notes": [
+       "Vault bone, so membranous.",
+       "The vault stays membranous until it ossifies.",
+       "Vault bones, so membranous.",
+       ""
+      ],
+      "tags": [
+       "skull - development"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which part of the skull passes through a cartilage stage?",
+      "options": [
+       "The base",
+       "The frontal squama",
+       "The parietal bones",
+       "The vault"
+      ],
+      "answer": 0,
+      "why": "Both start membranous; the base soon turns into cartilage, while the vault stays membranous and ossifies directly.",
+      "notes": [
+       "",
+       "Vault bone, so membranous.",
+       "Vault bones, so membranous.",
+       "The vault stays membranous until it ossifies."
+      ],
+      "tags": [
+       "skull - development"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "Which suture joins the frontal bone to the two parietal bones?",
    "options": [
+    "Squamous suture",
     "Coronal suture",
-    "Sagittal suture",
     "Lambdoid suture",
-    "Squamous suture"
+    "Sagittal suture"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The coronal suture fuses the frontal bone with both parietals.",
-   "notes": [
-    "Frontal with both parietals.",
-    "Joins the two parietals to each other.",
-    "Joins the occipital to the parietals.",
-    "Between parietal and temporal squama; not the one named here."
-   ],
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/05.jpg",
@@ -42623,24 +43261,89 @@ SINA.lectures["anat3-skull-tutorial"] = {
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 6
     }
-   ]
+   ],
+   "notes": [
+    "On the side, between parietal and temporal squama.",
+    "",
+    "Joins the occipital to the parietals.",
+    "Joins the two parietals to each other."
+   ],
+   "tags": [
+    "sutures - coronal"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "squamous-suture",
+    null,
+    "lambdoid-suture",
+    "sagittal-suture"
+   ],
+   "whyNot": [
+    "On the side, between parietal and temporal squama.",
+    null,
+    "Joins the occipital to the parietals.",
+    "Joins the two parietals to each other."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Which bone does the lambdoid suture join to the parietals?",
+      "options": [
+       "Temporal",
+       "Sphenoid",
+       "Occipital",
+       "Frontal"
+      ],
+      "answer": 2,
+      "why": "Lambdoid (parieto-occipital) suture: occipital bone with both parietals.",
+      "notes": [
+       "The temporal squama meets the parietal at the side.",
+       "The sphenoid does not reach the lambdoid suture.",
+       "",
+       "The frontal joins them at the coronal suture."
+      ],
+      "tags": [
+       "sutures - lambdoid"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which bones does the sagittal suture join?",
+      "options": [
+       "Occipital and parietal",
+       "Frontal and parietal",
+       "Temporal and parietal",
+       "The two parietals"
+      ],
+      "answer": 3,
+      "why": "The sagittal suture joins the two parietal bones in the midline, from bregma to lambda.",
+      "notes": [
+       "That is the lambdoid suture.",
+       "That is the coronal suture.",
+       "That is the squamous suture, on the side.",
+       ""
+      ],
+      "tags": [
+       "sutures - sagittal"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "The lambdoid suture joins:",
    "options": [
-    "Occipital and both parietals",
-    "Frontal and both parietal bones",
     "The two parietals",
-    "Temporal and sphenoid"
+    "Temporal and sphenoid",
+    "Frontal and both parietal bones",
+    "Occipital and both parietals"
    ],
-   "answer": 0,
-   "why": "Lambdoid: occipital bone to the two parietal bones, shaped like the Greek letter lambda.",
-   "notes": [
-    "Right: occipital with both parietals.",
-    "That is the coronal suture.",
-    "That is the sagittal suture.",
-    "That meeting is part of the pterion, not a named suture here."
-   ],
+   "answer": 3,
+   "why": "Lambdoid (parieto-occipital) suture: occipital bone to the two parietal bones; it is shaped like the Greek letter lambda.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/05.jpg",
@@ -42652,24 +43355,112 @@ SINA.lectures["anat3-skull-tutorial"] = {
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 6
     }
-   ]
+   ],
+   "notes": [
+    "That is the sagittal suture.",
+    "That meeting is part of the pterion, not a named suture here.",
+    "That is the coronal suture.",
+    ""
+   ],
+   "tags": [
+    "sutures - lambdoid"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "sagittal-suture",
+    "pterion",
+    "coronal-suture",
+    null
+   ],
+   "whyNot": [
+    "That is the sagittal suture.",
+    "That meeting is part of the pterion, not a named suture here.",
+    "That is the coronal suture.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which bones does the sagittal suture join?",
+      "options": [
+       "Temporal and parietal",
+       "The two parietals",
+       "Frontal and parietal",
+       "Occipital and parietal"
+      ],
+      "answer": 1,
+      "why": "The sagittal suture joins the two parietal bones in the midline, from bregma to lambda.",
+      "notes": [
+       "That is the squamous suture, on the side.",
+       "",
+       "That is the coronal suture.",
+       "That is the lambdoid suture."
+      ],
+      "tags": [
+       "sutures - sagittal"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which bone takes part in the pterion?",
+      "options": [
+       "Greater wing of sphenoid",
+       "Mastoid part of temporal",
+       "Occipital bone",
+       "Lesser wing of sphenoid"
+      ],
+      "answer": 0,
+      "why": "Pterion: H-shaped meeting of the frontal, parietal, greater wing of the sphenoid and squamous temporal, in the temporal fossa.",
+      "notes": [
+       "",
+       "The mastoid part meets at the asterion.",
+       "The occipital meets at the asterion.",
+       "The lesser wing is inside the skull, at the back of the anterior fossa."
+      ],
+      "tags": [
+       "vault landmarks - pterion"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which bone does the coronal suture join to the parietals?",
+      "options": [
+       "Sphenoid",
+       "Occipital",
+       "Temporal",
+       "Frontal"
+      ],
+      "answer": 3,
+      "why": "Coronal (fronto-parietal) suture: frontal bone with both parietals.",
+      "notes": [
+       "The sphenoid meets the parietal only at the pterion.",
+       "The occipital joins the parietals at the lambdoid suture.",
+       "The temporal squama is not on the coronal suture.",
+       ""
+      ],
+      "tags": [
+       "sutures - coronal"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "The anterior (frontal) fontanelle lies where:",
+   "q": "The anterior, or frontal, fontanelle lies where:",
    "options": [
-    "Coronal and sagittal sutures meet",
-    "Sagittal and lambdoid sutures meet",
     "Parietal, occipital and mastoid meet",
-    "Frontal, parietal, sphenoid, temporal meet"
+    "Frontal, parietal, sphenoid, temporal meet",
+    "Coronal and sagittal sutures meet",
+    "Sagittal and lambdoid sutures meet"
    ],
-   "answer": 0,
-   "why": "The frontal fontanelle sits at the junction of the coronal and sagittal sutures (the bregma in the adult).",
-   "notes": [
-    "This becomes the bregma.",
-    "That is the occipital (posterior) fontanelle, later the lambda.",
-    "That is the asterion.",
-    "That is the pterion."
-   ],
+   "answer": 2,
+   "why": "The frontal fontanelle sits at the junction of the coronal and sagittal sutures, the bregma in the adult.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/05.jpg",
@@ -42686,145 +43477,1390 @@ SINA.lectures["anat3-skull-tutorial"] = {
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 15
     }
-   ]
+   ],
+   "notes": [
+    "That is the asterion.",
+    "That is the pterion.",
+    "",
+    "That is the occipital, posterior, fontanelle, later the lambda."
+   ],
+   "tags": [
+    "fontanelles - anterior"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "asterion",
+    "pterion",
+    null,
+    "posterior-fontanelle"
+   ],
+   "whyNot": [
+    "That is the asterion.",
+    "That is the pterion.",
+    null,
+    "That is the occipital, posterior, fontanelle, later the lambda."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which bones meet at the asterion?",
+      "options": [
+       "Frontal, parietal, sphenoid, temporal",
+       "The frontal and both parietals",
+       "Parietal, occipital and mastoid",
+       "The two parietals and occipital"
+      ],
+      "answer": 2,
+      "why": "Asterion: junction of the parietal, occipital and mastoid, behind the temporal fossa.",
+      "notes": [
+       "Those four meet at the pterion.",
+       "They meet along the coronal suture, at bregma.",
+       "",
+       "They meet at lambda, in the midline."
+      ],
+      "tags": [
+       "vault landmarks - asterion"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which bone takes part in the pterion?",
+      "options": [
+       "Greater wing of sphenoid",
+       "Occipital bone",
+       "Lesser wing of sphenoid",
+       "Mastoid part of temporal"
+      ],
+      "answer": 0,
+      "why": "Pterion: H-shaped meeting of the frontal, parietal, greater wing of the sphenoid and squamous temporal, in the temporal fossa.",
+      "notes": [
+       "",
+       "The occipital meets at the asterion.",
+       "The lesser wing is inside the skull, at the back of the anterior fossa.",
+       "The mastoid part meets at the asterion."
+      ],
+      "tags": [
+       "vault landmarks - pterion"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Where is the occipital, or posterior, fontanelle?",
+      "options": [
+       "Coronal meets sagittal",
+       "Lambdoid meets squamous",
+       "Coronal meets squamous",
+       "Sagittal meets lambdoid"
+      ],
+      "answer": 3,
+      "why": "Occipital fontanelle: junction of the sagittal and lambdoid sutures, the future lambda.",
+      "notes": [
+       "That is the frontal fontanelle.",
+       "Near the asterion: site of the mastoid, posterolateral fontanelle, not this one.",
+       "Near the pterion: site of the sphenoidal, anterolateral fontanelle, not this one.",
+       ""
+      ],
+      "tags": [
+       "fontanelles - posterior"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "In the adult, the point where the sagittal suture meets the lambdoid suture is the:",
+   "q": "The occipital, or posterior, fontanelle lies where:",
+   "options": [
+    "Sagittal and lambdoid sutures meet",
+    "Lambdoid and squamous sutures meet",
+    "Coronal and squamous sutures meet",
+    "Coronal and sagittal sutures meet"
+   ],
+   "answer": 0,
+   "why": "The occipital fontanelle is at the junction of the sagittal and lambdoid sutures, the future lambda.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "",
+    "Near the asterion: site of the mastoid, posterolateral fontanelle, not this one.",
+    "Near the pterion: site of the sphenoidal, anterolateral fontanelle, not this one.",
+    "That is the frontal, anterior, fontanelle."
+   ],
+   "tags": [
+    "fontanelles - posterior"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "lateral-fontanelles",
+    "lateral-fontanelles",
+    "anterior-fontanelle"
+   ],
+   "whyNot": [
+    null,
+    "Near the asterion: site of the mastoid, posterolateral fontanelle, not this one.",
+    "Near the pterion: site of the sphenoidal, anterolateral fontanelle, not this one.",
+    "That is the frontal, anterior, fontanelle."
+   ],
+   "followUps": {
+    "3": [
+     {
+      "q": "Where is the frontal, or anterior, fontanelle?",
+      "options": [
+       "Sagittal meets lambdoid",
+       "Coronal meets sagittal",
+       "Lambdoid meets squamous",
+       "Coronal meets squamous"
+      ],
+      "answer": 1,
+      "why": "Frontal fontanelle: junction of the coronal and sagittal sutures, the future bregma.",
+      "notes": [
+       "That is the occipital fontanelle.",
+       "",
+       "Near the asterion: site of the mastoid, posterolateral fontanelle, not this one.",
+       "Near the pterion: site of the sphenoidal, anterolateral fontanelle, not this one."
+      ],
+      "tags": [
+       "fontanelles - anterior"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which adult landmark marks the site of the frontal fontanelle?",
    "options": [
     "Lambda",
     "Bregma",
-    "Pterion",
-    "Asterion"
+    "Obelion",
+    "Pterion"
    ],
-   "answer": 0,
-   "why": "Lambda = sagittal meets lambdoid (parieto-occipital); it looks like the letter λ.",
-   "notes": [
-    "Sagittal + lambdoid.",
-    "Bregma is sagittal + coronal.",
-    "Pterion is the H-shaped meeting of four bones on the side.",
-    "Asterion is parietal, occipital and mastoid, behind the temporal fossa."
-   ],
+   "answer": 1,
+   "why": "The frontal fontanelle is where the coronal and sagittal sutures meet; in the adult that point is the bregma.",
    "slides": [
     {
-     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
-     "n": 15
+     "n": 5
     },
     {
-     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
-     "n": 16
+     "n": 6
     }
+   ],
+   "notes": [
+    "Site of the occipital fontanelle.",
+    "",
+    "A point on the sagittal suture opposite the parietal foramina.",
+    "The H-shaped junction on the side of the vault."
+   ],
+   "tags": [
+    "vault landmarks - bregma",
+    "fontanelles - anterior"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "lambda",
+    null,
+    "obelion",
+    "pterion"
+   ],
+   "whyNot": [
+    "Site of the occipital fontanelle.",
+    null,
+    "A point on the sagittal suture opposite the parietal foramina.",
+    "The H-shaped junction on the side of the vault."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Lambda is the meeting point of which sutures?",
+      "options": [
+       "Coronal and squamous",
+       "Lambdoid and squamous",
+       "Sagittal and lambdoid",
+       "Sagittal and coronal"
+      ],
+      "answer": 2,
+      "why": "Lambda: the sagittal suture meets the parieto-occipital (lambdoid) suture; the site of the occipital fontanelle.",
+      "notes": [
+       "Not lambda: that is on the side, near the pterion.",
+       "Not lambda: that is on the side, near the asterion.",
+       "",
+       "That is bregma."
+      ],
+      "tags": [
+       "vault landmarks - lambda"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Where is the obelion?",
+      "options": [
+       "On the sagittal suture, by the parietal foramina",
+       "At the H-shaped junction of the temporal fossa",
+       "Where the sagittal and lambdoid sutures meet",
+       "At the external occipital protuberance"
+      ],
+      "answer": 0,
+      "why": "The obelion lies on the sagittal suture opposite the parietal foramina.",
+      "notes": [
+       "",
+       "That is the pterion.",
+       "That is lambda.",
+       "That is the inion."
+      ],
+      "tags": [
+       "vault landmarks - obelion"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which bone takes part in the pterion?",
+      "options": [
+       "Occipital bone",
+       "Lesser wing of sphenoid",
+       "Mastoid part of temporal",
+       "Greater wing of sphenoid"
+      ],
+      "answer": 3,
+      "why": "Pterion: H-shaped meeting of the frontal, parietal, greater wing of the sphenoid and squamous temporal, in the temporal fossa.",
+      "notes": [
+       "The occipital meets at the asterion.",
+       "The lesser wing is inside the skull, at the back of the anterior fossa.",
+       "The mastoid part meets at the asterion.",
+       ""
+      ],
+      "tags": [
+       "vault landmarks - pterion"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What shape is the anterior fontanelle?",
+   "options": [
+    "Slit-like",
+    "Triangular",
+    "Circular",
+    "Diamond"
+   ],
+   "answer": 3,
+   "why": "The anterior (bregmatic) fontanelle is the largest, a diamond or rhomboid gap at the meeting of the coronal and sagittal sutures; the posterior (lambdatic) one is a small triangle.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "That describes a suture, not a fontanelle.",
+    "That is the posterior fontanelle.",
+    "Neither major fontanelle is round.",
+    ""
+   ],
+   "tags": [
+    "fontanelles - shape"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "suture-vs-fontanelle",
+    "fontanelle-shape",
+    "stock-filler",
+    null
+   ],
+   "whyNot": [
+    "That describes a suture, not a fontanelle.",
+    "That is the posterior fontanelle.",
+    "Neither major fontanelle is round.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What is a fontanelle?",
+      "options": [
+       "A cartilage plate of the skull base",
+       "A membranous gap where sutures meet",
+       "A fused bony seam between two bones",
+       "A channel for the diploic veins"
+      ],
+      "answer": 1,
+      "why": "In the newborn, incompletely fused sutures leave membranous gaps between the bones: the fontanelles.",
+      "notes": [
+       "The base passes through cartilage, but that is not a fontanelle.",
+       "",
+       "That is an ossified suture in the adult.",
+       "Diploic veins run in the spongy diploe."
+      ],
+      "tags": [
+       "fontanelles - definition"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What shape is the posterior fontanelle?",
+   "options": [
+    "Triangular",
+    "Oval",
+    "Diamond",
+    "Star-shaped"
+   ],
+   "answer": 0,
+   "why": "The posterior (lambdatic) fontanelle is a small triangle between the two parietals and the occipital, where the sagittal meets the lambdoid suture.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "",
+    "Not the usual description.",
+    "That is the anterior fontanelle.",
+    "Not the usual description."
+   ],
+   "tags": [
+    "fontanelles - shape"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "stock-filler",
+    "fontanelle-shape",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    "Not the usual description.",
+    "That is the anterior fontanelle.",
+    "Not the usual description."
    ]
   },
   {
-   "q": "Which bones meet at the pterion? (choose all)",
+   "q": "Around what age does the anterior fontanelle usually close?",
    "options": [
-    "Frontal",
-    "Parietal",
+    "At birth",
+    "3-4 years",
+    "12-18 months",
+    "1-2 months"
+   ],
+   "answer": 2,
+   "why": "The anterior fontanelle usually closes between about 12 and 18 months; the posterior one closes within the first 1 to 2 months.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "It is open at birth: the midwife feels it in labour.",
+    "Too late; still open at that age suggests a problem.",
+    "",
+    "That is the posterior fontanelle."
+   ],
+   "tags": [
+    "fontanelles - closure"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "fontanelle-closed-at-birth",
+    "stock-filler",
+    null,
+    "fontanelle-closure"
+   ],
+   "whyNot": [
+    "It is open at birth: the midwife feels it in labour.",
+    "Too late; still open at that age suggests a problem.",
+    null,
+    "That is the posterior fontanelle."
+   ]
+  },
+  {
+   "q": "Around what age does the posterior fontanelle usually close?",
+   "options": [
+    "12-18 months",
+    "1-2 months",
+    "3-4 years",
+    "At birth"
+   ],
+   "answer": 1,
+   "why": "The small posterior fontanelle closes early, in the first 1 to 2 months; the anterior one at about 12 to 18 months.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "That is the anterior fontanelle.",
+    "",
+    "Far too late.",
+    "It is still open at birth, which is how the midwife feels it."
+   ],
+   "tags": [
+    "fontanelles - closure"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "fontanelle-closure",
+    null,
+    "stock-filler",
+    "fontanelle-closed-at-birth"
+   ],
+   "whyNot": [
+    "That is the anterior fontanelle.",
+    null,
+    "Far too late.",
+    "It is still open at birth, which is how the midwife feels it."
+   ]
+  },
+  {
+   "q": "Where is the sphenoidal, or anterolateral, fontanelle?",
+   "options": [
+    "At the lambda",
+    "At the bregma",
+    "At the asterion",
+    "At the pterion"
+   ],
+   "answer": 3,
+   "why": "Besides the two major fontanelles, each side has a sphenoidal (anterolateral) fontanelle at the future pterion and a mastoid (posterolateral) one at the future asterion.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "That is the posterior fontanelle.",
+    "That is the anterior fontanelle.",
+    "That is the mastoid fontanelle.",
+    ""
+   ],
+   "tags": [
+    "fontanelles - lateral"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "posterior-fontanelle",
+    "anterior-fontanelle",
+    "lateral-fontanelles",
+    null
+   ],
+   "whyNot": [
+    "That is the posterior fontanelle.",
+    "That is the anterior fontanelle.",
+    "That is the mastoid fontanelle.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Where is the occipital, or posterior, fontanelle?",
+      "options": [
+       "Coronal meets sagittal",
+       "Lambdoid meets squamous",
+       "Sagittal meets lambdoid",
+       "Coronal meets squamous"
+      ],
+      "answer": 2,
+      "why": "Occipital fontanelle: junction of the sagittal and lambdoid sutures, the future lambda.",
+      "notes": [
+       "That is the frontal fontanelle.",
+       "Near the asterion: site of the mastoid, posterolateral fontanelle, not this one.",
+       "",
+       "Near the pterion: site of the sphenoidal, anterolateral fontanelle, not this one."
+      ],
+      "tags": [
+       "fontanelles - posterior"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Where is the frontal, or anterior, fontanelle?",
+      "options": [
+       "Coronal meets sagittal",
+       "Lambdoid meets squamous",
+       "Coronal meets squamous",
+       "Sagittal meets lambdoid"
+      ],
+      "answer": 0,
+      "why": "Frontal fontanelle: junction of the coronal and sagittal sutures, the future bregma.",
+      "notes": [
+       "",
+       "Near the asterion: site of the mastoid, posterolateral fontanelle, not this one.",
+       "Near the pterion: site of the sphenoidal, anterolateral fontanelle, not this one.",
+       "That is the occipital fontanelle."
+      ],
+      "tags": [
+       "fontanelles - anterior"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Where is the mastoid, or posterolateral, fontanelle?",
+   "options": [
+    "At the asterion",
+    "At the obelion",
+    "At the external occipital protuberance",
+    "At the pterion"
+   ],
+   "answer": 0,
+   "why": "The mastoid (posterolateral) fontanelle lies at the future asterion, where parietal, occipital and mastoid meet; the sphenoidal one at the pterion.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "",
+    "A point on the sagittal suture, no fontanelle.",
+    "The external occipital protuberance, no fontanelle.",
+    "That is the sphenoidal fontanelle."
+   ],
+   "tags": [
+    "fontanelles - lateral"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "obelion",
+    "inion",
+    "lateral-fontanelles"
+   ],
+   "whyNot": [
+    null,
+    "A point on the sagittal suture, no fontanelle.",
+    "The external occipital protuberance, no fontanelle.",
+    "That is the sphenoidal fontanelle."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Where is the obelion?",
+      "options": [
+       "Where the sagittal and lambdoid sutures meet",
+       "On the sagittal suture, by the parietal foramina",
+       "At the external occipital protuberance",
+       "At the H-shaped junction of the temporal fossa"
+      ],
+      "answer": 1,
+      "why": "The obelion lies on the sagittal suture opposite the parietal foramina.",
+      "notes": [
+       "That is lambda.",
+       "",
+       "That is the inion.",
+       "That is the pterion."
+      ],
+      "tags": [
+       "vault landmarks - obelion"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "The inion is another name for the:",
+      "options": [
+       "Meeting point at the asterion",
+       "Junction of the lambdoid sutures",
+       "Internal occipital protuberance",
+       "External occipital protuberance"
+      ],
+      "answer": 3,
+      "why": "The inion is the external occipital protuberance, at the end of the external occipital crest.",
+      "notes": [
+       "The asterion is a lateral point, not the inion.",
+       "That is lambda.",
+       "That is inside the skull, in the posterior fossa.",
+       ""
+      ],
+      "tags": [
+       "vault landmarks - inion"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which dural fold separates the cerebrum from the cerebellum and brainstem?",
+   "options": [
+    "Diaphragma sellae",
+    "Tentorium cerebelli",
+    "Falx cerebelli",
+    "Falx cerebri"
+   ],
+   "answer": 1,
+   "why": "The tentorium cerebelli divides the supratentorial space (cerebrum) from the infratentorial space (cerebellum and brainstem).",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/08.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 8
+    }
+   ],
+   "notes": [
+    "Roof over the pituitary; not in the lecture.",
+    "",
+    "Small fold between the cerebellar hemispheres; not in the lecture.",
+    "Separates the two cerebral hemispheres."
+   ],
+   "tags": [
+    "dura - tentorium cerebelli"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "stock-filler",
+    null,
+    "stock-filler",
+    "falx-cerebri"
+   ],
+   "whyNot": [
+    "Roof over the pituitary; not in the lecture.",
+    null,
+    "Small fold between the cerebellar hemispheres; not in the lecture.",
+    "Separates the two cerebral hemispheres."
+   ],
+   "followUps": {
+    "3": [
+     {
+      "q": "What does the falx cerebri separate?",
+      "options": [
+       "Cerebrum from cerebellum",
+       "Pituitary from the brain",
+       "The two cerebral hemispheres",
+       "The two cerebellar hemispheres"
+      ],
+      "answer": 2,
+      "why": "The falx cerebri, a dural fold attached to the crista galli and foramen cecum, separates the two cerebral hemispheres.",
+      "notes": [
+       "That is the tentorium cerebelli.",
+       "Not the falx cerebri.",
+       "",
+       "Not the falx cerebri."
+      ],
+      "tags": [
+       "dura - falx cerebri"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which dural fold separates the two cerebral hemispheres?",
+   "options": [
+    "Tentorium cerebelli",
+    "Arachnoid granulation",
+    "Pia mater",
+    "Falx cerebri"
+   ],
+   "answer": 3,
+   "why": "The falx cerebri separates the two hemispheres; it attaches in front to the crista galli and foramen cecum.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/08.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 8
+    }
+   ],
+   "notes": [
+    "Separates cerebrum from cerebellum and brainstem.",
+    "Absorbs CSF; not a fold.",
+    "A meninx stuck to the brain, not a dural fold.",
+    ""
+   ],
+   "tags": [
+    "dura - falx cerebri"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "tentorium",
+    "pacchioni",
+    "meninx-pia",
+    null
+   ],
+   "whyNot": [
+    "Separates cerebrum from cerebellum and brainstem.",
+    "Absorbs CSF; not a fold.",
+    "A meninx stuck to the brain, not a dural fold.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What does the tentorium cerebelli separate?",
+      "options": [
+       "Cerebrum from cerebellum and brainstem",
+       "The two cerebral hemispheres",
+       "The two cerebellar hemispheres",
+       "The medulla from the cervical spinal cord"
+      ],
+      "answer": 0,
+      "why": "The tentorium separates the supratentorial cerebrum from the infratentorial cerebellum and brainstem.",
+      "notes": [
+       "",
+       "That is the falx cerebri.",
+       "Not the tentorium.",
+       "No dural fold does this."
+      ],
+      "tags": [
+       "dura - tentorium cerebelli"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Where are the pits of the Pacchioni granulations?",
+      "options": [
+       "Around the margin of the foramen magnum",
+       "Beside the superior sagittal sinus groove",
+       "On the cribriform plate of the ethmoid",
+       "Along the middle meningeal artery grooves"
+      ],
+      "answer": 1,
+      "why": "On either side of the midline superior sagittal sinus groove there are granular pits for the Pacchioni granulations.",
+      "notes": [
+       "Not where the lecture places them.",
+       "",
+       "That carries the olfactory nerves.",
+       "Those grooves are lateral and carry the artery."
+      ],
+      "tags": [
+       "inner vault - Pacchioni granulations"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which meninx is the thinnest and stuck to the brain?",
+      "options": [
+       "Arachnoid mater",
+       "Pericranium",
+       "Dura mater",
+       "Pia mater"
+      ],
+      "answer": 3,
+      "why": "From outside in: dura, arachnoid, pia. The pia is the innermost, thinnest layer.",
+      "notes": [
+       "The middle layer.",
+       "Outside the skull; not a meninx.",
+       "The outermost, toughest layer.",
+       ""
+      ],
+      "tags": [
+       "meninges - pia mater"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which meninx forms the walls of the venous sinuses?",
+   "options": [
+    "Arachnoid mater",
+    "Pericranium",
+    "Dura mater",
+    "Pia mater"
+   ],
+   "answer": 2,
+   "why": "The dura, the toughest layer, lines the skull, forms the walls of the venous sinuses and sends the falx cerebri and tentorium cerebelli.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/08.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 8
+    }
+   ],
+   "notes": [
+    "The middle membrane.",
+    "The periosteum outside the skull.",
+    "",
+    "The innermost, on the brain surface."
+   ],
+   "tags": [
+    "meninges - dura mater"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "stock-filler",
+    "pericranium",
+    null,
+    "meninx-pia"
+   ],
+   "whyNot": [
+    "The middle membrane.",
+    "The periosteum outside the skull.",
+    null,
+    "The innermost, on the brain surface."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "What is the pericranium?",
+      "options": [
+       "Spongy layer inside vault bones",
+       "Membrane over the fontanelles",
+       "Periosteum of the outer skull",
+       "Outer layer of the dura"
+      ],
+      "answer": 2,
+      "why": "The exocranial surface is covered by a periosteum called the pericranium.",
+      "notes": [
+       "That is the diploe.",
+       "Not the lecture's definition.",
+       "",
+       "The dura is inside the skull."
+      ],
+      "tags": [
+       "skull surfaces - pericranium"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which meninx is the thinnest and stuck to the brain?",
+      "options": [
+       "Pia mater",
+       "Dura mater",
+       "Arachnoid mater",
+       "Pericranium"
+      ],
+      "answer": 0,
+      "why": "From outside in: dura, arachnoid, pia. The pia is the innermost, thinnest layer.",
+      "notes": [
+       "",
+       "The outermost, toughest layer.",
+       "The middle layer.",
+       "Outside the skull; not a meninx."
+      ],
+      "tags": [
+       "meninges - pia mater"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In which order do the meninges lie, from outside in?",
+   "options": [
+    "Dura, arachnoid, pia",
+    "Dura, pia, arachnoid",
+    "Pia, arachnoid, dura",
+    "Arachnoid, dura, pia"
+   ],
+   "answer": 0,
+   "why": "Dura mater (toughest, against the skull), arachnoid mater (middle), pia mater (thinnest, on the brain).",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/08.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 8
+    }
+   ],
+   "notes": [
+    "",
+    "The arachnoid lies between dura and pia.",
+    "The reverse order.",
+    "The dura is the outermost."
+   ],
+   "tags": [
+    "meninges - order"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "meninges-order",
+    "meninges-order",
+    "meninges-order"
+   ],
+   "whyNot": [
+    null,
+    "The arachnoid lies between dura and pia.",
+    "The reverse order.",
+    "The dura is the outermost."
+   ]
+  },
+  {
+   "q": "Which bones form the calvaria laterally?",
+   "options": [
     "Greater wing of sphenoid",
+    "Lesser wing of sphenoid",
     "Temporal squama",
-    "Occipital"
+    "Parietal bones"
    ],
    "answers": [
     0,
-    1,
     2,
     3
    ],
-   "why": "The pterion is the H-shaped junction of the frontal, parietal, greater wing of the sphenoid and squamous temporal bones in the temporal fossa.",
-   "notes": [
-    "Part of the H.",
-    "Part of the H.",
-    "Part of the H.",
-    "Part of the H.",
-    "The occipital meets at the asterion, further back."
-   ],
+   "multi": true,
+   "why": "Laterally the vault is the two parietals, the temporal squama and the surface of the greater wing of the sphenoid. The frontal squama is in front, the upper occipital squama behind.",
    "slides": [
-    {
-     "src": "files/slides/anat3-skull-tutorial/15.jpg",
-     "lec": "Neuroanatomy tutorial: osteology of the skull",
-     "n": 15
-    },
-    {
-     "src": "files/slides/anat3-skull-tutorial/16.jpg",
-     "lec": "Neuroanatomy tutorial: osteology of the skull",
-     "n": 16
-    }
-   ]
-  },
-  {
-   "q": "A blow to the side of the head fractures the pterion. Which complication is most feared?",
-   "options": [
-    "Epidural haematoma",
-    "Subdural haematoma from torn bridging veins",
-    "CSF leak through the nose",
-    "Pituitary injury in the sella turcica"
-   ],
-   "answer": 0,
-   "why": "The branches of the middle meningeal artery groove the inner skull at the pterion; a fracture tears it and blood collects between bone and dura: an epidural haematoma, a neurosurgical emergency.",
-   "notes": [
-    "From the middle meningeal artery: blood between skull and dura.",
-    "Subdural bleeds come from veins, usually without this fracture pattern.",
-    "Nasal CSF leak points to the anterior fossa.",
-    "The sella is in the midline of the middle fossa, far from the pterion."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/anat3-skull-tutorial/22.jpg",
-     "lec": "Neuroanatomy tutorial: osteology of the skull",
-     "n": 22
-    },
     {
      "src": "files/slides/anat3-skull-tutorial/10.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 10
     }
    ],
-   "links": [
-    "fa-neural"
-   ]
+   "notes": [
+    "",
+    "The lesser wing lies inside, at the back of the anterior fossa.",
+    "",
+    ""
+   ],
+   "tags": [
+    "vault - bones"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "lesser-wing",
+    null,
+    null
+   ],
+   "whyNot": [
+    null,
+    "The lesser wing lies inside, at the back of the anterior fossa.",
+    null,
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "The lesser wings of the sphenoid mark:",
+      "options": [
+       "The floor of the temporal fossa",
+       "The front edge of the posterior fossa",
+       "The side walls of the middle fossa",
+       "The back edge of the anterior fossa"
+      ],
+      "answer": 3,
+      "why": "The anterior fossa is bounded in front by the vertical frontal and behind by the lesser wings of the sphenoid.",
+      "notes": [
+       "Not a lesser-wing role.",
+       "That is the petrous temporal.",
+       "Those are the greater wings and temporal squama.",
+       ""
+      ],
+      "tags": [
+       "anterior fossa - boundaries"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which part of the occipital bone belongs to the vault?",
+   "options": [
+    "Basilar part of the occipital",
+    "Occipital condyles",
+    "Lateral masses",
+    "Upper occipital squama"
+   ],
+   "answer": 3,
+   "why": "Posteriorly the vault is the upper part of the occipital squama; the basilar part and lateral masses belong to the base.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
+    }
+   ],
+   "notes": [
+    "Part of the base; it forms the clivus.",
+    "On the lateral masses, at the base.",
+    "Part of the base, around the foramen magnum.",
+    ""
+   ],
+   "tags": [
+    "vault - bones"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "clivus",
+    "condyles-atlas",
+    "occipital-triangle",
+    null
+   ],
+   "whyNot": [
+    "Part of the base; it forms the clivus.",
+    "On the lateral masses, at the base.",
+    "Part of the base, around the foramen magnum.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What forms the clivus?",
+      "options": [
+       "The petrous temporal and the occipital squama",
+       "Orbital plates of the frontal bone",
+       "Basilar occipital fused to the sphenoid",
+       "The two lesser wings of the sphenoid"
+      ],
+      "answer": 2,
+      "why": "The basilar part of the occipital, fused to the sphenoid at the sella turcica, forms the clivus, also called the basilar groove.",
+      "notes": [
+       "They bound the posterior fossa but do not form the clivus.",
+       "Anterior fossa.",
+       "",
+       "Anterior fossa."
+      ],
+      "tags": [
+       "posterior fossa - clivus"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "The occipital condyles articulate with the:",
+      "options": [
+       "Atlas, C1",
+       "Mandible",
+       "Axis, C2",
+       "Temporal bone"
+      ],
+      "answer": 0,
+      "why": "The occipital condyles, on the lateral masses, sit on the superior articular facets of the atlas.",
+      "notes": [
+       "",
+       "The mandible meets the temporal glenoid cavity.",
+       "The axis articulates with the atlas, not the skull.",
+       "Not a condylar joint."
+      ],
+      "tags": [
+       "occipital bone - condyles"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What lies in the posteromedial triangle of the outer base?",
+      "options": [
+       "Mastoid process of the temporal",
+       "Occipital condyles",
+       "Styloid process",
+       "Glenoid cavity"
+      ],
+      "answer": 1,
+      "why": "The posteromedial triangle holds the lateral masses of the occipital with the condyles and the anterior and posterior condylar foramina.",
+      "notes": [
+       "Anterolateral triangle.",
+       "",
+       "Anterolateral triangle.",
+       "Anterolateral triangle."
+      ],
+      "tags": [
+       "outer base - posteromedial triangle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "What fills the space between the two compact plates of the vault bones?",
    "options": [
-    "Diploe crossed by diploic veins",
-    "Dura mater with venous sinuses",
     "Arachnoid granulations",
-    "Cartilage that ossifies after birth"
+    "Cartilage that ossifies after birth",
+    "Diploe crossed by diploic veins",
+    "Dura mater with venous sinuses"
    ],
-   "answer": 0,
-   "why": "Vault bones are two compact plates with spongy bone (diploe) between them, crossed by diploic veins.",
-   "notes": [
-    "Spongy bone with diploic veins.",
-    "The dura lines the inner surface; it is not inside the bone.",
-    "These sit in pits on the inner surface.",
-    "The vault is membranous, not cartilaginous; the base goes through cartilage."
-   ],
+   "answer": 2,
+   "why": "Vault bones are two compact plates with spongy bone, the diploe, between them, crossed by diploic veins.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/10.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 10
     }
-   ]
+   ],
+   "notes": [
+    "These sit in pits on the inner surface.",
+    "The vault is membranous, not cartilaginous; the base goes through cartilage.",
+    "",
+    "The dura lines the inner surface; it is not inside the bone."
+   ],
+   "tags": [
+    "vault - diploe"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "pacchioni",
+    "vault-cartilage",
+    null,
+    "meninx-dura"
+   ],
+   "whyNot": [
+    "These sit in pits on the inner surface.",
+    "The vault is membranous, not cartilaginous; the base goes through cartilage.",
+    null,
+    "The dura lines the inner surface; it is not inside the bone."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Where are the pits of the Pacchioni granulations?",
+      "options": [
+       "On the cribriform plate of the ethmoid",
+       "Along the middle meningeal artery grooves",
+       "Around the margin of the foramen magnum",
+       "Beside the superior sagittal sinus groove"
+      ],
+      "answer": 3,
+      "why": "On either side of the midline superior sagittal sinus groove there are granular pits for the Pacchioni granulations.",
+      "notes": [
+       "That carries the olfactory nerves.",
+       "Those grooves are lateral and carry the artery.",
+       "Not where the lecture places them.",
+       ""
+      ],
+      "tags": [
+       "inner vault - Pacchioni granulations"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which part of the skull passes through a cartilage stage?",
+      "options": [
+       "The base",
+       "The parietal bones",
+       "The vault",
+       "The frontal squama"
+      ],
+      "answer": 0,
+      "why": "Both start membranous; the base soon turns into cartilage, while the vault stays membranous and ossifies directly.",
+      "notes": [
+       "",
+       "Vault bones, so membranous.",
+       "The vault stays membranous until it ossifies.",
+       "Vault bone, so membranous."
+      ],
+      "tags": [
+       "skull - development"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which meninx sends the falx cerebri and tentorium cerebelli?",
+      "options": [
+       "Pericranium",
+       "Dura mater",
+       "Arachnoid mater",
+       "Pia mater"
+      ],
+      "answer": 1,
+      "why": "The dura, the toughest and outermost meninx, lines the skull, forms the walls of the venous sinuses and sends the partitions.",
+      "notes": [
+       "Outside the skull; not a meninx.",
+       "",
+       "The middle membrane; it forms no partitions.",
+       "Stuck to the brain surface."
+      ],
+      "tags": [
+       "meninges - dura mater"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What happens to the sutures of the vault as growth proceeds?",
+   "options": [
+    "They ossify and disappear",
+    "They turn into cartilage",
+    "They stay fibrous for life",
+    "They widen into fontanelles"
+   ],
+   "answer": 0,
+   "why": "The flat vault bones are joined by sutures, which gradually ossify and disappear as growth progresses.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
+    }
+   ],
+   "notes": [
+    "",
+    "The vault does not pass through cartilage.",
+    "The lecture says they ossify progressively.",
+    "Widening is a sign of hydrocephalus, not normal growth."
+   ],
+   "tags": [
+    "vault - sutures"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "vault-cartilage",
+    "sutures-permanent",
+    "hydrocephalus-skull"
+   ],
+   "whyNot": [
+    null,
+    "The vault does not pass through cartilage.",
+    "The lecture says they ossify progressively.",
+    "Widening is a sign of hydrocephalus, not normal growth."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which part of the skull passes through a cartilage stage?",
+      "options": [
+       "The base",
+       "The frontal squama",
+       "The parietal bones",
+       "The vault"
+      ],
+      "answer": 0,
+      "why": "Both start membranous; the base soon turns into cartilage, while the vault stays membranous and ossifies directly.",
+      "notes": [
+       "",
+       "Vault bone, so membranous.",
+       "Vault bones, so membranous.",
+       "The vault stays membranous until it ossifies."
+      ],
+      "tags": [
+       "skull - development"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What does hydrocephalus do to an infant's skull?",
+      "options": [
+       "Thickens the diploe of the vault bones",
+       "Closes the anterior fontanelle",
+       "Separates sutures, widens fontanelles",
+       "Fuses the sutures too early"
+      ],
+      "answer": 2,
+      "why": "Suture separation and fontanelle widening can be seen in hydrocephalus.",
+      "notes": [
+       "Not a sign the lecture gives.",
+       "The opposite: the fontanelle widens.",
+       "",
+       "That is craniosynostosis."
+      ],
+      "tags": [
+       "clinical - hydrocephalus"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "What do the Pacchioni granulations on the inner vault do?",
    "options": [
-    "Absorb cerebrospinal fluid",
     "Produce cerebrospinal fluid",
+    "Absorb cerebrospinal fluid",
     "Drain the diploic veins",
     "Anchor the falx cerebri"
    ],
-   "answer": 0,
-   "why": "The arachnoid (Pacchioni) granulations sit in pits beside the superior sagittal sinus and return CSF to the venous blood.",
-   "notes": [
-    "CSF absorption into the sinus.",
-    "CSF is made by the choroid plexuses in the ventricles.",
-    "Diploic veins run inside the bone.",
-    "The falx attaches to the crista galli and foramen cecum."
-   ],
+   "answer": 1,
+   "why": "The Pacchioni (arachnoid) granulations sit in pits beside the superior sagittal sinus and return CSF to the venous blood.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/10.jpg",
@@ -42834,83 +44870,961 @@ SINA.lectures["anat3-skull-tutorial"] = {
    ],
    "links": [
     "anat3-ventricles"
-   ]
+   ],
+   "notes": [
+    "CSF is made by the choroid plexuses in the ventricles.",
+    "",
+    "Diploic veins run inside the bone.",
+    "The falx attaches to the crista galli and foramen cecum."
+   ],
+   "tags": [
+    "inner vault - Pacchioni granulations"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "csf-production",
+    null,
+    "diploe",
+    "falx-cerebri"
+   ],
+   "whyNot": [
+    "CSF is made by the choroid plexuses in the ventricles.",
+    null,
+    "Diploic veins run inside the bone.",
+    "The falx attaches to the crista galli and foramen cecum."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Where is cerebrospinal fluid mainly produced?",
+      "options": [
+       "Arachnoid granulations",
+       "Choroid plexuses",
+       "Dural venous sinuses",
+       "Diploic veins"
+      ],
+      "answer": 1,
+      "why": "The choroid plexuses in the ventricles make CSF; the Pacchioni (arachnoid) granulations absorb it into the venous sinuses.",
+      "notes": [
+       "They absorb CSF; they do not make it.",
+       "",
+       "The sinuses receive absorbed CSF.",
+       "They drain the diploe."
+      ],
+      "tags": [
+       "CSF - production vs absorption"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What is the diploe?",
+      "options": [
+       "Periosteum on the outer vault",
+       "Dura mater lining the inner vault surface",
+       "Cartilage of the skull base",
+       "Spongy bone between two compact plates"
+      ],
+      "answer": 3,
+      "why": "Vault bones are two compact plates with spongy bone, the diploe, between them, crossed by diploic veins.",
+      "notes": [
+       "That is the pericranium.",
+       "The dura lines the bone; it is not inside it.",
+       "The diploe is bone, in the vault.",
+       ""
+      ],
+      "tags": [
+       "vault - diploe"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What does the falx cerebri separate?",
+      "options": [
+       "The two cerebral hemispheres",
+       "Cerebrum from cerebellum",
+       "Pituitary from the brain",
+       "The two cerebellar hemispheres"
+      ],
+      "answer": 0,
+      "why": "The falx cerebri, a dural fold attached to the crista galli and foramen cecum, separates the two cerebral hemispheres.",
+      "notes": [
+       "",
+       "That is the tentorium cerebelli.",
+       "Not the falx cerebri.",
+       "Not the falx cerebri."
+      ],
+      "tags": [
+       "dura - falx cerebri"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "Which grooves run in the midline of the inner surface of the calvaria?",
+   "q": "Which groove runs in the midline of the inner surface of the calvaria?",
    "options": [
-    "Superior sagittal sinus",
-    "Middle meningeal artery",
     "Transverse sinus",
-    "Sigmoid sinus"
+    "Middle meningeal artery",
+    "Sigmoid sinus",
+    "Superior sagittal sinus"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "The midline groove is the superior sagittal sinus; the middle meningeal artery grooves are lateral.",
-   "notes": [
-    "Midline, front to back.",
-    "These grooves are lateral.",
-    "On the occipital squama, posterior fossa.",
-    "Posterior fossa, behind the petrous bone."
-   ],
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/10.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 10
     }
-   ]
+   ],
+   "notes": [
+    "On the occipital squama, in the posterior fossa.",
+    "These grooves are lateral.",
+    "Posterior fossa, not the calvaria.",
+    ""
+   ],
+   "tags": [
+    "inner vault - superior sagittal sinus"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "stock-filler",
+    "mma-groove",
+    "stock-filler",
+    null
+   ],
+   "whyNot": [
+    "On the occipital squama, in the posterior fossa.",
+    "These grooves are lateral.",
+    "Posterior fossa, not the calvaria.",
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Where are the middle meningeal artery grooves on the inner calvaria?",
+      "options": [
+       "On the cribriform plate",
+       "In the midline",
+       "Lateral",
+       "Around the foramen magnum"
+      ],
+      "answer": 2,
+      "why": "The midline groove is the superior sagittal sinus; the branches of the middle meningeal artery groove the lateral parts.",
+      "notes": [
+       "Not on the calvaria.",
+       "The midline groove is the superior sagittal sinus.",
+       "",
+       "Not on the calvaria."
+      ],
+      "tags": [
+       "inner vault - middle meningeal grooves"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "The olfactory bulb rests on which part of the anterior cranial fossa?",
+   "q": "The endocranial base lies below a horizontal line through which points?",
    "options": [
-    "Cribriform plate of the ethmoid",
-    "Orbital part of the frontal bone",
-    "Lesser wing of the sphenoid",
-    "Sella turcica"
+    "Nasion, pterion, asterion and external occipital crest",
+    "Bizygomatic and bimastoid lines",
+    "Frontal eminence, occipital protuberance, petrous edge",
+    "Bregma, lambda and asterion"
    ],
-   "answer": 0,
-   "why": "On each side of the crista galli lies the cribriform plate of the ethmoid; the olfactory nerves pass through it to the bulb.",
-   "notes": [
-    "Its holes carry the olfactory nerves.",
-    "Forms most of the fossa floor, lateral to the ethmoid.",
-    "Marks the back edge of the anterior fossa.",
-    "The sella is in the middle fossa and holds the pituitary."
-   ],
+   "answer": 2,
+   "why": "The base is the part of the skull below a horizontal line through the mid-frontal eminence, the external occipital protuberance and the superior edge of the petrous temporal.",
    "slides": [
-    {
-     "src": "files/slides/anat3-skull-tutorial/12.jpg",
-     "lec": "Neuroanatomy tutorial: osteology of the skull",
-     "n": 12
-    },
     {
      "src": "files/slides/anat3-skull-tutorial/11.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 11
     }
    ],
-   "links": [
-    "anat3-nasal-cavity"
-   ]
+   "notes": [
+    "Not the line the lecture uses.",
+    "Those divide the outer base, not vault from base.",
+    "",
+    "Points of the vault."
+   ],
+   "tags": [
+    "inner base - definition"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "stock-filler",
+    "bizygomatic",
+    null,
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Not the line the lecture uses.",
+    "Those divide the outer base, not vault from base.",
+    null,
+    "Points of the vault."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which line separates the facial part from the middle part of the outer base?",
+      "options": [
+       "Inferior temporal line",
+       "Superior temporal line",
+       "Bimastoid line",
+       "Bizygomatic line"
+      ],
+      "answer": 3,
+      "why": "Bizygomatic line in front (just behind the pterygoid processes and nasal fossae); bimastoid line behind.",
+      "notes": [
+       "On the side of the vault.",
+       "On the side of the vault.",
+       "Separates the middle from the posterior part.",
+       ""
+      ],
+      "tags": [
+       "outer base - dividing lines"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "Which structures pass through the optic canal? (choose all)",
+   "q": "What bounds the anterior cranial fossa in front?",
    "options": [
-    "Optic nerve",
-    "Ophthalmic artery",
-    "Ophthalmic veins",
-    "Oculomotor nerve"
+    "Vertical part of the frontal bone",
+    "The nasal bones",
+    "Lesser wings of the sphenoid",
+    "Cribriform plate of the ethmoid bone"
+   ],
+   "answer": 0,
+   "why": "The anterior fossa is bounded in front by the vertical portion of the frontal bone and behind by the lesser wings of the sphenoid.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "",
+    "Facial bones, outside the cranial cavity.",
+    "They bound it behind.",
+    "In the floor, either side of the crista galli."
+   ],
+   "tags": [
+    "anterior fossa - boundaries"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "stock-filler",
+    "lesser-wing",
+    "cribriform"
+   ],
+   "whyNot": [
+    null,
+    "Facial bones, outside the cranial cavity.",
+    "They bound it behind.",
+    "In the floor, either side of the crista galli."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "The lesser wings of the sphenoid mark:",
+      "options": [
+       "The floor of the temporal fossa",
+       "The back edge of the anterior fossa",
+       "The front edge of the posterior fossa",
+       "The side walls of the middle fossa"
+      ],
+      "answer": 1,
+      "why": "The anterior fossa is bounded in front by the vertical frontal and behind by the lesser wings of the sphenoid.",
+      "notes": [
+       "Not a lesser-wing role.",
+       "",
+       "That is the petrous temporal.",
+       "Those are the greater wings and temporal squama."
+      ],
+      "tags": [
+       "anterior fossa - boundaries"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "The cribriform plate belongs to which bone?",
+      "options": [
+       "Ethmoid",
+       "Frontal",
+       "Occipital",
+       "Sphenoid"
+      ],
+      "answer": 0,
+      "why": "On either side of the crista galli lies the cribriform plate of the ethmoid; the olfactory bulb rests on it.",
+      "notes": [
+       "",
+       "The frontal gives the orbital parts beside it.",
+       "In the posterior fossa.",
+       "The sphenoid lies behind it."
+      ],
+      "tags": [
+       "anterior fossa - cribriform plate"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What bounds the anterior cranial fossa behind?",
+   "options": [
+    "Greater wings of the sphenoid",
+    "Posterior clinoid processes",
+    "Crest of the petrous temporal",
+    "Lesser wings of the sphenoid"
+   ],
+   "answer": 3,
+   "why": "The lesser wings of the sphenoid form the back edge of the anterior fossa.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "They form the lateral parts of the middle fossa.",
+    "They bound the middle fossa behind.",
+    "It bounds the middle fossa behind.",
+    ""
+   ],
+   "tags": [
+    "anterior fossa - boundaries"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "greater-wing",
+    "fossa-boundaries",
+    "fossa-boundaries",
+    null
+   ],
+   "whyNot": [
+    "They form the lateral parts of the middle fossa.",
+    "They bound the middle fossa behind.",
+    "It bounds the middle fossa behind.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The greater wings of the sphenoid form:",
+      "options": [
+       "The back edge of the anterior cranial fossa",
+       "The midline of the anterior fossa",
+       "The lateral parts of the middle fossa",
+       "The floor of the posterior fossa"
+      ],
+      "answer": 2,
+      "why": "Laterally the middle fossa is the greater wings of the sphenoid and the temporal squama.",
+      "notes": [
+       "That is the lesser wings.",
+       "That is the crista galli and cribriform plate.",
+       "",
+       "That is the occipital bone."
+      ],
+      "tags": [
+       "middle fossa - lateral parts"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which bone forms most of the floor of the anterior cranial fossa?",
+   "options": [
+    "Lesser wing of the sphenoid",
+    "Orbital part of the frontal",
+    "Body of the sphenoid",
+    "Cribriform plate of the ethmoid"
+   ],
+   "answer": 1,
+   "why": "The majority of the anterior fossa's surface is the orbital part of the frontal bone; the ethmoid is a narrow midline strip and the sphenoid lies centrally behind.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Only its back edge.",
+    "",
+    "Only the central back part.",
+    "A narrow strip either side of the crista galli."
+   ],
+   "tags": [
+    "anterior fossa - floor"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "lesser-wing",
+    null,
+    "stock-filler",
+    "cribriform"
+   ],
+   "whyNot": [
+    "Only its back edge.",
+    null,
+    "Only the central back part.",
+    "A narrow strip either side of the crista galli."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The lesser wings of the sphenoid mark:",
+      "options": [
+       "The floor of the temporal fossa",
+       "The back edge of the anterior fossa",
+       "The front edge of the posterior fossa",
+       "The side walls of the middle fossa"
+      ],
+      "answer": 1,
+      "why": "The anterior fossa is bounded in front by the vertical frontal and behind by the lesser wings of the sphenoid.",
+      "notes": [
+       "Not a lesser-wing role.",
+       "",
+       "That is the petrous temporal.",
+       "Those are the greater wings and temporal squama."
+      ],
+      "tags": [
+       "anterior fossa - boundaries"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "The cribriform plate belongs to which bone?",
+      "options": [
+       "Frontal",
+       "Sphenoid",
+       "Occipital",
+       "Ethmoid"
+      ],
+      "answer": 3,
+      "why": "On either side of the crista galli lies the cribriform plate of the ethmoid; the olfactory bulb rests on it.",
+      "notes": [
+       "The frontal gives the orbital parts beside it.",
+       "The sphenoid lies behind it.",
+       "In the posterior fossa.",
+       ""
+      ],
+      "tags": [
+       "anterior fossa - cribriform plate"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is attached to the crista galli and the foramen cecum?",
+   "options": [
+    "Falx cerebri",
+    "Olfactory bulb",
+    "Tentorium cerebelli",
+    "Pituitary stalk"
+   ],
+   "answer": 0,
+   "why": "In the anterior fossa midline, the crista galli and foramen cecum give attachment to the falx cerebri.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "",
+    "Rests on the cribriform plate beside the crista.",
+    "Attaches further back, along the petrous crest region and transverse sinus groove.",
+    "In the sella turcica, middle fossa."
+   ],
+   "tags": [
+    "anterior fossa - crista galli"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "cribriform",
+    "tentorium",
+    "sella"
+   ],
+   "whyNot": [
+    null,
+    "Rests on the cribriform plate beside the crista.",
+    "Attaches further back, along the petrous crest region and transverse sinus groove.",
+    "In the sella turcica, middle fossa."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "The cribriform plate belongs to which bone?",
+      "options": [
+       "Frontal",
+       "Occipital",
+       "Ethmoid",
+       "Sphenoid"
+      ],
+      "answer": 2,
+      "why": "On either side of the crista galli lies the cribriform plate of the ethmoid; the olfactory bulb rests on it.",
+      "notes": [
+       "The frontal gives the orbital parts beside it.",
+       "In the posterior fossa.",
+       "",
+       "The sphenoid lies behind it."
+      ],
+      "tags": [
+       "anterior fossa - cribriform plate"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What does the tentorium cerebelli separate?",
+      "options": [
+       "The two cerebellar hemispheres",
+       "The medulla from the cervical spinal cord",
+       "The two cerebral hemispheres",
+       "Cerebrum from cerebellum and brainstem"
+      ],
+      "answer": 3,
+      "why": "The tentorium separates the supratentorial cerebrum from the infratentorial cerebellum and brainstem.",
+      "notes": [
+       "Not the tentorium.",
+       "No dural fold does this.",
+       "That is the falx cerebri.",
+       ""
+      ],
+      "tags": [
+       "dura - tentorium cerebelli"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What does the sella turcica house?",
+      "options": [
+       "Pituitary gland",
+       "Olfactory bulb and tract",
+       "Brainstem",
+       "Pineal gland"
+      ],
+      "answer": 0,
+      "why": "The sella turcica of the sphenoid, in the middle fossa, houses the pituitary gland.",
+      "notes": [
+       "",
+       "On the cribriform plate.",
+       "Lies on the clivus, in the posterior fossa.",
+       "Not in bone: part of the epithalamus."
+      ],
+      "tags": [
+       "middle fossa - sella turcica"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which features lie in the midline of the anterior cranial fossa?",
+   "options": [
+    "Clivus",
+    "Crista galli",
+    "Sella turcica",
+    "Foramen cecum"
    ],
    "answers": [
-    0,
-    1
+    1,
+    3
    ],
-   "why": "The optic canal carries the optic nerve and the ophthalmic artery; the ophthalmic veins and the oculomotor nerve use the superior orbital fissure.",
+   "multi": true,
+   "why": "Anterior fossa midline: crista galli and foramen cecum. The sella is in the middle fossa, the clivus in the posterior fossa.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
    "notes": [
-    "Cranial nerve II.",
-    "Branch of the internal carotid.",
-    "Superior orbital fissure.",
-    "Superior orbital fissure."
+    "Posterior fossa.",
+    "",
+    "Middle fossa.",
+    ""
    ],
+   "tags": [
+    "anterior fossa - midline"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "clivus",
+    null,
+    "sella",
+    null
+   ],
+   "whyNot": [
+    "Posterior fossa.",
+    null,
+    "Middle fossa.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What forms the clivus?",
+      "options": [
+       "The petrous temporal and the occipital squama",
+       "Basilar occipital fused to the sphenoid",
+       "The two lesser wings of the sphenoid",
+       "Orbital plates of the frontal bone"
+      ],
+      "answer": 1,
+      "why": "The basilar part of the occipital, fused to the sphenoid at the sella turcica, forms the clivus, also called the basilar groove.",
+      "notes": [
+       "They bound the posterior fossa but do not form the clivus.",
+       "",
+       "Anterior fossa.",
+       "Anterior fossa."
+      ],
+      "tags": [
+       "posterior fossa - clivus"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What does the sella turcica house?",
+      "options": [
+       "Pituitary gland",
+       "Pineal gland",
+       "Olfactory bulb and tract",
+       "Brainstem"
+      ],
+      "answer": 0,
+      "why": "The sella turcica of the sphenoid, in the middle fossa, houses the pituitary gland.",
+      "notes": [
+       "",
+       "Not in bone: part of the epithalamus.",
+       "On the cribriform plate.",
+       "Lies on the clivus, in the posterior fossa."
+      ],
+      "tags": [
+       "middle fossa - sella turcica"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What passes through the cribriform plate of the ethmoid?",
+   "options": [
+    "Ophthalmic artery",
+    "Ophthalmic nerve V1",
+    "Olfactory nerves",
+    "Optic nerve"
+   ],
+   "answer": 2,
+   "why": "The olfactory bulb rests on the cribriform plate of the ethmoid and receives the olfactory nerves through it.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Optic canal.",
+    "Superior orbital fissure.",
+    "",
+    "Optic canal."
+   ],
+   "tags": [
+    "anterior fossa - cribriform plate"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "optic-canal",
+    "sof",
+    null,
+    "optic-canal"
+   ],
+   "whyNot": [
+    "Optic canal.",
+    "Superior orbital fissure.",
+    null,
+    "Optic canal."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which artery passes through the optic canal?",
+      "options": [
+       "Middle meningeal artery",
+       "Internal carotid artery",
+       "Accessory meningeal artery",
+       "Ophthalmic artery"
+      ],
+      "answer": 3,
+      "why": "The optic canal carries the optic nerve and the ophthalmic artery.",
+      "notes": [
+       "Foramen spinosum.",
+       "Carotid canal.",
+       "Foramen ovale.",
+       ""
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which cranial nerve passes through the optic canal?",
+      "options": [
+       "Cranial nerve III",
+       "Cranial nerve II",
+       "Cranial nerve VI",
+       "Cranial nerve IV"
+      ],
+      "answer": 1,
+      "why": "Cranial nerve II and the ophthalmic artery use the optic canal; III, IV, V1 and VI use the superior orbital fissure.",
+      "notes": [
+       "Superior orbital fissure.",
+       "",
+       "Superior orbital fissure.",
+       "Superior orbital fissure."
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which nerve passes through the superior orbital fissure?",
+      "options": [
+       "Mandibular nerve",
+       "Optic nerve",
+       "Abducens nerve",
+       "Maxillary nerve"
+      ],
+      "answer": 2,
+      "why": "The superior orbital fissure carries III, IV, V1, VI, the ophthalmic veins and sympathetic fibres.",
+      "notes": [
+       "Foramen ovale.",
+       "Optic canal.",
+       "",
+       "Foramen rotundum."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which veins pass through the superior orbital fissure?",
+      "options": [
+       "Ophthalmic veins",
+       "Diploic veins",
+       "Middle meningeal veins",
+       "Vertebral veins"
+      ],
+      "answer": 0,
+      "why": "The ophthalmic veins pass through the superior orbital fissure with III, IV, V1 and VI.",
+      "notes": [
+       "",
+       "They run inside the vault bones.",
+       "Foramen spinosum.",
+       "Foramen magnum region, not the orbit."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which artery passes through the optic canal?",
+      "options": [
+       "Accessory meningeal artery",
+       "Middle meningeal artery",
+       "Internal carotid artery",
+       "Ophthalmic artery"
+      ],
+      "answer": 3,
+      "why": "The optic canal carries the optic nerve and the ophthalmic artery.",
+      "notes": [
+       "Foramen ovale.",
+       "Foramen spinosum.",
+       "Carotid canal.",
+       ""
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which cranial nerve passes through the optic canal?",
+      "options": [
+       "Cranial nerve III",
+       "Cranial nerve VI",
+       "Cranial nerve II",
+       "Cranial nerve IV"
+      ],
+      "answer": 2,
+      "why": "Cranial nerve II and the ophthalmic artery use the optic canal; III, IV, V1 and VI use the superior orbital fissure.",
+      "notes": [
+       "Superior orbital fissure.",
+       "Superior orbital fissure.",
+       "",
+       "Superior orbital fissure."
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "On which bone is the optic canal?",
+   "options": [
+    "Ethmoid",
+    "Temporal",
+    "Frontal",
+    "Sphenoid"
+   ],
+   "answer": 3,
+   "why": "The optic canal is centrally located on the sphenoid bone, at the back of the anterior fossa.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "The ethmoid gives the cribriform plate.",
+    "Middle and posterior fossae, far from the orbit.",
+    "The frontal gives the orbital parts.",
+    ""
+   ],
+   "tags": [
+    "optic canal - bone"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "cribriform",
+    "stock-filler",
+    "orbital-frontal",
+    null
+   ],
+   "whyNot": [
+    "The ethmoid gives the cribriform plate.",
+    "Middle and posterior fossae, far from the orbit.",
+    "The frontal gives the orbital parts.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The cribriform plate belongs to which bone?",
+      "options": [
+       "Frontal",
+       "Sphenoid",
+       "Occipital",
+       "Ethmoid"
+      ],
+      "answer": 3,
+      "why": "On either side of the crista galli lies the cribriform plate of the ethmoid; the olfactory bulb rests on it.",
+      "notes": [
+       "The frontal gives the orbital parts beside it.",
+       "The sphenoid lies behind it.",
+       "In the posterior fossa.",
+       ""
+      ],
+      "tags": [
+       "anterior fossa - cribriform plate"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "The orbital part of the frontal bone forms:",
+      "options": [
+       "The back edge of the anterior fossa",
+       "Most of the anterior fossa floor",
+       "The clivus of the posterior fossa",
+       "The floor of the middle fossa"
+      ],
+      "answer": 1,
+      "why": "The majority of the anterior fossa's surface is the orbital part of the frontal bone.",
+      "notes": [
+       "That is the lesser wing of the sphenoid.",
+       "",
+       "That is basilar occipital and sphenoid.",
+       "That is the sphenoid and temporal bones."
+      ],
+      "tags": [
+       "anterior fossa - floor"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which structures pass through the optic canal?",
+   "options": [
+    "Ophthalmic veins",
+    "Oculomotor nerve",
+    "Cranial nerve II",
+    "Ophthalmic artery"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The optic canal carries the optic nerve, cranial nerve II, and the ophthalmic artery; the ophthalmic veins and the oculomotor nerve use the superior orbital fissure.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/12.jpg",
@@ -42920,31 +45834,492 @@ SINA.lectures["anat3-skull-tutorial"] = {
    ],
    "links": [
     "anat3-orbit"
+   ],
+   "notes": [
+    "Superior orbital fissure.",
+    "Superior orbital fissure.",
+    "",
+    ""
+   ],
+   "tags": [
+    "optic canal - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "sof",
+    "sof",
+    null,
+    null
+   ],
+   "whyNot": [
+    "Superior orbital fissure.",
+    "Superior orbital fissure.",
+    null,
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which nerve passes through the superior orbital fissure?",
+      "options": [
+       "Abducens nerve",
+       "Maxillary nerve",
+       "Optic nerve",
+       "Mandibular nerve"
+      ],
+      "answer": 0,
+      "why": "The superior orbital fissure carries III, IV, V1, VI, the ophthalmic veins and sympathetic fibres.",
+      "notes": [
+       "",
+       "Foramen rotundum.",
+       "Optic canal.",
+       "Foramen ovale."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which veins pass through the superior orbital fissure?",
+      "options": [
+       "Diploic veins",
+       "Middle meningeal veins",
+       "Ophthalmic veins",
+       "Vertebral veins"
+      ],
+      "answer": 2,
+      "why": "The ophthalmic veins pass through the superior orbital fissure with III, IV, V1 and VI.",
+      "notes": [
+       "They run inside the vault bones.",
+       "Foramen spinosum.",
+       "",
+       "Foramen magnum region, not the orbit."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which nerve passes through the superior orbital fissure?",
+      "options": [
+       "Maxillary nerve",
+       "Optic nerve",
+       "Mandibular nerve",
+       "Abducens nerve"
+      ],
+      "answer": 3,
+      "why": "The superior orbital fissure carries III, IV, V1, VI, the ophthalmic veins and sympathetic fibres.",
+      "notes": [
+       "Foramen rotundum.",
+       "Optic canal.",
+       "Foramen ovale.",
+       ""
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which veins pass through the superior orbital fissure?",
+      "options": [
+       "Ophthalmic veins",
+       "Vertebral veins",
+       "Middle meningeal veins",
+       "Diploic veins"
+      ],
+      "answer": 0,
+      "why": "The ophthalmic veins pass through the superior orbital fissure with III, IV, V1 and VI.",
+      "notes": [
+       "",
+       "Foramen magnum region, not the orbit.",
+       "Foramen spinosum.",
+       "They run inside the vault bones."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What bounds the middle cranial fossa behind?",
+   "options": [
+    "Lesser wings of the sphenoid",
+    "Petrous crest and posterior clinoids",
+    "Groove of the transverse sinus on the squama",
+    "Internal occipital crest"
+   ],
+   "answer": 1,
+   "why": "The middle fossa is bounded behind by the superior and posterior edges of the sphenoid body, the posterior clinoid processes and the crest of the petrous temporal.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "They bound the anterior fossa behind.",
+    "",
+    "Back of the posterior fossa, on the occipital squama.",
+    "Midline of the posterior fossa."
+   ],
+   "tags": [
+    "middle fossa - boundaries"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "lesser-wing",
+    null,
+    "fossa-boundaries",
+    "int-occ-crest"
+   ],
+   "whyNot": [
+    "They bound the anterior fossa behind.",
+    null,
+    "Back of the posterior fossa, on the occipital squama.",
+    "Midline of the posterior fossa."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The lesser wings of the sphenoid mark:",
+      "options": [
+       "The floor of the temporal fossa",
+       "The back edge of the anterior fossa",
+       "The front edge of the posterior fossa",
+       "The side walls of the middle fossa"
+      ],
+      "answer": 1,
+      "why": "The anterior fossa is bounded in front by the vertical frontal and behind by the lesser wings of the sphenoid.",
+      "notes": [
+       "Not a lesser-wing role.",
+       "",
+       "That is the petrous temporal.",
+       "Those are the greater wings and temporal squama."
+      ],
+      "tags": [
+       "anterior fossa - boundaries"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What does the internal occipital crest separate?",
+      "options": [
+       "Anterior and middle fossae",
+       "The two cerebral hemispheres",
+       "The two jugular foramina",
+       "The two cerebellar fossae"
+      ],
+      "answer": 3,
+      "why": "The internal occipital crest separates the two large cerebellar fossae of the occipital bone.",
+      "notes": [
+       "The lesser wings separate them.",
+       "That is the falx cerebri.",
+       "Not the crest's role.",
+       ""
+      ],
+      "tags": [
+       "posterior fossa - internal occipital crest"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which bones form the lateral parts of the middle cranial fossa?",
+   "options": [
+    "Greater wings and temporal squama",
+    "Lesser wings and frontal bone",
+    "Petrous temporal and occipital squama",
+    "Parietal and ethmoid bones"
+   ],
+   "answer": 0,
+   "why": "Laterally the middle fossa is formed by the greater wings of the sphenoid and the squamous temporal; the petrous temporal limits it behind.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "",
+    "Anterior fossa.",
+    "The petrous part limits it behind; the occipital is in the posterior fossa.",
+    "Not floor bones of the middle fossa."
+   ],
+   "tags": [
+    "middle fossa - lateral parts"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "lesser-wing",
+    "fossa-boundaries",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    "Anterior fossa.",
+    "The petrous part limits it behind; the occipital is in the posterior fossa.",
+    "Not floor bones of the middle fossa."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "The lesser wings of the sphenoid mark:",
+      "options": [
+       "The floor of the temporal fossa",
+       "The side walls of the middle fossa",
+       "The back edge of the anterior fossa",
+       "The front edge of the posterior fossa"
+      ],
+      "answer": 2,
+      "why": "The anterior fossa is bounded in front by the vertical frontal and behind by the lesser wings of the sphenoid.",
+      "notes": [
+       "Not a lesser-wing role.",
+       "Those are the greater wings and temporal squama.",
+       "",
+       "That is the petrous temporal."
+      ],
+      "tags": [
+       "anterior fossa - boundaries"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What other name does the lecture give the middle cranial fossa?",
+   "options": [
+    "Fronto-ethmoidal fossa",
+    "Infratemporal fossa",
+    "Temporo-occipital fossa",
+    "Spheno-temporal fossa"
+   ],
+   "answer": 3,
+   "why": "Middle fossa: spheno-temporal. Posterior fossa: temporo-occipital.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Not a name the lecture uses.",
+    "Outside the skull, below the zygomatic arch.",
+    "That is the posterior fossa.",
+    ""
+   ],
+   "tags": [
+    "middle fossa - name"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "stock-filler",
+    "stock-filler",
+    "posterior-fossa-name",
+    null
+   ],
+   "whyNot": [
+    "Not a name the lecture uses.",
+    "Outside the skull, below the zygomatic arch.",
+    "That is the posterior fossa.",
+    null
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Which fossa does the lecture call the temporo-occipital fossa?",
+      "options": [
+       "Posterior cranial fossa",
+       "Infratemporal fossa",
+       "Anterior cranial fossa",
+       "Middle cranial fossa"
+      ],
+      "answer": 0,
+      "why": "The posterior fossa is temporo-occipital: petrous temporal in front, occipital squama behind.",
+      "notes": [
+       "",
+       "Outside the skull, below the zygomatic arch.",
+       "Mostly frontal and ethmoid.",
+       "Spheno-temporal."
+      ],
+      "tags": [
+       "posterior fossa - name"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What other name does the lecture give the posterior cranial fossa?",
+   "options": [
+    "Cerebellar fossa",
+    "Spheno-occipital fossa",
+    "Temporo-occipital fossa",
+    "Spheno-temporal fossa"
+   ],
+   "answer": 2,
+   "why": "The posterior fossa is temporo-occipital: bounded in front by the petrous temporal and behind by the occipital squama.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "The cerebellar fossae are two depressions within it.",
+    "Not a name the lecture uses.",
+    "",
+    "That is the middle fossa."
+   ],
+   "tags": [
+    "posterior fossa - name"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "int-occ-crest",
+    "stock-filler",
+    null,
+    "middle-fossa-name"
+   ],
+   "whyNot": [
+    "The cerebellar fossae are two depressions within it.",
+    "Not a name the lecture uses.",
+    null,
+    "That is the middle fossa."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What does the internal occipital crest separate?",
+      "options": [
+       "The two cerebral hemispheres",
+       "The two cerebellar fossae",
+       "The two jugular foramina",
+       "Anterior and middle fossae"
+      ],
+      "answer": 1,
+      "why": "The internal occipital crest separates the two large cerebellar fossae of the occipital bone.",
+      "notes": [
+       "That is the falx cerebri.",
+       "",
+       "Not the crest's role.",
+       "The lesser wings separate them."
+      ],
+      "tags": [
+       "posterior fossa - internal occipital crest"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which fossa does the lecture call the spheno-temporal fossa?",
+      "options": [
+       "Anterior cranial fossa",
+       "Temporal fossa",
+       "Posterior cranial fossa",
+       "Middle cranial fossa"
+      ],
+      "answer": 3,
+      "why": "The middle fossa is spheno-temporal; the posterior fossa is temporo-occipital.",
+      "notes": [
+       "Mostly frontal and ethmoid.",
+       "On the outer vault, not the base.",
+       "Temporo-occipital.",
+       ""
+      ],
+      "tags": [
+       "middle fossa - name"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which gland sits in the sella turcica?",
+   "options": [
+    "Pineal gland",
+    "Thyroid gland",
+    "Lacrimal gland",
+    "Pituitary gland"
+   ],
+   "answer": 3,
+   "why": "The sella turcica, in the midline of the middle fossa, houses the pituitary gland.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "links": [
+    "semio-endo-pituitary"
+   ],
+   "notes": [
+    "Part of the epithalamus, above the midbrain, not in bone.",
+    "In the neck.",
+    "In the orbit.",
+    ""
+   ],
+   "tags": [
+    "middle fossa - sella turcica"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "stock-filler",
+    "stock-filler",
+    "stock-filler",
+    null
+   ],
+   "whyNot": [
+    "Part of the epithalamus, above the midbrain, not in bone.",
+    "In the neck.",
+    "In the orbit.",
+    null
    ]
   },
   {
-   "q": "Which nerves pass through the superior orbital fissure? (choose all)",
+   "q": "Which nerves pass through the superior orbital fissure?",
    "options": [
-    "Oculomotor (III)",
-    "Trochlear (IV)",
-    "Ophthalmic (V1)",
-    "Abducens (VI)",
-    "Optic (II)"
+    "Trochlear IV",
+    "Optic II",
+    "Ophthalmic V1",
+    "Abducens VI",
+    "Oculomotor III"
    ],
    "answers": [
     0,
-    1,
     2,
-    3
+    3,
+    4
    ],
+   "multi": true,
    "why": "The superior orbital fissure carries III, IV, V1 and VI, plus the ophthalmic veins and sympathetic fibres. The optic nerve has its own canal.",
-   "notes": [
-    "Eye movements.",
-    "Superior oblique.",
-    "First branch of the trigeminal.",
-    "Lateral rectus.",
-    "Optic canal."
-   ],
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/12.jpg",
@@ -42954,48 +46329,557 @@ SINA.lectures["anat3-skull-tutorial"] = {
    ],
    "links": [
     "anat3-eye-innervation"
-   ]
+   ],
+   "notes": [
+    "",
+    "Optic canal.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "superior orbital fissure - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "optic-canal",
+    null,
+    null,
+    null
+   ],
+   "whyNot": [
+    null,
+    "Optic canal.",
+    null,
+    null,
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which artery passes through the optic canal?",
+      "options": [
+       "Ophthalmic artery",
+       "Middle meningeal artery",
+       "Internal carotid artery",
+       "Accessory meningeal artery"
+      ],
+      "answer": 0,
+      "why": "The optic canal carries the optic nerve and the ophthalmic artery.",
+      "notes": [
+       "",
+       "Foramen spinosum.",
+       "Carotid canal.",
+       "Foramen ovale."
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which cranial nerve passes through the optic canal?",
+      "options": [
+       "Cranial nerve IV",
+       "Cranial nerve III",
+       "Cranial nerve II",
+       "Cranial nerve VI"
+      ],
+      "answer": 2,
+      "why": "Cranial nerve II and the ophthalmic artery use the optic canal; III, IV, V1 and VI use the superior orbital fissure.",
+      "notes": [
+       "Superior orbital fissure.",
+       "Superior orbital fissure.",
+       "",
+       "Superior orbital fissure."
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "The maxillary nerve (V2) leaves the middle cranial fossa through the:",
+   "q": "Through which opening does the trochlear nerve enter the orbit?",
    "options": [
+    "Superior orbital fissure",
     "Foramen rotundum",
     "Foramen ovale",
-    "Foramen spinosum",
-    "Superior orbital fissure"
+    "Optic canal"
    ],
    "answer": 0,
-   "why": "Foramen rotundum = V2. Foramen ovale = V3. Foramen spinosum = middle meningeal vessels.",
-   "notes": [
-    "V2, the superior maxillary nerve.",
-    "Carries V3, the mandibular nerve.",
-    "Carries the middle meningeal vessels.",
-    "Carries V1, not V2."
-   ],
+   "why": "IV passes through the superior orbital fissure with III, V1, VI, the ophthalmic veins and sympathetic fibres.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/12.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 12
     }
-   ]
+   ],
+   "notes": [
+    "",
+    "Carries V2, the maxillary nerve.",
+    "Carries V3, the mandibular nerve.",
+    "Optic nerve and ophthalmic artery only."
+   ],
+   "tags": [
+    "superior orbital fissure - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "rotundum",
+    "ovale",
+    "optic-canal"
+   ],
+   "whyNot": [
+    null,
+    "Carries V2, the maxillary nerve.",
+    "Carries V3, the mandibular nerve.",
+    "Optic nerve and ophthalmic artery only."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which nerve passes through the foramen rotundum?",
+      "options": [
+       "Mandibular nerve V3",
+       "Maxillary nerve V2",
+       "Ophthalmic nerve V1",
+       "Abducens nerve VI"
+      ],
+      "answer": 1,
+      "why": "Foramen rotundum: V2, the superior maxillary nerve.",
+      "notes": [
+       "Foramen ovale.",
+       "",
+       "Superior orbital fissure.",
+       "Superior orbital fissure."
+      ],
+      "tags": [
+       "foramen rotundum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "The mandibular nerve V3 leaves the middle fossa through the:",
+      "options": [
+       "Superior orbital fissure",
+       "Foramen spinosum",
+       "Foramen ovale",
+       "Foramen rotundum"
+      ],
+      "answer": 2,
+      "why": "Foramen ovale: V3, the inferior maxillary nerve, with a small accessory meningeal artery.",
+      "notes": [
+       "Carries V1, III, IV and VI.",
+       "Carries the middle meningeal vessels.",
+       "",
+       "Carries V2, the maxillary nerve."
+      ],
+      "tags": [
+       "foramen ovale - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which artery passes through the optic canal?",
+      "options": [
+       "Ophthalmic artery",
+       "Middle meningeal artery",
+       "Accessory meningeal artery",
+       "Internal carotid artery"
+      ],
+      "answer": 0,
+      "why": "The optic canal carries the optic nerve and the ophthalmic artery.",
+      "notes": [
+       "",
+       "Foramen spinosum.",
+       "Foramen ovale.",
+       "Carotid canal."
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which cranial nerve passes through the optic canal?",
+      "options": [
+       "Cranial nerve IV",
+       "Cranial nerve III",
+       "Cranial nerve VI",
+       "Cranial nerve II"
+      ],
+      "answer": 3,
+      "why": "Cranial nerve II and the ophthalmic artery use the optic canal; III, IV, V1 and VI use the superior orbital fissure.",
+      "notes": [
+       "Superior orbital fissure.",
+       "Superior orbital fissure.",
+       "Superior orbital fissure.",
+       ""
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which veins pass through the superior orbital fissure?",
+   "options": [
+    "Vertebral veins",
+    "Middle meningeal veins",
+    "Ophthalmic veins",
+    "Diploic veins"
+   ],
+   "answer": 2,
+   "why": "The superior orbital fissure lets the ophthalmic veins pass, with III, IV, V1, VI and sympathetic fibres.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Not a cranial opening of the orbit.",
+    "Foramen spinosum.",
+    "",
+    "They run inside the vault bones."
+   ],
+   "tags": [
+    "superior orbital fissure - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "stock-filler",
+    "spinosum",
+    null,
+    "diploe"
+   ],
+   "whyNot": [
+    "Not a cranial opening of the orbit.",
+    "Foramen spinosum.",
+    null,
+    "They run inside the vault bones."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which vessels pass through the foramen spinosum?",
+      "options": [
+       "Vertebral vessels",
+       "Middle meningeal vessels",
+       "Ophthalmic vessels",
+       "Internal carotid arteries"
+      ],
+      "answer": 1,
+      "why": "Foramen spinosum: the middle meningeal vessels and the meningeal branch of the mandibular nerve.",
+      "notes": [
+       "Foramen magnum.",
+       "",
+       "Optic canal and superior orbital fissure.",
+       "Carotid canal."
+      ],
+      "tags": [
+       "foramen spinosum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What is the diploe?",
+      "options": [
+       "Periosteum on the outer vault",
+       "Cartilage of the skull base",
+       "Spongy bone between two compact plates",
+       "Dura mater lining the inner vault surface"
+      ],
+      "answer": 2,
+      "why": "Vault bones are two compact plates with spongy bone, the diploe, between them, crossed by diploic veins.",
+      "notes": [
+       "That is the pericranium.",
+       "The diploe is bone, in the vault.",
+       "",
+       "The dura lines the bone; it is not inside it."
+      ],
+      "tags": [
+       "vault - diploe"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Besides cranial nerves and veins, what passes through the superior orbital fissure?",
+   "options": [
+    "Accessory meningeal artery",
+    "Sympathetic fibres",
+    "Olfactory fibres",
+    "Meningeal branch of V3"
+   ],
+   "answer": 1,
+   "why": "The lecture lists sympathetic fibres with III, IV, V1, VI and the ophthalmic veins.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Foramen ovale.",
+    "",
+    "Cribriform plate.",
+    "Foramen spinosum."
+   ],
+   "tags": [
+    "superior orbital fissure - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "ovale",
+    null,
+    "cribriform",
+    "spinosum"
+   ],
+   "whyNot": [
+    "Foramen ovale.",
+    null,
+    "Cribriform plate.",
+    "Foramen spinosum."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The mandibular nerve V3 leaves the middle fossa through the:",
+      "options": [
+       "Superior orbital fissure",
+       "Foramen ovale",
+       "Foramen rotundum",
+       "Foramen spinosum"
+      ],
+      "answer": 1,
+      "why": "Foramen ovale: V3, the inferior maxillary nerve, with a small accessory meningeal artery.",
+      "notes": [
+       "Carries V1, III, IV and VI.",
+       "",
+       "Carries V2, the maxillary nerve.",
+       "Carries the middle meningeal vessels."
+      ],
+      "tags": [
+       "foramen ovale - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "The cribriform plate belongs to which bone?",
+      "options": [
+       "Frontal",
+       "Occipital",
+       "Sphenoid",
+       "Ethmoid"
+      ],
+      "answer": 3,
+      "why": "On either side of the crista galli lies the cribriform plate of the ethmoid; the olfactory bulb rests on it.",
+      "notes": [
+       "The frontal gives the orbital parts beside it.",
+       "In the posterior fossa.",
+       "The sphenoid lies behind it.",
+       ""
+      ],
+      "tags": [
+       "anterior fossa - cribriform plate"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which vessels pass through the foramen spinosum?",
+      "options": [
+       "Ophthalmic vessels",
+       "Middle meningeal vessels",
+       "Internal carotid arteries",
+       "Vertebral vessels"
+      ],
+      "answer": 1,
+      "why": "Foramen spinosum: the middle meningeal vessels and the meningeal branch of the mandibular nerve.",
+      "notes": [
+       "Optic canal and superior orbital fissure.",
+       "",
+       "Carotid canal.",
+       "Foramen magnum."
+      ],
+      "tags": [
+       "foramen spinosum - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The maxillary nerve V2 leaves the middle cranial fossa through the:",
+   "options": [
+    "Foramen ovale",
+    "Foramen spinosum",
+    "Superior orbital fissure",
+    "Foramen rotundum"
+   ],
+   "answer": 3,
+   "why": "Foramen rotundum: V2. Foramen ovale: V3. Foramen spinosum: middle meningeal vessels.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Carries V3, the mandibular nerve.",
+    "Carries the middle meningeal vessels.",
+    "Carries V1, not V2.",
+    ""
+   ],
+   "tags": [
+    "foramen rotundum - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "ovale",
+    "spinosum",
+    "sof",
+    null
+   ],
+   "whyNot": [
+    "Carries V3, the mandibular nerve.",
+    "Carries the middle meningeal vessels.",
+    "Carries V1, not V2.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The mandibular nerve V3 leaves the middle fossa through the:",
+      "options": [
+       "Foramen ovale",
+       "Superior orbital fissure",
+       "Foramen rotundum",
+       "Foramen spinosum"
+      ],
+      "answer": 0,
+      "why": "Foramen ovale: V3, the inferior maxillary nerve, with a small accessory meningeal artery.",
+      "notes": [
+       "",
+       "Carries V1, III, IV and VI.",
+       "Carries V2, the maxillary nerve.",
+       "Carries the middle meningeal vessels."
+      ],
+      "tags": [
+       "foramen ovale - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which vessels pass through the foramen spinosum?",
+      "options": [
+       "Vertebral vessels",
+       "Internal carotid arteries",
+       "Ophthalmic vessels",
+       "Middle meningeal vessels"
+      ],
+      "answer": 3,
+      "why": "Foramen spinosum: the middle meningeal vessels and the meningeal branch of the mandibular nerve.",
+      "notes": [
+       "Foramen magnum.",
+       "Carotid canal.",
+       "Optic canal and superior orbital fissure.",
+       ""
+      ],
+      "tags": [
+       "foramen spinosum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which nerve passes through the superior orbital fissure?",
+      "options": [
+       "Mandibular nerve",
+       "Optic nerve",
+       "Abducens nerve",
+       "Maxillary nerve"
+      ],
+      "answer": 2,
+      "why": "The superior orbital fissure carries III, IV, V1, VI, the ophthalmic veins and sympathetic fibres.",
+      "notes": [
+       "Foramen ovale.",
+       "Optic canal.",
+       "",
+       "Foramen rotundum."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which veins pass through the superior orbital fissure?",
+      "options": [
+       "Ophthalmic veins",
+       "Middle meningeal veins",
+       "Vertebral veins",
+       "Diploic veins"
+      ],
+      "answer": 0,
+      "why": "The ophthalmic veins pass through the superior orbital fissure with III, IV, V1 and VI.",
+      "notes": [
+       "",
+       "Foramen spinosum.",
+       "Foramen magnum region, not the orbit.",
+       "They run inside the vault bones."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "What passes through the foramen ovale?",
    "options": [
-    "Mandibular nerve (V3)",
-    "Maxillary nerve (V2)",
+    "Mandibular nerve V3",
+    "Maxillary nerve V2",
     "Middle meningeal artery",
     "Internal carotid artery"
    ],
    "answer": 0,
-   "why": "The foramen ovale carries the mandibular nerve (V3) and a small accessory meningeal artery.",
-   "notes": [
-    "Plus the accessory meningeal artery.",
-    "Foramen rotundum.",
-    "Foramen spinosum.",
-    "Carotid canal."
-   ],
+   "why": "The foramen ovale carries the mandibular nerve V3 and a small accessory meningeal artery.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/12.jpg",
@@ -43007,48 +46891,440 @@ SINA.lectures["anat3-skull-tutorial"] = {
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 21
     }
-   ]
+   ],
+   "notes": [
+    "",
+    "Foramen rotundum.",
+    "Foramen spinosum.",
+    "Carotid canal."
+   ],
+   "tags": [
+    "foramen ovale - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "rotundum",
+    "spinosum",
+    "carotid-canal"
+   ],
+   "whyNot": [
+    null,
+    "Foramen rotundum.",
+    "Foramen spinosum.",
+    "Carotid canal."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which nerve passes through the foramen rotundum?",
+      "options": [
+       "Mandibular nerve V3",
+       "Ophthalmic nerve V1",
+       "Maxillary nerve V2",
+       "Abducens nerve VI"
+      ],
+      "answer": 2,
+      "why": "Foramen rotundum: V2, the superior maxillary nerve.",
+      "notes": [
+       "Foramen ovale.",
+       "Superior orbital fissure.",
+       "",
+       "Superior orbital fissure."
+      ],
+      "tags": [
+       "foramen rotundum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which vessels pass through the foramen spinosum?",
+      "options": [
+       "Vertebral vessels",
+       "Internal carotid arteries",
+       "Ophthalmic vessels",
+       "Middle meningeal vessels"
+      ],
+      "answer": 3,
+      "why": "Foramen spinosum: the middle meningeal vessels and the meningeal branch of the mandibular nerve.",
+      "notes": [
+       "Foramen magnum.",
+       "Carotid canal.",
+       "Optic canal and superior orbital fissure.",
+       ""
+      ],
+      "tags": [
+       "foramen spinosum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which artery enters the skull through the carotid canal?",
+      "options": [
+       "Middle meningeal artery",
+       "Internal carotid artery",
+       "External carotid artery",
+       "Vertebral artery"
+      ],
+      "answer": 1,
+      "why": "The carotid canal, in the petrous temporal, is where the internal carotid artery enters.",
+      "notes": [
+       "Foramen spinosum.",
+       "",
+       "Stays outside the skull.",
+       "Foramen magnum."
+      ],
+      "tags": [
+       "carotid canal - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "The middle meningeal vessels enter the skull through the:",
+   "q": "Which small artery travels with V3 through the foramen ovale?",
    "options": [
+    "Vertebral artery",
+    "Accessory meningeal artery",
+    "Ophthalmic artery",
+    "Middle meningeal artery"
+   ],
+   "answer": 1,
+   "why": "The foramen ovale carries the mandibular nerve and a small accessory meningeal artery.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Foramen magnum.",
+    "",
+    "Optic canal.",
+    "Foramen spinosum, just behind."
+   ],
+   "tags": [
+    "foramen ovale - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "magnum",
+    null,
+    "optic-canal",
+    "spinosum"
+   ],
+   "whyNot": [
+    "Foramen magnum.",
+    null,
+    "Optic canal.",
+    "Foramen spinosum, just behind."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which arteries pass through the foramen magnum?",
+      "options": [
+       "Ophthalmic arteries",
+       "Middle meningeal arteries",
+       "Vertebral arteries",
+       "Internal carotid arteries"
+      ],
+      "answer": 2,
+      "why": "Through the foramen magnum pass the vertebral arteries, the medulla-spinal cord junction and part of the accessory nerve XI.",
+      "notes": [
+       "Optic canal.",
+       "Foramen spinosum.",
+       "",
+       "Carotid canal."
+      ],
+      "tags": [
+       "foramen magnum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which artery passes through the optic canal?",
+      "options": [
+       "Ophthalmic artery",
+       "Internal carotid artery",
+       "Middle meningeal artery",
+       "Accessory meningeal artery"
+      ],
+      "answer": 0,
+      "why": "The optic canal carries the optic nerve and the ophthalmic artery.",
+      "notes": [
+       "",
+       "Carotid canal.",
+       "Foramen spinosum.",
+       "Foramen ovale."
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which cranial nerve passes through the optic canal?",
+      "options": [
+       "Cranial nerve III",
+       "Cranial nerve VI",
+       "Cranial nerve IV",
+       "Cranial nerve II"
+      ],
+      "answer": 3,
+      "why": "Cranial nerve II and the ophthalmic artery use the optic canal; III, IV, V1 and VI use the superior orbital fissure.",
+      "notes": [
+       "Superior orbital fissure.",
+       "Superior orbital fissure.",
+       "Superior orbital fissure.",
+       ""
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which vessels pass through the foramen spinosum?",
+      "options": [
+       "Vertebral vessels",
+       "Middle meningeal vessels",
+       "Internal carotid arteries",
+       "Ophthalmic vessels"
+      ],
+      "answer": 1,
+      "why": "Foramen spinosum: the middle meningeal vessels and the meningeal branch of the mandibular nerve.",
+      "notes": [
+       "Foramen magnum.",
+       "",
+       "Carotid canal.",
+       "Optic canal and superior orbital fissure."
+      ],
+      "tags": [
+       "foramen spinosum - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which nerve branch passes with the middle meningeal vessels through the foramen spinosum?",
+   "options": [
+    "Meningeal branch of V3",
+    "Tentorial branch of V1",
+    "Meningeal branch of V2",
+    "Abducens nerve VI"
+   ],
+   "answer": 0,
+   "why": "The foramen spinosum carries the middle meningeal vessels and the meningeal branch of the mandibular nerve, which re-enters the skull after V3 has left through the foramen ovale.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "",
+    "V1's tentorial branch stays inside the skull, on the tentorium.",
+    "V2's meningeal branch arises inside the middle fossa, before the foramen rotundum; it does not use the spinosum.",
+    "Superior orbital fissure."
+   ],
+   "tags": [
+    "foramen spinosum - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "sof",
+    "rotundum",
+    "sof"
+   ],
+   "whyNot": [
+    null,
+    "V1's tentorial branch stays inside the skull, on the tentorium.",
+    "V2's meningeal branch arises inside the middle fossa, before the foramen rotundum; it does not use the spinosum.",
+    "Superior orbital fissure."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which nerve passes through the superior orbital fissure?",
+      "options": [
+       "Abducens nerve",
+       "Maxillary nerve",
+       "Optic nerve",
+       "Mandibular nerve"
+      ],
+      "answer": 0,
+      "why": "The superior orbital fissure carries III, IV, V1, VI, the ophthalmic veins and sympathetic fibres.",
+      "notes": [
+       "",
+       "Foramen rotundum.",
+       "Optic canal.",
+       "Foramen ovale."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which veins pass through the superior orbital fissure?",
+      "options": [
+       "Diploic veins",
+       "Middle meningeal veins",
+       "Ophthalmic veins",
+       "Vertebral veins"
+      ],
+      "answer": 2,
+      "why": "The ophthalmic veins pass through the superior orbital fissure with III, IV, V1 and VI.",
+      "notes": [
+       "They run inside the vault bones.",
+       "Foramen spinosum.",
+       "",
+       "Foramen magnum region, not the orbit."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which nerve passes through the foramen rotundum?",
+      "options": [
+       "Abducens nerve VI",
+       "Maxillary nerve V2",
+       "Mandibular nerve V3",
+       "Ophthalmic nerve V1"
+      ],
+      "answer": 1,
+      "why": "Foramen rotundum: V2, the superior maxillary nerve.",
+      "notes": [
+       "Superior orbital fissure.",
+       "",
+       "Foramen ovale.",
+       "Superior orbital fissure."
+      ],
+      "tags": [
+       "foramen rotundum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which nerve passes through the superior orbital fissure?",
+      "options": [
+       "Optic nerve",
+       "Mandibular nerve",
+       "Maxillary nerve",
+       "Abducens nerve"
+      ],
+      "answer": 3,
+      "why": "The superior orbital fissure carries III, IV, V1, VI, the ophthalmic veins and sympathetic fibres.",
+      "notes": [
+       "Optic canal.",
+       "Foramen ovale.",
+       "Foramen rotundum.",
+       ""
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which veins pass through the superior orbital fissure?",
+      "options": [
+       "Ophthalmic veins",
+       "Vertebral veins",
+       "Diploic veins",
+       "Middle meningeal veins"
+      ],
+      "answer": 0,
+      "why": "The ophthalmic veins pass through the superior orbital fissure with III, IV, V1 and VI.",
+      "notes": [
+       "",
+       "Foramen magnum region, not the orbit.",
+       "They run inside the vault bones.",
+       "Foramen spinosum."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Of the foramina rotundum, ovale and spinosum, which lies furthest back?",
+   "options": [
+    "Foramen rotundum",
+    "They lie side by side",
     "Foramen spinosum",
-    "Foramen ovale",
-    "Jugular foramen",
-    "Foramen magnum (occipital)"
+    "Foramen ovale"
    ],
-   "answer": 0,
-   "why": "The foramen spinosum carries the middle meningeal vessels and the meningeal branch of the mandibular nerve.",
-   "notes": [
-    "With the meningeal branch of V3.",
-    "Carries V3 and the accessory meningeal artery.",
-    "Posterior fossa; venous drainage and lower cranial nerves.",
-    "Carries the vertebral arteries and the medulla."
-   ],
+   "answer": 2,
+   "why": "Front to back beside the sphenoid body: rotundum, ovale, spinosum (R, O, S).",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/12.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 12
     }
+   ],
+   "notes": [
+    "The most anterior.",
+    "They form a front-to-back row.",
+    "",
+    "In the middle of the three."
+   ],
+   "tags": [
+    "middle fossa - foramina order"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "ros-order",
+    "ros-order",
+    null,
+    "ros-order"
+   ],
+   "whyNot": [
+    "The most anterior.",
+    "They form a front-to-back row.",
+    null,
+    "In the middle of the three."
    ]
   },
   {
-   "q": "Which gland sits in the sella turcica?",
+   "q": "A skull base fracture runs through the foramen rotundum. Which nerve is at risk?",
    "options": [
-    "Pituitary gland",
-    "Pineal gland",
-    "Thyroid gland",
-    "Lacrimal gland"
+    "Ophthalmic nerve V1",
+    "Optic nerve II",
+    "Mandibular nerve V3",
+    "Maxillary nerve V2"
    ],
-   "answer": 0,
-   "why": "The sella turcica, in the midline of the middle fossa, houses the pituitary gland.",
-   "notes": [
-    "Hypophyseal fossa.",
-    "Part of the epithalamus, above the midbrain, not in bone.",
-    "In the neck.",
-    "In the orbit."
-   ],
+   "answer": 3,
+   "why": "The foramen rotundum transmits the maxillary nerve V2, so a fracture through it threatens V2.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/12.jpg",
@@ -43056,30 +47332,432 @@ SINA.lectures["anat3-skull-tutorial"] = {
      "n": 12
     }
    ],
-   "links": [
-    "semio-endo-pituitary"
+   "notes": [
+    "Superior orbital fissure.",
+    "Optic canal.",
+    "Foramen ovale.",
+    ""
+   ],
+   "tags": [
+    "foramen rotundum - contents"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "miss": [
+    "sof",
+    "optic-canal",
+    "ovale",
+    null
+   ],
+   "whyNot": [
+    "Superior orbital fissure.",
+    "Optic canal.",
+    "Foramen ovale.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which nerve passes through the superior orbital fissure?",
+      "options": [
+       "Mandibular nerve",
+       "Maxillary nerve",
+       "Abducens nerve",
+       "Optic nerve"
+      ],
+      "answer": 2,
+      "why": "The superior orbital fissure carries III, IV, V1, VI, the ophthalmic veins and sympathetic fibres.",
+      "notes": [
+       "Foramen ovale.",
+       "Foramen rotundum.",
+       "",
+       "Optic canal."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which veins pass through the superior orbital fissure?",
+      "options": [
+       "Middle meningeal veins",
+       "Vertebral veins",
+       "Diploic veins",
+       "Ophthalmic veins"
+      ],
+      "answer": 3,
+      "why": "The ophthalmic veins pass through the superior orbital fissure with III, IV, V1 and VI.",
+      "notes": [
+       "Foramen spinosum.",
+       "Foramen magnum region, not the orbit.",
+       "They run inside the vault bones.",
+       ""
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which artery passes through the optic canal?",
+      "options": [
+       "Ophthalmic artery",
+       "Accessory meningeal artery",
+       "Middle meningeal artery",
+       "Internal carotid artery"
+      ],
+      "answer": 0,
+      "why": "The optic canal carries the optic nerve and the ophthalmic artery.",
+      "notes": [
+       "",
+       "Foramen ovale.",
+       "Foramen spinosum.",
+       "Carotid canal."
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which cranial nerve passes through the optic canal?",
+      "options": [
+       "Cranial nerve VI",
+       "Cranial nerve II",
+       "Cranial nerve III",
+       "Cranial nerve IV"
+      ],
+      "answer": 1,
+      "why": "Cranial nerve II and the ophthalmic artery use the optic canal; III, IV, V1 and VI use the superior orbital fissure.",
+      "notes": [
+       "Superior orbital fissure.",
+       "",
+       "Superior orbital fissure.",
+       "Superior orbital fissure."
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "The mandibular nerve V3 leaves the middle fossa through the:",
+      "options": [
+       "Foramen ovale",
+       "Superior orbital fissure",
+       "Foramen rotundum",
+       "Foramen spinosum"
+      ],
+      "answer": 0,
+      "why": "Foramen ovale: V3, the inferior maxillary nerve, with a small accessory meningeal artery.",
+      "notes": [
+       "",
+       "Carries V1, III, IV and VI.",
+       "Carries V2, the maxillary nerve.",
+       "Carries the middle meningeal vessels."
+      ],
+      "tags": [
+       "foramen ovale - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What bounds the posterior cranial fossa behind?",
+   "options": [
+    "Dorsum of the sphenoid",
+    "Occipital squama",
+    "Parietal bones",
+    "Petrous temporal"
+   ],
+   "answer": 1,
+   "why": "The posterior fossa is bounded in front by the posterior edge of the petrous temporal and behind by the occipital squama, which bears the groove of the transverse sinus.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "The sphenoid limits the middle fossa.",
+    "",
+    "Vault bones, above the fossa.",
+    "Bounds it in front."
+   ],
+   "tags": [
+    "posterior fossa - boundaries"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "fossa-boundaries",
+    null,
+    "stock-filler",
+    "fossa-boundaries"
+   ],
+   "whyNot": [
+    "The sphenoid limits the middle fossa.",
+    null,
+    "Vault bones, above the fossa.",
+    "Bounds it in front."
    ]
   },
   {
-   "q": "Which structures pass through the foramen magnum? (choose all)",
+   "q": "Which groove does the occipital squama bear in the posterior fossa?",
+   "options": [
+    "Superior sagittal sinus",
+    "Basilar groove",
+    "Transverse sinus",
+    "Middle meningeal artery"
+   ],
+   "answer": 2,
+   "why": "The occipital squama, at the back of the posterior fossa, bears the groove of the transverse sinus.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "Midline of the inner calvaria.",
+    "Another name for the clivus, in front of the foramen magnum.",
+    "",
+    "Lateral inner calvaria."
+   ],
+   "tags": [
+    "posterior fossa - boundaries"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "sss-groove",
+    "clivus",
+    null,
+    "mma-groove"
+   ],
+   "whyNot": [
+    "Midline of the inner calvaria.",
+    "Another name for the clivus, in front of the foramen magnum.",
+    null,
+    "Lateral inner calvaria."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What lies in the midline groove of the inner calvaria?",
+      "options": [
+       "Transverse sinus",
+       "Middle meningeal artery",
+       "Diploic vein",
+       "Superior sagittal sinus"
+      ],
+      "answer": 3,
+      "why": "The superior sagittal sinus grooves the midline of the inner calvaria.",
+      "notes": [
+       "It grooves the occipital squama in the posterior fossa.",
+       "Its grooves are lateral.",
+       "Diploic veins run inside the bone.",
+       ""
+      ],
+      "tags": [
+       "inner vault - superior sagittal sinus"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "What forms the clivus?",
+      "options": [
+       "The petrous temporal and the occipital squama",
+       "Orbital plates of the frontal bone",
+       "Basilar occipital fused to the sphenoid",
+       "The two lesser wings of the sphenoid"
+      ],
+      "answer": 2,
+      "why": "The basilar part of the occipital, fused to the sphenoid at the sella turcica, forms the clivus, also called the basilar groove.",
+      "notes": [
+       "They bound the posterior fossa but do not form the clivus.",
+       "Anterior fossa.",
+       "",
+       "Anterior fossa."
+      ],
+      "tags": [
+       "posterior fossa - clivus"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Where are the middle meningeal artery grooves on the inner calvaria?",
+      "options": [
+       "In the midline",
+       "Around the foramen magnum",
+       "On the cribriform plate",
+       "Lateral"
+      ],
+      "answer": 3,
+      "why": "The midline groove is the superior sagittal sinus; the branches of the middle meningeal artery groove the lateral parts.",
+      "notes": [
+       "The midline groove is the superior sagittal sinus.",
+       "Not on the calvaria.",
+       "Not on the calvaria.",
+       ""
+      ],
+      "tags": [
+       "inner vault - middle meningeal grooves"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What other name does the lecture give the clivus?",
+   "options": [
+    "Basilar groove",
+    "Sella turcica",
+    "Cerebellar fossa",
+    "Jugular fossa"
+   ],
+   "answer": 0,
+   "why": "The basilar occipital fused to the sphenoid forms the clivus, the basilar groove.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "",
+    "The sphenoid fossa for the pituitary, in front of the clivus.",
+    "Depressions behind the foramen magnum.",
+    "On the outer base, temporal triangle."
+   ],
+   "tags": [
+    "posterior fossa - clivus"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "sella",
+    "int-occ-crest",
+    "temporal-triangle"
+   ],
+   "whyNot": [
+    null,
+    "The sphenoid fossa for the pituitary, in front of the clivus.",
+    "Depressions behind the foramen magnum.",
+    "On the outer base, temporal triangle."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "What does the sella turcica house?",
+      "options": [
+       "Pineal gland",
+       "Pituitary gland",
+       "Olfactory bulb and tract",
+       "Brainstem"
+      ],
+      "answer": 1,
+      "why": "The sella turcica of the sphenoid, in the middle fossa, houses the pituitary gland.",
+      "notes": [
+       "Not in bone: part of the epithalamus.",
+       "",
+       "On the cribriform plate.",
+       "Lies on the clivus, in the posterior fossa."
+      ],
+      "tags": [
+       "middle fossa - sella turcica"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What does the internal occipital crest separate?",
+      "options": [
+       "The two cerebral hemispheres",
+       "The two jugular foramina",
+       "The two cerebellar fossae",
+       "Anterior and middle fossae"
+      ],
+      "answer": 2,
+      "why": "The internal occipital crest separates the two large cerebellar fossae of the occipital bone.",
+      "notes": [
+       "That is the falx cerebri.",
+       "Not the crest's role.",
+       "",
+       "The lesser wings separate them."
+      ],
+      "tags": [
+       "posterior fossa - internal occipital crest"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "The anterolateral triangle of the outer base is formed by:",
+      "options": [
+       "Lateral masses of the occipital bone",
+       "Temporal bone and greater wing of sphenoid",
+       "The maxillae and the palatine bones",
+       "The basilar occipital and the sphenoid body"
+      ],
+      "answer": 1,
+      "why": "It is the inferior surface of the temporal bone with the angular posterior end of the greater wing of the sphenoid.",
+      "notes": [
+       "That is the posteromedial, occipital triangle.",
+       "",
+       "That is the facial part.",
+       "That is the midline of the middle part."
+      ],
+      "tags": [
+       "outer base - anterolateral triangle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Besides the medulla, which structures pass through the foramen magnum?",
    "options": [
     "Vertebral arteries",
-    "Junction of medulla and spinal cord",
-    "Spinal root of the accessory nerve (XI)",
+    "Middle meningeal arteries",
+    "Accessory nerve XI",
     "Internal carotid arteries"
    ],
    "answers": [
     0,
-    1,
     2
    ],
-   "why": "Through the foramen magnum pass the vertebral arteries, the medulla–spinal cord junction and the spinal part of the accessory nerve (XI).",
-   "notes": [
-    "They join to form the basilar artery.",
-    "The brainstem continues as the spinal cord.",
-    "It rises from the cervical cord into the skull.",
-    "They use the carotid canal."
-   ],
+   "multi": true,
+   "why": "With the medulla-spinal cord junction, the foramen magnum transmits the vertebral arteries and part of the accessory nerve XI.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/13.jpg",
@@ -43095,48 +47773,244 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "links": [
     "anat3-brainstem",
     "anat3-spinal-cord"
-   ]
+   ],
+   "notes": [
+    "",
+    "They use the foramen spinosum.",
+    "",
+    "They use the carotid canal."
+   ],
+   "tags": [
+    "foramen magnum - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "spinosum",
+    null,
+    "carotid-canal"
+   ],
+   "whyNot": [
+    null,
+    "They use the foramen spinosum.",
+    null,
+    "They use the carotid canal."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which vessels pass through the foramen spinosum?",
+      "options": [
+       "Vertebral vessels",
+       "Internal carotid arteries",
+       "Middle meningeal vessels",
+       "Ophthalmic vessels"
+      ],
+      "answer": 2,
+      "why": "Foramen spinosum: the middle meningeal vessels and the meningeal branch of the mandibular nerve.",
+      "notes": [
+       "Foramen magnum.",
+       "Carotid canal.",
+       "",
+       "Optic canal and superior orbital fissure."
+      ],
+      "tags": [
+       "foramen spinosum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which artery enters the skull through the carotid canal?",
+      "options": [
+       "Internal carotid artery",
+       "Vertebral artery",
+       "External carotid artery",
+       "Middle meningeal artery"
+      ],
+      "answer": 0,
+      "why": "The carotid canal, in the petrous temporal, is where the internal carotid artery enters.",
+      "notes": [
+       "",
+       "Foramen magnum.",
+       "Stays outside the skull.",
+       "Foramen spinosum."
+      ],
+      "tags": [
+       "carotid canal - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "The clivus is formed by:",
+   "q": "What separates the two cerebellar fossae?",
    "options": [
-    "Basilar occipital + sphenoid body",
-    "Petrous temporal and occipital squama",
-    "The two lesser wings of the sphenoid",
-    "Ethmoid and frontal bones"
+    "Groove of the transverse sinus",
+    "Clivus",
+    "Crest of the petrous temporal",
+    "Internal occipital crest"
    ],
-   "answer": 0,
-   "why": "In the posterior fossa midline, the basilar part of the occipital bone fuses with the sphenoid body to form the clivus (basilar groove), on which the brainstem lies.",
-   "notes": [
-    "The brainstem rests on it.",
-    "These bound the fossa but do not form the clivus.",
-    "They are in the anterior fossa.",
-    "Anterior fossa bones."
-   ],
+   "answer": 3,
+   "why": "The internal occipital crest separates the two large depressions on either side, the cerebellar fossae.",
    "slides": [
     {
-     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
-     "n": 12
+     "n": 13
     }
-   ]
+   ],
+   "notes": [
+    "Bounds them above and laterally.",
+    "In front of the foramen magnum.",
+    "Separates middle and posterior fossae.",
+    ""
+   ],
+   "tags": [
+    "posterior fossa - internal occipital crest"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "stock-filler",
+    "clivus",
+    "fossa-boundaries",
+    null
+   ],
+   "whyNot": [
+    "Bounds them above and laterally.",
+    "In front of the foramen magnum.",
+    "Separates middle and posterior fossae.",
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "What forms the clivus?",
+      "options": [
+       "Orbital plates of the frontal bone",
+       "Basilar occipital fused to the sphenoid",
+       "The two lesser wings of the sphenoid",
+       "The petrous temporal and the occipital squama"
+      ],
+      "answer": 1,
+      "why": "The basilar part of the occipital, fused to the sphenoid at the sella turcica, forms the clivus, also called the basilar groove.",
+      "notes": [
+       "Anterior fossa.",
+       "",
+       "Anterior fossa.",
+       "They bound the posterior fossa but do not form the clivus."
+      ],
+      "tags": [
+       "posterior fossa - clivus"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which opening is on the lateral mass of the occipital bone in the posterior fossa?",
+   "options": [
+    "Internal auditory canal",
+    "Anterior condylar canal",
+    "Jugular foramen",
+    "Mastoid foramen"
+   ],
+   "answer": 1,
+   "why": "From inside out: the lateral masses of the occipital with the anterior condylar canal, then the jugular foramen, then the petrous temporal with the internal auditory canal.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "On the petrous temporal.",
+    "",
+    "Next one out, lateral to the mass.",
+    "In the vertical segment of the lateral sinus groove."
+   ],
+   "tags": [
+    "posterior fossa - lateral parts"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "iac",
+    null,
+    "jugular-foramen",
+    "mastoid-foramen"
+   ],
+   "whyNot": [
+    "On the petrous temporal.",
+    null,
+    "Next one out, lateral to the mass.",
+    "In the vertical segment of the lateral sinus groove."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "In which cranial fossa does the internal auditory canal open?",
+      "options": [
+       "Middle fossa",
+       "Anterior fossa",
+       "Temporal fossa",
+       "Posterior fossa"
+      ],
+      "answer": 3,
+      "why": "It opens on the posterior surface of the petrous temporal, which faces the posterior fossa.",
+      "notes": [
+       "The middle fossa faces the anterior surface of the petrous bone.",
+       "Too far forward.",
+       "The temporal fossa is on the outer vault.",
+       ""
+      ],
+      "tags": [
+       "posterior fossa - internal auditory canal"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Where is the jugular foramen in the posterior fossa?",
+      "options": [
+       "Beside the sphenoid body, in the middle fossa",
+       "In the occipital squama",
+       "Lateral to the occipital lateral mass",
+       "On the cribriform plate"
+      ],
+      "answer": 2,
+      "why": "From inside to outside: lateral mass of the occipital with the anterior condylar canal, then the jugular foramen, then the posterior surface of the petrous temporal.",
+      "notes": [
+       "That is the middle fossa foramina.",
+       "The squama bears the cerebellar fossae.",
+       "",
+       "Anterior fossa."
+      ],
+      "tags": [
+       "posterior fossa - jugular foramen"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "The internal auditory canal opens on which surface?",
    "options": [
-    "Posterior surface of the petrous temporal",
-    "Anterior surface of the petrous temporal",
+    "Squama of the occipital bone",
     "Greater wing of the sphenoid bone",
-    "Squama of the occipital bone"
+    "Posterior surface of the petrous temporal",
+    "Anterior surface of the petrous temporal bone"
    ],
-   "answer": 0,
-   "why": "In the posterior fossa, the posterior surface of the petrous temporal bone carries the internal auditory canal, the arcuate fossa and the vestibular aqueduct.",
-   "notes": [
-    "Faces the posterior fossa.",
-    "Faces the middle fossa.",
-    "Middle fossa, lateral part.",
-    "Carries the cerebellar fossae and the transverse sinus groove."
-   ],
+   "answer": 2,
+   "why": "In the posterior fossa, the posterior surface of the petrous temporal carries the internal auditory canal, the arcuate fossa and the aqueduct of the vestibule.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/13.jpg",
@@ -43146,48 +48020,3135 @@ SINA.lectures["anat3-skull-tutorial"] = {
    ],
    "links": [
     "anat3-ear-2"
+   ],
+   "notes": [
+    "Carries the cerebellar fossae and the transverse sinus groove.",
+    "Middle fossa, lateral part.",
+    "",
+    "Faces the middle fossa."
+   ],
+   "tags": [
+    "posterior fossa - internal auditory canal"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "stock-filler",
+    "greater-wing",
+    null,
+    "petrous-surfaces"
+   ],
+   "whyNot": [
+    "Carries the cerebellar fossae and the transverse sinus groove.",
+    "Middle fossa, lateral part.",
+    null,
+    "Faces the middle fossa."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "The greater wings of the sphenoid form:",
+      "options": [
+       "The lateral parts of the middle fossa",
+       "The midline of the anterior fossa",
+       "The floor of the posterior fossa",
+       "The back edge of the anterior cranial fossa"
+      ],
+      "answer": 0,
+      "why": "Laterally the middle fossa is the greater wings of the sphenoid and the temporal squama.",
+      "notes": [
+       "",
+       "That is the crista galli and cribriform plate.",
+       "That is the occipital bone.",
+       "That is the lesser wings."
+      ],
+      "tags": [
+       "middle fossa - lateral parts"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which foramen lies in the vertical segment of the lateral sinus groove?",
+   "options": [
+    "Mastoid foramen",
+    "Jugular foramen",
+    "Posterior condylar foramen",
+    "Anterior condylar canal"
+   ],
+   "answer": 0,
+   "why": "The groove of the lateral sinus has the mastoid foramen in its vertical segment and the posterior condylar foramen in its terminal segment.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "",
+    "The groove ends at the jugular foramen; the mastoid foramen sits in its vertical segment.",
+    "In the terminal segment.",
+    "On the lateral mass of the occipital."
+   ],
+   "tags": [
+    "posterior fossa - lateral sinus groove"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "jugular-foramen",
+    "posterior-condylar",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    "The groove ends at the jugular foramen; the mastoid foramen sits in its vertical segment.",
+    "In the terminal segment.",
+    "On the lateral mass of the occipital."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Where is the jugular foramen in the posterior fossa?",
+      "options": [
+       "In the occipital squama",
+       "Beside the sphenoid body, in the middle fossa",
+       "Lateral to the occipital lateral mass",
+       "On the cribriform plate"
+      ],
+      "answer": 2,
+      "why": "From inside to outside: lateral mass of the occipital with the anterior condylar canal, then the jugular foramen, then the posterior surface of the petrous temporal.",
+      "notes": [
+       "The squama bears the cerebellar fossae.",
+       "That is the middle fossa foramina.",
+       "",
+       "Anterior fossa."
+      ],
+      "tags": [
+       "posterior fossa - jugular foramen"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The olfactory nerves enter the cranial cavity through the:",
+   "options": [
+    "Superior orbital fissure",
+    "Cribriform plate",
+    "Optic canal",
+    "Foramen cecum"
+   ],
+   "answer": 1,
+   "why": "The olfactory nerves pass up through the holes of the cribriform plate of the ethmoid to the olfactory bulb resting on it.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "III, IV, V1, VI and the ophthalmic veins.",
+    "",
+    "Optic nerve and ophthalmic artery.",
+    "A midline pit in front of the crista galli where the falx attaches."
+   ],
+   "tags": [
+    "anterior fossa - cribriform plate"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "sof",
+    null,
+    "optic-canal",
+    "stock-filler"
+   ],
+   "whyNot": [
+    "III, IV, V1, VI and the ophthalmic veins.",
+    null,
+    "Optic nerve and ophthalmic artery.",
+    "A midline pit in front of the crista galli where the falx attaches."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which nerve passes through the superior orbital fissure?",
+      "options": [
+       "Optic nerve",
+       "Abducens nerve",
+       "Mandibular nerve",
+       "Maxillary nerve"
+      ],
+      "answer": 1,
+      "why": "The superior orbital fissure carries III, IV, V1, VI, the ophthalmic veins and sympathetic fibres.",
+      "notes": [
+       "Optic canal.",
+       "",
+       "Foramen ovale.",
+       "Foramen rotundum."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which veins pass through the superior orbital fissure?",
+      "options": [
+       "Middle meningeal veins",
+       "Vertebral veins",
+       "Diploic veins",
+       "Ophthalmic veins"
+      ],
+      "answer": 3,
+      "why": "The ophthalmic veins pass through the superior orbital fissure with III, IV, V1 and VI.",
+      "notes": [
+       "Foramen spinosum.",
+       "Foramen magnum region, not the orbit.",
+       "They run inside the vault bones.",
+       ""
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which artery passes through the optic canal?",
+      "options": [
+       "Ophthalmic artery",
+       "Internal carotid artery",
+       "Accessory meningeal artery",
+       "Middle meningeal artery"
+      ],
+      "answer": 0,
+      "why": "The optic canal carries the optic nerve and the ophthalmic artery.",
+      "notes": [
+       "",
+       "Carotid canal.",
+       "Foramen ovale.",
+       "Foramen spinosum."
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which cranial nerve passes through the optic canal?",
+      "options": [
+       "Cranial nerve VI",
+       "Cranial nerve III",
+       "Cranial nerve II",
+       "Cranial nerve IV"
+      ],
+      "answer": 2,
+      "why": "Cranial nerve II and the ophthalmic artery use the optic canal; III, IV, V1 and VI use the superior orbital fissure.",
+      "notes": [
+       "Superior orbital fissure.",
+       "Superior orbital fissure.",
+       "",
+       "Superior orbital fissure."
+      ],
+      "tags": [
+       "optic canal - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Cranial nerve II passes between orbit and cranial cavity through the:",
+   "options": [
+    "Superior orbital fissure",
+    "Cribriform plate",
+    "Foramen rotundum",
+    "Optic canal"
+   ],
+   "answer": 3,
+   "why": "The optic nerve and the ophthalmic artery pass through the optic canal of the sphenoid.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Carries III, IV, V1, VI, not II.",
+    "Carries the olfactory nerves.",
+    "Carries V2, the maxillary nerve.",
+    ""
+   ],
+   "tags": [
+    "optic canal - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "sof",
+    "cribriform",
+    "rotundum",
+    null
+   ],
+   "whyNot": [
+    "Carries III, IV, V1, VI, not II.",
+    "Carries the olfactory nerves.",
+    "Carries V2, the maxillary nerve.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which nerve passes through the superior orbital fissure?",
+      "options": [
+       "Optic nerve",
+       "Maxillary nerve",
+       "Mandibular nerve",
+       "Abducens nerve"
+      ],
+      "answer": 3,
+      "why": "The superior orbital fissure carries III, IV, V1, VI, the ophthalmic veins and sympathetic fibres.",
+      "notes": [
+       "Optic canal.",
+       "Foramen rotundum.",
+       "Foramen ovale.",
+       ""
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which veins pass through the superior orbital fissure?",
+      "options": [
+       "Ophthalmic veins",
+       "Diploic veins",
+       "Middle meningeal veins",
+       "Vertebral veins"
+      ],
+      "answer": 0,
+      "why": "The ophthalmic veins pass through the superior orbital fissure with III, IV, V1 and VI.",
+      "notes": [
+       "",
+       "They run inside the vault bones.",
+       "Foramen spinosum.",
+       "Foramen magnum region, not the orbit."
+      ],
+      "tags": [
+       "superior orbital fissure - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "The cribriform plate belongs to which bone?",
+      "options": [
+       "Sphenoid",
+       "Ethmoid",
+       "Occipital",
+       "Frontal"
+      ],
+      "answer": 1,
+      "why": "On either side of the crista galli lies the cribriform plate of the ethmoid; the olfactory bulb rests on it.",
+      "notes": [
+       "The sphenoid lies behind it.",
+       "",
+       "In the posterior fossa.",
+       "The frontal gives the orbital parts beside it."
+      ],
+      "tags": [
+       "anterior fossa - cribriform plate"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which nerve passes through the foramen rotundum?",
+      "options": [
+       "Maxillary nerve V2",
+       "Abducens nerve VI",
+       "Ophthalmic nerve V1",
+       "Mandibular nerve V3"
+      ],
+      "answer": 0,
+      "why": "Foramen rotundum: V2, the superior maxillary nerve.",
+      "notes": [
+       "",
+       "Superior orbital fissure.",
+       "Superior orbital fissure.",
+       "Foramen ovale."
+      ],
+      "tags": [
+       "foramen rotundum - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Through which foramen does the mandibular nerve V3 leave the skull?",
+   "options": [
+    "Foramen spinosum",
+    "Jugular foramen",
+    "Foramen ovale",
+    "Foramen rotundum"
+   ],
+   "answer": 2,
+   "why": "Rotundum: V2. Ovale: V3 with the accessory meningeal artery. Spinosum: middle meningeal vessels.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Carries the middle meningeal vessels.",
+    "Carries IX, X and XI.",
+    "",
+    "Carries V2, the maxillary nerve."
+   ],
+   "tags": [
+    "foramen ovale - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "spinosum",
+    "jugular-contents",
+    null,
+    "rotundum"
+   ],
+   "whyNot": [
+    "Carries the middle meningeal vessels.",
+    "Carries IX, X and XI.",
+    null,
+    "Carries V2, the maxillary nerve."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which vessels pass through the foramen spinosum?",
+      "options": [
+       "Vertebral vessels",
+       "Ophthalmic vessels",
+       "Internal carotid arteries",
+       "Middle meningeal vessels"
+      ],
+      "answer": 3,
+      "why": "Foramen spinosum: the middle meningeal vessels and the meningeal branch of the mandibular nerve.",
+      "notes": [
+       "Foramen magnum.",
+       "Optic canal and superior orbital fissure.",
+       "Carotid canal.",
+       ""
+      ],
+      "tags": [
+       "foramen spinosum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which cranial nerves leave through the jugular foramen?",
+      "options": [
+       "VII and VIII",
+       "XII only",
+       "IX, X and XI",
+       "III, IV and VI"
+      ],
+      "answer": 2,
+      "why": "The jugular foramen carries the glossopharyngeal, vagus and accessory nerves and the start of the internal jugular vein.",
+      "notes": [
+       "Internal acoustic meatus.",
+       "Hypoglossal canal.",
+       "",
+       "Superior orbital fissure."
+      ],
+      "tags": [
+       "jugular foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which nerve passes through the foramen rotundum?",
+      "options": [
+       "Ophthalmic nerve V1",
+       "Abducens nerve VI",
+       "Mandibular nerve V3",
+       "Maxillary nerve V2"
+      ],
+      "answer": 3,
+      "why": "Foramen rotundum: V2, the superior maxillary nerve.",
+      "notes": [
+       "Superior orbital fissure.",
+       "Superior orbital fissure.",
+       "Foramen ovale.",
+       ""
+      ],
+      "tags": [
+       "foramen rotundum - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Through which foramen do the middle meningeal vessels enter the skull?",
+   "options": [
+    "Foramen spinosum",
+    "Foramen magnum",
+    "Foramen ovale",
+    "Foramen rotundum"
+   ],
+   "answer": 0,
+   "why": "The foramen spinosum, the most posterior of the three, carries the middle meningeal vessels and the meningeal branch of V3.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "",
+    "Carries the vertebral arteries.",
+    "Carries V3 and the accessory meningeal artery.",
+    "Carries V2, the maxillary nerve."
+   ],
+   "tags": [
+    "foramen spinosum - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "magnum",
+    "ovale",
+    "rotundum"
+   ],
+   "whyNot": [
+    null,
+    "Carries the vertebral arteries.",
+    "Carries V3 and the accessory meningeal artery.",
+    "Carries V2, the maxillary nerve."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which arteries pass through the foramen magnum?",
+      "options": [
+       "Middle meningeal arteries",
+       "Vertebral arteries",
+       "Internal carotid arteries",
+       "Ophthalmic arteries"
+      ],
+      "answer": 1,
+      "why": "Through the foramen magnum pass the vertebral arteries, the medulla-spinal cord junction and part of the accessory nerve XI.",
+      "notes": [
+       "Foramen spinosum.",
+       "",
+       "Carotid canal.",
+       "Optic canal."
+      ],
+      "tags": [
+       "foramen magnum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "The mandibular nerve V3 leaves the middle fossa through the:",
+      "options": [
+       "Foramen ovale",
+       "Superior orbital fissure",
+       "Foramen rotundum",
+       "Foramen spinosum"
+      ],
+      "answer": 0,
+      "why": "Foramen ovale: V3, the inferior maxillary nerve, with a small accessory meningeal artery.",
+      "notes": [
+       "",
+       "Carries V1, III, IV and VI.",
+       "Carries V2, the maxillary nerve.",
+       "Carries the middle meningeal vessels."
+      ],
+      "tags": [
+       "foramen ovale - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which nerve passes through the foramen rotundum?",
+      "options": [
+       "Ophthalmic nerve V1",
+       "Abducens nerve VI",
+       "Maxillary nerve V2",
+       "Mandibular nerve V3"
+      ],
+      "answer": 2,
+      "why": "Foramen rotundum: V2, the superior maxillary nerve.",
+      "notes": [
+       "Superior orbital fissure.",
+       "Superior orbital fissure.",
+       "",
+       "Foramen ovale."
+      ],
+      "tags": [
+       "foramen rotundum - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In the living, what is true of the foramen lacerum?",
+   "options": [
+    "It carries the internal carotid",
+    "It is closed by cartilage",
+    "It carries the mandibular nerve",
+    "It carries the vertebral artery"
+   ],
+   "answer": 1,
+   "why": "In life the foramen lacerum is filled with cartilage; the internal carotid artery leaves the carotid canal and runs above it without passing through it. The slides do not name the lacerum; this is standard anatomy.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "The artery runs over its cartilage, having entered by the carotid canal.",
+    "",
+    "V3 uses the foramen ovale.",
+    "The vertebral arteries use the foramen magnum."
+   ],
+   "tags": [
+    "foramen lacerum"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "foramen-lacerum",
+    null,
+    "ovale",
+    "magnum"
+   ],
+   "whyNot": [
+    "The artery runs over its cartilage, having entered by the carotid canal.",
+    null,
+    "V3 uses the foramen ovale.",
+    "The vertebral arteries use the foramen magnum."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which opening does the internal carotid artery actually traverse to enter the skull?",
+      "options": [
+       "Jugular foramen",
+       "Carotid canal",
+       "Foramen ovale",
+       "Foramen lacerum"
+      ],
+      "answer": 1,
+      "why": "The internal carotid enters through the carotid canal of the petrous temporal; it then runs above the cartilage-filled foramen lacerum without passing through it.",
+      "notes": [
+       "Posterior fossa, lateral part; not the carotid.",
+       "",
+       "Carries V3, the mandibular nerve.",
+       "The artery crosses above it but does not go through it."
+      ],
+      "tags": [
+       "carotid canal - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "The mandibular nerve V3 leaves the middle fossa through the:",
+      "options": [
+       "Foramen spinosum",
+       "Foramen rotundum",
+       "Foramen ovale",
+       "Superior orbital fissure"
+      ],
+      "answer": 2,
+      "why": "Foramen ovale: V3, the inferior maxillary nerve, with a small accessory meningeal artery.",
+      "notes": [
+       "Carries the middle meningeal vessels.",
+       "Carries V2, the maxillary nerve.",
+       "",
+       "Carries V1, III, IV and VI."
+      ],
+      "tags": [
+       "foramen ovale - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which arteries pass through the foramen magnum?",
+      "options": [
+       "Ophthalmic arteries",
+       "Vertebral arteries",
+       "Middle meningeal arteries",
+       "Internal carotid arteries"
+      ],
+      "answer": 1,
+      "why": "Through the foramen magnum pass the vertebral arteries, the medulla-spinal cord junction and part of the accessory nerve XI.",
+      "notes": [
+       "Optic canal.",
+       "",
+       "Foramen spinosum.",
+       "Carotid canal."
+      ],
+      "tags": [
+       "foramen magnum - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What runs through the carotid canal of the petrous temporal?",
+   "options": [
+    "Facial nerve",
+    "Start of the internal jugular vein",
+    "External carotid artery",
+    "Internal carotid artery"
+   ],
+   "answer": 3,
+   "why": "The carotid canal is where the internal carotid artery enters the skull.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Internal acoustic meatus, then the stylomastoid foramen.",
+    "Begins at the jugular foramen.",
+    "Stays outside the skull, in the neck and face.",
+    ""
+   ],
+   "tags": [
+    "carotid canal - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "stylomastoid",
+    "jugular-contents",
+    "carotid-canal",
+    null
+   ],
+   "whyNot": [
+    "Internal acoustic meatus, then the stylomastoid foramen.",
+    "Begins at the jugular foramen.",
+    "Stays outside the skull, in the neck and face.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The facial nerve leaves the skull between which two processes?",
+      "options": [
+       "Pterygoid and styloid",
+       "Clinoid and styloid",
+       "Mastoid and zygomatic",
+       "Styloid and mastoid"
+      ],
+      "answer": 3,
+      "why": "The stylomastoid foramen, between the styloid and mastoid processes of the temporal bone, is where the facial nerve leaves the skull.",
+      "notes": [
+       "The pterygoid process is on the sphenoid, far in front.",
+       "The clinoid processes are inside the skull.",
+       "The zygomatic process is in front of the ear.",
+       ""
+      ],
+      "tags": [
+       "stylomastoid foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which cranial nerves leave through the jugular foramen?",
+      "options": [
+       "XII only",
+       "IX, X and XI",
+       "VII and VIII",
+       "III, IV and VI"
+      ],
+      "answer": 1,
+      "why": "The jugular foramen carries the glossopharyngeal, vagus and accessory nerves and the start of the internal jugular vein.",
+      "notes": [
+       "Hypoglossal canal.",
+       "",
+       "Internal acoustic meatus.",
+       "Superior orbital fissure."
+      ],
+      "tags": [
+       "jugular foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which artery enters the skull through the carotid canal?",
+      "options": [
+       "Middle meningeal artery",
+       "Vertebral artery",
+       "Internal carotid artery",
+       "External carotid artery"
+      ],
+      "answer": 2,
+      "why": "The carotid canal, in the petrous temporal, is where the internal carotid artery enters.",
+      "notes": [
+       "Foramen spinosum.",
+       "Foramen magnum.",
+       "",
+       "Stays outside the skull."
+      ],
+      "tags": [
+       "carotid canal - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which nerves pass through the internal acoustic meatus?",
+   "options": [
+    "Facial and vestibulocochlear",
+    "Trigeminal and abducens",
+    "Glossopharyngeal and vagus nerves",
+    "Hypoglossal and accessory"
+   ],
+   "answer": 0,
+   "why": "The internal acoustic (auditory) meatus carries VII and VIII. The slides place it on the posterior surface of the petrous temporal but do not list its contents; this is standard anatomy.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "",
+    "Middle fossa openings and the orbit.",
+    "Jugular foramen.",
+    "Hypoglossal canal and jugular foramen."
+   ],
+   "tags": [
+    "internal acoustic meatus - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "stock-filler",
+    "jugular-contents",
+    "hypoglossal-canal"
+   ],
+   "whyNot": [
+    null,
+    "Middle fossa openings and the orbit.",
+    "Jugular foramen.",
+    "Hypoglossal canal and jugular foramen."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Which cranial nerves leave through the jugular foramen?",
+      "options": [
+       "IX, X and XI",
+       "III, IV and VI",
+       "XII only",
+       "VII and VIII"
+      ],
+      "answer": 0,
+      "why": "The jugular foramen carries the glossopharyngeal, vagus and accessory nerves and the start of the internal jugular vein.",
+      "notes": [
+       "",
+       "Superior orbital fissure.",
+       "Hypoglossal canal.",
+       "Internal acoustic meatus."
+      ],
+      "tags": [
+       "jugular foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which nerve uses the anterior condylar canal?",
+      "options": [
+       "Vagus X",
+       "Accessory XI",
+       "Facial VII",
+       "Hypoglossal XII"
+      ],
+      "answer": 3,
+      "why": "The anterior condylar canal, on the lateral mass of the occipital, is the hypoglossal canal: it carries XII.",
+      "notes": [
+       "Jugular foramen.",
+       "Jugular foramen, with part of it in the foramen magnum.",
+       "Internal acoustic meatus, then the stylomastoid foramen.",
+       ""
+      ],
+      "tags": [
+       "hypoglossal canal - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Through which opening does the vestibulocochlear nerve leave the posterior fossa?",
+   "options": [
+    "Stylomastoid foramen",
+    "Hypoglossal canal",
+    "Internal acoustic meatus",
+    "Jugular foramen"
+   ],
+   "answer": 2,
+   "why": "VIII enters the petrous temporal through the internal acoustic meatus with VII.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "Exit of the facial nerve, on the outer base.",
+    "Carries XII.",
+    "",
+    "Carries IX, X and XI."
+   ],
+   "tags": [
+    "internal acoustic meatus - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "stylomastoid",
+    "hypoglossal-canal",
+    null,
+    "jugular-contents"
+   ],
+   "whyNot": [
+    "Exit of the facial nerve, on the outer base.",
+    "Carries XII.",
+    null,
+    "Carries IX, X and XI."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The facial nerve leaves the skull between which two processes?",
+      "options": [
+       "Styloid and mastoid",
+       "Mastoid and zygomatic",
+       "Clinoid and styloid",
+       "Pterygoid and styloid"
+      ],
+      "answer": 0,
+      "why": "The stylomastoid foramen, between the styloid and mastoid processes of the temporal bone, is where the facial nerve leaves the skull.",
+      "notes": [
+       "",
+       "The zygomatic process is in front of the ear.",
+       "The clinoid processes are inside the skull.",
+       "The pterygoid process is on the sphenoid, far in front."
+      ],
+      "tags": [
+       "stylomastoid foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which nerve uses the anterior condylar canal?",
+      "options": [
+       "Facial VII",
+       "Accessory XI",
+       "Vagus X",
+       "Hypoglossal XII"
+      ],
+      "answer": 3,
+      "why": "The anterior condylar canal, on the lateral mass of the occipital, is the hypoglossal canal: it carries XII.",
+      "notes": [
+       "Internal acoustic meatus, then the stylomastoid foramen.",
+       "Jugular foramen, with part of it in the foramen magnum.",
+       "Jugular foramen.",
+       ""
+      ],
+      "tags": [
+       "hypoglossal canal - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which cranial nerves leave through the jugular foramen?",
+      "options": [
+       "III, IV and VI",
+       "IX, X and XI",
+       "VII and VIII",
+       "XII only"
+      ],
+      "answer": 1,
+      "why": "The jugular foramen carries the glossopharyngeal, vagus and accessory nerves and the start of the internal jugular vein.",
+      "notes": [
+       "Superior orbital fissure.",
+       "",
+       "Internal acoustic meatus.",
+       "Hypoglossal canal."
+      ],
+      "tags": [
+       "jugular foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which nerves pass through the jugular foramen?",
+   "options": [
+    "Vagus X",
+    "Hypoglossal XII",
+    "Accessory XI",
+    "Glossopharyngeal IX"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The jugular foramen carries IX, X and XI and the start of the internal jugular vein. The slides name the foramen but not its contents; this is standard anatomy.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "",
+    "Leaves by the anterior condylar, or hypoglossal, canal.",
+    "",
+    ""
+   ],
+   "tags": [
+    "jugular foramen - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "hypoglossal-canal",
+    null,
+    null
+   ],
+   "whyNot": [
+    null,
+    "Leaves by the anterior condylar, or hypoglossal, canal.",
+    null,
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which nerve uses the anterior condylar canal?",
+      "options": [
+       "Hypoglossal XII",
+       "Vagus X",
+       "Facial VII",
+       "Accessory XI"
+      ],
+      "answer": 0,
+      "why": "The anterior condylar canal, on the lateral mass of the occipital, is the hypoglossal canal: it carries XII.",
+      "notes": [
+       "",
+       "Jugular foramen.",
+       "Internal acoustic meatus, then the stylomastoid foramen.",
+       "Jugular foramen, with part of it in the foramen magnum."
+      ],
+      "tags": [
+       "hypoglossal canal - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Through which opening does the sigmoid sinus leave the skull?",
+   "options": [
+    "Foramen magnum",
+    "Jugular foramen",
+    "Hypoglossal canal",
+    "Carotid canal"
+   ],
+   "answer": 1,
+   "why": "The lateral (sigmoid) sinus groove ends at the jugular foramen, where the internal jugular vein begins.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "Vertebral arteries, medulla and XI.",
+    "",
+    "Carries XII.",
+    "Carries the internal carotid artery in."
+   ],
+   "tags": [
+    "jugular foramen - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "magnum",
+    null,
+    "hypoglossal-canal",
+    "carotid-canal"
+   ],
+   "whyNot": [
+    "Vertebral arteries, medulla and XI.",
+    null,
+    "Carries XII.",
+    "Carries the internal carotid artery in."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which arteries pass through the foramen magnum?",
+      "options": [
+       "Internal carotid arteries",
+       "Vertebral arteries",
+       "Middle meningeal arteries",
+       "Ophthalmic arteries"
+      ],
+      "answer": 1,
+      "why": "Through the foramen magnum pass the vertebral arteries, the medulla-spinal cord junction and part of the accessory nerve XI.",
+      "notes": [
+       "Carotid canal.",
+       "",
+       "Foramen spinosum.",
+       "Optic canal."
+      ],
+      "tags": [
+       "foramen magnum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which nerve uses the anterior condylar canal?",
+      "options": [
+       "Facial VII",
+       "Accessory XI",
+       "Vagus X",
+       "Hypoglossal XII"
+      ],
+      "answer": 3,
+      "why": "The anterior condylar canal, on the lateral mass of the occipital, is the hypoglossal canal: it carries XII.",
+      "notes": [
+       "Internal acoustic meatus, then the stylomastoid foramen.",
+       "Jugular foramen, with part of it in the foramen magnum.",
+       "Jugular foramen.",
+       ""
+      ],
+      "tags": [
+       "hypoglossal canal - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which artery enters the skull through the carotid canal?",
+      "options": [
+       "External carotid artery",
+       "Vertebral artery",
+       "Internal carotid artery",
+       "Middle meningeal artery"
+      ],
+      "answer": 2,
+      "why": "The carotid canal, in the petrous temporal, is where the internal carotid artery enters.",
+      "notes": [
+       "Stays outside the skull.",
+       "Foramen magnum.",
+       "",
+       "Foramen spinosum."
+      ],
+      "tags": [
+       "carotid canal - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What passes through the anterior condylar canal of the occipital lateral mass?",
+   "options": [
+    "Vagus nerve X",
+    "Vertebral artery",
+    "Accessory nerve XI, spinal part",
+    "Hypoglossal nerve XII"
+   ],
+   "answer": 3,
+   "why": "The anterior condylar canal on the lateral mass of the occipital is the hypoglossal canal: it carries XII.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "Jugular foramen.",
+    "Foramen magnum.",
+    "Jugular foramen and foramen magnum.",
+    ""
+   ],
+   "tags": [
+    "hypoglossal canal - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "jugular-contents",
+    "magnum",
+    "jugular-contents",
+    null
+   ],
+   "whyNot": [
+    "Jugular foramen.",
+    "Foramen magnum.",
+    "Jugular foramen and foramen magnum.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which cranial nerves leave through the jugular foramen?",
+      "options": [
+       "IX, X and XI",
+       "XII only",
+       "III, IV and VI",
+       "VII and VIII"
+      ],
+      "answer": 0,
+      "why": "The jugular foramen carries the glossopharyngeal, vagus and accessory nerves and the start of the internal jugular vein.",
+      "notes": [
+       "",
+       "Hypoglossal canal.",
+       "Superior orbital fissure.",
+       "Internal acoustic meatus."
+      ],
+      "tags": [
+       "jugular foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which arteries pass through the foramen magnum?",
+      "options": [
+       "Ophthalmic arteries",
+       "Vertebral arteries",
+       "Internal carotid arteries",
+       "Middle meningeal arteries"
+      ],
+      "answer": 1,
+      "why": "Through the foramen magnum pass the vertebral arteries, the medulla-spinal cord junction and part of the accessory nerve XI.",
+      "notes": [
+       "Optic canal.",
+       "",
+       "Carotid canal.",
+       "Foramen spinosum."
+      ],
+      "tags": [
+       "foramen magnum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which cranial nerves leave through the jugular foramen?",
+      "options": [
+       "IX, X and XI",
+       "VII and VIII",
+       "III, IV and VI",
+       "XII only"
+      ],
+      "answer": 0,
+      "why": "The jugular foramen carries the glossopharyngeal, vagus and accessory nerves and the start of the internal jugular vein.",
+      "notes": [
+       "",
+       "Internal acoustic meatus.",
+       "Superior orbital fissure.",
+       "Hypoglossal canal."
+      ],
+      "tags": [
+       "jugular foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Through which opening does the hypoglossal nerve leave the skull?",
+   "options": [
+    "Anterior condylar canal",
+    "Posterior condylar canal",
+    "Jugular foramen",
+    "Foramen magnum"
+   ],
+   "answer": 0,
+   "why": "XII leaves through the anterior condylar (hypoglossal) canal; the posterior condylar foramen carries only an emissary vein.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "",
+    "Carries an emissary vein, not XII.",
+    "Carries IX, X and XI.",
+    "Carries the medulla, vertebral arteries and part of XI."
+   ],
+   "tags": [
+    "hypoglossal canal - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "condylar-confusion",
+    "jugular-contents",
+    "magnum"
+   ],
+   "whyNot": [
+    null,
+    "Carries an emissary vein, not XII.",
+    "Carries IX, X and XI.",
+    "Carries the medulla, vertebral arteries and part of XI."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Which cranial nerves leave through the jugular foramen?",
+      "options": [
+       "III, IV and VI",
+       "XII only",
+       "IX, X and XI",
+       "VII and VIII"
+      ],
+      "answer": 2,
+      "why": "The jugular foramen carries the glossopharyngeal, vagus and accessory nerves and the start of the internal jugular vein.",
+      "notes": [
+       "Superior orbital fissure.",
+       "Hypoglossal canal.",
+       "",
+       "Internal acoustic meatus."
+      ],
+      "tags": [
+       "jugular foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which arteries pass through the foramen magnum?",
+      "options": [
+       "Middle meningeal arteries",
+       "Ophthalmic arteries",
+       "Internal carotid arteries",
+       "Vertebral arteries"
+      ],
+      "answer": 3,
+      "why": "Through the foramen magnum pass the vertebral arteries, the medulla-spinal cord junction and part of the accessory nerve XI.",
+      "notes": [
+       "Foramen spinosum.",
+       "Optic canal.",
+       "Carotid canal.",
+       ""
+      ],
+      "tags": [
+       "foramen magnum - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What passes through the posterior condylar foramen?",
+   "options": [
+    "The accessory nerve",
+    "An emissary vein",
+    "The vertebral artery",
+    "The hypoglossal nerve"
+   ],
+   "answer": 1,
+   "why": "The posterior condylar foramen, in the terminal segment of the lateral sinus groove, carries the condylar emissary vein. The slides give its position, not its content; this is standard anatomy.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "Uses the jugular foramen and foramen magnum.",
+    "",
+    "Uses the foramen magnum.",
+    "Uses the anterior condylar canal."
+   ],
+   "tags": [
+    "posterior fossa - condylar foramina"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "jugular-contents",
+    null,
+    "magnum",
+    "hypoglossal-canal"
+   ],
+   "whyNot": [
+    "Uses the jugular foramen and foramen magnum.",
+    null,
+    "Uses the foramen magnum.",
+    "Uses the anterior condylar canal."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which cranial nerves leave through the jugular foramen?",
+      "options": [
+       "III, IV and VI",
+       "VII and VIII",
+       "IX, X and XI",
+       "XII only"
+      ],
+      "answer": 2,
+      "why": "The jugular foramen carries the glossopharyngeal, vagus and accessory nerves and the start of the internal jugular vein.",
+      "notes": [
+       "Superior orbital fissure.",
+       "Internal acoustic meatus.",
+       "",
+       "Hypoglossal canal."
+      ],
+      "tags": [
+       "jugular foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which arteries pass through the foramen magnum?",
+      "options": [
+       "Middle meningeal arteries",
+       "Internal carotid arteries",
+       "Ophthalmic arteries",
+       "Vertebral arteries"
+      ],
+      "answer": 3,
+      "why": "Through the foramen magnum pass the vertebral arteries, the medulla-spinal cord junction and part of the accessory nerve XI.",
+      "notes": [
+       "Foramen spinosum.",
+       "Carotid canal.",
+       "Optic canal.",
+       ""
+      ],
+      "tags": [
+       "foramen magnum - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which nerve uses the anterior condylar canal?",
+      "options": [
+       "Hypoglossal XII",
+       "Accessory XI",
+       "Facial VII",
+       "Vagus X"
+      ],
+      "answer": 0,
+      "why": "The anterior condylar canal, on the lateral mass of the occipital, is the hypoglossal canal: it carries XII.",
+      "notes": [
+       "",
+       "Jugular foramen, with part of it in the foramen magnum.",
+       "Internal acoustic meatus, then the stylomastoid foramen.",
+       "Jugular foramen."
+      ],
+      "tags": [
+       "hypoglossal canal - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Through which opening do the vertebral arteries enter the skull?",
+   "options": [
+    "Foramen magnum",
+    "Carotid canal",
+    "Jugular foramen",
+    "Foramen lacerum"
+   ],
+   "answer": 0,
+   "why": "The vertebral arteries enter through the foramen magnum and then join to form the basilar artery.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "",
+    "Internal carotid artery.",
+    "IX, X, XI and the internal jugular vein.",
+    "Closed by cartilage in life."
+   ],
+   "tags": [
+    "foramen magnum - contents"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "carotid-canal",
+    "jugular-contents",
+    "foramen-lacerum"
+   ],
+   "whyNot": [
+    null,
+    "Internal carotid artery.",
+    "IX, X, XI and the internal jugular vein.",
+    "Closed by cartilage in life."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which artery enters the skull through the carotid canal?",
+      "options": [
+       "External carotid artery",
+       "Internal carotid artery",
+       "Vertebral artery",
+       "Middle meningeal artery"
+      ],
+      "answer": 1,
+      "why": "The carotid canal, in the petrous temporal, is where the internal carotid artery enters.",
+      "notes": [
+       "Stays outside the skull.",
+       "",
+       "Foramen magnum.",
+       "Foramen spinosum."
+      ],
+      "tags": [
+       "carotid canal - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which cranial nerves leave through the jugular foramen?",
+      "options": [
+       "IX, X and XI",
+       "VII and VIII",
+       "III, IV and VI",
+       "XII only"
+      ],
+      "answer": 0,
+      "why": "The jugular foramen carries the glossopharyngeal, vagus and accessory nerves and the start of the internal jugular vein.",
+      "notes": [
+       "",
+       "Internal acoustic meatus.",
+       "Superior orbital fissure.",
+       "Hypoglossal canal."
+      ],
+      "tags": [
+       "jugular foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which opening does the internal carotid artery actually traverse to enter the skull?",
+      "options": [
+       "Jugular foramen",
+       "Foramen ovale",
+       "Foramen lacerum",
+       "Carotid canal"
+      ],
+      "answer": 3,
+      "why": "The internal carotid enters through the carotid canal of the petrous temporal; it then runs above the cartilage-filled foramen lacerum without passing through it.",
+      "notes": [
+       "Posterior fossa, lateral part; not the carotid.",
+       "Carries V3, the mandibular nerve.",
+       "The artery crosses above it but does not go through it.",
+       ""
+      ],
+      "tags": [
+       "carotid canal - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What bounds the posterior cranial fossa in front?",
+   "options": [
+    "Lesser wings of sphenoid",
+    "Occipital squama",
+    "Greater wings of sphenoid",
+    "Petrous temporal bone"
+   ],
+   "answer": 3,
+   "why": "The posterior fossa is bounded in front by the posterior edge of the petrous temporal and behind by the occipital squama.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "They bound the anterior fossa behind.",
+    "Bounds it behind.",
+    "Lateral parts of the middle fossa.",
+    ""
+   ],
+   "tags": [
+    "posterior fossa - boundaries"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "lesser-wing",
+    "fossa-boundaries",
+    "greater-wing",
+    null
+   ],
+   "whyNot": [
+    "They bound the anterior fossa behind.",
+    "Bounds it behind.",
+    "Lateral parts of the middle fossa.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The lesser wings of the sphenoid mark:",
+      "options": [
+       "The front edge of the posterior fossa",
+       "The side walls of the middle fossa",
+       "The back edge of the anterior fossa",
+       "The floor of the temporal fossa"
+      ],
+      "answer": 2,
+      "why": "The anterior fossa is bounded in front by the vertical frontal and behind by the lesser wings of the sphenoid.",
+      "notes": [
+       "That is the petrous temporal.",
+       "Those are the greater wings and temporal squama.",
+       "",
+       "Not a lesser-wing role."
+      ],
+      "tags": [
+       "anterior fossa - boundaries"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "The greater wings of the sphenoid form:",
+      "options": [
+       "The lateral parts of the middle fossa",
+       "The midline of the anterior fossa",
+       "The back edge of the anterior cranial fossa",
+       "The floor of the posterior fossa"
+      ],
+      "answer": 0,
+      "why": "Laterally the middle fossa is the greater wings of the sphenoid and the temporal squama.",
+      "notes": [
+       "",
+       "That is the crista galli and cribriform plate.",
+       "That is the lesser wings.",
+       "That is the occipital bone."
+      ],
+      "tags": [
+       "middle fossa - lateral parts"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In the adult, the point where the sagittal suture meets the lambdoid suture is the:",
+   "options": [
+    "Asterion",
+    "Pterion",
+    "Lambda",
+    "Bregma"
+   ],
+   "answer": 2,
+   "why": "Lambda: the sagittal suture meets the lambdoid (parieto-occipital) suture; it looks like the letter lambda.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "Asterion is parietal, occipital and mastoid, behind the temporal fossa.",
+    "Pterion is the H-shaped meeting of four bones on the side.",
+    "",
+    "Bregma is sagittal plus coronal."
+   ],
+   "tags": [
+    "vault landmarks - lambda"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    "asterion",
+    "pterion",
+    null,
+    "bregma"
+   ],
+   "whyNot": [
+    "Asterion is parietal, occipital and mastoid, behind the temporal fossa.",
+    "Pterion is the H-shaped meeting of four bones on the side.",
+    null,
+    "Bregma is sagittal plus coronal."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which bones meet at the asterion?",
+      "options": [
+       "The frontal and both parietals",
+       "The two parietals and occipital",
+       "Parietal, occipital and mastoid",
+       "Frontal, parietal, sphenoid, temporal"
+      ],
+      "answer": 2,
+      "why": "Asterion: junction of the parietal, occipital and mastoid, behind the temporal fossa.",
+      "notes": [
+       "They meet along the coronal suture, at bregma.",
+       "They meet at lambda, in the midline.",
+       "",
+       "Those four meet at the pterion."
+      ],
+      "tags": [
+       "vault landmarks - asterion"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which bone takes part in the pterion?",
+      "options": [
+       "Occipital bone",
+       "Greater wing of sphenoid",
+       "Lesser wing of sphenoid",
+       "Mastoid part of temporal"
+      ],
+      "answer": 1,
+      "why": "Pterion: H-shaped meeting of the frontal, parietal, greater wing of the sphenoid and squamous temporal, in the temporal fossa.",
+      "notes": [
+       "The occipital meets at the asterion.",
+       "",
+       "The lesser wing is inside the skull, at the back of the anterior fossa.",
+       "The mastoid part meets at the asterion."
+      ],
+      "tags": [
+       "vault landmarks - pterion"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Bregma is the meeting point of which sutures?",
+      "options": [
+       "Coronal and squamous",
+       "Sagittal and lambdoid",
+       "Sagittal and coronal",
+       "Lambdoid and squamous"
+      ],
+      "answer": 2,
+      "why": "Bregma: the sagittal suture meets the fronto-parietal (coronal) suture; the site of the frontal fontanelle.",
+      "notes": [
+       "Not bregma: that is near the pterion, on the side.",
+       "That is lambda.",
+       "",
+       "Not bregma: that is near the asterion, behind."
+      ],
+      "tags": [
+       "vault landmarks - bregma"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What lies on the sagittal suture opposite the parietal foramina?",
+   "options": [
+    "Pterion",
+    "Lambda",
+    "Bregma",
+    "Obelion"
+   ],
+   "answer": 3,
+   "why": "On the sagittal suture, the obelion is located opposite the parietal foramina.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "On the side of the vault.",
+    "Back end of the sagittal suture.",
+    "Front end of the sagittal suture.",
+    ""
+   ],
+   "tags": [
+    "vault landmarks - obelion"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    "pterion",
+    "lambda",
+    "bregma",
+    null
+   ],
+   "whyNot": [
+    "On the side of the vault.",
+    "Back end of the sagittal suture.",
+    "Front end of the sagittal suture.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which bone takes part in the pterion?",
+      "options": [
+       "Lesser wing of sphenoid",
+       "Greater wing of sphenoid",
+       "Mastoid part of temporal",
+       "Occipital bone"
+      ],
+      "answer": 1,
+      "why": "Pterion: H-shaped meeting of the frontal, parietal, greater wing of the sphenoid and squamous temporal, in the temporal fossa.",
+      "notes": [
+       "The lesser wing is inside the skull, at the back of the anterior fossa.",
+       "",
+       "The mastoid part meets at the asterion.",
+       "The occipital meets at the asterion."
+      ],
+      "tags": [
+       "vault landmarks - pterion"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Lambda is the meeting point of which sutures?",
+      "options": [
+       "Coronal and squamous",
+       "Lambdoid and squamous",
+       "Sagittal and coronal",
+       "Sagittal and lambdoid"
+      ],
+      "answer": 3,
+      "why": "Lambda: the sagittal suture meets the parieto-occipital (lambdoid) suture; the site of the occipital fontanelle.",
+      "notes": [
+       "Not lambda: that is on the side, near the pterion.",
+       "Not lambda: that is on the side, near the asterion.",
+       "That is bregma.",
+       ""
+      ],
+      "tags": [
+       "vault landmarks - lambda"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Bregma is the meeting point of which sutures?",
+      "options": [
+       "Sagittal and lambdoid",
+       "Sagittal and coronal",
+       "Lambdoid and squamous",
+       "Coronal and squamous"
+      ],
+      "answer": 1,
+      "why": "Bregma: the sagittal suture meets the fronto-parietal (coronal) suture; the site of the frontal fontanelle.",
+      "notes": [
+       "That is lambda.",
+       "",
+       "Not bregma: that is near the asterion, behind.",
+       "Not bregma: that is near the pterion, on the side."
+      ],
+      "tags": [
+       "vault landmarks - bregma"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which features lie laterally on the outer calvaria?",
+   "options": [
+    "Parietal eminence",
+    "Coronal suture",
+    "Crista galli",
+    "Lateral frontal eminence"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Laterally: the lateral frontal eminence, the coronal suture, the parietal eminence and the lambdoid suture.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "",
+    "",
+    "Inside the skull, in the anterior fossa.",
+    ""
+   ],
+   "tags": [
+    "outer vault - lateral features"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    null,
+    null,
+    "inner-vs-outer-surface",
+    null
+   ],
+   "whyNot": [
+    null,
+    null,
+    "Inside the skull, in the anterior fossa.",
+    null
    ]
   },
   {
-   "q": "Which lines divide the outer surface of the skull base into three parts?",
+   "q": "What flattens the anterior two-thirds of the lateral surface of the vault?",
    "options": [
-    "Bizygomatic and bimastoid lines",
-    "Superior and inferior temporal lines",
-    "Coronal and lambdoid sutures",
-    "Bizygomatic and bitemporal lines"
+    "Temporal fossa",
+    "Cerebellar fossa",
+    "Glenoid cavity",
+    "Infratemporal fossa"
    ],
    "answer": 0,
-   "why": "The bizygomatic line in front and the bimastoid line behind split the outer base into facial, middle and posterior parts.",
-   "notes": [
-    "Front: bizygomatic; back: bimastoid.",
-    "These bound and cross the temporal fossa on the side of the vault.",
-    "Sutures of the vault, not the base.",
-    "There is no bitemporal dividing line."
+   "why": "Below the parietal eminence, the lateral vault is flattened in its anterior two-thirds by the temporal fossa.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
    ],
+   "notes": [
+    "",
+    "Inside the posterior fossa.",
+    "Outer base, for the mandible.",
+    "Below the zygomatic arch, not on the vault."
+   ],
+   "tags": [
+    "temporal fossa - position"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    null,
+    "int-occ-crest",
+    "temporal-triangle",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    "Inside the posterior fossa.",
+    "Outer base, for the mandible.",
+    "Below the zygomatic arch, not on the vault."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "What does the internal occipital crest separate?",
+      "options": [
+       "The two jugular foramina",
+       "Anterior and middle fossae",
+       "The two cerebral hemispheres",
+       "The two cerebellar fossae"
+      ],
+      "answer": 3,
+      "why": "The internal occipital crest separates the two large cerebellar fossae of the occipital bone.",
+      "notes": [
+       "Not the crest's role.",
+       "The lesser wings separate them.",
+       "That is the falx cerebri.",
+       ""
+      ],
+      "tags": [
+       "posterior fossa - internal occipital crest"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "The anterolateral triangle of the outer base is formed by:",
+      "options": [
+       "Temporal bone and greater wing of sphenoid",
+       "The maxillae and the palatine bones",
+       "Lateral masses of the occipital bone",
+       "The basilar occipital and the sphenoid body"
+      ],
+      "answer": 0,
+      "why": "It is the inferior surface of the temporal bone with the angular posterior end of the greater wing of the sphenoid.",
+      "notes": [
+       "",
+       "That is the facial part.",
+       "That is the posteromedial, occipital triangle.",
+       "That is the midline of the middle part."
+      ],
+      "tags": [
+       "outer base - anterolateral triangle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which bones form the temporal fossa?",
+   "options": [
+    "Occipital",
+    "Greater wing of sphenoid",
+    "Parietal",
+    "Frontal"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The temporal fossa is formed by the parietal, the frontal, part of the greater wing of the sphenoid and the temporal squama.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "Behind the fossa; it meets at the asterion.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "temporal fossa - bones"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    "asterion",
+    null,
+    null,
+    null
+   ],
+   "whyNot": [
+    "Behind the fossa; it meets at the asterion.",
+    null,
+    null,
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which bones meet at the asterion?",
+      "options": [
+       "The two parietals and occipital",
+       "Frontal, parietal, sphenoid, temporal",
+       "Parietal, occipital and mastoid",
+       "The frontal and both parietals"
+      ],
+      "answer": 2,
+      "why": "Asterion: junction of the parietal, occipital and mastoid, behind the temporal fossa.",
+      "notes": [
+       "They meet at lambda, in the midline.",
+       "Those four meet at the pterion.",
+       "",
+       "They meet along the coronal suture, at bregma."
+      ],
+      "tags": [
+       "vault landmarks - asterion"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which bones meet at the pterion?",
+   "options": [
+    "Greater wing of sphenoid",
+    "Occipital",
+    "Parietal",
+    "Temporal squama",
+    "Frontal"
+   ],
+   "answers": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The pterion is the H-shaped junction of the frontal, parietal, greater wing of the sphenoid and squamous temporal in the temporal fossa.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "",
+    "The occipital meets at the asterion, further back.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "vault landmarks - pterion"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    null,
+    "asterion",
+    null,
+    null,
+    null
+   ],
+   "whyNot": [
+    null,
+    "The occipital meets at the asterion, further back.",
+    null,
+    null,
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which bones meet at the asterion?",
+      "options": [
+       "Parietal, occipital and mastoid",
+       "The frontal and both parietals",
+       "The two parietals and occipital",
+       "Frontal, parietal, sphenoid, temporal"
+      ],
+      "answer": 0,
+      "why": "Asterion: junction of the parietal, occipital and mastoid, behind the temporal fossa.",
+      "notes": [
+       "",
+       "They meet along the coronal suture, at bregma.",
+       "They meet at lambda, in the midline.",
+       "Those four meet at the pterion."
+      ],
+      "tags": [
+       "vault landmarks - asterion"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What shape do the sutures form at the pterion?",
+   "options": [
+    "Y",
+    "T",
+    "H",
+    "X"
+   ],
+   "answer": 2,
+   "why": "The sutures of the parietal, frontal, greater wing of the sphenoid and temporal squama create an H shape: the pterion.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "Not the lecture's description.",
+    "Not the lecture's description.",
+    "",
+    "Not the lecture's description."
+   ],
+   "tags": [
+    "vault landmarks - pterion"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    "stock-filler",
+    "stock-filler",
+    null,
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Not the lecture's description.",
+    "Not the lecture's description.",
+    null,
+    "Not the lecture's description."
+   ]
+  },
+  {
+   "q": "Which bones meet at the asterion?",
+   "options": [
+    "Frontal, parietal, sphenoid",
+    "Two parietals and occipital",
+    "Sphenoid, temporal, parietal",
+    "Parietal, occipital, mastoid"
+   ],
+   "answer": 3,
+   "why": "The asterion is the junction of the parietal, occipital and mastoid bones, behind the temporal fossa.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "With the temporal squama, those are the pterion's bones.",
+    "That is lambda, in the midline.",
+    "Pterion bones, in front.",
+    ""
+   ],
+   "tags": [
+    "vault landmarks - asterion"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    "pterion",
+    "lambda",
+    "pterion",
+    null
+   ],
+   "whyNot": [
+    "With the temporal squama, those are the pterion's bones.",
+    "That is lambda, in the midline.",
+    "Pterion bones, in front.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which bone takes part in the pterion?",
+      "options": [
+       "Lesser wing of sphenoid",
+       "Greater wing of sphenoid",
+       "Mastoid part of temporal",
+       "Occipital bone"
+      ],
+      "answer": 1,
+      "why": "Pterion: H-shaped meeting of the frontal, parietal, greater wing of the sphenoid and squamous temporal, in the temporal fossa.",
+      "notes": [
+       "The lesser wing is inside the skull, at the back of the anterior fossa.",
+       "",
+       "The mastoid part meets at the asterion.",
+       "The occipital meets at the asterion."
+      ],
+      "tags": [
+       "vault landmarks - pterion"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Lambda is the meeting point of which sutures?",
+      "options": [
+       "Lambdoid and squamous",
+       "Sagittal and coronal",
+       "Coronal and squamous",
+       "Sagittal and lambdoid"
+      ],
+      "answer": 3,
+      "why": "Lambda: the sagittal suture meets the parieto-occipital (lambdoid) suture; the site of the occipital fontanelle.",
+      "notes": [
+       "Not lambda: that is on the side, near the asterion.",
+       "That is bregma.",
+       "Not lambda: that is on the side, near the pterion.",
+       ""
+      ],
+      "tags": [
+       "vault landmarks - lambda"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which bone takes part in the pterion?",
+      "options": [
+       "Mastoid part of temporal",
+       "Occipital bone",
+       "Greater wing of sphenoid",
+       "Lesser wing of sphenoid"
+      ],
+      "answer": 2,
+      "why": "Pterion: H-shaped meeting of the frontal, parietal, greater wing of the sphenoid and squamous temporal, in the temporal fossa.",
+      "notes": [
+       "The mastoid part meets at the asterion.",
+       "The occipital meets at the asterion.",
+       "",
+       "The lesser wing is inside the skull, at the back of the anterior fossa."
+      ],
+      "tags": [
+       "vault landmarks - pterion"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What bounds the temporal fossa superiorly?",
+   "options": [
+    "Inferior temporal line",
+    "Superior temporal line",
+    "Zygomatic arch",
+    "Coronal suture"
+   ],
+   "answer": 1,
+   "why": "Above: the superior temporal line of the parietal, continuing forward as the lateral crest of the frontal and the outer orbital process. Below: the zygomatic arch.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "Crosses the fossa.",
+    "",
+    "Bounds it below.",
+    "Crosses the vault from bregma to the pterion region."
+   ],
+   "tags": [
+    "temporal fossa - boundaries"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    "inferior-temporal-line",
+    null,
+    "zygomatic-arch",
+    "coronal-suture"
+   ],
+   "whyNot": [
+    "Crosses the fossa.",
+    null,
+    "Bounds it below.",
+    "Crosses the vault from bregma to the pterion region."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What does the inferior temporal line of the parietal do?",
+      "options": [
+       "Bounds the fossa below",
+       "Bounds the fossa above",
+       "Bounds the fossa in front",
+       "Crosses the temporal fossa"
+      ],
+      "answer": 3,
+      "why": "The inferior temporal line crosses the fossa and continues back with the temporal line of the squama; the superior temporal line bounds it above.",
+      "notes": [
+       "That is the zygomatic arch.",
+       "That is the superior temporal line.",
+       "That is the posterior border of the zygomatic bone.",
+       ""
+      ],
+      "tags": [
+       "temporal fossa - lines"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What bounds the temporal fossa inferiorly?",
+      "options": [
+       "Lambdoid suture",
+       "Zygomatic arch",
+       "Inferior temporal line",
+       "Superior temporal line"
+      ],
+      "answer": 1,
+      "why": "Temporal fossa: superior temporal line above, zygomatic arch below, posterior border of the zygomatic bone in front.",
+      "notes": [
+       "Behind the fossa, on the back of the vault.",
+       "",
+       "Crosses the fossa.",
+       "Bounds it above."
+      ],
+      "tags": [
+       "temporal fossa - boundaries"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which bone does the coronal suture join to the parietals?",
+      "options": [
+       "Sphenoid",
+       "Occipital",
+       "Frontal",
+       "Temporal"
+      ],
+      "answer": 2,
+      "why": "Coronal (fronto-parietal) suture: frontal bone with both parietals.",
+      "notes": [
+       "The sphenoid meets the parietal only at the pterion.",
+       "The occipital joins the parietals at the lambdoid suture.",
+       "",
+       "The temporal squama is not on the coronal suture."
+      ],
+      "tags": [
+       "sutures - coronal"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What bounds the temporal fossa in front?",
+   "options": [
+    "Posterior border of the zygomatic bone",
+    "Lateral crest and outer orbital process",
+    "Inferior temporal line",
+    "Greater wing of the sphenoid"
+   ],
+   "answer": 0,
+   "why": "The temporal fossa is bounded in front by the posterior border of the zygomatic bone, above by the superior temporal line, below by the zygomatic arch.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "",
+    "Continues the superior boundary forward.",
+    "Crosses the fossa.",
+    "Part of its floor."
+   ],
+   "tags": [
+    "temporal fossa - boundaries"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    null,
+    "temporal-lines",
+    "inferior-temporal-line",
+    "temporal-fossa-bones"
+   ],
+   "whyNot": [
+    null,
+    "Continues the superior boundary forward.",
+    "Crosses the fossa.",
+    "Part of its floor."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "What does the inferior temporal line of the parietal do?",
+      "options": [
+       "Crosses the temporal fossa",
+       "Bounds the fossa above",
+       "Bounds the fossa below",
+       "Bounds the fossa in front"
+      ],
+      "answer": 0,
+      "why": "The inferior temporal line crosses the fossa and continues back with the temporal line of the squama; the superior temporal line bounds it above.",
+      "notes": [
+       "",
+       "That is the superior temporal line.",
+       "That is the zygomatic arch.",
+       "That is the posterior border of the zygomatic bone."
+      ],
+      "tags": [
+       "temporal fossa - lines"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which bone helps form the temporal fossa?",
+      "options": [
+       "Ethmoid bone",
+       "Occipital bone",
+       "Lesser wing of the sphenoid",
+       "Greater wing of sphenoid"
+      ],
+      "answer": 3,
+      "why": "The temporal fossa is formed by the parietal, frontal, part of the greater wing of the sphenoid and the temporal squama.",
+      "notes": [
+       "Inside the skull and face.",
+       "Behind the fossa, at the asterion.",
+       "Inside the skull.",
+       ""
+      ],
+      "tags": [
+       "temporal fossa - bones"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which line crosses the temporal fossa and continues with the temporal line of the squama?",
+   "options": [
+    "Superior temporal line",
+    "Bimastoid line",
+    "Inferior temporal line",
+    "Bizygomatic line"
+   ],
+   "answer": 2,
+   "why": "The inferior temporal line of the parietal crosses the temporal fossa and continues backwards with the temporal line of the squamous temporal.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "Bounds the fossa above.",
+    "Divides the outer base.",
+    "",
+    "Divides the outer base."
+   ],
+   "tags": [
+    "temporal fossa - lines"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "miss": [
+    "temporal-lines",
+    "bimastoid",
+    null,
+    "bizygomatic"
+   ],
+   "whyNot": [
+    "Bounds the fossa above.",
+    "Divides the outer base.",
+    null,
+    "Divides the outer base."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which line separates the middle from the posterior part of the outer base?",
+      "options": [
+       "Superior temporal line",
+       "Bimastoid line",
+       "Inferior temporal line",
+       "Bizygomatic line"
+      ],
+      "answer": 1,
+      "why": "The bimastoid line, behind; everything behind it is the posterior, temporo-occipital part.",
+      "notes": [
+       "On the side of the vault.",
+       "",
+       "On the side of the vault.",
+       "Separates the facial from the middle part."
+      ],
+      "tags": [
+       "outer base - dividing lines"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which line separates the facial part from the middle part of the outer base?",
+      "options": [
+       "Bizygomatic line",
+       "Superior temporal line",
+       "Bimastoid line",
+       "Inferior temporal line"
+      ],
+      "answer": 0,
+      "why": "Bizygomatic line in front (just behind the pterygoid processes and nasal fossae); bimastoid line behind.",
+      "notes": [
+       "",
+       "On the side of the vault.",
+       "Separates the middle from the posterior part.",
+       "On the side of the vault."
+      ],
+      "tags": [
+       "outer base - dividing lines"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What do the bizygomatic and bimastoid lines divide?",
+   "options": [
+    "The lateral surface of the vault",
+    "The outer surface of the skull base",
+    "The temporal fossa into two halves",
+    "The inner skull base into its three fossae"
+   ],
+   "answer": 1,
+   "why": "The bizygomatic line in front and the bimastoid line behind split the outer base into facial, middle and posterior parts. The inner base is divided by bony ridges: lesser wings and petrous crests.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/17.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 17
     }
+   ],
+   "notes": [
+    "The lateral vault is centred on the temporal fossa; these lines run across the base.",
+    "",
+    "The inferior temporal line crosses the temporal fossa; these lines are on the base.",
+    "The inner fossae are separated by the lesser wings and the petrous crests, not by these lines."
+   ],
+   "tags": [
+    "outer base - dividing lines"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "temporal-lines",
+    null,
+    "inferior-temporal-line",
+    "fossa-boundaries"
+   ],
+   "whyNot": [
+    "The lateral vault is centred on the temporal fossa; these lines run across the base.",
+    null,
+    "The inferior temporal line crosses the temporal fossa; these lines are on the base.",
+    "The inner fossae are separated by the lesser wings and the petrous crests, not by these lines."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "What does the inferior temporal line of the parietal do?",
+      "options": [
+       "Bounds the fossa above",
+       "Bounds the fossa below",
+       "Crosses the temporal fossa",
+       "Bounds the fossa in front"
+      ],
+      "answer": 2,
+      "why": "The inferior temporal line crosses the fossa and continues back with the temporal line of the squama; the superior temporal line bounds it above.",
+      "notes": [
+       "That is the superior temporal line.",
+       "That is the zygomatic arch.",
+       "",
+       "That is the posterior border of the zygomatic bone."
+      ],
+      "tags": [
+       "temporal fossa - lines"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The bizygomatic line passes just behind:",
+   "options": [
+    "The occipital condyles",
+    "The tips of the two mastoid processes",
+    "The foramen magnum",
+    "Pterygoid processes and nasal fossae"
+   ],
+   "answer": 3,
+   "why": "The facial part is in front of the bizygomatic line, which passes immediately behind the pterygoid processes and the nasal fossae.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/17.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 17
+    }
+   ],
+   "notes": [
+    "Posteromedial triangle of the middle part.",
+    "The bimastoid line joins them.",
+    "Behind the bimastoid line.",
+    ""
+   ],
+   "tags": [
+    "outer base - dividing lines"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "occipital-triangle",
+    "bimastoid",
+    "posterior-part",
+    null
+   ],
+   "whyNot": [
+    "Posteromedial triangle of the middle part.",
+    "The bimastoid line joins them.",
+    "Behind the bimastoid line.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What lies in the posteromedial triangle of the outer base?",
+      "options": [
+       "Glenoid cavity",
+       "Mastoid process of the temporal",
+       "Styloid process",
+       "Occipital condyles"
+      ],
+      "answer": 3,
+      "why": "The posteromedial triangle holds the lateral masses of the occipital with the condyles and the anterior and posterior condylar foramina.",
+      "notes": [
+       "Anterolateral triangle.",
+       "Anterolateral triangle.",
+       "Anterolateral triangle.",
+       ""
+      ],
+      "tags": [
+       "outer base - posteromedial triangle"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which line separates the middle from the posterior part of the outer base?",
+      "options": [
+       "Bizygomatic line",
+       "Inferior temporal line",
+       "Bimastoid line",
+       "Superior temporal line"
+      ],
+      "answer": 2,
+      "why": "The bimastoid line, behind; everything behind it is the posterior, temporo-occipital part.",
+      "notes": [
+       "Separates the facial from the middle part.",
+       "On the side of the vault.",
+       "",
+       "On the side of the vault."
+      ],
+      "tags": [
+       "outer base - dividing lines"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What lies in the midline behind the bimastoid line?",
+      "options": [
+       "External occipital crest",
+       "Pharyngeal tubercle of the basilar part",
+       "Hard palate",
+       "The two choanae"
+      ],
+      "answer": 0,
+      "why": "Behind the bimastoid line, front to back: foramen magnum, external occipital crest, external occipital protuberance.",
+      "notes": [
+       "",
+       "On the basilar occipital, in the middle part.",
+       "Facial part.",
+       "Facial part."
+      ],
+      "tags": [
+       "outer base - posterior part"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the middle part of the outer base called?",
+   "options": [
+    "Fronto-ethmoidal region",
+    "Facial region",
+    "Spheno-temporal region",
+    "Temporo-occipital region"
+   ],
+   "answer": 2,
+   "why": "Facial part in front, spheno-temporal middle part, temporo-occipital posterior part.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/17.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 17
+    }
+   ],
+   "notes": [
+    "Not a name the lecture uses.",
+    "The anterior part.",
+    "",
+    "The posterior part."
+   ],
+   "tags": [
+    "outer base - parts"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "stock-filler",
+    "facial-part",
+    null,
+    "posterior-part"
+   ],
+   "whyNot": [
+    "Not a name the lecture uses.",
+    "The anterior part.",
+    null,
+    "The posterior part."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "What lies in front of the bizygomatic line?",
+      "options": [
+       "Glenoid cavity",
+       "Hard palate",
+       "Foramen magnum",
+       "Pharyngeal tubercle"
+      ],
+      "answer": 1,
+      "why": "The facial part: alveolar arch, hard palate, the two choanae.",
+      "notes": [
+       "Anterolateral triangle of the middle part.",
+       "",
+       "Posterior part.",
+       "Middle part, on the basilar occipital."
+      ],
+      "tags": [
+       "outer base - facial part"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What lies in the midline behind the bimastoid line?",
+      "options": [
+       "External occipital crest",
+       "Pharyngeal tubercle of the basilar part",
+       "The two choanae",
+       "Hard palate"
+      ],
+      "answer": 0,
+      "why": "Behind the bimastoid line, front to back: foramen magnum, external occipital crest, external occipital protuberance.",
+      "notes": [
+       "",
+       "On the basilar occipital, in the middle part.",
+       "Facial part.",
+       "Facial part."
+      ],
+      "tags": [
+       "outer base - posterior part"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which bones does the lecture place in the facial part of the outer base?",
+   "options": [
+    "Palatine bone",
+    "Zygomatic bones",
+    "Maxillae",
+    "Occipital condyles"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The anterior, facial part includes the maxillary bones, the zygomatic bones and the palatine bone.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/17.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 17
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/18.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 18
+    }
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "Posteromedial triangle of the middle part."
+   ],
+   "tags": [
+    "outer base - facial part"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    null,
+    null,
+    null,
+    "occipital-triangle"
+   ],
+   "whyNot": [
+    null,
+    null,
+    null,
+    "Posteromedial triangle of the middle part."
+   ],
+   "followUps": {
+    "3": [
+     {
+      "q": "What lies in the posteromedial triangle of the outer base?",
+      "options": [
+       "Styloid process",
+       "Glenoid cavity",
+       "Mastoid process of the temporal",
+       "Occipital condyles"
+      ],
+      "answer": 3,
+      "why": "The posteromedial triangle holds the lateral masses of the occipital with the condyles and the anterior and posterior condylar foramina.",
+      "notes": [
+       "Anterolateral triangle.",
+       "Anterolateral triangle.",
+       "Anterolateral triangle.",
+       ""
+      ],
+      "tags": [
+       "outer base - posteromedial triangle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "From front to back, what does the facial part of the outer base show?",
+   "options": [
+    "Alveolar arch, hard palate, choanae",
+    "Hard palate, alveolar arch, choanae",
+    "Choanae, hard palate, alveolar arch",
+    "Alveolar arch, choanae, hard palate"
+   ],
+   "answer": 0,
+   "why": "Front to back: the alveolar arch, the hard palate, then the two choanae.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/18.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 18
+    }
+   ],
+   "notes": [
+    "",
+    "The alveolar arch is in front of the palate.",
+    "The whole order is reversed: the alveolar arch is in front.",
+    "The choanae are at the back, behind the palate."
+   ],
+   "tags": [
+    "outer base - facial part"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    null,
+    "facial-order",
+    "facial-order",
+    "facial-order"
+   ],
+   "whyNot": [
+    null,
+    "The alveolar arch is in front of the palate.",
+    "The whole order is reversed: the alveolar arch is in front.",
+    "The choanae are at the back, behind the palate."
    ]
   },
   {
    "q": "The hard palate is formed by:",
    "options": [
-    "Maxillae and palatine bones",
     "Maxillae and the sphenoid bone",
     "Palatine bones and vomer",
-    "Ethmoid and maxillae"
+    "Ethmoid and maxillae",
+    "Maxillae and palatine bones"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "The hard palate is the union of the horizontal plates of the two maxillae and the two palatine bones.",
-   "notes": [
-    "Horizontal plates of both.",
-    "The sphenoid lies behind, with the pterygoid processes.",
-    "The vomer is the nasal septum.",
-    "The ethmoid is above, in the nasal cavity."
-   ],
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/18.jpg",
@@ -43197,24 +51158,384 @@ SINA.lectures["anat3-skull-tutorial"] = {
    ],
    "links": [
     "anat3-oral-cavity"
-   ]
+   ],
+   "notes": [
+    "The sphenoid lies behind, with the pterygoid processes.",
+    "The vomer is the nasal septum.",
+    "The ethmoid is above, in the nasal cavity.",
+    ""
+   ],
+   "tags": [
+    "outer base - hard palate"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "hard-palate",
+    "hard-palate",
+    "hard-palate",
+    null
+   ],
+   "whyNot": [
+    "The sphenoid lies behind, with the pterygoid processes.",
+    "The vomer is the nasal septum.",
+    "The ethmoid is above, in the nasal cavity.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which bones join the maxillae to complete the hard palate?",
+      "options": [
+       "Palatine bones",
+       "Pterygoid processes",
+       "Ethmoid",
+       "Vomer"
+      ],
+      "answer": 0,
+      "why": "The hard palate is the union of the horizontal plates of the two maxillae and the two palatine bones.",
+      "notes": [
+       "",
+       "They lie behind, at the bizygomatic line.",
+       "Above, in the nasal cavity.",
+       "Nasal septum, not palate."
+      ],
+      "tags": [
+       "outer base - hard palate"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which bones join the maxillae to complete the hard palate?",
+      "options": [
+       "Pterygoid processes",
+       "Vomer",
+       "Ethmoid",
+       "Palatine bones"
+      ],
+      "answer": 3,
+      "why": "The hard palate is the union of the horizontal plates of the two maxillae and the two palatine bones.",
+      "notes": [
+       "They lie behind, at the bizygomatic line.",
+       "Nasal septum, not palate.",
+       "Above, in the nasal cavity.",
+       ""
+      ],
+      "tags": [
+       "outer base - hard palate"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which bones join the maxillae to complete the hard palate?",
+      "options": [
+       "Ethmoid",
+       "Vomer",
+       "Palatine bones",
+       "Pterygoid processes"
+      ],
+      "answer": 2,
+      "why": "The hard palate is the union of the horizontal plates of the two maxillae and the two palatine bones.",
+      "notes": [
+       "Above, in the nasal cavity.",
+       "Nasal septum, not palate.",
+       "",
+       "They lie behind, at the bizygomatic line."
+      ],
+      "tags": [
+       "outer base - hard palate"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which bones form the facial region once the facial mass is removed?",
+   "options": [
+    "Ethmoid",
+    "Orbito-nasal part of frontal",
+    "Occipital",
+    "Sphenoid"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "After removal of the facial mass, the region is the ethmoid, the orbital-nasal part of the frontal and the sphenoid.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/18.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 18
+    }
+   ],
+   "notes": [
+    "",
+    "",
+    "Posterior part, behind the bimastoid line.",
+    ""
+   ],
+   "tags": [
+    "outer base - facial part"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    null,
+    null,
+    "posterior-part",
+    null
+   ],
+   "whyNot": [
+    null,
+    null,
+    "Posterior part, behind the bimastoid line.",
+    null
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "What lies in the midline behind the bimastoid line?",
+      "options": [
+       "The two choanae",
+       "Pharyngeal tubercle of the basilar part",
+       "Hard palate",
+       "External occipital crest"
+      ],
+      "answer": 3,
+      "why": "Behind the bimastoid line, front to back: foramen magnum, external occipital crest, external occipital protuberance.",
+      "notes": [
+       "Facial part.",
+       "On the basilar occipital, in the middle part.",
+       "Facial part.",
+       ""
+      ],
+      "tags": [
+       "outer base - posterior part"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which feature is on the basilar part of the occipital bone, outer base?",
+   "options": [
+    "Styloid process",
+    "Pharyngeal tubercle",
+    "External occipital crest",
+    "Mastoid process"
+   ],
+   "answer": 1,
+   "why": "In the middle part, the midline is the basilar occipital with the pharyngeal tubercle and the navicular fossa.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/20.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 20
+    }
+   ],
+   "notes": [
+    "Temporal bone.",
+    "",
+    "Behind the foramen magnum.",
+    "Temporal bone."
+   ],
+   "tags": [
+    "outer base - middle part"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "temporal-triangle",
+    null,
+    "posterior-part",
+    "temporal-triangle"
+   ],
+   "whyNot": [
+    "Temporal bone.",
+    null,
+    "Behind the foramen magnum.",
+    "Temporal bone."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The anterolateral triangle of the outer base is formed by:",
+      "options": [
+       "Temporal bone and greater wing of sphenoid",
+       "Lateral masses of the occipital bone",
+       "The basilar occipital and the sphenoid body",
+       "The maxillae and the palatine bones"
+      ],
+      "answer": 0,
+      "why": "It is the inferior surface of the temporal bone with the angular posterior end of the greater wing of the sphenoid.",
+      "notes": [
+       "",
+       "That is the posteromedial, occipital triangle.",
+       "That is the midline of the middle part.",
+       "That is the facial part."
+      ],
+      "tags": [
+       "outer base - anterolateral triangle"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What lies in the midline behind the bimastoid line?",
+      "options": [
+       "Hard palate",
+       "External occipital crest",
+       "Pharyngeal tubercle of the basilar part",
+       "The two choanae"
+      ],
+      "answer": 1,
+      "why": "Behind the bimastoid line, front to back: foramen magnum, external occipital crest, external occipital protuberance.",
+      "notes": [
+       "Facial part.",
+       "",
+       "On the basilar occipital, in the middle part.",
+       "Facial part."
+      ],
+      "tags": [
+       "outer base - posterior part"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "The anterolateral triangle of the outer base is formed by:",
+      "options": [
+       "The basilar occipital and the sphenoid body",
+       "The maxillae and the palatine bones",
+       "Lateral masses of the occipital bone",
+       "Temporal bone and greater wing of sphenoid"
+      ],
+      "answer": 3,
+      "why": "It is the inferior surface of the temporal bone with the angular posterior end of the greater wing of the sphenoid.",
+      "notes": [
+       "That is the midline of the middle part.",
+       "That is the facial part.",
+       "That is the posteromedial, occipital triangle.",
+       ""
+      ],
+      "tags": [
+       "outer base - anterolateral triangle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The two triangles of the middle part of the outer base are separated by a line from the:",
+   "options": [
+    "Foramen magnum to the inion",
+    "From one mastoid process across to the other",
+    "Pterygoid process to the mastoid's back edge",
+    "One zygoma to the other zygoma"
+   ],
+   "answer": 2,
+   "why": "A line from the pterygoid process to the posterior edge of the mastoid process divides each side into an anterolateral (temporal) and a posteromedial (occipital) triangle.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/20.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 20
+    }
+   ],
+   "notes": [
+    "Midline of the posterior part.",
+    "The bimastoid line, which bounds it behind.",
+    "",
+    "The bizygomatic line, which bounds the middle part in front."
+   ],
+   "tags": [
+    "outer base - triangles"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "stock-filler",
+    "bimastoid",
+    null,
+    "bizygomatic"
+   ],
+   "whyNot": [
+    "Midline of the posterior part.",
+    "The bimastoid line, which bounds it behind.",
+    null,
+    "The bizygomatic line, which bounds the middle part in front."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which line separates the middle from the posterior part of the outer base?",
+      "options": [
+       "Superior temporal line",
+       "Bimastoid line",
+       "Inferior temporal line",
+       "Bizygomatic line"
+      ],
+      "answer": 1,
+      "why": "The bimastoid line, behind; everything behind it is the posterior, temporo-occipital part.",
+      "notes": [
+       "On the side of the vault.",
+       "",
+       "On the side of the vault.",
+       "Separates the facial from the middle part."
+      ],
+      "tags": [
+       "outer base - dividing lines"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which line separates the facial part from the middle part of the outer base?",
+      "options": [
+       "Inferior temporal line",
+       "Bimastoid line",
+       "Bizygomatic line",
+       "Superior temporal line"
+      ],
+      "answer": 2,
+      "why": "Bizygomatic line in front (just behind the pterygoid processes and nasal fossae); bimastoid line behind.",
+      "notes": [
+       "On the side of the vault.",
+       "Separates the middle from the posterior part.",
+       "",
+       "On the side of the vault."
+      ],
+      "tags": [
+       "outer base - dividing lines"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "The occipital condyles are found in which part of the outer skull base?",
    "options": [
-    "Posteromedial (occipital) triangle",
-    "Anterolateral (temporal) triangle",
+    "Anterolateral triangle",
+    "Posteromedial triangle",
     "Facial part, in front of the bizygomatic line",
     "Behind the bimastoid line"
    ],
-   "answer": 0,
-   "why": "The posteromedial occipital triangle holds the lateral masses of the occipital bone with the condyles and the condylar foramina.",
-   "notes": [
-    "With the anterior and posterior condylar foramina.",
-    "Has the glenoid cavity, mastoid and styloid processes.",
-    "In front of the bizygomatic line: palate and choanae.",
-    "Has the foramen magnum and the external occipital protuberance."
-   ],
+   "answer": 1,
+   "why": "The posteromedial, occipital triangle holds the lateral masses of the occipital bone with the condyles and the condylar foramina.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/21.jpg",
@@ -43226,75 +51547,909 @@ SINA.lectures["anat3-skull-tutorial"] = {
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 20
     }
-   ]
+   ],
+   "notes": [
+    "Has the glenoid cavity, mastoid and styloid processes.",
+    "",
+    "In front of the bizygomatic line: palate and choanae.",
+    "Has the foramen magnum and the external occipital protuberance."
+   ],
+   "tags": [
+    "outer base - posteromedial triangle"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "temporal-triangle",
+    null,
+    "facial-part",
+    "posterior-part"
+   ],
+   "whyNot": [
+    "Has the glenoid cavity, mastoid and styloid processes.",
+    null,
+    "In front of the bizygomatic line: palate and choanae.",
+    "Has the foramen magnum and the external occipital protuberance."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The anterolateral triangle of the outer base is formed by:",
+      "options": [
+       "Lateral masses of the occipital bone",
+       "Temporal bone and greater wing of sphenoid",
+       "The basilar occipital and the sphenoid body",
+       "The maxillae and the palatine bones"
+      ],
+      "answer": 1,
+      "why": "It is the inferior surface of the temporal bone with the angular posterior end of the greater wing of the sphenoid.",
+      "notes": [
+       "That is the posteromedial, occipital triangle.",
+       "",
+       "That is the midline of the middle part.",
+       "That is the facial part."
+      ],
+      "tags": [
+       "outer base - anterolateral triangle"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What lies in front of the bizygomatic line?",
+      "options": [
+       "Glenoid cavity",
+       "Foramen magnum",
+       "Hard palate",
+       "Pharyngeal tubercle"
+      ],
+      "answer": 2,
+      "why": "The facial part: alveolar arch, hard palate, the two choanae.",
+      "notes": [
+       "Anterolateral triangle of the middle part.",
+       "Posterior part.",
+       "",
+       "Middle part, on the basilar occipital."
+      ],
+      "tags": [
+       "outer base - facial part"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What lies in the midline behind the bimastoid line?",
+      "options": [
+       "External occipital crest",
+       "Hard palate",
+       "Pharyngeal tubercle of the basilar part",
+       "The two choanae"
+      ],
+      "answer": 0,
+      "why": "Behind the bimastoid line, front to back: foramen magnum, external occipital crest, external occipital protuberance.",
+      "notes": [
+       "",
+       "Facial part.",
+       "On the basilar occipital, in the middle part.",
+       "Facial part."
+      ],
+      "tags": [
+       "outer base - posterior part"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "A newborn has a bulging, tense anterior fontanelle. This suggests:",
+   "q": "Which structure is in the anterolateral, temporal triangle?",
    "options": [
-    "Raised intracranial pressure",
-    "Craniosynostosis",
-    "Dehydration",
-    "Normal closure of the fontanelle"
+    "Anterior condylar foramen",
+    "Occipital condyle",
+    "Glenoid cavity",
+    "Pharyngeal tubercle"
+   ],
+   "answer": 2,
+   "why": "The anterolateral triangle has the temporal condyle and glenoid cavity, the mastoid process, digastric groove, carotid foramen, foramina ovale and spinosum, jugular fossa and process, and styloid process.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/20.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 20
+    }
+   ],
+   "notes": [
+    "Posteromedial triangle.",
+    "Posteromedial triangle.",
+    "",
+    "Midline, on the basilar occipital."
+   ],
+   "tags": [
+    "outer base - anterolateral triangle"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "occipital-triangle",
+    "occipital-triangle",
+    null,
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Posteromedial triangle.",
+    "Posteromedial triangle.",
+    null,
+    "Midline, on the basilar occipital."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What lies in the posteromedial triangle of the outer base?",
+      "options": [
+       "Glenoid cavity",
+       "Styloid process",
+       "Occipital condyles",
+       "Mastoid process of the temporal"
+      ],
+      "answer": 2,
+      "why": "The posteromedial triangle holds the lateral masses of the occipital with the condyles and the anterior and posterior condylar foramina.",
+      "notes": [
+       "Anterolateral triangle.",
+       "Anterolateral triangle.",
+       "",
+       "Anterolateral triangle."
+      ],
+      "tags": [
+       "outer base - posteromedial triangle"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "What lies in the posteromedial triangle of the outer base?",
+      "options": [
+       "Glenoid cavity",
+       "Occipital condyles",
+       "Styloid process",
+       "Mastoid process of the temporal"
+      ],
+      "answer": 1,
+      "why": "The posteromedial triangle holds the lateral masses of the occipital with the condyles and the anterior and posterior condylar foramina.",
+      "notes": [
+       "Anterolateral triangle.",
+       "",
+       "Anterolateral triangle.",
+       "Anterolateral triangle."
+      ],
+      "tags": [
+       "outer base - posteromedial triangle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which bones form the anterolateral triangle of the middle part of the outer base?",
+   "options": [
+    "Temporal bone and greater wing",
+    "Lateral masses of the occipital",
+    "Maxillae and palatine bones",
+    "Basilar occipital and vomer"
    ],
    "answer": 0,
-   "why": "The tension of the anterior fontanelle reflects intracranial pressure; a tense, bulging fontanelle suggests it is raised (for example in hydrocephalus or meningitis).",
-   "notes": [
-    "Tension follows ICP.",
-    "That is early fusion of sutures, not a bulging fontanelle.",
-    "Dehydration gives a sunken fontanelle.",
-    "Closure makes the fontanelle disappear, not bulge."
+   "why": "It is the inferior surface of the temporal bone and the angular posterior end of the greater wing of the sphenoid.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/20.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 20
+    }
    ],
+   "notes": [
+    "",
+    "They form the posteromedial triangle.",
+    "Facial part.",
+    "Not the lecture's description."
+   ],
+   "tags": [
+    "outer base - anterolateral triangle"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    null,
+    "occipital-triangle",
+    "facial-part",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    "They form the posteromedial triangle.",
+    "Facial part.",
+    "Not the lecture's description."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "What lies in the posteromedial triangle of the outer base?",
+      "options": [
+       "Glenoid cavity",
+       "Mastoid process of the temporal",
+       "Styloid process",
+       "Occipital condyles"
+      ],
+      "answer": 3,
+      "why": "The posteromedial triangle holds the lateral masses of the occipital with the condyles and the anterior and posterior condylar foramina.",
+      "notes": [
+       "Anterolateral triangle.",
+       "Anterolateral triangle.",
+       "Anterolateral triangle.",
+       ""
+      ],
+      "tags": [
+       "outer base - posteromedial triangle"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What lies in front of the bizygomatic line?",
+      "options": [
+       "Hard palate",
+       "Pharyngeal tubercle",
+       "Foramen magnum",
+       "Glenoid cavity"
+      ],
+      "answer": 0,
+      "why": "The facial part: alveolar arch, hard palate, the two choanae.",
+      "notes": [
+       "",
+       "Middle part, on the basilar occipital.",
+       "Posterior part.",
+       "Anterolateral triangle of the middle part."
+      ],
+      "tags": [
+       "outer base - facial part"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which openings are in the posteromedial, occipital triangle?",
+   "options": [
+    "Carotid foramen and jugular fossa",
+    "The foramen ovale and the foramen spinosum",
+    "Anterior and posterior condylar foramina",
+    "Foramen rotundum and carotid canal"
+   ],
+   "answer": 2,
+   "why": "The posteromedial triangle is the lateral masses of the occipital, with the condyles and the anterior and posterior condylar foramina.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    }
+   ],
+   "notes": [
+    "Anterolateral triangle.",
+    "Anterolateral triangle.",
+    "",
+    "Not in the occipital triangle."
+   ],
+   "tags": [
+    "outer base - posteromedial triangle"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "temporal-triangle",
+    "temporal-triangle",
+    null,
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Anterolateral triangle.",
+    "Anterolateral triangle.",
+    null,
+    "Not in the occipital triangle."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "The anterolateral triangle of the outer base is formed by:",
+      "options": [
+       "The maxillae and the palatine bones",
+       "The basilar occipital and the sphenoid body",
+       "Temporal bone and greater wing of sphenoid",
+       "Lateral masses of the occipital bone"
+      ],
+      "answer": 2,
+      "why": "It is the inferior surface of the temporal bone with the angular posterior end of the greater wing of the sphenoid.",
+      "notes": [
+       "That is the facial part.",
+       "That is the midline of the middle part.",
+       "",
+       "That is the posteromedial, occipital triangle."
+      ],
+      "tags": [
+       "outer base - anterolateral triangle"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "The anterolateral triangle of the outer base is formed by:",
+      "options": [
+       "Temporal bone and greater wing of sphenoid",
+       "The maxillae and the palatine bones",
+       "The basilar occipital and the sphenoid body",
+       "Lateral masses of the occipital bone"
+      ],
+      "answer": 0,
+      "why": "It is the inferior surface of the temporal bone with the angular posterior end of the greater wing of the sphenoid.",
+      "notes": [
+       "",
+       "That is the facial part.",
+       "That is the midline of the middle part.",
+       "That is the posteromedial, occipital triangle."
+      ],
+      "tags": [
+       "outer base - anterolateral triangle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Where is the external occipital protuberance?",
+   "options": [
+    "In front of the foramen magnum",
+    "At the asterion",
+    "On the basilar occipital",
+    "End of the occipital crest"
+   ],
+   "answer": 3,
+   "why": "Behind the bimastoid line, midline: foramen magnum, external occipital crest, and at the end of the crest the external occipital protuberance, in the middle of the occipital bone.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    }
+   ],
+   "notes": [
+    "That is the basilar part.",
+    "A lateral point of the vault.",
+    "The pharyngeal tubercle is there.",
+    ""
+   ],
+   "tags": [
+    "outer base - posterior part"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "magnum-bounds",
+    "asterion",
+    "stock-filler",
+    null
+   ],
+   "whyNot": [
+    "That is the basilar part.",
+    "A lateral point of the vault.",
+    "The pharyngeal tubercle is there.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which part of the occipital bone bounds the foramen magnum in front?",
+      "options": [
+       "Internal occipital crest",
+       "External occipital crest",
+       "Occipital squama",
+       "Basilar part"
+      ],
+      "answer": 3,
+      "why": "The foramen magnum is bounded in front by the posterior edge of the pars basilaris and behind by the occipital squama.",
+      "notes": [
+       "Behind the foramen, inside.",
+       "Behind the foramen, outside.",
+       "Bounds it behind.",
+       ""
+      ],
+      "tags": [
+       "occipital bone - foramen magnum"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which part of the occipital bone bounds the foramen magnum behind?",
+      "options": [
+       "Clivus",
+       "Occipital squama",
+       "Basilar part",
+       "Pharyngeal tubercle"
+      ],
+      "answer": 1,
+      "why": "Basilar part in front, squama behind, lateral masses on each side.",
+      "notes": [
+       "In front, in the posterior fossa midline.",
+       "",
+       "Bounds it in front.",
+       "On the basilar part, in front."
+      ],
+      "tags": [
+       "occipital bone - foramen magnum"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which bones meet at the asterion?",
+      "options": [
+       "The two parietals and occipital",
+       "The frontal and both parietals",
+       "Frontal, parietal, sphenoid, temporal",
+       "Parietal, occipital and mastoid"
+      ],
+      "answer": 3,
+      "why": "Asterion: junction of the parietal, occipital and mastoid, behind the temporal fossa.",
+      "notes": [
+       "They meet at lambda, in the midline.",
+       "They meet along the coronal suture, at bregma.",
+       "Those four meet at the pterion.",
+       ""
+      ],
+      "tags": [
+       "vault landmarks - asterion"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which nerve leaves the skull through the stylomastoid foramen?",
+   "options": [
+    "Facial nerve VII",
+    "Hypoglossal XII",
+    "Glossopharyngeal IX",
+    "Vestibulocochlear VIII"
+   ],
+   "answer": 0,
+   "why": "The stylomastoid foramen, between the styloid and mastoid processes on the outer base, is the exit of the facial nerve. The slides name both processes but not the foramen; this is standard anatomy.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    }
+   ],
+   "notes": [
+    "",
+    "Anterior condylar canal.",
+    "Jugular foramen.",
+    "Stays in the petrous bone for the inner ear."
+   ],
+   "tags": [
+    "stylomastoid foramen - contents"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    null,
+    "hypoglossal-canal",
+    "jugular-contents",
+    "iam-contents"
+   ],
+   "whyNot": [
+    null,
+    "Anterior condylar canal.",
+    "Jugular foramen.",
+    "Stays in the petrous bone for the inner ear."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Which nerve uses the anterior condylar canal?",
+      "options": [
+       "Facial VII",
+       "Accessory XI",
+       "Hypoglossal XII",
+       "Vagus X"
+      ],
+      "answer": 2,
+      "why": "The anterior condylar canal, on the lateral mass of the occipital, is the hypoglossal canal: it carries XII.",
+      "notes": [
+       "Internal acoustic meatus, then the stylomastoid foramen.",
+       "Jugular foramen, with part of it in the foramen magnum.",
+       "",
+       "Jugular foramen."
+      ],
+      "tags": [
+       "hypoglossal canal - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which cranial nerves leave through the jugular foramen?",
+      "options": [
+       "VII and VIII",
+       "IX, X and XI",
+       "III, IV and VI",
+       "XII only"
+      ],
+      "answer": 1,
+      "why": "The jugular foramen carries the glossopharyngeal, vagus and accessory nerves and the start of the internal jugular vein.",
+      "notes": [
+       "Internal acoustic meatus.",
+       "",
+       "Superior orbital fissure.",
+       "Hypoglossal canal."
+      ],
+      "tags": [
+       "jugular foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which cranial nerves enter the internal acoustic meatus?",
+      "options": [
+       "IX and X",
+       "XI and XII",
+       "VII and VIII",
+       "V and VI"
+      ],
+      "answer": 2,
+      "why": "The internal acoustic meatus, on the posterior surface of the petrous temporal, carries the facial (VII) and vestibulocochlear (VIII) nerves.",
+      "notes": [
+       "Jugular foramen.",
+       "XI uses the jugular foramen, XII the hypoglossal canal.",
+       "",
+       "Middle fossa openings and the orbit."
+      ],
+      "tags": [
+       "internal acoustic meatus - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Through which opening does the facial nerve finally leave the skull?",
+   "options": [
+    "Jugular foramen",
+    "Stylomastoid foramen",
+    "Foramen ovale",
+    "Internal acoustic meatus"
+   ],
+   "answer": 1,
+   "why": "VII enters the petrous bone at the internal acoustic meatus and leaves the skull at the stylomastoid foramen.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    }
+   ],
+   "notes": [
+    "Carries IX, X and XI.",
+    "",
+    "Carries V3, the mandibular nerve.",
+    "Where it enters the petrous bone, not where it leaves the skull."
+   ],
+   "tags": [
+    "stylomastoid foramen - contents"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "miss": [
+    "jugular-contents",
+    null,
+    "ovale",
+    "iam-contents"
+   ],
+   "whyNot": [
+    "Carries IX, X and XI.",
+    null,
+    "Carries V3, the mandibular nerve.",
+    "Where it enters the petrous bone, not where it leaves the skull."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Which cranial nerves leave through the jugular foramen?",
+      "options": [
+       "XII only",
+       "IX, X and XI",
+       "VII and VIII",
+       "III, IV and VI"
+      ],
+      "answer": 1,
+      "why": "The jugular foramen carries the glossopharyngeal, vagus and accessory nerves and the start of the internal jugular vein.",
+      "notes": [
+       "Hypoglossal canal.",
+       "",
+       "Internal acoustic meatus.",
+       "Superior orbital fissure."
+      ],
+      "tags": [
+       "jugular foramen - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "The mandibular nerve V3 leaves the middle fossa through the:",
+      "options": [
+       "Foramen spinosum",
+       "Foramen rotundum",
+       "Foramen ovale",
+       "Superior orbital fissure"
+      ],
+      "answer": 2,
+      "why": "Foramen ovale: V3, the inferior maxillary nerve, with a small accessory meningeal artery.",
+      "notes": [
+       "Carries the middle meningeal vessels.",
+       "Carries V2, the maxillary nerve.",
+       "",
+       "Carries V1, III, IV and VI."
+      ],
+      "tags": [
+       "foramen ovale - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which cranial nerves enter the internal acoustic meatus?",
+      "options": [
+       "VII and VIII",
+       "XI and XII",
+       "IX and X",
+       "V and VI"
+      ],
+      "answer": 0,
+      "why": "The internal acoustic meatus, on the posterior surface of the petrous temporal, carries the facial (VII) and vestibulocochlear (VIII) nerves.",
+      "notes": [
+       "",
+       "XI uses the jugular foramen, XII the hypoglossal canal.",
+       "Jugular foramen.",
+       "Middle fossa openings and the orbit."
+      ],
+      "tags": [
+       "internal acoustic meatus - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A blow to the side of the head fractures the pterion. Which complication is most feared?",
+   "options": [
+    "Epidural haematoma",
+    "CSF leak through the nose",
+    "Pituitary injury in the sella",
+    "Subdural haematoma from torn veins"
+   ],
+   "answer": 0,
+   "why": "The branches of the middle meningeal artery groove the inner skull at the pterion; a fracture tears it and blood collects between bone and dura: an epidural haematoma, a neurosurgical emergency.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/22.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 22
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
     }
    ],
    "links": [
     "fa-neural"
-   ]
+   ],
+   "notes": [
+    "",
+    "A nasal CSF leak points to the anterior fossa.",
+    "The sella is in the midline of the middle fossa, far from the pterion.",
+    "Subdural bleeds come from veins, usually without this fracture pattern."
+   ],
+   "tags": [
+    "clinical - epidural haematoma"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "miss": [
+    null,
+    "nose-leak",
+    "sella",
+    "subdural-vs-epidural"
+   ],
+   "whyNot": [
+    null,
+    "A nasal CSF leak points to the anterior fossa.",
+    "The sella is in the midline of the middle fossa, far from the pterion.",
+    "Subdural bleeds come from veins, usually without this fracture pattern."
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Clear fluid from the nose after head trauma points to a fracture of the:",
+      "options": [
+       "Petrous part of the temporal",
+       "Occipital squama",
+       "Anterior cranial fossa",
+       "Parietal bone"
+      ],
+      "answer": 2,
+      "why": "An anterior fossa fracture tears the adherent dura over the nasal cavity, so CSF leaks through the nose.",
+      "notes": [
+       "Leaks through the ear.",
+       "No route to the nose.",
+       "",
+       "No route to the nose."
+      ],
+      "tags": [
+       "clinical - CSF leak"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What does the sella turcica house?",
+      "options": [
+       "Olfactory bulb and tract",
+       "Brainstem",
+       "Pineal gland",
+       "Pituitary gland"
+      ],
+      "answer": 3,
+      "why": "The sella turcica of the sphenoid, in the middle fossa, houses the pituitary gland.",
+      "notes": [
+       "On the cribriform plate.",
+       "Lies on the clivus, in the posterior fossa.",
+       "Not in bone: part of the epithalamus.",
+       ""
+      ],
+      "tags": [
+       "middle fossa - sella turcica"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "Premature fusion of the cranial sutures is called:",
+   "q": "Why is the pterion important in neurosurgery?",
    "options": [
-    "Craniosynostosis",
-    "Hydrocephalus",
-    "Anencephaly",
-    "Microcephaly"
+    "It holds the pituitary",
+    "It drains CSF",
+    "It is the thickest point of the vault",
+    "It is a surgical landmark"
    ],
-   "answer": 0,
-   "why": "Early closure of sutures is craniosynostosis; hydrocephalus does the opposite, widening the sutures and fontanelles.",
-   "notes": [
-    "Sutures close too early.",
-    "Separates sutures and widens fontanelles.",
-    "A neural tube defect, not a suture problem.",
-    "A small brain; the sutures close because the brain does not grow."
-   ],
+   "answer": 3,
+   "why": "The pterion serves as a crucial surgical landmark; the middle meningeal artery runs on its inner side.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/22.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 22
     }
-   ]
+   ],
+   "notes": [
+    "The sella turcica holds the pituitary.",
+    "The Pacchioni granulations absorb CSF.",
+    "Not what the lecture says; its risk is the artery behind it.",
+    ""
+   ],
+   "tags": [
+    "clinical - pterion"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "miss": [
+    "sella",
+    "pacchioni",
+    "stock-filler",
+    null
+   ],
+   "whyNot": [
+    "The sella turcica holds the pituitary.",
+    "The Pacchioni granulations absorb CSF.",
+    "Not what the lecture says; its risk is the artery behind it.",
+    null
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What does the sella turcica house?",
+      "options": [
+       "Olfactory bulb and tract",
+       "Pituitary gland",
+       "Brainstem",
+       "Pineal gland"
+      ],
+      "answer": 1,
+      "why": "The sella turcica of the sphenoid, in the middle fossa, houses the pituitary gland.",
+      "notes": [
+       "On the cribriform plate.",
+       "",
+       "Lies on the clivus, in the posterior fossa.",
+       "Not in bone: part of the epithalamus."
+      ],
+      "tags": [
+       "middle fossa - sella turcica"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Where are the pits of the Pacchioni granulations?",
+      "options": [
+       "Beside the superior sagittal sinus groove",
+       "Along the middle meningeal artery grooves",
+       "On the cribriform plate of the ethmoid",
+       "Around the margin of the foramen magnum"
+      ],
+      "answer": 0,
+      "why": "On either side of the midline superior sagittal sinus groove there are granular pits for the Pacchioni granulations.",
+      "notes": [
+       "",
+       "Those grooves are lateral and carry the artery.",
+       "That carries the olfactory nerves.",
+       "Not where the lecture places them."
+      ],
+      "tags": [
+       "inner vault - Pacchioni granulations"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
    "q": "After a car crash, clear fluid drips from the patient's nose. Which part of the skull base is most likely fractured?",
    "options": [
-    "Anterior cranial fossa",
-    "Petrous part of the temporal bone",
+    "Vault at the bregma",
     "Occipital squama",
-    "Vault at the bregma"
+    "Anterior cranial fossa",
+    "Petrous part of the temporal bone"
    ],
-   "answer": 0,
-   "why": "The dura sticks to the skull base. A fracture of the anterior fossa (cribriform plate) leaks CSF into the nose; a petrous temporal fracture leaks it through the ear.",
-   "notes": [
-    "Cribriform plate over the nasal cavity.",
-    "Would leak CSF from the ear.",
-    "No route to the nose.",
-    "The vault does not open into the nose."
-   ],
+   "answer": 2,
+   "why": "The dura sticks to the skull base. A fracture of the anterior fossa leaks CSF into the nose; a petrous temporal fracture leaks it through the ear.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/22.jpg",
@@ -43309,63 +52464,4436 @@ SINA.lectures["anat3-skull-tutorial"] = {
    ],
    "links": [
     "anat3-nasal-cavity"
-   ]
+   ],
+   "notes": [
+    "The vault does not open into the nose.",
+    "No route to the nose.",
+    "",
+    "Would leak CSF from the ear."
+   ],
+   "tags": [
+    "clinical - CSF leak"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "miss": [
+    "stock-filler",
+    "stock-filler",
+    null,
+    "ear-leak"
+   ],
+   "whyNot": [
+    "The vault does not open into the nose.",
+    "No route to the nose.",
+    null,
+    "Would leak CSF from the ear."
+   ],
+   "followUps": {
+    "3": [
+     {
+      "q": "Clear fluid from the ear after head trauma points to a fracture of the:",
+      "options": [
+       "Frontal squama",
+       "Petrous temporal bone",
+       "Occipital squama",
+       "Anterior cranial fossa"
+      ],
+      "answer": 1,
+      "why": "The dura sticks to the base: a petrous temporal fracture leaks CSF through the ear, an anterior fossa fracture through the nose.",
+      "notes": [
+       "No route to the ear.",
+       "",
+       "No route to the ear.",
+       "Leaks through the nose."
+      ],
+      "tags": [
+       "clinical - CSF leak"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "Which dural fold separates the cerebrum from the cerebellum and brainstem?",
+   "q": "After head trauma, clear fluid leaks from the ear. Which bone is most likely fractured?",
    "options": [
-    "Tentorium cerebelli",
-    "Falx cerebri",
-    "Falx cerebelli",
-    "Diaphragma sellae (sellar roof)"
+    "Parietal bone",
+    "Cribriform plate",
+    "Frontal orbital plate",
+    "Petrous temporal"
    ],
-   "answer": 0,
-   "why": "The tentorium cerebelli divides the supratentorial space (cerebrum) from the infratentorial space (cerebellum and brainstem).",
-   "notes": [
-    "Supra- vs infratentorial.",
-    "Separates the two cerebral hemispheres.",
-    "Small fold between the cerebellar hemispheres.",
-    "Roof over the pituitary."
-   ],
+   "answer": 3,
+   "why": "CSF through the ear means a fracture involving the petrous part of the temporal bone; through the nose means the anterior fossa.",
    "slides": [
     {
-     "src": "files/slides/anat3-skull-tutorial/08.jpg",
+     "src": "files/slides/anat3-skull-tutorial/22.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
-     "n": 8
+     "n": 22
     }
-   ]
+   ],
+   "notes": [
+    "Vault bone; the dura does not adhere there the same way.",
+    "Anterior fossa: the leak would be from the nose.",
+    "Anterior fossa: the leak would be from the nose.",
+    ""
+   ],
+   "tags": [
+    "clinical - CSF leak"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "miss": [
+    "stock-filler",
+    "nose-leak",
+    "nose-leak",
+    null
+   ],
+   "whyNot": [
+    "Vault bone; the dura does not adhere there the same way.",
+    "Anterior fossa: the leak would be from the nose.",
+    "Anterior fossa: the leak would be from the nose.",
+    null
+   ],
+   "followUps": {
+    "1": [
+     {
+      "q": "Clear fluid from the nose after head trauma points to a fracture of the:",
+      "options": [
+       "Anterior cranial fossa",
+       "Petrous part of the temporal",
+       "Occipital squama",
+       "Parietal bone"
+      ],
+      "answer": 0,
+      "why": "An anterior fossa fracture tears the adherent dura over the nasal cavity, so CSF leaks through the nose.",
+      "notes": [
+       "",
+       "Leaks through the ear.",
+       "No route to the nose.",
+       "No route to the nose."
+      ],
+      "tags": [
+       "clinical - CSF leak"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Clear fluid from the nose after head trauma points to a fracture of the:",
+      "options": [
+       "Petrous part of the temporal",
+       "Parietal bone",
+       "Occipital squama",
+       "Anterior cranial fossa"
+      ],
+      "answer": 3,
+      "why": "An anterior fossa fracture tears the adherent dura over the nasal cavity, so CSF leaks through the nose.",
+      "notes": [
+       "Leaks through the ear.",
+       "No route to the nose.",
+       "No route to the nose.",
+       ""
+      ],
+      "tags": [
+       "clinical - CSF leak"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   },
   {
-   "q": "Which meninx is closest to the brain surface?",
+   "q": "Why can a skull base fracture cause a CSF leak?",
    "options": [
-    "Pia mater",
-    "Arachnoid mater",
-    "Dura mater",
-    "Pericranium"
+    "CSF is made in the base",
+    "The dura adheres to the base",
+    "The base has no dura",
+    "The arachnoid lines the bone"
    ],
-   "answer": 0,
-   "why": "From outside in: dura, arachnoid, pia. The pia is the thinnest and is attached directly to the brain.",
-   "notes": [
-    "Innermost and thinnest.",
-    "Middle layer.",
-    "Outermost and toughest.",
-    "The periosteum on the outside of the skull, not a meninx."
-   ],
+   "answer": 1,
+   "why": "The dura mater adheres to the internal surface of the skull base, so a fracture tears it and opens a route for CSF.",
    "slides": [
     {
-     "src": "files/slides/anat3-skull-tutorial/08.jpg",
+     "src": "files/slides/anat3-skull-tutorial/22.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
-     "n": 8
-    },
+     "n": 22
+    }
+   ],
+   "notes": [
+    "CSF is made in the ventricles.",
+    "",
+    "The dura lines the whole inner skull.",
+    "The dura, not the arachnoid, lines the bone."
+   ],
+   "tags": [
+    "clinical - CSF leak"
+   ],
+   "level": "understanding",
+   "sec": "s6",
+   "miss": [
+    "csf-production",
+    null,
+    "stock-filler",
+    "meninges-order"
+   ],
+   "whyNot": [
+    "CSF is made in the ventricles.",
+    null,
+    "The dura lines the whole inner skull.",
+    "The dura, not the arachnoid, lines the bone."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "Where is cerebrospinal fluid mainly produced?",
+      "options": [
+       "Choroid plexuses",
+       "Arachnoid granulations",
+       "Diploic veins",
+       "Dural venous sinuses"
+      ],
+      "answer": 0,
+      "why": "The choroid plexuses in the ventricles make CSF; the Pacchioni (arachnoid) granulations absorb it into the venous sinuses.",
+      "notes": [
+       "",
+       "They absorb CSF; they do not make it.",
+       "They drain the diploe.",
+       "The sinuses receive absorbed CSF."
+      ],
+      "tags": [
+       "CSF - production vs absorption"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A newborn has a bulging, tense anterior fontanelle. This suggests:",
+   "options": [
+    "Raised intracranial pressure",
+    "Normal closure of the fontanelle",
+    "Craniosynostosis",
+    "Dehydration"
+   ],
+   "answer": 0,
+   "why": "The tension of the anterior fontanelle reflects intracranial pressure; a tense, bulging fontanelle suggests it is raised.",
+   "slides": [
     {
-     "src": "files/slides/anat3-skull-tutorial/07.jpg",
+     "src": "files/slides/anat3-skull-tutorial/22.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
-     "n": 7
+     "n": 22
     }
    ],
    "links": [
-    "anat3-spinal-cord"
-   ]
+    "fa-neural"
+   ],
+   "notes": [
+    "",
+    "Closure makes the fontanelle disappear, not bulge.",
+    "That is early fusion of sutures, not a bulging fontanelle.",
+    "Dehydration gives a sunken fontanelle."
+   ],
+   "tags": [
+    "clinical - fontanelle examination"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "miss": [
+    null,
+    "stock-filler",
+    "craniosynostosis",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    "Closure makes the fontanelle disappear, not bulge.",
+    "That is early fusion of sutures, not a bulging fontanelle.",
+    "Dehydration gives a sunken fontanelle."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "What is craniosynostosis?",
+      "options": [
+       "Widened sutures and fontanelles",
+       "A sunken anterior fontanelle",
+       "Failure of neural tube closure",
+       "Premature closure of sutures"
+      ],
+      "answer": 3,
+      "why": "Premature closure of the sutures leads to craniosynostosis.",
+      "notes": [
+       "That is what hydrocephalus does.",
+       "Not craniosynostosis.",
+       "That is a neural tube defect.",
+       ""
+      ],
+      "tags": [
+       "clinical - craniosynostosis"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Premature fusion of the cranial sutures is called:",
+   "options": [
+    "Hydrocephalus",
+    "Anencephaly",
+    "Craniosynostosis",
+    "Microcephaly"
+   ],
+   "answer": 2,
+   "why": "Early closure of sutures is craniosynostosis; hydrocephalus does the opposite, separating the sutures and widening the fontanelles.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/22.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 22
+    }
+   ],
+   "notes": [
+    "Separates sutures and widens fontanelles.",
+    "A neural tube defect, not a suture problem.",
+    "",
+    "A small brain; not the term the lecture uses for early suture closure."
+   ],
+   "tags": [
+    "clinical - craniosynostosis"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "miss": [
+    "hydrocephalus-skull",
+    "stock-filler",
+    null,
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Separates sutures and widens fontanelles.",
+    "A neural tube defect, not a suture problem.",
+    null,
+    "A small brain; not the term the lecture uses for early suture closure."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What does hydrocephalus do to an infant's skull?",
+      "options": [
+       "Fuses the sutures too early",
+       "Closes the anterior fontanelle",
+       "Separates sutures, widens fontanelles",
+       "Thickens the diploe of the vault bones"
+      ],
+      "answer": 2,
+      "why": "Suture separation and fontanelle widening can be seen in hydrocephalus.",
+      "notes": [
+       "That is craniosynostosis.",
+       "The opposite: the fontanelle widens.",
+       "",
+       "Not a sign the lecture gives."
+      ],
+      "tags": [
+       "clinical - hydrocephalus"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "An infant's sutures are separated and the fontanelles widened. Which condition does this suggest?",
+   "options": [
+    "Epidural haematoma",
+    "Hydrocephalus",
+    "Craniosynostosis",
+    "Dehydration"
+   ],
+   "answer": 1,
+   "why": "Suture separation and fontanelle widening can be seen in hydrocephalus.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/22.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 22
+    }
+   ],
+   "notes": [
+    "An adult fracture complication.",
+    "",
+    "Sutures close too early instead.",
+    "Gives a sunken fontanelle."
+   ],
+   "tags": [
+    "clinical - hydrocephalus"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "miss": [
+    "epidural",
+    null,
+    "craniosynostosis",
+    "stock-filler"
+   ],
+   "whyNot": [
+    "An adult fracture complication.",
+    null,
+    "Sutures close too early instead.",
+    "Gives a sunken fontanelle."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "A pterion fracture causes an epidural haematoma by tearing the:",
+      "options": [
+       "Ophthalmic artery",
+       "Internal carotid artery",
+       "Superior sagittal sinus",
+       "Middle meningeal artery"
+      ],
+      "answer": 3,
+      "why": "The middle meningeal artery grooves the inner vault at the pterion; a fracture there tears it and blood collects outside the dura.",
+      "notes": [
+       "In the orbit.",
+       "Deep in the carotid canal and cavernous region.",
+       "Midline, not at the pterion.",
+       ""
+      ],
+      "tags": [
+       "clinical - epidural haematoma"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What is craniosynostosis?",
+      "options": [
+       "A sunken anterior fontanelle",
+       "Widened sutures and fontanelles",
+       "Premature closure of sutures",
+       "Failure of neural tube closure"
+      ],
+      "answer": 2,
+      "why": "Premature closure of the sutures leads to craniosynostosis.",
+      "notes": [
+       "Not craniosynostosis.",
+       "That is what hydrocephalus does.",
+       "",
+       "That is a neural tube defect."
+      ],
+      "tags": [
+       "clinical - craniosynostosis"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "How can the midwife tell the fetal presentation during labour?",
+   "options": [
+    "Feeling the occipital condyles",
+    "Measuring the bizygomatic line",
+    "Pressing on the anterior fontanelle",
+    "Feeling the fontanelles by vaginal touch"
+   ],
+   "answer": 3,
+   "why": "During childbirth the midwife recognises the fontanelles by vaginal palpation to determine the presentation of the fetus.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/22.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 22
+    }
+   ],
+   "notes": [
+    "Not palpable in labour.",
+    "Not a clinical method in the lecture.",
+    "Its tension is used for intracranial pressure, not presentation.",
+    ""
+   ],
+   "tags": [
+    "clinical - fontanelle examination"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "miss": [
+    "stock-filler",
+    "stock-filler",
+    "fontanelle-tension",
+    null
+   ],
+   "whyNot": [
+    "Not palpable in labour.",
+    "Not a clinical method in the lecture.",
+    "Its tension is used for intracranial pressure, not presentation.",
+    null
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "What does the tension of the anterior fontanelle tell the examiner?",
+      "options": [
+       "Intracranial pressure",
+       "Fetal presentation",
+       "Bone age",
+       "Sex of the baby"
+      ],
+      "answer": 0,
+      "why": "The tension of the anterior fontanelle gives insight into intracranial pressure.",
+      "notes": [
+       "",
+       "Fontanelle position, felt by the midwife, shows presentation.",
+       "Not what tension shows.",
+       "Not a fontanelle finding."
+      ],
+      "tags": [
+       "clinical - fontanelle examination"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Through which window can ultrasound look at an infant's brain?",
+   "options": [
+    "Foramen magnum",
+    "Anterior fontanelle",
+    "Posterior fontanelle",
+    "Pterion"
+   ],
+   "answer": 1,
+   "why": "Through the anterior fontanelle, transfontanellar ultrasound can analyse the cerebral parenchyma.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/22.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 22
+    }
+   ],
+   "notes": [
+    "Not an imaging window.",
+    "",
+    "The lecture names the anterior fontanelle.",
+    "A surgical landmark, not an ultrasound window."
+   ],
+   "tags": [
+    "clinical - transfontanellar ultrasound"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "miss": [
+    "stock-filler",
+    null,
+    "anterior-fontanelle",
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Not an imaging window.",
+    null,
+    "The lecture names the anterior fontanelle.",
+    "A surgical landmark, not an ultrasound window."
+   ],
+   "followUps": {
+    "2": [
+     {
+      "q": "Where is the frontal, or anterior, fontanelle?",
+      "options": [
+       "Lambdoid meets squamous",
+       "Coronal meets sagittal",
+       "Coronal meets squamous",
+       "Sagittal meets lambdoid"
+      ],
+      "answer": 1,
+      "why": "Frontal fontanelle: junction of the coronal and sagittal sutures, the future bregma.",
+      "notes": [
+       "Near the asterion: site of the mastoid, posterolateral fontanelle, not this one.",
+       "",
+       "Near the pterion: site of the sphenoidal, anterolateral fontanelle, not this one.",
+       "That is the occipital fontanelle."
+      ],
+      "tags": [
+       "fontanelles - anterior"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "An infant with diarrhoea has a sunken anterior fontanelle. This suggests:",
+   "options": [
+    "Raised intracranial pressure",
+    "Craniosynostosis",
+    "Dehydration",
+    "Hydrocephalus"
+   ],
+   "answer": 2,
+   "why": "A sunken fontanelle points to dehydration; a tense, bulging one to raised intracranial pressure, as in hydrocephalus.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/22.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 22
+    }
+   ],
+   "notes": [
+    "Makes the fontanelle bulge, not sink.",
+    "Closes sutures early; it does not make the fontanelle sink.",
+    "",
+    "Widens and tenses the fontanelle."
+   ],
+   "tags": [
+    "clinical - fontanelle examination"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "miss": [
+    "fontanelle-tension",
+    "craniosynostosis",
+    null,
+    "hydrocephalus-skull"
+   ],
+   "whyNot": [
+    "Makes the fontanelle bulge, not sink.",
+    "Closes sutures early; it does not make the fontanelle sink.",
+    null,
+    "Widens and tenses the fontanelle."
+   ],
+   "followUps": {
+    "0": [
+     {
+      "q": "What does the tension of the anterior fontanelle tell the examiner?",
+      "options": [
+       "Sex of the baby",
+       "Bone age",
+       "Intracranial pressure",
+       "Fetal presentation"
+      ],
+      "answer": 2,
+      "why": "The tension of the anterior fontanelle gives insight into intracranial pressure.",
+      "notes": [
+       "Not a fontanelle finding.",
+       "Not what tension shows.",
+       "",
+       "Fontanelle position, felt by the midwife, shows presentation."
+      ],
+      "tags": [
+       "clinical - fontanelle examination"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "What is craniosynostosis?",
+      "options": [
+       "Failure of neural tube closure",
+       "Premature closure of sutures",
+       "Widened sutures and fontanelles",
+       "A sunken anterior fontanelle"
+      ],
+      "answer": 1,
+      "why": "Premature closure of the sutures leads to craniosynostosis.",
+      "notes": [
+       "That is a neural tube defect.",
+       "",
+       "That is what hydrocephalus does.",
+       "Not craniosynostosis."
+      ],
+      "tags": [
+       "clinical - craniosynostosis"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What does hydrocephalus do to an infant's skull?",
+      "options": [
+       "Closes the anterior fontanelle",
+       "Thickens the diploe of the vault bones",
+       "Fuses the sutures too early",
+       "Separates sutures, widens fontanelles"
+      ],
+      "answer": 3,
+      "why": "Suture separation and fontanelle widening can be seen in hydrocephalus.",
+      "notes": [
+       "The opposite: the fontanelle widens.",
+       "Not a sign the lecture gives.",
+       "That is craniosynostosis.",
+       ""
+      ],
+      "tags": [
+       "clinical - hydrocephalus"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the primary embryonic structure from which the neurocranium derives?",
+   "options": [
+    "Endomeninge",
+    "Desmocranium",
+    "Ectomeninge",
+    "Pia mater"
+   ],
+   "answer": 1,
+   "why": "The neurocranium derives from the desmocranium, the membranous mesenchyme that wraps the brain; the tutorial says the skull is initially membranous.",
+   "notes": [
+    "The inner layer of the primitive meninx, which gives pia and arachnoid; not bone.",
+    "",
+    "The outer layer of the primitive meninx; not the skull's origin.",
+    "An adult meninx on the brain surface."
+   ],
+   "tags": [
+    "neurocranium - embryology"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "desmocranium",
+    null,
+    "desmocranium",
+    "meninx-pia"
+   ],
+   "whyNot": [
+    "The inner layer of the primitive meninx, which gives pia and arachnoid; not bone.",
+    null,
+    "The outer layer of the primitive meninx; not the skull's origin.",
+    "An adult meninx on the brain surface."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "What are the endomeninx and ectomeninx?",
+      "options": [
+       "Parts of the sphenoid body",
+       "Embryonic meningeal layers",
+       "Ossification centres of the vault",
+       "Cartilages of the skull base"
+      ],
+      "answer": 1,
+      "why": "Endomeninx and ectomeninx are the layers of the primitive meninx around the brain; the skull itself derives from the desmocranium.",
+      "notes": [
+       "Not what the terms mean.",
+       "",
+       "Not what the terms mean.",
+       "Those are the parachordal, hypophyseal and trabecular cartilages."
+      ],
+      "tags": [
+       "neurocranium - embryology"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What are the endomeninx and ectomeninx?",
+      "options": [
+       "Cartilages of the skull base",
+       "Ossification centres of the vault",
+       "Parts of the sphenoid body",
+       "Embryonic meningeal layers"
+      ],
+      "answer": 3,
+      "why": "Endomeninx and ectomeninx are the layers of the primitive meninx around the brain; the skull itself derives from the desmocranium.",
+      "notes": [
+       "Those are the parachordal, hypophyseal and trabecular cartilages.",
+       "Not what the terms mean.",
+       "Not what the terms mean.",
+       ""
+      ],
+      "tags": [
+       "neurocranium - embryology"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which meninx is the thinnest and stuck to the brain?",
+      "options": [
+       "Pia mater",
+       "Pericranium",
+       "Arachnoid mater",
+       "Dura mater"
+      ],
+      "answer": 0,
+      "why": "From outside in: dura, arachnoid, pia. The pia is the innermost, thinnest layer.",
+      "notes": [
+       "",
+       "Outside the skull; not a meninx.",
+       "The middle layer.",
+       "The outermost, toughest layer."
+      ],
+      "tags": [
+       "meninges - pia mater"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which part of the cartilaginous neurocranium gives rise to the dorsum sellae?",
+   "options": [
+    "Trabecular cartilage",
+    "Pituitary cartilage",
+    "Occipital cartilage",
+    "Parachordal cartilage"
+   ],
+   "answer": 3,
+   "why": "The parachordal cartilages, around the cranial end of the notochord, form the basilar occipital up to the dorsum sellae. (Printed option 'Trabeecular' corrected.)",
+   "notes": [
+    "Forms the ethmoid region, further forward.",
+    "Forms the body of the sphenoid around the sella, in front of the dorsum.",
+    "Forms the occipital around the foramen magnum, behind the dorsum.",
+    ""
+   ],
+   "tags": [
+    "neurocranium - embryology"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "chondro-parts",
+    "chondro-parts",
+    "chondro-parts",
+    null
+   ],
+   "whyNot": [
+    "Forms the ethmoid region, further forward.",
+    "Forms the body of the sphenoid around the sella, in front of the dorsum.",
+    "Forms the occipital around the foramen magnum, behind the dorsum.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Which cartilage of the chondrocranium gives the basilar occipital and dorsum sellae?",
+      "options": [
+       "Trabecular cartilage",
+       "Hypophyseal cartilage",
+       "Parachordal cartilage",
+       "Occipital sclerotome cartilage"
+      ],
+      "answer": 2,
+      "why": "The parachordal cartilages, around the tip of the notochord, form the basilar occipital up to the dorsum sellae.",
+      "notes": [
+       "Forms the ethmoid region, further forward.",
+       "Forms the body of the sphenoid around the sella.",
+       "",
+       "Forms the occipital around the foramen magnum, not the dorsum."
+      ],
+      "tags": [
+       "neurocranium - embryology"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which cartilage of the chondrocranium gives the basilar occipital and dorsum sellae?",
+      "options": [
+       "Parachordal cartilage",
+       "Hypophyseal cartilage",
+       "Trabecular cartilage",
+       "Occipital sclerotome cartilage"
+      ],
+      "answer": 0,
+      "why": "The parachordal cartilages, around the tip of the notochord, form the basilar occipital up to the dorsum sellae.",
+      "notes": [
+       "",
+       "Forms the body of the sphenoid around the sella.",
+       "Forms the ethmoid region, further forward.",
+       "Forms the occipital around the foramen magnum, not the dorsum."
+      ],
+      "tags": [
+       "neurocranium - embryology"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which cartilage of the chondrocranium gives the basilar occipital and dorsum sellae?",
+      "options": [
+       "Trabecular cartilage",
+       "Occipital sclerotome cartilage",
+       "Hypophyseal cartilage",
+       "Parachordal cartilage"
+      ],
+      "answer": 3,
+      "why": "The parachordal cartilages, around the tip of the notochord, form the basilar occipital up to the dorsum sellae.",
+      "notes": [
+       "Forms the ethmoid region, further forward.",
+       "Forms the occipital around the foramen magnum, not the dorsum.",
+       "Forms the body of the sphenoid around the sella.",
+       ""
+      ],
+      "tags": [
+       "neurocranium - embryology"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "At birth, what regions of the calvaria have non-ossified membranous areas called presutures?",
+   "options": [
+    "Fontanelles",
+    "Lambdoid sutures",
+    "Sagittal sutures",
+    "Coronal sutures"
+   ],
+   "answer": 0,
+   "why": "Pr Rghioui's key: the fontanelles, the membranous gaps where sutures meet in the newborn.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "",
+    "A suture is a line between two bones, not the membranous gap.",
+    "A suture is a line between two bones, not the membranous gap.",
+    "A suture is a line between two bones, not the membranous gap."
+   ],
+   "tags": [
+    "fontanelles - definition"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    null,
+    "suture-vs-fontanelle",
+    "suture-vs-fontanelle",
+    "suture-vs-fontanelle"
+   ],
+   "whyNot": [
+    null,
+    "A suture is a line between two bones, not the membranous gap.",
+    "A suture is a line between two bones, not the membranous gap.",
+    "A suture is a line between two bones, not the membranous gap."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "What is a fontanelle?",
+      "options": [
+       "A fused bony seam between two bones",
+       "A membranous gap where sutures meet",
+       "A cartilage plate of the skull base",
+       "A channel for the diploic veins"
+      ],
+      "answer": 1,
+      "why": "In the newborn, incompletely fused sutures leave membranous gaps between the bones: the fontanelles.",
+      "notes": [
+       "That is an ossified suture in the adult.",
+       "",
+       "The base passes through cartilage, but that is not a fontanelle.",
+       "Diploic veins run in the spongy diploe."
+      ],
+      "tags": [
+       "fontanelles - definition"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What is a fontanelle?",
+      "options": [
+       "A fused bony seam between two bones",
+       "A cartilage plate of the skull base",
+       "A membranous gap where sutures meet",
+       "A channel for the diploic veins"
+      ],
+      "answer": 2,
+      "why": "In the newborn, incompletely fused sutures leave membranous gaps between the bones: the fontanelles.",
+      "notes": [
+       "That is an ossified suture in the adult.",
+       "The base passes through cartilage, but that is not a fontanelle.",
+       "",
+       "Diploic veins run in the spongy diploe."
+      ],
+      "tags": [
+       "fontanelles - definition"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "What is a fontanelle?",
+      "options": [
+       "A channel for the diploic veins",
+       "A membranous gap where sutures meet",
+       "A cartilage plate of the skull base",
+       "A fused bony seam between two bones"
+      ],
+      "answer": 1,
+      "why": "In the newborn, incompletely fused sutures leave membranous gaps between the bones: the fontanelles.",
+      "notes": [
+       "Diploic veins run in the spongy diploe.",
+       "",
+       "The base passes through cartilage, but that is not a fontanelle.",
+       "That is an ossified suture in the adult."
+      ],
+      "tags": [
+       "fontanelles - definition"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the term for the fashion in which the ossification of the membranous neurocranium spreads during fetal development?",
+   "options": [
+    "Axial ossification",
+    "Medial growth pattern",
+    "Oil stain fashion expansion",
+    "Radial expansion"
+   ],
+   "answer": 2,
+   "why": "Ossification spreads like an oil stain (French 'en tache d'huile'): from a centre outward, as the tutorial says for the vault.",
+   "notes": [
+    "Not a term for vault ossification.",
+    "Not a term for vault ossification.",
+    "",
+    "Not the term his lecture uses, though the spread is from a centre."
+   ],
+   "tags": [
+    "skull - development"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "stock-filler",
+    "stock-filler",
+    null,
+    "ossification-direction"
+   ],
+   "whyNot": [
+    "Not a term for vault ossification.",
+    "Not a term for vault ossification.",
+    null,
+    "Not the term his lecture uses, though the spread is from a centre."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   }
+  },
+  {
+   "q": "What is the primary growth process that exceeds the ossification process in the neurocranium?",
+   "options": [
+    "Lateral expansion",
+    "Medial growth",
+    "Axial elongation",
+    "Neuraxis growth"
+   ],
+   "answer": 3,
+   "why": "The brain (neuraxis) grows faster than the bones can ossify, so membranous areas, the sutures and fontanelles, remain at birth.",
+   "notes": [
+    "Not the term his lecture uses.",
+    "Not the term his lecture uses.",
+    "Not the term his lecture uses.",
+    ""
+   ],
+   "tags": [
+    "skull - development"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "stock-filler",
+    "stock-filler",
+    "stock-filler",
+    null
+   ],
+   "whyNot": [
+    "Not the term his lecture uses.",
+    "Not the term his lecture uses.",
+    "Not the term his lecture uses.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   }
+  },
+  {
+   "q": "Which radiological assessment is suitable for identifying main and minor skull structures and conducting morphometric studies?",
+   "options": [
+    "High-resolution cranial CT scan",
+    "Brain MRI",
+    "PET scan",
+    "X-ray"
+   ],
+   "answer": 0,
+   "why": "Bone is best seen on CT: high-resolution cranial CT shows main and minor skull structures and allows measurements.",
+   "notes": [
+    "",
+    "Best for the brain parenchyma, not bone detail.",
+    "Shows metabolism, not bony anatomy.",
+    "Too coarse for minor structures and measurements."
+   ],
+   "tags": [
+    "skull - imaging"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    null,
+    "ct-vs-mri",
+    "stock-filler",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    "Best for the brain parenchyma, not bone detail.",
+    "Shows metabolism, not bony anatomy.",
+    "Too coarse for minor structures and measurements."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "Which imaging best shows the brain parenchyma and the corpus callosum?",
+      "options": [
+       "Transfontanellar ultrasound",
+       "Skull X-ray",
+       "High-resolution cranial CT",
+       "Brain MRI"
+      ],
+      "answer": 3,
+      "why": "Pr Rghioui's tests: high-resolution CT for skull structures and morphometry, MRI for parenchyma and corpus callosum defects.",
+      "notes": [
+       "Only through an open fontanelle in infants.",
+       "Shows bone only.",
+       "Best for bone, not parenchyma.",
+       ""
+      ],
+      "tags": [
+       "skull - imaging"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What radiological assessment is suitable for identifying parenchymal abnormalities and defects in the corpus callosum?",
+   "options": [
+    "X-ray",
+    "Brain MRI",
+    "High-resolution cranial CT scan",
+    "PET scan"
+   ],
+   "answer": 1,
+   "why": "MRI shows the brain tissue: parenchymal abnormalities and corpus callosum defects. CT is for bone.",
+   "notes": [
+    "Shows bone only.",
+    "",
+    "Best for bone, not brain tissue.",
+    "Shows metabolism, not structural defects."
+   ],
+   "tags": [
+    "skull - imaging"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "miss": [
+    "stock-filler",
+    null,
+    "mri-vs-ct",
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Shows bone only.",
+    null,
+    "Best for bone, not brain tissue.",
+    "Shows metabolism, not structural defects."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "Which imaging best shows the bony structures of the skull and allows morphometry?",
+      "options": [
+       "Brain MRI",
+       "Transfontanellar ultrasound",
+       "High-resolution cranial CT",
+       "PET scan"
+      ],
+      "answer": 2,
+      "why": "Bone is best seen on CT; high-resolution cranial CT shows main and minor skull structures and allows measurements.",
+      "notes": [
+       "Best for parenchyma, not bone.",
+       "Only the infant brain through the fontanelle.",
+       "",
+       "Shows metabolism, not anatomy."
+      ],
+      "tags": [
+       "skull - imaging"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the bony relationship of the frontal bone at the bottom and back?",
+   "options": [
+    "Parietal bones",
+    "Malar bones",
+    "Nasal bones",
+    "Sphenoid wings"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Behind, the frontal meets the parietals at the coronal suture; below and behind, the wings of the sphenoid. The key prints both B and C, and both are right.",
+   "notes": [
+    "",
+    "The malar, zygomatic, bones meet it laterally at the outer orbit, not behind.",
+    "In front, at the root of the nose.",
+    ""
+   ],
+   "tags": [
+    "frontal bone - relations"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    null,
+    "stock-filler",
+    "frontal-relations",
+    null
+   ],
+   "whyNot": [
+    null,
+    "The malar, zygomatic, bones meet it laterally at the outer orbit, not behind.",
+    "In front, at the root of the nose.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "Which bones meet the frontal bone at the coronal suture?",
+      "options": [
+       "Parietal bones",
+       "Occipital bone",
+       "Zygomatic bones",
+       "Nasal bones"
+      ],
+      "answer": 0,
+      "why": "The coronal suture joins the frontal bone with the two parietals.",
+      "notes": [
+       "",
+       "At the lambdoid suture, with the parietals.",
+       "Laterally, at the outer orbit; not the coronal suture.",
+       "In front, at the root of the nose."
+      ],
+      "tags": [
+       "frontal bone - relations"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which part of the ethmoidal bone forms the stem of the balance and includes the median septum of the nasal fossae?",
+   "options": [
+    "Lateral masses",
+    "Ethmoidal cells",
+    "Cribriform plate",
+    "Perpendicular lamina"
+   ],
+   "answer": 3,
+   "why": "The ethmoid is shaped like a balance: the cribriform plate is the beam, the perpendicular lamina the stem, which forms part of the nasal septum; the lateral masses hang at the sides.",
+   "notes": [
+    "Hang from the sides of the beam.",
+    "Air cells inside the lateral masses.",
+    "The horizontal beam, carrying the olfactory bulb.",
+    ""
+   ],
+   "tags": [
+    "ethmoid bone - parts"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "ethmoid-parts",
+    "ethmoid-parts",
+    "ethmoid-parts",
+    null
+   ],
+   "whyNot": [
+    "Hang from the sides of the beam.",
+    "Air cells inside the lateral masses.",
+    "The horizontal beam, carrying the olfactory bulb.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Which part of the ethmoid carries the olfactory bulb?",
+      "options": [
+       "Ethmoidal cells",
+       "Cribriform plate",
+       "Perpendicular plate",
+       "Lateral masses"
+      ],
+      "answer": 1,
+      "why": "The ethmoid is shaped like a balance: cribriform plate as the beam, carrying the olfactory bulb; perpendicular plate as the stem, in the nasal septum; lateral masses with the ethmoidal cells.",
+      "notes": [
+       "Air spaces inside the lateral masses.",
+       "",
+       "Points down into the nasal septum.",
+       "Hang from the plate, holding air cells."
+      ],
+      "tags": [
+       "ethmoid bone - parts"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which part of the ethmoid carries the olfactory bulb?",
+      "options": [
+       "Cribriform plate",
+       "Ethmoidal cells",
+       "Perpendicular plate",
+       "Lateral masses"
+      ],
+      "answer": 0,
+      "why": "The ethmoid is shaped like a balance: cribriform plate as the beam, carrying the olfactory bulb; perpendicular plate as the stem, in the nasal septum; lateral masses with the ethmoidal cells.",
+      "notes": [
+       "",
+       "Air spaces inside the lateral masses.",
+       "Points down into the nasal septum.",
+       "Hang from the plate, holding air cells."
+      ],
+      "tags": [
+       "ethmoid bone - parts"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which part of the ethmoid carries the olfactory bulb?",
+      "options": [
+       "Ethmoidal cells",
+       "Lateral masses",
+       "Cribriform plate",
+       "Perpendicular plate"
+      ],
+      "answer": 2,
+      "why": "The ethmoid is shaped like a balance: cribriform plate as the beam, carrying the olfactory bulb; perpendicular plate as the stem, in the nasal septum; lateral masses with the ethmoidal cells.",
+      "notes": [
+       "Air spaces inside the lateral masses.",
+       "Hang from the plate, holding air cells.",
+       "",
+       "Points down into the nasal septum."
+      ],
+      "tags": [
+       "ethmoid bone - parts"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The frontal sinus is located in the thickness of the frontal bone wall at the level of:",
+   "options": [
+    "Nasal spike",
+    "Glabella",
+    "Frontal humps",
+    "Superciliary arches"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Pr Rghioui's key is the glabella. Most textbooks give the superciliary arches as the surface landmark too, so both are keyed here.",
+   "notes": [
+    "The nasal spine is below, at the root of the nose.",
+    "",
+    "The frontal eminences are higher, above the sinus.",
+    ""
+   ],
+   "tags": [
+    "frontal bone - frontal sinus"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "frontal-sinus",
+    null,
+    "frontal-sinus",
+    null
+   ],
+   "whyNot": [
+    "The nasal spine is below, at the root of the nose.",
+    null,
+    "The frontal eminences are higher, above the sinus.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Behind which landmarks does the frontal sinus lie?",
+      "options": [
+       "Parietal eminences",
+       "Glabella",
+       "External occipital protuberance",
+       "Superciliary arches"
+      ],
+      "answers": [
+       1,
+       3
+      ],
+      "multi": true,
+      "why": "The frontal sinus lies in the thickness of the frontal bone behind the glabella and the superciliary arches. Pr Rghioui's key gives the glabella.",
+      "notes": [
+       "On the parietal bones, far behind.",
+       "",
+       "On the occipital bone.",
+       ""
+      ],
+      "tags": [
+       "frontal bone - frontal sinus"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Behind which landmarks does the frontal sinus lie?",
+      "options": [
+       "Glabella",
+       "External occipital protuberance",
+       "Parietal eminences",
+       "Superciliary arches"
+      ],
+      "answers": [
+       0,
+       3
+      ],
+      "multi": true,
+      "why": "The frontal sinus lies in the thickness of the frontal bone behind the glabella and the superciliary arches. Pr Rghioui's key gives the glabella.",
+      "notes": [
+       "",
+       "On the occipital bone.",
+       "On the parietal bones, far behind.",
+       ""
+      ],
+      "tags": [
+       "frontal bone - frontal sinus"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What structure lies upon the cribriform plate of the ethmoidal bone?",
+   "options": [
+    "Ethmoidal cells",
+    "Olfactory nerve",
+    "Olfactory bulb",
+    "Nasal fossa"
+   ],
+   "answer": 2,
+   "why": "The olfactory bulb rests on the cribriform plate; the olfactory nerves pass up through the plate to reach it.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "In the lateral masses, below.",
+    "Passes through the plate rather than lying on it.",
+    "",
+    "Below the plate."
+   ],
+   "tags": [
+    "anterior fossa - cribriform plate"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "ethmoid-parts",
+    "bulb-vs-nerves",
+    null,
+    "stock-filler"
+   ],
+   "whyNot": [
+    "In the lateral masses, below.",
+    "Passes through the plate rather than lying on it.",
+    null,
+    "Below the plate."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Which part of the ethmoid carries the olfactory bulb?",
+      "options": [
+       "Lateral masses",
+       "Cribriform plate",
+       "Ethmoidal cells",
+       "Perpendicular plate"
+      ],
+      "answer": 1,
+      "why": "The ethmoid is shaped like a balance: cribriform plate as the beam, carrying the olfactory bulb; perpendicular plate as the stem, in the nasal septum; lateral masses with the ethmoidal cells.",
+      "notes": [
+       "Hang from the plate, holding air cells.",
+       "",
+       "Air spaces inside the lateral masses.",
+       "Points down into the nasal septum."
+      ],
+      "tags": [
+       "ethmoid bone - parts"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "How is the body of the sphenoidal bone described in shape?",
+   "options": [
+    "Cubic",
+    "Cylindrical",
+    "Spherical",
+    "Triangular"
+   ],
+   "answer": 0,
+   "why": "The sphenoid body is cubic and hollowed by the sphenoid sinuses.",
+   "notes": [
+    "",
+    "Not the sphenoid body.",
+    "Stock option; no skull bone is described this way.",
+    "Not the sphenoid body."
+   ],
+   "tags": [
+    "sphenoid bone - shape"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    null,
+    "stock-filler",
+    "stock-filler",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    "Not the sphenoid body.",
+    "Stock option; no skull bone is described this way.",
+    "Not the sphenoid body."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   }
+  },
+  {
+   "q": "The pterygoid processes of the sphenoidal bone are compared to:",
+   "options": [
+    "Condyles",
+    "Legs of the bat",
+    "Wings",
+    "Sinuses"
+   ],
+   "answer": 1,
+   "why": "The sphenoid is compared to a bat: the greater and lesser wings are the wings, the pterygoid processes hang down as the legs.",
+   "notes": [
+    "Condyles belong to the occipital bone and mandible.",
+    "",
+    "The wings are the greater and lesser wings.",
+    "The sphenoid sinuses are inside the body."
+   ],
+   "tags": [
+    "sphenoid bone - shape"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "sphenoid-parts",
+    null,
+    "sphenoid-parts",
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Condyles belong to the occipital bone and mandible.",
+    null,
+    "The wings are the greater and lesser wings.",
+    "The sphenoid sinuses are inside the body."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Which part of the sphenoid hangs down like the legs of a bat?",
+      "options": [
+       "Lesser wings",
+       "Cubic body",
+       "Pterygoid processes",
+       "Greater wings"
+      ],
+      "answer": 2,
+      "why": "In the bat comparison the body is the trunk, the greater and lesser wings are the wings, and the pterygoid processes are the legs hanging down.",
+      "notes": [
+       "Part of the bat's wings, at the back of the anterior fossa.",
+       "The trunk of the bat, in the middle.",
+       "",
+       "Part of the bat's wings, spreading sideways."
+      ],
+      "tags": [
+       "sphenoid bone - shape"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which part of the sphenoid hangs down like the legs of a bat?",
+      "options": [
+       "Pterygoid processes",
+       "Lesser wings",
+       "Greater wings",
+       "Cubic body"
+      ],
+      "answer": 0,
+      "why": "In the bat comparison the body is the trunk, the greater and lesser wings are the wings, and the pterygoid processes are the legs hanging down.",
+      "notes": [
+       "",
+       "Part of the bat's wings, at the back of the anterior fossa.",
+       "Part of the bat's wings, spreading sideways.",
+       "The trunk of the bat, in the middle."
+      ],
+      "tags": [
+       "sphenoid bone - shape"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the central location of the sphenoidal bone within the skull?",
+   "options": [
+    "Middle",
+    "Anterior",
+    "Superior",
+    "Posterior"
+   ],
+   "answer": 0,
+   "why": "The sphenoid sits in the middle of the skull base, between the frontal and ethmoid in front and the occipital and temporal bones behind.",
+   "notes": [
+    "",
+    "The frontal and ethmoid are in front of it.",
+    "It is a base bone, below the vault.",
+    "The occipital is behind it."
+   ],
+   "tags": [
+    "sphenoid bone - position"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    null,
+    "stock-filler",
+    "stock-filler",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    "The frontal and ethmoid are in front of it.",
+    "It is a base bone, below the vault.",
+    "The occipital is behind it."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   }
+  },
+  {
+   "q": "Which bone is fused anteriorly with the occipital bone, forming the clivus?",
+   "options": [
+    "Parietal bone",
+    "Temporal bone",
+    "Frontal bone",
+    "Sphenoidal bone"
+   ],
+   "answer": 3,
+   "why": "The basilar part of the occipital is fused to the sphenoid, at the sella turcica, forming the clivus.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "A vault bone.",
+    "Lateral; its petrous part borders the clivus but does not form it.",
+    "Anterior fossa, far in front.",
+    ""
+   ],
+   "tags": [
+    "posterior fossa - clivus"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "stock-filler",
+    "clivus",
+    "stock-filler",
+    null
+   ],
+   "whyNot": [
+    "A vault bone.",
+    "Lateral; its petrous part borders the clivus but does not form it.",
+    "Anterior fossa, far in front.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "What forms the clivus?",
+      "options": [
+       "Orbital plates of the frontal bone",
+       "The two lesser wings of the sphenoid",
+       "The petrous temporal and the occipital squama",
+       "Basilar occipital fused to the sphenoid"
+      ],
+      "answer": 3,
+      "why": "The basilar part of the occipital, fused to the sphenoid at the sella turcica, forms the clivus, also called the basilar groove.",
+      "notes": [
+       "Anterior fossa.",
+       "Anterior fossa.",
+       "They bound the posterior fossa but do not form the clivus.",
+       ""
+      ],
+      "tags": [
+       "posterior fossa - clivus"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the shape of the parietal bone?",
+   "options": [
+    "Spherical",
+    "Triangular",
+    "Flat and convex",
+    "Cubic"
+   ],
+   "answer": 2,
+   "why": "The parietal is a flat bone, convex outward, quadrilateral in outline.",
+   "notes": [
+    "Stock option; no skull bone is described this way.",
+    "It has four borders, not three.",
+    "",
+    "That is the sphenoid body."
+   ],
+   "tags": [
+    "parietal bone - shape"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "stock-filler",
+    "parietal-borders",
+    null,
+    "sphenoid-shape"
+   ],
+   "whyNot": [
+    "Stock option; no skull bone is described this way.",
+    "It has four borders, not three.",
+    null,
+    "That is the sphenoid body."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "Which suture borders the parietal bone in front?",
+      "options": [
+       "Coronal suture",
+       "Metopic suture",
+       "Lambdoid suture",
+       "Sagittal suture"
+      ],
+      "answer": 0,
+      "why": "Parietal bone: coronal suture in front, sagittal suture medially, lambdoid suture behind.",
+      "notes": [
+       "",
+       "Between the two halves of the frontal bone.",
+       "The lambdoid suture borders it behind.",
+       "The sagittal suture borders it medially."
+      ],
+      "tags": [
+       "parietal bone - borders"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which bone has a cubic body in the middle of the skull?",
+      "options": [
+       "Frontal",
+       "Sphenoid",
+       "Occipital",
+       "Ethmoid"
+      ],
+      "answer": 1,
+      "why": "The sphenoid sits in the middle of the base; its body is cubic and its pterygoid processes are compared to the legs of a bat.",
+      "notes": [
+       "A shell-like squama.",
+       "",
+       "Has a basilar part and squama.",
+       "Shaped like a balance."
+      ],
+      "tags": [
+       "sphenoid bone - shape"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "How much of the cranial vault does a single parietal bone contribute to?",
+   "options": [
+    "Exactly 1/3",
+    "Less than 1/3",
+    "Half",
+    "More than 1/3"
+   ],
+   "answer": 3,
+   "why": "Pr Rghioui's key: more than a third; the two parietals form most of the roof and sides of the vault. No textbook figure confirms the exact share, so learn it as his key.",
+   "notes": [
+    "His key says more than a third.",
+    "His key says more than a third.",
+    "One bone of eight does not make half the vault.",
+    ""
+   ],
+   "tags": [
+    "parietal bone - size"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "count-ladder",
+    "count-ladder",
+    "count-ladder",
+    null
+   ],
+   "whyNot": [
+    "His key says more than a third.",
+    "His key says more than a third.",
+    "One bone of eight does not make half the vault.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   }
+  },
+  {
+   "q": "What is the shape of the temporal scale (pars squamosa) of the temporal bone?",
+   "options": [
+    "Spherical",
+    "Thin bony blade",
+    "Cubic",
+    "Quadrilateral"
+   ],
+   "answer": 1,
+   "why": "The temporal squama is a thin bony blade on the side of the vault; the petrous part is the pyramid.",
+   "notes": [
+    "Stock option; no skull bone is described this way.",
+    "",
+    "That is the sphenoid body.",
+    "The parietal is quadrilateral."
+   ],
+   "tags": [
+    "temporal bone - parts"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "stock-filler",
+    null,
+    "sphenoid-shape",
+    "parietal-borders"
+   ],
+   "whyNot": [
+    "Stock option; no skull bone is described this way.",
+    null,
+    "That is the sphenoid body.",
+    "The parietal is quadrilateral."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "Which bone has a cubic body in the middle of the skull?",
+      "options": [
+       "Frontal",
+       "Occipital",
+       "Ethmoid",
+       "Sphenoid"
+      ],
+      "answer": 3,
+      "why": "The sphenoid sits in the middle of the base; its body is cubic and its pterygoid processes are compared to the legs of a bat.",
+      "notes": [
+       "A shell-like squama.",
+       "Has a basilar part and squama.",
+       "Shaped like a balance.",
+       ""
+      ],
+      "tags": [
+       "sphenoid bone - shape"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which suture borders the parietal bone in front?",
+      "options": [
+       "Metopic suture",
+       "Sagittal suture",
+       "Coronal suture",
+       "Lambdoid suture"
+      ],
+      "answer": 2,
+      "why": "Parietal bone: coronal suture in front, sagittal suture medially, lambdoid suture behind.",
+      "notes": [
+       "Between the two halves of the frontal bone.",
+       "The sagittal suture borders it medially.",
+       "",
+       "The lambdoid suture borders it behind."
+      ],
+      "tags": [
+       "parietal bone - borders"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which part of the temporal bone contains the inner ear and has an external base and internal summit?",
+   "options": [
+    "Petra/petrosal bone/petrous pyramid",
+    "Fallopian aqueduct",
+    "Tympanal bone",
+    "Temporal scale"
+   ],
+   "answer": 0,
+   "why": "The petrous pyramid (petra) holds the inner ear; its base faces out and its apex, the summit, points in towards the clivus.",
+   "notes": [
+    "",
+    "The facial canal, a channel inside the petrous bone, not a part of the bone.",
+    "Forms most of the external auditory canal.",
+    "A thin blade on the side of the vault."
+   ],
+   "tags": [
+    "temporal bone - parts"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    null,
+    "stock-filler",
+    "temporal-parts",
+    "temporal-parts"
+   ],
+   "whyNot": [
+    null,
+    "The facial canal, a channel inside the petrous bone, not a part of the bone.",
+    "Forms most of the external auditory canal.",
+    "A thin blade on the side of the vault."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "Which part of the temporal bone contains the inner ear?",
+      "options": [
+       "Tympanic bone",
+       "Mastoid process",
+       "Temporal squama",
+       "Petrous pyramid"
+      ],
+      "answer": 3,
+      "why": "The petrous pyramid holds the inner ear and the carotid canal; its base is external, its apex internal.",
+      "notes": [
+       "Forms most of the external auditory canal.",
+       "Behind the ear, outside.",
+       "A thin blade on the side of the vault.",
+       ""
+      ],
+      "tags": [
+       "temporal bone - parts"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which part of the temporal bone forms most of the external auditory canal?",
+      "options": [
+       "Tympanic bone",
+       "Petrous pyramid",
+       "Temporal squama",
+       "Mastoid process"
+      ],
+      "answer": 0,
+      "why": "The tympanic bone forms the major part of the external auditory canal.",
+      "notes": [
+       "",
+       "Contains the inner ear, deeper.",
+       "Above the canal.",
+       "Behind the canal."
+      ],
+      "tags": [
+       "temporal bone - parts"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which part of the temporal bone contains the inner ear?",
+      "options": [
+       "Temporal squama",
+       "Tympanic bone",
+       "Mastoid process",
+       "Petrous pyramid"
+      ],
+      "answer": 3,
+      "why": "The petrous pyramid holds the inner ear and the carotid canal; its base is external, its apex internal.",
+      "notes": [
+       "A thin blade on the side of the vault.",
+       "Forms most of the external auditory canal.",
+       "Behind the ear, outside.",
+       ""
+      ],
+      "tags": [
+       "temporal bone - parts"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which part of the temporal bone forms most of the external auditory canal?",
+      "options": [
+       "Mastoid process",
+       "Tympanic bone",
+       "Petrous pyramid",
+       "Temporal squama"
+      ],
+      "answer": 1,
+      "why": "The tympanic bone forms the major part of the external auditory canal.",
+      "notes": [
+       "Behind the canal.",
+       "",
+       "Contains the inner ear, deeper.",
+       "Above the canal."
+      ],
+      "tags": [
+       "temporal bone - parts"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What orifice is found in the petrous pyramid of the temporal bone and transmits the internal carotid artery (ICA)?",
+   "options": [
+    "Fallopian aqueduct",
+    "External auditory canal",
+    "Carotid canal",
+    "Tympanal bone"
+   ],
+   "answer": 2,
+   "why": "The carotid canal runs through the petrous pyramid; the tutorial lists it as where the internal carotid artery enters.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Carries the facial nerve, not the ICA.",
+    "Carries sound to the eardrum.",
+    "",
+    "A part of the temporal bone, not an orifice."
+   ],
+   "tags": [
+    "carotid canal - contents"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "stock-filler",
+    "stock-filler",
+    null,
+    "temporal-parts"
+   ],
+   "whyNot": [
+    "Carries the facial nerve, not the ICA.",
+    "Carries sound to the eardrum.",
+    null,
+    "A part of the temporal bone, not an orifice."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "3": [
+     {
+      "q": "Which part of the temporal bone contains the inner ear?",
+      "options": [
+       "Petrous pyramid",
+       "Mastoid process",
+       "Temporal squama",
+       "Tympanic bone"
+      ],
+      "answer": 0,
+      "why": "The petrous pyramid holds the inner ear and the carotid canal; its base is external, its apex internal.",
+      "notes": [
+       "",
+       "Behind the ear, outside.",
+       "A thin blade on the side of the vault.",
+       "Forms most of the external auditory canal."
+      ],
+      "tags": [
+       "temporal bone - parts"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which part of the temporal bone forms most of the external auditory canal?",
+      "options": [
+       "Mastoid process",
+       "Tympanic bone",
+       "Petrous pyramid",
+       "Temporal squama"
+      ],
+      "answer": 1,
+      "why": "The tympanic bone forms the major part of the external auditory canal.",
+      "notes": [
+       "Behind the canal.",
+       "",
+       "Contains the inner ear, deeper.",
+       "Above the canal."
+      ],
+      "tags": [
+       "temporal bone - parts"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which bone forms the major part of the external auditory canal?",
+   "options": [
+    "Temporal scale",
+    "Tympanal bone",
+    "Parietal bone",
+    "Petra/petrosal bone/petrous pyramid"
+   ],
+   "answer": 1,
+   "why": "The tympanic bone forms most of the external auditory canal.",
+   "notes": [
+    "Above the canal.",
+    "",
+    "A vault bone, above the temporal bone.",
+    "Deeper; it holds the inner ear."
+   ],
+   "tags": [
+    "temporal bone - parts"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "temporal-parts",
+    null,
+    "stock-filler",
+    "temporal-parts"
+   ],
+   "whyNot": [
+    "Above the canal.",
+    null,
+    "A vault bone, above the temporal bone.",
+    "Deeper; it holds the inner ear."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Which part of the temporal bone contains the inner ear?",
+      "options": [
+       "Mastoid process",
+       "Tympanic bone",
+       "Petrous pyramid",
+       "Temporal squama"
+      ],
+      "answer": 2,
+      "why": "The petrous pyramid holds the inner ear and the carotid canal; its base is external, its apex internal.",
+      "notes": [
+       "Behind the ear, outside.",
+       "Forms most of the external auditory canal.",
+       "",
+       "A thin blade on the side of the vault."
+      ],
+      "tags": [
+       "temporal bone - parts"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which part of the temporal bone forms most of the external auditory canal?",
+      "options": [
+       "Mastoid process",
+       "Temporal squama",
+       "Petrous pyramid",
+       "Tympanic bone"
+      ],
+      "answer": 3,
+      "why": "The tympanic bone forms the major part of the external auditory canal.",
+      "notes": [
+       "Behind the canal.",
+       "Above the canal.",
+       "Contains the inner ear, deeper.",
+       ""
+      ],
+      "tags": [
+       "temporal bone - parts"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which part of the temporal bone contains the inner ear?",
+      "options": [
+       "Tympanic bone",
+       "Temporal squama",
+       "Petrous pyramid",
+       "Mastoid process"
+      ],
+      "answer": 2,
+      "why": "The petrous pyramid holds the inner ear and the carotid canal; its base is external, its apex internal.",
+      "notes": [
+       "Forms most of the external auditory canal.",
+       "A thin blade on the side of the vault.",
+       "",
+       "Behind the ear, outside."
+      ],
+      "tags": [
+       "temporal bone - parts"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which part of the temporal bone forms most of the external auditory canal?",
+      "options": [
+       "Mastoid process",
+       "Tympanic bone",
+       "Petrous pyramid",
+       "Temporal squama"
+      ],
+      "answer": 1,
+      "why": "The tympanic bone forms the major part of the external auditory canal.",
+      "notes": [
+       "Behind the canal.",
+       "",
+       "Contains the inner ear, deeper.",
+       "Above the canal."
+      ],
+      "tags": [
+       "temporal bone - parts"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The foramen spinosum allows the passage of which anatomical structure?",
+   "options": [
+    "Hypoglossal nerve XII",
+    "Internal carotid artery",
+    "Middle meningeal artery",
+    "Maxillary nerve V2"
+   ],
+   "answer": 2,
+   "why": "The foramen spinosum carries the middle meningeal vessels and the meningeal branch of V3. (The printed option read 'Maxillary nerve (V3)'; the maxillary nerve is V2.)",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "Anterior condylar canal, in the posterior fossa.",
+    "Carotid canal.",
+    "",
+    "Foramen rotundum."
+   ],
+   "tags": [
+    "foramen spinosum - contents"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "stock-filler",
+    "carotid-canal",
+    null,
+    "rotundum"
+   ],
+   "whyNot": [
+    "Anterior condylar canal, in the posterior fossa.",
+    "Carotid canal.",
+    null,
+    "Foramen rotundum."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "Which artery enters the skull through the carotid canal?",
+      "options": [
+       "Internal carotid artery",
+       "Vertebral artery",
+       "External carotid artery",
+       "Middle meningeal artery"
+      ],
+      "answer": 0,
+      "why": "The carotid canal, in the petrous temporal, is where the internal carotid artery enters.",
+      "notes": [
+       "",
+       "Foramen magnum.",
+       "Stays outside the skull.",
+       "Foramen spinosum."
+      ],
+      "tags": [
+       "carotid canal - contents"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which nerve passes through the foramen rotundum?",
+      "options": [
+       "Mandibular nerve V3",
+       "Maxillary nerve V2",
+       "Abducens nerve VI",
+       "Ophthalmic nerve V1"
+      ],
+      "answer": 1,
+      "why": "Foramen rotundum: V2, the superior maxillary nerve.",
+      "notes": [
+       "Foramen ovale.",
+       "",
+       "Superior orbital fissure.",
+       "Superior orbital fissure."
+      ],
+      "tags": [
+       "foramen rotundum - contents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What does the foramen magnum contain?",
+   "options": [
+    "Brainstem, medulla oblongata",
+    "Olfactory bulb",
+    "Pterygoid processes",
+    "Ethmoidal cells"
+   ],
+   "answer": 0,
+   "why": "The medulla oblongata passes through the foramen magnum to become the spinal cord, with the vertebral arteries and part of XI.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "",
+    "On the cribriform plate.",
+    "Hang down from the sphenoid.",
+    "Inside the ethmoid's lateral masses."
+   ],
+   "tags": [
+    "foramen magnum - contents"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    null,
+    "cribriform",
+    "stock-filler",
+    "ethmoid-parts"
+   ],
+   "whyNot": [
+    null,
+    "On the cribriform plate.",
+    "Hang down from the sphenoid.",
+    "Inside the ethmoid's lateral masses."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "The cribriform plate belongs to which bone?",
+      "options": [
+       "Sphenoid",
+       "Frontal",
+       "Occipital",
+       "Ethmoid"
+      ],
+      "answer": 3,
+      "why": "On either side of the crista galli lies the cribriform plate of the ethmoid; the olfactory bulb rests on it.",
+      "notes": [
+       "The sphenoid lies behind it.",
+       "The frontal gives the orbital parts beside it.",
+       "In the posterior fossa.",
+       ""
+      ],
+      "tags": [
+       "anterior fossa - cribriform plate"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which part of the ethmoid carries the olfactory bulb?",
+      "options": [
+       "Perpendicular plate",
+       "Cribriform plate",
+       "Lateral masses",
+       "Ethmoidal cells"
+      ],
+      "answer": 1,
+      "why": "The ethmoid is shaped like a balance: cribriform plate as the beam, carrying the olfactory bulb; perpendicular plate as the stem, in the nasal septum; lateral masses with the ethmoidal cells.",
+      "notes": [
+       "Points down into the nasal septum.",
+       "",
+       "Hang from the plate, holding air cells.",
+       "Air spaces inside the lateral masses."
+      ],
+      "tags": [
+       "ethmoid bone - parts"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The foramen magnum is bounded anteriorly by:",
+   "options": [
+    "Occipital scale",
+    "Nasal bones",
+    "Parietal bones",
+    "Posterior edge of the pars basilaris"
+   ],
+   "answer": 3,
+   "why": "In front: the posterior edge of the basilar part; behind: the occipital squama; at the sides: the lateral masses.",
+   "notes": [
+    "Bounds it behind.",
+    "Facial bones, far in front.",
+    "Vault bones.",
+    ""
+   ],
+   "tags": [
+    "occipital bone - foramen magnum"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "magnum-bounds",
+    "stock-filler",
+    "stock-filler",
+    null
+   ],
+   "whyNot": [
+    "Bounds it behind.",
+    "Facial bones, far in front.",
+    "Vault bones.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Which part of the occipital bone bounds the foramen magnum in front?",
+      "options": [
+       "Occipital squama",
+       "External occipital crest",
+       "Basilar part",
+       "Internal occipital crest"
+      ],
+      "answer": 2,
+      "why": "The foramen magnum is bounded in front by the posterior edge of the pars basilaris and behind by the occipital squama.",
+      "notes": [
+       "Bounds it behind.",
+       "Behind the foramen, outside.",
+       "",
+       "Behind the foramen, inside."
+      ],
+      "tags": [
+       "occipital bone - foramen magnum"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which part of the occipital bone bounds the foramen magnum behind?",
+      "options": [
+       "Occipital squama",
+       "Clivus",
+       "Pharyngeal tubercle",
+       "Basilar part"
+      ],
+      "answer": 0,
+      "why": "Basilar part in front, squama behind, lateral masses on each side.",
+      "notes": [
+       "",
+       "In front, in the posterior fossa midline.",
+       "On the basilar part, in front.",
+       "Bounds it in front."
+      ],
+      "tags": [
+       "occipital bone - foramen magnum"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the posterior margin of the foramen magnum formed by?",
+   "options": [
+    "Cribriform plate",
+    "Occipital scale",
+    "Frontal bone",
+    "Ethmoidal bone"
+   ],
+   "answer": 1,
+   "why": "The occipital squama forms the back of the foramen magnum; the basilar part forms the front.",
+   "notes": [
+    "Anterior fossa.",
+    "",
+    "Anterior fossa.",
+    "Anterior fossa."
+   ],
+   "tags": [
+    "occipital bone - foramen magnum"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "cribriform",
+    null,
+    "stock-filler",
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Anterior fossa.",
+    null,
+    "Anterior fossa.",
+    "Anterior fossa."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "The cribriform plate belongs to which bone?",
+      "options": [
+       "Sphenoid",
+       "Occipital",
+       "Ethmoid",
+       "Frontal"
+      ],
+      "answer": 2,
+      "why": "On either side of the crista galli lies the cribriform plate of the ethmoid; the olfactory bulb rests on it.",
+      "notes": [
+       "The sphenoid lies behind it.",
+       "In the posterior fossa.",
+       "",
+       "The frontal gives the orbital parts beside it."
+      ],
+      "tags": [
+       "anterior fossa - cribriform plate"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What structure articulates with the occipital condyles?",
+   "options": [
+    "Temporal bone",
+    "Sphenoid bone",
+    "Glenoid cavity of Atlas, C1",
+    "Parietal bone"
+   ],
+   "answer": 2,
+   "why": "The occipital condyles rest on the superior articular facets of the atlas, which French texts call its glenoid cavities.",
+   "notes": [
+    "Its glenoid cavity receives the mandible, not the occipital.",
+    "In front of the occipital.",
+    "",
+    "A vault bone."
+   ],
+   "tags": [
+    "occipital bone - condyles"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "glenoid-mandible",
+    "stock-filler",
+    null,
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Its glenoid cavity receives the mandible, not the occipital.",
+    "In front of the occipital.",
+    null,
+    "A vault bone."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "What does the glenoid cavity of the temporal bone articulate with?",
+      "options": [
+       "Axis",
+       "Atlas",
+       "Occipital condyle",
+       "Mandible"
+      ],
+      "answer": 3,
+      "why": "The temporal glenoid cavity, in the anterolateral triangle of the outer base, receives the condyle of the mandible; the occipital condyles sit on the atlas.",
+      "notes": [
+       "Articulates with the atlas below the skull.",
+       "The atlas carries the occipital condyles.",
+       "Sits on the atlas, not on the temporal bone.",
+       ""
+      ],
+      "tags": [
+       "outer base - glenoid cavity"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The lateral masses of the occipital bone are also known as:",
+   "options": [
+    "Parietal bones",
+    "Occipital condyles",
+    "Squama occipitalis",
+    "Basilar portion"
+   ],
+   "answer": 1,
+   "why": "His key equates the lateral masses with the condyles; strictly, the condyles are on the lower surface of the lateral masses.",
+   "notes": [
+    "Separate vault bones.",
+    "",
+    "The squama is behind the foramen magnum.",
+    "The basilar part is in front of it."
+   ],
+   "tags": [
+    "occipital bone - condyles"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "stock-filler",
+    null,
+    "magnum-bounds",
+    "magnum-bounds"
+   ],
+   "whyNot": [
+    "Separate vault bones.",
+    null,
+    "The squama is behind the foramen magnum.",
+    "The basilar part is in front of it."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "Which part of the occipital bone bounds the foramen magnum in front?",
+      "options": [
+       "Basilar part",
+       "Occipital squama",
+       "Internal occipital crest",
+       "External occipital crest"
+      ],
+      "answer": 0,
+      "why": "The foramen magnum is bounded in front by the posterior edge of the pars basilaris and behind by the occipital squama.",
+      "notes": [
+       "",
+       "Bounds it behind.",
+       "Behind the foramen, inside.",
+       "Behind the foramen, outside."
+      ],
+      "tags": [
+       "occipital bone - foramen magnum"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which part of the occipital bone bounds the foramen magnum behind?",
+      "options": [
+       "Pharyngeal tubercle",
+       "Occipital squama",
+       "Basilar part",
+       "Clivus"
+      ],
+      "answer": 1,
+      "why": "Basilar part in front, squama behind, lateral masses on each side.",
+      "notes": [
+       "On the basilar part, in front.",
+       "",
+       "Bounds it in front.",
+       "In front, in the posterior fossa midline."
+      ],
+      "tags": [
+       "occipital bone - foramen magnum"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which part of the occipital bone bounds the foramen magnum in front?",
+      "options": [
+       "Basilar part",
+       "Internal occipital crest",
+       "Occipital squama",
+       "External occipital crest"
+      ],
+      "answer": 0,
+      "why": "The foramen magnum is bounded in front by the posterior edge of the pars basilaris and behind by the occipital squama.",
+      "notes": [
+       "",
+       "Behind the foramen, inside.",
+       "Bounds it behind.",
+       "Behind the foramen, outside."
+      ],
+      "tags": [
+       "occipital bone - foramen magnum"
+      ],
+      "level": "recall"
+     },
+     {
+      "q": "Which part of the occipital bone bounds the foramen magnum behind?",
+      "options": [
+       "Basilar part",
+       "Pharyngeal tubercle",
+       "Occipital squama",
+       "Clivus"
+      ],
+      "answer": 2,
+      "why": "Basilar part in front, squama behind, lateral masses on each side.",
+      "notes": [
+       "Bounds it in front.",
+       "On the basilar part, in front.",
+       "",
+       "In front, in the posterior fossa midline."
+      ],
+      "tags": [
+       "occipital bone - foramen magnum"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the term for the external occipital protrusion or protuberance?",
+   "options": [
+    "Glenoid cavity",
+    "Pterion",
+    "Protuberance",
+    "Inion"
+   ],
+   "answer": 3,
+   "why": "The inion is the external occipital protuberance, at the end of the external occipital crest.",
+   "notes": [
+    "On the temporal bone, for the mandible.",
+    "H-shaped junction on the side of the vault.",
+    "Repeats the stem; not a name.",
+    ""
+   ],
+   "tags": [
+    "vault landmarks - inion"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "temporal-triangle",
+    "pterion",
+    "stock-filler",
+    null
+   ],
+   "whyNot": [
+    "On the temporal bone, for the mandible.",
+    "H-shaped junction on the side of the vault.",
+    "Repeats the stem; not a name.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "The anterolateral triangle of the outer base is formed by:",
+      "options": [
+       "The maxillae and the palatine bones",
+       "Temporal bone and greater wing of sphenoid",
+       "The basilar occipital and the sphenoid body",
+       "Lateral masses of the occipital bone"
+      ],
+      "answer": 1,
+      "why": "It is the inferior surface of the temporal bone with the angular posterior end of the greater wing of the sphenoid.",
+      "notes": [
+       "That is the facial part.",
+       "",
+       "That is the midline of the middle part.",
+       "That is the posteromedial, occipital triangle."
+      ],
+      "tags": [
+       "outer base - anterolateral triangle"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which bone takes part in the pterion?",
+      "options": [
+       "Mastoid part of temporal",
+       "Occipital bone",
+       "Lesser wing of sphenoid",
+       "Greater wing of sphenoid"
+      ],
+      "answer": 3,
+      "why": "Pterion: H-shaped meeting of the frontal, parietal, greater wing of the sphenoid and squamous temporal, in the temporal fossa.",
+      "notes": [
+       "The mastoid part meets at the asterion.",
+       "The occipital meets at the asterion.",
+       "The lesser wing is inside the skull, at the back of the anterior fossa.",
+       ""
+      ],
+      "tags": [
+       "vault landmarks - pterion"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the function of the frontal bone in the facial mass?",
+   "options": [
+    "Forms the ceiling of the orbit",
+    "Articulates with the malar bones",
+    "Provides structural support to the nasal bones",
+    "Separates the frontal and sphenoidal bones"
+   ],
+   "answer": 0,
+   "why": "The orbital part of the frontal bone forms the roof of the orbit, and from inside, most of the anterior fossa floor.",
+   "notes": [
+    "",
+    "It does meet the malar bones, but that is a relation, not its function in his key.",
+    "It meets the nasal bones, but his key is the orbital roof.",
+    "Meaningless: the frontal cannot separate itself from another bone."
+   ],
+   "tags": [
+    "frontal bone - orbit"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    null,
+    "relation-vs-function",
+    "relation-vs-function",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    "It does meet the malar bones, but that is a relation, not its function in his key.",
+    "It meets the nasal bones, but his key is the orbital roof.",
+    "Meaningless: the frontal cannot separate itself from another bone."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   }
+  },
+  {
+   "q": "The fusion of the two hemi-frontals is represented by which feature?",
+   "options": [
+    "Glabella",
+    "Frontal humps",
+    "Metopic suture",
+    "Superciliary arches"
+   ],
+   "answer": 2,
+   "why": "The two halves of the frontal bone fuse along the metopic suture in the midline.",
+   "notes": [
+    "A midline bump above the nasion, not the suture.",
+    "Paired frontal eminences.",
+    "",
+    "Paired ridges above the orbits."
+   ],
+   "tags": [
+    "frontal bone - metopic suture"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "frontal-sinus",
+    "stock-filler",
+    null,
+    "stock-filler"
+   ],
+   "whyNot": [
+    "A midline bump above the nasion, not the suture.",
+    "Paired frontal eminences.",
+    null,
+    "Paired ridges above the orbits."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Behind which landmarks does the frontal sinus lie?",
+      "options": [
+       "Parietal eminences",
+       "Superciliary arches",
+       "Glabella",
+       "External occipital protuberance"
+      ],
+      "answers": [
+       1,
+       2
+      ],
+      "multi": true,
+      "why": "The frontal sinus lies in the thickness of the frontal bone behind the glabella and the superciliary arches. Pr Rghioui's key gives the glabella.",
+      "notes": [
+       "On the parietal bones, far behind.",
+       "",
+       "",
+       "On the occipital bone."
+      ],
+      "tags": [
+       "frontal bone - frontal sinus"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which suture fuses the two parietal bones from bregma to lambda?",
+   "options": [
+    "Lambdoid suture",
+    "Metopic suture",
+    "Coronal suture",
+    "Sagittal suture"
+   ],
+   "answer": 3,
+   "why": "The sagittal suture fuses both parietal bones, from bregma in front to lambda behind.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "notes": [
+    "Occipital with the parietals.",
+    "Between the two halves of the frontal.",
+    "Frontal with the parietals.",
+    ""
+   ],
+   "tags": [
+    "sutures - sagittal"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    "lambdoid-suture",
+    "metopic-suture",
+    "coronal-suture",
+    null
+   ],
+   "whyNot": [
+    "Occipital with the parietals.",
+    "Between the two halves of the frontal.",
+    "Frontal with the parietals.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Which bone does the lambdoid suture join to the parietals?",
+      "options": [
+       "Occipital",
+       "Temporal",
+       "Frontal",
+       "Sphenoid"
+      ],
+      "answer": 0,
+      "why": "Lambdoid (parieto-occipital) suture: occipital bone with both parietals.",
+      "notes": [
+       "",
+       "The temporal squama meets the parietal at the side.",
+       "The frontal joins them at the coronal suture.",
+       "The sphenoid does not reach the lambdoid suture."
+      ],
+      "tags": [
+       "sutures - lambdoid"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Which suture joins the two halves of the frontal bone?",
+      "options": [
+       "Lambdoid suture",
+       "Coronal suture",
+       "Sagittal suture",
+       "Metopic suture"
+      ],
+      "answer": 3,
+      "why": "The two hemi-frontal bones fuse along the metopic suture, open in the fetus and newborn.",
+      "notes": [
+       "Joins occipital and parietals.",
+       "Joins frontal and parietals.",
+       "Joins the two parietals.",
+       ""
+      ],
+      "tags": [
+       "frontal bone - metopic suture"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which bone does the coronal suture join to the parietals?",
+      "options": [
+       "Occipital",
+       "Temporal",
+       "Frontal",
+       "Sphenoid"
+      ],
+      "answer": 2,
+      "why": "Coronal (fronto-parietal) suture: frontal bone with both parietals.",
+      "notes": [
+       "The occipital joins the parietals at the lambdoid suture.",
+       "The temporal squama is not on the coronal suture.",
+       "",
+       "The sphenoid meets the parietal only at the pterion."
+      ],
+      "tags": [
+       "sutures - coronal"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The temporal bone",
+   "options": [
+    "Provides passage to the internal carotid artery",
+    "Straddles the middle and posterior stages",
+    "Consists of the temporal scale, the petrous pyramid and the tympanic bone",
+    "Includes the mastoid process among its constituents",
+    "Passes exclusively through the facial nerve"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Its parts are the squama, petrous pyramid and tympanic bone, with the mastoid process. The squama and the front of the petrous bone floor the middle fossa; the back of the petrous bone faces the posterior fossa. The carotid canal carries the internal carotid artery. 'Exclusively the facial nerve' is false: the internal auditory canal also carries VIII, and the carotid canal the artery. The mock printed no key.",
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    "Not only the facial nerve: the internal auditory canal and carotid canal carry others."
+   ],
+   "tags": [
+    "temporal bone - parts"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    null,
+    null,
+    null,
+    null,
+    "absolute-word"
+   ],
+   "whyNot": [
+    null,
+    null,
+    null,
+    null,
+    "Not only the facial nerve: the internal auditory canal and carotid canal carry others."
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "anat3-mock-50",
+    "label": "Mock exam"
+   }
+  },
+  {
+   "q": "The parietal bone :",
+   "options": [
+    "Has on its internal surface the grooves of the middle meningeal artery",
+    "Is bordered by the lambdoid suture behind, the sagittal suture medially and the coronal suture in front",
+    "Exposes the superior temporal line on its external surface",
+    "Is bordered by the lambdoid suture anteriorly, the sagittal suture medially and the coronal suture posteriorly",
+    "Is related to the crista galli process"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Coronal in front, sagittal medially, lambdoid behind; the middle meningeal grooves mark its inner surface and the superior temporal line its outer surface. The mock printed no key.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Front and back are swapped.",
+    "The crista galli is in the anterior fossa, on the ethmoid."
+   ],
+   "tags": [
+    "parietal bone - borders"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "miss": [
+    null,
+    null,
+    null,
+    "parietal-borders",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    null,
+    null,
+    "Front and back are swapped.",
+    "The crista galli is in the anterior fossa, on the ethmoid."
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "anat3-mock-50",
+    "label": "Mock exam"
+   },
+   "followUps": {
+    "3": [
+     {
+      "q": "Which suture borders the parietal bone in front?",
+      "options": [
+       "Sagittal suture",
+       "Lambdoid suture",
+       "Metopic suture",
+       "Coronal suture"
+      ],
+      "answer": 3,
+      "why": "Parietal bone: coronal suture in front, sagittal suture medially, lambdoid suture behind.",
+      "notes": [
+       "The sagittal suture borders it medially.",
+       "The lambdoid suture borders it behind.",
+       "Between the two halves of the frontal bone.",
+       ""
+      ],
+      "tags": [
+       "parietal bone - borders"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which arch begins at the bregma and is associated with the coronal suture?",
+   "options": [
+    "Coronal arch",
+    "Lambdoid arch",
+    "Parieto squamal arch",
+    "Sagittal arch"
+   ],
+   "answer": 0,
+   "why": "The coronal arch starts at the bregma and follows the coronal suture down each side.",
+   "notes": [
+    "",
+    "Follows the lambdoid suture from lambda.",
+    "Runs along the squamous suture, from pterion to asterion.",
+    "Runs in the midline over the sagittal suture."
+   ],
+   "tags": [
+    "vault - arches"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    null,
+    "arches",
+    "arches",
+    "arches"
+   ],
+   "whyNot": [
+    null,
+    "Follows the lambdoid suture from lambda.",
+    "Runs along the squamous suture, from pterion to asterion.",
+    "Runs in the midline over the sagittal suture."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "Where does the coronal arch begin?",
+      "options": [
+       "Asterion",
+       "Bregma",
+       "Lambda",
+       "Inion"
+      ],
+      "answer": 1,
+      "why": "The coronal arch begins at the bregma and follows the coronal suture.",
+      "notes": [
+       "Lateral end of the lambdoid suture.",
+       "",
+       "Start of the lambdoid suture, behind.",
+       "The external occipital protuberance."
+      ],
+      "tags": [
+       "vault - arches"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Where does the coronal arch begin?",
+      "options": [
+       "Lambda",
+       "Asterion",
+       "Inion",
+       "Bregma"
+      ],
+      "answer": 3,
+      "why": "The coronal arch begins at the bregma and follows the coronal suture.",
+      "notes": [
+       "Start of the lambdoid suture, behind.",
+       "Lateral end of the lambdoid suture.",
+       "The external occipital protuberance.",
+       ""
+      ],
+      "tags": [
+       "vault - arches"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Where does the coronal arch begin?",
+      "options": [
+       "Bregma",
+       "Asterion",
+       "Lambda",
+       "Inion"
+      ],
+      "answer": 0,
+      "why": "The coronal arch begins at the bregma and follows the coronal suture.",
+      "notes": [
+       "",
+       "Lateral end of the lambdoid suture.",
+       "Start of the lambdoid suture, behind.",
+       "The external occipital protuberance."
+      ],
+      "tags": [
+       "vault - arches"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What clinical application is associated with the sagittal arch of the neurocranium?",
+   "options": [
+    "Perfor morphometric study",
+    "Metric suture evaluation",
+    "Defects in the corpus callosum identification",
+    "Chiari malformation assessment"
+   ],
+   "answer": 1,
+   "why": "His key: suture evaluation. The sagittal arch runs in the midline over the metopic and sagittal sutures, so it is where they are assessed ('metric' is probably 'metopic').",
+   "notes": [
+    "Garbled stock option from the imaging question.",
+    "",
+    "Brain MRI finding, not a vault arch.",
+    "A posterior fossa malformation, not a vault arch finding."
+   ],
+   "tags": [
+    "vault - arches"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    "stock-filler",
+    null,
+    "ct-vs-mri",
+    "stock-filler"
+   ],
+   "whyNot": [
+    "Garbled stock option from the imaging question.",
+    null,
+    "Brain MRI finding, not a vault arch.",
+    "A posterior fossa malformation, not a vault arch finding."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "Which imaging best shows the brain parenchyma and the corpus callosum?",
+      "options": [
+       "High-resolution cranial CT",
+       "Skull X-ray",
+       "Brain MRI",
+       "Transfontanellar ultrasound"
+      ],
+      "answer": 2,
+      "why": "Pr Rghioui's tests: high-resolution CT for skull structures and morphometry, MRI for parenchyma and corpus callosum defects.",
+      "notes": [
+       "Best for bone, not parenchyma.",
+       "Shows bone only.",
+       "",
+       "Only through an open fontanelle in infants."
+      ],
+      "tags": [
+       "skull - imaging"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which sutures are part of the coronal arch's anterior branches?",
+   "options": [
+    "Sagittal and lambdoid sutures",
+    "Lambdoid and parieto squamous sutures",
+    "Occipitomastoid and sphenoid-occipital sutures",
+    "Fronto-sphenoidal and ethmoido-sphenoidal sutures"
+   ],
+   "answer": 3,
+   "why": "From the bregma, the coronal arch runs down each side and continues forward into the base along the fronto-sphenoidal and ethmoido-sphenoidal sutures.",
+   "notes": [
+    "Midline and posterior sutures.",
+    "Posterior and lateral sutures.",
+    "Posterior sutures, near the lambdoid arch.",
+    ""
+   ],
+   "tags": [
+    "vault - arches"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    "arches",
+    "arches",
+    "arches",
+    null
+   ],
+   "whyNot": [
+    "Midline and posterior sutures.",
+    "Posterior and lateral sutures.",
+    "Posterior sutures, near the lambdoid arch.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Where does the coronal arch begin?",
+      "options": [
+       "Bregma",
+       "Asterion",
+       "Inion",
+       "Lambda"
+      ],
+      "answer": 0,
+      "why": "The coronal arch begins at the bregma and follows the coronal suture.",
+      "notes": [
+       "",
+       "Lateral end of the lambdoid suture.",
+       "The external occipital protuberance.",
+       "Start of the lambdoid suture, behind."
+      ],
+      "tags": [
+       "vault - arches"
+      ],
+      "level": "recall"
+     }
+    ],
+    "1": [
+     {
+      "q": "Where does the coronal arch begin?",
+      "options": [
+       "Lambda",
+       "Asterion",
+       "Bregma",
+       "Inion"
+      ],
+      "answer": 2,
+      "why": "The coronal arch begins at the bregma and follows the coronal suture.",
+      "notes": [
+       "Start of the lambdoid suture, behind.",
+       "Lateral end of the lambdoid suture.",
+       "",
+       "The external occipital protuberance."
+      ],
+      "tags": [
+       "vault - arches"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "Where does the coronal arch begin?",
+      "options": [
+       "Lambda",
+       "Inion",
+       "Asterion",
+       "Bregma"
+      ],
+      "answer": 3,
+      "why": "The coronal arch begins at the bregma and follows the coronal suture.",
+      "notes": [
+       "Start of the lambdoid suture, behind.",
+       "The external occipital protuberance.",
+       "Lateral end of the lambdoid suture.",
+       ""
+      ],
+      "tags": [
+       "vault - arches"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What structure joins the coronal and lambdoid sutures, forming the parieto squamal arch?",
+   "options": [
+    "Bregma",
+    "Asterion",
+    "Sella turcica",
+    "Lambda"
+   ],
+   "answer": 1,
+   "why": "The squamous suture does the joining: the parieto-squamal arch runs along it from the pterion, at the coronal end, to the asterion, where the lambdoid, parietomastoid and occipitomastoid sutures meet. The asterion is the only option on that arch, so it is keyed here. The printed key, sella turcica, is wrong: the sella is a fossa of the sphenoid, not a junction of sutures.",
+   "notes": [
+    "Joins coronal and sagittal sutures, at the top.",
+    "",
+    "The printed key, but wrong: a pituitary fossa of the sphenoid inside the skull.",
+    "Joins sagittal and lambdoid sutures, in the midline."
+   ],
+   "tags": [
+    "vault - arches",
+    "vault landmarks - asterion"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    "bregma",
+    null,
+    "sella",
+    "lambda"
+   ],
+   "whyNot": [
+    "Joins coronal and sagittal sutures, at the top.",
+    null,
+    "The printed key, but wrong: a pituitary fossa of the sphenoid inside the skull.",
+    "Joins sagittal and lambdoid sutures, in the midline."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t3",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "Bregma is the meeting point of which sutures?",
+      "options": [
+       "Coronal and squamous",
+       "Sagittal and coronal",
+       "Lambdoid and squamous",
+       "Sagittal and lambdoid"
+      ],
+      "answer": 1,
+      "why": "Bregma: the sagittal suture meets the fronto-parietal (coronal) suture; the site of the frontal fontanelle.",
+      "notes": [
+       "Not bregma: that is near the pterion, on the side.",
+       "",
+       "Not bregma: that is near the asterion, behind.",
+       "That is lambda."
+      ],
+      "tags": [
+       "vault landmarks - bregma"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "What does the sella turcica house?",
+      "options": [
+       "Pituitary gland",
+       "Pineal gland",
+       "Brainstem",
+       "Olfactory bulb and tract"
+      ],
+      "answer": 0,
+      "why": "The sella turcica of the sphenoid, in the middle fossa, houses the pituitary gland.",
+      "notes": [
+       "",
+       "Not in bone: part of the epithalamus.",
+       "Lies on the clivus, in the posterior fossa.",
+       "On the cribriform plate."
+      ],
+      "tags": [
+       "middle fossa - sella turcica"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Lambda is the meeting point of which sutures?",
+      "options": [
+       "Lambdoid and squamous",
+       "Coronal and squamous",
+       "Sagittal and coronal",
+       "Sagittal and lambdoid"
+      ],
+      "answer": 3,
+      "why": "Lambda: the sagittal suture meets the parieto-occipital (lambdoid) suture; the site of the occipital fontanelle.",
+      "notes": [
+       "Not lambda: that is on the side, near the asterion.",
+       "Not lambda: that is on the side, near the pterion.",
+       "That is bregma.",
+       ""
+      ],
+      "tags": [
+       "vault landmarks - lambda"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which part of the cranial vault is centered on the core depression called the temporal fossa?",
+   "options": [
+    "Lateral surface",
+    "Anterior surface",
+    "Occipital part",
+    "Jugular part"
+   ],
+   "answer": 0,
+   "why": "The lateral surface of the vault is centred on the temporal fossa, with the pterion and asterion.",
+   "notes": [
+    "",
+    "Centred on the frontal squama.",
+    "Centred on the occipital squama.",
+    "His name for the middle part of the outer base."
+   ],
+   "tags": [
+    "vault - surfaces"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    null,
+    "vault-surfaces",
+    "vault-surfaces",
+    "stock-filler"
+   ],
+   "whyNot": [
+    null,
+    "Centred on the frontal squama.",
+    "Centred on the occipital squama.",
+    "His name for the middle part of the outer base."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "On which surface of the vault is the external occipital protuberance?",
+      "options": [
+       "Posterior surface",
+       "Anterior surface",
+       "Upper surface",
+       "Lateral surface"
+      ],
+      "answer": 0,
+      "why": "The posterior surface is centred on the occipital squama, with the external occipital protuberance (inion).",
+      "notes": [
+       "",
+       "Frontal squama: glabella, nasion, frontal bumps.",
+       "Seen from above: sagittal suture, bregma, lambda.",
+       "Centred on the temporal fossa: pterion and asterion."
+      ],
+      "tags": [
+       "vault - surfaces"
+      ],
+      "level": "recall"
+     }
+    ],
+    "2": [
+     {
+      "q": "On which surface of the vault is the external occipital protuberance?",
+      "options": [
+       "Lateral surface",
+       "Posterior surface",
+       "Anterior surface",
+       "Upper surface"
+      ],
+      "answer": 1,
+      "why": "The posterior surface is centred on the occipital squama, with the external occipital protuberance (inion).",
+      "notes": [
+       "Centred on the temporal fossa: pterion and asterion.",
+       "",
+       "Frontal squama: glabella, nasion, frontal bumps.",
+       "Seen from above: sagittal suture, bregma, lambda."
+      ],
+      "tags": [
+       "vault - surfaces"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the term for the external surface of the parietal bone in the lateral surface of the cranial vault?",
+   "options": [
+    "Upper temporal line",
+    "Lower temporal line",
+    "Lateral portion of the occipital scale",
+    "Temporale surface"
+   ],
+   "answer": 3,
+   "why": "His term: the part of the parietal's outer surface inside the temporal fossa, between the temporal lines, is the temporal surface.",
+   "notes": [
+    "A line bounding that surface, not the surface.",
+    "A line crossing that surface, not the surface.",
+    "Occipital bone, not parietal.",
+    ""
+   ],
+   "tags": [
+    "vault - surfaces",
+    "parietal bone - surfaces"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    "temporal-lines",
+    "inferior-temporal-line",
+    "stock-filler",
+    null
+   ],
+   "whyNot": [
+    "A line bounding that surface, not the surface.",
+    "A line crossing that surface, not the surface.",
+    "Occipital bone, not parietal.",
+    null
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "What does the inferior temporal line of the parietal do?",
+      "options": [
+       "Bounds the fossa in front",
+       "Bounds the fossa above",
+       "Crosses the temporal fossa",
+       "Bounds the fossa below"
+      ],
+      "answer": 2,
+      "why": "The inferior temporal line crosses the fossa and continues back with the temporal line of the squama; the superior temporal line bounds it above.",
+      "notes": [
+       "That is the posterior border of the zygomatic bone.",
+       "That is the superior temporal line.",
+       "",
+       "That is the zygomatic arch."
+      ],
+      "tags": [
+       "temporal fossa - lines"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Which line defines the jugular, facial, and occipital parts on the lateral surface of the cranial vault?",
+   "options": [
+    "Temporale line",
+    "Bizygomatic line",
+    "Bimastoidal line",
+    "Pterion"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The bizygomatic line in front and the bimastoid line behind divide the outer base into facial, middle (his 'jugular') and posterior (occipital) parts. The key prints both lines, which matches the tutorial.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/17.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 17
+    }
+   ],
+   "notes": [
+    "Bounds the temporal fossa, on the vault.",
+    "",
+    "",
+    "A point, not a line."
+   ],
+   "tags": [
+    "outer base - dividing lines"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    "temporal-lines",
+    null,
+    null,
+    "pterion"
+   ],
+   "whyNot": [
+    "Bounds the temporal fossa, on the vault.",
+    null,
+    null,
+    "A point, not a line."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t1",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "3": [
+     {
+      "q": "Which bone takes part in the pterion?",
+      "options": [
+       "Mastoid part of temporal",
+       "Greater wing of sphenoid",
+       "Lesser wing of sphenoid",
+       "Occipital bone"
+      ],
+      "answer": 1,
+      "why": "Pterion: H-shaped meeting of the frontal, parietal, greater wing of the sphenoid and squamous temporal, in the temporal fossa.",
+      "notes": [
+       "The mastoid part meets at the asterion.",
+       "",
+       "The lesser wing is inside the skull, at the back of the anterior fossa.",
+       "The occipital meets at the asterion."
+      ],
+      "tags": [
+       "vault landmarks - pterion"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What is the term for the external auditory canal, glenoid cavity, foramen spinosum, and foramen ovale collectively in the jugular part?",
+   "options": [
+    "Inferior orifice of the carotid canal",
+    "Anterior foramen lacerum",
+    "External antero-triangle",
+    "Posterointernal triangle"
+   ],
+   "answer": 2,
+   "why": "These belong to the tutorial's anterolateral (temporal) triangle of the middle part, which his test calls the external antero-triangle.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    }
+   ],
+   "notes": [
+    "A single opening inside the same triangle.",
+    "A single opening, not a group.",
+    "",
+    "The posteromedial, occipital triangle: condyles and condylar foramina."
+   ],
+   "tags": [
+    "outer base - anterolateral triangle"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    "stock-filler",
+    "stock-filler",
+    null,
+    "occipital-triangle"
+   ],
+   "whyNot": [
+    "A single opening inside the same triangle.",
+    "A single opening, not a group.",
+    null,
+    "The posteromedial, occipital triangle: condyles and condylar foramina."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "3": [
+     {
+      "q": "What lies in the posteromedial triangle of the outer base?",
+      "options": [
+       "Mastoid process of the temporal",
+       "Styloid process",
+       "Occipital condyles",
+       "Glenoid cavity"
+      ],
+      "answer": 2,
+      "why": "The posteromedial triangle holds the lateral masses of the occipital with the condyles and the anterior and posterior condylar foramina.",
+      "notes": [
+       "Anterolateral triangle.",
+       "Anterolateral triangle.",
+       "",
+       "Anterolateral triangle."
+      ],
+      "tags": [
+       "outer base - posteromedial triangle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "What structure is found in the infratemporal or zygomatic fossa?",
+   "options": [
+    "Styloid process",
+    "Temporale surface",
+    "Mastoid process",
+    "Pterion"
+   ],
+   "answer": 0,
+   "why": "His key is the styloid process. Of the four, it is the only one below the zygomatic arch near the fossa: it projects at the back of the infratemporal region; the others lie on the outer vault or behind the ear.",
+   "notes": [
+    "",
+    "Above the zygomatic arch, in the temporal fossa.",
+    "Behind the external auditory canal, outside the fossa.",
+    "Above the zygomatic arch, in the temporal fossa."
+   ],
+   "tags": [
+    "outer base - infratemporal fossa"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    null,
+    "vault-surfaces",
+    "stock-filler",
+    "pterion"
+   ],
+   "whyNot": [
+    null,
+    "Above the zygomatic arch, in the temporal fossa.",
+    "Behind the external auditory canal, outside the fossa.",
+    "Above the zygomatic arch, in the temporal fossa."
+   ],
+   "origin": {
+    "kind": "lecturer",
+    "paper": "anat3-rghioui-t2",
+    "label": "Pr Rghioui test"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "On which surface of the vault is the external occipital protuberance?",
+      "options": [
+       "Posterior surface",
+       "Upper surface",
+       "Lateral surface",
+       "Anterior surface"
+      ],
+      "answer": 0,
+      "why": "The posterior surface is centred on the occipital squama, with the external occipital protuberance (inion).",
+      "notes": [
+       "",
+       "Seen from above: sagittal suture, bregma, lambda.",
+       "Centred on the temporal fossa: pterion and asterion.",
+       "Frontal squama: glabella, nasion, frontal bumps."
+      ],
+      "tags": [
+       "vault - surfaces"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which bone takes part in the pterion?",
+      "options": [
+       "Lesser wing of sphenoid",
+       "Occipital bone",
+       "Mastoid part of temporal",
+       "Greater wing of sphenoid"
+      ],
+      "answer": 3,
+      "why": "Pterion: H-shaped meeting of the frontal, parietal, greater wing of the sphenoid and squamous temporal, in the temporal fossa.",
+      "notes": [
+       "The lesser wing is inside the skull, at the back of the anterior fossa.",
+       "The occipital meets at the asterion.",
+       "The mastoid part meets at the asterion.",
+       ""
+      ],
+      "tags": [
+       "vault landmarks - pterion"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The lateral surface of the calvaria",
+   "options": [
+    "Exposes among its anatomical reliefs the pterion and asterion",
+    "Exposes among its anatomical reliefs the pterion and the inion",
+    "Shows among its anatomical reliefs the pterygoid apophysis",
+    "Is centered on the temporal fossa",
+    "Exposes the pterion which corresponds to the meeting point between the sphenoidal, frontal, parietal and temporal bones"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The lateral surface is centred on the temporal fossa and shows the pterion, the H-shaped meeting of sphenoid, frontal, parietal and temporal, and the asterion behind it. The mock printed no key; this one follows the tutorial.",
+   "notes": [
+    "",
+    "The inion is on the posterior surface.",
+    "The pterygoid processes hang below the sphenoid, on the outer base.",
+    "",
+    ""
+   ],
+   "tags": [
+    "vault - surfaces"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    null,
+    "inion",
+    "stock-filler",
+    null,
+    null
+   ],
+   "whyNot": [
+    null,
+    "The inion is on the posterior surface.",
+    "The pterygoid processes hang below the sphenoid, on the outer base.",
+    null,
+    null
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "anat3-mock-50",
+    "label": "Mock exam"
+   },
+   "followUps": {
+    "1": [
+     {
+      "q": "The inion is another name for the:",
+      "options": [
+       "Junction of the lambdoid sutures",
+       "External occipital protuberance",
+       "Internal occipital protuberance",
+       "Meeting point at the asterion"
+      ],
+      "answer": 1,
+      "why": "The inion is the external occipital protuberance, at the end of the external occipital crest.",
+      "notes": [
+       "That is lambda.",
+       "",
+       "That is inside the skull, in the posterior fossa.",
+       "The asterion is a lateral point, not the inion."
+      ],
+      "tags": [
+       "vault landmarks - inion"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The posterior surface of the skull vault",
+   "options": [
+    "Exposes among its anatomical landmarks the external occipital protuberance",
+    "Shows among its anatomical landmarks the inion",
+    "Exposes among its anatomical landmarks the nasion",
+    "Is centered on the occipital scale",
+    "Consists of the occipital bone and the two parietals"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Seen from behind, the vault is the occipital squama with the back of the two parietals; it shows the external occipital protuberance, which is the inion. The mock printed no key; this key reads 'occipital bone' as its squama.",
+   "notes": [
+    "",
+    "",
+    "The nasion is on the anterior surface, at the root of the nose.",
+    "",
+    ""
+   ],
+   "tags": [
+    "vault - surfaces"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    null,
+    null,
+    "vault-surfaces",
+    null,
+    null
+   ],
+   "whyNot": [
+    null,
+    null,
+    "The nasion is on the anterior surface, at the root of the nose.",
+    null,
+    null
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "anat3-mock-50",
+    "label": "Mock exam"
+   },
+   "followUps": {
+    "2": [
+     {
+      "q": "On which surface of the vault is the external occipital protuberance?",
+      "options": [
+       "Lateral surface",
+       "Anterior surface",
+       "Upper surface",
+       "Posterior surface"
+      ],
+      "answer": 3,
+      "why": "The posterior surface is centred on the occipital squama, with the external occipital protuberance (inion).",
+      "notes": [
+       "Centred on the temporal fossa: pterion and asterion.",
+       "Frontal squama: glabella, nasion, frontal bumps.",
+       "Seen from above: sagittal suture, bregma, lambda.",
+       ""
+      ],
+      "tags": [
+       "vault - surfaces"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The upper surface of the calvaria",
+   "options": [
+    "Shows among its anatomical reliefs the pterion",
+    "Consists of the frontal scale, the two parietal bones and the occipital bone",
+    "Is concave towards the top",
+    "Is centered on the asterion",
+    "Exposes among its anatomical reliefs the lambdoid suture"
+   ],
+   "answers": [
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "From above you see the frontal squama, both parietals and the top of the occipital squama, with the coronal, sagittal and lambdoid sutures. It is convex, not concave. The mock printed no key.",
+   "notes": [
+    "The pterion is on the lateral surface.",
+    "",
+    "The outer vault is smooth and convex.",
+    "The asterion is a lateral point behind the temporal fossa.",
+    ""
+   ],
+   "tags": [
+    "vault - surfaces"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    "vault-surfaces",
+    null,
+    "inner-vs-outer-surface",
+    "asterion",
+    null
+   ],
+   "whyNot": [
+    "The pterion is on the lateral surface.",
+    null,
+    "The outer vault is smooth and convex.",
+    "The asterion is a lateral point behind the temporal fossa.",
+    null
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "anat3-mock-50",
+    "label": "Mock exam"
+   },
+   "followUps": {
+    "0": [
+     {
+      "q": "On which surface of the vault is the external occipital protuberance?",
+      "options": [
+       "Anterior surface",
+       "Upper surface",
+       "Posterior surface",
+       "Lateral surface"
+      ],
+      "answer": 2,
+      "why": "The posterior surface is centred on the occipital squama, with the external occipital protuberance (inion).",
+      "notes": [
+       "Frontal squama: glabella, nasion, frontal bumps.",
+       "Seen from above: sagittal suture, bregma, lambda.",
+       "",
+       "Centred on the temporal fossa: pterion and asterion."
+      ],
+      "tags": [
+       "vault - surfaces"
+      ],
+      "level": "recall"
+     }
+    ],
+    "3": [
+     {
+      "q": "Which bones meet at the asterion?",
+      "options": [
+       "Frontal, parietal, sphenoid, temporal",
+       "Parietal, occipital and mastoid",
+       "The frontal and both parietals",
+       "The two parietals and occipital"
+      ],
+      "answer": 1,
+      "why": "Asterion: junction of the parietal, occipital and mastoid, behind the temporal fossa.",
+      "notes": [
+       "Those four meet at the pterion.",
+       "",
+       "They meet along the coronal suture, at bregma.",
+       "They meet at lambda, in the midline."
+      ],
+      "tags": [
+       "vault landmarks - asterion"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The anterior surface of the vault",
+   "options": [
+    "Shows among its anatomical reliefs the nasion",
+    "Has a rough and concave surface",
+    "Exposes among its anatomical reliefs the frontal bumps",
+    "Is centered by the glabella",
+    "Is formed by the temporal scale"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The anterior surface is the frontal squama, smooth and convex, centred by the glabella, its midline relief, and showing the nasion and the frontal bumps (eminences). The mock printed no key; this key matches the parallel items, where the lateral surface is centred on the temporal fossa and the posterior on the occipital squama.",
+   "notes": [
+    "",
+    "The outer vault is smooth and convex.",
+    "",
+    "",
+    "The temporal squama is on the lateral surface; the anterior surface is the frontal squama."
+   ],
+   "tags": [
+    "vault - surfaces"
+   ],
+   "level": "recall",
+   "sec": "s10",
+   "miss": [
+    null,
+    "inner-vs-outer-surface",
+    null,
+    null,
+    "anterior-surface-bone"
+   ],
+   "whyNot": [
+    null,
+    "The outer vault is smooth and convex.",
+    null,
+    null,
+    "The temporal squama is on the lateral surface; the anterior surface is the frontal squama."
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "anat3-mock-50",
+    "label": "Mock exam"
+   },
+   "followUps": {
+    "4": [
+     {
+      "q": "Which bone forms the anterior surface of the vault?",
+      "options": [
+       "Frontal squama",
+       "Temporal squama",
+       "Occipital squama",
+       "Parietal bones"
+      ],
+      "answer": 0,
+      "why": "The anterior surface is the frontal squama, with the glabella, nasion and frontal bumps; the temporal squama is on the lateral surface.",
+      "notes": [
+       "",
+       "Lateral surface, in the temporal fossa.",
+       "Posterior surface.",
+       "Upper and lateral surfaces."
+      ],
+      "tags": [
+       "vault - surfaces"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -43482,7 +57010,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "url": "https://www.kenhub.com/en/library/anatomy/foramina-of-the-skull"
   }
  ],
- "verified": "5 Dec 2026"
+ "verified": "7 Dec 2026",
+ "examProfile": {
+  "weight": 5.23,
+  "target": 150,
+  "styleNote": "Pr Rghioui style: a full question, one answer, short parallel options; wrong options are the neighbouring bone, suture, landmark or foramen from the same list. Mostly recall. His tests lean on this lecture (43 questions): occipital bone and foramen magnum, vault arches and sutures, embryology, frontal and temporal bones, vault surfaces."
+ }
 };
 
 SINA.lectures["anat3-ascending-tracts"] = {

@@ -834,8 +834,8 @@ SINA.midterms = [
   "part": false,
   "auto": false
  },
- {"id":"anat3-midterm","program":"y2-anglo","subject":"anat3","subjects":["anat3"],"title":"Neuroanatomy tutorial","date":"2026-12-08","groups":[{"name":"Neuroanatomy","items":["anat3-skull-tutorial"],"tbc":false}],"notes":{},"tbc":false,"part":false,"auto":false},
- {"id":"firstaid-midterm","program":"y2-anglo","subject":"firstaid","subjects":["firstaid"],"title":"First Aid: protection, alert and bleeding","date":"2026-12-08","groups":[{"name":"First aid","items":["fa-protection","fa-bleeding"],"tbc":false}],"notes":{},"tbc":false,"part":false,"auto":false},
+ {"id":"anat3-midterm","program":"y2-anglo","subject":"anat3","subjects":["anat3"],"title":"Neuroanatomy tutorial","date":"2026-12-09","groups":[{"name":"Neuroanatomy","items":["anat3-skull-tutorial"],"tbc":false}],"notes":{},"tbc":false,"part":false,"auto":false},
+ {"id":"firstaid-midterm","program":"y2-anglo","subject":"firstaid","subjects":["firstaid"],"title":"First Aid: protection, alert and bleeding","date":"2026-12-09","groups":[{"name":"First aid","items":["fa-protection","fa-bleeding"],"tbc":false}],"notes":{},"tbc":false,"part":false,"auto":false},
  {
   "id": "biochem1-midterm",
   "program": "y1-anglo",

@@ -2,6 +2,10 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "7 December 2026", items: [
+    "Changed: the neuroanatomy tutorial and First Aid midterms moved to Wednesday 9 December.",
+    "Changed: the skull tutorial rewritten and expanded to 160 questions covering the vault, the base and the limits of each fossa, fontanelles and what passes through each foramen, with Pr Rghioui's test questions; First Aid protection, alert and bleeding now cover every slide, with repeated questions removed."
+  ] },
   { date: "5 December 2026", items: [
     "Added: the missing lectures from the Drive: the neuroanatomy skull tutorial and ascending tracts, parathyroid, dyslipidaemia and gonad semiology, ascites, the renal on-site revision, the muscle workshop and the three clinical biochemistry tutorials, each with a summary, questions and a PDF to download.",
     "Changed: the 8 December midterm is now the neuroanatomy tutorial (osteology of the skull) with First Aid; cardiovascular and respiratory semiology is no longer on it.",
