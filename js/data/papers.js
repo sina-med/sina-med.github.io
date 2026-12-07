@@ -15143,8 +15143,12 @@ SINA.papers = [
      "Regulating autonomic functions",
      "Controlling voluntary muscle contractions"
     ],
-    "answer": 0,
-    "why": "They carry unconscious proprioception to the cerebellum."
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "why": "Both are right: the lecture slide says the spinocerebellar tracts carry unconscious proprioception to the cerebellum, and these signals help the brain coordinate and refine motor movements. The printed key gave only the first. If a paper allows one answer, give the transmitting line."
    },
    {
     "q": "Which spinocerebellar tracts carry proprioceptive information from the upper limbs to the ipsilateral cerebellum?",
