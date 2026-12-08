@@ -1181,6 +1181,13 @@ SINA.lectures["fa-protection"] = {
     "Correct: is the victim responsive?",
     "Correct: stop it at once."
    ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/17.jpg",
+     "lec": "Protection and alert",
+     "n": 17
+    }
+   ],
    "tags": [
     "primary survey - life threats"
    ],
