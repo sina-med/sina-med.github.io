@@ -11,23 +11,28 @@ SINA.lectures["pubhealth1-intro"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>Health is more than treating a wound. The lecture's case: a 17-year-old arrives at 3 a.m. with a hand cut, but is anxious, avoids eye contact and has left home after a family conflict. Good care is <strong>holistic</strong>: clinical management (clean, suture, tetanus, antibiotics), psychological support (assess anxiety or depression, refer if needed), social intervention (living conditions, social services) and a multidisciplinary team ensuring continuity and reintegration.</p><p><strong>Health</strong> (WHO Constitution, 1948): <strong>a state of complete physical, mental and social well-being, and not merely the absence of disease or infirmity</strong>. <strong>Public health</strong> (Winslow): <strong>the science and art of preventing disease, prolonging life and promoting health through the organised efforts and informed choices of society, organisations, public and private communities, and individuals</strong>.</p>"
+   "title": "Health: the emergency room case and the WHO definition",
+   "html": "<p>Case: at 3 a.m. a <strong>17-year-old</strong> arrives with a deep cut on his hand, 'from opening a can'. He looks tired and anxious and avoids eye contact; later he says he <strong>left home after a serious family conflict</strong>, stays with friends and sometimes sleeps on the street. The physician's response covers every dimension of health:</p><table><tr><th>Dimension</th><th>What the physician does</th></tr><tr><td><strong>Physical</strong>: clinical management</td><td>Clean and stitch the wound, tetanus, antibiotics if needed; make sure there is no lasting disability</td></tr><tr><td><strong>Mental</strong>: psychological support</td><td>Explore anxiety, fear, possible depression; reassure; refer to a psychologist if needed</td></tr><tr><td><strong>Social</strong>: social intervention</td><td>Assess living conditions and family situation; refer to social services or community support if he has no safe home</td></tr><tr><td><strong>Holistic</strong> approach</td><td>Multidisciplinary team (emergency staff, psychologist, social worker); continuity of care, not one-time treatment; reintegration into school, family and community</td></tr></table><p><strong>Health</strong> (Constitution of the <strong>WHO, 1948</strong>): <strong>a state of complete physical, mental and social well-being, and not merely the absence of disease or infirmity</strong>. A person with no disease is not necessarily healthy.</p><p><strong>Public health</strong> (C.E.A. <strong>Winslow</strong>): <strong>the science and art of preventing disease, prolonging life and promoting health through the organized efforts and informed choices of society, organizations, public and private communities, and individuals</strong>.</p>"
   },
   {
    "id": "s1",
-   "title": "Clinical medicine vs public health",
-   "html": "<p><strong>Clinical approach</strong>: targets <strong>sick people</strong>, when they consult; care at the moment of contact; does not take costs into account; the doctor has the power. <strong>Public health approach</strong>: targets the <strong>whole population</strong>, even those who do not consult; acts throughout life and in daily life; takes <strong>costs</strong> into account; interventions need <strong>population participation</strong>. WHO: public health covers all organised measures to prevent disease, promote health and prolong life among the population as a whole, focusing on the total system rather than individual patients or one disease.</p><p>Three pillars, illustrated with cardiovascular disease (leading cause of death, over 17 million deaths a year, about 31%): <strong>prevention</strong> (blood pressure screening acts before disease develops, targeting diet, inactivity, smoking, alcohol), <strong>health promotion</strong> (a 'Move More, Eat Better' city campaign empowers people and creates supportive environments) and <strong>organised efforts</strong> (COVID-19: ICU capacity, lockdowns, masks, vaccination, adapted schools and media, community support).</p>"
+   "title": "Clinical medicine vs public health, and the three pillars",
+   "html": "<table><tr><th></th><th>Clinical approach</th><th>Public health approach</th></tr><tr><td>Targeted population</td><td>Sick people</td><td>The <strong>whole population</strong></td></tr><tr><td>Attitude towards population</td><td>When people consult the doctor or health services</td><td><strong>Even if people don't consult</strong></td></tr><tr><td>Care</td><td>At the time of contact with health services</td><td><strong>Throughout life</strong>, in the context of daily life</td></tr><tr><td>Resources management</td><td>Does not take costs into account</td><td><strong>Takes costs into account</strong></td></tr><tr><td>People's responsibility</td><td>The doctor has the power</td><td>Interventions often require <strong>population participation</strong></td></tr></table><p><strong>WHO definition of public health</strong>: all organized measures, <strong>public or private</strong>, to prevent disease, promote health and prolong life among the population as a whole; it focuses on <strong>entire populations, not individual patients or diseases</strong>, and on the <strong>total system</strong>, not only the eradication of one disease. Public health is a <strong>multidisciplinary</strong> field: epidemiology, demography, law, economics, sociology, anthropology and more.</p><p><strong>Cardiovascular diseases</strong>, the lecture's example: the <strong>leading cause of death worldwide</strong>, <strong>over 17 million deaths a year</strong>, about <strong>31%</strong> of global deaths; they include coronary artery disease, stroke and hypertension; risk factors are unhealthy diet, physical inactivity, tobacco and excess alcohol, rising especially in <strong>low- and middle-income countries</strong>; costs come from treatment and lost productivity.</p><table><tr><th>Pillar</th><th>Lecture example</th><th>Definition</th></tr><tr><td><strong>Prevention</strong></td><td>Blood pressure screening in workplaces and community centres where hypertension and diabetes are common</td><td>Acts <strong>before disease fully develops</strong>: reduces risk factors (diet, inactivity, smoking, alcohol) and detects early signs</td></tr><tr><td><strong>Health promotion</strong></td><td>'Move More, Eat Better': public parks, free weekly sports, regulated school cafeterias, social media</td><td><strong>Empowers</strong> people to adopt healthier behaviours and <strong>creates supportive environments</strong> for long-term well-being; population-wide, with community involvement</td></tr><tr><td><strong>Organized efforts</strong></td><td>COVID-19: more intensive care beds; lockdowns, masks, vaccination; schools, businesses and media adapt; communities support vulnerable groups</td><td><strong>Collaboration across institutions, communities and policies</strong> to protect population health</td></tr></table>"
   },
   {
    "id": "s2",
-   "title": "History",
-   "html": "<p><strong>Hippocrates</strong>, <em>Airs, Waters and Places</em> (5th-4th century BCE): environment and health. Sanitation by Greeks and Romans; Arab medicine in the Middle Ages; the <strong>Public Health Act of 1848</strong> in the United Kingdom. 19th century: modern public health in England's industrial cities in response to cholera and typhus. <strong>Environmental approach (1840-1870)</strong>: <strong>Chadwick</strong> report (1842) on workers' living conditions; <strong>John Snow</strong> on cholera transmission; <strong>Virchow</strong> on economic and social factors of typhus. <strong>Bacteriological approach (1880-1930)</strong>: germ theory, <strong>Pasteur</strong> (rabies vaccine 1885) and <strong>Koch</strong> (tuberculosis, cholera); state hospitals and dispensaries. <strong>Therapeutic era (1930-)</strong>: insulin, sulphonamides, decline of infections, resources concentrated in curative hospital care, then genetics.</p>"
+   "title": "History of public health and the public health approach",
+   "html": "<p><strong>Hippocrates</strong>, <em>Airs, Waters and Places</em> (5th or 4th century BCE), linked environment and health. Sanitation timeline: <strong>500 BCE</strong> Greeks and Romans practise community sanitation; <strong>Middle Ages</strong> Arab medicine; <strong>1848</strong> the <strong>Public Health Act</strong> in the United Kingdom. Modern public health began in the <strong>19th century</strong> in England's industrial cities, in response to cholera and typhus epidemics, driven in particular by the wealthy classes' <strong>fear of contamination</strong> and the ruling class's <strong>risk of economic loss</strong>.</p><table><tr><th>Era</th><th>Key points</th></tr><tr><td><strong>Environmental approach, 1840-1870</strong></td><td><strong>Chadwick Report (1842)</strong>: workers' living conditions and their health. <strong>John Snow</strong>: cholera and its mode of transmission. <strong>Virchow</strong>: economic and social factors of the typhus epidemic, proposing universal education. In <strong>1870</strong> professional public health <strong>administrators replaced social reformers</strong></td></tr><tr><td><strong>Bacteriological approach, 1880-1930</strong></td><td>Control of infectious diseases from bacteriological discoveries and <strong>germ theory</strong>: <strong>Pasteur</strong> (microorganisms; <strong>rabies vaccine 1885</strong>), <strong>Koch</strong> (tuberculosis, cholera). Bacteriology founds the new scientific public health. <strong>State involvement</strong>: hospital services and dispensaries</td></tr><tr><td><strong>Therapeutic era, from 1930</strong></td><td>Before it, little proof that therapies worked. <strong>Insulin</strong> and the <strong>sulfonamides</strong>; infectious diseases decline. Resources concentrated on <strong>hospital curative services</strong>. Then <strong>gene theory</strong> puts responsibility for disease back on individuals' genetic heritage</td></tr></table><p>Slide errors: the decline of infectious diseases came from sulfonamides, then antibiotics; insulin treats diabetes (the slide lists insulin beside the decline). The slide spells Virchow 'Wirchow'.</p><p><strong>The public health approach, with cholera</strong>: in early-1800s London cholera killed tens of thousands and was blamed on bad air from rotting matter. <strong>John Snow</strong>, the father of modern epidemiology, worked through the cycle:</p><table><tr><th>Step</th><th>Question</th><th>Snow's cholera work</th></tr><tr><td>1. <strong>Surveillance</strong></td><td>What is the problem?</td><td>Map of the 1854 cluster of cholera cases</td></tr><tr><td>2. <strong>Risk factor identification</strong></td><td>What is the cause?</td><td>Cases mapped with the <strong>water pump</strong> sites</td></tr><tr><td>3. <strong>Intervention evaluation</strong></td><td>What works?</td><td>Stop exposure to the contaminated water supply, then to the whole contaminated supply of the area</td></tr><tr><td>4. <strong>Implementation</strong></td><td>How do you do it?</td><td>Convinced the British government that the source was <strong>water contaminated with sewage</strong></td></tr></table>"
   },
   {
    "id": "s3",
-   "title": "Public health problems today",
-   "html": "<p>A <strong>public health problem</strong> is judged by criteria including <strong>inequalities and vulnerability</strong> (disproportionately affecting the poor, women, children, migrants, the elderly: e.g. tuberculosis) and <strong>social perception</strong> (seen as alarming, requiring a collective response: e.g. HIV/AIDS in the 1980s-90s). Current issues: <strong>non-communicable diseases</strong> (about <strong>70% of global deaths</strong>; unhealthy diet, inactivity, tobacco, alcohol), infectious diseases (COVID-19, emerging vector-borne diseases with climate change, <strong>antimicrobial resistance</strong>), <strong>health inequalities</strong> (poverty, education, access), <strong>climate change</strong> (extreme weather, pollution, water scarcity) and the <strong>mental health crisis</strong> (depression, anxiety, substance use, stigma).</p>"
+   "title": "Public health problems and current issues",
+   "html": "<p>Criteria for a <strong>public health problem</strong>: <strong>inequalities and vulnerabilities</strong>, when it disproportionately affects specific groups (the poor, women, children, migrants, the elderly), e.g. <strong>tuberculosis</strong>, more prevalent in disadvantaged populations; and <strong>social perception or media attention</strong>, when society sees it as alarming and requiring a collective response, e.g. <strong>HIV/AIDS in the 1980s-1990s</strong>.</p><table><tr><th>Current issue</th><th>Key facts</th></tr><tr><td><strong>Non-communicable diseases</strong></td><td>About <strong>70% of global deaths</strong> a year; driven by unhealthy diets, physical inactivity, tobacco and alcohol; little prevention and early detection; growing burden on health systems, especially in low- and middle-income countries</td></tr><tr><td><strong>Infectious diseases</strong></td><td>COVID-19 revealed gaps in preparedness and the need for international cooperation; climate change spreads vector-borne diseases such as malaria and dengue; <strong>antimicrobial resistance</strong> threatens treatment of infections</td></tr><tr><td><strong>Health inequalities</strong></td><td>Poverty, education and access to care shape outcomes; equitable access in marginalized communities</td></tr><tr><td><strong>Climate change</strong></td><td>Extreme weather, air pollution, water scarcity; respiratory disease, food security, displacement</td></tr><tr><td><strong>Mental health crisis</strong></td><td>More depression, anxiety, substance abuse; social media, loneliness, socio-economic stress; scarce resources and stigma</td></tr><tr><td><strong>Demographic challenges</strong></td><td>Aging populations (chronic disease, long-term care); youth bulge from high fertility; internal and international migration</td></tr></table>"
+  },
+  {
+   "id": "s4",
+   "title": "Core sciences, core functions, essential services and partners",
+   "html": "<p>Core sciences, through COVID-19: <strong>epidemiology</strong> studies the spread, patterns and causes; <strong>biostatistics</strong> interprets case numbers, death rates and vaccine efficacy; the <strong>social and behavioural sciences</strong> explain why people hesitate to wear masks or be vaccinated; <strong>health economics</strong> weighs the economic impact and cost-effectiveness of vaccination.</p><p><strong>Three core functions</strong> (Institute of Medicine, 1988): <strong>assessment</strong>, systematically collect, analyse and make available information on communities' health; <strong>policy development</strong>, promote the use of a scientific knowledge base in policy and decisions; <strong>assurance</strong>, ensure provision of services to those in need. (Implementation is a step of the approach cycle, not a core function.)</p><table><tr><th>Essential service</th><th>Physician's role, lecture example</th></tr><tr><td>1. Public health <strong>surveillance</strong>: collect, analyse, disseminate data</td><td>Report communicable diseases such as <strong>tuberculosis</strong> to the health authorities</td></tr><tr><td>2. Monitoring and evaluation of population health</td><td>Track hypertension prevalence, contribute data to evaluate local policies</td></tr><tr><td>3. Health promotion</td><td>Smoking-cessation workshops, educating patients on tobacco</td></tr><tr><td>4. Community engagement and social mobilization</td><td>Partner with local leaders on vaccination campaigns</td></tr><tr><td>5. Disease prevention and control</td><td>Vaccinate during an influenza outbreak, advise on hygiene</td></tr><tr><td>6. <strong>Ensuring equitable access</strong></td><td>Advocate for <strong>mobile clinics or telemedicine</strong> for underserved rural areas</td></tr><tr><td>7. Capacity building and workforce development</td><td>Mentor medical students and junior doctors</td></tr><tr><td>8. Health planning and management</td><td>Advise on hospital management and resource allocation in primary care</td></tr><tr><td>9. Public health research</td><td>Lead clinical research on new heart disease treatments</td></tr><tr><td>10. Regulation and enforcement of laws</td><td>Advise policymakers on stricter air pollution controls</td></tr></table><p>Partners in the public health system (Institute of Medicine, 2002): government public health infrastructure, the community, the health care delivery system, employers and businesses, academia and the media, all ensuring the conditions for population health.</p>"
   }
  ],
  "exam": [
@@ -57,8 +62,8 @@ SINA.lectures["pubhealth1-intro"] = {
       "Clinical approach:",
       "the sick individual"
      ],
-     "lx": 140.0,
-     "ly": 68.0
+     "lx": 140,
+     "ly": 68
     },
     "ph": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"520\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -66,8 +71,8 @@ SINA.lectures["pubhealth1-intro"] = {
       "Public health:",
       "the whole population"
      ],
-     "lx": 620.0,
-     "ly": 68.0
+     "lx": 620,
+     "ly": 68
     },
     "health": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"280\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -75,8 +80,8 @@ SINA.lectures["pubhealth1-intro"] = {
       "WHO 1948: physical, mental,",
       "social well-being"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "prev": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"40\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -84,8 +89,8 @@ SINA.lectures["pubhealth1-intro"] = {
       "Prevention:",
       "before disease develops"
      ],
-     "lx": 140.0,
-     "ly": 198.0
+     "lx": 140,
+     "ly": 198
     },
     "promo": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"280\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -93,8 +98,8 @@ SINA.lectures["pubhealth1-intro"] = {
       "Health promotion:",
       "healthy environments"
      ],
-     "lx": 380.0,
-     "ly": 198.0
+     "lx": 380,
+     "ly": 198
     },
     "org": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"520\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -102,16 +107,16 @@ SINA.lectures["pubhealth1-intro"] = {
       "Organised efforts:",
       "policy, sectors, community"
      ],
-     "lx": 620.0,
-     "ly": 198.0
+     "lx": 620,
+     "ly": 198
     }
    },
    "arrows": {
     "clin": [
      {
       "t": [
-       40.0,
-       48.0
+       40,
+       48
       ],
       "d": [
        -70,
@@ -123,8 +128,8 @@ SINA.lectures["pubhealth1-intro"] = {
     "ph": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -136,8 +141,8 @@ SINA.lectures["pubhealth1-intro"] = {
     "health": [
      {
       "t": [
-       280.0,
-       48.0
+       280,
+       48
       ],
       "d": [
        -70,
@@ -149,8 +154,8 @@ SINA.lectures["pubhealth1-intro"] = {
     "prev": [
      {
       "t": [
-       40.0,
-       178.0
+       40,
+       178
       ],
       "d": [
        -70,
@@ -162,8 +167,8 @@ SINA.lectures["pubhealth1-intro"] = {
     "promo": [
      {
       "t": [
-       280.0,
-       178.0
+       280,
+       178
       ],
       "d": [
        -70,
@@ -175,8 +180,8 @@ SINA.lectures["pubhealth1-intro"] = {
     "org": [
      {
       "t": [
-       520.0,
-       178.0
+       520,
+       178
       ],
       "d": [
        -70,
@@ -190,15 +195,32 @@ SINA.lectures["pubhealth1-intro"] = {
  },
  "mcqs": [
   {
-   "q": "The WHO definition of health dates from:",
+   "q": "The definition of health as a state of complete physical, mental and social well-being comes from:",
    "options": [
-    "1978",
-    "1848",
-    "2000",
-    "1948"
+    "The Institute of Medicine report of 1988",
+    "The WHO Constitution of 1948",
+    "The Chadwick Report of 1842",
+    "The Public Health Act of 1848"
    ],
-   "answer": 3,
-   "why": "WHO Constitution.",
+   "answer": 1,
+   "why": "Health is defined in the Constitution of the World Health Organization, 1948, as a state of complete physical, social and mental well-being, and not merely the absence of disease or infirmity.",
+   "notes": [
+    "The 1988 Institute of Medicine report set out the three core functions of public health.",
+    "",
+    "Chadwick's 1842 report described workers' living conditions and their effect on health.",
+    "The 1848 Act was a UK sanitation law, not a definition of health."
+   ],
+   "miss": [
+    "who-def-vs-iom",
+    null,
+    "who-def-vs-chadwick",
+    "who-def-vs-1848-act"
+   ],
+   "tags": [
+    "WHO definition of health - source and year"
+   ],
+   "level": "recall",
+   "sec": "s0",
    "slides": [
     {
      "src": "files/slides/pubhealth1-intro/10.jpg",
@@ -206,23 +228,34 @@ SINA.lectures["pubhealth1-intro"] = {
      "n": 10
     }
    ],
-   "notes": [
-    "1978 is the Alma-Ata declaration on primary health care.",
-    "1848 is the UK Public Health Act.",
-    "Too late.",
-    "The WHO Constitution of 1948 defines health."
-   ]
+   "followUps": {}
   },
   {
-   "q": "According to WHO, health is:",
+   "q": "A 45-year-old woman has no disease or infirmity on examination, but she has lost her job, lives alone without support and feels anxious most days. By the WHO definition of health, she is:",
    "options": [
-    "Access to care",
-    "Absence of disease",
-    "Complete well-being",
-    "Physical fitness"
+    "Healthy, since she has no disease or infirmity",
+    "Outside the definition, which concerns physical illness and infirmity alone",
+    "Not healthy, since her mental and social well-being fall short",
+    "Healthy, since her physical well-being is complete"
    ],
-   "answer": 2,
-   "why": "Not merely the absence of disease or infirmity.",
+   "why": "WHO, 1948: health is a state of complete physical, mental and social well-being, and not merely the absence of disease or infirmity. Having no disease is not enough: her anxiety affects her mental well-being, and job loss and isolation her social well-being.",
+   "notes": [
+    "The WHO definition says health is not merely the absence of disease or infirmity.",
+    "The definition covers physical, mental and social well-being, not physical illness alone.",
+    "",
+    "Physical well-being is only one of three dimensions; mental and social well-being count too."
+   ],
+   "miss": [
+    "health-as-absence-of-disease",
+    "who-def-physical-only",
+    null,
+    "health-physical-only"
+   ],
+   "tags": [
+    "WHO definition of health - applied to a person without disease"
+   ],
+   "level": "application",
+   "sec": "s0",
    "slides": [
     {
      "src": "files/slides/pubhealth1-intro/10.jpg",
@@ -235,23 +268,36 @@ SINA.lectures["pubhealth1-intro"] = {
      "n": 13
     }
    ],
-   "notes": [
-    "Access to care is not the definition.",
-    "WHO says health is not merely the absence of disease.",
-    "A state of complete physical, mental and social well-being.",
-    "Fitness is only part of physical health."
-   ]
+   "followUps": {},
+   "answer": 2
   },
   {
-   "q": "Who defined public health as 'the science and art of preventing disease, prolonging life and promoting health'?",
+   "q": "Who defined public health as \"the science and art of preventing disease, prolonging life, and promoting health through the organized efforts and informed choices of society\"?",
    "options": [
     "Winslow",
-    "Hippocrates",
-    "Pasteur",
-    "Chadwick"
+    "Chadwick",
+    "Virchow",
+    "John Snow"
    ],
    "answer": 0,
-   "why": "Through organised efforts and informed choices.",
+   "why": "C.E.A. Winslow defined public health as the science and art of preventing disease, prolonging life and promoting health through the organized efforts and informed choices of society, organizations, public and private communities, and individuals.",
+   "notes": [
+    "",
+    "Chadwick wrote the 1842 report on workers' living conditions and their health.",
+    "Virchow reported on the economic and social factors of a typhus epidemic.",
+    "John Snow traced the mode of transmission of cholera."
+   ],
+   "miss": [
+    null,
+    "winslow-vs-chadwick",
+    "winslow-vs-virchow",
+    "winslow-vs-snow"
+   ],
+   "tags": [
+    "Winslow definition of public health"
+   ],
+   "level": "recall",
+   "sec": "s0",
    "slides": [
     {
      "src": "files/slides/pubhealth1-intro/12.jpg",
@@ -259,308 +305,10 @@ SINA.lectures["pubhealth1-intro"] = {
      "n": 12
     }
    ],
-   "notes": [
-    "C.E.A. Winslow gave this definition.",
-    "Hippocrates linked health to the environment.",
-    "Pasteur founded microbiology.",
-    "Chadwick reported on workers' living conditions."
-   ]
+   "followUps": {}
   },
   {
-   "q": "The public health approach targets:",
-   "options": [
-    "Only hospitals",
-    "Only sick people",
-    "The whole population",
-    "Only children"
-   ],
-   "answer": 2,
-   "why": "Even those who do not consult.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/16.jpg",
-     "lec": "Introduction to public health",
-     "n": 16
-    }
-   ],
-   "notes": [
-    "Hospitals are the clinical setting.",
-    "That is the clinical approach.",
-    "Public health targets everyone, even people who do not consult.",
-    "Children are only one group."
-   ]
-  },
-  {
-   "q": "Which feature belongs to the clinical approach?",
-   "options": [
-    "Care at the time of contact with services",
-    "Needs population participation",
-    "Considers costs",
-    "Acts throughout life"
-   ],
-   "answer": 0,
-   "why": "The doctor has the power.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/16.jpg",
-     "lec": "Introduction to public health",
-     "n": 16
-    }
-   ],
-   "notes": [
-    "The clinical approach acts when the patient consults services.",
-    "Public health needs population participation.",
-    "Public health takes costs into account.",
-    "Public health acts throughout life."
-   ]
-  },
-  {
-   "q": "A blood pressure screening programme in workplaces is an example of:",
-   "options": [
-    "Rehabilitation",
-    "Prevention",
-    "Treatment",
-    "Palliation"
-   ],
-   "answer": 1,
-   "why": "It acts before disease fully develops.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/21.jpg",
-     "lec": "Introduction to public health",
-     "n": 21
-    }
-   ],
-   "notes": [
-    "Rehabilitation comes after disease.",
-    "Screening looks for risk early: prevention.",
-    "Treatment cares for diagnosed disease.",
-    "Palliation is end-of-life care."
-   ]
-  },
-  {
-   "q": "Building parks and regulating school cafeterias is an example of:",
-   "options": [
-    "Quarantine",
-    "Screening",
-    "Health promotion",
-    "Curative care"
-   ],
-   "answer": 2,
-   "why": "Creating supportive environments.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/22.jpg",
-     "lec": "Introduction to public health",
-     "n": 22
-    }
-   ],
-   "notes": [
-    "Quarantine isolates exposed people.",
-    "Screening looks for early disease.",
-    "Supportive environments for healthy choices are promotion.",
-    "Curative care treats disease."
-   ]
-  },
-  {
-   "q": "Which book is attributed to Hippocrates?",
-   "options": [
-    "The Germ Theory",
-    "On Contagion",
-    "The Chadwick Report",
-    "Airs, Waters and Places"
-   ],
-   "answer": 3,
-   "why": "5th-4th century BCE.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/25.jpg",
-     "lec": "Introduction to public health",
-     "n": 25
-    }
-   ],
-   "notes": [
-    "Pasteur and Koch built germ theory.",
-    "Not attributed to Hippocrates.",
-    "The Chadwick report was in 1842.",
-    "Hippocrates wrote Airs, Waters and Places."
-   ]
-  },
-  {
-   "q": "The Public Health Act was passed in the UK in:",
-   "options": [
-    "1898",
-    "1848",
-    "1648",
-    "1948"
-   ],
-   "answer": 1,
-   "why": "Sanitation era.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/26.jpg",
-     "lec": "Introduction to public health",
-     "n": 26
-    }
-   ],
-   "notes": [
-    "Too late.",
-    "The UK Public Health Act was passed in 1848.",
-    "Too early.",
-    "1948 is the WHO Constitution."
-   ]
-  },
-  {
-   "q": "John Snow is known for:",
-   "options": [
-    "Cholera transmission",
-    "Discovering insulin",
-    "The 1842 report",
-    "Rabies vaccine"
-   ],
-   "answer": 0,
-   "why": "Environmental approach.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/28.jpg",
-     "lec": "Introduction to public health",
-     "n": 28
-    }
-   ],
-   "notes": [
-    "Snow traced cholera to contaminated water.",
-    "Insulin was discovered by Banting and Best.",
-    "The 1842 report is Chadwick's.",
-    "The rabies vaccine is Pasteur's (1885)."
-   ]
-  },
-  {
-   "q": "The bacteriological era of public health was founded on:",
-   "options": [
-    "Germ theory",
-    "Insulin",
-    "Sanitation laws",
-    "Genetics"
-   ],
-   "answer": 0,
-   "why": "1880-1930.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/29.jpg",
-     "lec": "Introduction to public health",
-     "n": 29
-    }
-   ],
-   "notes": [
-    "Pasteur and Koch's germ theory founded it.",
-    "Insulin is unrelated.",
-    "Sanitation laws belong to the earlier environmental era.",
-    "Genetics came later."
-   ]
-  },
-  {
-   "q": "What share of global deaths do non-communicable diseases cause?",
-   "options": [
-    "95%",
-    "30%",
-    "10%",
-    "70%"
-   ],
-   "answer": 3,
-   "why": "Driven by diet, inactivity, tobacco, alcohol.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/34.jpg",
-     "lec": "Introduction to public health",
-     "n": 34
-    }
-   ],
-   "notes": [
-    "Too high.",
-    "Too low.",
-    "Far too low.",
-    "NCDs cause about 70% of global deaths."
-   ]
-  },
-  {
-   "q": "Which is a criterion of a public health problem?",
-   "options": [
-    "Rarity",
-    "Affects only the rich",
-    "Lack of media attention",
-    "Inequalities and vulnerability"
-   ],
-   "answer": 3,
-   "why": "Also social perception.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/31.jpg",
-     "lec": "Introduction to public health",
-     "n": 31
-    },
-    {
-     "src": "files/slides/pubhealth1-intro/32.jpg",
-     "lec": "Introduction to public health",
-     "n": 32
-    }
-   ],
-   "notes": [
-    "Rare problems are not public health priorities.",
-    "It affects the poor and vulnerable more.",
-    "Media attention makes something a public problem.",
-    "It falls unequally on vulnerable groups."
-   ]
-  },
-  {
-   "q": "In the ER case, referring the boy to social services addresses his:",
-   "options": [
-    "Social health",
-    "Surgical care",
-    "Physical health",
-    "Vaccination"
-   ],
-   "answer": 0,
-   "why": "Part of holistic care.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/09.jpg",
-     "lec": "Introduction to public health",
-     "n": 9
-    }
-   ],
-   "notes": [
-    "Social services address his living conditions: social health.",
-    "Surgery treats the hand.",
-    "The wound care is physical health.",
-    "Vaccination is not social care."
-   ]
-  },
-  {
-   "q": "Rudolf Virchow's report emphasised:",
-   "options": [
-    "Surgical techniques",
-    "Social causes of epidemics",
-    "Bacterial causes of disease",
-    "New vaccines"
-   ],
-   "answer": 1,
-   "why": "He proposed universal education.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/28.jpg",
-     "lec": "Introduction to public health",
-     "n": 28
-    }
-   ],
-   "notes": [
-    "Not surgical.",
-    "Virchow linked the typhus epidemic to social and economic causes.",
-    "That is Pasteur and Koch.",
-    "Not vaccines."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "Which approach is marked by the arrow?",
    "target": "clin",
    "options": [
     "Definition of health",
@@ -575,10 +323,246 @@ SINA.lectures["pubhealth1-intro"] = {
     "Not at the arrow; this is acting before disease develops, by reducing risk factors.",
     "Not at the arrow; this is the population approach: the whole population, throughout life.",
     "This is at the arrow: the clinical approach: caring for the sick person who consults."
-   ]
+   ],
+   "tags": [
+    "clinical approach - schematic"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "In the emergency room case of the 17-year-old with a cut hand, which actions address his social health?",
+   "options": [
+    "Exploring his anxiety, fear or possible depression",
+    "Referring him to social services if he has no safe home",
+    "Assessing his living conditions and family situation",
+    "Cleaning and stitching the wound and checking tetanus"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The lecture splits the physician's response by dimension: clinical management for physical health, psychological support for mental health, and social intervention for social health, which means assessing living conditions and family situation and referring to social services or community support.",
+   "notes": [
+    "Exploring his emotional state is psychological support, the mental health part.",
+    "",
+    "",
+    "Wound care and tetanus belong to clinical management, the physical health part."
+   ],
+   "miss": [
+    "social-vs-mental",
+    null,
+    null,
+    "social-vs-physical"
+   ],
+   "tags": [
+    "ER case - social health"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/09.jpg",
+     "lec": "Introduction to public health",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "During the examination the boy looks tired, anxious and avoids eye contact, and seems worried about more than his hand. Which dimension of health do these signs point to?",
+   "options": [
+    "Spiritual health",
+    "Social health",
+    "Physical health",
+    "Mental health"
+   ],
+   "answer": 3,
+   "why": "Fatigue, anxiety and avoiding eye contact point to his mental health: the physician explores his emotional state, such as anxiety, fear or possible depression, reassures him and refers him to a psychologist if needed.",
+   "notes": [
+    "The WHO definition names physical, mental and social well-being; spiritual is not one of its dimensions.",
+    "Social health concerns his living conditions and family conflict, which come out later.",
+    "Physical health is the hand injury, handled by clinical management.",
+    ""
+   ],
+   "miss": [
+    "spiritual-dimension",
+    "mental-vs-social",
+    "mental-vs-physical",
+    null
+   ],
+   "tags": [
+    "ER case - mental health"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/09.jpg",
+     "lec": "Introduction to public health",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The WHO definition of public health states that public health:",
+   "options": [
+    "Covers all organized measures, whether public or private",
+    "Focuses on entire populations rather than individual patients",
+    "Is concerned with the total system, not only one disease",
+    "Is limited to measures taken by the State"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "WHO: public health refers to all organized measures, public or private, to prevent disease, promote health and prolong life among the population as a whole; it focuses on entire populations, not individual patients or diseases, and on the total system rather than the eradication of one disease.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The WHO definition explicitly includes private as well as public measures."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "ph-state-only"
+   ],
+   "tags": [
+    "WHO definition of public health"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "What is the difference between public health and traditional clinical medicine?",
+   "options": [
+    "Clinical medicine does not rely on scientific evidence, unlike public health.",
+    "Clinical medicine treats diseases, while public health aims to prevent and control diseases at the population level.",
+    "Public health uses only biomedical approaches, while clinical medicine is multidisciplinary.",
+    "Public health focuses on individuals, while clinical medicine focuses on populations."
+   ],
+   "answers": [
+    1
+   ],
+   "multi": true,
+   "why": "Clinical medicine cares for sick individuals when they consult; public health works at the level of the whole population to prevent disease, promote health and prolong life, as a multidisciplinary field.",
+   "notes": [
+    "Both rely on scientific evidence; the lecture contrasts them by target, timing, costs and responsibility, not by evidence.",
+    "",
+    "Public health is the multidisciplinary field, drawing on epidemiology, demography, law, economics, sociology and anthropology.",
+    "It is the other way round: clinical medicine targets sick individuals, public health the whole population."
+   ],
+   "miss": [
+    "evidence-only-ph",
+    null,
+    "ph-biomedical-only",
+    "individual-vs-population-swap"
+   ],
+   "tags": [
+    "clinical medicine vs public health"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/16.jpg",
+     "lec": "Introduction to public health",
+     "n": 16
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "In the lecture's comparison table, which features belong to the clinical approach?",
+   "options": [
+    "Taking costs into account",
+    "Interventions requiring population participation",
+    "Care at the time of contact with health services",
+    "Acting when people consult the doctor"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Clinical approach: targets sick people, when they consult, with care at the time of contact; it does not take costs into account and the doctor has the power. Public health targets the whole population, throughout life, considers costs and needs population participation.",
+   "notes": [
+    "Taking costs into account is a feature of the public health approach; the clinical approach does not.",
+    "Population participation is needed in the public health approach; in the clinical approach the doctor has the power.",
+    "",
+    ""
+   ],
+   "miss": [
+    "costs-clinical",
+    "participation-clinical",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical approach - features"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/16.jpg",
+     "lec": "Introduction to public health",
+     "n": 16
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A village vaccination drive works only because families bring their children and local leaders spread the word. Which feature of the public health approach does this show?",
+   "options": [
+    "The doctor holds the power of decision",
+    "Interventions require population participation",
+    "Care at the time of contact with services",
+    "It does not take costs into account"
+   ],
+   "answer": 1,
+   "why": "In the lecture's comparison table, the row on people's responsibility contrasts the two approaches: in the clinical approach the doctor has the power, while public health interventions often require population participation. This drive depends on families and community leaders taking part.",
+   "notes": [
+    "The doctor holding the power is the clinical approach; public health relies on population participation.",
+    "",
+    "Care at the time of contact is the clinical approach; public health acts throughout life and in daily life.",
+    "Ignoring costs is the clinical approach; public health takes costs into account."
+   ],
+   "miss": [
+    "clinical-doctor-power",
+    null,
+    "clinical-care-at-contact",
+    "clinical-ignores-costs"
+   ],
+   "tags": [
+    "clinical vs public health approach - population participation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/16.jpg",
+     "lec": "Introduction to public health",
+     "n": 16
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Name the approach the arrow points to.",
    "target": "ph",
    "options": [
     "Clinical medicine",
@@ -593,10 +577,150 @@ SINA.lectures["pubhealth1-intro"] = {
     "Not at the arrow; this is acting before disease develops, by reducing risk factors.",
     "This is at the arrow: the population approach: the whole population, throughout life.",
     "Not at the arrow; this is building healthy environments and empowering people."
-   ]
+   ],
+   "tags": [
+    "public health approach - schematic"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "In a community where many adults have hypertension and diabetes, a health centre launches blood pressure screening in workplaces and community centres. The lecture uses this as an example of:",
+   "options": [
+    "Organized efforts",
+    "Health promotion",
+    "Prevention",
+    "Clinical management"
+   ],
+   "answer": 2,
+   "why": "Prevention acts before disease fully develops, reducing risk factors such as unhealthy diet, lack of exercise, smoking and alcohol, and detecting early signs; screening finds risk early rather than treating established disease.",
+   "notes": [
+    "Organized efforts are the multisector response, illustrated by COVID-19.",
+    "Health promotion is the 'Move More, Eat Better' kind of campaign that builds supportive environments.",
+    "",
+    "Clinical management treats an established condition in a patient who consults."
+   ],
+   "miss": [
+    "screening-as-organized",
+    "screening-as-promotion",
+    null,
+    "screening-as-clinical"
+   ],
+   "tags": [
+    "prevention - blood pressure screening"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/21.jpg",
+     "lec": "Introduction to public health",
+     "n": 21
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A city builds public parks, offers free weekly sports sessions, regulates school cafeterias and uses social media to encourage healthy lifestyles. The lecture classes this campaign as:",
+   "options": [
+    "Health promotion",
+    "Organized efforts",
+    "Clinical management",
+    "Screening"
+   ],
+   "answer": 0,
+   "why": "Health promotion empowers people to adopt healthier behaviours and creates supportive environments for long-term well-being; the campaign is population-wide and relies on community involvement.",
+   "notes": [
+    "",
+    "The lecture's organized-efforts example is the multisector COVID-19 response.",
+    "Clinical management treats patients who consult.",
+    "Screening detects risk or early disease in individuals; this campaign changes the environment for everyone."
+   ],
+   "miss": [
+    null,
+    "promotion-as-organized",
+    "promotion-as-clinical",
+    "promotion-as-screening"
+   ],
+   "tags": [
+    "health promotion - Move More Eat Better"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/22.jpg",
+     "lec": "Introduction to public health",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "During COVID-19, hospitals expanded intensive care, governments ran mask and vaccination campaigns, schools and media adapted, and communities supported vulnerable groups. The lecture uses this to illustrate:",
+   "options": [
+    "Risk factor identification",
+    "Organized efforts",
+    "Clinical management",
+    "Health promotion"
+   ],
+   "answer": 1,
+   "why": "Organized efforts: public health requires collaboration across institutions, communities and policies to protect population health, as in the multisector response to COVID-19.",
+   "notes": [
+    "Risk factor identification asks what causes a problem; this is a coordinated response.",
+    "",
+    "Clinical management is care of individual patients; this example spans governments, schools, media and communities.",
+    "Health promotion is a campaign that empowers healthy behaviours, like 'Move More, Eat Better'; here many sectors coordinate."
+   ],
+   "miss": [
+    "organized-as-risk-id",
+    null,
+    "organized-as-clinical",
+    "organized-as-promotion"
+   ],
+   "tags": [
+    "organized efforts - COVID-19"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "According to the lecture, cardiovascular diseases:",
+   "options": [
+    "Cause over 17 million deaths each year",
+    "Are rising mainly in high-income countries",
+    "Are the leading cause of death worldwide",
+    "Account for about 70% of all global deaths"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "CVDs are the leading cause of death worldwide, with over 17 million deaths a year, about 31% of global deaths; their burden is growing as risk factors rise, especially in low- and middle-income countries.",
+   "notes": [
+    "",
+    "The rise in risk factors is greatest in low- and middle-income countries.",
+    "",
+    "About 70% of global deaths is the share for all non-communicable diseases; CVDs account for about 31%."
+   ],
+   "miss": [
+    null,
+    "cvd-income-group",
+    null,
+    "cvd-share-vs-ncd"
+   ],
+   "tags": [
+    "cardiovascular diseases - global burden"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "What does the box at the arrow stand for?",
    "target": "health",
    "options": [
     "Prevention",
@@ -611,10 +735,252 @@ SINA.lectures["pubhealth1-intro"] = {
     "This is at the arrow: WHO 1948: complete physical, mental and social well-being.",
     "Not at the arrow; this is building healthy environments and empowering people.",
     "Not at the arrow; this is the population approach: the whole population, throughout life."
-   ]
+   ],
+   "tags": [
+    "WHO definition of health - schematic"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which milestones does the lecture place before the 1848 Public Health Act on its sanitation timeline?",
+   "options": [
+    "Development of Arab medicine in the Middle Ages",
+    "The advent of insulin and sulfonamide drugs",
+    "Germ theory and the control of infectious diseases",
+    "Community sanitation by Greeks and Romans around 500 BCE"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "The sanitation and environmental health timeline runs from Greek and Roman community sanitation around 500 BCE, through Arab medicine in the Middle Ages, to the UK Public Health Act of 1848.",
+   "notes": [
+    "",
+    "Insulin and sulfonamides mark the therapeutic era, from 1930.",
+    "Germ theory founded the bacteriological approach, 1880-1930, well after the Act.",
+    ""
+   ],
+   "miss": [
+    null,
+    "therapeutic-before-1848",
+    "germ-theory-before-1848",
+    null
+   ],
+   "tags": [
+    "history - sanitation timeline"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/26.jpg",
+     "lec": "Introduction to public health",
+     "n": 26
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Modern public health began in the industrial cities of 19th-century England in response to cholera and typhus. Which drivers does the lecture name in particular?",
+   "options": [
+    "Demand from patients for hospital care",
+    "Fear of contamination of the wealthy classes",
+    "The discovery that bacteria cause disease",
+    "Risk of economic loss for the ruling class"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Modern public health began in England's industrial cities as a response to epidemics of cholera and typhus, driven in particular by the wealthy classes' fear of contamination and the ruling class's risk of economic loss.",
+   "notes": [
+    "The lecture names fear of contamination and economic loss, not demand for hospital care.",
+    "",
+    "Germ theory came later, in the bacteriological approach of 1880-1930.",
+    ""
+   ],
+   "miss": [
+    "hospital-demand",
+    null,
+    "germ-theory-19th-start",
+    null
+   ],
+   "tags": [
+    "history - origins of modern public health"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Which era and period pairs match the lecture?",
+   "options": [
+    "Environmental approach: 1840-1870",
+    "Bacteriological approach: 1880-1930",
+    "Bacteriological approach: 1840-1870",
+    "Therapeutic era: from 1930"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The eras run in this order: environmental approach 1840-1870, bacteriological approach 1880-1930, therapeutic era from 1930 onwards.",
+   "notes": [
+    "",
+    "",
+    "1840-1870 is the environmental approach; the bacteriological approach is 1880-1930.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "era-dates-swapped",
+    null
+   ],
+   "tags": [
+    "eras of public health - dates"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/28.jpg",
+     "lec": "Introduction to public health",
+     "n": 28
+    },
+    {
+     "src": "files/slides/pubhealth1-intro/29.jpg",
+     "lec": "Introduction to public health",
+     "n": 29
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which person is correctly matched to the era the lecture places them in?",
+   "options": [
+    "Louis Pasteur: therapeutic era",
+    "Robert Koch: environmental approach",
+    "Chadwick: bacteriological approach",
+    "John Snow: environmental approach"
+   ],
+   "answer": 3,
+   "why": "The environmental approach, 1840-1870, holds the Chadwick Report, John Snow's report on cholera and Virchow's typhus report; Pasteur and Koch belong to the bacteriological approach, 1880-1930.",
+   "notes": [
+    "Pasteur belongs to the bacteriological approach; his rabies vaccine dates from 1885.",
+    "Koch's work on tuberculosis and cholera belongs to the bacteriological approach, 1880-1930.",
+    "Chadwick's 1842 report belongs to the environmental approach, 1840-1870.",
+    ""
+   ],
+   "miss": [
+    "pasteur-era",
+    "koch-era",
+    "chadwick-era",
+    null
+   ],
+   "tags": [
+    "eras of public health - key figures"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/28.jpg",
+     "lec": "Introduction to public health",
+     "n": 28
+    },
+    {
+     "src": "files/slides/pubhealth1-intro/29.jpg",
+     "lec": "Introduction to public health",
+     "n": 29
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which 1842 report described the living conditions of workers and their impact on health?",
+   "options": [
+    "The Virchow Report",
+    "The Institute of Medicine report",
+    "The Chadwick Report",
+    "John Snow's report"
+   ],
+   "answer": 2,
+   "why": "The Chadwick Report of 1842, in the environmental approach, described the living conditions of workers and their impact on health.",
+   "notes": [
+    "Virchow's report dealt with the economic and social factors of a typhus epidemic.",
+    "The Institute of Medicine reports cited in the lecture date from 1988 and 2002.",
+    "",
+    "Snow's report dealt with cholera and its mode of transmission."
+   ],
+   "miss": [
+    "chadwick-vs-virchow",
+    "chadwick-vs-iom",
+    null,
+    "chadwick-vs-snow"
+   ],
+   "tags": [
+    "environmental era - Chadwick Report"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/28.jpg",
+     "lec": "Introduction to public health",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Virchow's report on the typhus epidemic:",
+   "options": [
+    "Proposed universal education",
+    "Traced the epidemic to a contaminated water supply",
+    "Linked the epidemic to economic and social factors",
+    "Identified the bacterium that causes it"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "In the environmental approach, Virchow's report analysed the economic and social factors of the typhus epidemic and proposed universal education. The slide spells his name Wirchow.",
+   "notes": [
+    "",
+    "Tracing an outbreak to contaminated water was John Snow's work on cholera.",
+    "",
+    "Identifying germs belongs to the bacteriological approach of Pasteur and Koch."
+   ],
+   "miss": [
+    null,
+    "virchow-vs-snow",
+    null,
+    "virchow-vs-bacteriology"
+   ],
+   "tags": [
+    "environmental era - Virchow"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/28.jpg",
+     "lec": "Introduction to public health",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Identify the pillar highlighted by the arrow.",
    "target": "prev",
    "options": [
     "Public health",
@@ -629,10 +995,213 @@ SINA.lectures["pubhealth1-intro"] = {
     "This is at the arrow: acting before disease develops, by reducing risk factors.",
     "Not at the arrow; this is WHO 1948: complete physical, mental and social well-being.",
     "Not at the arrow; this is building healthy environments and empowering people."
-   ]
+   ],
+   "tags": [
+    "prevention - schematic"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "What change does the lecture place in 1870, at the end of the environmental approach?",
+   "options": [
+    "Public health administrators replaced social reformers",
+    "Social reformers replaced state administrators",
+    "The United Kingdom passed the Public Health Act into law",
+    "The state opened hospital services and public dispensaries"
+   ],
+   "answer": 0,
+   "why": "In 1870, professional public health administrators took the place of social reformers. The Public Health Act dates from 1848, and state hospital services and dispensaries belong to the bacteriological approach.",
+   "notes": [
+    "",
+    "It was the reverse: professional administrators took over from social reformers.",
+    "The UK Public Health Act dates from 1848.",
+    "State involvement through hospital services and dispensaries belongs to the bacteriological approach, 1880-1930."
+   ],
+   "miss": [
+    null,
+    "1870-reversed",
+    "1870-vs-1848",
+    "1870-vs-bacteriological"
+   ],
+   "tags": [
+    "environmental era - 1870 administrators"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/28.jpg",
+     "lec": "Introduction to public health",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which features does the lecture give for the bacteriological approach?",
+   "options": [
+    "Concentration of resources towards hospital curative services",
+    "State involvement through hospital services and dispensaries",
+    "Control of infectious diseases based on germ theory",
+    "Pasteur's rabies vaccine in 1885"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Bacteriological approach, 1880-1930: a scientific period controlling infectious diseases through bacteriological discoveries and germ theory, with Pasteur and Koch; bacteriology founded the new scientific public health, with the rabies vaccine in 1885, and the state became involved by opening hospital services and dispensaries.",
+   "notes": [
+    "Concentrating resources on hospital curative services belongs to the therapeutic era, from 1930.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "curative-focus-bacteriological",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "bacteriological era - features"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/29.jpg",
+     "lec": "Introduction to public health",
+     "n": 29
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which features does the lecture give for the therapeutic era, from 1930?",
+   "options": [
+    "Strong proof that earlier therapies were effective",
+    "Opening of state dispensaries for infectious diseases",
+    "Concentration of resources towards hospital curative services",
+    "Advent of insulin and sulfonamide drugs"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Therapeutic era, from 1930: before it there was little proof that therapies worked; insulin arrived, and sulfonamides, then antibiotics, brought the decline of infectious diseases; resources were concentrated on hospital curative services; then gene theory placed the responsibility for disease back on individuals' genetic heritage. The slide sets insulin beside the decline of infections, but insulin treats diabetes: that decline came from sulfonamides and antibiotics.",
+   "notes": [
+    "The slide says the opposite: before this era there was little proof that therapies worked.",
+    "State hospital services and dispensaries belong to the bacteriological approach, 1880-1930.",
+    "",
+    ""
+   ],
+   "miss": [
+    "therapies-proven-before",
+    "dispensaries-therapeutic",
+    null,
+    null
+   ],
+   "tags": [
+    "therapeutic era - features"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Cholera in early-1800s London was commonly blamed on bad air from rotting organic matter. What did John Snow's research show to be the source?",
+   "options": [
+    "Food sold in open markets",
+    "Water contaminated with sewage",
+    "Crowded, poorly ventilated housing",
+    "Contact with the bodies of victims"
+   ],
+   "answer": 1,
+   "why": "John Snow traced the 1854 London cluster of cholera cases to a water pump and convinced the British government that the source of cholera was water contaminated with sewage; he is considered the father of modern epidemiology.",
+   "notes": [
+    "Snow's maps pointed to the water supply, not to food.",
+    "",
+    "Snow's maps linked the cases to a pump, not to housing conditions.",
+    "Snow traced the cases to contaminated water, not to contact with victims."
+   ],
+   "miss": [
+    "snow-food",
+    null,
+    "snow-housing",
+    "snow-contact"
+   ],
+   "tags": [
+    "John Snow - cholera source"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Which order of steps does the lecture give for the public health approach illustrated by John Snow?",
+   "options": [
+    "Implementation, surveillance, risk factor identification, intervention evaluation",
+    "Risk factor identification, surveillance, implementation, intervention evaluation",
+    "Surveillance, intervention evaluation, risk factor identification, implementation",
+    "Surveillance, risk factor identification, intervention evaluation, implementation"
+   ],
+   "answer": 3,
+   "why": "The cycle runs: surveillance, what is the problem; risk factor identification, what is the cause; intervention evaluation, what works; implementation, how do you do it.",
+   "notes": [
+    "Implementation is the last step, after finding what works.",
+    "Surveillance comes first: the problem is defined before its cause is sought.",
+    "The cause is identified before interventions are evaluated.",
+    ""
+   ],
+   "miss": [
+    "cycle-order",
+    "cycle-order",
+    "cycle-order",
+    null
+   ],
+   "tags": [
+    "public health approach - cycle"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Snow mapped the 1854 cluster of cholera cases together with the locations of the water pumps. Which step of the public health approach does this map serve?",
+   "options": [
+    "Risk factor identification",
+    "Implementation",
+    "Intervention evaluation",
+    "Surveillance"
+   ],
+   "answer": 0,
+   "why": "Risk factor identification asks 'What is the cause?': plotting the cases against the pump sites pointed to a contaminated pump. The map of the case cluster alone is surveillance, 'What is the problem?'.",
+   "notes": [
+    "",
+    "Implementation asks 'How do you do it?': convincing the government that sewage-contaminated water was the source.",
+    "Intervention evaluation asks 'What works?': stopping exposure to the contaminated water supply.",
+    "Surveillance asks 'What is the problem?': the map of the case cluster alone."
+   ],
+   "miss": [
+    null,
+    "riskid-vs-implementation",
+    "riskid-vs-evaluation",
+    "riskid-vs-surveillance"
+   ],
+   "tags": [
+    "public health approach - risk factor identification"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Which pillar of public health sits at the arrow?",
    "target": "promo",
    "options": [
     "Health promotion",
@@ -647,10 +1216,220 @@ SINA.lectures["pubhealth1-intro"] = {
     "Not at the arrow; this is WHO 1948: complete physical, mental and social well-being.",
     "Not at the arrow; this is acting before disease develops, by reducing risk factors.",
     "Not at the arrow; this is policy, sectors and community working together."
-   ]
+   ],
+   "tags": [
+    "health promotion - schematic"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which are criteria for calling a health issue a public health problem, according to the lecture?",
+   "options": [
+    "It disproportionately affects groups such as the poor, women, children, migrants and the elderly",
+    "It is caused by an infectious agent that spreads from person to person",
+    "It is the leading cause of death worldwide, ahead of all other conditions",
+    "Society perceives it as alarming and requiring a collective response"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "The lecture's criteria: inequalities and vulnerabilities, when a problem disproportionately affects specific groups, as tuberculosis does in disadvantaged populations; and social perception or media attention, when society sees it as alarming and needing a collective response, as with HIV/AIDS in the 1980s-1990s.",
+   "notes": [
+    "",
+    "Cause is not a criterion: non-communicable diseases are public health problems too; the lecture judges by weight on vulnerable groups and on society.",
+    "Being the leading cause of death describes cardiovascular disease; the lecture's criteria are inequalities and vulnerability, and social perception.",
+    ""
+   ],
+   "miss": [
+    null,
+    "ph-problem-needs-infection",
+    "ph-problem-needs-top-killer",
+    null
+   ],
+   "tags": [
+    "public health problem - criteria"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/31.jpg",
+     "lec": "Introduction to public health",
+     "n": 31
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Tuberculosis is the lecture's example of a public health problem mainly because it:",
+   "options": [
+    "Spreads through contaminated water",
+    "Drew alarm and media attention in the 1980s-1990s",
+    "Is more prevalent in disadvantaged populations",
+    "Is mainly determined by genetic heritage"
+   ],
+   "answer": 2,
+   "why": "Tuberculosis illustrates the criterion of inequalities and vulnerabilities: it is more prevalent in disadvantaged populations. HIV/AIDS illustrates the criterion of social perception and media attention.",
+   "notes": [
+    "Spread through sewage-contaminated water was John Snow's finding for cholera.",
+    "Alarm and media attention in the 1980s-1990s is the HIV/AIDS example of social perception.",
+    "",
+    "Genetic heritage is the gene theory of the therapeutic era; tuberculosis illustrates inequalities."
+   ],
+   "miss": [
+    "tb-confused-with-cholera",
+    "tb-vs-hiv",
+    null,
+    "tb-genetic"
+   ],
+   "tags": [
+    "public health problem - tuberculosis example"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/31.jpg",
+     "lec": "Introduction to public health",
+     "n": 31
+    },
+    {
+     "src": "files/slides/pubhealth1-intro/32.jpg",
+     "lec": "Introduction to public health",
+     "n": 32
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Non-communicable diseases account for about what share of global deaths each year?",
+   "options": [
+    "31%",
+    "70%",
+    "10%",
+    "95%"
+   ],
+   "answer": 1,
+   "why": "NCDs account for about 70% of global deaths each year, driven by unhealthy diets, physical inactivity, tobacco use and alcohol; cardiovascular diseases alone account for about 31%.",
+   "notes": [
+    "About 31% is the share for cardiovascular diseases alone.",
+    "",
+    "Far too low: NCDs cause about 70% of global deaths.",
+    "Too high: NCDs cause about 70% of global deaths."
+   ],
+   "miss": [
+    "ncd-vs-cvd-share",
+    null,
+    "ncd-share",
+    "ncd-share"
+   ],
+   "tags": [
+    "NCDs - share of global deaths"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/34.jpg",
+     "lec": "Introduction to public health",
+     "n": 34
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Under which current public health issue does the lecture list antimicrobial resistance?",
+   "options": [
+    "Non-communicable diseases",
+    "Demographic challenges",
+    "Climate change and environmental health",
+    "Infectious diseases"
+   ],
+   "answer": 3,
+   "why": "Under infectious diseases the lecture lists the COVID-19 pandemic, emerging vector-borne diseases such as malaria and dengue spread by climate change, and antimicrobial resistance, a growing threat to the treatment of infections.",
+   "notes": [
+    "The NCD challenges listed are lack of prevention and early detection and the burden on health systems.",
+    "Demographic challenges are aging populations, the youth bulge and migration.",
+    "Climate change brings extreme weather, air pollution and water scarcity.",
+    ""
+   ],
+   "miss": [
+    "amr-as-ncd",
+    "amr-as-demographic",
+    "amr-as-climate",
+    null
+   ],
+   "tags": [
+    "current issues - antimicrobial resistance"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "A health department systematically collects and analyzes information on its communities and makes it available. Which core public health function is this?",
+   "options": [
+    "Assessment",
+    "Assurance",
+    "Policy development",
+    "Implementation"
+   ],
+   "answer": 0,
+   "why": "The Institute of Medicine, 1988, set three core functions: assessment, which collects, analyses and makes available information; policy development, which brings scientific knowledge into decisions; and assurance, which ensures services for those in need.",
+   "notes": [
+    "",
+    "Assurance ensures the provision of services to those in need.",
+    "Policy development promotes the use of a scientific knowledge base in policy and decision making.",
+    "Implementation is a step of the public health approach cycle, not one of the three core functions."
+   ],
+   "miss": [
+    null,
+    "assessment-vs-assurance",
+    "assessment-vs-policy",
+    "core-function-vs-cycle"
+   ],
+   "tags": [
+    "core functions - assessment"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "q": "A physician reports a case of tuberculosis to the health authorities so that outbreaks can be monitored and prevented. Which essential public health service does this serve?",
+   "options": [
+    "Disease prevention and control",
+    "Health surveillance",
+    "Health promotion",
+    "Regulation and enforcement of laws"
+   ],
+   "answer": 1,
+   "why": "Public health surveillance collects, analyses and disseminates health data to detect and address health issues; the physician's part is reporting communicable diseases such as tuberculosis to the health authorities.",
+   "notes": [
+    "Disease prevention and control runs programmes such as vaccination during an influenza outbreak.",
+    "",
+    "Health promotion educates and empowers, as in smoking-cessation workshops.",
+    "Regulation and enforcement concerns laws such as food safety, vaccination requirements or air pollution controls."
+   ],
+   "miss": [
+    "surveillance-vs-prevention",
+    null,
+    "surveillance-vs-promotion",
+    "surveillance-vs-regulation"
+   ],
+   "tags": [
+    "essential services - surveillance"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "q": "Which component of the schematic does the arrow indicate?",
    "target": "org",
    "options": [
     "Definition of health",
@@ -665,212 +1444,42 @@ SINA.lectures["pubhealth1-intro"] = {
     "Not at the arrow; this is acting before disease develops, by reducing risk factors.",
     "This is at the arrow: policy, sectors and community working together.",
     "Not at the arrow; this is the clinical approach: caring for the sick person who consults."
-   ]
+   ],
+   "tags": [
+    "organized efforts - schematic"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "A boy arrives in the emergency room with a hand injury; he is anxious and has no safe home. Which approach covers all his needs?",
+   "q": "A physician advocates for mobile clinics and telemedicine to reach underserved rural populations. Which essential public health service is this?",
    "options": [
-    "A holistic approach: physical, mental and social care with a multidisciplinary team",
-    "Stitching the wound only",
-    "Referring him to a psychologist only",
-    "Sending him home with antibiotics"
+    "Capacity building and workforce development",
+    "Community engagement and social mobilization",
+    "Health planning and management",
+    "Ensuring equitable access to health services"
    ],
-   "answer": 0,
-   "why": "The physician treats the wound, supports his mental health, assesses his social situation and coordinates with a team, matching the WHO definition of health.",
+   "answer": 3,
+   "why": "Ensuring equitable access aims to give all population groups, especially vulnerable ones, access to essential health services; advocating for mobile clinics or telemedicine for rural areas is the physician's part.",
    "notes": [
-    "It covers physical, mental and social health.",
-    "This treats only physical health.",
-    "This treats only mental health.",
-    "This ignores his mental and social needs."
+    "Capacity building trains the workforce, such as mentoring students and junior doctors.",
+    "Community engagement involves communities in decisions, such as partnering with local leaders on vaccination.",
+    "Planning and management strengthens governance, such as advising on resource allocation in primary care.",
+    ""
    ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/09.jpg",
-     "lec": "Introduction to public health",
-     "n": 9
-    }
-   ]
-  },
-  {
-   "q": "Which statement matches the WHO definition of health?",
-   "options": [
-    "Health is more than the absence of disease or infirmity",
-    "A person without disease is always healthy",
-    "Health only concerns the body",
-    "Health is defined by access to hospitals"
+   "miss": [
+    "access-vs-capacity",
+    "access-vs-engagement",
+    "access-vs-planning",
+    null
    ],
-   "answer": 0,
-   "why": "Health is a state of complete physical, social and mental well-being, and not merely the absence of disease or infirmity.",
-   "notes": [
-    "The definition goes beyond the absence of disease.",
-    "Absence of disease is not enough.",
-    "It includes mental and social well-being.",
-    "Access to care is not part of the definition."
+   "tags": [
+    "essential services - equitable access"
    ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/10.jpg",
-     "lec": "Introduction to public health",
-     "n": 10
-    }
-   ]
-  },
-  {
-   "q": "Which characteristics belong to the public health approach rather than the clinical approach?",
-   "options": [
-    "It takes costs into account",
-    "It reaches people even if they do not consult",
-    "It acts throughout life, in daily life",
-    "The doctor alone holds the power of decision"
-   ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "why": "Public health targets the whole population, even people who do not consult, throughout life; it considers costs and needs population participation.",
-   "notes": [
-    "Public health manages resources and costs.",
-    "It acts even if people don't consult.",
-    "It acts throughout life.",
-    "In the clinical approach the doctor holds the power; public health needs participation."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/16.jpg",
-     "lec": "Introduction to public health",
-     "n": 16
-    }
-   ]
-  },
-  {
-   "q": "What is the difference between prevention and health promotion in the lecture's cardiovascular examples?",
-   "options": [
-    "Prevention targets risk factors and early signs; promotion builds supportive environments and empowers people",
-    "They are the same thing",
-    "Promotion only treats disease",
-    "Prevention only builds parks"
-   ],
-   "answer": 0,
-   "why": "Blood pressure screening prevents disease by reducing risk and detecting early signs; parks and healthy school meals promote health for the whole population.",
-   "notes": [
-    "This is the difference.",
-    "They differ in aim and method.",
-    "Promotion does not treat disease.",
-    "Parks are promotion, not prevention."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/21.jpg",
-     "lec": "Introduction to public health",
-     "n": 21
-    },
-    {
-     "src": "files/slides/pubhealth1-intro/22.jpg",
-     "lec": "Introduction to public health",
-     "n": 22
-    }
-   ]
-  },
-  {
-   "q": "Which report described the living conditions of workers and their effect on health in 1842?",
-   "options": [
-    "The Chadwick Report",
-    "The Virchow Report",
-    "The Ottawa Charter",
-    "John Snow's report"
-   ],
-   "answer": 0,
-   "why": "The environmental approach (1840-1870) includes the Chadwick Report (1842) on workers' living conditions.",
-   "notes": [
-    "Chadwick reported on workers' living conditions.",
-    "Virchow studied the social causes of a typhus epidemic.",
-    "The Ottawa Charter is from 1986.",
-    "Snow studied cholera transmission."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/28.jpg",
-     "lec": "Introduction to public health",
-     "n": 28
-    }
-   ]
-  },
-  {
-   "q": "Which event marks the bacteriological era of public health?",
-   "options": [
-    "Pasteur's rabies vaccine in 1885",
-    "The WHO Constitution in 1948",
-    "The Public Health Act of 1848",
-    "The Ottawa Charter in 1986"
-   ],
-   "answer": 0,
-   "why": "Bacteriology founded a new scientific public health (1880-1930), with Pasteur's rabies vaccine in 1885 and Koch's work on tuberculosis and cholera.",
-   "notes": [
-    "The rabies vaccine belongs to the bacteriological era.",
-    "That is the modern WHO era.",
-    "That is the sanitation era.",
-    "That is health promotion."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/29.jpg",
-     "lec": "Introduction to public health",
-     "n": 29
-    }
-   ]
-  },
-  {
-   "q": "Why was HIV/AIDS in the 1980s-1990s a public health problem according to the lecture's criteria?",
-   "options": [
-    "It was perceived by society as alarming and needing a collective response",
-    "It was rare",
-    "It affected only rich people",
-    "It had no media attention"
-   ],
-   "answer": 0,
-   "why": "Social perception and media attention are criteria: a problem seen as alarming that requires a collective response.",
-   "notes": [
-    "Social perception is a criterion.",
-    "Rarity is not a criterion.",
-    "It hit vulnerable groups hardest.",
-    "It had strong media attention."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/31.jpg",
-     "lec": "Introduction to public health",
-     "n": 31
-    }
-   ]
-  },
-  {
-   "q": "Which factors drive non-communicable diseases according to the lecture?",
-   "options": [
-    "Unhealthy diets",
-    "Physical inactivity",
-    "Tobacco and alcohol use",
-    "Contaminated water only"
-   ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "why": "NCDs account for 70% of global deaths and are driven by unhealthy diets, physical inactivity, tobacco use and alcohol.",
-   "notes": [
-    "A main driver.",
-    "A main driver.",
-    "Main drivers.",
-    "Contaminated water drives infectious diseases."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-intro/34.jpg",
-     "lec": "Introduction to public health",
-     "n": 34
-    }
-   ]
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
   }
  ],
  "cards": [
@@ -1002,7 +1611,12 @@ SINA.lectures["pubhealth1-intro"] = {
    "url": "https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 0.1,
+  "target": 40,
+  "styleNote": "Public health mock only: one choose-all question with a single right sentence contrasting clinical medicine with public health; wrong options swap individual and population or deny that public health is multidisciplinary. The lecturer flagged the eras of public health as exam material: environmental 1840-1870, bacteriological 1880-1930, therapeutic from 1930, with their people and features."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["pubhealth1-determinants"] = {
@@ -1016,35 +1630,36 @@ SINA.lectures["pubhealth1-determinants"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p><strong>Determinants of health</strong> are the factors that influence the health of individuals and communities. They can be sorted by three questions about people: <strong>who they are</strong>, <strong>what they do</strong> and <strong>in which conditions they live</strong>. They are <strong>modifiable or non-modifiable</strong>, act as <strong>risk or protective factors</strong>, and operate at individual, social and environmental levels. The modifiable ones guide public health interventions to prevent disease and promote health.</p>"
+   "title": "Defining and classifying determinants",
+   "html": "<p><strong>Determinants of health</strong> are the factors that influence a person's health. The lecture sorts them by <strong>three core questions</strong> about individuals:</p><table><tr><th>Question</th><th>Category</th><th>Examples</th><th>Modifiable?</th></tr><tr><td>Who they are</td><td>Biological</td><td>Age, sex, genes, family history, ethnicity</td><td>No</td></tr><tr><td>What they do</td><td>Behavioural</td><td>Diet, smoking, physical activity, alcohol, stress</td><td>Yes</td></tr><tr><td>In which conditions</td><td>Social and structural</td><td>Education, income, housing, community, policy</td><td>Yes, through policy</td></tr></table><p><strong>Synthesis</strong> (slide 19): determinants are <strong>modifiable or non-modifiable</strong>, <strong>protective or risk factors</strong>, and are distributed on multiple levels: <strong>individual, social and environmental</strong>. Determinants, <strong>in particular the modifiable ones</strong>, guide public health interventions to prevent disease and promote health. Non-modifiable factors cannot be changed but help choose whom to target (older people for COVID-19).</p>"
   },
   {
    "id": "s1",
    "title": "Modifiable and non-modifiable: the CVD example",
-   "html": "<p><strong>Non-modifiable</strong>: <strong>age</strong> (over 83% of people who die of heart disease are 65 or older), <strong>sex</strong> (men at greater and earlier risk), <strong>family history</strong> (father with a heart attack before 55 or mother before 65), <strong>ethnic origin</strong> (e.g. African or South Asian). <strong>Modifiable</strong>: <strong>smoking</strong> (plaque build-up, less oxygen, higher blood pressure), <strong>physical inactivity</strong> (aim for at least <strong>150 minutes per week</strong> of moderate-to-vigorous activity), <strong>poor nutrition</strong> (saturated fat, few fruits and vegetables), <strong>overweight/obesity</strong> (about 1 in 10 premature deaths in Canadian adults 20-64), <strong>high blood pressure</strong> (above <strong>140/90</strong> mmHg, or 130/80 in diabetes), <strong>high LDL cholesterol</strong>, <strong>uncontrolled diabetes</strong>, <strong>excessive alcohol</strong> (limit to 10 drinks a week for women, 15 for men, per the lecture's source) and <strong>stress</strong>.</p>"
+   "html": "<table><tr><th>Non-modifiable factor</th><th>Key fact</th></tr><tr><td>Age</td><td>Risk rises over time; more than <strong>83%</strong> of people who die from heart disease are <strong>65 or older</strong></td></tr><tr><td>Gender</td><td><strong>Men</strong> at greater risk than women, usually at a younger age</td></tr><tr><td>Family history</td><td>Increased coronary risk if the <strong>father</strong> had a heart attack <strong>before 55</strong> or the <strong>mother before 65</strong></td></tr><tr><td>Ethnic origin</td><td>African or South Asian origin can predispose</td></tr></table><table><tr><th>Modifiable factor</th><th>Key fact</th></tr><tr><td>Smoking</td><td>Arterial plaque, less blood oxygen, higher blood pressure</td></tr><tr><td>Physical inactivity</td><td>At least <strong>150 min/week</strong> of moderate-to-vigorous activity</td></tr><tr><td>Poor nutrition</td><td>High saturated fat with low fruit and vegetable intake</td></tr><tr><td>Overweight or obesity</td><td>About <strong>1 in 10</strong> premature deaths in Canadian adults aged 20-64</td></tr><tr><td>High blood pressure</td><td>Above <strong>140/90</strong> mm Hg, or above <strong>130/80</strong> with diabetes</td></tr><tr><td>High cholesterol</td><td>Especially LDL not at target for the person's risk</td></tr><tr><td>Diabetes</td><td>Uncontrolled blood sugar</td></tr><tr><td>Excessive alcohol</td><td>No more than <strong>10 drinks/week for women, 15 for men</strong></td></tr><tr><td>Stress</td><td>Can contribute to onset of heart disease</td></tr></table>"
   },
   {
    "id": "s2",
-   "title": "Risk and protective factors",
-   "html": "<p><strong>Protective factors</strong> are attributes (skills, strengths, resources) that shield people from developing or worsening health problems and help them cope. <strong>Risk factors</strong> contribute to developing or worsening problems: e.g. oppositional behaviour, family conflict and social isolation raise the risk of mood disorders and substance use. Examples: older people and those with underlying conditions were at higher risk of severe COVID-19; smoking's many consequences (US Surgeon General's report, 2014); climate and environment.</p>"
+   "title": "Risk and protective factors, with examples",
+   "html": "<p><strong>Protective factors</strong> are attributes such as <strong>skills, strengths or resources</strong> that shield individuals from the development or worsening of undesirable health conditions and enhance their capacity to cope. <strong>Risk factors</strong> contribute to that development or worsening: <strong>oppositional behaviour, familial conflict and social isolation</strong> raise the risk of mood disorders and maladaptive behaviours such as drug and alcohol use.</p><p>Examples in the lecture: <strong>COVID-19</strong>, where <strong>older people</strong> and people with <strong>underlying medical problems</strong> were at higher risk of serious illness; the many health consequences of <strong>smoking</strong> (US Surgeon General's report, 2014).</p>"
   },
   {
    "id": "s3",
-   "title": "Weighting the determinants and social determinants",
-   "html": "<p>Models such as <strong>Dever (1976)</strong> estimated the contribution of each type of determinant (lifestyle, environment, biology, health system). One consequence was to <strong>make individuals responsible</strong> for their behaviour (tobacco, diet, obesity, vaccination), which raises a fairness question since behaviours depend on conditions. <strong>Social determinants of health</strong> (Marmot, <em>The Health Gap</em>, 2015; WHO Commission on Social Determinants of Health, Solar and Irwin framework, 2007): <strong>education and childhood</strong> (more education, longer healthier life; poverty, disability and discrimination in childhood lead to heart disease, diabetes, depression; poverty stress affects brain development), <strong>neighbourhood and built environment</strong> (housing, transport, healthy food, air and water, crime), and <strong>social and community support</strong>. A health problem like smoking or junk food can be traced as a chain from individual to strategic, policy level. Conclusion: a new way to see public health, with health promotion approaches.</p>"
+   "title": "Models, weights and social determinants",
+   "html": "<p><strong>Four fields of health</strong>:</p><table><tr><th>Field</th><th>Meaning</th></tr><tr><td>Environment</td><td>Physical and social surroundings over which the individual has <strong>little or no control</strong></td></tr><tr><td>Lifestyle</td><td>Personal decisions and risks the individual <strong>does control</strong></td></tr><tr><td>Human biology</td><td>Physical and mental health resulting from organic make-up</td></tr><tr><td>Health organizations</td><td>Arrangements for providing health services: <strong>access and quality</strong></td></tr></table><p><strong>Weights</strong>. The Dever (1976) figure on the slide cannot be read; the standard published values are lifestyle about <strong>43%</strong> of mortality, human biology 27%, environment 19%, health care system only <strong>11%</strong>, while about <strong>90%</strong> of spending went to health care. Consequence of that model: the <strong>responsibilization of the individual</strong> for tobacco, diet, obesity and vaccination, and is that fair?. <strong>CIAR 2012</strong>: socio-economic <strong>50%</strong>, health care up to 25%, genetics 15%, environment 10%. The contributions are unequal.</p><p><strong>Social gradient</strong>: male mortality by <strong>social class</strong> (Sweden vs England and Wales); healthy life expectancy by <strong>deprivation decile</strong>, England 2015-2017 (Marmot, 2015).</p><p><strong>Dahlgren and Whitehead (1993)</strong>, from the centre outward: <strong>age, sex and constitutional factors</strong>, individual lifestyle factors, social and community networks, <strong>living and working conditions</strong> (food production, education, work, unemployment, water and sanitation, health care services, housing), then general socio-economic, cultural and environmental conditions.</p><p><strong>Social determinant domains</strong>: <strong>education and childhood</strong> (more education, healthier and longer life; low income, disability and discrimination in childhood bring heart disease, diabetes, depression; poverty stress affects brain development); <strong>neighbourhood and built environment</strong> (housing, transport, healthy food, air and water, crime; it can also promote health); <strong>social and community support</strong> (relationships matter where people live, work, learn and play; participating communities are healthier).</p><p><strong>Solar and Irwin, WHO CSDH 2007</strong> (the slide figure cannot be read; standard framework): <strong>structural determinants</strong> are governance, macroeconomic, social and public policies, culture and values, which create social position and an <strong>unequal distribution of resources</strong>; they act through <strong>intermediary determinants</strong>: material circumstances (housing, food, work environment), psychosocial factors, <strong>behaviours and biological factors</strong>, and the health system. <strong>Social capital</strong> is connectedness and solidarity among groups.</p><p><strong>Equality vs equity</strong>: equality gives everyone the same support; <strong>equity</strong> gives each the support needed for equal access; best is to <strong>remove the systemic barrier</strong>, the cause of the inequity. <strong>Conclusion</strong>: health promotion, health as a capital resource for all sectors, and all sectors taking part in public health policies.</p>"
   }
  ],
  "exam": [
   "Determinants: who they are, what they do, in which conditions.",
-  "Non-modifiable CVD factors: age, sex, family history, ethnicity.",
+  "Non-modifiable CVD factors: age (83% of heart deaths at 65+), sex, family history (father < 55, mother < 65), ethnicity.",
   "Modifiable CVD factors: smoking, inactivity, diet, obesity, BP, LDL, diabetes, alcohol, stress.",
-  "Activity target: ≥ 150 min/week moderate-to-vigorous.",
-  "High BP: > 140/90 (130/80 with diabetes).",
+  "Activity ≥ 150 min/week; BP > 140/90 (130/80 with diabetes); alcohol ≤ 10 drinks/week women, 15 men.",
   "Protective factors shield; risk factors worsen.",
-  "Dever (1976): weighting determinants; risk of blaming individuals.",
-  "Social determinants (Marmot; WHO CSDH 2007): education, environment, community support.",
-  "Modifiable determinants guide public health interventions."
+  "Four fields: environment (no control), lifestyle (control), human biology, health organizations.",
+  "CIAR 2012: socio-economic 50%, health care ≤ 25%, genetics 15%, environment 10%.",
+  "Dahlgren-Whitehead centre: age, sex, constitutional factors.",
+  "Solar-Irwin: structural (policies, governance) vs intermediary (material, behaviour, biology, health system).",
+  "Equity: support by need; best is removing the systemic barrier."
  ],
  "visual": {
   "kind": "model",
@@ -1061,8 +1676,8 @@ SINA.lectures["pubhealth1-determinants"] = {
       "Who they are: age, sex,",
       "genes, ethnicity"
      ],
-     "lx": 380.0,
-     "ly": 58.0
+     "lx": 380,
+     "ly": 58
     },
     "beh": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"120\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -1070,8 +1685,8 @@ SINA.lectures["pubhealth1-determinants"] = {
       "What they do: smoking,",
       "diet, activity, alcohol"
      ],
-     "lx": 380.0,
-     "ly": 148.0
+     "lx": 380,
+     "ly": 148
     },
     "soc": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"280\" y=\"210\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -1079,8 +1694,8 @@ SINA.lectures["pubhealth1-determinants"] = {
       "Social and community",
       "support"
      ],
-     "lx": 380.0,
-     "ly": 238.0
+     "lx": 380,
+     "ly": 238
     },
     "liv": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"40\" y=\"210\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -1088,8 +1703,8 @@ SINA.lectures["pubhealth1-determinants"] = {
       "Living conditions: education,",
       "housing, work, food"
      ],
-     "lx": 140.0,
-     "ly": 238.0
+     "lx": 140,
+     "ly": 238
     },
     "env": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"520\" y=\"210\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -1097,8 +1712,8 @@ SINA.lectures["pubhealth1-determinants"] = {
       "Environment, economy,",
       "culture, policy"
      ],
-     "lx": 620.0,
-     "ly": 238.0
+     "lx": 620,
+     "ly": 238
     },
     "health": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"280\" y=\"320\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -1106,16 +1721,16 @@ SINA.lectures["pubhealth1-determinants"] = {
       "Health of individuals",
       "and communities"
      ],
-     "lx": 380.0,
-     "ly": 348.0
+     "lx": 380,
+     "ly": 348
     }
    },
    "arrows": {
     "bio": [
      {
       "t": [
-       280.0,
-       38.0
+       280,
+       38
       ],
       "d": [
        -70,
@@ -1127,8 +1742,8 @@ SINA.lectures["pubhealth1-determinants"] = {
     "beh": [
      {
       "t": [
-       280.0,
-       128.0
+       280,
+       128
       ],
       "d": [
        -70,
@@ -1140,8 +1755,8 @@ SINA.lectures["pubhealth1-determinants"] = {
     "soc": [
      {
       "t": [
-       280.0,
-       218.0
+       280,
+       218
       ],
       "d": [
        -70,
@@ -1153,8 +1768,8 @@ SINA.lectures["pubhealth1-determinants"] = {
     "liv": [
      {
       "t": [
-       40.0,
-       218.0
+       40,
+       218
       ],
       "d": [
        -70,
@@ -1166,8 +1781,8 @@ SINA.lectures["pubhealth1-determinants"] = {
     "env": [
      {
       "t": [
-       520.0,
-       218.0
+       520,
+       218
       ],
       "d": [
        -70,
@@ -1179,8 +1794,8 @@ SINA.lectures["pubhealth1-determinants"] = {
     "health": [
      {
       "t": [
-       280.0,
-       328.0
+       280,
+       328
       ],
       "d": [
        -70,
@@ -1194,15 +1809,179 @@ SINA.lectures["pubhealth1-determinants"] = {
  },
  "mcqs": [
   {
-   "q": "Determinants of health can be classified by asking:",
+   "q": "Among the following determinants, which are biological:",
    "options": [
-    "Only their behaviours",
-    "Who, what, where they are treated",
-    "Who they are, what they do, in which conditions",
-    "Only their genes"
+    "Genetics",
+    "Smoking",
+    "Physical activity",
+    "Age"
    ],
-   "answer": 2,
-   "why": "Three core questions.",
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Biological determinants answer the question 'who they are': age, sex, genetic and constitutional factors, the human biology field that results from a person's organic make-up. Physical activity and smoking answer 'what they do': they are behaviours.",
+   "notes": [
+    "",
+    "Smoking is a behaviour, a modifiable lifestyle choice, not a biological determinant.",
+    "Physical activity is a behaviour, a modifiable lifestyle choice, not part of a person's organic make-up.",
+    ""
+   ],
+   "miss": [
+    null,
+    "behaviour-as-biology",
+    "behaviour-as-biology",
+    null
+   ],
+   "tags": [
+    "determinant categories - biological",
+    "who they are vs what they do"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/04.jpg",
+     "lec": "Determinants of health",
+     "n": 4
+    },
+    {
+     "src": "files/slides/pubhealth1-determinants/07.jpg",
+     "lec": "Determinants of health",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The structural determinants of social inequalities in health refer to:",
+   "options": [
+    "Macroeconomic policies",
+    "Biological factors",
+    "Governance",
+    "Behaviors"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "The lecture's Solar and Irwin figure cannot be read, so this follows the standard published WHO Commission on Social Determinants of Health framework (Solar and Irwin, 2007), not the slide text: structural determinants are the socio-economic and political context, governance, macroeconomic, social and public policies, culture and societal values, and the social position they create. Behaviours and biological factors are intermediary determinants, further down the chain.",
+   "notes": [
+    "",
+    "Biological factors are intermediary determinants, acting close to the individual, not part of the political and economic context.",
+    "",
+    "Behaviours are intermediary determinants shaped by the structural context, not structural determinants themselves."
+   ],
+   "miss": [
+    null,
+    "intermediary-as-structural",
+    null,
+    "intermediary-as-structural"
+   ],
+   "tags": [
+    "Solar and Irwin framework - structural determinants"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Among the following determinants, which are modifiable to combat cardiovascular diseases?",
+   "options": [
+    "Ethnic origin",
+    "Physical activity",
+    "Smoking",
+    "Family history"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Modifiable cardiovascular risk factors are the ones a person or a programme can change: smoking, physical inactivity, poor nutrition, overweight, high blood pressure, high LDL cholesterol, uncontrolled diabetes, excessive alcohol and stress. Age, gender, family history and ethnic origin cannot be changed.",
+   "notes": [
+    "Ethnic origin, such as African or South Asian origin, can predispose to heart disease but cannot be changed: it is non-modifiable.",
+    "",
+    "",
+    "Family history, a father with a heart attack before 55 or a mother before 65, raises the risk but cannot be changed: it is non-modifiable."
+   ],
+   "miss": [
+    "non-modifiable-as-modifiable",
+    null,
+    null,
+    "non-modifiable-as-modifiable"
+   ],
+   "tags": [
+    "CVD risk factors - modifiable"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/07.jpg",
+     "lec": "Determinants of health",
+     "n": 7
+    },
+    {
+     "src": "files/slides/pubhealth1-determinants/08.jpg",
+     "lec": "Determinants of health",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Among the following determinants, which are behavioral determinants of health?",
+   "options": [
+    "Diet",
+    "Income level",
+    "Genetic factors",
+    "Age"
+   ],
+   "answers": [
+    0
+   ],
+   "multi": true,
+   "why": "Behavioural determinants answer 'what they do': diet, smoking, physical activity, alcohol. Genes and age describe who people are, and income describes the conditions they live in.",
+   "notes": [
+    "",
+    "Income is a socio-economic determinant, one of the conditions people live in, not a behaviour.",
+    "Genetic factors are biological: they describe who a person is, not what they do.",
+    "Age is a biological, non-modifiable determinant, not a behaviour."
+   ],
+   "miss": [
+    null,
+    "socioeconomic-as-behaviour",
+    "biology-as-behaviour",
+    "biology-as-behaviour"
+   ],
+   "tags": [
+    "determinant categories - behavioural"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
    "slides": [
     {
      "src": "files/slides/pubhealth1-determinants/04.jpg",
@@ -1210,279 +1989,10 @@ SINA.lectures["pubhealth1-determinants"] = {
      "n": 4
     }
    ],
-   "notes": [
-    "Behaviours are only one question.",
-    "Not the three questions.",
-    "Who they are, what they do, and in which conditions.",
-    "Genes are only part of who they are."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Which is a non-modifiable CVD risk factor?",
-   "options": [
-    "Stress",
-    "Family history",
-    "Obesity",
-    "Smoking"
-   ],
-   "answer": 1,
-   "why": "Also age, sex, ethnicity.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/07.jpg",
-     "lec": "Determinants of health",
-     "n": 7
-    }
-   ],
-   "notes": [
-    "Stress can be reduced.",
-    "Family history cannot be changed.",
-    "Weight can be changed.",
-    "Smoking can be stopped."
-   ]
-  },
-  {
-   "q": "Increased CHD risk exists if the father had a heart attack before age:",
-   "options": [
-    "55",
-    "65",
-    "45",
-    "75"
-   ],
-   "answer": 0,
-   "why": "Or the mother before 65.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/07.jpg",
-     "lec": "Determinants of health",
-     "n": 7
-    }
-   ],
-   "notes": [
-    "Father before 55 (mother before 65).",
-    "65 is the threshold for the mother.",
-    "Not the threshold.",
-    "Not the threshold."
-   ]
-  },
-  {
-   "q": "How much weekly physical activity does the lecture recommend?",
-   "options": [
-    "500 minutes",
-    "At least 150 minutes",
-    "None",
-    "30 minutes"
-   ],
-   "answer": 1,
-   "why": "Moderate to vigorous intensity.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/08.jpg",
-     "lec": "Determinants of health",
-     "n": 8
-    }
-   ],
-   "notes": [
-    "Far more than recommended.",
-    "At least 150 minutes a week of moderate-to-vigorous activity.",
-    "Activity is protective.",
-    "Too little."
-   ]
-  },
-  {
-   "q": "High blood pressure in people with diabetes is defined above:",
-   "options": [
-    "160/100",
-    "120/70",
-    "140/90",
-    "130/80"
-   ],
-   "answer": 3,
-   "why": "140/90 for most people.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/09.jpg",
-     "lec": "Determinants of health",
-     "n": 9
-    }
-   ],
-   "notes": [
-    "Too high.",
-    "Too low.",
-    "This is the threshold for most people.",
-    "Above 130/80 in people with diabetes."
-   ]
-  },
-  {
-   "q": "Which is a protective factor?",
-   "options": [
-    "Social isolation",
-    "Smoking",
-    "Good coping skills",
-    "Family conflict"
-   ],
-   "answer": 2,
-   "why": "They shield against worsening conditions.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/12.jpg",
-     "lec": "Determinants of health",
-     "n": 12
-    }
-   ],
-   "notes": [
-    "Isolation is a risk factor.",
-    "Smoking is a risk factor.",
-    "Coping skills shield against poor health.",
-    "Conflict is a risk factor."
-   ]
-  },
-  {
-   "q": "Family conflict and social isolation are examples of:",
-   "options": [
-    "Risk factors",
-    "Health services",
-    "Biological determinants",
-    "Protective factors"
-   ],
-   "answer": 0,
-   "why": "For mood disorders and substance use.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/12.jpg",
-     "lec": "Determinants of health",
-     "n": 12
-    }
-   ],
-   "notes": [
-    "They raise the risk of mood disorders and harmful behaviours.",
-    "Not services.",
-    "Not biological.",
-    "They are the opposite of protective."
-   ]
-  },
-  {
-   "q": "A criticism of models like Dever's is that they:",
-   "options": [
-    "They ignore biological factors entirely",
-    "They ignore behaviour entirely",
-    "They blame individuals unfairly",
-    "They are too recent to be useful"
-   ],
-   "answer": 2,
-   "why": "Is it fair?",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/22.jpg",
-     "lec": "Determinants of health",
-     "n": 22
-    }
-   ],
-   "notes": [
-    "They include biology.",
-    "They include behaviour.",
-    "Focusing on lifestyle makes individuals responsible for their health.",
-    "Not the criticism."
-   ]
-  },
-  {
-   "q": "Who wrote 'The Health Gap'?",
-   "options": [
-    "Winslow",
-    "Dever",
-    "Chadwick",
-    "Marmot"
-   ],
-   "answer": 3,
-   "why": "Social determinants of health.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/37.jpg",
-     "lec": "Determinants of health",
-     "n": 37
-    }
-   ],
-   "notes": [
-    "Winslow defined public health.",
-    "Dever built a determinants model.",
-    "Chadwick reported on workers.",
-    "Michael Marmot wrote The Health Gap."
-   ]
-  },
-  {
-   "q": "Which is a social determinant of health?",
-   "options": [
-    "Eye colour",
-    "Education level",
-    "Blood type",
-    "Height"
-   ],
-   "answer": 1,
-   "why": "Higher education, longer and healthier life.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/32.jpg",
-     "lec": "Determinants of health",
-     "n": 32
-    }
-   ],
-   "notes": [
-    "Biological, not social.",
-    "Education is a social determinant.",
-    "Biological.",
-    "Biological."
-   ]
-  },
-  {
-   "q": "Housing quality, transport and air quality belong to:",
-   "options": [
-    "Built environment",
-    "Health services",
-    "Genetics",
-    "Biology"
-   ],
-   "answer": 0,
-   "why": "A social determinant domain.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/33.jpg",
-     "lec": "Determinants of health",
-     "n": 33
-    }
-   ],
-   "notes": [
-    "These describe the neighbourhood and built environment.",
-    "Not health services.",
-    "Not genetics.",
-    "Not biology."
-   ]
-  },
-  {
-   "q": "Which determinants guide public health interventions most?",
-   "options": [
-    "Genetic",
-    "Non-modifiable",
-    "Random",
-    "Modifiable"
-   ],
-   "answer": 3,
-   "why": "They can be changed.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/19.jpg",
-     "lec": "Determinants of health",
-     "n": 19
-    }
-   ],
-   "notes": [
-    "Genes cannot be changed.",
-    "These cannot be acted on.",
-    "Not a category.",
-    "Modifiable determinants are what interventions can change."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "In this schematic, which group of determinants does the arrow mark?",
    "target": "bio",
    "options": [
     "Behaviours",
@@ -1494,13 +2004,323 @@ SINA.lectures["pubhealth1-determinants"] = {
    "why": "The arrow points to: Non-modifiable. Who they are: age, sex, family history, ethnic origin.",
    "notes": [
     "Not at the arrow; this is what they do: smoking, diet, physical activity, alcohol.",
-    "This is at the arrow: who they are: age, sex, genes, ethnicity.",
+    "",
     "Not at the arrow; this is education, housing, work, food.",
     "Not at the arrow; this is the support people get from family and community."
-   ]
+   ],
+   "miss": [
+    "picture-label",
+    null,
+    "picture-label",
+    "picture-label"
+   ],
+   "tags": [
+    "determinants schematic - who they are"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Regarding modifiable and non-modifiable risk factors",
+   "options": [
+    "Family history is a modifiable risk factor",
+    "Only modifiable factors are determining cardiovascular diseases",
+    "Age has small influence as a modifiable risk factor",
+    "Ethnic origin can be a predisposing factor for some diseases",
+    "Men are at greater risk than women of developing heart disease"
+   ],
+   "answers": [
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The non-modifiable cardiovascular risk factors are age, gender, family history and ethnic origin: men are at greater risk than women, usually at a younger age, and African or South Asian origin can predispose. Cardiovascular disease is determined by both modifiable and non-modifiable factors.",
+   "notes": [
+    "Family history is non-modifiable: a father with a heart attack before 55 or a mother before 65 raises the risk.",
+    "Non-modifiable factors also determine cardiovascular disease: age, gender, family history and ethnic origin.",
+    "Age is non-modifiable, and its weight is large: more than 83% of people who die from heart disease are 65 or older.",
+    "",
+    ""
+   ],
+   "miss": [
+    "family-history-modifiable",
+    "only-modifiable-count",
+    "age-modifiable",
+    null,
+    null
+   ],
+   "tags": [
+    "CVD risk factors - non-modifiable"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/07.jpg",
+     "lec": "Determinants of health",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Public health strategies can be based on:",
+   "options": [
+    "Modifiable health factor",
+    "Behavioral determinants",
+    "Non modifiable health factors",
+    "Social determinants",
+    "Protective health factors"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Determinants of health, in particular the modifiable ones, guide public health interventions to prevent disease and promote health. Behaviours, social conditions and protective factors can all be changed or strengthened by a strategy. Non-modifiable factors help decide whom to target, such as older people for COVID-19, but cannot themselves be changed.",
+   "notes": [
+    "",
+    "",
+    "Non-modifiable factors help pick who to target, such as older people for COVID-19, but cannot themselves be changed; the lecture ties interventions above all to the modifiable ones.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "non-modifiable-as-lever",
+    null,
+    null
+   ],
+   "tags": [
+    "determinants guide interventions"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/19.jpg",
+     "lec": "Determinants of health",
+     "n": 19
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Regarding the contribution of the different type of determinants of health to the health of individuals and communities",
+   "options": [
+    "The physical environment can also promote health and well-being",
+    "Genetic issues have the greater contribution to health improvement",
+    "Interventions centered on change of lifestyle have greater contribution for health improvement than medical care",
+    "Genetic, environmental, personal lifestyle, and medical care are equally important issues in personal and population health",
+    "Expenses are more dedicated to medical care than to interventions centered on the change of the lifestyle"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The lecture's Dever (1976) figure cannot be read, so these are the standard published Dever values, not read from the slide: about 43% of mortality was attributed to lifestyle and only about 11% to the health care system, yet about 90% of spending went to health care. The contributions are unequal: the CIAR 2012 chart gives socio-economic factors about 50%, health care up to 25%, genetics 15% and the environment 10%. The physical environment can also promote health and well-being.",
+   "notes": [
+    "",
+    "Genetics contributes about 15% in the CIAR 2012 chart, far behind socio-economic factors at about 50%.",
+    "",
+    "The contributions are unequal: socio-economic factors about 50%, health care up to 25%, genetics 15% and environment 10% in the CIAR 2012 chart.",
+    ""
+   ],
+   "miss": [
+    null,
+    "genetics-dominant",
+    null,
+    "equal-contributions",
+    null
+   ],
+   "tags": [
+    "weight of determinants - Dever 1976",
+    "weight of determinants - CIAR 2012"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/33.jpg",
+     "lec": "Determinants of health",
+     "n": 33
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Regarding the interaction between the different determinants of health",
+   "options": [
+    "Structural determinants include governance economic social and public policies and also the social and cultural values",
+    "Social capital refers to the extent of connectedness and solidarity among groups in society",
+    "Intermediary determinants include quality of housing, financial means to buy healthy food clothing or other requirements for healthy living and work environment",
+    "Structural determinants can lead to the unequal distribution of material and monetary resources",
+    "Lifestyle is a structural determinant of health"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The lecture's Solar and Irwin figure cannot be read, so this follows the published WHO framework (Solar and Irwin) and the exam's correction. Structural determinants are the socio-economic and political context: governance, economic, social and public policies, and cultural and social values. They create social position and an unequal distribution of material and monetary resources. They act through intermediary determinants: material circumstances such as housing, the means to buy food and clothing and the work environment, psychosocial factors, behaviours and biological factors, and the health system. Lifestyle is therefore intermediary, not structural. The correction does not count the social capital statement: the extent of connectedness and solidarity among groups is the usual definition of social cohesion, while social capital is the resources people draw from their networks, such as trust and mutual aid. The key first given here counted that statement, and that was wrong.",
+   "notes": [
+    "",
+    "Connectedness and solidarity among groups is the usual definition of social cohesion; social capital is the resources, such as trust and mutual aid, that people draw from their networks. The correction does not count this statement.",
+    "",
+    "",
+    "Lifestyle and behaviours are intermediary determinants, shaped by the structural context, not structural determinants."
+   ],
+   "miss": [
+    null,
+    "social-capital-vs-cohesion",
+    null,
+    null,
+    "lifestyle-as-structural"
+   ],
+   "tags": [
+    "Solar and Irwin framework - structural vs intermediary"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The lecture classifies determinants of health using three core questions about individuals. Which set is it?",
+   "options": [
+    "Who they are, what they do, in which conditions",
+    "What they eat, how they move, whom they meet",
+    "Who they are, where they live, what they earn",
+    "What they inherit, what they choose, who treats them"
+   ],
+   "answer": 0,
+   "why": "Determinants can be sorted by three core questions about individuals: who they are, covering age, sex and genes; what they do, covering behaviours; and in which conditions they live.",
+   "notes": [
+    "",
+    "Eating, moving and social contact are all parts of behaviour and living conditions; they do not form the lecture's three questions.",
+    "Where people live and what they earn are both conditions; the set leaves out behaviour entirely.",
+    "Treatment is one condition among many; the lecture's three questions are who they are, what they do and in which conditions."
+   ],
+   "miss": [
+    null,
+    "three-questions",
+    "three-questions",
+    "three-questions"
+   ],
+   "tags": [
+    "determinants - three core questions"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/04.jpg",
+     "lec": "Determinants of health",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A 40-year-old man's mother had a heart attack at 60 and his father had one at 62. How does this family history affect his coronary risk?",
+   "options": [
+    "His father's history raises his risk; his mother's does not",
+    "Neither parent's history raises his risk",
+    "Both parents' histories raise his risk",
+    "His mother's history raises his risk; his father's does not"
+   ],
+   "answer": 3,
+   "why": "A person is at increased risk of coronary heart disease if the father had a heart attack before 55 or the mother before 65. The mother at 60 is under her threshold; the father at 62 is over his.",
+   "notes": [
+    "The father's threshold is 55: a heart attack at 62 is past it, while the mother's at 60 is under her threshold of 65.",
+    "The mother's heart attack at 60 is before her threshold of 65, so it counts.",
+    "Only the mother qualifies: the father's heart attack at 62 is past his threshold of 55.",
+    ""
+   ],
+   "miss": [
+    "family-history-thresholds-swapped",
+    "family-history-thresholds",
+    "family-history-thresholds",
+    null
+   ],
+   "tags": [
+    "family history - father 55, mother 65"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/07.jpg",
+     "lec": "Determinants of health",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "How much weekly physical activity does the lecture advise to lower heart disease risk?",
+   "options": [
+    "At least 30 minutes of moderate-to-vigorous activity",
+    "At least 150 minutes of moderate-to-vigorous activity",
+    "At least 15 minutes of high-intensity interval training",
+    "At least 600 minutes of light activity"
+   ],
+   "answer": 1,
+   "why": "A low level of physical activity is associated with a high risk of heart disease and death; the lecture advises at least 150 minutes per week of moderate-to-vigorous intensity activity, after discussing it with a doctor in people with heart disease.",
+   "notes": [
+    "30 minutes is closer to a daily amount; the weekly target is at least 150 minutes.",
+    "",
+    "15 minutes a week of any intensity is far below the target of at least 150 minutes.",
+    "The target is at least 150 minutes a week, and at moderate-to-vigorous intensity, not light."
+   ],
+   "miss": [
+    "activity-target",
+    null,
+    "activity-target",
+    "activity-target"
+   ],
+   "tags": [
+    "physical activity - 150 min per week"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/08.jpg",
+     "lec": "Determinants of health",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Name the box the arrow points to.",
    "target": "beh",
    "options": [
     "Non-modifiable",
@@ -1514,101 +2334,236 @@ SINA.lectures["pubhealth1-determinants"] = {
     "Not at the arrow; this is who they are: age, sex, genes, ethnicity.",
     "Not at the arrow; this is education, housing, work, food.",
     "Not at the arrow; this is the wider environment, economy, culture and policy.",
-    "This is at the arrow: what they do: smoking, diet, physical activity, alcohol."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "soc",
-   "options": [
-    "Social and community support",
-    "Behaviours",
-    "Structural determinants",
-    "Living and working conditions"
+    ""
    ],
-   "answer": 0,
-   "why": "The arrow points to: Social and community support. Relationships with family, friends, co-workers and community strongly affect health.",
-   "notes": [
-    "This is at the arrow: the support people get from family and community.",
-    "Not at the arrow; this is what they do: smoking, diet, physical activity, alcohol.",
-    "Not at the arrow; this is the wider environment, economy, culture and policy.",
-    "Not at the arrow; this is education, housing, work, food."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "liv",
-   "options": [
-    "Social and community support",
-    "Living and working conditions",
-    "Structural determinants",
-    "Behaviours"
+   "miss": [
+    "picture-label",
+    "picture-label",
+    "picture-label",
+    null
    ],
-   "answer": 1,
-   "why": "The arrow points to: Living and working conditions. Education, childhood experiences, housing, transport, healthy food, safety.",
-   "notes": [
-    "Not at the arrow; this is the support people get from family and community.",
-    "This is at the arrow: education, housing, work, food.",
-    "Not at the arrow; this is the wider environment, economy, culture and policy.",
-    "Not at the arrow; this is what they do: smoking, diet, physical activity, alcohol."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "env",
-   "options": [
-    "Structural determinants",
-    "Health outcome",
-    "Social and community support",
-    "Living and working conditions"
+   "tags": [
+    "determinants schematic - what they do"
    ],
-   "answer": 0,
-   "why": "The arrow points to: Structural determinants. Environment (air, water, climate), economic, cultural and political context.",
-   "notes": [
-    "This is at the arrow: the wider environment, economy, culture and policy.",
-    "Not at the arrow; this is the health of individuals and communities, at the centre.",
-    "Not at the arrow; this is the support people get from family and community.",
-    "Not at the arrow; this is education, housing, work, food."
-   ]
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "health",
+   "q": "Which of these patients have a blood pressure the lecture links with an increased risk of heart disease?",
    "options": [
-    "Living and working conditions",
-    "Social and community support",
-    "Health outcome",
-    "Non-modifiable"
-   ],
-   "answer": 2,
-   "why": "The arrow points to: Health outcome. Determinants interact across individual, social and environmental levels.",
-   "notes": [
-    "Not at the arrow; this is education, housing, work, food.",
-    "Not at the arrow; this is the support people get from family and community.",
-    "This is at the arrow: the health of individuals and communities, at the centre.",
-    "Not at the arrow; this is who they are: age, sex, genes, ethnicity."
-   ]
-  },
-  {
-   "q": "A 50-year-old smoker with obesity and high blood pressure asks which of his risk factors he can change. Which are modifiable?",
-   "options": [
-    "Smoking",
-    "Obesity",
-    "High blood pressure",
-    "His age"
+    "A woman with diabetes at 125/75 mm Hg",
+    "A man without diabetes at 150/95 mm Hg",
+    "A woman with diabetes at 135/85 mm Hg",
+    "A man without diabetes at 135/85 mm Hg"
    ],
    "answers": [
-    0,
     1,
     2
    ],
-   "why": "Smoking, overweight, high blood pressure, poor diet and inactivity are modifiable; age, sex, family history and ethnicity are not.",
+   "multi": true,
+   "why": "Blood pressure above 140/90 mm Hg for most people, or above 130/80 mm Hg for people with diabetes, is associated with an increased risk of heart disease.",
    "notes": [
-    "Smoking can be stopped.",
-    "Weight can be reduced.",
-    "Blood pressure can be treated.",
-    "Age cannot be changed."
+    "With diabetes the threshold is 130/80 mm Hg, and 125/75 is below it.",
+    "",
+    "",
+    "Without diabetes the threshold is 140/90 mm Hg, and 135/85 is below it."
    ],
+   "miss": [
+    "bp-threshold",
+    null,
+    null,
+    "bp-threshold-diabetes-applied"
+   ],
+   "tags": [
+    "high blood pressure - 140/90, 130/80 in diabetes"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/09.jpg",
+     "lec": "Determinants of health",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which of the following is a protective factor rather than a risk factor?",
+   "options": [
+    "Oppositional behaviour",
+    "Social isolation",
+    "Strong coping skills",
+    "Familial conflict"
+   ],
+   "answer": 2,
+   "why": "Protective factors are attributes such as skills, strengths or resources that shield people from undesirable health conditions and enhance their capacity to cope. Oppositional behaviour, familial conflict and social isolation are the lecture's examples of risk factors.",
+   "notes": [
+    "Oppositional behaviour is listed among the risk factors for mood disorders and maladaptive behaviours.",
+    "Social isolation is a risk factor: it can raise the risk of mood disorders and drug or alcohol use.",
+    "",
+    "Familial conflict is a risk factor for mood disorders and maladaptive behaviours."
+   ],
+   "miss": [
+    "risk-as-protective",
+    "risk-as-protective",
+    null,
+    "risk-as-protective"
+   ],
+   "tags": [
+    "protective factors - examples"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/12.jpg",
+     "lec": "Determinants of health",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Attributes such as skills, strengths or resources that shield individuals from the development or worsening of undesirable health conditions are:",
+   "options": [
+    "Protective factors",
+    "Non-modifiable determinants",
+    "Structural determinants",
+    "Risk factors"
+   ],
+   "answer": 0,
+   "why": "Protective factors are attributes, like skills, strengths or resources, that help shield individuals from the development or worsening of undesirable health conditions and enhance their capacity to cope. Risk factors do the opposite: they contribute to developing or worsening them.",
+   "notes": [
+    "",
+    "Skills and resources can be built, so they are not non-modifiable like age or sex.",
+    "Structural determinants are the political and economic context, not personal skills or strengths.",
+    "Risk factors contribute to the development or worsening of undesirable conditions; they do not shield."
+   ],
+   "miss": [
+    null,
+    "protective-as-non-modifiable",
+    "protective-as-structural",
+    "risk-vs-protective"
+   ],
+   "tags": [
+    "protective factors - definition"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/12.jpg",
+     "lec": "Determinants of health",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "According to the lecture, what was a consequence of the model that weighted lifestyle, environment, biology and health organization?",
+   "options": [
+    "Vaccination was dropped from public health programmes",
+    "Prevention budgets came to exceed spending on medical care",
+    "Genetic screening became the main public health tool",
+    "Individuals were held responsible for their own behaviour"
+   ],
+   "answer": 3,
+   "why": "The lecture's consequence of that model is the responsibilization of the individual for behaviours such as tobacco, diet, obesity and vaccination, and it asks whether that is fair, since behaviours depend on the conditions people live in.",
+   "notes": [
+    "Vaccination is one of the behaviours individuals were made responsible for, not something dropped.",
+    "Spending stayed mostly on medical care; the consequence the lecture names is the shift of responsibility onto individuals.",
+    "The model pointed at behaviour, not genetics; the consequence was holding individuals responsible for their behaviour.",
+    ""
+   ],
+   "miss": [
+    "responsibilization",
+    "responsibilization",
+    "responsibilization",
+    null
+   ],
+   "tags": [
+    "responsibilization of the individual"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/22.jpg",
+     "lec": "Determinants of health",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Quality of housing, access to transportation, availability of healthy foods and local crime belong to which social determinant domain?",
+   "options": [
+    "Individual lifestyle factors",
+    "Education and childhood experiences",
+    "Neighbourhood and built environment",
+    "Social and community support"
+   ],
+   "answer": 2,
+   "why": "The neighbourhood and built environment domain covers quality of housing, access to transportation, availability of healthy foods, air and water quality, and neighbourhood crime and violence; the physical environment can also promote health and well-being.",
+   "notes": [
+    "Lifestyle factors are personal behaviours such as smoking or diet, not features of the place people live.",
+    "Education and childhood experiences cover schooling, family income, disability and discrimination in childhood.",
+    "",
+    "Social and community support is about relationships with family, friends, co-workers and community members."
+   ],
+   "miss": [
+    "environment-as-lifestyle",
+    "sdh-domain-confusion",
+    null,
+    "sdh-domain-confusion"
+   ],
+   "tags": [
+    "SDH - neighbourhood and built environment"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/33.jpg",
+     "lec": "Determinants of health",
+     "n": 33
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which statements match the lecture's account of modifiable cardiovascular risk factors?",
+   "options": [
+    "Stress is listed among the non-modifiable risk factors for heart disease",
+    "Overweight or obesity accounts for about 1 in 2 premature deaths in Canadian adults aged 20 to 64",
+    "Smoking plays a role in the build-up of plaque on the inner lining of the arteries",
+    "Poor nutrition means a high intake of saturated fats with a low intake of fruits and vegetables"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Smoking contributes to plaque build-up in the arteries, decreased oxygen supply to the blood and elevated blood pressure; poor nutrition is a high intake of saturated fats with few fruits and vegetables; overweight or obesity is directly behind about 1 in 10 premature deaths in Canadian adults aged 20 to 64; stress is a modifiable factor.",
+   "notes": [
+    "Stress sits with the modifiable factors, alongside diabetes and excessive alcohol.",
+    "The figure is about 1 in 10 premature deaths among Canadian adults aged 20 to 64, not 1 in 2.",
+    "",
+    ""
+   ],
+   "miss": [
+    "stress-non-modifiable",
+    "obesity-figure",
+    null,
+    null
+   ],
+   "tags": [
+    "CVD risk factors - modifiable details"
+   ],
+   "level": "recall",
+   "sec": "s1",
    "slides": [
     {
      "src": "files/slides/pubhealth1-determinants/08.jpg",
@@ -1620,155 +2575,562 @@ SINA.lectures["pubhealth1-determinants"] = {
      "lec": "Determinants of health",
      "n": 9
     }
-   ]
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which are non-modifiable risk factors for heart disease?",
+   "q": "Which of these people drink more alcohol than the weekly limit given in the lecture?",
    "options": [
-    "Age",
-    "Sex",
-    "Ethnic origin",
-    "Physical inactivity"
+    "A woman who has 12 drinks a week",
+    "A woman who has 8 drinks a week",
+    "A man who has 12 drinks a week",
+    "A man who has 18 drinks a week"
    ],
    "answers": [
     0,
+    3
+   ],
+   "multi": true,
+   "why": "Heavy drinking can increase the risk of heart disease; the lecture's source advises no more than 10 drinks per week for a woman and 15 for a man.",
+   "notes": [
+    "",
+    "8 drinks a week is under the woman's limit of 10.",
+    "12 drinks a week is under the man's limit of 15.",
+    ""
+   ],
+   "miss": [
+    null,
+    "alcohol-limits",
+    "alcohol-limits-swapped",
+    null
+   ],
+   "tags": [
+    "alcohol - 10 drinks women, 15 men per week"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "Which layer of determinants is labelled at the arrow?",
+   "target": "soc",
+   "options": [
+    "Social and community support",
+    "Behaviours",
+    "Structural determinants",
+    "Living and working conditions"
+   ],
+   "answer": 0,
+   "why": "The arrow points to: Social and community support. Relationships with family, friends, co-workers and community strongly affect health.",
+   "notes": [
+    "",
+    "Not at the arrow; this is what they do: smoking, diet, physical activity, alcohol.",
+    "Not at the arrow; this is the wider environment, economy, culture and policy.",
+    "Not at the arrow; this is education, housing, work, food."
+   ],
+   "miss": [
+    null,
+    "picture-label",
+    "picture-label",
+    "picture-label"
+   ],
+   "tags": [
+    "determinants schematic - social support"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "Which groups were at higher risk of developing serious illness from COVID-19?",
+   "options": [
+    "School-age children",
+    "Older people",
+    "Young adults",
+    "People with underlying medical problems"
+   ],
+   "answers": [
     1,
-    2
+    3
    ],
-   "why": "Age, gender, family history and ethnic origin are non-modifiable.",
+   "multi": true,
+   "why": "The lecture's COVID-19 example of determinants: old age, a non-modifiable factor, and underlying medical problems put people at higher risk of serious illness. Such groups are where prevention is targeted.",
    "notes": [
-    "Risk rises with age.",
-    "Men are at greater risk, and younger.",
-    "African or South Asian origin can predispose.",
-    "Inactivity can be changed."
+    "School-age children were not a higher-risk group; risk concentrated in older people and those with underlying medical problems.",
+    "",
+    "Young adults were not a higher-risk group; the higher-risk groups were older people and those with underlying medical problems.",
+    ""
    ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/07.jpg",
-     "lec": "Determinants of health",
-     "n": 7
-    }
-   ]
+   "miss": [
+    "covid-risk-groups",
+    null,
+    "covid-risk-groups",
+    null
+   ],
+   "tags": [
+    "example - COVID-19 risk groups"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "A woman's mother had a heart attack at 60. Is this a risk factor for her?",
+   "q": "On which levels does the lecture say determinants of health are distributed?",
    "options": [
-    "Yes: a mother's heart attack before 65 increases her risk",
-    "No: only the father's history counts",
-    "No: the threshold for mothers is 55",
-    "Only if she smokes"
+    "Individual, social and environmental",
+    "Local, regional and global",
+    "Cellular, organ and individual",
+    "Family, school, workplace and community"
    ],
    "answer": 0,
-   "why": "Risk increases if the father had a heart attack before 55 or the mother before 65.",
+   "why": "Determinants of health are modifiable or not, protective or risk factors, and they vary in distribution on multiple levels: individual, social and environmental.",
    "notes": [
-    "Mother before 65 counts.",
-    "Both parents count.",
-    "55 is the threshold for the father.",
-    "Family history counts by itself."
+    "",
+    "These are geographic scales; the lecture's levels are individual, social and environmental.",
+    "These are biological levels of organisation, not the levels at which determinants are distributed.",
+    "These are settings and groups within the social level; the lecture's levels are individual, social and environmental."
    ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/07.jpg",
-     "lec": "Determinants of health",
-     "n": 7
-    }
-   ]
-  },
-  {
-   "q": "What are protective factors?",
-   "options": [
-    "Attributes such as skills, strengths or resources that shield people from poor health",
-    "Factors that cause disease",
-    "Genes that cannot change",
-    "Health services only"
+   "miss": [
+    null,
+    "determinant-levels",
+    "determinant-levels",
+    "determinant-levels"
    ],
-   "answer": 0,
-   "why": "Protective factors shield individuals from developing or worsening undesirable conditions and improve their ability to cope.",
-   "notes": [
-    "Skills, strengths and resources that protect.",
-    "Those are risk factors.",
-    "Not the definition.",
-    "Not only services."
+   "tags": [
+    "determinants - individual, social, environmental levels"
    ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/12.jpg",
-     "lec": "Determinants of health",
-     "n": 12
-    }
-   ]
-  },
-  {
-   "q": "What is the main criticism of lifestyle-focused models of health determinants?",
-   "options": [
-    "They make individuals responsible for behaviours shaped by their social conditions",
-    "They ignore smoking",
-    "They focus too much on genes",
-    "They have no link with health"
-   ],
-   "answer": 0,
-   "why": "Focusing on behaviours (tobacco, diet, obesity) made individuals responsible for their health, which raises a question of fairness.",
-   "notes": [
-    "Responsibilising individuals is the criticism.",
-    "They focus on smoking.",
-    "They focus on behaviour, not genes.",
-    "They are linked with health."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/22.jpg",
-     "lec": "Determinants of health",
-     "n": 22
-    }
-   ]
-  },
-  {
-   "q": "Why are children from low-income families more likely to have health problems?",
-   "options": [
-    "Poverty, discrimination and stress shape their health and brain development",
-    "Their genes are always different",
-    "They receive too much health care",
-    "Income has no effect on health"
-   ],
-   "answer": 0,
-   "why": "Low income, disability and discrimination raise the risk of heart disease, diabetes and depression; the stress of poverty can affect brain development.",
-   "notes": [
-    "Social conditions drive health.",
-    "It is not about genes.",
-    "Not the reason.",
-    "Income is a key determinant."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-determinants/32.jpg",
-     "lec": "Determinants of health",
-     "n": 32
-    }
-   ]
-  },
-  {
-   "q": "Which determinants should public health interventions mainly target to prevent disease and promote health?",
-   "options": [
-    "Modifiable determinants",
-    "Non-modifiable determinants",
-    "Only genetic factors",
-    "Only age and sex"
-   ],
-   "answer": 0,
-   "why": "Determinants of health, in particular modifiable ones, guide public health interventions.",
-   "notes": [
-    "They can be changed.",
-    "They cannot be changed.",
-    "Genes cannot be changed.",
-    "These cannot be changed."
-   ],
+   "level": "recall",
+   "sec": "s0",
    "slides": [
     {
      "src": "files/slides/pubhealth1-determinants/19.jpg",
      "lec": "Determinants of health",
      "n": 19
     }
-   ]
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In the four-field model, which field covers aspects of the physical and social surroundings over which the individual has little or no control?",
+   "options": [
+    "Human biology",
+    "Environment",
+    "Health organizations",
+    "Lifestyle"
+   ],
+   "answer": 1,
+   "why": "Environment is the field of physical and social conditions over which the individual has little or no control. Lifestyle is personal decisions and risks the individual controls; human biology results from organic make-up; health organizations are the arrangements for providing services.",
+   "notes": [
+    "Human biology covers aspects of physical and mental health that result from organic make-up.",
+    "",
+    "Health organizations are the institutional arrangements governing the provision of health services, their access and quality.",
+    "Lifestyle is the field of personal decisions and risks over which the individual does have control."
+   ],
+   "miss": [
+    "four-fields-confusion",
+    null,
+    "four-fields-confusion",
+    "four-fields-lifestyle-control"
+   ],
+   "tags": [
+    "four fields - environment"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "A town's only clinic has long waiting lists and poor-quality care. In the four-field model, this belongs to:",
+   "options": [
+    "Environment",
+    "Lifestyle",
+    "Human biology",
+    "Health organizations"
+   ],
+   "answer": 3,
+   "why": "The health organizations field is the institutional arrangements governing the provision of health services: their access and quality. Waiting lists are a matter of access, poor care a matter of quality.",
+   "notes": [
+    "Environment covers physical and social surroundings outside the person's control, not how services are organised.",
+    "Lifestyle covers personal decisions and risks the individual controls, not the services on offer.",
+    "Human biology covers health that results from a person's organic make-up.",
+    ""
+   ],
+   "miss": [
+    "four-fields-confusion",
+    "four-fields-confusion",
+    "four-fields-confusion",
+    null
+   ],
+   "tags": [
+    "four fields - health organizations"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "According to the Canadian Institute of Advanced Research, 2012, which group of determinants contributes most to health?",
+   "options": [
+    "Genetics",
+    "The health care system",
+    "Socio-economic factors",
+    "Environmental factors"
+   ],
+   "answer": 2,
+   "why": "The CIAR 2012 estimate: socio-economic factors about 50%, health care up to 25%, genetics 15% and environmental factors 10%.",
+   "notes": [
+    "Genetics contributes about 15%.",
+    "Health care contributes up to 25%, half of the socio-economic share.",
+    "",
+    "Environmental factors contribute about 10%, the smallest share."
+   ],
+   "miss": [
+    "genetics-dominant",
+    "health-care-dominant",
+    null,
+    "environment-dominant"
+   ],
+   "tags": [
+    "weight of determinants - CIAR 2012"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "The lecture's charts for England, 2015-2017, compare male and female healthy life expectancy and years lived in poorer health across:",
+   "options": [
+    "National deprivation deciles",
+    "Ethnic groups",
+    "Regions of residence in England",
+    "Occupational social classes"
+   ],
+   "answer": 0,
+   "why": "These charts set healthy life expectancy and years lived in poorer health against national deprivation deciles, from the most to the least deprived tenth, to show the social gradient in health; social class is used in the Sweden versus England and Wales mortality chart.",
+   "notes": [
+    "",
+    "The England 2015-2017 charts group people by deprivation decile, not by ethnicity.",
+    "The grouping is by deprivation decile, from 1, most deprived, to 10, least deprived.",
+    "Social class is the grouping of the Sweden versus England and Wales mortality chart for men aged 20 to 64."
+   ],
+   "miss": [
+    null,
+    "gradient-chart-grouping",
+    "gradient-chart-grouping",
+    "gradient-chart-grouping"
+   ],
+   "tags": [
+    "social gradient - deprivation deciles"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "What lies at the centre of the Dahlgren and Whitehead model of determinants?",
+   "options": [
+    "Health care services",
+    "Age, sex and constitutional factors",
+    "Individual lifestyle factors",
+    "Social and community networks"
+   ],
+   "answer": 1,
+   "why": "The Dahlgren and Whitehead model, 1993, places age, sex and constitutional factors at the centre, surrounded by individual lifestyle factors, social and community networks, living and working conditions, and general socio-economic, cultural and environmental conditions.",
+   "notes": [
+    "Health care services sit in the living and working conditions layer.",
+    "",
+    "Individual lifestyle factors form the first layer around the centre.",
+    "Social and community networks form the second layer, outside lifestyle."
+   ],
+   "miss": [
+    "dahlgren-layers",
+    null,
+    "dahlgren-layers",
+    "dahlgren-layers"
+   ],
+   "tags": [
+    "Dahlgren and Whitehead - centre"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/31.jpg",
+     "lec": "Determinants of health",
+     "n": 31
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "What does the box marked by the arrow stand for?",
+   "target": "liv",
+   "options": [
+    "Social and community support",
+    "Living and working conditions",
+    "Structural determinants",
+    "Behaviours"
+   ],
+   "answer": 1,
+   "why": "The arrow points to: Living and working conditions. Education, childhood experiences, housing, transport, healthy food, safety.",
+   "notes": [
+    "Not at the arrow; this is the support people get from family and community.",
+    "",
+    "Not at the arrow; this is the wider environment, economy, culture and policy.",
+    "Not at the arrow; this is what they do: smoking, diet, physical activity, alcohol."
+   ],
+   "miss": [
+    "picture-label",
+    null,
+    "picture-label",
+    "picture-label"
+   ],
+   "tags": [
+    "determinants schematic - living conditions"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "Which items does the Dahlgren and Whitehead model place among living and working conditions?",
+   "options": [
+    "Water and sanitation",
+    "Individual lifestyle factors",
+    "Health care services",
+    "Education"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Living and working conditions in the Dahlgren and Whitehead model are agriculture and food production, education, work, unemployment, water and sanitation, health care services and housing.",
+   "notes": [
+    "",
+    "Individual lifestyle factors are their own layer, just around the centre, inside social and community networks.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "lifestyle-as-living-conditions",
+    null,
+    null
+   ],
+   "tags": [
+    "Dahlgren and Whitehead - living and working conditions"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/31.jpg",
+     "lec": "Determinants of health",
+     "n": 31
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In the Dahlgren and Whitehead model, which order runs from the inner layers outward?",
+   "options": [
+    "Community networks, then lifestyle factors, then living and working conditions, then general conditions",
+    "Living and working conditions, then lifestyle factors, then community networks, then general conditions",
+    "Lifestyle factors, then living and working conditions, then community networks, then general conditions",
+    "Lifestyle factors, then community networks, then living and working conditions, then general conditions"
+   ],
+   "answer": 3,
+   "why": "From the centre outward: age, sex and constitutional factors; individual lifestyle factors; social and community networks; living and working conditions; general socio-economic, cultural and environmental conditions.",
+   "notes": [
+    "Lifestyle factors come first, closest to the person; community networks surround them.",
+    "Living and working conditions are the third layer, outside lifestyle and community networks.",
+    "Community networks lie inside living and working conditions, not outside them.",
+    ""
+   ],
+   "miss": [
+    "dahlgren-order",
+    "dahlgren-order",
+    "dahlgren-order",
+    null
+   ],
+   "tags": [
+    "Dahlgren and Whitehead - layer order"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/31.jpg",
+     "lec": "Determinants of health",
+     "n": 31
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which statements about social determinants of health match the lecture?",
+   "options": [
+    "Communities that promote participation and interaction tend to have worse health",
+    "Social support matters for health only in the places where people work",
+    "The stress of living in poverty can affect children's brain development",
+    "People with higher levels of education are more likely to be healthier and live longer"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "More education goes with better health and a longer life; children from low-income families, with disabilities or facing discrimination are more likely to develop heart disease, diabetes and depression, and poverty stress can affect brain development. Social support matters where people live, work, learn and play, and participating communities are healthier.",
+   "notes": [
+    "Communities that promote participation and interaction are in better health, not worse.",
+    "Support matters in all the places where people live, work, learn and play, not only at work.",
+    "",
+    ""
+   ],
+   "miss": [
+    "participation-harmful",
+    "social-support-settings",
+    null,
+    null
+   ],
+   "tags": [
+    "SDH - education and childhood",
+    "SDH - social and community support"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/32.jpg",
+     "lec": "Determinants of health",
+     "n": 32
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In the lecture's series of images about watching a game over a fence, individuals receive different supports so that all of them can have equal access to the game. This illustrates:",
+   "options": [
+    "Equity",
+    "Equality",
+    "Social capital",
+    "Removal of the systemic barrier"
+   ],
+   "answer": 0,
+   "why": "Equality gives everyone the same support; equity gives each person the support they need so that all have equal access; removing the systemic barrier addresses the cause of the inequity so that no support is needed.",
+   "notes": [
+    "",
+    "Equality gives everyone the same support, whatever their needs.",
+    "Social capital is the trust and mutual aid people draw from their networks, not the allocation of supports.",
+    "Removing the systemic barrier means nobody needs a support at all, which is the third image."
+   ],
+   "miss": [
+    null,
+    "equality-vs-equity",
+    "equity-vs-social-capital",
+    "equity-vs-barrier-removal"
+   ],
+   "tags": [
+    "equality vs equity"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "In the third equality-versus-equity image, all three people see the game without any supports. Why?",
+   "options": [
+    "Everyone received the same support",
+    "The tallest person gave up their own place",
+    "The cause of the inequity was addressed",
+    "Each received the support they needed"
+   ],
+   "answer": 2,
+   "why": "In the third image the systemic barrier has been removed: the cause of the inequity was addressed, so nobody needs supports or accommodations.",
+   "notes": [
+    "The same support for everyone describes equality, the first image.",
+    "No one gives anything up; the barrier itself is removed.",
+    "",
+    "Supports tailored to need describe equity, the second image, where supports are still used."
+   ],
+   "miss": [
+    "equality-vs-barrier-removal",
+    "barrier-removal",
+    null,
+    "equity-vs-barrier-removal"
+   ],
+   "tags": [
+    "systemic barrier removal"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "What does the lecture's conclusion call for?",
+   "options": [
+    "New approaches such as health promotion",
+    "Participation of all sectors in public health policies and interventions",
+    "Leaving public health policies to the health sector alone",
+    "Awareness in all sectors that health is a capital resource in society"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The conclusion sets out a new way to consider public health: health promotion approaches, awareness across all sectors that health is a capital resource, and the participation of all sectors in public health policies and interventions.",
+   "notes": [
+    "",
+    "",
+    "The conclusion asks all sectors to take part, not the health sector alone.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "health-sector-only",
+    null
+   ],
+   "tags": [
+    "conclusion - health promotion, intersectoral action"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "Identify the determinants the arrow indicates.",
+   "target": "env",
+   "options": [
+    "Structural determinants",
+    "Health outcome",
+    "Social and community support",
+    "Living and working conditions"
+   ],
+   "answer": 0,
+   "why": "The arrow points to: Structural determinants. Environment (air, water, climate), economic, cultural and political context.",
+   "notes": [
+    "",
+    "Not at the arrow; this is the health of individuals and communities, at the centre.",
+    "Not at the arrow; this is the support people get from family and community.",
+    "Not at the arrow; this is education, housing, work, food."
+   ],
+   "miss": [
+    null,
+    "picture-label",
+    "picture-label",
+    "picture-label"
+   ],
+   "tags": [
+    "determinants schematic - structural"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
   }
  ],
  "cards": [
@@ -1812,7 +3174,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "id": "x6",
    "type": "text",
    "front": "Levels at which determinants act?",
-   "back": "Individual, social/community, environmental and structural (policy) levels, interacting with each other."
+   "back": "Individual, social and environmental levels, interacting with each other."
   },
   {
    "id": "img-bio",
@@ -1894,7 +3256,12 @@ SINA.lectures["pubhealth1-determinants"] = {
    "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 1.45,
+  "target": 36,
+  "styleNote": "Public health exam and mock: a short stem ending in a colon or a 'Regarding...' lead, 4 or 5 options, choose all with 1 to 4 right; wrong options put a determinant in the wrong category (behaviour as biological, lifestyle as structural, age as modifiable) or overstate one determinant's share. Asked here: biological, behavioural and modifiable determinants, CVD risk factors, structural vs intermediary determinants, weight of determinants, bases of public health strategies."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["pubhealth1-approaches"] = {
@@ -1908,33 +3275,34 @@ SINA.lectures["pubhealth1-approaches"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>Public health uses several <strong>complementary approaches</strong>, linked to underlying health models (biomedical, behavioural, socio-environmental): <strong>disease prevention</strong>, <strong>health promotion</strong>, primary health care and the One Health approach. This lecture contrasts the two main ones.</p>"
+   "title": "The public health process and the four approaches",
+   "html": "<p>The <strong>public health process</strong> is a four-step cycle (the slide's example is violence):</p><table><tr><th>Step</th><th>Question</th><th>What is done</th></tr><tr><td>1. <strong>Surveillance</strong></td><td>What is the problem?</td><td>Define the problem through systematic data collection</td></tr><tr><td>2. <strong>Identify risk and protective factors</strong></td><td>What are the causes?</td><td>Research why the problem occurs and who it affects</td></tr><tr><td>3. <strong>Develop and evaluate interventions</strong></td><td>What works and for whom?</td><td>Design, implement and evaluate interventions</td></tr><tr><td>4. <strong>Implementation</strong></td><td>Scaling up</td><td>Scale up effective and promising policies and programmes and evaluate their <strong>impact and cost-effectiveness</strong></td></tr></table><p>There are several <strong>public health approaches</strong>, each tied to an underlying health model, <strong>biomedical, behavioural or socio-environmental</strong>: <strong>disease prevention</strong>, <strong>health promotion</strong>, <strong>primary health care</strong> and the <strong>One Health</strong> approach. Health systems use them in a <strong>complementary</strong> manner. This lecture contrasts prevention and promotion.</p>"
   },
   {
    "id": "s1",
    "title": "Disease prevention",
-   "html": "<p>Measures that aim not only to prevent the onset of disease (fighting risk factors) but also to <strong>stop its progress and reduce its consequences</strong> (WHO glossary, 1984). It requires an identified disease process, diagnostic and intervention means, and known economic, social and ethical aspects. Mapped on the natural history of disease: <strong>primary prevention</strong> reduces <strong>incidence</strong> (new cases) before exposure: immunisation, health education, smoking cessation; based on relative risk in exposed vs non-exposed people; the <strong>most cost-effective</strong>. <strong>Secondary prevention</strong>: <strong>early detection</strong> and intervention, ideally before clinical signs: cancer screening, tuberculin skin tests, contact investigations; screening is justified when the disease is frequent enough to cause excess (premature) mortality and cost, an effective treatment exists, and mass early diagnosis is feasible. <strong>Tertiary prevention</strong>: reduce the <strong>prevalence of chronic disability and recurrence</strong>: physiotherapy, rehabilitation, social and professional reintegration, palliative care, surveillance of former cancer patients. Prevention has been essential and is a major tool, but it is a <strong>directive model</strong>, less adapted to chronic non-communicable diseases and social determinants.</p>"
+   "html": "<p><strong>Definition</strong> (WHO, Health for All glossary, <strong>1984</strong>): measures that aim not only to <strong>prevent the onset</strong> of disease, such as fighting risk factors, but also to <strong>stop its progress</strong> and <strong>reduce its consequences</strong>. Prevention works where the disease process is identified, provided there are diagnostic and intervention means for the whole population and its economic, sociological and ethical aspects are known.</p><p>Levels are placed on the <strong>natural history of disease</strong>: exposure, pathological changes, onset of symptoms, usual time of diagnosis; stages of susceptibility, subclinical disease, clinical disease, and recovery, disability or death.</p><table><tr><th>Level</th><th>Target</th><th>Aim</th><th>Examples</th></tr><tr><td><strong>Primordial</strong></td><td>Whole population, through public policy</td><td>Establish or maintain conditions that minimise hazards to health</td><td>Advocacy for social change that makes physical activity easier</td></tr><tr><td><strong>Primary</strong></td><td>Whole population, selected groups, healthy individuals</td><td>Avoid disease before exposure; <strong>reduce incidence</strong>, the appearance of new cases</td><td>Immunisation, health education, smoking cessation, advice in a routine consultation</td></tr><tr><td><strong>Secondary</strong></td><td>Selected individuals at high risk</td><td><strong>Early detection</strong> and intervention, ideally before clinical signs</td><td>Cancer screening, tuberculosis skin tests, contact investigations, prediabetes screening</td></tr><tr><td><strong>Tertiary</strong></td><td>Patients with established disease</td><td>Stop or slow progression; <strong>reduce the prevalence of chronic disability and recurrence</strong></td><td>Physiotherapy, rehabilitation, social and professional reintegration, palliative care, surveillance of former cancer patients, cardiac rehabilitation exercise</td></tr></table><p>Primary prevention is generally the <strong>most cost-effective</strong>, because the disease is largely avoided. Prevention rests on the notion of risk: the <strong>relative risk</strong> of exposed against non-exposed people. Slide error: slide 12 repeats the primary prevention definition under secondary prevention; secondary prevention is early detection, as its examples show.</p><p><strong>Screening</strong> is offered when (1) there is a public health interest: the disease is frequent enough to cause excess, especially <strong>premature</strong>, mortality and excessive cost to the community; (2) an <strong>effective treatment</strong> exists whose benefit is not minor; (3) the disease can be diagnosed in the mass population at a sufficiently <strong>early stage</strong>.</p><p>Prevention has been essential to population health and is a major tool, but it is a <strong>directive model</strong>, poorly adapted to chronic non-communicable diseases and to social determinants of health.</p>"
   },
   {
    "id": "s2",
    "title": "Health promotion (Ottawa, 1986)",
-   "html": "<p>Launched by WHO at the <strong>Ottawa conference (1986)</strong>: <strong>the process of enabling people to increase control over their health and its determinants</strong>. Health is a capital resource, and all sectors must participate. <strong>Prerequisites for health</strong>: peace, shelter, education, food, income, a stable ecosystem, sustainable resources, social justice and equity. Characteristics: holistic, participatory, focused on determinants (social, behavioural, economic, environmental), on strengths not only deficits, with multiple complementary strategies.</p><p><strong>Five action pillars</strong>: (1) <strong>build healthy public policy</strong> (policies shaping living conditions; actors: politicians, influencers/lobbies, the public, the media; tools: <strong>advocacy</strong>, <strong>health impact assessment</strong>, <strong>intersectoral action</strong>, since social inequalities in health arise mainly outside the care system); (2) <strong>create supportive environments</strong> (physical, psychological, organisational: education, transport, housing, urban planning, workplaces; e.g. health-promoting schools); (3) <strong>strengthen community action</strong> (mobilisation, participation, empowerment; community = shared belonging; e.g. community dialogue); (4) <strong>develop personal skills</strong> (<strong>health literacy</strong>: finding, understanding and using health information, e.g. linking smoking to cancer); (5) <strong>reorient health services</strong> (rebalance responsibility between professionals and citizens; 'co-produced' services giving patients a voice, access to records, a say in organisation).</p>"
+   "html": "<p>Launched by WHO at the <strong>Ottawa conference, 1986</strong>: <strong>the process of enabling people to increase control over their health and its determinants</strong>. Health is a <strong>capital resource</strong> in society, so all sectors must take part in public health policies. <strong>Prerequisites for health</strong>: peace, shelter, education, food, income, a stable ecosystem, sustainable resources, <strong>social justice and equity</strong>. Equity means access according to need; equality means the same for all.</p><p><strong>Characteristics</strong>: holistic; participatory; focused on determinants (social, behavioural, economic, environmental); on <strong>strengths and advantages</strong>, not just problems and deficits; multiple complementary strategies at individual and community level.</p><table><tr><th>Pillar</th><th>Key content</th></tr><tr><td>1. <strong>Build healthy public policy</strong></td><td>Public policies: all policies, regulations and decisions of administrations that shape living conditions; find and overcome obstacles in non-health sectors. Four agents: <strong>politicians</strong>, decision-makers and bureaucrats; <strong>groups that influence policy</strong> (civil society, lobbies); <strong>the public</strong> (consumers, taxpayers, voters); <strong>the media</strong>. Tools: <strong>advocacy</strong>, actions to influence a political decision for a cause; <strong>health impact assessment</strong>, anticipating the positive or negative health effects of a policy, programme or project outside the health sector; <strong>intersectoral action</strong>, coordinating other sectors to act on determinants, since social inequalities in health arise mainly outside the care and prevention system</td></tr><tr><td>2. <strong>Create supportive environments</strong></td><td>Healthy living and working conditions; <strong>multidimensional</strong>: physical, psychological, organisational; conditions that support behaviour change; involves education, transport, housing, urban development, industry, agriculture. Preferred settings: schools (health-promoting school), healthcare structures, workplaces</td></tr><tr><td>3. <strong>Strengthen community action</strong></td><td>Community development and mobilisation: help members identify and address <strong>shared concerns</strong>; direct participation; skills and empowerment. A community's key feature is a <strong>shared sense of belonging</strong>. Example: community dialogue</td></tr><tr><td>4. <strong>Develop personal skills</strong></td><td><strong>Health literacy</strong>: find, understand and use health information and services, e.g. knowing that smoking raises cancer risk and recognising symptoms of a chronic disease to seek care</td></tr><tr><td>5. <strong>Reorient health services</strong></td><td>Rebalance responsibility between professionals and citizens through information and education; the service becomes <strong>co-produced</strong>: patients get a voice, access to their file, a say in decisions and organisation; services refocus on the totality of a person's needs</td></tr></table>"
   },
   {
    "id": "s3",
    "title": "Prevention vs promotion",
-   "html": "<p><strong>Disease prevention</strong>: biomedical and epidemiological model; vertical approach by programmes; the population as <strong>object</strong>; focus on <strong>risk factors</strong>; individual responsibility. <strong>Health promotion</strong>: <strong>bio-psycho-social</strong> model; horizontal approach through living environments; the population as <strong>subject</strong>, in collaboration; multifactorial, focused on strengths and advantages; <strong>determinants of health</strong>. Health promotion and social determinants are the major issues for public health's future, aiming at quality of life, not just life expectancy.</p>"
+   "html": "<table><tr><th>Disease prevention</th><th>Health promotion</th></tr><tr><td>Biomedical and epidemiological model</td><td><strong>Bio-psycho-social</strong> model</td></tr><tr><td><strong>Vertical</strong> approach by programmes</td><td><strong>Horizontal</strong> approach by living environments</td></tr><tr><td>Population taken as <strong>object</strong></td><td>In collaboration with a population taken as <strong>subject</strong></td></tr><tr><td><strong>Risk factors</strong></td><td>Multifactorial, on strengths and advantages</td></tr><tr><td>Individual responsibility</td><td><strong>Health determinants</strong></td></tr></table><p>Conclusion: health promotion and the social determinants of health are the major issues for the future of public health. Its effectiveness is judged over the <strong>long term</strong>, by <strong>quality of life beyond disease</strong>, not just life expectancy.</p>"
   }
  ],
  "exam": [
+  "Public health process: surveillance, risk and protective factors, develop and evaluate interventions, implementation and scale-up.",
+  "Four approaches: disease prevention, health promotion, primary health care, One Health; used in a complementary manner.",
   "Prevention: prevent onset, stop progression, reduce consequences (WHO 1984).",
-  "Primary: reduce incidence (vaccination, education, smoking cessation); most cost-effective.",
-  "Secondary: early detection (screening, TB skin test, contact tracing).",
-  "Tertiary: reduce disability and recurrence (rehab, palliation, surveillance).",
+  "Primordial: whole population through public policy. Primary: reduce incidence; most cost-effective.",
+  "Secondary: early detection (screening, TB skin test, contact investigation) in high-risk individuals.",
+  "Tertiary: reduce prevalence of disability and recurrence (rehab, palliation, surveillance of former cancer patients).",
   "Screening needs: frequent serious disease, effective treatment, feasible early mass diagnosis.",
-  "Health promotion: Ottawa 1986; enabling people to increase control over their health.",
-  "Prerequisites: peace, shelter, education, food, income, ecosystem, resources, justice, equity.",
+  "Health promotion: Ottawa 1986; enabling people to increase control over their health and its determinants.",
   "5 pillars: healthy public policy, supportive environments, community action, personal skills, reorient services.",
   "Prevention: biomedical, vertical, population as object. Promotion: bio-psycho-social, horizontal, population as subject."
  ],
@@ -1953,8 +3321,8 @@ SINA.lectures["pubhealth1-approaches"] = {
       "Healthy, exposed",
       "to risk"
      ],
-     "lx": 120.0,
-     "ly": 68.0
+     "lx": 120,
+     "ly": 68
     },
     "sub": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"215\" y=\"40\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -1962,8 +3330,8 @@ SINA.lectures["pubhealth1-approaches"] = {
       "Subclinical",
       "disease"
      ],
-     "lx": 295.0,
-     "ly": 68.0
+     "lx": 295,
+     "ly": 68
     },
     "clin": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"390\" y=\"40\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -1971,8 +3339,8 @@ SINA.lectures["pubhealth1-approaches"] = {
       "Clinical",
       "disease"
      ],
-     "lx": 470.0,
-     "ly": 68.0
+     "lx": 470,
+     "ly": 68
     },
     "out": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"565\" y=\"40\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -1980,8 +3348,8 @@ SINA.lectures["pubhealth1-approaches"] = {
       "Disability,",
       "recurrence"
      ],
-     "lx": 645.0,
-     "ly": 68.0
+     "lx": 645,
+     "ly": 68
     },
     "p1": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"40\" y=\"170\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -1989,8 +3357,8 @@ SINA.lectures["pubhealth1-approaches"] = {
       "Primary: vaccines,",
       "education, stop smoking"
      ],
-     "lx": 120.0,
-     "ly": 198.0
+     "lx": 120,
+     "ly": 198
     },
     "p2": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"215\" y=\"170\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -1998,8 +3366,8 @@ SINA.lectures["pubhealth1-approaches"] = {
       "Secondary:",
       "screening, early care"
      ],
-     "lx": 295.0,
-     "ly": 198.0
+     "lx": 295,
+     "ly": 198
     },
     "p3": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d9ecec\" x=\"470\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -2007,16 +3375,16 @@ SINA.lectures["pubhealth1-approaches"] = {
       "Tertiary: rehab,",
       "palliation, surveillance"
      ],
-     "lx": 570.0,
-     "ly": 198.0
+     "lx": 570,
+     "ly": 198
     }
    },
    "arrows": {
     "healthy": [
      {
       "t": [
-       40.0,
-       48.0
+       40,
+       48
       ],
       "d": [
        -70,
@@ -2028,8 +3396,8 @@ SINA.lectures["pubhealth1-approaches"] = {
     "sub": [
      {
       "t": [
-       215.0,
-       48.0
+       215,
+       48
       ],
       "d": [
        -70,
@@ -2041,8 +3409,8 @@ SINA.lectures["pubhealth1-approaches"] = {
     "clin": [
      {
       "t": [
-       390.0,
-       48.0
+       390,
+       48
       ],
       "d": [
        -70,
@@ -2054,8 +3422,8 @@ SINA.lectures["pubhealth1-approaches"] = {
     "out": [
      {
       "t": [
-       565.0,
-       48.0
+       565,
+       48
       ],
       "d": [
        -70,
@@ -2067,8 +3435,8 @@ SINA.lectures["pubhealth1-approaches"] = {
     "p1": [
      {
       "t": [
-       40.0,
-       178.0
+       40,
+       178
       ],
       "d": [
        -70,
@@ -2080,8 +3448,8 @@ SINA.lectures["pubhealth1-approaches"] = {
     "p2": [
      {
       "t": [
-       215.0,
-       178.0
+       215,
+       178
       ],
       "d": [
        -70,
@@ -2093,8 +3461,8 @@ SINA.lectures["pubhealth1-approaches"] = {
     "p3": [
      {
       "t": [
-       470.0,
-       178.0
+       470,
+       178
       ],
       "d": [
        -70,
@@ -2164,358 +3532,195 @@ SINA.lectures["pubhealth1-approaches"] = {
  },
  "mcqs": [
   {
-   "q": "Which approach reduces the incidence of disease?",
+   "q": "Equity in health systems means:",
    "options": [
-    "Primary prevention",
-    "Palliative care",
-    "Secondary prevention",
-    "Tertiary prevention"
+    "Same services for all",
+    "Priority to insured people",
+    "Fair access according to need",
+    "Urban preference"
    ],
-   "answer": 0,
-   "why": "It prevents new cases.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/11.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 11
-    }
+   "answers": [
+    2
    ],
+   "multi": true,
+   "why": "Equity means fairness: access is given according to need, so people with greater needs receive more support. Offering the same services to everyone is equality, not equity. In this lecture, social justice and equity are among the Ottawa Charter's prerequisites for health, and health promotion treats social inequalities as arising mainly from determinants outside the care system.",
    "notes": [
-    "It prevents new cases, so it lowers incidence.",
-    "Palliation comforts, it does not prevent.",
-    "Secondary prevention detects disease early.",
-    "Tertiary prevention limits disability."
-   ]
-  },
-  {
-   "q": "Immunisation programmes are an example of:",
-   "options": [
-    "Primary prevention",
-    "Health services reorientation",
-    "Secondary prevention",
-    "Tertiary prevention"
+    "Giving everyone the same services is equality; equity adjusts access to need.",
+    "Favouring insured people creates unfair gaps, the opposite of equity.",
+    "",
+    "Favouring cities over rural areas is an inequity, not a definition of equity."
    ],
-   "answer": 0,
-   "why": "Before exposure to disease.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/09.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 9
-    },
-    {
-     "src": "files/slides/pubhealth1-approaches/10.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 10
-    }
+   "tags": [
+    "equity - access according to need"
    ],
-   "notes": [
-    "Vaccines prevent disease before exposure.",
-    "Not this pillar.",
-    "Secondary prevention is screening.",
-    "Tertiary prevention is after disease."
-   ]
-  },
-  {
-   "q": "Cancer screening is an example of:",
-   "options": [
-    "Primary prevention",
-    "Secondary prevention",
-    "Tertiary prevention",
-    "Health promotion"
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "equity-equality",
+    "equity-insurance",
+    null,
+    "equity-urban"
    ],
-   "answer": 1,
-   "why": "Early detection before clinical signs.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/10.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 10
-    }
-   ],
-   "notes": [
-    "Primary prevention acts before disease.",
-    "Screening detects disease early.",
-    "Tertiary prevention is after diagnosis.",
-    "Promotion builds healthy environments."
-   ]
-  },
-  {
-   "q": "Rehabilitation and palliative care are:",
-   "options": [
-    "Tertiary prevention",
-    "Secondary prevention",
-    "Screening",
-    "Primary prevention"
-   ],
-   "answer": 0,
-   "why": "They reduce disability and recurrence.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/14.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 14
-    }
-   ],
-   "notes": [
-    "They reduce disability after disease.",
-    "Secondary is early detection.",
-    "Screening is secondary.",
-    "Primary is before disease."
-   ]
-  },
-  {
-   "q": "Which form of prevention is generally the most cost-effective?",
-   "options": [
-    "Tertiary",
-    "All equal",
-    "Secondary",
-    "Primary"
-   ],
-   "answer": 3,
-   "why": "Disease is largely avoided.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/11.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 11
-    }
-   ],
-   "notes": [
-    "Tertiary acts late and costs more.",
-    "Not equal.",
-    "Secondary still needs treatment.",
-    "Avoiding disease is the most cost-effective."
-   ]
-  },
-  {
-   "q": "Which is a condition for offering screening?",
-   "options": [
-    "No early diagnosis possible",
-    "An effective treatment exists",
-    "Rare disease",
-    "Low cost disease"
-   ],
-   "answer": 1,
-   "why": "Also frequent disease and feasible mass diagnosis.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/13.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 13
-    }
-   ],
-   "notes": [
-    "Screening needs a possible early diagnosis.",
-    "Treatment must exist and have a real benefit.",
-    "The disease must be frequent enough.",
-    "The disease must carry a real cost to the community."
-   ]
-  },
-  {
-   "q": "Health promotion was launched by WHO at:",
-   "options": [
-    "Geneva 1948",
-    "Ottawa 1986",
-    "Alma-Ata 1978",
-    "Rio 1992"
-   ],
-   "answer": 1,
-   "why": "The Ottawa Charter.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/16.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 16
-    }
-   ],
-   "notes": [
-    "1948 is the WHO Constitution.",
-    "The Ottawa Charter, 1986.",
-    "1978 is primary health care.",
-    "1992 is the Earth Summit."
-   ]
-  },
-  {
-   "q": "Health promotion is defined as:",
-   "options": [
-    "Vaccinating the whole population",
-    "Screening for early disease",
-    "Treating disease as early as possible",
-    "Enabling control over one's health"
-   ],
-   "answer": 3,
-   "why": "Ottawa definition.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/16.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 16
-    }
-   ],
-   "notes": [
-    "That is primary prevention.",
-    "That is secondary prevention.",
-    "That is care.",
-    "Enabling people to increase control over their health and its determinants."
-   ]
-  },
-  {
-   "q": "Which is a prerequisite for health in the Ottawa Charter?",
-   "options": [
-    "Specialists",
-    "Peace",
-    "Hospitals",
-    "Medicines"
-   ],
-   "answer": 1,
-   "why": "Also shelter, education, food, income, equity...",
    "slides": [
     {
      "src": "files/slides/pubhealth1-approaches/18.jpg",
-     "lec": "Public health approaches: prevention",
+     "lec": "Public health approaches: prevention and health promotion",
      "n": 18
     }
    ],
-   "notes": [
-    "Not a prerequisite.",
-    "Peace is listed first among the prerequisites.",
-    "Not a prerequisite.",
-    "Not a prerequisite."
-   ]
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
   },
   {
-   "q": "Which is NOT one of the five Ottawa action pillars?",
+   "q": "What is the main goal of primary prevention?",
    "options": [
-    "Create supportive environments",
-    "Reorient health services",
-    "Increase hospital beds",
-    "Build healthy public policy"
+    "Facilitate post-disease rehabilitation.",
+    "Prevent the development of diseases.",
+    "Reduce complications related to an existing disease.",
+    "Detect and treat diseases."
    ],
-   "answer": 2,
-   "why": "Also community action and personal skills.",
+   "answers": [
+    1
+   ],
+   "multi": true,
+   "why": "Primary prevention avoids the development of a disease by acting before exposure; it reduces incidence, the appearance of new cases. Secondary prevention detects disease early; tertiary prevention manages established disease to limit progression, disability and recurrence.",
+   "notes": [
+    "Rehabilitation after disease is tertiary prevention.",
+    "",
+    "Limiting the complications of an established disease is tertiary prevention.",
+    "Early detection and intervention is secondary prevention."
+   ],
+   "tags": [
+    "primary prevention - goal"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "primary-as-tertiary",
+    null,
+    "primary-as-tertiary",
+    "primary-as-secondary"
+   ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/20.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 20
+     "src": "files/slides/pubhealth1-approaches/10.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 10
     },
     {
-     "src": "files/slides/pubhealth1-approaches/28.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 28
+     "src": "files/slides/pubhealth1-approaches/11.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 11
     }
    ],
-   "notes": [
-    "One of the five pillars.",
-    "One of the five pillars.",
-    "Not a pillar.",
-    "One of the five pillars."
-   ]
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
   },
   {
-   "q": "Health impact assessment is a tool to:",
+   "q": "Among the following interventions, which correspond to tertiary prevention?",
    "options": [
-    "Treat patients in hospital",
-    "Vaccinate at-risk groups",
-    "Screen for common cancers",
-    "Predict health effects of policies"
+    "Screening",
+    "Vaccination",
+    "Palliative care",
+    "Physical rehabilitation following a road traffic accident"
    ],
-   "answer": 3,
-   "why": "Part of building healthy public policy.",
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Tertiary prevention acts after diagnosis to reduce the prevalence of chronic disability and recurrence: physiotherapy, rehabilitation, social and professional reintegration, palliative care and surveillance of former cancer patients.",
+   "notes": [
+    "Screening detects disease early, before clinical signs: secondary prevention.",
+    "Vaccination prevents disease before exposure: primary prevention.",
+    "",
+    ""
+   ],
+   "tags": [
+    "tertiary prevention - examples"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "screening-as-tertiary",
+    "vaccination-as-tertiary",
+    null,
+    null
+   ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/04.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 4
-    },
-    {
-     "src": "files/slides/pubhealth1-approaches/23.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 23
+     "src": "files/slides/pubhealth1-approaches/14.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 14
     }
    ],
-   "notes": [
-    "Not care.",
-    "Not vaccination.",
-    "Not screening.",
-    "It anticipates the health effects of policies outside the health sector."
-   ]
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
   },
   {
-   "q": "Health literacy belongs to which pillar?",
+   "q": "Health promotion:",
    "options": [
-    "Supportive environments",
-    "Reorient services",
-    "Healthy public policy",
-    "Develop personal skills"
+    "Considers health as a positive concept emphasizing on social and personal resources",
+    "Is a public health approach",
+    "A participatory approach",
+    "Is complementary to prevention",
+    "Is based on risk prevention"
    ],
-   "answer": 3,
-   "why": "Finding, understanding, using health information.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/31.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 31
-    }
+   "answers": [
+    0,
+    1,
+    2,
+    3
    ],
+   "multi": true,
+   "why": "Health promotion is one of the public health approaches, alongside disease prevention, primary health care and One Health, and the approaches are used in a complementary manner. It is holistic and participatory, sees health as a resource, and focuses on strengths and on determinants of health. Risk factors belong to the preventive approach.",
    "notes": [
-    "Not this pillar.",
-    "Not this pillar.",
-    "Not this pillar.",
-    "Health literacy builds personal skills."
-   ]
-  },
-  {
-   "q": "In health promotion the population is considered:",
-   "options": [
-    "A subject, in collaboration",
-    "Irrelevant",
-    "An object of programmes",
-    "Only patients"
+    "",
+    "",
+    "",
+    "",
+    "Risk factors and risk calculation are the basis of disease prevention; health promotion works on determinants, strengths and advantages."
    ],
-   "answer": 0,
-   "why": "Prevention treats it as an object.",
+   "tags": [
+    "health promotion - characteristics"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    null,
+    null,
+    null,
+    null,
+    "promotion-risk-based"
+   ],
    "slides": [
     {
      "src": "files/slides/pubhealth1-approaches/34.jpg",
-     "lec": "Public health approaches: prevention",
+     "lec": "Public health approaches: prevention and health promotion",
      "n": 34
     }
    ],
-   "notes": [
-    "The population is a partner (subject).",
-    "Not irrelevant.",
-    "That is how prevention sees it.",
-    "Not only patients."
-   ]
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
   },
   {
-   "q": "Disease prevention is based on which model?",
-   "options": [
-    "Economic",
-    "Biomedical and epidemiological",
-    "Bio-psycho-social",
-    "Community"
-   ],
-   "answer": 1,
-   "why": "Vertical programmes targeting risk factors.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/34.jpg",
-     "lec": "Public health approaches: prevention",
-     "n": 34
-    }
-   ],
-   "notes": [
-    "Not this model.",
-    "Prevention follows a biomedical and epidemiological model.",
-    "That is health promotion.",
-    "Not this model."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "Which phase of the natural history of disease is marked on the diagram?",
    "target": "healthy",
    "options": [
     "Subclinical phase",
@@ -2526,14 +3731,170 @@ SINA.lectures["pubhealth1-approaches"] = {
    "answer": 2,
    "why": "The arrow points to: Before disease. The person is exposed to risk factors but not yet ill.",
    "notes": [
-    "Not at the arrow; this is disease present but without symptoms.",
-    "Not at the arrow; this is disease with symptoms, diagnosed.",
-    "This is at the arrow: the healthy person exposed to risk.",
-    "Not at the arrow; this is disability, recurrence or death."
-   ]
+    "That is disease present but without symptoms.",
+    "That is disease with symptoms, diagnosed.",
+    "",
+    "That is disability, recurrence or death."
+   ],
+   "tags": [
+    "natural history - before disease"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "pic-subclinical-phase",
+    "pic-clinical-disease",
+    null,
+    "pic-consequences"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "In the public health process cycle, at which step are effective programmes extended to whole populations, with their impact and cost-effectiveness evaluated?",
+   "options": [
+    "Implementation and scale-up",
+    "Developing and evaluating interventions",
+    "Identifying risk and protective factors",
+    "Surveillance"
+   ],
+   "answer": 0,
+   "why": "The public health process runs in four steps: surveillance defines the problem; research on risk and protective factors finds the causes; interventions are designed, implemented and evaluated to see what works and for whom; the last step scales up effective and promising policies and programmes and evaluates their impact and cost-effectiveness.",
+   "notes": [
+    "",
+    "This step designs and tests interventions to see what works and for whom, before any scale-up.",
+    "This step researches why the problem occurs and who it affects.",
+    "Surveillance defines the problem through systematic data collection."
+   ],
+   "tags": [
+    "public health process - implementation and scale-up"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    null,
+    "scale-up-vs-evaluation",
+    "scale-up-vs-causes",
+    "scale-up-vs-surveillance"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/04.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The lecture lists the following as public health approaches:",
+   "options": [
+    "Primary health care",
+    "One Health approach",
+    "Disease prevention",
+    "Hospital accreditation",
+    "Health promotion"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Four public health approaches are listed: disease prevention, health promotion, primary health care and the One Health approach. They relate to underlying health models, biomedical, behavioural or socio-environmental, and are used in a complementary manner.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Accreditation is a quality tool for health facilities, not one of the public health approaches listed.",
+    ""
+   ],
+   "tags": [
+    "public health approaches - list"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    null,
+    null,
+    null,
+    "accreditation-as-approach",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "According to the WHO definition, disease prevention includes measures that aim to:",
+   "options": [
+    "Prevent the onset of disease",
+    "Stop the progress of disease",
+    "Reduce the consequences of disease",
+    "Build healthy public policy outside the health sector"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "WHO, Health for All glossary, 1984: disease prevention covers measures that aim not only to prevent the onset of disease, such as fighting risk factors, but also to stop its progress and reduce its consequences.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Building healthy public policy is an Ottawa health promotion pillar, not part of the WHO definition of prevention."
+   ],
+   "tags": [
+    "disease prevention - WHO definition"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    null,
+    "prevention-vs-promotion-pillar"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "On the levels-of-prevention diagram, secondary prevention is aimed at:",
+   "options": [
+    "The whole population through public policy",
+    "The whole population and healthy individuals",
+    "Patients with established disease",
+    "Selected individuals at high risk"
+   ],
+   "answer": 3,
+   "why": "Each level has its target: primordial prevention, the whole population through public policy; primary, the whole population, selected groups and healthy individuals; secondary, selected individuals at high risk, for early detection; tertiary, patients with established disease.",
+   "notes": [
+    "Acting on the whole population through public policy is primordial prevention.",
+    "This is the target of primary prevention.",
+    "Patients with established disease are the target of tertiary prevention.",
+    ""
+   ],
+   "tags": [
+    "secondary prevention - target population"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "secondary-target-primordial",
+    "secondary-target-primary",
+    "secondary-target-tertiary",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/09.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Name the stage the arrow points to.",
    "target": "sub",
    "options": [
     "Subclinical phase",
@@ -2544,14 +3905,143 @@ SINA.lectures["pubhealth1-approaches"] = {
    "answer": 0,
    "why": "The arrow points to: Subclinical phase. Disease present but without clinical signs: the window for screening.",
    "notes": [
-    "This is at the arrow: disease present but without symptoms.",
-    "Not at the arrow; this is the healthy person exposed to risk.",
-    "Not at the arrow; this is vaccines, education, stopping smoking, before disease.",
-    "Not at the arrow; this is disability, recurrence or death."
-   ]
+    "",
+    "That is the healthy person exposed to risk.",
+    "That is vaccines, education, stopping smoking, before disease.",
+    "That is disability, recurrence or death."
+   ],
+   "tags": [
+    "natural history - subclinical phase"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "pic-before-disease",
+    "pic-primary-prevention",
+    "pic-consequences"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Advocating for social change that makes physical activity easier for everyone, so that conditions minimise hazards to health, is:",
+   "options": [
+    "Secondary prevention",
+    "Primordial prevention",
+    "Primary prevention",
+    "Tertiary prevention"
+   ],
+   "answer": 1,
+   "why": "Primordial prevention acts on the whole population through public policy, to establish or maintain conditions that minimise hazards to health, for example advocacy for social change that makes physical activity easier. Primary prevention reduces risk factors before a disease develops, for example advice in a routine consultation.",
+   "notes": [
+    "Secondary prevention detects disease early in selected high-risk individuals.",
+    "",
+    "Primary prevention reduces risk factors in people, for example advice during a routine primary care consultation.",
+    "Tertiary prevention treats established disease to prevent deterioration."
+   ],
+   "tags": [
+    "primordial prevention - definition"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "primordial-as-secondary",
+    null,
+    "primordial-as-primary",
+    "primordial-as-tertiary"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/09.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which level of prevention is generally regarded as the most cost-effective?",
+   "options": [
+    "All three equally",
+    "Secondary prevention",
+    "Primary prevention",
+    "Tertiary prevention"
+   ],
+   "answer": 2,
+   "why": "Primary prevention, such as immunisation, health education and smoking cessation, largely avoids the disease, so it is generally regarded as the most cost-effective form of prevention.",
+   "notes": [
+    "The levels are not equal: avoiding the disease altogether costs least.",
+    "Secondary prevention still has to diagnose and treat the disease once it exists.",
+    "",
+    "Tertiary prevention acts after diagnosis, when disease and its costs are already present."
+   ],
+   "tags": [
+    "primary prevention - cost-effectiveness"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "cost-equal",
+    "cost-secondary",
+    null,
+    "cost-tertiary"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/11.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which statements about the levels of prevention are correct?",
+   "options": [
+    "Secondary prevention reduces the prevalence of chronic disabilities",
+    "Tertiary prevention reduces the prevalence of chronic disabilities and recurrences",
+    "Tertiary prevention reduces the appearance of new cases",
+    "Primary prevention reduces the incidence of a disease"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Primary prevention reduces incidence, the appearance of new cases. Tertiary prevention reduces the prevalence of chronic disabilities and recurrences, and so the functional disabilities due to illness. Secondary prevention detects disease early, ideally before clinical signs.",
+   "notes": [
+    "Reducing chronic disability is the aim of tertiary prevention; secondary prevention is early detection and intervention.",
+    "",
+    "Reducing new cases is primary prevention; tertiary acts on people already ill.",
+    ""
+   ],
+   "tags": [
+    "levels of prevention - incidence vs prevalence"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "secondary-as-tertiary",
+    null,
+    "tertiary-incidence",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/11.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 11
+    },
+    {
+     "src": "files/slides/pubhealth1-approaches/14.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 14
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "What does the highlighted box on the timeline represent?",
    "target": "clin",
    "options": [
     "Subclinical phase",
@@ -2562,14 +4052,183 @@ SINA.lectures["pubhealth1-approaches"] = {
    "answer": 2,
    "why": "The arrow points to: Clinical disease. Signs and symptoms have appeared.",
    "notes": [
-    "Not at the arrow; this is disease present but without symptoms.",
-    "Not at the arrow; this is rehabilitation, palliation, surveillance after diagnosis.",
-    "This is at the arrow: disease with symptoms, diagnosed.",
-    "Not at the arrow; this is disability, recurrence or death."
-   ]
+    "That is disease present but without symptoms.",
+    "That is rehabilitation, palliation, surveillance after diagnosis.",
+    "",
+    "That is disability, recurrence or death."
+   ],
+   "tags": [
+    "natural history - clinical disease"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "pic-subclinical-phase",
+    "pic-tertiary-prevention",
+    null,
+    "pic-consequences"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "After a case of tuberculosis is diagnosed, a team finds and tests the patient's household contacts. Which level of prevention is this?",
+   "options": [
+    "Secondary prevention",
+    "Primary prevention",
+    "Primordial prevention",
+    "Tertiary prevention"
+   ],
+   "answer": 0,
+   "why": "Secondary prevention is early detection and intervention, ideally before clinical signs. Its examples include cancer screening programmes, tuberculosis skin tests and infectious disease contact investigations. The deck's definition of secondary prevention repeats the primary prevention wording; its examples are the reliable guide.",
+   "notes": [
+    "",
+    "Primary prevention acts before exposure, for example by immunisation.",
+    "Primordial prevention sets population conditions through public policy.",
+    "Tertiary prevention manages established disease to limit disability and recurrence."
+   ],
+   "tags": [
+    "secondary prevention - contact investigation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    null,
+    "contact-tracing-primary",
+    "contact-tracing-primordial",
+    "contact-tracing-tertiary"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/10.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 10
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which are examples of primary prevention?",
+   "options": [
+    "Physiotherapy after a stroke",
+    "Tuberculosis skin tests",
+    "Smoking cessation interventions",
+    "Immunisation programmes",
+    "Health education"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Primary prevention reduces incidence by acting before the disease develops: immunisation programmes, health education and smoking cessation interventions.",
+   "notes": [
+    "Physiotherapy limits disability after disease: tertiary prevention.",
+    "Tuberculosis skin tests detect infection early: secondary prevention.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "primary prevention - examples"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "physio-as-primary",
+    "skin-test-as-primary",
+    null,
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/11.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Reasons for offering screening for a disease include:",
+   "options": [
+    "It is frequent enough to cause excess premature mortality and cost",
+    "Mass diagnosis at a sufficiently early stage is feasible",
+    "No treatment is available, so early knowledge is the only benefit",
+    "An effective treatment exists whose benefit is not minor"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Screening is offered when there is a public health interest, a disease frequent enough to cause excess, especially premature, mortality and excessive cost to the community; an effective treatment with a real benefit; and the capacity to diagnose the disease in the mass population at a sufficiently early stage.",
+   "notes": [
+    "",
+    "",
+    "Screening requires an effective treatment whose benefit is not minor.",
+    ""
+   ],
+   "tags": [
+    "screening - conditions"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    "screening-no-treatment",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/13.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A woman treated for breast cancer five years ago has regular check-ups to detect a recurrence. Which level of prevention is this?",
+   "options": [
+    "Secondary prevention",
+    "Primordial prevention",
+    "Primary prevention",
+    "Tertiary prevention"
+   ],
+   "answer": 3,
+   "why": "Tertiary prevention includes the fight against recurrence, such as the surveillance of former cancer patients, along with rehabilitation, reintegration and palliative care.",
+   "notes": [
+    "Secondary prevention detects a first disease early; this patient's disease was already diagnosed and treated.",
+    "Primordial prevention shapes population conditions through public policy.",
+    "Primary prevention acts before the disease develops.",
+    ""
+   ],
+   "tags": [
+    "tertiary prevention - surveillance of recurrence"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "recurrence-as-secondary",
+    "recurrence-as-primordial",
+    "recurrence-as-primary",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/14.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 14
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which label belongs at the arrow?",
    "target": "out",
    "options": [
     "Clinical disease",
@@ -2580,14 +4239,143 @@ SINA.lectures["pubhealth1-approaches"] = {
    "answer": 2,
    "why": "The arrow points to: Consequences. Chronic disability, complications, recurrence.",
    "notes": [
-    "Not at the arrow; this is disease with symptoms, diagnosed.",
-    "Not at the arrow; this is vaccines, education, stopping smoking, before disease.",
-    "This is at the arrow: disability, recurrence or death.",
-    "Not at the arrow; this is screening and early care, in the subclinical phase."
-   ]
+    "That is disease with symptoms, diagnosed.",
+    "That is vaccines, education, stopping smoking, before disease.",
+    "",
+    "That is screening and early care, in the subclinical phase."
+   ],
+   "tags": [
+    "natural history - consequences"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "pic-clinical-disease",
+    "pic-primary-prevention",
+    null,
+    "pic-secondary-prevention"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Health promotion was launched by WHO:",
+   "options": [
+    "In 1948, in the WHO Constitution",
+    "In 1984, in the Health for All glossary",
+    "In 1986, at the Ottawa conference",
+    "In 1978, at the Alma-Ata conference"
+   ],
+   "answer": 2,
+   "why": "WHO launched health promotion at the Ottawa conference in 1986, whose charter defines it as the process of enabling people to increase control over their health and its determinants.",
+   "notes": [
+    "The 1948 Constitution gave the WHO definition of health, not health promotion.",
+    "The 1984 Health for All glossary is the source of the WHO definition of disease prevention.",
+    "",
+    "Alma-Ata in 1978 is the declaration on primary health care."
+   ],
+   "tags": [
+    "health promotion - Ottawa 1986"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "ottawa-1948",
+    "ottawa-1984",
+    null,
+    "ottawa-alma-ata"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/16.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 16
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Health promotion is defined as the process of:",
+   "options": [
+    "Enabling people to increase control over their health and its determinants",
+    "Reducing the functional disabilities and recurrences that follow an illness",
+    "Detecting health problems early, before the onset of clinical signs",
+    "Reducing new cases of disease by combating health risk factors"
+   ],
+   "answer": 0,
+   "why": "Ottawa, 1986: health promotion is the process of enabling people to increase control over their health and its determinants. The other aims describe the three levels of disease prevention.",
+   "notes": [
+    "",
+    "Reducing disability and recurrence is tertiary prevention.",
+    "Early detection before clinical signs is secondary prevention.",
+    "Reducing incidence by fighting risk factors is primary prevention."
+   ],
+   "tags": [
+    "health promotion - definition"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "promotion-as-tertiary",
+    "promotion-as-secondary",
+    "promotion-as-primary"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/16.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 16
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which are among the prerequisites for health in the Ottawa Charter?",
+   "options": [
+    "Peace",
+    "A stable ecosystem",
+    "Social justice and equity",
+    "Access to specialist doctors",
+    "Sustainable resources"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The fundamental conditions and resources for health are peace, shelter, education, food, income, a stable ecosystem, sustainable resources, social justice and equity. Improvement in health requires a secure foundation in these prerequisites.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Specialist care is not on the list; the prerequisites are basic living conditions, not health services.",
+    ""
+   ],
+   "tags": [
+    "Ottawa Charter - prerequisites for health"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    null,
+    null,
+    "prerequisite-specialists",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/18.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which level of prevention acts at the marked point?",
    "target": "p1",
    "options": [
     "Primary prevention",
@@ -2598,14 +4386,134 @@ SINA.lectures["pubhealth1-approaches"] = {
    "answer": 0,
    "why": "The arrow points to: Primary prevention. Reduces incidence (new cases): immunisation, health education, smoking cessation; the most cost-effective.",
    "notes": [
-    "This is at the arrow: vaccines, education, stopping smoking, before disease.",
-    "Not at the arrow; this is the healthy person exposed to risk.",
-    "Not at the arrow; this is disease with symptoms, diagnosed.",
-    "Not at the arrow; this is disability, recurrence or death."
-   ]
+    "",
+    "That is the healthy person exposed to risk.",
+    "That is disease with symptoms, diagnosed.",
+    "That is disability, recurrence or death."
+   ],
+   "tags": [
+    "primary prevention - timing"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "pic-before-disease",
+    "pic-clinical-disease",
+    "pic-consequences"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Characteristics of health promotion include:",
+   "options": [
+    "A focus on social, behavioural, economic and environmental determinants",
+    "A focus on problems and deficits",
+    "Multiple complementary strategies at individual and community level",
+    "A holistic approach to health"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Health promotion is holistic and participatory, focuses on the determinants of health, social, behavioural, economic and environmental, looks at strengths and advantages and not just problems and deficits, and uses multiple complementary strategies at individual and community level.",
+   "notes": [
+    "",
+    "Health promotion focuses on strengths and advantages, not just on problems and deficits.",
+    "",
+    ""
+   ],
+   "tags": [
+    "health promotion - characteristics"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "promotion-deficits",
+    null,
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which is NOT one of the five strategic pillars of health promotion action?",
+   "options": [
+    "Reorient health services",
+    "Expand screening programmes",
+    "Strengthen community action",
+    "Create supportive environments"
+   ],
+   "answer": 1,
+   "why": "The five Ottawa pillars are: build healthy public policy, create supportive environments, strengthen community action, develop personal skills and reorient health services. Screening is a tool of secondary prevention.",
+   "notes": [
+    "One of the five pillars: services co-produced with citizens.",
+    "",
+    "One of the five pillars: community mobilisation and empowerment.",
+    "One of the five pillars: healthy living and working conditions."
+   ],
+   "tags": [
+    "Ottawa Charter - five pillars"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "pillar-services",
+    null,
+    "pillar-community",
+    "pillar-environments"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/20.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 20
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which are among the four main agents that determine the development of a health-promoting public policy?",
+   "options": [
+    "The public, as consumers, taxpayers and voters",
+    "The media",
+    "Health professionals delivering care",
+    "Politicians, decision-makers and bureaucrats",
+    "Groups that influence policies, such as civil society and lobbies"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Four agents shape a health-promoting public policy: politicians, decision-makers and bureaucrats; groups inside and outside government that influence policies, such as civil society and lobbies; the public, whose opinions affect adoption; and the media, which shape how decision-makers and the public understand the issue.",
+   "notes": [
+    "",
+    "",
+    "The four agents are politicians and bureaucrats, groups that influence policies, the public and the media; care providers are not among them.",
+    "",
+    ""
+   ],
+   "tags": [
+    "healthy public policy - four agents"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    null,
+    "policy-agents-providers",
+    null,
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The arrow marks which element of the prevention model?",
    "target": "p2",
    "options": [
     "Before disease",
@@ -2616,14 +4524,168 @@ SINA.lectures["pubhealth1-approaches"] = {
    "answer": 2,
    "why": "The arrow points to: Secondary prevention. Early detection and intervention before clinical signs: cancer screening, TB skin tests, contact tracing.",
    "notes": [
-    "Not at the arrow; this is the healthy person exposed to risk.",
-    "Not at the arrow; this is disease present but without symptoms.",
-    "This is at the arrow: screening and early care, in the subclinical phase.",
-    "Not at the arrow; this is vaccines, education, stopping smoking, before disease."
-   ]
+    "That is the healthy person exposed to risk.",
+    "That is disease present but without symptoms.",
+    "",
+    "That is vaccines, education, stopping smoking, before disease."
+   ],
+   "tags": [
+    "secondary prevention - timing"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "pic-before-disease",
+    "pic-subclinical-phase",
+    null,
+    "pic-primary-prevention"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "A medical association lobbies members of parliament to vote a tax on sugary drinks. Which tool for building healthy public policy is this?",
+   "options": [
+    "Health impact assessment",
+    "Community mobilisation",
+    "Intersectoral action",
+    "Advocacy"
+   ],
+   "answer": 3,
+   "why": "Advocacy is all the actions implemented to influence a political decision in favour of a cause, an ideology or an orientation.",
+   "notes": [
+    "Health impact assessment anticipates the health effects of a policy or project from outside the health sector.",
+    "Community mobilisation works with community members on their shared concerns.",
+    "Intersectoral action coordinates other sectors to act on determinants of health.",
+    ""
+   ],
+   "tags": [
+    "healthy public policy - advocacy"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "advocacy-as-hia",
+    "advocacy-as-community",
+    "advocacy-as-intersectoral",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/23.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Before a new motorway is approved, a team estimates its likely positive and negative effects on the health of nearby residents. This is:",
+   "options": [
+    "Advocacy",
+    "Public health surveillance",
+    "Health impact assessment",
+    "Intersectoral action"
+   ],
+   "answer": 2,
+   "why": "Health impact assessment is the set of methods, procedures and tools by which the potential health effects, negative or positive, of a policy, programme or project developed outside the health sector are anticipated.",
+   "notes": [
+    "Advocacy tries to influence a political decision in favour of a cause.",
+    "Surveillance collects data systematically to define an existing problem; it does not forecast the effects of a project.",
+    "",
+    "Intersectoral action coordinates sectors to act together on determinants; it does not itself estimate effects."
+   ],
+   "tags": [
+    "healthy public policy - health impact assessment"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "hia-as-advocacy",
+    "hia-as-surveillance",
+    null,
+    "hia-as-intersectoral"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/23.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Creating supportive environments for health:",
+   "options": [
+    "May involve education, transport, housing and agriculture",
+    "Is multidimensional: physical, psychological, organisational",
+    "Is limited to the physical environment",
+    "Aims at conditions that support changes in behaviour"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Healthy living and working conditions are central goals of health promotion. A supportive environment is multidimensional, physical, psychological and organisational, and offers conditions that support behaviour change; the work can involve education, transport, housing, urban development, industry and agriculture.",
+   "notes": [
+    "",
+    "",
+    "The environment is also psychological and organisational, not only physical.",
+    ""
+   ],
+   "tags": [
+    "supportive environments - dimensions"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    null,
+    "environment-physical-only",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In health promotion, the most important characteristic of a community is:",
+   "options": [
+    "A shared sense of affiliation or belonging",
+    "Being registered with the same health centre",
+    "Living within the same administrative district",
+    "Suffering from the same chronic disease"
+   ],
+   "answer": 0,
+   "why": "The most important characteristic of a community is a shared sense of affiliation or belonging among its members. Community development and mobilisation work with members to identify and address their shared concerns, building skills and empowerment.",
+   "notes": [
+    "",
+    "Registration with a facility is administrative, not belonging.",
+    "A shared district does not make a community; belonging does.",
+    "A shared disease defines a patient group, not a community."
+   ],
+   "tags": [
+    "community action - definition of community"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "community-registration",
+    "community-geographic",
+    "community-disease"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/28.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Identify the element at the arrow.",
    "target": "p3",
    "options": [
     "Tertiary prevention",
@@ -2634,127 +4696,50 @@ SINA.lectures["pubhealth1-approaches"] = {
    "answer": 0,
    "why": "The arrow points to: Tertiary prevention. Reduces chronic disability and recurrence: physiotherapy, rehabilitation, reintegration, palliative care, follow-up.",
    "notes": [
-    "This is at the arrow: rehabilitation, palliation, surveillance after diagnosis.",
-    "Not at the arrow; this is screening and early care, in the subclinical phase.",
-    "Not at the arrow; this is disability, recurrence or death.",
-    "Not at the arrow; this is disease present but without symptoms."
-   ]
+    "",
+    "That is screening and early care, in the subclinical phase.",
+    "That is disability, recurrence or death.",
+    "That is disease present but without symptoms."
+   ],
+   "tags": [
+    "tertiary prevention - timing"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "pic-secondary-prevention",
+    "pic-consequences",
+    "pic-subclinical-phase"
+   ],
+   "followUps": {}
   },
   {
-   "q": "A 55-year-old has a mammogram although she feels well. Which level of prevention is this?",
+   "q": "Health workers help residents of a neighbourhood identify their shared concerns and organise to address them. Which Ottawa pillar is this?",
    "options": [
-    "Secondary prevention",
-    "Primary prevention",
-    "Tertiary prevention",
-    "Health promotion"
-   ],
-   "answer": 0,
-   "why": "Screening detects disease early, ideally before clinical signs: secondary prevention.",
-   "notes": [
-    "Early detection is secondary prevention.",
-    "Primary acts before the disease exists.",
-    "Tertiary acts after diagnosis.",
-    "Promotion builds healthy environments."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/10.jpg",
-     "lec": "Public health approaches: prevention and health promotion",
-     "n": 10
-    }
-   ]
-  },
-  {
-   "q": "A former cancer patient has regular check-ups to detect recurrence. Which level of prevention is this?",
-   "options": [
-    "Tertiary prevention",
-    "Primary prevention",
-    "Secondary prevention",
-    "Health promotion"
-   ],
-   "answer": 0,
-   "why": "Tertiary prevention includes the fight against recurrence: surveillance of former cancer patients.",
-   "notes": [
-    "Surveillance against recurrence is tertiary.",
-    "Primary acts before disease.",
-    "Secondary detects first disease early.",
-    "Not promotion."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/14.jpg",
-     "lec": "Public health approaches: prevention and health promotion",
-     "n": 14
-    }
-   ]
-  },
-  {
-   "q": "What does tertiary prevention aim to reduce?",
-   "options": [
-    "The prevalence of chronic disabilities and recurrences",
-    "The incidence of new cases",
-    "The number of people exposed to risk",
-    "The cost of vaccines"
-   ],
-   "answer": 0,
-   "why": "Tertiary prevention reduces the prevalence of chronic disabilities or recurrences, and so functional disabilities.",
-   "notes": [
-    "Disability and recurrences.",
-    "That is primary prevention.",
-    "That is primary prevention.",
-    "Not its aim."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/14.jpg",
-     "lec": "Public health approaches: prevention and health promotion",
-     "n": 14
-    }
-   ]
-  },
-  {
-   "q": "Which are among the prerequisites for health in the Ottawa Charter?",
-   "options": [
-    "Shelter",
-    "Education",
-    "Food and income",
-    "Specialist doctors"
-   ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "why": "Prerequisites: peace, shelter, education, food, income, a stable ecosystem, sustainable resources, social justice and equity.",
-   "notes": [
-    "A prerequisite.",
-    "A prerequisite.",
-    "Prerequisites.",
-    "Not listed as a prerequisite."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/18.jpg",
-     "lec": "Public health approaches: prevention and health promotion",
-     "n": 18
-    }
-   ]
-  },
-  {
-   "q": "Helping community members identify and address their shared concerns belongs to which Ottawa pillar?",
-   "options": [
+    "Develop personal skills",
     "Strengthen community action",
-    "Reorient health services",
     "Build healthy public policy",
-    "Develop personal skills"
+    "Reorient health services"
    ],
-   "answer": 0,
-   "why": "Community development and mobilisation work with members to address shared concerns and build empowerment.",
+   "answer": 1,
+   "why": "Strengthening community action relies on community development and mobilisation: working with community members to help them identify and address their shared concerns, with direct participation and growing empowerment.",
    "notes": [
-    "Community mobilisation.",
-    "Not this pillar.",
-    "Not this pillar.",
-    "Not this pillar."
+    "Personal skills build individual abilities such as health literacy.",
+    "",
+    "Healthy public policy acts through policies, regulations and decisions of administrations.",
+    "Reorienting services rebalances responsibility between professionals and citizens."
+   ],
+   "tags": [
+    "community action - mobilisation"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "community-as-skills",
+    null,
+    "community-as-policy",
+    "community-as-services"
    ],
    "slides": [
     {
@@ -2762,71 +4747,108 @@ SINA.lectures["pubhealth1-approaches"] = {
      "lec": "Public health approaches: prevention and health promotion",
      "n": 28
     }
-   ]
+   ],
+   "followUps": {}
   },
   {
-   "q": "What is advocacy in building healthy public policy?",
+   "q": "A man understands the link between smoking and cancer risk and recognises the basic symptoms of a chronic disease, so he seeks care when needed. Which pillar does this reflect?",
    "options": [
-    "Actions to influence a political decision in favour of a cause",
-    "Treating patients in clinics",
-    "Measuring incidence",
-    "Screening the population"
+    "Strengthen community action",
+    "Create supportive environments",
+    "Reorient health services",
+    "Develop personal skills"
    ],
-   "answer": 0,
-   "why": "Advocacy is all the actions implemented to influence a political decision in favour of a cause, an ideology or an orientation.",
+   "answer": 3,
+   "why": "Developing personal skills includes health literacy: being able to find, understand and use health information and services, which helps prevent health problems and manage them better.",
    "notes": [
-    "Influencing political decisions.",
-    "Not care.",
-    "Not measurement.",
-    "Not screening."
+    "Community action works with a group on shared concerns.",
+    "Supportive environments change living and working conditions, not individual knowledge.",
+    "Reorienting services changes how services are organised and shared with citizens.",
+    ""
+   ],
+   "tags": [
+    "personal skills - health literacy"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "literacy-as-community",
+    "literacy-as-environment",
+    "literacy-as-services",
+    null
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/23.jpg",
+     "src": "files/slides/pubhealth1-approaches/31.jpg",
      "lec": "Public health approaches: prevention and health promotion",
-     "n": 23
+     "n": 31
     }
-   ]
+   ],
+   "followUps": {}
   },
   {
-   "q": "Why are social inequalities in health addressed through intersectoral action?",
+   "q": "Reorienting health services means:",
    "options": [
-    "They mostly come from social determinants outside the care and prevention system",
-    "Hospitals cause them",
-    "They are genetic",
-    "They cannot be changed"
+    "Sharing responsibility so that care is co-produced with citizens",
+    "Giving health professionals more control over the treatment choices made",
+    "Expanding vertical disease programmes run by specialists",
+    "Concentrating resources on hospital curative services"
    ],
    "answer": 0,
-   "why": "Social inequalities in health are essentially the result of social determinants outside the care and prevention system, so other sectors must act.",
+   "why": "Reorienting health services rebalances responsibilities between professionals and citizens, through information and education, so people gain control over their health; the service becomes co-produced, giving patients a voice, access to their file and a say in decisions and organisation.",
    "notes": [
-    "Their causes lie outside the health sector.",
-    "Not the main cause.",
-    "Not genetic.",
-    "They can be reduced."
+    "",
+    "Reorientation gives citizens, not professionals, a greater share of control over their health.",
+    "Vertical programmes belong to the disease prevention model; reorientation refocuses services on the whole of a person's needs.",
+    "Reorientation refocuses services on the totality of a person's needs, not on hospital curative care."
    ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-approaches/23.jpg",
-     "lec": "Public health approaches: prevention and health promotion",
-     "n": 23
-    }
-   ]
+   "tags": [
+    "reorient health services - co-production"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    null,
+    "reorient-professional-control",
+    "reorient-vs-vertical",
+    "reorient-vs-hospital"
+   ],
+   "followUps": {}
   },
   {
-   "q": "How does health promotion differ from disease prevention?",
+   "q": "Which features describe disease prevention rather than health promotion?",
    "options": [
-    "Promotion uses a bio-psycho-social model and a horizontal approach by living environments",
-    "Promotion is vertical, by programmes",
-    "Promotion treats the population as an object",
-    "Promotion focuses only on individual responsibility"
+    "Horizontal approach by living environments",
+    "Bio-psycho-social model",
+    "Biomedical and epidemiological model",
+    "Vertical approach by programmes",
+    "Focus on risk factors"
    ],
-   "answer": 0,
-   "why": "Prevention: biomedical model, vertical programmes, population as object, risk factors. Promotion: bio-psycho-social model, horizontal approach, population as subject, determinants.",
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Disease prevention follows a biomedical and epidemiological model, a vertical approach by programmes, a population taken as object, risk factors and individual responsibility. Health promotion follows a bio-psycho-social model, a horizontal approach by living environments, a population taken as subject, and health determinants.",
    "notes": [
-    "This describes promotion.",
-    "That is prevention.",
-    "That is prevention.",
-    "That is prevention."
+    "A horizontal approach by living environments belongs to health promotion.",
+    "The bio-psycho-social model belongs to health promotion.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "prevention vs promotion - comparison"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "horizontal-as-prevention",
+    "biopsychosocial-as-prevention",
+    null,
+    null,
+    null
    ],
    "slides": [
     {
@@ -2834,7 +4856,37 @@ SINA.lectures["pubhealth1-approaches"] = {
      "lec": "Public health approaches: prevention and health promotion",
      "n": 34
     }
-   ]
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The effectiveness of the health promotion approach is judged:",
+   "options": [
+    "Over the short term, by the fall in the incidence of disease",
+    "By the gain in life expectancy alone",
+    "Over the long term, by quality of life beyond disease",
+    "By the number of people screened each year"
+   ],
+   "answer": 2,
+   "why": "Health promotion and the social determinants of health are the major issues for the future of public health; their effectiveness is conceived over the long term, by emphasising quality of life beyond disease and not just life expectancy.",
+   "notes": [
+    "Its effectiveness is conceived over the long term.",
+    "Quality of life counts, not just life expectancy.",
+    "",
+    "Screening counts measure secondary prevention activity."
+   ],
+   "tags": [
+    "health promotion - effectiveness"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "promotion-short-term",
+    "promotion-life-expectancy",
+    null,
+    "promotion-screening"
+   ],
+   "followUps": {}
   }
  ],
  "cards": [
@@ -2973,7 +5025,12 @@ SINA.lectures["pubhealth1-approaches"] = {
    "url": "https://www.who.int/health-topics/health-promotion"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 0.8,
+  "target": 37,
+  "styleNote": "Public health mock and exam: short stems ending in a colon or a question, 4 or 5 options, mostly choose-all with one to four right; wrong options move an intervention to the wrong level of prevention or put a prevention feature under health promotion. Asked here: goal of primary prevention, tertiary prevention examples, characteristics of health promotion, equity."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["pubhealth1-indicators"] = {
@@ -2987,28 +5044,28 @@ SINA.lectures["pubhealth1-indicators"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>A <strong>health indicator</strong> is a <strong>quantitative measure</strong> reflecting a health condition, trend or factor in a population, used to describe how healthy it is, show changes over time, and assess programmes and policies (e.g. incidence, proportion of children immunised). Domains (WHO 100 core indicators): <strong>health status</strong> (life expectancy, malaria mortality), <strong>risk factors</strong> (stunting under 5, safe sanitation), <strong>service coverage</strong> (antenatal coverage, TB case detection), <strong>health systems</strong> (hospital bed density, health expenditure as % of GDP). They let us monitor health, plan and allocate resources, evaluate programmes and compare across time and place.</p>"
+   "title": "Health indicators: definition, uses and domains",
+   "html": "<p>A <strong>health indicator</strong> is a <strong>quantitative measure</strong> (a variable) that reflects a health condition, trend or factor in a <strong>population</strong>. It describes how healthy a population is at a given time, shows changes over time and assesses how well programmes or policies perform; e.g. the number of new cases of a disease (incidence) or the proportion of children immunised.</p><p>Collected and used regularly, indicators: (1) <strong>monitor the health status</strong> of populations (who is dying, from what, who is ill); (2) give <strong>evidence for planning and resource allocation</strong> (a region with high infant mortality can be targeted); (3) <strong>evaluate policies and programmes</strong> (did incidence fall, did coverage improve?); (4) allow <strong>comparison across time and place</strong>. They describe and monitor; they neither diagnose individuals nor prove causation.</p><table><tr><th>Domain (WHO 100 core indicators)</th><th>Examples</th></tr><tr><td><strong>Health status</strong></td><td>Life expectancy at birth; malaria mortality rate</td></tr><tr><td><strong>Risk factors</strong></td><td>Children under 5 who are stunted; population using safely managed sanitation</td></tr><tr><td><strong>Service coverage</strong></td><td>Antenatal coverage; tuberculosis case detection rate</td></tr><tr><td><strong>Health systems</strong></td><td>Hospital bed density; current health expenditure as % of GDP</td></tr></table><p>Beyond the slides, for past-exam items: <strong>resource</strong> indicators count inputs (doctors per 1,000 inhabitants); <strong>quality-of-care</strong> indicators measure what happens to patients because of care (nosocomial infections, post-surgery complications, hospital readmissions); <strong>outcome</strong> indicators measure health results (under-five mortality, years lived with disability). Maternal mortality is expressed per 100,000 live births. Slide 2 promises five characteristics of good indicators that the deck never lists.</p>"
   },
   {
    "id": "s1",
    "title": "Metrics and key terms",
-   "html": "<p>Metrics: <strong>counts</strong>, <strong>calculations</strong> (percentages, rates, ratios), <strong>indices and composite measures</strong> (e.g. DALY: disability-adjusted life years) and <strong>thresholds</strong>. <strong>Exposure</strong> (risk factor, independent variable: smoking) vs <strong>disease</strong> (outcome, dependent variable: lung cancer). The <strong>population at risk</strong> must be estimated correctly (e.g. only women for cervical cancer). <strong>Proportion</strong>: unitless fraction with a characteristic (prevalence). <strong>Rate</strong>: speed of occurrence over time (incidence). <strong>Ratio</strong>: one quantity divided by another (male:female 12:11). Example rate: 9 diabetes cases in 3,000 people over 2 years = 9 / (3,000 × 2) = <strong>1.5 per 1,000 person-years</strong>.</p>"
+   "html": "<table><tr><th>Metric</th><th>Example</th></tr><tr><td><strong>Counts</strong></td><td>Number of providers trained</td></tr><tr><td><strong>Calculations</strong>: percentages, rates, ratios</td><td>% of facilities with a trained provider</td></tr><tr><td><strong>Indices, composite measures</strong></td><td>Infection-control index; <strong>DALY</strong>, disability-adjusted life years</td></tr><tr><td><strong>Thresholds</strong></td><td>Presence or absence; a predetermined level or standard</td></tr></table><p><strong>Exposure</strong>: the risk factor or potential determinant, the <strong>independent variable</strong> (smoking). <strong>Disease</strong>: the outcome after exposure, death or disability included, the <strong>dependent variable</strong> (lung cancer). The <strong>population at risk</strong> must be estimated correctly: only people who could develop the disease, so for carcinoma of the cervix only women, without existing cases (the slide 9 figure is missing).</p><table><tr><th>Measure</th><th>Meaning</th><th>Example</th></tr><tr><td><strong>Proportion</strong></td><td>Unitless fraction or % of a population with a characteristic</td><td>Prevalence</td></tr><tr><td><strong>Rate</strong></td><td>How fast disease occurs, with a time specification</td><td>Incidence: 9 diabetes cases in 3,000 people at risk over 2 years = 9 / (3,000 × 2) = <strong>1.5 per 1,000 person-years</strong></td></tr><tr><td><strong>Ratio</strong></td><td>One quantity divided by another, a to b or a:b</td><td>Male to female, waist to hip; 12 boys to 11 girls = 24:22 = 120:110</td></tr></table>"
   },
   {
    "id": "s2",
    "title": "Prevalence",
-   "html": "<p>The frequency of <strong>existing cases</strong> in a population at a given time: useful to assess needs for prevention, care and service planning, especially for conditions with gradual onset. <strong>Point prevalence</strong>: at one moment (80 of 1,000 mothers say their child has diarrhoea today = 8%). <strong>Period prevalence</strong>: over a period, e.g. annual or <strong>lifetime prevalence</strong> ('Have you ever had asthma?' 100/1,000 = 10%). Unspecified prevalence usually means point prevalence. Example: 400 of 5,000 dorm students had flu during winter term = 8%.</p>"
+   "html": "<p><strong>Incidence</strong> is the rate of occurrence of <strong>new cases</strong> arising in a given period in a specified population; <strong>prevalence</strong> is the frequency of <strong>existing cases</strong> in a defined population at a given point in time. Prevalence helps assess the need for preventive action and healthcare and to <strong>plan health services</strong>, and suits conditions with <strong>gradual onset</strong>. Period prevalence = old and new cases over the period / mid-year population.</p><table><tr><th>Type</th><th>Definition</th><th>Example</th></tr><tr><td><strong>Point prevalence</strong> (the default when the type is not stated)</td><td>Existing cases at one moment</td><td>'Does your child have diarrhoea today?' 80 of 1,000 mothers say yes = <strong>8%</strong></td></tr><tr><td><strong>Period prevalence</strong></td><td>Proportion with the disease over a specified period: annual, lifetime</td><td>'Have you ever had asthma?' about 100 of 1,000 = <strong>10%</strong>, a <strong>lifetime prevalence</strong>; 400 of 5,000 dorm students had flu during winter term 2018 = <strong>8%</strong></td></tr></table>"
   },
   {
    "id": "s3",
-   "title": "Incidence",
-   "html": "<p>The number of <strong>new cases</strong> in a specified period in a <strong>population at risk</strong> (those already ill are excluded from the denominator). <strong>Cumulative incidence</strong> (risk, incidence proportion): new cases / population at risk at the start; needs follow-up of a closed cohort; e.g. 50 breast cancers among 10,000 women over 40 in a year = <strong>5 per 1,000</strong>. <strong>Incidence rate</strong> (incidence density): new cases / sum of disease-free <strong>person-time</strong>; e.g. 274 strokes in 908,447 person-years = <strong>30.2 per 100,000 person-years</strong> (cumulative incidence in the same cohort of 118,539 women = 2.3 per 1,000). When disease is rare (under 5%), incidence rate ≈ incidence proportion. <strong>Relationship</strong>: in a stable situation, prevalence ≈ incidence × duration; <strong>longer disease duration means higher prevalence</strong>.</p>"
+   "title": "Incidence and its link with prevalence",
+   "html": "<p><strong>Incidence</strong> counts <strong>new cases</strong> in a specified period in a <strong>population at risk</strong>, the rate at which new events occur, taking account of the disease-free time during which people are at risk. People who already have the disease are <strong>excluded from the denominator</strong>, as they are not at risk.</p><table><tr><th></th><th>Cumulative incidence</th><th>Incidence rate</th></tr><tr><td>Other names</td><td><strong>Risk</strong>, average risk, incidence proportion</td><td><strong>Incidence density</strong>, average hazard</td></tr><tr><td>Formula</td><td>New cases / population at risk at the start</td><td>Number of onsets / <strong>sum of disease-free person-time</strong></td></tr><tr><td>Conditions</td><td>Closed populations (cohorts) only; needs follow-up; denominator may change as people fall ill</td><td>Each person adds time until disease develops or follow-up is lost</td></tr><tr><td>Stroke cohort, 118,539 women, 8 years</td><td>274 / 118,539 = <strong>2.3 per 1,000</strong></td><td>274 / 908,447 person-years = <strong>30.2 per 100,000 person-years</strong></td></tr></table><p>Person-time example: four people followed for up to 5 years, one stays well 5 years, one falls ill at 2, one is lost at 3, one stays well 5: 5 + 2 + 3 + 5 = 15 person-years, 1 case, so 1 per 15 person-years. When a disease is <strong>rare</strong> (incidence proportion <strong>under 5%</strong>), incidence rate ≈ incidence proportion.</p><p>Example: 50 breast cancers in 2010 among 10,000 women over 40 in city X = <strong>5 per 1,000</strong>. Slide error: slide 22 calls 50/10,000 an 'incidence rate'; with women, not person-time, as denominator it is a cumulative incidence.</p><p><strong>Relationship</strong> (bathtub model: incidence flows in, prevalence is the water level, recovery and death flow out): <strong>prevalence ≈ incidence × duration</strong> in a stable situation. Higher incidence gives higher prevalence; a longer duration (patients kept alive but not cured) raises prevalence; with short illness and quick recovery prevalence may not change. E.g. 10 per 1,000 per year × 3 years = 30 per 1,000.</p>"
   },
   {
    "id": "s4",
    "title": "Mortality measures",
-   "html": "<p><strong>Crude mortality rate</strong>: all-cause deaths / mid-period population (USA 2003: 2,419,921 / 290,809,777 × 100,000 = <strong>832.1 per 100,000</strong>). <strong>Cause-specific mortality rate</strong>: deaths from one cause / population (accidents, USA 2003: 37.2 per 100,000). <strong>Case fatality</strong>: proportion of <strong>cases</strong> of a disease who die within a specified time, a measure of <strong>severity</strong>, usually a percentage. Indicators guide evidence-based decisions, policy and resource allocation, and track progress toward health goals.</p>"
+   "html": "<table><tr><th>Measure</th><th>Formula</th><th>Example</th></tr><tr><td><strong>Crude mortality rate</strong></td><td>Deaths from all causes in a period / persons at risk of dying in the same period, × 10<sup>n</sup></td><td>USA 2003: 2,419,921 / 290,809,777 × 100,000 = <strong>832.1 per 100,000</strong></td></tr><tr><td><strong>Cause-specific mortality rate</strong></td><td>Deaths from one cause / population at the <strong>midpoint</strong> of the period</td><td>USA 2003 accidents: 108,256 deaths = <strong>37.2 per 100,000</strong></td></tr><tr><td><strong>Case fatality</strong></td><td>Deaths among diagnosed cases in a period / diagnosed cases in the same period × 100</td><td>30 deaths among 400 cases = <strong>7.5%</strong></td></tr></table><p>Case fatality measures disease <strong>severity</strong> and is usually a percentage. Deaths from one cause divided by all deaths is the share of deaths, not a mortality rate.</p>"
   }
  ],
  "exam": [
@@ -3038,8 +5095,8 @@ SINA.lectures["pubhealth1-indicators"] = {
       "Incidence: new cases",
       "per period (inflow)"
      ],
-     "lx": 380.0,
-     "ly": 48.0
+     "lx": 380,
+     "ly": 48
     },
     "prev": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"130\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -3047,8 +5104,8 @@ SINA.lectures["pubhealth1-indicators"] = {
       "Prevalence: existing",
       "cases (the water level)"
      ],
-     "lx": 380.0,
-     "ly": 158.0
+     "lx": 380,
+     "ly": 158
     },
     "cure": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"80\" y=\"250\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -3056,8 +5113,8 @@ SINA.lectures["pubhealth1-indicators"] = {
       "Cure",
       "(outflow)"
      ],
-     "lx": 160.0,
-     "ly": 278.0
+     "lx": 160,
+     "ly": 278
     },
     "death": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"520\" y=\"250\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -3065,8 +5122,8 @@ SINA.lectures["pubhealth1-indicators"] = {
       "Death",
       "(outflow)"
      ],
-     "lx": 600.0,
-     "ly": 278.0
+     "lx": 600,
+     "ly": 278
     },
     "dur": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"280\" y=\"250\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -3074,16 +5131,16 @@ SINA.lectures["pubhealth1-indicators"] = {
       "P ≈ I × duration",
       "(stable situation)"
      ],
-     "lx": 380.0,
-     "ly": 278.0
+     "lx": 380,
+     "ly": 278
     }
    },
    "arrows": {
     "inc": [
      {
       "t": [
-       280.0,
-       28.0
+       280,
+       28
       ],
       "d": [
        -70,
@@ -3095,8 +5152,8 @@ SINA.lectures["pubhealth1-indicators"] = {
     "prev": [
      {
       "t": [
-       280.0,
-       138.0
+       280,
+       138
       ],
       "d": [
        -70,
@@ -3108,8 +5165,8 @@ SINA.lectures["pubhealth1-indicators"] = {
     "cure": [
      {
       "t": [
-       80.0,
-       258.0
+       80,
+       258
       ],
       "d": [
        -70,
@@ -3121,8 +5178,8 @@ SINA.lectures["pubhealth1-indicators"] = {
     "death": [
      {
       "t": [
-       520.0,
-       258.0
+       520,
+       258
       ],
       "d": [
        -70,
@@ -3134,8 +5191,8 @@ SINA.lectures["pubhealth1-indicators"] = {
     "dur": [
      {
       "t": [
-       280.0,
-       258.0
+       280,
+       258
       ],
       "d": [
        -70,
@@ -3202,368 +5259,635 @@ SINA.lectures["pubhealth1-indicators"] = {
  },
  "mcqs": [
   {
+   "q": "Health system effectiveness (outcomes) can be measured by the following indicators:",
+   "options": [
+    "Under five Infant mortality",
+    "Years lived with disability, YLD",
+    "Hospital Readmission rates",
+    "Maternal deaths per 100,000 still birth",
+    "Number of doctors per 1000 inhabitants"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The slides do not classify outcome versus quality indicators; this item follows the exam's correction. Outcome indicators measure the health results of the system: mortality, such as under-five and maternal mortality, and disability, measured by the YLD, one part of the DALY. Doctors per 1,000 inhabitants is a resource input, like hospital bed density in the slides' health systems domain. Readmission rates measure quality of care, which the same exam lists among the outputs of a health system, not its outcomes. The maternal deaths statement is written per 100,000 still births: the standard denominator is 100,000 live births, but the correction counts the statement as right, since maternal mortality is an outcome. The key first given here left it out, and that was wrong.",
+   "notes": [
+    "",
+    "",
+    "Readmission rates measure the quality of care, an output of the health system, not a health outcome.",
+    "",
+    "Doctors per 1,000 inhabitants measure health system resources, an input like hospital bed density."
+   ],
+   "tags": [
+    "health system - outcome indicators"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "miss": [
+    null,
+    null,
+    "readmission-as-outcome",
+    null,
+    "resources-as-outcome"
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Quality of care can be measured by the following indicators",
+   "options": [
+    "Rate of post-surgery complications",
+    "Hospital Readmission rate",
+    "Rate of nosocomial infections",
+    "Number of doctors per 1000 inhabitants",
+    "None of above"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The slides do not list quality-of-care indicators; this item uses the standard framework. Quality-of-care indicators measure what happens to patients because of the care they receive: readmissions, hospital-acquired infections and complications after surgery. The number of doctors per inhabitant measures resources available, not the quality of what is delivered.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Doctors per 1,000 inhabitants is a resource or density indicator of the health system, like hospital bed density.",
+    "Three of the indicators listed do measure quality of care."
+   ],
+   "tags": [
+    "quality of care - indicators"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "miss": [
+    null,
+    null,
+    null,
+    "density-as-quality",
+    "none-of-above"
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
    "q": "A health indicator is:",
    "options": [
-    "A treatment",
-    "A diagnosis",
-    "A qualitative opinion",
-    "A quantitative health measure"
+    "A treatment target that a doctor sets for one patient's future health status",
+    "A quantitative measure reflecting a health condition or trend in a population",
+    "An expert's qualitative opinion on the overall health of a whole population",
+    "A clinical sign used to establish a health diagnosis in one individual patient"
    ],
-   "answer": 3,
-   "why": "Used to describe, monitor and evaluate.",
+   "answer": 1,
+   "why": "A health indicator is a quantitative measure, a variable, that reflects a health condition, trend or factor in a population. It describes how healthy a population is, shows changes over time and assesses how programmes or policies perform; for example incidence or the proportion of children immunised.",
+   "notes": [
+    "A treatment target concerns one patient's care, not population health.",
+    "",
+    "Indicators are quantitative measures, not qualitative opinions.",
+    "Indicators describe populations, not the diagnosis of an individual."
+   ],
+   "tags": [
+    "health indicator - definition"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    "indicator-treatment",
+    null,
+    "indicator-qualitative",
+    "indicator-individual"
+   ],
    "slides": [
     {
      "src": "files/slides/pubhealth1-indicators/03.jpg",
-     "lec": "Health indicators and measures of",
+     "lec": "Health indicators and measures of disease frequency",
      "n": 3
-    },
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Collected and used regularly, health indicators allow us to:",
+   "options": [
+    "Prove that an exposure causes a disease",
+    "Evaluate policies and programmes",
+    "Provide evidence for planning and resource allocation",
+    "Compare health across time and place",
+    "Monitor the health status of populations"
+   ],
+   "answers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Indicators monitor who is ill and dying and from what, give evidence for planning and allocating resources, for example targeting a region with high infant mortality, evaluate whether policies and programmes worked, and allow comparison across time and place.",
+   "notes": [
+    "Indicators describe and monitor populations; proving that an exposure causes a disease needs analytic study designs.",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "health indicators - uses"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    "indicator-proves-causation",
+    null,
+    null,
+    null,
+    null
+   ],
+   "slides": [
     {
      "src": "files/slides/pubhealth1-indicators/05.jpg",
-     "lec": "Health indicators and measures of",
+     "lec": "Health indicators and measures of disease frequency",
      "n": 5
     }
    ],
-   "notes": [
-    "A treatment is not a measure.",
-    "A diagnosis is about one patient.",
-    "An indicator is measurable, not an opinion.",
-    "A quantitative measure of a health dimension."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Hospital bed density belongs to which domain?",
+   "q": "Which indicators belong to the health status domain?",
    "options": [
-    "Health systems",
-    "Health status",
-    "Service coverage",
-    "Risk factors"
+    "Hospital bed density",
+    "Malaria mortality rate",
+    "Life expectancy at birth",
+    "Children under 5 who are stunted",
+    "Antenatal coverage"
    ],
-   "answer": 0,
-   "why": "Also health expenditure as % of GDP.",
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "WHO core indicator domains: health status, such as life expectancy at birth and malaria mortality; risk factors, such as stunting under 5 and safely managed sanitation; service coverage, such as antenatal coverage and tuberculosis case detection; health systems, such as hospital bed density and health expenditure as a share of GDP.",
+   "notes": [
+    "Bed density measures health system resources: health systems.",
+    "",
+    "",
+    "Stunting is listed under risk factors.",
+    "Antenatal coverage measures use of services: service coverage."
+   ],
+   "tags": [
+    "indicator domains - health status"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "miss": [
+    "system-as-status",
+    null,
+    null,
+    "risk-as-status",
+    "coverage-as-status"
+   ],
    "slides": [
     {
      "src": "files/slides/pubhealth1-indicators/04.jpg",
-     "lec": "Health indicators and measures of",
+     "lec": "Health indicators and measures of disease frequency",
      "n": 4
     }
    ],
+   "followUps": {}
+  },
+  {
+   "q": "The tuberculosis case detection rate belongs to which indicator domain?",
+   "options": [
+    "Service coverage",
+    "Health status",
+    "Health systems",
+    "Risk factors"
+   ],
+   "answer": 0,
+   "why": "Service coverage indicators measure how far services reach the people who need them: antenatal coverage and the tuberculosis case detection rate.",
    "notes": [
-    "Beds measure the health system's resources.",
-    "Health status is mortality and morbidity.",
-    "Coverage is the use of services.",
-    "Risk factors are exposures."
-   ]
+    "",
+    "Health status covers life expectancy and mortality, such as malaria mortality.",
+    "Health systems cover resources and spending, such as bed density and health expenditure.",
+    "Risk factors cover stunting and access to safe sanitation."
+   ],
+   "tags": [
+    "indicator domains - service coverage"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "miss": [
+    null,
+    "coverage-as-status",
+    "coverage-as-system",
+    "coverage-as-risk"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/04.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The DALY, disability-adjusted life years, is an example of which type of indicator metric?",
+   "options": [
+    "A simple count",
+    "A threshold",
+    "A ratio of two quantities",
+    "An index or composite measure"
+   ],
+   "answer": 3,
+   "why": "Indicator metrics are counts, such as the number of providers trained; calculations, percentages, rates and ratios; indices and composite measures, such as an infection-control index or the DALY; and thresholds, presence or absence or a predetermined level.",
+   "notes": [
+    "A count is a single number, such as providers trained; the DALY combines several components.",
+    "A threshold is presence, absence or a predetermined level or standard.",
+    "A ratio divides one quantity by another; the DALY combines several measures into one.",
+    ""
+   ],
+   "tags": [
+    "indicator metrics - composite index"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "daly-count",
+    "daly-threshold",
+    "daly-ratio",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/07.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In a study of smoking and lung cancer, lung cancer is:",
+   "options": [
+    "The exposure, an independent variable",
+    "The population at risk",
+    "The outcome, a dependent variable",
+    "The person-time of observation"
+   ],
+   "answer": 2,
+   "why": "The exposure is the risk factor or potential determinant, the independent variable, such as smoking. The disease is the outcome after exposure, including death or disability, the dependent variable, such as lung cancer.",
+   "notes": [
+    "Smoking is the exposure and independent variable here.",
+    "The population at risk is the group who could develop the disease, the denominator.",
+    "",
+    "Person-time is the disease-free observation time, a denominator for incidence rates."
+   ],
+   "tags": [
+    "exposure vs disease - variables"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "outcome-as-exposure",
+    "outcome-as-population",
+    null,
+    "outcome-as-person-time"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/08.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "To measure the frequency of carcinoma of the cervix, the denominator should be:",
+   "options": [
+    "Women at risk of developing the disease",
+    "Women who already have the carcinoma",
+    "The whole population, men and women",
+    "Everyone who attended a screening clinic"
+   ],
+   "answer": 0,
+   "why": "Measures of disease frequency depend on a correct estimate of the population at risk: only people who could develop the disease belong in the denominator, so for cervical carcinoma men, and women who already have the disease, are left out.",
+   "notes": [
+    "",
+    "Existing cases are no longer at risk of becoming new cases.",
+    "Men cannot develop cervical carcinoma, so they are not at risk.",
+    "Screening attenders are a selected group, not the population at risk."
+   ],
+   "tags": [
+    "population at risk - denominator"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    null,
+    "at-risk-includes-cases",
+    "at-risk-whole-population",
+    "at-risk-screened"
+   ],
+   "followUps": {}
   },
   {
    "q": "Prevalence is best described as a:",
    "options": [
-    "Ratio",
-    "Count only",
+    "Simple count",
+    "Proportion",
     "Rate",
-    "Proportion"
+    "Ratio"
    ],
-   "answer": 3,
-   "why": "Unitless fraction of existing cases.",
+   "answer": 1,
+   "why": "A proportion is a unitless fraction of a population with an illness or characteristic, such as prevalence. A rate tells how fast disease occurs, with a time specification, such as incidence. A ratio divides one quantity by another, such as male to female.",
+   "notes": [
+    "A count alone has no denominator; prevalence divides cases by the population.",
+    "",
+    "A rate includes time: how fast new cases occur, as incidence does.",
+    "A ratio compares two separate quantities, such as boys to girls."
+   ],
+   "tags": [
+    "proportion vs rate vs ratio - prevalence"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "prevalence-as-count",
+    null,
+    "prevalence-as-rate",
+    "prevalence-as-ratio"
+   ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/03.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 3
-    },
-    {
      "src": "files/slides/pubhealth1-indicators/10.jpg",
-     "lec": "Health indicators and measures of",
+     "lec": "Health indicators and measures of disease frequency",
      "n": 10
     }
    ],
-   "notes": [
-    "A ratio compares two separate quantities.",
-    "It is a count divided by the population.",
-    "A rate has time in its denominator.",
-    "Cases divided by the population at the same time."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Incidence measures:",
+   "q": "Which of these measures are ratios?",
    "options": [
-    "Cured cases",
-    "New cases among those at risk",
-    "Deaths",
-    "All existing cases"
+    "New stroke cases per 100,000 person-years",
+    "Share of mothers reporting diarrhoea in their child today",
+    "Waist circumference divided by hip circumference",
+    "Number of boys compared with number of girls in a class"
    ],
-   "answer": 1,
-   "why": "Existing cases define prevalence.",
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "A ratio divides one quantity by another separate one, written a to b or a:b, such as male to female or waist to hip; 12 boys to 11 girls could be 24 to 22 or 120 to 110. A proportion is a fraction of a population with a characteristic; a rate adds time.",
+   "notes": [
+    "This is a rate: new cases over person-time, an incidence rate.",
+    "This is a proportion: cases among all mothers questioned, a point prevalence.",
+    "",
+    ""
+   ],
+   "tags": [
+    "proportion vs rate vs ratio - ratio examples"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "rate-as-ratio",
+    "proportion-as-ratio",
+    null,
+    null
+   ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/13.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 13
+     "src": "files/slides/pubhealth1-indicators/10.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 10
     }
    ],
-   "notes": [
-    "Cured cases leave the prevalence.",
-    "New cases in people at risk over a period.",
-    "Deaths are mortality.",
-    "All existing cases is prevalence."
-   ]
+   "followUps": {}
   },
   {
-   "q": "9 diabetes cases occur among 3,000 people followed for 2 years. The incidence rate is:",
+   "q": "In a population of 3,000 people at risk, 9 cases of diabetes are diagnosed over two years. The rate is:",
    "options": [
-    "0.3 per 1,000",
-    "1.5 per 1,000 person-years",
-    "9 per 1,000",
-    "3 per 1,000 person-years"
+    "3 per 1,000 person-years",
+    "15 per 1,000 person-years",
+    "0.75 per 1,000 person-years",
+    "1.5 per 1,000 person-years"
    ],
-   "answer": 1,
-   "why": "9 / 6,000 person-years.",
+   "answer": 3,
+   "why": "A rate includes time: 9 / (3,000 × 2 years) = 9 / 6,000 person-years = 0.0015, that is 1.5 cases per 1,000 person-years.",
+   "notes": [
+    "9 / 3,000 = 3 per 1,000 ignores the two years of follow-up.",
+    "A decimal slip: 0.0015 is 1.5, not 15, per 1,000.",
+    "Dividing by the two years twice halves the true value.",
+    ""
+   ],
+   "tags": [
+    "rate - person-years calculation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "rate-ignores-time",
+    "rate-decimal-slip",
+    "rate-double-division",
+    null
+   ],
    "slides": [
     {
      "src": "files/slides/pubhealth1-indicators/11.jpg",
-     "lec": "Health indicators and measures of",
+     "lec": "Health indicators and measures of disease frequency",
      "n": 11
-    },
-    {
-     "src": "files/slides/pubhealth1-indicators/25.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 25
     }
    ],
-   "notes": [
-    "Too low.",
-    "9 / (3,000 × 2) = 1.5 per 1,000 person-years.",
-    "Ignores the 2 years of follow-up.",
-    "The calculation does not give this."
-   ]
+   "followUps": {}
   },
   {
-   "q": "'Have you ever had asthma?' measures:",
+   "q": "Four disease-free people are followed for up to 5 years. A stays well for 5 years; B develops the disease after 2 years; C is lost to follow-up after 3 years; D stays well for 5 years. The incidence rate is:",
    "options": [
-    "Incidence",
-    "Case fatality",
-    "Lifetime prevalence",
-    "Point prevalence"
+    "1 case per 4 persons",
+    "2 cases per 15 person-years",
+    "1 case per 15 person-years",
+    "1 case per 20 person-years"
    ],
    "answer": 2,
-   "why": "A period prevalence.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-indicators/17.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 17
-    }
-   ],
+   "why": "Each person contributes disease-free time until the disease develops or follow-up is lost: 5 + 2 + 3 + 5 = 15 person-years. There is 1 onset, so the incidence rate is 1 per 15 person-years.",
    "notes": [
-    "Incidence counts only new cases in a period.",
-    "Case fatality is deaths among cases.",
-    "Anyone who has ever had it: lifetime prevalence.",
-    "Point prevalence is at one moment."
-   ]
-  },
-  {
-   "q": "80 of 1,000 mothers say their child has diarrhoea today. This is:",
-   "options": [
-    "Incidence of 8%",
-    "Point prevalence of 8%",
-    "Period prevalence of 80%",
-    "Case fatality of 8%"
+    "Dividing by persons ignores time: that is a risk, not a rate.",
+    "C was lost to follow-up, not a new case: only B is an onset.",
+    "",
+    "Counting 5 years for everyone adds time after B fell ill and after C was lost."
    ],
-   "answer": 1,
-   "why": "At one moment.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-indicators/16.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 16
-    }
+   "tags": [
+    "incidence rate - person-time"
    ],
-   "notes": [
-    "Not new cases over a period.",
-    "80 / 1,000 at one moment = 8% point prevalence.",
-    "It is at one point, and 8% not 80%.",
-    "Not deaths."
-   ]
-  },
-  {
-   "q": "Who is excluded from the denominator of incidence?",
-   "options": [
-    "Existing cases",
-    "Children",
-    "Healthy people",
-    "Men"
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "rate-as-risk",
+    "lost-as-case",
+    null,
+    "person-time-full"
    ],
-   "answer": 0,
-   "why": "They are no longer at risk.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-indicators/13.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 13
-    },
-    {
-     "src": "files/slides/pubhealth1-indicators/20.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 20
-    }
-   ],
-   "notes": [
-    "People who already have the disease are not at risk of becoming new cases.",
-    "Children can be at risk.",
-    "Healthy people are the population at risk.",
-    "Men can be at risk."
-   ]
-  },
-  {
-   "q": "The denominator of an incidence rate is:",
-   "options": [
-    "Prevalent cases",
-    "Sum of disease-free person-time",
-    "Number of deaths",
-    "Population at the start"
-   ],
-   "answer": 1,
-   "why": "Incidence density.",
    "slides": [
     {
      "src": "files/slides/pubhealth1-indicators/23.jpg",
-     "lec": "Health indicators and measures of",
+     "lec": "Health indicators and measures of disease frequency",
      "n": 23
     }
    ],
-   "notes": [
-    "Prevalent cases are not at risk.",
-    "Total disease-free time each person was followed.",
-    "Deaths are a numerator elsewhere.",
-    "That gives a cumulative incidence, not a rate."
-   ]
+   "followUps": {}
   },
   {
-   "q": "274 strokes over 908,447 person-years gives an incidence rate of about:",
+   "q": "The prevalence of a disease is:",
    "options": [
-    "30.2 per 100,000 person-years",
-    "3 per 100",
-    "2.3 per 1,000",
-    "274 per 100,000"
+    "The frequency of existing cases at a given point in time",
+    "The rate of occurrence of new cases over a given period",
+    "The proportion of cases who die within a specified time",
+    "The rate of deaths from all causes in a population"
    ],
    "answer": 0,
-   "why": "The cumulative incidence was 2.3 per 1,000.",
+   "why": "Incidence is the rate of occurrence of new cases arising in a given period in a specified population; prevalence is the frequency of existing cases in a defined population at a given point in time.",
+   "notes": [
+    "",
+    "New cases over a period define incidence.",
+    "Deaths among cases define case fatality.",
+    "All-cause deaths over the population define the crude mortality rate."
+   ],
+   "tags": [
+    "incidence vs prevalence - definition"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "prevalence-as-incidence",
+    "prevalence-as-case-fatality",
+    "prevalence-as-crude-mortality"
+   ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/25.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 25
+     "src": "files/slides/pubhealth1-indicators/13.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 13
     }
    ],
-   "notes": [
-    "274 / 908,447 × 100,000 ≈ 30.2.",
-    "Wrong scale.",
-    "The calculation does not give this.",
-    "This ignores the denominator."
-   ]
+   "followUps": {}
   },
   {
-   "q": "If incidence stays constant but disease duration increases, prevalence:",
+   "q": "Measures of prevalence are especially useful for:",
    "options": [
-    "Becomes zero",
-    "Stays the same",
-    "Falls",
-    "Rises"
+    "Assessing the need for preventive action and healthcare",
+    "Measuring how fast new cases arise in a population",
+    "Planning health services",
+    "Conditions whose onset may be gradual"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Prevalence helps assess the need for preventive action and healthcare and plan health services, and it is useful for conditions whose onset may be gradual. How fast new cases arise is measured by incidence.",
+   "notes": [
+    "",
+    "The speed of occurrence of new cases is incidence.",
+    "",
+    ""
+   ],
+   "tags": [
+    "prevalence - uses"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    null,
+    "prevalence-speed",
+    null,
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "When a report gives a prevalence without saying which type, it usually means:",
+   "options": [
+    "Annual prevalence",
+    "Lifetime prevalence",
+    "Period prevalence",
+    "Point prevalence"
    ],
    "answer": 3,
-   "why": "Prevalence ≈ incidence × duration.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-indicators/28.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 28
-    }
-   ],
+   "why": "Prevalence comes in two types, point prevalence and period prevalence; when the type is not specified it is usually point prevalence. Annual and lifetime prevalence are kinds of period prevalence.",
    "notes": [
-    "Not zero.",
-    "Prevalence depends on duration.",
-    "It rises, not falls.",
-    "P ≈ I × duration: longer disease, more cases present."
-   ]
+    "Annual prevalence is a period prevalence over one year.",
+    "Lifetime prevalence is a period prevalence and is named as such.",
+    "Period prevalence must be named with its period.",
+    ""
+   ],
+   "tags": [
+    "prevalence - point by default"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "default-annual",
+    "default-lifetime",
+    "default-period",
+    null
+   ],
+   "followUps": {}
   },
   {
-   "q": "Case fatality measures:",
+   "q": "1,000 mothers are asked \"Does your child have diarrhoea today?\" and 80 answer yes. This gives:",
    "options": [
-    "Severity of disease",
-    "Incidence",
-    "Frequency of disease",
-    "Population deaths from all causes"
-   ],
-   "answer": 0,
-   "why": "Deaths among cases within a time.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-indicators/34.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 34
-    }
-   ],
-   "notes": [
-    "Deaths among cases measure how severe a disease is.",
-    "That counts new cases.",
-    "That is incidence or prevalence.",
-    "That is crude mortality."
-   ]
-  },
-  {
-   "q": "The crude mortality rate uses as denominator:",
-   "options": [
-    "Deaths from one cause",
-    "The mid-period population",
-    "Person-time",
-    "The number of cases"
+    "A period prevalence of 80%",
+    "A point prevalence of 8%",
+    "A case fatality of 8%",
+    "An incidence of 8%"
    ],
    "answer": 1,
-   "why": "All causes of death in the numerator.",
+   "why": "The question refers to one moment, today, so it measures point prevalence: existing cases divided by the people questioned, 80 / 1,000 = 8%.",
+   "notes": [
+    "The question is about one point in time, and 80 / 1,000 is 8%, not 80%.",
+    "",
+    "Case fatality counts deaths among diagnosed cases.",
+    "Incidence counts only new cases arising over a period in people at risk."
+   ],
+   "tags": [
+    "point prevalence - calculation"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "point-as-period",
+    null,
+    "point-as-case-fatality",
+    "point-as-incidence"
+   ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/30.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 30
-    },
-    {
-     "src": "files/slides/pubhealth1-indicators/32.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 32
+     "src": "files/slides/pubhealth1-indicators/16.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 16
     }
    ],
-   "notes": [
-    "That is cause-specific mortality.",
-    "Deaths over the mid-period population.",
-    "That is an incidence rate.",
-    "That is case fatality."
-   ]
+   "followUps": {}
   },
   {
-   "q": "DALY is an example of:",
-   "options": [
-    "A threshold",
-    "A count",
-    "A ratio",
-    "A composite index"
-   ],
-   "answer": 3,
-   "why": "Disability-adjusted life years.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-indicators/07.jpg",
-     "lec": "Health indicators and measures of",
-     "n": 7
-    }
-   ],
-   "notes": [
-    "Not a threshold.",
-    "Not a simple count.",
-    "Not a simple ratio.",
-    "DALY combines years lost to death and to disability."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "In the bathtub model of disease frequency, what is marked?",
    "target": "inc",
    "options": [
     "Incidence",
@@ -3574,14 +5898,139 @@ SINA.lectures["pubhealth1-indicators"] = {
    "answer": 0,
    "why": "The arrow points to: Incidence. Rate of new cases arising in a population at risk over a given period.",
    "notes": [
-    "This is at the arrow: new cases per period, flowing in.",
-    "Not at the arrow; this is an outflow that lowers prevalence.",
-    "Not at the arrow; this is existing cases at a time, the water level.",
-    "Not at the arrow; this is cure, an outflow that lowers prevalence."
-   ]
+    "",
+    "That is an outflow that lowers prevalence.",
+    "That is existing cases at a time, the water level.",
+    "That is cure, an outflow that lowers prevalence."
+   ],
+   "tags": [
+    "bathtub - incidence"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "pic-death",
+    "pic-prevalence",
+    "pic-recovery"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "In a survey, people are asked \"Have you ever had asthma?\" The proportion answering yes is:",
+   "options": [
+    "A cumulative incidence",
+    "An incidence rate",
+    "A lifetime prevalence",
+    "A point prevalence"
+   ],
+   "answer": 2,
+   "why": "Period prevalence is the proportion of a population with the disease over a specified period, such as annual or lifetime prevalence. 'Ever had' covers the whole of life: a lifetime prevalence, about 100 / 1,000 = 10% in the deck's example.",
+   "notes": [
+    "Cumulative incidence follows people free of disease to count new cases.",
+    "An incidence rate divides new cases by person-time.",
+    "",
+    "Point prevalence refers to a single moment, such as 'today'."
+   ],
+   "tags": [
+    "period prevalence - lifetime"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "lifetime-as-incidence",
+    "lifetime-as-rate",
+    null,
+    "lifetime-as-point"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/17.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "During a 3-month term, 150 of the 2,500 students living in residence had influenza at some point. This is:",
+   "options": [
+    "A period prevalence of 6%",
+    "An incidence rate of 6 per 100 person-years",
+    "A period prevalence of 60%",
+    "A point prevalence of 6%"
+   ],
+   "answer": 0,
+   "why": "Cases at any time during a defined period divided by the population give a period prevalence: 150 / 2,500 = 0.06 = 6% of students during the term.",
+   "notes": [
+    "",
+    "No person-time was measured; the term lasts 3 months, not a year.",
+    "150 / 2,500 is 0.06, that is 6%, not 60%.",
+    "The cases are counted over the whole term, not at one moment."
+   ],
+   "tags": [
+    "period prevalence - calculation"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    null,
+    "prevalence-as-rate",
+    "prevalence-decimal-slip",
+    "period-as-point"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/17.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Incidence:",
+   "options": [
+    "Includes people already ill in its denominator",
+    "Is measured in a population at risk",
+    "Takes account of the disease-free time during which people are at risk",
+    "Counts new cases in a specified time period"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Incidence measures new cases of a disease occurring in a specified period in a population at risk, the rate at which new events occur; it takes account of the variable disease-free periods during which people are at risk. People who already have the disease are excluded from the denominator.",
+   "notes": [
+    "People already ill are not at risk of becoming new cases, so they are excluded.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "incidence - definition"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "incidence-denominator-cases",
+    null,
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/20.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 20
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Name the element the arrow points to.",
    "target": "prev",
    "options": [
     "Incidence",
@@ -3592,14 +6041,99 @@ SINA.lectures["pubhealth1-indicators"] = {
    "answer": 2,
    "why": "The arrow points to: Prevalence. Frequency of existing (old and new) cases in a population at a point or over a period.",
    "notes": [
-    "Not at the arrow; this is new cases per period, flowing in.",
-    "Not at the arrow; this is an outflow that lowers prevalence.",
-    "This is at the arrow: existing cases at a time, the water level.",
-    "Not at the arrow; this is P ≈ I × duration in a stable situation."
-   ]
+    "That is new cases per period, flowing in.",
+    "That is an outflow that lowers prevalence.",
+    "",
+    "That is P ≈ I × duration in a stable situation."
+   ],
+   "tags": [
+    "bathtub - prevalence"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "pic-incidence",
+    "pic-death",
+    null,
+    "pic-relationship"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Cumulative incidence:",
+   "options": [
+    "Is also called incidence density",
+    "Uses the sum of person-time as its denominator",
+    "Is also called risk or average risk",
+    "Can be measured only in closed populations, cohorts",
+    "Requires follow-up of individuals"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Cumulative incidence, also called risk or average risk, is new cases divided by the population at risk; it needs follow-up of individuals and can be measured only in closed populations. The incidence rate, also called incidence density or average hazard, divides onsets by the sum of person-time.",
+   "notes": [
+    "Incidence density is another name for the incidence rate.",
+    "Person-time is the denominator of the incidence rate, not of cumulative incidence.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "cumulative incidence - features"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "ci-as-density",
+    "ci-person-time",
+    null,
+    null,
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In city X, 50 breast cancers developed during 2010 among the 10,000 women over 40 years of age. The incidence is:",
+   "options": [
+    "5 per 10,000 women over 40 in 2010",
+    "0.5 per 1,000 women over 40 in 2010",
+    "50 per 1,000 women over 40 in 2010",
+    "5 per 1,000 women over 40 in 2010"
+   ],
+   "answer": 3,
+   "why": "New cases divided by the women at risk over the period: 50 / 10,000 = 0.005, that is 5 per 1,000 women over 40 in 2010.",
+   "notes": [
+    "Ten times too low: 5 per 1,000 is 50 per 10,000.",
+    "Ten times too low: 0.005 is 5 per 1,000.",
+    "Ten times too high: 50 / 10,000 is 5, not 50, per 1,000.",
+    ""
+   ],
+   "tags": [
+    "cumulative incidence - calculation"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "ci-scale-base",
+    "ci-scale-low",
+    "ci-scale-high",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/22.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which part of the model is highlighted?",
    "target": "cure",
    "options": [
     "Incidence",
@@ -3610,14 +6144,138 @@ SINA.lectures["pubhealth1-indicators"] = {
    "answer": 2,
    "why": "The arrow points to: Recovery. Cured patients leave the prevalence pool.",
    "notes": [
-    "Not at the arrow; this is new cases per period, flowing in.",
-    "Not at the arrow; this is P ≈ I × duration in a stable situation.",
-    "This is at the arrow: cure, an outflow that lowers prevalence.",
-    "Not at the arrow; this is existing cases at a time, the water level."
-   ]
+    "That is new cases per period, flowing in.",
+    "That is P ≈ I × duration in a stable situation.",
+    "",
+    "That is existing cases at a time, the water level."
+   ],
+   "tags": [
+    "bathtub - recovery"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "pic-incidence",
+    "pic-relationship",
+    null,
+    "pic-prevalence"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "A cohort of 118,539 women is followed for 8 years, giving 908,447 person-years; 274 strokes occur. Which statements are correct?",
+   "options": [
+    "The cumulative incidence is 2.3 per 1,000 women",
+    "The cumulative incidence is 30.2 per 100,000 women",
+    "The incidence rate is 30.2 per 100,000 person-years",
+    "The incidence rate is 2.3 per 1,000 person-years"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Incidence rate = onsets / person-time = 274 / 908,447 = 30.2 per 100,000 person-years. Cumulative incidence = new cases / women at risk at the start = 274 / 118,539 = 2.3 per 1,000.",
+   "notes": [
+    "",
+    "30.2 per 100,000 uses person-years, so it is the incidence rate, not the cumulative incidence.",
+    "",
+    "2.3 per 1,000 uses the number of women, so it is the cumulative incidence, not a rate."
+   ],
+   "tags": [
+    "incidence rate vs cumulative incidence - stroke cohort"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "ci-uses-person-time",
+    null,
+    "rate-uses-persons"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/25.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The incidence rate and the incidence proportion give nearly the same value when:",
+   "options": [
+    "The prevalence of the disease is high in the population",
+    "The disease is rare, with an incidence proportion under 5%",
+    "The cohort includes people who already have the disease",
+    "The disease is common, with an incidence proportion over 50%"
+   ],
+   "answer": 1,
+   "why": "When a disease is rare, incidence proportion under 5%, the incidence rate is approximately equal to the incidence proportion, because few people leave the population at risk.",
+   "notes": [
+    "Prevalence counts existing cases; it does not make the two incidence measures agree.",
+    "",
+    "Existing cases must be excluded from the population at risk.",
+    "With a common disease, person-time shrinks as cases accumulate and the two measures diverge."
+   ],
+   "tags": [
+    "incidence rate vs proportion - rare disease"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "approx-prevalence",
+    null,
+    "approx-include-cases",
+    "approx-common"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/23.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A new treatment keeps patients with a chronic disease alive longer without curing them. If incidence does not change, prevalence will:",
+   "options": [
+    "Rise",
+    "Become equal to incidence",
+    "Stay the same",
+    "Fall"
+   ],
+   "answer": 0,
+   "why": "Prevalence is approximately incidence × duration of disease: a longer duration with the same incidence leaves more existing cases at any time.",
+   "notes": [
+    "",
+    "Prevalence equals incidence × duration, not incidence alone.",
+    "Duration changes prevalence even at a constant incidence.",
+    "Prevalence falls when patients are cured or die sooner, not when they live longer with the disease."
+   ],
+   "tags": [
+    "incidence and prevalence - duration"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "prevalence-equals-incidence",
+    "duration-no-effect",
+    "duration-falls"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/28.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Identify the element at the arrow.",
    "target": "death",
    "options": [
     "Incidence",
@@ -3628,14 +6286,134 @@ SINA.lectures["pubhealth1-indicators"] = {
    "answer": 3,
    "why": "The arrow points to: Death. Deaths also lower prevalence.",
    "notes": [
-    "Not at the arrow; this is new cases per period, flowing in.",
-    "Not at the arrow; this is cure, an outflow that lowers prevalence.",
-    "Not at the arrow; this is existing cases at a time, the water level.",
-    "This is at the arrow: an outflow that lowers prevalence."
-   ]
+    "That is new cases per period, flowing in.",
+    "That is cure, an outflow that lowers prevalence.",
+    "That is existing cases at a time, the water level.",
+    ""
+   ],
+   "tags": [
+    "bathtub - death"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "pic-incidence",
+    "pic-recovery",
+    "pic-prevalence",
+    null
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "In a stable population, a disease has an incidence of 10 per 1,000 per year and lasts 3 years on average. Its prevalence is about:",
+   "options": [
+    "13 per 1,000",
+    "3.3 per 1,000",
+    "30 per 1,000",
+    "10 per 1,000"
+   ],
+   "answer": 2,
+   "why": "Prevalence ≈ incidence × duration = 10 per 1,000 per year × 3 years = 30 per 1,000.",
+   "notes": [
+    "Adding incidence and duration instead of multiplying.",
+    "Dividing incidence by duration instead of multiplying.",
+    "",
+    "Ignoring duration: prevalence also depends on how long the disease lasts."
+   ],
+   "tags": [
+    "incidence and prevalence - calculation"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "p-add",
+    "p-divide",
+    null,
+    "p-ignore-duration"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/28.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A town of 200,000 inhabitants records 1,600 deaths from all causes in one year. The crude mortality rate is:",
+   "options": [
+    "80 per 100,000",
+    "125 per 100,000",
+    "8,000 per 100,000",
+    "800 per 100,000"
+   ],
+   "answer": 3,
+   "why": "Crude mortality rate = deaths from all causes during the period / persons at risk of dying during the same period × 10^n: 1,600 / 200,000 = 0.008, that is 800 per 100,000.",
+   "notes": [
+    "A decimal slip: 0.008 × 100,000 = 800.",
+    "Inverting the fraction: 200,000 / 1,600 = 125.",
+    "Ten times too high: 0.008 × 100,000 = 800.",
+    ""
+   ],
+   "tags": [
+    "crude mortality rate - calculation"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "miss": [
+    "crude-decimal-low",
+    "crude-inverted",
+    "crude-decimal-high",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/30.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 30
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A region has 1,000,000 inhabitants at mid-year. In that year there are 10,000 deaths from all causes, of which 300 are from road injuries. The cause-specific mortality rate for road injuries is:",
+   "options": [
+    "30 per 100,000",
+    "1,000 per 100,000",
+    "3 per 100,000",
+    "3 per 100 deaths"
+   ],
+   "answer": 0,
+   "why": "The cause-specific mortality rate puts deaths from the cause in the numerator and keeps the mid-period population as denominator: 300 / 1,000,000 = 30 per 100,000.",
+   "notes": [
+    "",
+    "10,000 / 1,000,000 = 1,000 per 100,000 is the crude, all-cause mortality rate.",
+    "A decimal slip: 300 / 1,000,000 is 30, not 3, per 100,000.",
+    "300 / 10,000 deaths is the share of deaths due to the cause, not a mortality rate."
+   ],
+   "tags": [
+    "cause-specific mortality rate - calculation"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "miss": [
+    null,
+    "csmr-as-crude",
+    "csmr-decimal",
+    "csmr-deaths-denominator"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/32.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 32
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which label belongs at the marked point?",
    "target": "dur",
    "options": [
     "Recovery",
@@ -3646,151 +6424,50 @@ SINA.lectures["pubhealth1-indicators"] = {
    "answer": 2,
    "why": "The arrow points to: Relationship. Longer disease duration leads to higher prevalence for the same incidence.",
    "notes": [
-    "Not at the arrow; this is cure, an outflow that lowers prevalence.",
-    "Not at the arrow; this is existing cases at a time, the water level.",
-    "This is at the arrow: P ≈ I × duration in a stable situation.",
-    "Not at the arrow; this is an outflow that lowers prevalence."
-   ]
+    "That is cure, an outflow that lowers prevalence.",
+    "That is existing cases at a time, the water level.",
+    "",
+    "That is an outflow that lowers prevalence."
+   ],
+   "tags": [
+    "bathtub - prevalence and duration"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "pic-recovery",
+    "pic-prevalence",
+    null,
+    "pic-death"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which are uses of health indicators?",
+   "q": "During an outbreak in a district of 60,000 people, 400 cases are diagnosed and 30 of them die within a month. The case fatality is:",
    "options": [
-    "Monitoring the health status of populations",
-    "Planning and allocating resources",
-    "Evaluating policies and programmes",
-    "Diagnosing an individual patient"
+    "0.05%",
+    "7.5%",
+    "0.67%",
+    "13.3%"
    ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "why": "Indicators monitor health, guide planning and resource allocation, evaluate programmes and allow comparison across time and place.",
+   "answer": 1,
+   "why": "Case fatality = deaths among diagnosed cases in the period / diagnosed cases in the same period × 100 = 30 / 400 × 100 = 7.5%. It measures the severity of the disease.",
    "notes": [
-    "A main use.",
-    "A main use.",
-    "A main use.",
-    "Indicators describe populations, not one patient."
+    "30 / 60,000 uses the whole population: that is a cause-specific mortality, not case fatality.",
+    "",
+    "400 / 60,000 is the proportion of the district who became cases.",
+    "400 / 30 inverts the fraction."
    ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-indicators/05.jpg",
-     "lec": "Health indicators and measures of disease frequency",
-     "n": 5
-    }
-   ]
-  },
-  {
-   "q": "Life expectancy at birth belongs to which indicator domain?",
-   "options": [
-    "Health status",
-    "Risk factors",
-    "Service coverage",
-    "Health systems"
+   "tags": [
+    "case fatality - calculation"
    ],
-   "answer": 0,
-   "why": "Health status examples: life expectancy at birth and malaria mortality rate.",
-   "notes": [
-    "It describes how healthy the population is.",
-    "Risk factors are like stunting and sanitation.",
-    "Coverage is like antenatal care.",
-    "Systems are like bed density and spending."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-indicators/04.jpg",
-     "lec": "Health indicators and measures of disease frequency",
-     "n": 4
-    }
-   ]
-  },
-  {
-   "q": "In a study of smoking and lung cancer, which is the exposure?",
-   "options": [
-    "Smoking",
-    "Lung cancer",
-    "Death",
-    "The population"
-   ],
-   "answer": 0,
-   "why": "The exposure is the risk factor (independent variable); the disease is the outcome (dependent variable).",
-   "notes": [
-    "Smoking is the exposure.",
-    "Lung cancer is the outcome.",
-    "Death can be an outcome.",
-    "Not the exposure."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-indicators/08.jpg",
-     "lec": "Health indicators and measures of disease frequency",
-     "n": 8
-    }
-   ]
-  },
-  {
-   "q": "50 breast cancers develop in one year among 10,000 women over 40. What is the incidence?",
-   "options": [
-    "5 per 1,000 women per year",
-    "50 per 1,000 women per year",
-    "0.5 per 1,000 women per year",
-    "5 per 100 women per year"
-   ],
-   "answer": 0,
-   "why": "50 / 10,000 = 5 per 1,000 women over 40 in that year.",
-   "notes": [
-    "50 / 10,000 = 5 per 1,000.",
-    "Ten times too high.",
-    "Ten times too low.",
-    "Twenty times too high."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-indicators/22.jpg",
-     "lec": "Health indicators and measures of disease frequency",
-     "n": 22
-    }
-   ]
-  },
-  {
-   "q": "A new treatment keeps patients with a chronic disease alive longer without curing them. If incidence stays the same, what happens to prevalence?",
-   "options": [
-    "It rises",
-    "It falls",
-    "It stays the same",
-    "It becomes equal to incidence"
-   ],
-   "answer": 0,
-   "why": "Prevalence ≈ incidence × duration: a longer disease duration raises prevalence.",
-   "notes": [
-    "Longer survival, more existing cases.",
-    "It would fall with cure or death.",
-    "Duration changes it.",
-    "Not equal."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-indicators/28.jpg",
-     "lec": "Health indicators and measures of disease frequency",
-     "n": 28
-    }
-   ]
-  },
-  {
-   "q": "A disease kills 20 of 200 diagnosed patients within a year. What is this measure, and its value?",
-   "options": [
-    "Case fatality of 10%",
-    "Crude mortality of 10%",
-    "Incidence of 10%",
-    "Prevalence of 10%"
-   ],
-   "answer": 0,
-   "why": "Case fatality is the proportion of cases who die within a specified time: 20 / 200 = 10%. It measures severity.",
-   "notes": [
-    "Deaths among cases.",
-    "Crude mortality uses the whole population.",
-    "Incidence counts new cases.",
-    "Prevalence counts existing cases."
+   "level": "application",
+   "sec": "s4",
+   "miss": [
+    "cf-population-denominator",
+    null,
+    "cf-attack",
+    "cf-inverted"
    ],
    "slides": [
     {
@@ -3798,55 +6475,44 @@ SINA.lectures["pubhealth1-indicators"] = {
      "lec": "Health indicators and measures of disease frequency",
      "n": 34
     }
-   ]
+   ],
+   "followUps": {}
   },
   {
-   "q": "What is the denominator of a cause-specific mortality rate?",
+   "q": "Case fatality is mainly a measure of:",
    "options": [
-    "The population at the midpoint of the period",
-    "The number of cases of that disease",
-    "All deaths",
-    "Person-time at risk"
+    "How fast new cases appear in the population",
+    "How many people die from all causes",
+    "How frequent a disease is in the population",
+    "How severe a disease is among those who have it"
    ],
-   "answer": 0,
-   "why": "The numerator is deaths from the cause; the denominator stays the population size at the midpoint of the period.",
+   "answer": 3,
+   "why": "Case fatality is the proportion of cases with a specified disease who die within a specified time, usually a percentage, so it measures disease severity.",
    "notes": [
-    "Mid-period population.",
-    "That is case fatality.",
-    "That gives a proportion of deaths.",
-    "That is an incidence rate."
+    "The speed at which new cases appear is incidence.",
+    "All-cause deaths in the population give the crude mortality rate.",
+    "Frequency of a disease is measured by prevalence.",
+    ""
+   ],
+   "tags": [
+    "case fatality - severity"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "cf-as-incidence",
+    "cf-as-crude",
+    "cf-as-prevalence",
+    null
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/32.jpg",
+     "src": "files/slides/pubhealth1-indicators/34.jpg",
      "lec": "Health indicators and measures of disease frequency",
-     "n": 32
+     "n": 34
     }
-   ]
-  },
-  {
-   "q": "Which is a ratio rather than a proportion?",
-   "options": [
-    "Male-to-female ratio",
-    "Prevalence",
-    "Percentage of vaccinated children",
-    "Percentage of facilities with a trained provider"
    ],
-   "answer": 0,
-   "why": "A ratio divides one quantity by another separate one, e.g. male to female or waist to hip.",
-   "notes": [
-    "Two separate quantities.",
-    "A proportion.",
-    "A proportion.",
-    "A proportion."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-indicators/10.jpg",
-     "lec": "Health indicators and measures of disease frequency",
-     "n": 10
-    }
-   ]
+   "followUps": {}
   }
  ],
  "cards": [
@@ -3971,7 +6637,12 @@ SINA.lectures["pubhealth1-indicators"] = {
    "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 0.6,
+  "target": 36,
+  "styleNote": "Public health exam: a short stem ending in a colon, 5 options, choose all with two or three right; wrong options put a resource or quality indicator among outcome indicators, or a density measure among quality-of-care indicators. Asked here: health system outcome indicators, quality-of-care indicators. New questions add incidence, prevalence and mortality calculations with the numbers in the stem."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["pubhealth1-epidemiology"] = {
@@ -3985,34 +6656,35 @@ SINA.lectures["pubhealth1-epidemiology"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p><strong>Epidemiology</strong> (epi = upon, demos = people, -logy = science: 'what falls upon people') is the basic science of preventive and social medicine. The standard definition (J. Last, 1988): <strong>the study of the distribution and determinants of health-related states or events in specified populations, and the application of this study to the prevention and control of health problems</strong>. <strong>Distribution</strong>: time, person, place; <strong>determinants</strong>: biological, chemical, physical, social, cultural, economic, genetic and behavioural factors; <strong>health-related states</strong>: diseases, causes of death, behaviours, positive health, service use; <strong>specified populations</strong>: groups rather than individuals; <strong>application</strong>: promote, protect and restore health. Its ultimate aims: eliminate or reduce health problems and promote the well-being of society.</p>"
+   "title": "Definition and objectives",
+   "html": "<p><strong>Epidemiology</strong> is the basic science of preventive and social medicine; it studies diseases in the community for the health care of society. Roots: <strong>epi</strong> = upon, among; <strong>demos</strong> = people; <strong>-ology</strong> = science.</p><table><tr><th>Source</th><th>Definition of epidemiology</th></tr><tr><td>Concise Oxford Dictionary, 1964</td><td>The science of epidemics</td></tr><tr><td>MacMahon and Pugh, 1970</td><td>The study of the distribution and determinants of disease in humans</td></tr><tr><td>Miettinen, 1978</td><td>The science of the occurrence of illness</td></tr><tr><td><strong>J Last, 1988</strong></td><td><strong>The study of the distribution and determinants of health-related states or events in specified populations, and the application of this study to the prevention and control of health problems</strong></td></tr></table><table><tr><th>Element of Last's definition</th><th>Meaning</th></tr><tr><td>Distribution</td><td>Times, persons, classes of people affected, places</td></tr><tr><td>Determinants</td><td>Factors that influence health: biological, chemical, physical, social, cultural, economic, genetic, behavioural</td></tr><tr><td>Health-related states and events</td><td>Diseases, causes of death, behaviours such as use of tobacco, positive health states, reactions to preventive regimes, provision and use of health services</td></tr><tr><td>Specified populations</td><td>Groups of people rather than individuals</td></tr><tr><td>Application to prevention and control</td><td>The aims of public health: to promote, protect and restore health</td></tr></table><p><strong>Objectives</strong>: (1) describe the distribution and magnitude of health and disease problems; (2) identify the etiological factors, the risk factors; (3) provide data for planning, implementing and evaluating prevention, control and treatment services and setting priorities. <strong>Ultimate aim</strong>: eliminate or reduce health problems and promote the well-being of society as a whole.</p>"
   },
   {
    "id": "s1",
    "title": "History",
-   "html": "<p><strong>Hippocrates</strong> (400 BCE, <em>On Airs, Waters and Places</em>): rational, environmental and behavioural explanations of disease. <strong>Ibn al-Khatib</strong> (14th century, treatise on the plague) described transmission by <strong>contagion</strong> centuries before Pasteur, during the Black Death in al-Andalus. <strong>John Graunt</strong> (1662): first quantification of births, deaths and disease patterns (sex differences, infant mortality, urban/rural, seasons) from London bills of mortality. <strong>James Lind</strong> (1747): one of the first <strong>controlled clinical trials</strong>: 12 scurvy sailors in 6 groups; those given lemons and limes recovered. <strong>William Farr</strong> (1800s): father of modern vital statistics, surveillance and disease classification. <strong>John Snow</strong> (1813-1858): London Soho cholera outbreaks (1849-54), leading to reform of water and waste systems. From 1950, non-infectious 'diseases of civilisation' (<strong>Doll and Hill</strong> smoking study); since 1970, all health phenomena and new fields (intervention, pharmaco-, genetic epidemiology).</p>"
+   "html": "<table><tr><th>When</th><th>Who</th><th>Contribution</th></tr><tr><td>About 400 BCE</td><td><strong>Hippocrates</strong>, <em>On Airs, Waters, and Places</em></td><td>Rational explanation: environmental and host factors, such as behaviours, influence disease</td></tr><tr><td>14th century</td><td><strong>Ibn al-Khatib</strong></td><td>Plague treatise (Black Death, al-Andalus): <strong>contagion</strong>, centuries before Pasteur</td></tr><tr><td>1662</td><td><strong>John Graunt</strong>, London councilman</td><td>First quantified mortality data: male/female differences, high infant mortality, urban/rural differences, seasons (slide table: 1647-1652)</td></tr><tr><td>1747</td><td><strong>James Lind</strong>, Scottish physician</td><td>One of the first <strong>controlled clinical trials</strong>: 12 scurvy sailors in 6 supplement groups; lemons and limes cured</td></tr><tr><td>1800s</td><td><strong>William Farr</strong></td><td>Father of modern statistics and surveillance, disease classification; reported vital statistics to authorities and the public</td></tr><tr><td><strong>1849-1854</strong></td><td><strong>John Snow</strong> (1813-1858), English physician</td><td>Soho cholera outbreaks; reform of London's water and waste systems</td></tr><tr><td>From 1950</td><td><strong>Doll and Hill</strong></td><td>Non-infectious 'diseases of civilisation', such as smoking</td></tr><tr><td>Since 1970</td><td></td><td>All health phenomena; intervention, neuro-, pharmaco-, genetic epidemiology</td></tr></table><p>Slide 13 dates Farr '1800'; his work spans the mid-1800s.</p>"
   },
   {
    "id": "s2",
    "title": "Key terms and approach",
-   "html": "<p><strong>Endemic</strong>: constant presence of a disease in a population. <strong>Epidemic</strong>: occurrence in excess of the usual expected level in a population or area. <strong>Pandemic</strong>: epidemic widespread across a country or the world. <strong>Approach</strong>: (1) ask questions (what, how much, who, where, when, why), (2) make comparisons (diseased vs non-diseased, exposed vs unexposed). Components: <strong>frequency</strong> (rates: incidence, prevalence; ratios: sex ratio, doctor-population ratio), <strong>distribution</strong> (descriptive: generates hypotheses) and <strong>determinants</strong> (analytic: tests hypotheses).</p>"
+   "html": "<table><tr><th>Term</th><th>Definition</th><th>Example</th></tr><tr><td><strong>Endemic</strong></td><td>Constant presence of a disease in a given population, at its usual level</td><td>Malaria cases at about the same level every year</td></tr><tr><td><strong>Epidemic</strong></td><td>Occurrence of a disease in a group, community or area in excess of the usual level of expectancy</td><td>An unusual rise in diarrhoea cases</td></tr><tr><td><strong>Pandemic</strong></td><td>Epidemic widespread across a country or a large population, possibly worldwide</td><td></td></tr><tr><td>Sporadic (not on the slides)</td><td>Occasional, scattered cases</td><td></td></tr></table><p>Slide 20 says an epidemic comes 'from a single source'; an epidemic can also have several sources or spread from person to person. Detecting an unusual rise in cases and investigating it is <strong>epidemiological surveillance</strong>, one of the essential public health functions taught in the introduction lecture.</p><p><strong>Approach of an epidemiologist</strong>: (1) <strong>asking questions</strong>: what, how much, who, where, when, why; (2) <strong>making comparisons</strong>: diseased against non-diseased, exposed to a risk factor against not exposed.</p><table><tr><th>Component</th><th>Content</th><th>Leads to</th></tr><tr><td>Disease frequency</td><td>Rates (incidence, prevalence) and ratios (sex ratio, doctor-population ratio)</td><td></td></tr><tr><td>Distribution of disease</td><td>Who, what, where, when</td><td><strong>Descriptive</strong> epidemiology: generates hypotheses</td></tr><tr><td>Determinants of disease</td><td>The how</td><td><strong>Analytic</strong> epidemiology: tests hypotheses</td></tr></table>"
   },
   {
    "id": "s3",
    "title": "Study designs",
-   "html": "<p><strong>Observational</strong>: <strong>descriptive</strong> (who, what, where, when; e.g. tracking measles by age, vaccination status and location to target campaigns) and <strong>analytical</strong> (the 'how': <strong>case-control</strong> and <strong>cohort</strong> studies identifying risk factors; e.g. a cohort exposed vs unexposed to industrial air pollution showing more respiratory disease, leading to regulation). <strong>Experimental/interventional</strong>: <strong>randomised controlled trials</strong> (e.g. a new diabetes drug vs placebo), field trials, community trials. <strong>Evidence pyramid</strong> (top to bottom): systematic reviews, RCTs, cohort studies, case-control studies, case series, case reports, ideas/editorials/opinions, in vitro research.</p>"
+   "html": "<table><tr><th>Family</th><th>Designs</th><th>Investigator</th></tr><tr><td><strong>Observational</strong></td><td>Descriptive studies; analytical studies: case-control and cohort</td><td>Observes exposures people already have</td></tr><tr><td><strong>Experimental / interventional</strong></td><td>Randomized controlled trials, field trials, community trials</td><td>Assigns the intervention</td></tr></table><table><tr><th>Design</th><th>How it works</th><th>What it measures</th><th>Lecture example</th></tr><tr><td>Descriptive</td><td>Describes cases by person, place and time</td><td>Patterns and trends; hypotheses</td><td>Measles cases by age, vaccination, place</td></tr><tr><td>Case-control</td><td>Cases and controls, looking back at exposure</td><td>Odds ratio; no incidence</td><td></td></tr><tr><td>Cohort</td><td>Follows exposed and unexposed people forward</td><td>Incidence and relative risk</td><td>More respiratory disease near industry</td></tr><tr><td>Randomized controlled trial</td><td>Random assignment to treatment or placebo</td><td>Effect of a new drug; robust evidence</td><td>Diabetes drug against placebo</td></tr><tr><td>Cross-sectional (biostat guide, not these slides)</td><td>One point in time, a snapshot</td><td>Prevalence; more descriptive than analytic</td><td></td></tr></table><p>Testing a new vaccine or drug needs an <strong>experimental</strong> design. <strong>Reading a ratio</strong> (beyond the slides): a risk, hazard or odds ratio of 1 means no difference, below 1 a lower risk in the exposed, above 1 a higher risk; if the 95% confidence interval excludes 1 the difference is statistically significant. Tea and diabetes, 0.86 [0.79-0.91]: 14% lower risk, significant.</p><p><strong>Evidence pyramid</strong>, from the top: systematic reviews and meta-analyses, randomized controlled trials, cohort studies, case-control studies, case series, case reports, ideas, editorials and opinions, in vitro research at the base.</p>"
   }
  ],
  "exam": [
-  "Epidemiology: epi upon + demos people + logy science.",
-  "Last (1988): distribution and determinants of health-related states in populations, applied to prevention and control.",
-  "Distribution = time, place, person; determinants = factors influencing health.",
-  "Endemic (constant), epidemic (excess), pandemic (worldwide).",
-  "Hippocrates; Ibn al-Khatib (contagion); Graunt 1662 (mortality data); Lind 1747 (first controlled trial, scurvy); Farr (vital statistics); Snow (cholera); Doll and Hill (smoking).",
-  "Descriptive → hypotheses; analytical → test hypotheses.",
-  "Observational: descriptive, case-control, cohort. Experimental: RCT, field, community trials.",
-  "Evidence pyramid: systematic reviews at the top."
+  "Epidemiology: epi upon + demos people + -ology science; basic science of preventive and social medicine.",
+  "Last (1988): distribution and determinants of health-related states or events in specified populations, applied to prevention and control.",
+  "Distribution = times, persons, places; determinants = biological to behavioural factors; health-related states include service use; populations = groups, not individuals.",
+  "Endemic (constant presence), epidemic (in excess of the usual level), pandemic (across a country or worldwide).",
+  "Hippocrates (environment, host); Ibn al-Khatib (contagion, plague); Graunt 1662 (mortality data); Lind 1747 (first controlled trial, scurvy); Farr 1800s (vital statistics, surveillance); Snow 1849-1854 (Soho cholera); Doll and Hill 1950 (smoking).",
+  "Approach: ask questions, make comparisons (diseased vs not, exposed vs not).",
+  "Descriptive generates hypotheses; analytic tests them.",
+  "Observational: descriptive, case-control, cohort. Experimental: RCT, field, community trials; the investigator assigns the intervention.",
+  "Evidence pyramid: systematic reviews at the top, in vitro research at the base."
  ],
  "visual": {
   "kind": "model",
@@ -4028,8 +6700,8 @@ SINA.lectures["pubhealth1-epidemiology"] = {
      "label": [
       "Observational"
      ],
-     "lx": 260.0,
-     "ly": 61.0
+     "lx": 260,
+     "ly": 61
     },
     "exp": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"520\" y=\"30\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -4037,8 +6709,8 @@ SINA.lectures["pubhealth1-epidemiology"] = {
       "Experimental /",
       "interventional"
      ],
-     "lx": 620.0,
-     "ly": 58.0
+     "lx": 620,
+     "ly": 58
     },
     "desc": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"40\" y=\"140\" width=\"210\" height=\"60\" rx=\"10\"/>",
@@ -4046,8 +6718,8 @@ SINA.lectures["pubhealth1-epidemiology"] = {
       "Descriptive: who, what,",
       "where, when → hypotheses"
      ],
-     "lx": 145.0,
-     "ly": 168.0
+     "lx": 145,
+     "ly": 168
     },
     "anal": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"280\" y=\"140\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -4055,8 +6727,8 @@ SINA.lectures["pubhealth1-epidemiology"] = {
       "Analytical: case-control,",
       "cohort → test hypotheses"
      ],
-     "lx": 380.0,
-     "ly": 168.0
+     "lx": 380,
+     "ly": 168
     },
     "rct": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"520\" y=\"140\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -4064,8 +6736,8 @@ SINA.lectures["pubhealth1-epidemiology"] = {
       "RCTs, field and",
       "community trials"
      ],
-     "lx": 620.0,
-     "ly": 168.0
+     "lx": 620,
+     "ly": 168
     },
     "pyr": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"280\" y=\"270\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -4073,16 +6745,16 @@ SINA.lectures["pubhealth1-epidemiology"] = {
       "Evidence pyramid: systematic",
       "reviews on top, opinion at base"
      ],
-     "lx": 380.0,
-     "ly": 298.0
+     "lx": 380,
+     "ly": 298
     }
    },
    "arrows": {
     "obs": [
      {
       "t": [
-       160.0,
-       38.0
+       160,
+       38
       ],
       "d": [
        -70,
@@ -4094,8 +6766,8 @@ SINA.lectures["pubhealth1-epidemiology"] = {
     "exp": [
      {
       "t": [
-       520.0,
-       38.0
+       520,
+       38
       ],
       "d": [
        -70,
@@ -4107,8 +6779,8 @@ SINA.lectures["pubhealth1-epidemiology"] = {
     "desc": [
      {
       "t": [
-       40.0,
-       148.0
+       40,
+       148
       ],
       "d": [
        -70,
@@ -4120,8 +6792,8 @@ SINA.lectures["pubhealth1-epidemiology"] = {
     "anal": [
      {
       "t": [
-       280.0,
-       148.0
+       280,
+       148
       ],
       "d": [
        -70,
@@ -4133,8 +6805,8 @@ SINA.lectures["pubhealth1-epidemiology"] = {
     "rct": [
      {
       "t": [
-       520.0,
-       148.0
+       520,
+       148
       ],
       "d": [
        -70,
@@ -4146,8 +6818,8 @@ SINA.lectures["pubhealth1-epidemiology"] = {
     "pyr": [
      {
       "t": [
-       280.0,
-       278.0
+       280,
+       278
       ],
       "d": [
        -70,
@@ -4220,121 +6892,355 @@ SINA.lectures["pubhealth1-epidemiology"] = {
  },
  "mcqs": [
   {
-   "q": "'Demos' in epidemiology means:",
+   "q": "A health center recently detected an unusual increase in diarrhea cases in an urban area. An investigation is launched to identify possible causes and control the epidemic. Which essential public health function is this?",
    "options": [
-    "Upon",
-    "Disease",
-    "Science",
-    "People"
+    "Training and capacity building for professionals",
+    "Quality assurance of health services",
+    "Health promotion",
+    "Epidemiological surveillance"
    ],
-   "answer": 3,
-   "why": "Epi = upon, logy = science.",
+   "answers": [
+    3
+   ],
+   "multi": true,
+   "why": "Essential public health functions are taught in the introduction lecture; this lecture adds the epidemic. An epidemic is an occurrence of a disease in excess of the usual level of expectancy, which is what the health center detected. Epidemiological surveillance is the ongoing collection and analysis of health data that detects such a rise, followed by investigation of its causes and control of the epidemic.",
+   "notes": [
+    "Training builds the skills of the health workforce; it does not detect or investigate an outbreak.",
+    "Quality assurance checks that health services meet standards, not why cases of a disease are rising.",
+    "Health promotion enables people to increase control over their health; it does not investigate an outbreak.",
+    ""
+   ],
+   "miss": [
+    "surveillance-vs-training",
+    "surveillance-vs-quality",
+    "surveillance-vs-promotion",
+    null
+   ],
+   "tags": [
+    "essential public health functions - epidemiological surveillance",
+    "epidemic - excess over the usual level"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/19.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/20.jpg",
      "lec": "Introduction to epidemiology",
-     "n": 19
+     "n": 20
     }
    ],
-   "notes": [
-    "Upon is 'epi'.",
-    "Not this root.",
-    "Science is 'logos'.",
-    "'Demos' means people."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Which definition of epidemiology is the standard (Last, 1988)?",
+   "q": "To assess the efficacity of a new vaccine, which type of study is appropriate?",
    "options": [
-    "The study of microbes and how they grow",
-    "The science of epidemics only",
-    "Study of health in populations, for prevention",
-    "The study of individual patients' diseases"
+    "Experimental",
+    "Case-control",
+    "Observational",
+    "Cross-sectional study",
+    "Cohort"
    ],
-   "answer": 2,
-   "why": "The most complete definition.",
+   "answers": [
+    0
+   ],
+   "multi": true,
+   "why": "Testing whether an intervention works calls for an experimental or interventional study, in which the investigator assigns the vaccine, as in a randomized controlled trial or a field trial. Observational designs only watch exposures people already have and cannot assign a new vaccine.",
+   "notes": [
+    "",
+    "A case-control study is observational and starts from people with and without the disease.",
+    "Observational studies do not assign the vaccine; the investigator only observes, so they cannot test a new product.",
+    "A cross-sectional study is a one-time snapshot; it measures prevalence and assigns nothing.",
+    "A cohort is an observational analytical design: it follows people by an exposure they already have."
+   ],
+   "miss": [
+    null,
+    "case-control-for-intervention",
+    "observational-for-intervention",
+    "cross-sectional-for-intervention",
+    "cohort-for-intervention"
+   ],
+   "tags": [
+    "study design choice - experimental for a vaccine"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/21.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/35.jpg",
      "lec": "Introduction to epidemiology",
-     "n": 21
-    },
-    {
-     "src": "files/slides/pubhealth1-epidemiology/22.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 22
+     "n": 35
     }
    ],
-   "notes": [
-    "That is microbiology.",
-    "Epidemiology is not only epidemics.",
-    "Distribution and determinants of health in populations, applied to control.",
-    "That is clinical medicine."
-   ]
+   "followUps": {}
   },
   {
-   "q": "In epidemiology, 'distribution' refers to:",
+   "q": "We can calculate the Odds ratio in which study:",
    "options": [
-    "Drug distribution",
-    "Treatment",
-    "Causes of disease",
-    "Time, place and person"
+    "Cohort study",
+    "Case control study",
+    "Randomized trial",
+    "Cross sectional study",
+    "None of the above"
    ],
-   "answer": 3,
-   "why": "Determinants are the causes.",
+   "answers": [
+    1
+   ],
+   "multi": true,
+   "why": "The slides name the case-control study but give no measure of association; standard teaching, which the exam's correction follows: a case-control study starts from cases and controls and looks back at their exposure. The investigator fixes how many cases and controls there are, so neither incidence nor risk can be computed, and the odds ratio is the only measure of association the design gives. An odds ratio can be worked out from any two-by-two table, in a cohort, a trial or a cross-sectional study too, but those designs have their own measures, relative risk or prevalence, and the exam keys the case-control study alone.",
+   "notes": [
+    "A cohort follows exposed and unexposed people forward and measures incidence, so its own measure is the relative risk; the exam does not count it here.",
+    "",
+    "A randomized trial follows the assigned groups forward and compares their risks, as a risk ratio; the exam does not count it here.",
+    "A cross-sectional study measures prevalence at one point in time; an odds ratio can be computed from its table, but the exam keys the case-control study alone.",
+    "The odds ratio is the measure of the case-control study."
+   ],
+   "miss": [
+    "or-vs-rr-cohort",
+    null,
+    "or-vs-rr-trial",
+    "or-cross-sectional",
+    "or-none"
+   ],
+   "tags": [
+    "measures of association - odds ratio",
+    "case-control study"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "In a cohort study, the risk ratio of developing diabetes was HR = 0.86 [0.79-0.91] when comparing consumers of tea (the exposed) to those who did not drink tea (the unexposed). Which one statement is correct?",
+   "options": [
+    "Based on the information given we cannot tell if the observed difference is statistically significant",
+    "The risk ratio is close to the value one, so there is no difference in disease risk between the two groups",
+    "The tea drinkers have lower risk of developing diabetes",
+    "The tea drinkers have higher risk of developing diabetes",
+    "None of the above"
+   ],
+   "answers": [
+    2
+   ],
+   "multi": true,
+   "why": "The slides do not cover ratios or confidence intervals; standard reading: HR here is the ratio of risks between the two groups. A ratio below 1 means the exposed have a lower risk than the unexposed: 0.86 is a 14% lower risk in tea drinkers. The 95% confidence interval, 0.79 to 0.91, lies entirely below 1, so the difference is statistically significant.",
+   "notes": [
+    "The confidence interval tells us: it excludes 1, so the result is statistically significant.",
+    "Closeness to 1 is judged by the confidence interval, and this one excludes 1, so there is a real difference.",
+    "",
+    "A ratio above 1 would mean a higher risk; 0.86 is below 1.",
+    "One statement is correct: the tea drinkers have a lower risk."
+   ],
+   "miss": [
+    "ci-ignored",
+    "ci-excluding-1-read-as-null",
+    null,
+    "ratio-below-1-read-as-higher",
+    "ratio-none"
+   ],
+   "tags": [
+    "measures of association - risk ratio below 1",
+    "confidence interval excluding 1"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Which family of study designs does the arrow mark?",
+   "target": "obs",
+   "options": [
+    "Experimental studies",
+    "Observational studies",
+    "Descriptive epidemiology",
+    "Analytical epidemiology"
+   ],
+   "answer": 1,
+   "why": "The arrow points to observational studies: the investigator observes exposures and outcomes without assigning anything. They include descriptive studies and analytical studies, case-control and cohort.",
+   "notes": [
+    "Not at the arrow; this box holds designs in which the investigator assigns the intervention.",
+    "",
+    "Not at the arrow; this box holds the who, what, where and when, which generates hypotheses.",
+    "Not at the arrow; this box holds case-control and cohort studies, which test hypotheses."
+   ],
+   "miss": [
+    "picture-label",
+    null,
+    "picture-label",
+    "picture-label"
+   ],
+   "tags": [
+    "study designs schematic - observational"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "A cross-sectional study:",
+   "options": [
+    "Is limited to health exposures and behaviors rather than health outcomes",
+    "Usually provides information on prevalence rather than incidence",
+    "Is synonymous with survey",
+    "Is more useful for descriptive epidemiology than it is for analytic epidemiology",
+    "All of the above"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The epidemiology slides do not cover this design; the biostat guide calls it a snapshot at one point in time. A cross-sectional study measures exposures and outcomes together in a population at that one point, so it gives prevalence rather than incidence, and it describes better than it tests causes. It is also called a prevalence study or a survey, and the exam's correction counts the survey statement as right. Strictly, a survey is a way of collecting data and can be repeated over time, but for this exam the two words name the same study.",
+   "notes": [
+    "A survey can measure health outcomes, such as the presence of a disease, as well as exposures and behaviours.",
+    "",
+    "",
+    "",
+    "One statement is false: a cross-sectional study is not limited to exposures and behaviours."
+   ],
+   "miss": [
+    "cross-sectional-no-outcomes",
+    null,
+    null,
+    null,
+    "all-of-the-above"
+   ],
+   "tags": [
+    "cross-sectional study - prevalence, survey"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "A cohort study differs from a case-control study in:",
+   "options": [
+    "Cohort studies permit to measure the incidence, but case-control studies do not",
+    "Subjects are asked about their exposure status in a cohort study but not in a case- control study",
+    "Subjects are enrolled or categorized on the basis of their exposure status in a cohort study but not in a case-control study",
+    "Cohort studies are conducted to investigate chronic diseases, case-control studies are used for infectious diseases",
+    "None of the above"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "A cohort study enrols people by exposure, exposed and unexposed, and follows them to count new cases, so it measures incidence. A case-control study enrols people by disease status, cases and controls, and looks back at their exposure, so it cannot measure incidence.",
+   "notes": [
+    "",
+    "Both designs ask about exposure: a case-control study asks cases and controls about their past exposure.",
+    "",
+    "Both designs are used for chronic and infectious diseases alike.",
+    "Two statements describe real differences."
+   ],
+   "miss": [
+    null,
+    "exposure-asked-only-in-cohort",
+    null,
+    "design-by-disease-type",
+    "cohort-case-control-none"
+   ],
+   "tags": [
+    "cohort vs case-control - enrolment and incidence"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/22.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/34.jpg",
      "lec": "Introduction to epidemiology",
-     "n": 22
-    },
-    {
-     "src": "files/slides/pubhealth1-epidemiology/24.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 24
+     "n": 34
     }
    ],
-   "notes": [
-    "Not drugs.",
-    "Not treatment.",
-    "Causes are the determinants.",
-    "Who, where and when: person, place and time."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Epidemiology studies:",
+   "q": "In 'On Airs, Waters, and Places', what did Hippocrates suggest?",
    "options": [
-    "Individual patients",
-    "Only animals",
-    "Groups of people",
-    "Only microbes"
+    "Lemons and limes cure sailors suffering from scurvy at sea",
+    "Environment and host factors such as behaviour influence disease",
+    "Births and deaths follow sex, seasonal and urban patterns that can be counted",
+    "Plague passes from one person to another through contagion"
    ],
-   "answer": 2,
-   "why": "Specified populations.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/25.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 25
-    }
-   ],
+   "answer": 1,
+   "why": "Hippocrates, around 400 BCE, explained disease occurrence from a rational rather than a supernatural viewpoint: environmental and host factors, such as behaviours, might influence the development of disease. This is why he stands at the roots of epidemiology.",
    "notes": [
-    "Clinicians study individuals.",
-    "Not only animals.",
-    "Populations are the unit of study.",
-    "Not only microbes."
-   ]
+    "The scurvy trial with lemons and limes was James Lind's, in 1747.",
+    "",
+    "Counting patterns of births and deaths was John Graunt's work, published in 1662.",
+    "Transmission by contagion was explored by Ibn al-Khatib in his 14th-century plague treatise."
+   ],
+   "miss": [
+    "hippocrates-vs-lind",
+    null,
+    "hippocrates-vs-graunt",
+    "hippocrates-vs-ibn-al-khatib"
+   ],
+   "tags": [
+    "history - Hippocrates, environment and host factors"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Who described contagion in a 14th-century plague treatise?",
+   "q": "Centuries before Pasteur, which author explored the transmission of disease through contagion in a treatise on the plague?",
    "options": [
-    "Ibn al-Khatib",
+    "Doll and Hill",
     "Hippocrates",
     "John Graunt",
-    "William Farr"
+    "Ibn al-Khatib"
    ],
-   "answer": 0,
-   "why": "Centuries before Pasteur.",
+   "answer": 3,
+   "why": "Ibn al-Khatib, born at Loja in 1313, wrote a treatise on the plague around 1362, during the Black Death that swept through al-Andalus, and explored the idea that disease spreads by contagion, long before Louis Pasteur's experiments.",
+   "notes": [
+    "Doll and Hill, from 1950, studied smoking and non-infectious disease.",
+    "Hippocrates explained disease by environment and host factors, not by contagion.",
+    "Graunt quantified births, deaths and disease patterns in 1662.",
+    ""
+   ],
+   "miss": [
+    "ibn-al-khatib-vs-doll-hill",
+    "ibn-al-khatib-vs-hippocrates",
+    "ibn-al-khatib-vs-graunt",
+    null
+   ],
+   "tags": [
+    "history - Ibn al-Khatib, contagion"
+   ],
+   "level": "recall",
+   "sec": "s1",
    "slides": [
     {
      "src": "files/slides/pubhealth1-epidemiology/08.jpg",
@@ -4342,23 +7248,35 @@ SINA.lectures["pubhealth1-epidemiology"] = {
      "n": 8
     }
    ],
-   "notes": [
-    "Ibn al-Khatib described contagion during the Black Death.",
-    "Hippocrates is earlier, on environment.",
-    "Graunt made mortality tables (1662).",
-    "Farr founded vital statistics."
-   ]
+   "followUps": {}
   },
   {
-   "q": "James Lind (1747) is known for:",
+   "q": "In 1747, James Lind divided twelve sailors with scurvy into six groups, each given a different dietary supplement. Why is this a landmark in epidemiology?",
    "options": [
-    "Cholera maps",
-    "An early scurvy trial",
-    "Mortality tables",
-    "Smoking studies"
+    "It was the first analysis of mortality data",
+    "It was the first map of cases around a source",
+    "It was one of the first controlled clinical trials",
+    "It was the first cohort followed over several decades"
    ],
-   "answer": 1,
-   "why": "Lemons and limes cured scurvy.",
+   "answer": 2,
+   "why": "Lind compared groups given different treatments at the same time; the group given lemons and limes recovered while the others did not. Comparing treatments in parallel groups makes it one of the first controlled clinical trials, the birth of clinical trials.",
+   "notes": [
+    "The first quantified mortality data were John Graunt's, in 1662.",
+    "Mapping cases is associated with John Snow and the London cholera outbreak.",
+    "",
+    "Lind's sailors were treated and compared over a short time, not followed for decades as a cohort."
+   ],
+   "miss": [
+    "lind-vs-graunt",
+    "lind-vs-snow",
+    null,
+    "trial-vs-cohort"
+   ],
+   "tags": [
+    "history - James Lind, first controlled clinical trial"
+   ],
+   "level": "understanding",
+   "sec": "s1",
    "slides": [
     {
      "src": "files/slides/pubhealth1-epidemiology/09.jpg",
@@ -4371,23 +7289,40 @@ SINA.lectures["pubhealth1-epidemiology"] = {
      "n": 10
     }
    ],
-   "notes": [
-    "That is John Snow.",
-    "Lind compared treatments for scurvy on a ship.",
-    "That is Graunt.",
-    "That is Doll and Hill."
-   ]
+   "followUps": {}
   },
   {
-   "q": "John Graunt (1662) was the first to:",
+   "q": "Which patterns did John Graunt's 1662 analysis of mortality data note?",
    "options": [
-    "Vaccinate",
-    "Quantify vital statistics",
-    "Study smoking",
-    "Discover bacteria"
+    "High infant mortality",
+    "Differences between males and females",
+    "Transmission of plague by contagion",
+    "Seasonal variations"
    ],
-   "answer": 1,
-   "why": "From London mortality bills.",
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Graunt, a London councilman, was the first to quantify patterns of birth, death and disease occurrence: disparities between males and females, high infant mortality, urban and rural differences, and seasonal variations.",
+   "notes": [
+    "",
+    "",
+    "Contagion was Ibn al-Khatib's idea, three centuries earlier; Graunt counted deaths, he did not study how disease spreads.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "graunt-vs-ibn-al-khatib",
+    null
+   ],
+   "tags": [
+    "history - John Graunt, quantifying mortality"
+   ],
+   "level": "recall",
+   "sec": "s1",
    "slides": [
     {
      "src": "files/slides/pubhealth1-epidemiology/11.jpg",
@@ -4395,201 +7330,10 @@ SINA.lectures["pubhealth1-epidemiology"] = {
      "n": 11
     }
    ],
-   "notes": [
-    "That is Jenner.",
-    "Graunt analysed the London bills of mortality.",
-    "That is Doll and Hill.",
-    "That is Leeuwenhoek and Pasteur."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Who is considered the father of modern vital statistics and surveillance?",
-   "options": [
-    "John Snow",
-    "Doll",
-    "James Lind",
-    "William Farr"
-   ],
-   "answer": 3,
-   "why": "Also disease classification.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/13.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 13
-    }
-   ],
-   "notes": [
-    "Snow mapped cholera.",
-    "Doll studied smoking.",
-    "Lind did the scurvy trial.",
-    "William Farr built vital statistics and surveillance."
-   ]
-  },
-  {
-   "q": "A disease constantly present in a population is:",
-   "options": [
-    "Epidemic",
-    "Endemic",
-    "Sporadic",
-    "Pandemic"
-   ],
-   "answer": 1,
-   "why": "Epidemic = excess over usual level.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/20.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 20
-    }
-   ],
-   "notes": [
-    "More cases than expected.",
-    "Constantly present at a usual level.",
-    "Occasional, isolated cases.",
-    "Worldwide spread."
-   ]
-  },
-  {
-   "q": "An epidemic spreading worldwide is a:",
-   "options": [
-    "Pandemic",
-    "Cluster",
-    "Endemic",
-    "Outbreak only"
-   ],
-   "answer": 0,
-   "why": "E.g. COVID-19.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/20.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 20
-    }
-   ],
-   "notes": [
-    "An epidemic across countries and continents.",
-    "A local group of cases.",
-    "Constantly present.",
-    "A localised epidemic."
-   ]
-  },
-  {
-   "q": "Descriptive epidemiology mainly:",
-   "options": [
-    "Generates hypotheses",
-    "Proves causality",
-    "Randomises patients",
-    "Tests hypotheses"
-   ],
-   "answer": 0,
-   "why": "Analytical studies test them.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/31.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 31
-    }
-   ],
-   "notes": [
-    "It describes person, place and time, raising hypotheses.",
-    "Analytical and experimental studies test causes.",
-    "That is an experimental trial.",
-    "Analytical studies test hypotheses."
-   ]
-  },
-  {
-   "q": "Case-control and cohort studies are:",
-   "options": [
-    "Experimental",
-    "Systematic reviews",
-    "Descriptive",
-    "Analytical observational"
-   ],
-   "answer": 3,
-   "why": "They identify risk factors.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/34.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 34
-    }
-   ],
-   "notes": [
-    "No intervention is assigned.",
-    "Reviews pool studies.",
-    "They test hypotheses.",
-    "They compare groups to test hypotheses without intervening."
-   ]
-  },
-  {
-   "q": "Randomly assigning participants to a drug or placebo defines a:",
-   "options": [
-    "Cohort study",
-    "Case report",
-    "Case-control study",
-    "Randomised controlled trial"
-   ],
-   "answer": 3,
-   "why": "Experimental design.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/35.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 35
-    }
-   ],
-   "notes": [
-    "A cohort follows exposed and unexposed people.",
-    "A single patient description.",
-    "Starts from disease status.",
-    "Random assignment defines an RCT."
-   ]
-  },
-  {
-   "q": "At the top of the evidence pyramid are:",
-   "options": [
-    "Systematic reviews",
-    "Case reports",
-    "Cohort studies",
-    "Expert opinion"
-   ],
-   "answer": 0,
-   "why": "Opinion and in vitro research are at the base.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/36.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 36
-    }
-   ],
-   "notes": [
-    "They pool all studies on a question.",
-    "The base of the pyramid.",
-    "Below RCTs.",
-    "The base of the pyramid."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "obs",
-   "options": [
-    "Experimental studies",
-    "Observational studies",
-    "Descriptive epidemiology",
-    "Analytical epidemiology"
-   ],
-   "answer": 1,
-   "why": "The arrow points to: Observational studies. The investigator observes without assigning exposures.",
-   "notes": [
-    "Not at the arrow; this is the investigator assigns the intervention.",
-    "This is at the arrow: the investigator only observes, without intervening.",
-    "Not at the arrow; this is who, what, where, when, to generate hypotheses.",
-    "Not at the arrow; this is case-control and cohort studies that test hypotheses."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "Name the branch of study designs the arrow points to.",
    "target": "exp",
    "options": [
     "Observational studies",
@@ -4598,16 +7342,236 @@ SINA.lectures["pubhealth1-epidemiology"] = {
     "Analytical epidemiology"
    ],
    "answer": 2,
-   "why": "The arrow points to: Experimental studies. The investigator assigns the intervention.",
+   "why": "The arrow points to experimental or interventional studies: the investigator assigns the intervention, as in randomized controlled trials, field trials and community trials.",
    "notes": [
-    "Not at the arrow; this is the investigator only observes, without intervening.",
-    "Not at the arrow; this is RCTs, field and community trials.",
-    "This is at the arrow: the investigator assigns the intervention.",
-    "Not at the arrow; this is case-control and cohort studies that test hypotheses."
-   ]
+    "Not at the arrow; this box holds designs in which the investigator only observes, without intervening.",
+    "Not at the arrow; this box holds randomized controlled trials, field trials and community trials.",
+    "",
+    "Not at the arrow; this box holds case-control and cohort studies, which test hypotheses."
+   ],
+   "miss": [
+    "picture-label",
+    "picture-label",
+    null,
+    "picture-label"
+   ],
+   "tags": [
+    "study designs schematic - experimental"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which pioneer concentrated on collecting vital statistics, evaluating them and reporting them to health authorities and the public?",
+   "options": [
+    "William Farr",
+    "John Graunt",
+    "John Snow",
+    "Ibn al-Khatib"
+   ],
+   "answer": 0,
+   "why": "William Farr, in the 1800s, is considered the father of modern statistics and surveillance: he developed many of the basic practices of statistics and disease classification and reported vital statistics to the responsible health authorities and the general public.",
+   "notes": [
+    "",
+    "Graunt published the first quantified analysis of mortality in 1662, but the lecture credits Farr with modern surveillance.",
+    "Snow investigated cholera in London's Soho.",
+    "Ibn al-Khatib wrote on the contagion of plague; he did not build vital statistics."
+   ],
+   "miss": [
+    null,
+    "farr-vs-graunt",
+    "farr-vs-snow",
+    "farr-vs-ibn-al-khatib"
+   ],
+   "tags": [
+    "history - William Farr, statistics and surveillance"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/13.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In which years did John Snow study the cholera outbreaks in London's Soho?",
+   "options": [
+    "1813 to 1858",
+    "1849 to 1854",
+    "1647 to 1652",
+    "1950 to 1970"
+   ],
+   "answer": 1,
+   "why": "John Snow, an English physician who lived from 1813 to 1858, studied the cholera outbreaks in London's Soho from 1849 to 1854; his findings inspired fundamental changes in the city's water and waste systems.",
+   "notes": [
+    "1813 to 1858 are the years of Snow's birth and death, not of the Soho outbreaks.",
+    "",
+    "1647 to 1652 are the years of the mortality table from the bills of mortality that Graunt analysed.",
+    "1950 to 1970 spans the era of non-infectious diseases opened by Doll and Hill, a century after Snow."
+   ],
+   "miss": [
+    "snow-outbreak-vs-lifespan",
+    null,
+    "snow-vs-graunt-years",
+    "snow-vs-doll-hill-era"
+   ],
+   "tags": [
+    "history - John Snow, Soho cholera dates"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/14.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 14
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which shift does the lecture date to around 1950, illustrated by the Doll and Hill study?",
+   "options": [
+    "Epidemiology expanded into pharmaco- and genetic epidemiology",
+    "The first controlled clinical trial compared treatments",
+    "Mortality data were quantified for the first time",
+    "Research turned to non-infectious diseases of civilisation"
+   ],
+   "answer": 3,
+   "why": "From about 1950, a new era began: research turned to phenomena called diseases of civilisation, the non-infectious diseases, as in Doll and Hill's work on smoking. The expansion into intervention, neuro-, pharmaco- and genetic epidemiology came later, from 1970.",
+   "notes": [
+    "The expansion into new fields such as pharmaco- and genetic epidemiology is dated from 1970.",
+    "The first controlled trial was Lind's, in 1747.",
+    "Mortality data were first quantified by Graunt, in 1662.",
+    ""
+   ],
+   "miss": [
+    "1950-vs-1970",
+    "1950-vs-lind",
+    "1950-vs-graunt",
+    null
+   ],
+   "tags": [
+    "history - 1950 non-infectious diseases, Doll and Hill",
+    "history - since 1970 new fields"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The lecture introduces epidemiology as the basic science of:",
+   "options": [
+    "Preventive and social medicine",
+    "Laboratory and forensic medicine",
+    "Microbiology and immunology",
+    "Clinical medicine and surgery"
+   ],
+   "answer": 0,
+   "why": "Epidemiology is the basic science of preventive and social medicine: the scientific discipline of public health that studies diseases in the community to gain knowledge for the health care of society, through prevention, control and treatment.",
+   "notes": [
+    "",
+    "Laboratory and forensic medicine work on samples and individual cases, not on disease in the community.",
+    "Microbiology studies microorganisms; epidemiology studies disease in populations, whatever the cause.",
+    "Clinical medicine and surgery deal with the individual patient; epidemiology studies the community."
+   ],
+   "miss": [
+    null,
+    "epi-as-laboratory",
+    "epi-as-microbiology",
+    "epi-as-clinical"
+   ],
+   "tags": [
+    "epidemiology - basic science of preventive and social medicine"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "In the roots of the word epidemiology, what does 'demos' mean?",
+   "options": [
+    "Disease",
+    "Upon",
+    "People",
+    "Science"
+   ],
+   "answer": 2,
+   "why": "Epi means upon or among, demos means people and -ology means science: epidemiology is the science of what falls upon people.",
+   "notes": [
+    "None of the three roots means disease; the word describes what falls upon people.",
+    "Upon, or among, is the meaning of 'epi'.",
+    "",
+    "Science is the meaning of '-ology'."
+   ],
+   "miss": [
+    "demos-as-disease",
+    "demos-vs-epi",
+    null,
+    "demos-vs-ology"
+   ],
+   "tags": [
+    "etymology - epi, demos, ology"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/19.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 19
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which statements match the lecture's definitions of disease occurrence terms?",
+   "options": [
+    "Endemic means the constant presence of a disease in a given population",
+    "Epidemic means occurrence of a disease in excess of the usual level of expectancy",
+    "Pandemic means an epidemic widespread across a country or worldwide",
+    "Endemic means a disease that has spread across several continents"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Endemic is the constant presence of a disease in a population; an epidemic is an occurrence in a group, community or area in excess of the usual level of expectancy; a pandemic is an epidemic widespread across a country or a large population, possibly worldwide. The slide adds that an epidemic comes from a single source, but an epidemic can also have several sources or spread from person to person.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Spread across continents describes a pandemic; endemic means constantly present at the usual level."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "endemic-vs-pandemic"
+   ],
+   "tags": [
+    "endemic, epidemic, pandemic - definitions"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/20.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 20
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which kind of epidemiology sits in the box at the arrow?",
    "target": "desc",
    "options": [
     "Analytical epidemiology",
@@ -4616,16 +7580,248 @@ SINA.lectures["pubhealth1-epidemiology"] = {
     "Experimental studies"
    ],
    "answer": 2,
-   "why": "The arrow points to: Descriptive epidemiology. Describes the who, what, where and when; identifies patterns; generates hypotheses (e.g. measles cases by age, vaccination status, place).",
+   "why": "The arrow points to descriptive epidemiology: it describes the who, what, where and when of cases, identifies patterns and generates hypotheses, as when measles cases are tracked by age, vaccination status and place.",
    "notes": [
-    "Not at the arrow; this is case-control and cohort studies that test hypotheses.",
-    "Not at the arrow; this is RCTs, field and community trials.",
-    "This is at the arrow: who, what, where, when, to generate hypotheses.",
-    "Not at the arrow; this is the investigator assigns the intervention."
-   ]
+    "Not at the arrow; this box holds case-control and cohort studies, which test hypotheses.",
+    "Not at the arrow; this box holds randomized controlled trials, field trials and community trials.",
+    "",
+    "Not at the arrow; this box holds designs in which the investigator assigns the intervention."
+   ],
+   "miss": [
+    "picture-label",
+    "picture-label",
+    null,
+    "picture-label"
+   ],
+   "tags": [
+    "study designs schematic - descriptive"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Malaria cases in a region stay at about the same level year after year. How is this described?",
+   "options": [
+    "Sporadic",
+    "Endemic",
+    "Pandemic",
+    "Epidemic"
+   ],
+   "answer": 1,
+   "why": "Endemic means the constant presence of a disease in a given population, at its usual level. A disease becomes epidemic only when cases exceed that usual level of expectancy, and pandemic when the epidemic spreads across a country or worldwide.",
+   "notes": [
+    "Sporadic describes occasional, scattered cases, not a steady presence every year.",
+    "",
+    "A pandemic is an epidemic widespread across a country or worldwide; here nothing spreads beyond the usual level.",
+    "An epidemic is an occurrence in excess of the usual level; here the level does not rise."
+   ],
+   "miss": [
+    "endemic-vs-sporadic",
+    null,
+    "endemic-vs-pandemic",
+    "endemic-vs-epidemic"
+   ],
+   "tags": [
+    "endemic - constant presence"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/20.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 20
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which source defined epidemiology as 'the science of the occurrence of illness'?",
+   "options": [
+    "Concise Oxford Dictionary, 1964",
+    "J Last, 1988",
+    "MacMahon and Pugh, 1970",
+    "Miettinen, 1978"
+   ],
+   "answer": 3,
+   "why": "The lecture lists four definitions: the science of epidemics, Concise Oxford Dictionary 1964; the study of the distribution and determinants of disease in humans, MacMahon and Pugh 1970; the science of the occurrence of illness, Miettinen 1978; and the full definition with health-related states, specified populations and application, J Last 1988.",
+   "notes": [
+    "The Concise Oxford Dictionary, 1964, called it the science of epidemics.",
+    "J Last, 1988, gave the full definition: distribution and determinants of health-related states in specified populations, applied to prevention and control.",
+    "MacMahon and Pugh, 1970, called it the study of the distribution and determinants of disease in humans.",
+    ""
+   ],
+   "miss": [
+    "definition-oxford",
+    "definition-last",
+    "definition-macmahon",
+    null
+   ],
+   "tags": [
+    "definitions of epidemiology - sources"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/21.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 21
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In Last's definition of epidemiology, 'distribution' refers to the analysis of:",
+   "options": [
+    "Times, persons, classes of people affected and places",
+    "Diseases, causes of death, behaviours and use of health services",
+    "Biological, social, economic and behavioural factors",
+    "Promotion, protection and restoration of health"
+   ],
+   "answer": 0,
+   "why": "Distribution refers to the analysis of times, persons, classes of people affected and places: who, where and when. The factors that influence health are the determinants, the diseases and behaviours are the health-related states, and promoting, protecting and restoring health is the application.",
+   "notes": [
+    "",
+    "These are health-related states and events, what epidemiology counts.",
+    "These factors are the determinants, the second part of the definition.",
+    "Promoting, protecting and restoring health are the aims of the application to prevention and control."
+   ],
+   "miss": [
+    null,
+    "distribution-vs-health-states",
+    "distribution-vs-determinants",
+    "distribution-vs-application"
+   ],
+   "tags": [
+    "definition of epidemiology - distribution"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/22.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which of the following does the lecture list among the determinants in the definition of epidemiology?",
+   "options": [
+    "Use of health services",
+    "Cultural factors",
+    "Economic factors",
+    "Chemical factors"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Determinants include the factors that influence health: biological, chemical, physical, social, cultural, economic, genetic and behavioural. The provision and use of health services is listed among the health-related states and events.",
+   "notes": [
+    "Provision and use of health services is a health-related state or event, not a determinant in the lecture's list.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "health-state-as-determinant",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "definition of epidemiology - determinants"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {}
+  },
+  {
+   "q": "Which items count as health-related states or events in the definition of epidemiology?",
+   "options": [
+    "Use of tobacco",
+    "Genetic make-up",
+    "Causes of death",
+    "Positive health states"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Health-related states and events are diseases, causes of death, behaviours such as use of tobacco, positive health states, reactions to preventive regimes and the provision and use of health services. Genetic factors are determinants, which influence these states.",
+   "notes": [
+    "",
+    "Genetic factors are determinants that influence health, not a health-related state or event.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "determinant-as-health-state",
+    null,
+    null
+   ],
+   "tags": [
+    "definition of epidemiology - health-related states and events"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/24.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 24
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "What does 'specified populations' in the definition of epidemiology mean?",
+   "options": [
+    "It studies laboratory animals under controlled conditions",
+    "It studies one patient at a time in the clinic",
+    "It studies groups of people rather than individuals",
+    "It studies cells and tissues taken from patients"
+   ],
+   "answer": 2,
+   "why": "Epidemiology studies groups of people rather than individuals: it counts and compares health-related states across a defined population, whereas clinical medicine deals with one patient at a time.",
+   "notes": [
+    "Laboratory animal experiments are basic research; epidemiology studies human populations.",
+    "Studying one patient at a time is clinical medicine, not epidemiology.",
+    "",
+    "Cells and tissues are studied in laboratory or in vitro research, not in population studies."
+   ],
+   "miss": [
+    "population-vs-animals",
+    "population-vs-individual",
+    null,
+    "population-vs-in-vitro"
+   ],
+   "tags": [
+    "definition of epidemiology - specified populations"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/25.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Identify the box highlighted by the arrow.",
    "target": "anal",
    "options": [
     "Descriptive epidemiology",
@@ -4634,16 +7830,229 @@ SINA.lectures["pubhealth1-epidemiology"] = {
     "Experimental studies"
    ],
    "answer": 1,
-   "why": "The arrow points to: Analytical epidemiology. The 'how': cohort and case-control studies identify risk factors and test hypotheses (e.g. air pollution cohort).",
+   "why": "The arrow points to analytical epidemiology: the how, in which cohort and case-control studies identify risk factors and test hypotheses, as in the air pollution cohort.",
    "notes": [
-    "Not at the arrow; this is who, what, where, when, to generate hypotheses.",
-    "This is at the arrow: case-control and cohort studies that test hypotheses.",
-    "Not at the arrow; this is RCTs, field and community trials.",
-    "Not at the arrow; this is the investigator assigns the intervention."
-   ]
+    "Not at the arrow; this box holds the who, what, where and when, which generates hypotheses.",
+    "",
+    "Not at the arrow; this box holds randomized controlled trials, field trials and community trials.",
+    "Not at the arrow; this box holds designs in which the investigator assigns the intervention."
+   ],
+   "miss": [
+    "picture-label",
+    null,
+    "picture-label",
+    "picture-label"
+   ],
+   "tags": [
+    "study designs schematic - analytical"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which aims does the 'application to prevention and control' in Last's definition refer to?",
+   "options": [
+    "To ask questions and to make comparisons",
+    "To describe, analyse and experiment",
+    "To diagnose, treat and rehabilitate",
+    "To promote, protect and restore health"
+   ],
+   "answer": 3,
+   "why": "The application of epidemiology to prevention and control serves the aims of public health: to promote, protect and restore health.",
+   "notes": [
+    "Asking questions and making comparisons are the two steps of the epidemiologist's approach.",
+    "Descriptive, analytical and experimental are the kinds of epidemiological method, not the aims of public health.",
+    "Diagnosing, treating and rehabilitating are clinical tasks for individual patients.",
+    ""
+   ],
+   "miss": [
+    "application-as-approach",
+    "application-as-methods",
+    "application-as-clinical",
+    null
+   ],
+   "tags": [
+    "definition of epidemiology - application"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "Which are objectives of epidemiology, according to the lecture?",
+   "options": [
+    "To provide data for planning and evaluating prevention and treatment services",
+    "To describe the distribution and magnitude of health and disease problems",
+    "To give each patient the treatment best suited to his disease",
+    "To identify the etiological factors, the risk factors, in the population"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The three objectives are to describe the distribution and magnitude of health and disease problems, to identify etiological or risk factors, and to provide the data for planning, implementing and evaluating services and setting priorities. The ultimate aim is to eliminate or reduce health problems and promote the well-being of society as a whole.",
+   "notes": [
+    "",
+    "",
+    "Choosing treatment for each patient is clinical care; epidemiology works on populations and on services.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "objective-as-clinical-care",
+    null
+   ],
+   "tags": [
+    "objectives of epidemiology"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "Under 'making comparisons', which comparisons does the epidemiologist's approach include?",
+   "options": [
+    "The doctor's diagnosis against a laboratory result",
+    "Those exposed to a risk factor against those not exposed",
+    "The same patient before and after a treatment course",
+    "Those with the disease against those without the disease"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The epidemiologist's approach has two steps: asking questions, such as what, how much, who, where, when and why, and making comparisons that support inferences, either between people with and without the disease or between people exposed and not exposed to a risk factor.",
+   "notes": [
+    "Checking a diagnosis against a laboratory result concerns one patient, not groups in a population.",
+    "",
+    "Following one patient before and after treatment is clinical follow-up, not a comparison between groups.",
+    ""
+   ],
+   "miss": [
+    "comparison-diagnostic",
+    null,
+    "comparison-within-patient",
+    null
+   ],
+   "tags": [
+    "approach of an epidemiologist - making comparisons"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Which statements about the components of the epidemiological approach match the lecture?",
+   "options": [
+    "Studying the determinants of disease is analytic epidemiology and tests hypotheses",
+    "Descriptive epidemiology tests hypotheses about the causes of disease",
+    "Analytic epidemiology deals only with who, where and when",
+    "Studying the distribution of disease is descriptive epidemiology and generates hypotheses"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Describing the distribution of disease in the community, the who, what, where and when, is descriptive epidemiology, which generates hypotheses. Studying the determinants, the how, is analytic epidemiology, which tests those hypotheses and helps build sound programmes.",
+   "notes": [
+    "",
+    "Testing hypotheses about causes is the role of analytic epidemiology; descriptive epidemiology generates them.",
+    "Who, where and when is descriptive epidemiology; analytic epidemiology deals with the how.",
+    ""
+   ],
+   "miss": [
+    null,
+    "descriptive-tests-hypotheses",
+    "analytic-as-descriptive",
+    null
+   ],
+   "tags": [
+    "descriptive vs analytic - generate vs test hypotheses"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/31.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 31
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "During a measles outbreak, health officials track cases by age, vaccination status and location to target vaccination campaigns. Which kind of study is this?",
+   "options": [
+    "Cohort study",
+    "Descriptive study",
+    "Randomized controlled trial",
+    "Case-control study"
+   ],
+   "answer": 1,
+   "why": "Describing the who, what, where and when of cases is descriptive epidemiology: it identifies patterns and trends in disease occurrence and guides the public health response, here vaccination in areas of low coverage.",
+   "notes": [
+    "A cohort follows exposed and unexposed groups over time to compare incidence; the officials only describe cases.",
+    "",
+    "No intervention is assigned at random; the officials only describe the cases.",
+    "A case-control study compares people with and without the disease; here only cases are tracked."
+   ],
+   "miss": [
+    "descriptive-vs-cohort",
+    null,
+    "descriptive-vs-rct",
+    "descriptive-vs-case-control"
+   ],
+   "tags": [
+    "descriptive epidemiology - measles example"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "A study follows two groups in a city for years, one living near industrial areas and one living far from them, and finds more respiratory disease in the first. Which design is this?",
+   "options": [
+    "Cohort study",
+    "Case-control study",
+    "Randomized controlled trial",
+    "Descriptive study"
+   ],
+   "answer": 0,
+   "why": "A cohort study follows an exposed and an unexposed group over time and compares the incidence of disease. In the lecture's example, the higher incidence of respiratory disease near industry led to regulatory action.",
+   "notes": [
+    "",
+    "A case-control study starts from people with and without the disease and looks back at exposure.",
+    "The investigators did not assign where people live; exposure was observed, not randomized.",
+    "A descriptive study only describes cases; this one compares exposed and unexposed groups to test a risk factor."
+   ],
+   "miss": [
+    null,
+    "cohort-vs-case-control",
+    "cohort-vs-rct",
+    "cohort-vs-descriptive"
+   ],
+   "tags": [
+    "analytical epidemiology - cohort, air pollution example"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/34.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 34
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which group of designs fills the box at the arrow?",
    "target": "rct",
    "options": [
     "Randomised controlled trials",
@@ -4652,16 +8061,138 @@ SINA.lectures["pubhealth1-epidemiology"] = {
     "Descriptive epidemiology"
    ],
    "answer": 0,
-   "why": "The arrow points to: Randomised controlled trials. Random assignment to treatment or placebo; robust evidence for new drugs and interventions.",
+   "why": "The arrow points to the trials: randomized controlled trials, field trials and community trials, in which participants are assigned an intervention, giving robust evidence for new drugs and interventions.",
    "notes": [
-    "This is at the arrow: RCTs, field and community trials.",
-    "Not at the arrow; this is systematic reviews at the top, expert opinion at the base.",
-    "Not at the arrow; this is case-control and cohort studies that test hypotheses.",
-    "Not at the arrow; this is who, what, where, when, to generate hypotheses."
-   ]
+    "",
+    "Not at the arrow; this box holds the ranking of designs, systematic reviews at the top and in vitro research at the base.",
+    "Not at the arrow; this box holds case-control and cohort studies, which test hypotheses.",
+    "Not at the arrow; this box holds the who, what, where and when, which generates hypotheses."
+   ],
+   "miss": [
+    null,
+    "picture-label",
+    "picture-label",
+    "picture-label"
+   ],
+   "tags": [
+    "study designs schematic - trials"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "In the lecture's classification of epidemiological methods, which are experimental or interventional studies?",
+   "options": [
+    "Cohort studies",
+    "Field trials",
+    "Community trials",
+    "Randomized controlled trials"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Methods are either observational, descriptive studies and analytical studies such as case-control and cohort studies, or experimental and interventional: randomized controlled trials, field trials and community trials.",
+   "notes": [
+    "Cohort studies are observational analytical studies: the investigator does not assign the exposure.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "cohort-as-experimental",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "classification of epidemiological methods - experimental"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "Participants with diabetes receive either a new medication or a placebo, and their blood sugar levels are compared. What makes this an experimental rather than a cohort study?",
+   "options": [
+    "Two groups are compared with each other",
+    "The outcome is measured after the exposure",
+    "The groups are followed forward over a period of time",
+    "The investigator assigns who gets the treatment"
+   ],
+   "answer": 3,
+   "why": "In an experimental or interventional study the investigator assigns the intervention; in a cohort study people already have their exposure and the investigator only observes. Both compare groups followed forward in time. In the lecture's example the trial assigned participants at random, and its results led to the drug's approval and to clinical guidelines.",
+   "notes": [
+    "A cohort study also compares two groups, exposed and unexposed.",
+    "In a cohort study too, the outcome is measured after the exposure.",
+    "A cohort study also follows its groups forward over time.",
+    ""
+   ],
+   "miss": [
+    "experimental-vs-comparison",
+    "experimental-vs-temporality",
+    "experimental-vs-follow-up",
+    null
+   ],
+   "tags": [
+    "experimental vs observational - assignment by investigator"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/35.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 35
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "On the evidence pyramid, which designs rank above case-control studies?",
+   "options": [
+    "Case reports",
+    "Case series",
+    "Cohort studies",
+    "Randomized controlled trials"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "From top to bottom the pyramid reads: systematic reviews and meta-analyses, randomized controlled trials, cohort studies, case-control studies, case series, case reports, ideas, editorials and opinions, and in vitro research at the base.",
+   "notes": [
+    "Case reports sit below case series, near the base.",
+    "Case series sit just below case-control studies.",
+    "",
+    ""
+   ],
+   "miss": [
+    "pyramid-case-reports-high",
+    "pyramid-case-series-high",
+    null,
+    null
+   ],
+   "tags": [
+    "evidence pyramid - order"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/36.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 36
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "What does the element at the arrow represent?",
    "target": "pyr",
    "options": [
     "Analytical epidemiology",
@@ -4670,185 +8201,25 @@ SINA.lectures["pubhealth1-epidemiology"] = {
     "Observational studies"
    ],
    "answer": 2,
-   "why": "The arrow points to: Evidence pyramid. Systematic reviews, then RCTs, cohorts, case-control, case series, case reports, opinions and in vitro research.",
+   "why": "The arrow points to the evidence pyramid: systematic reviews and meta-analyses, then randomized trials, cohorts, case-control studies, case series, case reports, opinions and in vitro research.",
    "notes": [
-    "Not at the arrow; this is case-control and cohort studies that test hypotheses.",
-    "Not at the arrow; this is who, what, where, when, to generate hypotheses.",
-    "This is at the arrow: systematic reviews at the top, expert opinion at the base.",
-    "Not at the arrow; this is the investigator only observes, without intervening."
-   ]
-  },
-  {
-   "q": "Influenza cases in a city rise far above the usual level for that season. This is:",
-   "options": [
-    "An epidemic",
-    "Endemic",
-    "A pandemic",
-    "Sporadic"
+    "Not at the arrow; this box holds case-control and cohort studies, which test hypotheses.",
+    "Not at the arrow; this box holds the who, what, where and when, which generates hypotheses.",
+    "",
+    "Not at the arrow; this box holds designs in which the investigator only observes, without intervening."
    ],
-   "answer": 0,
-   "why": "An epidemic is an occurrence of a disease in excess of the usual level of expectancy in a population or area.",
-   "notes": [
-    "Above the usual level.",
-    "Endemic means constantly present at the usual level.",
-    "A pandemic spreads across countries or worldwide.",
-    "Sporadic means occasional cases."
+   "miss": [
+    "picture-label",
+    "picture-label",
+    null,
+    "picture-label"
    ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/20.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 20
-    }
-   ]
-  },
-  {
-   "q": "In the definition of epidemiology, what do 'determinants' include?",
-   "options": [
-    "Biological, social, economic and behavioural factors that influence health",
-    "Only microbes",
-    "Only genes",
-    "Only hospital resources"
+   "tags": [
+    "study designs schematic - evidence pyramid"
    ],
-   "answer": 0,
-   "why": "Determinants include biological, chemical, physical, social, cultural, economic, genetic and behavioural factors.",
-   "notes": [
-    "Many kinds of factors.",
-    "Not only microbes.",
-    "Not only genes.",
-    "Not only resources."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/22.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 22
-    }
-   ]
-  },
-  {
-   "q": "John Snow's work on the 1849-1854 London cholera outbreak led to:",
-   "options": [
-    "Fundamental changes in London's water and waste systems",
-    "The first vaccine",
-    "The first mortality tables",
-    "The discovery of vitamin C"
-   ],
-   "answer": 0,
-   "why": "Snow's study of cholera in Soho inspired changes in the water and waste systems of London.",
-   "notes": [
-    "Water and sanitation changes.",
-    "Not a vaccine.",
-    "That is Graunt.",
-    "Not related."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/14.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 14
-    }
-   ]
-  },
-  {
-   "q": "A study follows people living near factories and people living far away for years, comparing respiratory disease. What design is this?",
-   "options": [
-    "Cohort study",
-    "Case-control study",
-    "Randomised controlled trial",
-    "Case report"
-   ],
-   "answer": 0,
-   "why": "A cohort follows exposed and unexposed groups over time and compares the incidence of disease.",
-   "notes": [
-    "Exposed vs unexposed followed over time.",
-    "Case-control starts from disease.",
-    "No intervention is assigned.",
-    "Not one patient."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/34.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 34
-    }
-   ]
-  },
-  {
-   "q": "Which study design gives the strongest evidence among single studies for a new drug?",
-   "options": [
-    "Randomised controlled trial",
-    "Case-control study",
-    "Case series",
-    "Expert opinion"
-   ],
-   "answer": 0,
-   "why": "RCTs sit just below systematic reviews and meta-analyses in the evidence pyramid.",
-   "notes": [
-    "RCTs are the strongest single studies.",
-    "Lower in the pyramid.",
-    "Near the base.",
-    "At the base."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/35.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 35
-    }
-   ]
-  },
-  {
-   "q": "What does analytical epidemiology mainly deal with?",
-   "options": [
-    "The 'how' and 'why': testing hypotheses about risk factors and causes",
-    "Only counting cases by place",
-    "Only treating patients",
-    "Only describing the history of epidemics"
-   ],
-   "answer": 0,
-   "why": "Analytical methods such as cohort and case-control studies identify risk factors and causal relationships.",
-   "notes": [
-    "Testing hypotheses about causes.",
-    "That is descriptive.",
-    "Not clinical care.",
-    "Not history."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/34.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 34
-    }
-   ]
-  },
-  {
-   "q": "What do 'health-related states or events' include in the definition of epidemiology?",
-   "options": [
-    "Diseases and causes of death",
-    "Behaviours such as tobacco use",
-    "Use of health services",
-    "Only infectious diseases"
-   ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "why": "They include diseases, causes of death, behaviours such as tobacco use, positive health states, reactions to prevention and use of health services.",
-   "notes": [
-    "Included.",
-    "Included.",
-    "Included.",
-    "Not only infections."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-epidemiology/24.jpg",
-     "lec": "Introduction to epidemiology",
-     "n": 24
-    }
-   ]
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   }
  ],
  "cards": [
@@ -4980,7 +8351,12 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "url": "https://www.ph.ucla.edu/epi/snow.html"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 0.6,
+  "target": 37,
+  "styleNote": "Public health exam: short stems ending in a colon, five options with 'None of the above' or 'All of the above', choose all with 1 to 3 right; asked here: which design fits a question (vaccine efficacy, odds ratio), reading a risk ratio with its confidence interval, cross-sectional surveys and prevalence, cohort versus case-control. Mock: one vignette on an outbreak investigation as surveillance. The deck adds history, definitions, descriptive versus analytic and the evidence pyramid."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["pubhealth1-biostat"] = {
@@ -4994,37 +8370,37 @@ SINA.lectures["pubhealth1-biostat"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p><strong>Biostatistics</strong> allows the <strong>description, comparison and interpretation of health phenomena using data</strong>. The study guide distinguishes <em>biostatistic</em> (the science of studying biological and medical data) from <em>biostatistics</em> (the indicators, measures and tests derived from it). The right analysis depends on the <strong>nature of the data</strong>, the <strong>variables</strong> and the <strong>question</strong> asked.</p>"
+   "title": "Purpose, population and sample",
+   "html": "<p><strong>Biostatistics allows the description, comparison and interpretation of health phenomena using data</strong>: the application of statistical methods to biological and health data. The guide separates <em>biostatic</em>, singular, the science of studying biological and medical data, from <em>biostatistics</em>, plural, the indicators, measures and statistical tests derived from it. The right analysis depends on the nature of the data, the variables and the question asked.</p><p><strong>Population</strong>: the entire group we want to study. <strong>Sample</strong>: a subset used for analysis. <strong>Observation</strong>: a single data point. <strong>Sampling error</strong>: the difference between a sample statistic and the true population parameter; larger samples give more precision, and sample size rests on variability, confidence level and margin of error. Order of work: collect, clean, describe, then compare and infer. Always identify (1) the type of variables, (2) the study design, (3) the distribution, normal or not.</p>"
   },
   {
    "id": "s1",
-   "title": "Variables",
-   "html": "<p>A <strong>variable</strong> is a characteristic that can be measured or collected; a <strong>value</strong> is a possible answer for a quantitative variable, a <strong>category (modality)</strong> for a qualitative one. <strong>Qualitative</strong>: <strong>nominal</strong> (no order: sex, blood group) or <strong>ordinal</strong> (ordered: pain mild/moderate/severe, disease stage). <strong>Quantitative</strong>: <strong>discrete</strong> (integers: number of children) or <strong>continuous</strong> (any value: height, weight, blood pressure). The <strong>dependent variable</strong> is the outcome you want to explain or predict. Study designs: <strong>cross-sectional</strong> (one point in time, a snapshot), <strong>cohort</strong> (follows people from exposure to outcome), <strong>case-control</strong> (compares people with and without the disease).</p>"
+   "title": "Variables and study designs",
+   "html": "<p>A <strong>variable</strong> is a characteristic measured or collected, by measurement or a simple question. A possible answer of a quantitative variable is a <strong>value</strong>; of a qualitative variable, a <strong>category or modality</strong>. The <strong>dependent variable</strong> is the outcome you want to explain or predict.</p><table><tr><th>Type</th><th>Subtype</th><th>Examples</th><th>Best diagram</th></tr><tr><td>Qualitative</td><td><strong>Nominal</strong>: no order</td><td>Sex, blood group, smoking, marital status</td><td>Bar chart, pie chart optional</td></tr><tr><td>Qualitative</td><td><strong>Ordinal</strong>: ordered categories</td><td>Disease stage, pain mild/moderate/severe, satisfaction</td><td>Ordered bar chart</td></tr><tr><td>Quantitative</td><td><strong>Discrete</strong>: whole numbers</td><td>Number of children, number of visits</td><td>Bar chart</td></tr><tr><td>Quantitative</td><td><strong>Continuous</strong>: any real value</td><td>Age, weight, height, BMI, blood pressure, cholesterol, temperature</td><td>Histogram, box plot</td></tr></table><p>Traps: sex is qualitative nominal; number of children is quantitative discrete.</p><table><tr><th>Design</th><th>How</th><th>Gives</th></tr><tr><td><strong>Cross-sectional</strong></td><td>Data at one point in time, a snapshot</td><td>Prevalence, the existing cases</td></tr><tr><td><strong>Cohort</strong></td><td>Follows people over time, from exposure to outcome</td><td>Incidence, the new cases</td></tr><tr><td><strong>Case-control</strong></td><td>Compares cases, with the disease, and controls, without</td><td>Neither prevalence nor incidence: the number of cases is chosen</td></tr></table><p>Descriptive studies describe characteristics; analytical studies compare groups, such as case-control and cohort; experimental studies evaluate interventions, such as clinical trials.</p>"
   },
   {
    "id": "s2",
    "title": "Describing data",
-   "html": "<p>Frequencies, percentages, <strong>mean</strong> (sum / number), <strong>median</strong> (middle value when sorted), <strong>mode</strong> (most frequent value), <strong>standard deviation</strong>, minimum and maximum; <strong>range = maximum − minimum</strong>. In a <strong>normal (Gaussian) distribution</strong> the curve is symmetric and bell-shaped and <strong>mean = median = mode</strong>; a non-normal distribution is skewed. <strong>Normality</strong> is checked with the <strong>Shapiro-Wilk test</strong>: H₀ = data are normal; W closer to 1 = more normal; with α = 0.05, <strong>p > 0.05 → normality not rejected</strong> (treated as normal), <strong>p ≤ 0.05 → not normal</strong> (e.g. W = 0.97, p = 0.12 normal; W = 0.85, p = 0.001 not normal).</p><p><strong>Graphs</strong>: nominal → bar chart (or pie); ordinal → ordered bar chart; discrete → bar chart; continuous → <strong>histogram</strong> (shape) or <strong>box plot</strong> (median, IQR, outliers; compares groups).</p>"
+   "html": "<p>Describe before you compare: each variable alone (univariate), then relationships (bivariate). Qualitative variables: counts or <strong>frequencies</strong> and <strong>percentages</strong>, the mode. Quantitative: central tendency and dispersion.</p><table><tr><th>Variable</th><th>Central tendency</th><th>Dispersion</th><th>Graph</th></tr><tr><td>Qualitative</td><td>Mode</td><td></td><td>Bar chart, pie chart</td></tr><tr><td>Quantitative, normal</td><td><strong>Mean</strong></td><td><strong>Standard deviation</strong></td><td>Histogram, box plot</td></tr><tr><td>Quantitative, not normal</td><td><strong>Median</strong></td><td><strong>Interquartile range</strong></td><td>Box plot</td></tr></table><table><tr><th>Measure</th><th>Rule</th></tr><tr><td>Mean</td><td>Sum of values / n; sensitive to outliers</td></tr><tr><td>Median</td><td>Middle value of the sorted data, Q2, the 50th percentile; with an even n, the average of the two middle values; not affected by outliers</td></tr><tr><td>Mode</td><td>Most frequent value; the peak of the curve; useful for categorical data</td></tr><tr><td>Range</td><td>Maximum - minimum, set by the extremes</td></tr><tr><td>Variance</td><td>s² = Σ(x - mean)² / (n - 1)</td></tr><tr><td>Standard deviation</td><td>√s², in the same unit as the data</td></tr><tr><td>Coefficient of variation</td><td>CV = SD / mean x 100; unit-free, compares variability across scales</td></tr><tr><td>Quartiles, IQR</td><td>Q1: 25% of values below; Q3: 75% below; IQR = Q3 - Q1, the central 50%; not affected by outliers</td></tr><tr><td>Outliers (boxplot rule)</td><td>Below Q1 - 1.5 x IQR or above Q3 + 1.5 x IQR; measurement errors or true rare cases</td></tr></table><p>Worked: 10, 15, 6, 7, 16, 20, 22, 9, 8, 13 gives mean 126 / 10 = 12.6, median (10 + 13) / 2 = 11.5, range 22 - 6 = 16. For 4, 5, 6, 10, 15: mean 8, squared deviations sum to 82, variance 82 / 4 = 20.5, SD 4.53. Q1 = 20, Q3 = 30: IQR 10, limits 5 and 45.</p><table><tr><th>Shape</th><th>Order of the measures</th></tr><tr><td>Symmetrical, normal (Gaussian)</td><td>Mean = median = mode; bell-shaped, values cluster at the centre; about 95% of values within 2 SD of the mean</td></tr><tr><td>Right-skewed</td><td>Mean > median > mode (mean 45, median 43, mode 40)</td></tr><tr><td>Left-skewed</td><td>Mean < median < mode</td></tr></table><p>Kurtosis measures the flatness or peakedness of the curve. Normality is checked visually (histogram with bell curve, Q-Q plot) or by test: <strong>Shapiro-Wilk</strong>, the guide's test, or Kolmogorov-Smirnov. Shapiro-Wilk: <strong>H0 = the data follow a normal distribution</strong>, H1 = they do not; W closer to 1 is more normal; with α = 0.05, <strong>p > 0.05: normality not rejected</strong>, use parametric tests; <strong>p ≤ 0.05: not normal</strong>, use non-parametric tests (W = 0.97, p = 0.12 normal; W = 0.85, p = 0.001 not normal). The guide calls the p-value the 'probability of rejecting normality' and says 'accept H0' when p > 0.05: the p-value is the probability of data this far from normal if they were normal, and p > 0.05 means H0 is not rejected.</p><p><strong>Graphs</strong>: a <strong>bar chart</strong> has separated bars, one per category, for qualitative data; a <strong>histogram</strong> divides a continuous variable into intervals and shows the shape of the distribution, every value included. A <strong>box plot</strong> rests on five numbers, minimum, Q1, median, Q3, maximum: the box is the IQR, the line the median, whiskers and dots the spread and outliers; it shows no mean or SD and compares groups. Both show range, centre, spread and shape. Example: BMI with Q1 = 22.60, median 25.00, Q3 = 27.12 is nearly symmetric, IQR 4.52.</p>"
   },
   {
    "id": "s3",
    "title": "Comparing groups and inference",
-   "html": "<p><strong>Two qualitative variables</strong>: <strong>chi-square test</strong> (Fisher's exact test for small samples). <strong>One qualitative + one quantitative</strong>: <strong>Student's t-test</strong> if normal, <strong>Mann-Whitney</strong> if not. <strong>Two quantitative</strong>: <strong>Pearson</strong> correlation if normal, <strong>Spearman</strong> if not. Always identify variable types, study design and distribution first. <strong>Data cleaning</strong> (check missing values, duplicates, inconsistencies, coding errors) ensures valid, reproducible, unbiased results. <strong>Statistical inference</strong> uses a sample to draw conclusions about a population, through hypothesis testing with a null hypothesis and a significance level (usually 5%).</p>"
+   "html": "<table><tr><th>Variables</th><th>Normal</th><th>Not normal</th></tr><tr><td>Two qualitative</td><td><strong>Chi-square</strong></td><td>Fisher's exact test if the sample is small</td></tr><tr><td>One qualitative (two groups) + one quantitative</td><td><strong>Student's t-test</strong>: compares two means</td><td><strong>Mann-Whitney</strong></td></tr><tr><td>Two quantitative</td><td><strong>Pearson</strong> correlation</td><td><strong>Spearman</strong> correlation</td></tr></table><p>The independent-samples t-test needs a quantitative variable that is normal and two independent groups; more than two groups need ANOVA. Pearson's r measures the strength and direction of a linear relationship between two continuous variables.</p><p><strong>Data cleaning</strong> gives valid, reproducible, unbiased results: check missing values, duplicates, inconsistencies and coding errors; correct entry errors (age -3 or 200, adult weight 10 kg); recode if needed (1 = male, 2 = female).</p><p><strong>Statistical inference</strong> uses a sample to draw conclusions about a population; hypothesis testing asks whether an effect is real or due to chance. <strong>H0</strong>: no effect or no difference; <strong>H1</strong>: an effect exists. The <strong>p-value</strong> is the probability of the observed results if H0 were true, not the probability that H0 is true. p < 0.05: reject H0, the result is statistically significant; never 'accept' H0. Example: vitamin against placebo in 40 interns, fatigue 4.0 against 6.0 out of 10, t-test p = 0.02: reject H0, the vitamin reduces fatigue.</p><p>Beyond the guide: <strong>independent events</strong> do not change each other's probability, P(A and B) = P(A) x P(B); <strong>mutually exclusive</strong> events never occur together; <strong>exhaustive</strong> events cover the sample space. 95% confidence interval of a proportion: p ± 1.96 x √(p(1 - p) / n); 24 / 264 = 0.09, about 0.06 to 0.13.</p>"
   }
  ],
  "exam": [
-  "Biostatistics: describe, compare and interpret health data.",
+  "Biostatistics: describe, compare and interpret health phenomena using data; biostatistics (plural) = indicators, measures, tests.",
+  "Value = answer of a quantitative variable; modality = answer of a qualitative one.",
   "Qualitative: nominal (no order) or ordinal (ordered). Quantitative: discrete or continuous.",
-  "Sex = qualitative nominal; number of children = quantitative discrete.",
-  "Dependent variable = the outcome.",
-  "Cross-sectional (snapshot), cohort (exposure → outcome), case-control (diseased vs not).",
-  "Normal curve: symmetric, mean = median = mode.",
-  "Shapiro-Wilk: p > 0.05 → normal; p ≤ 0.05 → not normal.",
-  "Nominal → bar chart; continuous → histogram/box plot.",
-  "2 qualitative → chi-square (Fisher if small).",
-  "Qual + quant → t-test (normal) or Mann-Whitney.",
-  "2 quantitative → Pearson (normal) or Spearman."
+  "Cross-sectional = snapshot, prevalence; cohort = exposure to outcome, incidence; case-control = cases vs controls.",
+  "Normal: mean = median = mode. Right skew: mean > median > mode.",
+  "Normal data: mean and SD; non-normal: median and IQR. Variance divides by n - 1; CV = SD / mean x 100.",
+  "Outliers: below Q1 - 1.5 IQR or above Q3 + 1.5 IQR.",
+  "Shapiro-Wilk: H0 = normal; p > 0.05 normality not rejected; p ≤ 0.05 not normal.",
+  "Nominal: bar chart; ordinal: ordered bar chart; continuous: histogram or box plot.",
+  "2 qualitative: chi-square (Fisher if small). Qual + quant: t-test (normal) or Mann-Whitney. 2 quantitative: Pearson or Spearman.",
+  "p < 0.05: reject H0, significant."
  ],
  "visual": {
   "kind": "model",
@@ -5041,7 +8417,7 @@ SINA.lectures["pubhealth1-biostat"] = {
       "What are the two",
       "variables?"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 45.5
     },
     "qq": {
@@ -5049,8 +8425,8 @@ SINA.lectures["pubhealth1-biostat"] = {
      "label": [
       "Two qualitative"
      ],
-     "lx": 140.0,
-     "ly": 151.0
+     "lx": 140,
+     "ly": 151
     },
     "qn": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"280\" y=\"120\" width=\"200\" height=\"55\" rx=\"10\"/>",
@@ -5058,7 +8434,7 @@ SINA.lectures["pubhealth1-biostat"] = {
       "Qualitative +",
       "quantitative"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 145.5
     },
     "nn": {
@@ -5066,8 +8442,8 @@ SINA.lectures["pubhealth1-biostat"] = {
      "label": [
       "Two quantitative"
      ],
-     "lx": 620.0,
-     "ly": 151.0
+     "lx": 620,
+     "ly": 151
     },
     "chi": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"40\" y=\"230\" width=\"200\" height=\"55\" rx=\"10\"/>",
@@ -5075,7 +8451,7 @@ SINA.lectures["pubhealth1-biostat"] = {
       "Chi-square",
       "(Fisher if small)"
      ],
-     "lx": 140.0,
+     "lx": 140,
      "ly": 255.5
     },
     "t": {
@@ -5084,7 +8460,7 @@ SINA.lectures["pubhealth1-biostat"] = {
       "Normal: t-test;",
       "else Mann-Whitney"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 255.5
     },
     "r": {
@@ -5093,7 +8469,7 @@ SINA.lectures["pubhealth1-biostat"] = {
       "Normal: Pearson;",
       "else Spearman"
      ],
-     "lx": 620.0,
+     "lx": 620,
      "ly": 255.5
     }
    },
@@ -5101,8 +8477,8 @@ SINA.lectures["pubhealth1-biostat"] = {
     "q": [
      {
       "t": [
-       280.0,
-       28.0
+       280,
+       28
       ],
       "d": [
        -70,
@@ -5114,8 +8490,8 @@ SINA.lectures["pubhealth1-biostat"] = {
     "qq": [
      {
       "t": [
-       40.0,
-       128.0
+       40,
+       128
       ],
       "d": [
        -70,
@@ -5127,8 +8503,8 @@ SINA.lectures["pubhealth1-biostat"] = {
     "qn": [
      {
       "t": [
-       280.0,
-       128.0
+       280,
+       128
       ],
       "d": [
        -70,
@@ -5140,8 +8516,8 @@ SINA.lectures["pubhealth1-biostat"] = {
     "nn": [
      {
       "t": [
-       520.0,
-       128.0
+       520,
+       128
       ],
       "d": [
        -70,
@@ -5153,8 +8529,8 @@ SINA.lectures["pubhealth1-biostat"] = {
     "chi": [
      {
       "t": [
-       40.0,
-       238.0
+       40,
+       238
       ],
       "d": [
        -70,
@@ -5166,8 +8542,8 @@ SINA.lectures["pubhealth1-biostat"] = {
     "t": [
      {
       "t": [
-       280.0,
-       238.0
+       280,
+       238
       ],
       "d": [
        -70,
@@ -5179,8 +8555,8 @@ SINA.lectures["pubhealth1-biostat"] = {
     "r": [
      {
       "t": [
-       520.0,
-       238.0
+       520,
+       238
       ],
       "d": [
        -70,
@@ -5250,15 +8626,630 @@ SINA.lectures["pubhealth1-biostat"] = {
  },
  "mcqs": [
   {
-   "q": "Blood group is a:",
+   "q": "A histogram is used to represent:",
    "options": [
-    "Qualitative nominal variable",
-    "Qualitative ordinal variable",
-    "Quantitative continuous variable",
-    "Quantitative discrete variable"
+    "A crosstab",
+    "A continuous quantitative variable",
+    "A qualitative variable",
+    "An ordinal qualitative variable"
+   ],
+   "answers": [
+    1
+   ],
+   "multi": true,
+   "why": "A histogram divides the range of a continuous quantitative variable, such as age, BMI or blood pressure, into intervals and shows the frequency of each, so it reveals the shape of the distribution. Qualitative variables, nominal or ordinal, are drawn as bar charts.",
+   "notes": [
+    "A crosstab is a table of two qualitative variables, not a graph of one quantitative variable.",
+    "",
+    "A qualitative variable is drawn as a bar chart, with separated bars for distinct categories.",
+    "An ordinal qualitative variable is drawn as an ordered bar chart."
+   ],
+   "miss": [
+    "histogram-for-crosstab",
+    null,
+    "histogram-for-qualitative",
+    "histogram-for-ordinal"
+   ],
+   "tags": [
+    "graphs - histogram for continuous variables"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/10.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 10
+    },
+    {
+     "src": "files/slides/pubhealth1-biostat/18.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The Pearson correlation coefficient measures:",
+   "options": [
+    "Association between two nominal variables",
+    "Intensity and meaning of linear relationship",
+    "Difference between two average values",
+    "Linear relation between two continuous variables"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Pearson's coefficient r measures the strength, or intensity, and the direction of a linear relationship between two quantitative continuous variables that are normally distributed; Spearman's correlation replaces it when they are not normal.",
+   "notes": [
+    "Association between two nominal variables is tested with the chi-square test.",
+    "",
+    "Comparing two means between groups is the job of Student's t-test.",
+    ""
+   ],
+   "miss": [
+    "pearson-vs-chi-square",
+    null,
+    "pearson-vs-t-test",
+    null
+   ],
+   "tags": [
+    "Pearson correlation - strength and direction of a linear relation"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The independent sample t-test is valid when:",
+   "options": [
+    "The data is qualitative",
+    "The variable under study follows a normal distribution",
+    "The two groups are independent",
+    "There are less than 10 observations per group"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Student's t-test for independent samples compares the means of a quantitative variable between two independent groups and assumes that variable is normally distributed, which is checked with the Shapiro-Wilk test first. If it is not normal, the Mann-Whitney test is used.",
+   "notes": [
+    "The t-test compares means, so the variable under study must be quantitative; qualitative data go to the chi-square test.",
+    "",
+    "",
+    "A small number of observations is not a condition of the test; with very small groups normality is hard to check and a non-parametric test is safer."
+   ],
+   "miss": [
+    "t-test-qualitative",
+    null,
+    null,
+    "t-test-small-sample"
+   ],
+   "tags": [
+    "Student's t-test - conditions"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "If the p-value is less than 0.05, we:",
+   "options": [
+    "Rejects H0",
+    "Accepts H0",
+    "Concludes a significant difference or association",
+    "Refuses to conclude because it is not known if the test performed is significant or not"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "With the usual significance level of 0.05, a p-value below 0.05 means the observed result would be unlikely if the null hypothesis of no effect were true, so H0 is rejected and the difference or association is called statistically significant.",
+   "notes": [
+    "",
+    "H0 is kept only when p is above 0.05; below it, H0 is rejected.",
+    "",
+    "The p-value itself decides the conclusion: below 0.05 the result is significant."
+   ],
+   "miss": [
+    null,
+    "p-below-accepts-h0",
+    null,
+    "p-value-inconclusive"
+   ],
+   "tags": [
+    "p-value - below 0.05 rejects H0"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "What does the box at the arrow ask you to do first?",
+   "target": "q",
+   "options": [
+    "Two categorical variables",
+    "Identify the two variables",
+    "Two numeric variables",
+    "One categorical, one numeric"
+   ],
+   "answer": 1,
+   "why": "The arrow points to the start of the tree: first identify the two variables, qualitative or quantitative, then check their distribution, normal or not, with the Shapiro-Wilk test.",
+   "notes": [
+    "Not at the arrow; this box holds two qualitative variables, such as smoking and disease, yes or no.",
+    "",
+    "Not at the arrow; this box holds two quantitative variables, such as age and blood pressure.",
+    "Not at the arrow; this box holds one qualitative and one quantitative variable, such as blood pressure in two groups."
+   ],
+   "miss": [
+    "picture-label",
+    null,
+    "picture-label",
+    "picture-label"
+   ],
+   "tags": [
+    "test choice schematic - first step"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "From this graph, we can conclude that:",
+   "img": "files/papers1/ph-mock-q24.jpg",
+   "options": [
+    "Interquartile range is zero, showing no dispersion",
+    "No strong visible asymmetry between quartiles exists",
+    "Extreme values are not shown on this graph",
+    "BMI distribution is concentrated around median"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The histogram gives Q1 = 22.60, median = 25.00 and Q3 = 27.12: the median sits 2.40 above Q1 and 2.12 below Q3, so the quartiles are nearly symmetric, and the tallest bars sit around the median. The IQR is 27.12 - 22.60 = 4.52, and a histogram shows every value, extremes included.",
+   "notes": [
+    "The IQR is Q3 - Q1 = 27.12 - 22.60 = 4.52, not zero.",
+    "",
+    "A histogram includes every value in its bars, the extremes as well.",
+    ""
+   ],
+   "miss": [
+    "iqr-zero",
+    null,
+    "histogram-hides-extremes",
+    null
+   ],
+   "tags": [
+    "reading a histogram with quartiles and IQR"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The Student's test applies when:",
+   "options": [
+    "There are more than two groups",
+    "The data is non-normal",
+    "The grouping variable is qualitative",
+    "We compare two averages"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Student's t-test is chosen for one qualitative variable, which defines the two groups, and one quantitative variable whose two means are compared, when the data are normal.",
+   "notes": [
+    "More than two groups need ANOVA, not Student's t-test.",
+    "Non-normal data need a non-parametric test such as the Mann-Whitney test.",
+    "",
+    ""
+   ],
+   "miss": [
+    "t-test-many-groups",
+    "t-test-non-normal",
+    null,
+    null
+   ],
+   "tags": [
+    "Student's t-test - when to use"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Prevalence of disease is estimated from:",
+   "options": [
+    "Cross sectional study",
+    "Cohort study",
+    "Randomized trial",
+    "Case control study",
+    "All of the above"
+   ],
+   "answers": [
+    0
+   ],
+   "multi": true,
+   "why": "A cross-sectional study collects data at one point in time, a snapshot of the population, so it counts the existing cases at that moment: the prevalence. Cohorts and trials follow people forward and measure new cases. In a case-control study the investigator chooses how many cases and controls to enrol, so the share of people with the disease is set by the design and says nothing about how common the disease is in the population. The exam's correction marks the case-control study as well. That departs from standard epidemiology, and from the same correction, which says elsewhere that case-control studies do not measure incidence. The key here keeps the cross-sectional study alone.",
+   "notes": [
+    "",
+    "A cohort follows people over time and measures incidence, the new cases.",
+    "A randomized trial follows assigned groups forward and measures new cases, not the existing cases at one moment.",
+    "A case-control study chooses its number of cases, so it can estimate neither prevalence nor incidence. The exam's correction marks it all the same.",
+    "Only the cross-sectional snapshot gives the prevalence."
+   ],
+   "miss": [
+    null,
+    "prevalence-from-cohort",
+    "prevalence-from-trial",
+    "prevalence-from-case-control",
+    "prevalence-all-designs"
+   ],
+   "tags": [
+    "cross-sectional study - prevalence"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/03.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 3
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which of the following are measures of central tendency?",
+   "options": [
+    "Mean",
+    "Range",
+    "Variance",
+    "Mode",
+    "Median"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Central tendency is summarised by the mean, the arithmetic average, the median, the middle value of the sorted data, and the mode, the most frequent value. Range and variance measure dispersion, how spread out the values are.",
+   "notes": [
+    "",
+    "The range, maximum minus minimum, is a measure of dispersion.",
+    "The variance is a measure of dispersion, the square of the standard deviation.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "range-as-central",
+    "variance-as-central",
+    null,
+    null
+   ],
+   "tags": [
+    "central tendency - mean, median, mode"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/08.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Suppose the following data represent the length of stay (in days) in a hospital for 10 patients suffering from diabetes-related complications: 10, 15, 6, 7, 16, 20, 22, 9, 8, 13. Compute the arithmetic mean, median and range and choose the correct answers:",
+   "options": [
+    "Median = 11.5",
+    "Mean = 11.9",
+    "Median = 13",
+    "Mean = 12.6",
+    "Range = [5 ; 23]"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "The sum is 126 days, so the mean is 126 / 10 = 12.6. Sorted, the values are 6, 7, 8, 9, 10, 13, 15, 16, 20, 22; with an even number of values the median is the average of the 5th and 6th, (10 + 13) / 2 = 11.5. The range is 22 - 6 = 16 days, from 6 to 22.",
+   "notes": [
+    "",
+    "The sum is 126, not 119, so the mean is 12.6.",
+    "13 is the 6th sorted value; the median of ten values averages the 5th and 6th, giving 11.5.",
+    "",
+    "The smallest value is 6 and the largest 22, so the range is 16 days, from 6 to 22."
+   ],
+   "miss": [
+    null,
+    "mean-arithmetic-slip",
+    "median-even-n",
+    null,
+    "range-wrong-extremes"
+   ],
+   "tags": [
+    "worked calculation - mean, median, range"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/08.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 8
+    },
+    {
+     "src": "files/slides/pubhealth1-biostat/09.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which pair of variables does the marked branch stand for?",
+   "target": "qq",
+   "options": [
+    "Identify the two variables",
+    "Two categorical variables",
+    "Two numeric variables",
+    "Chi-square test"
+   ],
+   "answer": 1,
+   "why": "The arrow points to the branch for two qualitative variables, such as smoking, yes or no, and disease, yes or no, which leads to the chi-square test.",
+   "notes": [
+    "Not at the arrow; this box holds the first question of the tree: what are the two variables.",
+    "",
+    "Not at the arrow; this box holds two quantitative variables, such as age and blood pressure.",
+    "Not at the arrow; this box holds the test for two qualitative variables, Fisher's exact test if the sample is small."
+   ],
+   "miss": [
+    "picture-label",
+    null,
+    "picture-label",
+    "picture-label"
+   ],
+   "tags": [
+    "test choice schematic - two qualitative"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "Independent events are those which:",
+   "options": [
+    "Cover the entire sample space",
+    "Always occur together",
+    "Do not influence the probability of one another",
+    "Can never occur together",
+    "Could occur together"
+   ],
+   "answers": [
+    2
+   ],
+   "multi": true,
+   "why": "Probability is not in the study guide; standard definitions: two events are independent when the occurrence of one does not change the probability of the other, so P(A and B) = P(A) x P(B). That is the definition, and the only statement the exam's correction keys. Independent events usually can occur together, but that does not define them: dependent events can occur together too. Events that can never occur together are mutually exclusive, and events that together cover the whole sample space are exhaustive. The key first given here also counted the statement that they could occur together, and that was wrong.",
+   "notes": [
+    "Events that together cover the whole sample space are called exhaustive, not independent.",
+    "Independent events may or may not occur together; they are not bound to each other.",
+    "",
+    "Events that can never occur together are mutually exclusive, which makes them dependent.",
+    "Independent events usually can occur together, but so can dependent events; this does not define independence."
+   ],
+   "miss": [
+    "independent-vs-exhaustive",
+    "independent-always-together",
+    null,
+    "independent-vs-mutually-exclusive",
+    "independent-vs-not-exclusive"
+   ],
+   "tags": [
+    "probability - independent events"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "In a cohort study, 264 men have been exposed to asbestos. After 10 years, 24 of them were observed to have cancer. Compute point and interval estimates (ie CI 95%) of the proportions of exposed men with cancer by 10 years. Choose the correct answer:",
+   "options": [
+    "P = 0.03 [0.02 ; 0.18]",
+    "P = 0.08 [0.03 ; 0.19]",
+    "P = 0.009 [0.08 ; 0.19]",
+    "p = 0.09 [0.06 ; 0.12]",
+    "P = 0.07 [0.06 ; 0.22]"
+   ],
+   "answers": [
+    3
+   ],
+   "multi": true,
+   "why": "The study guide gives no confidence interval formula; standard method for a proportion: the point estimate is p = 24 / 264 = 0.091. Its standard error is the square root of 0.091 x 0.909 / 264, about 0.0177, so the 95% confidence interval is 0.091 plus or minus 1.96 x 0.0177, from 0.056 to 0.126, about 0.06 to 0.13. The option's upper limit of 0.12 is rounded down, and it is still the only option centred on 0.09. The exam paper printed this option as p = 0.009, a misprint for 0.09; there its interval picks it out.",
+   "notes": [
+    "24 / 264 is 0.09, not 0.03.",
+    "The interval from 0.03 to 0.19 is far too wide for 264 men and is not centred on 0.09.",
+    "24 / 264 is 0.09, not 0.009, and the interval must be centred on the point estimate.",
+    "",
+    "24 / 264 is 0.09, and the interval from 0.06 to 0.22 is not centred on it."
+   ],
+   "miss": [
+    "proportion-wrong",
+    "ci-too-wide",
+    "proportion-decimal-slip",
+    null,
+    "ci-not-centred"
+   ],
+   "tags": [
+    "worked calculation - proportion and 95% confidence interval"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "In the study guide, 'biostatistics' in the plural refers to:",
+   "options": [
+    "The indicators, measures and tests derived from that science",
+    "The computer software used to analyse health data",
+    "The science of studying biological and medical data",
+    "The raw data collected from patients during a study"
    ],
    "answer": 0,
-   "why": "No natural order.",
+   "why": "The guide separates biostatic, in the singular, the science of studying biological and medical data, from biostatistics, in the plural, the indicators, measures and statistical tests derived from it.",
+   "notes": [
+    "",
+    "Software is a tool for computing them; the guide defines biostatistics as indicators, measures and tests.",
+    "The science of studying biological and medical data is biostatic, in the singular.",
+    "Raw data are what biostatistics work on, not the biostatistics themselves."
+   ],
+   "miss": [
+    null,
+    "biostatistics-as-software",
+    "biostatistics-vs-biostatic",
+    "biostatistics-as-data"
+   ],
+   "tags": [
+    "biostatic vs biostatistics"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "For the variable sex, 'female' is a possible answer. What is such an answer called?",
+   "options": [
+    "A value",
+    "An observation",
+    "A modality",
+    "A variable"
+   ],
+   "answer": 2,
+   "why": "A possible answer of a qualitative variable is a category, or modality; a possible answer of a quantitative variable is a value. The variable is the characteristic itself, here sex.",
+   "notes": [
+    "A value is a possible answer of a quantitative variable, such as 70 kg for weight.",
+    "An observation is a single data point, one individual's record, not one possible answer of a variable.",
+    "",
+    "The variable is the characteristic measured, sex; 'female' is one of its possible answers."
+   ],
+   "miss": [
+    "modality-vs-value",
+    "modality-vs-observation",
+    null,
+    "modality-vs-variable"
+   ],
+   "tags": [
+    "variable, value and modality"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/03.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 3
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which variable and type pairs are correct?",
+   "options": [
+    "Sex: qualitative ordinal",
+    "Number of children: quantitative continuous",
+    "Disease stage: qualitative ordinal",
+    "Blood group: qualitative nominal"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Qualitative variables are nominal, with no order, such as sex and blood group, or ordinal, with ordered categories, such as disease stage or pain rated mild, moderate, severe. Quantitative variables are discrete, whole numbers such as the number of children, or continuous, any real value such as weight or blood pressure.",
+   "notes": [
+    "The categories of sex have no order, so sex is qualitative nominal.",
+    "The number of children takes only whole numbers, so it is quantitative discrete.",
+    "",
+    ""
+   ],
+   "miss": [
+    "nominal-as-ordinal",
+    "discrete-as-continuous",
+    null,
+    null
+   ],
+   "tags": [
+    "types of variables - nominal, ordinal, discrete, continuous"
+   ],
+   "level": "understanding",
+   "sec": "s1",
    "slides": [
     {
      "src": "files/slides/pubhealth1-biostat/03.jpg",
@@ -5271,407 +9262,10 @@ SINA.lectures["pubhealth1-biostat"] = {
      "n": 34
     }
    ],
-   "notes": [
-    "Categories with no order.",
-    "Blood groups have no order.",
-    "Not a number.",
-    "Not a count."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Pain rated mild/moderate/severe is:",
-   "options": [
-    "Discrete",
-    "Ordinal",
-    "Continuous",
-    "Nominal"
-   ],
-   "answer": 1,
-   "why": "Ordered categories.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/03.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 3
-    }
-   ],
-   "notes": [
-    "Not a count.",
-    "Ordered categories.",
-    "Not a measured number.",
-    "These categories have an order."
-   ]
-  },
-  {
-   "q": "Number of children is:",
-   "options": [
-    "Quantitative continuous",
-    "Quantitative discrete",
-    "Ordinal",
-    "Qualitative nominal"
-   ],
-   "answer": 1,
-   "why": "Integers only.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/03.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 3
-    }
-   ],
-   "notes": [
-    "Children are counted, not measured.",
-    "Whole numbers from counting.",
-    "It is a number.",
-    "It is a number."
-   ]
-  },
-  {
-   "q": "Blood pressure is a:",
-   "options": [
-    "Nominal variable",
-    "Ordinal variable",
-    "Continuous variable",
-    "Discrete variable"
-   ],
-   "answer": 2,
-   "why": "Any real value.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/03.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 3
-    }
-   ],
-   "notes": [
-    "It is a number.",
-    "It is a number.",
-    "Measured on a continuous scale.",
-    "It is measured, not counted."
-   ]
-  },
-  {
-   "q": "Which design compares people with and without a disease?",
-   "options": [
-    "RCT",
-    "Cross-sectional",
-    "Case-control",
-    "Cohort"
-   ],
-   "answer": 2,
-   "why": "Cases vs controls.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/04.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 4
-    }
-   ],
-   "notes": [
-    "An RCT assigns treatment.",
-    "Cross-sectional is one snapshot.",
-    "Cases with the disease vs controls without it.",
-    "A cohort starts from exposure."
-   ]
-  },
-  {
-   "q": "A cross-sectional study:",
-   "options": [
-    "Starts from disease",
-    "Follows people over time",
-    "Randomises treatment",
-    "Collects data at one point in time"
-   ],
-   "answer": 3,
-   "why": "A snapshot.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/03.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 3
-    }
-   ],
-   "notes": [
-    "That is case-control.",
-    "That is a cohort.",
-    "That is an RCT.",
-    "A snapshot at one point in time."
-   ]
-  },
-  {
-   "q": "In a normal distribution:",
-   "options": [
-    "Mean = median = mode",
-    "The curve is skewed",
-    "Mean > median",
-    "Mode is zero"
-   ],
-   "answer": 0,
-   "why": "Symmetric bell curve.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/08.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 8
-    },
-    {
-     "src": "files/slides/pubhealth1-biostat/09.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 9
-    }
-   ],
-   "notes": [
-    "The curve is symmetric.",
-    "A normal curve is not skewed.",
-    "They are equal.",
-    "Not true."
-   ]
-  },
-  {
-   "q": "Which test checks whether data are normally distributed?",
-   "options": [
-    "Shapiro-Wilk",
-    "Chi-square",
-    "Pearson",
-    "t-test"
-   ],
-   "answer": 0,
-   "why": "H₀: data are normal.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/04.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 4
-    },
-    {
-     "src": "files/slides/pubhealth1-biostat/16.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 16
-    }
-   ],
-   "notes": [
-    "Shapiro-Wilk tests normality.",
-    "Chi-square tests categorical association.",
-    "Pearson measures correlation.",
-    "The t-test compares means."
-   ]
-  },
-  {
-   "q": "Shapiro-Wilk gives p = 0.001. The data are:",
-   "options": [
-    "Impossible to say",
-    "Normal",
-    "Categorical",
-    "Not normal"
-   ],
-   "answer": 3,
-   "why": "p ≤ 0.05 rejects normality.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/10.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 10
-    }
-   ],
-   "notes": [
-    "p tells us.",
-    "p < 0.05 rejects normality.",
-    "Not related.",
-    "p < 0.05: not normally distributed."
-   ]
-  },
-  {
-   "q": "The best graph for a continuous variable's distribution is:",
-   "options": [
-    "Table only",
-    "Pie chart",
-    "Bar chart",
-    "Histogram"
-   ],
-   "answer": 3,
-   "why": "Box plots compare groups.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/10.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 10
-    },
-    {
-     "src": "files/slides/pubhealth1-biostat/18.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 18
-    }
-   ],
-   "notes": [
-    "A table does not show the shape.",
-    "For categories.",
-    "For categories.",
-    "A histogram shows a continuous distribution."
-   ]
-  },
-  {
-   "q": "Association between two categorical variables is tested with:",
-   "options": [
-    "Pearson",
-    "Chi-square",
-    "Mann-Whitney",
-    "t-test"
-   ],
-   "answer": 1,
-   "why": "Fisher's exact test if the sample is small.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/05.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 5
-    }
-   ],
-   "notes": [
-    "Pearson is for two quantitative variables.",
-    "Chi-square tests two categorical variables.",
-    "Compares two groups on a non-normal variable.",
-    "Compares means."
-   ]
-  },
-  {
-   "q": "Comparing mean BMI between two groups with normal data uses:",
-   "options": [
-    "Spearman",
-    "Student's t-test",
-    "Fisher",
-    "Chi-square"
-   ],
-   "answer": 1,
-   "why": "Mann-Whitney if not normal.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/05.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 5
-    }
-   ],
-   "notes": [
-    "Spearman is a correlation.",
-    "Two group means with normal data: Student's t-test.",
-    "Fisher is for small categorical tables.",
-    "Chi-square is for categories."
-   ]
-  },
-  {
-   "q": "Correlation between two non-normal quantitative variables uses:",
-   "options": [
-    "Chi-square",
-    "t-test",
-    "Pearson",
-    "Spearman"
-   ],
-   "answer": 3,
-   "why": "Pearson if normal.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/05.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 5
-    }
-   ],
-   "notes": [
-    "For categories.",
-    "Compares means.",
-    "Needs normal data.",
-    "Spearman is the non-parametric correlation."
-   ]
-  },
-  {
-   "q": "Range equals:",
-   "options": [
-    "Maximum − minimum",
-    "Mean − median",
-    "Mode − mean",
-    "Standard deviation × 2"
-   ],
-   "answer": 0,
-   "why": "A measure of dispersion.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/09.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 9
-    }
-   ],
-   "notes": [
-    "Range is maximum minus minimum.",
-    "Not range.",
-    "Not range.",
-    "Not range."
-   ]
-  },
-  {
-   "q": "A common data-cleaning step is:",
-   "options": [
-    "Deleting outliers always",
-    "Adding data",
-    "Changing the hypothesis",
-    "Checking for missing values"
-   ],
-   "answer": 3,
-   "why": "Also duplicates, inconsistencies, coding errors.",
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/06.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 6
-    },
-    {
-     "src": "files/slides/pubhealth1-biostat/39.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 39
-    }
-   ],
-   "notes": [
-    "Outliers are checked, not always deleted.",
-    "Data are not invented.",
-    "The hypothesis is set before analysis.",
-    "Missing values are checked and handled."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "q",
-   "options": [
-    "Two categorical variables",
-    "Start here",
-    "Two numeric variables",
-    "One categorical, one numeric"
-   ],
-   "answer": 1,
-   "why": "The arrow points to: Start here. Identify variable types, study design and distribution (Shapiro-Wilk).",
-   "notes": [
-    "Not at the arrow; this is two qualitative variables.",
-    "This is at the arrow: the first question: what are the two variables?.",
-    "Not at the arrow; this is two quantitative variables.",
-    "Not at the arrow; this is a qualitative and a quantitative variable."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "qq",
-   "options": [
-    "Start here",
-    "Two categorical variables",
-    "Two numeric variables",
-    "Chi-square test"
-   ],
-   "answer": 1,
-   "why": "The arrow points to: Two categorical variables. E.g. smoking (yes/no) and disease (yes/no).",
-   "notes": [
-    "Not at the arrow; this is the first question: what are the two variables?.",
-    "This is at the arrow: two qualitative variables.",
-    "Not at the arrow; this is two quantitative variables.",
-    "Not at the arrow; this is the test for two qualitative variables (Fisher if small)."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "Name the combination of variables in the box at the arrow.",
    "target": "qn",
    "options": [
     "Two categorical variables",
@@ -5680,16 +9274,224 @@ SINA.lectures["pubhealth1-biostat"] = {
     "Two numeric variables"
    ],
    "answer": 2,
-   "why": "The arrow points to: One categorical, one numeric. E.g. comparing mean blood pressure between two groups.",
+   "why": "The arrow points to the branch for one qualitative and one quantitative variable, such as mean blood pressure in two groups, which leads to comparing means.",
    "notes": [
-    "Not at the arrow; this is two qualitative variables.",
-    "Not at the arrow; this is Pearson if normal, Spearman if not.",
-    "This is at the arrow: a qualitative and a quantitative variable.",
-    "Not at the arrow; this is two quantitative variables."
-   ]
+    "Not at the arrow; this box holds two qualitative variables, such as smoking and disease, yes or no.",
+    "Not at the arrow; this box holds correlation: Pearson if normal, Spearman if not.",
+    "",
+    "Not at the arrow; this box holds two quantitative variables, such as age and blood pressure."
+   ],
+   "miss": [
+    "picture-label",
+    "picture-label",
+    null,
+    "picture-label"
+   ],
+   "tags": [
+    "test choice schematic - qualitative and quantitative"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "A questionnaire records body temperature, age in years, marital status and satisfaction level. Which of these are quantitative variables?",
+   "options": [
+    "Body temperature",
+    "Marital status",
+    "Age in years",
+    "Satisfaction level"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Body temperature and age are measured as numbers on a continuous scale, so both are quantitative continuous, as the guide lists age. Marital status is qualitative nominal, and satisfaction level is qualitative ordinal, like disease stage.",
+   "notes": [
+    "",
+    "Marital status has unordered categories: it is qualitative nominal.",
+    "",
+    "Satisfaction level has ordered categories, but they are not numbers: it is qualitative ordinal."
+   ],
+   "miss": [
+    null,
+    "nominal-as-quantitative",
+    null,
+    "ordinal-as-quantitative"
+   ],
+   "tags": [
+    "types of variables - quantitative vs qualitative"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/34.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 34
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A survey records the smoking status of 200 students. Which statistics describe this variable?",
+   "options": [
+    "Mean",
+    "Frequencies",
+    "Standard deviation",
+    "Percentages"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Smoking status is qualitative, so it is described with counts, or frequencies, and percentages, and drawn as a bar chart. Mean and standard deviation describe quantitative variables.",
+   "notes": [
+    "A mean needs numbers to add; smoking status is a category.",
+    "",
+    "The standard deviation measures the spread of a quantitative variable around its mean.",
+    ""
+   ],
+   "miss": [
+    "mean-for-qualitative",
+    null,
+    "sd-for-qualitative",
+    null
+   ],
+   "tags": [
+    "descriptive analysis - qualitative variables"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/04.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Shapiro-Wilk shows that a quantitative variable is not normally distributed. How should it be summarised?",
+   "options": [
+    "Frequencies and percentages",
+    "Median and interquartile range",
+    "Mode and coefficient of variation",
+    "Mean and standard deviation"
+   ],
+   "answer": 1,
+   "why": "A normally distributed quantitative variable is summarised by its mean and standard deviation; one that is not normal by its median and interquartile range, shown in a boxplot, because both resist skew and outliers.",
+   "notes": [
+    "Frequencies and percentages describe qualitative variables.",
+    "",
+    "The guide pairs the mode with qualitative data, and the coefficient of variation compares variability between scales.",
+    "Mean and standard deviation suit a normal distribution; skew and outliers pull them away from the centre."
+   ],
+   "miss": [
+    "quantitative-as-qualitative",
+    null,
+    "non-normal-mode-cv",
+    "non-normal-mean-sd"
+   ],
+   "tags": [
+    "descriptive indicators - median and IQR for non-normal data"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/16.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 16
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The Shapiro-Wilk test on length of hospital stay gives W = 0.85 and p = 0.001. What follows?",
+   "options": [
+    "The data follow a normal distribution",
+    "The stay is best described by the mean and SD",
+    "Normality is rejected",
+    "W = 0.85 shows the data are close to normal"
+   ],
+   "answers": [
+    2
+   ],
+   "multi": true,
+   "why": "In Shapiro-Wilk, H0 says the data follow a normal distribution. The W statistic is closer to 1 when the data are more normal, but the decision rests on p: with p = 0.001, at or below the 0.05 level, H0 is rejected and the data are not normal.",
+   "notes": [
+    "p = 0.001 is below 0.05, so the hypothesis of normality is rejected; normality would need p above 0.05.",
+    "Mean and SD suit normal data; these data are not normal.",
+    "",
+    "W closer to 1 means more normal, but the decision rests on the p-value, and p = 0.001 rejects normality."
+   ],
+   "miss": [
+    "shapiro-p-misread",
+    "non-normal-mean-sd",
+    null,
+    "shapiro-w-misread"
+   ],
+   "tags": [
+    "Shapiro-Wilk - reading W and p"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/09.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 9
+    },
+    {
+     "src": "files/slides/pubhealth1-biostat/10.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 10
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "What is the null hypothesis of the Shapiro-Wilk test?",
+   "options": [
+    "The two variables are independent",
+    "The two group means are equal",
+    "The data do not follow a normal distribution",
+    "The data follow a normal distribution"
+   ],
+   "answer": 3,
+   "why": "Shapiro-Wilk checks normality: H0 states that the data follow a normal distribution and H1 that they do not. Its W statistic is closer to 1 when the data are more normal. The guide calls the p-value the probability of rejecting normality; strictly, it is the probability of data this far from normal if they really were normal.",
+   "notes": [
+    "Independence of two variables is the null hypothesis of the chi-square test.",
+    "Equal means are the null hypothesis of Student's t-test, not of a normality test.",
+    "That is the alternative hypothesis, H1.",
+    ""
+   ],
+   "miss": [
+    "shapiro-h0-vs-chi-square",
+    "shapiro-h0-vs-t-test",
+    "shapiro-h0-vs-h1",
+    null
+   ],
+   "tags": [
+    "Shapiro-Wilk - hypotheses"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/09.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which variables lead into the box the arrow points to?",
    "target": "nn",
    "options": [
     "Comparing means",
@@ -5698,52 +9500,543 @@ SINA.lectures["pubhealth1-biostat"] = {
     "Two numeric variables"
    ],
    "answer": 3,
-   "why": "The arrow points to: Two numeric variables. E.g. age and blood pressure.",
+   "why": "The arrow points to the branch for two quantitative variables, such as age and blood pressure, which leads to correlation.",
    "notes": [
-    "Not at the arrow; this is t-test if normal, Mann-Whitney if not.",
-    "Not at the arrow; this is the test for two qualitative variables (Fisher if small).",
-    "Not at the arrow; this is a qualitative and a quantitative variable.",
-    "This is at the arrow: two quantitative variables."
-   ]
+    "Not at the arrow; this box holds comparing means: Student's t-test if normal, Mann-Whitney if not.",
+    "Not at the arrow; this box holds the test for two qualitative variables, Fisher's exact test if the sample is small.",
+    "Not at the arrow; this box holds one qualitative and one quantitative variable, such as blood pressure in two groups.",
+    ""
+   ],
+   "miss": [
+    "picture-label",
+    "picture-label",
+    "picture-label",
+    null
+   ],
+   "tags": [
+    "test choice schematic - two quantitative"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Ages in a sample give mean = 45, median = 43 and mode = 40. What is the shape of the distribution?",
+   "options": [
+    "Right-skewed, mean > median > mode",
+    "Symmetrical, mean = median = mode",
+    "Right-skewed, mode > median > mean",
+    "Left-skewed, mean < median < mode"
+   ],
+   "answer": 0,
+   "why": "In a symmetrical distribution mean = median = mode. When the mean is pulled above the median and the median above the mode, as with 45 > 43 > 40, the long tail is on the right: the distribution is right-skewed.",
+   "notes": [
+    "",
+    "The three measures differ, so the distribution is not symmetrical.",
+    "In right skew the mean is the largest and the mode the smallest, not the reverse.",
+    "Left skew would put the mean below the median and the mode; here the mean is the highest."
+   ],
+   "miss": [
+    null,
+    "skew-as-symmetric",
+    "skew-order-reversed",
+    "skew-direction-swapped"
+   ],
+   "tags": [
+    "distribution shape - skewness from mean, median, mode"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "In the data 10, 12, 13, 14, 15, 100, which summary is least affected by the value 100?",
+   "options": [
+    "The mean",
+    "The range",
+    "The median",
+    "The standard deviation"
+   ],
+   "answer": 2,
+   "why": "The median is the middle value of the sorted data, here (13 + 14) / 2 = 13.5, and does not depend on how extreme the largest value is. The mean, 164 / 6 = 27.3, the range, 90, and the standard deviation are all pulled up by the outlier.",
+   "notes": [
+    "The mean uses every value: 164 / 6 = 27.3, far above most of the data.",
+    "The range is maximum minus minimum, 100 - 10 = 90, set entirely by the outlier.",
+    "",
+    "The standard deviation squares each deviation from the mean, so a far value inflates it strongly."
+   ],
+   "miss": [
+    "outlier-mean-robust",
+    "outlier-range-robust",
+    null,
+    "outlier-sd-robust"
+   ],
+   "tags": [
+    "outliers - mean vs median"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "A variable has Q1 = 20 and Q3 = 30. By the boxplot rule, which values are outliers?",
+   "options": [
+    "42",
+    "48",
+    "3",
+    "7"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "IQR = Q3 - Q1 = 10. Outliers lie below Q1 - 1.5 x IQR = 20 - 15 = 5 or above Q3 + 1.5 x IQR = 30 + 15 = 45. So 48 and 3 are outliers; 42 and 7 lie inside the limits.",
+   "notes": [
+    "42 is below the upper limit of 45; it would be flagged only with 1 x IQR instead of 1.5 x IQR.",
+    "",
+    "",
+    "7 is above the lower limit of 5; it would be flagged only with 1 x IQR instead of 1.5 x IQR."
+   ],
+   "miss": [
+    "outlier-fence-1-iqr",
+    null,
+    null,
+    "outlier-fence-1-iqr"
+   ],
+   "tags": [
+    "worked calculation - outlier limits"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "For the ages of 10 students, Q1 = 20.25 years and Q3 = 25.75 years. What is the interquartile range?",
+   "options": [
+    "46.0 years",
+    "2.75 years",
+    "23.0 years",
+    "5.5 years"
+   ],
+   "answer": 3,
+   "why": "The interquartile range is Q3 - Q1 = 25.75 - 20.25 = 5.5 years: the spread of the middle 50% of the ages.",
+   "notes": [
+    "46.0 is Q1 + Q3; the IQR is their difference.",
+    "2.75 is half of the IQR.",
+    "23.0 is the midpoint of Q1 and Q3, not the spread between them.",
+    ""
+   ],
+   "miss": [
+    "iqr-sum",
+    "iqr-halved",
+    "iqr-midpoint",
+    null
+   ],
+   "tags": [
+    "worked calculation - IQR"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Which statements about the interquartile range are correct?",
+   "options": [
+    "It contains the central 50% of the observations",
+    "It is not affected by outliers, unlike the range",
+    "It is drawn as the box in a boxplot",
+    "It is the dispersion measure paired with the mean"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The IQR, Q3 - Q1, spans the central 50% of observations, between the values below which 25% and 75% of the data fall. It ignores the extremes, so it suits skewed or non-normal data, and it is the box of a boxplot. The mean is paired with the standard deviation.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The mean is paired with the standard deviation for normal data; the IQR goes with the median."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "iqr-with-mean"
+   ],
+   "tags": [
+    "IQR - properties"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Which test sits in the highlighted box?",
    "target": "chi",
    "options": [
     "Chi-square test",
     "Two numeric variables",
     "One categorical, one numeric",
-    "Start here"
+    "Identify the two variables"
    ],
    "answer": 0,
-   "why": "The arrow points to: Chi-square test. Association between two qualitative variables; Fisher's exact test for small samples.",
+   "why": "The arrow points to the chi-square test, used for the association between two qualitative variables; Fisher's exact test replaces it when the sample is small.",
    "notes": [
-    "This is at the arrow: the test for two qualitative variables (Fisher if small).",
-    "Not at the arrow; this is two quantitative variables.",
-    "Not at the arrow; this is a qualitative and a quantitative variable.",
-    "Not at the arrow; this is the first question: what are the two variables?."
-   ]
+    "",
+    "Not at the arrow; this box holds two quantitative variables, such as age and blood pressure.",
+    "Not at the arrow; this box holds one qualitative and one quantitative variable, such as blood pressure in two groups.",
+    "Not at the arrow; this box holds the first question of the tree: what are the two variables."
+   ],
+   "miss": [
+    null,
+    "picture-label",
+    "picture-label",
+    "picture-label"
+   ],
+   "tags": [
+    "test choice schematic - chi-square"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Systolic blood pressure in a sample has mean = 120 mmHg and SD = 12 mmHg. What is the coefficient of variation?",
+   "options": [
+    "0.1%",
+    "10%",
+    "1,000%",
+    "12%"
+   ],
+   "answer": 1,
+   "why": "CV = (SD / mean) x 100 = (12 / 120) x 100 = 10%. Being unit-free, the CV compares variability between variables measured on different scales.",
+   "notes": [
+    "0.1% forgets to multiply by 100.",
+    "",
+    "1,000% divides the mean by the SD; the CV is SD divided by mean.",
+    "12% is the SD itself, not related to the mean."
+   ],
+   "miss": [
+    "cv-no-percent",
+    null,
+    "cv-inverted",
+    "cv-as-sd"
+   ],
+   "tags": [
+    "worked calculation - coefficient of variation"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "For the data 4, 5, 6, 10, 15, which results are correct?",
+   "options": [
+    "Variance = 16.4",
+    "Variance = 20.5",
+    "Standard deviation = 4.53",
+    "Range = 11"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Range = 15 - 4 = 11. The mean is 40 / 5 = 8; the squared deviations are 16, 9, 4, 4 and 49, summing to 82. The sample variance divides by n - 1: 82 / 4 = 20.5, and the standard deviation is its square root, 4.53, in the same unit as the data.",
+   "notes": [
+    "16.4 divides the sum of squares by n = 5; the sample variance divides by n - 1 = 4.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "variance-divides-by-n",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "worked calculation - range, variance, SD"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Which elements can be read from a boxplot?",
+   "options": [
+    "Possible outliers",
+    "The mean and standard deviation",
+    "The first and third quartiles",
+    "The median"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "A boxplot is built on five numbers: minimum, Q1, median, Q3 and maximum. The box is the IQR, the line inside it the median, and whiskers and dots show the spread and possible outliers; it does not show the mean or SD.",
+   "notes": [
+    "",
+    "A boxplot is built from quartiles; the mean and SD are not part of it.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "boxplot-mean-sd",
+    null,
+    null
+   ],
+   "tags": [
+    "boxplot - five-number summary"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/18.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which diagram best represents disease stage?",
+   "options": [
+    "Ordered bar chart",
+    "Pie chart",
+    "Box plot",
+    "Histogram"
+   ],
+   "answer": 0,
+   "why": "Disease stage is a qualitative ordinal variable, so the guide's best diagram is the ordered bar chart, which keeps the categories in rank. Histograms and box plots are for continuous quantitative variables, and the pie chart is an option for nominal variables.",
+   "notes": [
+    "",
+    "A pie chart shows proportions of a nominal variable and loses the order of the stages.",
+    "A box plot summarises a quantitative variable by its quartiles.",
+    "A histogram shows the distribution of a continuous quantitative variable."
+   ],
+   "miss": [
+    null,
+    "ordinal-pie",
+    "ordinal-boxplot",
+    "ordinal-histogram"
+   ],
+   "tags": [
+    "graphs - ordinal variables"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Which pairings of research question and statistical test match the study guide?",
+   "options": [
+    "Age and cholesterol, both not normally distributed: Spearman correlation",
+    "Hospital stay, not normal, compared between two wards: Student's t-test",
+    "Sex against blood group in 500 patients: Mann-Whitney test",
+    "Smoking yes or no against lung disease yes or no, in 15 patients: Fisher's exact test"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Two qualitative variables: chi-square, or Fisher's exact test for a small sample. One qualitative and one quantitative variable: Student's t-test if normal, Mann-Whitney if not. Two quantitative variables: Pearson if normal, Spearman if not.",
+   "notes": [
+    "",
+    "A non-normal quantitative variable compared between two groups needs the Mann-Whitney test.",
+    "Sex and blood group are both qualitative, so the chi-square test applies.",
+    ""
+   ],
+   "miss": [
+    null,
+    "non-normal-t-test",
+    "qualitative-mann-whitney",
+    null
+   ],
+   "tags": [
+    "choosing the test - decision tree"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/05.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 5
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "What kind of analysis does the box at the arrow represent?",
    "target": "t",
    "options": [
-    "Start here",
+    "Identify the two variables",
     "Chi-square test",
     "Comparing means",
     "Two categorical variables"
    ],
    "answer": 2,
-   "why": "The arrow points to: Comparing means. Student's t-test if normal; Mann-Whitney if not.",
+   "why": "The arrow points to comparing means: Student's t-test when the quantitative variable is normal, the Mann-Whitney test when it is not.",
    "notes": [
-    "Not at the arrow; this is the first question: what are the two variables?.",
-    "Not at the arrow; this is the test for two qualitative variables (Fisher if small).",
-    "This is at the arrow: t-test if normal, Mann-Whitney if not.",
-    "Not at the arrow; this is two qualitative variables."
-   ]
+    "Not at the arrow; this box holds the first question of the tree: what are the two variables.",
+    "Not at the arrow; this box holds the test for two qualitative variables, Fisher's exact test if the sample is small.",
+    "",
+    "Not at the arrow; this box holds two qualitative variables, such as smoking and disease, yes or no."
+   ],
+   "miss": [
+    "picture-label",
+    "picture-label",
+    null,
+    "picture-label"
+   ],
+   "tags": [
+    "test choice schematic - comparing means"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Interns receive a vitamin supplement or a placebo and rate their fatigue from 0 to 10 after one week. What is the null hypothesis?",
+   "options": [
+    "The fatigue scores are normally distributed",
+    "The placebo reduces fatigue more than the vitamin",
+    "The vitamin reduces fatigue compared with placebo",
+    "The vitamin has no effect on fatigue"
+   ],
+   "answer": 3,
+   "why": "The null hypothesis H0 assumes no effect or no difference: the vitamin has no effect on fatigue. The alternative H1 proposes the effect, that the vitamin reduces fatigue compared with placebo. In the guide's example, p = 0.02 led to rejecting H0.",
+   "notes": [
+    "Normality is the null hypothesis of the Shapiro-Wilk test, not of the comparison.",
+    "This also claims a difference, in the opposite direction; H0 claims none.",
+    "That is the alternative hypothesis, H1, which proposes an effect.",
+    ""
+   ],
+   "miss": [
+    "h0-as-normality",
+    "h0-as-reverse-effect",
+    "h0-vs-h1",
+    null
+   ],
+   "tags": [
+    "hypothesis testing - null hypothesis"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "What does a p-value express?",
+   "options": [
+    "The probability that the treatment really works",
+    "The share of the sample in which an effect is seen",
+    "The probability of the results if H0 were true",
+    "The probability that the null hypothesis is true"
+   ],
+   "answer": 2,
+   "why": "The p-value is the probability that the observed results could occur if the null hypothesis were true. When it is below the chosen threshold, usually 0.05, H0 is rejected and the result is called statistically significant.",
+   "notes": [
+    "It says how surprising the data are under no effect, not the probability that the treatment works.",
+    "It is a probability computed from the test, not a proportion of participants.",
+    "",
+    "The p-value assumes H0 is true; it does not give the probability that H0 is true."
+   ],
+   "miss": [
+    "p-as-prob-h1",
+    "p-as-proportion",
+    null,
+    "p-as-prob-h0"
+   ],
+   "tags": [
+    "p-value - definition"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "What is sampling error?",
+   "options": [
+    "The difference between a sample statistic and the true population value",
+    "The share of selected people who refuse to take part",
+    "A mistake made when the data are typed in",
+    "The difference between the mean and the median of a sample"
+   ],
+   "answer": 0,
+   "why": "Sampling error is the difference between a statistic computed on a sample and the true population parameter. Larger samples give more precision; sample size is based on variability, confidence level and margin of error.",
+   "notes": [
+    "",
+    "Refusal to take part is non-response, a separate problem from sampling error.",
+    "Typing mistakes are data entry errors, corrected during data cleaning.",
+    "The gap between mean and median reflects the shape of the distribution, its skew."
+   ],
+   "miss": [
+    null,
+    "sampling-error-as-non-response",
+    "sampling-error-as-entry-error",
+    "sampling-error-as-skew"
+   ],
+   "tags": [
+    "sampling - sampling error"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "A dataset lists ID 1: age 25, M, 70 kg; ID 2: age -3, F, 65 kg; ID 3: age 200, F, 10 kg. Which entries should be corrected during data cleaning?",
+   "options": [
+    "The age of ID 3",
+    "The age of ID 2",
+    "The sex of ID 1",
+    "The weight of ID 3"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Data cleaning checks for missing values, duplicates, inconsistencies and coding errors so that results are valid, reproducible and unbiased. A negative age, an age of 200 years and an adult weight of 10 kg are impossible values that must be corrected.",
+   "notes": [
+    "",
+    "",
+    "M is a valid code for sex, consistent with the other records.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "valid-code-as-error",
+    null
+   ],
+   "tags": [
+    "data cleaning - impossible values"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/39.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 39
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Identify the analysis the arrow indicates.",
    "target": "r",
    "options": [
     "Correlation",
@@ -5752,214 +10045,25 @@ SINA.lectures["pubhealth1-biostat"] = {
     "Two categorical variables"
    ],
    "answer": 0,
-   "why": "The arrow points to: Correlation. Pearson if normal; Spearman if not.",
+   "why": "The arrow points to correlation between two quantitative variables: Pearson when both are normal, Spearman when they are not.",
    "notes": [
-    "This is at the arrow: Pearson if normal, Spearman if not.",
-    "Not at the arrow; this is two quantitative variables.",
-    "Not at the arrow; this is t-test if normal, Mann-Whitney if not.",
-    "Not at the arrow; this is two qualitative variables."
-   ]
-  },
-  {
-   "q": "Which variables are qualitative?",
-   "options": [
-    "Sex",
-    "Disease stage",
-    "Blood group",
-    "Weight"
+    "",
+    "Not at the arrow; this box holds two quantitative variables, such as age and blood pressure.",
+    "Not at the arrow; this box holds comparing means: Student's t-test if normal, Mann-Whitney if not.",
+    "Not at the arrow; this box holds two qualitative variables, such as smoking and disease, yes or no."
    ],
-   "answers": [
-    0,
-    1,
-    2
+   "miss": [
+    null,
+    "picture-label",
+    "picture-label",
+    "picture-label"
    ],
-   "why": "Sex and blood group are qualitative nominal; disease stage is qualitative ordinal; weight is quantitative continuous.",
-   "notes": [
-    "Nominal.",
-    "Ordinal.",
-    "Nominal.",
-    "Weight is quantitative continuous."
+   "tags": [
+    "test choice schematic - correlation"
    ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/03.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 3
-    }
-   ]
-  },
-  {
-   "q": "A study measures BMI once in 500 students in March. What design is this?",
-   "options": [
-    "Cross-sectional study",
-    "Cohort study",
-    "Case-control study",
-    "Randomised controlled trial"
-   ],
-   "answer": 0,
-   "why": "Data collected at one point in time give a snapshot: a cross-sectional study.",
-   "notes": [
-    "A one-time snapshot.",
-    "A cohort follows people over time.",
-    "Case-control starts from disease.",
-    "No intervention is assigned."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/03.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 3
-    }
-   ]
-  },
-  {
-   "q": "Shapiro-Wilk gives W = 0.97 and p = 0.12. What do you conclude?",
-   "options": [
-    "The data are normally distributed",
-    "The data are not normal",
-    "The test cannot be read",
-    "The variable is qualitative"
-   ],
-   "answer": 0,
-   "why": "p > 0.05: accept H0, the data follow a normal distribution.",
-   "notes": [
-    "p > 0.05 means normal.",
-    "That needs p ≤ 0.05.",
-    "It can be read.",
-    "Shapiro-Wilk is for quantitative data."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/10.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 10
-    }
-   ]
-  },
-  {
-   "q": "How should a non-normally distributed quantitative variable be described?",
-   "options": [
-    "Median and interquartile range",
-    "Mean and standard deviation",
-    "Frequencies and percentages",
-    "Mode only"
-   ],
-   "answer": 0,
-   "why": "Normal: mean and SD. Not normal: median and IQR, with a boxplot.",
-   "notes": [
-    "Median and IQR for skewed data.",
-    "These suit normal data.",
-    "These suit qualitative variables.",
-    "Not enough on its own."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/04.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 4
-    },
-    {
-     "src": "files/slides/pubhealth1-biostat/16.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 16
-    }
-   ]
-  },
-  {
-   "q": "Which graph is best for a qualitative variable such as smoking status?",
-   "options": [
-    "Bar chart",
-    "Histogram",
-    "Boxplot",
-    "Scatter plot"
-   ],
-   "answer": 0,
-   "why": "Bar chart for qualitative data (bars separated because categories are distinct); histogram for quantitative data.",
-   "notes": [
-    "Bar chart for categories.",
-    "For quantitative data.",
-    "For quantitative data.",
-    "For two quantitative variables."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/18.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 18
-    }
-   ]
-  },
-  {
-   "q": "Comparing a non-normal quantitative variable between two groups uses which test?",
-   "options": [
-    "Mann-Whitney test",
-    "Student's t-test",
-    "Chi-square test",
-    "Pearson correlation"
-   ],
-   "answer": 0,
-   "why": "One qualitative + one quantitative variable: t-test if normal, Mann-Whitney if not.",
-   "notes": [
-    "Non-parametric comparison of two groups.",
-    "Needs normal data.",
-    "For two qualitative variables.",
-    "For two quantitative variables."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/05.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 5
-    }
-   ]
-  },
-  {
-   "q": "Which test is used for two qualitative variables with a small sample?",
-   "options": [
-    "Fisher's exact test",
-    "Student's t-test",
-    "Spearman correlation",
-    "Shapiro-Wilk"
-   ],
-   "answer": 0,
-   "why": "Two qualitative variables: chi-square, or Fisher's exact test when the sample is small.",
-   "notes": [
-    "Fisher for small samples.",
-    "Compares means.",
-    "Correlation for quantitative data.",
-    "Tests normality."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/05.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 5
-    }
-   ]
-  },
-  {
-   "q": "In a normal distribution, where is the mode?",
-   "options": [
-    "At the peak of the curve, equal to the mean and median",
-    "At the far left of the curve",
-    "Always zero",
-    "At the far right of the curve"
-   ],
-   "answer": 0,
-   "why": "The mode is the most frequent value and appears at the peak of the Gaussian curve; mean = median = mode.",
-   "notes": [
-    "At the peak.",
-    "Not in a symmetric curve.",
-    "Not true.",
-    "Not in a symmetric curve."
-   ],
-   "slides": [
-    {
-     "src": "files/slides/pubhealth1-biostat/08.jpg",
-     "lec": "Introduction to biostatistics",
-     "n": 8
-    }
-   ]
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   }
  ],
  "cards": [
@@ -6098,5 +10202,10 @@ SINA.lectures["pubhealth1-biostat"] = {
    "url": "https://www.khanacademy.org/math/statistics-probability"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 1,
+  "target": 40,
+  "styleNote": "Public health exam: short stems, five options, choose all; asked here: measures of central tendency, a worked mean, median and range on ten values, the design that gives prevalence, independent events, a proportion with its 95% confidence interval. Mock: choose-all items on test choice and conditions (Student's t-test, Pearson correlation), p below 0.05, what a histogram shows, and reading a BMI histogram with quartiles. The study guide adds variable types, Shapiro-Wilk, IQR and outliers, skewness and the best diagram per variable."
+ }
 };
