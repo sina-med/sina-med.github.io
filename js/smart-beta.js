@@ -402,7 +402,7 @@
     conf = null;
     var w = document.createElement("div"); w.id = "smb-conf"; w.className = "smb-conf"; w.setAttribute("role", "group"); w.setAttribute("aria-label", "How sure are you?");
     w.innerHTML = '<span class="meta">How sure? (optional)</span><button type="button" data-c="1" aria-pressed="false">Sure</button><button type="button" data-c="0" aria-pressed="false">Not sure</button>';
-    chk.parentNode.insertBefore(w, chk);
+    var at = chk.closest(".qdock") || chk; at.parentNode.insertBefore(w, at);
     w.querySelectorAll("button").forEach(function (b) {
       b.onclick = function () {
         conf = +b.dataset.c;
