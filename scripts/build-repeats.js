@@ -11,9 +11,19 @@
 const fs = require("fs"), vm = require("vm"), path = require("path");
 const ROOT = path.join(__dirname, ".."), DATA = path.join(ROOT, "js", "data");
 const ctx = vm.createContext({ console, localStorage: {} }); ctx.window = ctx;
-for (const f of fs.readdirSync(DATA).filter(x => x.endsWith(".js") && x !== "repeats.js")) { try { vm.runInContext(fs.readFileSync(path.join(DATA, f), "utf8"), ctx); } catch (e) {} }
+/* the merged lectures-*.js files are what the app loads: read them last, so an old per-lecture file never overrides them */
+for (const f of fs.readdirSync(DATA).filter(x => x.endsWith(".js") && x !== "repeats.js").sort((a, b) => a.startsWith("lectures-") - b.startsWith("lectures-"))) { try { vm.runInContext(fs.readFileSync(path.join(DATA, f), "utf8"), ctx); } catch (e) {} }
 const S = ctx.SINA;
 const NOTES = JSON.parse(fs.readFileSync(path.join(__dirname, "repeat-notes.json"), "utf8"));
+/* a lecture bank that already holds a past-paper question (an item with origin, same stem) needs no repeated copy in
+   its practice; the keys listed are other wordings of a bank item that the stem match cannot see */
+const SAME_AS_BANK = new Set(["1e1h6cu", "p2wmid", "1s5f70w"]);
+const stemOf = s => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+function inBank(lec, q) {
+  if (SAME_AS_BANK.has(qKey(q))) return true;
+  const st = stemOf(q.q);
+  return ((S.lectures[lec] || {}).mcqs || []).some(m => m.origin && stemOf(m.q) === st);
+}
 (S.papers || []).forEach(p => { const q = S.paperQs && S.paperQs[p.id]; if (q && !(p.questions && p.questions.length)) p.questions = q; });
 
 /* semiology is one subject with two midterm blocks: one quiz per block */
@@ -162,7 +172,7 @@ function build(set, show) {
     /* the lecture most members are linked to, for that lecture's MCQs */
     const c = {}; r.g.members.forEach(m => { if (m.lec && set.lectures(m.lec)) c[m.lec] = (c[m.lec] || 0) + 1; });
     const lec = Object.keys(c).sort((a, b) => c[b] - c[a])[0];
-    if (lec) (byLec[lec] = byLec[lec] || []).push(q);
+    if (lec && !inBank(lec, q)) (byLec[lec] = byLec[lec] || []).push(q);
     return q;
   });
   return { paper: { id: set.id, subject: set.subject, title: "Repeated questions: " + set.name, year: "All years", repeats: true,
