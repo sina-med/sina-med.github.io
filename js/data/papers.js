@@ -12777,12 +12777,19 @@ SINA.papers = [
     "options": [
      "Is supplied directly by preganglionic fibres",
      "Receives postganglionic cholinergic fibres",
-     "Releases noradrenaline and adrenaline in a 1:4 ratio",
+     "Releases four times more noradrenaline than adrenaline",
      "Is supplied by parasympathetic fibres",
      "Releases mainly dopamine"
     ],
     "answer": 0,
-    "why": "The adrenal medulla acts like a sympathetic ganglion and releases adrenaline and noradrenaline about 4:1.",
+    "why": "Preganglionic sympathetic neurons to the adrenal gland do not synapse in a paravertebral ganglion: they synapse directly on the gland, release acetylcholine onto nicotinic receptors, and the gland releases adrenaline and noradrenaline 4:1 into the systemic circulation.",
+    "notes": [
+     "",
+     "The fibres reaching the adrenal gland are preganglionic, not postganglionic.",
+     "It is the other way round: the adrenal gland releases about four times more adrenaline than noradrenaline. The first printed version of this option gave noradrenaline and adrenaline as 1:4, which is true; it was reworded.",
+     "The adrenal exception belongs to the sympathetic system; its supply is preganglionic sympathetic fibres.",
+     "The adrenal gland releases adrenaline and noradrenaline; dopamine comes from the fibres to the renal vessels."
+    ],
     "slides": [
      {
       "src": "files/slides/physio-intro-neuro/40.jpg",
