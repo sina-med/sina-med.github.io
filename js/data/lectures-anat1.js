@@ -2627,7 +2627,7 @@ SINA.lectures["anat1-scapular"] = {
   {
    "id": "s1",
    "title": "Superficial and deep muscles",
-   "html": "<table><tr><th>Muscle</th><th>Origin → insertion</th><th>Action</th><th>Nerve</th></tr><tr><td colspan=\"4\"><strong>Superficial layer</strong> (neck and back muscles ending here)</td></tr><tr><td><strong>Trapezius</strong></td><td>External occipital protuberance, nuchal ligament, spines T1-T12 → lateral third of clavicle (posterior border), spine, acromion</td><td>Elevates the shoulders, retracts the scapula</td><td><strong>Spinal accessory, CN XI</strong></td></tr><tr><td><strong>Latissimus dorsi</strong></td><td>Spines <strong>T7-T12</strong>, lumbosacral aponeurosis, iliac crest; passes the inferior angle → humerus <strong>lateral to teres major</strong></td><td>Adduction, medial rotation</td><td><strong>Thoracodorsal</strong></td></tr><tr><td colspan=\"4\"><strong>Deep layer</strong></td></tr><tr><td><strong>Supraspinatus</strong></td><td>Supraspinous fossa → superior facet of greater tubercle</td><td>Abduction</td><td>Suprascapular</td></tr><tr><td><strong>Infraspinatus</strong></td><td>Infraspinous fossa → greater tubercle</td><td>Lateral rotation</td><td>Suprascapular</td></tr><tr><td><strong>Teres minor</strong></td><td>Posterior scapula near the axillary border → greater tubercle</td><td>Lateral rotation</td><td><strong>Axillary</strong></td></tr><tr><td><strong>Teres major</strong></td><td>Same origin → proximal humerus <strong>medial to latissimus</strong></td><td>Adduction, medial rotation</td><td>Lower subscapular</td></tr><tr><td><strong>Rhomboids</strong></td><td>Spinous processes → medial border</td><td>Retract the scapula</td><td>Dorsal scapular</td></tr><tr><td><strong>Levator scapulae</strong></td><td><strong>Transverse</strong> processes C1-C4 → superomedial angle</td><td>Elevates the scapula</td><td>Dorsal scapular</td></tr></table><p>Corrections: latissimus inserts in the <strong>floor</strong> of the intertubercular groove (slides: lateral lip); the rhomboids arise from <strong>C7-T5</strong> (slide 5: C4-T4). Rotator cuff (term not in the slides): supraspinatus, infraspinatus, teres minor, subscapularis. Biceps is supplied by the musculocutaneous nerve (shoulder lecture).</p>"
+   "html": "<table><tr><th>Muscle</th><th>Origin → insertion</th><th>Action</th><th>Nerve</th></tr><tr><td colspan=\"4\"><strong>Superficial layer</strong> (neck and back muscles ending here)</td></tr><tr><td><strong>Trapezius</strong></td><td>External occipital protuberance, nuchal ligament, spines T1-T12 → lateral third of clavicle (posterior border), spine, acromion</td><td>Elevates the shoulders, retracts the scapula</td><td><strong>Spinal accessory, CN XI</strong></td></tr><tr><td><strong>Latissimus dorsi</strong></td><td>Spines <strong>T7-T12</strong>, lumbosacral aponeurosis, iliac crest; passes the inferior angle → humerus <strong>lateral to teres major</strong></td><td>Adduction, medial rotation</td><td><strong>Thoracodorsal</strong></td></tr><tr><td colspan=\"4\"><strong>Deep layer</strong></td></tr><tr><td><strong>Supraspinatus</strong></td><td>Supraspinous fossa → superior facet of greater tubercle</td><td>Abduction</td><td>Suprascapular</td></tr><tr><td><strong>Infraspinatus</strong></td><td>Infraspinous fossa → greater tubercle</td><td>Lateral rotation</td><td>Suprascapular</td></tr><tr><td><strong>Teres minor</strong></td><td>Posterior scapula near the axillary border → greater tubercle</td><td>Lateral rotation</td><td><strong>Axillary</strong></td></tr><tr><td><strong>Teres major</strong></td><td>Same origin → proximal humerus <strong>medial to latissimus</strong></td><td>Adduction, medial rotation</td><td>Lower subscapular</td></tr><tr><td><strong>Rhomboids</strong></td><td>Spinous processes → medial border</td><td>Retract the scapula</td><td>Dorsal scapular</td></tr><tr><td><strong>Levator scapulae</strong></td><td><strong>Transverse</strong> processes C1-C4 → superomedial angle</td><td>Elevates the scapula</td><td>Dorsal scapular</td></tr></table><p>The thorax myology lecture groups the back differently: there trapezius, latissimus dorsi, levator scapulae and the rhomboids are all superficial back muscles.</p><p>Corrections: latissimus inserts in the <strong>floor</strong> of the intertubercular groove (slides: lateral lip); the rhomboids arise from <strong>C7-T5</strong> (slide 5: C4-T4). Rotator cuff (term not in the slides): supraspinatus, infraspinatus, teres minor, subscapularis. Biceps is supplied by the musculocutaneous nerve (shoulder lecture).</p>"
   },
   {
    "id": "s2",
@@ -2796,24 +2796,24 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "The Trapezius muscle:",
    "options": [
-    "Attaches to the occipital bone",
+    "attaches to the lateral margin of the sternum",
     "is a muscle of the back",
     "attaches to the scapula and the clavicle",
-    "attaches to the lateral margin of the sternum",
+    "Attaches to the occipital bone",
     "is a muscle of the anterior wall of the thorax"
    ],
    "answers": [
-    0,
     1,
-    2
+    2,
+    3
    ],
    "multi": true,
    "why": "Trapezius arises from the external occipital protuberance, the nuchal ligament and the spinous processes of T1 to T12, and inserts on the lateral third of the posterior border of the clavicle, the spine of the scapula and the acromion. It is a superficial muscle of the neck and back whose insertions reach the scapular region.",
    "notes": [
-    "",
-    "",
-    "",
     "It has no sternal attachment; in front it reaches only the lateral third of the clavicle.",
+    "",
+    "",
+    "",
     "It lies on the back of the neck and thorax, in the superficial layer of the scapular region."
    ],
    "tags": [
@@ -2822,10 +2822,10 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    null,
-    null,
-    null,
     "trapezius-sternal-attachment",
+    null,
+    null,
+    null,
     "back-muscle-as-anterior"
    ],
    "slides": [
@@ -2846,23 +2846,23 @@ SINA.lectures["anat1-scapular"] = {
    "q": "The Rhomboid major muscle:",
    "options": [
     "Attaches to the humerus",
-    "attaches to the medial margin of scapula",
-    "is a muscle of the back",
+    "attaches to the sternum",
     "is a muscle of the anterior wall of the thorax",
-    "attaches to the sternum"
+    "attaches to the medial margin of scapula",
+    "is a muscle of the back"
    ],
    "answers": [
-    1,
-    2
+    3,
+    4
    ],
    "multi": true,
    "why": "The rhomboids, minor and major, run from the spinous processes of the vertebrae to the vertebral (medial) border of the scapula. They lie in the deep layer of the scapular region, retract the scapula toward the vertebral column and are supplied by the dorsal scapular nerve; the lecture on thoracic muscles lists both among the superficial muscles of the back.",
    "notes": [
     "The rhomboids end on the medial border of the scapula; they do not reach the humerus.",
+    "They arise from vertebral spinous processes, at the back, not from the sternum.",
+    "The rhomboids are back muscles, under trapezius: the deep layer of the scapular region in this lecture, the superficial group of back muscles in the thorax myology lecture.",
     "",
-    "",
-    "They lie in the deep layer of the back, under trapezius.",
-    "They arise from vertebral spinous processes, at the back, not from the sternum."
+    ""
    ],
    "tags": [
     "rhomboid major - attachments and position"
@@ -2871,10 +2871,10 @@ SINA.lectures["anat1-scapular"] = {
    "sec": "s1",
    "miss": [
     "rhomboid-to-humerus",
-    null,
-    null,
+    "rhomboid-sternal-attachment",
     "back-muscle-as-anterior",
-    "rhomboid-sternal-attachment"
+    null,
+    null
    ],
    "slides": [
     {
@@ -2893,22 +2893,22 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "What is the nerve supply of the Biceps Brachii muscle?",
    "options": [
-    "Axillary nerve",
-    "Thoracodorsal nerve",
-    "Suprascapular nerve",
     "Musculocutaneous nerve",
+    "Axillary nerve",
+    "Suprascapular nerve",
+    "Thoracodorsal nerve",
     "Median nerve"
    ],
    "answers": [
-    3
+    0
    ],
    "multi": true,
    "why": "The scapular slides do not cover biceps; from the shoulder lecture (slide 6): the musculocutaneous nerve, from the anterolateral cord, perforates and supplies coracobrachialis, then supplies biceps brachii and brachialis, so it is the nerve of elbow flexion.",
    "notes": [
-    "The axillary nerve supplies the deltoid and teres minor.",
-    "The thoracodorsal nerve supplies latissimus dorsi.",
-    "The suprascapular nerve supplies supraspinatus and infraspinatus.",
     "",
+    "The axillary nerve supplies the deltoid and teres minor.",
+    "The suprascapular nerve supplies supraspinatus and infraspinatus.",
+    "The thoracodorsal nerve supplies latissimus dorsi.",
     "The median nerve runs on to supply the anterior forearm; it gives no branch to biceps."
    ],
    "tags": [
@@ -2917,10 +2917,10 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    "shoulder-nerve-for-biceps",
-    "shoulder-nerve-for-biceps",
-    "shoulder-nerve-for-biceps",
     null,
+    "shoulder-nerve-for-biceps",
+    "shoulder-nerve-for-biceps",
+    "shoulder-nerve-for-biceps",
     "median-vs-musculocutaneous"
    ],
    "origin": {
@@ -2933,11 +2933,11 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "What are the rotator cuff muscles?",
    "options": [
+    "Supraspinatus",
     "Infraspinatus",
-    "Teres Minor",
     "Teres Major",
     "Subscapularis",
-    "Supraspinatus"
+    "Teres Minor"
    ],
    "answers": [
     0,
@@ -2988,23 +2988,23 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "Surface anatomy of the scapular region shows:",
    "options": [
-    "The acromion at the lateral end of the spine",
-    "The coracoid process at the lateral end of the spine",
     "The spine of the scapula running obliquely upward and outward",
     "The inferior angle at the lateral end of the spine",
+    "The coracoid process at the lateral end of the spine",
+    "The acromion at the lateral end of the spine",
     "The spine of the scapula running obliquely downward and outward"
    ],
    "answers": [
     0,
-    2
+    3
    ],
    "multi": true,
    "why": "The scapular region lies on the posterior and superolateral thorax. Its palpable landmark is the spine of the scapula, running obliquely from medial to lateral, upward and outward, and ending laterally in the acromion.",
    "notes": [
     "",
+    "The inferior angle is the lowest point of the medial border, not the end of the spine.",
     "The coracoid process is on the superior border, in front; the spine ends in the acromion.",
     "",
-    "The inferior angle is the lowest point of the medial border, not the end of the spine.",
     "The spine rises as it runs outward: it runs upward, not downward."
    ],
    "tags": [
@@ -3014,9 +3014,9 @@ SINA.lectures["anat1-scapular"] = {
    "sec": "s0",
    "miss": [
     null,
+    "angle-vs-acromion",
     "coracoid-vs-acromion",
     null,
-    "angle-vs-acromion",
     "spine-direction"
    ],
    "followUps": {}
@@ -3024,24 +3024,24 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "The superficial muscular layer of the scapular region is formed by:",
    "options": [
-    "Trapezius",
+    "Levator scapulae",
+    "Latissimus dorsi",
     "Teres major",
     "Rhomboid major",
-    "Latissimus dorsi",
-    "Levator scapulae"
+    "Trapezius"
    ],
    "answers": [
-    0,
-    3
+    1,
+    4
    ],
    "multi": true,
-   "why": "The superficial layer is trapezius and latissimus dorsi, muscles of the neck and back whose terminal insertions reach the scapular region. The deep layer holds supraspinatus, infraspinatus, teres minor and major, the terminal part of latissimus dorsi, the rhomboids and levator scapulae.",
+   "why": "The superficial layer is trapezius and latissimus dorsi, muscles of the neck and back whose terminal insertions reach the scapular region. The deep layer holds supraspinatus, infraspinatus, teres minor and major, the terminal part of latissimus dorsi, the rhomboids and levator scapulae. The thorax myology lecture uses another scheme, three groups of back muscles, in which the rhomboids and levator scapulae count as superficial.",
    "notes": [
+    "In this lecture's two layers of the scapular region levator scapulae is deep. The thorax myology lecture lists it with the superficial back muscles.",
     "",
     "Teres major belongs to the deep layer.",
-    "The rhomboids belong to the deep layer, under trapezius.",
-    "",
-    "Levator scapulae belongs to the deep layer."
+    "In this lecture's two layers of the scapular region the rhomboids are deep, under trapezius. The thorax myology lecture sorts the whole back into three groups and lists them with the superficial back muscles.",
+    ""
    ],
    "tags": [
     "scapular region - superficial layer"
@@ -3049,11 +3049,11 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
+    "deep-as-superficial",
     null,
     "deep-as-superficial",
     "deep-as-superficial",
-    null,
-    "deep-as-superficial"
+    null
    ],
    "slides": [
     {
@@ -3072,25 +3072,25 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "Which statements on the action and nerve of trapezius are correct?",
    "options": [
-    "It elevates the shoulders",
-    "It is supplied by the spinal accessory nerve",
-    "It rotates the arm medially",
     "It is supplied by the dorsal scapular nerve",
-    "It retracts the scapula toward the vertebral column"
+    "It retracts the scapula toward the vertebral column",
+    "It is supplied by the spinal accessory nerve",
+    "It elevates the shoulders",
+    "It rotates the arm medially"
    ],
    "answers": [
-    0,
     1,
-    4
+    2,
+    3
    ],
    "multi": true,
    "why": "Trapezius elevates the shoulders and retracts the scapula toward the vertebral column. It is supplied by the spinal accessory nerve, the 11th cranial nerve.",
    "notes": [
-    "",
-    "",
-    "Medial rotation of the arm is done by latissimus dorsi and teres major, which reach the humerus; trapezius ends on the clavicle and scapula.",
     "The dorsal scapular nerve supplies the rhomboids and levator scapulae.",
-    ""
+    "",
+    "",
+    "",
+    "Medial rotation of the arm is done by latissimus dorsi and teres major, which reach the humerus; trapezius ends on the clavicle and scapula."
    ],
    "tags": [
     "trapezius - action and nerve"
@@ -3098,11 +3098,11 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    null,
-    null,
-    "latissimus-action-to-trapezius",
     "trapezius-nerve",
-    null
+    null,
+    null,
+    null,
+    "latissimus-action-to-trapezius"
    ],
    "slides": [
     {
@@ -3116,23 +3116,23 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "Latissimus dorsi:",
    "options": [
+    "Adducts and medially rotates the arm",
+    "Arises from the spinous processes of T1 to T12",
     "Is supplied by the thoracodorsal nerve",
     "Arises from the spinous processes of T7 to T12",
-    "Arises from the spinous processes of T1 to T12",
-    "Adducts and medially rotates the arm",
     "Inserts on the humerus medial to teres major"
    ],
    "answers": [
     0,
-    1,
+    2,
     3
    ],
    "multi": true,
    "why": "Latissimus dorsi arises from the spinous processes of T7 to T12, the lumbosacral aponeurosis and the iliac crest, passes the inferior angle of the scapula and inserts in the intertubercular groove, lateral to teres major. It adducts and medially rotates the arm and is supplied by the thoracodorsal nerve.",
    "notes": [
     "",
-    "",
     "T1 to T12 is the thoracic origin of trapezius; latissimus dorsi starts at T7.",
+    "",
     "",
     "It inserts lateral to teres major, between it and pectoralis major."
    ],
@@ -3143,8 +3143,8 @@ SINA.lectures["anat1-scapular"] = {
    "sec": "s1",
    "miss": [
     null,
-    null,
     "trapezius-origin-to-latissimus",
+    null,
     null,
     "latissimus-teres-major-order"
    ],
@@ -3165,24 +3165,24 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "Which muscles of the deep layer are supplied by the suprascapular nerve?",
    "options": [
-    "Rhomboid major",
+    "Teres major",
+    "Infraspinatus",
     "Supraspinatus",
     "Teres minor",
-    "Teres major",
-    "Infraspinatus"
+    "Rhomboid major"
    ],
    "answers": [
     1,
-    4
+    2
    ],
    "multi": true,
    "why": "The suprascapular nerve supplies the two muscles of the scapular fossae, supraspinatus and infraspinatus. Teres minor is supplied by the axillary nerve, teres major by the lower subscapular nerve, the rhomboids by the dorsal scapular nerve.",
    "notes": [
-    "The rhomboids are supplied by the dorsal scapular nerve.",
+    "Teres major is supplied by the lower subscapular nerve.",
+    "",
     "",
     "Teres minor is supplied by the axillary nerve.",
-    "Teres major is supplied by the lower subscapular nerve.",
-    ""
+    "The rhomboids are supplied by the dorsal scapular nerve."
    ],
    "tags": [
     "suprascapular nerve - muscles"
@@ -3190,11 +3190,11 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    "rhomboid-nerve",
+    "teres-major-nerve",
+    null,
     null,
     "teres-minor-nerve",
-    "teres-major-nerve",
-    null
+    "rhomboid-nerve"
    ],
    "slides": [
     {
@@ -3213,25 +3213,25 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "Supraspinatus:",
    "options": [
-    "Inserts on the superior facet of the greater tubercle",
-    "Inserts on the lesser tubercle of the humerus",
-    "Abducts the shoulder",
     "Arises from the supraspinous fossa",
-    "Is supplied by the axillary nerve"
+    "Inserts on the superior facet of the greater tubercle",
+    "Is supplied by the axillary nerve",
+    "Inserts on the lesser tubercle of the humerus",
+    "Abducts the shoulder"
    ],
    "answers": [
     0,
-    2,
-    3
+    1,
+    4
    ],
    "multi": true,
    "why": "Supraspinatus arises from the supraspinous fossa, inserts on the superior facet of the greater tubercle (trochiter), abducts the shoulder and is supplied by the suprascapular nerve.",
    "notes": [
     "",
+    "",
+    "It is supplied by the suprascapular nerve; the axillary nerve supplies the deltoid and teres minor.",
     "The lesser tubercle receives subscapularis; supraspinatus goes to the greater tubercle.",
-    "",
-    "",
-    "It is supplied by the suprascapular nerve; the axillary nerve supplies the deltoid and teres minor."
+    ""
    ],
    "tags": [
     "supraspinatus - attachments, action, nerve"
@@ -3240,10 +3240,10 @@ SINA.lectures["anat1-scapular"] = {
    "sec": "s1",
    "miss": [
     null,
+    null,
+    "supraspinatus-nerve",
     "lesser-vs-greater-tubercle",
-    null,
-    null,
-    "supraspinatus-nerve"
+    null
    ],
    "slides": [
     {
@@ -3260,8 +3260,8 @@ SINA.lectures["anat1-scapular"] = {
     "Arises near the axillary border on the posterior surface of the scapula",
     "Inserts on the greater tubercle of the humerus",
     "Rotates the arm laterally",
-    "Is supplied by the lower subscapular nerve",
-    "Inserts on the humerus medial to latissimus dorsi"
+    "Inserts on the humerus medial to latissimus dorsi",
+    "Is supplied by the lower subscapular nerve"
    ],
    "answers": [
     0,
@@ -3274,8 +3274,8 @@ SINA.lectures["anat1-scapular"] = {
     "",
     "",
     "",
-    "The lower subscapular nerve supplies teres major; teres minor is supplied by the axillary nerve.",
-    "Teres major inserts medial to latissimus dorsi; teres minor goes to the greater tubercle."
+    "Teres major inserts medial to latissimus dorsi; teres minor goes to the greater tubercle.",
+    "The lower subscapular nerve supplies teres major; teres minor is supplied by the axillary nerve."
    ],
    "tags": [
     "teres minor - attachments, action, nerve"
@@ -3301,18 +3301,18 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "Which muscle adducts and medially rotates the arm and is supplied by the lower subscapular nerve?",
    "options": [
-    "Teres major",
+    "Latissimus dorsi",
     "Teres minor",
     "Infraspinatus",
-    "Latissimus dorsi"
+    "Teres major"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Teres major, from the posterior scapula near the axillary border to the anterior proximal humerus medial to latissimus dorsi, adducts and medially rotates the arm; its nerve is the lower subscapular nerve.",
    "notes": [
-    "",
+    "Latissimus dorsi has the same actions but is supplied by the thoracodorsal nerve.",
     "Teres minor rotates the arm laterally and is supplied by the axillary nerve.",
     "Infraspinatus rotates the arm laterally and is supplied by the suprascapular nerve.",
-    "Latissimus dorsi has the same actions but is supplied by the thoracodorsal nerve."
+    ""
    ],
    "tags": [
     "teres major - action and nerve"
@@ -3320,10 +3320,10 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    null,
+    "latissimus-vs-teres-major-nerve",
     "teres-minor-major-swap",
     "lateral-rotator-as-medial",
-    "latissimus-vs-teres-major-nerve"
+    null
    ],
    "slides": [
     {
@@ -3337,25 +3337,25 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "Levator scapulae:",
    "options": [
-    "Inserts on the inferior angle of the scapula",
-    "Inserts on the superomedial angle of the scapula",
+    "Arises from the spinous processes of C1 to C4",
     "Elevates the scapula",
-    "Arises from the transverse processes of C1 to C4",
-    "Arises from the spinous processes of C1 to C4"
+    "Inserts on the superomedial angle of the scapula",
+    "Inserts on the inferior angle of the scapula",
+    "Arises from the transverse processes of C1 to C4"
    ],
    "answers": [
     1,
     2,
-    3
+    4
    ],
    "multi": true,
    "why": "Levator scapulae runs from the transverse processes of C1 to C4 to the superomedial angle of the scapula and elevates the scapula; like the rhomboids, it is supplied by the dorsal scapular nerve.",
    "notes": [
+    "It arises from the transverse processes, not the spinous processes, of C1 to C4.",
+    "",
+    "",
     "The inferior angle receives fibres of latissimus dorsi; levator scapulae reaches the superomedial angle.",
-    "",
-    "",
-    "",
-    "It arises from the transverse processes, not the spinous processes, of C1 to C4."
+    ""
    ],
    "tags": [
     "levator scapulae - attachments and action"
@@ -3363,11 +3363,11 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
+    "transverse-vs-spinous",
+    null,
+    null,
     "superior-vs-inferior-angle",
-    null,
-    null,
-    null,
-    "transverse-vs-spinous"
+    null
    ],
    "slides": [
     {
@@ -3383,23 +3383,23 @@ SINA.lectures["anat1-scapular"] = {
    "options": [
     "Levator scapulae",
     "Rhomboid minor",
-    "Teres major",
     "Trapezius",
-    "Rhomboid major"
+    "Rhomboid major",
+    "Teres major"
    ],
    "answers": [
     0,
     1,
-    4
+    3
    ],
    "multi": true,
    "why": "The dorsal scapular nerve supplies the rhomboids, minor and major, and levator scapulae, the muscles that retract and elevate the scapula from the medial side.",
    "notes": [
     "",
     "",
-    "Teres major is supplied by the lower subscapular nerve.",
     "Trapezius is supplied by the spinal accessory nerve, the 11th cranial nerve.",
-    ""
+    "",
+    "Teres major is supplied by the lower subscapular nerve."
    ],
    "tags": [
     "dorsal scapular nerve - muscles"
@@ -3409,9 +3409,9 @@ SINA.lectures["anat1-scapular"] = {
    "miss": [
     null,
     null,
-    "teres-major-nerve",
     "trapezius-nerve",
-    null
+    null,
+    "teres-major-nerve"
    ],
    "slides": [
     {
@@ -3425,18 +3425,18 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "The space between teres minor above and teres major below is divided into two spaces by the:",
    "options": [
-    "Lateral head of triceps brachii",
     "Terminal tendon of latissimus dorsi",
     "Long head of biceps brachii",
-    "Long head of triceps brachii"
+    "Long head of triceps brachii",
+    "Lateral head of triceps brachii"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "The long head of triceps, arising from the infraglenoid tubercle, runs down between teres minor and teres major and divides the gap into the humerotricipital quadrilateral (quadrangular) space and the omo-tricipital triangle (triangular space).",
    "notes": [
-    "The lateral head of triceps arises from the humerus above the radial groove, away from the scapula.",
     "Latissimus dorsi passes below the space to insert lateral to teres major; it does not divide it.",
     "The long head of biceps arises from the supraglenoid tubercle and runs in front, in the bicipital groove.",
-    ""
+    "",
+    "The lateral head of triceps arises from the humerus above the radial groove, away from the scapula."
    ],
    "tags": [
     "scapular spaces - long head of triceps"
@@ -3444,10 +3444,10 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "triceps-heads-swap",
     "latissimus-as-divider",
     "biceps-vs-triceps-long-head",
-    null
+    null,
+    "triceps-heads-swap"
    ],
    "slides": [
     {
@@ -3461,23 +3461,23 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "The humerotricipital quadrilateral space transmits the:",
    "options": [
+    "Axillary nerve",
+    "Suprascapular nerve",
     "Thoracodorsal nerve",
     "Anterior circumflex humeral artery",
-    "Suprascapular nerve",
-    "Axillary nerve",
     "Posterior circumflex humeral artery"
    ],
    "answers": [
-    3,
+    0,
     4
    ],
    "multi": true,
    "why": "The humerotricipital quadrilateral (quadrangular) space, between teres minor, teres major and the long head of triceps, carries the axillary nerve and the posterior circumflex humeral artery.",
    "notes": [
+    "",
+    "The suprascapular nerve supplies supraspinatus and infraspinatus; it is not listed in this space.",
     "The thoracodorsal nerve runs to latissimus dorsi; it does not pass through the space.",
     "Only the posterior circumflex humeral artery passes through the space with the axillary nerve.",
-    "The suprascapular nerve supplies supraspinatus and infraspinatus; it is not listed in this space.",
-    "",
     ""
    ],
    "tags": [
@@ -3486,10 +3486,10 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
+    null,
+    "suprascapular-in-quadrangular",
     "thoracodorsal-in-space",
     "anterior-vs-posterior-circumflex",
-    "suprascapular-in-quadrangular",
-    null,
     null
    ],
    "slides": [
@@ -3504,18 +3504,18 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "The radial nerve passes through the:",
    "options": [
-    "Humerotricipital quadrilateral space",
-    "Deltopectoral groove",
     "Humerotricipital fissure",
-    "Omo-tricipital triangle"
+    "Omo-tricipital triangle",
+    "Deltopectoral groove",
+    "Humerotricipital quadrilateral space"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Below the quadrangular space, the humerotricipital fissure, or triangular interval, transmits the radial nerve; the quadrangular space above carries the axillary nerve and posterior circumflex humeral artery.",
    "notes": [
-    "The quadrangular space carries the axillary nerve and the posterior circumflex humeral artery.",
-    "The deltopectoral groove, in front of the shoulder, carries the cephalic vein.",
     "",
-    "The omo-tricipital triangle is the other division of the space above teres major, on the far side of the long head of triceps; the lecture lists no radial nerve there."
+    "The omo-tricipital triangle is the other division of the space above teres major, on the far side of the long head of triceps; the lecture lists no radial nerve there.",
+    "The deltopectoral groove, in front of the shoulder, carries the cephalic vein.",
+    "The quadrangular space carries the axillary nerve and the posterior circumflex humeral artery."
    ],
    "tags": [
     "triangular interval - radial nerve"
@@ -3523,10 +3523,10 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "radial-in-quadrangular",
-    "anterior-groove-for-posterior-space",
     null,
-    "triangle-vs-fissure"
+    "triangle-vs-fissure",
+    "anterior-groove-for-posterior-space",
+    "radial-in-quadrangular"
    ],
    "slides": [
     {
@@ -3540,11 +3540,11 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "A stab wound in the back of the shoulder cuts the nerve running through the quadrangular space. Which muscles lose their nerve supply?",
    "options": [
-    "Supraspinatus",
+    "Teres major",
     "Deltoid",
     "Teres minor",
     "Infraspinatus",
-    "Teres major"
+    "Supraspinatus"
    ],
    "answers": [
     1,
@@ -3553,11 +3553,11 @@ SINA.lectures["anat1-scapular"] = {
    "multi": true,
    "why": "The quadrangular space carries the axillary nerve, which supplies the deltoid, the abductor of the shoulder, and teres minor, a lateral rotator. Teres major is supplied by the lower subscapular nerve; supraspinatus and infraspinatus by the suprascapular nerve.",
    "notes": [
-    "Supraspinatus is supplied by the suprascapular nerve.",
+    "Teres major is supplied by the lower subscapular nerve.",
     "",
     "",
     "Infraspinatus is supplied by the suprascapular nerve.",
-    "Teres major is supplied by the lower subscapular nerve."
+    "Supraspinatus is supplied by the suprascapular nerve."
    ],
    "tags": [
     "axillary nerve - lesion"
@@ -3565,11 +3565,11 @@ SINA.lectures["anat1-scapular"] = {
    "level": "application",
    "sec": "s2",
    "miss": [
-    "suprascapular-muscle-as-axillary",
+    "teres-major-nerve",
     null,
     null,
     "suprascapular-muscle-as-axillary",
-    "teres-major-nerve"
+    "suprascapular-muscle-as-axillary"
    ],
    "slides": [
     {
@@ -3588,24 +3588,24 @@ SINA.lectures["anat1-scapular"] = {
   {
    "q": "On the scapula, the deltoid arises from the:",
    "options": [
-    "Lateral border of the acromion",
     "Upper edge of the spine of the scapula",
-    "Supraspinous fossa",
+    "Lateral border of the acromion",
+    "Coracoid process of the scapula",
     "Lower edge of the spine of the scapula",
-    "Coracoid process of the scapula"
+    "Supraspinous fossa"
    ],
    "answers": [
-    0,
+    1,
     3
    ],
    "multi": true,
    "why": "The deltoid has three parts: clavicular, from the lateral third of the anterior border of the clavicle; acromial, from the lateral border of the acromion; and spinal, from the lower edge of the scapular spine beneath the insertion of the trapezius. It inserts on the deltoid tuberosity of the humerus, abducts the shoulder and is supplied by the axillary nerve.",
    "notes": [
-    "",
     "The trapezius inserts on the spine above; the deltoid arises from its lower edge, beneath the trapezius.",
-    "The supraspinous fossa gives origin to supraspinatus.",
     "",
-    "The coracoid process gives pectoralis minor, coracobrachialis and the short head of biceps."
+    "The coracoid process gives pectoralis minor, coracobrachialis and the short head of biceps.",
+    "",
+    "The supraspinous fossa gives origin to supraspinatus."
    ],
    "tags": [
     "deltoid - origins"
@@ -3613,11 +3613,11 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    null,
     "deltoid-vs-trapezius-edge",
-    "deltoid-vs-supraspinatus",
     null,
-    "deltoid-vs-coracoid-muscles"
+    "deltoid-vs-coracoid-muscles",
+    null,
+    "deltoid-vs-supraspinatus"
    ],
    "slides": [
     {
@@ -11059,7 +11059,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "id": "s1",
    "title": "Sternum",
-   "html": "<p>A flat bone with three elements, top to bottom: the broad <strong>manubrium</strong>, the narrow longitudinal <strong>body</strong> and the small <strong>xiphoid process</strong>. It lies in front of the vertebral column and has <strong>no joint with it</strong>: it reaches the vertebrae only through the ribs and cartilages.</p>\n<table><tr><th>Part</th><th>Features</th></tr>\n<tr><td>Manubrium</td><td><strong>Jugular notch</strong> on its superior border, flanked on each side by a synovial <strong>sternoclavicular joint</strong>, the <strong>only bony attachment between the upper limb and the axial skeleton</strong>. Receives the <strong>first sternocostal joint (rib 1)</strong> and the upper demifacet for the 2nd costal cartilage. Beyond the slides, standard anatomy: its posterior surface faces the superior mediastinum.</td></tr>\n<tr><td>Sternal angle</td><td>Junction of manubrium and body, a palpable transverse ridge. Rib 2 articulates here on both sides, so rib 2 and all the ribs below can be counted. Also marks the T4-T5 plane, the start and end of the aortic arch and the tracheal bifurcation.</td></tr>\n<tr><td>Body</td><td>Anterior surface marked by transverse ridges. Articulates with the manubrium, the xiphoid process and <strong>costal cartilages 2 to 7</strong>. Each lateral margin: a <strong>demifacet for cartilage 2</strong>, <strong>four facets for cartilages 3 to 6</strong>, and a <strong>demifacet for cartilage 7</strong>.</td></tr>\n<tr><td>Xiphoid process</td><td><strong>Smallest part</strong>, at <strong>T9</strong>. Shape variable: wide, thin, pointed, bifid, curved or perforated. <strong>Cartilaginous at first, ossified in the adult</strong>. A demifacet on each upper lateral margin receives the <strong>inferior end of cartilage 7</strong>.</td></tr></table>\n<p>Slide error: slide 15 says the upper half of rib 2 attaches to the body of the sternum. In fact the 2nd costal cartilage meets two demifacets, one on the manubrium and one on the body, at the sternal angle.</p>\n<p><strong>Sternal marrow biopsy</strong>: the sternum is subcutaneous, so a needle passes through its hard outer cortex into the medullary cavity; aspirated marrow examined under the microscope helps diagnose blood diseases such as leukaemia.</p>"
+   "html": "<p>A flat bone with three elements, top to bottom: the broad <strong>manubrium</strong>, the narrow longitudinal <strong>body</strong> and the small <strong>xiphoid process</strong>. It lies in front of the vertebral column and has <strong>no joint with it</strong>: it reaches the vertebrae only through the ribs and cartilages.</p>\n<table><tr><th>Part</th><th>Features</th></tr>\n<tr><td>Manubrium</td><td><strong>Jugular notch</strong> on its superior border, flanked on each side by a synovial <strong>sternoclavicular joint</strong>, the <strong>only bony attachment between the upper limb and the axial skeleton</strong>. Receives the <strong>first sternocostal joint (rib 1)</strong> and the upper demifacet for the 2nd costal cartilage. Its posterior surface faces the superior mediastinum, with the thymus directly behind it (overview and great-vessels lectures).</td></tr>\n<tr><td>Sternal angle</td><td>Junction of manubrium and body, a palpable transverse ridge. Rib 2 articulates here on both sides, so rib 2 and all the ribs below can be counted. Also marks the T4-T5 plane, the start and end of the aortic arch and the tracheal bifurcation.</td></tr>\n<tr><td>Body</td><td>Anterior surface marked by transverse ridges. Articulates with the manubrium, the xiphoid process and <strong>costal cartilages 2 to 7</strong>. Each lateral margin: a <strong>demifacet for cartilage 2</strong>, <strong>four facets for cartilages 3 to 6</strong>, and a <strong>demifacet for cartilage 7</strong>.</td></tr>\n<tr><td>Xiphoid process</td><td><strong>Smallest part</strong>, at <strong>T9</strong>. Shape variable: wide, thin, pointed, bifid, curved or perforated. <strong>Cartilaginous at first, ossified in the adult</strong>. A demifacet on each upper lateral margin receives the <strong>inferior end of cartilage 7</strong>.</td></tr></table>\n<p>Slide error: slide 15 says the upper half of rib 2 attaches to the body of the sternum. In fact the 2nd costal cartilage meets two demifacets, one on the manubrium and one on the body, at the sternal angle.</p>\n<p><strong>Sternal marrow biopsy</strong>: the sternum is subcutaneous, so a needle passes through its hard outer cortex into the medullary cavity; aspirated marrow examined under the microscope helps diagnose blood diseases such as leukaemia.</p>"
   },
   {
    "id": "s2",
@@ -11241,10 +11241,10 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "The manubrium:",
    "options": [
+    "contains a posterior surface close to the mediastinum",
     "Receives the first sternochondral joint with rib 1",
     "permits bilateral identification of rib 2 at the level of the sternal angle",
     "is one of the three major elements of the sternum",
-    "contains a posterior surface close to the mediastinum",
     "articulates with the 5th thoracic vertebra"
    ],
    "answers": [
@@ -11292,24 +11292,24 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "The sternum:",
    "options": [
+    "contains the jugular notch on the right lateral border",
     "Articulates with the vertebral column",
-    "articulates with the right and left clavicles",
     "Receives the anterior sternochondral joints with ribs 1 to 7",
-    "is posterior to the T4, thoracic vertebra 4",
-    "contains the jugular notch on the right lateral border"
+    "articulates with the right and left clavicles",
+    "is posterior to the T4, thoracic vertebra 4"
    ],
    "answers": [
-    1,
-    2
+    2,
+    3
    ],
    "multi": true,
    "why": "The sternum forms the front of the thoracic cage. Its manubrium bears the jugular notch on the superior border, flanked by the two sternoclavicular joints, and the upper seven costal cartilages join it at the sternocostal joints.",
    "notes": [
+    "The jugular notch lies on the superior border of the manubrium, between the medial ends of the clavicles.",
     "The sternum reaches the vertebrae only through the ribs and costal cartilages; it has no direct joint with the column.",
     "",
     "",
-    "The sternum is anterior: the vertebrae form the back of the thoracic skeleton.",
-    "The jugular notch lies on the superior border of the manubrium, between the medial ends of the clavicles."
+    "The sternum is anterior: the vertebrae form the back of the thoracic skeleton."
    ],
    "tags": [
     "sternum - articulations",
@@ -11318,11 +11318,11 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
+    "jugular-notch-lateral",
     "sternum-articulates-with-vertebra",
     null,
     null,
-    "sternum-posterior",
-    "jugular-notch-lateral"
+    "sternum-posterior"
    ],
    "slides": [
     {
@@ -11341,18 +11341,18 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "Which joint provides the only bony attachment between the upper limb and the axial skeleton?",
    "options": [
-    "Manubriosternal joint",
-    "Glenohumeral joint",
     "Sternoclavicular joint",
-    "Acromioclavicular joint"
+    "Glenohumeral joint",
+    "Acromioclavicular joint",
+    "Manubriosternal joint"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "The synovial sternoclavicular joints flank the jugular notch of the manubrium; they are the only bony link between the upper limb and the axial skeleton.",
    "notes": [
-    "The manubriosternal joint joins two parts of the sternum, both axial.",
-    "The glenohumeral joint joins the humerus to the scapula: both are bones of the upper limb.",
     "",
-    "The acromioclavicular joint joins the clavicle to the scapula, two bones of the shoulder girdle."
+    "The glenohumeral joint joins the humerus to the scapula: both are bones of the upper limb.",
+    "The acromioclavicular joint joins the clavicle to the scapula, two bones of the shoulder girdle.",
+    "The manubriosternal joint joins two parts of the sternum, both axial."
    ],
    "tags": [
     "sternoclavicular joint - upper limb attachment"
@@ -11360,10 +11360,10 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    "axial-joint-as-limb-link",
-    "upper-limb-joint-as-axial-link",
     null,
-    "upper-limb-joint-as-axial-link"
+    "upper-limb-joint-as-axial-link",
+    "upper-limb-joint-as-axial-link",
+    "axial-joint-as-limb-link"
    ],
    "slides": [
     {
@@ -11377,25 +11377,25 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "The xiphoid process:",
    "options": [
-    "Has a constant pointed shape",
     "Bears a demifacet for the upper end of the sixth costal cartilage",
-    "Begins as cartilage and becomes ossified in the adult",
     "Is the smallest part of the sternum",
-    "Lies at the T9 vertebral level"
+    "Begins as cartilage and becomes ossified in the adult",
+    "Lies at the T9 vertebral level",
+    "Has a constant pointed shape"
    ],
    "answers": [
+    1,
     2,
-    3,
-    4
+    3
    ],
    "multi": true,
    "why": "The xiphoid process is the smallest part of the sternum, at T9. Its shape varies: wide, thin, pointed, bifid, curved or perforated. It starts as cartilage and ossifies in the adult. A demifacet on each upper lateral margin receives the inferior end of the seventh costal cartilage.",
    "notes": [
-    "Its shape is variable: it may be wide, thin, pointed, bifid, curved or perforated.",
     "Its demifacet receives the inferior end of the seventh costal cartilage; cartilages 3 to 6 meet full facets on the sternal body.",
     "",
     "",
-    ""
+    "",
+    "Its shape is variable: it may be wide, thin, pointed, bifid, curved or perforated."
    ],
    "tags": [
     "xiphoid process - features"
@@ -11403,11 +11403,11 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    "xiphoid-shape-constant",
     "xiphoid-facet-wrong-cartilage",
     null,
     null,
-    null
+    null,
+    "xiphoid-shape-constant"
    ],
    "slides": [
     {
@@ -11426,25 +11426,25 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "Along each lateral margin, the body of the sternum carries:",
    "options": [
-    "A demifacet for the second costal cartilage",
-    "Four facets for costal cartilages 3 to 6",
-    "A demifacet for the seventh costal cartilage",
+    "A facet for the eighth costal cartilage",
     "A full facet for the first costal cartilage",
-    "A facet for the eighth costal cartilage"
+    "A demifacet for the seventh costal cartilage",
+    "Four facets for costal cartilages 3 to 6",
+    "A demifacet for the second costal cartilage"
    ],
    "answers": [
-    0,
-    1,
-    2
+    2,
+    3,
+    4
    ],
    "multi": true,
    "why": "The sternal body articulates with costal cartilages 2 to 7: a demifacet for the second at the sternal angle, four facets for the third to sixth, and a demifacet shared with the xiphoid process for the seventh.",
    "notes": [
-    "",
-    "",
-    "",
+    "Cartilage 8 joins the cartilage immediately above it; it never reaches the sternum.",
     "Rib 1 joins the manubrium, not the body of the sternum.",
-    "Cartilage 8 joins the cartilage immediately above it; it never reaches the sternum."
+    "",
+    "",
+    ""
    ],
    "tags": [
     "sternal body - costal facets"
@@ -11452,11 +11452,11 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    null,
-    null,
-    null,
+    "rib-8-on-sternum",
     "rib-1-on-sternal-body",
-    "rib-8-on-sternum"
+    null,
+    null,
+    null
    ],
    "slides": [
     {
@@ -11471,10 +11471,10 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "q": "The joint between the second costal cartilage and the sternum:",
    "options": [
     "Is formed between the cartilage and the xiphoid process",
+    "Lies at the level of the sternal angle",
     "Has a ligament attaching the cartilage to the manubriosternal junction",
-    "Is divided into two compartments by an intra-articular ligament",
     "Has its intra-articular ligament attached to the xiphisternal junction",
-    "Lies at the level of the sternal angle"
+    "Is divided into two compartments by an intra-articular ligament"
    ],
    "answers": [
     1,
@@ -11507,16 +11507,16 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "The costal margin is formed by:",
    "options": [
-    "Costal cartilages 7 to 10",
     "Costal cartilages 1 to 7",
+    "Costal cartilages 7 to 10",
     "Costal cartilages 8 to 12",
     "The shafts of ribs 11 and 12"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The costal margins, the palpable lower border of the front of the cage, are formed by costal cartilages 7 to 10.",
    "notes": [
-    "",
     "Cartilages 1 to 7 join the sternum directly, above the margin.",
+    "",
     "Cartilages 8 to 10 are in the margin, but 7 belongs too, and ribs 11 and 12 end freely in the flank.",
     "The floating ribs end freely in the flank and do not form the margin."
    ],
@@ -11526,8 +11526,8 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s0",
    "miss": [
-    null,
     "costal-margin-true-ribs",
+    null,
     "costal-margin-floating-ribs",
     "costal-margin-floating-ribs"
    ],
@@ -11543,17 +11543,17 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "A haematologist suspecting leukaemia wants a bone marrow sample from the thoracic skeleton. Which bone is used, and why?",
    "options": [
+    "The xiphoid process, because it stays cartilaginous",
     "The body of T9, because it bears weight",
     "Rib 1, because it lies just under the skin",
-    "The xiphoid process, because it stays cartilaginous",
     "The sternum, because it lies just under the skin"
    ],
    "answer": 3,
    "why": "The sternum is subcutaneous, so a needle can pass through its hard outer cortex into the medullary cavity and the marrow can be aspirated for microscopy, which helps diagnose blood diseases such as leukaemia.",
    "notes": [
+    "The xiphoid process begins as cartilage but ossifies in the adult; marrow is aspirated through the subcutaneous sternum.",
     "A vertebral body lies deep in the back; the subcutaneous sternum is the one reached by the needle.",
     "Rib 1 lies deep to the clavicle and is not even palpable.",
-    "The xiphoid process begins as cartilage but ossifies in the adult; marrow is aspirated through the subcutaneous sternum.",
     ""
    ],
    "tags": [
@@ -11562,9 +11562,9 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "vignette",
    "sec": "s1",
    "miss": [
+    "xiphoid-stays-cartilage",
     "marrow-from-vertebra",
     "rib-1-subcutaneous",
-    "xiphoid-stays-cartilage",
     null
    ],
    "followUps": {}
@@ -11573,24 +11573,24 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "q": "Pick up the right answer(s) about ribs:",
    "options": [
     "They articulate with the thoracic vertebrae",
-    "They articulate with the clavicle",
-    "They have a posterior surface and an anterior surface",
+    "They have a superior border and an inferior border",
     "They contain the subcostal groove, a shaft and an angle",
-    "They have a superior border and an inferior border"
+    "They have a posterior surface and an anterior surface",
+    "They articulate with the clavicle"
    ],
    "answers": [
     0,
-    3,
-    4
+    1,
+    2
    ],
    "multi": true,
    "why": "A typical rib has a head, neck, tubercle, angle and shaft. The shaft has a smooth superior border and a sharp inferior border with the costal, or subcostal, groove. The head and tubercle articulate with the thoracic vertebrae.",
    "notes": [
     "",
-    "No rib articulates with the clavicle: the clavicle meets the manubrium at the sternoclavicular joint.",
-    "A rib's surfaces are external and internal, not anterior and posterior.",
     "",
-    ""
+    "",
+    "A rib's surfaces are external and internal, not anterior and posterior.",
+    "No rib articulates with the clavicle: the clavicle meets the manubrium at the sternoclavicular joint."
    ],
    "tags": [
     "typical rib - landmarks"
@@ -11599,10 +11599,10 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "sec": "s2",
    "miss": [
     null,
-    "rib-clavicle-joint",
-    "rib-surfaces-anterior-posterior",
     null,
-    null
+    null,
+    "rib-surfaces-anterior-posterior",
+    "rib-clavicle-joint"
    ],
    "slides": [
     {
@@ -11621,25 +11621,25 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "Which statements about the classes of ribs are correct?",
    "options": [
-    "Rib pairs 11 and 12 join the cartilage of rib 10",
     "Rib pairs 11 and 12 have no anterior attachment",
-    "Rib pairs 1 to 7 attach directly to the sternum by their own costal cartilages",
+    "Rib pairs 1 to 10 attach directly to the sternum by their own cartilages",
     "Rib pairs 8 to 10 join the costal cartilage immediately above",
-    "Rib pairs 1 to 10 attach directly to the sternum by their own cartilages"
+    "Rib pairs 11 and 12 join the cartilage of rib 10",
+    "Rib pairs 1 to 7 attach directly to the sternum by their own costal cartilages"
    ],
    "answers": [
-    1,
+    0,
     2,
-    3
+    4
    ],
    "multi": true,
    "why": "True ribs 1 to 7 reach the sternum by their own costal cartilages. Ribs 8 to 10 reach it indirectly, each joining the cartilage above. Ribs 11 and 12, the floating ribs, have no anterior attachment.",
    "notes": [
+    "",
+    "Only ribs 1 to 7 attach directly; ribs 8 to 10 reach the sternum through the cartilage above.",
+    "",
     "The floating ribs have no anterior attachment at all.",
-    "",
-    "",
-    "",
-    "Only ribs 1 to 7 attach directly; ribs 8 to 10 reach the sternum through the cartilage above."
+    ""
    ],
    "tags": [
     "ribs - true, false and floating"
@@ -11647,11 +11647,11 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
+    null,
+    "false-ribs-as-true",
+    null,
     "floating-ribs-attached",
-    null,
-    null,
-    null,
-    "false-ribs-as-true"
+    null
    ],
    "slides": [
     {
@@ -11665,18 +11665,18 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "At its distal end, the bony shaft of a typical rib forms which joint?",
    "options": [
-    "Costovertebral joint",
-    "Costochondral joint",
+    "Sternocostal joint",
     "Costotransverse joint",
-    "Sternocostal joint"
+    "Costochondral joint",
+    "Costovertebral joint"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "The distal end of the rib shaft meets the costal cartilage at a costochondral joint; the cartilage, not the bone, then reaches the sternum.",
    "notes": [
-    "The joint with the head of the rib is at the back, with the bodies of adjacent vertebrae.",
-    "",
+    "Sternocostal joints join the upper seven costal cartilages, not the bony shafts, to the sternum.",
     "The costotransverse joint is at the back, between the tubercle and the transverse process.",
-    "Sternocostal joints join the upper seven costal cartilages, not the bony shafts, to the sternum."
+    "",
+    "The joint with the head of the rib is at the back, with the bodies of adjacent vertebrae."
    ],
    "tags": [
     "rib shaft - costochondral joint"
@@ -11684,10 +11684,10 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "head-joint-at-front",
-    null,
+    "costal-cartilage-vs-shaft",
     "tubercle-joint-at-front",
-    "costal-cartilage-vs-shaft"
+    null,
+    "head-joint-at-front"
    ],
    "slides": [
     {
@@ -11701,18 +11701,18 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "Rib 2 articulates posteriorly with T2 but meets the sternum at the T4 level. A consequence is that:",
    "options": [
-    "Rib 2 counts as an atypical rib",
-    "Rib 2 cannot be palpated at the sternal angle",
     "An axial CT section intersects several ribs",
-    "The sternal angle lies at the T2 level"
+    "Rib 2 cannot be palpated at the sternal angle",
+    "The sternal angle lies at the T2 level",
+    "Rib 2 counts as an atypical rib"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Ribs run obliquely downward from the vertebral column to the sternum, so a single axial section, such as a CT slice, cuts several ribs at different points of their course.",
    "notes": [
-    "Ribs 2 to 10 are typical; only ribs 1, 11 and 12 are atypical.",
-    "Rib 2 is the rib identified at the sternal angle, on both sides.",
     "",
-    "The sternal angle lies at T4-T5; T2 is where rib 2 meets the vertebral column behind."
+    "Rib 2 is the rib identified at the sternal angle, on both sides.",
+    "The sternal angle lies at T4-T5; T2 is where rib 2 meets the vertebral column behind.",
+    "Ribs 2 to 10 are typical; only ribs 1, 11 and 12 are atypical."
    ],
    "tags": [
     "ribs - oblique course"
@@ -11720,33 +11720,33 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "understanding",
    "sec": "s2",
    "miss": [
-    "rib-2-atypical",
-    "rib-2-not-palpable",
     null,
-    "sternal-angle-at-T2"
+    "rib-2-not-palpable",
+    "sternal-angle-at-T2",
+    "rib-2-atypical"
    ],
    "followUps": {}
   },
   {
    "q": "The shaft of a typical rib:",
    "options": [
-    "Carries the costal groove along its superior border",
-    "Carries a groove housing the intercostal veins, arteries and nerves",
     "Articulates at its distal end directly with the sternum",
+    "Carries the costal groove along its superior border",
     "Has a sharp, thin inferior border",
-    "Has a smooth superior border"
+    "Has a smooth superior border",
+    "Carries a groove housing the intercostal veins, arteries and nerves"
    ],
    "answers": [
-    1,
+    2,
     3,
     4
    ],
    "multi": true,
    "why": "The shaft is the long part of the rib: a smooth superior border, a sharp thin inferior border with the costal groove for the intercostal vessels and nerve, and a distal end that joins the costal cartilage at a costochondral joint.",
    "notes": [
+    "The distal end of the shaft joins the costal cartilage at a costochondral joint; the cartilage, not the bone, meets the sternum.",
     "The costal groove runs along the inferior border.",
     "",
-    "The distal end of the shaft joins the costal cartilage at a costochondral joint; the cartilage, not the bone, meets the sternum.",
     "",
     ""
    ],
@@ -11756,9 +11756,9 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
+    "rib-shaft-on-sternum",
     "costal-groove-superior",
     null,
-    "rib-shaft-on-sternum",
     null,
     null
    ],
@@ -11774,18 +11774,18 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "A rib most commonly fractures:",
    "options": [
-    "Just anterior to the angle",
     "Just posterior to the tubercle",
-    "At the neck, beside the transverse process",
-    "At the costochondral joint"
+    "Just anterior to the angle",
+    "At the costochondral joint",
+    "At the neck, beside the transverse process"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The rib breaks most often just anterior to its angle, the weakest point of the rib.",
    "notes": [
-    "",
     "Behind the tubercle the rib is the short head and neck, held at the vertebra, not the weak point.",
-    "The neck is short and braced by the costotransverse ligament.",
-    "The costochondral joint lies at the front, far from the angle."
+    "",
+    "The costochondral joint lies at the front, far from the angle.",
+    "The neck is short and braced by the costotransverse ligament."
    ],
    "tags": [
     "rib fracture - site"
@@ -11793,10 +11793,10 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    null,
     "fracture-site-posterior",
-    "fracture-site-neck",
-    "fracture-site-anterior-end"
+    null,
+    "fracture-site-anterior-end",
+    "fracture-site-neck"
    ],
    "slides": [
     {
@@ -11811,17 +11811,17 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "q": "After a fall, a patient has a fractured rib and a pneumothorax. Which serous layer did a bone fragment puncture?",
    "options": [
     "Fibrous pericardium",
-    "Parietal pleura",
     "Parietal peritoneum",
-    "Serous pericardium"
+    "Serous pericardium",
+    "Parietal pleura"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "The parietal pleura lines the inner surface of the chest wall, deep to the ribs; a sharp fragment of a fractured rib can tear it and let air into the pleural cavity, a pneumothorax.",
    "notes": [
     "The fibrous pericardium is the tough outer sac of the heart in the mediastinum, and it is not a serous layer.",
-    "",
     "The parietal peritoneum lines the abdominal cavity, below the diaphragm.",
-    "The serous pericardium lines the sac around the heart; a tear there lets fluid or air around the heart, not around the lung."
+    "The serous pericardium lines the sac around the heart; a tear there lets fluid or air around the heart, not around the lung.",
+    ""
    ],
    "tags": [
     "rib fracture - pneumothorax"
@@ -11830,9 +11830,9 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "sec": "s2",
    "miss": [
     "pericardium-vs-pleura",
-    null,
     "peritoneum-vs-pleura",
-    "pericardium-vs-pleura"
+    "pericardium-vs-pleura",
+    null
    ],
    "slides": [
     {
@@ -11851,23 +11851,23 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "Rib 1:",
    "options": [
-    "Is one of the typical ribs",
     "Joins the body of the sternum at its anterior end",
-    "Bears the scalene tubercle on its upper surface",
     "Gives inferior attachment to the anterior scalene muscle",
-    "Lies deep to the clavicle and is not palpable"
+    "Is one of the typical ribs",
+    "Lies deep to the clavicle and is not palpable",
+    "Bears the scalene tubercle on its upper surface"
    ],
    "answers": [
-    2,
+    1,
     3,
     4
    ],
    "multi": true,
    "why": "Rib 1 is atypical. It lies deep to the clavicle, so it cannot be palpated. Its upper surface bears the scalene tubercle for the inferior attachment of the anterior scalene, and its costal cartilage makes the first sternocostal joint with the manubrium.",
    "notes": [
-    "Ribs 2 to 10 are typical; ribs 1, 11 and 12 are atypical.",
     "Rib 1 joins the manubrium through its costal cartilage; the body of the sternum begins at rib 2.",
     "",
+    "Ribs 2 to 10 are typical; ribs 1, 11 and 12 are atypical.",
     "",
     ""
    ],
@@ -11877,9 +11877,9 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "rib-1-typical",
     "rib1-joins-sternal-body",
     null,
+    "rib-1-typical",
     null,
     null
    ],
@@ -11895,18 +11895,18 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "On the upper surface of rib 1, the groove for the subclavian vein lies:",
    "options": [
+    "In front of the scalene tubercle",
     "Along the inferior border of the shaft",
     "On the head, beside the vertebral facet",
-    "Behind the scalene tubercle",
-    "In front of the scalene tubercle"
+    "Behind the scalene tubercle"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "The scalene tubercle separates two grooves on rib 1: the subclavian vein passes in front of it and the subclavian artery behind it.",
    "notes": [
+    "",
     "Both subclavian grooves lie on the upper surface, crossed by the vessels on their way to the upper limb.",
     "The head articulates with the vertebra; the grooves lie on the upper surface of the shaft.",
-    "The groove behind the tubercle carries the subclavian artery.",
-    ""
+    "The groove behind the tubercle carries the subclavian artery."
    ],
    "tags": [
     "rib 1 - subclavian grooves"
@@ -11914,10 +11914,10 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
+    null,
     "subclavian-groove-inferior",
     "subclavian-groove-at-head",
-    "subclavian-grooves-swapped",
-    null
+    "subclavian-grooves-swapped"
    ],
    "slides": [
     {
@@ -11931,18 +11931,18 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "Which set lists only atypical ribs?",
    "options": [
-    "Ribs 2, 11 and 12",
     "Ribs 1, 7 and 10",
+    "Ribs 1, 2 and 12",
     "Ribs 1, 11 and 12",
-    "Ribs 1, 2 and 12"
+    "Ribs 2, 11 and 12"
    ],
    "answer": 2,
    "why": "Ribs 2 to 10 are typical; ribs 1, 11 and 12 are atypical. Rib 1 lies under the clavicle and bears the scalene tubercle; ribs 11 and 12 float, with no sternal attachment.",
    "notes": [
-    "Rib 2 is typical; rib 1 belongs in the set.",
     "Ribs 7 and 10 are typical ribs.",
+    "Rib 2 is a typical rib.",
     "",
-    "Rib 2 is a typical rib."
+    "Rib 2 is typical; rib 1 belongs in the set."
    ],
    "tags": [
     "ribs - typical and atypical"
@@ -11950,8 +11950,8 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "rib-2-atypical",
     "true-or-false-as-atypical",
+    "rib-2-atypical",
     null,
     "rib-2-atypical"
    ],
@@ -11972,18 +11972,18 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "In the costal groove, the order of the neurovascular bundle from superior to inferior is:",
    "options": [
-    "Vein, artery, nerve",
-    "Artery, vein, nerve",
     "Artery, nerve, vein",
-    "Nerve, artery, vein"
+    "Vein, artery, nerve",
+    "Nerve, artery, vein",
+    "Artery, vein, nerve"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The intercostal vein is the most superior structure, the artery lies below it and the nerve lowest, often not protected by the groove: VAN from top to bottom.",
    "notes": [
-    "",
-    "The vein, not the artery, lies highest in the groove.",
     "The vein is highest and the nerve lowest.",
-    "This reverses the order: the nerve is the lowest, not the highest."
+    "",
+    "This reverses the order: the nerve is the lowest, not the highest.",
+    "The vein, not the artery, lies highest in the groove."
    ],
    "tags": [
     "intercostal space - VAN order"
@@ -11991,10 +11991,10 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
+    "artery-highest",
     null,
-    "artery-highest",
-    "artery-highest",
-    "VAN-reversed"
+    "VAN-reversed",
+    "artery-highest"
    ],
    "slides": [
     {
@@ -12008,18 +12008,18 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "A knife enters the upper part of an intercostal space, just below the rib above. Which structure is most at risk?",
    "options": [
-    "Intercostal artery",
-    "Intercostal nerve",
+    "Intercostal vein",
     "Collateral branches",
-    "Intercostal vein"
+    "Intercostal artery",
+    "Intercostal nerve"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "The nerve is the lowest member of the bundle and often lies below the shelter of the costal groove, so it is the structure most at risk when an object perforates the upper part of an intercostal space.",
    "notes": [
-    "The artery lies within the groove, below the vein.",
-    "",
+    "The vein lies highest, tucked deepest in the groove.",
     "Collateral branches run just above the rib below, at the lower part of the space.",
-    "The vein lies highest, tucked deepest in the groove."
+    "The artery lies within the groove, below the vein.",
+    ""
    ],
    "tags": [
     "intercostal nerve - at risk"
@@ -12027,10 +12027,10 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "application",
    "sec": "s2",
    "miss": [
-    "artery-most-exposed",
-    null,
+    "vein-most-exposed",
     "collateral-branches-upper-space",
-    "vein-most-exposed"
+    "artery-most-exposed",
+    null
    ],
    "slides": [
     {
@@ -12046,9 +12046,9 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "options": [
     "The bundle passes between the inner two layers of muscles",
     "Small collateral branches run just above the rib below",
-    "The main bundle runs along the upper border of the rib below",
+    "The bundle passes between the external and internal intercostal muscles",
     "The main nerve and vessels run in the costal groove of the rib above",
-    "The bundle passes between the external and internal intercostal muscles"
+    "The main bundle runs along the upper border of the rib below"
    ],
    "answers": [
     0,
@@ -12060,9 +12060,9 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "notes": [
     "",
     "",
-    "Only the small collateral branches lie above the rib below; the main bundle is under the rib above.",
+    "The bundle runs between the inner two layers, the internal and innermost intercostals.",
     "",
-    "The bundle runs between the inner two layers, the internal and innermost intercostals."
+    "Only the small collateral branches lie above the rib below; the main bundle is under the rib above."
    ],
    "tags": [
     "intercostal space - neurovascular plane"
@@ -12072,9 +12072,9 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "miss": [
     null,
     null,
-    "main-bundle-on-rib-below",
+    "bundle-outer-layers",
     null,
-    "bundle-outer-layers"
+    "main-bundle-on-rib-below"
    ],
    "slides": [
     {
@@ -12088,25 +12088,25 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "The vertebral column consists of:",
    "options": [
-    "A coccyx of 5 to 6 fused vertebrae",
     "7 cervical vertebrae",
+    "12 thoracic vertebrae",
     "A sacrum of 5 fused vertebrae",
-    "7 lumbar vertebrae",
-    "12 thoracic vertebrae"
+    "A coccyx of 5 to 6 fused vertebrae",
+    "7 lumbar vertebrae"
    ],
    "answers": [
+    0,
     1,
-    2,
-    4
+    2
    ],
    "multi": true,
    "why": "7 cervical, 12 thoracic and 5 lumbar vertebrae, the sacrum of 5 fused sacral vertebrae and the coccyx of 3 to 4 fused coccygeal vertebrae.",
    "notes": [
+    "",
+    "",
+    "",
     "The coccyx has 3 to 4 fused vertebrae; 5 is the sacral count.",
-    "",
-    "",
-    "There are 5 lumbar vertebrae; 7 is the cervical count.",
-    ""
+    "There are 5 lumbar vertebrae; 7 is the cervical count."
    ],
    "tags": [
     "vertebral column - regions"
@@ -12114,11 +12114,11 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
+    null,
+    null,
+    null,
     "coccyx-count",
-    null,
-    null,
-    "lumbar-count",
-    null
+    "lumbar-count"
    ],
    "slides": [
     {
@@ -12132,24 +12132,24 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "The vertebral arch of a typical thoracic vertebra:",
    "options": [
-    "is the major weightbearing component of a thoracic vertebra",
     "contains a spinous process projecting posteriorly and inferiorly",
+    "is formed by right and left laminae, which fuse at the midline",
     "is anterior",
-    "is posterior",
-    "is formed by right and left laminae, which fuse at the midline"
+    "is the major weightbearing component of a thoracic vertebra",
+    "is posterior"
    ],
    "answers": [
+    0,
     1,
-    3,
     4
    ],
    "multi": true,
    "why": "The vertebral arch lies behind the body, anchored to it by two pedicles. Its roof is the two laminae fused in the midline, and the spinous process projects posteriorly and inferiorly from that roof.",
    "notes": [
-    "The body, not the arch, is the major weightbearing component.",
+    "",
     "",
     "The body is anterior; the arch lies behind it.",
-    "",
+    "The body, not the arch, is the major weightbearing component.",
     ""
    ],
    "tags": [
@@ -12158,10 +12158,10 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
-    "arch-weightbearing",
+    null,
     null,
     "arch-anterior",
-    null,
+    "arch-weightbearing",
     null
    ],
    "followUps": {},
@@ -12174,17 +12174,17 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "The vertebral body of a typical thoracic vertebra:",
    "options": [
-    "increasing in size from vertebra T1 to T12",
     "articulates with fibrocartilaginous intervertebral discs",
-    "is anterior",
     "is the major weightbearing component",
-    "is posterior"
+    "is anterior",
+    "is posterior",
+    "increasing in size from vertebra T1 to T12"
    ],
    "answers": [
     0,
     1,
     2,
-    3
+    4
    ],
    "multi": true,
    "why": "The vertebral body is the anterior, weightbearing part of a vertebra. Bodies increase in size down the column to L5, so from T1 to T12 too; fibrocartilaginous intervertebral discs separate them. The slide says from C1, but the atlas, C1, has no body.",
@@ -12192,8 +12192,8 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "",
     "",
     "",
-    "",
-    "The arch is posterior; the body lies in front of it."
+    "The arch is posterior; the body lies in front of it.",
+    ""
    ],
    "tags": [
     "vertebral body - features"
@@ -12204,8 +12204,8 @@ SINA.lectures["anat1-thorax-osteology"] = {
     null,
     null,
     null,
-    null,
-    "body-posterior"
+    "body-posterior",
+    null
    ],
    "followUps": {},
    "origin": {
@@ -12217,18 +12217,18 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "The vertebral arch is anchored to the posterior surface of the vertebral body by the:",
    "options": [
+    "Pedicles",
     "Transverse processes",
     "Articular processes",
-    "Laminae",
-    "Pedicles"
+    "Laminae"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "Two pedicles fix the arch to the back of the body and form its lateral pillars; the laminae form its roof.",
    "notes": [
+    "",
     "Transverse processes project laterally from where a lamina meets a pedicle.",
     "Articular processes arise at the lamina-pedicle junction and meet the adjacent vertebrae.",
-    "The laminae form the roof of the arch and fuse in the midline, away from the body.",
-    ""
+    "The laminae form the roof of the arch and fuse in the midline, away from the body."
    ],
    "tags": [
     "vertebral arch - pedicles"
@@ -12236,28 +12236,28 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
+    null,
     "transverse-as-pillars",
     "articular-as-pillars",
-    "laminae-as-pillars",
-    null
+    "laminae-as-pillars"
    ],
    "followUps": {}
   },
   {
    "q": "On each side of a thoracic vertebra, the transverse process extends laterally from:",
    "options": [
-    "The junction of a lamina and a pedicle",
     "The posterior surface of the vertebral body",
-    "The midline fusion of the two laminae",
-    "The root of the spinous process"
+    "The junction of a lamina and a pedicle",
+    "The root of the spinous process",
+    "The midline fusion of the two laminae"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The transverse process, and the superior and inferior articular processes, arise from the region where a lamina meets a pedicle.",
    "notes": [
-    "",
     "The pedicles, not the transverse processes, attach to the back of the body.",
-    "The spinous process, not the transverse process, rises from the midline roof.",
-    "The spinous process projects posteriorly and inferiorly in the midline, not laterally."
+    "",
+    "The spinous process projects posteriorly and inferiorly in the midline, not laterally.",
+    "The spinous process, not the transverse process, rises from the midline roof."
    ],
    "tags": [
     "vertebra - transverse process"
@@ -12265,58 +12265,21 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
-    null,
     "transverse-from-body",
-    "transverse-from-midline",
-    "transverse-from-spine"
+    null,
+    "transverse-from-spine",
+    "transverse-from-midline"
    ],
    "followUps": {}
   },
   {
    "q": "The vertebral canal:",
    "options": [
-    "Extends from C1 to S5",
-    "Has lateral and posterior walls formed by the aligned vertebral arches",
-    "Contains the spinal cord, its membranes and the proximal parts of spinal nerves",
     "Has its posterior wall formed by the vertebral bodies",
-    "Ends at L5, above the sacrum"
-   ],
-   "answers": [
-    0,
-    1,
-    2
-   ],
-   "multi": true,
-   "why": "The aligned vertebral arches form the lateral and posterior walls of the vertebral canal, which runs from C1 to S5 and holds the spinal cord with its membranes, vessels, connective tissue, fat and the proximal parts of the spinal nerves.",
-   "notes": [
-    "",
-    "",
-    "",
-    "The vertebral bodies lie in front of the canal; the arches form its posterior wall.",
-    "The canal continues through the sacrum to S5."
-   ],
-   "tags": [
-    "vertebral canal - walls and contents"
-   ],
-   "level": "recall",
-   "sec": "s3",
-   "miss": [
-    null,
-    null,
-    null,
-    "canal-bodies-posterior",
-    "canal-ends-L5"
-   ],
-   "followUps": {}
-  },
-  {
-   "q": "Thoracic vertebrae:",
-   "options": [
-    "Have costal facets on the transverse processes of T11 and T12",
-    "Receive the tubercles of the ribs on their bodies",
-    "Have a single facet on the body for their rib from T10 to T12",
-    "Typically bear two costal facets on each side of the body",
-    "Have costal facets on the transverse processes from T1 to T10"
+    "Ends at L5, above the sacrum",
+    "Contains the spinal cord, its membranes and the proximal parts of spinal nerves",
+    "Has lateral and posterior walls formed by the aligned vertebral arches",
+    "Extends from C1 to S5"
    ],
    "answers": [
     2,
@@ -12324,13 +12287,50 @@ SINA.lectures["anat1-thorax-osteology"] = {
     4
    ],
    "multi": true,
-   "why": "A typical thoracic vertebra has two costal facets on each side of the body, at its superior and inferior edges, for the heads of ribs. T10 to T12 have a single body facet. The transverse processes of T1 to T10 carry costal facets for the rib tubercles.",
+   "why": "The aligned vertebral arches form the lateral and posterior walls of the vertebral canal, which runs from C1 to S5 and holds the spinal cord with its membranes, vessels, connective tissue, fat and the proximal parts of the spinal nerves.",
    "notes": [
-    "Transverse costal facets stop at T10; the floating ribs have no costotransverse joint.",
-    "Rib heads meet the bodies; tubercles meet the transverse processes.",
+    "The vertebral bodies lie in front of the canal; the arches form its posterior wall.",
+    "The canal continues through the sacrum to S5.",
     "",
     "",
     ""
+   ],
+   "tags": [
+    "vertebral canal - walls and contents"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "canal-bodies-posterior",
+    "canal-ends-L5",
+    null,
+    null,
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Thoracic vertebrae:",
+   "options": [
+    "Have costal facets on the transverse processes of T11 and T12",
+    "Have costal facets on the transverse processes from T1 to T10",
+    "Typically bear two costal facets on each side of the body",
+    "Have a single facet on the body for their rib from T10 to T12",
+    "Receive the tubercles of the ribs on their bodies"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "A typical thoracic vertebra has two costal facets on each side of the body, at its superior and inferior edges, for the heads of ribs. T10 to T12 have a single body facet. The transverse processes of T1 to T10 carry costal facets for the rib tubercles.",
+   "notes": [
+    "Transverse costal facets stop at T10; the floating ribs have no costotransverse joint.",
+    "",
+    "",
+    "",
+    "Rib heads meet the bodies; tubercles meet the transverse processes."
    ],
    "tags": [
     "thoracic vertebrae - costal facets"
@@ -12339,10 +12339,10 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "sec": "s3",
    "miss": [
     "transverse-facets-T11-T12",
-    "tubercle-on-body",
     null,
     null,
-    null
+    null,
+    "tubercle-on-body"
    ],
    "slides": [
     {
@@ -12358,16 +12358,16 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "options": [
     "The transverse processes of T5 and T6",
     "The bodies of T6 and T7 and the disc between them",
-    "The bodies of T5 and T6 and the disc between them",
-    "The body of T6 alone"
+    "The body of T6 alone",
+    "The bodies of T5 and T6 and the disc between them"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "The two facets on the head of a typical rib meet the superior facet on the body of its own vertebra and the inferior facet on the body of the vertebra above, across the intervertebral disc: for rib 6, T6 and T5.",
    "notes": [
     "The transverse process meets the tubercle, not the head.",
     "The second vertebra is the one above, T5, not the one below.",
-    "",
-    "A single body facet is found only at T10 to T12; rib 6 meets two vertebrae."
+    "A single body facet is found only at T10 to T12; rib 6 meets two vertebrae.",
+    ""
    ],
    "tags": [
     "joint of head of rib"
@@ -12377,8 +12377,8 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "miss": [
     "head-on-transverse",
     "head-vertebra-below",
-    null,
-    "head-single-vertebra"
+    "head-single-vertebra",
+    null
    ],
    "slides": [
     {
@@ -12393,16 +12393,16 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "q": "The tubercle of rib 6 articulates with the transverse process of:",
    "options": [
     "T7",
-    "T6",
     "T5",
+    "T6",
     "T5 and T6"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "At the costotransverse joint, a typical rib's tubercle meets the costal facet on the transverse process of its own, related vertebra: rib 6 with T6.",
    "notes": [
     "T7 is the vertebra below; it carries rib 7.",
-    "",
     "T5 receives the head of rib 6 on its body, not the tubercle.",
+    "",
     "Two vertebrae share the head of the rib; the tubercle meets one transverse process."
    ],
    "tags": [
@@ -12412,8 +12412,8 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "sec": "s4",
    "miss": [
     "tubercle-vertebra-below",
-    null,
     "tubercle-vertebra-above",
+    null,
     "tubercle-two-vertebrae"
    ],
    "slides": [
@@ -12433,25 +12433,25 @@ SINA.lectures["anat1-thorax-osteology"] = {
   {
    "q": "The costotransverse ligaments:",
    "options": [
-    "The superior costotransverse ligament attaches the neck to the vertebra below",
-    "The lateral costotransverse ligament attaches the transverse process tip to the tubercle",
-    "The superior costotransverse ligament attaches the neck to the vertebra above",
     "The costotransverse ligament attaches the neck of the rib to the transverse process",
-    "The lateral costotransverse ligament lies medial to the joint"
+    "The lateral costotransverse ligament lies medial to the joint",
+    "The superior costotransverse ligament attaches the neck to the vertebra above",
+    "The superior costotransverse ligament attaches the neck to the vertebra below",
+    "The lateral costotransverse ligament attaches the transverse process tip to the tubercle"
    ],
    "answers": [
-    1,
+    0,
     2,
-    3
+    4
    ],
    "multi": true,
    "why": "Three ligaments steady the costotransverse joint: the costotransverse ligament, medial, from the neck to the transverse process; the lateral costotransverse ligament from the tip of the transverse process to the nonarticular part of the tubercle; and the superior costotransverse ligament from the upper surface of the neck to the transverse process of the vertebra above.",
    "notes": [
+    "",
+    "The lateral costotransverse ligament is lateral to the joint; the costotransverse ligament is the medial one.",
+    "",
     "The superior costotransverse ligament runs up to the transverse process of the vertebra above.",
-    "",
-    "",
-    "",
-    "The lateral costotransverse ligament is lateral to the joint; the costotransverse ligament is the medial one."
+    ""
    ],
    "tags": [
     "costotransverse ligaments"
@@ -12459,11 +12459,11 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "level": "recall",
    "sec": "s4",
    "miss": [
+    null,
+    "lateral-ligament-medial",
+    null,
     "superior-ligament-below",
-    null,
-    null,
-    null,
-    "lateral-ligament-medial"
+    null
    ],
    "slides": [
     {
@@ -12843,7 +12843,7 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "id": "s1",
    "title": "Anterior, lateral and back muscles",
-   "html": "<p>The anterior-wall muscles (table above) act on the upper limb girdle: <strong>pectoralis major</strong> moves the humerus and is the only one supplied by <strong>both</strong> pectoral nerves; <strong>pectoralis minor</strong> (ribs 3-5 → coracoid) holds the scapula against the thoracic wall; <strong>subclavius</strong> (rib 1 ↔ clavicle) moves the clavicle inferiorly. All three also act as <strong>accessory respiratory muscles</strong>: they help expand the thoracic cavity when inspiration is <strong>deep and forceful</strong>.</p>\n<p><strong>Serratus anterior</strong> (lateral wall): from <strong>ribs 1 to 8 along the midaxillary line</strong>, it runs back to the <strong>medial margin of the scapula</strong>. It is the primary <strong>protractor</strong> of the scapula and holds it against the thoracic wall, so its paralysis weakens protraction.</p>\n<table><tr><th>Back layer</th><th>Muscles</th></tr>\n<tr><td>Superficial</td><td>Trapezius, levator scapulae, rhomboid major, rhomboid minor, latissimus dorsi</td></tr>\n<tr><td>Intermediate</td><td>Serratus posterior superior and serratus posterior inferior</td></tr>\n<tr><td>Deep</td><td>The deep back muscles (shown as a figure only)</td></tr></table>"
+   "html": "<p>The anterior-wall muscles (table above) act on the upper limb girdle: <strong>pectoralis major</strong> moves the humerus and is the only one supplied by <strong>both</strong> pectoral nerves; <strong>pectoralis minor</strong> (ribs 3-5 → coracoid) holds the scapula against the thoracic wall; <strong>subclavius</strong> (rib 1 ↔ clavicle) moves the clavicle inferiorly. All three also act as <strong>accessory respiratory muscles</strong>: they help expand the thoracic cavity when inspiration is <strong>deep and forceful</strong>.</p>\n<p><strong>Serratus anterior</strong> (lateral wall): from <strong>ribs 1 to 8 along the midaxillary line</strong>, it runs back to the <strong>medial margin of the scapula</strong>. It is the primary <strong>protractor</strong> of the scapula and holds it against the thoracic wall, so its paralysis weakens protraction.</p>\n<table><tr><th>Back layer</th><th>Muscles</th></tr>\n<tr><td>Superficial</td><td>Trapezius, levator scapulae, rhomboid major, rhomboid minor, latissimus dorsi</td></tr>\n<tr><td>Intermediate</td><td>Serratus posterior superior and serratus posterior inferior</td></tr>\n<tr><td>Deep</td><td>The deep back muscles (shown as a figure only)</td></tr></table>\n<p>The scapular region lecture uses two layers of its own: trapezius and latissimus dorsi superficial; the rhomboids and levator scapulae deep, under trapezius.</p>"
   },
   {
    "id": "s2",
@@ -12995,63 +12995,68 @@ SINA.lectures["anat1-thorax-myology"] = {
  },
  "mcqs": [
   {
-   "q": "Within each intercostal space, the intercostal nerves and vessels run between the:",
+   "q": "Relative to the external intercostal muscle, the fibres of the internal intercostal muscle run:",
    "options": [
-    "Skin and the external intercostal muscles",
-    "Deep surface of the innermost intercostal muscles",
-    "External and internal intercostal muscles",
-    "Internal and innermost intercostal muscles"
+    "Vertically, straight down from one rib to the next",
+    "Horizontally, along the length of the rib above",
+    "At a right angle to the external intercostal fibres",
+    "Parallel to the external intercostal fibres"
    ],
-   "why": "Each intercostal space has three overlapping layers, from superficial to deep the external, internal and innermost intercostals. The intercostal nerves and vessels that supply them run between the second and third layers, that is between the internal and innermost intercostal muscles.",
+   "answer": 2,
+   "why": "The external intercostal, the first layer, runs obliquely from superior to inferior. The internal intercostal, the second and middle layer, runs at a right angle to it, so the two layers cross each other.",
    "notes": [
-    "The external intercostal is the first layer; the nerves and vessels are not superficial to it.",
-    "The innermost intercostal is the deepest layer; the nerves and vessels lie superficial to it, under the internal intercostal.",
-    "That is between the first and second layers; the nerves and vessels run deeper, between the second and third.",
-    ""
+    "Neither layer runs straight down; the external is oblique and the internal crosses it at a right angle.",
+    "The fibres span the space from one rib to the next; they do not run along a single rib.",
+    "",
+    "The two layers do not run the same way: the internal intercostal crosses the external one at a right angle."
    ],
    "tags": [
-    "intercostal space - nerves and vessels"
+    "intercostal muscles - fibre direction"
    ],
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "bundle-superficial",
-    "bundle-deep-to-innermost",
-    "bundle-between-first-and-second-layers",
-    null
+    "intercostal-fibres-vertical",
+    "intercostal-fibres-along-rib",
+    null,
+    "intercostal-layers-parallel"
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/10.jpg",
+     "src": "files/slides/anat1-thorax-myology/11.jpg",
      "lec": "Thorax part 3: myology",
-     "n": 10
+     "n": 11
+    },
+    {
+     "src": "files/slides/anat1-thorax-myology/12.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 12
     }
    ],
-   "followUps": {},
-   "answer": 3
+   "followUps": {}
   },
   {
    "q": "Pectoralis major acts on the humerus to produce:",
    "options": [
+    "Abduction",
     "Flexion",
-    "Adduction",
-    "Lateral rotation",
     "Medial rotation",
-    "Abduction"
+    "Lateral rotation",
+    "Adduction"
    ],
    "answers": [
-    0,
     1,
-    3
+    2,
+    4
    ],
    "multi": true,
    "why": "Pectoralis major is a prime flexor, adductor and medial rotator of the humerus: it crosses in front of the shoulder to the intertubercular groove.",
    "notes": [
+    "Pectoralis major adducts the humerus, the opposite of abduction.",
     "",
     "",
     "Pectoralis major rotates the humerus medially, not laterally.",
-    "",
-    "Pectoralis major adducts the humerus, the opposite of abduction."
+    ""
    ],
    "tags": [
     "pectoralis major - actions"
@@ -13059,11 +13064,11 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
+    "pec-major-abduction",
     null,
     null,
     "pec-major-lateral-rotation",
-    null,
-    "pec-major-abduction"
+    null
    ],
    "slides": [
     {
@@ -13082,17 +13087,17 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "Pectoralis major is innervated by:",
    "options": [
+    "Lateral pectoral nerve on its own",
     "Medial and lateral pectoral nerves",
     "Medial pectoral nerve on its own",
-    "Lateral pectoral nerve on its own",
     "Nerve to subclavius and phrenic nerve"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Pectoralis major receives both pectoral nerves: the medial pectoral nerve, C8-T1, and the lateral pectoral nerve, C5-C7.",
    "notes": [
+    "The lateral pectoral nerve is only half of the supply: pectoralis major also receives the medial pectoral nerve.",
     "",
     "The medial pectoral nerve alone supplies pectoralis minor; pectoralis major also receives the lateral pectoral nerve.",
-    "The lateral pectoral nerve is only half of the supply: pectoralis major also receives the medial pectoral nerve.",
     "The nerve to subclavius supplies subclavius, and the phrenic nerve the diaphragm."
    ],
    "tags": [
@@ -13101,8 +13106,8 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    null,
     "pec-major-single-nerve",
+    null,
     "pec-major-single-nerve",
     "pec-major-wrong-nerve"
    ],
@@ -13119,24 +13124,24 @@ SINA.lectures["anat1-thorax-myology"] = {
    "q": "Pectoralis minor:",
    "options": [
     "Attaches anteriorly to ribs 3 to 5",
-    "Retracts the scapula",
-    "Attaches to ribs 1 to 8 along the midaxillary line",
+    "Attaches superiorly to the coracoid process",
     "Is supplied by the medial pectoral nerve, C8-T1",
-    "Attaches superiorly to the coracoid process"
+    "Attaches to ribs 1 to 8 along the midaxillary line",
+    "Retracts the scapula"
    ],
    "answers": [
     0,
-    3,
-    4
+    1,
+    2
    ],
    "multi": true,
    "why": "Pectoralis minor runs from ribs 3 to 5 to the coracoid process of the scapula; it protracts the scapula and stabilises it against the thoracic wall, and is supplied by the medial pectoral nerve, C8-T1.",
    "notes": [
     "",
-    "Pectoralis minor protracts the scapula and holds it against the thoracic wall.",
-    "Ribs 1 to 8 along the midaxillary line are the attachment of serratus anterior.",
     "",
-    ""
+    "",
+    "Ribs 1 to 8 along the midaxillary line are the attachment of serratus anterior.",
+    "Pectoralis minor protracts the scapula and holds it against the thoracic wall."
    ],
    "tags": [
     "pectoralis minor - attachments, action, nerve"
@@ -13145,10 +13150,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "sec": "s1",
    "miss": [
     null,
-    "pec-minor-retraction",
-    "pec-minor-vs-serratus-ribs",
     null,
-    null
+    null,
+    "pec-minor-vs-serratus-ribs",
+    "pec-minor-retraction"
    ],
    "slides": [
     {
@@ -13167,19 +13172,19 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "Subclavius:",
    "options": [
-    "Attaches to rib 1 and the clavicle",
-    "Protracts the scapula",
     "Stabilises the clavicle",
+    "Attaches to ribs 3 to 5",
+    "Attaches to rib 1 and the clavicle",
     "Moves the clavicle inferiorly",
-    "Attaches to ribs 3 to 5"
+    "Protracts the scapula"
    ],
    "why": "Subclavius runs between rib 1 and the clavicle; it moves the clavicle inferiorly and stabilises it, and is supplied by the nerve to subclavius, C5-C6.",
    "notes": [
     "",
-    "Protraction of the scapula is done by serratus anterior and pectoralis minor, which act on the scapula, not the clavicle.",
+    "Ribs 3 to 5 are the attachment of pectoralis minor, which runs to the coracoid process.",
     "",
     "",
-    "Ribs 3 to 5 are the attachment of pectoralis minor, which runs to the coracoid process."
+    "Protraction of the scapula is done by serratus anterior and pectoralis minor, which act on the scapula, not the clavicle."
    ],
    "tags": [
     "subclavius - attachments and action"
@@ -13188,10 +13193,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "sec": "s1",
    "miss": [
     null,
-    "subclavius-vs-serratus",
+    "subclavius-vs-pec-minor",
     null,
     null,
-    "subclavius-vs-pec-minor"
+    "subclavius-vs-serratus"
    ],
    "slides": [
     {
@@ -13216,24 +13221,24 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "Which pairs of nerve and spinal segments are correct?",
    "options": [
-    "Nerve to subclavius: C8-T1",
     "Lateral pectoral nerve: C5-C7",
-    "Nerve to subclavius: C5-C6",
+    "Nerve to subclavius: C8-T1",
     "Medial pectoral nerve: C5-C7",
-    "Medial pectoral nerve: C8-T1"
+    "Medial pectoral nerve: C8-T1",
+    "Nerve to subclavius: C5-C6"
    ],
    "answers": [
-    1,
-    2,
+    0,
+    3,
     4
    ],
    "multi": true,
    "why": "In the table of thoracic muscles: nerve to subclavius C5-C6, medial pectoral nerve C8-T1, lateral pectoral nerve C5-C7.",
    "notes": [
+    "",
     "C8-T1 belongs to the medial pectoral nerve; the nerve to subclavius is C5-C6.",
-    "",
-    "",
     "C5-C7 belongs to the lateral pectoral nerve; the medial pectoral nerve is C8-T1.",
+    "",
     ""
    ],
    "tags": [
@@ -13243,10 +13248,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
+    null,
     "subclavius-nerve-segments",
-    null,
-    null,
     "medial-lateral-pectoral-segments-swapped",
+    null,
     null
    ],
    "slides": [
@@ -13261,24 +13266,24 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "In deep, forceful inspiration, which muscles act as accessory respiratory muscles by helping to expand the thoracic cavity?",
    "options": [
-    "Innermost intercostal",
-    "Internal intercostal",
     "Pectoralis minor",
-    "Subclavius",
-    "Pectoralis major"
+    "Pectoralis major",
+    "Internal intercostal",
+    "Innermost intercostal",
+    "Subclavius"
    ],
    "answers": [
-    2,
-    3,
+    0,
+    1,
     4
    ],
    "multi": true,
    "why": "The superficial muscles of the anterior wall, pectoralis major, pectoralis minor and subclavius, also act as accessory respiratory muscles, helping to expand the thoracic cavity when inspiration is deep and forceful.",
    "notes": [
-    "The innermost intercostals most likely depress the ribs, aiding expiration.",
+    "",
+    "",
     "The internal intercostals move the ribs inferiorly and are most active in expiration.",
-    "",
-    "",
+    "The innermost intercostals most likely depress the ribs, aiding expiration.",
     ""
    ],
    "tags": [
@@ -13287,10 +13292,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "understanding",
    "sec": "s1",
    "miss": [
-    "innermost-intercostal-inspiratory",
+    null,
+    null,
     "internal-intercostal-inspiratory",
-    null,
-    null,
+    "innermost-intercostal-inspiratory",
     null
    ],
    "slides": [
@@ -13303,74 +13308,67 @@ SINA.lectures["anat1-thorax-myology"] = {
    "followUps": {}
   },
   {
-   "q": "When its muscular portion contracts, the diaphragm:",
+   "q": "Although it lies to the left of the midline, the oesophageal opening of the diaphragm usually splits the muscle fibres of the:",
    "options": [
-    "Rises and domes, increasing the vertical dimension of the thorax",
-    "Descends and flattens, increasing the vertical dimension of the thorax",
-    "Rises and domes, decreasing the vertical dimension of the thorax",
-    "Descends and flattens, decreasing the vertical dimension of the thorax"
+    "Sternal fibres from the xiphoid process",
+    "Left crus",
+    "Costal fibres from the lower six ribs",
+    "Right crus"
    ],
-   "why": "The diaphragm is dome shaped and its muscle fibres converge on the central tendon, so on contraction it descends and flattens, increasing the vertical dimension of the thoracic cavity. That makes it the principal muscle of inspiration.",
+   "answer": 3,
+   "why": "The oesophageal opening lies at T10, to the left of the midline, yet it usually splits the muscle fibres of the right crus. The left crus gives passage only to the hemiazygos vein.",
    "notes": [
-    "Contraction lowers the diaphragm: the fibres pull the central tendon down.",
-    "",
-    "That is what happens when the muscle relaxes, not when it contracts.",
-    "Flattening lengthens the thoracic cavity from top to bottom, so the vertical dimension increases."
-   ],
-   "tags": [
-    "diaphragm - contraction"
-   ],
-   "level": "understanding",
-   "sec": "s3",
-   "miss": [
-    "diaphragm-rises-on-contraction",
-    null,
-    "relaxation-vs-contraction",
-    "flattening-shrinks-thorax"
-   ],
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-myology/23.jpg",
-     "lec": "Thorax part 3: myology",
-     "n": 23
-    },
-    {
-     "src": "files/slides/anat1-thorax-myology/28.jpg",
-     "lec": "Thorax part 3: myology",
-     "n": 28
-    }
-   ],
-   "followUps": {},
-   "answer": 1
-  },
-  {
-   "q": "The domes of the diaphragm:",
-   "options": [
-    "The right dome is generally higher than the left",
-    "The left dome is generally higher than the right",
-    "The right dome rests on the liver",
-    "The right dome rests on the fundus of the stomach",
-    "The left dome rests on the fundus of the stomach"
-   ],
-   "why": "The right dome of the diaphragm rests atop the liver and is generally higher than the left dome, which rests atop the fundus of the stomach.",
-   "notes": [
-    "",
-    "The right dome is the higher one, resting on the liver.",
-    "",
-    "The fundus of the stomach lies under the left dome; the liver is under the right.",
+    "The sternal fibres arise from the xiphoid process, at the front; the oesophagus passes far behind them, through the right crus.",
+    "The left crus lets the hemiazygos vein through; the oesophagus usually passes through fibres of the right crus, despite lying left of the midline.",
+    "The costal fibres arise from the lower six ribs, at the periphery; the oesophageal opening lies posteriorly, in the crural fibres.",
     ""
    ],
    "tags": [
-    "diaphragm - domes"
+    "oesophageal opening - right crus"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "oesophagus-sternal-fibres",
+    "oesophagus-left-crus",
+    "oesophagus-costal-fibres",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/26.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 26
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The sternal origin of the diaphragm consists of muscle fibres arising from the:",
+   "options": [
+    "Inner surface of the xiphoid process",
+    "Inner surface of the manubrium",
+    "Anterior surface of the xiphoid process",
+    "Inner surfaces of costal cartilages 2 to 4"
+   ],
+   "answer": 0,
+   "why": "The muscular portion of the diaphragm has three origins: lumbar, from the two crura; costal, from the inner surfaces of the lower six ribs; and sternal, from fibres arising from the inner surface of the xiphoid process. All its fibres run centrally to the central tendon.",
+   "notes": [
+    "",
+    "The manubrium is the top of the sternum; the diaphragm takes its sternal fibres from the lowest part, the xiphoid process.",
+    "The fibres arise from the inner surface of the xiphoid process, the surface that faces the cavities, not the front.",
+    "The upper costal cartilages are far above the diaphragm; its costal fibres come from the lower six ribs."
+   ],
+   "tags": [
+    "diaphragm - sternal origin"
    ],
    "level": "recall",
    "sec": "s3",
    "miss": [
     null,
-    "left-dome-higher",
-    null,
-    "domes-swapped",
-    null
+    "sternal-origin-manubrium",
+    "sternal-origin-anterior-surface",
+    "sternal-origin-upper-cartilages"
    ],
    "slides": [
     {
@@ -13379,30 +13377,24 @@ SINA.lectures["anat1-thorax-myology"] = {
      "n": 23
     }
    ],
-   "followUps": {},
-   "multi": true,
-   "answers": [
-    0,
-    2,
-    4
-   ]
+   "followUps": {}
   },
   {
    "q": "The intercostal spaces:",
    "options": [
     "Each hold only two muscle layers, external and internal",
     "Each hold three overlapping layers of muscle and membrane",
+    "Number twelve on each side",
     "Number eleven on each side",
-    "Hold muscles that act in respiration",
-    "Number twelve on each side"
+    "Hold muscles that act in respiration"
    ],
    "why": "The eleven intercostal spaces each contain three overlapping layers of muscle and membrane, the external, internal and innermost intercostals, named by their positions to one another. They are muscles of respiration.",
    "notes": [
     "A third, deepest layer, the innermost intercostal, lies under the internal intercostal.",
     "",
+    "There are twelve ribs but eleven spaces between them.",
     "",
-    "",
-    "There are twelve ribs but eleven spaces between them."
+    ""
    ],
    "tags": [
     "intercostal spaces - number and layers"
@@ -13412,16 +13404,16 @@ SINA.lectures["anat1-thorax-myology"] = {
    "miss": [
     "two-layers-only",
     null,
+    "twelve-spaces",
     null,
-    null,
-    "twelve-spaces"
+    null
    ],
    "followUps": {},
    "multi": true,
    "answers": [
     1,
-    2,
-    3
+    3,
+    4
    ],
    "slides": [
     {
@@ -13434,18 +13426,18 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "The intermediate layer of back muscles consists of:",
    "options": [
-    "Trapezius and latissimus dorsi",
     "Rhomboid major and rhomboid minor",
-    "Levator scapulae and rhomboid minor",
-    "Serratus posterior superior and inferior"
+    "Trapezius and latissimus dorsi",
+    "Serratus posterior superior and inferior",
+    "Levator scapulae and rhomboid minor"
    ],
-   "answer": 3,
-   "why": "The back muscles come in layers: superficial (trapezius, levator scapulae, the rhomboids, latissimus dorsi), intermediate (serratus posterior superior and inferior), then the deep muscles.",
+   "answer": 2,
+   "why": "The back muscles come in layers: superficial (trapezius, levator scapulae, the rhomboids, latissimus dorsi), intermediate (serratus posterior superior and inferior), then the deep muscles. The thorax myology lecture uses another scheme, three groups of back muscles, in which the rhomboids and levator scapulae count as superficial.",
    "notes": [
+    "Both rhomboids are in the superficial group of this lecture's three groups of back muscles. The scapular region lecture, which has two layers, puts them in its deep layer, under trapezius.",
     "Trapezius and latissimus dorsi are superficial back muscles.",
-    "Both rhomboids are superficial back muscles.",
-    "Levator scapulae and rhomboid minor are superficial back muscles.",
-    ""
+    "",
+    "Levator scapulae and rhomboid minor are in the superficial group here. The scapular region lecture puts both in its deep layer."
    ],
    "tags": [
     "back muscles - intermediate layer"
@@ -13453,35 +13445,35 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    "trapezius-ld-intermediate",
     "rhomboids-intermediate",
-    "levator-intermediate",
-    null
+    "trapezius-ld-intermediate",
+    null,
+    "levator-intermediate"
    ],
    "followUps": {}
   },
   {
    "q": "The external intercostal muscle:",
    "options": [
-    "Continues to the sternum as the external intercostal membrane",
     "Continues to the vertebral column as the external intercostal membrane",
-    "Fills the space from the sternum to the angle of the rib",
+    "Continues to the sternum as the external intercostal membrane",
+    "Fills the space from the rib tubercles to the costochondral joint",
     "Is the first, most superficial layer of the space",
-    "Fills the space from the rib tubercles to the costochondral joint"
+    "Fills the space from the sternum to the angle of the rib"
    ],
    "answers": [
-    0,
-    3,
-    4
+    1,
+    2,
+    3
    ],
    "multi": true,
    "why": "The external intercostal is the most superficial layer: muscle from the rib tubercles behind to the costochondral joint in front, then the external intercostal membrane to the sternum.",
    "notes": [
-    "",
     "The membrane that reaches the vertebral column is the internal intercostal membrane; the external one runs to the sternum.",
-    "Sternum to rib angle is the extent of the internal intercostal muscle.",
     "",
-    ""
+    "",
+    "",
+    "Sternum to rib angle is the extent of the internal intercostal muscle."
    ],
    "tags": [
     "external intercostal - extent and membrane"
@@ -13489,11 +13481,11 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    null,
     "external-internal-membrane-swap",
-    "external-internal-extent-swap",
     null,
-    null
+    null,
+    null,
+    "external-internal-extent-swap"
    ],
    "slides": [
     {
@@ -13508,17 +13500,17 @@ SINA.lectures["anat1-thorax-myology"] = {
    "q": "The internal intercostal muscle fills each intercostal space:",
    "options": [
     "From the costochondral joint to the sternum",
-    "From the angle of the rib to the vertebral column",
     "From the sternum to the angle of the rib",
-    "From the rib tubercle to the costochondral joint"
+    "From the rib tubercle to the costochondral joint",
+    "From the angle of the rib to the vertebral column"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "The internal intercostal, the middle layer, fills each space from the sternum anteriorly to the angle of the rib; from the angle to the vertebral column it continues as the internal intercostal membrane.",
    "notes": [
     "Costochondral joint to sternum is covered by the external intercostal membrane.",
-    "Angle to vertebral column is covered by the internal intercostal membrane.",
     "",
-    "Tubercle to costochondral joint is the extent of the external intercostal muscle."
+    "Tubercle to costochondral joint is the extent of the external intercostal muscle.",
+    "Angle to vertebral column is covered by the internal intercostal membrane."
    ],
    "tags": [
     "internal intercostal - extent"
@@ -13527,9 +13519,9 @@ SINA.lectures["anat1-thorax-myology"] = {
    "sec": "s2",
    "miss": [
     "external-membrane-region",
-    "internal-membrane-region",
     null,
-    "internal-vs-external-extent"
+    "internal-vs-external-extent",
+    "internal-membrane-region"
    ],
    "slides": [
     {
@@ -13543,18 +13535,18 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "Between the angle of the rib and the vertebral column, the internal intercostal layer is represented by the:",
    "options": [
-    "Internal intercostal membrane",
-    "Internal intercostal muscle",
     "Innermost intercostal muscle",
-    "External intercostal membrane"
+    "External intercostal membrane",
+    "Internal intercostal muscle",
+    "Internal intercostal membrane"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "The internal intercostal muscle fills the space from the sternum to the angle of the rib; from the angle back to the vertebral column it continues only as the internal intercostal membrane.",
    "notes": [
-    "",
-    "The internal intercostal muscle ends posteriorly at the angle of the rib.",
     "The innermost intercostal is a separate, deepest layer, not a continuation of the internal intercostal.",
-    "The external intercostal membrane lies anteriorly, from the costochondral joint to the sternum."
+    "The external intercostal membrane lies anteriorly, from the costochondral joint to the sternum.",
+    "The internal intercostal muscle ends posteriorly at the angle of the rib.",
+    ""
    ],
    "tags": [
     "internal intercostal membrane - position"
@@ -13562,10 +13554,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    null,
-    "internal-muscle-to-vertebrae",
     "innermost-as-internal",
-    "external-membrane-posterior"
+    "external-membrane-posterior",
+    "internal-muscle-to-vertebrae",
+    null
    ],
    "slides": [
     {
@@ -13579,23 +13571,23 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "Which muscles depress the ribs, aiding expiration?",
    "options": [
-    "Pectoralis minor",
     "Serratus anterior",
-    "External intercostal",
     "Innermost intercostal",
+    "External intercostal",
+    "Pectoralis minor",
     "Internal intercostal"
    ],
    "answers": [
-    3,
+    1,
     4
    ],
    "multi": true,
    "why": "The internal intercostals move the ribs inferiorly and are most active in expiration; the innermost intercostals most likely help depress the ribs too. The external intercostals raise the ribs for inspiration.",
    "notes": [
-    "Pectoralis minor stabilises the scapula and helps in deep inspiration.",
     "Serratus anterior protracts and stabilises the scapula.",
-    "The external intercostals move the ribs superiorly and are most active during inspiration.",
     "",
+    "The external intercostals move the ribs superiorly and are most active during inspiration.",
+    "Pectoralis minor stabilises the scapula and helps in deep inspiration.",
     ""
    ],
    "tags": [
@@ -13604,10 +13596,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "understanding",
    "sec": "s2",
    "miss": [
-    "pec-minor-expiratory",
     "serratus-respiratory-role",
-    "external-intercostal-expiratory",
     null,
+    "external-intercostal-expiratory",
+    "pec-minor-expiratory",
     null
    ],
    "slides": [
@@ -13627,26 +13619,26 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "The diaphragm:",
    "options": [
-    "is composed of a peripheral muscular portion and a central tendon",
     "attaches to the sternum",
-    "is dome shaped",
+    "is composed of a peripheral muscular portion and a central tendon",
+    "Attaches to the manubrium",
     "attaches to the lumbar vertebrae",
-    "Attaches to the manubrium"
+    "is dome shaped"
    ],
    "answers": [
     0,
     1,
-    2,
-    3
+    3,
+    4
    ],
    "multi": true,
    "why": "The dome-shaped diaphragm has a peripheral muscular part converging on a central tendon. Its muscle arises from three regions: lumbar, the crura from the upper lumbar vertebral bodies; costal, the inner surfaces of the lower six ribs; and sternal, the inner surface of the xiphoid process, the lowest part of the sternum.",
    "notes": [
     "",
     "",
+    "Its sternal fibres arise from the xiphoid process at the lower end of the sternum, not from the manubrium at the top.",
     "",
-    "",
-    "Its sternal fibres arise from the xiphoid process at the lower end of the sternum, not from the manubrium at the top."
+    ""
    ],
    "tags": [
     "diaphragm - attachments",
@@ -13657,9 +13649,9 @@ SINA.lectures["anat1-thorax-myology"] = {
    "miss": [
     null,
     null,
+    "diaphragm-manubrium",
     null,
-    null,
-    "diaphragm-manubrium"
+    null
    ],
    "slides": [
     {
@@ -13678,18 +13670,18 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "The right crus of the diaphragm arises from the bodies of:",
    "options": [
-    "T11 and T12",
-    "L1 to L3",
+    "L2 to L4",
     "L1 and L2",
-    "L2 to L4"
+    "L1 to L3",
+    "T11 and T12"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "The two crura form the lumbar origin: the right crus from the bodies of the upper three lumbar vertebrae, the left crus from the upper two.",
    "notes": [
-    "The crura arise from lumbar, not thoracic, vertebral bodies.",
-    "",
+    "The crura begin at L1, the uppermost lumbar vertebra.",
     "L1 and L2 give rise to the left crus; the right crus is longer, reaching L3.",
-    "The crura begin at L1, the uppermost lumbar vertebra."
+    "",
+    "The crura arise from lumbar, not thoracic, vertebral bodies."
    ],
    "tags": [
     "diaphragm - crura"
@@ -13697,10 +13689,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
-    "crura-thoracic",
-    null,
+    "crura-too-low",
     "right-left-crus-swap",
-    "crura-too-low"
+    null,
+    "crura-thoracic"
    ],
    "slides": [
     {
@@ -13714,18 +13706,18 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "The costal fibres of the diaphragm arise from:",
    "options": [
+    "The inner surfaces of the lower six ribs",
     "The inner surfaces of ribs 1 to 8",
-    "The outer surfaces of the lower six ribs",
     "The inner surfaces of ribs 3 to 5",
-    "The inner surfaces of the lower six ribs"
+    "The outer surfaces of the lower six ribs"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "The costal origin of the diaphragm is from the inner surfaces of the lower six ribs; all the muscle fibres run centrally into the central tendon.",
    "notes": [
+    "",
     "Ribs 1 to 8 give attachment to serratus anterior on the outside of the cage.",
-    "The diaphragm lies inside the thoracic cage: its fibres come from the inner surfaces.",
     "Ribs 3 to 5 give the anterior attachment of pectoralis minor.",
-    ""
+    "The diaphragm lies inside the thoracic cage: its fibres come from the inner surfaces."
    ],
    "tags": [
     "diaphragm - costal origin"
@@ -13733,10 +13725,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
+    null,
     "diaphragm-vs-serratus-ribs",
-    "diaphragm-outer-surface",
     "diaphragm-vs-pec-minor-ribs",
-    null
+    "diaphragm-outer-surface"
    ],
    "slides": [
     {
@@ -13750,16 +13742,16 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "The phrenic nerve arises from:",
    "options": [
-    "C3, C4 and C5",
     "C8 and T1",
+    "C3, C4 and C5",
     "C5 and C6",
     "C5, C6 and C7"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Each phrenic nerve arises from C3, C4 and C5 and gives the diaphragm its motor supply, with sensory fibres as well.",
    "notes": [
-    "",
     "C8-T1 is the medial pectoral nerve.",
+    "",
     "C5-C6 is the nerve to subclavius.",
     "C5-C7 is the lateral pectoral nerve."
    ],
@@ -13769,8 +13761,8 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
-    null,
     "phrenic-vs-medial-pectoral-segments",
+    null,
     "phrenic-vs-subclavius-segments",
     "phrenic-vs-lateral-pectoral-segments"
    ],
@@ -13786,23 +13778,23 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "The phrenic nerves carry sensory fibres from:",
    "options": [
-    "The mediastinal pleura",
-    "The pericardium",
     "The diaphragmatic peritoneum",
-    "The costal pleura"
+    "The pericardium",
+    "The costal pleura",
+    "The mediastinal pleura"
    ],
    "answers": [
     0,
     1,
-    2
+    3
    ],
    "multi": true,
    "why": "Besides its motor supply to the diaphragm, each phrenic nerve is sensory to the pericardium, the mediastinal and diaphragmatic pleura and the diaphragmatic peritoneum.",
    "notes": [
     "",
     "",
-    "",
-    "The costal pleura is not on the phrenic nerve's sensory list; it is supplied by the intercostal nerves."
+    "The costal pleura is not on the phrenic nerve's sensory list; it is supplied by the intercostal nerves.",
+    ""
    ],
    "tags": [
     "phrenic nerve - sensory territory"
@@ -13812,8 +13804,8 @@ SINA.lectures["anat1-thorax-myology"] = {
    "miss": [
     null,
     null,
-    null,
-    "phrenic-costal-pleura"
+    "phrenic-costal-pleura",
+    null
    ],
    "slides": [
     {
@@ -13827,22 +13819,22 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "On its way to the diaphragm, the phrenic nerve:",
    "options": [
-    "Enters the thorax between the subclavian vein and artery",
     "Enters the thorax posterior to the subclavian artery",
-    "Runs on the anterior surface of the anterior scalene",
+    "Is accompanied by the pericardiacophrenic vessels",
+    "Enters the thorax between the subclavian vein and artery",
     "Runs on the posterior surface of the anterior scalene",
-    "Is accompanied by the pericardiacophrenic vessels"
+    "Runs on the anterior surface of the anterior scalene"
    ],
    "answers": [
-    0,
+    1,
     2,
     4
    ],
    "multi": true,
    "why": "The phrenic nerve crosses the anterior surface of the anterior scalene, descends into the thorax between the subclavian vein and artery, then with the pericardiacophrenic vessels passes in front of the lung root, between mediastinal pleura and pericardium.",
    "notes": [
-    "",
     "It passes between the subclavian vein in front and the artery behind, so it stays anterior to the artery.",
+    "",
     "",
     "The nerve lies on the front of the anterior scalene, not behind it.",
     ""
@@ -13853,8 +13845,8 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
-    null,
     "phrenic-behind-subclavian-artery",
+    null,
     null,
     "phrenic-behind-scalene",
     null
@@ -13871,10 +13863,10 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "Structures passing through the caval opening of the diaphragm:",
    "options": [
-    "Branches of the left phrenic nerve",
-    "Inferior vena cava",
     "Azygos vein",
+    "Inferior vena cava",
     "Thoracic duct",
+    "Branches of the left phrenic nerve",
     "Branches of the right phrenic nerve"
    ],
    "answers": [
@@ -13884,10 +13876,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "multi": true,
    "why": "The caval opening, at T8 in the central tendon just right of the midline, carries the inferior vena cava and branches of the right phrenic nerve.",
    "notes": [
-    "Branches of the left phrenic nerve pierce the central tendon on the left side.",
-    "",
     "The azygos vein passes through the aortic opening.",
+    "",
     "The thoracic duct passes through the aortic opening.",
+    "Branches of the left phrenic nerve pierce the central tendon on the left side.",
     ""
    ],
    "tags": [
@@ -13896,10 +13888,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
-    "left-phrenic-caval",
-    null,
     "azygos-caval",
+    null,
     "thoracic-duct-caval",
+    "left-phrenic-caval",
     null
    ],
    "slides": [
@@ -13914,24 +13906,24 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "Besides the oesophagus, the oesophageal opening of the diaphragm transmits:",
    "options": [
-    "The thoracic duct",
-    "The greater splanchnic nerves",
-    "The hemiazygos vein",
     "The left and right vagus nerves",
-    "Oesophageal branches of the left gastric artery"
+    "The thoracic duct",
+    "Oesophageal branches of the left gastric artery",
+    "The greater splanchnic nerves",
+    "The hemiazygos vein"
    ],
    "answers": [
-    3,
-    4
+    0,
+    2
    ],
    "multi": true,
    "why": "The oesophageal opening, at T10 left of the midline and usually splitting the right crus, carries the oesophagus, both vagus nerves, and the oesophageal branches of the left gastric artery and tributaries of the left gastric vein.",
    "notes": [
-    "The thoracic duct passes through the aortic opening.",
-    "The splanchnic nerves pass deep to the crura.",
-    "The hemiazygos vein passes through the left crus.",
     "",
-    ""
+    "The thoracic duct passes through the aortic opening.",
+    "",
+    "The splanchnic nerves pass deep to the crura.",
+    "The hemiazygos vein passes through the left crus."
    ],
    "tags": [
     "oesophageal opening - contents"
@@ -13939,11 +13931,11 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
-    "thoracic-duct-oesophageal",
-    "splanchnic-oesophageal",
-    "hemiazygos-oesophageal",
     null,
-    null
+    "thoracic-duct-oesophageal",
+    null,
+    "splanchnic-oesophageal",
+    "hemiazygos-oesophageal"
    ],
    "slides": [
     {
@@ -13958,23 +13950,23 @@ SINA.lectures["anat1-thorax-myology"] = {
    "q": "The aortic opening of the diaphragm:",
    "options": [
     "Lies anterior to the two crura",
-    "Transmits the azygos vein and thoracic duct",
-    "Has the left and right crura as its borders",
     "Lies within the central tendon",
-    "Lies at the T12 vertebral level"
+    "Lies at the T12 vertebral level",
+    "Has the left and right crura as its borders",
+    "Transmits the azygos vein and thoracic duct"
    ],
    "answers": [
-    1,
     2,
+    3,
     4
    ],
    "multi": true,
    "why": "The aortic opening lies at T12 behind the two crura, which form its left and right borders; the azygos vein and thoracic duct pass with the aorta.",
    "notes": [
     "The aortic opening lies behind the two crura.",
-    "",
-    "",
     "The opening in the central tendon is the caval opening, at T8.",
+    "",
+    "",
     ""
    ],
    "tags": [
@@ -13984,9 +13976,9 @@ SINA.lectures["anat1-thorax-myology"] = {
    "sec": "s3",
    "miss": [
     "aortic-anterior-crura",
-    null,
-    null,
     "aortic-central-tendon",
+    null,
+    null,
     null
    ],
    "slides": [
@@ -14001,18 +13993,18 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "The greater and lesser splanchnic nerves leave the thorax:",
    "options": [
-    "Through the central tendon",
     "Through the oesophageal opening",
-    "Deep to the crura",
-    "Through the caval opening"
+    "Through the central tendon",
+    "Through the caval opening",
+    "Deep to the crura"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "The right and left greater and lesser splanchnic nerves pass from the thoracic cavity deep to the right and left crura, not through the named openings.",
    "notes": [
-    "Only branches of the left phrenic nerve pierce the central tendon on their own.",
     "The oesophageal opening carries the oesophagus, vagus nerves and left gastric branches.",
-    "",
-    "The caval opening carries the inferior vena cava and right phrenic branches."
+    "Only branches of the left phrenic nerve pierce the central tendon on their own.",
+    "The caval opening carries the inferior vena cava and right phrenic branches.",
+    ""
    ],
    "tags": [
     "crura - splanchnic nerves"
@@ -14020,10 +14012,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
-    "splanchnic-central-tendon",
     "splanchnic-oesophageal",
-    null,
-    "splanchnic-caval"
+    "splanchnic-central-tendon",
+    "splanchnic-caval",
+    null
    ],
    "slides": [
     {
@@ -14037,18 +14029,18 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "The hemiazygos vein passes from the thorax to the abdomen through the:",
    "options": [
+    "Right crus",
     "Caval opening",
     "Left crus",
-    "Oesophageal opening",
-    "Right crus"
+    "Oesophageal opening"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Besides the splanchnic nerves that pass deep to both crura, the left crus also lets the hemiazygos vein through.",
    "notes": [
+    "The right crus is split by the oesophageal opening; the hemiazygos, a left-sided vein, uses the left crus.",
     "The caval opening carries the inferior vena cava and right phrenic branches.",
     "",
-    "The oesophageal opening carries the oesophagus, vagus nerves and left gastric branches.",
-    "The right crus is split by the oesophageal opening; the hemiazygos, a left-sided vein, uses the left crus."
+    "The oesophageal opening carries the oesophagus, vagus nerves and left gastric branches."
    ],
    "tags": [
     "crura - hemiazygos vein"
@@ -14056,10 +14048,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
+    "hemiazygos-right-crus",
     "hemiazygos-caval",
     null,
-    "hemiazygos-oesophageal",
-    "hemiazygos-right-crus"
+    "hemiazygos-oesophageal"
    ],
    "slides": [
     {
@@ -14073,21 +14065,21 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "Functions of the diaphragm:",
    "options": [
+    "Acts as the principal muscle of inspiration",
     "Lowers intra-abdominal pressure in the Valsalva maneuver",
     "Raises intra-abdominal pressure when contracted on a held breath",
-    "Aids venous return through pressure changes in the cavities",
-    "Acts as the principal muscle of inspiration"
+    "Aids venous return through pressure changes in the cavities"
    ],
    "answers": [
-    1,
+    0,
     2,
     3
    ],
    "multi": true,
    "why": "The diaphragm is the principal muscle of inspiration; its alternating contraction and relaxation change thoracic and abdominopelvic pressures and aid venous return; in the Valsalva maneuver, forced contraction on a held breath raises intra-abdominal pressure.",
    "notes": [
-    "In the Valsalva maneuver the diaphragm is forced down on the viscera, so intra-abdominal pressure rises.",
     "",
+    "In the Valsalva maneuver the diaphragm is forced down on the viscera, so intra-abdominal pressure rises.",
     "",
     ""
    ],
@@ -14098,8 +14090,8 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "understanding",
    "sec": "s3",
    "miss": [
-    "valsalva-lowers-pressure",
     null,
+    "valsalva-lowers-pressure",
     null,
     null
    ],
@@ -14115,18 +14107,18 @@ SINA.lectures["anat1-thorax-myology"] = {
   {
    "q": "During a Valsalva maneuver, the contracted diaphragm helps prevent gastric reflux by:",
    "options": [
-    "Lifting the stomach into the thorax",
+    "Pressing on the oesophagus at its hiatus",
     "Widening the oesophageal hiatus",
     "Closing the caval opening",
-    "Pressing on the oesophagus at its hiatus"
+    "Lifting the stomach into the thorax"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "Forced contraction of the diaphragm on a held breath raises intra-abdominal pressure to help expel vomit, feces and urine, and its pressure on the oesophagus in the oesophageal hiatus helps prevent gastric reflux.",
    "notes": [
-    "Contraction pushes the diaphragm down on the abdominal viscera, not the stomach up.",
+    "",
     "The contracted diaphragm presses on the oesophagus in the hiatus rather than opening it.",
     "The caval opening carries the inferior vena cava; it plays no part in reflux.",
-    ""
+    "Contraction pushes the diaphragm down on the abdominal viscera, not the stomach up."
    ],
    "tags": [
     "Valsalva maneuver - reflux"
@@ -14134,10 +14126,10 @@ SINA.lectures["anat1-thorax-myology"] = {
    "level": "application",
    "sec": "s3",
    "miss": [
-    "valsalva-stomach-up",
+    null,
     "valsalva-hiatus-widens",
     "valsalva-caval",
-    null
+    "valsalva-stomach-up"
    ],
    "slides": [
     {
@@ -14466,7 +14458,7 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "id": "s3",
    "title": "The breast",
-   "html": "<p>Secretory glands, superficial fascia and skin in the pectoral region. The <strong>mammary gland</strong> is a subcutaneous gland, enlarging in the menstrual cycle and pregnancy; it overlies <strong>ribs 2-6</strong>, from the <strong>sternum to the midaxillary line</strong>, <strong>within the superficial fascia</strong>, wrapped in fat that sets size and shape. It lies on the <strong>deep fascia of pectoralis major and serratus anterior</strong>, separated by the loose <strong>retromammary space</strong> (mobility). The <strong>axillary tail</strong> runs superolaterally along the inferior border of pectoralis major into the axilla. Beyond the slides: roughly hemispherical, nipple over the 4th intercostal space; the gland is an exocrine, modified apocrine sweat gland and a secondary sex characteristic; its functional unit is the <strong>terminal duct lobular unit</strong> (cuboidal epithelium, outer myoepithelial layer, vascular stroma).</p><p><strong>Structure</strong>: <strong>15-20 radial lobes</strong>, each drained by a <strong>lactiferous duct</strong>; the ducts converge on the <strong>nipple</strong>, ringed by the hyperpigmented <strong>areola</strong>, whose sebaceous glands <strong>enlarge into tubercles in pregnancy</strong> as it darkens. <strong>Smooth muscle at the base of the nipple</strong> erects it in breastfeeding or arousal. Fibrous and fatty tissue fills the gaps between lobes; <strong>suspensory (Cooper's) ligaments</strong> separate the lobes and attach the <strong>dermis to the deep layer of the superficial fascia</strong>.</p><table><tr><th>Region</th><th>Arteries</th><th>Veins</th><th>Lymph</th></tr><tr><td>Medial</td><td>Perforating branches of the internal thoracic (medial mammary, spaces 2-4)</td><td>Internal thoracic veins</td><td><strong>Parasternal</strong> nodes, along the perforating vessels</td></tr><tr><td>Lateral</td><td>Lateral thoracic (axillary artery) and mammary branches of posterior intercostals 2-5 (aorta)</td><td><strong>Lateral thoracic and intercostal veins</strong></td><td><strong>Pectoral group of axillary nodes</strong>: most of the breast's lymph</td></tr></table><p>So the breast's three arterial sources are the internal thoracic (internal mammary), axillary and intercostal arteries. Right breast lymph → right lymphatic duct; left → thoracic duct, at the brachiocephalic vein junctions. Some reaches the <strong>infraclavicular axillary</strong> and <strong>supraclavicular deep cervical</strong> nodes. Standard axillary groups: anterior (pectoral), posterior (subscapular), lateral, central, apical.</p><p><strong>Nerves and hormones</strong>: skin sensation is segmental, from the lateral and anterior cutaneous branches of the intercostal nerves. Changes in the gland are hormonal, not neural: <strong>prolactin</strong> → milk production, <strong>oxytocin</strong> → letdown reflex. Slide error: slide 28 gives the 4th-6th intercostal nerves and slide 30 the 2nd-7th; standard texts give the 4th-6th.</p><p><strong>Clinical</strong>: most adenocarcinomas are <strong>lactiferous duct carcinomas</strong>, painless masses, most often in the <strong>upper lateral quadrant</strong>. Augmentation implants hold saline or silicone. Slide 26 writes \"fibrous bards\" for bands.</p>"
+   "html": "<p>Secretory glands, superficial fascia and skin in the pectoral region. The <strong>mammary gland</strong> is a subcutaneous gland, enlarging in the menstrual cycle and pregnancy; it overlies <strong>ribs 2-6</strong>, from the <strong>sternum to the midaxillary line</strong>, <strong>within the superficial fascia</strong>, wrapped in fat that sets size and shape. It lies on the <strong>deep fascia of pectoralis major and serratus anterior</strong>, separated by the loose <strong>retromammary space</strong> (mobility). The <strong>axillary tail</strong> runs superolaterally along the inferior border of pectoralis major into the axilla. Beyond the slides: roughly hemispherical, nipple over the 4th intercostal space; the gland is an exocrine, modified apocrine sweat gland and a secondary sex characteristic; its functional unit is the <strong>terminal duct lobular unit</strong> (cuboidal epithelium, outer myoepithelial layer, vascular stroma).</p><p><strong>Structure</strong>: <strong>15-20 radial lobes</strong>, each drained by a <strong>lactiferous duct</strong>; the ducts converge on the <strong>nipple</strong>, ringed by the hyperpigmented <strong>areola</strong>, whose sebaceous glands <strong>enlarge into tubercles in pregnancy</strong> as it darkens. <strong>Smooth muscle at the base of the nipple</strong> erects it in breastfeeding or arousal. Fibrous and fatty tissue fills the gaps between lobes; <strong>suspensory (Cooper's) ligaments</strong> separate the lobes and attach the <strong>dermis to the deep layer of the superficial fascia</strong>.</p><table><tr><th>Region</th><th>Arteries</th><th>Veins</th><th>Lymph</th></tr><tr><td>Medial</td><td>Perforating branches of the internal thoracic (medial mammary, spaces 2-4)</td><td>Internal thoracic veins</td><td><strong>Parasternal</strong> nodes, along the perforating vessels</td></tr><tr><td>Lateral</td><td>Lateral thoracic (axillary artery) and mammary branches of posterior intercostals 2-5 (aorta)</td><td><strong>Lateral thoracic and intercostal veins</strong></td><td><strong>Pectoral group of axillary nodes</strong>: most of the breast's lymph</td></tr></table><p>So the breast's three arterial sources are the internal thoracic (internal mammary), axillary and intercostal arteries. Right breast lymph → right lymphatic duct; left → thoracic duct, at the brachiocephalic vein junctions. Some reaches the <strong>infraclavicular axillary</strong> and <strong>supraclavicular deep cervical</strong> nodes. Standard axillary groups: anterior (pectoral), posterior (subscapular), lateral, central, apical (also called subclavicular or infraclavicular).</p><p><strong>Nerves and hormones</strong>: skin sensation is segmental, from the lateral and anterior cutaneous branches of the intercostal nerves. Changes in the gland are hormonal, not neural: <strong>prolactin</strong> → milk production, <strong>oxytocin</strong> → letdown reflex. Slide error: slide 28 gives the 4th-6th intercostal nerves and slide 30 the 2nd-7th; standard texts give the 4th-6th.</p><p><strong>Clinical</strong>: most adenocarcinomas are <strong>lactiferous duct carcinomas</strong>, painless masses, most often in the <strong>upper lateral quadrant</strong>. Augmentation implants hold saline or silicone. Slide 26 writes \"fibrous bards\" for bands.</p>"
   }
  ],
  "exam": [
@@ -14653,24 +14645,24 @@ SINA.lectures["anat1-thorax-walls"] = {
    "q": "Erection of the nipple when breastfeeding or sexually aroused is caused by:",
    "options": [
     "Smooth muscle fibres at its base",
-    "Sebaceous glands enlarging within the areola",
     "Fibres of pectoralis major beneath the breast",
-    "Suspensory ligaments pulling on the dermis"
+    "Suspensory ligaments pulling on the dermis",
+    "Sebaceous glands enlarging within the areola"
    ],
    "answer": 0,
    "why": "Small collections of smooth muscle at the base of the nipple can erect it during breastfeeding or sexual arousal. The nipple sits on the anterior surface of the breast, ringed by the hyperpigmented areola.",
    "slides": [],
    "notes": [
     "",
-    "The areolar sebaceous glands enlarge into tubercles in pregnancy; they do not move the nipple.",
     "Pectoralis major lies deep to the retromammary space and does not act on the nipple.",
-    "Suspensory ligaments support the weight of the breast between the dermis and the deep layer of the superficial fascia."
+    "Suspensory ligaments support the weight of the breast between the dermis and the deep layer of the superficial fascia.",
+    "The areolar sebaceous glands enlarge into tubercles in pregnancy; they do not move the nipple."
    ],
    "miss": [
     null,
-    "nipple-erection-sebaceous",
     "nipple-erection-pectoralis",
-    "nipple-erection-cooper"
+    "nipple-erection-cooper",
+    "nipple-erection-sebaceous"
    ],
    "tags": [
     "nipple - smooth muscle, areola"
@@ -14683,24 +14675,24 @@ SINA.lectures["anat1-thorax-walls"] = {
    "q": "When a rib is elevated, the chest widens laterally because:",
    "options": [
     "The posterior end of the rib lies higher than its anterior end",
-    "The middle of the rib lies lower than its two ends",
+    "The costal cartilage shortens as the rib rises",
     "The diaphragm pushes the rib outward as it contracts",
-    "The costal cartilage shortens as the rib rises"
+    "The middle of the rib lies lower than its two ends"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "The middle part of each rib sags below its two ends, so raising that part swings it outward and widens the thorax laterally, like a bucket handle.",
    "slides": [],
    "notes": [
     "This tilt makes the anterior wall move forward against the fixed posterior wall, not the lateral widening.",
-    "",
+    "Costal cartilages add mobility and elasticity; they do not shorten to widen the chest.",
     "The diaphragm changes the vertical dimension as its domes flatten.",
-    "Costal cartilages add mobility and elasticity; they do not shorten to widen the chest."
+    ""
    ],
    "miss": [
     "lateral-widening-posterior-tilt",
-    null,
+    "lateral-widening-cartilage",
     "lateral-widening-diaphragm",
-    "lateral-widening-cartilage"
+    null
    ],
    "tags": [
     "mechanism of respiration - lateral widening"
@@ -14712,33 +14704,33 @@ SINA.lectures["anat1-thorax-walls"] = {
    "followUps": {},
    "q": "Most breast adenocarcinomas:",
    "options": [
-    "Occur most often in the lower medial quadrant",
-    "Occur most often in the upper lateral quadrant",
+    "Arise from the suspensory ligaments",
     "Begin as painless masses",
-    "Arise from the lactiferous ducts",
-    "Arise from the suspensory ligaments"
+    "Occur most often in the upper lateral quadrant",
+    "Occur most often in the lower medial quadrant",
+    "Arise from the lactiferous ducts"
    ],
    "answers": [
     1,
     2,
-    3
+    4
    ],
    "multi": true,
    "why": "Most breast adenocarcinomas are lactiferous duct carcinomas that begin as painless masses, most commonly in the upper lateral quadrant, the part that drains to the axillary nodes.",
    "slides": [],
    "notes": [
+    "The suspensory ligaments are fibrous supports; cancer that invades them dimples the skin but does not start there.",
+    "",
+    "",
     "The upper lateral quadrant, not the lower medial, is the commonest site.",
-    "",
-    "",
-    "",
-    "The suspensory ligaments are fibrous supports; cancer that invades them dimples the skin but does not start there."
+    ""
    ],
    "miss": [
+    "breast-cancer-from-cooper",
+    null,
+    null,
     "breast-cancer-lower-medial",
-    null,
-    null,
-    null,
-    "breast-cancer-from-cooper"
+    null
    ],
    "tags": [
     "breast carcinoma - origin and site"
@@ -14750,12 +14742,12 @@ SINA.lectures["anat1-thorax-walls"] = {
    "followUps": {},
    "q": "The musculophrenic artery supplies the:",
    "options": [
-    "Pectoralis major and its overlying skin",
     "Medial part of the breast",
     "Rectus abdominis within the rectus sheath",
-    "Pericardium, diaphragm and abdominal wall muscles"
+    "Pericardium, diaphragm and abdominal wall muscles",
+    "Pectoralis major and its overlying skin"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "The musculophrenic artery, the lateral terminal branch of the internal thoracic artery, supplies the pericardium, the diaphragm and the muscles of the abdominal wall, besides the anterior intercostal arteries of spaces 7 to 9.",
    "slides": [
     {
@@ -14765,16 +14757,16 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "The anterior perforating arteries partly supply pectoralis major and the overlying skin.",
     "The medial breast gets the medial mammary branches of the 2nd to 4th perforating arteries.",
     "The superior epigastric artery descends on rectus abdominis in the rectus sheath.",
-    ""
+    "",
+    "The anterior perforating arteries partly supply pectoralis major and the overlying skin."
    ],
    "miss": [
-    "musculophrenic-supplies-pectoralis",
     "musculophrenic-supplies-breast",
     "musculophrenic-in-rectus-sheath",
-    null
+    null,
+    "musculophrenic-supplies-pectoralis"
    ],
    "tags": [
     "musculophrenic artery - territory"
@@ -14786,12 +14778,12 @@ SINA.lectures["anat1-thorax-walls"] = {
    "followUps": {},
    "q": "The internal thoracic vein drains into the:",
    "options": [
+    "Brachiocephalic vein",
     "Superior vena cava directly",
     "Azygos vein",
-    "Brachiocephalic vein",
     "Superior epigastric vein"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "The internal thoracic vein accompanies its artery on the inner surface of the rib cage just lateral to the sternum and empties into the brachiocephalic vein.",
    "slides": [
     {
@@ -14801,15 +14793,15 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
+    "",
     "It reaches the superior vena cava only through the brachiocephalic vein.",
     "The azygos system receives the posterior intercostal veins of the nine lowest spaces.",
-    "",
     "The superior epigastric vein is a tributary that joins the internal thoracic vein from below."
    ],
    "miss": [
+    null,
     "internal-thoracic-vein-svc",
     "internal-thoracic-vein-azygos",
-    null,
     "internal-thoracic-vein-epigastric"
    ],
    "tags": [
@@ -14821,12 +14813,12 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The intercostal nerves come from which thoracic spinal nerves?",
    "options": [
+    "T2 to T11",
     "T1 to T11",
     "T1 to T12",
-    "T2 to T12",
-    "T2 to T11"
+    "T2 to T12"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The intercostal nerves come from the ventral rami of the first 11 thoracic spinal nerves, one per intercostal space; T12 has no space below it and runs under rib 12 as the subcostal nerve.",
    "slides": [
     {
@@ -14836,15 +14828,15 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
+    "The first intercostal nerve comes from T1.",
     "",
     "Only eleven intercostal spaces exist; the T12 ventral ramus runs below rib 12 as the subcostal nerve.",
-    "T1 also supplies the first space, and T12 has no intercostal space.",
-    "The first intercostal nerve comes from T1."
+    "T1 also supplies the first space, and T12 has no intercostal space."
    ],
    "miss": [
+    "intercostal-starts-t2",
     null,
     "t12-is-intercostal",
-    "intercostal-starts-t2",
     "intercostal-starts-t2"
    ],
    "tags": [
@@ -14857,14 +14849,14 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The right fifth intercostal nerve:",
    "options": [
-    "Lies partly covered by the costal groove of the right fifth rib",
     "Is the dorsal ramus of the fifth thoracic spinal nerve",
+    "Lies partly covered by the costal groove of the right fifth rib",
     "Runs in the right fifth intercostal space",
     "Is the ventral ramus of the fifth thoracic spinal nerve",
     "Lies partly covered by the costal groove of the right sixth rib"
    ],
    "answers": [
-    0,
+    1,
     2,
     3
    ],
@@ -14878,15 +14870,15 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "",
     "Intercostal nerves are ventral rami; dorsal rami supply the back.",
+    "",
     "",
     "",
     "The fifth space lies below rib 5, so the nerve shelters under the groove of rib 5, not rib 6."
    ],
    "miss": [
-    null,
     "intercostal-dorsal-ramus",
+    null,
     null,
     null,
     "costal-groove-rib-below"
@@ -14901,12 +14893,12 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "Which pairing of an intercostal nerve branch with its function is correct?",
    "options": [
-    "Anterior cutaneous branch, motor",
-    "Lateral cutaneous branch, sensory",
     "Lateral cutaneous branch, motor",
-    "Muscular branch, sensory"
+    "Anterior cutaneous branch, motor",
+    "Muscular branch, sensory",
+    "Lateral cutaneous branch, sensory"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Each intercostal nerve gives anterior and lateral cutaneous branches, which are sensory, and muscular branches, which are motor.",
    "slides": [
     {
@@ -14916,16 +14908,16 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "The anterior cutaneous branch is sensory, like the lateral one.",
-    "",
     "Cutaneous branches carry sensation from the skin, not motor fibres.",
-    "Muscular branches are the motor branches."
+    "The anterior cutaneous branch is sensory, like the lateral one.",
+    "Muscular branches are the motor branches.",
+    ""
    ],
    "miss": [
     "cutaneous-branch-motor",
-    null,
     "cutaneous-branch-motor",
-    "muscular-branch-sensory"
+    "muscular-branch-sensory",
+    null
    ],
    "tags": [
     "intercostal nerves - cutaneous and muscular branches"
@@ -14937,16 +14929,16 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The internal thoracic artery:",
    "options": [
-    "Arises from the arch of the aorta",
     "Gives the anterior intercostal arteries of the upper spaces",
     "Gives the first two posterior intercostal arteries",
     "Arises from the subclavian artery",
-    "Runs on the internal surface of the rib cage just lateral to the sternum"
+    "Runs on the internal surface of the rib cage just lateral to the sternum",
+    "Arises from the arch of the aorta"
    ],
    "answers": [
-    1,
-    3,
-    4
+    0,
+    2,
+    3
    ],
    "multi": true,
    "why": "The internal thoracic artery branches from the subclavian artery and descends on the inner surface of the cage just lateral to the sternum, giving the anterior intercostal arteries of the upper spaces.",
@@ -14963,18 +14955,18 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "The aortic arch gives the brachiocephalic trunk, left common carotid and left subclavian; the internal thoracic comes off the subclavian.",
     "",
     "The first two posterior intercostal arteries come from the supreme intercostal artery of the costocervical trunk.",
     "",
-    ""
+    "",
+    "The aortic arch gives the brachiocephalic trunk, left common carotid and left subclavian; the internal thoracic comes off the subclavian."
    ],
    "miss": [
-    "internal-thoracic-from-aorta",
     null,
     "internal-thoracic-gives-posterior",
     null,
-    null
+    null,
+    "internal-thoracic-from-aorta"
    ],
    "tags": [
     "internal thoracic artery - origin, course, anterior intercostals"
@@ -14986,12 +14978,12 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The posterior intercostal arteries of the third to eleventh spaces arise from the:",
    "options": [
-    "Internal thoracic artery",
     "Superior intercostal artery",
-    "Musculophrenic artery",
-    "Thoracic aorta"
+    "Internal thoracic artery",
+    "Thoracic aorta",
+    "Musculophrenic artery"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "Only the first two posterior intercostal arteries come from the superior, or supreme, intercostal artery of the costocervical trunk; all the remaining ones arise from the thoracic aorta.",
    "slides": [
     {
@@ -15006,16 +14998,16 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "The internal thoracic artery gives the anterior intercostal arteries of the upper spaces.",
     "The superior intercostal artery gives only the first and second posterior intercostal arteries.",
-    "The musculophrenic artery gives anterior intercostal arteries in spaces 7 to 9.",
-    ""
+    "The internal thoracic artery gives the anterior intercostal arteries of the upper spaces.",
+    "",
+    "The musculophrenic artery gives anterior intercostal arteries in spaces 7 to 9."
    ],
    "miss": [
-    "internal-thoracic-gives-posterior",
     "supreme-gives-all-posterior",
-    "musculophrenic-gives-posterior",
-    null
+    "internal-thoracic-gives-posterior",
+    null,
+    "musculophrenic-gives-posterior"
    ],
    "tags": [
     "posterior intercostal arteries - origin"
@@ -15028,9 +15020,9 @@ SINA.lectures["anat1-thorax-walls"] = {
    "q": "The anterior intercostal arteries of the seventh to ninth spaces come from the:",
    "options": [
     "Musculophrenic artery",
+    "Thoracic aorta",
     "Subcostal artery",
-    "Superior epigastric artery",
-    "Thoracic aorta"
+    "Superior epigastric artery"
    ],
    "answer": 0,
    "why": "The internal thoracic artery gives the anterior intercostal arteries of the upper wall; its lateral terminal branch, the musculophrenic artery, follows the costal arch and gives two anterior intercostal arteries in each of spaces 7 to 9.",
@@ -15048,15 +15040,15 @@ SINA.lectures["anat1-thorax-walls"] = {
    ],
    "notes": [
     "",
+    "The aorta gives posterior, not anterior, intercostal arteries.",
     "The subcostal artery runs below rib 12 and gives no anterior intercostals.",
-    "The superior epigastric descends into the rectus sheath and gives no intercostal branches.",
-    "The aorta gives posterior, not anterior, intercostal arteries."
+    "The superior epigastric descends into the rectus sheath and gives no intercostal branches."
    ],
    "miss": [
     null,
+    "aorta-gives-anterior-intercostals",
     "subcostal-gives-anterior-intercostals",
-    "superior-epigastric-gives-intercostals",
-    "aorta-gives-anterior-intercostals"
+    "superior-epigastric-gives-intercostals"
    ],
    "tags": [
     "anterior intercostal arteries - musculophrenic origin, spaces 7-9"
@@ -15068,14 +15060,14 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The terminal branches of the internal thoracic artery:",
    "options": [
-    "The musculophrenic artery is the lateral terminal branch",
-    "The superior epigastric artery is the lateral terminal branch",
     "The musculophrenic artery descends in the rectus sheath to meet the inferior epigastric artery",
-    "The musculophrenic artery perforates the diaphragm and anastomoses with the deep circumflex iliac artery",
-    "The superior epigastric artery descends deep to rectus abdominis and anastomoses with the inferior epigastric artery"
+    "The superior epigastric artery is the lateral terminal branch",
+    "The superior epigastric artery descends deep to rectus abdominis and anastomoses with the inferior epigastric artery",
+    "The musculophrenic artery is the lateral terminal branch",
+    "The musculophrenic artery perforates the diaphragm and anastomoses with the deep circumflex iliac artery"
    ],
    "answers": [
-    0,
+    2,
     3,
     4
    ],
@@ -15089,16 +15081,16 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "",
-    "The superior epigastric is the medial terminal branch.",
     "That is the superior epigastric; the musculophrenic follows the costal arch.",
+    "The superior epigastric is the medial terminal branch.",
+    "",
     "",
     ""
    ],
    "miss": [
-    null,
-    "superior-epigastric-lateral",
     "musculophrenic-in-rectus-sheath",
+    "superior-epigastric-lateral",
+    null,
     null,
     null
    ],
@@ -15114,14 +15106,14 @@ SINA.lectures["anat1-thorax-walls"] = {
    "q": "The anterior perforating arteries:",
    "options": [
     "Give the medial mammary branches through their second to fourth branches",
+    "Partly supply pectoralis major and the overlying skin",
     "Perforate the internal intercostal muscles of the upper spaces with the anterior cutaneous nerves",
-    "Arise from the posterior intercostal arteries of the upper spaces",
-    "Partly supply pectoralis major and the overlying skin"
+    "Arise from the posterior intercostal arteries of the upper spaces"
    ],
    "answers": [
     0,
     1,
-    3
+    2
    ],
    "multi": true,
    "why": "The anterior perforating branches of the internal thoracic artery pierce the internal intercostal muscles of the upper spaces with the anterior cutaneous nerves, supply part of pectoralis major and the skin, and the second to fourth give the medial mammary branches.",
@@ -15135,14 +15127,14 @@ SINA.lectures["anat1-thorax-walls"] = {
    "notes": [
     "",
     "",
-    "They are branches of the internal thoracic artery near the sternum.",
-    ""
+    "",
+    "They are branches of the internal thoracic artery near the sternum."
    ],
    "miss": [
     null,
     null,
-    "perforators-from-posterior-intercostals",
-    null
+    null,
+    "perforators-from-posterior-intercostals"
    ],
    "tags": [
     "anterior perforating arteries - medial mammary branches"
@@ -15154,14 +15146,14 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The subcostal artery:",
    "options": [
-    "Runs forward below the 11th rib",
     "Arises from the musculophrenic artery",
     "Arises from the thoracic aorta",
-    "Runs forward below the 12th rib"
+    "Runs forward below the 12th rib",
+    "Runs forward below the 11th rib"
    ],
    "answers": [
-    2,
-    3
+    1,
+    2
    ],
    "multi": true,
    "why": "The subcostal artery is the last segmental branch of the thoracic aorta in series with the posterior intercostals; it travels anteriorly below the 12th rib.",
@@ -15173,16 +15165,16 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "The 11th space, below rib 11, carries the 11th posterior intercostal artery.",
     "The musculophrenic artery is an anterior branch of the internal thoracic artery; the subcostal comes from the aorta.",
     "",
-    ""
+    "",
+    "The 11th space, below rib 11, carries the 11th posterior intercostal artery."
    ],
    "miss": [
-    "subcostal-below-rib-11",
     "subcostal-from-musculophrenic",
     null,
-    null
+    null,
+    "subcostal-below-rib-11"
    ],
    "tags": [
     "subcostal artery"
@@ -15194,14 +15186,14 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The posterior intercostal veins:",
    "options": [
-    "Of the nine lowest spaces drain into the azygos system",
     "Of the upper two spaces drain into the azygos system",
     "Accompany the posterior intercostal arteries between the internal and innermost intercostal muscles",
+    "Of the upper two spaces drain into the brachiocephalic veins",
     "Of the nine lowest spaces drain into the brachiocephalic veins",
-    "Of the upper two spaces drain into the brachiocephalic veins"
+    "Of the nine lowest spaces drain into the azygos system"
    ],
    "answers": [
-    0,
+    1,
     2,
     4
    ],
@@ -15220,15 +15212,15 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "",
     "The upper two drain into the brachiocephalic veins.",
+    "",
     "",
     "The nine lowest go to the azygos system; only the upper two reach the brachiocephalic veins.",
     ""
    ],
    "miss": [
-    null,
     "upper-posterior-intercostal-to-azygos",
+    null,
     null,
     "lower-posterior-intercostal-to-brachiocephalic",
     null
@@ -15244,11 +15236,11 @@ SINA.lectures["anat1-thorax-walls"] = {
    "q": "The anterior intercostal veins drain into the:",
    "options": [
     "Azygos and accessory hemiazygos veins",
+    "Lateral thoracic and axillary veins",
     "Superior epigastric and subcostal veins",
-    "Internal thoracic and musculophrenic veins",
-    "Lateral thoracic and axillary veins"
+    "Internal thoracic and musculophrenic veins"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Anterior intercostal veins accompany the anterior intercostal arteries between the internal and innermost intercostal muscles and are tributaries of the musculophrenic and internal thoracic veins.",
    "slides": [
     {
@@ -15259,15 +15251,15 @@ SINA.lectures["anat1-thorax-walls"] = {
    ],
    "notes": [
     "The azygos system receives the posterior intercostal veins of the nine lowest spaces.",
+    "The lateral thoracic vein drains the lateral breast toward the axilla.",
     "Neither collects the anterior intercostal veins.",
-    "",
-    "The lateral thoracic vein drains the lateral breast toward the axilla."
+    ""
    ],
    "miss": [
     "anterior-intercostal-to-azygos",
+    "anterior-intercostal-to-axillary",
     "anterior-intercostal-to-epigastric",
-    null,
-    "anterior-intercostal-to-axillary"
+    null
    ],
    "tags": [
     "anterior intercostal veins",
@@ -15280,16 +15272,16 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The parasternal lymph nodes:",
    "options": [
-    "Drain into the mediastinal nodes",
-    "Lie near the heads of the ribs",
-    "Drain into the junction of the internal jugular and subclavian veins",
     "Receive lymph from the medial breast and the supraumbilical abdominal wall",
-    "Lie along the internal thoracic artery"
+    "Drain into the mediastinal nodes",
+    "Drain into the junction of the internal jugular and subclavian veins",
+    "Lie along the internal thoracic artery",
+    "Lie near the heads of the ribs"
    ],
    "answers": [
+    0,
     2,
-    3,
-    4
+    3
    ],
    "multi": true,
    "why": "Parasternal, or internal thoracic, nodes lie along the internal thoracic artery; they receive lymph from the medial breast, intercostal spaces, diaphragm and supraumbilical abdominal wall and drain into the junction of the internal jugular and subclavian veins.",
@@ -15301,18 +15293,18 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
+    "",
     "The phrenic nodes drain into the mediastinal nodes.",
-    "The intercostal nodes lie near the heads of the ribs.",
     "",
     "",
-    ""
+    "The intercostal nodes lie near the heads of the ribs."
    ],
    "miss": [
+    null,
     "parasternal-vs-phrenic-nodes",
-    "parasternal-vs-intercostal-nodes",
     null,
     null,
-    null
+    "parasternal-vs-intercostal-nodes"
    ],
    "tags": [
     "parasternal lymph nodes - territory and drainage"
@@ -15326,8 +15318,8 @@ SINA.lectures["anat1-thorax-walls"] = {
    "options": [
     "Mediastinal nodes",
     "Cisterna chyli or thoracic duct",
-    "Pectoral axillary nodes",
-    "Internal jugular-subclavian junction"
+    "Internal jugular-subclavian junction",
+    "Pectoral axillary nodes"
    ],
    "answer": 1,
    "why": "The intercostal nodes lie near the heads of the ribs, receive lymph from the intercostal spaces and parietal pleura, and drain into the cisterna chyli or the thoracic duct.",
@@ -15341,14 +15333,14 @@ SINA.lectures["anat1-thorax-walls"] = {
    "notes": [
     "Mediastinal nodes receive the phrenic nodes, on the diaphragm.",
     "",
-    "The pectoral axillary nodes drain the lateral breast.",
-    "The parasternal nodes drain to the junction of the internal jugular and subclavian veins."
+    "The parasternal nodes drain to the junction of the internal jugular and subclavian veins.",
+    "The pectoral axillary nodes drain the lateral breast."
    ],
    "miss": [
     "intercostal-nodes-to-mediastinal",
     null,
-    "intercostal-nodes-to-axilla",
-    "intercostal-nodes-to-venous-angle"
+    "intercostal-nodes-to-venous-angle",
+    "intercostal-nodes-to-axilla"
    ],
    "tags": [
     "intercostal lymph nodes - cisterna chyli, thoracic duct"
@@ -15360,12 +15352,12 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "Phrenic lymph nodes on the diaphragm receive lymph from the pericardium, the diaphragm and the:",
    "options": [
-    "Parietal pleura",
     "Medial breast",
-    "Supraumbilical abdominal wall",
-    "Liver"
+    "Parietal pleura",
+    "Liver",
+    "Supraumbilical abdominal wall"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "Phrenic nodes lie on the surface of the diaphragm, receive lymph from the pericardium, diaphragm and liver, and drain into the mediastinal nodes.",
    "slides": [
     {
@@ -15375,16 +15367,16 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "The parietal pleura drains to the intercostal nodes.",
     "The medial breast drains to the parasternal nodes.",
-    "The supraumbilical abdominal wall drains to the parasternal nodes.",
-    ""
+    "The parietal pleura drains to the intercostal nodes.",
+    "",
+    "The supraumbilical abdominal wall drains to the parasternal nodes."
    ],
    "miss": [
-    "phrenic-nodes-pleura",
     "phrenic-nodes-medial-breast",
-    "phrenic-nodes-abdominal-wall",
-    null
+    "phrenic-nodes-pleura",
+    null,
+    "phrenic-nodes-abdominal-wall"
    ],
    "tags": [
     "phrenic lymph nodes - territory"
@@ -15396,10 +15388,10 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The breast and its relations:",
    "options": [
-    "The axillary tail extends superolaterally along the lower border of pectoralis major",
     "It lies on the deep fascia of pectoralis major and serratus anterior",
-    "The mammary gland lies within the deep pectoral fascia",
     "The retromammary space is loose connective tissue that lets it move",
+    "The mammary gland lies within the deep pectoral fascia",
+    "The axillary tail extends superolaterally along the lower border of pectoralis major",
     "It extends from the sternum to the anterior axillary line"
    ],
    "answers": [
@@ -15445,16 +15437,16 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "Structure of the mammary gland:",
    "options": [
-    "The sebaceous glands of the areola shrink during pregnancy",
     "The lactiferous ducts converge to open onto the nipple",
-    "It has 15 to 20 radially arranged lobes, each drained by a lactiferous duct",
     "The suspensory ligaments run between the dermis and the deep layer of the superficial fascia",
-    "The suspensory ligaments attach the gland to the periosteum of the ribs"
+    "The sebaceous glands of the areola shrink during pregnancy",
+    "The suspensory ligaments attach the gland to the periosteum of the ribs",
+    "It has 15 to 20 radially arranged lobes, each drained by a lactiferous duct"
    ],
    "answers": [
+    0,
     1,
-    2,
-    3
+    4
    ],
    "multi": true,
    "why": "Each gland has 15 to 20 radial lobes, each drained by a lactiferous duct opening onto the nipple. Suspensory, or Cooper's, ligaments separate the lobes and attach between the dermis and the deep layer of the superficial fascia to support the breast. In pregnancy the areolar sebaceous glands enlarge into tubercles as the areola darkens.",
@@ -15466,18 +15458,18 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
+    "",
+    "",
     "They enlarge into swollen tubercles in pregnancy.",
-    "",
-    "",
-    "",
-    "They anchor to the deep layer of the superficial fascia; the breast itself moves over the deep fascia."
+    "They anchor to the deep layer of the superficial fascia; the breast itself moves over the deep fascia.",
+    ""
    ],
    "miss": [
+    null,
+    null,
     "areolar-glands-shrink",
-    null,
-    null,
-    null,
-    "cooper-ligament-to-rib"
+    "cooper-ligament-to-rib",
+    null
    ],
    "tags": [
     "mammary gland - lobes, ducts, Cooper's ligaments"
@@ -15519,32 +15511,32 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "Lymphatic drainage of the breast:",
    "options": [
-    "Medial lymphatics follow the perforating arteries to the parasternal nodes",
-    "Lymph of the left breast reaches the thoracic duct",
-    "Some lymph reaches the infraclavicular axillary and supraclavicular nodes",
     "Medial lymphatics drain mainly to the pectoral axillary nodes",
-    "Lymph of the left breast reaches the right lymphatic duct"
+    "Lymph of the left breast reaches the thoracic duct",
+    "Lymph of the left breast reaches the right lymphatic duct",
+    "Medial lymphatics follow the perforating arteries to the parasternal nodes",
+    "Some lymph reaches the infraclavicular axillary and supraclavicular nodes"
    ],
    "answers": [
-    0,
     1,
-    2
+    3,
+    4
    ],
    "multi": true,
    "why": "Medial breast lymph follows the perforating arteries to the parasternal nodes; lateral lymph goes mainly to the pectoral axillary nodes. The right breast drains into the right lymphatic duct and the left into the thoracic duct, near the brachiocephalic veins; some lymph reaches the infraclavicular axillary and supraclavicular deep cervical nodes.",
    "notes": [
-    "",
-    "",
-    "",
     "The pectoral axillary nodes receive the lateral breast.",
-    "The right lymphatic duct receives the right breast; the left breast drains into the thoracic duct."
+    "",
+    "The right lymphatic duct receives the right breast; the left breast drains into the thoracic duct.",
+    "",
+    ""
    ],
    "miss": [
-    null,
-    null,
-    null,
     "medial-breast-to-axilla",
-    "left-breast-right-duct"
+    null,
+    "left-breast-right-duct",
+    null,
+    null
    ],
    "tags": [
     "breast lymph - parasternal, axillary, lymphatic ducts"
@@ -15557,25 +15549,25 @@ SINA.lectures["anat1-thorax-walls"] = {
    "followUps": {},
    "q": "The lateral region of the breast is drained by the:",
    "options": [
-    "Internal thoracic and perforating veins",
-    "Lateral thoracic and intercostal veins",
     "Musculophrenic and superior epigastric veins",
-    "Subcostal and lumbar veins"
+    "Subcostal and lumbar veins",
+    "Internal thoracic and perforating veins",
+    "Lateral thoracic and intercostal veins"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "The lateral breast is drained by the lateral thoracic and intercostal veins, matching its arteries, the lateral thoracic and the posterior intercostal mammary branches; the medial breast drains to the internal thoracic veins.",
    "slides": [],
    "notes": [
-    "These drain the medial region of the breast.",
-    "",
     "These drain the lower anterior wall and upper abdominal wall, far below the breast.",
-    "These drain the lowest part of the trunk wall, not the breast."
+    "These drain the lowest part of the trunk wall, not the breast.",
+    "These drain the medial region of the breast.",
+    ""
    ],
    "miss": [
-    "lateral-breast-internal-thoracic-vein",
-    null,
     "lateral-breast-musculophrenic-vein",
-    "lateral-breast-subcostal-vein"
+    "lateral-breast-subcostal-vein",
+    "lateral-breast-internal-thoracic-vein",
+    null
    ],
    "tags": [
     "breast veins - lateral region"
@@ -15586,32 +15578,32 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "Innervation and control of the breast:",
    "options": [
-    "Skin sensation comes from branches of the brachial plexus",
+    "High prolactin levels cause milk production",
+    "Oxytocin causes the milk letdown reflex",
     "Skin sensation comes from cutaneous branches of the intercostal nerves",
     "Milk secretion is driven directly by the intercostal nerves",
-    "High prolactin levels cause milk production",
-    "Oxytocin causes the milk letdown reflex"
+    "Skin sensation comes from branches of the brachial plexus"
    ],
    "answers": [
+    0,
     1,
-    3,
-    4
+    2
    ],
    "multi": true,
    "why": "The skin over the breast has a segmental sensory supply from the lateral and anterior cutaneous branches of the intercostal nerves. Its physiological changes are hormonal, not neural: prolactin drives milk production and oxytocin the letdown reflex.",
    "notes": [
-    "The skin of the breast is supplied segmentally by intercostal nerves.",
+    "",
+    "",
     "",
     "Physiological changes in the breast are mediated by circulating hormones, not nerves.",
-    "",
-    ""
+    "The skin of the breast is supplied segmentally by intercostal nerves."
    ],
    "miss": [
-    "breast-skin-brachial-plexus",
+    null,
+    null,
     null,
     "milk-secretion-neural",
-    null,
-    null
+    "breast-skin-brachial-plexus"
    ],
    "tags": [
     "breast - innervation, prolactin, oxytocin"
@@ -15623,8 +15615,8 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The female breast:",
    "options": [
-    "Is modified sweat glands",
     "Is exocrine glands",
+    "Is modified sweat glands",
     "Represents significant gender-identifying structures",
     "Functions as modified apocrine glands",
     "Does not consist of glands and fatty tissue"
@@ -15678,16 +15670,16 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The female breast:",
    "options": [
-    "Occupies the lateral chest wall",
-    "The nipple is located on the projection of the 4th intercostal space",
-    "Lies from the 2nd to 6th rib",
+    "Is hemispherical in shape",
     "Lies from the 3rd to the 6th rib",
-    "Is hemispherical in shape"
+    "Lies from the 2nd to 6th rib",
+    "The nipple is located on the projection of the 4th intercostal space",
+    "Occupies the lateral chest wall"
    ],
    "answers": [
-    1,
+    0,
     2,
-    4
+    3
    ],
    "multi": true,
    "why": "The slides place the mammary gland over ribs 2 to 6, from the sternum to the midaxillary line, in the pectoral region of the anterior thoracic wall. Its roughly hemispherical shape and the nipple over the 4th intercostal space are standard anatomy beyond the slides.",
@@ -15699,18 +15691,18 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "It lies in the pectoral region of the anterior thoracic wall, reaching laterally only to the midaxillary line.",
-    "",
     "",
     "Its upper limit is rib 2, not rib 3.",
-    ""
+    "",
+    "",
+    "It lies in the pectoral region of the anterior thoracic wall, reaching laterally only to the midaxillary line."
    ],
    "miss": [
-    "breast-lateral-wall",
-    null,
     null,
     "breast-upper-limit-rib-3",
-    null
+    null,
+    null,
+    "breast-lateral-wall"
    ],
    "tags": [
     "breast - extent ribs 2-6",
@@ -15728,11 +15720,11 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The functional unit of the breast:",
    "options": [
-    "Is the vascular unit",
     "Is the nipple areolar complex",
-    "Consists of small glands lined by cuboidal and myoepithelial cells surrounded by a vascular stroma",
     "Is the lymphatic unit",
-    "Is the lobular unit"
+    "Is the lobular unit",
+    "Is the vascular unit",
+    "Consists of small glands lined by cuboidal and myoepithelial cells surrounded by a vascular stroma"
    ],
    "answers": [
     2,
@@ -15748,17 +15740,17 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "Vessels supply the gland but do not form its secretory unit.",
     "The nipple and areola are the outlet where the lactiferous ducts open, not the secretory unit.",
-    "",
     "Lymphatics drain the breast but do not secrete milk.",
+    "",
+    "Vessels supply the gland but do not form its secretory unit.",
     ""
    ],
    "miss": [
-    "functional-unit-vascular",
     "functional-unit-nipple",
-    null,
     "functional-unit-lymphatic",
+    null,
+    "functional-unit-vascular",
     null
    ],
    "tags": [
@@ -15776,16 +15768,16 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The breast is vascularized by several arteries coming from 3 major arteries:",
    "options": [
-    "Internal mammary artery",
     "Brachial artery",
     "Intercostal artery",
     "Axillary artery",
-    "Pulmonary artery"
+    "Pulmonary artery",
+    "Internal mammary artery"
    ],
    "answers": [
-    0,
+    1,
     2,
-    3
+    4
    ],
    "multi": true,
    "why": "The medial breast gets perforating branches of the internal thoracic, or internal mammary, artery; the lateral breast gets the lateral thoracic artery, a branch of the axillary artery, and mammary branches of the 2nd to 5th posterior intercostal arteries.",
@@ -15797,18 +15789,18 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "",
     "The brachial artery continues the axillary artery into the arm, beyond the breast.",
     "",
     "",
-    "The pulmonary artery carries deoxygenated blood to the lungs and supplies no part of the chest wall."
+    "The pulmonary artery carries deoxygenated blood to the lungs and supplies no part of the chest wall.",
+    ""
    ],
    "miss": [
-    null,
     "breast-brachial-artery",
     null,
     null,
-    "breast-pulmonary-artery"
+    "breast-pulmonary-artery",
+    null
    ],
    "tags": [
     "breast arteries - internal thoracic, axillary, intercostal"
@@ -15825,14 +15817,14 @@ SINA.lectures["anat1-thorax-walls"] = {
   {
    "q": "The lymph nodes of the axilla are:",
    "options": [
+    "Anterior Axillary lymph nodes",
     "Internal mammary nodes",
-    "Subclavicular nodes",
-    "Posterior axillary lymph nodes",
     "Apical axillary lymph nodes",
-    "Anterior Axillary lymph nodes"
+    "Posterior axillary lymph nodes",
+    "Subclavicular nodes"
    ],
    "answers": [
-    1,
+    0,
     2,
     3,
     4
@@ -15840,15 +15832,15 @@ SINA.lectures["anat1-thorax-walls"] = {
    "multi": true,
    "why": "The axillary nodes form anterior or pectoral, posterior or subscapular, lateral, central and apical groups. The apical group lies at the top of the axilla just below the clavicle; classical texts call it the subclavicular group, and the lecture names an infraclavicular group of axillary nodes that receives breast lymph. Internal mammary nodes are the parasternal nodes along the internal thoracic vessels, inside the anterior chest wall, not in the axilla. This paper came without an answer key; the key first given here left out Subclavicular nodes, and that was wrong.",
    "notes": [
-    "Internal mammary nodes are the parasternal nodes beside the sternum, which drain the medial breast.",
     "",
+    "Internal mammary nodes are the parasternal nodes beside the sternum, which drain the medial breast.",
     "",
     "",
     ""
    ],
    "miss": [
-    "axillary-vs-parasternal",
     null,
+    "axillary-vs-parasternal",
     null,
     null,
     null
@@ -22948,18 +22940,18 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "The rounded 'stump' of the shoulder seen from the front is formed by the relief of the:",
    "options": [
-    "Supraspinatus",
-    "Pectoralis major",
+    "Deltoid",
     "Trapezius",
-    "Deltoid"
+    "Supraspinatus",
+    "Pectoralis major"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "The gable or stump of the shoulder is regularly rounded because the deltoid covers it; seen from the side the deltoid relief narrows towards the arm.",
    "notes": [
-    "Supraspinatus lies deep in the supraspinous fossa, above the spine of the scapula.",
-    "Pectoralis major forms the pectoral region, separated from the stump by the deltopectoral groove.",
+    "",
     "Trapezius shapes the slope between the neck and the shoulder, above and behind the stump.",
-    ""
+    "Supraspinatus lies deep in the supraspinous fossa, above the spine of the scapula.",
+    "Pectoralis major forms the pectoral region, separated from the stump by the deltopectoral groove."
    ],
    "tags": [
     "shoulder surface - deltoid stump"
@@ -22967,10 +22959,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    "deep-scapular-muscle-as-stump",
-    "pectoral-region-as-stump",
+    null,
     "neck-muscle-as-stump",
-    null
+    "deep-scapular-muscle-as-stump",
+    "pectoral-region-as-stump"
    ],
    "slides": [
     {
@@ -22984,17 +22976,17 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "After a fall, a patient has lost the furrow that normally separates the pectoral region from the deltoid stump. Which diagnosis does this sign suggest?",
    "options": [
+    "Fracture of the clavicle",
     "Shoulder dislocation",
     "Acromioclavicular joint dislocation",
-    "Fracture of the clavicle",
     "Elbow dislocation"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The deltopectoral groove separates the pectoral region from the deltoid stump, and it disappears when the shoulder is dislocated.",
    "notes": [
+    "The clavicle forms its own convex relief above the pectoral region; the groove that vanishes belongs to the dislocated shoulder.",
     "",
     "The acromioclavicular relief sits at the top of the shoulder, above the stump; the groove between the pectoral region and the stump is lost when the shoulder joint itself dislocates.",
-    "The clavicle forms its own convex relief above the pectoral region; the groove that vanishes belongs to the dislocated shoulder.",
     "Elbow dislocation alters the triangle formed by the olecranon and the two epicondyles, behind the elbow."
    ],
    "tags": [
@@ -23003,9 +22995,9 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "vignette",
    "sec": "s1",
    "miss": [
+    "clavicle-vs-glenohumeral",
     null,
     "ac-joint-for-glenohumeral",
-    "clavicle-vs-glenohumeral",
     "elbow-sign-for-shoulder"
    ],
    "slides": [
@@ -23021,17 +23013,17 @@ SINA.lectures["anat1-surface-joints"] = {
    "q": "With the arm held out horizontally, the hollow of the armpit is concave between the edge of:",
    "options": [
     "Pectoralis minor in front and teres minor behind",
-    "Pectoralis major in front and latissimus dorsi behind",
+    "Deltoid in front and trapezius behind",
     "Latissimus dorsi in front and pectoralis major behind",
-    "Deltoid in front and trapezius behind"
+    "Pectoralis major in front and latissimus dorsi behind"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Seen from below with the arm abducted, the axillary region is deeply depressed and hairy, between the edge of pectoralis major in front and latissimus dorsi behind.",
    "notes": [
     "The visible edges are pectoralis major in front and latissimus dorsi behind; pectoralis minor lies deep to pectoralis major.",
-    "",
+    "The deltoid forms the stump and trapezius the top of the shoulder; neither borders the armpit hollow.",
     "The sides are swapped: pectoralis major is in front and latissimus dorsi behind.",
-    "The deltoid forms the stump and trapezius the top of the shoulder; neither borders the armpit hollow."
+    ""
    ],
    "tags": [
     "axilla - surface boundaries"
@@ -23040,9 +23032,9 @@ SINA.lectures["anat1-surface-joints"] = {
    "sec": "s1",
    "miss": [
     "deep-muscles-as-axillary-folds",
-    null,
+    "shoulder-muscles-as-axillary-folds",
     "axilla-borders-swapped",
-    "shoulder-muscles-as-axillary-folds"
+    null
    ],
    "slides": [
     {
@@ -23056,17 +23048,17 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "The digitopalmar crease, where the palmar surface of the fingers begins, lies:",
    "options": [
-    "Level with the metacarpophalangeal joint",
     "10 to 15 mm above the metacarpophalangeal joint",
-    "40 to 50 mm below the metacarpophalangeal joint",
-    "10 to 15 mm below the metacarpophalangeal joint"
+    "Level with the metacarpophalangeal joint",
+    "10 to 15 mm below the metacarpophalangeal joint",
+    "40 to 50 mm below the metacarpophalangeal joint"
    ],
    "why": "The palmar surface of the fingers begins at the digitopalmar crease, ten to fifteen millimetres below (distal to) the metacarpophalangeal joint, so the crease does not mark the joint line.",
    "notes": [
-    "The crease does not mark the joint line; it lies 10 to 15 mm distal to it.",
     "The crease lies distal to the joint, on the finger, not proximal to it.",
-    "That would put it near the proximal interphalangeal joint; the distance is 10 to 15 mm.",
-    ""
+    "The crease does not mark the joint line; it lies 10 to 15 mm distal to it.",
+    "",
+    "That would put it near the proximal interphalangeal joint; the distance is 10 to 15 mm."
    ],
    "tags": [
     "fingers - digitopalmar crease"
@@ -23074,10 +23066,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    "crease-at-mcp",
     "crease-proximal-to-mcp",
-    "crease-distance",
-    null
+    "crease-at-mcp",
+    null,
+    "crease-distance"
    ],
    "slides": [
     {
@@ -23087,23 +23079,23 @@ SINA.lectures["anat1-surface-joints"] = {
     }
    ],
    "followUps": {},
-   "answer": 3
+   "answer": 2
   },
   {
    "q": "On the front of the shoulder, the convex relief of the clavicle lies between:",
    "options": [
-    "The pectoral region above and the supraclavicular fossa below",
-    "The axillary hollow above and the pectoral region below",
     "The supraclavicular fossa above and the pectoral region below",
-    "The deltoid stump above and the deltopectoral groove below"
+    "The axillary hollow above and the pectoral region below",
+    "The deltoid stump above and the deltopectoral groove below",
+    "The pectoral region above and the supraclavicular fossa below"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "In the front view the clavicle forms a convex relief with the supraclavicular fossa above it and the pectoral region below it; the deltopectoral groove then separates the pectoral region from the deltoid stump. The handout puts the fossa \"at the bottom\" of the clavicle, a translation slip.",
    "notes": [
-    "The supraclavicular fossa lies above the clavicle, as its name says, and the pectoral region below it.",
-    "The axillary hollow is seen from below with the arm raised, between pectoralis major and latissimus dorsi.",
     "",
-    "The deltoid stump is lateral, separated from the pectoral region by the deltopectoral groove rather than by the clavicle."
+    "The axillary hollow is seen from below with the arm raised, between pectoralis major and latissimus dorsi.",
+    "The deltoid stump is lateral, separated from the pectoral region by the deltopectoral groove rather than by the clavicle.",
+    "The supraclavicular fossa lies above the clavicle, as its name says, and the pectoral region below it."
    ],
    "tags": [
     "shoulder surface - clavicle relief"
@@ -23111,10 +23103,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    "supraclavicular-fossa-below-clavicle",
-    "axilla-at-clavicle",
     null,
-    "deltoid-vs-clavicle"
+    "axilla-at-clavicle",
+    "deltoid-vs-clavicle",
+    "supraclavicular-fossa-below-clavicle"
    ],
    "slides": [
     {
@@ -23128,19 +23120,19 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "The back of the hand:",
    "options": [
-    "Is criss-crossed by a rich network of veins",
     "Is covered by thick skin fixed to the deep layers",
     "Is covered by thin, mobile skin",
-    "Is lifted by the extensor tendons",
-    "Is lifted by the flexor tendons"
+    "Is criss-crossed by a rich network of veins",
+    "Is lifted by the flexor tendons",
+    "Is lifted by the extensor tendons"
    ],
    "why": "The back of the hand is covered by thin, mobile skin, criss-crossed by a rich venous network and lifted by the extensor tendons. Near the base of the thumb it shows the anatomical snuffbox.",
    "notes": [
-    "",
     "The skin of the back of the hand is thin and mobile; thick skin bound to the deep layers is a feature of the palm.",
     "",
     "",
-    "The flexor tendons run on the palmar side; the back of the hand is lifted by the extensors."
+    "The flexor tendons run on the palmar side; the back of the hand is lifted by the extensors.",
+    ""
    ],
    "tags": [
     "back of the hand - skin, veins, tendons"
@@ -23148,11 +23140,11 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    null,
     "palm-skin-on-dorsum",
     null,
     null,
-    "flexor-tendons-on-dorsum"
+    "flexor-tendons-on-dorsum",
+    null
    ],
    "slides": [
     {
@@ -23163,33 +23155,33 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "followUps": {},
    "answers": [
-    0,
+    1,
     2,
-    3
+    4
    ],
    "multi": true
   },
   {
    "q": "The three bony landmarks of the posterior elbow region:",
    "options": [
-    "Form an isosceles triangle with the elbow extended",
+    "Have the olecranon in the middle",
     "Include the coronoid process of the ulna",
     "Form an isosceles triangle with the elbow flexed at 90°",
-    "Have the olecranon in the middle",
+    "Form an isosceles triangle with the elbow extended",
     "Lie on a horizontal line with the elbow extended"
    ],
    "answers": [
+    0,
     2,
-    3,
     4
    ],
    "multi": true,
    "why": "Behind the elbow, the olecranon lies between the medial and lateral epicondyles. The three form an isosceles triangle at 90° of flexion and line up horizontally in extension; this relationship is altered in elbow dislocation.",
    "notes": [
-    "In extension the three landmarks align on a horizontal line; the triangle appears at 90° of flexion.",
+    "",
     "The coronoid process lies deep in front of the elbow; the landmarks are the olecranon and the two epicondyles.",
     "",
-    "",
+    "In extension the three landmarks align on a horizontal line; the triangle appears at 90° of flexion.",
     ""
    ],
    "tags": [
@@ -23198,10 +23190,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    "triangle-in-extension",
+    null,
     "coronoid-as-landmark",
     null,
-    null,
+    "triangle-in-extension",
     null
    ],
    "slides": [
@@ -23216,16 +23208,16 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "Which bony relief stands out on the back of the wrist, close to its medial edge?",
    "options": [
-    "Head of the ulna",
     "Pisiform",
+    "Head of the ulna",
     "Lower end of the radius",
     "Radial styloid process"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The back of the wrist is marked mainly by the projection of the ulnar head near its medial edge, while the lower end of the radius hardly protrudes at all.",
    "notes": [
-    "",
     "The pisiform is felt on the front of the wrist, at the base of the hypothenar eminence.",
+    "",
     "The lower end of the radius hardly protrudes on the back of the wrist.",
     "The radial styloid is on the lateral, thumb side of the wrist."
    ],
@@ -23235,8 +23227,8 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    null,
     "palmar-bone-on-dorsum",
+    null,
     "radius-as-dorsal-relief",
     "lateral-landmark-as-medial"
    ],
@@ -23252,18 +23244,18 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "Which tendon makes the medial relief on the front of the wrist?",
    "options": [
-    "Brachioradialis",
-    "Flexor carpi ulnaris",
+    "Flexor carpi radialis",
     "Extensor carpi ulnaris",
-    "Flexor carpi radialis"
+    "Brachioradialis",
+    "Flexor carpi ulnaris"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "The front of the wrist shows, from medial to lateral, flexor carpi ulnaris, then palmaris longus and flexor carpi radialis, then brachioradialis on the lateral side.",
    "notes": [
-    "Brachioradialis is the lateral relief.",
-    "",
+    "Flexor carpi radialis lies in the middle with palmaris longus, lateral to flexor carpi ulnaris.",
     "Extensor carpi ulnaris lies on the back of the wrist, not the front.",
-    "Flexor carpi radialis lies in the middle with palmaris longus, lateral to flexor carpi ulnaris."
+    "Brachioradialis is the lateral relief.",
+    ""
    ],
    "tags": [
     "wrist front - tendon reliefs"
@@ -23271,10 +23263,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    "lateral-tendon-as-medial",
-    null,
+    "intermediate-tendon-as-medial",
     "posterior-tendon-at-front",
-    "intermediate-tendon-as-medial"
+    "lateral-tendon-as-medial",
+    null
    ],
    "slides": [
     {
@@ -23289,24 +23281,24 @@ SINA.lectures["anat1-surface-joints"] = {
    "q": "The palm of the hand:",
    "options": [
     "Has its hypothenar eminence next to the base of the thumb",
-    "Has a strongly convex thenar eminence next to the base of the thumb",
     "Has a central hollow matching the middle palmar compartment",
+    "Has its thenar eminence bounded laterally by the opposition fold",
     "Has a hypothenar eminence less prominent than the thenar eminence",
-    "Has its thenar eminence bounded laterally by the opposition fold"
+    "Has a strongly convex thenar eminence next to the base of the thumb"
    ],
    "answers": [
     1,
-    2,
-    3
+    3,
+    4
    ],
    "multi": true,
    "why": "The palm has three parts: a central hollow over the middle palmar compartment, bordered by two transverse folds; the strongly convex lateral thenar eminence at the base of the thumb, bounded medially by the opposition fold of the thumb; and the medial hypothenar eminence, less prominent.",
    "notes": [
     "The hypothenar eminence is medial, on the little-finger side; the thenar eminence is at the base of the thumb.",
     "",
+    "The opposition fold of the thumb bounds the thenar eminence medially, not laterally.",
     "",
-    "",
-    "The opposition fold of the thumb bounds the thenar eminence medially, not laterally."
+    ""
    ],
    "tags": [
     "palm - thenar and hypothenar eminences"
@@ -23316,9 +23308,9 @@ SINA.lectures["anat1-surface-joints"] = {
    "miss": [
     "thenar-hypothenar-swapped",
     null,
+    "opposition-fold-side",
     null,
-    null,
-    "opposition-fold-side"
+    null
    ],
    "slides": [
     {
@@ -23332,18 +23324,18 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "Which flexion crease of a finger is double?",
    "options": [
-    "Digitopalmar crease",
+    "Proximal interphalangeal crease",
     "Superior palmar fold of the thumb",
-    "Distal interphalangeal crease",
-    "Proximal interphalangeal crease"
+    "Digitopalmar crease",
+    "Distal interphalangeal crease"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "The flexion crease of the proximal interphalangeal joint is double, while that of the distal interphalangeal joint is single. The palmar surface of the finger begins at the digitopalmar crease, 10 to 15 mm below the MCP joint.",
    "notes": [
-    "The digitopalmar crease marks where the palmar surface of the finger begins, 10 to 15 mm below the MCP joint; it is not the double crease.",
+    "",
     "The superior palmar fold, or opposition fold, bounds the thenar eminence in the palm; it is not a finger crease.",
-    "The distal interphalangeal crease is single.",
-    ""
+    "The digitopalmar crease marks where the palmar surface of the finger begins, 10 to 15 mm below the MCP joint; it is not the double crease.",
+    "The distal interphalangeal crease is single."
    ],
    "tags": [
     "finger flexion creases"
@@ -23351,10 +23343,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
-    "digitopalmar-crease-role",
+    null,
     "palmar-fold-as-finger-crease",
-    "pip-dip-crease-swapped",
-    null
+    "digitopalmar-crease-role",
+    "pip-dip-crease-swapped"
    ],
    "slides": [
     {
@@ -23368,24 +23360,24 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "The anatomical snuffbox:",
    "options": [
-    "Is limited medially by the extensor pollicis brevis tendon",
     "Lies near the base of the thumb on the back of the hand",
-    "Is limited laterally by the abductor pollicis longus tendon",
+    "Is limited medially by the extensor pollicis brevis tendon",
     "Is limited laterally by the flexor carpi radialis tendon",
-    "Is limited medially by the extensor pollicis longus tendon"
+    "Is limited medially by the extensor pollicis longus tendon",
+    "Is limited laterally by the abductor pollicis longus tendon"
    ],
    "answers": [
-    1,
-    2,
+    0,
+    3,
     4
    ],
    "multi": true,
    "why": "The anatomical snuffbox is a depression near the base of the thumb on the back of the hand, deeper when the thumb is extended. Extensor pollicis longus limits it medially; extensor pollicis brevis and abductor pollicis longus limit it laterally.",
    "notes": [
+    "",
     "Extensor pollicis brevis is on the lateral side, with abductor pollicis longus; the medial border is extensor pollicis longus.",
-    "",
-    "",
     "Flexor carpi radialis is on the front of the wrist, bounding the radial pulse groove.",
+    "",
     ""
    ],
    "tags": [
@@ -23394,10 +23386,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s1",
    "miss": [
+    null,
     "snuffbox-borders-swapped",
-    null,
-    null,
     "front-tendon-as-snuffbox-border",
+    null,
     null
    ],
    "slides": [
@@ -23412,25 +23404,25 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "A synovial joint consists of:",
    "options": [
+    "Joint surfaces covered with articular cartilage",
     "A capsule and ligaments as means of union",
     "A synovium lining the outside of the capsule",
     "A synovium lining the inside of the capsule",
-    "Articular cartilage that secretes synovial fluid",
-    "Joint surfaces covered with articular cartilage"
+    "Articular cartilage that secretes synovial fluid"
    ],
    "answers": [
     0,
-    2,
-    4
+    1,
+    3
    ],
    "multi": true,
    "why": "A synovial joint has joint surfaces covered with articular cartilage, means of union formed by the capsule and ligaments, and a synovium that lines the inside of the capsule and secretes synovial fluid. Some add fibrocartilage such as a meniscus, a rim or intra-articular ligaments.",
    "notes": [
     "",
+    "",
     "The synovium lines the inside of the capsule, facing the joint cavity.",
     "",
-    "The synovium secretes synovial fluid; the articular cartilage covers the joint surfaces.",
-    ""
+    "The synovium secretes synovial fluid; the articular cartilage covers the joint surfaces."
    ],
    "tags": [
     "synovial joint - components"
@@ -23439,10 +23431,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "sec": "s2",
    "miss": [
     null,
+    null,
     "synovium-outside-capsule",
     null,
-    "cartilage-secretes-fluid",
-    null
+    "cartilage-secretes-fluid"
    ],
    "slides": [
     {
@@ -23456,17 +23448,17 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "The glenoid bulge that enlarges the glenoid cavity of the scapula is a:",
    "options": [
-    "Fibrocartilaginous ring",
     "Bony lip of the scapula",
     "Capsular ligament",
+    "Fibrocartilaginous ring",
     "Synovial fold"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "The scapulohumeral joint surfaces are the humeral head and the glenoid cavity, enlarged by the glenoid bulge or labrum, a fibrocartilaginous ring around the cavity. It is one of the extra fibrocartilaginous elements some synovial joints have.",
    "notes": [
-    "",
     "The bulge is fibrocartilage added around the bony rim, not part of the bone.",
     "The capsular ligaments are the coracohumeral and glenohumeral ligaments reinforcing the capsule; the bulge is fibrocartilage on the rim.",
+    "",
     "The synovium lines the capsule and secretes fluid; it does not enlarge the cavity."
    ],
    "tags": [
@@ -23475,9 +23467,9 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    null,
     "labrum-as-bone",
     "labrum-as-ligament",
+    null,
     "labrum-as-synovium"
    ],
    "slides": [
@@ -23492,24 +23484,24 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "The means of union of the scapulohumeral joint:",
    "options": [
-    "Include ligaments located mainly at the front",
-    "Include a capsule of great laxity",
-    "Include a tight, short capsule",
     "Include ligaments located mainly at the back",
-    "Include the coracohumeral ligament"
+    "Include a tight, short capsule",
+    "Include the coracohumeral ligament",
+    "Include ligaments located mainly at the front",
+    "Include a capsule of great laxity"
    ],
    "answers": [
-    0,
-    1,
+    2,
+    3,
     4
    ],
    "multi": true,
    "why": "The shoulder capsule is a very lax fibrous sleeve from the rim of the glenoid cavity to the upper end of the humerus. Its reinforcing ligaments lie mainly in front: from top to bottom, the coracohumeral ligament and the superior, middle and inferior glenohumeral ligaments.",
    "notes": [
-    "",
-    "",
-    "The capsule is a fibrous sleeve of great laxity, which allows the shoulder's wide range.",
     "The reinforcing ligaments lie mainly at the front of the capsule.",
+    "The capsule is a fibrous sleeve of great laxity, which allows the shoulder's wide range.",
+    "",
+    "",
     ""
    ],
    "tags": [
@@ -23518,10 +23510,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    null,
-    null,
-    "shoulder-capsule-tight",
     "shoulder-ligaments-posterior",
+    "shoulder-capsule-tight",
+    null,
+    null,
     null
    ],
    "slides": [
@@ -23536,18 +23528,18 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "How many glenohumeral ligaments reinforce the front of the shoulder capsule?",
    "options": [
-    "4",
     "1",
     "3",
-    "2"
+    "2",
+    "4"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Below the coracohumeral ligament lie the superior, middle and inferior glenohumeral ligaments, all at the front of the capsule.",
    "notes": [
-    "Four counts the coracohumeral ligament, which is a separate ligament above the three glenohumeral ones.",
     "One is too few: there are superior, middle and inferior glenohumeral ligaments.",
     "",
-    "Two is too few: there are superior, middle and inferior glenohumeral ligaments."
+    "Two is too few: there are superior, middle and inferior glenohumeral ligaments.",
+    "Four counts the coracohumeral ligament, which is a separate ligament above the three glenohumeral ones."
    ],
    "tags": [
     "glenohumeral ligaments - number"
@@ -23555,10 +23547,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "coracohumeral-counted-as-glenohumeral",
     "glenohumeral-ligament-count",
     null,
-    "glenohumeral-ligament-count"
+    "glenohumeral-ligament-count",
+    "coracohumeral-counted-as-glenohumeral"
    ],
    "slides": [
     {
@@ -23572,25 +23564,25 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "Degrees of freedom of the upper limb joints:",
    "options": [
-    "The elbow joint has two",
     "The wrist joint has two",
-    "The wrist joint has three",
+    "The elbow joint has one",
     "The scapulohumeral joint has three",
-    "The elbow joint has one"
+    "The elbow joint has two",
+    "The wrist joint has three"
    ],
    "answers": [
+    0,
     1,
-    3,
-    4
+    2
    ],
    "multi": true,
    "why": "A degree of freedom is a pair of opposing movements around one axis. The shoulder has three, the elbow one, flexion-extension, and the wrist two, flexion-extension and radial-ulnar inclination.",
    "notes": [
+    "",
+    "",
+    "",
     "The elbow joint has one, flexion-extension; pronation-supination is a separate movement it shares with the radioulnar joints.",
-    "",
-    "The wrist has two: flexion-extension and abduction-adduction; it does not rotate.",
-    "",
-    ""
+    "The wrist has two: flexion-extension and abduction-adduction; it does not rotate."
    ],
    "tags": [
     "degrees of freedom - shoulder, elbow, wrist"
@@ -23598,11 +23590,11 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "understanding",
    "sec": "s2",
    "miss": [
+    null,
+    null,
+    null,
     "elbow-two-degrees",
-    null,
-    "wrist-three-degrees",
-    null,
-    null
+    "wrist-three-degrees"
    ],
    "slides": [
     {
@@ -23626,24 +23618,24 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "According to the handout's table, which shoulder movements reach 180°?",
    "options": [
-    "Abduction",
+    "External rotation",
     "Retropulsion",
-    "Adduction",
+    "Abduction",
     "Antepulsion",
-    "External rotation"
+    "Adduction"
    ],
    "answers": [
-    0,
+    2,
     3
    ],
    "multi": true,
    "why": "The shoulder table gives antepulsion 180°, retropulsion 50°, abduction 180°, adduction 80°, internal rotation 80° and external rotation 90°.",
    "notes": [
-    "",
+    "External rotation reaches 90°.",
     "Retropulsion reaches only 50°, the smallest shoulder range.",
-    "Adduction reaches 80°.",
     "",
-    "External rotation reaches 90°."
+    "",
+    "Adduction reaches 80°."
    ],
    "tags": [
     "shoulder joint - amplitudes"
@@ -23651,11 +23643,11 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    null,
+    "shoulder-range-rotation",
     "shoulder-range-retropulsion",
-    "shoulder-range-adduction",
     null,
-    "shoulder-range-rotation"
+    null,
+    "shoulder-range-adduction"
    ],
    "slides": [
     {
@@ -23669,18 +23661,18 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "Dislocations of the shoulder are frequent because the joint has:",
    "options": [
-    "A tight capsule and little mobility",
-    "Little interlocking and great mobility",
     "A deep glenoid cavity and a tight capsule",
-    "Ligaments located mainly at the back"
+    "Ligaments located mainly at the back",
+    "A tight capsule and little mobility",
+    "Little interlocking and great mobility"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "The shoulder is a joint with little interlocking and great mobility, which explains the frequency of its dislocations, mostly anterior.",
    "notes": [
-    "The capsule is very lax and the shoulder is the most mobile joint, with three degrees of freedom.",
-    "",
     "The glenoid cavity is shallow, only enlarged by the glenoid bulge, and the capsule is lax, so the bones interlock little.",
-    "The reinforcing ligaments are mainly at the front; the cause given is little interlocking with great mobility."
+    "The reinforcing ligaments are mainly at the front; the cause given is little interlocking with great mobility.",
+    "The capsule is very lax and the shoulder is the most mobile joint, with three degrees of freedom.",
+    ""
    ],
    "tags": [
     "shoulder dislocation - cause"
@@ -23688,10 +23680,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "understanding",
    "sec": "s2",
    "miss": [
-    "shoulder-capsule-tight",
-    null,
     "glenoid-deep",
-    "shoulder-ligaments-posterior"
+    "shoulder-ligaments-posterior",
+    "shoulder-capsule-tight",
+    null
    ],
    "slides": [
     {
@@ -23705,24 +23697,24 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "Front and side X-rays of the shoulder show:",
    "options": [
-    "The glenohumeral ligaments",
-    "The joint space",
     "The bone ends and their relationships",
+    "The joint capsule",
     "The articular cartilage",
-    "The joint capsule"
+    "The glenohumeral ligaments",
+    "The joint space"
    ],
    "answers": [
-    1,
-    2
+    0,
+    4
    ],
    "multi": true,
    "why": "Plain front and side X-rays show the bone ends, their relationships and the joint space, but not the capsule, the ligaments or the articular cartilage.",
    "notes": [
-    "Ligaments are soft tissue and do not show on a plain X-ray.",
     "",
-    "",
+    "The capsule is soft tissue and does not show on a plain X-ray.",
     "Articular cartilage does not show on a plain X-ray; its thickness appears only as the joint space.",
-    "The capsule is soft tissue and does not show on a plain X-ray."
+    "Ligaments are soft tissue and do not show on a plain X-ray.",
+    ""
    ],
    "tags": [
     "shoulder X-ray - what it shows"
@@ -23730,11 +23722,11 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "application",
    "sec": "s2",
    "miss": [
+    null,
     "xray-shows-soft-tissue",
-    null,
-    null,
     "xray-shows-cartilage",
-    "xray-shows-soft-tissue"
+    "xray-shows-soft-tissue",
+    null
    ],
    "slides": [
     {
@@ -23748,25 +23740,25 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "The elbow joint is made up of the:",
    "options": [
-    "Humeroulnar joint",
-    "Superior radioulnar joint",
     "Humeroradial joint",
     "Radiocarpal joint",
-    "Inferior radioulnar joint"
+    "Inferior radioulnar joint",
+    "Humeroulnar joint",
+    "Superior radioulnar joint"
    ],
    "answers": [
     0,
-    1,
-    2
+    3,
+    4
    ],
    "multi": true,
    "why": "The elbow joins the lower end of the humerus to the upper ends of the radius and ulna through three joints in one capsule: humeroulnar, humeroradial and superior radioulnar, reinforced by the medial and lateral collateral ligaments.",
    "notes": [
     "",
-    "",
-    "",
     "The radiocarpal joint is the wrist joint.",
-    "The inferior radioulnar joint is at the wrist end of the forearm; it works with the elbow in pronation-supination but is not part of it."
+    "The inferior radioulnar joint is at the wrist end of the forearm; it works with the elbow in pronation-supination but is not part of it.",
+    "",
+    ""
    ],
    "tags": [
     "elbow joint - three joints"
@@ -23775,10 +23767,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "sec": "s2",
    "miss": [
     null,
-    null,
-    null,
     "wrist-joint-in-elbow",
-    "inferior-radioulnar-in-elbow"
+    "inferior-radioulnar-in-elbow",
+    null,
+    null
    ],
    "slides": [
     {
@@ -23792,18 +23784,18 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "In the humeroulnar joint, the humeral trochlea articulates with the:",
    "options": [
-    "Small sigmoid cavity of the ulna",
-    "Cup of the radial head",
+    "Large sigmoid cavity of the ulna",
     "Edge of the radial head",
-    "Large sigmoid cavity of the ulna"
+    "Small sigmoid cavity of the ulna",
+    "Cup of the radial head"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "The humeroulnar joint brings the trochlea into contact with the large sigmoid cavity, or trochlear notch, of the ulna. The humeral condyle meets the radial cup, and the edge of the radial head meets the small sigmoid cavity in the superior radioulnar joint.",
    "notes": [
-    "The small sigmoid cavity receives the edge of the radial head in the superior radioulnar joint.",
-    "The radial cup meets the humeral condyle in the humeroradial joint.",
+    "",
     "The edge of the radial head meets the small sigmoid cavity of the ulna.",
-    ""
+    "The small sigmoid cavity receives the edge of the radial head in the superior radioulnar joint.",
+    "The radial cup meets the humeral condyle in the humeroradial joint."
    ],
    "tags": [
     "humeroulnar joint - surfaces"
@@ -23811,10 +23803,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "small-vs-large-sigmoid",
-    "humeroradial-for-humeroulnar",
+    null,
     "radioulnar-for-humeroulnar",
-    null
+    "small-vs-large-sigmoid",
+    "humeroradial-for-humeroulnar"
    ],
    "slides": [
     {
@@ -23828,18 +23820,18 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "Which pair of movements does the elbow joint itself allow?",
    "options": [
-    "Flexion and extension",
     "Radial and ulnar inclination",
-    "Internal and external rotation",
-    "Abduction and adduction"
+    "Flexion and extension",
+    "Abduction and adduction",
+    "Internal and external rotation"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The elbow has a single degree of freedom: flexion-extension around a transverse axis through the condyle and the trochlea of the humerus. Pronation-supination involves the radioulnar joints as well.",
    "notes": [
-    "",
     "Radial and ulnar inclination are the wrist's abduction and adduction.",
-    "Internal and external rotation belong to the shoulder, around the axis of the humerus.",
-    "Abduction-adduction belongs to the shoulder and, as inclination, the wrist, not the elbow."
+    "",
+    "Abduction-adduction belongs to the shoulder and, as inclination, the wrist, not the elbow.",
+    "Internal and external rotation belong to the shoulder, around the axis of the humerus."
    ],
    "tags": [
     "elbow joint - movements"
@@ -23847,10 +23839,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    null,
     "wrist-movement-at-elbow",
-    "elbow-rotation",
-    "elbow-abduction"
+    null,
+    "elbow-abduction",
+    "elbow-rotation"
    ],
    "slides": [
     {
@@ -23864,18 +23856,18 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "In the handout's table, elbow flexion has an amplitude of:",
    "options": [
-    "50°",
     "90°",
-    "130°",
-    "180°"
+    "50°",
+    "180°",
+    "130°"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "The elbow table gives flexion 130°, extension 0° and prono-supination 180°.",
    "notes": [
-    "50° is shoulder retropulsion.",
     "90° is the wrist's flexion or extension.",
-    "",
-    "180° is the range of prono-supination, or of shoulder antepulsion."
+    "50° is shoulder retropulsion.",
+    "180° is the range of prono-supination, or of shoulder antepulsion.",
+    ""
    ],
    "tags": [
     "elbow joint - flexion amplitude"
@@ -23883,10 +23875,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "shoulder-range-for-elbow",
     "wrist-range-for-elbow",
-    null,
-    "pronosupination-range-for-flexion"
+    "shoulder-range-for-elbow",
+    "pronosupination-range-for-flexion",
+    null
    ],
    "slides": [
     {
@@ -23901,24 +23893,24 @@ SINA.lectures["anat1-surface-joints"] = {
    "q": "Which joints does the handout list as taking part in pronation-supination?",
    "options": [
     "Superior radioulnar joint",
+    "Humeroulnar joint",
     "Inferior radioulnar joint",
     "Scapulohumeral joint",
-    "Humeroradial joint",
-    "Humeroulnar joint"
+    "Humeroradial joint"
    ],
    "answers": [
     0,
-    1,
-    3
+    2,
+    4
    ],
    "multi": true,
    "why": "Pronation-supination is a complex movement of about 180° involving the superior and inferior radioulnar joints, the humeroradial joint and, in the handout, the radiocarpal joint. The humeroulnar joint only flexes and extends.",
    "notes": [
     "",
+    "The humeroulnar joint allows only flexion-extension; the radius turns around the ulna.",
     "",
     "The scapulohumeral joint rotates the whole limb; it is not part of pronation-supination.",
-    "",
-    "The humeroulnar joint allows only flexion-extension; the radius turns around the ulna."
+    ""
    ],
    "tags": [
     "pronation-supination - joints involved"
@@ -23927,10 +23919,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "sec": "s2",
    "miss": [
     null,
+    "humeroulnar-in-pronation",
     null,
     "shoulder-rotation-as-pronation",
-    null,
-    "humeroulnar-in-pronation"
+    null
    ],
    "slides": [
     {
@@ -23942,20 +23934,20 @@ SINA.lectures["anat1-surface-joints"] = {
    "followUps": {}
   },
   {
-   "q": "At the wrist joint, the lower end of the radius articulates with the:",
+   "q": "At the wrist joint, the forearm surface articulates with which carpal bones?",
    "options": [
-    "Lunate, triquetrum and pisiform",
     "Capitate, hamate and pisiform",
-    "Trapezium, trapezoid and capitate",
-    "Scaphoid, lunate and triquetrum"
+    "Lunate, triquetrum and pisiform",
+    "Scaphoid, lunate and triquetrum",
+    "Trapezium, trapezoid and capitate"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "The wrist joint links the radius, extended medially by the triangular ligament, to the upper articular surfaces of the scaphoid, the semilunar or lunate and the pyramidal or triquetrum.",
    "notes": [
-    "The pisiform does not reach the radius; the third bone is the scaphoid.",
     "The capitate and hamate are distal-row bones and the pisiform sits on the triquetrum.",
-    "The trapezium, trapezoid and capitate are in the distal row of the carpus.",
-    ""
+    "The pisiform does not reach the radius; the third bone is the scaphoid.",
+    "",
+    "The trapezium, trapezoid and capitate are in the distal row of the carpus."
    ],
    "tags": [
     "wrist joint - carpal surfaces"
@@ -23963,10 +23955,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
+    "distal-row-at-radiocarpal",
     "pisiform-at-radiocarpal",
-    "distal-row-at-radiocarpal",
-    "distal-row-at-radiocarpal",
-    null
+    null,
+    "distal-row-at-radiocarpal"
    ],
    "slides": [
     {
@@ -23980,18 +23972,18 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "At the wrist joint, the articular facet of the radius is extended medially by the:",
    "options": [
-    "Ulnar styloid process",
     "Triangular ligament",
-    "Anterior radiocarpal ligament",
-    "Head of the ulna"
+    "Ulnar styloid process",
+    "Head of the ulna",
+    "Anterior radiocarpal ligament"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "The radial facet is extended medially by the triangular ligament, a fibrocartilage lying between the ulnar head and the carpus, so the ulna does not touch the carpal bones directly.",
    "notes": [
-    "The ulnar styloid is a landmark of the flexion-extension axis, not a joint surface.",
     "",
-    "The anterior ligaments are means of union of the capsule, not a joint surface.",
-    "The ulnar head is separated from the carpus by the triangular ligament."
+    "The ulnar styloid is a landmark of the flexion-extension axis, not a joint surface.",
+    "The ulnar head is separated from the carpus by the triangular ligament.",
+    "The anterior ligaments are means of union of the capsule, not a joint surface."
    ],
    "tags": [
     "wrist joint - triangular ligament"
@@ -23999,10 +23991,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "styloid-as-surface",
     null,
-    "ligament-of-union-as-surface",
-    "ulna-at-radiocarpal"
+    "styloid-as-surface",
+    "ulna-at-radiocarpal",
+    "ligament-of-union-as-surface"
    ],
    "slides": [
     {
@@ -24016,18 +24008,18 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "In the handout's table, which wrist movement has the smallest amplitude?",
    "options": [
-    "Radial inclination",
-    "Extension of the wrist",
     "Ulnar inclination",
-    "Flexion of the wrist"
+    "Extension of the wrist",
+    "Flexion of the wrist",
+    "Radial inclination"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "The wrist table gives flexion 90°, extension 90°, abduction or radial inclination 15° and adduction or ulnar inclination 45°.",
    "notes": [
-    "",
-    "Extension reaches 90°.",
     "Ulnar inclination reaches 45°, three times the radial range.",
-    "Flexion reaches 90°."
+    "Extension reaches 90°.",
+    "Flexion reaches 90°.",
+    ""
    ],
    "tags": [
     "wrist joint - amplitudes"
@@ -24035,10 +24027,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    null,
-    "wrist-extension-range",
     "radial-ulnar-inclination-swapped",
-    "wrist-flexion-range"
+    "wrist-extension-range",
+    "wrist-flexion-range",
+    null
    ],
    "slides": [
     {
@@ -24052,18 +24044,18 @@ SINA.lectures["anat1-surface-joints"] = {
   {
    "q": "Wrist flexion and extension take place around a transverse axis passing through the:",
    "options": [
-    "Medial and lateral epicondyles of the humerus",
     "Condyle and trochlea of the humerus",
     "Tips of the radial and ulnar styloids",
-    "Centre of the two humeral heads"
+    "Centre of the two humeral heads",
+    "Medial and lateral epicondyles of the humerus"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Wrist flexion-extension turns around a transverse axis through the apex of the ulnar and radial styloids. The elbow's transverse axis passes through the condyle and trochlea of the humerus.",
    "notes": [
-    "The epicondyles are at the elbow, beside its axis through the condyle and trochlea; the wrist axis passes through the styloid tips.",
     "That is the elbow's flexion-extension axis.",
     "",
-    "That is the shoulder's antepulsion-retropulsion axis."
+    "That is the shoulder's antepulsion-retropulsion axis.",
+    "The epicondyles are at the elbow, beside its axis through the condyle and trochlea; the wrist axis passes through the styloid tips."
    ],
    "tags": [
     "wrist joint - flexion-extension axis"
@@ -24071,10 +24063,10 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "wrist-axis-landmark",
     "elbow-axis-for-wrist",
     null,
-    "shoulder-axis-for-wrist"
+    "shoulder-axis-for-wrist",
+    "wrist-axis-landmark"
    ],
    "slides": [
     {
