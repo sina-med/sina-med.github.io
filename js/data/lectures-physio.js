@@ -713,7 +713,7 @@ SINA.lectures["physio-intro-neuro"] = {
     "It is the other way round: the adrenal gland releases about four times more adrenaline than noradrenaline.",
     "The fibres reaching the adrenal gland are preganglionic, not postganglionic.",
     "",
-    "The adrenal gland releases adrenaline and noradrenaline; dopamine comes from the fibres to the renal vessels.",
+    "The adrenal medulla releases mainly adrenaline and noradrenaline, about 4:1, with only a little dopamine. Dopamine is the transmitter of the sympathetic fibres to the renal vessels.",
     "The adrenal exception belongs to the sympathetic system; its supply is preganglionic sympathetic fibres."
    ],
    "miss": [
