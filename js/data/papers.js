@@ -14250,15 +14250,20 @@ SINA.papers = [
      3
     ],
     "notes": [
-     "",
-     "",
-     "",
-     "Photo-oxidation: wrap the tube in aluminium foil."
+     "The lecture gives no effect of air on bilirubin; its one risk for this assay is light.",
+     "Cold is how a delayed sample is kept, at 4 to 8 °C; it does not degrade bilirubin.",
+     "Ambient temperature changes glucose, potassium and the transaminases; bilirubin’s risk is light.",
+     ""
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "See the notes under each option.",
+    "why": "Bilirubin is degraded by daylight: in a jaundiced patient a tube left in the light can give a falsely normal value, so the tube is protected from light until it is analysed. Delay and temperature act on glucose, potassium and the transaminases.",
     "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 56
+     },
      {
       "src": "files/slides/biochem-hepatic/36.jpg",
       "lec": "Hepatic exploration",
@@ -14378,14 +14383,14 @@ SINA.papers = [
      2
     ],
     "notes": [
-     "Expiry date and instructions.",
-     "Single-use equipment.",
-     "Or another conformity marking.",
-     "The standard is EN 14820, not ISO."
+     "",
+     "EN/MN 14820 covers single-use equipment.",
+     "",
+     "The lecture’s standard is EN/MN 14820; the ISO standard it cites is ISO 15189, for managing non-conformities."
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "See the notes under each option.",
+    "why": "Blood collection equipment is an in vitro diagnostic medical device: it must bear a conformity marking, CE in Europe, be single-use, and be used within the conditions and limits in its prospectus, such as the expiry date. The lecture’s standard for it is EN/MN 14820, a European or Moroccan norm, not an ISO standard, so the ISO line is not counted as right here.",
     "slides": [
      {
       "src": "files/slides/biochem-preanalytical/38.jpg",
