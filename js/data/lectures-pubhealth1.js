@@ -197,24 +197,24 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "The definition of health as a state of complete physical, mental and social well-being comes from:",
    "options": [
-    "The Institute of Medicine report of 1988",
     "The WHO Constitution of 1948",
+    "The Public Health Act of 1848",
     "The Chadwick Report of 1842",
-    "The Public Health Act of 1848"
+    "The Institute of Medicine report of 1988"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Health is defined in the Constitution of the World Health Organization, 1948, as a state of complete physical, social and mental well-being, and not merely the absence of disease or infirmity.",
    "notes": [
-    "The 1988 Institute of Medicine report set out the three core functions of public health.",
     "",
+    "The 1848 Act was a UK sanitation law, not a definition of health.",
     "Chadwick's 1842 report described workers' living conditions and their effect on health.",
-    "The 1848 Act was a UK sanitation law, not a definition of health."
+    "The 1988 Institute of Medicine report set out the three core functions of public health."
    ],
    "miss": [
-    "who-def-vs-iom",
     null,
+    "who-def-vs-1848-act",
     "who-def-vs-chadwick",
-    "who-def-vs-1848-act"
+    "who-def-vs-iom"
    ],
    "tags": [
     "WHO definition of health - source and year"
@@ -233,23 +233,23 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "A 45-year-old woman has no disease or infirmity on examination, but she has lost her job, lives alone without support and feels anxious most days. By the WHO definition of health, she is:",
    "options": [
-    "Healthy, since she has no disease or infirmity",
     "Outside the definition, which concerns physical illness and infirmity alone",
-    "Not healthy, since her mental and social well-being fall short",
-    "Healthy, since her physical well-being is complete"
+    "Healthy, since her physical well-being is complete",
+    "Healthy, since she has no disease or infirmity",
+    "Not healthy, since her mental and social well-being fall short"
    ],
    "why": "WHO, 1948: health is a state of complete physical, mental and social well-being, and not merely the absence of disease or infirmity. Having no disease is not enough: her anxiety affects her mental well-being, and job loss and isolation her social well-being.",
    "notes": [
-    "The WHO definition says health is not merely the absence of disease or infirmity.",
     "The definition covers physical, mental and social well-being, not physical illness alone.",
-    "",
-    "Physical well-being is only one of three dimensions; mental and social well-being count too."
+    "Physical well-being is only one of three dimensions; mental and social well-being count too.",
+    "The WHO definition says health is not merely the absence of disease or infirmity.",
+    ""
    ],
    "miss": [
-    "health-as-absence-of-disease",
     "who-def-physical-only",
-    null,
-    "health-physical-only"
+    "health-physical-only",
+    "health-as-absence-of-disease",
+    null
    ],
    "tags": [
     "WHO definition of health - applied to a person without disease"
@@ -269,29 +269,29 @@ SINA.lectures["pubhealth1-intro"] = {
     }
    ],
    "followUps": {},
-   "answer": 2
+   "answer": 3
   },
   {
    "q": "Who defined public health as \"the science and art of preventing disease, prolonging life, and promoting health through the organized efforts and informed choices of society\"?",
    "options": [
-    "Winslow",
-    "Chadwick",
+    "John Snow",
     "Virchow",
-    "John Snow"
+    "Winslow",
+    "Chadwick"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "C.E.A. Winslow defined public health as the science and art of preventing disease, prolonging life and promoting health through the organized efforts and informed choices of society, organizations, public and private communities, and individuals.",
    "notes": [
-    "",
-    "Chadwick wrote the 1842 report on workers' living conditions and their health.",
+    "John Snow traced the mode of transmission of cholera.",
     "Virchow reported on the economic and social factors of a typhus epidemic.",
-    "John Snow traced the mode of transmission of cholera."
+    "",
+    "Chadwick wrote the 1842 report on workers' living conditions and their health."
    ],
    "miss": [
-    null,
-    "winslow-vs-chadwick",
+    "winslow-vs-snow",
     "winslow-vs-virchow",
-    "winslow-vs-snow"
+    null,
+    "winslow-vs-chadwick"
    ],
    "tags": [
     "Winslow definition of public health"
@@ -336,26 +336,26 @@ SINA.lectures["pubhealth1-intro"] = {
    "options": [
     "Exploring his anxiety, fear or possible depression",
     "Referring him to social services if he has no safe home",
-    "Assessing his living conditions and family situation",
-    "Cleaning and stitching the wound and checking tetanus"
+    "Cleaning and stitching the wound and checking tetanus",
+    "Assessing his living conditions and family situation"
    ],
    "answers": [
     1,
-    2
+    3
    ],
    "multi": true,
    "why": "The lecture splits the physician's response by dimension: clinical management for physical health, psychological support for mental health, and social intervention for social health, which means assessing living conditions and family situation and referring to social services or community support.",
    "notes": [
     "Exploring his emotional state is psychological support, the mental health part.",
     "",
-    "",
-    "Wound care and tetanus belong to clinical management, the physical health part."
+    "Wound care and tetanus belong to clinical management, the physical health part.",
+    ""
    ],
    "miss": [
     "social-vs-mental",
     null,
-    null,
-    "social-vs-physical"
+    "social-vs-physical",
+    null
    ],
    "tags": [
     "ER case - social health"
@@ -374,24 +374,24 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "During the examination the boy looks tired, anxious and avoids eye contact, and seems worried about more than his hand. Which dimension of health do these signs point to?",
    "options": [
-    "Spiritual health",
+    "Mental health",
     "Social health",
     "Physical health",
-    "Mental health"
+    "Spiritual health"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "Fatigue, anxiety and avoiding eye contact point to his mental health: the physician explores his emotional state, such as anxiety, fear or possible depression, reassures him and refers him to a psychologist if needed.",
    "notes": [
-    "The WHO definition names physical, mental and social well-being; spiritual is not one of its dimensions.",
+    "",
     "Social health concerns his living conditions and family conflict, which come out later.",
     "Physical health is the hand injury, handled by clinical management.",
-    ""
+    "The WHO definition names physical, mental and social well-being; spiritual is not one of its dimensions."
    ],
    "miss": [
-    "spiritual-dimension",
+    null,
     "mental-vs-social",
     "mental-vs-physical",
-    null
+    "spiritual-dimension"
    ],
    "tags": [
     "ER case - mental health"
@@ -410,29 +410,29 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "The WHO definition of public health states that public health:",
    "options": [
-    "Covers all organized measures, whether public or private",
+    "Is limited to measures taken by the State",
     "Focuses on entire populations rather than individual patients",
     "Is concerned with the total system, not only one disease",
-    "Is limited to measures taken by the State"
+    "Covers all organized measures, whether public or private"
    ],
    "answers": [
-    0,
     1,
-    2
+    2,
+    3
    ],
    "multi": true,
    "why": "WHO: public health refers to all organized measures, public or private, to prevent disease, promote health and prolong life among the population as a whole; it focuses on entire populations, not individual patients or diseases, and on the total system rather than the eradication of one disease.",
    "notes": [
+    "The WHO definition explicitly includes private as well as public measures.",
     "",
     "",
-    "",
-    "The WHO definition explicitly includes private as well as public measures."
+    ""
    ],
    "miss": [
+    "ph-state-only",
     null,
     null,
-    null,
-    "ph-state-only"
+    null
    ],
    "tags": [
     "WHO definition of public health"
@@ -444,27 +444,27 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "What is the difference between public health and traditional clinical medicine?",
    "options": [
-    "Clinical medicine does not rely on scientific evidence, unlike public health.",
-    "Clinical medicine treats diseases, while public health aims to prevent and control diseases at the population level.",
+    "Public health focuses on individuals, while clinical medicine focuses on populations.",
     "Public health uses only biomedical approaches, while clinical medicine is multidisciplinary.",
-    "Public health focuses on individuals, while clinical medicine focuses on populations."
+    "Clinical medicine does not rely on scientific evidence, unlike public health.",
+    "Clinical medicine treats diseases, while public health aims to prevent and control diseases at the population level."
    ],
    "answers": [
-    1
+    3
    ],
    "multi": true,
    "why": "Clinical medicine cares for sick individuals when they consult; public health works at the level of the whole population to prevent disease, promote health and prolong life, as a multidisciplinary field.",
    "notes": [
-    "Both rely on scientific evidence; the lecture contrasts them by target, timing, costs and responsibility, not by evidence.",
-    "",
+    "It is the other way round: clinical medicine targets sick individuals, public health the whole population.",
     "Public health is the multidisciplinary field, drawing on epidemiology, demography, law, economics, sociology and anthropology.",
-    "It is the other way round: clinical medicine targets sick individuals, public health the whole population."
+    "Both rely on scientific evidence; the lecture contrasts them by target, timing, costs and responsibility, not by evidence.",
+    ""
    ],
    "miss": [
-    "evidence-only-ph",
-    null,
+    "individual-vs-population-swap",
     "ph-biomedical-only",
-    "individual-vs-population-swap"
+    "evidence-only-ph",
+    null
    ],
    "tags": [
     "clinical medicine vs public health"
@@ -489,27 +489,27 @@ SINA.lectures["pubhealth1-intro"] = {
    "q": "In the lecture's comparison table, which features belong to the clinical approach?",
    "options": [
     "Taking costs into account",
-    "Interventions requiring population participation",
     "Care at the time of contact with health services",
-    "Acting when people consult the doctor"
+    "Acting when people consult the doctor",
+    "Interventions requiring population participation"
    ],
    "answers": [
-    2,
-    3
+    1,
+    2
    ],
    "multi": true,
    "why": "Clinical approach: targets sick people, when they consult, with care at the time of contact; it does not take costs into account and the doctor has the power. Public health targets the whole population, throughout life, considers costs and needs population participation.",
    "notes": [
     "Taking costs into account is a feature of the public health approach; the clinical approach does not.",
-    "Population participation is needed in the public health approach; in the clinical approach the doctor has the power.",
     "",
-    ""
+    "",
+    "Population participation is needed in the public health approach; in the clinical approach the doctor has the power."
    ],
    "miss": [
     "costs-clinical",
-    "participation-clinical",
     null,
-    null
+    null,
+    "participation-clinical"
    ],
    "tags": [
     "clinical approach - features"
@@ -528,24 +528,24 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "A village vaccination drive works only because families bring their children and local leaders spread the word. Which feature of the public health approach does this show?",
    "options": [
-    "The doctor holds the power of decision",
-    "Interventions require population participation",
     "Care at the time of contact with services",
-    "It does not take costs into account"
+    "Interventions require population participation",
+    "It does not take costs into account",
+    "The doctor holds the power of decision"
    ],
    "answer": 1,
    "why": "In the lecture's comparison table, the row on people's responsibility contrasts the two approaches: in the clinical approach the doctor has the power, while public health interventions often require population participation. This drive depends on families and community leaders taking part.",
    "notes": [
-    "The doctor holding the power is the clinical approach; public health relies on population participation.",
-    "",
     "Care at the time of contact is the clinical approach; public health acts throughout life and in daily life.",
-    "Ignoring costs is the clinical approach; public health takes costs into account."
+    "",
+    "Ignoring costs is the clinical approach; public health takes costs into account.",
+    "The doctor holding the power is the clinical approach; public health relies on population participation."
    ],
    "miss": [
-    "clinical-doctor-power",
-    null,
     "clinical-care-at-contact",
-    "clinical-ignores-costs"
+    null,
+    "clinical-ignores-costs",
+    "clinical-doctor-power"
    ],
    "tags": [
     "clinical vs public health approach - population participation"
@@ -588,24 +588,24 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "In a community where many adults have hypertension and diabetes, a health centre launches blood pressure screening in workplaces and community centres. The lecture uses this as an example of:",
    "options": [
-    "Organized efforts",
+    "Clinical management",
     "Health promotion",
-    "Prevention",
-    "Clinical management"
+    "Organized efforts",
+    "Prevention"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Prevention acts before disease fully develops, reducing risk factors such as unhealthy diet, lack of exercise, smoking and alcohol, and detecting early signs; screening finds risk early rather than treating established disease.",
    "notes": [
-    "Organized efforts are the multisector response, illustrated by COVID-19.",
+    "Clinical management treats an established condition in a patient who consults.",
     "Health promotion is the 'Move More, Eat Better' kind of campaign that builds supportive environments.",
-    "",
-    "Clinical management treats an established condition in a patient who consults."
+    "Organized efforts are the multisector response, illustrated by COVID-19.",
+    ""
    ],
    "miss": [
-    "screening-as-organized",
+    "screening-as-clinical",
     "screening-as-promotion",
-    null,
-    "screening-as-clinical"
+    "screening-as-organized",
+    null
    ],
    "tags": [
     "prevention - blood pressure screening"
@@ -624,23 +624,23 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "A city builds public parks, offers free weekly sports sessions, regulates school cafeterias and uses social media to encourage healthy lifestyles. The lecture classes this campaign as:",
    "options": [
-    "Health promotion",
-    "Organized efforts",
     "Clinical management",
+    "Organized efforts",
+    "Health promotion",
     "Screening"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Health promotion empowers people to adopt healthier behaviours and creates supportive environments for long-term well-being; the campaign is population-wide and relies on community involvement.",
    "notes": [
-    "",
-    "The lecture's organized-efforts example is the multisector COVID-19 response.",
     "Clinical management treats patients who consult.",
+    "The lecture's organized-efforts example is the multisector COVID-19 response.",
+    "",
     "Screening detects risk or early disease in individuals; this campaign changes the environment for everyone."
    ],
    "miss": [
-    null,
-    "promotion-as-organized",
     "promotion-as-clinical",
+    "promotion-as-organized",
+    null,
     "promotion-as-screening"
    ],
    "tags": [
@@ -660,24 +660,24 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "During COVID-19, hospitals expanded intensive care, governments ran mask and vaccination campaigns, schools and media adapted, and communities supported vulnerable groups. The lecture uses this to illustrate:",
    "options": [
-    "Risk factor identification",
     "Organized efforts",
-    "Clinical management",
-    "Health promotion"
+    "Risk factor identification",
+    "Health promotion",
+    "Clinical management"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Organized efforts: public health requires collaboration across institutions, communities and policies to protect population health, as in the multisector response to COVID-19.",
    "notes": [
-    "Risk factor identification asks what causes a problem; this is a coordinated response.",
     "",
-    "Clinical management is care of individual patients; this example spans governments, schools, media and communities.",
-    "Health promotion is a campaign that empowers healthy behaviours, like 'Move More, Eat Better'; here many sectors coordinate."
+    "Risk factor identification asks what causes a problem; this is a coordinated response.",
+    "Health promotion is a campaign that empowers healthy behaviours, like 'Move More, Eat Better'; here many sectors coordinate.",
+    "Clinical management is care of individual patients; this example spans governments, schools, media and communities."
    ],
    "miss": [
-    "organized-as-risk-id",
     null,
-    "organized-as-clinical",
-    "organized-as-promotion"
+    "organized-as-risk-id",
+    "organized-as-promotion",
+    "organized-as-clinical"
    ],
    "tags": [
     "organized efforts - COVID-19"
@@ -689,28 +689,28 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "According to the lecture, cardiovascular diseases:",
    "options": [
-    "Cause over 17 million deaths each year",
+    "Account for about 70% of all global deaths",
     "Are rising mainly in high-income countries",
-    "Are the leading cause of death worldwide",
-    "Account for about 70% of all global deaths"
+    "Cause over 17 million deaths each year",
+    "Are the leading cause of death worldwide"
    ],
    "answers": [
-    0,
-    2
+    2,
+    3
    ],
    "multi": true,
    "why": "CVDs are the leading cause of death worldwide, with over 17 million deaths a year, about 31% of global deaths; their burden is growing as risk factors rise, especially in low- and middle-income countries.",
    "notes": [
-    "",
+    "About 70% of global deaths is the share for all non-communicable diseases; CVDs account for about 31%.",
     "The rise in risk factors is greatest in low- and middle-income countries.",
     "",
-    "About 70% of global deaths is the share for all non-communicable diseases; CVDs account for about 31%."
+    ""
    ],
    "miss": [
-    null,
+    "cvd-share-vs-ncd",
     "cvd-income-group",
     null,
-    "cvd-share-vs-ncd"
+    null
    ],
    "tags": [
     "cardiovascular diseases - global burden"
@@ -746,10 +746,10 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Which milestones does the lecture place before the 1848 Public Health Act on its sanitation timeline?",
    "options": [
-    "Development of Arab medicine in the Middle Ages",
+    "Community sanitation by Greeks and Romans around 500 BCE",
     "The advent of insulin and sulfonamide drugs",
     "Germ theory and the control of infectious diseases",
-    "Community sanitation by Greeks and Romans around 500 BCE"
+    "Development of Arab medicine in the Middle Ages"
    ],
    "answers": [
     0,
@@ -786,28 +786,28 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Modern public health began in the industrial cities of 19th-century England in response to cholera and typhus. Which drivers does the lecture name in particular?",
    "options": [
-    "Demand from patients for hospital care",
     "Fear of contamination of the wealthy classes",
     "The discovery that bacteria cause disease",
-    "Risk of economic loss for the ruling class"
+    "Risk of economic loss for the ruling class",
+    "Demand from patients for hospital care"
    ],
    "answers": [
-    1,
-    3
+    0,
+    2
    ],
    "multi": true,
    "why": "Modern public health began in England's industrial cities as a response to epidemics of cholera and typhus, driven in particular by the wealthy classes' fear of contamination and the ruling class's risk of economic loss.",
    "notes": [
-    "The lecture names fear of contamination and economic loss, not demand for hospital care.",
     "",
     "Germ theory came later, in the bacteriological approach of 1880-1930.",
-    ""
+    "",
+    "The lecture names fear of contamination and economic loss, not demand for hospital care."
    ],
    "miss": [
-    "hospital-demand",
     null,
     "germ-theory-19th-start",
-    null
+    null,
+    "hospital-demand"
    ],
    "tags": [
     "history - origins of modern public health"
@@ -819,29 +819,29 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Which era and period pairs match the lecture?",
    "options": [
-    "Environmental approach: 1840-1870",
+    "Therapeutic era: from 1930",
     "Bacteriological approach: 1880-1930",
-    "Bacteriological approach: 1840-1870",
-    "Therapeutic era: from 1930"
+    "Environmental approach: 1840-1870",
+    "Bacteriological approach: 1840-1870"
    ],
    "answers": [
     0,
     1,
-    3
+    2
    ],
    "multi": true,
    "why": "The eras run in this order: environmental approach 1840-1870, bacteriological approach 1880-1930, therapeutic era from 1930 onwards.",
    "notes": [
     "",
     "",
-    "1840-1870 is the environmental approach; the bacteriological approach is 1880-1930.",
-    ""
+    "",
+    "1840-1870 is the environmental approach; the bacteriological approach is 1880-1930."
    ],
    "miss": [
     null,
     null,
-    "era-dates-swapped",
-    null
+    null,
+    "era-dates-swapped"
    ],
    "tags": [
     "eras of public health - dates"
@@ -865,23 +865,23 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Which person is correctly matched to the era the lecture places them in?",
    "options": [
-    "Louis Pasteur: therapeutic era",
     "Robert Koch: environmental approach",
     "Chadwick: bacteriological approach",
+    "Louis Pasteur: therapeutic era",
     "John Snow: environmental approach"
    ],
    "answer": 3,
    "why": "The environmental approach, 1840-1870, holds the Chadwick Report, John Snow's report on cholera and Virchow's typhus report; Pasteur and Koch belong to the bacteriological approach, 1880-1930.",
    "notes": [
-    "Pasteur belongs to the bacteriological approach; his rabies vaccine dates from 1885.",
     "Koch's work on tuberculosis and cholera belongs to the bacteriological approach, 1880-1930.",
     "Chadwick's 1842 report belongs to the environmental approach, 1840-1870.",
+    "Pasteur belongs to the bacteriological approach; his rabies vaccine dates from 1885.",
     ""
    ],
    "miss": [
-    "pasteur-era",
     "koch-era",
     "chadwick-era",
+    "pasteur-era",
     null
    ],
    "tags": [
@@ -906,23 +906,23 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Which 1842 report described the living conditions of workers and their impact on health?",
    "options": [
-    "The Virchow Report",
     "The Institute of Medicine report",
     "The Chadwick Report",
+    "The Virchow Report",
     "John Snow's report"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "The Chadwick Report of 1842, in the environmental approach, described the living conditions of workers and their impact on health.",
    "notes": [
-    "Virchow's report dealt with the economic and social factors of a typhus epidemic.",
     "The Institute of Medicine reports cited in the lecture date from 1988 and 2002.",
     "",
+    "Virchow's report dealt with the economic and social factors of a typhus epidemic.",
     "Snow's report dealt with cholera and its mode of transmission."
    ],
    "miss": [
-    "chadwick-vs-virchow",
     "chadwick-vs-iom",
     null,
+    "chadwick-vs-virchow",
     "chadwick-vs-snow"
    ],
    "tags": [
@@ -942,28 +942,28 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Virchow's report on the typhus epidemic:",
    "options": [
-    "Proposed universal education",
+    "Identified the bacterium that causes it",
     "Traced the epidemic to a contaminated water supply",
     "Linked the epidemic to economic and social factors",
-    "Identified the bacterium that causes it"
+    "Proposed universal education"
    ],
    "answers": [
-    0,
-    2
+    2,
+    3
    ],
    "multi": true,
    "why": "In the environmental approach, Virchow's report analysed the economic and social factors of the typhus epidemic and proposed universal education. The slide spells his name Wirchow.",
    "notes": [
-    "",
+    "Identifying germs belongs to the bacteriological approach of Pasteur and Koch.",
     "Tracing an outbreak to contaminated water was John Snow's work on cholera.",
     "",
-    "Identifying germs belongs to the bacteriological approach of Pasteur and Koch."
+    ""
    ],
    "miss": [
-    null,
+    "virchow-vs-bacteriology",
     "virchow-vs-snow",
     null,
-    "virchow-vs-bacteriology"
+    null
    ],
    "tags": [
     "environmental era - Virchow"
@@ -1006,24 +1006,24 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "What change does the lecture place in 1870, at the end of the environmental approach?",
    "options": [
-    "Public health administrators replaced social reformers",
-    "Social reformers replaced state administrators",
     "The United Kingdom passed the Public Health Act into law",
-    "The state opened hospital services and public dispensaries"
+    "The state opened hospital services and public dispensaries",
+    "Public health administrators replaced social reformers",
+    "Social reformers replaced state administrators"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "In 1870, professional public health administrators took the place of social reformers. The Public Health Act dates from 1848, and state hospital services and dispensaries belong to the bacteriological approach.",
    "notes": [
-    "",
-    "It was the reverse: professional administrators took over from social reformers.",
     "The UK Public Health Act dates from 1848.",
-    "State involvement through hospital services and dispensaries belongs to the bacteriological approach, 1880-1930."
+    "State involvement through hospital services and dispensaries belongs to the bacteriological approach, 1880-1930.",
+    "",
+    "It was the reverse: professional administrators took over from social reformers."
    ],
    "miss": [
-    null,
-    "1870-reversed",
     "1870-vs-1848",
-    "1870-vs-bacteriological"
+    "1870-vs-bacteriological",
+    null,
+    "1870-reversed"
    ],
    "tags": [
     "environmental era - 1870 administrators"
@@ -1042,28 +1042,28 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Which features does the lecture give for the bacteriological approach?",
    "options": [
-    "Concentration of resources towards hospital curative services",
     "State involvement through hospital services and dispensaries",
-    "Control of infectious diseases based on germ theory",
-    "Pasteur's rabies vaccine in 1885"
+    "Pasteur's rabies vaccine in 1885",
+    "Concentration of resources towards hospital curative services",
+    "Control of infectious diseases based on germ theory"
    ],
    "answers": [
+    0,
     1,
-    2,
     3
    ],
    "multi": true,
    "why": "Bacteriological approach, 1880-1930: a scientific period controlling infectious diseases through bacteriological discoveries and germ theory, with Pasteur and Koch; bacteriology founded the new scientific public health, with the rabies vaccine in 1885, and the state became involved by opening hospital services and dispensaries.",
    "notes": [
+    "",
+    "",
     "Concentrating resources on hospital curative services belongs to the therapeutic era, from 1930.",
-    "",
-    "",
     ""
    ],
    "miss": [
+    null,
+    null,
     "curative-focus-bacteriological",
-    null,
-    null,
     null
    ],
    "tags": [
@@ -1083,27 +1083,27 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Which features does the lecture give for the therapeutic era, from 1930?",
    "options": [
+    "Concentration of resources towards hospital curative services",
     "Strong proof that earlier therapies were effective",
     "Opening of state dispensaries for infectious diseases",
-    "Concentration of resources towards hospital curative services",
     "Advent of insulin and sulfonamide drugs"
    ],
    "answers": [
-    2,
+    0,
     3
    ],
    "multi": true,
    "why": "Therapeutic era, from 1930: before it there was little proof that therapies worked; insulin arrived, and sulfonamides, then antibiotics, brought the decline of infectious diseases; resources were concentrated on hospital curative services; then gene theory placed the responsibility for disease back on individuals' genetic heritage. The slide sets insulin beside the decline of infections, but insulin treats diabetes: that decline came from sulfonamides and antibiotics.",
    "notes": [
+    "",
     "The slide says the opposite: before this era there was little proof that therapies worked.",
     "State hospital services and dispensaries belong to the bacteriological approach, 1880-1930.",
-    "",
     ""
    ],
    "miss": [
+    null,
     "therapies-proven-before",
     "dispensaries-therapeutic",
-    null,
     null
    ],
    "tags": [
@@ -1116,24 +1116,24 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Cholera in early-1800s London was commonly blamed on bad air from rotting organic matter. What did John Snow's research show to be the source?",
    "options": [
-    "Food sold in open markets",
     "Water contaminated with sewage",
     "Crowded, poorly ventilated housing",
-    "Contact with the bodies of victims"
+    "Contact with the bodies of victims",
+    "Food sold in open markets"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "John Snow traced the 1854 London cluster of cholera cases to a water pump and convinced the British government that the source of cholera was water contaminated with sewage; he is considered the father of modern epidemiology.",
    "notes": [
-    "Snow's maps pointed to the water supply, not to food.",
     "",
     "Snow's maps linked the cases to a pump, not to housing conditions.",
-    "Snow traced the cases to contaminated water, not to contact with victims."
+    "Snow traced the cases to contaminated water, not to contact with victims.",
+    "Snow's maps pointed to the water supply, not to food."
    ],
    "miss": [
-    "snow-food",
     null,
     "snow-housing",
-    "snow-contact"
+    "snow-contact",
+    "snow-food"
    ],
    "tags": [
     "John Snow - cholera source"
@@ -1145,17 +1145,17 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Which order of steps does the lecture give for the public health approach illustrated by John Snow?",
    "options": [
-    "Implementation, surveillance, risk factor identification, intervention evaluation",
     "Risk factor identification, surveillance, implementation, intervention evaluation",
     "Surveillance, intervention evaluation, risk factor identification, implementation",
+    "Implementation, surveillance, risk factor identification, intervention evaluation",
     "Surveillance, risk factor identification, intervention evaluation, implementation"
    ],
    "answer": 3,
    "why": "The cycle runs: surveillance, what is the problem; risk factor identification, what is the cause; intervention evaluation, what works; implementation, how do you do it.",
    "notes": [
-    "Implementation is the last step, after finding what works.",
     "Surveillance comes first: the problem is defined before its cause is sought.",
     "The cause is identified before interventions are evaluated.",
+    "Implementation is the last step, after finding what works.",
     ""
    ],
    "miss": [
@@ -1174,23 +1174,23 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Snow mapped the 1854 cluster of cholera cases together with the locations of the water pumps. Which step of the public health approach does this map serve?",
    "options": [
+    "Intervention evaluation",
     "Risk factor identification",
     "Implementation",
-    "Intervention evaluation",
     "Surveillance"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Risk factor identification asks 'What is the cause?': plotting the cases against the pump sites pointed to a contaminated pump. The map of the case cluster alone is surveillance, 'What is the problem?'.",
    "notes": [
+    "Intervention evaluation asks 'What works?': stopping exposure to the contaminated water supply.",
     "",
     "Implementation asks 'How do you do it?': convincing the government that sewage-contaminated water was the source.",
-    "Intervention evaluation asks 'What works?': stopping exposure to the contaminated water supply.",
     "Surveillance asks 'What is the problem?': the map of the case cluster alone."
    ],
    "miss": [
+    "riskid-vs-evaluation",
     null,
     "riskid-vs-implementation",
-    "riskid-vs-evaluation",
     "riskid-vs-surveillance"
    ],
    "tags": [
@@ -1227,27 +1227,27 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Which are criteria for calling a health issue a public health problem, according to the lecture?",
    "options": [
-    "It disproportionately affects groups such as the poor, women, children, migrants and the elderly",
-    "It is caused by an infectious agent that spreads from person to person",
     "It is the leading cause of death worldwide, ahead of all other conditions",
-    "Society perceives it as alarming and requiring a collective response"
+    "Society perceives it as alarming and requiring a collective response",
+    "It is caused by an infectious agent that spreads from person to person",
+    "It disproportionately affects groups such as the poor, women, children, migrants and the elderly"
    ],
    "answers": [
-    0,
+    1,
     3
    ],
    "multi": true,
    "why": "The lecture's criteria: inequalities and vulnerabilities, when a problem disproportionately affects specific groups, as tuberculosis does in disadvantaged populations; and social perception or media attention, when society sees it as alarming and needing a collective response, as with HIV/AIDS in the 1980s-1990s.",
    "notes": [
+    "Being the leading cause of death describes cardiovascular disease; the lecture's criteria are inequalities and vulnerability, and social perception.",
     "",
     "Cause is not a criterion: non-communicable diseases are public health problems too; the lecture judges by weight on vulnerable groups and on society.",
-    "Being the leading cause of death describes cardiovascular disease; the lecture's criteria are inequalities and vulnerability, and social perception.",
     ""
    ],
    "miss": [
+    "ph-problem-needs-top-killer",
     null,
     "ph-problem-needs-infection",
-    "ph-problem-needs-top-killer",
     null
    ],
    "tags": [
@@ -1267,24 +1267,24 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Tuberculosis is the lecture's example of a public health problem mainly because it:",
    "options": [
-    "Spreads through contaminated water",
-    "Drew alarm and media attention in the 1980s-1990s",
     "Is more prevalent in disadvantaged populations",
-    "Is mainly determined by genetic heritage"
+    "Drew alarm and media attention in the 1980s-1990s",
+    "Is mainly determined by genetic heritage",
+    "Spreads through contaminated water"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Tuberculosis illustrates the criterion of inequalities and vulnerabilities: it is more prevalent in disadvantaged populations. HIV/AIDS illustrates the criterion of social perception and media attention.",
    "notes": [
-    "Spread through sewage-contaminated water was John Snow's finding for cholera.",
-    "Alarm and media attention in the 1980s-1990s is the HIV/AIDS example of social perception.",
     "",
-    "Genetic heritage is the gene theory of the therapeutic era; tuberculosis illustrates inequalities."
+    "Alarm and media attention in the 1980s-1990s is the HIV/AIDS example of social perception.",
+    "Genetic heritage is the gene theory of the therapeutic era; tuberculosis illustrates inequalities.",
+    "Spread through sewage-contaminated water was John Snow's finding for cholera."
    ],
    "miss": [
-    "tb-confused-with-cholera",
-    "tb-vs-hiv",
     null,
-    "tb-genetic"
+    "tb-vs-hiv",
+    "tb-genetic",
+    "tb-confused-with-cholera"
    ],
    "tags": [
     "public health problem - tuberculosis example"
@@ -1308,24 +1308,24 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "Non-communicable diseases account for about what share of global deaths each year?",
    "options": [
-    "31%",
-    "70%",
     "10%",
-    "95%"
+    "95%",
+    "70%",
+    "31%"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "NCDs account for about 70% of global deaths each year, driven by unhealthy diets, physical inactivity, tobacco use and alcohol; cardiovascular diseases alone account for about 31%.",
    "notes": [
-    "About 31% is the share for cardiovascular diseases alone.",
-    "",
     "Far too low: NCDs cause about 70% of global deaths.",
-    "Too high: NCDs cause about 70% of global deaths."
+    "Too high: NCDs cause about 70% of global deaths.",
+    "",
+    "About 31% is the share for cardiovascular diseases alone."
    ],
    "miss": [
-    "ncd-vs-cvd-share",
-    null,
     "ncd-share",
-    "ncd-share"
+    "ncd-share",
+    null,
+    "ncd-vs-cvd-share"
    ],
    "tags": [
     "NCDs - share of global deaths"
@@ -1373,24 +1373,24 @@ SINA.lectures["pubhealth1-intro"] = {
   {
    "q": "A health department systematically collects and analyzes information on its communities and makes it available. Which core public health function is this?",
    "options": [
-    "Assessment",
     "Assurance",
-    "Policy development",
-    "Implementation"
+    "Assessment",
+    "Implementation",
+    "Policy development"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The Institute of Medicine, 1988, set three core functions: assessment, which collects, analyses and makes available information; policy development, which brings scientific knowledge into decisions; and assurance, which ensures services for those in need.",
    "notes": [
-    "",
     "Assurance ensures the provision of services to those in need.",
-    "Policy development promotes the use of a scientific knowledge base in policy and decision making.",
-    "Implementation is a step of the public health approach cycle, not one of the three core functions."
+    "",
+    "Implementation is a step of the public health approach cycle, not one of the three core functions.",
+    "Policy development promotes the use of a scientific knowledge base in policy and decision making."
    ],
    "miss": [
-    null,
     "assessment-vs-assurance",
-    "assessment-vs-policy",
-    "core-function-vs-cycle"
+    null,
+    "core-function-vs-cycle",
+    "assessment-vs-policy"
    ],
    "tags": [
     "core functions - assessment"
@@ -1400,29 +1400,29 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {}
   },
   {
-   "q": "A physician reports a case of tuberculosis to the health authorities so that outbreaks can be monitored and prevented. Which essential public health service does this serve?",
+   "q": "A physician tracks how common hypertension is in the community and contributes the data to evaluate local health policies. Which essential public health service is this?",
    "options": [
-    "Disease prevention and control",
-    "Health surveillance",
-    "Health promotion",
-    "Regulation and enforcement of laws"
+    "Monitoring and evaluation of population health",
+    "Public health surveillance",
+    "Public health research",
+    "Health promotion"
    ],
-   "answer": 1,
-   "why": "Public health surveillance collects, analyses and disseminates health data to detect and address health issues; the physician's part is reporting communicable diseases such as tuberculosis to the health authorities.",
+   "answer": 0,
+   "why": "Monitoring and evaluation of population health assesses health trends and disparities to guide health interventions; the lecture's example of the physician's role is tracking hypertension prevalence and contributing data to evaluate local health policies.",
    "notes": [
-    "Disease prevention and control runs programmes such as vaccination during an influenza outbreak.",
     "",
-    "Health promotion educates and empowers, as in smoking-cessation workshops.",
-    "Regulation and enforcement concerns laws such as food safety, vaccination requirements or air pollution controls."
+    "Surveillance collects and disseminates data to detect and address health issues, as when a physician reports a case of tuberculosis to stop outbreaks.",
+    "Public health research conducts studies, such as clinical research on new treatments, to inform evidence-based policies.",
+    "Health promotion empowers people to adopt healthier behaviours, as in smoking-cessation workshops."
    ],
    "miss": [
-    "surveillance-vs-prevention",
     null,
-    "surveillance-vs-promotion",
-    "surveillance-vs-regulation"
+    "monitoring-vs-surveillance",
+    "monitoring-vs-research",
+    "monitoring-vs-promotion"
    ],
    "tags": [
-    "essential services - surveillance"
+    "essential services - monitoring and evaluation"
    ],
    "level": "application",
    "sec": "s4",
@@ -1646,7 +1646,7 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "id": "s3",
    "title": "Models, weights and social determinants",
-   "html": "<p><strong>Four fields of health</strong>:</p><table><tr><th>Field</th><th>Meaning</th></tr><tr><td>Environment</td><td>Physical and social surroundings over which the individual has <strong>little or no control</strong></td></tr><tr><td>Lifestyle</td><td>Personal decisions and risks the individual <strong>does control</strong></td></tr><tr><td>Human biology</td><td>Physical and mental health resulting from organic make-up</td></tr><tr><td>Health organizations</td><td>Arrangements for providing health services: <strong>access and quality</strong></td></tr></table><p><strong>Weights</strong>. The Dever (1976) figure on the slide cannot be read; the standard published values are lifestyle about <strong>43%</strong> of mortality, human biology 27%, environment 19%, health care system only <strong>11%</strong>, while about <strong>90%</strong> of spending went to health care. Consequence of that model: the <strong>responsibilization of the individual</strong> for tobacco, diet, obesity and vaccination, and is that fair?. <strong>CIAR 2012</strong>: socio-economic <strong>50%</strong>, health care up to 25%, genetics 15%, environment 10%. The contributions are unequal.</p><p><strong>Social gradient</strong>: male mortality by <strong>social class</strong> (Sweden vs England and Wales); healthy life expectancy by <strong>deprivation decile</strong>, England 2015-2017 (Marmot, 2015).</p><p><strong>Dahlgren and Whitehead (1993)</strong>, from the centre outward: <strong>age, sex and constitutional factors</strong>, individual lifestyle factors, social and community networks, <strong>living and working conditions</strong> (food production, education, work, unemployment, water and sanitation, health care services, housing), then general socio-economic, cultural and environmental conditions.</p><p><strong>Social determinant domains</strong>: <strong>education and childhood</strong> (more education, healthier and longer life; low income, disability and discrimination in childhood bring heart disease, diabetes, depression; poverty stress affects brain development); <strong>neighbourhood and built environment</strong> (housing, transport, healthy food, air and water, crime; it can also promote health); <strong>social and community support</strong> (relationships matter where people live, work, learn and play; participating communities are healthier).</p><p><strong>Solar and Irwin, WHO CSDH 2007</strong> (the slide figure cannot be read; standard framework): <strong>structural determinants</strong> are governance, macroeconomic, social and public policies, culture and values, which create social position and an <strong>unequal distribution of resources</strong>; they act through <strong>intermediary determinants</strong>: material circumstances (housing, food, work environment), psychosocial factors, <strong>behaviours and biological factors</strong>, and the health system. <strong>Social capital</strong> is connectedness and solidarity among groups.</p><p><strong>Equality vs equity</strong>: equality gives everyone the same support; <strong>equity</strong> gives each the support needed for equal access; best is to <strong>remove the systemic barrier</strong>, the cause of the inequity. <strong>Conclusion</strong>: health promotion, health as a capital resource for all sectors, and all sectors taking part in public health policies.</p>"
+   "html": "<p><strong>Four fields of health</strong>:</p><table><tr><th>Field</th><th>Meaning</th></tr><tr><td>Environment</td><td>Physical and social surroundings over which the individual has <strong>little or no control</strong></td></tr><tr><td>Lifestyle</td><td>Personal decisions and risks the individual <strong>does control</strong></td></tr><tr><td>Human biology</td><td>Physical and mental health resulting from organic make-up</td></tr><tr><td>Health organizations</td><td>Arrangements for providing health services: <strong>access and quality</strong></td></tr></table><p><strong>Weights</strong>. The Dever (1976) figure on the slide cannot be read; the standard published values are lifestyle about <strong>43%</strong> of mortality, human biology 27%, environment 19%, health care system only <strong>11%</strong>, while about <strong>90%</strong> of spending went to health care. Consequence of that model: the <strong>responsibilization of the individual</strong> for tobacco, diet, obesity and vaccination, and is that fair?. <strong>CIAR 2012</strong>: socio-economic <strong>50%</strong>, health care up to 25%, genetics 15%, environment 10%. The contributions are unequal.</p><p><strong>Social gradient</strong>: male mortality by <strong>social class</strong> (Sweden vs England and Wales); healthy life expectancy by <strong>deprivation decile</strong>, England 2015-2017 (Marmot, 2015).</p><p><strong>Dahlgren and Whitehead (1993)</strong>, from the centre outward: <strong>age, sex and constitutional factors</strong>, individual lifestyle factors, social and community networks, <strong>living and working conditions</strong> (food production, education, work, unemployment, water and sanitation, health care services, housing), then general socio-economic, cultural and environmental conditions.</p><p><strong>Social determinant domains</strong>: <strong>education and childhood</strong> (more education, healthier and longer life; low income, disability and discrimination in childhood bring heart disease, diabetes, depression; poverty stress affects brain development); <strong>neighbourhood and built environment</strong> (housing, transport, healthy food, air and water, crime; it can also promote health); <strong>social and community support</strong> (relationships matter where people live, work, learn and play; participating communities are healthier).</p><p><strong>Solar and Irwin, WHO CSDH 2007</strong> (the slide figure cannot be read; standard framework): <strong>structural determinants</strong> are governance, macroeconomic, social and public policies, culture and values, which create social position and an <strong>unequal distribution of resources</strong>; they act through <strong>intermediary determinants</strong>: material circumstances (housing, food, work environment), psychosocial factors, <strong>behaviours and biological factors</strong>, and the health system. <strong>Social cohesion</strong> is connectedness and solidarity among groups; <strong>social capital</strong> is the resources, such as trust and mutual aid, that people draw from their networks. The exam does not accept the cohesion definition for social capital.</p><p><strong>Equality vs equity</strong>: equality gives everyone the same support; <strong>equity</strong> gives each the support needed for equal access; best is to <strong>remove the systemic barrier</strong>, the cause of the inequity. <strong>Conclusion</strong>: health promotion, health as a capital resource for all sectors, and all sectors taking part in public health policies.</p>"
   }
  ],
  "exam": [
@@ -1709,8 +1709,8 @@ SINA.lectures["pubhealth1-determinants"] = {
     "env": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"520\" y=\"210\" width=\"200\" height=\"60\" rx=\"10\"/>",
      "label": [
-      "Environment, economy,",
-      "culture, policy"
+      "Economy, culture,",
+      "governance, policy"
      ],
      "lx": 620,
      "ly": 238
@@ -1811,10 +1811,10 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "Among the following determinants, which are biological:",
    "options": [
-    "Genetics",
+    "Age",
     "Smoking",
     "Physical activity",
-    "Age"
+    "Genetics"
    ],
    "answers": [
     0,
@@ -1862,28 +1862,28 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "The structural determinants of social inequalities in health refer to:",
    "options": [
-    "Macroeconomic policies",
     "Biological factors",
-    "Governance",
-    "Behaviors"
+    "Behaviors",
+    "Macroeconomic policies",
+    "Governance"
    ],
    "answers": [
-    0,
-    2
+    2,
+    3
    ],
    "multi": true,
    "why": "The lecture's Solar and Irwin figure cannot be read, so this follows the standard published WHO Commission on Social Determinants of Health framework (Solar and Irwin, 2007), not the slide text: structural determinants are the socio-economic and political context, governance, macroeconomic, social and public policies, culture and societal values, and the social position they create. Behaviours and biological factors are intermediary determinants, further down the chain.",
    "notes": [
-    "",
     "Biological factors are intermediary determinants, acting close to the individual, not part of the political and economic context.",
+    "Behaviours are intermediary determinants shaped by the structural context, not structural determinants themselves.",
     "",
-    "Behaviours are intermediary determinants shaped by the structural context, not structural determinants themselves."
+    ""
    ],
    "miss": [
-    null,
+    "intermediary-as-structural",
     "intermediary-as-structural",
     null,
-    "intermediary-as-structural"
+    null
    ],
    "tags": [
     "Solar and Irwin framework - structural determinants"
@@ -1900,26 +1900,26 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "Among the following determinants, which are modifiable to combat cardiovascular diseases?",
    "options": [
-    "Ethnic origin",
-    "Physical activity",
     "Smoking",
-    "Family history"
+    "Family history",
+    "Physical activity",
+    "Ethnic origin"
    ],
    "answers": [
-    1,
+    0,
     2
    ],
    "multi": true,
    "why": "Modifiable cardiovascular risk factors are the ones a person or a programme can change: smoking, physical inactivity, poor nutrition, overweight, high blood pressure, high LDL cholesterol, uncontrolled diabetes, excessive alcohol and stress. Age, gender, family history and ethnic origin cannot be changed.",
    "notes": [
-    "Ethnic origin, such as African or South Asian origin, can predispose to heart disease but cannot be changed: it is non-modifiable.",
     "",
+    "Family history, a father with a heart attack before 55 or a mother before 65, raises the risk but cannot be changed: it is non-modifiable.",
     "",
-    "Family history, a father with a heart attack before 55 or a mother before 65, raises the risk but cannot be changed: it is non-modifiable."
+    "Ethnic origin, such as African or South Asian origin, can predispose to heart disease but cannot be changed: it is non-modifiable."
    ],
    "miss": [
-    "non-modifiable-as-modifiable",
     null,
+    "non-modifiable-as-modifiable",
     null,
     "non-modifiable-as-modifiable"
    ],
@@ -1951,9 +1951,9 @@ SINA.lectures["pubhealth1-determinants"] = {
    "q": "Among the following determinants, which are behavioral determinants of health?",
    "options": [
     "Diet",
-    "Income level",
     "Genetic factors",
-    "Age"
+    "Age",
+    "Income level"
    ],
    "answers": [
     0
@@ -1962,15 +1962,15 @@ SINA.lectures["pubhealth1-determinants"] = {
    "why": "Behavioural determinants answer 'what they do': diet, smoking, physical activity, alcohol. Genes and age describe who people are, and income describes the conditions they live in.",
    "notes": [
     "",
-    "Income is a socio-economic determinant, one of the conditions people live in, not a behaviour.",
     "Genetic factors are biological: they describe who a person is, not what they do.",
-    "Age is a biological, non-modifiable determinant, not a behaviour."
+    "Age is a biological, non-modifiable determinant, not a behaviour.",
+    "Income is a socio-economic determinant, one of the conditions people live in, not a behaviour."
    ],
    "miss": [
     null,
-    "socioeconomic-as-behaviour",
     "biology-as-behaviour",
-    "biology-as-behaviour"
+    "biology-as-behaviour",
+    "socioeconomic-as-behaviour"
    ],
    "tags": [
     "determinant categories - behavioural"
@@ -2025,29 +2025,29 @@ SINA.lectures["pubhealth1-determinants"] = {
    "q": "Regarding modifiable and non-modifiable risk factors",
    "options": [
     "Family history is a modifiable risk factor",
-    "Only modifiable factors are determining cardiovascular diseases",
     "Age has small influence as a modifiable risk factor",
     "Ethnic origin can be a predisposing factor for some diseases",
+    "Only modifiable factors are determining cardiovascular diseases",
     "Men are at greater risk than women of developing heart disease"
    ],
    "answers": [
-    3,
+    2,
     4
    ],
    "multi": true,
    "why": "The non-modifiable cardiovascular risk factors are age, gender, family history and ethnic origin: men are at greater risk than women, usually at a younger age, and African or South Asian origin can predispose. Cardiovascular disease is determined by both modifiable and non-modifiable factors.",
    "notes": [
     "Family history is non-modifiable: a father with a heart attack before 55 or a mother before 65 raises the risk.",
-    "Non-modifiable factors also determine cardiovascular disease: age, gender, family history and ethnic origin.",
     "Age is non-modifiable, and its weight is large: more than 83% of people who die from heart disease are 65 or older.",
     "",
+    "Non-modifiable factors also determine cardiovascular disease: age, gender, family history and ethnic origin.",
     ""
    ],
    "miss": [
     "family-history-modifiable",
-    "only-modifiable-count",
     "age-modifiable",
     null,
+    "only-modifiable-count",
     null
    ],
    "tags": [
@@ -2072,16 +2072,16 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "Public health strategies can be based on:",
    "options": [
+    "Protective health factors",
     "Modifiable health factor",
     "Behavioral determinants",
     "Non modifiable health factors",
-    "Social determinants",
-    "Protective health factors"
+    "Social determinants"
    ],
    "answers": [
     0,
     1,
-    3,
+    2,
     4
    ],
    "multi": true,
@@ -2089,15 +2089,15 @@ SINA.lectures["pubhealth1-determinants"] = {
    "notes": [
     "",
     "",
-    "Non-modifiable factors help pick who to target, such as older people for COVID-19, but cannot themselves be changed; the lecture ties interventions above all to the modifiable ones.",
     "",
+    "Non-modifiable factors help pick who to target, such as older people for COVID-19, but cannot themselves be changed; the lecture ties interventions above all to the modifiable ones.",
     ""
    ],
    "miss": [
     null,
     null,
-    "non-modifiable-as-lever",
     null,
+    "non-modifiable-as-lever",
     null
    ],
    "tags": [
@@ -2122,31 +2122,31 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "Regarding the contribution of the different type of determinants of health to the health of individuals and communities",
    "options": [
-    "The physical environment can also promote health and well-being",
+    "Genetic, environmental, personal lifestyle, and medical care are equally important issues in personal and population health",
     "Genetic issues have the greater contribution to health improvement",
     "Interventions centered on change of lifestyle have greater contribution for health improvement than medical care",
-    "Genetic, environmental, personal lifestyle, and medical care are equally important issues in personal and population health",
-    "Expenses are more dedicated to medical care than to interventions centered on the change of the lifestyle"
+    "Expenses are more dedicated to medical care than to interventions centered on the change of the lifestyle",
+    "The physical environment can also promote health and well-being"
    ],
    "answers": [
-    0,
     2,
+    3,
     4
    ],
    "multi": true,
    "why": "The lecture's Dever (1976) figure cannot be read, so these are the standard published Dever values, not read from the slide: about 43% of mortality was attributed to lifestyle and only about 11% to the health care system, yet about 90% of spending went to health care. The contributions are unequal: the CIAR 2012 chart gives socio-economic factors about 50%, health care up to 25%, genetics 15% and the environment 10%. The physical environment can also promote health and well-being.",
    "notes": [
-    "",
+    "The contributions are unequal: socio-economic factors about 50%, health care up to 25%, genetics 15% and environment 10% in the CIAR 2012 chart.",
     "Genetics contributes about 15% in the CIAR 2012 chart, far behind socio-economic factors at about 50%.",
     "",
-    "The contributions are unequal: socio-economic factors about 50%, health care up to 25%, genetics 15% and environment 10% in the CIAR 2012 chart.",
+    "",
     ""
    ],
    "miss": [
-    null,
+    "equal-contributions",
     "genetics-dominant",
     null,
-    "equal-contributions",
+    null,
     null
    ],
    "tags": [
@@ -2173,30 +2173,30 @@ SINA.lectures["pubhealth1-determinants"] = {
    "q": "Regarding the interaction between the different determinants of health",
    "options": [
     "Structural determinants include governance economic social and public policies and also the social and cultural values",
-    "Social capital refers to the extent of connectedness and solidarity among groups in society",
     "Intermediary determinants include quality of housing, financial means to buy healthy food clothing or other requirements for healthy living and work environment",
     "Structural determinants can lead to the unequal distribution of material and monetary resources",
+    "Social capital refers to the extent of connectedness and solidarity among groups in society",
     "Lifestyle is a structural determinant of health"
    ],
    "answers": [
     0,
-    2,
-    3
+    1,
+    2
    ],
    "multi": true,
    "why": "The lecture's Solar and Irwin figure cannot be read, so this follows the published WHO framework (Solar and Irwin) and the exam's correction. Structural determinants are the socio-economic and political context: governance, economic, social and public policies, and cultural and social values. They create social position and an unequal distribution of material and monetary resources. They act through intermediary determinants: material circumstances such as housing, the means to buy food and clothing and the work environment, psychosocial factors, behaviours and biological factors, and the health system. Lifestyle is therefore intermediary, not structural. The correction does not count the social capital statement: the extent of connectedness and solidarity among groups is the usual definition of social cohesion, while social capital is the resources people draw from their networks, such as trust and mutual aid. The key first given here counted that statement, and that was wrong.",
    "notes": [
     "",
+    "",
+    "",
     "Connectedness and solidarity among groups is the usual definition of social cohesion; social capital is the resources, such as trust and mutual aid, that people draw from their networks. The correction does not count this statement.",
-    "",
-    "",
     "Lifestyle and behaviours are intermediary determinants, shaped by the structural context, not structural determinants."
    ],
    "miss": [
     null,
+    null,
+    null,
     "social-capital-vs-cohesion",
-    null,
-    null,
     "lifestyle-as-structural"
    ],
    "tags": [
@@ -2215,17 +2215,17 @@ SINA.lectures["pubhealth1-determinants"] = {
    "q": "The lecture classifies determinants of health using three core questions about individuals. Which set is it?",
    "options": [
     "Who they are, what they do, in which conditions",
-    "What they eat, how they move, whom they meet",
     "Who they are, where they live, what they earn",
-    "What they inherit, what they choose, who treats them"
+    "What they inherit, what they choose, who treats them",
+    "What they eat, how they move, whom they meet"
    ],
    "answer": 0,
    "why": "Determinants can be sorted by three core questions about individuals: who they are, covering age, sex and genes; what they do, covering behaviours; and in which conditions they live.",
    "notes": [
     "",
-    "Eating, moving and social contact are all parts of behaviour and living conditions; they do not form the lecture's three questions.",
     "Where people live and what they earn are both conditions; the set leaves out behaviour entirely.",
-    "Treatment is one condition among many; the lecture's three questions are who they are, what they do and in which conditions."
+    "Treatment is one condition among many; the lecture's three questions are who they are, what they do and in which conditions.",
+    "Eating, moving and social contact are all parts of behaviour and living conditions; they do not form the lecture's three questions."
    ],
    "miss": [
     null,
@@ -2251,23 +2251,23 @@ SINA.lectures["pubhealth1-determinants"] = {
    "q": "A 40-year-old man's mother had a heart attack at 60 and his father had one at 62. How does this family history affect his coronary risk?",
    "options": [
     "His father's history raises his risk; his mother's does not",
-    "Neither parent's history raises his risk",
     "Both parents' histories raise his risk",
-    "His mother's history raises his risk; his father's does not"
+    "His mother's history raises his risk; his father's does not",
+    "Neither parent's history raises his risk"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "A person is at increased risk of coronary heart disease if the father had a heart attack before 55 or the mother before 65. The mother at 60 is under her threshold; the father at 62 is over his.",
    "notes": [
     "The father's threshold is 55: a heart attack at 62 is past it, while the mother's at 60 is under her threshold of 65.",
-    "The mother's heart attack at 60 is before her threshold of 65, so it counts.",
     "Only the mother qualifies: the father's heart attack at 62 is past his threshold of 55.",
-    ""
+    "",
+    "The mother's heart attack at 60 is before her threshold of 65, so it counts."
    ],
    "miss": [
     "family-history-thresholds-swapped",
     "family-history-thresholds",
-    "family-history-thresholds",
-    null
+    null,
+    "family-history-thresholds"
    ],
    "tags": [
     "family history - father 55, mother 65"
@@ -2286,17 +2286,17 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "How much weekly physical activity does the lecture advise to lower heart disease risk?",
    "options": [
-    "At least 30 minutes of moderate-to-vigorous activity",
-    "At least 150 minutes of moderate-to-vigorous activity",
     "At least 15 minutes of high-intensity interval training",
+    "At least 150 minutes of moderate-to-vigorous activity",
+    "At least 30 minutes of moderate-to-vigorous activity",
     "At least 600 minutes of light activity"
    ],
    "answer": 1,
    "why": "A low level of physical activity is associated with a high risk of heart disease and death; the lecture advises at least 150 minutes per week of moderate-to-vigorous intensity activity, after discussing it with a doctor in people with heart disease.",
    "notes": [
-    "30 minutes is closer to a daily amount; the weekly target is at least 150 minutes.",
-    "",
     "15 minutes a week of any intensity is far below the target of at least 150 minutes.",
+    "",
+    "30 minutes is closer to a daily amount; the weekly target is at least 150 minutes.",
     "The target is at least 150 minutes a week, and at moderate-to-vigorous intensity, not light."
    ],
    "miss": [
@@ -2333,7 +2333,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "notes": [
     "Not at the arrow; this is who they are: age, sex, genes, ethnicity.",
     "Not at the arrow; this is education, housing, work, food.",
-    "Not at the arrow; this is the wider environment, economy, culture and policy.",
+    "Not at the arrow; this is the economic, cultural and political context.",
     ""
    ],
    "miss": [
@@ -2353,27 +2353,27 @@ SINA.lectures["pubhealth1-determinants"] = {
    "q": "Which of these patients have a blood pressure the lecture links with an increased risk of heart disease?",
    "options": [
     "A woman with diabetes at 125/75 mm Hg",
-    "A man without diabetes at 150/95 mm Hg",
+    "A man without diabetes at 135/85 mm Hg",
     "A woman with diabetes at 135/85 mm Hg",
-    "A man without diabetes at 135/85 mm Hg"
+    "A man without diabetes at 150/95 mm Hg"
    ],
    "answers": [
-    1,
-    2
+    2,
+    3
    ],
    "multi": true,
    "why": "Blood pressure above 140/90 mm Hg for most people, or above 130/80 mm Hg for people with diabetes, is associated with an increased risk of heart disease.",
    "notes": [
     "With diabetes the threshold is 130/80 mm Hg, and 125/75 is below it.",
+    "Without diabetes the threshold is 140/90 mm Hg, and 135/85 is below it.",
     "",
-    "",
-    "Without diabetes the threshold is 140/90 mm Hg, and 135/85 is below it."
+    ""
    ],
    "miss": [
     "bp-threshold",
+    "bp-threshold-diabetes-applied",
     null,
-    null,
-    "bp-threshold-diabetes-applied"
+    null
    ],
    "tags": [
     "high blood pressure - 140/90, 130/80 in diabetes"
@@ -2392,24 +2392,24 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "Which of the following is a protective factor rather than a risk factor?",
    "options": [
-    "Oppositional behaviour",
+    "Familial conflict",
     "Social isolation",
-    "Strong coping skills",
-    "Familial conflict"
+    "Oppositional behaviour",
+    "Strong coping skills"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Protective factors are attributes such as skills, strengths or resources that shield people from undesirable health conditions and enhance their capacity to cope. Oppositional behaviour, familial conflict and social isolation are the lecture's examples of risk factors.",
    "notes": [
-    "Oppositional behaviour is listed among the risk factors for mood disorders and maladaptive behaviours.",
+    "Familial conflict is a risk factor for mood disorders and maladaptive behaviours.",
     "Social isolation is a risk factor: it can raise the risk of mood disorders and drug or alcohol use.",
-    "",
-    "Familial conflict is a risk factor for mood disorders and maladaptive behaviours."
+    "Oppositional behaviour is listed among the risk factors for mood disorders and maladaptive behaviours.",
+    ""
    ],
    "miss": [
     "risk-as-protective",
     "risk-as-protective",
-    null,
-    "risk-as-protective"
+    "risk-as-protective",
+    null
    ],
    "tags": [
     "protective factors - examples"
@@ -2429,23 +2429,23 @@ SINA.lectures["pubhealth1-determinants"] = {
    "q": "Attributes such as skills, strengths or resources that shield individuals from the development or worsening of undesirable health conditions are:",
    "options": [
     "Protective factors",
-    "Non-modifiable determinants",
+    "Risk factors",
     "Structural determinants",
-    "Risk factors"
+    "Non-modifiable determinants"
    ],
    "answer": 0,
    "why": "Protective factors are attributes, like skills, strengths or resources, that help shield individuals from the development or worsening of undesirable health conditions and enhance their capacity to cope. Risk factors do the opposite: they contribute to developing or worsening them.",
    "notes": [
     "",
-    "Skills and resources can be built, so they are not non-modifiable like age or sex.",
+    "Risk factors contribute to the development or worsening of undesirable conditions; they do not shield.",
     "Structural determinants are the political and economic context, not personal skills or strengths.",
-    "Risk factors contribute to the development or worsening of undesirable conditions; they do not shield."
+    "Skills and resources can be built, so they are not non-modifiable like age or sex."
    ],
    "miss": [
     null,
-    "protective-as-non-modifiable",
+    "risk-vs-protective",
     "protective-as-structural",
-    "risk-vs-protective"
+    "protective-as-non-modifiable"
    ],
    "tags": [
     "protective factors - definition"
@@ -2466,22 +2466,22 @@ SINA.lectures["pubhealth1-determinants"] = {
    "options": [
     "Vaccination was dropped from public health programmes",
     "Prevention budgets came to exceed spending on medical care",
-    "Genetic screening became the main public health tool",
-    "Individuals were held responsible for their own behaviour"
+    "Individuals were held responsible for their own behaviour",
+    "Genetic screening became the main public health tool"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "The lecture's consequence of that model is the responsibilization of the individual for behaviours such as tobacco, diet, obesity and vaccination, and it asks whether that is fair, since behaviours depend on the conditions people live in.",
    "notes": [
     "Vaccination is one of the behaviours individuals were made responsible for, not something dropped.",
     "Spending stayed mostly on medical care; the consequence the lecture names is the shift of responsibility onto individuals.",
-    "The model pointed at behaviour, not genetics; the consequence was holding individuals responsible for their behaviour.",
-    ""
+    "",
+    "The model pointed at behaviour, not genetics; the consequence was holding individuals responsible for their behaviour."
    ],
    "miss": [
     "responsibilization",
     "responsibilization",
-    "responsibilization",
-    null
+    null,
+    "responsibilization"
    ],
    "tags": [
     "responsibilization of the individual"
@@ -2500,24 +2500,24 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "Quality of housing, access to transportation, availability of healthy foods and local crime belong to which social determinant domain?",
    "options": [
-    "Individual lifestyle factors",
     "Education and childhood experiences",
-    "Neighbourhood and built environment",
-    "Social and community support"
+    "Social and community support",
+    "Individual lifestyle factors",
+    "Neighbourhood and built environment"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "The neighbourhood and built environment domain covers quality of housing, access to transportation, availability of healthy foods, air and water quality, and neighbourhood crime and violence; the physical environment can also promote health and well-being.",
    "notes": [
-    "Lifestyle factors are personal behaviours such as smoking or diet, not features of the place people live.",
     "Education and childhood experiences cover schooling, family income, disability and discrimination in childhood.",
-    "",
-    "Social and community support is about relationships with family, friends, co-workers and community members."
+    "Social and community support is about relationships with family, friends, co-workers and community members.",
+    "Lifestyle factors are personal behaviours such as smoking or diet, not features of the place people live.",
+    ""
    ],
    "miss": [
-    "environment-as-lifestyle",
     "sdh-domain-confusion",
-    null,
-    "sdh-domain-confusion"
+    "sdh-domain-confusion",
+    "environment-as-lifestyle",
+    null
    ],
    "tags": [
     "SDH - neighbourhood and built environment"
@@ -2536,27 +2536,27 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "Which statements match the lecture's account of modifiable cardiovascular risk factors?",
    "options": [
-    "Stress is listed among the non-modifiable risk factors for heart disease",
     "Overweight or obesity accounts for about 1 in 2 premature deaths in Canadian adults aged 20 to 64",
-    "Smoking plays a role in the build-up of plaque on the inner lining of the arteries",
-    "Poor nutrition means a high intake of saturated fats with a low intake of fruits and vegetables"
+    "Poor nutrition means a high intake of saturated fats with a low intake of fruits and vegetables",
+    "Stress is listed among the non-modifiable risk factors for heart disease",
+    "Smoking plays a role in the build-up of plaque on the inner lining of the arteries"
    ],
    "answers": [
-    2,
+    1,
     3
    ],
    "multi": true,
    "why": "Smoking contributes to plaque build-up in the arteries, decreased oxygen supply to the blood and elevated blood pressure; poor nutrition is a high intake of saturated fats with few fruits and vegetables; overweight or obesity is directly behind about 1 in 10 premature deaths in Canadian adults aged 20 to 64; stress is a modifiable factor.",
    "notes": [
-    "Stress sits with the modifiable factors, alongside diabetes and excessive alcohol.",
     "The figure is about 1 in 10 premature deaths among Canadian adults aged 20 to 64, not 1 in 2.",
     "",
+    "Stress sits with the modifiable factors, alongside diabetes and excessive alcohol.",
     ""
    ],
    "miss": [
-    "stress-non-modifiable",
     "obesity-figure",
     null,
+    "stress-non-modifiable",
     null
    ],
    "tags": [
@@ -2581,28 +2581,28 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "Which of these people drink more alcohol than the weekly limit given in the lecture?",
    "options": [
-    "A woman who has 12 drinks a week",
-    "A woman who has 8 drinks a week",
+    "A man who has 18 drinks a week",
     "A man who has 12 drinks a week",
-    "A man who has 18 drinks a week"
+    "A woman who has 12 drinks a week",
+    "A woman who has 8 drinks a week"
    ],
    "answers": [
     0,
-    3
+    2
    ],
    "multi": true,
    "why": "Heavy drinking can increase the risk of heart disease; the lecture's source advises no more than 10 drinks per week for a woman and 15 for a man.",
    "notes": [
     "",
-    "8 drinks a week is under the woman's limit of 10.",
     "12 drinks a week is under the man's limit of 15.",
-    ""
+    "",
+    "8 drinks a week is under the woman's limit of 10."
    ],
    "miss": [
     null,
-    "alcohol-limits",
     "alcohol-limits-swapped",
-    null
+    null,
+    "alcohol-limits"
    ],
    "tags": [
     "alcohol - 10 drinks women, 15 men per week"
@@ -2625,7 +2625,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "notes": [
     "",
     "Not at the arrow; this is what they do: smoking, diet, physical activity, alcohol.",
-    "Not at the arrow; this is the wider environment, economy, culture and policy.",
+    "Not at the arrow; this is the economic, cultural and political context.",
     "Not at the arrow; this is education, housing, work, food."
    ],
    "miss": [
@@ -2644,26 +2644,26 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "Which groups were at higher risk of developing serious illness from COVID-19?",
    "options": [
+    "People with underlying medical problems",
     "School-age children",
-    "Older people",
     "Young adults",
-    "People with underlying medical problems"
+    "Older people"
    ],
    "answers": [
-    1,
+    0,
     3
    ],
    "multi": true,
    "why": "The lecture's COVID-19 example of determinants: old age, a non-modifiable factor, and underlying medical problems put people at higher risk of serious illness. Such groups are where prevention is targeted.",
    "notes": [
-    "School-age children were not a higher-risk group; risk concentrated in older people and those with underlying medical problems.",
     "",
+    "School-age children were not a higher-risk group; risk concentrated in older people and those with underlying medical problems.",
     "Young adults were not a higher-risk group; the higher-risk groups were older people and those with underlying medical problems.",
     ""
    ],
    "miss": [
-    "covid-risk-groups",
     null,
+    "covid-risk-groups",
     "covid-risk-groups",
     null
    ],
@@ -2677,22 +2677,22 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "On which levels does the lecture say determinants of health are distributed?",
    "options": [
-    "Individual, social and environmental",
     "Local, regional and global",
-    "Cellular, organ and individual",
-    "Family, school, workplace and community"
+    "Individual, social and environmental",
+    "Family, school, workplace and community",
+    "Cellular, organ and individual"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Determinants of health are modifiable or not, protective or risk factors, and they vary in distribution on multiple levels: individual, social and environmental.",
    "notes": [
-    "",
     "These are geographic scales; the lecture's levels are individual, social and environmental.",
-    "These are biological levels of organisation, not the levels at which determinants are distributed.",
-    "These are settings and groups within the social level; the lecture's levels are individual, social and environmental."
+    "",
+    "These are settings and groups within the social level; the lecture's levels are individual, social and environmental.",
+    "These are biological levels of organisation, not the levels at which determinants are distributed."
    ],
    "miss": [
-    null,
     "determinant-levels",
+    null,
     "determinant-levels",
     "determinant-levels"
    ],
@@ -2713,24 +2713,24 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "In the four-field model, which field covers aspects of the physical and social surroundings over which the individual has little or no control?",
    "options": [
-    "Human biology",
     "Environment",
+    "Lifestyle",
     "Health organizations",
-    "Lifestyle"
+    "Human biology"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Environment is the field of physical and social conditions over which the individual has little or no control. Lifestyle is personal decisions and risks the individual controls; human biology results from organic make-up; health organizations are the arrangements for providing services.",
    "notes": [
-    "Human biology covers aspects of physical and mental health that result from organic make-up.",
     "",
+    "Lifestyle is the field of personal decisions and risks over which the individual does have control.",
     "Health organizations are the institutional arrangements governing the provision of health services, their access and quality.",
-    "Lifestyle is the field of personal decisions and risks over which the individual does have control."
+    "Human biology covers aspects of physical and mental health that result from organic make-up."
    ],
    "miss": [
-    "four-fields-confusion",
     null,
+    "four-fields-lifestyle-control",
     "four-fields-confusion",
-    "four-fields-lifestyle-control"
+    "four-fields-confusion"
    ],
    "tags": [
     "four fields - environment"
@@ -2742,17 +2742,17 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "A town's only clinic has long waiting lists and poor-quality care. In the four-field model, this belongs to:",
    "options": [
+    "Human biology",
     "Environment",
     "Lifestyle",
-    "Human biology",
     "Health organizations"
    ],
    "answer": 3,
    "why": "The health organizations field is the institutional arrangements governing the provision of health services: their access and quality. Waiting lists are a matter of access, poor care a matter of quality.",
    "notes": [
+    "Human biology covers health that results from a person's organic make-up.",
     "Environment covers physical and social surroundings outside the person's control, not how services are organised.",
     "Lifestyle covers personal decisions and risks the individual controls, not the services on offer.",
-    "Human biology covers health that results from a person's organic make-up.",
     ""
    ],
    "miss": [
@@ -2772,23 +2772,23 @@ SINA.lectures["pubhealth1-determinants"] = {
    "q": "According to the Canadian Institute of Advanced Research, 2012, which group of determinants contributes most to health?",
    "options": [
     "Genetics",
-    "The health care system",
+    "Environmental factors",
     "Socio-economic factors",
-    "Environmental factors"
+    "The health care system"
    ],
    "answer": 2,
    "why": "The CIAR 2012 estimate: socio-economic factors about 50%, health care up to 25%, genetics 15% and environmental factors 10%.",
    "notes": [
     "Genetics contributes about 15%.",
-    "Health care contributes up to 25%, half of the socio-economic share.",
+    "Environmental factors contribute about 10%, the smallest share.",
     "",
-    "Environmental factors contribute about 10%, the smallest share."
+    "Health care contributes up to 25%, half of the socio-economic share."
    ],
    "miss": [
     "genetics-dominant",
-    "health-care-dominant",
+    "environment-dominant",
     null,
-    "environment-dominant"
+    "health-care-dominant"
    ],
    "tags": [
     "weight of determinants - CIAR 2012"
@@ -2801,16 +2801,16 @@ SINA.lectures["pubhealth1-determinants"] = {
    "q": "The lecture's charts for England, 2015-2017, compare male and female healthy life expectancy and years lived in poorer health across:",
    "options": [
     "National deprivation deciles",
-    "Ethnic groups",
     "Regions of residence in England",
+    "Ethnic groups",
     "Occupational social classes"
    ],
    "answer": 0,
    "why": "These charts set healthy life expectancy and years lived in poorer health against national deprivation deciles, from the most to the least deprived tenth, to show the social gradient in health; social class is used in the Sweden versus England and Wales mortality chart.",
    "notes": [
     "",
-    "The England 2015-2017 charts group people by deprivation decile, not by ethnicity.",
     "The grouping is by deprivation decile, from 1, most deprived, to 10, least deprived.",
+    "The England 2015-2017 charts group people by deprivation decile, not by ethnicity.",
     "Social class is the grouping of the Sweden versus England and Wales mortality chart for men aged 20 to 64."
    ],
    "miss": [
@@ -2829,18 +2829,18 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "What lies at the centre of the Dahlgren and Whitehead model of determinants?",
    "options": [
-    "Health care services",
-    "Age, sex and constitutional factors",
     "Individual lifestyle factors",
-    "Social and community networks"
+    "Age, sex and constitutional factors",
+    "Social and community networks",
+    "Health care services"
    ],
    "answer": 1,
    "why": "The Dahlgren and Whitehead model, 1993, places age, sex and constitutional factors at the centre, surrounded by individual lifestyle factors, social and community networks, living and working conditions, and general socio-economic, cultural and environmental conditions.",
    "notes": [
-    "Health care services sit in the living and working conditions layer.",
-    "",
     "Individual lifestyle factors form the first layer around the centre.",
-    "Social and community networks form the second layer, outside lifestyle."
+    "",
+    "Social and community networks form the second layer, outside lifestyle.",
+    "Health care services sit in the living and working conditions layer."
    ],
    "miss": [
     "dahlgren-layers",
@@ -2876,7 +2876,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "notes": [
     "Not at the arrow; this is the support people get from family and community.",
     "",
-    "Not at the arrow; this is the wider environment, economy, culture and policy.",
+    "Not at the arrow; this is the economic, cultural and political context.",
     "Not at the arrow; this is what they do: smoking, diet, physical activity, alcohol."
    ],
    "miss": [
@@ -2895,28 +2895,28 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "Which items does the Dahlgren and Whitehead model place among living and working conditions?",
    "options": [
-    "Water and sanitation",
-    "Individual lifestyle factors",
+    "Education",
     "Health care services",
-    "Education"
+    "Individual lifestyle factors",
+    "Water and sanitation"
    ],
    "answers": [
     0,
-    2,
+    1,
     3
    ],
    "multi": true,
    "why": "Living and working conditions in the Dahlgren and Whitehead model are agriculture and food production, education, work, unemployment, water and sanitation, health care services and housing.",
    "notes": [
     "",
-    "Individual lifestyle factors are their own layer, just around the centre, inside social and community networks.",
     "",
+    "Individual lifestyle factors are their own layer, just around the centre, inside social and community networks.",
     ""
    ],
    "miss": [
     null,
-    "lifestyle-as-living-conditions",
     null,
+    "lifestyle-as-living-conditions",
     null
    ],
    "tags": [
@@ -2936,17 +2936,17 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "In the Dahlgren and Whitehead model, which order runs from the inner layers outward?",
    "options": [
-    "Community networks, then lifestyle factors, then living and working conditions, then general conditions",
     "Living and working conditions, then lifestyle factors, then community networks, then general conditions",
     "Lifestyle factors, then living and working conditions, then community networks, then general conditions",
+    "Community networks, then lifestyle factors, then living and working conditions, then general conditions",
     "Lifestyle factors, then community networks, then living and working conditions, then general conditions"
    ],
    "answer": 3,
    "why": "From the centre outward: age, sex and constitutional factors; individual lifestyle factors; social and community networks; living and working conditions; general socio-economic, cultural and environmental conditions.",
    "notes": [
-    "Lifestyle factors come first, closest to the person; community networks surround them.",
     "Living and working conditions are the third layer, outside lifestyle and community networks.",
     "Community networks lie inside living and working conditions, not outside them.",
+    "Lifestyle factors come first, closest to the person; community networks surround them.",
     ""
    ],
    "miss": [
@@ -2973,27 +2973,27 @@ SINA.lectures["pubhealth1-determinants"] = {
    "q": "Which statements about social determinants of health match the lecture?",
    "options": [
     "Communities that promote participation and interaction tend to have worse health",
-    "Social support matters for health only in the places where people work",
     "The stress of living in poverty can affect children's brain development",
-    "People with higher levels of education are more likely to be healthier and live longer"
+    "People with higher levels of education are more likely to be healthier and live longer",
+    "Social support matters for health only in the places where people work"
    ],
    "answers": [
-    2,
-    3
+    1,
+    2
    ],
    "multi": true,
    "why": "More education goes with better health and a longer life; children from low-income families, with disabilities or facing discrimination are more likely to develop heart disease, diabetes and depression, and poverty stress can affect brain development. Social support matters where people live, work, learn and play, and participating communities are healthier.",
    "notes": [
     "Communities that promote participation and interaction are in better health, not worse.",
-    "Support matters in all the places where people live, work, learn and play, not only at work.",
     "",
-    ""
+    "",
+    "Support matters in all the places where people live, work, learn and play, not only at work."
    ],
    "miss": [
     "participation-harmful",
-    "social-support-settings",
     null,
-    null
+    null,
+    "social-support-settings"
    ],
    "tags": [
     "SDH - education and childhood",
@@ -3011,55 +3011,55 @@ SINA.lectures["pubhealth1-determinants"] = {
    "followUps": {}
   },
   {
-   "q": "In the lecture's series of images about watching a game over a fence, individuals receive different supports so that all of them can have equal access to the game. This illustrates:",
+   "q": "The lecture asks students to trace the chain of determinants of smoking from the individual level to the most strategic level. Which determinant sits at the most strategic level?",
    "options": [
-    "Equity",
-    "Equality",
-    "Social capital",
-    "Removal of the systemic barrier"
+    "Friends and co-workers who smoke",
+    "A smoker's own daily habit",
+    "Laws on tobacco taxes and advertising",
+    "Shops near home that sell cigarettes"
    ],
-   "answer": 0,
-   "why": "Equality gives everyone the same support; equity gives each person the support they need so that all have equal access; removing the systemic barrier addresses the cause of the inequity so that no support is needed.",
+   "answer": 2,
+   "why": "In the Dahlgren and Whitehead layers, the chain runs from the individual's lifestyle, through social and community networks and living and working conditions, out to the general socio-economic, cultural and environmental conditions. Tobacco taxes and advertising laws are public policy, the outermost and most strategic level, where one decision reaches the whole population.",
    "notes": [
+    "Smoking friends and co-workers belong to social and community networks, a middle layer.",
+    "A personal habit is an individual lifestyle factor, the innermost level of the chain.",
     "",
-    "Equality gives everyone the same support, whatever their needs.",
-    "Social capital is the trust and mutual aid people draw from their networks, not the allocation of supports.",
-    "Removing the systemic barrier means nobody needs a support at all, which is the third image."
+    "Easy access to cigarettes where people live is part of living conditions, not the policy level that shapes them."
    ],
    "miss": [
+    "strategic-vs-networks",
+    "strategic-vs-individual",
     null,
-    "equality-vs-equity",
-    "equity-vs-social-capital",
-    "equity-vs-barrier-removal"
+    "strategic-vs-living-conditions"
    ],
    "tags": [
-    "equality vs equity"
+    "chain of determinants - individual to strategic level"
    ],
-   "level": "understanding",
+   "level": "application",
    "sec": "s3",
    "followUps": {}
   },
   {
    "q": "In the third equality-versus-equity image, all three people see the game without any supports. Why?",
    "options": [
-    "Everyone received the same support",
-    "The tallest person gave up their own place",
     "The cause of the inequity was addressed",
-    "Each received the support they needed"
+    "Each received the support they needed",
+    "The tallest person gave up their own place",
+    "Everyone received the same support"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "In the third image the systemic barrier has been removed: the cause of the inequity was addressed, so nobody needs supports or accommodations.",
    "notes": [
-    "The same support for everyone describes equality, the first image.",
-    "No one gives anything up; the barrier itself is removed.",
     "",
-    "Supports tailored to need describe equity, the second image, where supports are still used."
+    "Supports tailored to need describe equity, the second image, where supports are still used.",
+    "No one gives anything up; the barrier itself is removed.",
+    "The same support for everyone describes equality, the first image."
    ],
    "miss": [
-    "equality-vs-barrier-removal",
-    "barrier-removal",
     null,
-    "equity-vs-barrier-removal"
+    "equity-vs-barrier-removal",
+    "barrier-removal",
+    "equality-vs-barrier-removal"
    ],
    "tags": [
     "systemic barrier removal"
@@ -3071,28 +3071,28 @@ SINA.lectures["pubhealth1-determinants"] = {
   {
    "q": "What does the lecture's conclusion call for?",
    "options": [
-    "New approaches such as health promotion",
-    "Participation of all sectors in public health policies and interventions",
     "Leaving public health policies to the health sector alone",
-    "Awareness in all sectors that health is a capital resource in society"
+    "Awareness in all sectors that health is a capital resource in society",
+    "Participation of all sectors in public health policies and interventions",
+    "New approaches such as health promotion"
    ],
    "answers": [
-    0,
     1,
+    2,
     3
    ],
    "multi": true,
    "why": "The conclusion sets out a new way to consider public health: health promotion approaches, awareness across all sectors that health is a capital resource, and the participation of all sectors in public health policies and interventions.",
    "notes": [
-    "",
-    "",
     "The conclusion asks all sectors to take part, not the health sector alone.",
+    "",
+    "",
     ""
    ],
    "miss": [
-    null,
-    null,
     "health-sector-only",
+    null,
+    null,
     null
    ],
    "tags": [
@@ -3112,7 +3112,7 @@ SINA.lectures["pubhealth1-determinants"] = {
     "Living and working conditions"
    ],
    "answer": 0,
-   "why": "The arrow points to: Structural determinants. Environment (air, water, climate), economic, cultural and political context.",
+   "why": "The arrow points to: Structural determinants. The economic, cultural and political context: governance, policies and societal values.",
    "notes": [
     "",
     "Not at the arrow; this is the health of individuals and communities, at the centre.",
@@ -3209,7 +3209,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "type": "image",
    "target": "env",
    "front": "What is at the arrow, and why does it matter?",
-   "back": "Structural determinants. Environment (air, water, climate), economic, cultural and political context."
+   "back": "The arrow points to: Structural determinants. The economic, cultural and political context: governance, policies and societal values."
   },
   {
    "id": "img-health",
@@ -5045,7 +5045,7 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "id": "s0",
    "title": "Health indicators: definition, uses and domains",
-   "html": "<p>A <strong>health indicator</strong> is a <strong>quantitative measure</strong> (a variable) that reflects a health condition, trend or factor in a <strong>population</strong>. It describes how healthy a population is at a given time, shows changes over time and assesses how well programmes or policies perform; e.g. the number of new cases of a disease (incidence) or the proportion of children immunised.</p><p>Collected and used regularly, indicators: (1) <strong>monitor the health status</strong> of populations (who is dying, from what, who is ill); (2) give <strong>evidence for planning and resource allocation</strong> (a region with high infant mortality can be targeted); (3) <strong>evaluate policies and programmes</strong> (did incidence fall, did coverage improve?); (4) allow <strong>comparison across time and place</strong>. They describe and monitor; they neither diagnose individuals nor prove causation.</p><table><tr><th>Domain (WHO 100 core indicators)</th><th>Examples</th></tr><tr><td><strong>Health status</strong></td><td>Life expectancy at birth; malaria mortality rate</td></tr><tr><td><strong>Risk factors</strong></td><td>Children under 5 who are stunted; population using safely managed sanitation</td></tr><tr><td><strong>Service coverage</strong></td><td>Antenatal coverage; tuberculosis case detection rate</td></tr><tr><td><strong>Health systems</strong></td><td>Hospital bed density; current health expenditure as % of GDP</td></tr></table><p>Beyond the slides, for past-exam items: <strong>resource</strong> indicators count inputs (doctors per 1,000 inhabitants); <strong>quality-of-care</strong> indicators measure what happens to patients because of care (nosocomial infections, post-surgery complications, hospital readmissions); <strong>outcome</strong> indicators measure health results (under-five mortality, years lived with disability). Maternal mortality is expressed per 100,000 live births. Slide 2 promises five characteristics of good indicators that the deck never lists.</p>"
+   "html": "<p>A <strong>health indicator</strong> is a <strong>quantitative measure</strong> (a variable) that reflects a health condition, trend or factor in a <strong>population</strong>. It describes how healthy a population is at a given time, shows changes over time and assesses how well programmes or policies perform; e.g. the number of new cases of a disease (incidence) or the proportion of children immunised.</p><p>Collected and used regularly, indicators: (1) <strong>monitor the health status</strong> of populations (who is dying, from what, who is ill); (2) give <strong>evidence for planning and resource allocation</strong> (a region with high infant mortality can be targeted); (3) <strong>evaluate policies and programmes</strong> (did incidence fall, did coverage improve?); (4) allow <strong>comparison across time and place</strong>. They describe and monitor; they neither diagnose individuals nor prove causation.</p><table><tr><th>Domain (WHO 100 core indicators)</th><th>Examples</th></tr><tr><td><strong>Health status</strong></td><td>Life expectancy at birth; malaria mortality rate</td></tr><tr><td><strong>Risk factors</strong></td><td>Children under 5 who are stunted; population using safely managed sanitation</td></tr><tr><td><strong>Service coverage</strong></td><td>Antenatal coverage; tuberculosis case detection rate</td></tr><tr><td><strong>Health systems</strong></td><td>Hospital bed density; current health expenditure as % of GDP</td></tr></table><p>Beyond the slides, for past-exam items: <strong>resource</strong> indicators count inputs (doctors per 1,000 inhabitants); <strong>quality-of-care</strong> indicators measure what happens to patients because of care (nosocomial infections, post-surgery complications, hospital readmissions); <strong>outcome</strong> indicators measure health results (under-five mortality, maternal mortality, years lived with disability). Maternal mortality is expressed per 100,000 live births; the exam wrote \"per 100,000 still birth\" and still counts that statement as an outcome indicator. The exam treats quality of care as an output of the health system, not an outcome. Slide 2 promises five characteristics of good indicators that the deck never lists.</p>"
   },
   {
    "id": "s1",
@@ -5261,25 +5261,25 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "Health system effectiveness (outcomes) can be measured by the following indicators:",
    "options": [
+    "Number of doctors per 1000 inhabitants",
     "Under five Infant mortality",
-    "Years lived with disability, YLD",
-    "Hospital Readmission rates",
     "Maternal deaths per 100,000 still birth",
-    "Number of doctors per 1000 inhabitants"
+    "Hospital Readmission rates",
+    "Years lived with disability, YLD"
    ],
    "answers": [
-    0,
     1,
-    3
+    2,
+    4
    ],
    "multi": true,
    "why": "The slides do not classify outcome versus quality indicators; this item follows the exam's correction. Outcome indicators measure the health results of the system: mortality, such as under-five and maternal mortality, and disability, measured by the YLD, one part of the DALY. Doctors per 1,000 inhabitants is a resource input, like hospital bed density in the slides' health systems domain. Readmission rates measure quality of care, which the same exam lists among the outputs of a health system, not its outcomes. The maternal deaths statement is written per 100,000 still births: the standard denominator is 100,000 live births, but the correction counts the statement as right, since maternal mortality is an outcome. The key first given here left it out, and that was wrong.",
    "notes": [
+    "Doctors per 1,000 inhabitants measure health system resources, an input like hospital bed density.",
     "",
     "",
     "Readmission rates measure the quality of care, an output of the health system, not a health outcome.",
-    "",
-    "Doctors per 1,000 inhabitants measure health system resources, an input like hospital bed density."
+    ""
    ],
    "tags": [
     "health system - outcome indicators"
@@ -5287,11 +5287,11 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "understanding",
    "sec": "s0",
    "miss": [
+    "resources-as-outcome",
     null,
     null,
     "readmission-as-outcome",
-    null,
-    "resources-as-outcome"
+    null
    ],
    "origin": {
     "kind": "past",
@@ -5303,24 +5303,24 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "Quality of care can be measured by the following indicators",
    "options": [
-    "Rate of post-surgery complications",
     "Hospital Readmission rate",
     "Rate of nosocomial infections",
     "Number of doctors per 1000 inhabitants",
+    "Rate of post-surgery complications",
     "None of above"
    ],
    "answers": [
     0,
     1,
-    2
+    3
    ],
    "multi": true,
    "why": "The slides do not list quality-of-care indicators; this item uses the standard framework. Quality-of-care indicators measure what happens to patients because of the care they receive: readmissions, hospital-acquired infections and complications after surgery. The number of doctors per inhabitant measures resources available, not the quality of what is delivered.",
    "notes": [
     "",
     "",
-    "",
     "Doctors per 1,000 inhabitants is a resource or density indicator of the health system, like hospital bed density.",
+    "",
     "Three of the indicators listed do measure quality of care."
    ],
    "tags": [
@@ -5331,8 +5331,8 @@ SINA.lectures["pubhealth1-indicators"] = {
    "miss": [
     null,
     null,
-    null,
     "density-as-quality",
+    null,
     "none-of-above"
    ],
    "origin": {
@@ -5345,18 +5345,18 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "A health indicator is:",
    "options": [
-    "A treatment target that a doctor sets for one patient's future health status",
     "A quantitative measure reflecting a health condition or trend in a population",
     "An expert's qualitative opinion on the overall health of a whole population",
-    "A clinical sign used to establish a health diagnosis in one individual patient"
+    "A clinical sign used to establish a health diagnosis in one individual patient",
+    "A treatment target that a doctor sets for one patient's future health status"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "A health indicator is a quantitative measure, a variable, that reflects a health condition, trend or factor in a population. It describes how healthy a population is, shows changes over time and assesses how programmes or policies perform; for example incidence or the proportion of children immunised.",
    "notes": [
-    "A treatment target concerns one patient's care, not population health.",
     "",
     "Indicators are quantitative measures, not qualitative opinions.",
-    "Indicators describe populations, not the diagnosis of an individual."
+    "Indicators describe populations, not the diagnosis of an individual.",
+    "A treatment target concerns one patient's care, not population health."
    ],
    "tags": [
     "health indicator - definition"
@@ -5364,10 +5364,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "recall",
    "sec": "s0",
    "miss": [
-    "indicator-treatment",
     null,
     "indicator-qualitative",
-    "indicator-individual"
+    "indicator-individual",
+    "indicator-treatment"
    ],
    "slides": [
     {
@@ -5381,26 +5381,26 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "Collected and used regularly, health indicators allow us to:",
    "options": [
-    "Prove that an exposure causes a disease",
-    "Evaluate policies and programmes",
+    "Monitor the health status of populations",
     "Provide evidence for planning and resource allocation",
+    "Evaluate policies and programmes",
     "Compare health across time and place",
-    "Monitor the health status of populations"
+    "Prove that an exposure causes a disease"
    ],
    "answers": [
+    0,
     1,
     2,
-    3,
-    4
+    3
    ],
    "multi": true,
    "why": "Indicators monitor who is ill and dying and from what, give evidence for planning and allocating resources, for example targeting a region with high infant mortality, evaluate whether policies and programmes worked, and allow comparison across time and place.",
    "notes": [
-    "Indicators describe and monitor populations; proving that an exposure causes a disease needs analytic study designs.",
     "",
     "",
     "",
-    ""
+    "",
+    "Indicators describe and monitor populations; proving that an exposure causes a disease needs analytic study designs."
    ],
    "tags": [
     "health indicators - uses"
@@ -5408,11 +5408,11 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "recall",
    "sec": "s0",
    "miss": [
-    "indicator-proves-causation",
     null,
     null,
     null,
-    null
+    null,
+    "indicator-proves-causation"
    ],
    "slides": [
     {
@@ -5426,24 +5426,24 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "Which indicators belong to the health status domain?",
    "options": [
-    "Hospital bed density",
-    "Malaria mortality rate",
-    "Life expectancy at birth",
+    "Antenatal coverage",
     "Children under 5 who are stunted",
-    "Antenatal coverage"
+    "Life expectancy at birth",
+    "Malaria mortality rate",
+    "Hospital bed density"
    ],
    "answers": [
-    1,
-    2
+    2,
+    3
    ],
    "multi": true,
    "why": "WHO core indicator domains: health status, such as life expectancy at birth and malaria mortality; risk factors, such as stunting under 5 and safely managed sanitation; service coverage, such as antenatal coverage and tuberculosis case detection; health systems, such as hospital bed density and health expenditure as a share of GDP.",
    "notes": [
-    "Bed density measures health system resources: health systems.",
-    "",
-    "",
+    "Antenatal coverage measures use of services: service coverage.",
     "Stunting is listed under risk factors.",
-    "Antenatal coverage measures use of services: service coverage."
+    "",
+    "",
+    "Bed density measures health system resources: health systems."
    ],
    "tags": [
     "indicator domains - health status"
@@ -5451,11 +5451,11 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "understanding",
    "sec": "s0",
    "miss": [
-    "system-as-status",
-    null,
-    null,
+    "coverage-as-status",
     "risk-as-status",
-    "coverage-as-status"
+    null,
+    null,
+    "system-as-status"
    ],
    "slides": [
     {
@@ -5469,18 +5469,18 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "The tuberculosis case detection rate belongs to which indicator domain?",
    "options": [
-    "Service coverage",
-    "Health status",
     "Health systems",
-    "Risk factors"
+    "Risk factors",
+    "Health status",
+    "Service coverage"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Service coverage indicators measure how far services reach the people who need them: antenatal coverage and the tuberculosis case detection rate.",
    "notes": [
-    "",
-    "Health status covers life expectancy and mortality, such as malaria mortality.",
     "Health systems cover resources and spending, such as bed density and health expenditure.",
-    "Risk factors cover stunting and access to safe sanitation."
+    "Risk factors cover stunting and access to safe sanitation.",
+    "Health status covers life expectancy and mortality, such as malaria mortality.",
+    ""
    ],
    "tags": [
     "indicator domains - service coverage"
@@ -5488,10 +5488,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "understanding",
    "sec": "s0",
    "miss": [
-    null,
-    "coverage-as-status",
     "coverage-as-system",
-    "coverage-as-risk"
+    "coverage-as-risk",
+    "coverage-as-status",
+    null
    ],
    "slides": [
     {
@@ -5506,17 +5506,17 @@ SINA.lectures["pubhealth1-indicators"] = {
    "q": "The DALY, disability-adjusted life years, is an example of which type of indicator metric?",
    "options": [
     "A simple count",
-    "A threshold",
     "A ratio of two quantities",
-    "An index or composite measure"
+    "An index or composite measure",
+    "A threshold"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "Indicator metrics are counts, such as the number of providers trained; calculations, percentages, rates and ratios; indices and composite measures, such as an infection-control index or the DALY; and thresholds, presence or absence or a predetermined level.",
    "notes": [
     "A count is a single number, such as providers trained; the DALY combines several components.",
-    "A threshold is presence, absence or a predetermined level or standard.",
     "A ratio divides one quantity by another; the DALY combines several measures into one.",
-    ""
+    "",
+    "A threshold is presence, absence or a predetermined level or standard."
    ],
    "tags": [
     "indicator metrics - composite index"
@@ -5525,9 +5525,9 @@ SINA.lectures["pubhealth1-indicators"] = {
    "sec": "s1",
    "miss": [
     "daly-count",
-    "daly-threshold",
     "daly-ratio",
-    null
+    null,
+    "daly-threshold"
    ],
    "slides": [
     {
@@ -5541,18 +5541,18 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "In a study of smoking and lung cancer, lung cancer is:",
    "options": [
-    "The exposure, an independent variable",
-    "The population at risk",
     "The outcome, a dependent variable",
-    "The person-time of observation"
+    "The person-time of observation",
+    "The exposure, an independent variable",
+    "The population at risk"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "The exposure is the risk factor or potential determinant, the independent variable, such as smoking. The disease is the outcome after exposure, including death or disability, the dependent variable, such as lung cancer.",
    "notes": [
-    "Smoking is the exposure and independent variable here.",
-    "The population at risk is the group who could develop the disease, the denominator.",
     "",
-    "Person-time is the disease-free observation time, a denominator for incidence rates."
+    "Person-time is the disease-free observation time, a denominator for incidence rates.",
+    "Smoking is the exposure and independent variable here.",
+    "The population at risk is the group who could develop the disease, the denominator."
    ],
    "tags": [
     "exposure vs disease - variables"
@@ -5560,10 +5560,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "understanding",
    "sec": "s1",
    "miss": [
-    "outcome-as-exposure",
-    "outcome-as-population",
     null,
-    "outcome-as-person-time"
+    "outcome-as-person-time",
+    "outcome-as-exposure",
+    "outcome-as-population"
    ],
    "slides": [
     {
@@ -5577,18 +5577,18 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "To measure the frequency of carcinoma of the cervix, the denominator should be:",
    "options": [
+    "Everyone who attended a screening clinic",
     "Women at risk of developing the disease",
     "Women who already have the carcinoma",
-    "The whole population, men and women",
-    "Everyone who attended a screening clinic"
+    "The whole population, men and women"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Measures of disease frequency depend on a correct estimate of the population at risk: only people who could develop the disease belong in the denominator, so for cervical carcinoma men, and women who already have the disease, are left out.",
    "notes": [
+    "Screening attenders are a selected group, not the population at risk.",
     "",
     "Existing cases are no longer at risk of becoming new cases.",
-    "Men cannot develop cervical carcinoma, so they are not at risk.",
-    "Screening attenders are a selected group, not the population at risk."
+    "Men cannot develop cervical carcinoma, so they are not at risk."
    ],
    "tags": [
     "population at risk - denominator"
@@ -5596,10 +5596,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "application",
    "sec": "s1",
    "miss": [
+    "at-risk-screened",
     null,
     "at-risk-includes-cases",
-    "at-risk-whole-population",
-    "at-risk-screened"
+    "at-risk-whole-population"
    ],
    "followUps": {}
   },
@@ -5607,17 +5607,17 @@ SINA.lectures["pubhealth1-indicators"] = {
    "q": "Prevalence is best described as a:",
    "options": [
     "Simple count",
-    "Proportion",
     "Rate",
-    "Ratio"
+    "Ratio",
+    "Proportion"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "A proportion is a unitless fraction of a population with an illness or characteristic, such as prevalence. A rate tells how fast disease occurs, with a time specification, such as incidence. A ratio divides one quantity by another, such as male to female.",
    "notes": [
     "A count alone has no denominator; prevalence divides cases by the population.",
-    "",
     "A rate includes time: how fast new cases occur, as incidence does.",
-    "A ratio compares two separate quantities, such as boys to girls."
+    "A ratio compares two separate quantities, such as boys to girls.",
+    ""
    ],
    "tags": [
     "proportion vs rate vs ratio - prevalence"
@@ -5626,9 +5626,9 @@ SINA.lectures["pubhealth1-indicators"] = {
    "sec": "s1",
    "miss": [
     "prevalence-as-count",
-    null,
     "prevalence-as-rate",
-    "prevalence-as-ratio"
+    "prevalence-as-ratio",
+    null
    ],
    "slides": [
     {
@@ -5642,22 +5642,22 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "Which of these measures are ratios?",
    "options": [
-    "New stroke cases per 100,000 person-years",
     "Share of mothers reporting diarrhoea in their child today",
+    "Number of boys compared with number of girls in a class",
     "Waist circumference divided by hip circumference",
-    "Number of boys compared with number of girls in a class"
+    "New stroke cases per 100,000 person-years"
    ],
    "answers": [
-    2,
-    3
+    1,
+    2
    ],
    "multi": true,
    "why": "A ratio divides one quantity by another separate one, written a to b or a:b, such as male to female or waist to hip; 12 boys to 11 girls could be 24 to 22 or 120 to 110. A proportion is a fraction of a population with a characteristic; a rate adds time.",
    "notes": [
-    "This is a rate: new cases over person-time, an incidence rate.",
     "This is a proportion: cases among all mothers questioned, a point prevalence.",
     "",
-    ""
+    "",
+    "This is a rate: new cases over person-time, an incidence rate."
    ],
    "tags": [
     "proportion vs rate vs ratio - ratio examples"
@@ -5665,10 +5665,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "understanding",
    "sec": "s1",
    "miss": [
-    "rate-as-ratio",
     "proportion-as-ratio",
     null,
-    null
+    null,
+    "rate-as-ratio"
    ],
    "slides": [
     {
@@ -5684,16 +5684,16 @@ SINA.lectures["pubhealth1-indicators"] = {
    "options": [
     "3 per 1,000 person-years",
     "15 per 1,000 person-years",
-    "0.75 per 1,000 person-years",
-    "1.5 per 1,000 person-years"
+    "1.5 per 1,000 person-years",
+    "0.75 per 1,000 person-years"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "A rate includes time: 9 / (3,000 × 2 years) = 9 / 6,000 person-years = 0.0015, that is 1.5 cases per 1,000 person-years.",
    "notes": [
     "9 / 3,000 = 3 per 1,000 ignores the two years of follow-up.",
     "A decimal slip: 0.0015 is 1.5, not 15, per 1,000.",
-    "Dividing by the two years twice halves the true value.",
-    ""
+    "",
+    "Dividing by the two years twice halves the true value."
    ],
    "tags": [
     "rate - person-years calculation"
@@ -5703,8 +5703,8 @@ SINA.lectures["pubhealth1-indicators"] = {
    "miss": [
     "rate-ignores-time",
     "rate-decimal-slip",
-    "rate-double-division",
-    null
+    null,
+    "rate-double-division"
    ],
    "slides": [
     {
@@ -5718,18 +5718,18 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "Four disease-free people are followed for up to 5 years. A stays well for 5 years; B develops the disease after 2 years; C is lost to follow-up after 3 years; D stays well for 5 years. The incidence rate is:",
    "options": [
-    "1 case per 4 persons",
-    "2 cases per 15 person-years",
     "1 case per 15 person-years",
-    "1 case per 20 person-years"
+    "2 cases per 15 person-years",
+    "1 case per 20 person-years",
+    "1 case per 4 persons"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Each person contributes disease-free time until the disease develops or follow-up is lost: 5 + 2 + 3 + 5 = 15 person-years. There is 1 onset, so the incidence rate is 1 per 15 person-years.",
    "notes": [
-    "Dividing by persons ignores time: that is a risk, not a rate.",
-    "C was lost to follow-up, not a new case: only B is an onset.",
     "",
-    "Counting 5 years for everyone adds time after B fell ill and after C was lost."
+    "C was lost to follow-up, not a new case: only B is an onset.",
+    "Counting 5 years for everyone adds time after B fell ill and after C was lost.",
+    "Dividing by persons ignores time: that is a risk, not a rate."
    ],
    "tags": [
     "incidence rate - person-time"
@@ -5737,10 +5737,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "application",
    "sec": "s3",
    "miss": [
-    "rate-as-risk",
-    "lost-as-case",
     null,
-    "person-time-full"
+    "lost-as-case",
+    "person-time-full",
+    "rate-as-risk"
    ],
    "slides": [
     {
@@ -5754,18 +5754,18 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "The prevalence of a disease is:",
    "options": [
-    "The frequency of existing cases at a given point in time",
-    "The rate of occurrence of new cases over a given period",
     "The proportion of cases who die within a specified time",
-    "The rate of deaths from all causes in a population"
+    "The rate of deaths from all causes in a population",
+    "The rate of occurrence of new cases over a given period",
+    "The frequency of existing cases at a given point in time"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Incidence is the rate of occurrence of new cases arising in a given period in a specified population; prevalence is the frequency of existing cases in a defined population at a given point in time.",
    "notes": [
-    "",
-    "New cases over a period define incidence.",
     "Deaths among cases define case fatality.",
-    "All-cause deaths over the population define the crude mortality rate."
+    "All-cause deaths over the population define the crude mortality rate.",
+    "New cases over a period define incidence.",
+    ""
    ],
    "tags": [
     "incidence vs prevalence - definition"
@@ -5773,10 +5773,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    null,
-    "prevalence-as-incidence",
     "prevalence-as-case-fatality",
-    "prevalence-as-crude-mortality"
+    "prevalence-as-crude-mortality",
+    "prevalence-as-incidence",
+    null
    ],
    "slides": [
     {
@@ -5790,9 +5790,9 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "Measures of prevalence are especially useful for:",
    "options": [
-    "Assessing the need for preventive action and healthcare",
-    "Measuring how fast new cases arise in a population",
     "Planning health services",
+    "Measuring how fast new cases arise in a population",
+    "Assessing the need for preventive action and healthcare",
     "Conditions whose onset may be gradual"
    ],
    "answers": [
@@ -5824,18 +5824,18 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "When a report gives a prevalence without saying which type, it usually means:",
    "options": [
-    "Annual prevalence",
     "Lifetime prevalence",
-    "Period prevalence",
-    "Point prevalence"
+    "Point prevalence",
+    "Annual prevalence",
+    "Period prevalence"
    ],
-   "answer": 3,
+   "answer": 1,
    "why": "Prevalence comes in two types, point prevalence and period prevalence; when the type is not specified it is usually point prevalence. Annual and lifetime prevalence are kinds of period prevalence.",
    "notes": [
-    "Annual prevalence is a period prevalence over one year.",
     "Lifetime prevalence is a period prevalence and is named as such.",
-    "Period prevalence must be named with its period.",
-    ""
+    "",
+    "Annual prevalence is a period prevalence over one year.",
+    "Period prevalence must be named with its period."
    ],
    "tags": [
     "prevalence - point by default"
@@ -5843,27 +5843,27 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "default-annual",
     "default-lifetime",
-    "default-period",
-    null
+    null,
+    "default-annual",
+    "default-period"
    ],
    "followUps": {}
   },
   {
    "q": "1,000 mothers are asked \"Does your child have diarrhoea today?\" and 80 answer yes. This gives:",
    "options": [
+    "A case fatality of 8%",
     "A period prevalence of 80%",
     "A point prevalence of 8%",
-    "A case fatality of 8%",
     "An incidence of 8%"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "The question refers to one moment, today, so it measures point prevalence: existing cases divided by the people questioned, 80 / 1,000 = 8%.",
    "notes": [
+    "Case fatality counts deaths among diagnosed cases.",
     "The question is about one point in time, and 80 / 1,000 is 8%, not 80%.",
     "",
-    "Case fatality counts deaths among diagnosed cases.",
     "Incidence counts only new cases arising over a period in people at risk."
    ],
    "tags": [
@@ -5872,9 +5872,9 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "application",
    "sec": "s2",
    "miss": [
+    "point-as-case-fatality",
     "point-as-period",
     null,
-    "point-as-case-fatality",
     "point-as-incidence"
    ],
    "slides": [
@@ -5919,17 +5919,17 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "In a survey, people are asked \"Have you ever had asthma?\" The proportion answering yes is:",
    "options": [
+    "A lifetime prevalence",
     "A cumulative incidence",
     "An incidence rate",
-    "A lifetime prevalence",
     "A point prevalence"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Period prevalence is the proportion of a population with the disease over a specified period, such as annual or lifetime prevalence. 'Ever had' covers the whole of life: a lifetime prevalence, about 100 / 1,000 = 10% in the deck's example.",
    "notes": [
+    "",
     "Cumulative incidence follows people free of disease to count new cases.",
     "An incidence rate divides new cases by person-time.",
-    "",
     "Point prevalence refers to a single moment, such as 'today'."
    ],
    "tags": [
@@ -5938,9 +5938,9 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "application",
    "sec": "s2",
    "miss": [
+    null,
     "lifetime-as-incidence",
     "lifetime-as-rate",
-    null,
     "lifetime-as-point"
    ],
    "slides": [
@@ -5955,18 +5955,18 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "During a 3-month term, 150 of the 2,500 students living in residence had influenza at some point. This is:",
    "options": [
-    "A period prevalence of 6%",
-    "An incidence rate of 6 per 100 person-years",
+    "A point prevalence of 6%",
     "A period prevalence of 60%",
-    "A point prevalence of 6%"
+    "An incidence rate of 6 per 100 person-years",
+    "A period prevalence of 6%"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Cases at any time during a defined period divided by the population give a period prevalence: 150 / 2,500 = 0.06 = 6% of students during the term.",
    "notes": [
-    "",
-    "No person-time was measured; the term lasts 3 months, not a year.",
+    "The cases are counted over the whole term, not at one moment.",
     "150 / 2,500 is 0.06, that is 6%, not 60%.",
-    "The cases are counted over the whole term, not at one moment."
+    "No person-time was measured; the term lasts 3 months, not a year.",
+    ""
    ],
    "tags": [
     "period prevalence - calculation"
@@ -5974,10 +5974,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "application",
    "sec": "s2",
    "miss": [
-    null,
-    "prevalence-as-rate",
+    "period-as-point",
     "prevalence-decimal-slip",
-    "period-as-point"
+    "prevalence-as-rate",
+    null
    ],
    "slides": [
     {
@@ -5991,22 +5991,22 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "Incidence:",
    "options": [
-    "Includes people already ill in its denominator",
-    "Is measured in a population at risk",
     "Takes account of the disease-free time during which people are at risk",
-    "Counts new cases in a specified time period"
+    "Counts new cases in a specified time period",
+    "Includes people already ill in its denominator",
+    "Is measured in a population at risk"
    ],
    "answers": [
+    0,
     1,
-    2,
     3
    ],
    "multi": true,
    "why": "Incidence measures new cases of a disease occurring in a specified period in a population at risk, the rate at which new events occur; it takes account of the variable disease-free periods during which people are at risk. People who already have the disease are excluded from the denominator.",
    "notes": [
+    "",
+    "",
     "People already ill are not at risk of becoming new cases, so they are excluded.",
-    "",
-    "",
     ""
    ],
    "tags": [
@@ -6015,9 +6015,9 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "recall",
    "sec": "s3",
    "miss": [
+    null,
+    null,
     "incidence-denominator-cases",
-    null,
-    null,
     null
    ],
    "slides": [
@@ -6062,24 +6062,24 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "Cumulative incidence:",
    "options": [
-    "Is also called incidence density",
-    "Uses the sum of person-time as its denominator",
-    "Is also called risk or average risk",
     "Can be measured only in closed populations, cohorts",
-    "Requires follow-up of individuals"
+    "Uses the sum of person-time as its denominator",
+    "Requires follow-up of individuals",
+    "Is also called incidence density",
+    "Is also called risk or average risk"
    ],
    "answers": [
+    0,
     2,
-    3,
     4
    ],
    "multi": true,
    "why": "Cumulative incidence, also called risk or average risk, is new cases divided by the population at risk; it needs follow-up of individuals and can be measured only in closed populations. The incidence rate, also called incidence density or average hazard, divides onsets by the sum of person-time.",
    "notes": [
-    "Incidence density is another name for the incidence rate.",
+    "",
     "Person-time is the denominator of the incidence rate, not of cumulative incidence.",
     "",
-    "",
+    "Incidence density is another name for the incidence rate.",
     ""
    ],
    "tags": [
@@ -6088,10 +6088,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "understanding",
    "sec": "s3",
    "miss": [
-    "ci-as-density",
+    null,
     "ci-person-time",
     null,
-    null,
+    "ci-as-density",
     null
    ],
    "followUps": {}
@@ -6099,18 +6099,18 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "In city X, 50 breast cancers developed during 2010 among the 10,000 women over 40 years of age. The incidence is:",
    "options": [
-    "5 per 10,000 women over 40 in 2010",
-    "0.5 per 1,000 women over 40 in 2010",
     "50 per 1,000 women over 40 in 2010",
-    "5 per 1,000 women over 40 in 2010"
+    "5 per 1,000 women over 40 in 2010",
+    "0.5 per 1,000 women over 40 in 2010",
+    "5 per 10,000 women over 40 in 2010"
    ],
-   "answer": 3,
+   "answer": 1,
    "why": "New cases divided by the women at risk over the period: 50 / 10,000 = 0.005, that is 5 per 1,000 women over 40 in 2010.",
    "notes": [
-    "Ten times too low: 5 per 1,000 is 50 per 10,000.",
-    "Ten times too low: 0.005 is 5 per 1,000.",
     "Ten times too high: 50 / 10,000 is 5, not 50, per 1,000.",
-    ""
+    "",
+    "Ten times too low: 0.005 is 5 per 1,000.",
+    "Ten times too low: 5 per 1,000 is 50 per 10,000."
    ],
    "tags": [
     "cumulative incidence - calculation"
@@ -6118,10 +6118,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "application",
    "sec": "s3",
    "miss": [
-    "ci-scale-base",
-    "ci-scale-low",
     "ci-scale-high",
-    null
+    null,
+    "ci-scale-low",
+    "ci-scale-base"
    ],
    "slides": [
     {
@@ -6165,22 +6165,22 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "A cohort of 118,539 women is followed for 8 years, giving 908,447 person-years; 274 strokes occur. Which statements are correct?",
    "options": [
-    "The cumulative incidence is 2.3 per 1,000 women",
     "The cumulative incidence is 30.2 per 100,000 women",
-    "The incidence rate is 30.2 per 100,000 person-years",
-    "The incidence rate is 2.3 per 1,000 person-years"
+    "The cumulative incidence is 2.3 per 1,000 women",
+    "The incidence rate is 2.3 per 1,000 person-years",
+    "The incidence rate is 30.2 per 100,000 person-years"
    ],
    "answers": [
-    0,
-    2
+    1,
+    3
    ],
    "multi": true,
    "why": "Incidence rate = onsets / person-time = 274 / 908,447 = 30.2 per 100,000 person-years. Cumulative incidence = new cases / women at risk at the start = 274 / 118,539 = 2.3 per 1,000.",
    "notes": [
-    "",
     "30.2 per 100,000 uses person-years, so it is the incidence rate, not the cumulative incidence.",
     "",
-    "2.3 per 1,000 uses the number of women, so it is the cumulative incidence, not a rate."
+    "2.3 per 1,000 uses the number of women, so it is the cumulative incidence, not a rate.",
+    ""
    ],
    "tags": [
     "incidence rate vs cumulative incidence - stroke cohort"
@@ -6188,10 +6188,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "application",
    "sec": "s3",
    "miss": [
-    null,
     "ci-uses-person-time",
     null,
-    "rate-uses-persons"
+    "rate-uses-persons",
+    null
    ],
    "slides": [
     {
@@ -6205,17 +6205,17 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "The incidence rate and the incidence proportion give nearly the same value when:",
    "options": [
-    "The prevalence of the disease is high in the population",
     "The disease is rare, with an incidence proportion under 5%",
     "The cohort includes people who already have the disease",
+    "The prevalence of the disease is high in the population",
     "The disease is common, with an incidence proportion over 50%"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "When a disease is rare, incidence proportion under 5%, the incidence rate is approximately equal to the incidence proportion, because few people leave the population at risk.",
    "notes": [
-    "Prevalence counts existing cases; it does not make the two incidence measures agree.",
     "",
     "Existing cases must be excluded from the population at risk.",
+    "Prevalence counts existing cases; it does not make the two incidence measures agree.",
     "With a common disease, person-time shrinks as cases accumulate and the two measures diverge."
    ],
    "tags": [
@@ -6224,9 +6224,9 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "understanding",
    "sec": "s3",
    "miss": [
-    "approx-prevalence",
     null,
     "approx-include-cases",
+    "approx-prevalence",
     "approx-common"
    ],
    "slides": [
@@ -6241,17 +6241,17 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "A new treatment keeps patients with a chronic disease alive longer without curing them. If incidence does not change, prevalence will:",
    "options": [
-    "Rise",
-    "Become equal to incidence",
     "Stay the same",
+    "Become equal to incidence",
+    "Rise",
     "Fall"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Prevalence is approximately incidence × duration of disease: a longer duration with the same incidence leaves more existing cases at any time.",
    "notes": [
-    "",
-    "Prevalence equals incidence × duration, not incidence alone.",
     "Duration changes prevalence even at a constant incidence.",
+    "Prevalence equals incidence × duration, not incidence alone.",
+    "",
     "Prevalence falls when patients are cured or die sooner, not when they live longer with the disease."
    ],
    "tags": [
@@ -6260,9 +6260,9 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "application",
    "sec": "s3",
    "miss": [
-    null,
-    "prevalence-equals-incidence",
     "duration-no-effect",
+    "prevalence-equals-incidence",
+    null,
     "duration-falls"
    ],
    "slides": [
@@ -6307,18 +6307,18 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "In a stable population, a disease has an incidence of 10 per 1,000 per year and lasts 3 years on average. Its prevalence is about:",
    "options": [
-    "13 per 1,000",
     "3.3 per 1,000",
-    "30 per 1,000",
-    "10 per 1,000"
+    "13 per 1,000",
+    "10 per 1,000",
+    "30 per 1,000"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Prevalence ≈ incidence × duration = 10 per 1,000 per year × 3 years = 30 per 1,000.",
    "notes": [
-    "Adding incidence and duration instead of multiplying.",
     "Dividing incidence by duration instead of multiplying.",
-    "",
-    "Ignoring duration: prevalence also depends on how long the disease lasts."
+    "Adding incidence and duration instead of multiplying.",
+    "Ignoring duration: prevalence also depends on how long the disease lasts.",
+    ""
    ],
    "tags": [
     "incidence and prevalence - calculation"
@@ -6326,10 +6326,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "application",
    "sec": "s3",
    "miss": [
-    "p-add",
     "p-divide",
-    null,
-    "p-ignore-duration"
+    "p-add",
+    "p-ignore-duration",
+    null
    ],
    "slides": [
     {
@@ -6343,18 +6343,18 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "A town of 200,000 inhabitants records 1,600 deaths from all causes in one year. The crude mortality rate is:",
    "options": [
-    "80 per 100,000",
     "125 per 100,000",
+    "800 per 100,000",
     "8,000 per 100,000",
-    "800 per 100,000"
+    "80 per 100,000"
    ],
-   "answer": 3,
+   "answer": 1,
    "why": "Crude mortality rate = deaths from all causes during the period / persons at risk of dying during the same period × 10^n: 1,600 / 200,000 = 0.008, that is 800 per 100,000.",
    "notes": [
-    "A decimal slip: 0.008 × 100,000 = 800.",
     "Inverting the fraction: 200,000 / 1,600 = 125.",
+    "",
     "Ten times too high: 0.008 × 100,000 = 800.",
-    ""
+    "A decimal slip: 0.008 × 100,000 = 800."
    ],
    "tags": [
     "crude mortality rate - calculation"
@@ -6362,10 +6362,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "application",
    "sec": "s4",
    "miss": [
-    "crude-decimal-low",
     "crude-inverted",
+    null,
     "crude-decimal-high",
-    null
+    "crude-decimal-low"
    ],
    "slides": [
     {
@@ -6380,17 +6380,17 @@ SINA.lectures["pubhealth1-indicators"] = {
    "q": "A region has 1,000,000 inhabitants at mid-year. In that year there are 10,000 deaths from all causes, of which 300 are from road injuries. The cause-specific mortality rate for road injuries is:",
    "options": [
     "30 per 100,000",
-    "1,000 per 100,000",
+    "3 per 100 deaths",
     "3 per 100,000",
-    "3 per 100 deaths"
+    "1,000 per 100,000"
    ],
    "answer": 0,
    "why": "The cause-specific mortality rate puts deaths from the cause in the numerator and keeps the mid-period population as denominator: 300 / 1,000,000 = 30 per 100,000.",
    "notes": [
     "",
-    "10,000 / 1,000,000 = 1,000 per 100,000 is the crude, all-cause mortality rate.",
+    "300 / 10,000 deaths is the share of deaths due to the cause, not a mortality rate.",
     "A decimal slip: 300 / 1,000,000 is 30, not 3, per 100,000.",
-    "300 / 10,000 deaths is the share of deaths due to the cause, not a mortality rate."
+    "10,000 / 1,000,000 = 1,000 per 100,000 is the crude, all-cause mortality rate."
    ],
    "tags": [
     "cause-specific mortality rate - calculation"
@@ -6399,9 +6399,9 @@ SINA.lectures["pubhealth1-indicators"] = {
    "sec": "s4",
    "miss": [
     null,
-    "csmr-as-crude",
+    "csmr-deaths-denominator",
     "csmr-decimal",
-    "csmr-deaths-denominator"
+    "csmr-as-crude"
    ],
    "slides": [
     {
@@ -6446,17 +6446,17 @@ SINA.lectures["pubhealth1-indicators"] = {
    "q": "During an outbreak in a district of 60,000 people, 400 cases are diagnosed and 30 of them die within a month. The case fatality is:",
    "options": [
     "0.05%",
-    "7.5%",
     "0.67%",
-    "13.3%"
+    "13.3%",
+    "7.5%"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Case fatality = deaths among diagnosed cases in the period / diagnosed cases in the same period × 100 = 30 / 400 × 100 = 7.5%. It measures the severity of the disease.",
    "notes": [
     "30 / 60,000 uses the whole population: that is a cause-specific mortality, not case fatality.",
-    "",
     "400 / 60,000 is the proportion of the district who became cases.",
-    "400 / 30 inverts the fraction."
+    "400 / 30 inverts the fraction.",
+    ""
    ],
    "tags": [
     "case fatality - calculation"
@@ -6465,9 +6465,9 @@ SINA.lectures["pubhealth1-indicators"] = {
    "sec": "s4",
    "miss": [
     "cf-population-denominator",
-    null,
     "cf-attack",
-    "cf-inverted"
+    "cf-inverted",
+    null
    ],
    "slides": [
     {
@@ -6481,18 +6481,18 @@ SINA.lectures["pubhealth1-indicators"] = {
   {
    "q": "Case fatality is mainly a measure of:",
    "options": [
-    "How fast new cases appear in the population",
     "How many people die from all causes",
-    "How frequent a disease is in the population",
-    "How severe a disease is among those who have it"
+    "How fast new cases appear in the population",
+    "How severe a disease is among those who have it",
+    "How frequent a disease is in the population"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "Case fatality is the proportion of cases with a specified disease who die within a specified time, usually a percentage, so it measures disease severity.",
    "notes": [
-    "The speed at which new cases appear is incidence.",
     "All-cause deaths in the population give the crude mortality rate.",
-    "Frequency of a disease is measured by prevalence.",
-    ""
+    "The speed at which new cases appear is incidence.",
+    "",
+    "Frequency of a disease is measured by prevalence."
    ],
    "tags": [
     "case fatality - severity"
@@ -6500,10 +6500,10 @@ SINA.lectures["pubhealth1-indicators"] = {
    "level": "recall",
    "sec": "s4",
    "miss": [
-    "cf-as-incidence",
     "cf-as-crude",
-    "cf-as-prevalence",
-    null
+    "cf-as-incidence",
+    null,
+    "cf-as-prevalence"
    ],
    "slides": [
     {
@@ -6667,12 +6667,12 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "id": "s2",
    "title": "Key terms and approach",
-   "html": "<table><tr><th>Term</th><th>Definition</th><th>Example</th></tr><tr><td><strong>Endemic</strong></td><td>Constant presence of a disease in a given population, at its usual level</td><td>Malaria cases at about the same level every year</td></tr><tr><td><strong>Epidemic</strong></td><td>Occurrence of a disease in a group, community or area in excess of the usual level of expectancy</td><td>An unusual rise in diarrhoea cases</td></tr><tr><td><strong>Pandemic</strong></td><td>Epidemic widespread across a country or a large population, possibly worldwide</td><td></td></tr><tr><td>Sporadic (not on the slides)</td><td>Occasional, scattered cases</td><td></td></tr></table><p>Slide 20 says an epidemic comes 'from a single source'; an epidemic can also have several sources or spread from person to person. Detecting an unusual rise in cases and investigating it is <strong>epidemiological surveillance</strong>, one of the essential public health functions taught in the introduction lecture.</p><p><strong>Approach of an epidemiologist</strong>: (1) <strong>asking questions</strong>: what, how much, who, where, when, why; (2) <strong>making comparisons</strong>: diseased against non-diseased, exposed to a risk factor against not exposed.</p><table><tr><th>Component</th><th>Content</th><th>Leads to</th></tr><tr><td>Disease frequency</td><td>Rates (incidence, prevalence) and ratios (sex ratio, doctor-population ratio)</td><td></td></tr><tr><td>Distribution of disease</td><td>Who, what, where, when</td><td><strong>Descriptive</strong> epidemiology: generates hypotheses</td></tr><tr><td>Determinants of disease</td><td>The how</td><td><strong>Analytic</strong> epidemiology: tests hypotheses</td></tr></table>"
+   "html": "<table><tr><th>Term</th><th>Definition</th><th>Example</th></tr><tr><td><strong>Endemic</strong></td><td>Constant presence of a disease in a given population, at its usual level</td><td>Malaria cases at about the same level every year</td></tr><tr><td><strong>Epidemic</strong></td><td>Occurrence of a disease in a group, community or area in excess of the usual level of expectancy</td><td>An unusual rise in diarrhoea cases</td></tr><tr><td><strong>Pandemic</strong></td><td>Epidemic widespread across a country or a large population, possibly worldwide</td><td></td></tr><tr><td>Sporadic (not on the slides)</td><td>Occasional, scattered cases</td><td></td></tr></table><p>Slide 20 says an epidemic comes 'from a single source'; an epidemic can also have several sources or spread from person to person. Detecting an unusual rise in cases and investigating it is <strong>epidemiological surveillance</strong>, one of the essential public health functions taught in the introduction lecture.</p><p><strong>Approach of an epidemiologist</strong>: (1) <strong>asking questions</strong>: what, how much, who, where, when, why; (2) <strong>making comparisons</strong>: diseased against non-diseased, exposed to a risk factor against not exposed.</p><table><tr><th>Component</th><th>Content</th><th>Leads to</th></tr><tr><td>Disease frequency</td><td>Rates (incidence, prevalence) and ratios (sex ratio, doctor-population ratio)</td><td></td></tr><tr><td>Distribution of disease</td><td>Who, what, where, when</td><td><strong>Descriptive</strong> epidemiology: generates hypotheses</td></tr><tr><td>Determinants of disease</td><td>The how</td><td><strong>Analytic</strong> epidemiology: tests hypotheses</td></tr></table><p>Slide 30 writes \"prevalence rate\"; strictly, prevalence is a proportion and only incidence is a rate.</p>"
   },
   {
    "id": "s3",
    "title": "Study designs",
-   "html": "<table><tr><th>Family</th><th>Designs</th><th>Investigator</th></tr><tr><td><strong>Observational</strong></td><td>Descriptive studies; analytical studies: case-control and cohort</td><td>Observes exposures people already have</td></tr><tr><td><strong>Experimental / interventional</strong></td><td>Randomized controlled trials, field trials, community trials</td><td>Assigns the intervention</td></tr></table><table><tr><th>Design</th><th>How it works</th><th>What it measures</th><th>Lecture example</th></tr><tr><td>Descriptive</td><td>Describes cases by person, place and time</td><td>Patterns and trends; hypotheses</td><td>Measles cases by age, vaccination, place</td></tr><tr><td>Case-control</td><td>Cases and controls, looking back at exposure</td><td>Odds ratio; no incidence</td><td></td></tr><tr><td>Cohort</td><td>Follows exposed and unexposed people forward</td><td>Incidence and relative risk</td><td>More respiratory disease near industry</td></tr><tr><td>Randomized controlled trial</td><td>Random assignment to treatment or placebo</td><td>Effect of a new drug; robust evidence</td><td>Diabetes drug against placebo</td></tr><tr><td>Cross-sectional (biostat guide, not these slides)</td><td>One point in time, a snapshot</td><td>Prevalence; more descriptive than analytic</td><td></td></tr></table><p>Testing a new vaccine or drug needs an <strong>experimental</strong> design. <strong>Reading a ratio</strong> (beyond the slides): a risk, hazard or odds ratio of 1 means no difference, below 1 a lower risk in the exposed, above 1 a higher risk; if the 95% confidence interval excludes 1 the difference is statistically significant. Tea and diabetes, 0.86 [0.79-0.91]: 14% lower risk, significant.</p><p><strong>Evidence pyramid</strong>, from the top: systematic reviews and meta-analyses, randomized controlled trials, cohort studies, case-control studies, case series, case reports, ideas, editorials and opinions, in vitro research at the base.</p>"
+   "html": "<table><tr><th>Family</th><th>Designs</th><th>Investigator</th></tr><tr><td><strong>Observational</strong></td><td>Descriptive studies; analytical studies: case-control and cohort</td><td>Observes exposures people already have</td></tr><tr><td><strong>Experimental / interventional</strong></td><td>Randomized controlled trials, field trials, community trials</td><td>Assigns the intervention</td></tr></table><table><tr><th>Design</th><th>How it works</th><th>What it measures</th><th>Lecture example</th></tr><tr><td>Descriptive</td><td>Describes cases by person, place and time</td><td>Patterns and trends; hypotheses</td><td>Measles cases by age, vaccination, place</td></tr><tr><td>Case-control</td><td>Cases and controls, looking back at exposure</td><td>Odds ratio; no incidence</td><td></td></tr><tr><td>Cohort</td><td>Follows exposed and unexposed people forward</td><td>Incidence and relative risk</td><td>More respiratory disease near industry</td></tr><tr><td>Randomized controlled trial</td><td>Random assignment to treatment or placebo</td><td>Effect of a new drug; robust evidence</td><td>Diabetes drug against placebo</td></tr><tr><td>Cross-sectional, also called a prevalence study or survey (biostat guide, not these slides)</td><td>One point in time, a snapshot</td><td>Prevalence; more descriptive than analytic</td><td></td></tr></table><p>Testing a new vaccine or drug needs an <strong>experimental</strong> design. <strong>Reading a ratio</strong> (beyond the slides): a risk, hazard or odds ratio of 1 means no difference, below 1 a lower risk in the exposed, above 1 a higher risk; if the 95% confidence interval excludes 1 the difference is statistically significant. Tea and diabetes, 0.86 [0.79-0.91]: 14% lower risk, significant.</p><p><strong>Evidence pyramid</strong>, from the top: systematic reviews and meta-analyses, randomized controlled trials, cohort studies, case-control studies, case series, case reports, ideas, editorials and opinions, in vitro research at the base.</p>"
   }
  ],
  "exam": [
@@ -6894,27 +6894,27 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "A health center recently detected an unusual increase in diarrhea cases in an urban area. An investigation is launched to identify possible causes and control the epidemic. Which essential public health function is this?",
    "options": [
+    "Epidemiological surveillance",
     "Training and capacity building for professionals",
     "Quality assurance of health services",
-    "Health promotion",
-    "Epidemiological surveillance"
+    "Health promotion"
    ],
    "answers": [
-    3
+    0
    ],
    "multi": true,
    "why": "Essential public health functions are taught in the introduction lecture; this lecture adds the epidemic. An epidemic is an occurrence of a disease in excess of the usual level of expectancy, which is what the health center detected. Epidemiological surveillance is the ongoing collection and analysis of health data that detects such a rise, followed by investigation of its causes and control of the epidemic.",
    "notes": [
+    "",
     "Training builds the skills of the health workforce; it does not detect or investigate an outbreak.",
     "Quality assurance checks that health services meet standards, not why cases of a disease are rising.",
-    "Health promotion enables people to increase control over their health; it does not investigate an outbreak.",
-    ""
+    "Health promotion enables people to increase control over their health; it does not investigate an outbreak."
    ],
    "miss": [
+    null,
     "surveillance-vs-training",
     "surveillance-vs-quality",
-    "surveillance-vs-promotion",
-    null
+    "surveillance-vs-promotion"
    ],
    "tags": [
     "essential public health functions - epidemiological surveillance",
@@ -6939,29 +6939,29 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "To assess the efficacity of a new vaccine, which type of study is appropriate?",
    "options": [
-    "Experimental",
-    "Case-control",
-    "Observational",
     "Cross-sectional study",
+    "Experimental",
+    "Observational",
+    "Case-control",
     "Cohort"
    ],
    "answers": [
-    0
+    1
    ],
    "multi": true,
    "why": "Testing whether an intervention works calls for an experimental or interventional study, in which the investigator assigns the vaccine, as in a randomized controlled trial or a field trial. Observational designs only watch exposures people already have and cannot assign a new vaccine.",
    "notes": [
-    "",
-    "A case-control study is observational and starts from people with and without the disease.",
-    "Observational studies do not assign the vaccine; the investigator only observes, so they cannot test a new product.",
     "A cross-sectional study is a one-time snapshot; it measures prevalence and assigns nothing.",
+    "",
+    "Observational studies do not assign the vaccine; the investigator only observes, so they cannot test a new product.",
+    "A case-control study is observational and starts from people with and without the disease.",
     "A cohort is an observational analytical design: it follows people by an exposure they already have."
    ],
    "miss": [
-    null,
-    "case-control-for-intervention",
-    "observational-for-intervention",
     "cross-sectional-for-intervention",
+    null,
+    "observational-for-intervention",
+    "case-control-for-intervention",
     "cohort-for-intervention"
    ],
    "tags": [
@@ -6986,29 +6986,29 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "We can calculate the Odds ratio in which study:",
    "options": [
-    "Cohort study",
-    "Case control study",
-    "Randomized trial",
     "Cross sectional study",
+    "Cohort study",
+    "Randomized trial",
+    "Case control study",
     "None of the above"
    ],
    "answers": [
-    1
+    3
    ],
    "multi": true,
    "why": "The slides name the case-control study but give no measure of association; standard teaching, which the exam's correction follows: a case-control study starts from cases and controls and looks back at their exposure. The investigator fixes how many cases and controls there are, so neither incidence nor risk can be computed, and the odds ratio is the only measure of association the design gives. An odds ratio can be worked out from any two-by-two table, in a cohort, a trial or a cross-sectional study too, but those designs have their own measures, relative risk or prevalence, and the exam keys the case-control study alone.",
    "notes": [
-    "A cohort follows exposed and unexposed people forward and measures incidence, so its own measure is the relative risk; the exam does not count it here.",
-    "",
-    "A randomized trial follows the assigned groups forward and compares their risks, as a risk ratio; the exam does not count it here.",
     "A cross-sectional study measures prevalence at one point in time; an odds ratio can be computed from its table, but the exam keys the case-control study alone.",
+    "A cohort follows exposed and unexposed people forward and measures incidence, so its own measure is the relative risk; the exam does not count it here.",
+    "A randomized trial follows the assigned groups forward and compares their risks, as a risk ratio; the exam does not count it here.",
+    "",
     "The odds ratio is the measure of the case-control study."
    ],
    "miss": [
-    "or-vs-rr-cohort",
-    null,
-    "or-vs-rr-trial",
     "or-cross-sectional",
+    "or-vs-rr-cohort",
+    "or-vs-rr-trial",
+    null,
     "or-none"
    ],
    "tags": [
@@ -7028,9 +7028,9 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "q": "In a cohort study, the risk ratio of developing diabetes was HR = 0.86 [0.79-0.91] when comparing consumers of tea (the exposed) to those who did not drink tea (the unexposed). Which one statement is correct?",
    "options": [
     "Based on the information given we cannot tell if the observed difference is statistically significant",
-    "The risk ratio is close to the value one, so there is no difference in disease risk between the two groups",
-    "The tea drinkers have lower risk of developing diabetes",
     "The tea drinkers have higher risk of developing diabetes",
+    "The tea drinkers have lower risk of developing diabetes",
+    "The risk ratio is close to the value one, so there is no difference in disease risk between the two groups",
     "None of the above"
    ],
    "answers": [
@@ -7040,16 +7040,16 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "why": "The slides do not cover ratios or confidence intervals; standard reading: HR here is the ratio of risks between the two groups. A ratio below 1 means the exposed have a lower risk than the unexposed: 0.86 is a 14% lower risk in tea drinkers. The 95% confidence interval, 0.79 to 0.91, lies entirely below 1, so the difference is statistically significant.",
    "notes": [
     "The confidence interval tells us: it excludes 1, so the result is statistically significant.",
-    "Closeness to 1 is judged by the confidence interval, and this one excludes 1, so there is a real difference.",
-    "",
     "A ratio above 1 would mean a higher risk; 0.86 is below 1.",
+    "",
+    "Closeness to 1 is judged by the confidence interval, and this one excludes 1, so there is a real difference.",
     "One statement is correct: the tea drinkers have a lower risk."
    ],
    "miss": [
     "ci-ignored",
-    "ci-excluding-1-read-as-null",
-    null,
     "ratio-below-1-read-as-higher",
+    null,
+    "ci-excluding-1-read-as-null",
     "ratio-none"
    ],
    "tags": [
@@ -7098,30 +7098,30 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "A cross-sectional study:",
    "options": [
-    "Is limited to health exposures and behaviors rather than health outcomes",
-    "Usually provides information on prevalence rather than incidence",
     "Is synonymous with survey",
+    "Usually provides information on prevalence rather than incidence",
+    "Is limited to health exposures and behaviors rather than health outcomes",
     "Is more useful for descriptive epidemiology than it is for analytic epidemiology",
     "All of the above"
    ],
    "answers": [
+    0,
     1,
-    2,
     3
    ],
    "multi": true,
    "why": "The epidemiology slides do not cover this design; the biostat guide calls it a snapshot at one point in time. A cross-sectional study measures exposures and outcomes together in a population at that one point, so it gives prevalence rather than incidence, and it describes better than it tests causes. It is also called a prevalence study or a survey, and the exam's correction counts the survey statement as right. Strictly, a survey is a way of collecting data and can be repeated over time, but for this exam the two words name the same study.",
    "notes": [
+    "",
+    "",
     "A survey can measure health outcomes, such as the presence of a disease, as well as exposures and behaviours.",
-    "",
-    "",
     "",
     "One statement is false: a cross-sectional study is not limited to exposures and behaviours."
    ],
    "miss": [
+    null,
+    null,
     "cross-sectional-no-outcomes",
-    null,
-    null,
     null,
     "all-of-the-above"
    ],
@@ -7142,28 +7142,28 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "options": [
     "Cohort studies permit to measure the incidence, but case-control studies do not",
     "Subjects are asked about their exposure status in a cohort study but not in a case- control study",
-    "Subjects are enrolled or categorized on the basis of their exposure status in a cohort study but not in a case-control study",
     "Cohort studies are conducted to investigate chronic diseases, case-control studies are used for infectious diseases",
+    "Subjects are enrolled or categorized on the basis of their exposure status in a cohort study but not in a case-control study",
     "None of the above"
    ],
    "answers": [
     0,
-    2
+    3
    ],
    "multi": true,
    "why": "A cohort study enrols people by exposure, exposed and unexposed, and follows them to count new cases, so it measures incidence. A case-control study enrols people by disease status, cases and controls, and looks back at their exposure, so it cannot measure incidence.",
    "notes": [
     "",
     "Both designs ask about exposure: a case-control study asks cases and controls about their past exposure.",
-    "",
     "Both designs are used for chronic and infectious diseases alike.",
+    "",
     "Two statements describe real differences."
    ],
    "miss": [
     null,
     "exposure-asked-only-in-cohort",
-    null,
     "design-by-disease-type",
+    null,
     "cohort-case-control-none"
    ],
    "tags": [
@@ -7188,24 +7188,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "In 'On Airs, Waters, and Places', what did Hippocrates suggest?",
    "options": [
-    "Lemons and limes cure sailors suffering from scurvy at sea",
+    "Plague passes from one person to another through contagion",
     "Environment and host factors such as behaviour influence disease",
     "Births and deaths follow sex, seasonal and urban patterns that can be counted",
-    "Plague passes from one person to another through contagion"
+    "Lemons and limes cure sailors suffering from scurvy at sea"
    ],
    "answer": 1,
    "why": "Hippocrates, around 400 BCE, explained disease occurrence from a rational rather than a supernatural viewpoint: environmental and host factors, such as behaviours, might influence the development of disease. This is why he stands at the roots of epidemiology.",
    "notes": [
-    "The scurvy trial with lemons and limes was James Lind's, in 1747.",
+    "Transmission by contagion was explored by Ibn al-Khatib in his 14th-century plague treatise.",
     "",
     "Counting patterns of births and deaths was John Graunt's work, published in 1662.",
-    "Transmission by contagion was explored by Ibn al-Khatib in his 14th-century plague treatise."
+    "The scurvy trial with lemons and limes was James Lind's, in 1747."
    ],
    "miss": [
-    "hippocrates-vs-lind",
+    "hippocrates-vs-ibn-al-khatib",
     null,
     "hippocrates-vs-graunt",
-    "hippocrates-vs-ibn-al-khatib"
+    "hippocrates-vs-lind"
    ],
    "tags": [
     "history - Hippocrates, environment and host factors"
@@ -7217,24 +7217,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "Centuries before Pasteur, which author explored the transmission of disease through contagion in a treatise on the plague?",
    "options": [
-    "Doll and Hill",
+    "Ibn al-Khatib",
     "Hippocrates",
-    "John Graunt",
-    "Ibn al-Khatib"
+    "Doll and Hill",
+    "John Graunt"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "Ibn al-Khatib, born at Loja in 1313, wrote a treatise on the plague around 1362, during the Black Death that swept through al-Andalus, and explored the idea that disease spreads by contagion, long before Louis Pasteur's experiments.",
    "notes": [
-    "Doll and Hill, from 1950, studied smoking and non-infectious disease.",
+    "",
     "Hippocrates explained disease by environment and host factors, not by contagion.",
-    "Graunt quantified births, deaths and disease patterns in 1662.",
-    ""
+    "Doll and Hill, from 1950, studied smoking and non-infectious disease.",
+    "Graunt quantified births, deaths and disease patterns in 1662."
    ],
    "miss": [
-    "ibn-al-khatib-vs-doll-hill",
+    null,
     "ibn-al-khatib-vs-hippocrates",
-    "ibn-al-khatib-vs-graunt",
-    null
+    "ibn-al-khatib-vs-doll-hill",
+    "ibn-al-khatib-vs-graunt"
    ],
    "tags": [
     "history - Ibn al-Khatib, contagion"
@@ -7253,24 +7253,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "In 1747, James Lind divided twelve sailors with scurvy into six groups, each given a different dietary supplement. Why is this a landmark in epidemiology?",
    "options": [
-    "It was the first analysis of mortality data",
     "It was the first map of cases around a source",
+    "It was the first cohort followed over several decades",
     "It was one of the first controlled clinical trials",
-    "It was the first cohort followed over several decades"
+    "It was the first analysis of mortality data"
    ],
    "answer": 2,
    "why": "Lind compared groups given different treatments at the same time; the group given lemons and limes recovered while the others did not. Comparing treatments in parallel groups makes it one of the first controlled clinical trials, the birth of clinical trials.",
    "notes": [
-    "The first quantified mortality data were John Graunt's, in 1662.",
     "Mapping cases is associated with John Snow and the London cholera outbreak.",
+    "Lind's sailors were treated and compared over a short time, not followed for decades as a cohort.",
     "",
-    "Lind's sailors were treated and compared over a short time, not followed for decades as a cohort."
+    "The first quantified mortality data were John Graunt's, in 1662."
    ],
    "miss": [
-    "lind-vs-graunt",
     "lind-vs-snow",
+    "trial-vs-cohort",
     null,
-    "trial-vs-cohort"
+    "lind-vs-graunt"
    ],
    "tags": [
     "history - James Lind, first controlled clinical trial"
@@ -7294,28 +7294,28 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "Which patterns did John Graunt's 1662 analysis of mortality data note?",
    "options": [
-    "High infant mortality",
-    "Differences between males and females",
+    "Seasonal variations",
     "Transmission of plague by contagion",
-    "Seasonal variations"
+    "Differences between males and females",
+    "High infant mortality"
    ],
    "answers": [
     0,
-    1,
+    2,
     3
    ],
    "multi": true,
    "why": "Graunt, a London councilman, was the first to quantify patterns of birth, death and disease occurrence: disparities between males and females, high infant mortality, urban and rural differences, and seasonal variations.",
    "notes": [
     "",
-    "",
     "Contagion was Ibn al-Khatib's idea, three centuries earlier; Graunt counted deaths, he did not study how disease spreads.",
+    "",
     ""
    ],
    "miss": [
     null,
-    null,
     "graunt-vs-ibn-al-khatib",
+    null,
     null
    ],
    "tags": [
@@ -7365,24 +7365,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "Which pioneer concentrated on collecting vital statistics, evaluating them and reporting them to health authorities and the public?",
    "options": [
-    "William Farr",
     "John Graunt",
     "John Snow",
-    "Ibn al-Khatib"
+    "Ibn al-Khatib",
+    "William Farr"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "William Farr, in the 1800s, is considered the father of modern statistics and surveillance: he developed many of the basic practices of statistics and disease classification and reported vital statistics to the responsible health authorities and the general public.",
    "notes": [
-    "",
     "Graunt published the first quantified analysis of mortality in 1662, but the lecture credits Farr with modern surveillance.",
     "Snow investigated cholera in London's Soho.",
-    "Ibn al-Khatib wrote on the contagion of plague; he did not build vital statistics."
+    "Ibn al-Khatib wrote on the contagion of plague; he did not build vital statistics.",
+    ""
    ],
    "miss": [
-    null,
     "farr-vs-graunt",
     "farr-vs-snow",
-    "farr-vs-ibn-al-khatib"
+    "farr-vs-ibn-al-khatib",
+    null
    ],
    "tags": [
     "history - William Farr, statistics and surveillance"
@@ -7401,24 +7401,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "In which years did John Snow study the cholera outbreaks in London's Soho?",
    "options": [
-    "1813 to 1858",
+    "1950 to 1970",
     "1849 to 1854",
-    "1647 to 1652",
-    "1950 to 1970"
+    "1813 to 1858",
+    "1647 to 1652"
    ],
    "answer": 1,
    "why": "John Snow, an English physician who lived from 1813 to 1858, studied the cholera outbreaks in London's Soho from 1849 to 1854; his findings inspired fundamental changes in the city's water and waste systems.",
    "notes": [
-    "1813 to 1858 are the years of Snow's birth and death, not of the Soho outbreaks.",
+    "1950 to 1970 spans the era of non-infectious diseases opened by Doll and Hill, a century after Snow.",
     "",
-    "1647 to 1652 are the years of the mortality table from the bills of mortality that Graunt analysed.",
-    "1950 to 1970 spans the era of non-infectious diseases opened by Doll and Hill, a century after Snow."
+    "1813 to 1858 are the years of Snow's birth and death, not of the Soho outbreaks.",
+    "1647 to 1652 are the years of the mortality table from the bills of mortality that Graunt analysed."
    ],
    "miss": [
-    "snow-outbreak-vs-lifespan",
+    "snow-vs-doll-hill-era",
     null,
-    "snow-vs-graunt-years",
-    "snow-vs-doll-hill-era"
+    "snow-outbreak-vs-lifespan",
+    "snow-vs-graunt-years"
    ],
    "tags": [
     "history - John Snow, Soho cholera dates"
@@ -7437,24 +7437,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "Which shift does the lecture date to around 1950, illustrated by the Doll and Hill study?",
    "options": [
-    "Epidemiology expanded into pharmaco- and genetic epidemiology",
-    "The first controlled clinical trial compared treatments",
+    "Research turned to non-infectious diseases of civilisation",
     "Mortality data were quantified for the first time",
-    "Research turned to non-infectious diseases of civilisation"
+    "Epidemiology expanded into pharmaco- and genetic epidemiology",
+    "The first controlled clinical trial compared treatments"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "From about 1950, a new era began: research turned to phenomena called diseases of civilisation, the non-infectious diseases, as in Doll and Hill's work on smoking. The expansion into intervention, neuro-, pharmaco- and genetic epidemiology came later, from 1970.",
    "notes": [
-    "The expansion into new fields such as pharmaco- and genetic epidemiology is dated from 1970.",
-    "The first controlled trial was Lind's, in 1747.",
+    "",
     "Mortality data were first quantified by Graunt, in 1662.",
-    ""
+    "The expansion into new fields such as pharmaco- and genetic epidemiology is dated from 1970.",
+    "The first controlled trial was Lind's, in 1747."
    ],
    "miss": [
-    "1950-vs-1970",
-    "1950-vs-lind",
+    null,
     "1950-vs-graunt",
-    null
+    "1950-vs-1970",
+    "1950-vs-lind"
    ],
    "tags": [
     "history - 1950 non-infectious diseases, Doll and Hill",
@@ -7467,24 +7467,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "The lecture introduces epidemiology as the basic science of:",
    "options": [
-    "Preventive and social medicine",
     "Laboratory and forensic medicine",
+    "Clinical medicine and surgery",
     "Microbiology and immunology",
-    "Clinical medicine and surgery"
+    "Preventive and social medicine"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Epidemiology is the basic science of preventive and social medicine: the scientific discipline of public health that studies diseases in the community to gain knowledge for the health care of society, through prevention, control and treatment.",
    "notes": [
-    "",
     "Laboratory and forensic medicine work on samples and individual cases, not on disease in the community.",
+    "Clinical medicine and surgery deal with the individual patient; epidemiology studies the community.",
     "Microbiology studies microorganisms; epidemiology studies disease in populations, whatever the cause.",
-    "Clinical medicine and surgery deal with the individual patient; epidemiology studies the community."
+    ""
    ],
    "miss": [
-    null,
     "epi-as-laboratory",
+    "epi-as-clinical",
     "epi-as-microbiology",
-    "epi-as-clinical"
+    null
    ],
    "tags": [
     "epidemiology - basic science of preventive and social medicine"
@@ -7496,24 +7496,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "In the roots of the word epidemiology, what does 'demos' mean?",
    "options": [
-    "Disease",
+    "Science",
     "Upon",
     "People",
-    "Science"
+    "Disease"
    ],
    "answer": 2,
    "why": "Epi means upon or among, demos means people and -ology means science: epidemiology is the science of what falls upon people.",
    "notes": [
-    "None of the three roots means disease; the word describes what falls upon people.",
+    "Science is the meaning of '-ology'.",
     "Upon, or among, is the meaning of 'epi'.",
     "",
-    "Science is the meaning of '-ology'."
+    "None of the three roots means disease; the word describes what falls upon people."
    ],
    "miss": [
-    "demos-as-disease",
+    "demos-vs-ology",
     "demos-vs-epi",
     null,
-    "demos-vs-ology"
+    "demos-as-disease"
    ],
    "tags": [
     "etymology - epi, demos, ology"
@@ -7532,8 +7532,8 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "Which statements match the lecture's definitions of disease occurrence terms?",
    "options": [
-    "Endemic means the constant presence of a disease in a given population",
     "Epidemic means occurrence of a disease in excess of the usual level of expectancy",
+    "Endemic means the constant presence of a disease in a given population",
     "Pandemic means an epidemic widespread across a country or worldwide",
     "Endemic means a disease that has spread across several continents"
    ],
@@ -7603,24 +7603,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "Malaria cases in a region stay at about the same level year after year. How is this described?",
    "options": [
-    "Sporadic",
     "Endemic",
-    "Pandemic",
-    "Epidemic"
+    "Sporadic",
+    "Epidemic",
+    "Pandemic"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Endemic means the constant presence of a disease in a given population, at its usual level. A disease becomes epidemic only when cases exceed that usual level of expectancy, and pandemic when the epidemic spreads across a country or worldwide.",
    "notes": [
-    "Sporadic describes occasional, scattered cases, not a steady presence every year.",
     "",
-    "A pandemic is an epidemic widespread across a country or worldwide; here nothing spreads beyond the usual level.",
-    "An epidemic is an occurrence in excess of the usual level; here the level does not rise."
+    "Sporadic describes occasional, scattered cases, not a steady presence every year.",
+    "An epidemic is an occurrence in excess of the usual level; here the level does not rise.",
+    "A pandemic is an epidemic widespread across a country or worldwide; here nothing spreads beyond the usual level."
    ],
    "miss": [
-    "endemic-vs-sporadic",
     null,
-    "endemic-vs-pandemic",
-    "endemic-vs-epidemic"
+    "endemic-vs-sporadic",
+    "endemic-vs-epidemic",
+    "endemic-vs-pandemic"
    ],
    "tags": [
     "endemic - constant presence"
@@ -7639,24 +7639,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "Which source defined epidemiology as 'the science of the occurrence of illness'?",
    "options": [
-    "Concise Oxford Dictionary, 1964",
     "J Last, 1988",
+    "Miettinen, 1978",
     "MacMahon and Pugh, 1970",
-    "Miettinen, 1978"
+    "Concise Oxford Dictionary, 1964"
    ],
-   "answer": 3,
+   "answer": 1,
    "why": "The lecture lists four definitions: the science of epidemics, Concise Oxford Dictionary 1964; the study of the distribution and determinants of disease in humans, MacMahon and Pugh 1970; the science of the occurrence of illness, Miettinen 1978; and the full definition with health-related states, specified populations and application, J Last 1988.",
    "notes": [
-    "The Concise Oxford Dictionary, 1964, called it the science of epidemics.",
     "J Last, 1988, gave the full definition: distribution and determinants of health-related states in specified populations, applied to prevention and control.",
+    "",
     "MacMahon and Pugh, 1970, called it the study of the distribution and determinants of disease in humans.",
-    ""
+    "The Concise Oxford Dictionary, 1964, called it the science of epidemics."
    ],
    "miss": [
-    "definition-oxford",
     "definition-last",
+    null,
     "definition-macmahon",
-    null
+    "definition-oxford"
    ],
    "tags": [
     "definitions of epidemiology - sources"
@@ -7675,24 +7675,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "In Last's definition of epidemiology, 'distribution' refers to the analysis of:",
    "options": [
-    "Times, persons, classes of people affected and places",
+    "Promotion, protection and restoration of health",
     "Diseases, causes of death, behaviours and use of health services",
     "Biological, social, economic and behavioural factors",
-    "Promotion, protection and restoration of health"
+    "Times, persons, classes of people affected and places"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Distribution refers to the analysis of times, persons, classes of people affected and places: who, where and when. The factors that influence health are the determinants, the diseases and behaviours are the health-related states, and promoting, protecting and restoring health is the application.",
    "notes": [
-    "",
+    "Promoting, protecting and restoring health are the aims of the application to prevention and control.",
     "These are health-related states and events, what epidemiology counts.",
     "These factors are the determinants, the second part of the definition.",
-    "Promoting, protecting and restoring health are the aims of the application to prevention and control."
+    ""
    ],
    "miss": [
-    null,
+    "distribution-vs-application",
     "distribution-vs-health-states",
     "distribution-vs-determinants",
-    "distribution-vs-application"
+    null
    ],
    "tags": [
     "definition of epidemiology - distribution"
@@ -7747,27 +7747,27 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "q": "Which items count as health-related states or events in the definition of epidemiology?",
    "options": [
     "Use of tobacco",
-    "Genetic make-up",
     "Causes of death",
+    "Genetic make-up",
     "Positive health states"
    ],
    "answers": [
     0,
-    2,
+    1,
     3
    ],
    "multi": true,
    "why": "Health-related states and events are diseases, causes of death, behaviours such as use of tobacco, positive health states, reactions to preventive regimes and the provision and use of health services. Genetic factors are determinants, which influence these states.",
    "notes": [
     "",
-    "Genetic factors are determinants that influence health, not a health-related state or event.",
     "",
+    "Genetic factors are determinants that influence health, not a health-related state or event.",
     ""
    ],
    "miss": [
     null,
-    "determinant-as-health-state",
     null,
+    "determinant-as-health-state",
     null
    ],
    "tags": [
@@ -7787,24 +7787,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "What does 'specified populations' in the definition of epidemiology mean?",
    "options": [
-    "It studies laboratory animals under controlled conditions",
-    "It studies one patient at a time in the clinic",
     "It studies groups of people rather than individuals",
-    "It studies cells and tissues taken from patients"
+    "It studies one patient at a time in the clinic",
+    "It studies cells and tissues taken from patients",
+    "It studies laboratory animals under controlled conditions"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Epidemiology studies groups of people rather than individuals: it counts and compares health-related states across a defined population, whereas clinical medicine deals with one patient at a time.",
    "notes": [
-    "Laboratory animal experiments are basic research; epidemiology studies human populations.",
-    "Studying one patient at a time is clinical medicine, not epidemiology.",
     "",
-    "Cells and tissues are studied in laboratory or in vitro research, not in population studies."
+    "Studying one patient at a time is clinical medicine, not epidemiology.",
+    "Cells and tissues are studied in laboratory or in vitro research, not in population studies.",
+    "Laboratory animal experiments are basic research; epidemiology studies human populations."
    ],
    "miss": [
-    "population-vs-animals",
-    "population-vs-individual",
     null,
-    "population-vs-in-vitro"
+    "population-vs-individual",
+    "population-vs-in-vitro",
+    "population-vs-animals"
    ],
    "tags": [
     "definition of epidemiology - specified populations"
@@ -7853,24 +7853,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "Which aims does the 'application to prevention and control' in Last's definition refer to?",
    "options": [
-    "To ask questions and to make comparisons",
     "To describe, analyse and experiment",
     "To diagnose, treat and rehabilitate",
-    "To promote, protect and restore health"
+    "To promote, protect and restore health",
+    "To ask questions and to make comparisons"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "The application of epidemiology to prevention and control serves the aims of public health: to promote, protect and restore health.",
    "notes": [
-    "Asking questions and making comparisons are the two steps of the epidemiologist's approach.",
     "Descriptive, analytical and experimental are the kinds of epidemiological method, not the aims of public health.",
     "Diagnosing, treating and rehabilitating are clinical tasks for individual patients.",
-    ""
+    "",
+    "Asking questions and making comparisons are the two steps of the epidemiologist's approach."
    ],
    "miss": [
-    "application-as-approach",
     "application-as-methods",
     "application-as-clinical",
-    null
+    null,
+    "application-as-approach"
    ],
    "tags": [
     "definition of epidemiology - application"
@@ -7883,27 +7883,27 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "q": "Which are objectives of epidemiology, according to the lecture?",
    "options": [
     "To provide data for planning and evaluating prevention and treatment services",
-    "To describe the distribution and magnitude of health and disease problems",
     "To give each patient the treatment best suited to his disease",
+    "To describe the distribution and magnitude of health and disease problems",
     "To identify the etiological factors, the risk factors, in the population"
    ],
    "answers": [
     0,
-    1,
+    2,
     3
    ],
    "multi": true,
    "why": "The three objectives are to describe the distribution and magnitude of health and disease problems, to identify etiological or risk factors, and to provide the data for planning, implementing and evaluating services and setting priorities. The ultimate aim is to eliminate or reduce health problems and promote the well-being of society as a whole.",
    "notes": [
     "",
-    "",
     "Choosing treatment for each patient is clinical care; epidemiology works on populations and on services.",
+    "",
     ""
    ],
    "miss": [
     null,
-    null,
     "objective-as-clinical-care",
+    null,
     null
    ],
    "tags": [
@@ -7916,28 +7916,28 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "Under 'making comparisons', which comparisons does the epidemiologist's approach include?",
    "options": [
-    "The doctor's diagnosis against a laboratory result",
-    "Those exposed to a risk factor against those not exposed",
     "The same patient before and after a treatment course",
-    "Those with the disease against those without the disease"
+    "Those exposed to a risk factor against those not exposed",
+    "Those with the disease against those without the disease",
+    "The doctor's diagnosis against a laboratory result"
    ],
    "answers": [
     1,
-    3
+    2
    ],
    "multi": true,
    "why": "The epidemiologist's approach has two steps: asking questions, such as what, how much, who, where, when and why, and making comparisons that support inferences, either between people with and without the disease or between people exposed and not exposed to a risk factor.",
    "notes": [
-    "Checking a diagnosis against a laboratory result concerns one patient, not groups in a population.",
-    "",
     "Following one patient before and after treatment is clinical follow-up, not a comparison between groups.",
-    ""
+    "",
+    "",
+    "Checking a diagnosis against a laboratory result concerns one patient, not groups in a population."
    ],
    "miss": [
-    "comparison-diagnostic",
-    null,
     "comparison-within-patient",
-    null
+    null,
+    null,
+    "comparison-diagnostic"
    ],
    "tags": [
     "approach of an epidemiologist - making comparisons"
@@ -7949,27 +7949,27 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "Which statements about the components of the epidemiological approach match the lecture?",
    "options": [
+    "Analytic epidemiology deals only with who, where and when",
     "Studying the determinants of disease is analytic epidemiology and tests hypotheses",
     "Descriptive epidemiology tests hypotheses about the causes of disease",
-    "Analytic epidemiology deals only with who, where and when",
     "Studying the distribution of disease is descriptive epidemiology and generates hypotheses"
    ],
    "answers": [
-    0,
+    1,
     3
    ],
    "multi": true,
    "why": "Describing the distribution of disease in the community, the who, what, where and when, is descriptive epidemiology, which generates hypotheses. Studying the determinants, the how, is analytic epidemiology, which tests those hypotheses and helps build sound programmes.",
    "notes": [
+    "Who, where and when is descriptive epidemiology; analytic epidemiology deals with the how.",
     "",
     "Testing hypotheses about causes is the role of analytic epidemiology; descriptive epidemiology generates them.",
-    "Who, where and when is descriptive epidemiology; analytic epidemiology deals with the how.",
     ""
    ],
    "miss": [
+    "analytic-as-descriptive",
     null,
     "descriptive-tests-hypotheses",
-    "analytic-as-descriptive",
     null
    ],
    "tags": [
@@ -7989,23 +7989,23 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "During a measles outbreak, health officials track cases by age, vaccination status and location to target vaccination campaigns. Which kind of study is this?",
    "options": [
-    "Cohort study",
-    "Descriptive study",
     "Randomized controlled trial",
+    "Descriptive study",
+    "Cohort study",
     "Case-control study"
    ],
    "answer": 1,
    "why": "Describing the who, what, where and when of cases is descriptive epidemiology: it identifies patterns and trends in disease occurrence and guides the public health response, here vaccination in areas of low coverage.",
    "notes": [
-    "A cohort follows exposed and unexposed groups over time to compare incidence; the officials only describe cases.",
-    "",
     "No intervention is assigned at random; the officials only describe the cases.",
+    "",
+    "A cohort follows exposed and unexposed groups over time to compare incidence; the officials only describe cases.",
     "A case-control study compares people with and without the disease; here only cases are tracked."
    ],
    "miss": [
-    "descriptive-vs-cohort",
-    null,
     "descriptive-vs-rct",
+    null,
+    "descriptive-vs-cohort",
     "descriptive-vs-case-control"
    ],
    "tags": [
@@ -8018,24 +8018,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "A study follows two groups in a city for years, one living near industrial areas and one living far from them, and finds more respiratory disease in the first. Which design is this?",
    "options": [
-    "Cohort study",
-    "Case-control study",
     "Randomized controlled trial",
-    "Descriptive study"
+    "Case-control study",
+    "Descriptive study",
+    "Cohort study"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "A cohort study follows an exposed and an unexposed group over time and compares the incidence of disease. In the lecture's example, the higher incidence of respiratory disease near industry led to regulatory action.",
    "notes": [
-    "",
-    "A case-control study starts from people with and without the disease and looks back at exposure.",
     "The investigators did not assign where people live; exposure was observed, not randomized.",
-    "A descriptive study only describes cases; this one compares exposed and unexposed groups to test a risk factor."
+    "A case-control study starts from people with and without the disease and looks back at exposure.",
+    "A descriptive study only describes cases; this one compares exposed and unexposed groups to test a risk factor.",
+    ""
    ],
    "miss": [
-    null,
-    "cohort-vs-case-control",
     "cohort-vs-rct",
-    "cohort-vs-descriptive"
+    "cohort-vs-case-control",
+    "cohort-vs-descriptive",
+    null
    ],
    "tags": [
     "analytical epidemiology - cohort, air pollution example"
@@ -8084,29 +8084,29 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "In the lecture's classification of epidemiological methods, which are experimental or interventional studies?",
    "options": [
-    "Cohort studies",
+    "Randomized controlled trials",
     "Field trials",
     "Community trials",
-    "Randomized controlled trials"
+    "Cohort studies"
    ],
    "answers": [
+    0,
     1,
-    2,
-    3
+    2
    ],
    "multi": true,
    "why": "Methods are either observational, descriptive studies and analytical studies such as case-control and cohort studies, or experimental and interventional: randomized controlled trials, field trials and community trials.",
    "notes": [
-    "Cohort studies are observational analytical studies: the investigator does not assign the exposure.",
     "",
     "",
-    ""
+    "",
+    "Cohort studies are observational analytical studies: the investigator does not assign the exposure."
    ],
    "miss": [
-    "cohort-as-experimental",
     null,
     null,
-    null
+    null,
+    "cohort-as-experimental"
    ],
    "tags": [
     "classification of epidemiological methods - experimental"
@@ -8118,24 +8118,24 @@ SINA.lectures["pubhealth1-epidemiology"] = {
   {
    "q": "Participants with diabetes receive either a new medication or a placebo, and their blood sugar levels are compared. What makes this an experimental rather than a cohort study?",
    "options": [
-    "Two groups are compared with each other",
-    "The outcome is measured after the exposure",
+    "The investigator assigns who gets the treatment",
     "The groups are followed forward over a period of time",
-    "The investigator assigns who gets the treatment"
+    "Two groups are compared with each other",
+    "The outcome is measured after the exposure"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "In an experimental or interventional study the investigator assigns the intervention; in a cohort study people already have their exposure and the investigator only observes. Both compare groups followed forward in time. In the lecture's example the trial assigned participants at random, and its results led to the drug's approval and to clinical guidelines.",
    "notes": [
-    "A cohort study also compares two groups, exposed and unexposed.",
-    "In a cohort study too, the outcome is measured after the exposure.",
+    "",
     "A cohort study also follows its groups forward over time.",
-    ""
+    "A cohort study also compares two groups, exposed and unexposed.",
+    "In a cohort study too, the outcome is measured after the exposure."
    ],
    "miss": [
-    "experimental-vs-comparison",
-    "experimental-vs-temporality",
+    null,
     "experimental-vs-follow-up",
-    null
+    "experimental-vs-comparison",
+    "experimental-vs-temporality"
    ],
    "tags": [
     "experimental vs observational - assignment by investigator"
@@ -8156,8 +8156,8 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "options": [
     "Case reports",
     "Case series",
-    "Cohort studies",
-    "Randomized controlled trials"
+    "Randomized controlled trials",
+    "Cohort studies"
    ],
    "answers": [
     2,
@@ -8239,7 +8239,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "id": "x2",
    "type": "text",
    "front": "Endemic, epidemic, pandemic?",
-   "back": "Endemic: constant presence. Epidemic: occurrence above the expected level. Pandemic: widespread epidemic across countries or the world."
+   "back": "Endemic: constant presence. Epidemic: occurrence above the expected level. Pandemic: an epidemic widespread across a country or a large population, possibly worldwide."
   },
   {
    "id": "x3",
@@ -8629,26 +8629,26 @@ SINA.lectures["pubhealth1-biostat"] = {
    "q": "A histogram is used to represent:",
    "options": [
     "A crosstab",
+    "An ordinal qualitative variable",
     "A continuous quantitative variable",
-    "A qualitative variable",
-    "An ordinal qualitative variable"
+    "A qualitative variable"
    ],
    "answers": [
-    1
+    2
    ],
    "multi": true,
    "why": "A histogram divides the range of a continuous quantitative variable, such as age, BMI or blood pressure, into intervals and shows the frequency of each, so it reveals the shape of the distribution. Qualitative variables, nominal or ordinal, are drawn as bar charts.",
    "notes": [
     "A crosstab is a table of two qualitative variables, not a graph of one quantitative variable.",
+    "An ordinal qualitative variable is drawn as an ordered bar chart.",
     "",
-    "A qualitative variable is drawn as a bar chart, with separated bars for distinct categories.",
-    "An ordinal qualitative variable is drawn as an ordered bar chart."
+    "A qualitative variable is drawn as a bar chart, with separated bars for distinct categories."
    ],
    "miss": [
     "histogram-for-crosstab",
+    "histogram-for-ordinal",
     null,
-    "histogram-for-qualitative",
-    "histogram-for-ordinal"
+    "histogram-for-qualitative"
    ],
    "tags": [
     "graphs - histogram for continuous variables"
@@ -8677,28 +8677,28 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "The Pearson correlation coefficient measures:",
    "options": [
-    "Association between two nominal variables",
     "Intensity and meaning of linear relationship",
-    "Difference between two average values",
-    "Linear relation between two continuous variables"
+    "Association between two nominal variables",
+    "Linear relation between two continuous variables",
+    "Difference between two average values"
    ],
    "answers": [
-    1,
-    3
+    0,
+    2
    ],
    "multi": true,
    "why": "Pearson's coefficient r measures the strength, or intensity, and the direction of a linear relationship between two quantitative continuous variables that are normally distributed; Spearman's correlation replaces it when they are not normal.",
    "notes": [
+    "",
     "Association between two nominal variables is tested with the chi-square test.",
     "",
-    "Comparing two means between groups is the job of Student's t-test.",
-    ""
+    "Comparing two means between groups is the job of Student's t-test."
    ],
    "miss": [
+    null,
     "pearson-vs-chi-square",
     null,
-    "pearson-vs-t-test",
-    null
+    "pearson-vs-t-test"
    ],
    "tags": [
     "Pearson correlation - strength and direction of a linear relation"
@@ -8715,10 +8715,10 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "The independent sample t-test is valid when:",
    "options": [
-    "The data is qualitative",
-    "The variable under study follows a normal distribution",
+    "There are less than 10 observations per group",
     "The two groups are independent",
-    "There are less than 10 observations per group"
+    "The variable under study follows a normal distribution",
+    "The data is qualitative"
    ],
    "answers": [
     1,
@@ -8727,16 +8727,16 @@ SINA.lectures["pubhealth1-biostat"] = {
    "multi": true,
    "why": "Student's t-test for independent samples compares the means of a quantitative variable between two independent groups and assumes that variable is normally distributed, which is checked with the Shapiro-Wilk test first. If it is not normal, the Mann-Whitney test is used.",
    "notes": [
-    "The t-test compares means, so the variable under study must be quantitative; qualitative data go to the chi-square test.",
+    "A small number of observations is not a condition of the test; with very small groups normality is hard to check and a non-parametric test is safer.",
     "",
     "",
-    "A small number of observations is not a condition of the test; with very small groups normality is hard to check and a non-parametric test is safer."
+    "The t-test compares means, so the variable under study must be quantitative; qualitative data go to the chi-square test."
    ],
    "miss": [
-    "t-test-qualitative",
+    "t-test-small-sample",
     null,
     null,
-    "t-test-small-sample"
+    "t-test-qualitative"
    ],
    "tags": [
     "Student's t-test - conditions"
@@ -8754,27 +8754,27 @@ SINA.lectures["pubhealth1-biostat"] = {
    "q": "If the p-value is less than 0.05, we:",
    "options": [
     "Rejects H0",
+    "Refuses to conclude because it is not known if the test performed is significant or not",
     "Accepts H0",
-    "Concludes a significant difference or association",
-    "Refuses to conclude because it is not known if the test performed is significant or not"
+    "Concludes a significant difference or association"
    ],
    "answers": [
     0,
-    2
+    3
    ],
    "multi": true,
    "why": "With the usual significance level of 0.05, a p-value below 0.05 means the observed result would be unlikely if the null hypothesis of no effect were true, so H0 is rejected and the difference or association is called statistically significant.",
    "notes": [
     "",
-    "H0 is kept only when p is above 0.05; below it, H0 is rejected.",
-    "",
-    "The p-value itself decides the conclusion: below 0.05 the result is significant."
+    "The p-value itself decides the conclusion: below 0.05 the result is significant.",
+    "Below 0.05, H0 is rejected. Above it, H0 is not rejected, which is not the same as accepting it.",
+    ""
    ],
    "miss": [
     null,
+    "p-value-inconclusive",
     "p-below-accepts-h0",
-    null,
-    "p-value-inconclusive"
+    null
    ],
    "tags": [
     "p-value - below 0.05 rejects H0"
@@ -8860,10 +8860,10 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "The Student's test applies when:",
    "options": [
-    "There are more than two groups",
     "The data is non-normal",
-    "The grouping variable is qualitative",
-    "We compare two averages"
+    "There are more than two groups",
+    "We compare two averages",
+    "The grouping variable is qualitative"
    ],
    "answers": [
     2,
@@ -8872,14 +8872,14 @@ SINA.lectures["pubhealth1-biostat"] = {
    "multi": true,
    "why": "Student's t-test is chosen for one qualitative variable, which defines the two groups, and one quantitative variable whose two means are compared, when the data are normal.",
    "notes": [
-    "More than two groups need ANOVA, not Student's t-test.",
     "Non-normal data need a non-parametric test such as the Mann-Whitney test.",
+    "More than two groups need ANOVA, not Student's t-test.",
     "",
     ""
    ],
    "miss": [
-    "t-test-many-groups",
     "t-test-non-normal",
+    "t-test-many-groups",
     null,
     null
    ],
@@ -8898,29 +8898,29 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "Prevalence of disease is estimated from:",
    "options": [
-    "Cross sectional study",
-    "Cohort study",
     "Randomized trial",
     "Case control study",
+    "Cohort study",
+    "Cross sectional study",
     "All of the above"
    ],
    "answers": [
-    0
+    3
    ],
    "multi": true,
    "why": "A cross-sectional study collects data at one point in time, a snapshot of the population, so it counts the existing cases at that moment: the prevalence. Cohorts and trials follow people forward and measure new cases. In a case-control study the investigator chooses how many cases and controls to enrol, so the share of people with the disease is set by the design and says nothing about how common the disease is in the population. The exam's correction marks the case-control study as well. That departs from standard epidemiology, and from the same correction, which says elsewhere that case-control studies do not measure incidence. The key here keeps the cross-sectional study alone.",
    "notes": [
-    "",
-    "A cohort follows people over time and measures incidence, the new cases.",
     "A randomized trial follows assigned groups forward and measures new cases, not the existing cases at one moment.",
     "A case-control study chooses its number of cases, so it can estimate neither prevalence nor incidence. The exam's correction marks it all the same.",
+    "A cohort follows people over time and measures incidence, the new cases.",
+    "",
     "Only the cross-sectional snapshot gives the prevalence."
    ],
    "miss": [
-    null,
-    "prevalence-from-cohort",
     "prevalence-from-trial",
     "prevalence-from-case-control",
+    "prevalence-from-cohort",
+    null,
     "prevalence-all-designs"
    ],
    "tags": [
@@ -8945,32 +8945,32 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "Which of the following are measures of central tendency?",
    "options": [
-    "Mean",
-    "Range",
-    "Variance",
     "Mode",
-    "Median"
+    "Range",
+    "Median",
+    "Mean",
+    "Variance"
    ],
    "answers": [
     0,
-    3,
-    4
+    2,
+    3
    ],
    "multi": true,
    "why": "Central tendency is summarised by the mean, the arithmetic average, the median, the middle value of the sorted data, and the mode, the most frequent value. Range and variance measure dispersion, how spread out the values are.",
    "notes": [
     "",
     "The range, maximum minus minimum, is a measure of dispersion.",
-    "The variance is a measure of dispersion, the square of the standard deviation.",
     "",
-    ""
+    "",
+    "The variance is a measure of dispersion, the square of the standard deviation."
    ],
    "miss": [
     null,
     "range-as-central",
-    "variance-as-central",
     null,
-    null
+    null,
+    "variance-as-central"
    ],
    "tags": [
     "central tendency - mean, median, mode"
@@ -8994,11 +8994,11 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "Suppose the following data represent the length of stay (in days) in a hospital for 10 patients suffering from diabetes-related complications: 10, 15, 6, 7, 16, 20, 22, 9, 8, 13. Compute the arithmetic mean, median and range and choose the correct answers:",
    "options": [
-    "Median = 11.5",
-    "Mean = 11.9",
-    "Median = 13",
     "Mean = 12.6",
-    "Range = [5 ; 23]"
+    "Mean = 11.9",
+    "Range = [5 ; 23]",
+    "Median = 11.5",
+    "Median = 13"
    ],
    "answers": [
     0,
@@ -9009,16 +9009,16 @@ SINA.lectures["pubhealth1-biostat"] = {
    "notes": [
     "",
     "The sum is 126, not 119, so the mean is 12.6.",
-    "13 is the 6th sorted value; the median of ten values averages the 5th and 6th, giving 11.5.",
+    "The smallest value is 6 and the largest 22, so the range is 16 days, from 6 to 22.",
     "",
-    "The smallest value is 6 and the largest 22, so the range is 16 days, from 6 to 22."
+    "13 is the 6th sorted value; the median of ten values averages the 5th and 6th, giving 11.5."
    ],
    "miss": [
     null,
     "mean-arithmetic-slip",
-    "median-even-n",
+    "range-wrong-extremes",
     null,
-    "range-wrong-extremes"
+    "median-even-n"
    ],
    "tags": [
     "worked calculation - mean, median, range"
@@ -9078,10 +9078,10 @@ SINA.lectures["pubhealth1-biostat"] = {
    "q": "Independent events are those which:",
    "options": [
     "Cover the entire sample space",
-    "Always occur together",
+    "Could occur together",
     "Do not influence the probability of one another",
-    "Can never occur together",
-    "Could occur together"
+    "Always occur together",
+    "Can never occur together"
    ],
    "answers": [
     2
@@ -9090,17 +9090,17 @@ SINA.lectures["pubhealth1-biostat"] = {
    "why": "Probability is not in the study guide; standard definitions: two events are independent when the occurrence of one does not change the probability of the other, so P(A and B) = P(A) x P(B). That is the definition, and the only statement the exam's correction keys. Independent events usually can occur together, but that does not define them: dependent events can occur together too. Events that can never occur together are mutually exclusive, and events that together cover the whole sample space are exhaustive. The key first given here also counted the statement that they could occur together, and that was wrong.",
    "notes": [
     "Events that together cover the whole sample space are called exhaustive, not independent.",
-    "Independent events may or may not occur together; they are not bound to each other.",
+    "Independent events usually can occur together, but so can dependent events; this does not define independence.",
     "",
-    "Events that can never occur together are mutually exclusive, which makes them dependent.",
-    "Independent events usually can occur together, but so can dependent events; this does not define independence."
+    "Independent events may or may not occur together; they are not bound to each other.",
+    "Events that can never occur together are mutually exclusive, which makes them dependent."
    ],
    "miss": [
     "independent-vs-exhaustive",
-    "independent-always-together",
+    "independent-vs-not-exclusive",
     null,
-    "independent-vs-mutually-exclusive",
-    "independent-vs-not-exclusive"
+    "independent-always-together",
+    "independent-vs-mutually-exclusive"
    ],
    "tags": [
     "probability - independent events"
@@ -9117,29 +9117,29 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "In a cohort study, 264 men have been exposed to asbestos. After 10 years, 24 of them were observed to have cancer. Compute point and interval estimates (ie CI 95%) of the proportions of exposed men with cancer by 10 years. Choose the correct answer:",
    "options": [
-    "P = 0.03 [0.02 ; 0.18]",
-    "P = 0.08 [0.03 ; 0.19]",
-    "P = 0.009 [0.08 ; 0.19]",
     "p = 0.09 [0.06 ; 0.12]",
+    "P = 0.009 [0.08 ; 0.19]",
+    "P = 0.08 [0.03 ; 0.19]",
+    "P = 0.03 [0.02 ; 0.18]",
     "P = 0.07 [0.06 ; 0.22]"
    ],
    "answers": [
-    3
+    0
    ],
    "multi": true,
    "why": "The study guide gives no confidence interval formula; standard method for a proportion: the point estimate is p = 24 / 264 = 0.091. Its standard error is the square root of 0.091 x 0.909 / 264, about 0.0177, so the 95% confidence interval is 0.091 plus or minus 1.96 x 0.0177, from 0.056 to 0.126, about 0.06 to 0.13. The option's upper limit of 0.12 is rounded down, and it is still the only option centred on 0.09. The exam paper printed this option as p = 0.009, a misprint for 0.09; there its interval picks it out.",
    "notes": [
-    "24 / 264 is 0.09, not 0.03.",
-    "The interval from 0.03 to 0.19 is far too wide for 264 men and is not centred on 0.09.",
-    "24 / 264 is 0.09, not 0.009, and the interval must be centred on the point estimate.",
     "",
+    "24 / 264 is 0.09, not 0.009, and the interval must be centred on the point estimate.",
+    "The interval from 0.03 to 0.19 is far too wide for 264 men and is not centred on 0.09.",
+    "24 / 264 is 0.09, not 0.03.",
     "24 / 264 is 0.09, and the interval from 0.06 to 0.22 is not centred on it."
    ],
    "miss": [
-    "proportion-wrong",
-    "ci-too-wide",
-    "proportion-decimal-slip",
     null,
+    "proportion-decimal-slip",
+    "ci-too-wide",
+    "proportion-wrong",
     "ci-not-centred"
    ],
    "tags": [
@@ -9157,24 +9157,24 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "In the study guide, 'biostatistics' in the plural refers to:",
    "options": [
-    "The indicators, measures and tests derived from that science",
-    "The computer software used to analyse health data",
     "The science of studying biological and medical data",
-    "The raw data collected from patients during a study"
+    "The indicators, measures and tests derived from that science",
+    "The raw data collected from patients during a study",
+    "The computer software used to analyse health data"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The guide separates biostatic, in the singular, the science of studying biological and medical data, from biostatistics, in the plural, the indicators, measures and statistical tests derived from it.",
    "notes": [
-    "",
-    "Software is a tool for computing them; the guide defines biostatistics as indicators, measures and tests.",
     "The science of studying biological and medical data is biostatic, in the singular.",
-    "Raw data are what biostatistics work on, not the biostatistics themselves."
+    "",
+    "Raw data are what biostatistics work on, not the biostatistics themselves.",
+    "Software is a tool for computing them; the guide defines biostatistics as indicators, measures and tests."
    ],
    "miss": [
-    null,
-    "biostatistics-as-software",
     "biostatistics-vs-biostatic",
-    "biostatistics-as-data"
+    null,
+    "biostatistics-as-data",
+    "biostatistics-as-software"
    ],
    "tags": [
     "biostatic vs biostatistics"
@@ -9186,24 +9186,24 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "For the variable sex, 'female' is a possible answer. What is such an answer called?",
    "options": [
-    "A value",
-    "An observation",
     "A modality",
-    "A variable"
+    "An observation",
+    "A variable",
+    "A value"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "A possible answer of a qualitative variable is a category, or modality; a possible answer of a quantitative variable is a value. The variable is the characteristic itself, here sex.",
    "notes": [
-    "A value is a possible answer of a quantitative variable, such as 70 kg for weight.",
-    "An observation is a single data point, one individual's record, not one possible answer of a variable.",
     "",
-    "The variable is the characteristic measured, sex; 'female' is one of its possible answers."
+    "An observation is a single data point, one individual's record, not one possible answer of a variable.",
+    "The variable is the characteristic measured, sex; 'female' is one of its possible answers.",
+    "A value is a possible answer of a quantitative variable, such as 70 kg for weight."
    ],
    "miss": [
-    "modality-vs-value",
-    "modality-vs-observation",
     null,
-    "modality-vs-variable"
+    "modality-vs-observation",
+    "modality-vs-variable",
+    "modality-vs-value"
    ],
    "tags": [
     "variable, value and modality"
@@ -9223,26 +9223,26 @@ SINA.lectures["pubhealth1-biostat"] = {
    "q": "Which variable and type pairs are correct?",
    "options": [
     "Sex: qualitative ordinal",
+    "Blood group: qualitative nominal",
     "Number of children: quantitative continuous",
-    "Disease stage: qualitative ordinal",
-    "Blood group: qualitative nominal"
+    "Disease stage: qualitative ordinal"
    ],
    "answers": [
-    2,
+    1,
     3
    ],
    "multi": true,
    "why": "Qualitative variables are nominal, with no order, such as sex and blood group, or ordinal, with ordered categories, such as disease stage or pain rated mild, moderate, severe. Quantitative variables are discrete, whole numbers such as the number of children, or continuous, any real value such as weight or blood pressure.",
    "notes": [
     "The categories of sex have no order, so sex is qualitative nominal.",
-    "The number of children takes only whole numbers, so it is quantitative discrete.",
     "",
+    "The number of children takes only whole numbers, so it is quantitative discrete.",
     ""
    ],
    "miss": [
     "nominal-as-ordinal",
-    "discrete-as-continuous",
     null,
+    "discrete-as-continuous",
     null
    ],
    "tags": [
@@ -9297,9 +9297,9 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "A questionnaire records body temperature, age in years, marital status and satisfaction level. Which of these are quantitative variables?",
    "options": [
-    "Body temperature",
-    "Marital status",
     "Age in years",
+    "Marital status",
+    "Body temperature",
     "Satisfaction level"
    ],
    "answers": [
@@ -9338,26 +9338,26 @@ SINA.lectures["pubhealth1-biostat"] = {
    "q": "A survey records the smoking status of 200 students. Which statistics describe this variable?",
    "options": [
     "Mean",
-    "Frequencies",
     "Standard deviation",
-    "Percentages"
+    "Percentages",
+    "Frequencies"
    ],
    "answers": [
-    1,
+    2,
     3
    ],
    "multi": true,
    "why": "Smoking status is qualitative, so it is described with counts, or frequencies, and percentages, and drawn as a bar chart. Mean and standard deviation describe quantitative variables.",
    "notes": [
     "A mean needs numbers to add; smoking status is a category.",
-    "",
     "The standard deviation measures the spread of a quantitative variable around its mean.",
+    "",
     ""
    ],
    "miss": [
     "mean-for-qualitative",
-    null,
     "sd-for-qualitative",
+    null,
     null
    ],
    "tags": [
@@ -9377,24 +9377,24 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "Shapiro-Wilk shows that a quantitative variable is not normally distributed. How should it be summarised?",
    "options": [
-    "Frequencies and percentages",
-    "Median and interquartile range",
+    "Mean and standard deviation",
     "Mode and coefficient of variation",
-    "Mean and standard deviation"
+    "Median and interquartile range",
+    "Frequencies and percentages"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "A normally distributed quantitative variable is summarised by its mean and standard deviation; one that is not normal by its median and interquartile range, shown in a boxplot, because both resist skew and outliers.",
    "notes": [
-    "Frequencies and percentages describe qualitative variables.",
-    "",
+    "Mean and standard deviation suit a normal distribution; skew and outliers pull them away from the centre.",
     "The guide pairs the mode with qualitative data, and the coefficient of variation compares variability between scales.",
-    "Mean and standard deviation suit a normal distribution; skew and outliers pull them away from the centre."
+    "",
+    "Frequencies and percentages describe qualitative variables."
    ],
    "miss": [
-    "quantitative-as-qualitative",
-    null,
+    "non-normal-mean-sd",
     "non-normal-mode-cv",
-    "non-normal-mean-sd"
+    null,
+    "quantitative-as-qualitative"
    ],
    "tags": [
     "descriptive indicators - median and IQR for non-normal data"
@@ -9413,8 +9413,8 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "The Shapiro-Wilk test on length of hospital stay gives W = 0.85 and p = 0.001. What follows?",
    "options": [
-    "The data follow a normal distribution",
     "The stay is best described by the mean and SD",
+    "The data follow a normal distribution",
     "Normality is rejected",
     "W = 0.85 shows the data are close to normal"
    ],
@@ -9424,14 +9424,14 @@ SINA.lectures["pubhealth1-biostat"] = {
    "multi": true,
    "why": "In Shapiro-Wilk, H0 says the data follow a normal distribution. The W statistic is closer to 1 when the data are more normal, but the decision rests on p: with p = 0.001, at or below the 0.05 level, H0 is rejected and the data are not normal.",
    "notes": [
-    "p = 0.001 is below 0.05, so the hypothesis of normality is rejected; normality would need p above 0.05.",
     "Mean and SD suit normal data; these data are not normal.",
+    "p = 0.001 is below 0.05, so the hypothesis of normality is rejected; normality would need p above 0.05.",
     "",
     "W closer to 1 means more normal, but the decision rests on the p-value, and p = 0.001 rejects normality."
    ],
    "miss": [
-    "shapiro-p-misread",
     "non-normal-mean-sd",
+    "shapiro-p-misread",
     null,
     "shapiro-w-misread"
    ],
@@ -9457,23 +9457,23 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "What is the null hypothesis of the Shapiro-Wilk test?",
    "options": [
+    "The data do not follow a normal distribution",
     "The two variables are independent",
     "The two group means are equal",
-    "The data do not follow a normal distribution",
     "The data follow a normal distribution"
    ],
    "answer": 3,
    "why": "Shapiro-Wilk checks normality: H0 states that the data follow a normal distribution and H1 that they do not. Its W statistic is closer to 1 when the data are more normal. The guide calls the p-value the probability of rejecting normality; strictly, it is the probability of data this far from normal if they really were normal.",
    "notes": [
+    "That is the alternative hypothesis, H1.",
     "Independence of two variables is the null hypothesis of the chi-square test.",
     "Equal means are the null hypothesis of Student's t-test, not of a normality test.",
-    "That is the alternative hypothesis, H1.",
     ""
    ],
    "miss": [
+    "shapiro-h0-vs-h1",
     "shapiro-h0-vs-chi-square",
     "shapiro-h0-vs-t-test",
-    "shapiro-h0-vs-h1",
     null
    ],
    "tags": [
@@ -9523,23 +9523,23 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "Ages in a sample give mean = 45, median = 43 and mode = 40. What is the shape of the distribution?",
    "options": [
+    "Right-skewed, mode > median > mean",
     "Right-skewed, mean > median > mode",
     "Symmetrical, mean = median = mode",
-    "Right-skewed, mode > median > mean",
     "Left-skewed, mean < median < mode"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "In a symmetrical distribution mean = median = mode. When the mean is pulled above the median and the median above the mode, as with 45 > 43 > 40, the long tail is on the right: the distribution is right-skewed.",
    "notes": [
+    "In right skew the mean is the largest and the mode the smallest, not the reverse.",
     "",
     "The three measures differ, so the distribution is not symmetrical.",
-    "In right skew the mean is the largest and the mode the smallest, not the reverse.",
     "Left skew would put the mean below the median and the mode; here the mean is the highest."
    ],
    "miss": [
+    "skew-order-reversed",
     null,
     "skew-as-symmetric",
-    "skew-order-reversed",
     "skew-direction-swapped"
    ],
    "tags": [
@@ -9552,24 +9552,24 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "In the data 10, 12, 13, 14, 15, 100, which summary is least affected by the value 100?",
    "options": [
-    "The mean",
-    "The range",
     "The median",
-    "The standard deviation"
+    "The standard deviation",
+    "The range",
+    "The mean"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "The median is the middle value of the sorted data, here (13 + 14) / 2 = 13.5, and does not depend on how extreme the largest value is. The mean, 164 / 6 = 27.3, the range, 90, and the standard deviation are all pulled up by the outlier.",
    "notes": [
-    "The mean uses every value: 164 / 6 = 27.3, far above most of the data.",
-    "The range is maximum minus minimum, 100 - 10 = 90, set entirely by the outlier.",
     "",
-    "The standard deviation squares each deviation from the mean, so a far value inflates it strongly."
+    "The standard deviation squares each deviation from the mean, so a far value inflates it strongly.",
+    "The range is maximum minus minimum, 100 - 10 = 90, set entirely by the outlier.",
+    "The mean uses every value: 164 / 6 = 27.3, far above most of the data."
    ],
    "miss": [
-    "outlier-mean-robust",
-    "outlier-range-robust",
     null,
-    "outlier-sd-robust"
+    "outlier-sd-robust",
+    "outlier-range-robust",
+    "outlier-mean-robust"
    ],
    "tags": [
     "outliers - mean vs median"
@@ -9583,26 +9583,26 @@ SINA.lectures["pubhealth1-biostat"] = {
    "options": [
     "42",
     "48",
-    "3",
-    "7"
+    "7",
+    "3"
    ],
    "answers": [
     1,
-    2
+    3
    ],
    "multi": true,
    "why": "IQR = Q3 - Q1 = 10. Outliers lie below Q1 - 1.5 x IQR = 20 - 15 = 5 or above Q3 + 1.5 x IQR = 30 + 15 = 45. So 48 and 3 are outliers; 42 and 7 lie inside the limits.",
    "notes": [
     "42 is below the upper limit of 45; it would be flagged only with 1 x IQR instead of 1.5 x IQR.",
     "",
-    "",
-    "7 is above the lower limit of 5; it would be flagged only with 1 x IQR instead of 1.5 x IQR."
+    "7 is above the lower limit of 5; it would be flagged only with 1 x IQR instead of 1.5 x IQR.",
+    ""
    ],
    "miss": [
     "outlier-fence-1-iqr",
     null,
-    null,
-    "outlier-fence-1-iqr"
+    "outlier-fence-1-iqr",
+    null
    ],
    "tags": [
     "worked calculation - outlier limits"
@@ -9615,22 +9615,22 @@ SINA.lectures["pubhealth1-biostat"] = {
    "q": "For the ages of 10 students, Q1 = 20.25 years and Q3 = 25.75 years. What is the interquartile range?",
    "options": [
     "46.0 years",
-    "2.75 years",
     "23.0 years",
+    "2.75 years",
     "5.5 years"
    ],
    "answer": 3,
    "why": "The interquartile range is Q3 - Q1 = 25.75 - 20.25 = 5.5 years: the spread of the middle 50% of the ages.",
    "notes": [
     "46.0 is Q1 + Q3; the IQR is their difference.",
-    "2.75 is half of the IQR.",
     "23.0 is the midpoint of Q1 and Q3, not the spread between them.",
+    "2.75 is half of the IQR.",
     ""
    ],
    "miss": [
     "iqr-sum",
-    "iqr-halved",
     "iqr-midpoint",
+    "iqr-halved",
     null
    ],
    "tags": [
@@ -9643,29 +9643,29 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "Which statements about the interquartile range are correct?",
    "options": [
-    "It contains the central 50% of the observations",
     "It is not affected by outliers, unlike the range",
+    "It is the dispersion measure paired with the mean",
     "It is drawn as the box in a boxplot",
-    "It is the dispersion measure paired with the mean"
+    "It contains the central 50% of the observations"
    ],
    "answers": [
     0,
-    1,
-    2
+    2,
+    3
    ],
    "multi": true,
    "why": "The IQR, Q3 - Q1, spans the central 50% of observations, between the values below which 25% and 75% of the data fall. It ignores the extremes, so it suits skewed or non-normal data, and it is the box of a boxplot. The mean is paired with the standard deviation.",
    "notes": [
     "",
+    "The mean is paired with the standard deviation for normal data; the IQR goes with the median.",
     "",
-    "",
-    "The mean is paired with the standard deviation for normal data; the IQR goes with the median."
+    ""
    ],
    "miss": [
     null,
+    "iqr-with-mean",
     null,
-    null,
-    "iqr-with-mean"
+    null
    ],
    "tags": [
     "IQR - properties"
@@ -9707,23 +9707,23 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "Systolic blood pressure in a sample has mean = 120 mmHg and SD = 12 mmHg. What is the coefficient of variation?",
    "options": [
+    "1,000%",
     "0.1%",
     "10%",
-    "1,000%",
     "12%"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "CV = (SD / mean) x 100 = (12 / 120) x 100 = 10%. Being unit-free, the CV compares variability between variables measured on different scales.",
    "notes": [
+    "1,000% divides the mean by the SD; the CV is SD divided by mean.",
     "0.1% forgets to multiply by 100.",
     "",
-    "1,000% divides the mean by the SD; the CV is SD divided by mean.",
     "12% is the SD itself, not related to the mean."
    ],
    "miss": [
+    "cv-inverted",
     "cv-no-percent",
     null,
-    "cv-inverted",
     "cv-as-sd"
    ],
    "tags": [
@@ -9770,29 +9770,29 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "Which elements can be read from a boxplot?",
    "options": [
-    "Possible outliers",
-    "The mean and standard deviation",
+    "The median",
     "The first and third quartiles",
-    "The median"
+    "Possible outliers",
+    "The mean and standard deviation"
    ],
    "answers": [
     0,
-    2,
-    3
+    1,
+    2
    ],
    "multi": true,
    "why": "A boxplot is built on five numbers: minimum, Q1, median, Q3 and maximum. The box is the IQR, the line inside it the median, and whiskers and dots show the spread and possible outliers; it does not show the mean or SD.",
    "notes": [
     "",
-    "A boxplot is built from quartiles; the mean and SD are not part of it.",
     "",
-    ""
+    "",
+    "A boxplot is built from quartiles; the mean and SD are not part of it."
    ],
    "miss": [
     null,
-    "boxplot-mean-sd",
     null,
-    null
+    null,
+    "boxplot-mean-sd"
    ],
    "tags": [
     "boxplot - five-number summary"
@@ -9812,23 +9812,23 @@ SINA.lectures["pubhealth1-biostat"] = {
    "q": "Which diagram best represents disease stage?",
    "options": [
     "Ordered bar chart",
-    "Pie chart",
     "Box plot",
-    "Histogram"
+    "Histogram",
+    "Pie chart"
    ],
    "answer": 0,
    "why": "Disease stage is a qualitative ordinal variable, so the guide's best diagram is the ordered bar chart, which keeps the categories in rank. Histograms and box plots are for continuous quantitative variables, and the pie chart is an option for nominal variables.",
    "notes": [
     "",
-    "A pie chart shows proportions of a nominal variable and loses the order of the stages.",
     "A box plot summarises a quantitative variable by its quartiles.",
-    "A histogram shows the distribution of a continuous quantitative variable."
+    "A histogram shows the distribution of a continuous quantitative variable.",
+    "A pie chart shows proportions of a nominal variable and loses the order of the stages."
    ],
    "miss": [
     null,
-    "ordinal-pie",
     "ordinal-boxplot",
-    "ordinal-histogram"
+    "ordinal-histogram",
+    "ordinal-pie"
    ],
    "tags": [
     "graphs - ordinal variables"
@@ -9840,27 +9840,27 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "Which pairings of research question and statistical test match the study guide?",
    "options": [
+    "Sex against blood group in 500 patients: Mann-Whitney test",
     "Age and cholesterol, both not normally distributed: Spearman correlation",
     "Hospital stay, not normal, compared between two wards: Student's t-test",
-    "Sex against blood group in 500 patients: Mann-Whitney test",
     "Smoking yes or no against lung disease yes or no, in 15 patients: Fisher's exact test"
    ],
    "answers": [
-    0,
+    1,
     3
    ],
    "multi": true,
    "why": "Two qualitative variables: chi-square, or Fisher's exact test for a small sample. One qualitative and one quantitative variable: Student's t-test if normal, Mann-Whitney if not. Two quantitative variables: Pearson if normal, Spearman if not.",
    "notes": [
+    "Sex and blood group are both qualitative, so the chi-square test applies.",
     "",
     "A non-normal quantitative variable compared between two groups needs the Mann-Whitney test.",
-    "Sex and blood group are both qualitative, so the chi-square test applies.",
     ""
    ],
    "miss": [
+    "qualitative-mann-whitney",
     null,
     "non-normal-t-test",
-    "qualitative-mann-whitney",
     null
    ],
    "tags": [
@@ -9911,23 +9911,23 @@ SINA.lectures["pubhealth1-biostat"] = {
    "q": "Interns receive a vitamin supplement or a placebo and rate their fatigue from 0 to 10 after one week. What is the null hypothesis?",
    "options": [
     "The fatigue scores are normally distributed",
+    "The vitamin has no effect on fatigue",
     "The placebo reduces fatigue more than the vitamin",
-    "The vitamin reduces fatigue compared with placebo",
-    "The vitamin has no effect on fatigue"
+    "The vitamin reduces fatigue compared with placebo"
    ],
-   "answer": 3,
+   "answer": 1,
    "why": "The null hypothesis H0 assumes no effect or no difference: the vitamin has no effect on fatigue. The alternative H1 proposes the effect, that the vitamin reduces fatigue compared with placebo. In the guide's example, p = 0.02 led to rejecting H0.",
    "notes": [
     "Normality is the null hypothesis of the Shapiro-Wilk test, not of the comparison.",
+    "",
     "This also claims a difference, in the opposite direction; H0 claims none.",
-    "That is the alternative hypothesis, H1, which proposes an effect.",
-    ""
+    "That is the alternative hypothesis, H1, which proposes an effect."
    ],
    "miss": [
     "h0-as-normality",
+    null,
     "h0-as-reverse-effect",
-    "h0-vs-h1",
-    null
+    "h0-vs-h1"
    ],
    "tags": [
     "hypothesis testing - null hypothesis"
@@ -9941,22 +9941,22 @@ SINA.lectures["pubhealth1-biostat"] = {
    "options": [
     "The probability that the treatment really works",
     "The share of the sample in which an effect is seen",
-    "The probability of the results if H0 were true",
-    "The probability that the null hypothesis is true"
+    "The probability that the null hypothesis is true",
+    "The probability of the results if H0 were true"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "The p-value is the probability that the observed results could occur if the null hypothesis were true. When it is below the chosen threshold, usually 0.05, H0 is rejected and the result is called statistically significant.",
    "notes": [
     "It says how surprising the data are under no effect, not the probability that the treatment works.",
     "It is a probability computed from the test, not a proportion of participants.",
-    "",
-    "The p-value assumes H0 is true; it does not give the probability that H0 is true."
+    "The p-value assumes H0 is true; it does not give the probability that H0 is true.",
+    ""
    ],
    "miss": [
     "p-as-prob-h1",
     "p-as-proportion",
-    null,
-    "p-as-prob-h0"
+    "p-as-prob-h0",
+    null
    ],
    "tags": [
     "p-value - definition"
@@ -9968,24 +9968,24 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "What is sampling error?",
    "options": [
-    "The difference between a sample statistic and the true population value",
-    "The share of selected people who refuse to take part",
+    "The difference between the mean and the median of a sample",
     "A mistake made when the data are typed in",
-    "The difference between the mean and the median of a sample"
+    "The difference between a sample statistic and the true population value",
+    "The share of selected people who refuse to take part"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Sampling error is the difference between a statistic computed on a sample and the true population parameter. Larger samples give more precision; sample size is based on variability, confidence level and margin of error.",
    "notes": [
-    "",
-    "Refusal to take part is non-response, a separate problem from sampling error.",
+    "The gap between mean and median reflects the shape of the distribution, its skew.",
     "Typing mistakes are data entry errors, corrected during data cleaning.",
-    "The gap between mean and median reflects the shape of the distribution, its skew."
+    "",
+    "Refusal to take part is non-response, a separate problem from sampling error."
    ],
    "miss": [
-    null,
-    "sampling-error-as-non-response",
+    "sampling-error-as-skew",
     "sampling-error-as-entry-error",
-    "sampling-error-as-skew"
+    null,
+    "sampling-error-as-non-response"
    ],
    "tags": [
     "sampling - sampling error"
@@ -9997,10 +9997,10 @@ SINA.lectures["pubhealth1-biostat"] = {
   {
    "q": "A dataset lists ID 1: age 25, M, 70 kg; ID 2: age -3, F, 65 kg; ID 3: age 200, F, 10 kg. Which entries should be corrected during data cleaning?",
    "options": [
-    "The age of ID 3",
+    "The weight of ID 3",
     "The age of ID 2",
     "The sex of ID 1",
-    "The weight of ID 3"
+    "The age of ID 3"
    ],
    "answers": [
     0,
