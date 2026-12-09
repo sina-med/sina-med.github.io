@@ -11,23 +11,23 @@ SINA.lectures["chem1-matter"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>The General Chemistry course covers: I. structure of matter, II. model of the atom, III. chemical bonds, IV. chemistry in solutions, V. redox reactions. Matter exists in three <strong>phases</strong> (solid, liquid, gas); a substance like water can be in any of them depending on temperature and pressure, even all three at once. Matter is made of atoms combining into molecules and crystals. Key ideas: atoms are made of <strong>electrons and nuclei</strong>; atom size is set by the <strong>electron distribution</strong>; nuclei are tiny but hold almost all the <strong>mass</strong>; bonding arises from electrical forces between electrons and nuclei and the <strong>sharing of electrons</strong>.</p>"
+   "title": "Phases and the atom",
+   "html": "<p>Solid, liquid and gas are <strong>phases</strong>: any one substance can exist in all three (water at the proper temperature and pressure can be all three at once). Atoms are electrons plus a nucleus; the <strong>electron distribution</strong> sets the atom's size, and the small nucleus holds almost all the <strong>mass</strong>.</p>"
   },
   {
    "id": "s1",
-   "title": "The particles",
-   "html": "<p><strong>Electron</strong>: stable, negative; charge <strong>q = −1.602 × 10⁻¹⁹ C</strong>, mass <strong>mₑ = 9.109 × 10⁻³¹ kg</strong>. The <strong>nucleus</strong> is made of <strong>nucleons</strong>: the <strong>proton</strong> (charge +1.602 × 10⁻¹⁹ C; mass 1.673 × 10⁻²⁷ kg = <strong>1836 mₑ</strong> ≈ 1.0073 u) and the <strong>neutron</strong> (neutral; mass 1.675 × 10⁻²⁷ kg = <strong>1839 mₑ</strong> ≈ 1.0087 u).</p><p>An element is written <sup>A</sup><sub>Z</sub>X. <strong>Z</strong> (atomic or charge number) = number of <strong>protons</strong> (and electrons in the neutral atom); it identifies the element. <strong>A</strong> (mass number) = number of <strong>nucleons</strong> = protons + neutrons, so neutrons N = A − Z. <strong>Isotopes</strong> are atoms of the same element (same Z) with different A (different numbers of neutrons), each with a natural relative abundance.</p>"
+   "title": "The particles and the nuclide notation",
+   "html": "<table><thead><tr><th>Particle</th><th>Charge</th><th>Mass</th></tr></thead><tbody><tr><td>Electron</td><td>−1.602 × 10⁻¹⁹ C</td><td>9.109 × 10⁻³¹ kg</td></tr><tr><td>Proton</td><td>+1.602 × 10⁻¹⁹ C</td><td>1.673 × 10⁻²⁷ kg = 1836 mₑ = 1.0073 u</td></tr><tr><td>Neutron</td><td>0 C</td><td>1.675 × 10⁻²⁷ kg = 1839 mₑ = 1.0087 u</td></tr></tbody></table><p>Protons and neutrons are nucleons, so the nucleus has charge <strong>+Ze</strong>. For <sup>A</sup><sub>Z</sub>X:</p><table><thead><tr><th>Symbol</th><th>Meaning</th></tr></thead><tbody><tr><td>Z</td><td>atomic or charge number: protons, and electrons in the neutral atom; identifies the element</td></tr><tr><td>A</td><td>mass number: nucleons = protons + neutrons</td></tr><tr><td>N</td><td>neutrons, N = A − Z</td></tr></tbody></table><p><strong>Isotopes</strong>: same Z, different A. <em>Beyond the slides:</em> an ion has Z minus its charge in electrons (Fe²⁺: Z − 2); isotopes have the same chemistry.</p>"
   },
   {
    "id": "s2",
    "title": "Atomic mass and the mole",
-   "html": "<p>The atomic mass of an element is the mass of <strong>one mole</strong> of its atoms (gram-atom, atomic molar mass), i.e. the mass of <strong>Avogadro's number</strong> of atoms, <strong>Nₐ ≈ 6.02 × 10²³ mol⁻¹</strong> (the slides use 6.023 × 10²³). Two scales: <strong>atomic mass units</strong> (u, a.m.u.) and <strong>grams per mole</strong>, both referenced to <strong>carbon-12</strong>. By definition <strong>1 u = 1/12 of the mass of a ¹²C atom</strong> (6 protons, 6 neutrons); one mole of carbon weighs <strong>12 g</strong>, so <strong>1 u = 1/Nₐ g ≈ 1.66 × 10⁻²⁴ g</strong>. The mass of one atom = molar mass / Nₐ.</p>"
+   "html": "<p>Atomic mass is the mass of <strong>one mole</strong> of atoms (gram atom, atomic molar mass), N<sub>A</sub> = <strong>6.023 × 10²³ mol⁻¹</strong> atoms. Carbon-12 is the reference.</p><table><thead><tr><th>Quantity</th><th>Value</th></tr></thead><tbody><tr><td>1 u</td><td>1/12 of a ¹²C atom = 1/N<sub>A</sub> g ≈ 1.66 × 10⁻²⁴ g</td></tr><tr><td>One mole of carbon</td><td>12 g</td></tr><tr><td>One atom</td><td>M ÷ N<sub>A</sub> (carbon ≈ 2.0 × 10⁻²³ g)</td></tr></tbody></table><p><em>Slide errors.</em> The slide gives carbon's molar mass as \"12 a.m.u\"; it is 12 u, or 12 g/mol. Its carbon atom of 20.088 × 10⁻²⁷ kg (12.09 g/mol) is off; carbon-12 weighs 19.93 × 10⁻²⁷ kg (12.00 g/mol).</p><p><em>Beyond the slides:</em> a natural element's mass is the abundance-weighted mean, e.g. chlorine 0.75 × 35 + 0.25 × 37 = 35.5 g/mol.</p>"
   },
   {
    "id": "s3",
    "title": "Mass defect and binding energy",
-   "html": "<p>The measured mass of a nucleus is always <strong>smaller</strong> than the sum of its free protons and neutrons. This <strong>mass defect Δm</strong> has been converted into energy by <strong>Einstein's relation ΔE = Δm · c²</strong> (c = 3 × 10⁸ m/s). ΔE is the <strong>binding (cohesion) energy</strong> of the nucleus: the energy needed to break it into separate nucleons.</p>"
+   "html": "<p>The measured nuclear mass is always <strong>smaller</strong> than the sum of its free nucleons. The mass defect Δm is released as energy, <strong>ΔE = Δm · c²</strong> (c = 3 × 10⁸ m/s): the <strong>binding or cohesion energy</strong>. <em>Beyond the slides:</em> it is also the energy needed to break the nucleus apart.</p>"
   }
  ],
  "exam": [
@@ -57,8 +57,8 @@ SINA.lectures["chem1-matter"] = {
       "Electron: −1.602×10⁻¹⁹ C,",
       "9.109×10⁻³¹ kg"
      ],
-     "lx": 140.0,
-     "ly": 68.0
+     "lx": 140,
+     "ly": 68
     },
     "p": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -66,8 +66,8 @@ SINA.lectures["chem1-matter"] = {
       "Proton: +1.602×10⁻¹⁹ C,",
       "1836 mₑ"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "n": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -75,8 +75,8 @@ SINA.lectures["chem1-matter"] = {
       "Neutron: 0 C,",
       "1839 mₑ"
      ],
-     "lx": 620.0,
-     "ly": 68.0
+     "lx": 620,
+     "ly": 68
     },
     "z": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"40\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -84,8 +84,8 @@ SINA.lectures["chem1-matter"] = {
       "Z = protons",
       "(atomic number)"
      ],
-     "lx": 140.0,
-     "ly": 198.0
+     "lx": 140,
+     "ly": 198
     },
     "a": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"280\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -93,8 +93,8 @@ SINA.lectures["chem1-matter"] = {
       "A = protons + neutrons",
       "(mass number)"
      ],
-     "lx": 380.0,
-     "ly": 198.0
+     "lx": 380,
+     "ly": 198
     },
     "def": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"520\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -102,16 +102,16 @@ SINA.lectures["chem1-matter"] = {
       "Mass defect Δm →",
       "binding energy ΔE = Δm·c²"
      ],
-     "lx": 620.0,
-     "ly": 198.0
+     "lx": 620,
+     "ly": 198
     }
    },
    "arrows": {
     "e": [
      {
       "t": [
-       40.0,
-       48.0
+       40,
+       48
       ],
       "d": [
        -70,
@@ -123,8 +123,8 @@ SINA.lectures["chem1-matter"] = {
     "p": [
      {
       "t": [
-       280.0,
-       48.0
+       280,
+       48
       ],
       "d": [
        -70,
@@ -136,8 +136,8 @@ SINA.lectures["chem1-matter"] = {
     "n": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -149,8 +149,8 @@ SINA.lectures["chem1-matter"] = {
     "z": [
      {
       "t": [
-       40.0,
-       178.0
+       40,
+       178
       ],
       "d": [
        -70,
@@ -162,8 +162,8 @@ SINA.lectures["chem1-matter"] = {
     "a": [
      {
       "t": [
-       280.0,
-       178.0
+       280,
+       178
       ],
       "d": [
        -70,
@@ -175,8 +175,8 @@ SINA.lectures["chem1-matter"] = {
     "def": [
      {
       "t": [
-       520.0,
-       178.0
+       520,
+       178
       ],
       "d": [
        -70,
@@ -190,1492 +190,1363 @@ SINA.lectures["chem1-matter"] = {
  },
  "mcqs": [
   {
-   "q": "What sets the size of an atom?",
+   "q": "Among the following propositions, check the exact proposition(s) for the thorium ²³²₉₀Th atom:",
    "options": [
-    "The nucleus",
-    "The number of neutrons",
-    "The mass number",
-    "The distribution of its electrons"
+    "This atom is made up of 142 nucleons, 232 protons and 90 electrons",
+    "This atom is made up of 90 nucleons, 232 protons and 232 electrons",
+    "This atom is made up of 232 nucleons, 90 protons and 142 electrons",
+    "This atom is made up of 90 nucleons, 232 protons and 90 electrons",
+    "This atom is made up of 232 nucleons, 90 protons and 90 electrons"
    ],
-   "answer": 3,
-   "why": "The nucleus is tiny.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-matter/04.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 4
-    }
-   ]
-  },
-  {
-   "q": "Where is almost all the mass of an atom?",
-   "options": [
-    "Between atoms",
-    "Evenly spread",
-    "Nucleus",
-    "Electron cloud"
+   "answers": [
+    4
    ],
-   "answer": 2,
-   "why": "Protons and neutrons are ~1,800 times heavier than electrons.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-matter/05.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 5
-    },
-    {
-     "src": "files/slides/chem1-matter/06.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 6
-    }
-   ]
-  },
-  {
-   "q": "The charge of an electron is:",
-   "options": [
-    "+1.602×10⁻¹⁹ C",
-    "0 C",
-    "−9.109×10⁻³¹ C",
-    "−1.602×10⁻¹⁹ C"
+   "multi": true,
+   "why": "In ᴬ_ZX the upper number A = 232 counts the nucleons and the lower number Z = 90 counts the protons; a neutral atom has as many electrons as protons, so 90 electrons. The neutrons are N = A − Z = 142.",
+   "notes": [
+    "142 is N, the neutrons alone; the nucleons number A = 232 and the protons Z = 90.",
+    "This swaps A and Z: 90 is the number of protons, 232 the number of nucleons, and the neutral atom has 90 electrons.",
+    "142 is the number of neutrons, A − Z; the neutral atom has 90 electrons, as many as its protons.",
+    "232 is the mass number, the count of nucleons, not of protons; there are 90 protons.",
+    ""
    ],
-   "answer": 3,
-   "why": "9.109×10⁻³¹ kg is its mass.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-matter/07.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 7
-    }
-   ]
-  },
-  {
-   "q": "The proton mass is about how many electron masses?",
-   "options": [
-    "183,600",
-    "1",
-    "1836",
-    "18"
+   "tags": [
+    "nuclide notation - A, Z, electrons"
    ],
-   "answer": 2,
-   "why": "The neutron is 1839.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-matter/08.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 8
-    },
-    {
-     "src": "files/slides/chem1-matter/17.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 17
-    }
-   ]
-  },
-  {
-   "q": "Z represents:",
-   "options": [
-    "Number of protons",
-    "Atomic mass",
-    "Number of nucleons",
-    "Number of neutrons"
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "n-as-nucleons",
+    "a-z-swapped",
+    "neutrons-as-electrons",
+    "a-as-protons",
+    null
    ],
-   "answer": 0,
-   "why": "It defines the element.",
    "slides": [
     {
      "src": "files/slides/chem1-matter/09.jpg",
-     "lec": "Structure of matter: the atom and its",
+     "lec": "Structure of matter",
      "n": 9
     },
     {
-     "src": "files/slides/chem1-matter/11.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 11
+     "src": "files/slides/chem1-matter/06.jpg",
+     "lec": "Structure of matter",
+     "n": 6
     }
-   ]
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-chem-correction",
+    "label": "General chemistry exam, first session"
+   },
+   "followUps": {}
   },
   {
-   "q": "For ²³Na (Z = 11), the number of neutrons is:",
+   "q": "A chemical element is represented by ᴬ_ZX, with mass number A and atomic number Z. For the following elements, what are the exact proposals?",
    "options": [
-    "23",
-    "12",
-    "11",
-    "34"
+    "³²Se²⁻ has Z protons, Z + 2 electrons and 32 + Z neutrons",
+    "ᴬ₂₆Fe²⁺ has 26 protons, Z + 2 electrons and A − 26 neutrons",
+    "ᴬ₂₆Fe has 26 protons, Z electrons and A − 26 neutrons",
+    "⁹₄Be⁴⁺ has 4 protons, 2 electrons and 5 neutrons",
+    "¹⁶O has 16 protons, Z electrons and Z neutrons"
    ],
-   "answer": 1,
-   "why": "N = A − Z = 23 − 11.",
+   "answers": [
+    2
+   ],
+   "multi": true,
+   "why": "Protons = Z, neutrons = A − Z, and electrons = Z minus the positive charge or plus the negative charge. Neutral iron with Z = 26 has 26 protons, 26 = Z electrons and A − 26 neutrons.",
+   "notes": [
+    "Neutrons are A − Z, so ³²Se²⁻ has 32 − Z neutrons, not 32 + Z; the Z protons and Z + 2 electrons are right.",
+    "A 2+ cation has lost two electrons: Fe²⁺ has Z − 2 = 24 electrons, not Z + 2.",
+    "",
+    "Be⁴⁺ has lost 4 electrons: 4 − 4 = 0 electrons, not 2; its 4 protons and 9 − 4 = 5 neutrons are right.",
+    "16 is the mass number; oxygen has Z = 8 protons, so 16 protons is wrong."
+   ],
+   "tags": [
+    "ions - counting protons, neutrons, electrons"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "neutrons-a-plus-z",
+    "cation-adds-electrons",
+    null,
+    "cation-electrons",
+    "a-as-protons"
+   ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/14.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 14
+     "src": "files/slides/chem1-matter/09.jpg",
+     "lec": "Structure of matter",
+     "n": 9
     }
-   ]
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-chem-correction",
+    "label": "General chemistry exam, first session"
+   },
+   "followUps": {}
   },
   {
-   "q": "Isotopes of an element have:",
+   "q": "Among the following propositions, check the exact proposition(s):",
    "options": [
-    "Same A, different Z",
-    "Same Z, different A",
-    "Different electrons only",
-    "Different Z"
+    "The nucleus of an atom is made up of electrons and neutrons",
+    "The nucleus of an atom is made up of neutrons and protons",
+    "The nucleus of an atom is made up of protons and electrons",
+    "An electron carries an electric charge of 1.6 × 10⁻¹⁹ C",
+    "A mole of atoms is made up of 10³² atoms"
    ],
-   "answer": 1,
-   "why": "Different numbers of neutrons.",
+   "answers": [
+    1
+   ],
+   "multi": true,
+   "why": "The nucleus holds the nucleons, protons and neutrons; the electrons circulate around it. The electron's charge is negative, −1.602 × 10⁻¹⁹ C, and a mole holds Avogadro's number of atoms, 6.023 × 10²³.",
+   "notes": [
+    "Electrons are outside the nucleus; the nucleus is made of protons and neutrons.",
+    "",
+    "Electrons circulate around the nucleus; the nucleus is made of protons and neutrons only.",
+    "The electron is negatively charged: qe = −1.602 × 10⁻¹⁹ C; +1.602 × 10⁻¹⁹ C is the proton's charge.",
+    "A mole holds Avogadro's number of atoms, 6.023 × 10²³, not 10³²."
+   ],
+   "tags": [
+    "nucleus - composition",
+    "electron - charge"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "electrons-in-nucleus",
+    null,
+    "electrons-in-nucleus",
+    "electron-charge-sign",
+    "avogadro-value"
+   ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/11.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 11
-    }
-   ]
-  },
-  {
-   "q": "Avogadro's number is about:",
-   "options": [
-    "9.1×10⁻³¹",
-    "1.66×10⁻²⁴",
-    "3×10⁸",
-    "6.02×10²³"
-   ],
-   "answer": 3,
-   "why": "Atoms in one mole.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-matter/12.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 12
+     "src": "files/slides/chem1-matter/05.jpg",
+     "lec": "Structure of matter",
+     "n": 5
     },
     {
-     "src": "files/slides/chem1-matter/14.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 14
+     "src": "files/slides/chem1-matter/07.jpg",
+     "lec": "Structure of matter",
+     "n": 7
     }
-   ]
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-chem-correction",
+    "label": "General chemistry exam, first session"
+   },
+   "followUps": {}
   },
   {
-   "q": "By definition, 1 atomic mass unit equals:",
+   "q": "A chemical element is characterized by:",
    "options": [
-    "The mass of a proton",
-    "1/12 of the mass of a carbon-12 atom",
-    "The mass of an electron",
-    "1 gram"
+    "Its number of electrons",
+    "Its charge number",
+    "Its oxidation number",
+    "Its number of nucleons",
+    "Its atomic number and its atomic mass"
    ],
-   "answer": 1,
-   "why": "≈ 1.66×10⁻²⁴ g.",
+   "answers": [
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Z, the atomic number or charge number, counts the protons and characterizes a given atom, that is, a determined element, so 'Its charge number' is true. Each element also has one tabulated atomic mass, so the last option is true too. The exam's printed key lists only 'Its atomic number and its atomic mass'; the slide treats atomic number and charge number as the same thing, so that printed key leaves out a correct option.",
+   "notes": [
+    "Electrons change when an atom becomes an ion, and the element stays the same; only in the neutral atom do they equal Z.",
+    "",
+    "The oxidation number changes from one compound to another and does not identify the element.",
+    "The number of nucleons A differs between isotopes of the same element, so it does not identify the element.",
+    ""
+   ],
+   "tags": [
+    "element - defined by Z"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "electrons-define-element",
+    null,
+    "oxidation-defines-element",
+    "a-defines-element",
+    null
+   ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/13.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 13
+     "src": "files/slides/chem1-matter/09.jpg",
+     "lec": "Structure of matter",
+     "n": 9
+    }
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-chem-correction",
+    "label": "General chemistry exam, first session"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The following atoms ⁴⁰Ca and ⁴⁰K:",
+   "options": [
+    "Are isotopes",
+    "Have the same atomic number",
+    "Have the same number of protons",
+    "Have the same number of nucleons",
+    "None of the above is correct"
+   ],
+   "answers": [
+    3
+   ],
+   "multi": true,
+   "why": "Both have the mass number A = 40, so the same number of nucleons. Calcium has Z = 20 and potassium Z = 19, so they are different elements and not isotopes; isotopes share Z and differ in N.",
+   "notes": [
+    "Isotopes are the same element with the same Z; Ca has Z = 20 and K has Z = 19.",
+    "Ca has Z = 20 and K has Z = 19; only their mass number, 40, is shared.",
+    "Protons equal Z: 20 for Ca and 19 for K.",
+    "",
+    "One statement is right: both have A = 40 nucleons."
+   ],
+   "tags": [
+    "isotopes vs same mass number"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "same-a-as-isotope",
+    "same-a-as-same-z",
+    "same-a-as-same-z",
+    null,
+    "none-above"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/11.jpg",
+     "lec": "Structure of matter",
+     "n": 11
     },
     {
-     "src": "files/slides/chem1-matter/14.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 14
+     "src": "files/slides/chem1-matter/09.jpg",
+     "lec": "Structure of matter",
+     "n": 9
     }
-   ]
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-chem-correction",
+    "label": "General chemistry exam, first session"
+   },
+   "followUps": {}
   },
   {
-   "q": "One mole of carbon-12 weighs:",
+   "q": "An atom of Uranium-235 (²³⁵₉₂U) has:",
    "options": [
-    "12 g",
-    "6.02×10²³ g",
-    "6 g",
-    "1 g"
+    "235 protons, 92 neutrons, 235 electrons",
+    "92 protons, 143 neutrons, 92 electrons",
+    "92 protons, 235 neutrons, 92 electrons",
+    "143 protons, 92 neutrons, 143 electrons"
+   ],
+   "answer": 1,
+   "why": "Z = 92 gives 92 protons and, in the neutral atom, 92 electrons; the neutrons are N = A − Z = 235 − 92 = 143.",
+   "notes": [
+    "235 is the mass number A, not the proton count; protons are Z = 92.",
+    "",
+    "235 is A, all the nucleons; the neutrons alone are 235 − 92 = 143.",
+    "143 is N, the neutrons; the protons are Z = 92."
+   ],
+   "tags": [
+    "nuclide notation - A, Z, N"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "a-as-protons",
+    null,
+    "a-as-neutrons",
+    "n-z-swapped"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/09.jpg",
+     "lec": "Structure of matter",
+     "n": 9
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice 1"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "A neutral atom of Strontium-88 (⁸⁸₃₈Sr) has:",
+   "options": [
+    "38 protons, 50 neutrons, 38 electrons",
+    "38 protons, 88 neutrons, 38 electrons",
+    "50 protons, 38 neutrons, 50 electrons",
+    "88 protons, 38 neutrons, 88 electrons"
    ],
    "answer": 0,
-   "why": "So 1 u = 1/Nₐ g.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-matter/14.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 14
-    }
-   ]
-  },
-  {
-   "q": "To find the mass of one atom:",
-   "options": [
-    "Divide molar mass by Nₐ",
-    "Add A and Z",
-    "Divide Nₐ by Z",
-    "Multiply molar mass by Nₐ"
+   "why": "The printed key for this practice paper gives 50 protons, 38 neutrons and 50 electrons, which is wrong: it swaps protons and neutrons. Z = 38 gives 38 protons and 38 electrons in the neutral atom, and N = A - Z = 88 - 38 = 50 neutrons.",
+   "notes": [
+    "",
+    "88 is A, all the nucleons; the neutrons are 88 − 38 = 50.",
+    "This swaps protons and neutrons: Z = 38 is the proton count and N = 50.",
+    "88 is the mass number, not the number of protons; protons are Z = 38."
    ],
-   "answer": 0,
-   "why": "m = M / Nₐ.",
+   "tags": [
+    "nuclide notation - A, Z, N"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    null,
+    "a-as-neutrons",
+    "n-z-swapped",
+    "a-as-protons"
+   ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/14.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 14
+     "src": "files/slides/chem1-matter/09.jpg",
+     "lec": "Structure of matter",
+     "n": 9
     }
-   ]
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
   },
   {
-   "q": "The mass defect of a nucleus is:",
+   "q": "The isotopes Carbon-12 and Carbon-14:",
    "options": [
-    "Mass of electrons",
-    "Mass gained when nucleons join",
-    "Zero",
-    "Missing nucleon mass"
+    "Have the same mass number but different atomic numbers.",
+    "Have the same number of protons but different chemical properties.",
+    "Have the same number of protons and electrons but different numbers of neutrons.",
+    "Are both radioactive."
+   ],
+   "answer": 2,
+   "why": "Isotopes are nuclides of one element: same Z, so the same protons and, when neutral, the same electrons, with different numbers of neutrons N and hence different mass numbers A.",
+   "notes": [
+    "Isotopes share Z and differ in A: 12 and 14 here.",
+    "Beyond the slides: the same Z and the same electrons give the same chemistry, so isotopes differ in mass, not in chemical behaviour.",
+    "",
+    "Beyond the slides: only some isotopes are radioactive, and the lecture does not ask which. What the slides state is that isotopes of one element differ in mass number."
+   ],
+   "tags": [
+    "isotopes - definition and properties"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "isotope-same-a",
+    "isotope-chemistry-differs",
+    null,
+    "all-isotopes-radioactive"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/11.jpg",
+     "lec": "Structure of matter",
+     "n": 11
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice 1"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Which of the following pairs represents isotopes?",
+   "options": [
+    "²³₁₁Na and ²⁴₁₂Mg",
+    "³⁵₁₇Cl and ³⁵₁₇Cl⁻",
+    "¹⁴₆C and ¹⁴₇N",
+    "¹⁶₈O and ¹⁸₈O"
    ],
    "answer": 3,
-   "why": "The real nucleus is lighter.",
+   "why": "Isotopes have the same Z and different numbers of neutrons: both oxygens have Z = 8, with 8 and 10 neutrons.",
+   "notes": [
+    "Different Z, 11 and 12: two different elements, each with 12 neutrons.",
+    "Same nucleus: the atom and its anion differ only in electrons, not neutrons.",
+    "Same A = 14 but different Z, 6 and 7: two different elements.",
+    ""
+   ],
+   "tags": [
+    "isotopes - recognising a pair"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "same-n-as-isotope",
+    "ion-as-isotope",
+    "same-a-as-isotope",
+    null
+   ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/08.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 8
+     "src": "files/slides/chem1-matter/11.jpg",
+     "lec": "Structure of matter",
+     "n": 11
     }
-   ]
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
   },
   {
-   "q": "The binding energy is calculated by:",
+   "q": "The mass defect of an atomic nucleus is a result of:",
    "options": [
-    "E = hν",
-    "E = ½mv²",
-    "E = mgh",
-    "ΔE = Δm·c²"
+    "The loss of electrons from around the nucleus during bonding.",
+    "The conversion of mass into binding energy to hold the nucleus together.",
+    "The presence of isotopes.",
+    "The difference in proton and neutron mass."
    ],
-   "answer": 3,
-   "why": "Einstein's relation.",
+   "answer": 1,
+   "why": "The measured nucleus is always lighter than the sum of its free protons and neutrons; the missing mass Δm is turned into the binding or cohesion energy ΔE = Δm·c² released when the nucleons join.",
+   "notes": [
+    "The defect concerns the nucleus alone and the nucleons in it, not electrons or chemical bonding.",
+    "",
+    "Isotopes explain why natural atomic masses are averages, not why a nucleus weighs less than its nucleons.",
+    "The proton and neutron masses differ slightly, but the defect compares the nucleus with the sum of its own free nucleons."
+   ],
+   "tags": [
+    "mass defect - origin"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "defect-electrons",
+    null,
+    "defect-isotopes",
+    "defect-p-n-difference"
+   ],
    "slides": [
     {
      "src": "files/slides/chem1-matter/17.jpg",
-     "lec": "Structure of matter: the atom and its",
+     "lec": "Structure of matter",
      "n": 17
     }
-   ]
-  },
-  {
-   "q": "The neutron is:",
-   "options": [
-    "Electrically neutral",
-    "A lepton",
-    "Positive",
-    "Negative"
    ],
-   "answer": 0,
-   "why": "Slightly heavier than the proton.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-matter/06.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 6
-    },
-    {
-     "src": "files/slides/chem1-matter/08.jpg",
-     "lec": "Structure of matter: the atom and its",
-     "n": 8
-    }
-   ]
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice 1"
+   },
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "e",
+   "q": "Which particle is labelled at the arrow?",
    "options": [
     "Atomic number Z",
     "Electron",
     "Neutron",
     "Proton"
    ],
+   "target": "e",
    "answer": 1,
-   "why": "The arrow points to: Electron. Stable, negatively charged; sets the size of the atom through its distribution."
+   "why": "The electron: a stable, negatively charged particle, charge −1.602 × 10⁻¹⁹ C and mass 9.109 × 10⁻³¹ kg; its distribution sets the size of the atom.",
+   "notes": [
+    "Z is a count of protons, not a particle with its own charge and mass.",
+    "",
+    "The neutron has no charge and a mass of 1839 mₑ.",
+    "The proton is positive, +1.602 × 10⁻¹⁹ C, with a mass of 1836 mₑ."
+   ],
+   "tags": [
+    "electron - charge and mass"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "z-vs-particle",
+    null,
+    "neutron-charge",
+    "proton-vs-electron"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/07.jpg",
+     "lec": "Structure of matter",
+     "n": 7
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "p",
+   "q": "Which item is indicated by the arrow?",
    "options": [
     "Atomic number Z",
     "Electron",
     "Proton",
     "Mass number A"
    ],
+   "target": "p",
    "answer": 2,
-   "why": "The arrow points to: Proton. Positively charged nucleon, 1.673×10⁻²⁷ kg ≈ 1.0073 u."
+   "why": "The proton: a positively charged nucleon, +1.602 × 10⁻¹⁹ C, mass 1.673 × 10⁻²⁷ kg = 1836 mₑ, about 1.0073 u.",
+   "notes": [
+    "Z counts the protons; it is a number, not a particle.",
+    "The electron is negative and 1836 times lighter than the proton.",
+    "",
+    "A counts all the nucleons, protons plus neutrons."
+   ],
+   "tags": [
+    "proton - charge and mass"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "z-vs-particle",
+    "proton-vs-electron",
+    null,
+    "a-vs-particle"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/08.jpg",
+     "lec": "Structure of matter",
+     "n": 8
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "n",
+   "q": "What does the arrowed box stand for?",
    "options": [
     "Atomic number Z",
     "Mass number A",
     "Neutron",
     "Proton"
    ],
+   "target": "n",
    "answer": 2,
-   "why": "The arrow points to: Neutron. Neutral nucleon, 1.675×10⁻²⁷ kg ≈ 1.0087 u."
+   "why": "The neutron: an electrically neutral nucleon, mass 1.675 × 10⁻²⁷ kg = 1839 mₑ, about 1.0087 u, slightly heavier than the proton.",
+   "notes": [
+    "Z counts protons only; neutrons are N = A − Z.",
+    "A is the total count of nucleons, not one particle.",
+    "",
+    "The proton is charged, +1.602 × 10⁻¹⁹ C, and slightly lighter, 1836 mₑ."
+   ],
+   "tags": [
+    "neutron - charge and mass"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "z-vs-particle",
+    "a-vs-particle",
+    null,
+    "neutron-charge"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/08.jpg",
+     "lec": "Structure of matter",
+     "n": 8
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "z",
+   "q": "Which quantity is marked by the arrow?",
    "options": [
     "Proton",
     "Atomic number Z",
     "Neutron",
     "Mass number A"
    ],
+   "target": "z",
    "answer": 1,
-   "why": "The arrow points to: Atomic number Z. Number of protons (= electrons in the neutral atom); defines the element."
+   "why": "Z, the atomic or charge number, is the number of protons, equal to the number of electrons in the neutral atom; it identifies the element.",
+   "notes": [
+    "The proton is the particle; the box gives how many of them there are.",
+    "",
+    "Neutrons are counted by N = A − Z.",
+    "A counts protons plus neutrons."
+   ],
+   "tags": [
+    "atomic number Z"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "particle-vs-number",
+    null,
+    "z-as-neutrons",
+    "z-vs-a"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/09.jpg",
+     "lec": "Structure of matter",
+     "n": 9
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "a",
+   "q": "Name the quantity the arrow points to.",
    "options": [
     "Mass number A",
     "Atomic number Z",
     "Neutron",
     "Mass defect"
    ],
+   "target": "a",
    "answer": 0,
-   "why": "The arrow points to: Mass number A. Number of nucleons: protons + neutrons; N = A − Z neutrons."
+   "why": "A, the mass number, is the number of nucleons: A = Z + N, so the neutrons are N = A − Z.",
+   "notes": [
+    "",
+    "Z counts the protons alone.",
+    "The neutron is one particle; A counts all nucleons.",
+    "The mass defect is a mass lost when the nucleus forms, not a count of nucleons."
+   ],
+   "tags": [
+    "mass number A"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "z-vs-a",
+    "a-vs-particle",
+    "a-vs-defect"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/09.jpg",
+     "lec": "Structure of matter",
+     "n": 9
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "def",
+   "q": "What does the box at the arrow represent?",
    "options": [
     "Electron",
     "Atomic number Z",
     "Mass defect",
     "Neutron"
    ],
+   "target": "def",
    "answer": 2,
-   "why": "The arrow points to: Mass defect. The real nucleus is lighter than its separate nucleons; the missing mass is the binding energy."
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ¹H (Z = 1)?",
-   "options": [
-    "0",
-    "2",
-    "1",
-    "3"
-   ],
-   "answer": 0,
-   "why": "N = A − Z = 1 − 1 = 0.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ²H (Z = 1)?",
-   "options": [
-    "0",
-    "3",
-    "2",
-    "1"
-   ],
-   "answer": 3,
-   "why": "N = A − Z = 2 − 1 = 1.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ³H (Z = 1)?",
-   "options": [
-    "3",
-    "4",
-    "1",
-    "2"
-   ],
-   "answer": 3,
-   "why": "N = A − Z = 3 − 1 = 2.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ⁴He (Z = 2)?",
-   "options": [
-    "4",
-    "6",
-    "3",
-    "2"
-   ],
-   "answer": 3,
-   "why": "N = A − Z = 4 − 2 = 2.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ⁷Li (Z = 3)?",
-   "options": [
-    "3",
-    "4",
-    "10",
-    "7"
-   ],
-   "answer": 1,
-   "why": "N = A − Z = 7 − 3 = 4.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ⁹Be (Z = 4)?",
-   "options": [
-    "5",
-    "9",
-    "13",
-    "4"
-   ],
-   "answer": 0,
-   "why": "N = A − Z = 9 − 4 = 5.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ¹¹B (Z = 5)?",
-   "options": [
-    "6",
-    "16",
-    "5",
-    "11"
-   ],
-   "answer": 0,
-   "why": "N = A − Z = 11 − 5 = 6.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ¹²C (Z = 6)?",
-   "options": [
-    "12",
-    "6",
-    "18",
-    "7"
-   ],
-   "answer": 1,
-   "why": "N = A − Z = 12 − 6 = 6.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ¹³C (Z = 6)?",
-   "options": [
-    "7",
-    "13",
-    "6",
-    "19"
-   ],
-   "answer": 0,
-   "why": "N = A − Z = 13 − 6 = 7.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ¹⁴C (Z = 6)?",
-   "options": [
-    "14",
-    "8",
-    "20",
-    "6"
-   ],
-   "answer": 1,
-   "why": "N = A − Z = 14 − 6 = 8.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ¹⁴N (Z = 7)?",
-   "options": [
-    "14",
-    "21",
-    "7",
-    "8"
-   ],
-   "answer": 2,
-   "why": "N = A − Z = 14 − 7 = 7.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ¹⁵N (Z = 7)?",
-   "options": [
-    "7",
-    "15",
-    "8",
-    "22"
-   ],
-   "answer": 2,
-   "why": "N = A − Z = 15 − 7 = 8.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ¹⁶O (Z = 8)?",
-   "options": [
-    "9",
-    "16",
-    "24",
-    "8"
-   ],
-   "answer": 3,
-   "why": "N = A − Z = 16 − 8 = 8.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ¹⁸O (Z = 8)?",
-   "options": [
-    "26",
-    "8",
-    "10",
-    "18"
-   ],
-   "answer": 2,
-   "why": "N = A − Z = 18 − 8 = 10.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ¹⁹F (Z = 9)?",
-   "options": [
-    "19",
-    "28",
-    "10",
-    "9"
-   ],
-   "answer": 2,
-   "why": "N = A − Z = 19 − 9 = 10.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ²³Na (Z = 11)?",
-   "options": [
-    "12",
-    "23",
-    "11",
-    "34"
-   ],
-   "answer": 0,
-   "why": "N = A − Z = 23 − 11 = 12.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ²⁴Mg (Z = 12)?",
-   "options": [
-    "36",
-    "24",
-    "13",
-    "12"
-   ],
-   "answer": 3,
-   "why": "N = A − Z = 24 − 12 = 12.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ²⁷Al (Z = 13)?",
-   "options": [
-    "27",
-    "40",
-    "14",
-    "13"
-   ],
-   "answer": 2,
-   "why": "N = A − Z = 27 − 13 = 14.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ³¹P (Z = 15)?",
-   "options": [
-    "46",
-    "15",
-    "31",
-    "16"
-   ],
-   "answer": 3,
-   "why": "N = A − Z = 31 − 15 = 16.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ³²S (Z = 16)?",
-   "options": [
-    "32",
-    "48",
-    "17",
-    "16"
-   ],
-   "answer": 3,
-   "why": "N = A − Z = 32 − 16 = 16.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ³⁵Cl (Z = 17)?",
-   "options": [
-    "17",
-    "18",
-    "35",
-    "52"
-   ],
-   "answer": 1,
-   "why": "N = A − Z = 35 − 17 = 18.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ³⁷Cl (Z = 17)?",
-   "options": [
-    "17",
-    "20",
-    "37",
-    "54"
-   ],
-   "answer": 1,
-   "why": "N = A − Z = 37 − 17 = 20.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ³⁹K (Z = 19)?",
-   "options": [
-    "39",
-    "58",
-    "19",
-    "20"
-   ],
-   "answer": 3,
-   "why": "N = A − Z = 39 − 19 = 20.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ⁴⁰Ca (Z = 20)?",
-   "options": [
-    "40",
-    "60",
-    "20",
-    "21"
-   ],
-   "answer": 2,
-   "why": "N = A − Z = 40 − 20 = 20.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ⁵⁶Fe (Z = 26)?",
-   "options": [
-    "30",
-    "26",
-    "56",
-    "82"
-   ],
-   "answer": 0,
-   "why": "N = A − Z = 56 − 26 = 30.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ⁶³Cu (Z = 29)?",
-   "options": [
-    "29",
-    "34",
-    "92",
-    "63"
-   ],
-   "answer": 1,
-   "why": "N = A − Z = 63 − 29 = 34.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ⁶⁵Zn (Z = 30)?",
-   "options": [
-    "95",
-    "65",
-    "30",
-    "35"
-   ],
-   "answer": 3,
-   "why": "N = A − Z = 65 − 30 = 35.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in the nucleus of ⁸⁰Br (Z = 35)?",
-   "options": [
-    "80",
-    "45",
-    "115",
-    "35"
-   ],
-   "answer": 1,
-   "why": "N = A − Z = 80 − 35 = 45.",
-   "x": 1
-  },
-  {
-   "q": "How many nucleons does ¹²C contain?",
-   "options": [
-    "18",
-    "13",
-    "6",
-    "12"
-   ],
-   "answer": 3,
-   "why": "The mass number A is the number of nucleons (protons + neutrons).",
-   "x": 1
-  },
-  {
-   "q": "How many nucleons does ¹⁶O contain?",
-   "options": [
-    "8",
-    "16",
-    "24",
-    "17"
-   ],
-   "answer": 1,
-   "why": "The mass number A is the number of nucleons (protons + neutrons).",
-   "x": 1
-  },
-  {
-   "q": "How many nucleons does ³⁵Cl contain?",
-   "options": [
-    "18",
-    "17",
-    "52",
-    "35"
-   ],
-   "answer": 3,
-   "why": "The mass number A is the number of nucleons (protons + neutrons).",
-   "x": 1
-  },
-  {
-   "q": "How many nucleons does ⁵⁶Fe contain?",
-   "options": [
-    "30",
-    "26",
-    "56",
-    "82"
-   ],
-   "answer": 2,
-   "why": "The mass number A is the number of nucleons (protons + neutrons).",
-   "x": 1
-  },
-  {
-   "q": "How many nucleons does ⁴⁰Ca contain?",
-   "options": [
-    "60",
-    "20",
-    "41",
-    "40"
-   ],
-   "answer": 3,
-   "why": "The mass number A is the number of nucleons (protons + neutrons).",
-   "x": 1
-  },
-  {
-   "q": "How many nucleons does ²³Na contain?",
-   "options": [
-    "34",
-    "11",
-    "23",
-    "12"
-   ],
-   "answer": 2,
-   "why": "The mass number A is the number of nucleons (protons + neutrons).",
-   "x": 1
-  },
-  {
-   "q": "How many nucleons does ⁶³Cu contain?",
-   "options": [
-    "29",
-    "92",
-    "63",
-    "34"
-   ],
-   "answer": 2,
-   "why": "The mass number A is the number of nucleons (protons + neutrons).",
-   "x": 1
-  },
-  {
-   "q": "How many nucleons does ³²S contain?",
-   "options": [
-    "33",
-    "32",
-    "16",
-    "48"
-   ],
-   "answer": 1,
-   "why": "The mass number A is the number of nucleons (protons + neutrons).",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does the ion Na⁺ (Z = 11) have?",
-   "options": [
-    "8",
-    "11",
-    "12",
-    "10"
-   ],
-   "answer": 3,
-   "why": "A cation loses electrons, an anion gains them: 11 − 1 = 10.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does the ion Mg²⁺ (Z = 12) have?",
-   "options": [
-    "14",
-    "10",
-    "12",
-    "11"
-   ],
-   "answer": 1,
-   "why": "A cation loses electrons, an anion gains them: 12 − 2 = 10.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does the ion Al³⁺ (Z = 13) have?",
-   "options": [
-    "10",
-    "11",
-    "13",
-    "16"
-   ],
-   "answer": 0,
-   "why": "A cation loses electrons, an anion gains them: 13 − 3 = 10.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does the ion O²⁻ (Z = 8) have?",
-   "options": [
-    "6",
-    "8",
-    "10",
-    "11"
-   ],
-   "answer": 2,
-   "why": "A cation loses electrons, an anion gains them: 8 + 2 = 10.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does the ion F⁻ (Z = 9) have?",
-   "options": [
-    "10",
-    "9",
-    "11",
-    "8"
-   ],
-   "answer": 0,
-   "why": "A cation loses electrons, an anion gains them: 9 + 1 = 10.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does the ion Cl⁻ (Z = 17) have?",
-   "options": [
-    "19",
-    "18",
-    "17",
-    "16"
-   ],
-   "answer": 1,
-   "why": "A cation loses electrons, an anion gains them: 17 + 1 = 18.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does the ion S²⁻ (Z = 16) have?",
-   "options": [
-    "18",
-    "14",
-    "16",
-    "19"
-   ],
-   "answer": 0,
-   "why": "A cation loses electrons, an anion gains them: 16 + 2 = 18.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does the ion Ca²⁺ (Z = 20) have?",
-   "options": [
-    "19",
-    "18",
-    "20",
-    "22"
-   ],
-   "answer": 1,
-   "why": "A cation loses electrons, an anion gains them: 20 − 2 = 18.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does the ion K⁺ (Z = 19) have?",
-   "options": [
-    "19",
-    "16",
-    "20",
-    "18"
-   ],
-   "answer": 3,
-   "why": "A cation loses electrons, an anion gains them: 19 − 1 = 18.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does the ion Fe²⁺ (Z = 26) have?",
-   "options": [
-    "26",
-    "24",
-    "28",
-    "25"
-   ],
-   "answer": 1,
-   "why": "A cation loses electrons, an anion gains them: 26 − 2 = 24.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does the ion Fe³⁺ (Z = 26) have?",
-   "options": [
-    "26",
-    "29",
-    "24",
-    "23"
-   ],
-   "answer": 3,
-   "why": "A cation loses electrons, an anion gains them: 26 − 3 = 23.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does the ion N³⁻ (Z = 7) have?",
-   "options": [
-    "11",
-    "4",
-    "7",
-    "10"
-   ],
-   "answer": 3,
-   "why": "A cation loses electrons, an anion gains them: 7 + 3 = 10.",
-   "x": 1
-  },
-  {
-   "q": "How many moles are in 24 g of carbon (M ≈ 12.01 g/mol)?",
-   "options": [
-    "20 mol",
-    "2 mol",
-    "0.5 mol",
-    "288 mol"
-   ],
-   "answer": 1,
-   "why": "n = m / M = 24 / 12.01 = 2 mol.",
-   "x": 1
-  },
-  {
-   "q": "How many moles are in 5 g of oxygen (M ≈ 16 g/mol)?",
-   "options": [
-    "0.312 mol",
-    "80 mol",
-    "3.12 mol",
-    "3.2 mol"
-   ],
-   "answer": 0,
-   "why": "n = m / M = 5 / 16 = 0.312 mol.",
-   "x": 1
-  },
-  {
-   "q": "How many moles are in 40 g of sodium (M ≈ 22.99 g/mol)?",
-   "options": [
-    "1.74 mol",
-    "0.575 mol",
-    "17.4 mol",
-    "920 mol"
-   ],
-   "answer": 0,
-   "why": "n = m / M = 40 / 22.99 = 1.74 mol.",
-   "x": 1
-  },
-  {
-   "q": "How many moles are in 2 g of magnesium (M ≈ 24.31 g/mol)?",
-   "options": [
-    "0.0823 mol",
-    "12.2 mol",
-    "0.823 mol",
-    "48.6 mol"
-   ],
-   "answer": 0,
-   "why": "n = m / M = 2 / 24.31 = 0.0823 mol.",
-   "x": 1
-  },
-  {
-   "q": "How many moles are in 4 g of chlorine (M ≈ 35.45 g/mol)?",
-   "options": [
-    "1.13 mol",
-    "142 mol",
-    "0.113 mol",
-    "8.86 mol"
-   ],
-   "answer": 2,
-   "why": "n = m / M = 4 / 35.45 = 0.113 mol.",
-   "x": 1
-  },
-  {
-   "q": "How many moles are in 4 g of calcium (M ≈ 40.08 g/mol)?",
-   "options": [
-    "160 mol",
-    "0.998 mol",
-    "0.0998 mol",
-    "10 mol"
-   ],
-   "answer": 2,
-   "why": "n = m / M = 4 / 40.08 = 0.0998 mol.",
-   "x": 1
-  },
-  {
-   "q": "How many moles are in 24 g of iron (M ≈ 55.85 g/mol)?",
-   "options": [
-    "4.3 mol",
-    "2.33 mol",
-    "1.34e+03 mol",
-    "0.43 mol"
-   ],
-   "answer": 3,
-   "why": "n = m / M = 24 / 55.85 = 0.43 mol.",
-   "x": 1
-  },
-  {
-   "q": "How many moles are in 2 g of copper (M ≈ 63.55 g/mol)?",
-   "options": [
-    "0.0315 mol",
-    "0.315 mol",
-    "31.8 mol",
-    "127 mol"
-   ],
-   "answer": 0,
-   "why": "n = m / M = 2 / 63.55 = 0.0315 mol.",
-   "x": 1
-  },
-  {
-   "q": "The mass of one atom of hydrogen (M ≈ 1.008 g/mol) is about:",
-   "options": [
-    "1.008 g",
-    "1.67×10^−24 g",
-    "5.97×10^23 g",
-    "6.07×10^23 g"
-   ],
-   "answer": 1,
-   "why": "Mass of one atom = molar mass / Avogadro's number.",
-   "x": 1
-  },
-  {
-   "q": "The mass of one atom of carbon (M ≈ 12.01 g/mol) is about:",
-   "options": [
-    "5.01×10^22 g",
-    "2×10^−23 g",
-    "12.01 g",
-    "7.23×10^24 g"
-   ],
-   "answer": 1,
-   "why": "Mass of one atom = molar mass / Avogadro's number.",
-   "x": 1
-  },
-  {
-   "q": "The mass of one atom of oxygen (M ≈ 16 g/mol) is about:",
-   "options": [
-    "3.76×10^22 g",
-    "9.63×10^24 g",
-    "16 g",
-    "2.66×10^−23 g"
-   ],
-   "answer": 3,
-   "why": "Mass of one atom = molar mass / Avogadro's number.",
-   "x": 1
-  },
-  {
-   "q": "The mass of one atom of magnesium (M ≈ 24.31 g/mol) is about:",
-   "options": [
-    "1.46×10^25 g",
-    "24.31 g",
-    "4.04×10^−23 g",
-    "2.48×10^22 g"
-   ],
-   "answer": 2,
-   "why": "Mass of one atom = molar mass / Avogadro's number.",
-   "x": 1
-  },
-  {
-   "q": "The mass of one atom of iron (M ≈ 55.85 g/mol) is about:",
-   "options": [
-    "3.36×10^25 g",
-    "1.08×10^22 g",
-    "9.28×10^−23 g",
-    "55.85 g"
-   ],
-   "answer": 2,
-   "why": "Mass of one atom = molar mass / Avogadro's number.",
-   "x": 1
-  },
-  {
-   "q": "How many atoms are in 0.5 mol of an element?",
-   "options": [
-    "6.02×10^23",
-    "8.31×10^−25",
-    "5×10^22",
-    "3.01×10^23"
-   ],
-   "answer": 3,
-   "why": "N = n × Nₐ.",
-   "x": 1
-  },
-  {
-   "q": "How many atoms are in 2 mol of an element?",
-   "options": [
-    "6.02×10^23",
-    "2×10^23",
-    "3.32×10^−24",
-    "1.2×10^24"
-   ],
-   "answer": 3,
-   "why": "N = n × Nₐ.",
-   "x": 1
-  },
-  {
-   "q": "How many atoms are in 0.1 mol of an element?",
-   "options": [
-    "6.02×10^23",
-    "1×10^22",
-    "1.66×10^−25",
-    "6.02×10^22"
-   ],
-   "answer": 3,
-   "why": "N = n × Nₐ.",
-   "x": 1
-  },
-  {
-   "q": "How many atoms are in 3 mol of an element?",
-   "options": [
-    "6.02×10^23",
-    "3×10^23",
-    "1.81×10^24",
-    "4.98×10^−24"
-   ],
-   "answer": 2,
-   "why": "N = n × Nₐ.",
-   "x": 1
-  },
-  {
-   "q": "Which particle has a negative charge?",
-   "options": [
-    "The nucleus",
-    "The electron",
-    "The proton",
-    "The neutron"
-   ],
-   "answer": 1,
-   "why": "q = −1.602 × 10⁻¹⁹ C.",
-   "x": 1
-  },
-  {
-   "q": "The electron mass is about:",
-   "options": [
-    "1.675 × 10⁻²⁷ kg",
-    "9.109 × 10⁻³¹ kg",
-    "1.602 × 10⁻¹⁹ kg",
-    "1.673 × 10⁻²⁷ kg"
-   ],
-   "answer": 1,
-   "why": "The proton and neutron are about 1836 and 1839 times heavier.",
-   "x": 1
-  },
-  {
-   "q": "Nucleons are:",
-   "options": [
-    "Only protons",
-    "Electrons and neutrons",
-    "Protons and electrons",
-    "Protons and neutrons"
-   ],
-   "answer": 3,
+   "why": "The mass defect Δm: the real nucleus is lighter than its separate nucleons, and the missing mass becomes the binding energy ΔE = Δm·c².",
    "notes": [
-    "Wrong: Neutrons are nucleons too.",
-    "Wrong: Electrons are outside the nucleus.",
-    "Wrong: Electrons are not in the nucleus.",
-    "Correct: Both particles of the nucleus."
+    "The electron is a particle outside the nucleus.",
+    "Z is the proton count.",
+    "",
+    "The neutron is a nucleon, not a mass difference."
    ],
-   "why": "Nucleons are the particles of the nucleus: protons and neutrons. Electrons sit outside it.",
-   "x": 1
+   "tags": [
+    "mass defect"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "defect-vs-particle",
+    "defect-vs-z",
+    null,
+    "defect-vs-particle"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/17.jpg",
+     "lec": "Structure of matter",
+     "n": 17
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "The element is identified by:",
+   "q": "About the phases of matter, which statements are correct?",
    "options": [
-    "Its atomic number Z",
-    "Its molar mass",
-    "Its number of neutrons",
-    "Its mass number A"
+    "Water can be solid, liquid and gas all at once at the proper temperature and pressure",
+    "Each substance is restricted to a single phase",
+    "The visible structure of a phase depends on behaviour at the molecular level",
+    "Any one substance can exist in each of the three phases"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Solid, liquid and gas are phases that any one substance can take; their visible structure reflects molecular behaviour, and water at the right temperature and pressure can be all three at once.",
+   "notes": [
+    "",
+    "The lecture calls them phases precisely because one substance, such as water, can exist in any of the three.",
+    "",
+    ""
+   ],
+   "tags": [
+    "phases of matter"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    null,
+    "phase-fixed",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/04.jpg",
+     "lec": "Structure of matter",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "What determines the size of an atom?",
+   "options": [
+    "The distribution of its electrons",
+    "The mass of its nucleus",
+    "The number of its nucleons",
+    "The number of neutrons in its nucleus"
    ],
    "answer": 0,
+   "why": "Atom size is set by how its electrons are distributed; the nucleus is tiny even though it holds almost all of the mass.",
    "notes": [
-    "Correct: The atomic number Z, the number of protons, defines the element.",
-    "Wrong: Molar mass varies with the isotopes.",
-    "Wrong: Isotopes of one element have different numbers of neutrons.",
-    "Wrong: Isotopes share Z but differ in A."
+    "",
+    "The nucleus holds almost all the mass but is small; the electrons set the size.",
+    "The nucleons make up the small nucleus; the electron distribution sets the size.",
+    "Neutrons sit in the tiny nucleus and change the mass, not the size of the atom."
    ],
-   "why": "The atomic number Z, the number of protons, defines the element.",
-   "x": 1
+   "tags": [
+    "atom - size and mass"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    null,
+    "size-from-mass",
+    "size-from-nucleus",
+    "size-from-nucleus"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/04.jpg",
+     "lec": "Structure of matter",
+     "n": 4
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "In a neutral atom, the number of electrons equals:",
+   "q": "The nucleus of an atom of atomic number Z:",
    "options": [
-    "The number of protons",
-    "A − Z",
-    "The mass number",
-    "The number of neutrons"
+    "Contains Z electrons",
+    "Sets the size of the atom",
+    "Carries the charge +Ze",
+    "Holds almost all the mass of the atom"
    ],
-   "answer": 0,
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The nucleus holds Z protons and N neutrons, so its charge is +Ze; it is small but carries almost all the mass. The Z electrons, charge −Ze, circulate around it and set the atom's size.",
    "notes": [
-    "Correct: Equal numbers of electrons and protons.",
-    "Wrong: A − Z is the number of neutrons.",
-    "Wrong: The mass number counts protons and neutrons.",
-    "Wrong: Neutrons carry no charge, so they do not set the electron count."
+    "The Z electrons circulate around the nucleus; the nucleus holds Z protons and N neutrons.",
+    "The nucleus is small; the distribution of the electrons sets the size.",
+    "",
+    ""
    ],
-   "why": "A neutral atom has as many electrons as protons, so their charges cancel.",
-   "x": 1
+   "tags": [
+    "nucleus - charge and mass"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "electrons-in-nucleus",
+    "size-from-nucleus",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/06.jpg",
+     "lec": "Structure of matter",
+     "n": 6
+    },
+    {
+     "src": "files/slides/chem1-matter/04.jpg",
+     "lec": "Structure of matter",
+     "n": 4
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "The size of an atom is set by:",
+   "q": "The nucleus of ⁴⁰₂₀Ca carries a charge of about, with e = 1.6 × 10⁻¹⁹ C:",
    "options": [
-    "Its nucleus",
-    "Its mass number",
-    "Its electron distribution",
-    "Its neutrons"
-   ],
-   "answer": 2,
-   "why": "Nuclei are tiny but hold almost all the mass.",
-   "x": 1
-  },
-  {
-   "q": "The mass defect of a nucleus corresponds to:",
-   "options": [
-    "Isotopic abundance",
-    "The energy released when it forms from its nucleons",
-    "Missing protons",
-    "Extra electrons"
-   ],
-   "answer": 1,
-   "why": "ΔE = Δm·c².",
-   "x": 1
-  },
-  {
-   "q": "The neutron mass is about:",
-   "options": [
-    "9.109 × 10⁻³¹ kg",
-    "1.675 × 10⁻²⁷ kg (1839 mₑ)",
-    "1.602 × 10⁻¹⁹ kg",
-    "1 g"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: 9.109 × 10⁻³¹ kg is the electron.",
-    "Correct: The neutron weighs about 1.675 × 10⁻²⁷ kg, roughly 1839 times the electron.",
-    "Wrong: 1.602 × 10⁻¹⁹ is the charge of the electron in coulombs, not a mass.",
-    "Wrong: 1 g is about the mass of a mole of nucleons."
-   ],
-   "why": "The neutron weighs about 1.675 × 10⁻²⁷ kg, roughly 1839 times the electron.",
-   "x": 1
-  },
-  {
-   "q": "Matter exists in how many usual phases?",
-   "options": [
-    "Two",
-    "One",
-    "Four",
-    "Three: solid, liquid, gas"
+    "+1.6 × 10⁻¹⁹ C",
+    "−3.2 × 10⁻¹⁸ C",
+    "+6.4 × 10⁻¹⁸ C",
+    "+3.2 × 10⁻¹⁸ C"
    ],
    "answer": 3,
-   "why": "Water can be in all three at once.",
-   "x": 1
-  },
-  {
-   "q": "Chemical bonding arises from:",
-   "options": [
-    "Nuclear forces only",
-    "Electrical forces between electrons and nuclei and sharing of electrons",
-    "Gravity",
-    "Magnetism only"
-   ],
-   "answer": 1,
+   "why": "The nucleus holds Z = 20 protons, each +e, so its charge is +Ze = 20 × 1.6 × 10⁻¹⁹ = +3.2 × 10⁻¹⁸ C; the neutrons add no charge.",
    "notes": [
-    "Wrong: Nuclear forces act inside the nucleus.",
-    "Correct: Electrical attraction and sharing of electrons hold atoms together.",
-    "Wrong: Gravity is far too weak between atoms.",
-    "Wrong: Magnetism alone does not form bonds."
+    "This is the charge of a single proton; the nucleus has 20 of them.",
+    "A negative charge belongs to the electrons around the nucleus; the nucleus is positive.",
+    "This uses A = 40 nucleons; only the 20 protons are charged.",
+    ""
    ],
-   "why": "Bonds come from electrical forces between electrons and nuclei, including the sharing of electrons.",
-   "x": 1
+   "tags": [
+    "nucleus - charge +Ze"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "single-proton-charge",
+    "nucleus-negative",
+    "A-as-protons",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/09.jpg",
+     "lec": "Structure of matter",
+     "n": 9
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "The atomic mass of an element is the mass of:",
+   "q": "Comparing the proton and the neutron:",
    "options": [
-    "One atom",
-    "One mole of its atoms",
-    "One gram",
-    "One proton"
+    "The neutron carries a charge of −1.602 × 10⁻¹⁹ C",
+    "The proton is about 1836 times heavier than the electron",
+    "The neutron is slightly heavier than the proton",
+    "Both circulate around the nucleus"
    ],
-   "answer": 1,
-   "why": "A gram-atom.",
-   "x": 1
-  },
-  {
-   "q": "The reference for the atomic mass scale is:",
-   "options": [
-    "Carbon-12",
-    "Hydrogen-1",
-    "Iron-56",
-    "Oxygen-16"
+   "answers": [
+    1,
+    2
    ],
-   "answer": 0,
+   "multi": true,
+   "why": "mp = 1.673 × 10⁻²⁷ kg = 1836 mₑ and mn = 1.675 × 10⁻²⁷ kg = 1839 mₑ, so the neutron is slightly heavier. The neutron is neutral, and both are nucleons inside the nucleus.",
    "notes": [
-    "Correct: The scale is based on carbon-12.",
-    "Wrong: Hydrogen-1 was used historically, not today.",
-    "Wrong: Iron-56 is not the reference.",
-    "Wrong: Oxygen-16 was an older chemists' reference."
+    "The neutron is electrically neutral, qn = 0; −1.602 × 10⁻¹⁹ C is the electron's charge.",
+    "",
+    "",
+    "Protons and neutrons are nucleons inside the nucleus; electrons circulate around it."
    ],
-   "why": "The atomic mass unit is defined as 1/12 of the mass of a carbon-12 atom.",
-   "x": 1
+   "tags": [
+    "proton vs neutron"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "neutron-charge",
+    null,
+    null,
+    "nucleons-outside"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/08.jpg",
+     "lec": "Structure of matter",
+     "n": 8
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Isotopes of an element differ in:",
+   "q": "The ion ⁴⁰₂₀Ca²⁺ contains:",
    "options": [
-    "Their atomic number",
-    "Their number of protons",
-    "Their number of neutrons",
-    "Their chemical properties"
+    "18 protons, 20 neutrons, 18 electrons",
+    "20 protons, 40 neutrons, 18 electrons",
+    "20 protons, 20 neutrons, 18 electrons",
+    "20 protons, 20 neutrons, 22 electrons"
    ],
    "answer": 2,
+   "why": "Z = 20 protons; N = 40 − 20 = 20 neutrons; a 2+ cation has lost two electrons, so 20 − 2 = 18 electrons. Ionisation changes only the electrons.",
    "notes": [
-    "Wrong: Same atomic number: same element.",
-    "Wrong: The number of protons is Z, which is shared.",
-    "Correct: Isotopes have the same Z but different numbers of neutrons, so different mass numbers.",
-    "Wrong: Chemistry depends on the electrons, so isotopes react alike."
+    "Forming the ion removes electrons, not protons; Z stays 20.",
+    "40 is A, all the nucleons; the neutrons are 40 − 20 = 20.",
+    "",
+    "A positive ion has lost electrons: 20 − 2 = 18, not 20 + 2."
    ],
-   "why": "Isotopes have the same Z but different numbers of neutrons, so different mass numbers.",
-   "x": 1
+   "tags": [
+    "ions - counting protons, neutrons, electrons"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "ion-changes-protons",
+    "a-as-neutrons",
+    null,
+    "cation-adds-electrons"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/09.jpg",
+     "lec": "Structure of matter",
+     "n": 9
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "1 u expressed in grams is about:",
+   "q": "A neutral atom has 8 electrons and 9 neutrons. Oxygen has Z = 8 and fluorine Z = 9. Which nuclide is it?",
    "options": [
-    "1 g",
-    "6.02 × 10²³ g",
-    "12 g",
+    "¹⁷₈O",
+    "¹⁷₉F",
+    "¹⁶₈O",
+    "⁹₈O"
+   ],
+   "answer": 0,
+   "why": "In a neutral atom electrons = protons, so Z = 8: oxygen. A = Z + N = 8 + 9 = 17, giving ¹⁷₈O.",
+   "notes": [
+    "",
+    "Nine is the neutron count; the element is set by the 8 protons, so it is oxygen, not fluorine.",
+    "¹⁶O has 8 neutrons; 9 neutrons make A = 17.",
+    "The upper number is A = Z + N = 17, not the neutrons alone."
+   ],
+   "tags": [
+    "identifying an element from its particles"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    null,
+    "n-defines-element",
+    "a-arithmetic",
+    "a-as-neutrons"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/09.jpg",
+     "lec": "Structure of matter",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Two isotopes X₁ and X₂ of the same element have mass numbers A₁ = 238 and A₂ = 235. If X₂ has 143 neutrons, then:",
+   "options": [
+    "N₁ = 140 and Z = 92",
+    "N₁ = 146 and Z = 92",
+    "N₁ = 143 and Z = 95",
+    "N₁ = 146 and Z = 95"
+   ],
+   "answer": 1,
+   "why": "Isotopes share Z, so N₁ − N₂ = A₁ − A₂ = 3 and N₁ = 143 + 3 = 146. Z = A₂ − N₂ = 235 − 143 = 92.",
+   "notes": [
+    "The heavier isotope has more neutrons: N₁ = 143 + 3, not 143 − 3.",
+    "",
+    "Isotopes differ in neutrons, not in Z; N₁ = 146 and Z = 92.",
+    "Z = A − N = 235 − 143 = 92, the same for both isotopes."
+   ],
+   "tags": [
+    "isotopes - neutron difference"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "isotope-n-direction",
+    null,
+    "isotope-z-differs",
+    "z-arithmetic"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/11.jpg",
+     "lec": "Structure of matter",
+     "n": 11
+    },
+    {
+     "src": "files/slides/chem1-matter/09.jpg",
+     "lec": "Structure of matter",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Natural lithium is 7.5% ⁶Li of mass 6.015 u and 92.5% ⁷Li of mass 7.016 u. Its atomic mass is about:",
+   "options": [
+    "7.02 u",
+    "6.52 u",
+    "6.09 u",
+    "6.94 u"
+   ],
+   "answer": 3,
+   "why": "The atomic mass is the abundance-weighted mean: 0.075 × 6.015 + 0.925 × 7.016 = 0.451 + 6.490 = 6.94 u, close to ⁷Li because it is the abundant isotope.",
+   "notes": [
+    "7.02 u is the mass of ⁷Li alone, ignoring the 7.5% of ⁶Li.",
+    "6.52 u is the plain average of the two masses, ignoring abundance.",
+    "6.09 u swaps the abundances, as if ⁶Li were the common isotope.",
+    ""
+   ],
+   "tags": [
+    "average atomic mass - isotopic abundance"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "major-isotope-only",
+    "unweighted-mean",
+    "abundance-swapped",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/11.jpg",
+     "lec": "Structure of matter",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Natural chlorine is 75% ³⁵Cl and 25% ³⁷Cl in number of atoms. Taking the isotope molar masses as 35 and 37 g/mol, the molar mass of natural chlorine is:",
+   "options": [
+    "36.5 g/mol",
+    "35.0 g/mol",
+    "35.5 g/mol",
+    "36.0 g/mol"
+   ],
+   "answer": 2,
+   "why": "Weighted mean: 0.75 × 35 + 0.25 × 37 = 26.25 + 9.25 = 35.5 g/mol.",
+   "notes": [
+    "36.5 swaps the abundances: 0.25 × 35 + 0.75 × 37.",
+    "35.0 is the mass of ³⁵Cl alone, ignoring the 25% of ³⁷Cl.",
+    "",
+    "36.0 is the plain average, ignoring that ³⁵Cl is three times more common."
+   ],
+   "tags": [
+    "average atomic mass - isotopic abundance"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "abundance-swapped",
+    "major-isotope-only",
+    null,
+    "unweighted-mean"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/12.jpg",
+     "lec": "Structure of matter",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The atomic mass of a chemical element is:",
+   "options": [
+    "The mass of a gram atom",
+    "The mass of one mole of its atoms",
+    "The mass of Avogadro's number of its atoms",
+    "The mass of a single atom in grams"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The atomic mass is the mass of one mole of atoms: the gram atom, the atomic molar mass, the mass of NA = 6.023 × 10²³ atoms. One atom's mass is that value divided by NA.",
+   "notes": [
+    "",
+    "",
+    "",
+    "One atom weighs the molar mass divided by NA, about 10⁻²³ g for carbon; the atomic mass refers to a mole."
+   ],
+   "tags": [
+    "atomic mass - definition"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    null,
+    null,
+    "atomic-mass-one-atom"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/12.jpg",
+     "lec": "Structure of matter",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "By definition, the atomic mass unit is:",
+   "options": [
+    "1/12 of the mass of a carbon-12 atom",
+    "The mass of one hydrogen-1 atom",
+    "The mass of one free neutron",
+    "1/16 of the mass of an oxygen-16 atom"
+   ],
+   "answer": 0,
+   "why": "Both atomic mass scales take carbon-12 as reference: 1 u = 1/12 of the mass of a ¹²C atom, whose nucleus has 6 protons and 6 neutrons.",
+   "notes": [
+    "",
+    "The reference is carbon-12, not hydrogen; ¹H weighs slightly more than 1 u.",
+    "A neutron weighs about 1.0087 u, slightly more than the unit.",
+    "Oxygen-16 is not the reference; the scale is based on carbon-12."
+   ],
+   "tags": [
+    "atomic mass unit - definition"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "amu-reference",
+    "amu-as-nucleon",
+    "amu-reference"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/13.jpg",
+     "lec": "Structure of matter",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "One mole of carbon-12 weighs 12 g and holds NA = 6.0 × 10²³ atoms. 1 u expressed in grams is:",
+   "options": [
+    "1.66 × 10⁻²⁷ g",
+    "2.0 × 10⁻²³ g",
+    "6.0 × 10²³ g",
     "1.66 × 10⁻²⁴ g"
    ],
    "answer": 3,
-   "why": "1/12 of the mass of a ¹²C atom.",
-   "x": 1
+   "why": "1 u = 1/12 of one ¹²C atom = 12 g / (12 × NA) = 1/NA g = 1/6.0 × 10²³ ≈ 1.66 × 10⁻²⁴ g.",
+   "notes": [
+    "1.66 × 10⁻²⁷ is the value in kilograms; in grams it is 1.66 × 10⁻²⁴.",
+    "2.0 × 10⁻²³ g is the mass of a whole carbon-12 atom, twelve units.",
+    "That is Avogadro's number itself; 1 u is its inverse, 1/NA g.",
+    ""
+   ],
+   "tags": [
+    "atomic mass unit - in grams"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "kg-g-confusion",
+    "atom-vs-unit",
+    "na-not-inverted",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/14.jpg",
+     "lec": "Structure of matter",
+     "n": 14
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "How many neutrons are in ⁶Li (Z = 3)?",
+   "q": "Taking NA = 6.0 × 10²³ mol⁻¹, the mass of one carbon-12 atom of molar mass 12 g/mol is:",
    "options": [
-    "9",
-    "3",
-    "6",
-    "5"
+    "5.0 × 10²² g",
+    "2.0 × 10⁻²³ g",
+    "2.0 × 10⁻²⁶ g",
+    "7.2 × 10²⁴ g"
    ],
    "answer": 1,
-   "why": "N = A − Z = 3.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in ²⁰Ne (Z = 10)?",
-   "options": [
-    "12",
-    "20",
-    "30",
-    "10"
+   "why": "Mass of one atom = molar mass / NA = 12 / 6.0 × 10²³ = 2.0 × 10⁻²³ g.",
+   "notes": [
+    "This divides NA by the molar mass; the right order is M / NA.",
+    "",
+    "2.0 × 10⁻²⁶ is the mass in kilograms; in grams it is 2.0 × 10⁻²³.",
+    "This multiplies by NA: 12 × 6.0 × 10²³; the molar mass must be divided by NA."
    ],
-   "answer": 3,
-   "why": "N = A − Z = 10.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in ²²Ne (Z = 10)?",
-   "options": [
-    "12",
-    "32",
-    "22",
-    "10"
+   "tags": [
+    "mass of one atom"
    ],
-   "answer": 0,
-   "why": "N = A − Z = 12.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in ²⁶Mg (Z = 12)?",
-   "options": [
-    "14",
-    "12",
-    "26",
-    "38"
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "na-over-m",
+    null,
+    "kg-g-confusion",
+    "multiply-by-na"
    ],
-   "answer": 0,
-   "why": "N = A − Z = 14.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in ²⁸Si (Z = 14)?",
-   "options": [
-    "14",
-    "42",
-    "28",
-    "16"
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/14.jpg",
+     "lec": "Structure of matter",
+     "n": 14
+    }
    ],
-   "answer": 0,
-   "why": "N = A − Z = 14.",
-   "x": 1
+   "followUps": {}
   },
   {
-   "q": "How many neutrons are in ⁴⁰Ar (Z = 18)?",
+   "q": "How many atoms are in 6 g of carbon-12, with M = 12 g/mol and NA = 6.0 × 10²³ mol⁻¹?",
    "options": [
-    "40",
-    "22",
-    "58",
-    "18"
-   ],
-   "answer": 1,
-   "why": "N = A − Z = 22.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in ⁴⁴Ca (Z = 20)?",
-   "options": [
-    "64",
-    "44",
-    "20",
-    "24"
-   ],
-   "answer": 3,
-   "why": "N = A − Z = 24.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in ⁵²Cr (Z = 24)?",
-   "options": [
-    "52",
-    "24",
-    "76",
-    "28"
-   ],
-   "answer": 3,
-   "why": "N = A − Z = 28.",
-   "x": 1
-  },
-  {
-   "q": "How many neutrons are in ⁵⁹Co (Z = 27)?",
-   "options": [
-    "86",
-    "59",
-    "32",
-    "27"
+    "6.0 × 10²³",
+    "1.2 × 10²⁴",
+    "3.0 × 10²³",
+    "3.6 × 10²⁴"
    ],
    "answer": 2,
-   "why": "N = A − Z = 32.",
-   "x": 1
+   "why": "n = m / M = 6 / 12 = 0.5 mol; atoms = n × NA = 0.5 × 6.0 × 10²³ = 3.0 × 10²³.",
+   "notes": [
+    "That is one whole mole; 6 g is only half a mole of carbon-12.",
+    "This uses M / m = 2 mol; the moles are m / M = 0.5 mol.",
+    "",
+    "This multiplies the mass in grams by NA, skipping the division by M."
+   ],
+   "tags": [
+    "moles and number of atoms"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "one-mole-assumed",
+    "moles-inverted",
+    null,
+    "skip-molar-mass"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/12.jpg",
+     "lec": "Structure of matter",
+     "n": 12
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "How many neutrons are in ⁵⁸Ni (Z = 28)?",
+   "q": "Concerning the mass defect of a nucleus:",
    "options": [
-    "30",
-    "58",
-    "28",
-    "86"
+    "The missing mass Δm is released as energy ΔE = Δm·c²",
+    "ΔE is the energy that must be supplied to form the nucleus from its nucleons",
+    "The measured mass of the nucleus is smaller than the sum of its free nucleons",
+    "The measured mass of the nucleus exceeds the sum of its free nucleons"
    ],
-   "answer": 0,
-   "why": "N = A − Z = 30.",
-   "x": 1
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "The experimental nuclear mass is always less than mProtons + mNeutrons; Δm is turned into released energy ΔE = Δm·c², the binding or cohesion energy: Z protons + N neutrons → nucleus + ΔE.",
+   "notes": [
+    "",
+    "ΔE is released when the nucleons join; it is the energy needed to break the nucleus apart.",
+    "",
+    "The measured nucleus is always lighter than its separate nucleons; that deficit is the mass defect."
+   ],
+   "tags": [
+    "mass defect - binding energy"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    null,
+    "binding-energy-direction",
+    null,
+    "defect-direction"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/17.jpg",
+     "lec": "Structure of matter",
+     "n": 17
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "How many neutrons are in ⁸⁴Kr (Z = 36)?",
+   "q": "A nucleus has a mass defect Δm = 1.0 × 10⁻²⁹ kg. With c = 3 × 10⁸ m/s, its binding energy is:",
    "options": [
-    "48",
-    "84",
-    "120",
-    "36"
+    "9.0 × 10⁻¹³ J",
+    "3.0 × 10⁻²¹ J",
+    "9.0 × 10⁻¹² J",
+    "3.0 × 10⁻¹³ J"
    ],
    "answer": 0,
-   "why": "N = A − Z = 48.",
-   "x": 1
+   "why": "ΔE = Δm·c² = 1.0 × 10⁻²⁹ × (3 × 10⁸)² = 1.0 × 10⁻²⁹ × 9 × 10¹⁶ = 9.0 × 10⁻¹³ J.",
+   "notes": [
+    "",
+    "This multiplies by c once; Einstein's relation uses c².",
+    "The exponent is off by one: 10⁻²⁹ × 10¹⁶ = 10⁻¹³.",
+    "This squares only the power of ten, not the 3; c² = 9 × 10¹⁶."
+   ],
+   "tags": [
+    "binding energy - calculation"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "c-not-squared",
+    "exponent-slip",
+    "c-squared-partly"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/17.jpg",
+     "lec": "Structure of matter",
+     "n": 17
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "How many neutrons are in ³²P (Z = 15)?",
+   "q": "A ¹⁴N nucleus holds 7 protons and 7 neutrons, with mp = 1.0073 u and mn = 1.0087 u. Its theoretical mass, the sum of its free nucleons, is:",
    "options": [
-    "17",
-    "32",
-    "15",
-    "47"
+    "14.000 u",
+    "13.902 u",
+    "7.056 u",
+    "14.112 u"
    ],
-   "answer": 0,
-   "why": "N = A − Z = 17.",
-   "x": 1
+   "answer": 3,
+   "why": "Theoretical mass = 7 × 1.0073 + 7 × 1.0087 = 7.0511 + 7.0609 = 14.112 u. The measured nucleus is lighter, and the gap is the mass defect.",
+   "notes": [
+    "14.000 u treats each nucleon as exactly 1 u; both weigh slightly more.",
+    "13.902 u subtracts where it should add; free nucleons each weigh just over 1 u.",
+    "7.056 u counts only the 7 protons and leaves out the neutrons.",
+    ""
+   ],
+   "tags": [
+    "mass defect - theoretical mass"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "nucleon-exactly-1u",
+    "defect-direction",
+    "protons-only",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-matter/17.jpg",
+     "lec": "Structure of matter",
+     "n": 17
+    }
+   ],
+   "followUps": {}
   }
  ],
  "cards": [
@@ -1807,7 +1678,12 @@ SINA.lectures["chem1-matter"] = {
    "url": "https://physics.nist.gov/cuu/Constants/"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 1,
+  "target": 34,
+  "styleNote": "First-session exam: 'check the exact proposition(s)' with five options and usually one right, built on a nuclide (²³²Th, ⁴⁰Ca and ⁴⁰K, ions such as Fe²⁺ and Se²⁻): wrong options swap A and Z, count A as protons, or add electrons to a cation. Practice MCQs: single answer from four, on protons, neutrons and electrons of a nuclide, isotopes and the mass defect. Calculations: weighted atomic mass, mass of one atom, 1 u in grams, ΔE = Δm·c²."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["chem1-bohr"] = {
@@ -1821,23 +1697,23 @@ SINA.lectures["chem1-bohr"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>Chapter II builds the model of the atom step by step: Rutherford's nuclear model, the hydrogen emission spectrum that it could not explain, Planck-Einstein quantum theory, and Bohr's quantised model applied to hydrogen and hydrogen-like ions. (Quantum mechanics, quantum numbers, orbitals, electron configuration and periodic trends follow in the next lectures.)</p>"
+   "title": "Atom models in order",
+   "html": "<p>The model of the atom is built step by step: Rutherford's nuclear model, the hydrogen emission spectrum it could not explain, the Planck-Einstein quantum theory, and Bohr's quantised model for hydrogen and hydrogen-like ions.</p>"
   },
   {
    "id": "s1",
    "title": "Rutherford's model and its failure",
-   "html": "<p><strong>Rutherford</strong>: the positive charge and almost all the mass are concentrated in a tiny <strong>nucleus</strong>; negative electrons <strong>orbit</strong> it at high speed in circular paths, held by <strong>electrostatic attraction</strong>, balanced by the centrifugal effect. Total energy = kinetic energy (½mv²) + potential energy. <strong>Hydrogen emission spectrum</strong>: an electric discharge through low-pressure hydrogen emits light which a prism splits into <strong>discrete lines</strong>; four visible lines form the <strong>Balmer series</strong>. <strong>Failure</strong>: by classical physics an orbiting (accelerating) electron should radiate energy continuously and spiral into the nucleus, giving a <strong>continuous</strong> spectrum; but hydrogen's spectrum is <strong>discontinuous</strong> and atoms are stable.</p>"
+   "html": "<p>Rutherford: the positive charge and most of the mass sit in an extremely small <strong>nucleus</strong>; negative electrons revolve around it at very high speed in circular <strong>orbits</strong>, held by electrostatic attraction.</p><ul><li>Hydrogen: the attraction Fe = ke²/r² is balanced by the centrifugal force Fc = mv²/r.</li><li>Ec = ½mv² = ½ke²/r and Ep = −ke²/r, so <strong>ET = Ec + Ep = −½ke²/r</strong> (Ep = −2 Ec).</li></ul><p><strong>Hydrogen spectrum</strong>: a high-voltage discharge through hydrogen at low pressure gives light that a prism splits into monochromatic lines; the four visible ones form the <strong>Balmer series</strong>.</p><p><strong>Failure</strong>: an accelerated charge radiates energy by classical physics, so the electron would fall on the nucleus and emit a continuous spectrum; experiment shows a discontinuous one.</p>"
   },
   {
    "id": "s2",
    "title": "Quantum theory",
-   "html": "<p><strong>Planck and Einstein</strong>: energy is exchanged between radiation and matter only in finite packets, <strong>quanta</strong>: <strong>ΔE = hν</strong> (h = Planck's constant ≈ 6.626 × 10⁻³⁴ J·s; ν = frequency). <strong>Absorption</strong> (excitation): Ef = Ei + hν (ΔE > 0). <strong>Emission</strong>: Ef = Ei − hν (ΔE < 0).</p>"
+   "html": "<p>Radiation and matter exchange energy only in quanta, <strong>ΔE = hν</strong> (Planck, Einstein; h = 6.626 × 10⁻³⁴ J·s).</p><table><thead><tr><th>Process</th><th>Energy change</th><th>Final energy</th></tr></thead><tbody><tr><td>Absorption (excitation)</td><td>ΔE = hν > 0</td><td>Ef = Ei + hν</td></tr><tr><td>Emission</td><td>ΔE = −hν < 0</td><td>Ef = Ei − hν</td></tr></tbody></table><p><em>Slide error.</em> The slide gives the unit of h as J·K⁻¹; it is J·s.</p>"
   },
   {
    "id": "s3",
    "title": "Bohr's model (1913)",
-   "html": "<p>The first application of quantum theory to the atom, with three postulates. (1) <strong>Mechanical</strong>: the electron moves only on <strong>stationary circular orbits</strong> of fixed radius and <strong>quantised energy</strong>. (2) <strong>Optical</strong>: jumping between orbits absorbs or emits exactly <strong>|ΔE| = |En′ − En| = hν</strong>; <strong>n = 1</strong> is the <strong>ground state</strong> (minimum energy); absorbing a photon gives an <strong>excited</strong> atom; falling back emits a photon. (3) <strong>Angular momentum</strong> is quantised: <strong>mvr = n·h/2π</strong>, where n is the <strong>principal quantum number</strong>.</p><p><strong>Hydrogen</strong>: energy levels <strong>Eₙ = −13.6/n² eV</strong> (ground state −13.6 eV; ionisation at n = ∞, E = 0) and radii rₙ = 0.53 n² Å. Line series follow the <strong>Ritz formula</strong> 1/λ = R<sub>H</sub> (1/n₁² − 1/n₂²) (R<sub>H</sub> = Rydberg constant): <strong>Lyman</strong> (to n = 1, UV), <strong>Balmer</strong> (to n = 2, visible), then Paschen, Brackett, Pfund (infrared). <strong>Hydrogen-like ions</strong> (one electron, Z > 1: He⁺, Li²⁺, Be³⁺, B⁴⁺): Eₙ = −13.6 Z²/n² eV and <strong>R = Z² R<sub>H</sub></strong>.</p>"
+   "html": "<table><thead><tr><th>Postulate</th><th>Statement</th></tr></thead><tbody><tr><td>Mechanical</td><td>the electron moves only on stationary circular orbits of fixed radius and quantised energy</td></tr><tr><td>Optical</td><td>a jump between orbits absorbs or emits |ΔE| = |En′ − En| = hν; n = 1, the ground state, has minimal energy; absorbing a photon gives an excited atom, emitting one returns it down</td></tr><tr><td>Angular momentum</td><td>mvr = n·h/2π, n the principal quantum number</td></tr></tbody></table><p><em>Slide error.</em> The heading writes σ = h/2π; the integer n belongs in it, as in the result.</p><p><strong>Hydrogen</strong>: Eₙ = −13.6/n² eV (ground state −13.6 eV, ionisation limit n = ∞ at E = 0). The slide prints 13,64, and the usual value is 13.6. Ritz formula: 1/λ = R<sub>H</sub>·[1/n₁² − 1/n₂²], n₂ > n₁.</p><table><thead><tr><th>Series</th><th>Ends on</th><th>Region</th></tr></thead><tbody><tr><td>Lyman</td><td>n = 1</td><td>ultraviolet</td></tr><tr><td>Balmer</td><td>n = 2</td><td>visible</td></tr><tr><td>Paschen, Brackett, Pfund</td><td>n = 3, 4, 5</td><td>infrared</td></tr></tbody></table><p><strong>Hydrogen-like ions</strong> (one electron, Z > 1: He⁺, Li²⁺, Be³⁺, B⁴⁺): Eₙ = −13.6 Z²/n² eV and R = Z²·R<sub>H</sub>. <em>Beyond the slides:</em> orbit radii rₙ = 0.53 n² Å; ionisation energy of Li²⁺ is 13.6 × 9 = 122.4 eV.</p>"
   }
  ],
  "exam": [
@@ -1867,7 +1743,7 @@ SINA.lectures["chem1-bohr"] = {
       "n = 1: ground state",
       "E₁ = −13.6 eV"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 325.5
     },
     "n2": {
@@ -1875,16 +1751,16 @@ SINA.lectures["chem1-bohr"] = {
      "label": [
       "n = 2: −3.4 eV"
      ],
-     "lx": 380.0,
-     "ly": 241.0
+     "lx": 380,
+     "ly": 241
     },
     "n3": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"280\" y=\"140\" width=\"200\" height=\"50\" rx=\"10\"/>",
      "label": [
       "n = 3: −1.51 eV"
      ],
-     "lx": 380.0,
-     "ly": 171.0
+     "lx": 380,
+     "ly": 171
     },
     "ninf": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"280\" y=\"30\" width=\"200\" height=\"55\" rx=\"10\"/>",
@@ -1892,7 +1768,7 @@ SINA.lectures["chem1-bohr"] = {
       "n = ∞: 0 eV",
       "(ionisation)"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 55.5
     },
     "lyman": {
@@ -1901,7 +1777,7 @@ SINA.lectures["chem1-bohr"] = {
       "Lyman: → n = 1",
       "(ultraviolet)"
      ],
-     "lx": 130.0,
+     "lx": 130,
      "ly": 255.5
     },
     "balmer": {
@@ -1910,7 +1786,7 @@ SINA.lectures["chem1-bohr"] = {
       "Balmer: → n = 2",
       "(visible, 4 lines)"
      ],
-     "lx": 630.0,
+     "lx": 630,
      "ly": 175.5
     }
    },
@@ -1918,8 +1794,8 @@ SINA.lectures["chem1-bohr"] = {
     "n1": [
      {
       "t": [
-       280.0,
-       308.0
+       280,
+       308
       ],
       "d": [
        -70,
@@ -1931,8 +1807,8 @@ SINA.lectures["chem1-bohr"] = {
     "n2": [
      {
       "t": [
-       280.0,
-       218.0
+       280,
+       218
       ],
       "d": [
        -70,
@@ -1944,8 +1820,8 @@ SINA.lectures["chem1-bohr"] = {
     "n3": [
      {
       "t": [
-       280.0,
-       148.0
+       280,
+       148
       ],
       "d": [
        -70,
@@ -1957,8 +1833,8 @@ SINA.lectures["chem1-bohr"] = {
     "ninf": [
      {
       "t": [
-       280.0,
-       38.0
+       280,
+       38
       ],
       "d": [
        -70,
@@ -1970,8 +1846,8 @@ SINA.lectures["chem1-bohr"] = {
     "lyman": [
      {
       "t": [
-       40.0,
-       238.0
+       40,
+       238
       ],
       "d": [
        -70,
@@ -1983,8 +1859,8 @@ SINA.lectures["chem1-bohr"] = {
     "balmer": [
      {
       "t": [
-       540.0,
-       158.0
+       540,
+       158
       ],
       "d": [
        -70,
@@ -1998,1443 +1874,1030 @@ SINA.lectures["chem1-bohr"] = {
  },
  "mcqs": [
   {
-   "q": "In Rutherford's model, most of the atom's mass is:",
+   "q": "According to the Bohr model, what happens when an electron moves from the n=3 energy level to the n=1 level?",
    "options": [
-    "In the electrons",
-    "Evenly spread",
-    "In the orbits",
-    "In a tiny positive nucleus"
+    "The electron's speed decreases without emitting light.",
+    "A photon is emitted.",
+    "A photon is absorbed.",
+    "The atom becomes an ion."
    ],
-   "answer": 3,
-   "why": "Electrons orbit around it.",
+   "answer": 1,
+   "why": "Falling to a lower stationary orbit releases the energy difference as one photon, |ΔE| = |E₁ − E₃| = hν; absorption goes the other way, from a lower to a higher orbit.",
+   "notes": [
+    "Bohr's optical postulate: the energy lost between orbits leaves as a photon of energy hν.",
+    "",
+    "A photon is absorbed when the electron climbs to a higher orbit; moving down from n = 3 to n = 1 emits one.",
+    "The electron stays in the atom on n = 1; ionisation would take it to n = ∞."
+   ],
+   "tags": [
+    "Bohr - emission on falling"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "no-photon",
+    null,
+    "emission-absorption-swap",
+    "transition-as-ionisation"
+   ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/06.jpg",
-     "lec": "Models of the atom: Rutherford,",
-     "n": 6
+     "src": "files/slides/chem1-bohr/13.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 13
     }
-   ]
-  },
-  {
-   "q": "What holds electrons around the nucleus in Rutherford's model?",
-   "options": [
-    "Gravity",
-    "Magnetism",
-    "Electrostatic attraction",
-    "Nuclear force"
    ],
-   "answer": 2,
-   "why": "Balanced by the centrifugal effect.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bohr/06.jpg",
-     "lec": "Models of the atom: Rutherford,",
-     "n": 6
-    },
-    {
-     "src": "files/slides/chem1-bohr/07.jpg",
-     "lec": "Models of the atom: Rutherford,",
-     "n": 7
-    }
-   ]
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice 1"
+   },
+   "followUps": {}
   },
   {
-   "q": "The hydrogen emission spectrum is:",
+   "q": "Which of the following best describes the emission spectrum of hydrogen?",
    "options": [
-    "Made of discrete lines",
-    "Continuous",
-    "Absent",
-    "Only infrared"
+    "A series of discrete, bright lines on a dark background.",
+    "A dark line spectrum.",
+    "A continuous band of all wavelengths.",
+    "It is the same for all elements."
    ],
    "answer": 0,
-   "why": "Evidence of quantised energy.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bohr/09.jpg",
-     "lec": "Models of the atom: Rutherford,",
-     "n": 9
-    },
-    {
-     "src": "files/slides/chem1-bohr/11.jpg",
-     "lec": "Models of the atom: Rutherford,",
-     "n": 11
-    }
-   ]
-  },
-  {
-   "q": "The four visible lines of hydrogen form the:",
-   "options": [
-    "Paschen series",
-    "Pfund series",
-    "Balmer series",
-    "Lyman series"
+   "why": "Hydrogen in a discharge tube emits light that a prism splits into separate monochromatic lines: the radiation is discontinuous, which Rutherford's model could not explain and Bohr's quantised levels did.",
+   "notes": [
+    "",
+    "Dark lines on a bright band are an absorption spectrum; the discharge tube gives bright emission lines.",
+    "A continuous spectrum is what classical physics predicted for an electron spiralling into the nucleus; experiment shows discrete lines.",
+    "Each element has its own line pattern; hydrogen's lines follow the Ritz formula with its own RH."
    ],
-   "answer": 2,
-   "why": "Ending on n = 2.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bohr/09.jpg",
-     "lec": "Models of the atom: Rutherford,",
-     "n": 9
-    }
-   ]
-  },
-  {
-   "q": "Why did Rutherford's model fail?",
-   "options": [
-    "Electrons would spiral in",
-    "It had no nucleus",
-    "It predicted discrete lines",
-    "It ignored protons"
+   "tags": [
+    "hydrogen emission spectrum - discontinuous"
    ],
-   "answer": 0,
-   "why": "And give a continuous spectrum.",
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "absorption-vs-emission",
+    "spectrum-continuous",
+    "spectrum-universal"
+   ],
    "slides": [
     {
      "src": "files/slides/chem1-bohr/10.jpg",
-     "lec": "Models of the atom: Rutherford,",
+     "lec": "Rutherford and Bohr models",
      "n": 10
     }
-   ]
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice 1"
+   },
+   "followUps": {}
   },
   {
-   "q": "The energy of a quantum is:",
+   "q": "The main defect of Rutherford's atomic model was that it:",
    "options": [
-    "ΔE = qV",
-    "ΔE = hν",
-    "ΔE = ½mv²",
-    "ΔE = mc²"
+    "Did not include neutrons in the nucleus.",
+    "Placed electrons in fixed energy levels.",
+    "Could not explain the emission spectrum of hydrogen.",
+    "Could not account for the law of multiple proportions."
+   ],
+   "answer": 2,
+   "why": "By classical physics the accelerated orbiting electron radiates energy, emits a continuous spectrum and falls on the nucleus; experiment shows a discontinuous hydrogen spectrum, so the model is not sustainable.",
+   "notes": [
+    "The lecture's criticism is about the electron's motion and the spectrum, not the make-up of the nucleus.",
+    "Fixed, quantised energy levels are Bohr's correction, not Rutherford's model.",
+    "",
+    "The model's failure was the unstable orbit and the line spectrum, not a law of chemical combination."
+   ],
+   "tags": [
+    "Rutherford model - failure"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "rutherford-neutrons",
+    "rutherford-quantised",
+    null,
+    "rutherford-defect-other"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/09.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 9
+    },
+    {
+     "src": "files/slides/chem1-bohr/10.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 10
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The Rydberg formula is used to calculate:",
+   "options": [
+    "The energy of an electron in a hydrogen orbit.",
+    "The ionization energy of alkali metals.",
+    "The mass defect of a nucleus.",
+    "The wavelength of lines in the hydrogen emission spectrum."
+   ],
+   "answer": 3,
+   "why": "The Ritz or Rydberg formula gives the wave number of each line, 1/λ = RH·[1/n₁² − 1/n₂²] with n₂ > n₁, for every series of the hydrogen spectrum.",
+   "notes": [
+    "The orbit energy is Eₙ = −13.6/n² eV; the Rydberg formula gives the wavelength of a transition between two levels.",
+    "The formula applies to hydrogen and one-electron ions, not to many-electron alkali atoms.",
+    "The mass defect uses ΔE = Δm·c², a nuclear relation.",
+    ""
+   ],
+   "tags": [
+    "Ritz-Rydberg formula"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "rydberg-energy-level",
+    "rydberg-alkali",
+    "rydberg-mass-defect",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/09.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 9
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Which level does the arrow point to?",
+   "options": [
+    "Higher levels",
+    "Ionisation limit",
+    "First excited state",
+    "Ground state"
+   ],
+   "target": "n1",
+   "answer": 3,
+   "why": "The ground state, n = 1: the lowest and most stable level, −13.6 eV for hydrogen.",
+   "notes": [
+    "Higher levels, n ≥ 3, crowd together near the top of the diagram.",
+    "The ionisation limit is n = ∞, E = 0.",
+    "The first excited state is n = 2, −3.4 eV.",
+    ""
+   ],
+   "tags": [
+    "hydrogen levels - ground state"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "level-order",
+    "ground-vs-infinity",
+    "ground-vs-excited",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/13.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Name the level marked by the arrow.",
+   "options": [
+    "Ionisation limit",
+    "Lyman series",
+    "First excited state",
+    "Ground state"
+   ],
+   "target": "n2",
+   "answer": 2,
+   "why": "The first excited state, n = 2: E₂ = −13.6/2² = −3.4 eV for hydrogen.",
+   "notes": [
+    "The ionisation limit is n = ∞, E = 0.",
+    "The Lyman series is a set of transitions ending on n = 1, not a level.",
+    "",
+    "The ground state is n = 1, −13.6 eV."
+   ],
+   "tags": [
+    "hydrogen levels - first excited state"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "ground-vs-infinity",
+    "series-vs-level",
+    null,
+    "ground-vs-excited"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "What does the arrowed part of the diagram show?",
+   "options": [
+    "Ionisation limit",
+    "Higher levels",
+    "Lyman series",
+    "First excited state"
+   ],
+   "target": "n3",
+   "answer": 1,
+   "why": "The higher levels, n = 3 and above: E₃ = −1.51 eV, and the levels crowd closer together as n grows.",
+   "notes": [
+    "The ionisation limit is n = ∞, E = 0, above all bound levels.",
+    "",
+    "The Lyman series is the set of lines ending on n = 1.",
+    "The first excited state is n = 2, −3.4 eV."
+   ],
+   "tags": [
+    "hydrogen levels - higher levels"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "ground-vs-infinity",
+    null,
+    "series-vs-level",
+    "level-order"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Identify the line the arrow indicates.",
+   "options": [
+    "Lyman series",
+    "Ionisation limit",
+    "Higher levels",
+    "First excited state"
+   ],
+   "target": "ninf",
+   "answer": 1,
+   "why": "The ionisation limit, n = ∞ and E = 0: the electron is free, so hydrogen's ionisation energy from the ground state is 13.6 eV.",
+   "notes": [
+    "The Lyman series is the set of transitions ending on n = 1.",
+    "",
+    "Bound higher levels lie below E = 0.",
+    "The first excited state is n = 2, −3.4 eV."
+   ],
+   "tags": [
+    "hydrogen levels - ionisation limit"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "series-vs-level",
+    null,
+    "level-order",
+    "level-order"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which series do the arrowed transitions form?",
+   "options": [
+    "Lyman series",
+    "Ionisation limit",
+    "Higher levels",
+    "Balmer series"
+   ],
+   "target": "lyman",
+   "answer": 0,
+   "why": "The Lyman series: emission lines that end on n = 1, in the ultraviolet.",
+   "notes": [
+    "",
+    "The ionisation limit is a level, n = ∞, not a set of transitions.",
+    "Higher levels are energy levels, not transitions.",
+    "Balmer lines end on n = 2 and lie in the visible."
+   ],
+   "tags": [
+    "spectral series - Lyman"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "series-vs-level",
+    "series-vs-level",
+    "lyman-balmer-swap"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The arrow marks a group of transitions. Which is it?",
+   "options": [
+    "Ionisation limit",
+    "Higher levels",
+    "Balmer series",
+    "Ground state"
+   ],
+   "target": "balmer",
+   "answer": 2,
+   "why": "The Balmer series: lines ending on n = 2, including the four visible lines seen in the discharge tube.",
+   "notes": [
+    "The ionisation limit is a level, n = ∞.",
+    "Higher levels are energy levels, not transitions.",
+    "",
+    "The ground state is the level n = 1."
+   ],
+   "tags": [
+    "spectral series - Balmer"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "series-vs-level",
+    "series-vs-level",
+    null,
+    "series-vs-level"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/09.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "According to Rutherford's atomic model:",
+   "options": [
+    "Electrons revolve around the nucleus at very high speed in circular orbits",
+    "Electrons may only occupy orbits of quantised energy",
+    "Electrons and nucleus are held together by electrostatic attraction",
+    "The positive charge and most of the mass are concentrated in a tiny nucleus"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Rutherford placed the positive charge and almost all the mass in an extremely small nucleus, with negative electrons orbiting fast in circular paths, held by strong electrostatic attraction. Quantised orbits came later, with Bohr.",
+   "notes": [
+    "",
+    "Quantised stationary orbits are Bohr's first postulate of 1913; Rutherford's orbits had no such restriction, which is why the model failed.",
+    "",
+    ""
+   ],
+   "tags": [
+    "Rutherford model - postulates"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "rutherford-quantised",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/06.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 6
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In Rutherford's hydrogen atom, the orbit is stable because two forces compensate:",
+   "options": [
+    "Gravitational attraction and centrifugal force",
+    "Electrostatic attraction and centrifugal force",
+    "Electrostatic attraction and magnetic repulsion",
+    "Nuclear attraction and electrostatic repulsion"
    ],
    "answer": 1,
-   "why": "Planck-Einstein.",
+   "why": "The attraction Fe = ke²/r² between electron and proton is balanced by the centrifugal force Fc = mv²/r.",
+   "notes": [
+    "Gravity between an electron and a proton is negligible; the attraction is electrostatic, Fe = ke²/r².",
+    "",
+    "The opposing force is the centrifugal force mv²/r, not a magnetic one.",
+    "Nuclear forces act between nucleons; the electron is held by the electrostatic force."
+   ],
+   "tags": [
+    "Rutherford - force balance"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "gravity-binds-electron",
+    null,
+    "magnetic-force",
+    "nuclear-force-electron"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/07.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In Rutherford's hydrogen atom, with k = 1/4πε₀, the total energy of the electron on an orbit of radius r is:",
+   "options": [
+    "−½ ke²/r",
+    "−ke²/r",
+    "+½ ke²/r",
+    "−ke²/r²"
+   ],
+   "answer": 0,
+   "why": "ET = Ec + Ep. Balancing mv²/r = ke²/r² gives Ec = ½mv² = ½ke²/r, and Ep = −ke²/r, so ET = −½ke²/r.",
+   "notes": [
+    "",
+    "−ke²/r is the potential energy alone; adding the kinetic energy +½ke²/r halves it.",
+    "The total energy of a bound electron is negative.",
+    "ke²/r² is the attraction force, not an energy."
+   ],
+   "tags": [
+    "Rutherford - total energy"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    null,
+    "potential-as-total",
+    "energy-sign",
+    "force-as-energy"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/07.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In Rutherford's hydrogen atom, the kinetic energy Ec and the potential energy Ep of the electron on a circular orbit are related by:",
+   "options": [
+    "Ep = −Ec",
+    "Ep = 2 Ec",
+    "Ep = −Ec / 2",
+    "Ep = −2 Ec"
+   ],
+   "answer": 3,
+   "why": "The balance mv²/r = ke²/r² gives Ec = ½mv² = ½ke²/r, while Ep = −ke²/r, so Ep = −2 Ec and the total ET = Ec + Ep = −Ec.",
+   "notes": [
+    "Equal and opposite energies would make ET zero; the potential energy is twice the kinetic energy in size.",
+    "The potential energy of an attracted electron is negative, so Ep cannot be +2 Ec.",
+    "This inverts the ratio: |Ep| = ke²/r is twice Ec = ½ke²/r, not half of it.",
+    ""
+   ],
+   "tags": [
+    "Rutherford - kinetic and potential energy"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "energy-equal-magnitude",
+    "potential-positive",
+    "energy-ratio-inverted",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The hydrogen emission spectrum shown in the lecture is obtained by:",
+   "options": [
+    "Heating solid hydrogen until it glows white",
+    "Passing white light through a tube of cold hydrogen gas",
+    "A high-voltage discharge through hydrogen at low pressure",
+    "Burning hydrogen gas in oxygen at high pressure"
+   ],
+   "answer": 2,
+   "why": "Two electrodes at high voltage drive a discharge through hydrogen at low pressure; the emitted light passes through a spectroscope prism that splits it into monochromatic lines.",
+   "notes": [
+    "The gas is excited electrically in a tube, not heated as a solid.",
+    "White light through a gas gives an absorption spectrum; the discharge gives an emission spectrum.",
+    "",
+    "Combustion is not used; an electric discharge excites the low-pressure gas."
+   ],
+   "tags": [
+    "hydrogen emission spectrum - discharge tube"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "spectrum-source",
+    "absorption-vs-emission",
+    null,
+    "spectrum-source"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Balmer's empirical relation for the four visible hydrogen lines is:",
+   "options": [
+    "1/λ = RH·[1/2² − 1/n²] with n > 2",
+    "1/λ = RH·[1/1² − 1/n²] with n > 1",
+    "1/λ = RH·[1/n² − 1/2²] with n > 2",
+    "1/λ = RH·[1/3² − 1/n²] with n > 3"
+   ],
+   "answer": 0,
+   "why": "Balmer lines end on n = 2: wave number 1/λ = RH·[1/2² − 1/n²] with n = 3, 4, 5, 6 for the four visible lines.",
+   "notes": [
+    "",
+    "Ending on n = 1 gives the Lyman series, in the ultraviolet.",
+    "This order makes 1/λ negative; the lower level comes first.",
+    "Ending on n = 3 gives the Paschen series, in the infrared."
+   ],
+   "tags": [
+    "Balmer series - formula"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "lyman-balmer-swap",
+    "rydberg-order",
+    "series-lower-level"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/09.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "When an atom emits radiation of frequency ν:",
+   "options": [
+    "ΔE = −hν, which is negative",
+    "The atom passes to an excited state",
+    "Ef = Ei − hν",
+    "Ef = Ei + hν"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Energy is exchanged only in quanta ΔE = hν. Emission lowers the atom's energy, ΔE = −hν < 0 and Ef = Ei − hν; absorption raises it, Ef = Ei + hν.",
+   "notes": [
+    "",
+    "Excitation needs absorption; emission brings the atom to a lower level.",
+    "",
+    "Ei + hν describes absorption, the excitation of the atom."
+   ],
+   "tags": [
+    "quantum theory - emission"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    null,
+    "emission-absorption-swap",
+    null,
+    "emission-absorption-swap"
+   ],
    "slides": [
     {
      "src": "files/slides/chem1-bohr/11.jpg",
-     "lec": "Models of the atom: Rutherford,",
+     "lec": "Rutherford and Bohr models",
      "n": 11
     }
-   ]
-  },
-  {
-   "q": "When an atom absorbs a photon of frequency ν:",
-   "options": [
-    "Ef = Ei",
-    "Ef = Ei − hν",
-    "Ef = Ei + hν",
-    "E = 0"
    ],
-   "answer": 2,
-   "why": "It becomes excited.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bohr/13.jpg",
-     "lec": "Models of the atom: Rutherford,",
-     "n": 13
-    }
-   ]
+   "followUps": {}
   },
   {
-   "q": "Bohr's first postulate states that electrons move on:",
+   "q": "A radiation has a frequency ν = 5.0 × 10¹⁴ Hz. With h = 6.6 × 10⁻³⁴ J·s, the energy of one quantum is:",
    "options": [
-    "The nucleus",
-    "Elliptical orbits only",
-    "Random paths",
-    "Quantised stationary orbits"
-   ],
-   "answer": 3,
-   "why": "Mechanical postulate.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bohr/13.jpg",
-     "lec": "Models of the atom: Rutherford,",
-     "n": 13
-    }
-   ]
-  },
-  {
-   "q": "The ground state of hydrogen corresponds to:",
-   "options": [
-    "n = ∞",
-    "n = 1",
-    "n = 0",
-    "n = 2"
+    "3.3 × 10⁻²⁰ J",
+    "3.3 × 10⁻¹⁹ J",
+    "7.6 × 10⁴⁷ J",
+    "1.3 × 10⁻⁴⁸ J"
    ],
    "answer": 1,
-   "why": "Minimum energy."
+   "why": "ΔE = hν = 6.6 × 10⁻³⁴ × 5.0 × 10¹⁴ = 33 × 10⁻²⁰ = 3.3 × 10⁻¹⁹ J.",
+   "notes": [
+    "The power of ten is off by one: 10⁻³⁴ × 10¹⁴ × 33 = 3.3 × 10⁻¹⁹.",
+    "",
+    "This divides ν by h; ΔE = hν.",
+    "This divides h by ν; the quantum is the product hν."
+   ],
+   "tags": [
+    "quantum - E = hν calculation"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "exponent-slip",
+    null,
+    "nu-over-h",
+    "h-over-nu"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/11.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 11
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Bohr's quantisation condition for angular momentum is:",
+   "q": "Bohr's second postulate, the optical postulate, states that:",
    "options": [
-    "mvr = n·h/2π",
-    "E = n·h",
-    "r = n·h",
-    "mvr = h·ν"
+    "The angular momentum of the electron is an integer multiple of h/2π",
+    "The electron can only move on circular orbits of well-determined radii",
+    "The electron radiates energy continuously while it moves along its circular orbit",
+    "An electron jumping between stationary orbits exchanges |ΔE| = |En′ − En| = hν"
    ],
-   "answer": 0,
-   "why": "n is the principal quantum number.",
+   "answer": 3,
+   "why": "The optical postulate links light to the jump between orbits: passing from n to n′ emits or absorbs a photon whose energy equals the difference between the two levels.",
+   "notes": [
+    "Quantised angular momentum is the third postulate.",
+    "Circular orbits of fixed radius and energy are the first, mechanical postulate.",
+    "A stationary orbit does not radiate; energy is exchanged only in a jump between orbits.",
+    ""
+   ],
+   "tags": [
+    "Bohr - postulates"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "postulate-mixup",
+    "postulate-mixup",
+    "rutherford-stable",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/13.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Bohr's third postulate is written:",
+   "options": [
+    "mvr = nhν",
+    "mv²/r = nh/2π",
+    "mvr = nh/2π",
+    "mvr = h/2πn"
+   ],
+   "answer": 2,
+   "why": "The angular momentum σ = mvr is quantised: it can only be an integer multiple n of h/2π, and n is the principal quantum number.",
+   "notes": [
+    "nhν would be an energy; the postulate concerns the angular momentum mvr.",
+    "mv²/r is the centrifugal force, not the angular momentum.",
+    "",
+    "The angular momentum grows with n: it is n times h/2π, not h/2π divided by n."
+   ],
+   "tags": [
+    "Bohr - angular momentum"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "energy-vs-momentum",
+    "force-as-momentum",
+    null,
+    "n-inverted"
+   ],
    "slides": [
     {
      "src": "files/slides/chem1-bohr/14.jpg",
-     "lec": "Models of the atom: Rutherford,",
+     "lec": "Rutherford and Bohr models",
      "n": 14
     }
-   ]
+   ],
+   "followUps": {}
   },
   {
-   "q": "The energy of hydrogen's level n is:",
+   "q": "In Bohr's model:",
    "options": [
-    "−13.6/n² eV",
-    "−13.6·n² eV",
-    "+13.6/n eV",
-    "−13.6·n eV"
+    "The ground state is the state of maximal energy",
+    "The state n = 2 has lower energy than the state n = 1",
+    "Absorbing a photon from the ground state gives an excited atom",
+    "The ground state, n = 1, is the state of minimal energy"
    ],
-   "answer": 0,
-   "why": "Ground state −13.6 eV.",
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The stable ground state n = 1 has the lowest energy, and the levels rise with n towards E = 0. Absorbing a photon from the ground state lifts the electron to a higher orbit and gives an excited atom.",
+   "notes": [
+    "The ground state has the minimal energy; levels rise towards E = 0 at n = ∞.",
+    "Energy rises with n: E₂ = −3.4 eV lies above E₁ = −13.6 eV.",
+    "",
+    ""
+   ],
+   "tags": [
+    "Bohr - ground and excited states"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "ground-state-energy",
+    "level-order-reversed",
+    null,
+    null
+   ],
    "slides": [
     {
      "src": "files/slides/chem1-bohr/13.jpg",
-     "lec": "Models of the atom: Rutherford,",
+     "lec": "Rutherford and Bohr models",
      "n": 13
     }
-   ]
-  },
-  {
-   "q": "The ionisation energy of hydrogen is:",
-   "options": [
-    "3.4 eV",
-    "1.51 eV",
-    "0 eV",
-    "13.6 eV"
    ],
-   "answer": 3,
-   "why": "From n = 1 to n = ∞."
+   "followUps": {}
   },
   {
-   "q": "The Lyman series corresponds to transitions ending on:",
+   "q": "With Eₙ = −13.6/n² eV for hydrogen, the energy of the level n = 3 is:",
    "options": [
-    "n = ∞",
-    "n = 2",
-    "n = 3",
-    "n = 1"
-   ],
-   "answer": 3,
-   "why": "In the ultraviolet."
-  },
-  {
-   "q": "For hydrogen-like ions, the Rydberg constant becomes:",
-   "options": [
-    "Z² R_H",
-    "Z R_H",
-    "R_H / Z",
-    "R_H"
-   ],
-   "answer": 0,
-   "why": "Energies scale with Z²."
-  },
-  {
-   "q": "Which is a hydrogen-like ion?",
-   "options": [
-    "He",
-    "He⁺",
-    "H⁺",
-    "Li"
-   ],
-   "answer": 1,
-   "why": "One electron, Z = 2."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "n1",
-   "options": [
-    "Higher levels",
-    "Ionisation limit",
-    "First excited state",
-    "Ground state"
-   ],
-   "answer": 3,
-   "why": "The arrow points to: Ground state. n = 1, lowest energy (−13.6 eV for hydrogen); the most stable state."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "n2",
-   "options": [
-    "Ionisation limit",
-    "Lyman series",
-    "First excited state",
-    "Ground state"
-   ],
-   "answer": 2,
-   "why": "The arrow points to: First excited state. n = 2; Eₙ = −13.6/n² eV."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "n3",
-   "options": [
-    "Ionisation limit",
-    "Higher levels",
-    "Lyman series",
-    "First excited state"
-   ],
-   "answer": 1,
-   "why": "The arrow points to: Higher levels. Levels crowd together as n increases."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "ninf",
-   "options": [
-    "Lyman series",
-    "Ionisation limit",
-    "Higher levels",
-    "First excited state"
-   ],
-   "answer": 1,
-   "why": "The arrow points to: Ionisation limit. At n = ∞ the electron is free (E = 0); ionisation energy of H = 13.6 eV."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "lyman",
-   "options": [
-    "Lyman series",
-    "Ionisation limit",
-    "Higher levels",
-    "Balmer series"
-   ],
-   "answer": 0,
-   "why": "The arrow points to: Lyman series. Emission lines ending on n = 1, in the ultraviolet."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "balmer",
-   "options": [
-    "Ionisation limit",
-    "Higher levels",
-    "Balmer series",
-    "Ground state"
-   ],
-   "answer": 2,
-   "why": "The arrow points to: Balmer series. Lines ending on n = 2; the four visible lines seen in the discharge tube."
-  },
-  {
-   "q": "The energy of hydrogen's level n = 1 is:",
-   "options": [
-    "−12.6 eV",
-    "−13.6 eV",
-    "13.6 eV",
-    "0 eV"
-   ],
-   "answer": 1,
-   "why": "Eₙ = −13.6 / n² eV.",
-   "x": 1
-  },
-  {
-   "q": "The energy of hydrogen's level n = 2 is:",
-   "options": [
-    "−6.8 eV",
-    "−54.4 eV",
-    "3.4 eV",
-    "−3.4 eV"
-   ],
-   "answer": 3,
-   "why": "Eₙ = −13.6 / n² eV.",
-   "x": 1
-  },
-  {
-   "q": "The energy of hydrogen's level n = 3 is:",
-   "options": [
-    "1.51 eV",
     "−1.51 eV",
-    "−122 eV",
-    "−4.53 eV"
+    "+1.51 eV",
+    "−4.53 eV",
+    "−3.40 eV"
    ],
-   "answer": 1,
-   "why": "Eₙ = −13.6 / n² eV.",
-   "x": 1
+   "answer": 0,
+   "why": "E₃ = −13.6/3² = −13.6/9 = −1.51 eV.",
+   "notes": [
+    "",
+    "Bound levels are negative; only n = ∞ reaches 0.",
+    "This divides by n instead of n²: −13.6/3.",
+    "−3.40 eV is the level n = 2."
+   ],
+   "tags": [
+    "hydrogen levels - calculation"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "energy-sign",
+    "n-not-squared",
+    "wrong-level"
+   ],
+   "followUps": {}
   },
   {
-   "q": "The energy of hydrogen's level n = 4 is:",
+   "q": "The hydrogen electron is in its ground state, −13.6 eV. The smallest energy it must absorb to reach the first excited state is:",
    "options": [
-    "0.85 eV",
-    "−218 eV",
-    "−3.4 eV",
-    "−0.85 eV"
+    "13.6 eV",
+    "17.0 eV",
+    "3.4 eV",
+    "10.2 eV"
    ],
    "answer": 3,
-   "why": "Eₙ = −13.6 / n² eV.",
-   "x": 1
-  },
-  {
-   "q": "The energy of hydrogen's level n = 5 is:",
-   "options": [
-    "−340 eV",
-    "−2.72 eV",
-    "−0.544 eV",
-    "0.544 eV"
+   "why": "E₂ = −13.6/4 = −3.4 eV, so ΔE = E₂ − E₁ = −3.4 − (−13.6) = 10.2 eV.",
+   "notes": [
+    "13.6 eV takes the electron all the way to n = ∞, ionising the atom.",
+    "This adds the two magnitudes; the gap is 13.6 − 3.4.",
+    "3.4 eV is the size of E₂ itself, not the gap from E₁.",
+    ""
    ],
-   "answer": 2,
-   "why": "Eₙ = −13.6 / n² eV.",
-   "x": 1
-  },
-  {
-   "q": "The energy of hydrogen's level n = 6 is:",
-   "options": [
-    "−2.27 eV",
-    "−490 eV",
-    "−0.378 eV",
-    "0.378 eV"
+   "tags": [
+    "hydrogen - excitation energy"
    ],
-   "answer": 2,
-   "why": "Eₙ = −13.6 / n² eV.",
-   "x": 1
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "excitation-as-ionisation",
+    "gap-sign",
+    "level-as-gap",
+    null
+   ],
+   "followUps": {}
   },
   {
-   "q": "In hydrogen, an electron falls from n = 2 to n = 1. The energy of the emitted photon is:",
+   "q": "How much energy must a hydrogen atom absorb to go from its first excited state to the ionised state?",
    "options": [
+    "13.6 eV",
     "3.4 eV",
-    "17 eV",
     "10.2 eV",
-    "6.8 eV"
-   ],
-   "answer": 2,
-   "why": "ΔE = 13.6 (1/1² − 1/2²) = 10.2 eV.",
-   "x": 1
-  },
-  {
-   "q": "In hydrogen, an electron falls from n = 3 to n = 1. The energy of the emitted photon is:",
-   "options": [
-    "1.51 eV",
-    "12.1 eV",
-    "9.07 eV",
-    "15.1 eV"
-   ],
-   "answer": 1,
-   "why": "ΔE = 13.6 (1/1² − 1/3²) = 12.1 eV.",
-   "x": 1
-  },
-  {
-   "q": "In hydrogen, an electron falls from n = 4 to n = 1. The energy of the emitted photon is:",
-   "options": [
-    "10.2 eV",
-    "14.4 eV",
-    "0.85 eV",
-    "12.8 eV"
-   ],
-   "answer": 3,
-   "why": "ΔE = 13.6 (1/1² − 1/4²) = 12.8 eV.",
-   "x": 1
-  },
-  {
-   "q": "In hydrogen, an electron falls from n = 3 to n = 2. The energy of the emitted photon is:",
-   "options": [
-    "4.91 eV",
-    "1.51 eV",
-    "2.27 eV",
-    "1.89 eV"
-   ],
-   "answer": 3,
-   "why": "ΔE = 13.6 (1/2² − 1/3²) = 1.89 eV.",
-   "x": 1
-  },
-  {
-   "q": "In hydrogen, an electron falls from n = 4 to n = 2. The energy of the emitted photon is:",
-   "options": [
-    "0.85 eV",
-    "3.4 eV",
-    "4.25 eV",
-    "2.55 eV"
-   ],
-   "answer": 3,
-   "why": "ΔE = 13.6 (1/2² − 1/4²) = 2.55 eV.",
-   "x": 1
-  },
-  {
-   "q": "In hydrogen, an electron falls from n = 5 to n = 2. The energy of the emitted photon is:",
-   "options": [
-    "3.94 eV",
-    "4.08 eV",
-    "0.544 eV",
-    "2.86 eV"
-   ],
-   "answer": 3,
-   "why": "ΔE = 13.6 (1/2² − 1/5²) = 2.86 eV.",
-   "x": 1
-  },
-  {
-   "q": "In hydrogen, an electron falls from n = 6 to n = 2. The energy of the emitted photon is:",
-   "options": [
-    "0.378 eV",
-    "4.53 eV",
-    "3.78 eV",
-    "3.02 eV"
-   ],
-   "answer": 3,
-   "why": "ΔE = 13.6 (1/2² − 1/6²) = 3.02 eV.",
-   "x": 1
-  },
-  {
-   "q": "In hydrogen, an electron falls from n = 4 to n = 3. The energy of the emitted photon is:",
-   "options": [
-    "0.85 eV",
-    "0.661 eV",
-    "1.13 eV",
-    "2.36 eV"
-   ],
-   "answer": 1,
-   "why": "ΔE = 13.6 (1/3² − 1/4²) = 0.661 eV.",
-   "x": 1
-  },
-  {
-   "q": "In hydrogen, an electron falls from n = 5 to n = 3. The energy of the emitted photon is:",
-   "options": [
-    "1.81 eV",
-    "0.967 eV",
-    "2.06 eV",
-    "0.544 eV"
-   ],
-   "answer": 1,
-   "why": "ΔE = 13.6 (1/3² − 1/5²) = 0.967 eV.",
-   "x": 1
-  },
-  {
-   "q": "In hydrogen, an electron falls from n = 5 to n = 4. The energy of the emitted photon is:",
-   "options": [
-    "0.544 eV",
-    "1.39 eV",
-    "0.68 eV",
-    "0.306 eV"
-   ],
-   "answer": 3,
-   "why": "ΔE = 13.6 (1/4² − 1/5²) = 0.306 eV.",
-   "x": 1
-  },
-  {
-   "q": "In hydrogen, an electron falls from n = 6 to n = 1. The energy of the emitted photon is:",
-   "options": [
-    "11.3 eV",
-    "0.378 eV",
-    "14 eV",
-    "13.2 eV"
-   ],
-   "answer": 3,
-   "why": "ΔE = 13.6 (1/1² − 1/6²) = 13.2 eV.",
-   "x": 1
-  },
-  {
-   "q": "In hydrogen, an electron falls from n = 6 to n = 3. The energy of the emitted photon is:",
-   "options": [
-    "2.27 eV",
-    "1.13 eV",
-    "1.89 eV",
-    "0.378 eV"
-   ],
-   "answer": 1,
-   "why": "ΔE = 13.6 (1/3² − 1/6²) = 1.13 eV.",
-   "x": 1
-  },
-  {
-   "q": "The hydrogen transition n = 2 → n = 1 belongs to the:",
-   "options": [
-    "Lyman series",
-    "Brackett series",
-    "Balmer series",
-    "Paschen series"
-   ],
-   "answer": 0,
-   "why": "The series is named after the lower level (n = 1).",
-   "x": 1
-  },
-  {
-   "q": "The hydrogen transition n = 5 → n = 1 belongs to the:",
-   "options": [
-    "Paschen series",
-    "Balmer series",
-    "Lyman series",
-    "Brackett series"
-   ],
-   "answer": 2,
-   "why": "The series is named after the lower level (n = 1).",
-   "x": 1
-  },
-  {
-   "q": "The hydrogen transition n = 3 → n = 2 belongs to the:",
-   "options": [
-    "Brackett series",
-    "Balmer series",
-    "Paschen series",
-    "Lyman series"
-   ],
-   "answer": 1,
-   "why": "The series is named after the lower level (n = 2).",
-   "x": 1
-  },
-  {
-   "q": "The hydrogen transition n = 6 → n = 2 belongs to the:",
-   "options": [
-    "Brackett series",
-    "Balmer series",
-    "Paschen series",
-    "Lyman series"
-   ],
-   "answer": 1,
-   "why": "The series is named after the lower level (n = 2).",
-   "x": 1
-  },
-  {
-   "q": "The hydrogen transition n = 4 → n = 3 belongs to the:",
-   "options": [
-    "Balmer series",
-    "Brackett series",
-    "Lyman series",
-    "Paschen series"
-   ],
-   "answer": 3,
-   "why": "The series is named after the lower level (n = 3).",
-   "x": 1
-  },
-  {
-   "q": "The hydrogen transition n = 7 → n = 3 belongs to the:",
-   "options": [
-    "Paschen series",
-    "Brackett series",
-    "Balmer series",
-    "Lyman series"
-   ],
-   "answer": 0,
-   "why": "The series is named after the lower level (n = 3).",
-   "x": 1
-  },
-  {
-   "q": "The hydrogen transition n = 5 → n = 4 belongs to the:",
-   "options": [
-    "Brackett series",
-    "Lyman series",
-    "Paschen series",
-    "Balmer series"
-   ],
-   "answer": 0,
-   "why": "The series is named after the lower level (n = 4).",
-   "x": 1
-  },
-  {
-   "q": "The hydrogen transition n = 6 → n = 5 belongs to the:",
-   "options": [
-    "Pfund series",
-    "Balmer series",
-    "Lyman series",
-    "Paschen series"
-   ],
-   "answer": 0,
-   "why": "The series is named after the lower level (n = 5).",
-   "x": 1
-  },
-  {
-   "q": "The hydrogen transition n = 4 → n = 2 belongs to the:",
-   "options": [
-    "Brackett series",
-    "Paschen series",
-    "Balmer series",
-    "Lyman series"
-   ],
-   "answer": 2,
-   "why": "The series is named after the lower level (n = 2).",
-   "x": 1
-  },
-  {
-   "q": "The hydrogen transition n = 3 → n = 1 belongs to the:",
-   "options": [
-    "Brackett series",
-    "Paschen series",
-    "Balmer series",
-    "Lyman series"
-   ],
-   "answer": 3,
-   "why": "The series is named after the lower level (n = 1).",
-   "x": 1
-  },
-  {
-   "q": "The energy of the level n = 1 of the hydrogen-like ion He⁺ (Z = 2) is:",
-   "options": [
-    "54.4 eV",
-    "−27.2 eV",
-    "−54.4 eV",
-    "−13.6 eV"
-   ],
-   "answer": 2,
-   "why": "Eₙ = −13.6 Z² / n² eV.",
-   "x": 1
-  },
-  {
-   "q": "The energy of the level n = 2 of the hydrogen-like ion He⁺ (Z = 2) is:",
-   "options": [
-    "−13.6 eV",
-    "13.6 eV",
-    "−6.8 eV",
-    "−3.4 eV"
-   ],
-   "answer": 0,
-   "why": "Eₙ = −13.6 Z² / n² eV.",
-   "x": 1
-  },
-  {
-   "q": "The ionisation energy of He⁺ from its ground state is:",
-   "options": [
-    "13.6 eV",
-    "54.4 eV",
-    "3.4 eV",
-    "27.2 eV"
-   ],
-   "answer": 1,
-   "why": "Eᵢ = 13.6 Z² eV.",
-   "x": 1
-  },
-  {
-   "q": "The energy of the level n = 1 of the hydrogen-like ion Li²⁺ (Z = 3) is:",
-   "options": [
-    "122 eV",
-    "−13.6 eV",
-    "−40.8 eV",
-    "−122 eV"
-   ],
-   "answer": 3,
-   "why": "Eₙ = −13.6 Z² / n² eV.",
-   "x": 1
-  },
-  {
-   "q": "The energy of the level n = 2 of the hydrogen-like ion Li²⁺ (Z = 3) is:",
-   "options": [
-    "−30.6 eV",
-    "−3.4 eV",
-    "30.6 eV",
-    "−10.2 eV"
-   ],
-   "answer": 0,
-   "why": "Eₙ = −13.6 Z² / n² eV.",
-   "x": 1
-  },
-  {
-   "q": "The ionisation energy of Li²⁺ from its ground state is:",
-   "options": [
-    "13.6 eV",
-    "122 eV",
-    "40.8 eV",
     "1.51 eV"
    ],
    "answer": 1,
-   "why": "Eᵢ = 13.6 Z² eV.",
-   "x": 1
+   "why": "Ionisation brings the electron from E₂ = −13.6/4 = −3.4 eV to E∞ = 0, so it needs 3.4 eV.",
+   "notes": [
+    "13.6 eV ionises from the ground state, n = 1.",
+    "",
+    "10.2 eV is the jump from n = 1 to n = 2.",
+    "1.51 eV ionises from n = 3."
+   ],
+   "tags": [
+    "hydrogen - ionisation from an excited state"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "ionisation-from-ground",
+    null,
+    "excitation-as-ionisation",
+    "wrong-level"
+   ],
+   "followUps": {}
   },
   {
-   "q": "The energy of the level n = 1 of the hydrogen-like ion Be³⁺ (Z = 4) is:",
+   "q": "Concerning the series of the hydrogen spectrum:",
    "options": [
-    "−13.6 eV",
-    "218 eV",
-    "−218 eV",
-    "−54.4 eV"
+    "Brackett lines lie in the ultraviolet",
+    "Balmer lines end on n = 2, in the visible",
+    "Lyman lines end on n = 1, in the ultraviolet",
+    "Paschen lines end on n = 2"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Each series is named by its lower level: Lyman n = 1, ultraviolet; Balmer n = 2, visible; Paschen n = 3, Brackett n = 4 and Pfund n = 5, all infrared.",
+   "notes": [
+    "Brackett lines end on n = 4 and lie in the infrared.",
+    "",
+    "",
+    "Paschen lines end on n = 3; ending on n = 2 is Balmer."
+   ],
+   "tags": [
+    "spectral series - lower level and region"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "series-region",
+    null,
+    null,
+    "series-lower-level"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Using 1/λ = RH·[1/n₁² − 1/n₂²] with RH = 1.1 × 10⁷ m⁻¹, the wavelength of the hydrogen line 3 → 2 is about:",
+   "options": [
+    "545 nm",
+    "364 nm",
+    "655 nm",
+    "91 nm"
    ],
    "answer": 2,
-   "why": "Eₙ = −13.6 Z² / n² eV.",
-   "x": 1
-  },
-  {
-   "q": "The energy of the level n = 2 of the hydrogen-like ion Be³⁺ (Z = 4) is:",
-   "options": [
-    "−3.4 eV",
-    "−13.6 eV",
-    "54.4 eV",
-    "−54.4 eV"
-   ],
-   "answer": 3,
-   "why": "Eₙ = −13.6 Z² / n² eV.",
-   "x": 1
-  },
-  {
-   "q": "The ionisation energy of Be³⁺ from its ground state is:",
-   "options": [
-    "54.4 eV",
-    "13.6 eV",
-    "218 eV",
-    "0.85 eV"
-   ],
-   "answer": 2,
-   "why": "Eᵢ = 13.6 Z² eV.",
-   "x": 1
-  },
-  {
-   "q": "The Bohr radius of orbit n = 1 for H (Z = 1) is about:",
-   "options": [
-    "5.3 Å",
-    "0.53 Å",
-    "1.06 Å",
-    "1.53 Å"
-   ],
-   "answer": 1,
-   "why": "rₙ = 0.53 n² / Z Å.",
-   "x": 1
-  },
-  {
-   "q": "The Bohr radius of orbit n = 2 for H (Z = 1) is about:",
-   "options": [
-    "2.12 Å",
-    "1.06 Å",
-    "21.2 Å",
-    "0.133 Å"
-   ],
-   "answer": 0,
-   "why": "rₙ = 0.53 n² / Z Å.",
-   "x": 1
-  },
-  {
-   "q": "The Bohr radius of orbit n = 3 for H (Z = 1) is about:",
-   "options": [
-    "4.77 Å",
-    "1.59 Å",
-    "0.0589 Å",
-    "47.7 Å"
-   ],
-   "answer": 0,
-   "why": "rₙ = 0.53 n² / Z Å.",
-   "x": 1
-  },
-  {
-   "q": "The Bohr radius of orbit n = 1 for He⁺ (Z = 2) is about:",
-   "options": [
-    "2.65 Å",
-    "1.06 Å",
-    "0.53 Å",
-    "0.265 Å"
-   ],
-   "answer": 3,
-   "why": "rₙ = 0.53 n² / Z Å.",
-   "x": 1
-  },
-  {
-   "q": "The Bohr radius of orbit n = 2 for He⁺ (Z = 2) is about:",
-   "options": [
-    "0.53 Å",
-    "0.265 Å",
-    "4.24 Å",
-    "1.06 Å"
-   ],
-   "answer": 3,
-   "why": "rₙ = 0.53 n² / Z Å.",
-   "x": 1
-  },
-  {
-   "q": "The Bohr radius of orbit n = 3 for He⁺ (Z = 2) is about:",
-   "options": [
-    "0.795 Å",
-    "2.39 Å",
-    "0.118 Å",
-    "9.54 Å"
-   ],
-   "answer": 1,
-   "why": "rₙ = 0.53 n² / Z Å.",
-   "x": 1
-  },
-  {
-   "q": "The Bohr radius of orbit n = 1 for Li²⁺ (Z = 3) is about:",
-   "options": [
-    "0.353 Å",
-    "1.59 Å",
-    "1.77 Å",
-    "0.177 Å"
-   ],
-   "answer": 3,
-   "why": "rₙ = 0.53 n² / Z Å.",
-   "x": 1
-  },
-  {
-   "q": "The Bohr radius of orbit n = 2 for Li²⁺ (Z = 3) is about:",
-   "options": [
-    "6.36 Å",
-    "0.707 Å",
-    "0.398 Å",
-    "0.353 Å"
-   ],
-   "answer": 1,
-   "why": "rₙ = 0.53 n² / Z Å.",
-   "x": 1
-  },
-  {
-   "q": "The Bohr radius of orbit n = 3 for Li²⁺ (Z = 3) is about:",
-   "options": [
-    "14.3 Å",
-    "0.53 Å",
-    "1.59 Å",
-    "0.177 Å"
-   ],
-   "answer": 2,
-   "why": "rₙ = 0.53 n² / Z Å.",
-   "x": 1
-  },
-  {
-   "q": "When an electron moves from n = 2 to n = 4, the atom:",
-   "options": [
-    "Emits a photon",
-    "Is ionised",
-    "Absorbs a photon",
-    "Loses mass"
-   ],
-   "answer": 2,
-   "why": "Raising n is absorption.",
-   "x": 1
-  },
-  {
-   "q": "When an electron moves from n = 5 to n = 2, the atom:",
-   "options": [
-    "Gains an electron",
-    "Emits a photon",
-    "Is ionised",
-    "Absorbs a photon"
-   ],
-   "answer": 1,
+   "why": "1/λ = RH·[1/4 − 1/9] = RH × 5/36; λ = 36 / [5 × 1.1 × 10⁷] = 6.55 × 10⁻⁷ m = 655 nm, the red Balmer line.",
    "notes": [
-    "Wrong: The number of electrons does not change.",
-    "Correct: Moving down releases a photon.",
-    "Wrong: Ionisation would take the electron to n = ∞.",
-    "Wrong: Absorption raises the electron to a higher n."
+    "This forgets to square the levels: RH·[1/2 − 1/3] gives 545 nm; the formula uses 1/n².",
+    "364 nm is the Balmer limit, n = ∞ → 2, where 1/λ = RH/4.",
+    "",
+    "91 nm is the Lyman limit, 1/RH, for n = ∞ → 1."
    ],
-   "why": "Falling from n = 5 to n = 2 releases energy as a photon of energy ΔE = hν.",
-   "x": 1
+   "tags": [
+    "Ritz formula - wavelength calculation"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "n-not-squared",
+    "series-limit-vs-line",
+    null,
+    "lyman-balmer-swap"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/09.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 9
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Planck's constant h is about:",
+   "q": "Which species are hydrogen-like ions?",
    "options": [
-    "6.02 × 10²³ J·s",
-    "6.626 × 10⁻³⁴ J·s",
-    "1.602 × 10⁻¹⁹ J·s",
-    "3 × 10⁸ J·s"
+    "Li⁺",
+    "Li²⁺",
+    "H⁺",
+    "He⁺"
    ],
-   "answer": 1,
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "A hydrogen-like ion keeps a single electron while Z > 1: He⁺, Li²⁺, Be³⁺, B⁴⁺.",
    "notes": [
-    "Wrong: 6.02 × 10²³ is Avogadro's number.",
-    "Correct: Planck's constant is about 6.626 × 10⁻³⁴ J·s.",
-    "Wrong: 1.602 × 10⁻¹⁹ is the charge of the electron in coulombs.",
-    "Wrong: 3 × 10⁸ is the speed of light in m/s."
+    "Li⁺ keeps two of lithium's three electrons.",
+    "",
+    "H⁺ has no electron left, and Z = 1.",
+    ""
    ],
-   "why": "h ≈ 6.626 × 10⁻³⁴ J·s.",
-   "x": 1
+   "tags": [
+    "hydrogen-like ions - definition"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "hydrogenoid-count",
+    null,
+    "hydrogenoid-no-electron",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/18.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 18
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "The ionisation limit of hydrogen corresponds to:",
+   "q": "For a hydrogen-like ion, Eₙ = −13.6 Z²/n² eV. The ionisation energy of Li²⁺ (Z = 3) from its ground state is:",
    "options": [
-    "n = 0",
-    "n = 2",
-    "n = 1, E = −13.6 eV",
-    "n = ∞, E = 0"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: n starts at 1.",
-    "Wrong: n = 2 is the first excited state.",
-    "Wrong: n = 1 at −13.6 eV is the ground state, not the limit.",
-    "Correct: The electron is freed at n = ∞, where E = 0."
-   ],
-   "why": "At n = ∞ the electron is free: E = 0, the ionisation limit. The ground state, n = 1, is at −13.6 eV.",
-   "x": 1
-  },
-  {
-   "q": "Bohr's quantisation condition is:",
-   "options": [
-    "λ = h/mv",
-    "E = mc²",
-    "mvr = n·h/2π",
-    "Δx·Δp ≥ h/2π"
-   ],
-   "answer": 2,
-   "notes": [
-    "Wrong: λ = h/mv is de Broglie.",
-    "Wrong: E = mc² is Einstein.",
-    "Correct: Angular momentum comes in multiples of h/2π.",
-    "Wrong: That is Heisenberg's uncertainty principle."
-   ],
-   "why": "Bohr: the angular momentum is quantised, mvr = n·h/2π.",
-   "x": 1
-  },
-  {
-   "q": "In Rutherford's model, electrons are held by:",
-   "options": [
-    "Gravity",
-    "Electrostatic attraction to the nucleus",
-    "Nuclear force",
-    "Magnetism"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: Gravity is far too weak at this scale.",
-    "Correct: Negative electrons are attracted by the positive nucleus.",
-    "Wrong: The nuclear force holds protons and neutrons, not electrons.",
-    "Wrong: Magnetism does not hold the electrons."
-   ],
-   "why": "Rutherford: electrons orbit the positive nucleus, held by electrostatic attraction.",
-   "x": 1
-  },
-  {
-   "q": "The hydrogen spectrum is obtained by:",
-   "options": [
-    "Burning hydrogen in air",
-    "Heating iron",
-    "X-ray diffraction",
-    "An electric discharge through low-pressure hydrogen, split by a prism"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Burning gives water, not the atomic spectrum.",
-    "Wrong: Iron gives a different spectrum.",
-    "Wrong: X-ray diffraction studies crystal structure.",
-    "Correct: Discharge, then a prism splits the emitted light into lines."
-   ],
-   "why": "An electric discharge through hydrogen at low pressure excites the atoms; the emitted light, split by a prism, gives a line spectrum.",
-   "x": 1
-  },
-  {
-   "q": "According to classical physics, an orbiting electron should:",
-   "options": [
-    "Leave the atom",
-    "Radiate continuously and spiral into the nucleus",
-    "Gain energy",
-    "Stay still"
-   ],
-   "answer": 1,
-   "why": "Hence the failure of Rutherford's model.",
-   "x": 1
-  },
-  {
-   "q": "A hydrogen-like ion has:",
-   "options": [
-    "Two electrons",
-    "Only one electron with Z > 1",
-    "Z = 1 only",
-    "No electrons"
-   ],
-   "answer": 1,
-   "why": "He⁺, Li²⁺, Be³⁺.",
-   "x": 1
-  },
-  {
-   "q": "The ground state of hydrogen is the level:",
-   "options": [
-    "n = 0",
-    "n = 2",
-    "n = ∞",
-    "n = 1"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: n starts at 1.",
-    "Wrong: n = 2 is the first excited state.",
-    "Wrong: n = ∞ is the ionisation limit.",
-    "Correct: The ground state is the lowest level, n = 1, at −13.6 eV."
-   ],
-   "why": "The ground state is the lowest level, n = 1, at −13.6 eV.",
-   "x": 1
-  },
-  {
-   "q": "The energy exchanged in a transition is:",
-   "options": [
-    "ΔE = h/ν",
-    "|ΔE| = hν",
-    "ΔE = 0",
-    "ΔE = mc"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: The formula divides where it should multiply.",
-    "Correct: The photon carries the energy gap: |ΔE| = hν.",
-    "Wrong: A transition always exchanges energy.",
-    "Wrong: That is not a valid energy relation."
-   ],
-   "why": "The energy of the photon equals the gap between the levels: |ΔE| = hν.",
-   "x": 1
-  },
-  {
-   "q": "Using λ(nm) = 1240 / ΔE(eV), the wavelength emitted by hydrogen for n = 2 → 1 is about:",
-   "options": [
-    "60.8 nm",
-    "1.26e+04 nm",
-    "243 nm",
-    "122 nm"
-   ],
-   "answer": 3,
-   "why": "ΔE = 10.2 eV.",
-   "x": 1
-  },
-  {
-   "q": "Using λ(nm) = 1240 / ΔE(eV), the wavelength emitted by hydrogen for n = 3 → 1 is about:",
-   "options": [
-    "1.5e+04 nm",
-    "51.3 nm",
-    "205 nm",
-    "103 nm"
-   ],
-   "answer": 3,
-   "why": "ΔE = 12.1 eV.",
-   "x": 1
-  },
-  {
-   "q": "Using λ(nm) = 1240 / ΔE(eV), the wavelength emitted by hydrogen for n = 3 → 2 is about:",
-   "options": [
-    "656 nm",
-    "328 nm",
-    "2.34e+03 nm",
-    "1.31e+03 nm"
-   ],
-   "answer": 0,
-   "why": "ΔE = 1.89 eV.",
-   "x": 1
-  },
-  {
-   "q": "Using λ(nm) = 1240 / ΔE(eV), the wavelength emitted by hydrogen for n = 4 → 2 is about:",
-   "options": [
-    "486 nm",
-    "243 nm",
-    "973 nm",
-    "3.16e+03 nm"
-   ],
-   "answer": 0,
-   "why": "ΔE = 2.55 eV.",
-   "x": 1
-  },
-  {
-   "q": "Using λ(nm) = 1240 / ΔE(eV), the wavelength emitted by hydrogen for n = 5 → 2 is about:",
-   "options": [
-    "217 nm",
-    "868 nm",
-    "434 nm",
-    "3.54e+03 nm"
-   ],
-   "answer": 2,
-   "why": "ΔE = 2.86 eV.",
-   "x": 1
-  },
-  {
-   "q": "Using λ(nm) = 1240 / ΔE(eV), the wavelength emitted by hydrogen for n = 4 → 3 is about:",
-   "options": [
-    "820 nm",
-    "938 nm",
-    "3.75e+03 nm",
-    "1.88e+03 nm"
-   ],
-   "answer": 3,
-   "why": "ΔE = 0.661 eV.",
-   "x": 1
-  },
-  {
-   "q": "Using λ(nm) = 1240 / ΔE(eV), the wavelength emitted by hydrogen for n = 6 → 2 is about:",
-   "options": [
-    "410 nm",
-    "205 nm",
-    "3.75e+03 nm",
-    "821 nm"
-   ],
-   "answer": 0,
-   "why": "ΔE = 3.02 eV.",
-   "x": 1
-  },
-  {
-   "q": "Using λ(nm) = 1240 / ΔE(eV), the wavelength emitted by hydrogen for n = 5 → 1 is about:",
-   "options": [
-    "47.5 nm",
-    "95 nm",
-    "1.62e+04 nm",
-    "190 nm"
-   ],
-   "answer": 1,
-   "why": "ΔE = 13.1 eV.",
-   "x": 1
-  },
-  {
-   "q": "Is the n = 3 → 2 hydrogen line in the visible range?",
-   "options": [
-    "No, it is infrared",
-    "No, it is ultraviolet",
-    "Only for He⁺",
-    "Yes, it is a Balmer line"
-   ],
-   "answer": 3,
-   "why": "The four visible lines end on n = 2.",
-   "x": 1
-  },
-  {
-   "q": "Is the n = 4 → 2 hydrogen line in the visible range?",
-   "options": [
-    "Yes, it is a Balmer line",
-    "No, it is infrared",
-    "No, it is ultraviolet",
-    "Only for He⁺"
-   ],
-   "answer": 0,
-   "why": "The four visible lines end on n = 2.",
-   "x": 1
-  },
-  {
-   "q": "Is the n = 5 → 2 hydrogen line in the visible range?",
-   "options": [
-    "Only for He⁺",
-    "No, it is infrared",
-    "Yes, it is a Balmer line",
-    "No, it is ultraviolet"
-   ],
-   "answer": 2,
-   "why": "The four visible lines end on n = 2.",
-   "x": 1
-  },
-  {
-   "q": "Is the n = 6 → 2 hydrogen line in the visible range?",
-   "options": [
-    "No, it is infrared",
-    "Only for He⁺",
-    "Yes, it is a Balmer line",
-    "No, it is ultraviolet"
-   ],
-   "answer": 2,
-   "why": "The four visible lines end on n = 2.",
-   "x": 1
-  },
-  {
-   "q": "Lines ending on n = 1 in hydrogen are found in the:",
-   "options": [
-    "Ultraviolet",
-    "Microwave",
-    "Visible",
-    "Infrared"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: Falling to n = 1 gives the largest energy jumps: UV.",
-    "Wrong: Microwaves have far less energy.",
-    "Wrong: Visible lines end on n = 2.",
-    "Wrong: Infrared lines end on n = 3 or higher."
-   ],
-   "why": "Transitions ending on n = 1, the Lyman series, release the largest energies: ultraviolet.",
-   "x": 1
-  },
-  {
-   "q": "Lines ending on n = 3 in hydrogen are found in the:",
-   "options": [
-    "Ultraviolet",
-    "Microwave",
-    "Visible",
-    "Infrared"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: UV lines end on n = 1.",
-    "Wrong: Microwaves are lower in energy still.",
-    "Wrong: Visible lines end on n = 2.",
-    "Correct: Transitions ending on n = 3, the Paschen series, release small energies: infrared."
-   ],
-   "why": "Transitions ending on n = 3, the Paschen series, release small energies: infrared.",
-   "x": 1
-  },
-  {
-   "q": "Lines ending on n = 2 in hydrogen are found in the:",
-   "options": [
-    "Visible",
-    "Microwave",
-    "Infrared",
-    "Ultraviolet"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: Ending on n = 2 gives visible light.",
-    "Wrong: Microwaves have far less energy.",
-    "Wrong: Infrared lines end on n = 3 or higher.",
-    "Wrong: UV lines end on n = 1."
-   ],
-   "why": "Transitions ending on n = 2, the Balmer series, give the visible lines.",
-   "x": 1
-  },
-  {
-   "q": "The energy needed to ionise a hydrogen atom whose electron is already in n = 2 is:",
-   "options": [
-    "13.6 eV",
-    "3.4 eV",
-    "54.4 eV",
-    "6.8 eV"
-   ],
-   "answer": 1,
-   "why": "Eᵢ = 13.6 / n² eV from level n.",
-   "x": 1
-  },
-  {
-   "q": "The energy needed to ionise a hydrogen atom whose electron is already in n = 3 is:",
-   "options": [
-    "1.51 eV",
-    "122 eV",
-    "4.53 eV",
-    "13.6 eV"
-   ],
-   "answer": 0,
-   "why": "Eᵢ = 13.6 / n² eV from level n.",
-   "x": 1
-  },
-  {
-   "q": "The energy needed to ionise a hydrogen atom whose electron is already in n = 4 is:",
-   "options": [
-    "218 eV",
-    "13.6 eV",
-    "3.4 eV",
-    "0.85 eV"
-   ],
-   "answer": 3,
-   "why": "Eᵢ = 13.6 / n² eV from level n.",
-   "x": 1
-  },
-  {
-   "q": "For He⁺ (Z = 2), the photon emitted for n = 2 → 1 has an energy of:",
-   "options": [
-    "20.4 eV",
+    "122.4 eV",
     "40.8 eV",
-    "10.2 eV",
-    "81.6 eV"
+    "13.6 eV",
+    "1.51 eV"
    ],
-   "answer": 1,
-   "why": "ΔE = 13.6 Z² (1/n₁² − 1/n₂²).",
-   "x": 1
+   "answer": 0,
+   "why": "E₁ = −13.6 × 3²/1² = −122.4 eV; ionisation brings the electron to E = 0, so it needs 122.4 eV.",
+   "notes": [
+    "",
+    "This multiplies by Z instead of Z²: 13.6 × 3.",
+    "13.6 eV is hydrogen, Z = 1.",
+    "This divides by Z² instead of multiplying: 13.6/9."
+   ],
+   "tags": [
+    "hydrogen-like ions - ionisation energy"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "z-not-squared",
+    "z-ignored",
+    "z-inverted"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/18.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 18
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "For He⁺ (Z = 2), the photon emitted for n = 3 → 1 has an energy of:",
+   "q": "The Rydberg constant that applies to the spectrum of He⁺ is:",
    "options": [
-    "96.7 eV",
-    "48.4 eV",
-    "12.1 eV",
-    "24.2 eV"
-   ],
-   "answer": 1,
-   "why": "ΔE = 13.6 Z² (1/n₁² − 1/n₂²).",
-   "x": 1
-  },
-  {
-   "q": "For He⁺ (Z = 2), the photon emitted for n = 3 → 2 has an energy of:",
-   "options": [
-    "3.78 eV",
-    "1.89 eV",
-    "7.56 eV",
-    "15.1 eV"
-   ],
-   "answer": 2,
-   "why": "ΔE = 13.6 Z² (1/n₁² − 1/n₂²).",
-   "x": 1
-  },
-  {
-   "q": "For He⁺ (Z = 2), the photon emitted for n = 4 → 2 has an energy of:",
-   "options": [
-    "20.4 eV",
-    "10.2 eV",
-    "5.1 eV",
-    "2.55 eV"
-   ],
-   "answer": 1,
-   "why": "ΔE = 13.6 Z² (1/n₁² − 1/n₂²).",
-   "x": 1
-  },
-  {
-   "q": "For He⁺ (Z = 2), the photon emitted for n = 4 → 3 has an energy of:",
-   "options": [
-    "5.29 eV",
-    "0.661 eV",
-    "1.32 eV",
-    "2.64 eV"
+    "2 RH",
+    "RH",
+    "RH/4",
+    "4 RH"
    ],
    "answer": 3,
-   "why": "ΔE = 13.6 Z² (1/n₁² − 1/n₂²).",
-   "x": 1
-  },
-  {
-   "q": "For He⁺ (Z = 2), the photon emitted for n = 6 → 4 has an energy of:",
-   "options": [
-    "0.944 eV",
-    "3.78 eV",
-    "0.472 eV",
-    "1.89 eV"
-   ],
-   "answer": 3,
-   "why": "ΔE = 13.6 Z² (1/n₁² − 1/n₂²).",
-   "x": 1
-  },
-  {
-   "q": "Which hydrogen transition emits the more energetic photon: 2→1 or 3→2?",
-   "options": [
-    "2→1",
-    "Both are equal",
-    "3→2",
-    "Neither emits"
-   ],
-   "answer": 0,
-   "why": "Compare ΔE = 13.6 (1/n₁² − 1/n₂²); transitions ending on n = 1 are the most energetic.",
-   "x": 1
-  },
-  {
-   "q": "Which hydrogen transition emits the more energetic photon: 4→3 or 2→1?",
-   "options": [
-    "4→3",
-    "Neither emits",
-    "2→1",
-    "Both are equal"
-   ],
-   "answer": 2,
-   "why": "Compare ΔE = 13.6 (1/n₁² − 1/n₂²); transitions ending on n = 1 are the most energetic.",
-   "x": 1
-  },
-  {
-   "q": "Which hydrogen transition emits the more energetic photon: 3→1 or 4→2?",
-   "options": [
-    "3→1",
-    "4→2",
-    "Both are equal",
-    "Neither emits"
-   ],
-   "answer": 0,
-   "why": "Compare ΔE = 13.6 (1/n₁² − 1/n₂²); transitions ending on n = 1 are the most energetic.",
-   "x": 1
-  },
-  {
-   "q": "Which hydrogen transition emits the more energetic photon: 5→2 or 2→1?",
-   "options": [
-    "Neither emits",
-    "Both are equal",
-    "2→1",
-    "5→2"
-   ],
-   "answer": 2,
-   "why": "Compare ΔE = 13.6 (1/n₁² − 1/n₂²); transitions ending on n = 1 are the most energetic.",
-   "x": 1
-  },
-  {
-   "q": "The Rydberg constant for a hydrogen-like ion becomes:",
-   "options": [
-    "R_H / Z²",
-    "Z² R_H",
-    "R_H",
-    "Z R_H"
-   ],
-   "answer": 1,
+   "why": "For a hydrogen-like ion, R = Z²·RH; helium has Z = 2, so R = 4 RH and every line is four times higher in wave number than in hydrogen.",
    "notes": [
-    "Wrong: The constant grows with Z, it does not shrink.",
-    "Correct: Energies scale with Z²: Z² R_H.",
-    "Wrong: Unchanged only for hydrogen, where Z = 1.",
-    "Wrong: The dependence is on Z², not Z."
+    "The constant scales with Z², not Z.",
+    "RH holds for hydrogen alone; Z > 1 multiplies it by Z².",
+    "The factor multiplies; it does not divide.",
+    ""
    ],
-   "why": "For a hydrogen-like ion with nuclear charge Z, energies scale with Z², so R becomes Z² R_H.",
-   "x": 1
-  },
-  {
-   "q": "Bohr's model is valid for:",
-   "options": [
-    "One-electron systems",
-    "All atoms",
-    "Molecules",
-    "Metals"
+   "tags": [
+    "hydrogen-like ions - Rydberg constant"
    ],
-   "answer": 0,
-   "notes": [
-    "Correct: Only one-electron atoms and ions.",
-    "Wrong: It fails for atoms with several electrons.",
-    "Wrong: It does not describe molecular bonds.",
-    "Wrong: Metals have many electrons."
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "z-not-squared",
+    "z-ignored",
+    "z-inverted",
+    null
    ],
-   "why": "Bohr's model works only for one-electron systems: H, He⁺, Li²⁺.",
-   "x": 1
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/18.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 18
+    }
+   ],
+   "followUps": {}
   }
  ],
  "cards": [
@@ -3560,7 +3023,12 @@ SINA.lectures["chem1-bohr"] = {
    "url": "https://chem.libretexts.org/"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 1,
+  "target": 29,
+  "styleNote": "No past-exam item maps here yet; the practice MCQs ask single-answer recall on Bohr emission versus absorption, the line spectrum, Rutherford's failure and the Rydberg formula. Tutorial 2 adds the calculations: Eₙ = −13.6 Z²/n² eV, excitation and ionisation energies, series limits and line wavelengths, hydrogen-like ions He⁺ and Li²⁺."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["chem1-quantum"] = {
@@ -3574,18 +3042,18 @@ SINA.lectures["chem1-quantum"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>Bohr's model works only for one-electron systems. <strong>Quantum mechanics</strong> replaces the idea of a trajectory with the <strong>probability of presence</strong> of the electron, described by a <strong>wave function ψ</strong> and four <strong>quantum numbers</strong>.</p>"
+   "title": "From orbits to probability",
+   "html": "<p>Bohr's orbits are replaced by <strong>quantum mechanics</strong>: the electron has no trajectory, only a <strong>probability of presence</strong> described by a wave function ψ and four quantum numbers.</p>"
   },
   {
    "id": "s1",
    "title": "Wave-particle duality and uncertainty",
-   "html": "<p><strong>De Broglie</strong>: matter such as an electron has both wave and particle character: <strong>λ = h / (m·v)</strong> (λ wavelength, h Planck's constant, m·v momentum). <strong>Heisenberg's uncertainty principle</strong>: position and speed cannot both be known precisely: <strong>Δx · Δp ≥ h/2π</strong> (Δp = m·Δv). So the electron's trajectory cannot be predicted: we speak of its <strong>probability of presence</strong> in a region around the nucleus.</p><p><strong>Schrödinger (1926)</strong> described electrons by a <strong>wave function ψ(x, y, z)</strong>; <strong>ψ²</strong> is proportional to the probability of finding the electron in a volume. The region where this probability is essentially certain is the <strong>atomic orbital</strong>.</p>"
+   "html": "<p><strong>De Broglie</strong>: any particle of mass m and velocity v has an associated wave, so matter such as an electron is both wave and particle: <strong>λ = h / mv</strong> (h Planck's constant, mv the momentum). A larger mv gives a shorter λ. <em>Beyond the slides:</em> an electron of 9.1 × 10⁻³¹ kg at 1.0 × 10⁶ m/s has λ = 6.6 × 10⁻³⁴ / 9.1 × 10⁻²⁵ ≈ 7.3 × 10⁻¹⁰ m.</p><p><strong>Heisenberg</strong>: position and speed cannot both be defined with precision, Δx · Δp ≥ constant, with Δp = mΔv. Narrowing Δx widens Δp. <em>Slide error.</em> The slide writes the bound as h/2π; the standard form is <strong>h/4π</strong>.</p><p>So the trajectory cannot be predicted, and is replaced by the <strong>probability of presence</strong> of the electron around the nucleus.</p><p><strong>Schrödinger (1926)</strong>: the electron is described by a wave function <strong>ψ(x, y, z)</strong>; <strong>ψ²</strong> is proportional to the probability of presence of the electron in a given volume, and ψ² defines the atomic <strong>orbital</strong>. <em>Slide error.</em> The slide calls it the zone where the probability is 1; it is a region of high probability, never a certainty.</p>"
   },
   {
    "id": "s2",
    "title": "Quantum numbers",
-   "html": "<p><strong>n (principal)</strong>: integer ≥ 1; the <strong>shell</strong>; larger n = farther from the nucleus, larger atom, higher energy; n = 1 is the innermost shell (ground state); absorption raises n, emission lowers it. <strong>l (azimuthal, orbital angular momentum)</strong>: from <strong>0 to n − 1</strong>; gives the <strong>subshell shape</strong> and number of angular nodes: <strong>l = 0 → s, 1 → p, 2 → d, 3 → f</strong>. n = 2 gives 2s and 2p only (<strong>no 2d</strong>); n = 3 gives 3s, 3p, 3d. <strong>mₗ (magnetic)</strong>: from <strong>−l to +l</strong>; gives the <strong>orientation</strong> and the number of orbitals, <strong>2l + 1</strong> (s 1, p 3, d 5, f 7). <strong>mₛ (spin)</strong>: <strong>+½</strong> (↑, spin up) or <strong>−½</strong> (↓); independent of the others; determines magnetic behaviour.</p><p>Each orbital holds <strong>2 electrons</strong> of opposite spin, so a subshell holds 2(2l + 1): s 2, p 6, d 10, f 14. No two electrons of an atom can share all four quantum numbers: this is the <strong>Pauli exclusion principle</strong>. Worked example: n = 4 gives 4s (1 orbital, 2 e⁻), 4p (3, 6), 4d (5, 10), 4f (7, 14); l = 4 gives 9 orbitals with mₗ = −4 … +4.</p>"
+   "html": "<p>Four numbers describe an electron in an atom.</p><table><thead><tr><th>Number</th><th>Name</th><th>Values</th><th>Gives</th></tr></thead><tbody><tr><td>n</td><td>principal</td><td>integer ≥ 1 (never 0)</td><td>the shell: distance from the nucleus and energy; n = 1 is the innermost, lowest-energy shell</td></tr><tr><td>l</td><td>azimuthal</td><td>0 to n − 1</td><td>the subshell shape (0 s, 1 p, 2 d, 3 f); l equals the number of angular nodes</td></tr><tr><td>mₗ</td><td>magnetic</td><td>−l to +l</td><td>the orientation, and 2l + 1 orbitals in the subshell</td></tr><tr><td>mₛ</td><td>spin</td><td>+½ (↑) or −½ (↓)</td><td>the spin direction; independent of n, l and mₗ</td></tr></tbody></table><p>The spin number also decides whether the atom can produce a magnetic field. An excited electron jumps to a higher shell and n increases (absorption); losing energy it falls back and n decreases (emission). Since l stays below n, n = 2 allows only 2s and 2p: there is <strong>no 2d</strong>; n = 3 allows 3s, 3p, 3d.</p><table><thead><tr><th>Subshell</th><th>Orbitals (2l + 1)</th><th>Electrons (2 per orbital)</th></tr></thead><tbody><tr><td>s</td><td>1</td><td>2</td></tr><tr><td>p</td><td>3</td><td>6</td></tr><tr><td>d</td><td>5</td><td>10</td></tr><tr><td>f</td><td>7</td><td>14</td></tr></tbody></table><p>No two electrons of an atom can share all four quantum numbers: the <strong>Pauli exclusion principle</strong>, so an orbital holds two electrons of opposite spin. <em>Slide error.</em> The slide calls this \"Hund's rules\"; Hund's rule is single filling of degenerate orbitals.</p><p>Worked example, n = 4: 4s, 4p, 4d, 4f hold 2, 6, 10, 14 electrons, so 16 orbitals and 32 electrons (n² and 2n²); l = 4 gives 2l + 1 = 9 orbitals, mₗ = −4 … +4; n = 4, l = 3 gives mₗ = −3 … +3.</p>"
   }
  ],
  "exam": [
@@ -3615,8 +3083,8 @@ SINA.lectures["chem1-quantum"] = {
       "n: shell (size, energy)",
       "n = 1, 2, 3…"
      ],
-     "lx": 140.0,
-     "ly": 68.0
+     "lx": 140,
+     "ly": 68
     },
     "l": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -3624,8 +3092,8 @@ SINA.lectures["chem1-quantum"] = {
       "l: subshell shape",
       "0 to n−1 (s, p, d, f)"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "ml": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -3633,8 +3101,8 @@ SINA.lectures["chem1-quantum"] = {
       "mₗ: orientation",
       "−l to +l (2l+1 orbitals)"
      ],
-     "lx": 620.0,
-     "ly": 68.0
+     "lx": 620,
+     "ly": 68
     },
     "ms": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"520\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -3642,8 +3110,8 @@ SINA.lectures["chem1-quantum"] = {
       "mₛ: spin",
       "+½ (↑) or −½ (↓)"
      ],
-     "lx": 620.0,
-     "ly": 198.0
+     "lx": 620,
+     "ly": 198
     },
     "orb": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"280\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -3651,8 +3119,8 @@ SINA.lectures["chem1-quantum"] = {
       "Orbital: region where",
       "ψ² gives the electron"
      ],
-     "lx": 380.0,
-     "ly": 198.0
+     "lx": 380,
+     "ly": 198
     },
     "pauli": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"40\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -3660,16 +3128,16 @@ SINA.lectures["chem1-quantum"] = {
       "No two electrons share",
       "all four numbers"
      ],
-     "lx": 140.0,
-     "ly": 198.0
+     "lx": 140,
+     "ly": 198
     }
    },
    "arrows": {
     "n": [
      {
       "t": [
-       40.0,
-       48.0
+       40,
+       48
       ],
       "d": [
        -70,
@@ -3681,8 +3149,8 @@ SINA.lectures["chem1-quantum"] = {
     "l": [
      {
       "t": [
-       280.0,
-       48.0
+       280,
+       48
       ],
       "d": [
        -70,
@@ -3694,8 +3162,8 @@ SINA.lectures["chem1-quantum"] = {
     "ml": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -3707,8 +3175,8 @@ SINA.lectures["chem1-quantum"] = {
     "ms": [
      {
       "t": [
-       520.0,
-       178.0
+       520,
+       178
       ],
       "d": [
        -70,
@@ -3720,8 +3188,8 @@ SINA.lectures["chem1-quantum"] = {
     "orb": [
      {
       "t": [
-       280.0,
-       178.0
+       280,
+       178
       ],
       "d": [
        -70,
@@ -3733,8 +3201,8 @@ SINA.lectures["chem1-quantum"] = {
     "pauli": [
      {
       "t": [
-       40.0,
-       178.0
+       40,
+       178
       ],
       "d": [
        -70,
@@ -3785,1482 +3253,1017 @@ SINA.lectures["chem1-quantum"] = {
  },
  "mcqs": [
   {
-   "q": "De Broglie's relation is:",
+   "q": "According to the Pauli Exclusion Principle:",
    "options": [
-    "E = hν",
-    "ΔE = Δm·c²",
-    "E = −13.6/n²",
-    "λ = h / (m·v)"
-   ],
-   "answer": 3,
-   "why": "Matter waves.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-quantum/02.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 2
-    }
-   ]
-  },
-  {
-   "q": "Heisenberg's principle states that we cannot know precisely both:",
-   "options": [
-    "Mass and charge",
-    "Z and A",
-    "Position and speed",
-    "Energy and time only"
-   ],
-   "answer": 2,
-   "why": "Δx·Δp ≥ h/2π.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-quantum/02.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 2
-    },
-    {
-     "src": "files/slides/chem1-quantum/03.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 3
-    }
-   ]
-  },
-  {
-   "q": "In quantum mechanics, the electron's trajectory is replaced by:",
-   "options": [
-    "A fixed orbit",
-    "A straight line",
-    "The nucleus",
-    "A probability of presence"
-   ],
-   "answer": 3,
-   "why": "Described by ψ.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-quantum/03.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 3
-    }
-   ]
-  },
-  {
-   "q": "ψ² is proportional to:",
-   "options": [
-    "The electron's mass",
-    "The energy",
-    "Presence probability",
-    "The nuclear charge"
-   ],
-   "answer": 2,
-   "why": "It defines the orbital.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-quantum/04.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 4
-    }
-   ]
-  },
-  {
-   "q": "The principal quantum number n can be:",
-   "options": [
-    "Any integer ≥ 1",
-    "0",
-    "Negative",
-    "Half-integer"
+    "No two electrons in an atom can have the same four quantum numbers.",
+    "An orbital can hold a maximum of 8 electrons.",
+    "Electrons will fill degenerate orbitals singly before pairing up.",
+    "Electrons fill orbitals of lower energy first."
    ],
    "answer": 0,
-   "why": "n = 1 is the innermost shell.",
+   "why": "Two electrons of the same atom can never share the same set of n, l, mₗ and mₛ; so one orbital, fixed by n, l and mₗ, holds at most two electrons of opposite spin.",
+   "notes": [
+    "",
+    "An orbital holds at most 2 electrons, with mₛ = +½ and −½.",
+    "Filling degenerate orbitals singly before pairing is Hund's rule.",
+    "Filling the lowest energy first is the Aufbau, or Klechkowski, rule."
+   ],
+   "tags": [
+    "Pauli exclusion principle"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "orbital-capacity",
+    "pauli-vs-hund",
+    "pauli-vs-aufbau"
+   ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/06.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 6
+     "src": "files/slides/chem1-quantum/14.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 14
     }
-   ]
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice 1"
+   },
+   "followUps": {}
   },
   {
-   "q": "For n = 3, the possible l values are:",
+   "q": "The total number of electrons that can occupy the 4f subshell is:",
    "options": [
-    "0 to 3",
-    "0, 1, 2",
-    "Only 0",
-    "1, 2, 3"
+    "2",
+    "6",
+    "10",
+    "14"
+   ],
+   "answer": 3,
+   "why": "An f subshell has l = 3, so 2l + 1 = 7 orbitals; with 2 electrons per orbital it holds 14 electrons.",
+   "notes": [
+    "2 electrons fill an s subshell, which has a single orbital.",
+    "6 electrons fill a p subshell, 3 orbitals.",
+    "10 electrons fill a d subshell, 5 orbitals.",
+    ""
+   ],
+   "tags": [
+    "subshell capacity - 2(2l + 1)"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "subshell-capacity",
+    "subshell-capacity",
+    "subshell-capacity",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/17.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 17
+    },
+    {
+     "src": "files/slides/chem1-quantum/14.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 14
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The maximum number of electrons that can occupy the second principal energy level (n=2) is:",
+   "options": [
+    "32",
+    "8",
+    "18",
+    "2"
    ],
    "answer": 1,
-   "why": "3s, 3p, 3d.",
+   "why": "For n = 2, l = 0 or 1: the 2s subshell, 1 orbital, and 2p, 3 orbitals, so 4 orbitals and 8 electrons, which is 2n².",
+   "notes": [
+    "32 electrons fill n = 4, with 4s, 4p, 4d and 4f.",
+    "",
+    "18 electrons fill n = 3, which adds the 3d subshell.",
+    "2 electrons fill n = 1, or the 2s subshell alone."
+   ],
+   "tags": [
+    "shell capacity - 2n²"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "shell-capacity",
+    null,
+    "shell-capacity",
+    "shell-capacity"
+   ],
    "slides": [
     {
      "src": "files/slides/chem1-quantum/09.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
+     "lec": "Quantum mechanics and quantum numbers",
      "n": 9
-    },
-    {
-     "src": "files/slides/chem1-quantum/13.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 13
     }
-   ]
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
   },
   {
-   "q": "Which subshell does not exist?",
+   "q": "The quantum number that defines the shape of an orbital is the:",
    "options": [
-    "3d",
-    "2d",
-    "2p",
-    "4f"
+    "Principal quantum number n",
+    "Magnetic quantum number mₗ",
+    "Azimuthal quantum number l",
+    "Spin quantum number mₛ"
    ],
-   "answer": 1,
-   "why": "l must be less than n."
-  },
-  {
-   "q": "l = 2 corresponds to which subshell?",
-   "options": [
-    "s",
-    "f",
-    "p",
-    "d"
+   "answer": 2,
+   "why": "l, the azimuthal or orbital angular momentum number, gives the shape of the orbital, s, p, d or f, and equals its number of angular nodes.",
+   "notes": [
+    "n gives the shell: the distance from the nucleus and the energy.",
+    "mₗ gives the orientation of the orbitals and how many there are in the subshell.",
+    "",
+    "mₛ gives the direction of the electron's spin, +½ or −½."
    ],
-   "answer": 3,
-   "why": "l = 0 s, 1 p, 3 f."
-  },
-  {
-   "q": "For l = 3, mₗ can take:",
-   "options": [
-    "±½",
-    "−3 to +3",
-    "0 to 3",
-    "1 to 7"
+   "tags": [
+    "azimuthal quantum number - shape"
    ],
-   "answer": 1,
-   "why": "2l + 1 = 7 orbitals.",
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "qn-role-mixup",
+    "qn-role-mixup",
+    null,
+    "qn-role-mixup"
+   ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/17.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 17
+     "src": "files/slides/chem1-quantum/09.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 9
     }
-   ]
-  },
-  {
-   "q": "How many orbitals are in a d subshell?",
-   "options": [
-    "5",
-    "3",
-    "1",
-    "7"
    ],
-   "answer": 0,
-   "why": "2l + 1 with l = 2.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-quantum/17.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 17
-    }
-   ]
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
   },
   {
-   "q": "How many electrons can the 4f subshell hold?",
-   "options": [
-    "14",
-    "7",
-    "10",
-    "18"
-   ],
-   "answer": 0,
-   "why": "7 orbitals × 2.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-quantum/17.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 17
-    }
-   ]
-  },
-  {
-   "q": "The spin quantum number can be:",
-   "options": [
-    "0 or 1",
-    "−l to +l",
-    "Any integer",
-    "+½ or −½"
-   ],
-   "answer": 3,
-   "why": "Spin up or down.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-quantum/15.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 15
-    }
-   ]
-  },
-  {
-   "q": "How many orbitals are there for l = 4?",
-   "options": [
-    "16",
-    "4",
-    "8",
-    "9"
-   ],
-   "answer": 3,
-   "why": "(2×4) + 1.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-quantum/17.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 17
-    }
-   ]
-  },
-  {
-   "q": "The rule that no two electrons in an atom share all four quantum numbers is:",
-   "options": [
-    "The Pauli exclusion principle",
-    "Hund's rule",
-    "De Broglie's relation",
-    "Heisenberg's principle"
-   ],
-   "answer": 0,
-   "why": "Hence max 2 electrons of opposite spin per orbital.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-quantum/05.jpg",
-     "lec": "Quantum mechanics, quantum numbers",
-     "n": 5
-    }
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "n",
+   "q": "Which quantum number is described in the arrowed box?",
    "options": [
     "Spin number mₛ",
     "Principal quantum number n",
     "Magnetic number mₗ",
     "Azimuthal number l"
    ],
+   "target": "n",
    "answer": 1,
-   "why": "The arrow points to: Principal quantum number n. Positive integer ≥ 1; larger n = farther from nucleus, bigger atom, higher energy; n = 1 is the innermost shell."
+   "why": "n, the principal quantum number: an integer ≥ 1 that gives the shell; larger n means the electron is farther from the nucleus and higher in energy.",
+   "notes": [
+    "mₛ is the spin, +½ or −½.",
+    "",
+    "mₗ gives the orientation, from −l to +l.",
+    "l gives the subshell shape, from 0 to n − 1."
+   ],
+   "tags": [
+    "principal quantum number"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "qn-role-mixup",
+    null,
+    "qn-role-mixup",
+    "qn-role-mixup"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/06.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 6
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "l",
+   "q": "Name the quantum number at the arrow.",
    "options": [
     "Orbital",
     "Spin number mₛ",
     "Azimuthal number l",
     "Principal quantum number n"
    ],
+   "target": "l",
    "answer": 2,
-   "why": "The arrow points to: Azimuthal number l. 0 to n−1: l = 0 s, 1 p, 2 d, 3 f; sets orbital shape and number of angular nodes."
+   "why": "l, the azimuthal quantum number: from 0 to n − 1, it gives the subshell shape, s, p, d, f for l = 0, 1, 2, 3.",
+   "notes": [
+    "An orbital is a region of space, not a quantum number.",
+    "mₛ is the spin, +½ or −½.",
+    "",
+    "n is the shell, any integer ≥ 1."
+   ],
+   "tags": [
+    "azimuthal quantum number"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "orbital-vs-number",
+    "qn-role-mixup",
+    null,
+    "qn-role-mixup"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/09.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 9
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The arrow points to a quantum number. Which one?",
+   "options": [
+    "Spin number mₛ",
+    "Azimuthal number l",
+    "Magnetic number mₗ",
+    "Orbital"
+   ],
    "target": "ml",
-   "options": [
-    "Spin number mₛ",
-    "Azimuthal number l",
-    "Magnetic number mₗ",
-    "Orbital"
-   ],
    "answer": 2,
-   "why": "The arrow points to: Magnetic number mₗ. From −l to +l: gives orbital orientation and number of orbitals (2l + 1) in a subshell."
+   "why": "mₗ, the magnetic quantum number: from −l to +l, it fixes the orientation of the orbitals and their number, 2l + 1.",
+   "notes": [
+    "mₛ is the spin, +½ or −½.",
+    "l gives the shape, from 0 to n − 1.",
+    "",
+    "An orbital is the region itself; mₗ gives its orientation."
+   ],
+   "tags": [
+    "magnetic quantum number"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "qn-role-mixup",
+    "qn-role-mixup",
+    null,
+    "orbital-vs-number"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/13.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 13
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "ms",
+   "q": "What does the arrowed label refer to?",
    "options": [
     "Azimuthal number l",
     "Spin number mₛ",
     "Magnetic number mₗ",
     "Orbital"
    ],
+   "target": "ms",
    "answer": 1,
-   "why": "The arrow points to: Spin number mₛ. +½ (spin up) or −½ (spin down); independent of n, l, mₗ."
+   "why": "mₛ, the spin quantum number: +½, spin up ↑, or −½, spin down ↓, independent of n, l and mₗ.",
+   "notes": [
+    "l gives the shape, from 0 to n − 1.",
+    "",
+    "mₗ ranges over integers from −l to +l; only mₛ takes half-values.",
+    "An orbital is a region of space that holds up to two electrons."
+   ],
+   "tags": [
+    "spin quantum number"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "qn-role-mixup",
+    null,
+    "qn-role-mixup",
+    "orbital-vs-number"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/15.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 15
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "orb",
+   "q": "Identify the concept the arrow marks.",
    "options": [
     "Orbital",
     "Magnetic number mₗ",
     "Spin number mₛ",
     "Exclusion"
    ],
+   "target": "orb",
    "answer": 0,
-   "why": "The arrow points to: Orbital. ψ² is proportional to the probability of finding the electron; the orbital is the volume where it is found."
+   "why": "The orbital: the region of space, given by ψ², where the electron is most likely to be found.",
+   "notes": [
+    "",
+    "mₗ is a number that orients an orbital.",
+    "mₛ is the electron's spin.",
+    "Exclusion is the rule that no two electrons share all four numbers."
+   ],
+   "tags": [
+    "orbital - ψ²"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "orbital-vs-number",
+    "orbital-vs-number",
+    "orbital-vs-rule"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/04.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 4
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "pauli",
+   "q": "Which rule is stated in the arrowed box?",
    "options": [
     "Magnetic number mₗ",
     "Spin number mₛ",
     "Exclusion",
     "Principal quantum number n"
    ],
+   "target": "pauli",
    "answer": 2,
-   "why": "The arrow points to: Exclusion. Each orbital holds at most 2 electrons of opposite spin (Pauli exclusion principle)."
-  },
-  {
-   "q": "For n = 1, the possible values of l are:",
-   "options": [
-    "0",
-    "1",
-    "0, 1, 2, 3",
-    "0, 1"
-   ],
-   "answer": 0,
-   "why": "l goes from 0 to n − 1.",
-   "x": 1
-  },
-  {
-   "q": "For n = 2, the possible values of l are:",
-   "options": [
-    "0, 1, 2",
-    "1, 2",
-    "0, 1",
-    "0, 1, 2, 3"
-   ],
-   "answer": 2,
-   "why": "l goes from 0 to n − 1.",
-   "x": 1
-  },
-  {
-   "q": "For n = 3, the possible values of l are:",
-   "options": [
-    "1, 2, 3",
-    "0, 1",
-    "0, 1, 2, 3",
-    "0, 1, 2"
-   ],
-   "answer": 3,
-   "why": "l goes from 0 to n − 1.",
-   "x": 1
-  },
-  {
-   "q": "For n = 4, the possible values of l are:",
-   "options": [
-    "0, 1, 2, 3, 4",
-    "1, 2, 3, 4",
-    "0, 1, 2, 3",
-    "0, 1, 2"
-   ],
-   "answer": 2,
-   "why": "l goes from 0 to n − 1.",
-   "x": 1
-  },
-  {
-   "q": "For n = 5, the possible values of l are:",
-   "options": [
-    "0, 1, 2, 3, 4, 5",
-    "1, 2, 3, 4, 5",
-    "0, 1, 2, 3",
-    "0, 1, 2, 3, 4"
-   ],
-   "answer": 3,
-   "why": "l goes from 0 to n − 1.",
-   "x": 1
-  },
-  {
-   "q": "For l = 0 (s subshell), the possible values of mₗ are:",
-   "options": [
-    "1",
-    "−1, 0, 1",
-    "3",
-    "0"
-   ],
-   "answer": 3,
-   "why": "mₗ goes from −l to +l.",
-   "x": 1
-  },
-  {
-   "q": "For l = 1 (p subshell), the possible values of mₗ are:",
-   "options": [
-    "0, 1",
-    "1, 2, 3",
-    "−2, −1, 0, 1, 2",
-    "−1, 0, 1"
-   ],
-   "answer": 3,
-   "why": "mₗ goes from −l to +l.",
-   "x": 1
-  },
-  {
-   "q": "For l = 2 (d subshell), the possible values of mₗ are:",
-   "options": [
-    "0, 1, 2",
-    "−3, −2, −1, 0, 1, 2, 3",
-    "−2, −1, 0, 1, 2",
-    "1, 2, 3, 4, 5"
-   ],
-   "answer": 2,
-   "why": "mₗ goes from −l to +l.",
-   "x": 1
-  },
-  {
-   "q": "For l = 3 (f subshell), the possible values of mₗ are:",
-   "options": [
-    "0, 1, 2, 3",
-    "1, 2, 3, 4, 5, 6, 7",
-    "−4, −3, −2, −1, 0, 1, 2, 3, 4",
-    "−3, −2, −1, 0, 1, 2, 3"
-   ],
-   "answer": 3,
-   "why": "mₗ goes from −l to +l.",
-   "x": 1
-  },
-  {
-   "q": "How many orbitals does the shell n = 1 contain?",
-   "options": [
-    "2",
-    "1",
-    "4",
-    "0"
-   ],
-   "answer": 1,
-   "why": "n² orbitals.",
-   "x": 1
-  },
-  {
-   "q": "What is the maximum number of electrons in the shell n = 1?",
-   "options": [
-    "1",
-    "8",
-    "3",
-    "2"
-   ],
-   "answer": 3,
-   "why": "2n² electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many orbitals does the shell n = 2 contain?",
-   "options": [
-    "3",
-    "2",
-    "8",
-    "4"
-   ],
-   "answer": 3,
-   "why": "n² orbitals.",
-   "x": 1
-  },
-  {
-   "q": "What is the maximum number of electrons in the shell n = 2?",
-   "options": [
-    "4",
-    "6",
-    "9",
-    "8"
-   ],
-   "answer": 3,
-   "why": "2n² electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many orbitals does the shell n = 3 contain?",
-   "options": [
-    "18",
-    "5",
-    "9",
-    "3"
-   ],
-   "answer": 2,
-   "why": "n² orbitals.",
-   "x": 1
-  },
-  {
-   "q": "What is the maximum number of electrons in the shell n = 3?",
-   "options": [
-    "18",
-    "8",
-    "6",
-    "9"
-   ],
-   "answer": 0,
-   "why": "2n² electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many orbitals does the shell n = 4 contain?",
-   "options": [
-    "7",
-    "4",
-    "32",
-    "16"
-   ],
-   "answer": 3,
-   "why": "n² orbitals.",
-   "x": 1
-  },
-  {
-   "q": "What is the maximum number of electrons in the shell n = 4?",
-   "options": [
-    "33",
-    "8",
-    "32",
-    "16"
-   ],
-   "answer": 2,
-   "why": "2n² electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many orbitals does the shell n = 5 contain?",
-   "options": [
-    "5",
-    "50",
-    "25",
-    "9"
-   ],
-   "answer": 2,
-   "why": "n² orbitals.",
-   "x": 1
-  },
-  {
-   "q": "What is the maximum number of electrons in the shell n = 5?",
-   "options": [
-    "25",
-    "10",
-    "8",
-    "50"
-   ],
-   "answer": 3,
-   "why": "2n² electrons.",
-   "x": 1
-  },
-  {
-   "q": "The subshell with n = 1 and l = 0 is:",
-   "options": [
-    "1s",
-    "1p",
-    "2s",
-    "Cannot be determined"
-   ],
-   "answer": 0,
-   "why": "l = 0 is s.",
-   "x": 1
-  },
-  {
-   "q": "The subshell with n = 2 and l = 0 is:",
-   "options": [
-    "3s",
-    "1s",
-    "2p",
-    "2s"
-   ],
-   "answer": 3,
-   "why": "l = 0 is s.",
-   "x": 1
-  },
-  {
-   "q": "The subshell with n = 2 and l = 1 is:",
-   "options": [
-    "2d",
-    "1p",
-    "1d",
-    "2p"
-   ],
-   "answer": 3,
-   "why": "l = 1 is p.",
-   "x": 1
-  },
-  {
-   "q": "The subshell with n = 3 and l = 0 is:",
-   "options": [
-    "3p",
-    "3s",
-    "2s",
-    "4s"
-   ],
-   "answer": 1,
-   "why": "l = 0 is s.",
-   "x": 1
-  },
-  {
-   "q": "The subshell with n = 3 and l = 1 is:",
-   "options": [
-    "2p",
-    "1f",
-    "3d",
-    "3p"
-   ],
-   "answer": 3,
-   "why": "l = 1 is p.",
-   "x": 1
-  },
-  {
-   "q": "The subshell with n = 3 and l = 2 is:",
-   "options": [
-    "2f",
-    "3f",
-    "2d",
-    "3d"
-   ],
-   "answer": 3,
-   "why": "l = 2 is d.",
-   "x": 1
-  },
-  {
-   "q": "The subshell with n = 4 and l = 0 is:",
-   "options": [
-    "3s",
-    "4s",
-    "5s",
-    "4p"
-   ],
-   "answer": 1,
-   "why": "l = 0 is s.",
-   "x": 1
-  },
-  {
-   "q": "The subshell with n = 4 and l = 1 is:",
-   "options": [
-    "1s",
-    "4d",
-    "3p",
-    "4p"
-   ],
-   "answer": 3,
-   "why": "l = 1 is p.",
-   "x": 1
-  },
-  {
-   "q": "The subshell with n = 4 and l = 2 is:",
-   "options": [
-    "2s",
-    "4d",
-    "4f",
-    "3d"
-   ],
-   "answer": 1,
-   "why": "l = 2 is d.",
-   "x": 1
-  },
-  {
-   "q": "The subshell with n = 4 and l = 3 is:",
-   "options": [
-    "4s",
-    "3f",
-    "4f",
-    "3s"
-   ],
-   "answer": 2,
-   "why": "l = 3 is f.",
-   "x": 1
-  },
-  {
-   "q": "The subshell with n = 5 and l = 2 is:",
-   "options": [
-    "2p",
-    "5d",
-    "5f",
-    "4d"
-   ],
-   "answer": 1,
-   "why": "l = 2 is d.",
-   "x": 1
-  },
-  {
-   "q": "The subshell with n = 5 and l = 3 is:",
-   "options": [
-    "3p",
-    "4f",
-    "5f",
-    "5s"
-   ],
-   "answer": 2,
-   "why": "l = 3 is f.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 2, l = 1, mₗ = 0, mₛ = +½) allowed?",
-   "options": [
-    "No",
-    "Yes",
-    "Only in an excited state",
-    "Only for hydrogen"
-   ],
-   "answer": 1,
-   "why": "Allowed: 0 ≤ l ≤ n − 1 and −l ≤ mₗ ≤ +l.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 1, l = 0, mₗ = 0, mₛ = −½) allowed?",
-   "options": [
-    "No",
-    "Only in an excited state",
-    "Only for hydrogen",
-    "Yes"
-   ],
-   "answer": 3,
-   "why": "Allowed: 0 ≤ l ≤ n − 1 and −l ≤ mₗ ≤ +l.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 3, l = 2, mₗ = −2, mₛ = +½) allowed?",
-   "options": [
-    "No",
-    "Yes",
-    "Only for hydrogen",
-    "Only in an excited state"
-   ],
-   "answer": 1,
-   "why": "Allowed: 0 ≤ l ≤ n − 1 and −l ≤ mₗ ≤ +l.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 4, l = 3, mₗ = 3, mₛ = −½) allowed?",
-   "options": [
-    "No",
-    "Only for hydrogen",
-    "Yes",
-    "Only in an excited state"
-   ],
-   "answer": 2,
-   "why": "Allowed: 0 ≤ l ≤ n − 1 and −l ≤ mₗ ≤ +l.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 3, l = 1, mₗ = −1, mₛ = +½) allowed?",
-   "options": [
-    "Only in an excited state",
-    "No",
-    "Yes",
-    "Only for hydrogen"
-   ],
-   "answer": 2,
-   "why": "Allowed: 0 ≤ l ≤ n − 1 and −l ≤ mₗ ≤ +l.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 2, l = 0, mₗ = 0, mₛ = +½) allowed?",
-   "options": [
-    "Only in an excited state",
-    "Yes",
-    "Only for hydrogen",
-    "No"
-   ],
-   "answer": 1,
-   "why": "Allowed: 0 ≤ l ≤ n − 1 and −l ≤ mₗ ≤ +l.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 2, l = 2, mₗ = 0, mₛ = +½) allowed?",
-   "options": [
-    "No",
-    "Only for hydrogen",
-    "Only in an excited state",
-    "Yes"
-   ],
-   "answer": 0,
-   "why": "Not allowed: l must be ≤ n − 1.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 1, l = 1, mₗ = 0, mₛ = +½) allowed?",
-   "options": [
-    "No",
-    "Yes",
-    "Only in an excited state",
-    "Only for hydrogen"
-   ],
-   "answer": 0,
-   "why": "Not allowed: l must be ≤ n − 1.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 3, l = 1, mₗ = 2, mₛ = −½) allowed?",
-   "options": [
-    "Only in an excited state",
-    "No",
-    "Only for hydrogen",
-    "Yes"
-   ],
-   "answer": 1,
-   "why": "Not allowed: mₗ must lie between −l and +l.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 2, l = 1, mₗ = −2, mₛ = +½) allowed?",
-   "options": [
-    "Only in an excited state",
-    "Yes",
-    "No",
-    "Only for hydrogen"
-   ],
-   "answer": 2,
-   "why": "Not allowed: mₗ must lie between −l and +l.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 3, l = 3, mₗ = 0, mₛ = +½) allowed?",
-   "options": [
-    "No",
-    "Only in an excited state",
-    "Yes",
-    "Only for hydrogen"
-   ],
-   "answer": 0,
-   "why": "Not allowed: l must be ≤ n − 1.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 4, l = 2, mₗ = 3, mₛ = −½) allowed?",
-   "options": [
-    "Yes",
-    "No",
-    "Only for hydrogen",
-    "Only in an excited state"
-   ],
-   "answer": 1,
-   "why": "Not allowed: mₗ must lie between −l and +l.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 0, l = 0, mₗ = 0, mₛ = +½) allowed?",
-   "options": [
-    "Only for hydrogen",
-    "Yes",
-    "No",
-    "Only in an excited state"
-   ],
-   "answer": 2,
-   "why": "n must be at least 1.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 3, l = 0, mₗ = 1, mₛ = +½) allowed?",
-   "options": [
-    "Only for hydrogen",
-    "Only in an excited state",
-    "No",
-    "Yes"
-   ],
-   "answer": 2,
-   "why": "Not allowed: mₗ must lie between −l and +l.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons can a s subshell hold at most?",
-   "options": [
-    "2",
-    "1",
-    "4",
-    "6"
-   ],
-   "answer": 0,
-   "why": "2(2l + 1).",
-   "x": 1
-  },
-  {
-   "q": "How many electrons can a p subshell hold at most?",
-   "options": [
-    "6",
-    "10",
-    "8",
-    "3"
-   ],
-   "answer": 0,
-   "why": "2(2l + 1).",
-   "x": 1
-  },
-  {
-   "q": "How many electrons can a d subshell hold at most?",
-   "options": [
-    "10",
-    "14",
-    "5",
-    "12"
-   ],
-   "answer": 0,
-   "why": "2(2l + 1).",
-   "x": 1
-  },
-  {
-   "q": "How many electrons can a f subshell hold at most?",
-   "options": [
-    "14",
-    "18",
-    "7",
-    "16"
-   ],
-   "answer": 0,
-   "why": "2(2l + 1).",
-   "x": 1
-  },
-  {
-   "q": "De Broglie associates with a moving particle a wavelength:",
-   "options": [
-    "λ = m·v / h",
-    "λ = c / h",
-    "λ = h·ν",
-    "λ = h / (m·v)"
-   ],
-   "answer": 3,
+   "why": "The exclusion principle, Pauli's: no two electrons of one atom share the same four quantum numbers, so an orbital holds at most two electrons of opposite spin.",
    "notes": [
-    "Wrong: The formula is inverted.",
-    "Wrong: c / h mixes the speed of light with Planck's constant; not de Broglie.",
-    "Wrong: h·ν is the energy of a photon, E = hν.",
-    "Correct: λ = h divided by the momentum m·v."
+    "mₗ is a quantum number, not a rule.",
+    "mₛ is the spin number that lets two electrons share an orbital.",
+    "",
+    "n is the shell number."
    ],
-   "why": "De Broglie: any moving particle has a wavelength λ = h / (m·v), with m·v its momentum.",
-   "x": 1
+   "tags": [
+    "Pauli exclusion principle"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "orbital-vs-rule",
+    "orbital-vs-rule",
+    null,
+    "orbital-vs-rule"
+   ],
+   "followUps": {}
   },
   {
-   "q": "The square of the wave function ψ² is proportional to:",
+   "q": "The de Broglie relation associates with a particle of mass m and velocity v a wavelength:",
    "options": [
-    "The probability of finding the electron",
-    "The energy",
-    "The electron's charge",
-    "The orbit radius"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: ψ² gives the probability of presence.",
-    "Wrong: Energy comes from solving the equation, not from ψ².",
-    "Wrong: The charge of the electron is constant.",
-    "Wrong: Quantum mechanics has no fixed orbit radius."
-   ],
-   "why": "ψ² is proportional to the probability of finding the electron at a point (the probability density).",
-   "x": 1
-  },
-  {
-   "q": "The region where finding the electron is almost certain is called:",
-   "options": [
-    "A shell",
-    "An atomic orbital",
-    "A nucleus",
-    "An orbit"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: A shell is a group of orbitals with the same n.",
-    "Correct: The orbital is the high-probability region around the nucleus.",
-    "Wrong: The nucleus holds protons and neutrons.",
-    "Wrong: Orbits are Bohr's fixed paths, replaced by orbitals."
-   ],
-   "why": "An atomic orbital is the region of space where the probability of finding the electron is very high.",
-   "x": 1
-  },
-  {
-   "q": "The principal quantum number n describes:",
-   "options": [
-    "The shape only",
-    "The orientation",
-    "The spin",
-    "The shell"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Shape is l.",
-    "Wrong: Orientation is mₗ.",
-    "Wrong: Spin is mₛ.",
-    "Correct: n gives the shell: its size and main energy level."
-   ],
-   "why": "n gives the shell: its size and main energy level.",
-   "x": 1
-  },
-  {
-   "q": "The azimuthal quantum number l describes:",
-   "options": [
-    "The subshell shape",
-    "The shell",
-    "The orientation",
-    "The spin"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: l, from 0 to n − 1, gives the subshell and its shape: s, p, d, f.",
-    "Wrong: The shell is n.",
-    "Wrong: Orientation is mₗ.",
-    "Wrong: Spin is mₛ."
-   ],
-   "why": "l, from 0 to n − 1, gives the subshell and its shape: s, p, d, f.",
-   "x": 1
-  },
-  {
-   "q": "The magnetic quantum number mₗ gives:",
-   "options": [
-    "The energy level",
-    "The spin",
-    "The shape",
-    "The orientation and number of orbitals"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: The energy level is mainly n.",
-    "Wrong: Spin is mₛ.",
-    "Wrong: Shape is l.",
-    "Correct: mₗ gives orientation and the number of orbitals."
-   ],
-   "why": "mₗ runs from −l to +l: it gives the orientation of the orbitals and their number, 2l + 1.",
-   "x": 1
-  },
-  {
-   "q": "The spin quantum number mₛ can be:",
-   "options": [
-    "Any integer",
-    "0 or 1",
-    "−1, 0 or +1",
-    "+½ or −½"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Spin is not an integer.",
-    "Wrong: Spin takes half values.",
-    "Wrong: −1, 0, +1 are the mₗ values for l = 1.",
-    "Correct: The spin quantum number has only two values: +½ or −½."
-   ],
-   "why": "The spin quantum number has only two values: +½ or −½.",
-   "x": 1
-  },
-  {
-   "q": "Schrödinger described electrons by:",
-   "options": [
-    "A wave function ψ(x, y, z)",
-    "Planck's constant only",
-    "Fixed orbits",
-    "The Rydberg formula"
-   ],
-   "answer": 0,
-   "why": "1926.",
-   "x": 1
-  },
-  {
-   "q": "Heisenberg's uncertainty principle is written:",
-   "options": [
-    "Δx · Δp ≥ h/2π",
     "λ = h/mv",
-    "E = hν",
-    "mvr = nh/2π"
+    "λ = mv/h",
+    "λ = h·mv",
+    "λ = h·ν"
    ],
    "answer": 0,
+   "why": "Wave-particle duality: λ = h/mv, with h Planck's constant and mv the quantity of motion.",
    "notes": [
-    "Correct: Position and momentum uncertainties: Δx · Δp ≥ h/2π.",
-    "Wrong: λ = h/mv is de Broglie.",
-    "Wrong: E = hν is Planck's photon energy.",
-    "Wrong: mvr = nh/2π is Bohr's quantisation."
+    "",
+    "This inverts the relation; λ is h divided by the momentum.",
+    "The momentum divides h; it does not multiply it.",
+    "hν is the energy of a quantum, not a wavelength."
    ],
-   "why": "Heisenberg: position and momentum cannot both be known exactly; Δx · Δp ≥ h/2π.",
-   "x": 1
+   "tags": [
+    "de Broglie relation"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "debroglie-inverted",
+    "debroglie-inverted",
+    "energy-vs-wavelength"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/02.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 2
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Why is there no 2d subshell?",
+   "q": "According to de Broglie's postulate:",
    "options": [
-    "Because n must be odd",
-    "Because l can only go up to n − 1 = 1",
-    "Because d needs 10 electrons",
-    "Because 2d is too high in energy"
+    "The wavelength of a moving electron is independent of its velocity",
+    "A faster particle of the same mass has a longer wavelength",
+    "Matter such as an electron has a combined wave and particle character",
+    "A wave of wavelength λ is associated with any moving particle"
    ],
-   "answer": 1,
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "De Broglie applied wave-particle duality to matter: any particle of mass m and velocity v carries a wave of wavelength λ = h/mv, so a larger mv gives a shorter λ.",
    "notes": [
-    "Wrong: n can be any positive integer.",
-    "Correct: For n = 2, l can only be 0 or 1; d needs l = 2.",
-    "Wrong: Capacity does not decide whether a subshell exists.",
-    "Wrong: It does not exist at all, whatever its energy."
+    "The wavelength depends on the velocity: λ = h/mv, so a moving electron has a wavelength that changes with v.",
+    "λ = h/mv: raising v raises the momentum and shortens the wavelength.",
+    "",
+    ""
    ],
-   "why": "l runs from 0 to n − 1. For n = 2, l is 0 (s) or 1 (p); a d subshell needs l = 2, so it starts at n = 3.",
-   "x": 1
+   "tags": [
+    "de Broglie - wave-particle duality"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    "wavelength-velocity-independent",
+    "debroglie-inverted",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/02.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 2
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "How many orbitals does a s subshell contain?",
+   "q": "An electron of mass 9.1 × 10⁻³¹ kg moves at 1.0 × 10⁶ m/s. With h = 6.6 × 10⁻³⁴ J·s, its de Broglie wavelength is about:",
    "options": [
-    "1",
-    "3",
-    "0",
-    "2"
+    "6.0 × 10⁻⁵⁸ m",
+    "1.4 × 10⁹ m",
+    "7.3 × 10⁻⁴ m",
+    "7.3 × 10⁻¹⁰ m"
+   ],
+   "answer": 3,
+   "why": "mv = 9.1 × 10⁻³¹ × 1.0 × 10⁶ = 9.1 × 10⁻²⁵ kg·m/s; λ = h/mv = 6.6 × 10⁻³⁴ / 9.1 × 10⁻²⁵ ≈ 7.3 × 10⁻¹⁰ m, about 0.73 nm.",
+   "notes": [
+    "This multiplies h by mv instead of dividing.",
+    "This is mv/h, the inverse of the de Broglie relation.",
+    "This divides h by the mass alone and forgets the velocity: 6.6 × 10⁻³⁴ / 9.1 × 10⁻³¹.",
+    ""
+   ],
+   "tags": [
+    "de Broglie - calculation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "debroglie-inverted",
+    "debroglie-inverted",
+    "velocity-dropped",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/02.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 2
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Concerning Heisenberg's uncertainty principle:",
+   "options": [
+    "Position and speed of a particle cannot both be defined with precision",
+    "It is written Δx · Δp ≥ h/2π, with Δp = mΔv",
+    "It leads to replacing the trajectory by a probability of presence",
+    "Making Δx smaller also makes Δp smaller"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The slide writes Δx · Δp ≥ h/2π; the standard bound is h/4π. Either way the product of the two uncertainties has a lower bound, so the electron's trajectory cannot be predicted and is replaced by its probability of presence around the nucleus.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The product has a minimum: narrowing Δx forces Δp to grow."
+   ],
+   "tags": [
+    "Heisenberg uncertainty principle"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    null,
+    "uncertainty-direction"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/02.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 2
+    },
+    {
+     "src": "files/slides/chem1-quantum/03.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 3
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In Schrödinger's description, ψ² is proportional to:",
+   "options": [
+    "The energy of the electron on its orbit",
+    "The radius of the electron's circular orbit",
+    "The probability of finding the electron in a given volume",
+    "The electric charge of the electron"
+   ],
+   "answer": 2,
+   "why": "The wave function ψ(x, y, z) describes the electron; its square ψ² is proportional to the probability of presence in a volume and defines the atomic orbital.",
+   "notes": [
+    "Energies come from the quantum numbers; ψ² gives a probability of presence.",
+    "Quantum mechanics abandons the fixed orbit; ψ² gives where the electron is likely to be.",
+    "",
+    "The electron's charge is fixed, −1.602 × 10⁻¹⁹ C; ψ² is a probability."
+   ],
+   "tags": [
+    "wave function - ψ²"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "psi-meaning",
+    "orbit-vs-orbital",
+    null,
+    "psi-meaning"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/04.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The principal quantum number n:",
+   "options": [
+    "Decreases when the electron absorbs energy",
+    "Grows with the distance between the electron and the nucleus",
+    "Is a positive integer equal to or greater than 1",
+    "Equals zero for the innermost shell"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "n = 1, 2, 3… names the shell; n = 1 is the innermost, lowest-energy shell, a larger n means a greater distance from the nucleus. Absorption raises n and emission lowers it.",
+   "notes": [
+    "Absorbing energy moves the electron to a higher shell, so n increases.",
+    "",
+    "",
+    "n cannot be zero or negative; the innermost shell is n = 1."
+   ],
+   "tags": [
+    "principal quantum number"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "emission-absorption-swap",
+    null,
+    null,
+    "n-zero"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/06.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 6
+    },
+    {
+     "src": "files/slides/chem1-quantum/07.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "For n = 4, the azimuthal quantum number l can take the values:",
+   "options": [
+    "0, 1, 2, 3",
+    "0, 1, 2",
+    "0, 1, 2, 3, 4",
+    "1, 2, 3, 4"
    ],
    "answer": 0,
-   "why": "2l + 1 orbitals.",
-   "x": 1
-  },
-  {
-   "q": "How many orbitals does a p subshell contain?",
-   "options": [
-    "6",
-    "2",
-    "5",
-    "3"
+   "why": "l runs from 0 to n − 1, so for n = 4: 0, 1, 2, 3, the 4s, 4p, 4d and 4f subshells.",
+   "notes": [
+    "",
+    "This stops at n − 2; the 4f subshell, l = 3, exists.",
+    "l stops at n − 1 = 3; l = 4 would need n ≥ 5.",
+    "l starts at 0, the s subshell, and stops at n − 1."
    ],
-   "answer": 3,
-   "why": "2l + 1 orbitals.",
-   "x": 1
-  },
-  {
-   "q": "How many orbitals does a d subshell contain?",
-   "options": [
-    "10",
-    "3",
-    "5",
-    "7"
+   "tags": [
+    "azimuthal quantum number - range"
    ],
-   "answer": 2,
-   "why": "2l + 1 orbitals.",
-   "x": 1
-  },
-  {
-   "q": "How many orbitals does a f subshell contain?",
-   "options": [
-    "14",
-    "9",
-    "7",
-    "4"
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    null,
+    "l-range-short",
+    "l-up-to-n",
+    "l-starts-at-1"
    ],
-   "answer": 2,
-   "why": "2l + 1 orbitals.",
-   "x": 1
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/09.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 9
+    },
+    {
+     "src": "files/slides/chem1-quantum/17.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 17
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "What is the maximum number of electrons with n = 2 and l = 1?",
+   "q": "Which subshells cannot exist?",
    "options": [
-    "3",
-    "6",
+    "4d",
+    "3f",
+    "3p",
+    "2d"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "l must stay below n: 2d needs l = 2 with n = 2, and 3f needs l = 3 with n = 3, both impossible. 4d, l = 2 < 4, and 3p, l = 1 < 3, exist.",
+   "notes": [
+    "4d has l = 2, below n = 4, so it exists.",
+    "",
+    "3p has l = 1, below n = 3, so it exists.",
+    ""
+   ],
+   "tags": [
+    "allowed subshells"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "l-up-to-n",
+    null,
+    "l-up-to-n",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/09.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "For a d subshell, l = 2, the magnetic quantum number mₗ takes the values:",
+   "options": [
+    "−1, 0, +1",
+    "−2, −1, 0, +1, +2",
+    "0, +1, +2",
+    "+1, +2, +3, +4, +5"
+   ],
+   "answer": 1,
+   "why": "mₗ runs over the integers from −l to +l: for l = 2, five values, one for each of the five d orbitals.",
+   "notes": [
+    "−1, 0, +1 is the set for l = 1, a p subshell.",
+    "",
+    "mₗ also takes the negative values down to −l.",
+    "mₗ runs from −l to +l, not from 1 to 2l + 1."
+   ],
+   "tags": [
+    "magnetic quantum number - range"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "ml-wrong-l",
+    null,
+    "ml-positive-only",
+    "ml-counting"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/13.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "How many orbitals correspond to l = 4?",
+   "options": [
     "8",
-    "7"
-   ],
-   "answer": 1,
-   "why": "2(2l + 1).",
-   "x": 1
-  },
-  {
-   "q": "What is the maximum number of electrons with n = 3 and l = 2?",
-   "options": [
     "18",
-    "11",
-    "10",
-    "5"
-   ],
-   "answer": 2,
-   "why": "2(2l + 1).",
-   "x": 1
-  },
-  {
-   "q": "What is the maximum number of electrons with n = 4 and l = 3?",
-   "options": [
-    "15",
-    "14",
-    "7",
-    "32"
-   ],
-   "answer": 1,
-   "why": "2(2l + 1).",
-   "x": 1
-  },
-  {
-   "q": "What is the maximum number of electrons with n = 3 and l = 1?",
-   "options": [
-    "6",
-    "3",
-    "18",
-    "4"
-   ],
-   "answer": 0,
-   "why": "2(2l + 1).",
-   "x": 1
-  },
-  {
-   "q": "What is the maximum number of electrons with n = 4 and l = 0?",
-   "options": [
-    "32",
-    "2",
-    "1",
-    "4"
-   ],
-   "answer": 1,
-   "why": "2(2l + 1).",
-   "x": 1
-  },
-  {
-   "q": "What is the maximum number of electrons with n = 5 and l = 1?",
-   "options": [
-    "7",
-    "50",
-    "3",
-    "6"
-   ],
-   "answer": 3,
-   "why": "2(2l + 1).",
-   "x": 1
-  },
-  {
-   "q": "How many electrons can have n = 2 and mₛ = +½?",
-   "options": [
-    "2",
-    "8",
-    "5",
-    "4"
-   ],
-   "answer": 3,
-   "why": "One per orbital: n² orbitals.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons can have n = 3 and mₛ = +½?",
-   "options": [
-    "18",
-    "10",
-    "3",
+    "4",
     "9"
    ],
    "answer": 3,
-   "why": "One per orbital: n² orbitals.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons can have n = 4 and mₛ = +½?",
-   "options": [
-    "17",
-    "4",
-    "32",
-    "16"
+   "why": "The number of orbitals in a subshell is 2l + 1 = 2 × 4 + 1 = 9, one per mₗ value from −4 to +4.",
+   "notes": [
+    "This uses 2l and misses mₗ = 0.",
+    "18 is the number of electrons the subshell holds, two per orbital.",
+    "This counts only the positive mₗ values.",
+    ""
    ],
-   "answer": 3,
-   "why": "One per orbital: n² orbitals.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 5, l = 4, mₗ = −4, mₛ = +½) allowed?",
-   "options": [
-    "Only for hydrogen",
-    "Only in an excited state",
-    "No",
-    "Yes"
+   "tags": [
+    "orbitals per subshell - 2l + 1"
    ],
-   "answer": 3,
-   "why": "Allowed.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 2, l = 1, mₗ = 1, mₛ = −½) allowed?",
-   "options": [
-    "No",
-    "Yes",
-    "Only for hydrogen",
-    "Only in an excited state"
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "orbital-count-2l",
+    "orbitals-vs-electrons",
+    "orbital-count-l",
+    null
    ],
-   "answer": 1,
-   "why": "Allowed.",
-   "x": 1
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/17.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 17
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Is the set (n = 4, l = 1, mₗ = 0, mₛ = +½) allowed?",
+   "q": "The shell n = 4 contains:",
    "options": [
-    "Only in an excited state",
-    "Only for hydrogen",
-    "Yes",
-    "No"
+    "16 orbitals and 16 electrons at most",
+    "7 orbitals and 14 electrons at most",
+    "16 orbitals and 32 electrons at most",
+    "4 orbitals and 8 electrons at most"
    ],
    "answer": 2,
-   "why": "Allowed.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 3, l = 2, mₗ = 3, mₛ = +½) allowed?",
-   "options": [
-    "Yes",
-    "Only in an excited state",
-    "No",
-    "Only for hydrogen"
+   "why": "n = 4 has 4s, 4p, 4d and 4f: 1 + 3 + 5 + 7 = 16 orbitals, that is n², each holding 2 electrons, so 32 electrons, 2n².",
+   "notes": [
+    "Each orbital holds two electrons, so 16 orbitals hold 32.",
+    "7 orbitals and 14 electrons are the 4f subshell alone.",
+    "",
+    "Each subshell has 2l + 1 orbitals, not one; the four subshells give 16."
    ],
-   "answer": 2,
-   "why": "mₗ must be between −l and +l.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 5, l = 5, mₗ = 0, mₛ = −½) allowed?",
-   "options": [
-    "Only for hydrogen",
-    "Yes",
-    "Only in an excited state",
-    "No"
+   "tags": [
+    "shell capacity - n² orbitals"
    ],
-   "answer": 3,
-   "why": "l must be ≤ n − 1.",
-   "x": 1
-  },
-  {
-   "q": "Is the set (n = 2, l = 1, mₗ = 0, mₛ = +1) allowed?",
-   "options": [
-    "Only for hydrogen",
-    "No",
-    "Only in an excited state",
-    "Yes"
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "orbitals-vs-electrons",
+    "subshell-vs-shell",
+    null,
+    "shell-orbital-count"
    ],
-   "answer": 1,
-   "why": "mₛ can only be ±½.",
-   "x": 1
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/17.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 17
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "How many angular nodes does an orbital with l = 0 have?",
+   "q": "Which sets of quantum numbers n, l, mₗ, mₛ are allowed?",
    "options": [
-    "0",
-    "5",
-    "3",
-    "1"
+    "n = 3, l = 2, mₗ = −2, mₛ = +½",
+    "n = 2, l = 2, mₗ = 0, mₛ = −½",
+    "n = 4, l = 1, mₗ = 0, mₛ = −½",
+    "n = 3, l = 1, mₗ = +2, mₛ = +½",
+    "n = 2, l = 1, mₗ = 0, mₛ = 0"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Rules: n ≥ 1; 0 ≤ l ≤ n − 1; −l ≤ mₗ ≤ +l; mₛ = +½ or −½. A 3d and a 4p electron satisfy them all.",
+   "notes": [
+    "",
+    "l must be at most n − 1 = 1 when n = 2.",
+    "",
+    "|mₗ| cannot exceed l: with l = 1, mₗ is −1, 0 or +1.",
+    "mₛ is +½ or −½; it is never 0."
+   ],
+   "tags": [
+    "quantum number rules - allowed sets"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    null,
+    "l-up-to-n",
+    null,
+    "ml-exceeds-l",
+    "ms-zero"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/09.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 9
+    },
+    {
+     "src": "files/slides/chem1-quantum/13.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 13
+    },
+    {
+     "src": "files/slides/chem1-quantum/15.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 15
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The spin quantum number mₛ:",
+   "options": [
+    "Is independent of the values of n, l and mₗ",
+    "Is negative for an electron with spin up",
+    "Ranges over the integers from −l to +l",
+    "Takes the values +½ or −½"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "mₛ = +½, spin up ↑, or −½, spin down ↓, whatever the values of n, l and mₗ.",
+   "notes": [
+    "",
+    "Spin up ↑ is mₛ = +½; spin down ↓ is −½.",
+    "−l to +l is the range of mₗ, the magnetic number.",
+    ""
+   ],
+   "tags": [
+    "spin quantum number"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "spin-sign",
+    "qn-role-mixup",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/15.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 15
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Two electrons occupy the same orbital. Which quantum number distinguishes them?",
+   "options": [
+    "mₛ",
+    "l",
+    "n",
+    "mₗ"
    ],
    "answer": 0,
-   "why": "The number of angular nodes equals l.",
-   "x": 1
-  },
-  {
-   "q": "How many angular nodes does an orbital with l = 1 have?",
-   "options": [
-    "1",
-    "2",
-    "0",
-    "3"
+   "why": "An orbital is fixed by n, l and mₗ, so its two electrons share these three; to avoid an identical set of four numbers they must have opposite spins, +½ and −½.",
+   "notes": [
+    "",
+    "Both electrons are in the same subshell, so they share l.",
+    "Both electrons are in the same shell, so they share n.",
+    "mₗ fixes the orbital, so both electrons share it."
    ],
-   "answer": 0,
-   "why": "The number of angular nodes equals l.",
-   "x": 1
-  },
-  {
-   "q": "How many angular nodes does an orbital with l = 2 have?",
-   "options": [
-    "1",
-    "3",
-    "5",
-    "2"
+   "tags": [
+    "Pauli - two electrons per orbital"
    ],
-   "answer": 3,
-   "why": "The number of angular nodes equals l.",
-   "x": 1
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    null,
+    "same-orbital-shared",
+    "same-orbital-shared",
+    "same-orbital-shared"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/15.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 15
+    }
+   ],
+   "followUps": {}
   },
   {
    "q": "How many angular nodes does an orbital with l = 3 have?",
    "options": [
     "2",
-    "7",
     "3",
-    "4"
-   ],
-   "answer": 2,
-   "why": "The number of angular nodes equals l.",
-   "x": 1
-  },
-  {
-   "q": "Two electrons in the same orbital must differ in:",
-   "options": [
-    "n",
-    "mₗ",
-    "l",
-    "mₛ"
-   ],
-   "answer": 3,
-   "why": "Pauli exclusion principle.",
-   "x": 1
-  },
-  {
-   "q": "The number of subshells in shell n is:",
-   "options": [
-    "2n²",
-    "n − 1",
-    "n²",
-    "n"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: 2n² is the number of electrons a shell can hold.",
-    "Wrong: l goes from 0 to n − 1, which is n values.",
-    "Wrong: n² is the number of orbitals in the shell.",
-    "Correct: Shell n has n subshells, l = 0 to n − 1."
-   ],
-   "why": "Shell n has n subshells, l = 0 to n − 1.",
-   "x": 1
-  },
-  {
-   "q": "As n increases, the electron is:",
-   "options": [
-    "Farther from the nucleus with higher energy",
-    "Closer to the nucleus",
-    "Unchanged",
-    "Lower in energy"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: Higher n means farther and higher in energy.",
-    "Wrong: It moves away from the nucleus.",
-    "Wrong: The size and energy change with n.",
-    "Wrong: Energy rises with n."
-   ],
-   "why": "Higher n: a bigger shell, the electron farther from the nucleus and at higher energy.",
-   "x": 1
-  },
-  {
-   "q": "Absorption of energy by an electron raises:",
-   "options": [
-    "n",
-    "A",
-    "mₛ",
-    "Z"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: The electron moves to a higher n.",
-    "Wrong: The mass number A belongs to the nucleus.",
-    "Wrong: Spin does not rise with absorbed energy.",
-    "Wrong: Z, the number of protons, does not change."
-   ],
-   "why": "Absorbing energy promotes the electron to a higher shell: n increases.",
-   "x": 1
-  },
-  {
-   "q": "The number of orbitals in a subshell is:",
-   "options": [
-    "2l + 1",
-    "l + 1",
-    "n²",
-    "2l"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: A subshell has 2l + 1 orbitals: s 1, p 3, d 5, f 7.",
-    "Wrong: l + 1 gives 2 for p instead of 3.",
-    "Wrong: n² counts all orbitals in a shell.",
-    "Wrong: 2l gives 0 for s, but s has one orbital."
-   ],
-   "why": "A subshell has 2l + 1 orbitals: s 1, p 3, d 5, f 7.",
-   "x": 1
-  },
-  {
-   "q": "Quantum mechanics replaced the idea of a trajectory with:",
-   "options": [
-    "Fixed circular orbits",
-    "The probability of presence of the electron",
-    "Electron clouds of fixed shape and path",
-    "Elliptical orbits"
+    "0",
+    "7"
    ],
    "answer": 1,
+   "why": "The value of l equals the total number of angular nodes: l = 3, an f orbital, has three.",
    "notes": [
-    "Wrong: Fixed circular orbits were Bohr's model.",
-    "Correct: Only probabilities of presence remain.",
-    "Wrong: A cloud is a probability, not a fixed path.",
-    "Wrong: Elliptical orbits were Sommerfeld's refinement of Bohr."
+    "This is l − 1; the node count equals l.",
+    "",
+    "Only an s orbital, l = 0, has no angular node.",
+    "7 is the number of f orbitals, 2l + 1, not the number of nodes."
    ],
-   "why": "Quantum mechanics gives up exact trajectories: it gives the probability of presence of the electron.",
-   "x": 1
+   "tags": [
+    "azimuthal quantum number - angular nodes"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "nodes-count",
+    null,
+    "nodes-count",
+    "nodes-vs-orbitals"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/09.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 9
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which quantum number determines the magnetic behaviour of an electron?",
+   "q": "An electron gains energy and passes to an excited state. Its principal quantum number:",
    "options": [
-    "n",
-    "l",
-    "mₛ",
-    "mₗ only"
+    "Becomes zero, as the electron leaves the shell",
+    "Decreases, as the electron jumps to a lower shell",
+    "Stays the same, as only the spin changes",
+    "Increases, as the electron jumps to a higher shell"
    ],
-   "answer": 2,
+   "answer": 3,
+   "why": "Absorption moves the electron to a higher principal shell, so n increases; emission brings it back to a lower shell and n decreases.",
    "notes": [
-    "Wrong: n sets the shell.",
-    "Wrong: l sets the subshell shape.",
-    "Correct: Spin gives the electron its own magnetic moment.",
-    "Wrong: mₗ orients orbitals, but the electron's own magnetism comes from spin."
+    "n is never zero; an excited electron moves to a larger n.",
+    "A lower shell and a smaller n follow emission, when the electron loses energy.",
+    "The absorbed energy moves the electron to a higher shell, so n changes; mₛ only gives the spin direction.",
+    ""
    ],
-   "why": "The spin, mₛ = +½ or −½, makes each electron behave like a tiny magnet; unpaired spins give paramagnetism.",
-   "x": 1
+   "tags": [
+    "principal quantum number - absorption and emission"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    "n-zero",
+    "emission-absorption-swap",
+    "excitation-spin",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-quantum/07.jpg",
+     "lec": "Quantum mechanics and quantum numbers",
+     "n": 7
+    }
+   ],
+   "followUps": {}
   }
  ],
  "cards": [
@@ -5392,7 +4395,12 @@ SINA.lectures["chem1-quantum"] = {
    "url": "https://www.khanacademy.org/science/chemistry/electronic-structure-of-atoms"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 1,
+  "target": 26,
+  "styleNote": "No past-exam item maps here yet; the practice MCQs ask single-answer recall: Pauli versus Hund and Aufbau, which number gives the shape, and capacities of a subshell or shell. Tutorial 3 asks for the four quantum numbers of an electron and the electrons per subshell. Wrong options break a range rule: l up to n instead of n − 1, mₗ beyond ±l, mₛ = 0, or 2l instead of 2l + 1."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["chem1-configuration"] = {
@@ -5406,23 +4414,23 @@ SINA.lectures["chem1-configuration"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>This lecture turns quantum numbers into pictures and rules: the shapes of <strong>s, p, d, f orbitals</strong>, and how electrons fill them to give each element's <strong>electron configuration</strong>, which determines valency, family properties and atomic spectra.</p>"
+   "title": "Orbitals and configurations",
+   "html": "<p>Quantum numbers become pictures and rules: the shapes of the <strong>s, p, d, f orbitals</strong> and how electrons fill them, which gives each element's <strong>electron configuration</strong>.</p>"
   },
   {
    "id": "s1",
    "title": "Orbital shapes",
-   "html": "<p><strong>s orbitals</strong> are <strong>spherical</strong> around the nucleus; 1s is closest, 2s, 3s, 4s are progressively farther out (s electrons penetrate close to the nucleus, which slightly lowers their energy). <strong>p orbitals</strong> appear from n = 2: three equivalent orbitals at right angles, <strong>pₓ, p<sub>y</sub>, p<sub>z</sub></strong> (a p orbital is the region with a 95% chance of finding the electron). From n = 3 there are five <strong>d</strong> orbitals (complex shapes), and from n = 4 seven <strong>f</strong> orbitals. Orbitals per level: n = 1: 1; n = 2: 4; n = 3: 9; n = 4: 16 (n²).</p>"
+   "html": "<p>The 1s orbital of hydrogen is spherical and closest to the nucleus; 2s, 3s and 4s are similar but lie farther out. s electrons sometimes pass close to the nucleus, which slightly lowers their energy. An orbital is the region where the electron is found about 95% of the time.</p><table><thead><tr><th>Orbitals</th><th>From level</th><th>Number</th><th>Shape</th></tr></thead><tbody><tr><td>s</td><td>n = 1</td><td>1</td><td>spherical</td></tr><tr><td>p</td><td>n = 2</td><td>3: pₓ, p<sub>y</sub>, p<sub>z</sub></td><td>equivalent, at right angles</td></tr><tr><td>d</td><td>n = 3</td><td>5</td><td>complicated</td></tr><tr><td>f</td><td>n = 4</td><td>7</td><td>complicated</td></tr></tbody></table><p>Orbitals per level: n = 1 has 1, n = 2 has 4, n = 3 has 9 (1 + 3 + 5), n = 4 has 16 (n²). The names x, y, z are only a convention, since the direction of the atom keeps changing in space. Each orbital holds <strong>2 electrons</strong>, drawn as boxes with arrows.</p>"
   },
   {
    "id": "s2",
    "title": "Writing configurations",
-   "html": "<p>Notation: shell number + subshell letter + electrons as a superscript, e.g. <strong>1s²</strong> ('one s two'). Maximum per <strong>shell = 2n²</strong> (2, 8, 18, 32); per <strong>subshell = 2(2l + 1)</strong>: s 2, p 6, d 10, f 14. Examples: <strong>Na (Z = 11): 1s² 2s² 2p⁶ 3s¹</strong>; <strong>Mg (Z = 12): 1s² 2s² 2p⁶ 3s²</strong>. 'Electrons in boxes' show each orbital as a box with arrows (↑↓) for spins. Configurations help determine <strong>valency</strong>, predict <strong>group properties</strong> (similar configurations → similar properties) and interpret <strong>spectra</strong>.</p>"
+   "html": "<p>A subshell label gives the shell number n, the subshell letter from l, and the number of electrons as a superscript: <strong>1s²</strong> is read \"one s two\", not \"one s squared\". Examples: Na 1s² 2s² 2p⁶ 3s¹; Mg 1s² 2s² 2p⁶ 3s².</p><table><thead><tr><th>Level</th><th>Formula</th><th>Values</th></tr></thead><tbody><tr><td>Shell</td><td>2n²</td><td>2, 8, 18, 32</td></tr><tr><td>Subshell</td><td>2(2l + 1)</td><td>s 2, p 6, d 10, f 14</td></tr></tbody></table><p>\"Electrons in boxes\": one box per orbital, arrows ↑ ↓ for the electrons. Configurations give the valency, predict the properties of a group of elements, and help interpret atomic spectra.</p><p><em>Beyond the slides:</em> a neutral atom has Z electrons, an anion adds electrons and a cation removes them from the highest-energy subshell first, so F⁻ is 1s² 2s² 2p⁶ (like neon), K⁺ like argon, Si²⁺ is 1s² 2s² 2p⁶ 3s²; Cl is 3p⁵.</p>"
   },
   {
    "id": "s3",
    "title": "Filling rules",
-   "html": "<p><strong>Aufbau principle</strong> ('build up'): electrons occupy lower-energy orbitals first; energy follows <strong>n + l</strong> (at equal n + l, lower n first): <strong>1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s, 5f, 6d, 7p</strong>. Exceptions such as <strong>chromium and copper</strong> are explained by the extra stability of half-filled or completely filled subshells (Cr: …3d⁵ 4s¹; Cu: …3d¹⁰ 4s¹). <strong>Pauli exclusion principle</strong>: at most <strong>two electrons per orbital, with opposite spins</strong>; no two electrons share all four quantum numbers. <strong>Hund's rule</strong> (maximum multiplicity): in a subshell, every orbital is <strong>singly occupied first</strong>, with <strong>parallel spins</strong>, before any pairing. Examples: <strong>N (Z = 7): 1s² 2s² 2p³</strong> with three unpaired 2p electrons; <strong>O (Z = 8): 1s² 2s² 2p⁴</strong> with one paired and two unpaired 2p electrons.</p>"
+   "html": "<p><strong>Aufbau</strong> (\"build up\"): electrons occupy lower-energy orbitals first, in the order of rising n + l, and at equal n + l the lower n first:</p><p>1s, 2s, 2p, 3s, 3p, <strong>4s, 3d</strong>, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s, 5f, 6d, 7p.</p><p><em>Slide errors.</em> The slide writes \"Aufbeen\"; the word is Aufbau. It says n + l gives the orbital energy; it only orders the filling.</p><p>Exceptions such as <strong>chromium</strong> (4s¹ 3d⁵) and <strong>copper</strong> (4s¹ 3d¹⁰) come from the stability of half-filled or completely filled subshells.</p><table><thead><tr><th>Rule</th><th>Statement</th></tr></thead><tbody><tr><td>Pauli exclusion</td><td>at most two electrons per orbital, with opposite spins; no two electrons of an atom share all four quantum numbers</td></tr><tr><td>Hund (maximum multiplicity)</td><td>every orbital of a subshell is singly occupied, all with the same spin, before any pairing</td></tr></tbody></table><p>Examples: N 1s² 2s² 2p³ has three unpaired 2p electrons; O 1s² 2s² 2p⁴ has two. <em>Beyond the slides:</em> Mn 4s² 3d⁵, Fe 4s² 3d⁶, Sc 4s² 3d¹, Br 4s² 3d¹⁰ 4p⁵, and Se 4p⁴ has two unpaired electrons, n = 4 and l = 1.</p>"
   }
  ],
  "exam": [
@@ -5452,8 +4460,8 @@ SINA.lectures["chem1-configuration"] = {
       "1s → 2s → 2p",
       "→ 3s → 3p"
      ],
-     "lx": 140.0,
-     "ly": 68.0
+     "lx": 140,
+     "ly": 68
     },
     "b": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -5461,8 +4469,8 @@ SINA.lectures["chem1-configuration"] = {
       "→ 4s → 3d",
       "(4s before 3d)"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "c": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -5470,8 +4478,8 @@ SINA.lectures["chem1-configuration"] = {
       "→ 4p → 5s → 4d",
       "→ 5p → 6s → 4f…"
      ],
-     "lx": 620.0,
-     "ly": 68.0
+     "lx": 620,
+     "ly": 68
     },
     "pauli": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"40\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -5479,8 +4487,8 @@ SINA.lectures["chem1-configuration"] = {
       "Pauli: ≤ 2 electrons,",
       "opposite spins"
      ],
-     "lx": 140.0,
-     "ly": 198.0
+     "lx": 140,
+     "ly": 198
     },
     "hund": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"280\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -5488,8 +4496,8 @@ SINA.lectures["chem1-configuration"] = {
       "Hund: fill each orbital",
       "singly first, same spin"
      ],
-     "lx": 380.0,
-     "ly": 198.0
+     "lx": 380,
+     "ly": 198
     },
     "exc": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"520\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -5497,16 +4505,16 @@ SINA.lectures["chem1-configuration"] = {
       "Exceptions: Cr, Cu",
       "(half/full d subshell)"
      ],
-     "lx": 620.0,
-     "ly": 198.0
+     "lx": 620,
+     "ly": 198
     }
    },
    "arrows": {
     "a": [
      {
       "t": [
-       40.0,
-       48.0
+       40,
+       48
       ],
       "d": [
        -70,
@@ -5518,8 +4526,8 @@ SINA.lectures["chem1-configuration"] = {
     "b": [
      {
       "t": [
-       280.0,
-       48.0
+       280,
+       48
       ],
       "d": [
        -70,
@@ -5531,8 +4539,8 @@ SINA.lectures["chem1-configuration"] = {
     "c": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -5544,8 +4552,8 @@ SINA.lectures["chem1-configuration"] = {
     "pauli": [
      {
       "t": [
-       40.0,
-       178.0
+       40,
+       178
       ],
       "d": [
        -70,
@@ -5557,8 +4565,8 @@ SINA.lectures["chem1-configuration"] = {
     "hund": [
      {
       "t": [
-       280.0,
-       178.0
+       280,
+       178
       ],
       "d": [
        -70,
@@ -5570,8 +4578,8 @@ SINA.lectures["chem1-configuration"] = {
     "exc": [
      {
       "t": [
-       520.0,
-       178.0
+       520,
+       178
       ],
       "d": [
        -70,
@@ -5624,1426 +4632,1165 @@ SINA.lectures["chem1-configuration"] = {
  },
  "mcqs": [
   {
-   "q": "What is the shape of an s orbital?",
+   "q": "What is the electron configuration of manganese (Mn, Z = 25)?",
    "options": [
-    "Cloverleaf",
-    "Dumbbell",
-    "Ring",
-    "Spherical"
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵",
+    "1s² 2s² 2p⁵ 3s¹ 3p⁶ 4s² 3d⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁴ 4s²",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶"
    ],
-   "answer": 3,
-   "why": "Around the nucleus."
-  },
-  {
-   "q": "How many p orbitals exist in a given shell (n ≥ 2)?",
-   "options": [
-    "5",
-    "7",
-    "3",
-    "1"
+   "answers": [
+    0
    ],
-   "answer": 2,
-   "why": "px, py, pz."
-  },
-  {
-   "q": "The d orbitals first appear at:",
-   "options": [
-    "n = 4",
-    "n = 2",
-    "n = 1",
-    "n = 3"
+   "multi": true,
+   "why": "Filling 25 electrons in Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d: 2 + 2 + 6 + 2 + 6 = 18, then 4s² and the last 5 in 3d, giving 3d⁵, a half-filled d subshell.",
+   "notes": [
+    "",
+    "2p and 3s must be full before 3p fills, and the total here is only 24 electrons.",
+    "4s fills completely before 3d; there is no reason to move an electron to 3d here, and 3d⁵ is already half-filled.",
+    "This holds only 24 electrons, the count of chromium; manganese has 25, so 3d⁵.",
+    "This holds 26 electrons: it is iron, not manganese."
    ],
-   "answer": 3,
-   "why": "Five d orbitals.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-configuration/08.jpg",
-     "lec": "Atomic orbitals and electron",
-     "n": 8
-    }
-   ]
-  },
-  {
-   "q": "How many orbitals are in the n = 3 level?",
-   "options": [
-    "3",
-    "18",
-    "9",
-    "4"
+   "tags": [
+    "electron configuration - transition metal"
    ],
-   "answer": 2,
-   "why": "n² = 9: one 3s, three 3p, five 3d.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-configuration/05.jpg",
-     "lec": "Atomic orbitals and electron",
-     "n": 5
-    },
-    {
-     "src": "files/slides/chem1-configuration/08.jpg",
-     "lec": "Atomic orbitals and electron",
-     "n": 8
-    }
-   ]
-  },
-  {
-   "q": "The maximum number of electrons in shell n is:",
-   "options": [
-    "2n²",
-    "2(2l + 1)",
-    "n²",
-    "2l + 1"
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "aufbau-skip",
+    "aufbau-4s-3d",
+    "electron-count",
+    "electron-count"
    ],
-   "answer": 0,
-   "why": "2, 8, 18, 32."
-  },
-  {
-   "q": "The electron configuration of sodium (Z = 11) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3p¹",
-    "1s² 2s² 2p⁶ 3s¹",
-    "1s² 2s² 2p⁷",
-    "1s² 2s⁸ 3s¹"
-   ],
-   "answer": 1,
-   "why": "One valence electron.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-configuration/10.jpg",
-     "lec": "Atomic orbitals and electron",
-     "n": 10
-    }
-   ]
-  },
-  {
-   "q": "'1s²' is read as:",
-   "options": [
-    "One s squared",
-    "One s two",
-    "Two s one",
-    "One squared s"
-   ],
-   "answer": 1,
-   "why": "The superscript counts electrons.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-configuration/07.jpg",
-     "lec": "Atomic orbitals and electron",
-     "n": 7
-    },
-    {
-     "src": "files/slides/chem1-configuration/14.jpg",
-     "lec": "Atomic orbitals and electron",
-     "n": 14
-    }
-   ]
-  },
-  {
-   "q": "According to the Aufbau principle, which fills first?",
-   "options": [
-    "Both 3d and 4p",
-    "3d",
-    "4p",
-    "4s"
-   ],
-   "answer": 3,
-   "why": "4s has lower n + l (4) than 3d (5).",
    "slides": [
     {
      "src": "files/slides/chem1-configuration/15.jpg",
-     "lec": "Atomic orbitals and electron",
+     "lec": "Atomic orbitals and electron configuration",
      "n": 15
-    }
-   ]
-  },
-  {
-   "q": "Orbital energy order in the Aufbau rule follows:",
-   "options": [
-    "n only",
-    "n + l",
-    "mₗ",
-    "l only"
-   ],
-   "answer": 1,
-   "why": "Lower n first when n + l is equal.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-configuration/15.jpg",
-     "lec": "Atomic orbitals and electron",
-     "n": 15
-    }
-   ]
-  },
-  {
-   "q": "Which elements are classic exceptions to the Aufbau order?",
-   "options": [
-    "Cr and Cu",
-    "He and Ne",
-    "N and O",
-    "Na and Mg"
-   ],
-   "answer": 0,
-   "why": "Half-filled or full d subshells.",
-   "slides": [
+    },
     {
      "src": "files/slides/chem1-configuration/17.jpg",
-     "lec": "Atomic orbitals and electron",
+     "lec": "Atomic orbitals and electron configuration",
      "n": 17
     }
-   ]
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-chem-correction",
+    "label": "General chemistry exam, first session"
+   },
+   "followUps": {}
   },
   {
-   "q": "The Pauli exclusion principle limits each orbital to:",
+   "q": "What is the correct ground-state electron configuration for a neutral atom of Iron (Z=26)?",
    "options": [
-    "2 electrons of opposite spin",
-    "2 electrons of the same spin",
-    "6 electrons",
-    "1 electron"
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4d⁶"
+   ],
+   "answer": 2,
+   "why": "After 3p⁶, 18 electrons, the order is 4s then 3d: 4s² takes 2 and the remaining 6 go to 3d, so 4s² 3d⁶.",
+   "notes": [
+    "3d fills before 4p; the 4p subshell starts only after 3d¹⁰.",
+    "4s, lower in n + l, fills before 3d, so the last 8 electrons are 4s² 3d⁶.",
+    "",
+    "After 4s comes 3d, not 4d; 4d fills only after 5s."
+   ],
+   "tags": [
+    "electron configuration - transition metal"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "aufbau-3d-4p",
+    "aufbau-4s-3d",
+    null,
+    "aufbau-4d"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/15.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 15
+    },
+    {
+     "src": "files/slides/chem1-configuration/17.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 17
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice 1"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The Aufbau Principle states that:",
+   "options": [
+    "Electrons occupy the lowest energy orbitals first.",
+    "Electrons will fill degenerate orbitals singly before pairing up.",
+    "Electrons in the same orbital must have opposite spins.",
+    "No two electrons can have the same quantum numbers."
    ],
    "answer": 0,
-   "why": "No two share all four numbers.",
+   "why": "The printed key for this practice paper picks 'Electrons in the same orbital must have opposite spins', which is the Pauli exclusion principle, so it was wrong. Aufbau, 'build up': electrons occupy the orbitals of lower energy before those of higher energy, in the order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p...",
+   "notes": [
+    "",
+    "Single filling of degenerate orbitals before pairing is Hund's rule.",
+    "Opposite spins in one orbital is the Pauli exclusion principle.",
+    "No two electrons with the same four quantum numbers is the Pauli exclusion principle."
+   ],
+   "tags": [
+    "Aufbau principle"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "aufbau-vs-hund",
+    "aufbau-vs-pauli",
+    "aufbau-vs-pauli"
+   ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/18.jpg",
-     "lec": "Atomic orbitals and electron",
-     "n": 18
+     "src": "files/slides/chem1-configuration/15.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 15
     }
-   ]
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
   },
   {
-   "q": "Hund's rule states that in a subshell electrons:",
+   "q": "Which of the following sequences correctly shows the filling order of atomic orbitals according to the Aufbau principle?",
    "options": [
-    "Have random spins",
-    "Fill the highest energy first",
-    "Pair up first",
-    "Fill singly, parallel spins"
+    "1s, 2s, 2p, 3s, 3p, 4s, 4p, 3d",
+    "1s, 2s, 2p, 3s, 3d, 3p, 4s, 4p",
+    "1s, 2s, 2p, 3s, 3p, 3d, 4s, 4p",
+    "1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p"
    ],
    "answer": 3,
-   "why": "Maximum multiplicity.",
+   "why": "Orbitals fill by increasing n + l, and at equal n + l the lower n first: 4s, n + l = 4, comes before 3d, n + l = 5, which comes before 4p, n + l = 5 with a larger n.",
+   "notes": [
+    "3d and 4p share n + l = 5, so the lower n, 3d, fills first.",
+    "3p, n + l = 4, fills before 3d, and 4s also precedes 3d.",
+    "4s, n + l = 4, fills before 3d, n + l = 5.",
+    ""
+   ],
+   "tags": [
+    "Aufbau order - n + l rule"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "aufbau-3d-4p",
+    "aufbau-3d-early",
+    "aufbau-4s-3d",
+    null
+   ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/18.jpg",
-     "lec": "Atomic orbitals and electron",
-     "n": 18
+     "src": "files/slides/chem1-configuration/15.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 15
+    },
+    {
+     "src": "files/slides/chem1-configuration/17.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 17
     }
-   ]
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
   },
   {
-   "q": "How many unpaired electrons does nitrogen (1s² 2s² 2p³) have?",
+   "q": "Which of the following ions has the same electron configuration as the noble gas Argon (Ar)?",
    "options": [
-    "1",
-    "5",
-    "0",
-    "3"
+    "O²⁻",
+    "K⁺",
+    "Li⁺",
+    "F⁻"
    ],
-   "answer": 3,
-   "why": "One in each 2p orbital."
-  },
-  {
-   "q": "Magnesium (Z = 12) has the configuration:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s²",
-    "1s² 2s² 2p⁶ 3p²",
-    "1s² 2s² 2p⁸",
-    "1s² 2s² 2p⁶ 3s¹ 3p¹"
+   "answer": 1,
+   "why": "Argon, Z = 18, is 1s2 2s2 2p6 3s2 3p6. Potassium, Z = 19, loses its 4s1 electron to give K+ with 18 electrons and the same configuration. The practice paper printed Na+ here with the key B, but Na+ has 10 electrons like neon and none of its four options matched argon, so the option has been corrected to K+.",
+   "notes": [
+    "O²⁻ has 10 electrons, like neon.",
+    "",
+    "Li⁺ has 2 electrons, 1s², like helium.",
+    "F⁻ has 10 electrons, 1s² 2s² 2p⁶, like neon."
    ],
-   "answer": 0,
-   "why": "Two valence electrons.",
+   "tags": [
+    "ions - noble-gas configuration"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "isoelectronic-count",
+    null,
+    "isoelectronic-count",
+    "isoelectronic-count"
+   ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/10.jpg",
-     "lec": "Atomic orbitals and electron",
-     "n": 10
+     "src": "files/slides/chem1-configuration/14.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 14
     }
-   ]
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2 (option corrected)"
+   },
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "a",
+   "q": "Which part of the filling sequence does the arrow show?",
    "options": [
     "4s before 3d",
     "First subshells",
     "Continuing order",
     "Pauli exclusion"
    ],
+   "target": "a",
    "answer": 1,
-   "why": "The arrow points to: First subshells. Order by increasing n + l; at equal n + l, lower n first."
+   "why": "The first subshells: 1s, 2s, 2p, 3s, 3p, filled in order of rising energy.",
+   "notes": [
+    "4s before 3d is the next step, after 3p.",
+    "",
+    "The continuing order, 4p, 5s, 4d…, comes after 3d.",
+    "Pauli exclusion limits each orbital to two electrons; it is not a step of the sequence."
+   ],
+   "tags": [
+    "Aufbau order"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "sequence-step",
+    null,
+    "sequence-step",
+    "rule-vs-sequence"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/17.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 17
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "b",
+   "q": "Name the step of the filling order at the arrow.",
    "options": [
     "Hund's rule",
     "First subshells",
     "4s before 3d",
     "Pauli exclusion"
    ],
+   "target": "b",
    "answer": 2,
-   "why": "The arrow points to: 4s before 3d. 4s (n + l = 4) fills before 3d (n + l = 5)."
+   "why": "4s before 3d: 4s has n + l = 4 and 3d has n + l = 5, so 4s fills first.",
+   "notes": [
+    "Hund's rule governs filling within one subshell, not the order between subshells.",
+    "The first subshells, 1s to 3p, come earlier.",
+    "",
+    "Pauli exclusion is about two electrons per orbital, not the order of subshells."
+   ],
+   "tags": [
+    "Aufbau order - 4s before 3d"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "rule-vs-sequence",
+    "sequence-step",
+    null,
+    "rule-vs-sequence"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/17.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 17
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "c",
+   "q": "What does the arrowed box summarise?",
    "options": [
     "Pauli exclusion",
     "Hund's rule",
     "Continuing order",
     "4s before 3d"
    ],
+   "target": "c",
    "answer": 2,
-   "why": "The arrow points to: Continuing order. … 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s, 5f, 6d, 7p."
+   "why": "The continuing order: 4p, 5s, 4d, 5p, 6s, 4f…, still by increasing n + l and, at equal n + l, lower n first.",
+   "notes": [
+    "Pauli exclusion concerns two electrons per orbital.",
+    "Hund's rule concerns single filling within a subshell.",
+    "",
+    "4s before 3d is the earlier step."
+   ],
+   "tags": [
+    "Aufbau order"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "rule-vs-sequence",
+    "rule-vs-sequence",
+    null,
+    "sequence-step"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/15.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 15
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "pauli",
+   "q": "Which rule is written in the box at the arrow?",
    "options": [
     "4s before 3d",
     "Pauli exclusion",
     "Hund's rule",
     "Continuing order"
    ],
+   "target": "pauli",
    "answer": 1,
-   "why": "The arrow points to: Pauli exclusion. Two electrons in one orbital must have opposite spins; no two share all four quantum numbers."
+   "why": "Pauli exclusion: at most two electrons per orbital, with opposite spins, since no two electrons share all four quantum numbers.",
+   "notes": [
+    "4s before 3d is a step of the filling order.",
+    "",
+    "Hund's rule is single filling with parallel spins before pairing.",
+    "The continuing order is a sequence of subshells, not a rule on spins."
+   ],
+   "tags": [
+    "Pauli exclusion principle"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "rule-vs-sequence",
+    null,
+    "pauli-vs-hund",
+    "rule-vs-sequence"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/18.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 18
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "hund",
+   "q": "Identify the rule shown in the arrowed box.",
    "options": [
     "Hund's rule",
     "Pauli exclusion",
     "Exceptions",
     "Continuing order"
    ],
+   "target": "hund",
    "answer": 0,
-   "why": "The arrow points to: Hund's rule. Within a subshell, each orbital gets one electron (parallel spins) before any pairing."
+   "why": "Hund's rule of maximum multiplicity: each orbital of a subshell is singly occupied, with the same spin, before any pairing.",
+   "notes": [
+    "",
+    "Pauli exclusion limits an orbital to two opposite spins.",
+    "The exceptions are Cr and Cu, with half-filled or filled d subshells.",
+    "The continuing order is the sequence 4p, 5s, 4d…"
+   ],
+   "tags": [
+    "Hund's rule"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "pauli-vs-hund",
+    "rule-vs-sequence",
+    "rule-vs-sequence"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/18.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 18
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "exc",
+   "q": "What does the arrowed note describe?",
    "options": [
     "First subshells",
     "Continuing order",
     "Exceptions",
     "Pauli exclusion"
    ],
+   "target": "exc",
    "answer": 2,
-   "why": "The arrow points to: Exceptions. Chromium and copper adopt half-filled or filled 3d configurations for extra stability."
+   "why": "The exceptions to the Aufbau order, such as chromium and copper, explained by the stability of half-filled or completely filled subshells.",
+   "notes": [
+    "The first subshells are 1s to 3p.",
+    "The continuing order is a sequence of subshells.",
+    "",
+    "Pauli exclusion is a general rule, not a list of exceptional elements."
+   ],
+   "tags": [
+    "Aufbau exceptions"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "sequence-step",
+    "sequence-step",
+    null,
+    "rule-vs-sequence"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/17.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 17
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "The ground-state electron configuration of hydrogen (H, Z = 1) is:",
+   "q": "Concerning s orbitals:",
    "options": [
-    "1s²",
-    "1s² 2s³",
-    "1s¹",
-    "1s¹ 2s¹"
+    "The first s orbital appears at n = 2",
+    "Their electrons sometimes pass close to the nucleus, which slightly lowers their energy",
+    "The 2s region of likely presence lies farther from the nucleus than 1s",
+    "They are spherical around the nucleus"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "An s orbital is a sphere around the nucleus; 2s, 3s, 4s lie farther and farther out. s electrons penetrate near the nucleus, and the closer an electron comes to the nucleus, the lower its energy.",
+   "notes": [
+    "The first level already has an s orbital, 1s, the only orbital of n = 1.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "s orbitals - shape and penetration"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "s-starts-n2",
+    null,
+    null,
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "At a given energy level n ≥ 2, the p orbitals:",
+   "options": [
+    "Are oriented at right angles, noted px, py and pz",
+    "Already exist at the first level, n = 1",
+    "Number five, each with a complicated shape",
+    "Are three equivalent orbitals"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "From n = 2 on, each level has three equivalent p orbitals at right angles, named px, py and pz by convention.",
+   "notes": [
+    "",
+    "The first level has only 1s; p orbitals start at n = 2.",
+    "Five orbitals of complicated shape are the d set, from n = 3.",
+    ""
+   ],
+   "tags": [
+    "p orbitals"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "p-starts-n1",
+    "p-vs-d-count",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In chlorine, 1s² 2s² 2p⁶ 3s² 3p⁵, how many orbitals of the third energy level hold at least one electron?",
+   "options": [
+    "7",
+    "9",
+    "4",
+    "3"
    ],
    "answer": 2,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of helium (He, Z = 2) is:",
-   "options": [
-    "1s¹",
-    "1s²",
-    "1s² 2s¹",
-    "1s¹ 2s¹"
+   "why": "The 3s subshell has 1 orbital and the 3p subshell has 3, and the five 3p electrons enter all three before any pairs: 1 + 3 = 4 occupied orbitals. The five 3d orbitals stay empty.",
+   "notes": [
+    "7 is the number of electrons in the third level, 3s² 3p⁵, not a number of orbitals.",
+    "9 counts every orbital of the level, including the five empty 3d orbitals.",
+    "",
+    "3 counts only the 3p orbitals and leaves out the 3s orbital."
    ],
-   "answer": 1,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of lithium (Li, Z = 3) is:",
-   "options": [
-    "1s²",
-    "1s¹ 2s¹",
-    "1s² 2s¹",
-    "1s² 2s²"
+   "tags": [
+    "occupied orbitals - chlorine"
    ],
-   "answer": 2,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of beryllium (Be, Z = 4) is:",
-   "options": [
-    "1s¹ 2s²",
-    "1s² 2s²",
-    "1s² 2s² 2p¹",
-    "1s² 2s¹"
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "orbitals-vs-electrons",
+    "orbitals-vs-occupied",
+    null,
+    "s-orbital-forgotten"
    ],
-   "answer": 1,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of boron (B, Z = 5) is:",
-   "options": [
-    "1s¹ 2s² 2p¹",
-    "1s² 2s² 2p²",
-    "1s² 2s²",
-    "1s² 2s² 2p¹"
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/05.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 5
+    },
+    {
+     "src": "files/slides/chem1-configuration/08.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 8
+    }
    ],
-   "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
+   "followUps": {}
   },
   {
-   "q": "The ground-state electron configuration of carbon (C, Z = 6) is:",
+   "q": "How is the notation 1s² read?",
    "options": [
-    "1s² 2s² 2p³",
-    "1s² 2s² 2p²",
-    "1s¹ 2s² 2p²",
-    "1s² 2s² 2p¹"
-   ],
-   "answer": 1,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of nitrogen (N, Z = 7) is:",
-   "options": [
-    "1s² 2s² 2p²",
-    "1s¹ 2s² 2p³",
-    "1s² 2s² 2p⁴",
-    "1s² 2s² 2p³"
-   ],
-   "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of oxygen (O, Z = 8) is:",
-   "options": [
-    "1s² 2s² 2p⁴",
-    "1s¹ 2s² 2p⁴",
-    "1s² 2s² 2p³",
-    "1s² 2s² 2p⁵"
+    "One s two",
+    "One s, second shell",
+    "One s squared",
+    "Two s one"
    ],
    "answer": 0,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
+   "why": "The 1 is the shell, s the subshell and the superscript 2 the number of electrons in it, so 1s² reads \"one s two\", not \"one s squared\".",
+   "notes": [
+    "",
+    "The superscript gives the number of electrons, not the shell.",
+    "The superscript counts electrons; it is not a power.",
+    "The shell number comes first: 1, not 2."
+   ],
+   "tags": [
+    "configuration notation"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "superscript-as-shell",
+    "superscript-as-power",
+    "notation-order"
+   ],
+   "followUps": {}
   },
   {
-   "q": "The ground-state electron configuration of fluorine (F, Z = 9) is:",
+   "q": "In the subshell label 3p⁵:",
    "options": [
+    "p is the subshell name, given by l = 1",
+    "5 is the number of orbitals in the subshell",
+    "5 is the number of electrons in the subshell",
+    "3 is the shell number, given by n"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "A subshell label gives the shell number n, the subshell letter from l, and the number of electrons as a superscript.",
+   "notes": [
+    "",
+    "A p subshell has 3 orbitals; the superscript counts the electrons, here 5.",
+    "",
+    ""
+   ],
+   "tags": [
+    "configuration notation"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    null,
+    "superscript-as-orbitals",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/14.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 14
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "How many electrons of chlorine, 1s² 2s² 2p⁶ 3s² 3p⁵, are in p orbitals?",
+   "options": [
+    "6",
+    "11",
+    "5",
+    "17"
+   ],
+   "answer": 1,
+   "why": "Add the p subshells: 2p⁶ holds 6 electrons and 3p⁵ holds 5, so 6 + 5 = 11. The 1s, 2s and 3s electrons are in s orbitals.",
+   "notes": [
+    "6 counts only the full 2p⁶ and forgets 3p⁵.",
+    "",
+    "5 counts only 3p⁵ and forgets the full 2p⁶.",
+    "17 is every electron of chlorine, s and p together."
+   ],
+   "tags": [
+    "subshell electron count - chlorine"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "partial-subshell-forgotten",
+    null,
+    "later-subshell-forgotten",
+    "all-electrons-counted"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/12.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "How many electrons of bromine, 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁵, have the principal quantum number n = 4?",
+   "options": [
+    "5",
+    "2",
+    "17",
+    "7"
+   ],
+   "answer": 3,
+   "why": "The electrons with n = 4 are those in 4s and 4p: 4s² gives 2 and 4p⁵ gives 5, so 7. The 3d¹⁰ electrons have n = 3.",
+   "notes": [
+    "5 counts only the 4p subshell and leaves out 4s².",
+    "2 counts only the 4s subshell and leaves out 4p⁵.",
+    "17 adds the ten 3d electrons, which belong to n = 3.",
+    ""
+   ],
+   "tags": [
+    "electrons per shell - bromine"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "4s-forgotten",
+    "4p-forgotten",
+    "3d-counted-in-n4",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The electron configuration of chlorine, Z = 17, is:",
+   "options": [
+    "1s² 2s² 2p⁶ 3s² 3p⁶",
+    "1s² 2s² 2p⁵ 3s² 3p⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁵",
+    "1s² 2s² 2p⁶ 3s¹ 3p⁶"
+   ],
+   "answer": 2,
+   "why": "17 electrons: 1s² 2s² 2p⁶ take 10, 3s² takes 2, and the last 5 go to 3p.",
+   "notes": [
+    "This holds 18 electrons, argon's count.",
+    "2p fills completely before 3s and 3p.",
+    "",
+    "3s fills completely before 3p."
+   ],
+   "tags": [
+    "electron configuration - main group"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "electron-count",
+    "aufbau-skip",
+    null,
+    "aufbau-skip"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The electron configuration of bromine, Z = 35, is:",
+   "options": [
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁵",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p⁶ 3d⁹",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹ 4p⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶"
+   ],
+   "answer": 0,
+   "why": "After argon's 18 electrons: 4s² gives 20, 3d¹⁰ gives 30, and the last 5 go to 4p: 4p⁵.",
+   "notes": [
+    "",
+    "3d fills before 4p, so 3d¹⁰ is complete when 4p starts.",
+    "4s fills before 3d and is complete, 4s², before 4p begins.",
+    "This holds 36 electrons, krypton's count."
+   ],
+   "tags": [
+    "electron configuration - main group"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "aufbau-3d-4p",
+    "aufbau-4s-3d",
+    "electron-count"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/15.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 15
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Scandium, Z = 21, in its ground state has the configuration:",
+   "options": [
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p¹",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d²",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d³"
+   ],
+   "answer": 1,
+   "why": "After 3p⁶, 18 electrons, 4s takes 2 and the 21st electron enters 3d, which fills before 4p.",
+   "notes": [
+    "After 4s comes 3d, not 4p; 3d and 4p share n + l = 5 and 3d has the lower n.",
+    "",
+    "4s is filled completely before 3d receives electrons here.",
+    "4s, n + l = 4, fills before 3d, n + l = 5."
+   ],
+   "tags": [
+    "electron configuration - first d element"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "aufbau-3d-4p",
+    null,
+    "aufbau-4s-3d",
+    "aufbau-4s-3d"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/15.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 15
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The ground-state configuration of chromium, Z = 24, ends in:",
+   "options": [
+    "4s² 3d⁵",
+    "4s⁰ 3d⁶",
+    "4s² 3d⁴",
+    "4s¹ 3d⁵"
+   ],
+   "answer": 3,
+   "why": "Chromium is an exception to the Aufbau order: one 4s electron moves to 3d to give a half-filled 3d⁵ subshell, which is more stable.",
+   "notes": [
+    "This holds 25 electrons, the count of manganese.",
+    "Chromium keeps one 4s electron; 3d⁶ is neither half nor completely filled.",
+    "4s² 3d⁴ is the plain Aufbau prediction; chromium prefers the half-filled 3d⁵.",
+    ""
+   ],
+   "tags": [
+    "Aufbau exceptions - chromium"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "electron-count",
+    "aufbau-exception",
+    "aufbau-exception",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/17.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "About the exceptions to the Aufbau order:",
+   "options": [
+    "Sodium and magnesium are examples",
+    "Chromium and copper are examples",
+    "Copper ends in 4s² 3d⁹",
+    "They are explained by the stability of half-filled or completely filled subshells"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The lecture cites chromium, 4s¹ 3d⁵, and copper, 4s¹ 3d¹⁰, explained by the extra stability of half-filled or completely filled d subshells.",
+   "notes": [
+    "Sodium, 3s¹, and magnesium, 3s², follow the Aufbau order.",
+    "",
+    "Copper ends in 4s¹ 3d¹⁰, a completely filled d subshell; 4s² 3d⁹ is the plain Aufbau prediction.",
+    ""
+   ],
+   "tags": [
+    "Aufbau exceptions"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "exception-elements",
+    null,
+    "aufbau-exception",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/17.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Hund's rule states that, within a subshell:",
+   "options": [
+    "Electrons pair up in one orbital before entering the next",
+    "Every orbital is singly occupied before any orbital receives a second electron",
+    "The single electrons all have the same spin, to maximise the total spin",
+    "The single electrons alternate between opposite spins"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Hund's rule of maximum multiplicity: electrons spread over all orbitals of a subshell one by one, with parallel spins, before any pairing.",
+   "notes": [
+    "Pairing comes only after every orbital of the subshell holds one electron.",
+    "",
+    "",
+    "The single electrons share the same spin, which maximises the total spin."
+   ],
+   "tags": [
+    "Hund's rule"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "hund-pair-first",
+    null,
+    null,
+    "hund-spin"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/18.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "How many unpaired electrons does oxygen, 1s² 2s² 2p⁴, have in its ground state?",
+   "options": [
+    "2",
+    "4",
+    "0",
+    "1"
+   ],
+   "answer": 0,
+   "why": "By Hund's rule the four 2p electrons fill the three 2p orbitals singly, then one pairs: ↑↓ ↑ ↑, leaving 2 unpaired electrons.",
+   "notes": [
+    "",
+    "Only three 2p orbitals exist, so the fourth electron must pair.",
+    "Hund's rule spreads the electrons before pairing; two stay single.",
+    "Three orbitals with four electrons leave two singles, not one."
+   ],
+   "tags": [
+    "Hund's rule - unpaired electrons"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "hund-count",
+    "hund-pair-first",
+    "hund-count"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/18.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The two unpaired electrons of selenium, Z = 34, have the quantum numbers:",
+   "options": [
+    "n = 4 and l = 2",
+    "n = 4 and l = 0",
+    "n = 4 and l = 1",
+    "n = 3 and l = 2"
+   ],
+   "answer": 2,
+   "why": "Se is 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁴. Only 4p is partly filled, ↑↓ ↑ ↑, so the single electrons are 4p electrons: n = 4, l = 1.",
+   "notes": [
+    "l = 2 is a d subshell; 4d is empty in selenium.",
+    "4s² is full and paired; l = 0 is an s subshell.",
+    "",
+    "3d¹⁰ is full, so all its electrons are paired."
+   ],
+   "tags": [
+    "quantum numbers of valence electrons"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "l-letter",
+    "full-subshell-unpaired",
+    null,
+    "full-subshell-unpaired"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/15.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 15
+    },
+    {
+     "src": "files/slides/chem1-configuration/18.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The electron configuration of the fluoride ion F⁻, with Z = 9 for fluorine, is:",
+   "options": [
+    "1s² 2s² 2p⁵ 3s¹",
     "1s² 2s² 2p⁶",
     "1s² 2s² 2p⁵",
-    "1s¹ 2s² 2p⁵",
     "1s² 2s² 2p⁴"
    ],
    "answer": 1,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of neon (Ne, Z = 10) is:",
-   "options": [
-    "1s² 2s² 2p⁶",
-    "1s¹ 2s² 2p⁶",
-    "1s² 2s² 2p⁵",
-    "1s² 2s² 2p⁶ 3s¹"
+   "why": "F⁻ has 9 + 1 = 10 electrons: 1s² 2s² 2p⁶, the configuration of neon.",
+   "notes": [
+    "The extra electron completes 2p before any 3s electron appears.",
+    "",
+    "1s² 2s² 2p⁵ is the neutral fluorine atom, 9 electrons.",
+    "A negative ion gains an electron; this one has lost one."
    ],
-   "answer": 0,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of sodium (Na, Z = 11) is:",
-   "options": [
-    "1s¹ 2s² 2p⁶ 3s¹",
-    "1s² 2s² 2p⁶ 3s²",
-    "1s² 2s² 2p⁶ 3s¹",
-    "1s² 2s² 2p⁶"
+   "tags": [
+    "ions - configuration"
    ],
-   "answer": 2,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "aufbau-skip",
+    null,
+    "ion-ignored",
+    "anion-loses"
+   ],
+   "followUps": {}
   },
   {
-   "q": "The ground-state electron configuration of magnesium (Mg, Z = 12) is:",
+   "q": "The electron configuration of the ion Si²⁺, with Z = 14 for silicon, is:",
    "options": [
-    "1s¹ 2s² 2p⁶ 3s²",
-    "1s² 2s² 2p⁶ 3s² 3p¹",
-    "1s² 2s² 2p⁶ 3s¹",
+    "1s² 2s² 2p⁶ 3s¹ 3p¹",
+    "1s² 2s² 2p⁶ 3s² 3p⁴",
+    "1s² 2s² 2p⁶ 3p²",
     "1s² 2s² 2p⁶ 3s²"
    ],
    "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of aluminium (Al, Z = 13) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p¹",
-    "1s² 2s² 2p⁶ 3s² 3p²",
-    "1s¹ 2s² 2p⁶ 3s² 3p¹",
-    "1s² 2s² 2p⁶ 3s²"
+   "why": "Si is 1s² 2s² 2p⁶ 3s² 3p². Si²⁺ has 14 − 2 = 12 electrons: the two 3p electrons, the highest in energy, leave, giving 1s² 2s² 2p⁶ 3s².",
+   "notes": [
+    "The ground state keeps 3s full; 3s¹ 3p¹ is an excited arrangement.",
+    "A cation loses electrons; this adds two.",
+    "The 3p electrons, higher in energy, are removed first, not the 3s pair.",
+    ""
    ],
-   "answer": 0,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of silicon (Si, Z = 14) is:",
-   "options": [
-    "1s¹ 2s² 2p⁶ 3s² 3p²",
-    "1s² 2s² 2p⁶ 3s² 3p³",
-    "1s² 2s² 2p⁶ 3s² 3p¹",
-    "1s² 2s² 2p⁶ 3s² 3p²"
+   "tags": [
+    "ions - configuration"
    ],
-   "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of phosphorus (P, Z = 15) is:",
-   "options": [
-    "1s¹ 2s² 2p⁶ 3s² 3p³",
-    "1s² 2s² 2p⁶ 3s² 3p²",
-    "1s² 2s² 2p⁶ 3s² 3p³",
-    "1s² 2s² 2p⁶ 3s² 3p⁴"
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "excited-state",
+    "cation-adds-electrons",
+    "ion-wrong-subshell",
+    null
    ],
-   "answer": 2,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
+   "followUps": {}
   },
   {
-   "q": "The ground-state electron configuration of sulphur (S, Z = 16) is:",
-   "options": [
-    "1s¹ 2s² 2p⁶ 3s² 3p⁴",
-    "1s² 2s² 2p⁶ 3s² 3p⁴",
-    "1s² 2s² 2p⁶ 3s² 3p⁵",
-    "1s² 2s² 2p⁶ 3s² 3p³"
-   ],
-   "answer": 1,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of chlorine (Cl, Z = 17) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶",
-    "1s² 2s² 2p⁶ 3s² 3p⁴",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁵",
-    "1s² 2s² 2p⁶ 3s² 3p⁵"
-   ],
-   "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of argon (Ar, Z = 18) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁵",
-    "1s² 2s² 2p⁶ 3s² 3p⁶",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹"
-   ],
-   "answer": 1,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of potassium (K, Z = 19) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 4s¹"
-   ],
-   "answer": 1,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of calcium (Ca, Z = 20) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹ 4s²",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 4s²"
-   ],
-   "answer": 1,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of scandium (Sc, Z = 21) is:",
-   "options": [
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d¹ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d² 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹ 4s²"
-   ],
-   "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of titanium (Ti, Z = 22) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s²",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d² 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d² 4s²"
-   ],
-   "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of vanadium (V, Z = 23) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d² 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s²",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s²"
-   ],
-   "answer": 2,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of chromium (Cr, Z = 24) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁴ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹"
-   ],
-   "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p with the half-filled/filled d exception.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of manganese (Mn, Z = 25) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹"
-   ],
-   "answer": 0,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of iron (Fe, Z = 26) is:",
-   "options": [
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁷ 4s²"
-   ],
-   "answer": 2,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of cobalt (Co, Z = 27) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁷ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d⁷ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸ 4s²"
-   ],
-   "answer": 0,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of nickel (Ni, Z = 28) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁷ 4s²",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d⁸ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹"
-   ],
-   "answer": 0,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of copper (Cu, Z = 29) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁹ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s²"
-   ],
-   "answer": 0,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p with the half-filled/filled d exception.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of zinc (Zn, Z = 30) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s²",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p¹"
-   ],
-   "answer": 0,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of gallium (Ga, Z = 31) is:",
-   "options": [
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p¹",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p¹"
-   ],
-   "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of germanium (Ge, Z = 32) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p³",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p¹",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p²"
-   ],
-   "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of arsenic (As, Z = 33) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p³",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p²",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁴",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p³"
-   ],
-   "answer": 0,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of selenium (Se, Z = 34) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p³",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁴",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁵",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁴"
-   ],
-   "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of bromine (Br, Z = 35) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁵",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁴",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁵"
-   ],
-   "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "The ground-state electron configuration of krypton (Kr, Z = 36) is:",
-   "options": [
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁵",
-    "1s¹ 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁴",
-    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶"
-   ],
-   "answer": 3,
-   "why": "Aufbau order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does hydrogen (Z = 1) have in its ground state?",
-   "options": [
-    "1",
-    "3",
-    "0",
-    "2"
-   ],
-   "answer": 0,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does boron (Z = 5) have in its ground state?",
-   "options": [
-    "0",
-    "1",
-    "2",
-    "3"
-   ],
-   "answer": 1,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does carbon (Z = 6) have in its ground state?",
-   "options": [
-    "2",
-    "1",
-    "4",
-    "3"
-   ],
-   "answer": 0,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does nitrogen (Z = 7) have in its ground state?",
-   "options": [
-    "5",
-    "2",
-    "3",
-    "4"
-   ],
-   "answer": 2,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does oxygen (Z = 8) have in its ground state?",
-   "options": [
-    "4",
-    "2",
-    "3",
-    "1"
-   ],
-   "answer": 1,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does fluorine (Z = 9) have in its ground state?",
-   "options": [
-    "2",
-    "3",
-    "0",
-    "1"
-   ],
-   "answer": 3,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does phosphorus (Z = 15) have in its ground state?",
-   "options": [
-    "4",
-    "2",
-    "3",
-    "5"
-   ],
-   "answer": 2,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does sulphur (Z = 16) have in its ground state?",
-   "options": [
-    "3",
-    "2",
-    "1",
-    "4"
-   ],
-   "answer": 1,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does chlorine (Z = 17) have in its ground state?",
-   "options": [
-    "2",
-    "3",
-    "1",
-    "0"
-   ],
-   "answer": 2,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does chromium (Z = 24) have in its ground state?",
-   "options": [
-    "6",
-    "5",
-    "8",
-    "7"
-   ],
-   "answer": 0,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does manganese (Z = 25) have in its ground state?",
-   "options": [
-    "5",
-    "6",
-    "4",
-    "7"
-   ],
-   "answer": 0,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does iron (Z = 26) have in its ground state?",
-   "options": [
-    "5",
-    "4",
-    "3",
-    "6"
-   ],
-   "answer": 1,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does copper (Z = 29) have in its ground state?",
-   "options": [
-    "0",
-    "2",
-    "3",
-    "1"
-   ],
-   "answer": 3,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does zinc (Z = 30) have in its ground state?",
-   "options": [
-    "1",
-    "0",
-    "2",
-    "3"
-   ],
-   "answer": 1,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does neon (Z = 10) have in its ground state?",
-   "options": [
-    "3",
-    "1",
-    "2",
-    "0"
-   ],
-   "answer": 3,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many unpaired electrons does magnesium (Z = 12) have in its ground state?",
-   "options": [
-    "1",
-    "0",
-    "2",
-    "3"
-   ],
-   "answer": 1,
-   "why": "Hund's rule: fill orbitals singly with parallel spins before pairing.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does lithium (Li) have in its outer shell?",
-   "options": [
-    "1",
-    "3",
-    "7",
-    "2"
-   ],
-   "answer": 0,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does beryllium (Be) have in its outer shell?",
-   "options": [
-    "1",
-    "6",
-    "2",
-    "3"
-   ],
-   "answer": 2,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does boron (B) have in its outer shell?",
-   "options": [
-    "5",
-    "2",
-    "4",
-    "3"
-   ],
-   "answer": 3,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does carbon (C) have in its outer shell?",
-   "options": [
-    "4",
-    "5",
-    "7",
-    "3"
-   ],
-   "answer": 0,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does nitrogen (N) have in its outer shell?",
-   "options": [
-    "3",
-    "5",
-    "6",
-    "4"
-   ],
-   "answer": 1,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does oxygen (O) have in its outer shell?",
-   "options": [
-    "5",
-    "2",
-    "7",
-    "6"
-   ],
-   "answer": 3,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does fluorine (F) have in its outer shell?",
-   "options": [
-    "6",
-    "8",
-    "7",
-    "1"
-   ],
-   "answer": 2,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does sodium (Na) have in its outer shell?",
-   "options": [
-    "1",
-    "7",
-    "3",
-    "2"
-   ],
-   "answer": 0,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does magnesium (Mg) have in its outer shell?",
-   "options": [
-    "6",
-    "3",
-    "1",
-    "2"
-   ],
-   "answer": 3,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does aluminium (Al) have in its outer shell?",
-   "options": [
-    "2",
-    "4",
-    "5",
-    "3"
-   ],
-   "answer": 3,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does silicon (Si) have in its outer shell?",
-   "options": [
-    "4",
-    "3",
-    "5",
-    "7"
-   ],
-   "answer": 0,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does phosphorus (P) have in its outer shell?",
-   "options": [
-    "4",
-    "3",
-    "6",
-    "5"
-   ],
-   "answer": 3,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does sulphur (S) have in its outer shell?",
-   "options": [
-    "5",
-    "7",
-    "6",
-    "2"
-   ],
-   "answer": 2,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does chlorine (Cl) have in its outer shell?",
-   "options": [
-    "8",
-    "6",
-    "7",
-    "1"
-   ],
-   "answer": 2,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does potassium (K) have in its outer shell?",
-   "options": [
-    "7",
-    "1",
-    "2",
-    "3"
-   ],
-   "answer": 1,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does calcium (Ca) have in its outer shell?",
-   "options": [
-    "1",
-    "2",
-    "3",
-    "6"
-   ],
-   "answer": 1,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "How many electrons does bromine (Br) have in its outer shell?",
-   "options": [
-    "8",
-    "6",
-    "1",
-    "7"
-   ],
-   "answer": 3,
-   "why": "Count the electrons of the highest n.",
-   "x": 1
-  },
-  {
-   "q": "Which subshell fills first: 4s or 3d?",
-   "options": [
-    "It depends on the element only",
-    "3d",
-    "They fill at the same time",
-    "4s"
-   ],
-   "answer": 3,
-   "why": "Lower n + l first; at equal n + l, lower n first.",
-   "x": 1
-  },
-  {
-   "q": "Which subshell fills first: 3d or 4p?",
-   "options": [
-    "It depends on the element only",
-    "3d",
-    "4p",
-    "They fill at the same time"
-   ],
-   "answer": 1,
-   "why": "Lower n + l first; at equal n + l, lower n first.",
-   "x": 1
-  },
-  {
-   "q": "Which subshell fills first: 2p or 3s?",
-   "options": [
-    "3s",
-    "They fill at the same time",
-    "2p",
-    "It depends on the element only"
-   ],
-   "answer": 2,
-   "why": "Lower n + l first; at equal n + l, lower n first.",
-   "x": 1
-  },
-  {
-   "q": "Which subshell fills first: 3p or 4s?",
-   "options": [
-    "4s",
-    "It depends on the element only",
-    "3p",
-    "They fill at the same time"
-   ],
-   "answer": 2,
-   "why": "Lower n + l first; at equal n + l, lower n first.",
-   "x": 1
-  },
-  {
-   "q": "Which subshell fills first: 4p or 5s?",
+   "q": "Applying the n + l rule, which subshell fills right after 4p?",
    "options": [
     "5s",
-    "It depends on the element only",
-    "They fill at the same time",
-    "4p"
-   ],
-   "answer": 3,
-   "why": "Lower n + l first; at equal n + l, lower n first.",
-   "x": 1
-  },
-  {
-   "q": "Which subshell fills first: 5s or 4d?",
-   "options": [
-    "It depends on the element only",
-    "They fill at the same time",
     "4d",
-    "5s"
-   ],
-   "answer": 3,
-   "why": "Lower n + l first; at equal n + l, lower n first.",
-   "x": 1
-  },
-  {
-   "q": "Which subshell fills first: 4f or 5d?",
-   "options": [
-    "5d",
     "4f",
-    "It depends on the element only",
-    "They fill at the same time"
-   ],
-   "answer": 1,
-   "why": "Lower n + l first; at equal n + l, lower n first.",
-   "x": 1
-  },
-  {
-   "q": "Which subshell fills first: 6s or 4f?",
-   "options": [
-    "They fill at the same time",
-    "6s",
-    "It depends on the element only",
-    "4f"
-   ],
-   "answer": 1,
-   "why": "Lower n + l first; at equal n + l, lower n first.",
-   "x": 1
-  },
-  {
-   "q": "The Aufbau principle states that electrons:",
-   "options": [
-    "Pair before filling empty orbitals",
-    "Cannot share four quantum numbers",
-    "Have parallel spins only",
-    "Occupy lower-energy orbitals first"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Hund's rule: electrons spread out before pairing.",
-    "Wrong: That is Pauli's exclusion principle.",
-    "Wrong: Parallel spins in separate orbitals is Hund's rule, and paired electrons have opposite spins.",
-    "Correct: Aufbau: electrons fill the lowest-energy orbitals first."
-   ],
-   "why": "Aufbau: electrons fill the lowest-energy orbitals first.",
-   "x": 1
-  },
-  {
-   "q": "Orbitals with equal n + l are filled:",
-   "options": [
-    "Higher n first",
-    "At random",
-    "Lower n first",
-    "Only after d"
-   ],
-   "answer": 2,
-   "why": "Klechkowski's rule.",
-   "x": 1
-  },
-  {
-   "q": "In 'electrons in boxes', each box represents:",
-   "options": [
-    "A nucleus",
-    "An electron",
-    "A shell",
-    "An orbital, holding up to 2 electrons with opposite spins"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: The nucleus is not drawn as boxes.",
-    "Wrong: Electrons are the arrows inside the boxes.",
-    "Wrong: A shell is a row of several boxes.",
-    "Correct: One box is one orbital, up to 2 electrons."
-   ],
-   "why": "Each box is one orbital; it holds at most 2 electrons, with opposite spins (Pauli).",
-   "x": 1
-  },
-  {
-   "q": "p orbitals appear from which shell?",
-   "options": [
-    "n = 4",
-    "n = 3",
-    "n = 1",
-    "n = 2"
-   ],
-   "answer": 3,
-   "why": "Three equivalent orbitals pₓ, p_y, p_z at right angles.",
-   "x": 1
-  },
-  {
-   "q": "The shape of an s orbital is:",
-   "options": [
-    "Linear",
-    "Clover",
-    "Spherical",
-    "Dumbbell"
-   ],
-   "answer": 2,
-   "notes": [
-    "Wrong: No orbital is a straight line.",
-    "Wrong: Clover-leaf shapes are d orbitals.",
-    "Correct: s orbitals are spherical.",
-    "Wrong: Dumbbells are p orbitals."
-   ],
-   "why": "s orbitals are spherical.",
-   "x": 1
-  },
-  {
-   "q": "Electron configurations help to determine:",
-   "options": [
-    "Valency, family properties and spectra",
-    "Density",
-    "Number of neutrons",
-    "Atomic mass only"
+    "5p"
    ],
    "answer": 0,
+   "why": "4p and 5s both have n + l = 5, and at equal n + l the lower n fills first, so 4p then 5s. 4d and 5p, n + l = 6, follow, and 4f, n + l = 7, comes after 6s.",
    "notes": [
-    "Correct: The outer configuration explains valency, family properties and spectra.",
-    "Wrong: Density depends on packing and mass.",
-    "Wrong: Neutrons are not part of the electron configuration.",
-    "Wrong: Atomic mass comes from the nucleus."
+    "",
+    "4d has n + l = 6, higher than 5s, n + l = 5.",
+    "4f has n + l = 7 and fills after 6s.",
+    "5p has n + l = 6 and comes after 5s and 4d."
    ],
-   "why": "The outer configuration explains valency, family properties and spectra.",
-   "x": 1
+   "tags": [
+    "Aufbau order - n + l rule"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "n-plus-l",
+    "n-plus-l",
+    "n-plus-l"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/15.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 15
+    },
+    {
+     "src": "files/slides/chem1-configuration/17.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 17
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "The shortened (noble-gas core) configuration of sodium (Na) is:",
+   "q": "Electron configurations are useful for:",
    "options": [
-    "[Ne]",
-    "[Ne] 3s²",
-    "[Ne] 3s¹",
-    "[He] 3s¹"
+    "Determining the valency of an element",
+    "Predicting the properties of a group of elements",
+    "Interpreting atomic spectra",
+    "Determining the number of neutrons of an atom"
    ],
-   "answer": 2,
-   "why": "Write the previous noble gas in brackets, then the remaining electrons.",
-   "x": 1
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Configurations give valency, explain why elements with similar configurations have similar properties, and help interpret atomic spectra.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Configurations describe electrons only; neutrons are N = A − Z."
+   ],
+   "tags": [
+    "electron configuration - uses"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    null,
+    null,
+    "config-neutrons"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/10.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 10
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "The shortened (noble-gas core) configuration of phosphorus (P) is:",
+   "q": "In an \"electrons-in-boxes\" diagram, each box stands for:",
    "options": [
-    "[Ne] 3s² 3p⁴",
-    "[Ne] 3s² 3p³",
-    "[He] 3s² 3p³",
-    "[Ne] 3s²"
+    "One shell",
+    "One orbital",
+    "One subshell",
+    "One electron"
    ],
    "answer": 1,
-   "why": "Write the previous noble gas in brackets, then the remaining electrons.",
-   "x": 1
-  },
-  {
-   "q": "The shortened (noble-gas core) configuration of chlorine (Cl) is:",
-   "options": [
-    "[Ne] 3s² 3p⁶",
-    "[Ne] 3s²",
-    "[Ne] 3s² 3p⁵",
-    "[He] 3s² 3p⁵"
+   "why": "Each box is one orbital holding at most 2 electrons, drawn as an up-arrow and a down-arrow; a p subshell is three boxes.",
+   "notes": [
+    "A shell groups several subshells, so many boxes.",
+    "",
+    "A subshell is a row of boxes: one for s, three for p, five for d.",
+    "Electrons are the arrows inside the boxes."
    ],
-   "answer": 2,
-   "why": "Write the previous noble gas in brackets, then the remaining electrons.",
-   "x": 1
-  },
-  {
-   "q": "The shortened (noble-gas core) configuration of potassium (K) is:",
-   "options": [
-    "[Ar]",
-    "[Ar] 4s¹",
-    "[Ne] 4s¹",
-    "[Ar] 4s²"
+   "tags": [
+    "electrons in boxes"
    ],
-   "answer": 1,
-   "why": "Write the previous noble gas in brackets, then the remaining electrons.",
-   "x": 1
-  },
-  {
-   "q": "The shortened (noble-gas core) configuration of calcium (Ca) is:",
-   "options": [
-    "[Ar] 4s²",
-    "[Ar] 4s³",
-    "[Ar]",
-    "[Ne] 4s²"
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "box-meaning",
+    null,
+    "box-meaning",
+    "box-meaning"
    ],
-   "answer": 0,
-   "why": "Write the previous noble gas in brackets, then the remaining electrons.",
-   "x": 1
-  },
-  {
-   "q": "The shortened (noble-gas core) configuration of iron (Fe) is:",
-   "options": [
-    "[Ar] 3d⁶ 4s³",
-    "[Ar] 3d⁶ 4s²",
-    "[Ar] 3d⁶",
-    "[Ne] 3d⁶ 4s²"
+   "slides": [
+    {
+     "src": "files/slides/chem1-configuration/08.jpg",
+     "lec": "Atomic orbitals and electron configuration",
+     "n": 8
+    }
    ],
-   "answer": 1,
-   "why": "Write the previous noble gas in brackets, then the remaining electrons.",
-   "x": 1
-  },
-  {
-   "q": "The shortened (noble-gas core) configuration of zinc (Zn) is:",
-   "options": [
-    "[Ar] 3d¹⁰ 4s²",
-    "[Ne] 3d¹⁰ 4s²",
-    "[Ar] 3d¹⁰ 4s³",
-    "[Ar] 3d¹⁰"
-   ],
-   "answer": 0,
-   "why": "Write the previous noble gas in brackets, then the remaining electrons.",
-   "x": 1
-  },
-  {
-   "q": "The shortened (noble-gas core) configuration of bromine (Br) is:",
-   "options": [
-    "[Ne] 3d¹⁰ 4s² 4p⁵",
-    "[Ar] 3d¹⁰ 4s²",
-    "[Ar] 3d¹⁰ 4s² 4p⁶",
-    "[Ar] 3d¹⁰ 4s² 4p⁵"
-   ],
-   "answer": 3,
-   "why": "Write the previous noble gas in brackets, then the remaining electrons.",
-   "x": 1
+   "followUps": {}
   }
  ],
  "cards": [
@@ -7175,7 +5922,12 @@ SINA.lectures["chem1-configuration"] = {
    "url": "https://ptable.com/"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 1,
+  "target": 31,
+  "styleNote": "First-session exam: 'what is the electron configuration of' a transition metal, five options, one right; wrong options break the 4s-before-3d order, miscount electrons to a neighbour's total, or skip a subshell. Practice MCQs: Aufbau versus Pauli and Hund, filling order, configuration of iron, and an ion isoelectronic with argon. Tutorials 2 and 3 add configurations of Cl, Br, Sc, Cr, Se and ions F⁻ and Si²⁺, with unpaired electrons by Hund's rule."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["chem1-periodic"] = {
@@ -7189,23 +5941,23 @@ SINA.lectures["chem1-periodic"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>In 1800 only 31 elements were known; by 1865 about 63 more had been found, creating the need to classify them. Today <strong>118 elements</strong> are known, some man-made. The periodic table arranges them so that properties repeat at regular intervals, letting chemists predict an element's behaviour from its neighbours.</p>"
+   "title": "Why classify the elements",
+   "html": "<p>In 1800 only <strong>31 elements</strong> were known; about 63 more were found by 1865, which created the need to classify them. Today <strong>118 elements</strong> are known, some of them man-made. Grouping elements shows a fixed pattern in which properties change <strong>periodically</strong>, so a chemist can go to a group and read its properties, or <strong>predict the behaviour</strong> of an element in a reaction from the others in its group.</p>"
   },
   {
    "id": "s1",
    "title": "Metals, non-metals, metalloids",
-   "html": "<p><strong>Metals</strong>: solid at normal T and P (except <strong>mercury</strong>), shiny, <strong>malleable</strong> (can be rolled) and <strong>ductile</strong> (can be stretched), <strong>electron donors</strong>, good conductors of heat and electricity; they form <strong>cations</strong>, their oxides are <strong>basic</strong>, they react with acids. <strong>Non-metals</strong>: often gases or liquids, dull, neither malleable nor ductile, poor conductors. <strong>Metalloids</strong>: on the stepped line between the two; semiconductors whose electrical resistance <strong>decreases with temperature</strong>; brittle.</p>"
+   "html": "<p>The three classes are separated by the <strong>stepped line</strong> on the table.</p><div class='tw'><table class=''><thead><tr><th scope='col'></th><th scope='col'>Metals</th><th scope='col'>Non-metals</th><th scope='col'>Metalloids</th></tr></thead><tbody><tr><th scope='row'>State</th><td>Solid at normal T and P, except <strong>mercury</strong></td><td>Often gases or liquids</td><td>On the border of the stepped line</td></tr><tr><th scope='row'>Look and shape</th><td>Shiny, <strong>malleable</strong> (can be rolled), <strong>ductile</strong> (can be stretched without breaking)</td><td>Dull, difficult to shape, neither malleable nor ductile</td><td>Brittle, break easily</td></tr><tr><th scope='row'>Conduction</th><td>Good conductors of heat and electricity</td><td>Poor conductors; resistance insensitive to temperature</td><td>Semiconductors; resistance <strong>decreases</strong> with temperature</td></tr><tr><th scope='row'>Chemistry</th><td>Electron donors; <strong>cations</strong>; basic oxides</td><td>Poor conductors</td><td>Hard to class</td></tr></tbody></table></div><p>Slide 9 says metalloids lie between metals and rare gases; they lie between <strong>metals and non-metals</strong>.</p>"
   },
   {
    "id": "s2",
    "title": "Structure of the modern table",
-   "html": "<p>Elements are ordered by <strong>atomic number Z</strong> (no longer atomic mass), following <strong>Klechkowski's</strong> (Aufbau) rule, so an element's position reflects its electron configuration; the <strong>valence layer</strong> fixes chemical properties. <strong>7 rows (periods)</strong>, each filling a new shell (ns, (n−2)f, (n−1)d, np), and <strong>18 columns</strong>: elements with the same outer-layer configuration are in the same column (family) with similar properties: hence 'periodic'. <strong>Blocks</strong>: <strong>s</strong> (IA, IIA: ns¹⁻²; e.g. Na 3s¹), <strong>p</strong> (IIIA-VIIIA: ns² np¹⁻⁶; e.g. B 2p¹), <strong>d</strong> (IIIB-VIIIB, IB, IIB: ns² (n−1)d¹⁻¹⁰; e.g. Sc 4s² 3d¹), <strong>f</strong> (the 'balconies').</p>"
+   "html": "<p>The criterion is no longer atomic mass but the <strong>atomic number Z</strong>: elements are placed in ascending Z while respecting <strong>Klechkowski's rule</strong>, so the place of an element reflects its electron configuration. The <strong>valence layer</strong> fixes chemical properties, so elements with a similar valence layer behave alike.</p><p>The table has <strong>7 rows (periods)</strong> and <strong>18 columns</strong>. Each period is a value of n and fills a new layer in the order <strong>ns, (n−2)f, (n−1)d, np</strong>; for period 6 that is 6s, 4f, 5d, 6p. Elements with the same outer configuration share a column, a <strong>family</strong>; the table is <strong>periodic</strong> because similar properties return at regular intervals.</p><div class='tw'><table class=''><thead><tr><th scope='col'>Block</th><th scope='col'>Outer structure</th><th scope='col'>Example</th></tr></thead><tbody><tr><th scope='row'>s</th><td>ns¹ or ns² (columns IA, IIA)</td><td>Na, Z = 11: 1s² 2s² 2p⁶ 3s¹</td></tr><tr><th scope='row'>p</th><td>ns² npˣ, 1 to 6 (columns IIIA to VIIIA)</td><td>B, Z = 5: 1s² 2s² 2p¹</td></tr><tr><th scope='row'>d</th><td>ns² (n−1)dˣ, 1 to 10 (columns IIIB to VIIIB, IB, IIB)</td><td>Sc, Z = 21: 4s² 3d¹</td></tr><tr><th scope='row'>f</th><td>Filling of the f subshell (the balconies)</td><td>Lanthanides, actinides</td></tr></tbody></table></div><p>Columns IB and IIB (nd⁹, nd¹⁰) belong to the d block. Slides 18 to 25 label the p families III B to VIII B, the older convention.</p>"
   },
   {
    "id": "s3",
    "title": "Main families",
-   "html": "<p><strong>Alkali metals</strong> (IA, ns¹: Li, Na, K, Rb, Cs, Fr): monovalent, electropositive, form M⁺, very reactive, oxides (Na₂O) give strong bases (NaOH). <strong>Alkaline earths</strong> (IIA, ns²: Be, Mg, Ca, Sr, Ba, Ra): bivalent, form M²⁺, oxides (MgO, CaO) give strong bases. <strong>Boron family</strong> (ns² np¹), <strong>carbon family</strong> (ns² np²; excited state gives more unpaired electrons), <strong>nitrogen family</strong> (ns² np³; N and P essential to life). <strong>Chalcogens</strong> (ns² np⁴: O, S, Se, Te; Po radioactive): gain 2 electrons (O²⁻), usual oxidation state −2 (also +2, +4, +6). <strong>Halogens</strong> (ns² np⁵: F, Cl, Br, I, At): gain one electron, oxidation state −1, occur as ions or diatomic molecules (Cl₂, Br₂, I₂), form ionic bonds and strong acids with hydrogen (HF, HCl). <strong>Noble gases</strong> (ns² np⁶). <strong>Transition metals</strong> (ns² (n−1)dˣ): three series of 10 in periods 4-6, all metals, many oxidation states.</p>"
+   "html": "<div class='tw'><table class=''><thead><tr><th scope='col'>Family</th><th scope='col'>Outer configuration</th><th scope='col'>Key facts</th></tr></thead><tbody><tr><th scope='row'>Alkali metals, IA</th><td>ns¹: Li, Na, K, Rb, Cs, Fr</td><td>Monovalent, electropositive, give M⁺; very reactive; Na₂O gives NaOH, a strong base</td></tr><tr><th scope='row'>Alkaline earths, IIA</th><td>ns²: Be, Mg, Ca, Sr, Ba, Ra</td><td>Bivalent, give M²⁺; MgO, CaO; excited ns¹ np¹ has 2 single electrons; strong bases</td></tr><tr><th scope='row'>Boron family</th><td>ns² np¹</td><td>Column III</td></tr><tr><th scope='row'>Carbon family</th><td>ns² np²; excited ns¹ np³</td><td>Excited state has <strong>4</strong> single electrons</td></tr><tr><th scope='row'>Nitrogen family</th><td>ns² np³</td><td>N and P are essential to plant and animal life</td></tr><tr><th scope='row'>Chalcogens</th><td>ns² np⁴: O, S, Se, Te; Po is a radioactive metal</td><td>Gain 2 electrons (O²⁻, Te²⁻); usual oxidation state −2, also +2, +4, +6</td></tr><tr><th scope='row'>Halogens</th><td>ns² np⁵: F, Cl, Br, I, At</td><td>Gain 1 electron, usual state −1; ions or diatomic Cl₂, Br₂, I₂; ionic bonds</td></tr><tr><th scope='row'>Noble gases</th><td>ns² np⁶</td><td>Full outer layer</td></tr><tr><th scope='row'>Transition metals</th><td>ns² (n−1)dˣ, x = 1 to 10</td><td>Three series of 10 in periods 4, 5 and 6; all metals; many oxidation states</td></tr></tbody></table></div><p><strong>Transition table, period 4.</strong> The tile labelled s1 d5 in the n = 4 row is chromium, so chromium lies in period 4 (Z = 24, [Ar] 4s¹ 3d⁵ is beyond the slides). <strong>Manganese</strong> shows oxidation states +7, +6, +4, +3 and +2.</p><p><strong>Slide error.</strong> Slides 23 and 24 say 3 single electrons for ns¹ np³; the correct count is <strong>4</strong>, which is why carbon makes four bonds.</p><p><strong>Slide error.</strong> Slide 20 lists HF among strong acids; HF is <strong>weak</strong> in water.</p><p><strong>Electronegativity</strong> (beyond the slides): it rises from left to right along a period and falls down a group, so fluorine, at about 4.0, is the highest, ahead of oxygen, 3.5, and chlorine, 3.0.</p>"
   }
  ],
  "exam": [
@@ -7235,8 +5987,8 @@ SINA.lectures["chem1-periodic"] = {
       "s block: IA, IIA",
       "ns¹, ns²"
      ],
-     "lx": 120.0,
-     "ly": 68.0
+     "lx": 120,
+     "ly": 68
     },
     "d": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"215\" y=\"40\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -7244,8 +5996,8 @@ SINA.lectures["chem1-periodic"] = {
       "d block: transition",
       "ns² (n−1)dˣ"
      ],
-     "lx": 295.0,
-     "ly": 68.0
+     "lx": 295,
+     "ly": 68
     },
     "p": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"390\" y=\"40\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -7253,8 +6005,8 @@ SINA.lectures["chem1-periodic"] = {
       "p block: IIIA-VIIIA",
       "ns² npˣ"
      ],
-     "lx": 470.0,
-     "ly": 68.0
+     "lx": 470,
+     "ly": 68
     },
     "f": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"565\" y=\"40\" width=\"160\" height=\"60\" rx=\"10\"/>",
@@ -7262,8 +6014,8 @@ SINA.lectures["chem1-periodic"] = {
       "f block:",
       "lanthanides, actinides"
      ],
-     "lx": 645.0,
-     "ly": 68.0
+     "lx": 645,
+     "ly": 68
     },
     "per": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"120\" y=\"170\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -7271,8 +6023,8 @@ SINA.lectures["chem1-periodic"] = {
       "7 periods (rows):",
       "one value of n"
      ],
-     "lx": 230.0,
-     "ly": 198.0
+     "lx": 230,
+     "ly": 198
     },
     "grp": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"420\" y=\"170\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -7280,16 +6032,16 @@ SINA.lectures["chem1-periodic"] = {
       "18 columns: same",
       "outer layer = same family"
      ],
-     "lx": 530.0,
-     "ly": 198.0
+     "lx": 530,
+     "ly": 198
     }
    },
    "arrows": {
     "s": [
      {
       "t": [
-       40.0,
-       48.0
+       40,
+       48
       ],
       "d": [
        -70,
@@ -7301,8 +6053,8 @@ SINA.lectures["chem1-periodic"] = {
     "d": [
      {
       "t": [
-       215.0,
-       48.0
+       215,
+       48
       ],
       "d": [
        -70,
@@ -7314,8 +6066,8 @@ SINA.lectures["chem1-periodic"] = {
     "p": [
      {
       "t": [
-       390.0,
-       48.0
+       390,
+       48
       ],
       "d": [
        -70,
@@ -7327,8 +6079,8 @@ SINA.lectures["chem1-periodic"] = {
     "f": [
      {
       "t": [
-       565.0,
-       48.0
+       565,
+       48
       ],
       "d": [
        -70,
@@ -7340,8 +6092,8 @@ SINA.lectures["chem1-periodic"] = {
     "per": [
      {
       "t": [
-       120.0,
-       178.0
+       120,
+       178
       ],
       "d": [
        -70,
@@ -7353,8 +6105,8 @@ SINA.lectures["chem1-periodic"] = {
     "grp": [
      {
       "t": [
-       420.0,
-       178.0
+       420,
+       178
       ],
       "d": [
        -70,
@@ -7368,269 +6120,7 @@ SINA.lectures["chem1-periodic"] = {
  },
  "mcqs": [
   {
-   "q": "How many elements are known today?",
-   "options": [
-    "103",
-    "92",
-    "150",
-    "118"
-   ],
-   "answer": 3,
-   "why": "Some are man-made.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/04.jpg",
-     "lec": "The periodic table",
-     "n": 4
-    }
-   ]
-  },
-  {
-   "q": "Which metal is liquid at normal temperature?",
-   "options": [
-    "Copper",
-    "Iron",
-    "Mercury",
-    "Sodium"
-   ],
-   "answer": 2,
-   "why": "All other metals are solid.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/06.jpg",
-     "lec": "The periodic table",
-     "n": 6
-    }
-   ]
-  },
-  {
-   "q": "'Ductile' means a metal can be:",
-   "options": [
-    "Rolled into sheets",
-    "Magnetised",
-    "Melted easily",
-    "Stretched without breaking"
-   ],
-   "answer": 3,
-   "why": "Malleable = can be rolled or crushed.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/08.jpg",
-     "lec": "The periodic table",
-     "n": 8
-    }
-   ]
-  },
-  {
-   "q": "Metals form:",
-   "options": [
-    "Only covalent bonds",
-    "Anions and acidic oxides",
-    "Cations and basic oxides",
-    "Diatomic gases"
-   ],
-   "answer": 2,
-   "why": "They are electron donors.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/08.jpg",
-     "lec": "The periodic table",
-     "n": 8
-    }
-   ]
-  },
-  {
-   "q": "Metalloids are characterised by:",
-   "options": [
-    "Being semiconductors",
-    "Being malleable",
-    "Being gases",
-    "Resistance rising with temperature"
-   ],
-   "answer": 0,
-   "why": "Resistance falls with temperature.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/10.jpg",
-     "lec": "The periodic table",
-     "n": 10
-    }
-   ]
-  },
-  {
-   "q": "The modern periodic table orders elements by:",
-   "options": [
-    "Discovery date",
-    "Atomic number Z",
-    "Atomic mass",
-    "Density"
-   ],
-   "answer": 1,
-   "why": "Following Klechkowski's rule.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/12.jpg",
-     "lec": "The periodic table",
-     "n": 12
-    }
-   ]
-  },
-  {
-   "q": "How many periods and columns does the periodic table have?",
-   "options": [
-    "6 and 20",
-    "7 and 18",
-    "18 and 7",
-    "8 and 16"
-   ],
-   "answer": 1,
-   "why": "Periods = shells.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/13.jpg",
-     "lec": "The periodic table",
-     "n": 13
-    }
-   ]
-  },
-  {
-   "q": "Elements in the same column share:",
-   "options": [
-    "The same mass",
-    "The same Z",
-    "The same period",
-    "Outer configuration"
-   ],
-   "answer": 3,
-   "why": "Hence similar properties.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/12.jpg",
-     "lec": "The periodic table",
-     "n": 12
-    },
-    {
-     "src": "files/slides/chem1-periodic/13.jpg",
-     "lec": "The periodic table",
-     "n": 13
-    }
-   ]
-  },
-  {
-   "q": "Scandium (1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹) belongs to the:",
-   "options": [
-    "f block",
-    "d block",
-    "s block",
-    "p block"
-   ],
-   "answer": 1,
-   "why": "Outer ns² (n−1)d¹.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/17.jpg",
-     "lec": "The periodic table",
-     "n": 17
-    }
-   ]
-  },
-  {
-   "q": "Alkali metals have outer configuration:",
-   "options": [
-    "ns¹",
-    "ns² np⁵",
-    "ns²",
-    "ns² np⁶"
-   ],
-   "answer": 0,
-   "why": "Li, Na, K…",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/20.jpg",
-     "lec": "The periodic table",
-     "n": 20
-    }
-   ]
-  },
-  {
-   "q": "Alkali metal oxides react with water to give:",
-   "options": [
-    "Strong bases",
-    "Neutral salts",
-    "Noble gases",
-    "Strong acids"
-   ],
-   "answer": 0,
-   "why": "E.g. NaOH.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/20.jpg",
-     "lec": "The periodic table",
-     "n": 20
-    }
-   ]
-  },
-  {
-   "q": "Halogens usually have oxidation state:",
-   "options": [
-    "−2",
-    "+1",
-    "0",
-    "−1"
-   ],
-   "answer": 3,
-   "why": "They gain one electron.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/25.jpg",
-     "lec": "The periodic table",
-     "n": 25
-    }
-   ]
-  },
-  {
-   "q": "Chalcogens (O, S, Se) tend to:",
-   "options": [
-    "Lose 2 electrons",
-    "Share 5 electrons",
-    "Gain 1 electron",
-    "Gain 2 electrons"
-   ],
-   "answer": 3,
-   "why": "Oxidation state −2.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/24.jpg",
-     "lec": "The periodic table",
-     "n": 24
-    },
-    {
-     "src": "files/slides/chem1-periodic/25.jpg",
-     "lec": "The periodic table",
-     "n": 25
-    }
-   ]
-  },
-  {
-   "q": "Transition metals are known for:",
-   "options": [
-    "Many oxidation states",
-    "A single oxidation state",
-    "Being non-metals",
-    "ns¹ configuration only"
-   ],
-   "answer": 0,
-   "why": "Three series of 10.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-periodic/32.jpg",
-     "lec": "The periodic table",
-     "n": 32
-    }
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "Which block is highlighted by the arrow?",
    "target": "s",
    "options": [
     "f block",
@@ -7639,10 +6129,28 @@ SINA.lectures["chem1-periodic"] = {
     "p block"
    ],
    "answer": 1,
-   "why": "The arrow points to: s block. Alkali metals (ns¹: Li, Na, K…; monovalent, strong bases) and alkaline earths (ns²: Be, Mg, Ca…; bivalent)."
+   "why": "The arrow points to: s block. Alkali metals (ns¹: Li, Na, K…; monovalent, strong bases) and alkaline earths (ns²: Be, Mg, Ca…; bivalent).",
+   "notes": [
+    "The f block is the 'balconies' set below the table, filling f subshells.",
+    "",
+    "The d block is the transition metals, ns² with an n−1 d subshell filling.",
+    "The p block is columns IIIA to VIIIA, ns² np¹ to np⁶."
+   ],
+   "miss": [
+    "table-region",
+    null,
+    "table-region",
+    "table-region"
+   ],
+   "tags": [
+    "periodic table - layout"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Name the part of the table the arrow marks.",
    "target": "d",
    "options": [
     "Periods",
@@ -7651,10 +6159,28 @@ SINA.lectures["chem1-periodic"] = {
     "f block"
    ],
    "answer": 2,
-   "why": "The arrow points to: d block. Transition metals: three series of 10 elements in periods 4-6; many oxidation states."
+   "why": "The arrow points to: d block. Transition metals: three series of 10 elements in periods 4-6; many oxidation states.",
+   "notes": [
+    "Periods are the 7 rows; each fills a new shell n.",
+    "The s block is columns IA and IIA, outer configuration ns¹ or ns².",
+    "",
+    "The f block is the 'balconies' set below the table, filling f subshells."
+   ],
+   "miss": [
+    "table-region",
+    "table-region",
+    null,
+    "table-region"
+   ],
+   "tags": [
+    "periodic table - layout"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The arrow points to which region of the table?",
    "target": "p",
    "options": [
     "Periods",
@@ -7663,10 +6189,28 @@ SINA.lectures["chem1-periodic"] = {
     "f block"
    ],
    "answer": 2,
-   "why": "The arrow points to: p block. ns² npˣ: boron, carbon, nitrogen families, chalcogens (ns² np⁴), halogens (ns² np⁵), noble gases (ns² np⁶)."
+   "why": "The arrow points to: p block. ns² npˣ: boron, carbon, nitrogen families, chalcogens (ns² np⁴), halogens (ns² np⁵), noble gases (ns² np⁶).",
+   "notes": [
+    "Periods are the 7 rows; each fills a new shell n.",
+    "The d block is the transition metals, ns² with an n−1 d subshell filling.",
+    "",
+    "The f block is the 'balconies' set below the table, filling f subshells."
+   ],
+   "miss": [
+    "table-region",
+    "table-region",
+    null,
+    "table-region"
+   ],
+   "tags": [
+    "periodic table - layout"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "What does the arrowed region of the schematic represent?",
    "target": "f",
    "options": [
     "p block",
@@ -7675,10 +6219,28 @@ SINA.lectures["chem1-periodic"] = {
     "d block"
    ],
    "answer": 1,
-   "why": "The arrow points to: f block. The 'balconies' filling f subshells."
+   "why": "The arrow points to: f block. The 'balconies' filling f subshells.",
+   "notes": [
+    "The p block is columns IIIA to VIIIA, ns² np¹ to np⁶.",
+    "",
+    "Periods are the 7 rows; each fills a new shell n.",
+    "The d block is the transition metals, ns² with an n−1 d subshell filling."
+   ],
+   "miss": [
+    "table-region",
+    null,
+    "table-region",
+    "table-region"
+   ],
+   "tags": [
+    "periodic table - layout"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The arrow runs along which feature of the table?",
    "target": "per",
    "options": [
     "Periods",
@@ -7687,10 +6249,28 @@ SINA.lectures["chem1-periodic"] = {
     "f block"
    ],
    "answer": 0,
-   "why": "The arrow points to: Periods. Each row fills a new shell: ns, (n−2)f, (n−1)d, np."
+   "why": "The arrow points to: Periods. Each row fills a new shell: ns, (n−2)f, (n−1)d, np.",
+   "notes": [
+    "",
+    "Groups are the 18 columns; members share the same outer configuration.",
+    "The p block is columns IIIA to VIIIA, ns² np¹ to np⁶.",
+    "The f block is the 'balconies' set below the table, filling f subshells."
+   ],
+   "miss": [
+    null,
+    "table-region",
+    "table-region",
+    "table-region"
+   ],
+   "tags": [
+    "periodic table - layout"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Identify the feature labelled by the arrow.",
    "target": "grp",
    "options": [
     "s block",
@@ -7699,1273 +6279,1026 @@ SINA.lectures["chem1-periodic"] = {
     "p block"
    ],
    "answer": 2,
-   "why": "The arrow points to: Groups. Elements with the same outer-layer configuration share chemical properties."
-  },
-  {
-   "q": "In which period is hydrogen (H, Z = 1)?",
-   "options": [
-    "0",
-    "1",
-    "2",
-    "3"
+   "why": "The arrow points to: Groups. Elements with the same outer-layer configuration share chemical properties.",
+   "notes": [
+    "The s block is columns IA and IIA, outer configuration ns¹ or ns².",
+    "The f block is the 'balconies' set below the table, filling f subshells.",
+    "",
+    "The p block is columns IIIA to VIIIA, ns² np¹ to np⁶."
    ],
-   "answer": 1,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
+   "miss": [
+    "table-region",
+    "table-region",
+    null,
+    "table-region"
+   ],
+   "tags": [
+    "periodic table - layout"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "To which block does hydrogen (H, Z = 1) belong?",
+   "q": "To which period does Chromium belong?",
    "options": [
-    "s block",
-    "f block",
-    "p block",
-    "d block"
+    "Period 5",
+    "Period 2",
+    "Period 4",
+    "Period 1",
+    "Period 3"
+   ],
+   "answers": [
+    2
+   ],
+   "multi": true,
+   "why": "Chromium sits in the n = 4 row of the transition-metal table, on the tile labelled s1 with d5, so it lies in period 4 and in the first transition series. Its configuration, Z = 24 and [Ar] 4s¹ 3d⁵, is beyond the slides.",
+   "notes": [
+    "Period 5 fills 5s, 4d and 5p; its transition series runs from yttrium to cadmium.",
+    "Period 2 fills 2s and 2p, from lithium to neon.",
+    "",
+    "Period 1 holds only hydrogen and helium, filling 1s.",
+    "Period 3 fills 3s and 3p, from sodium to argon; 3d fills only in period 4, after 4s."
+   ],
+   "miss": [
+    "period-count",
+    "period-count",
+    null,
+    "period-count",
+    "period-from-3d"
+   ],
+   "tags": [
+    "chromium - period",
+    "period - highest shell n"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/32.jpg",
+     "lec": "The periodic table",
+     "n": 32
+    }
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-chem-correction",
+    "label": "General chemistry exam, first session"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Which element is classified as a halogen?",
+   "options": [
+    "Sodium, Na",
+    "Neon, Ne",
+    "Calcium, Ca",
+    "Bromine, Br"
+   ],
+   "answer": 3,
+   "why": "Halogens are the ns² np⁵ column: F, Cl, Br, I and At. Bromine, 4s² 4p⁵, is the halogen of period 4; it gains one electron to give Br⁻.",
+   "notes": [
+    "Sodium is an alkali metal, outer configuration 3s¹.",
+    "Neon is a noble gas with a full 2s² 2p⁶ shell.",
+    "Calcium is an alkaline earth metal, outer configuration 4s².",
+    ""
+   ],
+   "miss": [
+    "family-swap",
+    "family-swap",
+    "family-swap",
+    null
+   ],
+   "tags": [
+    "halogens - members"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/25.jpg",
+     "lec": "The periodic table",
+     "n": 25
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Elements in the same group of the periodic table have similar properties because they have the same:",
+   "options": [
+    "Number of valence electrons",
+    "Number of neutrons",
+    "Atomic mass",
+    "Number of electron shells"
    ],
    "answer": 0,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
+   "why": "Elements with the same number of electrons on their outer layer sit in the same column and form one family; the valence layer fixes chemical properties.",
+   "notes": [
+    "",
+    "Neutron number rises down a group and even differs between isotopes of one element.",
+    "Atomic mass rises down a group, from one element to the next.",
+    "The number of shells is shared along a period and rises by one down each group."
+   ],
+   "miss": [
+    null,
+    "group-by-neutrons",
+    "group-by-mass",
+    "group-vs-period"
+   ],
+   "tags": [
+    "group - same valence layer"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/12.jpg",
+     "lec": "The periodic table",
+     "n": 12
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice"
+   },
+   "followUps": {}
   },
   {
-   "q": "In which period is lithium (Li, Z = 3)?",
+   "q": "Which of these elements is a transition metal?",
    "options": [
-    "2",
-    "1",
-    "3",
-    "4"
+    "Aluminum, Al",
+    "Zinc, Zn",
+    "Silicon, Si",
+    "Potassium, K"
+   ],
+   "answer": 1,
+   "why": "Transition metals have the outer layer ns² (n−1)dˣ with x from 1 to 10. Zinc, Z = 30, is 4s² 3d¹⁰: column IIB of the d block, the last of the period-4 series.",
+   "notes": [
+    "Aluminium, 3s² 3p¹, is in the p block, boron family.",
+    "",
+    "Silicon, 3s² 3p², is in the p block, carbon family.",
+    "Potassium, 4s¹, is an alkali metal in the s block."
+   ],
+   "miss": [
+    "p-block-as-transition",
+    null,
+    "p-block-as-transition",
+    "s-block-as-transition"
+   ],
+   "tags": [
+    "transition metals - members"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/32.jpg",
+     "lec": "The periodic table",
+     "n": 32
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "In the modern periodic table, the elements are arranged in order of increasing:",
+   "options": [
+    "Number of neutrons",
+    "Mass number",
+    "Atomic mass",
+    "Atomic number"
+   ],
+   "answer": 3,
+   "why": "The criterion is no longer the atomic mass but the atomic number Z, the number of protons; elements are placed in ascending Z while respecting Klechkowski's rule, so position reflects electron configuration.",
+   "notes": [
+    "Neutron number differs between isotopes of one element, so it cannot place an element.",
+    "Mass number A = Z + N differs between isotopes of one element.",
+    "Atomic mass was the older criterion; the modern table uses Z.",
+    ""
+   ],
+   "miss": [
+    "order-by-neutrons",
+    "order-by-mass",
+    "order-by-mass",
+    null
+   ],
+   "tags": [
+    "periodic table - ordering criterion"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/12.jpg",
+     "lec": "The periodic table",
+     "n": 12
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Which of the following is a property of most metals?",
+   "options": [
+    "Dull appearance",
+    "Brittle",
+    "Malleable",
+    "Poor conductor of electricity"
+   ],
+   "answer": 2,
+   "why": "Metals are shiny, malleable, ductile and good conductors of heat and electricity. Brittleness belongs to metalloids, dullness and poor conduction to non-metals.",
+   "notes": [
+    "Metals have a metallic shine; a dull appearance marks non-metals.",
+    "Brittle describes metalloids, which break easily.",
+    "",
+    "Metals are good conductors of heat and electricity."
+   ],
+   "miss": [
+    "metal-vs-nonmetal",
+    "metal-vs-metalloid",
+    null,
+    "metal-vs-nonmetal"
+   ],
+   "tags": [
+    "metals - properties"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/08.jpg",
+     "lec": "The periodic table",
+     "n": 8
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Which of the following elements has the highest electronegativity?",
+   "options": [
+    "Fluorine, F",
+    "Oxygen, O",
+    "Chlorine, Cl",
+    "Carbon, C"
    ],
    "answer": 0,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does lithium (Li, Z = 3) belong?",
-   "options": [
-    "d block",
-    "f block",
-    "p block",
-    "s block"
-   ],
-   "answer": 3,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is beryllium (Be, Z = 4)?",
-   "options": [
-    "4",
-    "3",
-    "2",
-    "1"
-   ],
-   "answer": 2,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does beryllium (Be, Z = 4) belong?",
-   "options": [
-    "f block",
-    "d block",
-    "s block",
-    "p block"
-   ],
-   "answer": 2,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is boron (B, Z = 5)?",
-   "options": [
-    "4",
-    "3",
-    "2",
-    "1"
-   ],
-   "answer": 2,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does boron (B, Z = 5) belong?",
-   "options": [
-    "f block",
-    "p block",
-    "d block",
-    "s block"
-   ],
-   "answer": 1,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is carbon (C, Z = 6)?",
-   "options": [
-    "3",
-    "2",
-    "4",
-    "1"
-   ],
-   "answer": 1,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does carbon (C, Z = 6) belong?",
-   "options": [
-    "d block",
-    "f block",
-    "p block",
-    "s block"
-   ],
-   "answer": 2,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is nitrogen (N, Z = 7)?",
-   "options": [
-    "3",
-    "2",
-    "1",
-    "4"
-   ],
-   "answer": 1,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does nitrogen (N, Z = 7) belong?",
-   "options": [
-    "d block",
-    "f block",
-    "p block",
-    "s block"
-   ],
-   "answer": 2,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is oxygen (O, Z = 8)?",
-   "options": [
-    "4",
-    "2",
-    "3",
-    "1"
-   ],
-   "answer": 1,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does oxygen (O, Z = 8) belong?",
-   "options": [
-    "d block",
-    "s block",
-    "f block",
-    "p block"
-   ],
-   "answer": 3,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is fluorine (F, Z = 9)?",
-   "options": [
-    "3",
-    "2",
-    "4",
-    "1"
-   ],
-   "answer": 1,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does fluorine (F, Z = 9) belong?",
-   "options": [
-    "s block",
-    "d block",
-    "f block",
-    "p block"
-   ],
-   "answer": 3,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is neon (Ne, Z = 10)?",
-   "options": [
-    "4",
-    "3",
-    "2",
-    "1"
-   ],
-   "answer": 2,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does neon (Ne, Z = 10) belong?",
-   "options": [
-    "d block",
-    "s block",
-    "f block",
-    "p block"
-   ],
-   "answer": 3,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is sodium (Na, Z = 11)?",
-   "options": [
-    "4",
-    "5",
-    "2",
-    "3"
-   ],
-   "answer": 3,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does sodium (Na, Z = 11) belong?",
-   "options": [
-    "f block",
-    "p block",
-    "d block",
-    "s block"
-   ],
-   "answer": 3,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is magnesium (Mg, Z = 12)?",
-   "options": [
-    "3",
-    "4",
-    "2",
-    "5"
-   ],
-   "answer": 0,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does magnesium (Mg, Z = 12) belong?",
-   "options": [
-    "s block",
-    "d block",
-    "f block",
-    "p block"
-   ],
-   "answer": 0,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is aluminium (Al, Z = 13)?",
-   "options": [
-    "2",
-    "5",
-    "3",
-    "4"
-   ],
-   "answer": 2,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does aluminium (Al, Z = 13) belong?",
-   "options": [
-    "d block",
-    "p block",
-    "s block",
-    "f block"
-   ],
-   "answer": 1,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is silicon (Si, Z = 14)?",
-   "options": [
-    "5",
-    "3",
-    "4",
-    "2"
-   ],
-   "answer": 1,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does silicon (Si, Z = 14) belong?",
-   "options": [
-    "f block",
-    "d block",
-    "s block",
-    "p block"
-   ],
-   "answer": 3,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is phosphorus (P, Z = 15)?",
-   "options": [
-    "2",
-    "5",
-    "3",
-    "4"
-   ],
-   "answer": 2,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does phosphorus (P, Z = 15) belong?",
-   "options": [
-    "p block",
-    "f block",
-    "d block",
-    "s block"
-   ],
-   "answer": 0,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is sulphur (S, Z = 16)?",
-   "options": [
-    "3",
-    "4",
-    "2",
-    "5"
-   ],
-   "answer": 0,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does sulphur (S, Z = 16) belong?",
-   "options": [
-    "f block",
-    "p block",
-    "s block",
-    "d block"
-   ],
-   "answer": 1,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is chlorine (Cl, Z = 17)?",
-   "options": [
-    "3",
-    "4",
-    "5",
-    "2"
-   ],
-   "answer": 0,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does chlorine (Cl, Z = 17) belong?",
-   "options": [
-    "p block",
-    "s block",
-    "f block",
-    "d block"
-   ],
-   "answer": 0,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is argon (Ar, Z = 18)?",
-   "options": [
-    "2",
-    "3",
-    "4",
-    "5"
-   ],
-   "answer": 1,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does argon (Ar, Z = 18) belong?",
-   "options": [
-    "s block",
-    "p block",
-    "f block",
-    "d block"
-   ],
-   "answer": 1,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is potassium (K, Z = 19)?",
-   "options": [
-    "4",
-    "3",
-    "5",
-    "6"
-   ],
-   "answer": 0,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does potassium (K, Z = 19) belong?",
-   "options": [
-    "p block",
-    "d block",
-    "f block",
-    "s block"
-   ],
-   "answer": 3,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is calcium (Ca, Z = 20)?",
-   "options": [
-    "5",
-    "6",
-    "3",
-    "4"
-   ],
-   "answer": 3,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does calcium (Ca, Z = 20) belong?",
-   "options": [
-    "s block",
-    "p block",
-    "d block",
-    "f block"
-   ],
-   "answer": 0,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is scandium (Sc, Z = 21)?",
-   "options": [
-    "3",
-    "6",
-    "5",
-    "4"
-   ],
-   "answer": 3,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does scandium (Sc, Z = 21) belong?",
-   "options": [
-    "p block",
-    "f block",
-    "s block",
-    "d block"
-   ],
-   "answer": 3,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is chromium (Cr, Z = 24)?",
-   "options": [
-    "3",
-    "6",
-    "4",
-    "5"
-   ],
-   "answer": 2,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does chromium (Cr, Z = 24) belong?",
-   "options": [
-    "s block",
-    "f block",
-    "p block",
-    "d block"
-   ],
-   "answer": 3,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is iron (Fe, Z = 26)?",
-   "options": [
-    "3",
-    "5",
-    "6",
-    "4"
-   ],
-   "answer": 3,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does iron (Fe, Z = 26) belong?",
-   "options": [
-    "p block",
-    "s block",
-    "d block",
-    "f block"
-   ],
-   "answer": 2,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is copper (Cu, Z = 29)?",
-   "options": [
-    "6",
-    "5",
-    "3",
-    "4"
-   ],
-   "answer": 3,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does copper (Cu, Z = 29) belong?",
-   "options": [
-    "f block",
-    "p block",
-    "d block",
-    "s block"
-   ],
-   "answer": 2,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is zinc (Zn, Z = 30)?",
-   "options": [
-    "5",
-    "6",
-    "4",
-    "3"
-   ],
-   "answer": 2,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does zinc (Zn, Z = 30) belong?",
-   "options": [
-    "p block",
-    "d block",
-    "s block",
-    "f block"
-   ],
-   "answer": 1,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is gallium (Ga, Z = 31)?",
-   "options": [
-    "5",
-    "4",
-    "6",
-    "3"
-   ],
-   "answer": 1,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does gallium (Ga, Z = 31) belong?",
-   "options": [
-    "d block",
-    "s block",
-    "p block",
-    "f block"
-   ],
-   "answer": 2,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is bromine (Br, Z = 35)?",
-   "options": [
-    "3",
-    "5",
-    "4",
-    "6"
-   ],
-   "answer": 2,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does bromine (Br, Z = 35) belong?",
-   "options": [
-    "s block",
-    "p block",
-    "d block",
-    "f block"
-   ],
-   "answer": 1,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "In which period is krypton (Kr, Z = 36)?",
-   "options": [
-    "5",
-    "4",
-    "6",
-    "3"
-   ],
-   "answer": 1,
-   "why": "The period is the highest shell n being filled.",
-   "x": 1
-  },
-  {
-   "q": "To which block does krypton (Kr, Z = 36) belong?",
-   "options": [
-    "s block",
-    "f block",
-    "p block",
-    "d block"
-   ],
-   "answer": 2,
-   "why": "The block is the subshell receiving the last electron.",
-   "x": 1
-  },
-  {
-   "q": "Li belongs to the family of:",
-   "options": [
-    "Noble gases",
-    "Alkali metals",
-    "Alkaline earth metals",
-    "Halogens"
-   ],
-   "answer": 1,
+   "why": "Electronegativity rises from left to right along a period and falls down a group, so fluorine, at the top right of the table, has the highest value, about 4.0. Oxygen is about 3.5 and chlorine about 3.0. This trend is background knowledge, not taught in these slides.",
    "notes": [
-    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Li is not one.",
-    "Correct: Li is in period 2, group 1: 2s¹.",
-    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Li is not one.",
-    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Li is not one."
+    "",
+    "Oxygen, 3.5, lies one place left of fluorine in period 2.",
+    "Chlorine, 3.0, lies below fluorine; electronegativity falls down a group.",
+    "Carbon lies left of oxygen and fluorine in period 2; electronegativity rises from left to right."
    ],
-   "why": "Li is in period 2, group 1: 2s¹, so it belongs to the alkali metals.",
-   "x": 1
+   "miss": [
+    null,
+    "en-trend-period",
+    "en-trend-group",
+    "en-trend-period"
+   ],
+   "tags": [
+    "electronegativity - highest"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/25.jpg",
+     "lec": "The periodic table",
+     "n": 25
+    },
+    {
+     "src": "files/slides/chem1-periodic/24.jpg",
+     "lec": "The periodic table",
+     "n": 24
+    }
+   ],
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
   },
   {
-   "q": "Na belongs to the family of:",
-   "options": [
-    "Halogens",
-    "Alkali metals",
-    "Noble gases",
-    "Alkaline earth metals"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Na is not one.",
-    "Correct: Na is in period 3, group 1: 3s¹.",
-    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Na is not one.",
-    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Na is not one."
-   ],
-   "why": "Na is in period 3, group 1: 3s¹, so it belongs to the alkali metals.",
-   "x": 1
-  },
-  {
-   "q": "K belongs to the family of:",
-   "options": [
-    "Alkaline earth metals",
-    "Alkali metals",
-    "Halogens",
-    "Noble gases"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; K is not one.",
-    "Correct: K is in period 4, group 1: 4s¹.",
-    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; K is not one.",
-    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; K is not one."
-   ],
-   "why": "K is in period 4, group 1: 4s¹, so it belongs to the alkali metals.",
-   "x": 1
-  },
-  {
-   "q": "Be belongs to the family of:",
-   "options": [
-    "Halogens",
-    "Alkaline earth metals",
-    "Noble gases",
-    "Alkali metals"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Be is not one.",
-    "Correct: Be is in period 2, group 2: 2s².",
-    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Be is not one.",
-    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Be is not one."
-   ],
-   "why": "Be is in period 2, group 2: 2s², so it belongs to the alkaline earth metals.",
-   "x": 1
-  },
-  {
-   "q": "Mg belongs to the family of:",
-   "options": [
-    "Alkaline earth metals",
-    "Alkali metals",
-    "Noble gases",
-    "Halogens"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: Mg is in period 3, group 2: 3s².",
-    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Mg is not one.",
-    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Mg is not one.",
-    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Mg is not one."
-   ],
-   "why": "Mg is in period 3, group 2: 3s², so it belongs to the alkaline earth metals.",
-   "x": 1
-  },
-  {
-   "q": "Ca belongs to the family of:",
-   "options": [
-    "Alkali metals",
-    "Noble gases",
-    "Halogens",
-    "Alkaline earth metals"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Ca is not one.",
-    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Ca is not one.",
-    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Ca is not one.",
-    "Correct: Ca is in period 4, group 2: 4s²."
-   ],
-   "why": "Ca is in period 4, group 2: 4s², so it belongs to the alkaline earth metals.",
-   "x": 1
-  },
-  {
-   "q": "F belongs to the family of:",
-   "options": [
-    "Alkali metals",
-    "Noble gases",
-    "Halogens",
-    "Alkaline earth metals"
-   ],
-   "answer": 2,
-   "notes": [
-    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; F is not one.",
-    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; F is not one.",
-    "Correct: F is in period 2, group 17: 2s² 2p⁵.",
-    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; F is not one."
-   ],
-   "why": "F is in period 2, group 17: 2s² 2p⁵, so it belongs to the halogens.",
-   "x": 1
-  },
-  {
-   "q": "Cl belongs to the family of:",
-   "options": [
-    "Noble gases",
-    "Halogens",
-    "Alkaline earth metals",
-    "Alkali metals"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Cl is not one.",
-    "Correct: Cl is in period 3, group 17: 3s² 3p⁵.",
-    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Cl is not one.",
-    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Cl is not one."
-   ],
-   "why": "Cl is in period 3, group 17: 3s² 3p⁵, so it belongs to the halogens.",
-   "x": 1
-  },
-  {
-   "q": "Br belongs to the family of:",
-   "options": [
-    "Alkaline earth metals",
-    "Alkali metals",
-    "Noble gases",
-    "Halogens"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Br is not one.",
-    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Br is not one.",
-    "Wrong: Noble gases: group 18, full ns² np⁶ shell, almost inert; Br is not one.",
-    "Correct: Br is in period 4, group 17: 4s² 4p⁵."
-   ],
-   "why": "Br is in period 4, group 17: 4s² 4p⁵, so it belongs to the halogens.",
-   "x": 1
-  },
-  {
-   "q": "Ne belongs to the family of:",
-   "options": [
-    "Alkaline earth metals",
-    "Alkali metals",
-    "Halogens",
-    "Noble gases"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Ne is not one.",
-    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Ne is not one.",
-    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Ne is not one.",
-    "Correct: Ne is in period 2, group 18: 2s² 2p⁶."
-   ],
-   "why": "Ne is in period 2, group 18: 2s² 2p⁶, so it belongs to the noble gases.",
-   "x": 1
-  },
-  {
-   "q": "Ar belongs to the family of:",
-   "options": [
-    "Alkaline earth metals",
-    "Alkali metals",
-    "Halogens",
-    "Noble gases"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Ar is not one.",
-    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Ar is not one.",
-    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Ar is not one.",
-    "Correct: Ar is in period 3, group 18: 3s² 3p⁶."
-   ],
-   "why": "Ar is in period 3, group 18: 3s² 3p⁶, so it belongs to the noble gases.",
-   "x": 1
-  },
-  {
-   "q": "Kr belongs to the family of:",
-   "options": [
-    "Alkaline earth metals",
-    "Alkali metals",
-    "Halogens",
-    "Noble gases"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Alkaline earth metals: group 2, ns², form M²⁺; Kr is not one.",
-    "Wrong: Alkali metals: group 1, one outer electron ns¹, form M⁺; Kr is not one.",
-    "Wrong: Halogens: group 17, ns² np⁵, gain an electron to form X⁻; Kr is not one.",
-    "Correct: Kr is in period 4, group 18: 4s² 4p⁶."
-   ],
-   "why": "Kr is in period 4, group 18: 4s² 4p⁶, so it belongs to the noble gases.",
-   "x": 1
-  },
-  {
-   "q": "How many elements are known today?",
+   "q": "How many chemical elements are known today?",
    "options": [
     "31",
-    "63",
     "118",
-    "92"
+    "94",
+    "63"
    ],
-   "answer": 2,
-   "why": "Some are man-made.",
-   "x": 1
+   "answer": 1,
+   "why": "In 1800 only 31 elements were known, and about 63 more were found by 1865. Today 118 elements are known, some of them man-made.",
+   "notes": [
+    "31 is the number known in 1800.",
+    "",
+    "94 adds the 1800 and 1865 figures; many more have been found or made since.",
+    "About 63 is the number discovered after 1800, by 1865."
+   ],
+   "miss": [
+    "element-count",
+    null,
+    "element-count",
+    "element-count"
+   ],
+   "tags": [
+    "periodic table - number of elements"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/04.jpg",
+     "lec": "The periodic table",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Metals:",
+   "options": [
+    "Act as electron acceptors",
+    "Are all solid at normal temperature and pressure",
+    "Give cations",
+    "Have basic oxides"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Metals are electron donors: they give cations, their oxides are basic and they react with acids. They are solid at normal temperature and pressure except mercury.",
+   "notes": [
+    "Metals are electron donors: they lose electrons to form cations.",
+    "Mercury is a liquid metal at normal temperature and pressure.",
+    "",
+    ""
+   ],
+   "miss": [
+    "metal-donor",
+    "mercury-exception",
+    null,
+    null
+   ],
+   "tags": [
+    "metals - properties",
+    "metals - cations and oxides"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/06.jpg",
+     "lec": "The periodic table",
+     "n": 6
+    },
+    {
+     "src": "files/slides/chem1-periodic/08.jpg",
+     "lec": "The periodic table",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A ductile metal is one that:",
+   "options": [
+    "Can be crushed into thin sheets by rolling",
+    "Breaks easily under a blow",
+    "Conducts heat better than electricity",
+    "Withstands stretching without breaking"
+   ],
+   "answer": 3,
+   "why": "Ductile means able to withstand stretching without breaking; malleable means able to be crushed or rolled. Metals are both.",
+   "notes": [
+    "Being crushed or rolled into sheets is malleability.",
+    "Breaking easily is brittleness, a property of metalloids.",
+    "Metals conduct both heat and electricity well; ductility is about shape.",
+    ""
+   ],
+   "miss": [
+    "ductile-vs-malleable",
+    "ductile-vs-brittle",
+    "ductile-definition",
+    null
+   ],
+   "tags": [
+    "metals - ductile"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/08.jpg",
+     "lec": "The periodic table",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Metalloids:",
+   "options": [
+    "Are malleable and ductile",
+    "Lie along the stepped line between metals and non-metals",
+    "Are semiconductors",
+    "Have an electrical resistance that rises with temperature"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Metalloids sit on the stepped border between metals and non-metals and are hard to classify. They are semiconductors whose electrical resistance decreases as temperature rises, and they are brittle.",
+   "notes": [
+    "Metalloids are brittle: they break easily.",
+    "",
+    "",
+    "Their electrical resistance decreases as temperature rises."
+   ],
+   "miss": [
+    "metalloid-brittle",
+    null,
+    null,
+    "metalloid-resistance"
+   ],
+   "tags": [
+    "metalloids - properties"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/10.jpg",
+     "lec": "The periodic table",
+     "n": 10
+    }
+   ],
+   "followUps": {}
   },
   {
    "q": "The modern periodic table has:",
    "options": [
-    "18 periods and 7 columns",
     "7 periods and 18 columns",
-    "10 periods and 10 columns",
-    "8 periods and 7 columns"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: Periods are the 7 rows; the 18 are columns.",
-    "Correct: The modern periodic table has 7 periods (rows) and 18 columns (groups).",
-    "Wrong: The table is not square.",
-    "Wrong: There are 18 columns, not 7."
-   ],
-   "why": "The modern periodic table has 7 periods (rows) and 18 columns (groups).",
-   "x": 1
-  },
-  {
-   "q": "Which metal is liquid at normal temperature and pressure?",
-   "options": [
-    "Sodium",
-    "Iron",
-    "Copper",
-    "Mercury"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Sodium is a soft solid.",
-    "Wrong: Iron is solid.",
-    "Wrong: Copper is solid.",
-    "Correct: Mercury is liquid at room temperature."
-   ],
-   "why": "Mercury is the only metal that is liquid at normal temperature and pressure.",
-   "x": 1
-  },
-  {
-   "q": "Metals typically:",
-   "options": [
-    "Have acidic oxides",
-    "Are poor conductors",
-    "Form anions",
-    "Form cations and have basic oxides"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Acidic oxides are typical of non-metals.",
-    "Wrong: Metals are good conductors of heat and electricity.",
-    "Wrong: Anions are formed by non-metals.",
-    "Correct: Metals form cations and basic oxides."
-   ],
-   "why": "Metals lose electrons to form cations, and their oxides are basic.",
-   "x": 1
-  },
-  {
-   "q": "Metalloids are:",
-   "options": [
-    "Semiconductors whose resistance decreases with temperature",
-    "Gases",
-    "Perfect conductors",
-    "Always liquid"
+    "18 periods and 7 columns",
+    "7 periods and 8 columns",
+    "8 periods and 18 columns"
    ],
    "answer": 0,
-   "why": "On the stepped line between metals and non-metals.",
-   "x": 1
-  },
-  {
-   "q": "Malleable means a metal can be:",
-   "options": [
-    "Melted easily",
-    "Dissolved in water",
-    "Rolled into sheets",
-    "Stretched into wires"
-   ],
-   "answer": 2,
-   "why": "Ductile = stretched into wires.",
-   "x": 1
-  },
-  {
-   "q": "Elements of the same column have:",
-   "options": [
-    "The same Z",
-    "The same number of shells",
-    "The same outer-shell configuration",
-    "The same mass"
-   ],
-   "answer": 2,
+   "why": "The table has 7 rows, the periods, one per shell n, and 18 columns, the groups.",
    "notes": [
-    "Wrong: Each element has its own Z.",
-    "Wrong: The number of shells is shared along a period, a row.",
-    "Correct: Same column, same outer configuration.",
-    "Wrong: Mass rises down a column."
+    "",
+    "Periods are the 7 rows and the 18 are columns.",
+    "There are 18 columns, not 8.",
+    "There are 7 periods, one for each shell from n = 1 to 7."
    ],
-   "why": "A column (group) shares the same outer-shell configuration, hence similar chemistry.",
-   "x": 1
+   "miss": [
+    null,
+    "rows-columns-swap",
+    "column-count",
+    "period-count"
+   ],
+   "tags": [
+    "periodic table - rows and columns"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/13.jpg",
+     "lec": "The periodic table",
+     "n": 13
+    }
+   ],
+   "followUps": {}
   },
   {
-   "q": "Alkali metal oxides such as Na₂O give:",
+   "q": "Each period of the table corresponds to:",
    "options": [
-    "Noble gases",
-    "Strong bases",
-    "Strong acids",
-    "Neutral salts only"
+    "A fixed number of valence electrons",
+    "A family of elements with the same outer configuration",
+    "The filling of a new electron shell, one value of n",
+    "The filling of a single type of subshell"
+   ],
+   "answer": 2,
+   "why": "At each row, one value of n, a new electronic layer is filled; elements with the same outer configuration lie in a column, not a row.",
+   "notes": [
+    "Valence electrons rise from one across a period; a column shares the same number.",
+    "A family with the same outer configuration is a column.",
+    "",
+    "A period mixes subshells: ns, then n−2 f, n−1 d and np."
+   ],
+   "miss": [
+    "period-vs-group",
+    "period-vs-group",
+    null,
+    "period-vs-block"
+   ],
+   "tags": [
+    "period - one shell n"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Along period 6, the subshells fill in the order:",
+   "options": [
+    "6s, 5d, 4f, 6p",
+    "6s, 4f, 5d, 6p",
+    "6s, 6p, 5d, 4f",
+    "4f, 5d, 6s, 6p"
    ],
    "answer": 1,
+   "why": "For a value of n the row fills ns, then (n−2)f, then (n−1)d, then np. For n = 6: 6s, the 4f balcony, 5d and 6p, following Klechkowski's rule.",
    "notes": [
-    "Wrong: Oxides do not produce noble gases.",
-    "Correct: Na₂O dissolves to give NaOH, a strong base.",
-    "Wrong: Strong acids come from non-metal oxides.",
-    "Wrong: The solution is strongly basic."
+    "4f fills before 5d: the f subshell is n−2, the d subshell n−1.",
+    "",
+    "6p is filled last in the period, after 4f and 5d.",
+    "6s opens period 6, before the inner f and d subshells."
    ],
-   "why": "Alkali metal oxides react with water to give strong bases: Na₂O + H₂O → 2 NaOH.",
-   "x": 1
+   "miss": [
+    "f-d-order",
+    null,
+    "np-last",
+    "ns-first"
+   ],
+   "tags": [
+    "period - filling order"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Alkaline earth metals are:",
+   "q": "The table is called periodic because:",
    "options": [
-    "Non-metals",
-    "Bivalent and form M²⁺",
-    "Halogens",
-    "Monovalent"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: They are metals.",
-    "Correct: Two outer electrons lost: M²⁺.",
-    "Wrong: Halogens are group 17.",
-    "Wrong: Monovalent M⁺ is the alkali metals."
-   ],
-   "why": "Alkaline earth metals have ns² outer electrons and lose both: bivalent, M²⁺.",
-   "x": 1
-  },
-  {
-   "q": "Halogens tend to:",
-   "options": [
-    "Be inert",
-    "Lose two electrons",
-    "Gain an electron to form X⁻",
-    "Form M²⁺"
-   ],
-   "answer": 2,
-   "notes": [
-    "Wrong: Inert describes the noble gases.",
-    "Wrong: Halogens gain electrons.",
-    "Correct: Gaining one electron completes the octet: X⁻.",
-    "Wrong: M²⁺ is the alkaline earth metals."
-   ],
-   "why": "Halogens (ns² np⁵) are one electron short of the octet and gain it to form X⁻.",
-   "x": 1
-  },
-  {
-   "q": "Noble gases have the outer configuration:",
-   "options": [
-    "ns¹",
-    "ns²",
-    "ns² np⁶",
-    "ns² np⁵"
-   ],
-   "answer": 2,
-   "notes": [
-    "Wrong: ns¹ is the alkali metals.",
-    "Wrong: ns² is the alkaline earth metals.",
-    "Correct: Noble gases have a full outer shell ns² np⁶ (helium: 1s²), which makes them almost inert.",
-    "Wrong: ns² np⁵ is the halogens."
-   ],
-   "why": "Noble gases have a full outer shell ns² np⁶ (helium: 1s²), which makes them almost inert.",
-   "x": 1
-  },
-  {
-   "q": "Elements are ordered in the modern table by:",
-   "options": [
-    "Density",
-    "Atomic mass",
-    "Discovery date",
-    "Atomic number Z"
+    "Atomic mass rises regularly along each row",
+    "Elements follow their order of discovery",
+    "Each period holds exactly eighteen elements in a row",
+    "Similar properties recur at regular intervals"
    ],
    "answer": 3,
+   "why": "Elements with the same properties return at regular intervals, in the same column; that recurrence gives the table its name.",
    "notes": [
-    "Wrong: Density is not the ordering rule.",
-    "Wrong: Mendeleev used atomic mass; the modern table uses Z.",
-    "Wrong: Discovery date plays no part.",
-    "Correct: Elements follow increasing Z."
+    "Ordering is by Z, not atomic mass, and the name refers to recurring properties.",
+    "Elements are ordered by atomic number Z, not by date of discovery.",
+    "Periods differ in length: period 1 has two elements, periods 2 and 3 have eight.",
+    ""
    ],
-   "why": "The modern table orders elements by atomic number Z, the number of protons.",
-   "x": 1
+   "miss": [
+    "order-by-mass",
+    "order-by-discovery",
+    "period-length",
+    null
+   ],
+   "tags": [
+    "periodic table - periodicity"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "The d block elements are also called:",
+   "q": "Phosphorus, Z = 15, has the outer configuration 3s² 3p³. It belongs to:",
    "options": [
-    "Halogens",
-    "Transition metals",
-    "Alkali metals",
-    "Noble gases"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: Halogens are group 17, in the p block.",
-    "Correct: The d block is the transition metals.",
-    "Wrong: Alkali metals are group 1, in the s block.",
-    "Wrong: Noble gases are group 18, in the p block."
-   ],
-   "why": "The d block, groups 3 to 12, is the transition metals.",
-   "x": 1
-  },
-  {
-   "q": "The f block elements are placed:",
-   "options": [
-    "In two rows below the table",
-    "In column 1",
-    "Above the table",
-    "In column 18"
+    "The p block, nitrogen family",
+    "The d block, transition metals",
+    "The p block, chalcogens",
+    "The s block, alkaline earths"
    ],
    "answer": 0,
+   "why": "An outer layer ns² np³ places an element in the p block, in the nitrogen family with N; N and P are essential to plant and animal life.",
    "notes": [
-    "Correct: Two separate rows under the table.",
-    "Wrong: Column 1 is the alkali metals.",
-    "Wrong: Nothing is placed above the table.",
-    "Wrong: Column 18 is the noble gases."
+    "",
+    "Transition metals fill an n−1 d subshell; phosphorus has no d electrons.",
+    "Chalcogens are ns² np⁴, one electron more.",
+    "Alkaline earths are ns² with no p electrons."
    ],
-   "why": "The f block, lanthanides and actinides, is placed in two rows below the main table.",
-   "x": 1
+   "miss": [
+    null,
+    "block-from-config",
+    "family-by-np-count",
+    "block-from-config"
+   ],
+   "tags": [
+    "nitrogen family - configuration",
+    "block - from configuration"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "In which group (column 1-18) is lithium (Li)?",
+   "q": "Scandium, 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹, lies in:",
    "options": [
+    "Period 4",
+    "Period 3",
+    "The p block",
+    "The d block"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "The period is the highest shell n, here 4. The block is the subshell receiving the last electron, here 3d: scandium opens the first series of transition metals.",
+   "notes": [
+    "",
+    "3d is filled in period 4, after 4s; the highest shell of scandium is n = 4.",
+    "The last electron enters 3d, not a p subshell.",
+    ""
+   ],
+   "miss": [
+    null,
+    "period-from-3d",
+    "block-from-config",
+    null
+   ],
+   "tags": [
+    "scandium - period and block"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/17.jpg",
+     "lec": "The periodic table",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Alkali metals:",
+   "options": [
+    "Gain one electron to reach a full shell",
+    "Are monovalent and give M⁺ cations",
+    "Have the outer configuration ns²",
+    "Give strong bases with water, such as NaOH"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Alkali metals, column IA, ns¹, easily give up their one valence electron: they are electropositive, form M⁺, are very reactive and give strong bases with water, such as LiOH, NaOH and KOH.",
+   "notes": [
+    "Alkali metals lose their one electron; gaining one electron is the halogens.",
+    "",
+    "ns² is the alkaline earths; alkali metals are ns¹.",
+    ""
+   ],
+   "miss": [
+    "alkali-gain",
+    null,
+    "alkali-config",
+    null
+   ],
+   "tags": [
+    "alkali metals - properties"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/20.jpg",
+     "lec": "The periodic table",
+     "n": 20
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Alkaline earth metals, such as Mg and Ca:",
+   "options": [
+    "Give M²⁺ cations",
+    "Have the outer configuration ns¹",
+    "Are bivalent, with two valence electrons",
+    "Gain two electrons like the chalcogens"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Alkaline earths, column IIA, ns², easily give up both valence electrons: they are electropositive and give bivalent cations such as Mg²⁺ and Ca²⁺.",
+   "notes": [
+    "",
+    "ns¹ is the alkali metals; alkaline earths are ns².",
+    "",
+    "They lose two electrons; the chalcogens are the ones that gain two."
+   ],
+   "miss": [
+    null,
+    "alkaline-earth-config",
+    null,
+    "alkaline-earth-gain"
+   ],
+   "tags": [
+    "alkaline earth metals - properties"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "In the excited state ns¹ np¹, an alkaline earth atom has:",
+   "options": [
+    "No single electron",
+    "One single electron",
+    "Two single electrons",
+    "Four single electrons"
+   ],
+   "answer": 2,
+   "why": "In the ground state ns² both electrons are paired. Promoting one into np leaves one electron alone in ns and one in np: two single electrons, matching the two bonds of a bivalent atom.",
+   "notes": [
+    "No single electron is the ground state ns², with both electrons paired.",
+    "Both the ns and np orbitals hold one electron each, so two are single.",
+    "",
+    "Only two valence electrons exist, so at most two can be single."
+   ],
+   "miss": [
+    "ground-vs-excited",
+    "unpaired-count",
+    null,
+    "unpaired-count"
+   ],
+   "tags": [
+    "alkaline earth metals - excited state"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "How many single electrons does a carbon-family atom have in the excited state ns¹ np³?",
+   "options": [
+    "3",
+    "0",
     "2",
-    "1",
-    "17",
-    "11"
-   ],
-   "answer": 1,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
-  },
-  {
-   "q": "In which group (column 1-18) is magnesium (Mg)?",
-   "options": [
-    "16",
-    "1",
-    "3",
-    "2"
+    "4"
    ],
    "answer": 3,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
+   "why": "With ns¹ np³, the s orbital and each of the three p orbitals hold one electron: 4 single electrons, which is why carbon makes four bonds. The slides print 3 here; counting the orbitals gives 4.",
+   "notes": [
+    "Three single electrons would need ns¹ np²; with np³ all four orbitals hold one electron.",
+    "Every orbital in ns¹ np³ holds one electron, so none is paired.",
+    "Two single electrons is the ground state ns² np², with the two p electrons unpaired.",
+    ""
+   ],
+   "miss": [
+    "unpaired-count",
+    "unpaired-count",
+    "ground-vs-excited",
+    null
+   ],
+   "tags": [
+    "carbon family - excited state"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "In which group (column 1-18) is aluminium (Al)?",
+   "q": "Chalcogens, ns² np⁴:",
    "options": [
-    "5",
-    "13",
-    "12",
-    "14"
+    "Tend to gain two electrons, as in O + 2e⁻ → O²⁻",
+    "Usually have the oxidation state −2",
+    "Can also show the oxidation states +2, +4 and +6",
+    "Are all non-metals, polonium included"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "O, S, Se and Te tend to gain 2 electrons to complete the octet, so their usual oxidation state is −2; they may also show +2, +4 and +6. Polonium, the last of the column, is a radioactive metal.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Polonium is a radioactive metal."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "polonium-metal"
+   ],
+   "tags": [
+    "chalcogens - properties"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/24.jpg",
+     "lec": "The periodic table",
+     "n": 24
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Halogens:",
+   "options": [
+    "Have the outer configuration ns² np⁵",
+    "Lose one electron to give X⁺ cations",
+    "Usually have the oxidation state −2",
+    "Occur in nature as ions or as diatomic molecules such as Cl₂"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Halogens, ns² np⁵, are one electron short of the octet: they gain one electron, so their usual oxidation state is −1, and occur as X⁻ ions or as diatomic molecules Cl₂, Br₂, I₂.",
+   "notes": [
+    "",
+    "Halogens gain an electron to give X⁻; losing one is the alkali metals.",
+    "−2 is the chalcogens; halogens gain one electron, oxidation state −1.",
+    ""
+   ],
+   "miss": [
+    null,
+    "halogen-gain",
+    "halogen-oxidation-state",
+    null
+   ],
+   "tags": [
+    "halogens - properties"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/25.jpg",
+     "lec": "The periodic table",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Transition metals:",
+   "options": [
+    "Each have a single fixed oxidation state",
+    "First appear in period 3, after magnesium",
+    "Form three series of 10 elements in periods 4, 5 and 6",
+    "Have many oxidation states"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Transition metals have the outer layer ns² (n−1)dˣ, x from 1 to 10. They form three series of 10 elements in periods 4, 5 and 6, are all metals and have many oxidation states; manganese, for example, shows +7, +6, +4, +3 and +2.",
+   "notes": [
+    "They have many oxidation states, as manganese shows.",
+    "Period 3 has no d elements: 3d fills only in period 4, after 4s.",
+    "",
+    ""
+   ],
+   "miss": [
+    "transition-oxidation",
+    "transition-first-period",
+    null,
+    null
+   ],
+   "tags": [
+    "transition metals - properties"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/32.jpg",
+     "lec": "The periodic table",
+     "n": 32
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which oxidation states does manganese show?",
+   "options": [
+    "+2",
+    "+4",
+    "+8",
+    "+7"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Manganese, 4s² 3d⁵, shows +7, +6, +4, +3 and +2. The highest, +7, uses all seven electrons of 4s and 3d, so +8 is out of reach.",
+   "notes": [
+    "",
+    "",
+    "Manganese has only seven electrons in 4s and 3d, so +7 is its highest state.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "max-oxidation-state",
+    null
+   ],
+   "tags": [
+    "manganese - oxidation states"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/32.jpg",
+     "lec": "The periodic table",
+     "n": 32
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Columns IB and IIB, the copper and zinc columns, belong to the:",
+   "options": [
+    "f block",
+    "d block",
+    "p block",
+    "s block"
    ],
    "answer": 1,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
+   "why": "IA and IIA form the s block, but IB and IIB belong to the d block: copper and zinc end with a full 3d¹⁰ subshell and close the first transition series.",
+   "notes": [
+    "The f block is the 'balconies' below the table, filling f subshells.",
+    "",
+    "The p block is IIIA to VIIIA, ns² np¹ to np⁶.",
+    "The s block is IA and IIA, ns¹ and ns²."
+   ],
+   "miss": [
+    "block-from-column",
+    null,
+    "block-from-column",
+    "ib-as-s-block"
+   ],
+   "tags": [
+    "d block - columns IB and IIB"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "In which group (column 1-18) is carbon (C)?",
+   "q": "Bromine is the halogen of period 4. Its outer configuration is:",
    "options": [
-    "14",
-    "4",
-    "13",
-    "15"
+    "4s² 4p⁵",
+    "4s² 4p⁴",
+    "3s² 3p⁵",
+    "4s² 4p⁶"
    ],
    "answer": 0,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
-  },
-  {
-   "q": "In which group (column 1-18) is phosphorus (P)?",
-   "options": [
-    "3",
-    "15",
-    "14",
-    "16"
+   "why": "The period gives n = 4 and the halogen family gives ns² np⁵: bromine's valence layer is 4s² 4p⁵, behind a full 3d¹⁰.",
+   "notes": [
+    "",
+    "ns² np⁴ is the chalcogen of period 4, selenium.",
+    "3s² 3p⁵ is the halogen of period 3, chlorine.",
+    "4s² 4p⁶ is the noble gas of period 4, krypton."
    ],
-   "answer": 1,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
-  },
-  {
-   "q": "In which group (column 1-18) is sulphur (S)?",
-   "options": [
-    "15",
-    "2",
-    "16",
-    "17"
+   "miss": [
+    null,
+    "family-by-np-count",
+    "period-from-n",
+    "family-by-np-count"
    ],
-   "answer": 2,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
-  },
-  {
-   "q": "In which group (column 1-18) is fluorine (F)?",
-   "options": [
-    "16",
-    "18",
-    "1",
-    "17"
+   "tags": [
+    "halogens - valence configuration"
    ],
-   "answer": 3,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
-  },
-  {
-   "q": "In which group (column 1-18) is bromine (Br)?",
-   "options": [
-    "16",
-    "18",
-    "1",
-    "17"
-   ],
-   "answer": 3,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
-  },
-  {
-   "q": "In which group (column 1-18) is argon (Ar)?",
-   "options": [
-    "18",
-    "17",
-    "19",
-    "8"
-   ],
-   "answer": 0,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
-  },
-  {
-   "q": "In which group (column 1-18) is potassium (K)?",
-   "options": [
-    "11",
-    "1",
-    "17",
-    "2"
-   ],
-   "answer": 1,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
-  },
-  {
-   "q": "In which group (column 1-18) is beryllium (Be)?",
-   "options": [
-    "3",
-    "2",
-    "1",
-    "16"
-   ],
-   "answer": 1,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
-  },
-  {
-   "q": "In which group (column 1-18) is nitrogen (N)?",
-   "options": [
-    "3",
-    "15",
-    "14",
-    "16"
-   ],
-   "answer": 1,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
-  },
-  {
-   "q": "In which group (column 1-18) is arsenic (As)?",
-   "options": [
-    "3",
-    "14",
-    "15",
-    "16"
-   ],
-   "answer": 2,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
-  },
-  {
-   "q": "In which group (column 1-18) is silicon (Si)?",
-   "options": [
-    "14",
-    "13",
-    "4",
-    "15"
-   ],
-   "answer": 0,
-   "why": "Main groups: 1, 2 and 13 to 18.",
-   "x": 1
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
   }
  ],
  "cards": [
@@ -9085,7 +7418,12 @@ SINA.lectures["chem1-periodic"] = {
    "url": "https://www.rsc.org/periodic-table"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 0.14,
+  "target": 33,
+  "styleNote": "General chemistry exam, first session: one of its seven general-chemistry items is on this lecture, a bare stem ('To which period does Chromium belong?') with five options, choose all, one right. The MCQ practice sets ask single-best items: which element is a halogen or a transition metal, why a group shares properties, the ordering criterion, a metal property, the most electronegative element. Wrong options here swap a family's configuration or ion, put a d element in period 3, confuse periods with columns or ductile with malleable, or give a metalloid rising resistance."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["chem1-bonds"] = {
@@ -9099,23 +7437,23 @@ SINA.lectures["chem1-bonds"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>A <strong>chemical bond</strong> is the attractive force holding atoms or ions together, stabilising them by an overall <strong>loss of energy</strong>. Attractive forces lower energy; repulsive forces raise it. The stronger the bonds, the more stable the compound; weakly bonded compounds react to form stronger bonds.</p>"
+   "title": "What a chemical bond is",
+   "html": "<p>The attractive force that holds atoms, ions or other constituents together and stabilises them by an overall <strong>loss of energy</strong> is a <strong>chemical bond</strong>. When matter interacts with matter a force acts: <strong>attractive forces lower the energy</strong>, repulsive forces raise it. Compounds depend on the strength of their bonds: the stronger the bonding, the more stable the compound. A weakly bonded compound lacks stability and easily reacts to give a more stable one with stronger bonds.</p>"
   },
   {
    "id": "s1",
-   "title": "Lewis and Kossel theories",
-   "html": "<p><strong>Lewis</strong>: an atom is a positive <strong>kernel</strong> (nucleus + inner electrons) plus an outer shell holding at most <strong>eight</strong> electrons; the <strong>octet</strong> is a stable configuration. Atoms reach it by <strong>gaining or losing</strong> electrons (NaCl, MgCl₂) or by <strong>sharing</strong> (F₂); only <strong>valence electrons</strong> take part. <strong>Lewis symbols</strong> show valence electrons as dots (Li 1, O 6, Ne 8); valency = number of dots or 8 minus it. <strong>Kossel</strong>: noble gases separate the very electronegative halogens from the very electropositive alkali metals; ions with a noble-gas configuration (ns² np⁶) attract electrostatically: an <strong>electrovalent</strong> bond (e.g. MgCl₂). <strong>Duet rule</strong> for H (Z ≤ 4, structure of He); <strong>octet rule</strong> for periods 2 and 3. A shared electron pair (binding doublet) is drawn as a dash (H–H).</p>"
+   "title": "Lewis and Kossel theories, octet and duet",
+   "html": "<p><strong>Lewis.</strong> An atom is a positive <strong>kernel</strong> (nucleus plus inner electrons) and an outer shell that holds at most <strong>eight</strong> electrons, placed at the corners of a cube around the kernel. Eight outer electrons, the <strong>octet</strong>, is a stable configuration. Atoms reach it by <strong>gaining or losing</strong> electrons (NaCl, MgCl₂) or by <strong>sharing</strong> (F₂). Only the <strong>valence electrons</strong> take part, shown as dots in <strong>Lewis symbols</strong>: Li 1, O 6, Ne 8. The valency of an element equals the number of dots or <strong>8 minus</strong> that number.</p><p><strong>Kossel.</strong> Noble gases separate the very electronegative halogens from the very electropositive alkali metals. Halogens gain an electron and alkali metals lose one, giving ions with a noble-gas configuration, <strong>ns² np⁶</strong> (8 outer electrons, except helium). Unlike charges attract, so the ions are held by electrostatic force: an <strong>electrovalent</strong> bond, as in MgCl₂.</p><div class='tw'><table class=''><thead><tr><th scope='col'>Rule</th><th scope='col'>Applies to</th><th scope='col'>Structure reached</th></tr></thead><tbody><tr><th scope='row'>Duet</th><td>Hydrogen (slide: Z ≤ 4)</td><td>2 electrons, like helium</td></tr><tr><th scope='row'>Octet</th><td>Periods n = 2 and n = 3</td><td>4 doublets, 8 electrons, ns² np⁶</td></tr></tbody></table></div><p>Atoms satisfy the rule by forming ions or by forming a molecule. The shared electron doublet, the <strong>binding doublet</strong>, is drawn as a dash, as in H₂. Limits of the octet model: the ions <strong>H⁺, Fe²⁺, Fe³⁺ and Cu²⁺</strong> have no noble-gas configuration. In <strong>Lewis's notation</strong> only valence electrons are drawn, each as a dot and each doublet as a line; polar molecules have unevenly shared clouds.</p>"
   },
   {
    "id": "s2",
    "title": "Types of bonds",
-   "html": "<p><strong>Covalent</strong>: electrons <strong>shared</strong> between atoms (typical of organic, carbon compounds). <strong>Polar covalent</strong>: unequal sharing because the more <strong>electronegative</strong> atom pulls the pair; partial charges appear (water). <strong>Hydrogen bond</strong>: weaker than ionic or covalent bonds; a hydrogen bonded to an electronegative atom such as oxygen carries a partial positive charge and is attracted to the negative charges of a neighbouring atom; responsible for many properties of water. <strong>Ionic (electrovalent)</strong>: strong electrostatic attraction between cations and anions arranged in a <strong>crystal lattice</strong> stabilised by the <strong>lattice enthalpy</strong>; favoured by low <strong>ionisation energy</strong> of the cation-forming atom, high <strong>electron gain enthalpy</strong> of the anion-forming atom and high lattice enthalpy; typically <strong>metal + non-metal</strong>.</p>"
+   "html": "<p>Bonds differ in strength and arise from the loss, gain or sharing of electrons. The slides name four primary types.</p><div class='tw'><table class=''><thead><tr><th scope='col'>Type</th><th scope='col'>How it forms</th><th scope='col'>Key facts</th></tr></thead><tbody><tr><th scope='row'>Covalent</th><td>Atoms <strong>share</strong> electrons; the shared pair extends around both nuclei</td><td>Typical of carbon (organic) compounds; non-polar when the atoms are identical, as in F₂ (beyond the slides)</td></tr><tr><th scope='row'>Polar covalent</th><td>Unequal sharing: the more <strong>electronegative</strong> atom pulls the pair closer</td><td>Partial charges δ+ and δ−; water is the example. A polar bond joins two different non-metals, such as H–Cl or O–H (beyond the slides)</td></tr><tr><th scope='row'>Hydrogen bond</th><td>Hydrogen with a partial positive charge is attracted to the negative charge of a neighbouring atom</td><td><strong>Weaker</strong> than ionic and covalent bonds; responsible for many properties of water</td></tr><tr><th scope='row'>Ionic (electrovalent)</th><td>Strong electrostatic attraction between cations and anions</td><td>Ordered <strong>crystal lattice</strong> stabilised by the <strong>lattice enthalpy</strong>; metal cation plus non-metal anion</td></tr></tbody></table></div><p><strong>Conditions for an ionic bond:</strong> a <strong>low ionisation energy</strong> of the atom forming the cation, a <strong>high electron gain enthalpy</strong> of the atom forming the anion, and a <strong>high negative lattice enthalpy</strong> of the crystal. Ionisation energy is the energy to remove the outermost electron from a gaseous atom (beyond the slides). Example: MgCl₂.</p><p><strong>Slide error.</strong> Slide 11 calls the hydrogen bond a polar covalent bond between oxygen and hydrogen. The O–H bond is polar covalent; the <strong>hydrogen bond</strong> is the weaker attraction of that δ+ hydrogen to a neighbouring electronegative atom (O, N or F).</p>"
   },
   {
    "id": "s3",
    "title": "Lewis structures, valence, MO theory",
-   "html": "<p><strong>Writing Lewis structures</strong>: (1) add the valence electrons (CH₄: 4 + 4 = 8); (2) add one electron per negative charge, subtract one per positive charge; (3) draw the skeleton and place bonding pairs; (4) the <strong>least electronegative atom is central</strong>, H and F terminal; (5) use remaining pairs for multiple bonds or lone pairs so each atom gets an octet. Example <strong>CO</strong>: 4 + 6 = 10 electrons → <strong>triple bond</strong> with a lone pair on each atom. <strong>Valence</strong> = number of covalent bonds an atom can make.</p><p><strong>Molecular orbital theory (LCAO)</strong>: only atomic orbitals of comparable symmetry and close energy combine; <strong>as many MOs form as AOs combined</strong>, each with a defined energy: <strong>bonding</strong> and <strong>antibonding</strong> (σ from axial overlap, π from side overlap). For A₂ molecules with Z ≤ 7, <strong>s-p interaction</strong> places π below σz. <strong>H₂</strong>: two 1s AOs give σ1s and σ*1s; configuration <strong>σ1s²</strong>. From the 8 valence AOs (2s, 2p) of second-period diatomics come 4 bonding and 4 antibonding MOs.</p>"
+   "html": "<p><strong>Writing a Lewis structure.</strong></p><div class='tw'><table class=''><thead><tr><th scope='col'>Step</th><th scope='col'>Action</th></tr></thead><tbody><tr><th scope='row'>1</th><td>Add the valence electrons of all atoms; CH₄ has 4 + 4 = 8</td></tr><tr><th scope='row'>2</th><td>Add one electron per negative charge; subtract one per positive charge</td></tr><tr><th scope='row'>3</th><td>Write the skeleton and share the pairs as bonds</td></tr><tr><th scope='row'>4</th><td>The <strong>least electronegative atom is central</strong>; H and F stay terminal</td></tr><tr><th scope='row'>5</th><td>Use remaining pairs for multiple bonds or lone pairs; each bonded atom needs an octet</td></tr></tbody></table></div><p>Examples: <strong>CO</strong> has 4 + 6 = 10 electrons; a single bond leaves carbon short of an octet, so the structure is a <strong>triple bond</strong> with one lone pair on each atom. <strong>NH₃</strong> has 5 + 3 = 8 (three N–H bonds and one lone pair on N); <strong>NH₄⁺</strong> has 5 + 4 − 1 = 8; <strong>CO₃²⁻</strong> has 4 + 18 + 2 = 24 (all three beyond the slides). <strong>Valence</strong> is the number of covalent bonds an atom can make; some elements have one valence, others several.</p><p><strong>Molecular orbital theory, LCAO.</strong> A molecular orbital is a linear combination of atomic orbitals, written for atoms A and B. The criteria:</p><ul><li>only AOs of <strong>comparable symmetry and close energy</strong> combine;</li><li>the number of MOs equals the number of AOs combined;</li><li>each MO has a well-defined energy.</li></ul><div class='tw'><table class=''><thead><tr><th scope='col'>Overlap</th><th scope='col'>MOs formed</th></tr></thead><tbody><tr><th scope='row'>Two s orbitals</th><td>Bonding and antibonding σ</td></tr><tr><th scope='row'>Axial overlap of two pz</th><td>σ bonding and σ* antibonding</td></tr><tr><th scope='row'>Side overlap of px or py</th><td>π bonding and π* antibonding</td></tr></tbody></table></div><p>For A₂ molecules with <strong>Z ≤ 7</strong> the 2s and 2p levels are close, so they mix, the <strong>s-p interaction</strong>: πx and πy then lie <strong>lower</strong> (more stable) than σz. Only valence AOs bond, 2s and 2px, 2py, 2pz: <strong>8 AOs give 8 MOs, 4 bonding and 4 antibonding</strong>. <strong>H₂</strong>: the two 1s AOs give σ1s and σ*1s; with two electrons the configuration is <strong>σ1s²</strong>.</p><p><strong>Slide error.</strong> Slide 23 labels the second pz combination \"antiaxial overlapping bonding\"; it is the axial <strong>antibonding</strong> orbital σ*.</p>"
   }
  ],
  "exam": [
@@ -9145,8 +7483,8 @@ SINA.lectures["chem1-bonds"] = {
       "Covalent: shared",
       "electron pair (H₂, F₂)"
      ],
-     "lx": 140.0,
-     "ly": 68.0
+     "lx": 140,
+     "ly": 68
     },
     "pol": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -9154,8 +7492,8 @@ SINA.lectures["chem1-bonds"] = {
       "Polar covalent: unequal",
       "sharing (H₂O)"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "ion": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -9163,8 +7501,8 @@ SINA.lectures["chem1-bonds"] = {
       "Ionic: electron transfer,",
       "electrostatic (NaCl, MgCl₂)"
      ],
-     "lx": 620.0,
-     "ly": 68.0
+     "lx": 620,
+     "ly": 68
     },
     "hb": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"40\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -9172,8 +7510,8 @@ SINA.lectures["chem1-bonds"] = {
       "Hydrogen bond: weak,",
       "H near O, N, F"
      ],
-     "lx": 140.0,
-     "ly": 198.0
+     "lx": 140,
+     "ly": 198
     },
     "oct": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"280\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -9181,8 +7519,8 @@ SINA.lectures["chem1-bonds"] = {
       "Octet (duet for H):",
       "noble gas structure"
      ],
-     "lx": 380.0,
-     "ly": 198.0
+     "lx": 380,
+     "ly": 198
     },
     "mo": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"520\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -9190,16 +7528,16 @@ SINA.lectures["chem1-bonds"] = {
       "MO theory (LCAO):",
       "bonding + antibonding"
      ],
-     "lx": 620.0,
-     "ly": 198.0
+     "lx": 620,
+     "ly": 198
     }
    },
    "arrows": {
     "cov": [
      {
       "t": [
-       40.0,
-       48.0
+       40,
+       48
       ],
       "d": [
        -70,
@@ -9211,8 +7549,8 @@ SINA.lectures["chem1-bonds"] = {
     "pol": [
      {
       "t": [
-       280.0,
-       48.0
+       280,
+       48
       ],
       "d": [
        -70,
@@ -9224,8 +7562,8 @@ SINA.lectures["chem1-bonds"] = {
     "ion": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -9237,8 +7575,8 @@ SINA.lectures["chem1-bonds"] = {
     "hb": [
      {
       "t": [
-       40.0,
-       178.0
+       40,
+       178
       ],
       "d": [
        -70,
@@ -9250,8 +7588,8 @@ SINA.lectures["chem1-bonds"] = {
     "oct": [
      {
       "t": [
-       280.0,
-       178.0
+       280,
+       178
       ],
       "d": [
        -70,
@@ -9263,8 +7601,8 @@ SINA.lectures["chem1-bonds"] = {
     "mo": [
      {
       "t": [
-       520.0,
-       178.0
+       520,
+       178
       ],
       "d": [
        -70,
@@ -9318,292 +7656,7 @@ SINA.lectures["chem1-bonds"] = {
  },
  "mcqs": [
   {
-   "q": "Forming a chemical bond:",
-   "options": [
-    "Increases energy",
-    "Has no energy change",
-    "Destroys atoms",
-    "Lowers the overall energy"
-   ],
-   "answer": 3,
-   "why": "Stability comes from energy loss.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/36.jpg",
-     "lec": "Chemical bonds",
-     "n": 36
-    }
-   ]
-  },
-  {
-   "q": "In Lewis theory, the kernel is:",
-   "options": [
-    "Only the nucleus",
-    "A lone pair",
-    "Nucleus + inner electrons",
-    "The valence shell"
-   ],
-   "answer": 2,
-   "why": "The outer shell holds up to 8 electrons.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/37.jpg",
-     "lec": "Chemical bonds",
-     "n": 37
-    }
-   ]
-  },
-  {
-   "q": "Which electrons form chemical bonds?",
-   "options": [
-    "Valence electrons",
-    "Inner electrons",
-    "All electrons",
-    "Nuclear particles"
-   ],
-   "answer": 0,
-   "why": "Shown as dots in Lewis symbols.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/37.jpg",
-     "lec": "Chemical bonds",
-     "n": 37
-    },
-    {
-     "src": "files/slides/chem1-bonds/47.jpg",
-     "lec": "Chemical bonds",
-     "n": 47
-    }
-   ]
-  },
-  {
-   "q": "How many dots does oxygen's Lewis symbol have?",
-   "options": [
-    "4",
-    "2",
-    "6",
-    "8"
-   ],
-   "answer": 2,
-   "why": "Six valence electrons.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/38.jpg",
-     "lec": "Chemical bonds",
-     "n": 38
-    }
-   ]
-  },
-  {
-   "q": "The duet rule applies to:",
-   "options": [
-    "Hydrogen",
-    "Chlorine",
-    "Sodium",
-    "Carbon"
-   ],
-   "answer": 0,
-   "why": "It reaches the He structure.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/50.jpg",
-     "lec": "Chemical bonds",
-     "n": 50
-    }
-   ]
-  },
-  {
-   "q": "A covalent bond is formed by:",
-   "options": [
-    "Hydrogen only",
-    "Sharing of an electron pair",
-    "Transfer of electrons",
-    "Attraction between ions"
-   ],
-   "answer": 1,
-   "why": "Typical of carbon compounds.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/41.jpg",
-     "lec": "Chemical bonds",
-     "n": 41
-    }
-   ]
-  },
-  {
-   "q": "In a polar covalent bond:",
-   "options": [
-    "No electrons are shared",
-    "Electrons are shared equally",
-    "Electronegative atom pulls pair",
-    "Ions are formed"
-   ],
-   "answer": 2,
-   "why": "Water is an example.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/42.jpg",
-     "lec": "Chemical bonds",
-     "n": 42
-    }
-   ]
-  },
-  {
-   "q": "Compared with ionic and covalent bonds, hydrogen bonds are:",
-   "options": [
-    "Stronger",
-    "Identical",
-    "Nuclear",
-    "Weaker"
-   ],
-   "answer": 3,
-   "why": "They shape water's properties.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/43.jpg",
-     "lec": "Chemical bonds",
-     "n": 43
-    }
-   ]
-  },
-  {
-   "q": "An ionic bond typically forms between:",
-   "options": [
-    "Two non-metals",
-    "A metal and a non-metal",
-    "Two identical atoms",
-    "Two noble gases"
-   ],
-   "answer": 1,
-   "why": "E.g. NaCl, MgCl₂.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/45.jpg",
-     "lec": "Chemical bonds",
-     "n": 45
-    }
-   ]
-  },
-  {
-   "q": "Which favours ionic bond formation?",
-   "options": [
-    "Low ionisation energy of the cation-forming atom",
-    "Low lattice enthalpy",
-    "Equal electronegativities",
-    "High ionisation energy of the metal"
-   ],
-   "answer": 0,
-   "why": "Plus high electron gain enthalpy of the anion-forming atom.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/45.jpg",
-     "lec": "Chemical bonds",
-     "n": 45
-    }
-   ]
-  },
-  {
-   "q": "In a Lewis structure, the central atom is usually the:",
-   "options": [
-    "Least electronegative",
-    "Fluorine",
-    "Hydrogen",
-    "Most electronegative"
-   ],
-   "answer": 0,
-   "why": "H and F are terminal.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/48.jpg",
-     "lec": "Chemical bonds",
-     "n": 48
-    }
-   ]
-  },
-  {
-   "q": "How many valence electrons does CO have in total?",
-   "options": [
-    "14",
-    "12",
-    "8",
-    "10"
-   ],
-   "answer": 3,
-   "why": "4 (C) + 6 (O); triple bond.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/49.jpg",
-     "lec": "Chemical bonds",
-     "n": 49
-    }
-   ]
-  },
-  {
-   "q": "In LCAO theory, combining 2 atomic orbitals gives:",
-   "options": [
-    "1 MO",
-    "4 MOs",
-    "No MOs",
-    "2 MOs"
-   ],
-   "answer": 3,
-   "why": "Number of MOs = number of AOs.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/53.jpg",
-     "lec": "Chemical bonds",
-     "n": 53
-    }
-   ]
-  },
-  {
-   "q": "A π molecular orbital comes from:",
-   "options": [
-    "Side overlap",
-    "s orbitals only",
-    "Axial overlap",
-    "Nuclear fusion"
-   ],
-   "answer": 0,
-   "why": "σ comes from axial overlap.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/55.jpg",
-     "lec": "Chemical bonds",
-     "n": 55
-    },
-    {
-     "src": "files/slides/chem1-bonds/56.jpg",
-     "lec": "Chemical bonds",
-     "n": 56
-    }
-   ]
-  },
-  {
-   "q": "The electron configuration of H₂ is:",
-   "options": [
-    "σ1s² σ*1s²",
-    "σ1s²",
-    "σ1s¹",
-    "σ*1s²"
-   ],
-   "answer": 1,
-   "why": "Both electrons in the bonding MO.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-bonds/37.jpg",
-     "lec": "Chemical bonds",
-     "n": 37
-    },
-    {
-     "src": "files/slides/chem1-bonds/39.jpg",
-     "lec": "Chemical bonds",
-     "n": 39
-    }
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "Which kind of bond does the arrowed panel show?",
    "target": "cov",
    "options": [
     "Ionic bond",
@@ -9612,10 +7665,28 @@ SINA.lectures["chem1-bonds"] = {
     "Covalent bond"
    ],
    "answer": 3,
-   "why": "The arrow points to: Covalent bond. Two atoms share a pair of electrons (a binding doublet), common in carbon compounds."
+   "why": "The arrow points to: Covalent bond. Two atoms share a pair of electrons (a binding doublet), common in carbon compounds.",
+   "notes": [
+    "An ionic bond is the electrostatic attraction between cations and anions in a lattice.",
+    "A hydrogen bond is the weaker attraction of a δ+ hydrogen to a neighbouring negative charge.",
+    "A polar covalent bond is an unequally shared pair, with partial charges δ+ and δ−.",
+    ""
+   ],
+   "miss": [
+    "bond-type-diagram",
+    "bond-type-diagram",
+    "bond-type-diagram",
+    null
+   ],
+   "tags": [
+    "chemical bonds - overview diagram"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Name the bond type the arrow points to.",
    "target": "pol",
    "options": [
     "Covalent bond",
@@ -9624,10 +7695,28 @@ SINA.lectures["chem1-bonds"] = {
     "Octet and duet rules"
    ],
    "answer": 2,
-   "why": "The arrow points to: Polar covalent. The more electronegative atom pulls the shared pair, creating partial charges δ+ and δ−."
+   "why": "The arrow points to: Polar covalent. The more electronegative atom pulls the shared pair, creating partial charges δ+ and δ−.",
+   "notes": [
+    "A covalent bond is an electron pair shared between two atoms.",
+    "A hydrogen bond is the weaker attraction of a δ+ hydrogen to a neighbouring negative charge.",
+    "",
+    "The octet and duet rules: atoms reach 8 outer electrons, or 2 for hydrogen."
+   ],
+   "miss": [
+    "bond-type-diagram",
+    "bond-type-diagram",
+    null,
+    "bond-type-diagram"
+   ],
+   "tags": [
+    "chemical bonds - overview diagram"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "What does the arrowed panel illustrate?",
    "target": "ion",
    "options": [
     "Polar covalent",
@@ -9636,10 +7725,28 @@ SINA.lectures["chem1-bonds"] = {
     "Octet and duet rules"
    ],
    "answer": 1,
-   "why": "The arrow points to: Ionic bond. Electrostatic attraction between cations and anions in a crystal lattice; favoured by low ionisation energy and high lattice enthalpy."
+   "why": "The arrow points to: Ionic bond. Electrostatic attraction between cations and anions in a crystal lattice; favoured by low ionisation energy and high lattice enthalpy.",
+   "notes": [
+    "A polar covalent bond is an unequally shared pair, with partial charges δ+ and δ−.",
+    "",
+    "A hydrogen bond is the weaker attraction of a δ+ hydrogen to a neighbouring negative charge.",
+    "The octet and duet rules: atoms reach 8 outer electrons, or 2 for hydrogen."
+   ],
+   "miss": [
+    "bond-type-diagram",
+    null,
+    "bond-type-diagram",
+    "bond-type-diagram"
+   ],
+   "tags": [
+    "chemical bonds - overview diagram"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which interaction is marked by the arrow?",
    "target": "hb",
    "options": [
     "Polar covalent",
@@ -9648,10 +7755,28 @@ SINA.lectures["chem1-bonds"] = {
     "Ionic bond"
    ],
    "answer": 1,
-   "why": "The arrow points to: Hydrogen bond. Weaker attraction between a δ+ hydrogen and a lone pair on a neighbouring electronegative atom; explains many properties of water."
+   "why": "The arrow points to: Hydrogen bond. Weaker attraction between a δ+ hydrogen and a lone pair on a neighbouring electronegative atom; explains many properties of water.",
+   "notes": [
+    "A polar covalent bond is an unequally shared pair, with partial charges δ+ and δ−.",
+    "",
+    "The octet and duet rules: atoms reach 8 outer electrons, or 2 for hydrogen.",
+    "An ionic bond is the electrostatic attraction between cations and anions in a lattice."
+   ],
+   "miss": [
+    "bond-type-diagram",
+    null,
+    "bond-type-diagram",
+    "bond-type-diagram"
+   ],
+   "tags": [
+    "chemical bonds - overview diagram"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The arrow points to which idea about stable electron shells?",
    "target": "oct",
    "options": [
     "Octet and duet rules",
@@ -9660,10 +7785,28 @@ SINA.lectures["chem1-bonds"] = {
     "Molecular orbitals"
    ],
    "answer": 0,
-   "why": "The arrow points to: Octet and duet rules. Atoms gain, lose or share electrons to reach 8 outer electrons (2 for H)."
+   "why": "The arrow points to: Octet and duet rules. Atoms gain, lose or share electrons to reach 8 outer electrons (2 for H).",
+   "notes": [
+    "",
+    "A hydrogen bond is the weaker attraction of a δ+ hydrogen to a neighbouring negative charge.",
+    "An ionic bond is the electrostatic attraction between cations and anions in a lattice.",
+    "Molecular orbitals come from combining atomic orbitals, bonding and antibonding."
+   ],
+   "miss": [
+    null,
+    "bond-type-diagram",
+    "bond-type-diagram",
+    "bond-type-diagram"
+   ],
+   "tags": [
+    "chemical bonds - overview diagram"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Identify the model shown in the arrowed panel.",
    "target": "mo",
    "options": [
     "Covalent bond",
@@ -9672,1291 +7815,875 @@ SINA.lectures["chem1-bonds"] = {
     "Hydrogen bond"
    ],
    "answer": 2,
-   "why": "The arrow points to: Molecular orbitals. Atomic orbitals of similar energy and symmetry combine: as many MOs as AOs, bonding and antibonding."
+   "why": "The arrow points to: Molecular orbitals. Atomic orbitals of similar energy and symmetry combine: as many MOs as AOs, bonding and antibonding.",
+   "notes": [
+    "A covalent bond is an electron pair shared between two atoms.",
+    "An ionic bond is the electrostatic attraction between cations and anions in a lattice.",
+    "",
+    "A hydrogen bond is the weaker attraction of a δ+ hydrogen to a neighbouring negative charge."
+   ],
+   "miss": [
+    "bond-type-diagram",
+    "bond-type-diagram",
+    null,
+    "bond-type-diagram"
+   ],
+   "tags": [
+    "chemical bonds - overview diagram"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "How many valence electrons are used to draw the Lewis structure of H₂O?",
+   "q": "What type of chemical bond is formed by the unequal sharing of electrons between two atoms with different electronegativities?",
    "options": [
-    "6",
-    "9",
-    "8",
-    "10"
+    "Ionic Bond",
+    "Pure Covalent Bond",
+    "Polar Covalent Bond",
+    "Hydrogen Bond"
    ],
    "answer": 2,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of NH₃?",
-   "options": [
-    "9",
-    "6",
-    "8",
-    "10"
+   "why": "In a polar covalent bond the electrons are still shared, but the more electronegative atom pulls the pair closer to itself, so one end carries a partial negative and the other a partial positive charge, as in water.",
+   "notes": [
+    "An ionic bond is a transfer of electrons and an electrostatic attraction between ions, not sharing.",
+    "A pure covalent bond shares the pair equally, between atoms of equal electronegativity such as F₂.",
+    "",
+    "A hydrogen bond is a weaker attraction between a δ+ hydrogen and a neighbouring negative charge."
    ],
-   "answer": 2,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
+   "miss": [
+    "polar-vs-ionic",
+    "polar-vs-pure",
+    null,
+    "polar-vs-hbond"
+   ],
+   "tags": [
+    "polar covalent bond - definition"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice"
+   },
+   "followUps": {}
   },
   {
-   "q": "How many valence electrons are used to draw the Lewis structure of CH₄?",
+   "q": "The Lewis structure of ammonia (NH₃) shows:",
    "options": [
-    "6",
-    "8",
-    "10",
-    "9"
+    "A double bond between N and H and two lone pairs on nitrogen.",
+    "Three single bonds between N and H and one lone pair on nitrogen.",
+    "Three single bonds between N and H and no lone pairs on nitrogen.",
+    "A triple bond between N and H."
    ],
    "answer": 1,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of CO₂?",
-   "options": [
-    "18",
-    "17",
-    "16",
-    "14"
+   "why": "NH₃ has 5 + 3 × 1 = 8 valence electrons. Three N–H single bonds use 6, and the last 2 form one lone pair on nitrogen, which then has its octet; each hydrogen has its duet.",
+   "notes": [
+    "Hydrogen holds only two electrons, so it makes a single bond.",
+    "",
+    "Three bonds use only 6 of the 8 valence electrons; the remaining pair stays on nitrogen as a lone pair.",
+    "Hydrogen, saturated by one doublet, cannot take part in a triple bond."
    ],
-   "answer": 2,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
+   "miss": [
+    "h-multiple-bond",
+    null,
+    "lone-pair-count",
+    "h-multiple-bond"
+   ],
+   "tags": [
+    "Lewis structure - ammonia"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice"
+   },
+   "followUps": {}
   },
   {
-   "q": "How many valence electrons are used to draw the Lewis structure of N₂?",
+   "q": "In the ionic compound Magnesium Chloride (MgCl₂), the magnesium ion has a charge of +2 because:",
    "options": [
-    "10",
-    "8",
-    "11",
-    "12"
+    "It shares two electrons with each chlorine atom.",
+    "It gained two protons.",
+    "It lost two neutrons.",
+    "It lost two electrons to achieve a noble gas configuration."
+   ],
+   "answer": 3,
+   "why": "Magnesium, 3s², gives up its two valence electrons to reach the neon configuration; each chlorine takes one to reach an octet, and Mg²⁺ and Cl⁻ are held by electrostatic attraction, an electrovalent bond.",
+   "notes": [
+    "Sharing electrons makes a covalent bond; MgCl₂ is ionic, with electrons transferred.",
+    "Ion charges come from electrons gained or lost; the number of protons does not change.",
+    "Neutrons carry no charge, so losing them could not create a charge.",
+    ""
+   ],
+   "miss": [
+    "ionic-as-shared",
+    "charge-from-protons",
+    "charge-from-neutrons",
+    null
+   ],
+   "tags": [
+    "ionic bond - MgCl2"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "In a polar covalent bond, the atom with the higher electronegativity will:",
+   "options": [
+    "Have a partial negative charge, δ-.",
+    "Lose an electron completely.",
+    "Share the electrons equally.",
+    "Have a partial positive charge, δ+."
    ],
    "answer": 0,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
+   "why": "The more electronegative atom pulls the shared pair towards itself, so its end of the bond carries a partial negative charge δ− and the other end δ+.",
+   "notes": [
+    "",
+    "The electrons are still shared; full loss of an electron makes an ion.",
+    "Equal sharing is a pure covalent bond, between atoms of equal electronegativity.",
+    "δ+ sits on the less electronegative atom, which the pair moves away from."
+   ],
+   "miss": [
+    null,
+    "en-charge-reversed",
+    "polar-vs-pure",
+    "en-charge-reversed"
+   ],
+   "tags": [
+    "polar covalent bond - partial charges"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq1",
+    "label": "General chemistry MCQ practice"
+   },
+   "followUps": {}
   },
   {
-   "q": "How many valence electrons are used to draw the Lewis structure of O₂?",
+   "q": "The bond in a molecule of fluorine (F₂) is an example of a:",
    "options": [
-    "14",
-    "12",
-    "13",
-    "10"
+    "Ionic bond",
+    "Polar covalent bond",
+    "Pure covalent bond",
+    "Hydrogen bond"
+   ],
+   "answer": 2,
+   "why": "Two identical fluorine atoms have the same electronegativity, so they share one electron pair equally: a pure, non-polar covalent bond that gives each atom an octet.",
+   "notes": [
+    "An ionic bond needs electron transfer between atoms of very different electronegativity, typically a metal and a non-metal.",
+    "Polar sharing needs two atoms of different electronegativity.",
+    "",
+    "A hydrogen bond needs a δ+ hydrogen; F₂ contains no hydrogen."
+   ],
+   "miss": [
+    "identical-atoms-ionic",
+    "identical-atoms-polar",
+    null,
+    "polar-vs-hbond"
+   ],
+   "tags": [
+    "pure covalent bond - F2"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "A covalent bond is formed by:",
+   "options": [
+    "The transfer of electrons from one atom to another.",
+    "The sharing of electron pairs between two atoms.",
+    "The attraction between positive and negative ions.",
+    "The attraction between hydrogen and an electronegative atom."
    ],
    "answer": 1,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of HCN?",
-   "options": [
-    "10",
-    "8",
-    "11",
-    "12"
+   "why": "A covalent bond is the sharing of electrons between atoms: the shared pair, the binding doublet, extends around both nuclei and holds them together in a molecule.",
+   "notes": [
+    "Transfer of electrons gives ions and an ionic bond.",
+    "",
+    "Attraction between ions is the ionic, electrovalent bond.",
+    "That attraction is the hydrogen bond, weaker than a covalent bond."
    ],
-   "answer": 0,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
+   "miss": [
+    "covalent-vs-ionic",
+    null,
+    "covalent-vs-ionic",
+    "covalent-vs-hbond"
+   ],
+   "tags": [
+    "covalent bond - definition"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
   },
   {
-   "q": "How many valence electrons are used to draw the Lewis structure of NH₄⁺?",
+   "q": "The energy required to remove the most loosely bound electron from a neutral gaseous atom is called:",
    "options": [
-    "10",
-    "6",
-    "8",
-    "9"
+    "Lattice Energy",
+    "Electron Affinity",
+    "Electronegativity",
+    "Ionization Energy"
+   ],
+   "answer": 3,
+   "why": "Ionization energy is the energy needed to remove the outermost electron from a gaseous atom. A low ionization energy of the atom forming the cation is one condition for an ionic bond.",
+   "notes": [
+    "Lattice energy is released when gaseous ions pack into a crystal lattice.",
+    "Electron affinity, or electron gain enthalpy, is the energy change when an atom gains an electron.",
+    "Electronegativity is the pull an atom exerts on a shared electron pair, not an energy of removal.",
+    ""
+   ],
+   "miss": [
+    "ie-vs-lattice",
+    "ie-vs-ea",
+    "ie-vs-en",
+    null
+   ],
+   "tags": [
+    "ionization energy - definition"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "origin": {
+    "kind": "mock",
+    "paper": "chem1-mcq2",
+    "label": "General chemistry MCQ practice 2"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Forming a chemical bond:",
+   "options": [
+    "Gives a more stable compound the stronger the bond",
+    "Is driven by repulsive forces between the atoms",
+    "Raises the energy of the system",
+    "Lowers the overall energy of the atoms"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "A chemical bond is the attractive force that holds atoms together and stabilises them through an overall loss of energy. Attractive forces lower the energy, repulsive forces raise it; the stronger the bonds, the more stable the compound.",
+   "notes": [
+    "",
+    "Bonds come from attractive forces; repulsive forces raise the energy.",
+    "Bonding lowers the energy; the atoms are stabilised by losing energy.",
+    ""
+   ],
+   "miss": [
+    null,
+    "bond-repulsive",
+    "bond-energy-direction",
+    null
+   ],
+   "tags": [
+    "chemical bond - energy"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "In Lewis's model of the atom, the kernel is:",
+   "options": [
+    "The valence electrons only",
+    "The nucleus alone, without electrons",
+    "The nucleus with the inner electrons",
+    "The nucleus with all its electrons"
    ],
    "answer": 2,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
+   "why": "Lewis viewed an atom as a positively charged kernel, the nucleus plus the inner electrons, surrounded by an outer shell holding at most eight electrons.",
+   "notes": [
+    "The valence electrons form the outer shell around the kernel.",
+    "The kernel also includes the inner electrons.",
+    "",
+    "The outer, valence electrons are not part of the kernel."
+   ],
+   "miss": [
+    "kernel-vs-shell",
+    "kernel-content",
+    null,
+    "kernel-vs-shell"
+   ],
+   "tags": [
+    "Lewis theory - kernel"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "How many valence electrons are used to draw the Lewis structure of OH⁻?",
+   "q": "Oxygen's Lewis symbol shows 6 dots. How many covalent bonds does oxygen usually form?",
    "options": [
-    "9",
-    "10",
-    "8",
+    "2",
+    "4",
+    "1",
     "6"
    ],
-   "answer": 2,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of H₃O⁺?",
-   "options": [
-    "10",
-    "6",
-    "9",
-    "8"
-   ],
-   "answer": 3,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of NO₃⁻?",
-   "options": [
-    "24",
-    "22",
-    "25",
-    "26"
-   ],
    "answer": 0,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of SO₄²⁻?",
-   "options": [
-    "33",
-    "34",
-    "32",
-    "30"
-   ],
-   "answer": 2,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of CO₃²⁻?",
-   "options": [
-    "24",
-    "26",
-    "25",
-    "22"
-   ],
-   "answer": 0,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of Cl₂?",
-   "options": [
-    "12",
-    "15",
-    "14",
-    "16"
-   ],
-   "answer": 2,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of HCl?",
-   "options": [
-    "10",
-    "6",
-    "8",
-    "9"
-   ],
-   "answer": 2,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of C₂H₆?",
-   "options": [
-    "15",
-    "12",
-    "16",
-    "14"
-   ],
-   "answer": 3,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of C₂H₄?",
-   "options": [
-    "10",
-    "13",
-    "12",
-    "14"
-   ],
-   "answer": 2,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of C₂H₂?",
-   "options": [
-    "10",
-    "12",
-    "8",
-    "11"
-   ],
-   "answer": 0,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of PCl₃?",
-   "options": [
-    "27",
-    "28",
-    "24",
-    "26"
-   ],
-   "answer": 3,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of H₂S?",
-   "options": [
-    "8",
-    "10",
-    "6",
-    "9"
-   ],
-   "answer": 0,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of CCl₄?",
-   "options": [
-    "32",
-    "34",
-    "33",
-    "30"
-   ],
-   "answer": 0,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons are used to draw the Lewis structure of F₂?",
-   "options": [
-    "16",
-    "14",
-    "15",
-    "12"
-   ],
-   "answer": 1,
-   "why": "Add the valence electrons; add one per negative charge, subtract one per positive charge.",
-   "x": 1
-  },
-  {
-   "q": "The bond between Na and Cl is mainly:",
-   "options": [
-    "Polar covalent",
-    "Pure covalent",
-    "Metallic",
-    "Ionic"
-   ],
-   "answer": 3,
-   "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
-   "x": 1
-  },
-  {
-   "q": "The bond between Mg and O is mainly:",
-   "options": [
-    "Ionic",
-    "Pure covalent",
-    "Metallic",
-    "Polar covalent"
-   ],
-   "answer": 0,
-   "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
-   "x": 1
-  },
-  {
-   "q": "The bond between K and Br is mainly:",
-   "options": [
-    "Ionic",
-    "Pure covalent",
-    "Polar covalent",
-    "Metallic"
-   ],
-   "answer": 0,
-   "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
-   "x": 1
-  },
-  {
-   "q": "The bond between Ca and F is mainly:",
-   "options": [
-    "Ionic",
-    "Pure covalent",
-    "Polar covalent",
-    "Metallic"
-   ],
-   "answer": 0,
-   "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
-   "x": 1
-  },
-  {
-   "q": "The bond between H and H is mainly:",
-   "options": [
-    "Metallic",
-    "Pure covalent",
-    "Polar covalent",
-    "Ionic"
-   ],
-   "answer": 1,
-   "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
-   "x": 1
-  },
-  {
-   "q": "The bond between Cl and Cl is mainly:",
-   "options": [
-    "Ionic",
-    "Pure covalent",
-    "Metallic",
-    "Polar covalent"
-   ],
-   "answer": 1,
-   "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
-   "x": 1
-  },
-  {
-   "q": "The bond between O and O is mainly:",
-   "options": [
-    "Metallic",
-    "Ionic",
-    "Polar covalent",
-    "Pure covalent"
-   ],
-   "answer": 3,
-   "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
-   "x": 1
-  },
-  {
-   "q": "The bond between H and Cl is mainly:",
-   "options": [
-    "Pure covalent",
-    "Polar covalent",
-    "Metallic",
-    "Ionic"
-   ],
-   "answer": 1,
-   "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
-   "x": 1
-  },
-  {
-   "q": "The bond between H and O is mainly:",
-   "options": [
-    "Pure covalent",
-    "Ionic",
-    "Polar covalent",
-    "Metallic"
-   ],
-   "answer": 2,
-   "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
-   "x": 1
-  },
-  {
-   "q": "The bond between N and H is mainly:",
-   "options": [
-    "Polar covalent",
-    "Pure covalent",
-    "Metallic",
-    "Ionic"
-   ],
-   "answer": 0,
-   "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
-   "x": 1
-  },
-  {
-   "q": "The bond between C and O is mainly:",
-   "options": [
-    "Pure covalent",
-    "Metallic",
-    "Polar covalent",
-    "Ionic"
-   ],
-   "answer": 2,
-   "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
-   "x": 1
-  },
-  {
-   "q": "The bond between Li and F is mainly:",
-   "options": [
-    "Ionic",
-    "Polar covalent",
-    "Pure covalent",
-    "Metallic"
-   ],
-   "answer": 0,
-   "why": "Metal + non-metal: ionic; identical atoms: pure covalent; different non-metals: polar covalent.",
-   "x": 1
-  },
-  {
-   "q": "How many covalent bonds does H usually form (its valence)?",
-   "options": [
-    "3",
-    "5",
-    "1",
-    "2"
-   ],
-   "answer": 2,
-   "why": "Valence = number of single electrons available, or 8 minus the number of valence electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many covalent bonds does O usually form (its valence)?",
-   "options": [
-    "4",
-    "2",
-    "1",
-    "3"
-   ],
-   "answer": 1,
-   "why": "Valence = number of single electrons available, or 8 minus the number of valence electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many covalent bonds does N usually form (its valence)?",
-   "options": [
-    "5",
-    "3",
-    "4",
-    "2"
-   ],
-   "answer": 1,
-   "why": "Valence = number of single electrons available, or 8 minus the number of valence electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many covalent bonds does C usually form (its valence)?",
-   "options": [
-    "5",
-    "3",
-    "4",
-    "6"
-   ],
-   "answer": 2,
-   "why": "Valence = number of single electrons available, or 8 minus the number of valence electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many covalent bonds does F usually form (its valence)?",
-   "options": [
-    "1",
-    "5",
-    "3",
-    "2"
-   ],
-   "answer": 0,
-   "why": "Valence = number of single electrons available, or 8 minus the number of valence electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many covalent bonds does Cl usually form (its valence)?",
-   "options": [
-    "5",
-    "2",
-    "3",
-    "1"
-   ],
-   "answer": 3,
-   "why": "Valence = number of single electrons available, or 8 minus the number of valence electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many covalent bonds does S usually form (its valence)?",
-   "options": [
-    "3",
-    "1",
-    "2",
-    "4"
-   ],
-   "answer": 2,
-   "why": "Valence = number of single electrons available, or 8 minus the number of valence electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many lone pairs are on the central atom of H₂O?",
-   "options": [
-    "4",
-    "2",
-    "1",
-    "3"
-   ],
-   "answer": 1,
+   "why": "The valency of an element is the number of dots in its Lewis symbol or 8 minus that number. Oxygen has 6 valence electrons and needs 8 − 6 = 2 more for its octet, so it makes 2 bonds, as in H₂O.",
    "notes": [
-    "Wrong: 4 pairs would need 8 non-bonding electrons; O has only 6 valence electrons.",
-    "Correct: O keeps 4 non-bonding electrons, which is 2 pairs.",
-    "Wrong: 1 pair would leave O with 6 electrons around it, short of the octet.",
-    "Wrong: 3 pairs is the count for Cl in HCl."
+    "",
+    "Four bonds would give oxygen 10 electrons around it, beyond the octet.",
+    "One bond would leave oxygen one electron short of the octet.",
+    "Six is the number of valence electrons, not the number of electrons oxygen still needs."
    ],
-   "why": "Lone pairs on the central atom = (valence electrons of the central atom − electrons used in its bonds) ÷ 2. O has 6 valence electrons and uses 2 in its two O–H bonds: 4 left, so 2 lone pairs.",
-   "x": 1
+   "miss": [
+    null,
+    "valency-count",
+    "valency-count",
+    "valency-equals-dots"
+   ],
+   "tags": [
+    "valency - from Lewis symbol"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "How many lone pairs are on the central atom of NH₃?",
+   "q": "According to Kossel's theory:",
    "options": [
-    "3",
-    "2",
-    "0",
-    "1"
+    "Alkali metals gain an electron to become anions",
+    "Halogens gain an electron to form negative ions",
+    "The ions formed have a noble gas configuration ns² np⁶",
+    "The ions are held together by shared electron pairs"
    ],
-   "answer": 3,
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Noble gases separate the highly electronegative halogens from the highly electropositive alkali metals. Halogens gain an electron and alkali metals lose one, both reaching ns² np⁶, and the unlike ions attract electrostatically: an electrovalent bond.",
    "notes": [
-    "Wrong: 3 pairs would need 6 non-bonding electrons; N has 5 and uses 3 in bonds.",
-    "Wrong: 2 pairs is H₂O, where O has 6 valence electrons.",
-    "Wrong: 0 pairs is CH₄, where all 4 carbon electrons bond.",
-    "Correct: N keeps 2 non-bonding electrons: 1 pair."
+    "Alkali metals lose an electron and become cations.",
+    "",
+    "",
+    "Kossel's ions are held by electrostatic attraction, not by shared pairs."
    ],
-   "why": "Lone pairs on the central atom = (valence electrons of the central atom − electrons used in its bonds) ÷ 2. N has 5 valence electrons and uses 3 in its three N–H bonds: 2 left, so 1 lone pair.",
-   "x": 1
+   "miss": [
+    "alkali-gain",
+    null,
+    null,
+    "ionic-as-shared"
+   ],
+   "tags": [
+    "Kossel theory - electrovalent bond"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "How many lone pairs are on the central atom of CH₄?",
+   "q": "In a water molecule, the partial negative charge sits on:",
    "options": [
-    "1",
-    "0",
-    "3",
-    "2"
+    "Both atoms equally",
+    "The oxygen atom",
+    "Each hydrogen atom",
+    "Neither atom, as water is non-polar"
    ],
    "answer": 1,
+   "why": "Oxygen is more electronegative than hydrogen and pulls each shared pair towards itself: oxygen carries δ− and the hydrogens δ+, which makes water a polar molecule.",
    "notes": [
-    "Wrong: Carbon has no electrons left after its 4 bonds.",
-    "Correct: All 4 valence electrons of C are in bonds.",
-    "Wrong: 3 pairs is Cl in HCl.",
-    "Wrong: 2 pairs is O in H₂O."
+    "Unequal sharing means unequal charges: δ− on one end, δ+ on the other.",
+    "",
+    "The hydrogens carry δ+, because the shared pair is pulled away from them.",
+    "Water is the slide example of a polar molecule."
    ],
-   "why": "Lone pairs on the central atom = (valence electrons of the central atom − electrons used in its bonds) ÷ 2. C has 4 valence electrons and uses all 4 in its four C–H bonds: no lone pair.",
-   "x": 1
+   "miss": [
+    "polar-vs-pure",
+    null,
+    "en-charge-reversed",
+    "water-nonpolar"
+   ],
+   "tags": [
+    "polar covalent bond - water"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "How many lone pairs are on the central atom of H₂S?",
+   "q": "Hydrogen bonds:",
    "options": [
-    "2",
-    "1",
-    "3",
-    "4"
+    "Are weaker than ionic and covalent bonds",
+    "Hold the ions of a crystal lattice together",
+    "Arise when a δ+ hydrogen is attracted to a neighbouring negative charge",
+    "Are pure covalent bonds between two hydrogen atoms"
    ],
-   "answer": 0,
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "A hydrogen bonded to an electronegative atom such as oxygen carries a partial positive charge and is attracted to the negative charge of a neighbouring atom. This attraction is weaker than ionic or covalent bonding and explains many properties of water.",
    "notes": [
-    "Correct: S keeps 4 non-bonding electrons: 2 pairs.",
-    "Wrong: 1 pair is N in NH₃.",
-    "Wrong: 3 pairs is Cl in HCl.",
-    "Wrong: 4 pairs would need 8 non-bonding electrons."
+    "",
+    "Ions in a crystal lattice are held by ionic bonds.",
+    "",
+    "The bond within H₂ is a covalent bond; a hydrogen bond links a δ+ hydrogen to another atom."
    ],
-   "why": "Lone pairs on the central atom = (valence electrons of the central atom − electrons used in its bonds) ÷ 2. S, like O in the same group, has 6 valence electrons and uses 2 in its two S–H bonds: 2 lone pairs, as in water.",
-   "x": 1
+   "miss": [
+    null,
+    "hbond-vs-ionic",
+    null,
+    "hbond-as-h2"
+   ],
+   "tags": [
+    "hydrogen bond - nature"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "How many lone pairs are on the central atom of HCl (on Cl)?",
+   "q": "The formation of an ionic bond is favoured by:",
    "options": [
-    "5",
-    "2",
-    "4",
-    "3"
+    "A high ionization energy of the atom forming the cation",
+    "A low ionization energy of the atom forming the cation",
+    "A low lattice enthalpy of the crystal",
+    "A high electron gain enthalpy of the atom forming the anion"
    ],
-   "answer": 3,
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "An ionic bond forms easily when the cation-forming atom loses its electron easily, the anion-forming atom readily gains one, and the crystal releases a large lattice enthalpy.",
    "notes": [
-    "Wrong: 5 pairs would mean 10 non-bonding electrons, more than Cl has.",
-    "Wrong: 2 pairs is O in H₂O.",
-    "Wrong: 4 pairs would leave no electron for the bond.",
-    "Correct: Cl keeps 6 non-bonding electrons: 3 pairs."
+    "A high ionization energy makes the cation hard to form.",
+    "",
+    "A high negative lattice enthalpy, not a low one, stabilises the crystal.",
+    ""
    ],
-   "why": "Lone pairs on the central atom = (valence electrons of the central atom − electrons used in its bonds) ÷ 2. Cl has 7 valence electrons and uses 1 in the H–Cl bond: 6 left, so 3 lone pairs.",
-   "x": 1
+   "miss": [
+    "ie-direction",
+    null,
+    "lattice-direction",
+    null
+   ],
+   "tags": [
+    "ionic bond - conditions"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Combining 2 atomic orbitals gives how many molecular orbitals?",
+   "q": "Which bonds are polar covalent?",
    "options": [
-    "2",
-    "1",
-    "3",
-    "4"
+    "Cl–Cl",
+    "Na–Cl",
+    "H–Cl",
+    "O–H"
    ],
-   "answer": 0,
-   "why": "As many MOs as AOs combined (half bonding, half antibonding).",
-   "x": 1
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Two different non-metals share their pair unequally: a polar covalent bond, as in H–Cl and O–H. Identical atoms share equally, a pure covalent bond, and a metal with a non-metal forms an ionic bond.",
+   "notes": [
+    "Two identical atoms share the pair equally: a pure covalent bond.",
+    "Sodium, a metal, and chlorine, a non-metal, form an ionic bond.",
+    "",
+    ""
+   ],
+   "miss": [
+    "identical-atoms-polar",
+    "ionic-as-polar",
+    null,
+    null
+   ],
+   "tags": [
+    "bond type - classify"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Combining 4 atomic orbitals gives how many molecular orbitals?",
-   "options": [
-    "2",
-    "8",
-    "4",
-    "5"
-   ],
-   "answer": 2,
-   "why": "As many MOs as AOs combined (half bonding, half antibonding).",
-   "x": 1
-  },
-  {
-   "q": "Combining 6 atomic orbitals gives how many molecular orbitals?",
+   "q": "How many valence electrons are counted for the Lewis structure of the ammonium ion, NH₄⁺?",
    "options": [
     "7",
-    "12",
-    "6",
-    "3"
-   ],
-   "answer": 2,
-   "why": "As many MOs as AOs combined (half bonding, half antibonding).",
-   "x": 1
-  },
-  {
-   "q": "Combining 8 atomic orbitals gives how many molecular orbitals?",
-   "options": [
-    "4",
+    "10",
     "9",
-    "16",
     "8"
    ],
    "answer": 3,
-   "why": "As many MOs as AOs combined (half bonding, half antibonding).",
-   "x": 1
-  },
-  {
-   "q": "A dash (H–H) in a Lewis structure represents:",
-   "options": [
-    "A single electron",
-    "A shared electron pair",
-    "An ionic charge",
-    "A lone pair"
-   ],
-   "answer": 1,
+   "why": "Add the valence electrons, add one per negative charge and subtract one per positive charge: N 5 + H 4 × 1 = 9, minus 1 for the + charge = 8.",
    "notes": [
-    "Wrong: A single electron is drawn as a dot.",
-    "Correct: A dash is one shared pair of electrons.",
-    "Wrong: Charges are written as + or − signs.",
-    "Wrong: Lone pairs are drawn as pairs of dots on one atom."
+    "7 removes the charge electron twice.",
+    "10 adds an electron for the charge instead of removing it.",
+    "9 forgets to subtract one electron for the positive charge.",
+    ""
    ],
-   "why": "A shared electron pair, the binding doublet, is drawn as a dash: H–H.",
-   "x": 1
+   "miss": [
+    "ion-charge-sign",
+    "ion-charge-sign",
+    "ion-charge-ignored",
+    null
+   ],
+   "tags": [
+    "Lewis structure - electron count for ions"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which is NOT a step in writing a Lewis structure?",
+   "q": "How many valence electrons are counted for the Lewis structure of the carbonate ion, CO₃²⁻?",
    "options": [
-    "Completing octets with lone pairs or multiple bonds",
-    "Placing H as the central atom",
-    "Adding electrons for negative charges",
-    "Counting valence electrons"
-   ],
-   "answer": 1,
-   "why": "H and F are terminal.",
-   "x": 1
-  },
-  {
-   "q": "The CO molecule contains:",
-   "options": [
-    "A single bond",
-    "A triple bond and one lone pair on each atom",
-    "An ionic bond",
-    "A double bond and no lone pairs"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: A single bond would leave both atoms short of the octet.",
-    "Correct: Triple bond plus one lone pair on C and one on O: 10 electrons in all.",
-    "Wrong: C and O are both non-metals: they share electrons.",
-    "Wrong: A double bond with no lone pairs uses only 4 of the 10 electrons."
-   ],
-   "why": "CO has 4 + 6 = 10 valence electrons: a triple bond uses 6 and the remaining 4 form one lone pair on each atom.",
-   "x": 1
-  },
-  {
-   "q": "Hydrogen bonds are responsible for many properties of:",
-   "options": [
-    "Sodium metal",
-    "Noble gases",
-    "Methane",
-    "Water"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Sodium is held by metallic bonding.",
-    "Wrong: Noble gases form almost no bonds.",
-    "Wrong: Methane has no H on an electronegative atom, so no hydrogen bonds.",
-    "Correct: Water molecules are held together by hydrogen bonds."
-   ],
-   "why": "A hydrogen bonded to oxygen carries a partial positive charge and is attracted to the lone pairs of a neighbouring molecule: these hydrogen bonds explain many properties of water.",
-   "x": 1
-  },
-  {
-   "q": "Ionic compounds form:",
-   "options": [
-    "Gases at room temperature",
-    "A crystal lattice stabilised by lattice enthalpy",
-    "Discrete molecules only",
-    "Metallic bonds"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: Ionic compounds are crystalline solids at room temperature.",
-    "Correct: Ions pack into a lattice stabilised by lattice enthalpy.",
-    "Wrong: There are no discrete molecules in an ionic crystal, only a repeating lattice.",
-    "Wrong: Metallic bonding is a different type, between metal atoms."
-   ],
-   "why": "Ionic compounds are cations and anions arranged in a crystal lattice, stabilised by the lattice enthalpy.",
-   "x": 1
-  },
-  {
-   "q": "Kossel's theory explains:",
-   "options": [
-    "The electrovalent bond",
-    "Molecular orbitals",
-    "Hydrogen bonds",
-    "The covalent bond"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: Kossel's theory is about ions attracting: the electrovalent bond.",
-    "Wrong: Molecular orbitals are the LCAO theory.",
-    "Wrong: Hydrogen bonds are a weaker, separate interaction.",
-    "Wrong: Sharing of electrons is Lewis's covalent bond."
-   ],
-   "why": "Kossel: ions with a noble-gas configuration attract electrostatically, the electrovalent (ionic) bond, as in MgCl₂.",
-   "x": 1
-  },
-  {
-   "q": "The octet rule applies to atoms of:",
-   "options": [
-    "Transition metals only",
-    "Periods 2 and 3",
-    "Period 1 only",
-    "Noble gases only"
-   ],
-   "answer": 1,
-   "why": "H follows the duet rule.",
-   "x": 1
-  },
-  {
-   "q": "A σ molecular orbital comes from:",
-   "options": [
-    "Axial overlap",
-    "Ionic attraction",
-    "Side overlap",
-    "No overlap"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: Head-on overlap along the bond axis gives a σ orbital.",
-    "Wrong: Ionic attraction involves no orbital overlap.",
-    "Wrong: Side overlap gives π orbitals.",
-    "Wrong: Without overlap no molecular orbital forms."
-   ],
-   "why": "Axial (head-on) overlap of atomic orbitals gives σ orbitals; side overlap gives π orbitals.",
-   "x": 1
-  },
-  {
-   "q": "For A₂ molecules with Z ≤ 7, s-p interaction places:",
-   "options": [
-    "All MOs at the same energy",
-    "σ*2s below σ2s",
-    "π below σz",
-    "σz below π"
-   ],
-   "answer": 2,
-   "notes": [
-    "Wrong: s–p interaction separates the levels.",
-    "Wrong: An antibonding orbital always lies above its bonding partner.",
-    "Correct: With s–p mixing, π2p lies below σ2pz.",
-    "Wrong: σz below π is the order for O₂ and F₂, where s–p mixing is small."
-   ],
-   "why": "For B₂, C₂ and N₂ (Z ≤ 7), 2s–2p mixing pushes σ2pz up, so the π2p orbitals lie below σ2pz.",
-   "x": 1
-  },
-  {
-   "q": "From the 8 valence AOs (2s, 2p) of a second-period diatomic, we get:",
-   "options": [
-    "8 bonding MOs",
-    "2 bonding and 6 antibonding",
-    "4 bonding and 4 antibonding MOs",
-    "4 MOs in total"
-   ],
-   "answer": 2,
-   "notes": [
-    "Wrong: Each bonding MO comes with an antibonding partner.",
-    "Wrong: The split is equal: 4 and 4.",
-    "Correct: 8 AOs give 4 bonding and 4 antibonding MOs.",
-    "Wrong: 8 AOs give 8 MOs, not 4."
-   ],
-   "why": "As many MOs form as AOs combine: 8 AOs give 8 MOs, half bonding and half antibonding.",
-   "x": 1
-  },
-  {
-   "q": "Covalent bonds are typical of:",
-   "options": [
-    "Organic compounds",
-    "Noble gases",
-    "Metal salts",
-    "Alloys"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: Carbon compounds are held by shared electrons.",
-    "Wrong: Noble gases form almost no bonds.",
-    "Wrong: Metal salts are ionic.",
-    "Wrong: Alloys are held by metallic bonding."
-   ],
-   "why": "Covalent bonds, shared electrons, are typical of organic (carbon) compounds.",
-   "x": 1
-  },
-  {
-   "q": "Weakly bonded compounds tend to:",
-   "options": [
-    "Have high bond energy",
-    "Be the most stable",
-    "Never react",
-    "React to form stronger bonds"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: Weak bonds mean low bond energy.",
-    "Wrong: Strongly bonded compounds are the most stable.",
-    "Wrong: Weakly bonded compounds react readily.",
-    "Correct: They react to form stronger, more stable bonds."
-   ],
-   "why": "The stronger the bonds, the more stable the compound; weakly bonded compounds react to form stronger bonds.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons does SO₂ have in total for its Lewis structure?",
-   "options": [
-    "19",
-    "18",
-    "16",
-    "20"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: 19 is odd; SO₂ has no extra electron.",
-    "Correct: S 6 + O 6 × 2 = 18 valence electrons.",
-    "Wrong: 16 would leave out one oxygen's electrons.",
-    "Wrong: 20 would need 2 extra electrons, as in an anion."
-   ],
-   "why": "S 6 + O 6 × 2 = 18 valence electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons does O₃ have in total for its Lewis structure?",
-   "options": [
-    "18",
-    "16",
-    "19",
-    "20"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: O 6 × 3 = 18 valence electrons.",
-    "Wrong: 16 is one O short of 2 electrons.",
-    "Wrong: 19 is odd; ozone is neutral.",
-    "Wrong: 20 would need a 2− charge."
-   ],
-   "why": "O 6 × 3 = 18 valence electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons does NO₂⁻ have in total for its Lewis structure?",
-   "options": [
-    "16",
     "20",
-    "19",
-    "18"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: 16 forgets the extra electron and miscounts O.",
-    "Wrong: 20 would be a 3− ion.",
-    "Wrong: 19 adds 2 for a 1− charge.",
-    "Correct: 17 + 1 for the negative charge = 18."
-   ],
-   "why": "N 5 + O 6 × 2 = 17, plus 1 for the negative charge = 18.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons does CH₃OH have in total for its Lewis structure?",
-   "options": [
-    "14",
-    "12",
-    "15",
-    "16"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: C 4 + H 1 × 4 + O 6 = 14 valence electrons.",
-    "Wrong: 12 leaves out 2 electrons.",
-    "Wrong: 15 is odd; methanol is neutral.",
-    "Wrong: 16 would add 2 electrons."
-   ],
-   "why": "C 4 + H 1 × 4 + O 6 = 14 valence electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons does H₂O₂ have in total for its Lewis structure?",
-   "options": [
-    "12",
-    "15",
-    "16",
-    "14"
-   ],
-   "answer": 3,
-   "notes": [
-    "Wrong: 12 leaves out 2 electrons.",
-    "Wrong: 15 is odd; H₂O₂ is neutral.",
-    "Wrong: 16 would add 2 electrons.",
-    "Correct: H 1 × 2 + O 6 × 2 = 14 valence electrons."
-   ],
-   "why": "H 1 × 2 + O 6 × 2 = 14 valence electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons does BF₃ have in total for its Lewis structure?",
-   "options": [
-    "24",
-    "26",
     "22",
-    "25"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: B 3 + F 7 × 3 = 24 valence electrons.",
-    "Wrong: 26 would need 2 extra electrons.",
-    "Wrong: 22 leaves out 2 electrons.",
-    "Wrong: 25 is odd; BF₃ is neutral."
-   ],
-   "why": "B 3 + F 7 × 3 = 24 valence electrons.",
-   "x": 1
-  },
-  {
-   "q": "How many valence electrons does SiH₄ have in total for its Lewis structure?",
-   "options": [
-    "10",
-    "6",
-    "8",
-    "9"
+    "24",
+    "26"
    ],
    "answer": 2,
+   "why": "C 4 + O 3 × 6 = 22, plus one electron for each of the two negative charges: 24.",
    "notes": [
-    "Wrong: 10 adds 2 electrons.",
-    "Wrong: 6 leaves out 2 electrons.",
-    "Correct: Si 4 + H 1 × 4 = 8 valence electrons, as for CH₄ (same group).",
-    "Wrong: 9 is odd; SiH₄ is neutral."
+    "20 subtracts the charge electrons instead of adding them.",
+    "22 forgets the two electrons for the 2− charge.",
+    "",
+    "26 counts four extra electrons for a 2− charge."
    ],
-   "why": "Si 4 + H 1 × 4 = 8 valence electrons, as for CH₄ (same group).",
-   "x": 1
+   "miss": [
+    "ion-charge-sign",
+    "ion-charge-ignored",
+    null,
+    "ion-charge-sign"
+   ],
+   "tags": [
+    "Lewis structure - electron count for ions"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "How many valence electrons does PH₃ have in total for its Lewis structure?",
+   "q": "In a Lewis structure, the central position goes to:",
    "options": [
-    "8",
-    "6",
-    "9",
-    "10"
+    "The least electronegative atom",
+    "The most electronegative atom",
+    "Hydrogen, the smallest atom",
+    "Fluorine, the most reactive atom"
    ],
    "answer": 0,
+   "why": "The central position is occupied by the least electronegative atom; hydrogen and fluorine generally take terminal positions.",
    "notes": [
-    "Correct: P 5 + H 1 × 3 = 8 valence electrons, as for NH₃ (same group).",
-    "Wrong: 6 leaves out 2 electrons.",
-    "Wrong: 9 is odd; PH₃ is neutral.",
-    "Wrong: 10 adds 2 electrons."
+    "",
+    "The most electronegative atoms are placed at the ends.",
+    "Hydrogen generally occupies a terminal position.",
+    "Fluorine generally occupies a terminal position."
    ],
-   "why": "P 5 + H 1 × 3 = 8 valence electrons, as for NH₃ (same group).",
-   "x": 1
+   "miss": [
+    null,
+    "central-atom-en",
+    "central-atom-h",
+    "central-atom-f"
+   ],
+   "tags": [
+    "Lewis structure - central atom"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "How many valence electrons does CN⁻ have in total for its Lewis structure?",
+   "q": "In the Lewis structure of carbon monoxide, CO:",
    "options": [
-    "10",
-    "12",
-    "11",
-    "8"
+    "10 valence electrons are counted",
+    "Carbon carries no lone pair",
+    "Carbon and oxygen are joined by a double bond",
+    "Carbon and oxygen are joined by a triple bond"
    ],
-   "answer": 0,
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "C 2s² 2p² gives 4 and O 2s² 2p⁴ gives 6: 10 valence electrons. A single bond with an octet on oxygen leaves carbon short, so the structure needs a triple bond, with one lone pair on each atom.",
    "notes": [
-    "Correct: C 4 + N 5 = 9, plus 1 for the negative charge = 10.",
-    "Wrong: 12 adds 3 for a 1− charge.",
-    "Wrong: 11 adds 2 for a 1− charge.",
-    "Wrong: 8 subtracts instead of adding."
+    "",
+    "Carbon keeps one lone pair beside the triple bond.",
+    "A double bond would leave carbon without an octet.",
+    ""
    ],
-   "why": "C 4 + N 5 = 9, plus 1 for the negative charge = 10.",
-   "x": 1
+   "miss": [
+    null,
+    "co-lone-pair",
+    "co-bond-order",
+    null
+   ],
+   "tags": [
+    "Lewis structure - carbon monoxide"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "How many valence electrons does NO⁺ have in total for its Lewis structure?",
+   "q": "A hydrogen atom reaches a stable structure by:",
    "options": [
-    "10",
-    "8",
-    "12",
-    "11"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: 11 − 1 for the positive charge = 10.",
-    "Wrong: 8 removes 3 electrons.",
-    "Wrong: 12 adds an electron instead of removing it.",
-    "Wrong: 11 forgets the positive charge."
-   ],
-   "why": "N 5 + O 6 = 11, minus 1 for the positive charge = 10.",
-   "x": 1
-  },
-  {
-   "q": "The bond between K and Cl is mainly:",
-   "options": [
-    "Pure covalent",
-    "Ionic",
-    "Metallic",
-    "Polar covalent"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: Identical atoms are needed for pure covalent.",
-    "Correct: K gives its electron to Cl: ionic.",
-    "Wrong: Metallic bonding is between metal atoms.",
-    "Wrong: The difference is too large for sharing: K⁺ and Cl⁻ form."
-   ],
-   "why": "Metal + non-metal with a large electronegativity difference, K 0.8 and Cl 3.2: an ionic bond.",
-   "x": 1
-  },
-  {
-   "q": "The bond between N and N is mainly:",
-   "options": [
-    "Pure covalent",
-    "Ionic",
-    "Polar covalent",
-    "Metallic"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: Identical atoms, equal sharing.",
-    "Wrong: Ionic needs a metal and a non-metal.",
-    "Wrong: Identical atoms have no electronegativity difference.",
-    "Wrong: Nitrogen is a non-metal."
-   ],
-   "why": "Two identical atoms share equally: a pure covalent bond, a triple bond in N₂.",
-   "x": 1
-  },
-  {
-   "q": "The bond between C and H is mainly:",
-   "options": [
-    "Metallic",
-    "Pure covalent",
-    "Polar covalent",
-    "Ionic"
-   ],
-   "answer": 2,
-   "notes": [
-    "Wrong: Metallic bonding is between metal atoms.",
-    "Wrong: C and H are not identical, so sharing is not exactly equal.",
-    "Correct: Small difference: shared unequally, polar covalent.",
-    "Wrong: The difference is far too small for ions."
-   ],
-   "why": "C 2.55 and H 2.20 differ slightly: unequal sharing, a weakly polar covalent bond.",
-   "x": 1
-  },
-  {
-   "q": "The bond between Na and O is mainly:",
-   "options": [
-    "Metallic",
-    "Pure covalent",
-    "Ionic",
-    "Polar covalent"
-   ],
-   "answer": 2,
-   "notes": [
-    "Wrong: Metallic bonding is between metal atoms.",
-    "Wrong: The atoms are different, so not pure covalent.",
-    "Correct: Na gives electrons to O: ionic.",
-    "Wrong: The difference is too large for sharing."
-   ],
-   "why": "Na 0.9 and O 3.4: a metal and a strongly electronegative non-metal: ionic, as in Na₂O.",
-   "x": 1
-  },
-  {
-   "q": "The bond between F and F is mainly:",
-   "options": [
-    "Ionic",
-    "Pure covalent",
-    "Polar covalent",
-    "Metallic"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: Ionic needs a large electronegativity difference.",
-    "Correct: Identical atoms, equal sharing.",
-    "Wrong: Identical atoms have no difference to polarise the bond.",
-    "Wrong: Fluorine is a non-metal."
-   ],
-   "why": "Two identical atoms share equally: pure covalent, as in F₂.",
-   "x": 1
-  },
-  {
-   "q": "The bond between S and O is mainly:",
-   "options": [
-    "Polar covalent",
-    "Metallic",
-    "Pure covalent",
-    "Ionic"
-   ],
-   "answer": 0,
-   "notes": [
-    "Correct: Different non-metals sharing unequally.",
-    "Wrong: Both are non-metals.",
-    "Wrong: The atoms differ, so the sharing is unequal.",
-    "Wrong: The difference is too small for ions."
-   ],
-   "why": "S 2.6 and O 3.4: two non-metals with a moderate difference, a polar covalent bond.",
-   "x": 1
-  },
-  {
-   "q": "The bond between Mg and Cl is mainly:",
-   "options": [
-    "Pure covalent",
-    "Metallic",
-    "Ionic",
-    "Polar covalent"
-   ],
-   "answer": 2,
-   "notes": [
-    "Wrong: The atoms differ strongly.",
-    "Wrong: Metallic bonding is between metal atoms.",
-    "Correct: Mg 1.3 and Cl 3.2: metal + non-metal; Mg loses 2 electrons, as in MgCl₂.",
-    "Wrong: The difference is too large for sharing."
-   ],
-   "why": "Mg 1.3 and Cl 3.2: metal + non-metal; Mg loses 2 electrons, as in MgCl₂.",
-   "x": 1
-  },
-  {
-   "q": "The bond between H and F is mainly:",
-   "options": [
-    "Pure covalent",
-    "Polar covalent",
-    "Ionic",
-    "Metallic"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: The atoms differ, so the sharing is unequal.",
-    "Correct: Unequal sharing, with δ+ on H and δ− on F.",
-    "Wrong: HF is a molecule, not a lattice of ions.",
-    "Wrong: Both are non-metals."
-   ],
-   "why": "H 2.2 and F 4.0: two non-metals sharing very unequally: a strongly polar covalent bond.",
-   "x": 1
-  },
-  {
-   "q": "In MgCl₂, magnesium:",
-   "options": [
-    "Shares 4 electrons",
-    "Keeps its electrons",
-    "Gains 2 electrons",
-    "Loses 2 electrons to reach a noble-gas configuration"
+    "Holding eight electrons, like neon",
+    "Holding six electrons, like oxygen",
+    "Gaining seven electrons for an octet",
+    "Holding two electrons, like helium"
    ],
    "answer": 3,
+   "why": "Hydrogen follows the duet rule: it is saturated by one doublet of electrons, the structure of helium. Atoms of periods 2 and 3 follow the octet rule.",
    "notes": [
-    "Wrong: Ionic compounds transfer electrons, they do not share them.",
-    "Wrong: Mg gives its electrons away.",
-    "Wrong: Chlorine gains electrons; magnesium loses them.",
-    "Correct: Mg loses 2 electrons and reaches the configuration of neon."
+    "Eight electrons is the octet rule, for periods 2 and 3.",
+    "Six electrons is not a noble gas structure.",
+    "Hydrogen needs only one more electron, for the duet.",
+    ""
    ],
-   "why": "Mg loses its 2 valence electrons to become Mg²⁺ with the neon configuration; each Cl gains one.",
-   "x": 1
+   "miss": [
+    "duet-vs-octet",
+    "duet-vs-octet",
+    "duet-vs-octet",
+    null
+   ],
+   "tags": [
+    "duet rule - hydrogen"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "In F₂, the octet is reached by:",
+   "q": "Which ions show the limits of the octet model?",
    "options": [
-    "Electron transfer",
-    "Sharing one electron pair",
-    "A triple bond",
-    "Losing 7 electrons"
+    "Cu²⁺",
+    "Cl⁻",
+    "Fe³⁺",
+    "Na⁺"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Atoms reach a noble gas structure by forming ions, but some ions do not: H⁺, Fe²⁺, Fe³⁺ and Cu²⁺ are stable ions without a noble gas configuration, a limit of the model.",
+   "notes": [
+    "",
+    "Cl⁻ has the argon configuration, as the model predicts.",
+    "",
+    "Na⁺ has the neon configuration, as the model predicts."
+   ],
+   "miss": [
+    null,
+    "octet-ion-fit",
+    null,
+    "octet-ion-fit"
+   ],
+   "tags": [
+    "octet rule - limits"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "Valence is defined as:",
+   "options": [
+    "The number of lone pairs on an atom",
+    "The number of covalent bonds an atom can make",
+    "The charge of the atom's most common ion",
+    "The number of electrons in the outer shell"
    ],
    "answer": 1,
+   "why": "Valence is the number of covalent bonds an atom can make; some elements have one valence, others several.",
    "notes": [
-    "Wrong: Two identical atoms cannot transfer electrons to each other.",
-    "Correct: One shared pair completes both octets.",
-    "Wrong: F₂ has a single bond.",
-    "Wrong: Losing 7 electrons would need enormous energy."
+    "Lone pairs are the unshared outer pairs, not the bonds.",
+    "",
+    "An ion's charge describes electron transfer, not covalent bonds.",
+    "Outer-shell electrons are the valence electrons; valence counts bonds."
    ],
-   "why": "Each F has 7 valence electrons; sharing one pair gives each an octet: F–F.",
-   "x": 1
+   "miss": [
+    "valence-vs-lone-pairs",
+    null,
+    "valence-vs-charge",
+    "valence-vs-electrons"
+   ],
+   "tags": [
+    "valence - definition"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "The Lewis symbol of lithium has:",
+   "q": "In the LCAO method:",
    "options": [
-    "2 dots",
-    "3 dots",
-    "1 dot",
-    "7 dots"
+    "Two atomic orbitals combine into a single MO",
+    "The number of MOs formed equals the number of AOs combined",
+    "Only atomic orbitals of comparable symmetry and close energy combine",
+    "Any two atomic orbitals combine whatever their energies"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Molecular orbitals are linear combinations of atomic orbitals. Only AOs of comparable symmetry and close energy combine, as many MOs form as AOs are combined, and each MO has a well-defined energy.",
+   "notes": [
+    "Two AOs give two MOs, one bonding and one antibonding.",
+    "",
+    "",
+    "Only AOs whose energies are close can combine."
+   ],
+   "miss": [
+    "lcao-count",
+    null,
+    null,
+    "lcao-energy"
+   ],
+   "tags": [
+    "molecular orbital theory - LCAO criteria"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "Side overlap of two 2px orbitals gives:",
+   "options": [
+    "A single σ bonding MO",
+    "σ bonding and σ* antibonding MOs",
+    "π bonding and π* antibonding MOs",
+    "Two π bonding MOs only"
    ],
    "answer": 2,
-   "why": "One valence electron.",
-   "x": 1
-  },
-  {
-   "q": "The Lewis symbol of neon has:",
-   "options": [
-    "2 dots",
-    "8 dots",
-    "0 dots",
-    "10 dots"
-   ],
-   "answer": 1,
+   "why": "Side overlap of px or py orbitals gives π orbitals, one bonding and one antibonding; axial overlap, as of two pz orbitals, gives σ orbitals.",
    "notes": [
-    "Wrong: 2 dots is helium, or a group 2 element.",
-    "Correct: Neon has 8 valence electrons.",
-    "Wrong: Dots show valence electrons; neon has 8.",
-    "Wrong: Only the valence electrons are drawn, not all 10."
+    "Two AOs give two MOs, and side overlap gives π, not σ.",
+    "σ orbitals come from axial overlap, along the bond axis.",
+    "",
+    "Two AOs give one bonding and one antibonding MO."
    ],
-   "why": "Lewis symbols show valence electrons as dots: neon has 8 (2s² 2p⁶).",
-   "x": 1
+   "miss": [
+    "sigma-vs-pi",
+    "sigma-vs-pi",
+    null,
+    "lcao-count"
+   ],
+   "tags": [
+    "molecular orbital theory - side overlap"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "A polar covalent bond carries:",
+   "q": "For A₂ molecules with Z ≤ 7, the s-p interaction:",
    "options": [
-    "No charge separation",
-    "Partial charges δ+ and δ−",
-    "Full ionic charges",
-    "Only positive charges"
+    "Places the πx and πy MOs below σz",
+    "Places σz below the πx and πy MOs",
+    "Occurs because 2s and 2p are far apart in energy",
+    "Removes the antibonding MOs"
    ],
-   "answer": 1,
+   "answer": 0,
+   "why": "For A₂ molecules with Z ≤ 7 the 2s and 2p levels are close, so they mix: the s-p interaction. The πx and πy MOs then lie lower, more stable, than σz.",
    "notes": [
-    "Wrong: Unequal sharing separates charge partially.",
-    "Correct: The charges are partial, δ+ and δ−.",
-    "Wrong: Full charges belong to ionic bonds.",
-    "Wrong: There is a δ− on the more electronegative atom as well."
+    "",
+    "Without s-p interaction σz lies below π; with it, π lies below σz.",
+    "Mixing happens because the 2s and 2p levels are close in energy.",
+    "The 8 valence AOs still give 4 bonding and 4 antibonding MOs."
    ],
-   "why": "The more electronegative atom pulls the shared pair: partial charges δ− and δ+ appear, as in water.",
-   "x": 1
+   "miss": [
+    null,
+    "sp-order-reversed",
+    "sp-energy-gap",
+    "lcao-count"
+   ],
+   "tags": [
+    "molecular orbital theory - s-p interaction"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "The configuration of H₂ in MO theory is σ1s². Its antibonding orbital σ*1s is:",
+   "q": "From the 8 valence atomic orbitals of a second-period A₂ molecule, LCAO builds:",
    "options": [
-    "Absent",
-    "Empty",
-    "Full",
-    "Half-filled"
-   ],
-   "answer": 1,
-   "notes": [
-    "Wrong: σ*1s exists; it is simply not filled.",
-    "Correct: Both electrons are in σ1s, so σ*1s is empty.",
-    "Wrong: A full σ*1s would cancel the bond, as in He₂.",
-    "Wrong: Half-filled σ*1s is H₂⁻ or He₂⁺."
-   ],
-   "why": "H₂ has 2 electrons, both in σ1s; the antibonding σ*1s stays empty, giving bond order 1.",
-   "x": 1
-  },
-  {
-   "q": "In the Lewis structure of N₂, the nitrogen atoms are joined by:",
-   "options": [
-    "A single bond",
-    "A double bond",
-    "An ionic bond",
-    "A triple bond"
+    "4 MOs in all",
+    "2 bonding and 6 antibonding MOs",
+    "8 bonding MOs",
+    "4 bonding and 4 antibonding MOs"
    ],
    "answer": 3,
-   "why": "10 valence electrons: N≡N with one lone pair each.",
-   "x": 1
+   "why": "Only valence AOs bond: 2s, 2px, 2py and 2pz on each atom, 8 in all. As many MOs form as AOs combine: 8 MOs, 4 bonding and 4 antibonding.",
+   "notes": [
+    "8 AOs give 8 MOs, not 4.",
+    "Bonding and antibonding MOs come in equal numbers.",
+    "Each pair of AOs gives one bonding and one antibonding MO.",
+    ""
+   ],
+   "miss": [
+    "lcao-count",
+    "lcao-count",
+    "lcao-count",
+    null
+   ],
+   "tags": [
+    "molecular orbital theory - second-period diatomics"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "In CO₂, each oxygen is joined to carbon by:",
+   "q": "The electronic configuration of H₂ in MO theory is:",
    "options": [
-    "A triple bond",
-    "A double bond",
-    "A hydrogen bond",
-    "A single bond"
+    "σ1s¹ σ*1s¹",
+    "σ1s² σ*1s²",
+    "σ1s²",
+    "σ*1s²"
    ],
-   "answer": 1,
-   "why": "O=C=O, 16 valence electrons.",
-   "x": 1
+   "answer": 2,
+   "why": "The two 1s AOs of hydrogen combine into σ1s and σ*1s. H₂ has two electrons, both in the lower bonding σ1s: σ1s², with σ*1s empty.",
+   "notes": [
+    "Both electrons pair in the lower bonding MO before any enters σ*.",
+    "H₂ has only two electrons, not four.",
+    "",
+    "Electrons fill the lower bonding MO first; σ*1s stays empty."
+   ],
+   "miss": [
+    "mo-filling",
+    "mo-electron-count",
+    null,
+    "mo-filling"
+   ],
+   "tags": [
+    "molecular orbital theory - H2"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
   }
  ],
  "cards": [
@@ -11088,7 +8815,12 @@ SINA.lectures["chem1-bonds"] = {
    "url": "https://chem.libretexts.org/"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 0.05,
+  "target": 33,
+  "styleNote": "No item of the General chemistry exam, first session, is on this lecture. The MCQ practice sets ask short single-best items: polar versus pure covalent bonds, the charge on the more electronegative atom, the Lewis structure of NH₃, why Mg is 2+ in MgCl₂, what a covalent bond is, ionization energy. Wrong options here swap ionic and covalent or polar and pure, reverse a partial charge or an energy direction, miscount electrons for an ion, put hydrogen at the centre, or swap σ and π."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["chem1-solutions"] = {
@@ -11102,23 +8834,33 @@ SINA.lectures["chem1-solutions"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>A <strong>solution</strong> is a <strong>homogeneous mixture</strong> of two or more components with particles <strong>smaller than 1 nm</strong>, forming a single phase (sugar or salt in water, soda water). The <strong>solvent</strong> dissolves the <strong>solute</strong> and is usually in greater amount; either can be solid, liquid or gas, giving <strong>nine types</strong> of solutions (air: gas in gas; alloys: solid solutions; tincture of iodine: iodine in alcohol). Properties: homogeneous, particles invisible, <strong>no light scattering</strong>, stable (no sedimentation), <strong>not separable by filtration</strong>.</p>"
+   "title": "Solutions: definition and types",
+   "html": "<p>A <strong>solution</strong> is a <strong>homogeneous mixture</strong> of two or more components whose particles are <strong>smaller than 1 nm</strong>. All components appear as a single phase and the particles are evenly spread, so a whole bottle of soft drink tastes the same throughout (sugar or salt in water, soda water).</p><p>A solution has two components. The <strong>solvent</strong> dissolves the other component and is generally present in the major proportion; the <strong>solute</strong> is what is dissolved. Either can be a solid, liquid or gas, so there are <strong>nine types</strong> (3 × 3 states). Alloys are solid solutions and air is a gaseous one.</p><div class='tw'><table class=''><thead><tr><th scope='col'>Solution</th><th scope='col'>Solvent</th><th scope='col'>Solute</th></tr></thead><tbody><tr><th scope='row'>Air</th><td>Gas</td><td>Gas</td></tr><tr><th scope='row'>Sugar syrup</th><td>Water</td><td>Sugar</td></tr><tr><th scope='row'>Tincture of iodine</th><td>Alcohol</td><td>Iodine</td></tr></tbody></table></div><p><strong>Properties:</strong> homogeneous; particles under 1 nm and invisible to the naked eye; they <strong>do not scatter light</strong>, so the beam's path is not visible; solutes do not sediment, so the solution is stable; the components <strong>cannot be separated by filtration</strong>.</p>"
   },
   {
    "id": "s1",
-   "title": "Concentration",
-   "html": "<p>'Dilute' and 'concentrated' are qualitative. Quantitative units: <strong>mass concentration</strong> (amount of solute per litre); <strong>ppm, ppb, ppt</strong> (for dilute aqueous solutions, 1 kg ≈ 1 L, so <strong>1 ppm = 1 mg/L</strong>, 1 ppb = 1 µg/L, 1 ppt = 1 ng/L); <strong>mass %</strong> (w/w); <strong>volume %</strong> (v/v); <strong>mass/volume %</strong> (w/v: grams per 100 mL, used in pharmacy); <strong>molarity</strong> (M = moles of solute per <strong>litre of solution</strong>; 0.25 M ethanol = 0.25 mol per litre; n = m/M_solute = C·V); <strong>molality</strong> (m = moles per <strong>kg of solvent</strong>); <strong>normality</strong> (gram equivalents per litre; <strong>N = molarity × valency</strong>, i.e. × number of H⁺ or OH⁻); <strong>mole fraction</strong> x_A = n_A/(n_A + n_B). Molarity depends on <strong>temperature</strong>; molality and mole fraction do not.</p>"
+   "title": "Concentration units",
+   "html": "<p>'Dilute' and 'concentrated' are relative, qualitative words. A <strong>quantitative</strong> concentration is the amount of solute per litre of solution (mass concentration, C or S). Units for dilute aqueous solutions assume 1 kg of solution is about 1 L.</p><div class='tw'><table class=''><thead><tr><th scope='col'>Unit</th><th scope='col'>Definition</th></tr></thead><tbody><tr><th scope='row'>ppm, ppb, ppt</th><td>Parts per million, billion, trillion: 1 ppm = 1 mg/L, 1 ppb = 1 µg/L, 1 ppt = 1 ng/L</td></tr><tr><th scope='row'>Mass % (w/w)</th><td>Mass of A over total mass of solution, times 100</td></tr><tr><th scope='row'>Volume % (v/v)</th><td>Volume of A over total volume, times 100</td></tr><tr><th scope='row'>Mass/volume % (w/V)</th><td>Mass of solute per 100 mL of solution, times 100; used in pharmacy</td></tr><tr><th scope='row'>Molarity M</th><td>Moles of solute per <strong>litre of solution</strong>; 0.25 M ethanol holds 0.25 mol per litre</td></tr><tr><th scope='row'>Molality m</th><td>Moles of solute per <strong>kg of solvent</strong></td></tr><tr><th scope='row'>Normality N</th><td>Gram equivalents per litre; N = M × valency = M × number of H⁺ or OH⁻</td></tr><tr><th scope='row'>Mole fraction x</th><td>x of A = nA / (nA + nB); the fractions of solute and solvent sum to 1</td></tr></tbody></table></div><p>The number of moles is <strong>n = m / M</strong> (mass over molar mass) <strong>= C × V</strong>. <strong>Molarity</strong> (and normality) depends on temperature because volume does; <strong>molality and mole fraction</strong> do not.</p><p><strong>Slide errors.</strong> Slide 9 writes \"parts per billion = ppt\"; ppt is parts per <strong>trillion</strong>, 1 ng/L. Slide 12 gives NaCl 10% by volume as 10 mL NaCl per 100 mL; NaCl is a solid, and volume percentage suits a liquid solute such as ethanol.</p>"
   },
   {
    "id": "s2",
    "title": "Dilution and safety",
-   "html": "<p><strong>Dilution</strong> adds solvent to lower concentration; <strong>concentration</strong> removes solvent. Moles of solute stay constant, so <strong>M₁V₁ = M₂V₂</strong>. Safety: <strong>always add acid to water</strong>, never water to concentrated acid: mixing releases heat, and water poured into acid can boil and spatter concentrated acid; acid added to water warms a large volume of water only slightly.</p>"
+   "html": "<p><strong>Dilution</strong> adds solvent to lower the solute concentration; <strong>concentrating</strong> removes solvent to raise it. The amount of solute stays constant, so with moles = M × V the product MV is unchanged: <strong>M₁V₁ = M₂V₂</strong> (1 = initial, 2 = final). Example: 2 M stock to make 100 mL of 0.5 M needs 2 × V₁ = 0.5 × 100, so V₁ = 25 mL.</p><p><strong>Diluting a strong acid:</strong> always <strong>add the acid to the water</strong>. Mixing releases heat from the new acid-water attractions. In water the heat is absorbed and the water only warms slightly; water added to concentrated acid sends the heat into the acid, which can fume, spatter or boil. Even done correctly, concentrated acids are hazardous.</p>"
   },
   {
    "id": "s3",
-   "title": "Aqueous solutions, saturation, acids and bases",
-   "html": "<p>An <strong>aqueous solution</strong> has water as solvent. The body is ~65% water (22% of bone, up to 76% of brain; ~45 L in a 70 kg person). Water is an <strong>ionising solvent</strong> transporting nutrients, wastes and gases; it dissolves <strong>hydrophilic</strong> substances (acids, bases, many salts), not hydrophobic ones (fats, oils). <strong>Electrolytes</strong> (NaCl, KCl) give conducting ions; <strong>non-electrolytes</strong> (sugar) dissolve as intact molecules and do not conduct. <strong>Solubility</strong> = maximum concentration at equilibrium under given conditions: <strong>saturated</strong> (= solubility), <strong>unsaturated</strong> (below), <strong>supersaturated</strong> (above; non-equilibrium, e.g. an unopened fizzy drink losing CO₂).</p><p>Water is <strong>amphoteric</strong> (proton donor and acceptor); about one molecule in half a billion dissociates: 2 H₂O ⇌ H₃O⁺ + OH⁻. <strong>Kw = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴</strong> at 25 °C. <strong>Neutral</strong>: both 10⁻⁷ M; <strong>acidic</strong>: [H₃O⁺] > 10⁻⁷; <strong>basic</strong>: [H₃O⁺] < 10⁻⁷. <strong>pH = −log[H₃O⁺]</strong> ('potential of hydrogen'): measures acidity; pH 7 neutral at 25 °C, below 7 acidic, above 7 basic.</p>"
+   "title": "Aqueous solutions and saturation",
+   "html": "<p>An <strong>aqueous solution</strong> has water as solvent. The body is about <strong>65% water</strong>: 22% in bone up to 76% in the brain, about 45 L for a 70 kg person. Water is an <strong>ionising solvent</strong> that transports nutrients, metabolic waste and respiratory gases.</p><p>Water is called the universal solvent but dissolves only <strong>hydrophilic</strong> substances: acids, bases and many salts. <strong>Hydrophobic</strong> substances such as fats and oils dissolve poorly. <strong>Electrolytes</strong> (NaCl, KCl) give ions and the solution conducts; <strong>non-electrolytes</strong> (sugar) stay intact and do not conduct.</p><div class='tw'><table class=''><thead><tr><th scope='col'>Term</th><th scope='col'>Meaning</th></tr></thead><tbody><tr><th scope='row'>Solubility</th><td>Maximum concentration reached at equilibrium under given conditions</td></tr><tr><th scope='row'>Saturated</th><td>Concentration equals the solubility</td></tr><tr><th scope='row'>Unsaturated</th><td>Concentration below the solubility</td></tr><tr><th scope='row'>Supersaturated</th><td>Concentration above the solubility; a non-equilibrium state</td></tr></tbody></table></div><p>A carbonated drink in an <strong>open container that has not yet gone flat</strong> is supersaturated with CO₂ and loses it until the solubility is reached.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Water, pH, acids and bases",
+   "html": "<p><strong>Water</strong> is amphoteric: it can accept a proton (base) and donate one (acid). About one molecule in half a billion dissociates, one giving a proton to another: 2 H₂O ⇌ H₃O⁺ + OH⁻. <strong>Kw = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴</strong> at 25 °C. <strong>pH = −log[H₃O⁺]</strong>, the 'potential of hydrogen'; it is measured with pH paper (inexpensive, approximate) or a pH meter (the most accurate).</p><div class='tw'><table class=''><thead><tr><th scope='col'>Solution</th><th scope='col'>[H₃O⁺]</th><th scope='col'>[OH⁻]</th><th scope='col'>pH</th></tr></thead><tbody><tr><th scope='row'>Neutral</th><td>10⁻⁷ M</td><td>10⁻⁷ M</td><td>7</td></tr><tr><th scope='row'>Acidic</th><td>above 10⁻⁷</td><td>below 10⁻⁷</td><td>below 7</td></tr><tr><th scope='row'>Basic</th><td>below 10⁻⁷</td><td>above 10⁻⁷</td><td>above 7</td></tr></tbody></table></div><p><strong>Brønsted-Lowry:</strong> an acid is a proton donor, a base a proton acceptor. An acid and base differing by one proton are a <strong>conjugate pair</strong>: adding H⁺ to a base gives its conjugate acid (H₃PO₄ / H₂PO₄⁻, H₂PO₄⁻ / HPO₄²⁻, acetic acid / acetate).</p><p><strong>Strong acids and bases</strong> ionise completely in dilute solution, so the acid or base is the main source of H₃O⁺ or OH⁻ and water's self-ionisation is negligible unless the solution is extremely dilute. Strong acids: HCl, HBr, H₂SO₄, HNO₃. Strong bases: NaOH. <strong>Weak</strong> acids and bases dissociate partly and reach an equilibrium. <strong>Ka</strong> and <strong>Kb</strong> are the ratios of products to reactants; <strong>pKa = −log Ka</strong>, so a larger Ka means a stronger acid and a smaller pKa.</p><div class='tw'><table class=''><thead><tr><th scope='col'>Case</th><th scope='col'>Condition</th><th scope='col'>pH</th></tr></thead><tbody><tr><th scope='row'>Strong acid</th><td>Ca ≥ 10⁻⁶ M</td><td>−log Ca</td></tr><tr><th scope='row'>Strong acid, very dilute</th><td>Ca < 10⁻⁶ M: add water's H₃O⁺</td><td>−log of (Ca + √(Ca² + 4Kw)) / 2</td></tr><tr><th scope='row'>Weak acid, weakly dissociated</th><td>pCa − pKa ≤ −2</td><td>½ (pKa − log Ca)</td></tr><tr><th scope='row'>Weak acid, medium</th><td>between the limits</td><td>−log of (−Ka + √(Ka² + 4 Ka Ca)) / 2</td></tr><tr><th scope='row'>Weak acid, strongly dissociated</th><td>pCa − pKa large</td><td>−log Ca</td></tr><tr><th scope='row'>Strong base</th><td>Cb ≥ 10⁻⁶ M</td><td>pKw + log Cb = 14 + log Cb</td></tr></tbody></table></div><p>Examples: 0.01 M HCl has pH 2; 0.001 M NaOH has pOH 3 and pH 11; 0.1 M acetic acid (pKa 4.8) has pH ½ (4.8 + 1) = 2.9. A 10⁻⁸ M HCl solution is not pH 8, since water's 10⁻⁷ M of H₃O⁺ is no longer negligible.</p><p><strong>Slide error.</strong> The export of slide 47 garbles the weak-acid thresholds; the rendered slide gives the medium case from −2 to 1, with Ka/Ca ≥ 10 strongly dissociated.</p><p><strong>Acid-base reactions.</strong> For pairs A/B (pKa1) and A'/B' (pKa2), the law of mass action (Guldberg and Waage) gives K = 10^(pKa2 − pKa1). If pKa2 > pKa1, K > 1 and A + B' → B + A' is favoured; if pKa2 < pKa1 the reverse reaction is favoured. This is the <strong>gamma rule</strong>: the stronger acid reacts with the stronger base.</p>"
+  },
+  {
+   "id": "s5",
+   "title": "Buffers, hydrophilic and lipophilic",
+   "html": "<p>A <strong>buffer</strong> changes pH very little when a small amount of strong acid or base is added or when it is diluted moderately; it keeps the pH constant during a reaction. In humans, blood pH stays between <strong>7.35 and 7.45</strong> thanks to the <strong>H₂CO₃/HCO₃⁻</strong> couple.</p><div class='tw'><table class=''><thead><tr><th scope='col'></th><th scope='col'>Hydrophilic</th><th scope='col'>Lipophilic</th></tr></thead><tbody><tr><th scope='row'>Dissolves in</th><td>Water and other hydrophilic solvents</td><td>Lipids and fats</td></tr><tr><th scope='row'>Nature</th><td>Polar; can form hydrogen bonds</td><td>Non-polar</td></tr><tr><th scope='row'>Examples</th><td>Compounds with hydroxyl groups, such as alcohols</td><td>Fat-soluble vitamins, cholesterol, triglycerides</td></tr></tbody></table></div><p>Some substances have both hydrophilic and hydrophobic portions, as in the cell membrane. Lipophilicity correlates with biological activity and is the most important property for how a drug distributes through and leaves the body.</p>"
   }
  ],
  "exam": [
@@ -11148,8 +8890,8 @@ SINA.lectures["chem1-solutions"] = {
       "Molarity M = n / V(L)",
       "(depends on T)"
      ],
-     "lx": 140.0,
-     "ly": 68.0
+     "lx": 140,
+     "ly": 68
     },
     "molal": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -11157,8 +8899,8 @@ SINA.lectures["chem1-solutions"] = {
       "Molality m = n / kg",
       "solvent (T-independent)"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "norm": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -11166,8 +8908,8 @@ SINA.lectures["chem1-solutions"] = {
       "Normality N = M ×",
       "valency (H⁺ or OH⁻)"
      ],
-     "lx": 620.0,
-     "ly": 68.0
+     "lx": 620,
+     "ly": 68
     },
     "pct": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"40\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -11175,8 +8917,8 @@ SINA.lectures["chem1-solutions"] = {
       "% w/w, % v/v,",
       "% w/v (per 100 mL)"
      ],
-     "lx": 140.0,
-     "ly": 198.0
+     "lx": 140,
+     "ly": 198
     },
     "ppm": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"280\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -11184,8 +8926,8 @@ SINA.lectures["chem1-solutions"] = {
       "ppm = mg/L; ppb = µg/L;",
       "ppt = ng/L"
      ],
-     "lx": 380.0,
-     "ly": 198.0
+     "lx": 380,
+     "ly": 198
     },
     "dil": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"520\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -11193,16 +8935,16 @@ SINA.lectures["chem1-solutions"] = {
       "Dilution:",
       "M₁V₁ = M₂V₂"
      ],
-     "lx": 620.0,
-     "ly": 198.0
+     "lx": 620,
+     "ly": 198
     }
    },
    "arrows": {
     "mol": [
      {
       "t": [
-       40.0,
-       48.0
+       40,
+       48
       ],
       "d": [
        -70,
@@ -11214,8 +8956,8 @@ SINA.lectures["chem1-solutions"] = {
     "molal": [
      {
       "t": [
-       280.0,
-       48.0
+       280,
+       48
       ],
       "d": [
        -70,
@@ -11227,8 +8969,8 @@ SINA.lectures["chem1-solutions"] = {
     "norm": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -11240,8 +8982,8 @@ SINA.lectures["chem1-solutions"] = {
     "pct": [
      {
       "t": [
-       40.0,
-       178.0
+       40,
+       178
       ],
       "d": [
        -70,
@@ -11253,8 +8995,8 @@ SINA.lectures["chem1-solutions"] = {
     "ppm": [
      {
       "t": [
-       280.0,
-       178.0
+       280,
+       178
       ],
       "d": [
        -70,
@@ -11266,8 +9008,8 @@ SINA.lectures["chem1-solutions"] = {
     "dil": [
      {
       "t": [
-       520.0,
-       178.0
+       520,
+       178
       ],
       "d": [
        -70,
@@ -11326,303 +9068,7 @@ SINA.lectures["chem1-solutions"] = {
  },
  "mcqs": [
   {
-   "q": "A solution is a:",
-   "options": [
-    "Heterogeneous mixture",
-    "Suspension",
-    "Colloid that scatters light",
-    "Homogeneous mixture with particles < 1 nm"
-   ],
-   "answer": 3,
-   "why": "Single phase.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/04.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 4
-    }
-   ]
-  },
-  {
-   "q": "In tincture of iodine, the solvent is:",
-   "options": [
-    "Iodine",
-    "Air",
-    "Alcohol",
-    "Water"
-   ],
-   "answer": 2,
-   "why": "Iodine is the solute.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/06.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 6
-    }
-   ]
-  },
-  {
-   "q": "How many types of solutions exist by physical state?",
-   "options": [
-    "6",
-    "9",
-    "3",
-    "12"
-   ],
-   "answer": 1,
-   "why": "Any state as solute or solvent.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/07.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 7
-    }
-   ]
-  },
-  {
-   "q": "Which property belongs to a true solution?",
-   "options": [
-    "It can be separated by filtration",
-    "It scatters light",
-    "Its particles do not sediment",
-    "Particles are visible"
-   ],
-   "answer": 2,
-   "why": "It is stable.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/09.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 9
-    }
-   ]
-  },
-  {
-   "q": "For dilute aqueous solutions, 1 ppm equals:",
-   "options": [
-    "1 mg/L",
-    "1 µg/L",
-    "1 ng/L",
-    "1 g/L"
-   ],
-   "answer": 0,
-   "why": "Assuming 1 kg ≈ 1 L."
-  },
-  {
-   "q": "Molarity is defined as:",
-   "options": [
-    "Equivalents per litre",
-    "Moles of solute per litre of solution",
-    "Moles per kg of solvent",
-    "Grams per 100 mL"
-   ],
-   "answer": 1,
-   "why": "M = n/V.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/14.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 14
-    },
-    {
-     "src": "files/slides/chem1-solutions/15.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 15
-    }
-   ]
-  },
-  {
-   "q": "Which unit is independent of temperature?",
-   "options": [
-    "Normality",
-    "Mass concentration per litre",
-    "Molality",
-    "Molarity"
-   ],
-   "answer": 2,
-   "why": "Also mole fraction.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/17.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 17
-    }
-   ]
-  },
-  {
-   "q": "The normality of 1 M H₂SO₄ is:",
-   "options": [
-    "4 N",
-    "1 N",
-    "0.5 N",
-    "2 N"
-   ],
-   "answer": 3,
-   "why": "Two H⁺ per molecule.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/15.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 15
-    }
-   ]
-  },
-  {
-   "q": "How much 2 M stock is needed to make 100 mL of 0.5 M solution?",
-   "options": [
-    "200 mL",
-    "25 mL",
-    "10 mL",
-    "50 mL"
-   ],
-   "answer": 1,
-   "why": "M₁V₁ = M₂V₂: 2 × V = 0.5 × 100.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/13.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 13
-    },
-    {
-     "src": "files/slides/chem1-solutions/14.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 14
-    }
-   ]
-  },
-  {
-   "q": "When diluting a strong acid you should:",
-   "options": [
-    "Add the acid to the water",
-    "Add water to the acid",
-    "Use boiling water",
-    "Mix quickly with heat"
-   ],
-   "answer": 0,
-   "why": "The heat is absorbed by the water.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/20.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 20
-    }
-   ]
-  },
-  {
-   "q": "About what percentage of the human body is water?",
-   "options": [
-    "65%",
-    "45%",
-    "90%",
-    "25%"
-   ],
-   "answer": 0,
-   "why": "About 45 L in a 70 kg person.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/21.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 21
-    }
-   ]
-  },
-  {
-   "q": "Which solute makes water conduct electricity?",
-   "options": [
-    "Oil",
-    "Sugar",
-    "Ethanol",
-    "NaCl"
-   ],
-   "answer": 3,
-   "why": "It is an electrolyte.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/22.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 22
-    }
-   ]
-  },
-  {
-   "q": "A supersaturated solution:",
-   "options": [
-    "Is at equilibrium",
-    "Is always solid",
-    "Contains no solute",
-    "Exceeds its solubility"
-   ],
-   "answer": 3,
-   "why": "E.g. a fizzy drink before going flat.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/24.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 24
-    }
-   ]
-  },
-  {
-   "q": "At 25 °C, Kw equals:",
-   "options": [
-    "10⁻¹⁴",
-    "7",
-    "10⁻¹",
-    "10⁻⁷"
-   ],
-   "answer": 0,
-   "why": "[H₃O⁺][OH⁻].",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/28.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 28
-    }
-   ]
-  },
-  {
-   "q": "A solution with [H₃O⁺] = 10⁻⁴ M is:",
-   "options": [
-    "Neutral",
-    "Acidic",
-    "Saturated",
-    "Basic"
-   ],
-   "answer": 1,
-   "why": "pH 4.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/50.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 50
-    },
-    {
-     "src": "files/slides/chem1-solutions/51.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 51
-    }
-   ]
-  },
-  {
-   "q": "pH is defined as:",
-   "options": [
-    "[H₃O⁺] × 10⁷",
-    "Kw / [H₃O⁺]",
-    "log[OH⁻]",
-    "−log[H₃O⁺]"
-   ],
-   "answer": 3,
-   "why": "Potential of hydrogen.",
-   "slides": [
-    {
-     "src": "files/slides/chem1-solutions/32.jpg",
-     "lec": "Chemistry in solutions",
-     "n": 32
-    }
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "Which concentration unit does the arrowed box describe?",
    "target": "mol",
    "options": [
     "Molality",
@@ -11631,10 +9077,28 @@ SINA.lectures["chem1-solutions"] = {
     "Normality"
    ],
    "answer": 2,
-   "why": "The arrow points to: Molarity. Moles of solute per litre of solution; n = C·V; varies with temperature."
+   "why": "The arrow points to: Molarity. Moles of solute per litre of solution; n = C·V; varies with temperature.",
+   "notes": [
+    "Molality is moles of solute per kilogram of solvent.",
+    "Percentages are mass %, volume % and mass/volume %.",
+    "",
+    "Normality is gram equivalents per litre: N = M × number of H⁺ or OH⁻."
+   ],
+   "miss": [
+    "concentration-unit-box",
+    "concentration-unit-box",
+    null,
+    "concentration-unit-box"
+   ],
+   "tags": [
+    "concentration - overview diagram"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Name the expression of concentration the arrow points to.",
    "target": "molal",
    "options": [
     "Percentages",
@@ -11643,10 +9107,28 @@ SINA.lectures["chem1-solutions"] = {
     "Trace units"
    ],
    "answer": 1,
-   "why": "The arrow points to: Molality. Moles of solute per kg of solvent; independent of temperature, like mole fraction."
+   "why": "The arrow points to: Molality. Moles of solute per kg of solvent; independent of temperature, like mole fraction.",
+   "notes": [
+    "Percentages are mass %, volume % and mass/volume %.",
+    "",
+    "Molarity is moles of solute per litre of solution.",
+    "Trace units are ppm, ppb and ppt; 1 ppm = 1 mg/L in dilute water."
+   ],
+   "miss": [
+    "concentration-unit-box",
+    null,
+    "concentration-unit-box",
+    "concentration-unit-box"
+   ],
+   "tags": [
+    "concentration - overview diagram"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The arrow marks which way of expressing concentration?",
    "target": "norm",
    "options": [
     "Trace units",
@@ -11655,10 +9137,28 @@ SINA.lectures["chem1-solutions"] = {
     "Percentages"
    ],
    "answer": 1,
-   "why": "The arrow points to: Normality. Gram equivalents per litre: N = M × number of H⁺ or OH⁻ exchanged."
+   "why": "The arrow points to: Normality. Gram equivalents per litre: N = M × number of H⁺ or OH⁻ exchanged.",
+   "notes": [
+    "Trace units are ppm, ppb and ppt; 1 ppm = 1 mg/L in dilute water.",
+    "",
+    "Molality is moles of solute per kilogram of solvent.",
+    "Percentages are mass %, volume % and mass/volume %."
+   ],
+   "miss": [
+    "concentration-unit-box",
+    null,
+    "concentration-unit-box",
+    "concentration-unit-box"
+   ],
+   "tags": [
+    "concentration - overview diagram"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "What does the arrowed box stand for?",
    "target": "pct",
    "options": [
     "Percentages",
@@ -11667,10 +9167,28 @@ SINA.lectures["chem1-solutions"] = {
     "Normality"
    ],
    "answer": 0,
-   "why": "The arrow points to: Percentages. Mass %, volume %, and mass/volume % (pharmacy: grams per 100 mL)."
+   "why": "The arrow points to: Percentages. Mass %, volume %, and mass/volume % (pharmacy: grams per 100 mL).",
+   "notes": [
+    "",
+    "Molality is moles of solute per kilogram of solvent.",
+    "Trace units are ppm, ppb and ppt; 1 ppm = 1 mg/L in dilute water.",
+    "Normality is gram equivalents per litre: N = M × number of H⁺ or OH⁻."
+   ],
+   "miss": [
+    null,
+    "concentration-unit-box",
+    "concentration-unit-box",
+    "concentration-unit-box"
+   ],
+   "tags": [
+    "concentration - overview diagram"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Identify the box the arrow points to.",
    "target": "ppm",
    "options": [
     "Trace units",
@@ -11679,10 +9197,28 @@ SINA.lectures["chem1-solutions"] = {
     "Dilution"
    ],
    "answer": 0,
-   "why": "The arrow points to: Trace units. For dilute aqueous solutions, 1 kg ≈ 1 L: 1 ppm = 1 mg/L."
+   "why": "The arrow points to: Trace units. For dilute aqueous solutions, 1 kg ≈ 1 L: 1 ppm = 1 mg/L.",
+   "notes": [
+    "",
+    "Normality is gram equivalents per litre: N = M × number of H⁺ or OH⁻.",
+    "Percentages are mass %, volume % and mass/volume %.",
+    "Dilution adds solvent at constant moles: M₁V₁ = M₂V₂."
+   ],
+   "miss": [
+    null,
+    "concentration-unit-box",
+    "concentration-unit-box",
+    "concentration-unit-box"
+   ],
+   "tags": [
+    "concentration - overview diagram"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which operation is shown in the arrowed box?",
    "target": "dil",
    "options": [
     "Normality",
@@ -11691,1093 +9227,1051 @@ SINA.lectures["chem1-solutions"] = {
     "Percentages"
    ],
    "answer": 2,
-   "why": "The arrow points to: Dilution. Moles of solute are constant, so M₁V₁ = M₂V₂. Always add acid to water."
+   "why": "The arrow points to: Dilution. Moles of solute are constant, so M₁V₁ = M₂V₂. Always add acid to water.",
+   "notes": [
+    "Normality is gram equivalents per litre: N = M × number of H⁺ or OH⁻.",
+    "Molarity is moles of solute per litre of solution.",
+    "",
+    "Percentages are mass %, volume % and mass/volume %."
+   ],
+   "miss": [
+    "concentration-unit-box",
+    "concentration-unit-box",
+    null,
+    "concentration-unit-box"
+   ],
+   "tags": [
+    "concentration - overview diagram"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "5.85 g of NaCl (M = 58.5 g/mol) are dissolved to make 500 mL of solution. The molarity is:",
+   "q": "A solution is:",
    "options": [
-    "11.7 M",
-    "0.2 M",
-    "0.02 M",
-    "0.1 M"
+    "A single pure substance in one phase",
+    "A homogeneous mixture with particles smaller than 1 nm",
+    "A homogeneous mixture with particles of 1 to 1000 nm",
+    "A heterogeneous mixture whose particles settle"
    ],
    "answer": 1,
-   "why": "n = 5.85/58.5 = 0.1 mol; C = n/V = 0.2 M.",
-   "x": 1
-  },
-  {
-   "q": "4.0 g of NaOH (M = 40 g/mol) are dissolved to make 250 mL of solution. The molarity is:",
-   "options": [
-    "16 M",
-    "0.04 M",
-    "0.4 M",
-    "0.1 M"
+   "why": "A solution is a homogeneous mixture of two or more components whose particles are smaller than 1 nm, evenly spread in a single phase; that is why a soft drink tastes the same throughout.",
+   "notes": [
+    "A solution mixes at least two components, a solvent and a solute.",
+    "",
+    "Particles of 1 to 1000 nm are colloid-sized; a solution's are below 1 nm.",
+    "Particles that settle make a heterogeneous suspension, not a solution."
    ],
-   "answer": 2,
-   "why": "n = 4.0/40 = 0.1 mol; C = n/V = 0.4 M.",
-   "x": 1
+   "miss": [
+    "solution-vs-pure",
+    null,
+    "solution-particle-size",
+    "solution-vs-suspension"
+   ],
+   "tags": [
+    "solution - definition"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
   },
   {
-   "q": "9.0 g of glucose (M = 180 g/mol) are dissolved to make 1000 mL of solution. The molarity is:",
+   "q": "In tincture of iodine, the solvent is:",
    "options": [
-    "0.5 M",
-    "0.005 M",
-    "9 M",
-    "0.05 M"
+    "Water",
+    "Iodine",
+    "Air",
+    "Alcohol"
    ],
    "answer": 3,
-   "why": "n = 9.0/180 = 0.05 mol; C = n/V = 0.05 M.",
-   "x": 1
+   "why": "The solvent is the component that dissolves the other and is usually in the larger amount. Tincture of iodine is iodine, the solute, dissolved in alcohol, the solvent.",
+   "notes": [
+    "Water is the solvent of sugar syrup, not of tincture of iodine.",
+    "Iodine is the dissolved component, the solute.",
+    "Air is itself a gaseous solution, not part of tincture of iodine.",
+    ""
+   ],
+   "miss": [
+    "solvent-example",
+    "solvent-vs-solute",
+    "solvent-example",
+    null
+   ],
+   "tags": [
+    "solvent and solute - examples"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
   },
   {
-   "q": "7.45 g of KCl (M = 74.5 g/mol) are dissolved to make 500 mL of solution. The molarity is:",
+   "q": "Classified by the physical states of solute and solvent, solutions fall into how many types?",
    "options": [
-    "0.2 M",
-    "0.02 M",
-    "14.9 M",
-    "0.1 M"
+    "9",
+    "3",
+    "6",
+    "4"
    ],
    "answer": 0,
-   "why": "n = 7.45/74.5 = 0.1 mol; C = n/V = 0.2 M.",
-   "x": 1
-  },
-  {
-   "q": "11.7 g of NaCl (M = 58.5 g/mol) are dissolved to make 2000 mL of solution. The molarity is:",
-   "options": [
-    "5.85 M",
-    "0.1 M",
-    "0.2 M",
-    "0.01 M"
+   "why": "Any of the three states, solid, liquid or gas, can act as solute and as solvent: 3 × 3 = 9 types of solution.",
+   "notes": [
+    "",
+    "Three is the number of states, not of solute-solvent pairs.",
+    "Six leaves out the three cases where solute and solvent share a state.",
+    "Four has no basis here; 3 solute states times 3 solvent states give 9."
    ],
-   "answer": 1,
-   "why": "n = 11.7/58.5 = 0.2 mol; C = n/V = 0.1 M.",
-   "x": 1
+   "miss": [
+    null,
+    "solution-types-count",
+    "solution-types-count",
+    "solution-types-count"
+   ],
+   "tags": [
+    "solution - nine types"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "followUps": {}
   },
   {
-   "q": "2.0 g of NaOH (M = 40 g/mol) are dissolved to make 100 mL of solution. The molarity is:",
+   "q": "A true solution:",
    "options": [
-    "1.5 M",
+    "Has particles visible to the naked eye",
+    "Does not scatter a beam of light",
+    "Cannot be separated by filtration",
+    "Sediments on standing"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Solution particles are below 1 nm: invisible, they do not scatter light, do not sediment, and pass through a filter, so a solution is stable and cannot be separated by filtration.",
+   "notes": [
+    "The particles are too small to be seen.",
+    "",
+    "",
+    "Solutes do not sediment; a solution is stable."
+   ],
+   "miss": [
+    "solution-particle-size",
+    null,
+    null,
+    "solution-sediments"
+   ],
+   "tags": [
+    "solution - properties"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "In a dilute aqueous solution, 1 ppm equals:",
+   "options": [
+    "1 g/L",
+    "1 µg/L",
+    "1 mg/L",
+    "1 ng/L"
+   ],
+   "answer": 2,
+   "why": "For dilute aqueous solutions, 1 kg of solution is taken as 1 L: 1 ppm = 1 mg/L, 1 ppb = 1 µg/L and 1 ppt = 1 ng/L.",
+   "notes": [
+    "1 g/L is a thousand times 1 ppm.",
+    "1 µg/L is 1 ppb.",
+    "",
+    "1 ng/L is 1 ppt."
+   ],
+   "miss": [
+    "ppm-scale",
+    "ppm-ppb-swap",
+    null,
+    "ppm-ppb-swap"
+   ],
+   "tags": [
+    "ppm - conversion"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "5.85 g of NaCl, M = 58.5 g/mol, is dissolved to make 500 mL of solution. Its molarity is:",
+   "options": [
+    "2 M",
+    "0.2 M",
     "0.05 M",
-    "0.5 M",
-    "20 M"
-   ],
-   "answer": 2,
-   "why": "n = 2.0/40 = 0.05 mol; C = n/V = 0.5 M.",
-   "x": 1
-  },
-  {
-   "q": "18 g of glucose (M = 180 g/mol) are dissolved to make 500 mL of solution. The molarity is:",
-   "options": [
-    "0.2 M",
-    "36 M",
-    "0.1 M",
-    "0.02 M"
-   ],
-   "answer": 0,
-   "why": "n = 18/180 = 0.1 mol; C = n/V = 0.2 M.",
-   "x": 1
-  },
-  {
-   "q": "1.17 g of NaCl (M = 58.5 g/mol) are dissolved to make 200 mL of solution. The molarity is:",
-   "options": [
-    "0.01 M",
-    "5.85 M",
-    "0.02 M",
     "0.1 M"
    ],
-   "answer": 3,
-   "why": "n = 1.17/58.5 = 0.02 mol; C = n/V = 0.1 M.",
-   "x": 1
+   "answer": 1,
+   "why": "n = m / M = 5.85 / 58.5 = 0.1 mol. Molarity = n / V = 0.1 mol / 0.500 L = 0.2 M.",
+   "notes": [
+    "2 M is ten times too high: 0.1 mol in 0.5 L gives 0.2 M.",
+    "",
+    "0.05 multiplies the moles by the volume instead of dividing.",
+    "0.1 is the number of moles; it still has to be divided by the volume, 0.5 L."
+   ],
+   "miss": [
+    "molarity-decimal",
+    null,
+    "molarity-times-volume",
+    "molarity-no-volume"
+   ],
+   "tags": [
+    "molarity - calculation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "3.42 g of sucrose (M = 342 g/mol) are dissolved to make 100 mL of solution. The molarity is:",
+   "q": "What mass of glucose, M = 180 g/mol, is needed for 250 mL of a 0.2 M solution?",
    "options": [
-    "0.1 M",
-    "34.2 M",
-    "1.1 M",
-    "0.01 M"
+    "0.9 g",
+    "18 g",
+    "36 g",
+    "9 g"
+   ],
+   "answer": 3,
+   "why": "n = C × V = 0.2 mol/L × 0.250 L = 0.05 mol; m = n × M = 0.05 × 180 = 9 g.",
+   "notes": [
+    "0.9 g is ten times too small: 0.05 mol × 180 g/mol = 9 g.",
+    "18 g is the mass for 500 mL.",
+    "36 g is the mass for a full litre; only 0.250 L is needed.",
+    ""
+   ],
+   "miss": [
+    "molarity-decimal",
+    "volume-conversion",
+    "molarity-no-volume",
+    null
+   ],
+   "tags": [
+    "molarity - mass to weigh"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "Molality is the number of moles of solute per:",
+   "options": [
+    "Kilogram of solution",
+    "Litre of solution",
+    "Kilogram of solvent",
+    "Litre of solvent"
+   ],
+   "answer": 2,
+   "why": "Molality m = moles of solute / mass of solvent in kg. Molarity, by contrast, is per litre of solution.",
+   "notes": [
+    "Molality uses the mass of the solvent alone, not of the whole solution.",
+    "Per litre of solution is molarity.",
+    "",
+    "Molality uses a mass of solvent, not a volume."
+   ],
+   "miss": [
+    "molality-denominator",
+    "molality-vs-molarity",
+    null,
+    "molality-denominator"
+   ],
+   "tags": [
+    "molality - definition"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "0.5 mol of urea is dissolved in 250 g of water. The molality is:",
+   "options": [
+    "2 mol/kg",
+    "0.125 mol/kg",
+    "0.002 mol/kg",
+    "0.5 mol/kg"
    ],
    "answer": 0,
-   "why": "n = 3.42/342 = 0.01 mol; C = n/V = 0.1 M.",
-   "x": 1
+   "why": "Molality = moles of solute / kg of solvent = 0.5 mol / 0.250 kg = 2 mol/kg.",
+   "notes": [
+    "",
+    "0.125 multiplies the moles by the mass instead of dividing.",
+    "0.002 divides by 250 without converting grams to kilograms.",
+    "0.5 is the number of moles; it must be divided by the solvent mass in kg."
+   ],
+   "miss": [
+    null,
+    "molality-times-mass",
+    "molality-units",
+    "molality-no-mass"
+   ],
+   "tags": [
+    "molality - calculation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "10 g of NaOH (M = 40 g/mol) are dissolved to make 1000 mL of solution. The molarity is:",
+   "q": "Which concentration expressions do not depend on temperature?",
    "options": [
-    "0.025 M",
-    "2.5 M",
-    "10 M",
-    "0.25 M"
+    "Molarity",
+    "Molality",
+    "Normality",
+    "Mole fraction"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Molality and mole fraction are built from moles and masses, which do not change with temperature. Molarity, and normality with it, is per litre of solution, and volume changes with temperature.",
+   "notes": [
+    "Molarity is per litre of solution, and volume changes with temperature.",
+    "",
+    "Normality is per litre of solution too, so it varies with temperature like molarity.",
+    ""
+   ],
+   "miss": [
+    "molarity-temperature",
+    null,
+    "molarity-temperature",
+    null
+   ],
+   "tags": [
+    "concentration - temperature dependence"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "A solution contains 1 mol of ethanol and 4 mol of water. The mole fraction of ethanol is:",
+   "options": [
+    "4",
+    "0.2",
+    "0.25",
+    "0.8"
+   ],
+   "answer": 1,
+   "why": "x = moles of the component / total moles = 1 / (1 + 4) = 0.2; the mole fraction of water is 0.8, and the two add to 1.",
+   "notes": [
+    "A mole fraction cannot exceed 1.",
+    "",
+    "0.25 divides by the moles of water only; the denominator is the total, 5 mol.",
+    "0.8 is the mole fraction of water."
+   ],
+   "miss": [
+    "mole-fraction-range",
+    null,
+    "mole-fraction-denominator",
+    "mole-fraction-component"
+   ],
+   "tags": [
+    "mole fraction - calculation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The normality of a 0.5 M H₂SO₄ solution is:",
+   "options": [
+    "2 N",
+    "0.25 N",
+    "0.5 N",
+    "1 N"
    ],
    "answer": 3,
-   "why": "n = 10/40 = 0.25 mol; C = n/V = 0.25 M.",
-   "x": 1
+   "why": "N = molarity × number of H⁺ or OH⁻ exchanged. H₂SO₄ gives 2 H⁺: N = 0.5 × 2 = 1 N.",
+   "notes": [
+    "2 N would need a 1 M solution of this diacid.",
+    "0.25 divides by the number of H⁺ instead of multiplying.",
+    "0.5 N would hold for a monoacid such as HCl; H₂SO₄ gives two H⁺.",
+    ""
+   ],
+   "miss": [
+    "normality-factor",
+    "normality-divide",
+    "normality-factor",
+    null
+   ],
+   "tags": [
+    "normality - calculation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "10 g of glucose is dissolved in 90 g of water. The mass percentage of glucose is:",
+   "options": [
+    "11.1%",
+    "90%",
+    "10%",
+    "9%"
+   ],
+   "answer": 2,
+   "why": "Mass % = mass of solute / mass of solution × 100 = 10 / (10 + 90) × 100 = 10%.",
+   "notes": [
+    "11.1% divides by the mass of water only; the denominator is the whole solution, 100 g.",
+    "90% is the share of water.",
+    "",
+    "9% would be 9 g of solute in 100 g of solution."
+   ],
+   "miss": [
+    "mass-percent-denominator",
+    "mass-percent-component",
+    null,
+    "mass-percent-calc"
+   ],
+   "tags": [
+    "mass percentage - calculation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The number of moles of solute, n, can be found from:",
+   "options": [
+    "n = m / M",
+    "n = C / V",
+    "n = m × M",
+    "n = C × V"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "n = m / M, the mass in grams over the molar mass, and n = C × V, the molarity times the volume in litres.",
+   "notes": [
+    "",
+    "Dividing concentration by volume gives no meaningful quantity; moles are C × V.",
+    "Moles are mass divided by molar mass, not multiplied.",
+    ""
+   ],
+   "miss": [
+    null,
+    "moles-formula",
+    "moles-formula",
+    null
+   ],
+   "tags": [
+    "moles - formulas"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
    "q": "What volume of 2 M stock is needed to prepare 100 mL of 0.5 M solution?",
    "options": [
     "25 mL",
-    "400 mL",
-    "75 mL",
-    "1 mL"
-   ],
-   "answer": 0,
-   "why": "M₁V₁ = M₂V₂.",
-   "x": 1
-  },
-  {
-   "q": "What volume of 1 M stock is needed to prepare 250 mL of 0.1 M solution?",
-   "options": [
-    "0.1 mL",
-    "2.5e+03 mL",
-    "25 mL",
-    "225 mL"
-   ],
-   "answer": 2,
-   "why": "M₁V₁ = M₂V₂.",
-   "x": 1
-  },
-  {
-   "q": "What volume of 6 M stock is needed to prepare 500 mL of 1.5 M solution?",
-   "options": [
-    "125 mL",
-    "2e+03 mL",
-    "375 mL",
-    "9 mL"
-   ],
-   "answer": 0,
-   "why": "M₁V₁ = M₂V₂.",
-   "x": 1
-  },
-  {
-   "q": "What volume of 12 M stock is needed to prepare 1000 mL of 0.6 M solution?",
-   "options": [
-    "2e+04 mL",
-    "7.2 mL",
-    "950 mL",
-    "50 mL"
-   ],
-   "answer": 3,
-   "why": "M₁V₁ = M₂V₂.",
-   "x": 1
-  },
-  {
-   "q": "What volume of 5 M stock is needed to prepare 200 mL of 1 M solution?",
-   "options": [
-    "160 mL",
-    "5 mL",
-    "1e+03 mL",
-    "40 mL"
-   ],
-   "answer": 3,
-   "why": "M₁V₁ = M₂V₂.",
-   "x": 1
-  },
-  {
-   "q": "What volume of 10 M stock is needed to prepare 50 mL of 2 M solution?",
-   "options": [
-    "20 mL",
-    "250 mL",
-    "10 mL",
-    "40 mL"
-   ],
-   "answer": 2,
-   "why": "M₁V₁ = M₂V₂.",
-   "x": 1
-  },
-  {
-   "q": "What volume of 0.5 M stock is needed to prepare 100 mL of 0.1 M solution?",
-   "options": [
-    "0.05 mL",
-    "20 mL",
-    "500 mL",
-    "80 mL"
-   ],
-   "answer": 1,
-   "why": "M₁V₁ = M₂V₂.",
-   "x": 1
-  },
-  {
-   "q": "What volume of 3 M stock is needed to prepare 300 mL of 0.5 M solution?",
-   "options": [
-    "1.5 mL",
-    "250 mL",
+    "4 mL",
     "50 mL",
-    "1.8e+03 mL"
+    "400 mL"
    ],
-   "answer": 2,
-   "why": "M₁V₁ = M₂V₂.",
-   "x": 1
+   "answer": 0,
+   "why": "M₁V₁ = M₂V₂: 2 × V₁ = 0.5 × 100, so V₁ = 25 mL of stock, made up to 100 mL with solvent.",
+   "notes": [
+    "",
+    "4 mL would give only 0.08 M in 100 mL.",
+    "50 mL would give 2 × 50 / 100 = 1 M.",
+    "400 mL inverts the ratio: the stock volume must be smaller than the final volume."
+   ],
+   "miss": [
+    null,
+    "dilution-calc",
+    "dilution-calc",
+    "dilution-inverted"
+   ],
+   "tags": [
+    "dilution - volume of stock"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "What volume of 4 M stock is needed to prepare 1000 mL of 0.2 M solution?",
+   "q": "When a solution is diluted:",
    "options": [
-    "0.8 mL",
-    "50 mL",
-    "2e+04 mL",
-    "950 mL"
+    "M₁V₁ = M₂V₂ holds",
+    "The concentration rises",
+    "The amount of solute stays constant",
+    "The number of moles of solute falls"
    ],
-   "answer": 1,
-   "why": "M₁V₁ = M₂V₂.",
-   "x": 1
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Dilution adds solvent: the moles of solute, M × V, are the same before and after, so M₁V₁ = M₂V₂ and the concentration falls as the volume grows.",
+   "notes": [
+    "",
+    "Adding solvent lowers the concentration; removing solvent raises it.",
+    "",
+    "Only solvent is added; the moles of solute do not change."
+   ],
+   "miss": [
+    null,
+    "dilution-direction",
+    null,
+    "dilution-moles"
+   ],
+   "tags": [
+    "dilution - principle"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "What volume of 2 M stock is needed to prepare 500 mL of 0.4 M solution?",
+   "q": "When diluting a concentrated strong acid, you should:",
    "options": [
-    "0.8 mL",
-    "400 mL",
-    "100 mL",
-    "2.5e+03 mL"
-   ],
-   "answer": 2,
-   "why": "M₁V₁ = M₂V₂.",
-   "x": 1
-  },
-  {
-   "q": "The normality of a 1 M H₂SO₄ solution is:",
-   "options": [
-    "3 N",
-    "2 N",
-    "1 N",
-    "0.5 N"
-   ],
-   "answer": 1,
-   "why": "N = M × number of H⁺ or OH⁻ = 1 × 2.",
-   "x": 1
-  },
-  {
-   "q": "The normality of a 0.5 M HCl solution is:",
-   "options": [
-    "0 N",
-    "1 N",
-    "1.5 N",
-    "0.5 N"
+    "Add the water to the acid",
+    "Warm the water before mixing",
+    "Pour both into the flask at once",
+    "Add the acid to the water"
    ],
    "answer": 3,
-   "why": "N = M × number of H⁺ or OH⁻ = 0.5 × 1.",
-   "x": 1
+   "why": "Mixing acid and water releases heat. Added to water, the acid's heat is absorbed by the water, which only warms slightly; water poured into concentrated acid can make it fume, spatter or boil.",
+   "notes": [
+    "Water poured into concentrated acid heats the acid, which can spatter or boil.",
+    "Mixing already releases heat; warming the water adds to the hazard.",
+    "Order matters: the acid always goes into the water.",
+    ""
+   ],
+   "miss": [
+    "acid-water-order",
+    "dilution-heat",
+    "acid-water-order",
+    null
+   ],
+   "tags": [
+    "dilution - acid safety"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "The normality of a 1 M H₃PO₄ solution is:",
+   "q": "About what share of the human body is water?",
    "options": [
-    "0.333333 N",
-    "3 N",
-    "1 N",
-    "4 N"
+    "About 25%",
+    "About 65%",
+    "About 45%",
+    "About 90%"
    ],
    "answer": 1,
-   "why": "N = M × number of H⁺ or OH⁻ = 1 × 3.",
-   "x": 1
-  },
-  {
-   "q": "The normality of a 2 M NaOH solution is:",
-   "options": [
-    "3 N",
-    "2 N",
-    "4 N",
-    "0 N"
+   "why": "The body is about 65% water, from 22% in bone up to 76% in the brain: about 45 litres in a 70 kg person.",
+   "notes": [
+    "25% is close to the water share of bone, 22%.",
+    "",
+    "45 is the number of litres in a 70 kg person, not the percentage.",
+    "Even the brain, the wettest tissue cited, is about 76% water."
    ],
-   "answer": 1,
-   "why": "N = M × number of H⁺ or OH⁻ = 2 × 1.",
-   "x": 1
-  },
-  {
-   "q": "The normality of a 0.5 M Ca(OH)₂ solution is:",
-   "options": [
-    "1 N",
-    "0.5 N",
-    "2 N",
-    "0.25 N"
+   "miss": [
+    "body-water-share",
+    null,
+    "litres-vs-percent",
+    "body-water-share"
    ],
-   "answer": 0,
-   "why": "N = M × number of H⁺ or OH⁻ = 0.5 × 2.",
-   "x": 1
+   "tags": [
+    "body water - share"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "The normality of a 0.25 M H₂SO₄ solution is:",
+   "q": "Which solutes give an aqueous solution that conducts electricity?",
    "options": [
-    "1.5 N",
-    "0.25 N",
-    "0.5 N",
-    "0.125 N"
+    "Oil",
+    "Sugar",
+    "NaCl",
+    "KCl"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Electrolytes such as NaCl and KCl dissolve as ions, which carry current. Sugar, a non-electrolyte, dissolves as intact molecules, and hydrophobic fats and oils barely dissolve in water.",
+   "notes": [
+    "Oil is hydrophobic and does not form an aqueous solution.",
+    "Sugar dissolves as intact molecules, so the solution does not conduct.",
+    "",
+    ""
+   ],
+   "miss": [
+    "hydrophobic-dissolves",
+    "nonelectrolyte-conducts",
+    null,
+    null
+   ],
+   "tags": [
+    "electrolytes - conductivity"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "A supersaturated solution:",
+   "options": [
+    "Holds less solute than its solubility",
+    "Is a non-equilibrium state",
+    "Is at dissolution equilibrium",
+    "Holds more solute than its solubility"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Solubility is the maximum concentration at equilibrium. A saturated solution is at it, an unsaturated one below it, and a supersaturated one above it, a non-equilibrium state, like an open fizzy drink that has not yet gone flat.",
+   "notes": [
+    "Below the solubility is an unsaturated solution.",
+    "",
+    "Equilibrium with undissolved solute is the saturated state.",
+    ""
+   ],
+   "miss": [
+    "unsaturated-vs-supersaturated",
+    null,
+    "saturated-vs-supersaturated",
+    null
+   ],
+   "tags": [
+    "saturation - supersaturated"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "Water is called amphoteric because it:",
+   "options": [
+    "Dissolves both polar and non-polar solutes",
+    "Conducts electricity strongly",
+    "Can both donate and accept a proton",
+    "Stays neutral at every temperature"
    ],
    "answer": 2,
-   "why": "N = M × number of H⁺ or OH⁻ = 0.25 × 2.",
-   "x": 1
-  },
-  {
-   "q": "A solution has [H₃O⁺] = 10⁻¹ M at 25 °C. Its pH is:",
-   "options": [
-    "13",
-    "2",
-    "−1",
-    "1"
+   "why": "Water can accept a proton, acting as a base, and donate one, acting as an acid; one water molecule gives a proton to another: 2 H₂O ⇌ H₃O⁺ + OH⁻.",
+   "notes": [
+    "Water dissolves hydrophilic substances but not hydrophobic ones such as fats.",
+    "Pure water dissociates very little: about one molecule in half a billion.",
+    "",
+    "Amphoteric refers to proton exchange, not to neutrality."
    ],
-   "answer": 3,
-   "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
-   "x": 1
-  },
-  {
-   "q": "A solution has [H₃O⁺] = 10⁻² M at 25 °C. Its pH is:",
-   "options": [
-    "2",
-    "12",
-    "3",
-    "−2"
+   "miss": [
+    "amphoteric-meaning",
+    "amphoteric-meaning",
+    null,
+    "amphoteric-meaning"
    ],
-   "answer": 0,
-   "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
-   "x": 1
-  },
-  {
-   "q": "A solution has [H₃O⁺] = 10⁻³ M at 25 °C. Its pH is:",
-   "options": [
-    "3",
-    "−3",
-    "4",
-    "11"
+   "tags": [
+    "water - amphoteric"
    ],
-   "answer": 0,
-   "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
-   "x": 1
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "A solution has [H₃O⁺] = 10⁻⁴ M at 25 °C. Its pH is:",
+   "q": "At 25 °C, a solution has [OH⁻] = 10⁻⁴ M. Its [H₃O⁺] is:",
    "options": [
-    "10",
-    "4",
-    "5",
-    "−4"
-   ],
-   "answer": 1,
-   "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
-   "x": 1
-  },
-  {
-   "q": "A solution has [H₃O⁺] = 10⁻⁵ M at 25 °C. Its pH is:",
-   "options": [
-    "5",
-    "6",
-    "9",
-    "−5"
-   ],
-   "answer": 0,
-   "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
-   "x": 1
-  },
-  {
-   "q": "A solution has [H₃O⁺] = 10⁻⁷ M at 25 °C. Its pH is:",
-   "options": [
-    "8",
-    "0",
-    "7",
-    "−7"
-   ],
-   "answer": 2,
-   "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
-   "x": 1
-  },
-  {
-   "q": "A solution has [H₃O⁺] = 10⁻⁹ M at 25 °C. Its pH is:",
-   "options": [
-    "9",
-    "10",
-    "5",
-    "−9"
-   ],
-   "answer": 0,
-   "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
-   "x": 1
-  },
-  {
-   "q": "A solution has [H₃O⁺] = 10⁻¹¹ M at 25 °C. Its pH is:",
-   "options": [
-    "−11",
-    "11",
-    "3",
-    "12"
-   ],
-   "answer": 1,
-   "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
-   "x": 1
-  },
-  {
-   "q": "A solution has [H₃O⁺] = 10⁻¹² M at 25 °C. Its pH is:",
-   "options": [
-    "13",
-    "2",
-    "12",
-    "−12"
-   ],
-   "answer": 2,
-   "why": "pH = −log[H₃O⁺]; below 7 acidic, above 7 basic.",
-   "x": 1
-  },
-  {
-   "q": "At 25 °C, [OH⁻] = 10⁻² M. [H₃O⁺] is:",
-   "options": [
-    "10⁻¹² M",
-    "10¹² M",
-    "10⁻² M",
-    "10⁻⁷ M"
-   ],
-   "answer": 0,
-   "why": "Kw = [H₃O⁺][OH⁻] = 10⁻¹⁴.",
-   "x": 1
-  },
-  {
-   "q": "At 25 °C, [OH⁻] = 10⁻⁴ M. [H₃O⁺] is:",
-   "options": [
-    "10¹⁰ M",
-    "10⁻⁷ M",
     "10⁻¹⁰ M",
+    "10⁻⁷ M",
+    "10¹⁰ M",
     "10⁻⁴ M"
    ],
-   "answer": 2,
-   "why": "Kw = [H₃O⁺][OH⁻] = 10⁻¹⁴.",
-   "x": 1
-  },
-  {
-   "q": "At 25 °C, [OH⁻] = 10⁻⁶ M. [H₃O⁺] is:",
-   "options": [
-    "10⁻⁶ M",
-    "10⁻⁸ M",
-    "10⁸ M",
-    "10⁻⁷ M"
-   ],
-   "answer": 1,
-   "why": "Kw = [H₃O⁺][OH⁻] = 10⁻¹⁴.",
-   "x": 1
-  },
-  {
-   "q": "At 25 °C, [OH⁻] = 10⁻³ M. [H₃O⁺] is:",
-   "options": [
-    "10⁻¹¹ M",
-    "10⁻³ M",
-    "10¹¹ M",
-    "10⁻⁷ M"
-   ],
    "answer": 0,
-   "why": "Kw = [H₃O⁺][OH⁻] = 10⁻¹⁴.",
-   "x": 1
-  },
-  {
-   "q": "At 25 °C, [OH⁻] = 10⁻⁵ M. [H₃O⁺] is:",
-   "options": [
-    "10⁻⁷ M",
-    "10⁻⁹ M",
-    "10⁻⁵ M",
-    "10⁹ M"
+   "why": "Kw = [H₃O⁺][OH⁻] = 10⁻¹⁴ at 25 °C, so [H₃O⁺] = 10⁻¹⁴ / 10⁻⁴ = 10⁻¹⁰ M; the solution is basic, pH 10.",
+   "notes": [
+    "",
+    "10⁻⁷ M is the neutral value; extra OH⁻ pushes [H₃O⁺] below it.",
+    "The exponent sign is reversed: 10⁻¹⁴ / 10⁻⁴ = 10⁻¹⁰.",
+    "Equal concentrations of both ions hold only in a neutral solution."
    ],
-   "answer": 1,
-   "why": "Kw = [H₃O⁺][OH⁻] = 10⁻¹⁴.",
-   "x": 1
-  },
-  {
-   "q": "A dilute aqueous solution contains 1 ppm of a solute. This equals:",
-   "options": [
-    "1000 mg/L",
-    "1 µg/L",
-    "1 mg/L",
-    "1 g/L"
+   "miss": [
+    null,
+    "kw-neutral-value",
+    "kw-exponent",
+    "kw-equal-ions"
    ],
-   "answer": 2,
-   "why": "For dilute aqueous solutions 1 ppm = 1 mg/L, 1 ppb = 1 µg/L.",
-   "x": 1
-  },
-  {
-   "q": "A dilute aqueous solution contains 5 ppm of a solute. This equals:",
-   "options": [
-    "5000 mg/L",
-    "5 g/L",
-    "5 mg/L",
-    "5 µg/L"
+   "tags": [
+    "Kw - calculation"
    ],
-   "answer": 2,
-   "why": "For dilute aqueous solutions 1 ppm = 1 mg/L, 1 ppb = 1 µg/L.",
-   "x": 1
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
   },
   {
-   "q": "A dilute aqueous solution contains 20 ppm of a solute. This equals:",
+   "q": "What is the pH of a 0.01 M HCl solution?",
    "options": [
-    "20000 mg/L",
-    "20 mg/L",
-    "20 µg/L",
-    "20 g/L"
-   ],
-   "answer": 1,
-   "why": "For dilute aqueous solutions 1 ppm = 1 mg/L, 1 ppb = 1 µg/L.",
-   "x": 1
-  },
-  {
-   "q": "A dilute aqueous solution contains 0.5 ppm of a solute. This equals:",
-   "options": [
-    "0.5 µg/L",
-    "0.5 g/L",
-    "0.5 mg/L",
-    "500 mg/L"
-   ],
-   "answer": 2,
-   "why": "For dilute aqueous solutions 1 ppm = 1 mg/L, 1 ppb = 1 µg/L.",
-   "x": 1
-  },
-  {
-   "q": "5 g of solute in 100 mL of solution is a w/v percentage of:",
-   "options": [
-    "5%",
-    "0.5%",
-    "Cannot be determined",
-    "50%"
-   ],
-   "answer": 0,
-   "why": "% w/v = grams per 100 mL.",
-   "x": 1
-  },
-  {
-   "q": "0.9 g of solute in 100 mL of solution is a w/v percentage of:",
-   "options": [
-    "9%",
-    "0.09%",
-    "Cannot be determined",
-    "0.9%"
-   ],
-   "answer": 3,
-   "why": "% w/v = grams per 100 mL.",
-   "x": 1
-  },
-  {
-   "q": "10 g of solute in 250 mL of solution is a w/v percentage of:",
-   "options": [
-    "4%",
-    "0.4%",
-    "10%",
-    "40%"
-   ],
-   "answer": 0,
-   "why": "% w/v = grams per 100 mL.",
-   "x": 1
-  },
-  {
-   "q": "A mixture contains 1 mol of A and 9 mol of B. The mole fraction of A is:",
-   "options": [
-    "0.9",
-    "0.11",
     "1",
-    "0.1"
-   ],
-   "answer": 3,
-   "why": "x_A = n_A / (n_A + n_B).",
-   "x": 1
-  },
-  {
-   "q": "A mixture contains 2 mol of A and 8 mol of B. The mole fraction of A is:",
-   "options": [
-    "0.2",
-    "0.25",
-    "0.8",
+    "0.01",
+    "12",
     "2"
    ],
-   "answer": 0,
-   "why": "x_A = n_A / (n_A + n_B).",
-   "x": 1
-  },
-  {
-   "q": "A mixture contains 0.5 mol of A and 4.5 mol of B. The mole fraction of A is:",
-   "options": [
-    "0.9",
-    "0.11",
-    "0.1",
-    "0.5"
+   "answer": 3,
+   "why": "HCl is a strong acid, fully dissociated, and Ca ≥ 10⁻⁶ M, so pH = −log Ca = −log 10⁻² = 2.",
+   "notes": [
+    "pH 1 would be 0.1 M HCl.",
+    "pH is the negative logarithm of the concentration, not the concentration itself.",
+    "pH 12 is the pH of 0.01 M NaOH, a strong base.",
+    ""
    ],
-   "answer": 2,
-   "why": "x_A = n_A / (n_A + n_B).",
-   "x": 1
+   "miss": [
+    "ph-log",
+    "ph-log",
+    "ph-acid-base-swap",
+    null
+   ],
+   "tags": [
+    "pH - strong acid"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
   },
   {
-   "q": "A mixture contains 3 mol of A and 7 mol of B. The mole fraction of A is:",
+   "q": "What is the pH of a 0.001 M NaOH solution at 25 °C?",
    "options": [
-    "0.43",
-    "0.7",
-    "0.3",
+    "10",
+    "13",
+    "11",
     "3"
    ],
    "answer": 2,
-   "why": "x_A = n_A / (n_A + n_B).",
-   "x": 1
-  },
-  {
-   "q": "Which concentration unit depends on temperature?",
-   "options": [
-    "Molarity",
-    "Mass of solute per kg of solvent",
-    "Mole fraction",
-    "Molality"
-   ],
-   "answer": 0,
-   "why": "Volume changes with temperature.",
-   "x": 1
-  },
-  {
-   "q": "Which solute dissolves as intact molecules and does not conduct electricity?",
-   "options": [
-    "HCl",
-    "NaCl",
-    "Sugar",
-    "KCl"
-   ],
-   "answer": 2,
-   "why": "A non-electrolyte.",
-   "x": 1
-  },
-  {
-   "q": "Air is a solution of:",
-   "options": [
-    "Solid in gas",
-    "Gas in gas",
-    "Solid in solid",
-    "Liquid in liquid"
-   ],
-   "answer": 1,
-   "why": "Alloys are solid solutions.",
-   "x": 1
-  },
-  {
-   "q": "A true solution:",
-   "options": [
-    "Does not scatter light and cannot be separated by filtration",
-    "Scatters light",
-    "Sediments on standing",
-    "Contains particles larger than 1 µm"
-   ],
-   "answer": 0,
+   "why": "NaOH is a strong base, fully dissociated: [OH⁻] = 10⁻³ M, so pOH = 3 and pH = 14 − 3 = 11, from Kw = 10⁻¹⁴.",
    "notes": [
-    "Correct: No light scattering and no separation by filtration.",
-    "Wrong: Scattering light is the Tyndall effect of colloids.",
-    "Wrong: Sedimenting belongs to suspensions.",
-    "Wrong: Particles over 1 µm make a suspension."
+    "pH 10 would be 10⁻⁴ M NaOH.",
+    "pH 13 would be 0.1 M NaOH.",
+    "",
+    "3 is the pOH; pH = 14 − pOH."
    ],
-   "why": "A true solution has dissolved particles too small to scatter light or be filtered out; it never settles.",
-   "x": 1
+   "miss": [
+    "ph-log",
+    "ph-log",
+    null,
+    "ph-vs-poh"
+   ],
+   "tags": [
+    "pH - strong base"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
   },
   {
-   "q": "An unsaturated solution contains:",
+   "q": "Acetic acid, pKa = 4.8, at 0.1 M is a weakly dissociated acid. Its pH is:",
    "options": [
-    "More than its solubility",
-    "No solute",
-    "Exactly its solubility",
-    "Less solute than its solubility"
+    "2.9",
+    "1.9",
+    "4.8",
+    "1.0"
    ],
-   "answer": 3,
+   "answer": 0,
+   "why": "For a weakly dissociated acid, pH = ½ (pKa − log Ca) = ½ (4.8 − log 0.1) = ½ (4.8 + 1) = 2.9.",
    "notes": [
-    "Wrong: More than the solubility is supersaturated.",
-    "Wrong: With no solute it is just the solvent.",
-    "Wrong: Exactly the solubility is saturated.",
-    "Correct: Below the solubility: unsaturated."
+    "",
+    "1.9 uses + log Ca instead of − log Ca: log 0.1 = −1.",
+    "pH = pKa holds only when acid and conjugate base are equal, not for the acid alone.",
+    "pH 1.0 treats acetic acid as a strong acid, fully dissociated."
    ],
-   "why": "Unsaturated: less solute than the solubility allows, so more can still dissolve.",
-   "x": 1
+   "miss": [
+    null,
+    "weak-acid-sign",
+    "ph-equals-pka",
+    "weak-as-strong"
+   ],
+   "tags": [
+    "pH - weak acid"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
   },
   {
-   "q": "Water is amphoteric because it:",
+   "q": "The pH of a 10⁻⁸ M HCl solution is not 8 because:",
    "options": [
-    "Has no ions",
-    "Is neutral",
-    "Can donate and accept protons",
-    "Conducts electricity strongly"
+    "HCl is only partly dissociated when very dilute",
+    "Below 10⁻⁶ M, the H₃O⁺ from water itself must be counted",
+    "The pH of any acid solution is fixed at 7",
+    "Kw rises as the acid becomes more dilute"
    ],
-   "answer": 2,
+   "answer": 1,
+   "why": "pH = −log Ca holds for a strong acid only when Ca ≥ 10⁻⁶ M. Below that, the 10⁻⁷ M of H₃O⁺ from water's own dissociation is no longer negligible, and the pH stays just under 7, never basic.",
    "notes": [
-    "Wrong: Water self-ionises slightly.",
-    "Wrong: Neutral describes its pH, not its behaviour as acid and base.",
-    "Correct: It can donate and accept protons.",
-    "Wrong: Pure water conducts electricity poorly."
+    "HCl stays fully dissociated; the problem is the H₃O⁺ that water adds.",
+    "",
+    "The pH of a very dilute acid approaches 7 but stays just below it.",
+    "Kw is 10⁻¹⁴ at 25 °C whatever the acid concentration."
    ],
-   "why": "Water is amphoteric: it can give a proton (acid) or take one (base); it self-ionises into H₃O⁺ and OH⁻.",
-   "x": 1
+   "miss": [
+    "dilute-strong-dissociation",
+    null,
+    "ph-acid-floor",
+    "kw-constant"
+   ],
+   "tags": [
+    "pH - very dilute strong acid"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "followUps": {}
   },
   {
-   "q": "When preparing a dilute acid, you should:",
+   "q": "According to Brønsted-Lowry, a base is:",
    "options": [
-    "Heat the acid first",
-    "Add water to the concentrated acid",
-    "Mix them quickly in any order",
-    "Add the acid slowly to the water"
+    "A proton donor",
+    "A releaser of electrons",
+    "Any substance that raises [H₃O⁺]",
+    "A proton acceptor"
    ],
    "answer": 3,
-   "why": "Water poured into acid can boil and spatter.",
-   "x": 1
-  },
-  {
-   "q": "About how much water is in a 70 kg person?",
-   "options": [
-    "About 70 L",
-    "About 100 L",
-    "About 45 L",
-    "About 5 L"
-   ],
-   "answer": 2,
+   "why": "In the Brønsted-Lowry concept an acid donates H⁺ and a base accepts H⁺ from an acid.",
    "notes": [
-    "Wrong: 70 L would be 100% of body mass.",
-    "Wrong: 100 L is more than the whole body mass.",
-    "Correct: Water is about 60 to 65% of body mass: roughly 45 L in a 70 kg adult.",
-    "Wrong: 5 L is about the blood volume."
+    "A proton donor is an acid.",
+    "Brønsted-Lowry defines acids and bases by protons, not electrons.",
+    "Raising [H₃O⁺] is what an acid does in water.",
+    ""
    ],
-   "why": "Water is about 60 to 65% of body mass: roughly 45 L in a 70 kg adult.",
-   "x": 1
+   "miss": [
+    "acid-base-swap",
+    "bronsted-electrons",
+    "acid-base-swap",
+    null
+   ],
+   "tags": [
+    "Brønsted-Lowry - base"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "followUps": {}
   },
   {
-   "q": "Water dissolves well:",
+   "q": "The conjugate base of H₂PO₄⁻ is:",
    "options": [
-    "Hydrophilic substances such as acids, bases and many salts",
-    "Fats and oils",
-    "Hydrophobic substances",
-    "Waxes"
+    "HPO₄²⁻",
+    "PO₄³⁻",
+    "OH⁻",
+    "H₃PO₄"
    ],
    "answer": 0,
+   "why": "A conjugate base is formed when a proton is removed from an acid: H₂PO₄⁻ ⇌ HPO₄²⁻ + H⁺. The pair differs by exactly one proton.",
    "notes": [
-    "Correct: Polar water dissolves polar and ionic substances.",
-    "Wrong: Fats are non-polar.",
-    "Wrong: Hydrophobic means it does not mix with water.",
-    "Wrong: Waxes are non-polar."
+    "",
+    "PO₄³⁻ has lost two protons from H₂PO₄⁻; a conjugate pair differs by one.",
+    "OH⁻ is the conjugate base of water.",
+    "H₃PO₄ is the conjugate acid of H₂PO₄⁻, with one proton more."
    ],
-   "why": "Water is polar: it dissolves hydrophilic substances such as acids, bases and many salts; like dissolves like.",
-   "x": 1
+   "miss": [
+    null,
+    "conjugate-one-proton",
+    "conjugate-pair",
+    "conjugate-direction"
+   ],
+   "tags": [
+    "conjugate acid-base pairs"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
   },
   {
-   "q": "What mass of NaCl (M = 58.5 g/mol) is needed for 1000 mL of a 0.1 M solution?",
+   "q": "In a dilute aqueous solution of a strong acid:",
    "options": [
-    "5.85 g",
-    "0.1 g",
-    "6.85 g",
-    "58.5 g"
+    "Water's self-ionization is the main source of H₃O⁺",
+    "Dissociation is essentially complete",
+    "The acid is the main source of H₃O⁺",
+    "An equilibrium leaves most of the acid undissociated"
    ],
-   "answer": 0,
-   "why": "m = C × V × M = 0.1 × 1 × 58.5 = 5.85 g.",
-   "x": 1
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Strong acids such as HCl, HBr, H₂SO₄ and HNO₃ ionize essentially completely. Water's self-ionization then adds an insignificant amount, so the acid is the main source of H₃O⁺, unless the solution is extremely dilute.",
+   "notes": [
+    "Water's self-ionization is an insignificant source here, except in extremely dilute solutions.",
+    "",
+    "",
+    "Partial dissociation at equilibrium describes a weak acid."
+   ],
+   "miss": [
+    "water-main-source",
+    null,
+    null,
+    "strong-as-weak"
+   ],
+   "tags": [
+    "strong acids - dissociation"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "followUps": {}
   },
   {
-   "q": "What mass of NaOH (M = 40 g/mol) is needed for 250 mL of a 0.5 M solution?",
+   "q": "Which are strong acids in water?",
    "options": [
-    "5 g",
-    "80 g",
-    "0.125 g",
-    "20 g"
+    "HNO₃",
+    "CH₃COOH",
+    "HCN",
+    "HCl"
    ],
-   "answer": 0,
-   "why": "m = C × V × M = 0.5 × 0.25 × 40 = 5 g.",
-   "x": 1
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "HCl, HBr, H₂SO₄ and HNO₃ are strong acids: fully dissociated in dilute water. Acetic acid and HCN are weak acids that dissociate only partly and reach an equilibrium.",
+   "notes": [
+    "",
+    "Acetic acid is a weak acid, pKa about 4.8.",
+    "HCN is a weak acid, pKa about 9.2.",
+    ""
+   ],
+   "miss": [
+    null,
+    "weak-as-strong",
+    "weak-as-strong",
+    null
+   ],
+   "tags": [
+    "strong acids - examples"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "followUps": {}
   },
   {
-   "q": "What mass of glucose (M = 180 g/mol) is needed for 500 mL of a 0.2 M solution?",
+   "q": "The larger the Ka of an acid:",
    "options": [
-    "18 g",
-    "36 g",
-    "72 g",
-    "0.1 g"
-   ],
-   "answer": 0,
-   "why": "m = C × V × M = 0.2 × 0.5 × 180 = 18 g.",
-   "x": 1
-  },
-  {
-   "q": "What mass of KCl (M = 74.5 g/mol) is needed for 100 mL of a 1 M solution?",
-   "options": [
-    "0.1 g",
-    "745 g",
-    "74.5 g",
-    "7.45 g"
-   ],
-   "answer": 3,
-   "why": "m = C × V × M = 1 × 0.1 × 74.5 = 7.45 g.",
-   "x": 1
-  },
-  {
-   "q": "What mass of NaCl (M = 58.5 g/mol) is needed for 2000 mL of a 0.15 M solution?",
-   "options": [
-    "8.78 g",
-    "17.6 g",
-    "4.39 g",
-    "0.3 g"
+    "The less H₃O⁺ it releases",
+    "The more it dissociates in water",
+    "The higher its pKa",
+    "The weaker the acid"
    ],
    "answer": 1,
-   "why": "m = C × V × M = 0.15 × 2 × 58.5 = 17.6 g.",
-   "x": 1
-  },
-  {
-   "q": "What mass of H₂SO₄ (M = 98 g/mol) is needed for 200 mL of a 0.5 M solution?",
-   "options": [
-    "9.8 g",
-    "0.1 g",
-    "245 g",
-    "49 g"
+   "why": "Ka measures how far the acid dissociates: a larger Ka means more A⁻ and H₃O⁺ at equilibrium, a stronger acid, and a smaller pKa, since pKa = −log Ka.",
+   "notes": [
+    "A larger Ka means more H₃O⁺ at equilibrium.",
+    "",
+    "pKa = −log Ka, so a larger Ka gives a smaller pKa.",
+    "A larger Ka means a stronger acid."
    ],
-   "answer": 0,
-   "why": "m = C × V × M = 0.5 × 0.2 × 98 = 9.8 g.",
-   "x": 1
-  },
-  {
-   "q": "What mass of HCl (M = 36.5 g/mol) is needed for 500 mL of a 1 M solution?",
-   "options": [
-    "73 g",
-    "36.5 g",
-    "0.5 g",
-    "18.2 g"
+   "miss": [
+    "ka-strength",
+    null,
+    "pka-direction",
+    "ka-strength"
    ],
-   "answer": 3,
-   "why": "m = C × V × M = 1 × 0.5 × 36.5 = 18.2 g.",
-   "x": 1
-  },
-  {
-   "q": "What mass of sucrose (M = 342 g/mol) is needed for 250 mL of a 0.1 M solution?",
-   "options": [
-    "137 g",
-    "8.55 g",
-    "34.2 g",
-    "0.025 g"
+   "tags": [
+    "Ka - acid strength"
    ],
-   "answer": 1,
-   "why": "m = C × V × M = 0.1 × 0.25 × 342 = 8.55 g.",
-   "x": 1
+   "level": "understanding",
+   "sec": "s4",
+   "followUps": {}
   },
   {
-   "q": "What mass of NaOH (M = 40 g/mol) is needed for 100 mL of a 2 M solution?",
+   "q": "Acid A, of a pair with pKa1 = 4.8, is mixed with base B', of a pair with pKa2 = 9.2. The reaction A + B' → B + A':",
    "options": [
-    "0.2 g",
-    "800 g",
-    "8 g",
-    "80 g"
-   ],
-   "answer": 2,
-   "why": "m = C × V × M = 2 × 0.1 × 40 = 8 g.",
-   "x": 1
-  },
-  {
-   "q": "What mass of glucose (M = 180 g/mol) is needed for 50 mL of a 1 M solution?",
-   "options": [
-    "9 g",
-    "180 g",
-    "3.6e+03 g",
-    "0.05 g"
-   ],
-   "answer": 0,
-   "why": "m = C × V × M = 1 × 0.05 × 180 = 9 g.",
-   "x": 1
-  },
-  {
-   "q": "0.5 mol of solute in 1 kg of water gives a molality of:",
-   "options": [
-    "1.5 mol/kg",
-    "0.5 mol/kg",
-    "2 mol/kg",
-    "500 mol/kg"
-   ],
-   "answer": 1,
-   "why": "Molality = moles of solute per kg of solvent.",
-   "x": 1
-  },
-  {
-   "q": "1 mol of solute in 2 kg of water gives a molality of:",
-   "options": [
-    "1.5 mol/kg",
-    "2 mol/kg",
-    "500 mol/kg",
-    "0.5 mol/kg"
+    "Is not favoured, with K < 1",
+    "Has K exactly equal to 1",
+    "Cannot take place at all",
+    "Is favoured, with K > 1"
    ],
    "answer": 3,
-   "why": "Molality = moles of solute per kg of solvent.",
-   "x": 1
+   "why": "By the law of mass action K = 10^(pKa2 − pKa1) = 10^4.4, far above 1. When pKa2 > pKa1 the reaction runs in direction (1): the stronger acid reacts with the stronger base, the gamma rule.",
+   "notes": [
+    "K < 1 would need pKa2 < pKa1.",
+    "K = 1 only when the two pKa values are equal.",
+    "The reaction happens and is favoured, since pKa2 > pKa1.",
+    ""
+   ],
+   "miss": [
+    "pka-reaction-direction",
+    "pka-reaction-direction",
+    "pka-reaction-direction",
+    null
+   ],
+   "tags": [
+    "acid-base reaction - direction"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
   },
   {
-   "q": "0.2 mol of solute in 0.5 kg of water gives a molality of:",
+   "q": "A buffer solution:",
    "options": [
-    "400 mol/kg",
-    "0.4 mol/kg",
-    "0.1 mol/kg",
-    "2.5 mol/kg"
+    "Is made of a strong acid and a strong base",
+    "Holds pH constant whatever amount of acid is added",
+    "Keeps blood pH between 7.35 and 7.45 through the H₂CO₃/HCO₃⁻ pair",
+    "Changes pH very little when a small amount of strong acid or base is added"
    ],
-   "answer": 1,
-   "why": "Molality = moles of solute per kg of solvent.",
-   "x": 1
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "A buffer shows a very small change in pH when a small amount of strong acid or base is added, or on moderate dilution. In humans, the H₂CO₃/HCO₃⁻ buffer keeps blood pH between 7.35 and 7.45.",
+   "notes": [
+    "A buffer is built on a weak acid-base pair, such as H₂CO₃/HCO₃⁻.",
+    "A buffer only resists small additions; a large amount of acid overwhelms it.",
+    "",
+    ""
+   ],
+   "miss": [
+    "buffer-composition",
+    "buffer-capacity",
+    null,
+    null
+   ],
+   "tags": [
+    "buffer - definition"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "followUps": {}
   },
   {
-   "q": "3 mol of solute in 1.5 kg of water gives a molality of:",
+   "q": "Lipophilic substances:",
    "options": [
-    "4.5 mol/kg",
-    "2e+03 mol/kg",
-    "0.5 mol/kg",
-    "2 mol/kg"
+    "Dissolve in fats and lipids",
+    "Form hydrogen bonds with water",
+    "Are non-polar",
+    "Include alcohols with hydroxyl groups"
    ],
-   "answer": 3,
-   "why": "Molality = moles of solute per kg of solvent.",
-   "x": 1
-  },
-  {
-   "q": "A solution is diluted 2 times. Its concentration becomes:",
-   "options": [
-    "2 times the initial value",
-    "Unchanged",
-    "1/4 of the initial value",
-    "1/2 of the initial value"
+   "answers": [
+    0,
+    2
    ],
-   "answer": 3,
-   "why": "Moles stay constant; volume is multiplied.",
-   "x": 1
-  },
-  {
-   "q": "A solution is diluted 5 times. Its concentration becomes:",
-   "options": [
-    "5 times the initial value",
-    "1/25 of the initial value",
-    "Unchanged",
-    "1/5 of the initial value"
+   "multi": true,
+   "why": "Lipids and fats are non-polar, so substances that dissolve in them, lipophilic ones such as fat-soluble vitamins, cholesterol and triglycerides, are non-polar too. Hydrophilic substances are polar and can form hydrogen bonds, such as alcohols with hydroxyl groups.",
+   "notes": [
+    "",
+    "Forming hydrogen bonds marks hydrophilic, polar substances.",
+    "",
+    "Alcohols with hydroxyl groups are the example of hydrophilic substances."
    ],
-   "answer": 3,
-   "why": "Moles stay constant; volume is multiplied.",
-   "x": 1
-  },
-  {
-   "q": "A solution is diluted 10 times. Its concentration becomes:",
-   "options": [
-    "Unchanged",
-    "1/100 of the initial value",
-    "10 times the initial value",
-    "1/10 of the initial value"
+   "miss": [
+    null,
+    "lipophilic-vs-hydrophilic",
+    null,
+    "lipophilic-vs-hydrophilic"
    ],
-   "answer": 3,
-   "why": "Moles stay constant; volume is multiplied.",
-   "x": 1
-  },
-  {
-   "q": "A solution is diluted 20 times. Its concentration becomes:",
-   "options": [
-    "1/20 of the initial value",
-    "20 times the initial value",
-    "Unchanged",
-    "1/400 of the initial value"
+   "tags": [
+    "lipophilic - properties"
    ],
-   "answer": 0,
-   "why": "Moles stay constant; volume is multiplied.",
-   "x": 1
-  },
-  {
-   "q": "A 0.1 M HCl solution (fully dissociated) has a pH of:",
-   "options": [
-    "1",
-    "2",
-    "13",
-    "0.1"
-   ],
-   "answer": 0,
-   "why": "[H₃O⁺] = C for a strong monoacid; pH = −log C.",
-   "x": 1
-  },
-  {
-   "q": "A 0.01 M HCl solution (fully dissociated) has a pH of:",
-   "options": [
-    "0.01",
-    "3",
-    "12",
-    "2"
-   ],
-   "answer": 3,
-   "why": "[H₃O⁺] = C for a strong monoacid; pH = −log C.",
-   "x": 1
-  },
-  {
-   "q": "A 0.001 M HCl solution (fully dissociated) has a pH of:",
-   "options": [
-    "4",
-    "0.001",
-    "3",
-    "11"
-   ],
-   "answer": 2,
-   "why": "[H₃O⁺] = C for a strong monoacid; pH = −log C.",
-   "x": 1
-  },
-  {
-   "q": "A 0.0001 M HCl solution (fully dissociated) has a pH of:",
-   "options": [
-    "5",
-    "10",
-    "0.0001",
-    "4"
-   ],
-   "answer": 3,
-   "why": "[H₃O⁺] = C for a strong monoacid; pH = −log C.",
-   "x": 1
-  },
-  {
-   "q": "A solution with pH 3 has [H₃O⁺] equal to:",
-   "options": [
-    "3 M",
-    "10³ M",
-    "10⁻³ M",
-    "10⁻¹¹ M"
-   ],
-   "answer": 2,
-   "why": "[H₃O⁺] = 10^−pH.",
-   "x": 1
-  },
-  {
-   "q": "A solution with pH 5 has [H₃O⁺] equal to:",
-   "options": [
-    "10⁻⁹ M",
-    "10⁵ M",
-    "5 M",
-    "10⁻⁵ M"
-   ],
-   "answer": 3,
-   "why": "[H₃O⁺] = 10^−pH.",
-   "x": 1
-  },
-  {
-   "q": "A solution with pH 8 has [H₃O⁺] equal to:",
-   "options": [
-    "10⁻⁸ M",
-    "10⁸ M",
-    "8 M",
-    "10⁻⁶ M"
-   ],
-   "answer": 0,
-   "why": "[H₃O⁺] = 10^−pH.",
-   "x": 1
-  },
-  {
-   "q": "A solution with pH 10 has [H₃O⁺] equal to:",
-   "options": [
-    "10⁻¹⁰ M",
-    "10 M",
-    "10⁻⁴ M",
-    "10¹⁰ M"
-   ],
-   "answer": 0,
-   "why": "[H₃O⁺] = 10^−pH.",
-   "x": 1
-  },
-  {
-   "q": "A solution with pH 2 has [H₃O⁺] equal to:",
-   "options": [
-    "10⁻¹² M",
-    "10⁻² M",
-    "2 M",
-    "10² M"
-   ],
-   "answer": 1,
-   "why": "[H₃O⁺] = 10^−pH.",
-   "x": 1
-  },
-  {
-   "q": "A solution with pH 13 has [H₃O⁺] equal to:",
-   "options": [
-    "10⁻¹ M",
-    "10⁻¹³ M",
-    "13 M",
-    "10¹³ M"
-   ],
-   "answer": 1,
-   "why": "[H₃O⁺] = 10^−pH.",
-   "x": 1
+   "level": "recall",
+   "sec": "s5",
+   "followUps": {}
   }
  ],
  "cards": [
@@ -12915,7 +10409,12 @@ SINA.lectures["chem1-solutions"] = {
    "url": "https://www.khanacademy.org/science/chemistry/acids-and-bases-topic"
   }
  ],
- "verified": "22 Sep 2026"
+ "verified": "22 Sep 2026",
+ "examProfile": {
+  "weight": 0.05,
+  "target": 40,
+  "styleNote": "No item of the General chemistry exam, first session, or of the MCQ practice sets is on this lecture. Style follows that exam: a short stem, four options, single answer or choose all. Calculations give clean numbers in the stem (mass and molar mass to molarity, dilution with M₁V₁ = M₂V₂, molality, mole fraction, normality, Kw, pH of a strong acid, strong base or weak acid) and the working goes in the explanation. Wrong options forget the volume or the charge factor, invert a ratio, swap pH and pOH, treat a weak acid as strong, or swap molarity and molality."
+ }
 };
 /* ---- Organic chemistry (Prof. T. Ouchbani, 2025-2026) ---- */
 SINA.lectures["chem1-org-intro"] = {
