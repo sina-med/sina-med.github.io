@@ -1543,6 +1543,76 @@ SINA.lectures["biochem1-amino-acids"] = {
     "aa-structure-part"
    ],
    "followUps": {}
+  },
+  {
+   "q": "The compound below is:",
+   "options": [
+    "Hydrophilic",
+    "An α-amino acid",
+    "A protein component",
+    "A valine",
+    "An amphoteric compound"
+   ],
+   "answers": [
+    0,
+    4
+   ],
+   "multi": true,
+   "why": "The structure is γ-aminobutyric acid (GABA): the amine sits on the γ carbon. Its amine and carboxyl groups make it water-soluble and able to act as an acid or a base.",
+   "notes": [
+    "",
+    "The amine is on the γ carbon, not on the α carbon next to the carboxyl group.",
+    "GABA is not one of the amino acids built into proteins.",
+    "Valine is an α-amino acid with a branched side chain.",
+    ""
+   ],
+   "img": "files/papers1/y1-biochem-q01.jpg",
+   "tags": [
+    "gamma-amino acid"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-biochem-correction",
+    "label": "Biochemistry exam, first session"
+   }
+  },
+  {
+   "q": "Regarding the amino acids below:",
+   "options": [
+    "The amino acids A and B have hydrophilic side chains",
+    "At physiological pH, the side chains of the amino acids B and C can establish H bonds",
+    "At physiological pH, the side chains of the amino acids A and B can establish H bonds",
+    "The amino acids A and B have a basic isoelectric point, or pHi",
+    "The amino acid A is an arginine and the amino acid C is a proline"
+   ],
+   "answers": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "A is arginine, B histidine and C proline. Arginine and histidine have polar, ionisable side chains and a basic pHi (about 10.8 and 7.6); proline's side chain is a non-polar ring.",
+   "notes": [
+    "",
+    "Proline's side chain is a hydrocarbon ring with nothing that can form a hydrogen bond.",
+    "",
+    "",
+    ""
+   ],
+   "img": "files/papers1/y1-biochem-q02.jpg",
+   "tags": [
+    "side chain properties"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-biochem-correction",
+    "label": "Biochemistry exam, first session"
+   }
   }
  ],
  "cards": [
@@ -4406,6 +4476,39 @@ SINA.lectures["biochem1-enzymes"] = {
     "ec-class-diagram"
    ],
    "followUps": {}
+  },
+  {
+   "q": "The reaction in the diagram belongs to which type of catalysis?",
+   "options": [
+    "Strain distortion and conformational change",
+    "Approximation catalysis",
+    "Acid base catalysis",
+    "Covalent catalysis",
+    "All the above statements are wrong"
+   ],
+   "answers": [
+    2
+   ],
+   "multi": true,
+   "why": "The exam correction marks acid-base catalysis for this hydrolysis of acetyl-imidazole. Acetyl-imidazole is also a textbook covalent intermediate, so read the question as asking how water is activated.",
+   "notes": [
+    "No enzyme strain or shape change is shown.",
+    "Approximation is about bringing two reactants together, which the diagram does not show.",
+    "",
+    "The correction does not mark covalent catalysis, although acetyl-imidazole is a covalent intermediate.",
+    "One statement above is the marked answer."
+   ],
+   "img": "files/papers1/y1-biochem-q08.jpg",
+   "tags": [
+    "types of catalysis"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-biochem-correction",
+    "label": "Biochemistry exam, first session"
+   }
   }
  ],
  "cards": [
@@ -6054,6 +6157,39 @@ SINA.lectures["biochem1-carbohydrates"] = {
     "carb-class-diagram"
    ],
    "followUps": {}
+  },
+  {
+   "q": "This compound is:",
+   "options": [
+    "α-D-glucopyranose",
+    "β-D-ribopyranose",
+    "β-L-galactofuranose",
+    "α-D-fructopyranose",
+    "β-D-fructopyranose"
+   ],
+   "answers": [
+    4
+   ],
+   "multi": true,
+   "why": "A six-membered ring whose anomeric carbon also carries CH2OH is a ketose in pyranose form: fructopyranose. The anomeric OH points up in a D sugar, so it is β-D-fructopyranose.",
+   "notes": [
+    "Glucose is an aldose: its anomeric carbon carries H, not CH2OH.",
+    "Ribose is an aldopentose, with five carbons.",
+    "A furanose has a five-membered ring.",
+    "In the α anomer of a D sugar the anomeric OH points down.",
+    ""
+   ],
+   "img": "files/papers1/y1-biochem-q11.jpg",
+   "tags": [
+    "Haworth structures"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-biochem-correction",
+    "label": "Biochemistry exam, first session"
+   }
   }
  ],
  "cards": [
@@ -7932,6 +8068,39 @@ SINA.lectures["biochem1-lipids"] = {
     "lipid-family-diagram"
    ],
    "followUps": {}
+  },
+  {
+   "q": "To which family of lipids does compound A belong to:",
+   "options": [
+    "Fatty acids",
+    "Waxes",
+    "Steroids",
+    "Sphingolipids",
+    "Glycerolipids"
+   ],
+   "answers": [
+    4
+   ],
+   "multi": true,
+   "why": "Compound A is a glycerol backbone carrying three fatty acids in ester bonds: a triacylglycerol, which is a glycerolipid.",
+   "notes": [
+    "It contains three fatty acids, but the molecule as a whole is their ester with glycerol.",
+    "A wax is a fatty acid esterified to a long-chain alcohol.",
+    "Steroids are built on four fused rings.",
+    "Sphingolipids are built on sphingosine, not glycerol.",
+    ""
+   ],
+   "img": "files/papers1/y1-biochem-q12.jpg",
+   "tags": [
+    "lipid families"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-biochem-correction",
+    "label": "Biochemistry exam, first session"
+   }
   }
  ],
  "cards": [
