@@ -71482,7 +71482,14 @@ SINA.lectures["semio-endo-gonads"] = {
     "precocious puberty - true vs pseudo"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/semio-endo-gonads/21.jpg",
+     "lec": "Gonadal dysfunction semiology",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Polycystic ovary syndrome is associated with:",

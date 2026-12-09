@@ -1,3 +1,5 @@
+  /* a short clip for a question that comes up often: shown under the explanation, loads only when tapped */
+  function qClipHTML(q) { return q && q.clip && q.clip.url && ytId(q.clip.url) ? sumClipsHTML({ clips: [q.clip] }) : ""; }
 
   /* ---------- Exam Prep fields on lecture questions (tools/exam-prep/SCHEMA.md); every one is optional ---------- */
   /* followUps: { "<option index>": [mcq, ...] }. q.follow is the older single same-patient question { q, options, answer } (followMount);
@@ -31,7 +33,7 @@
   function prepLinksHTML(q, lid) {
     var out = [], k = secSection(q, lid), L = S.lectures[q._lid || lid];
     if (k > -1) out.push('<li><a href="#/lecture/' + esc(L.id) + "/summary/" + k + '">Read this in the summary: ' + esc(L.summary[k].title) + "</a></li>");
-    if (q.clip && q.clip.url) out.push('<li><a href="' + esc(clipWatchURL(q.clip)) + '" target="_blank" rel="noopener">Watch the explanation (' + clipRange(q.clip) + ")</a></li>");
+    if (q.clip && q.clip.url && !ytId(q.clip.url)) out.push('<li><a href="' + esc(clipWatchURL(q.clip)) + '" target="_blank" rel="noopener">Watch the explanation (' + clipRange(q.clip) + ")</a></li>");
     return out.length ? '<div class="q-refs q-prep"><ul>' + out.join("") + "</ul></div>" : "";
   }
   /* summary sections with clips: a trimmed YouTube embed that loads only when tapped (privacy-enhanced youtube-nocookie.com, allowed by the CSP) */

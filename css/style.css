@@ -2171,3 +2171,7 @@ div.smb-exp { border-radius: 16px; }
 .qrep-l a { padding: 0.15rem 0.6rem; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--ink); font-size: 0.78rem; font-weight: 600; text-decoration: none; }
 .qrep-l a:hover { border-color: var(--accent); background: var(--accent-soft); }
 :root[data-theme="dark"] .qrep-l a { color: var(--ink); }
+.slide-notes summary { cursor: pointer; font-weight: 600; }
+.slide-notes ul { margin: 8px 0 0; padding-left: 18px; }
+.slide-notes li { margin: 0 0 8px; }
+.sn-refs { display: block; font-size: .9em; opacity: .85; }
