@@ -1304,34 +1304,6 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "multi": true
   },
   {
-   "q": "The long head of the biceps brachii arises from the:",
-   "options": [
-    "Supraglenoid tubercle",
-    "Infraglenoid tubercle",
-    "Coracoid process",
-    "Lesser tubercle of the humerus"
-   ],
-   "notes": [
-    "",
-    "The infraglenoid tubercle gives the long head of triceps.",
-    "The coracoid process gives the short head of biceps.",
-    "The lesser tubercle is the insertion of subscapularis."
-   ],
-   "miss": [
-    null,
-    "biceps long head - infraglenoid tubercle",
-    "biceps long head - coracoid",
-    "biceps long head - lesser tubercle"
-   ],
-   "why": "The long head of biceps leaves the supraglenoid tubercle of the scapula, above the glenoid cavity. The infraglenoid tubercle, below the cavity, gives the long head of triceps.",
-   "tags": [
-    "biceps brachii - long head origin"
-   ],
-   "level": "recall",
-   "sec": "s1",
-   "answer": 0
-  },
-  {
    "q": "The radial groove on the posterior surface of the humerus:",
    "options": [
     "Lies on the posterior surface of the shaft",
@@ -1587,6 +1559,157 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "level": "recall",
    "sec": "s3",
    "answer": 3
+  },
+  {
+   "q": "Which muscles insert on the posterior border of the clavicle?",
+   "options": [
+    "Subclavius",
+    "Sternocleidomastoid",
+    "Trapezius",
+    "Pectoralis major",
+    "Deltoid"
+   ],
+   "notes": [
+    "Subclavius lies in the groove on the inferior surface.",
+    "",
+    "",
+    "Pectoralis major takes the anterior border.",
+    "The deltoid takes the anterior border."
+   ],
+   "miss": [
+    "clavicle - posterior border - subclavius",
+    null,
+    null,
+    "clavicle - posterior border - pectoralis major",
+    "clavicle - posterior border - deltoid"
+   ],
+   "why": "The posterior border gives attachment to sternocleidomastoid medially and trapezius laterally.",
+   "tags": [
+    "clavicle - posterior border"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true
+  },
+  {
+   "q": "The inferomedial angle of the scapula gives attachment to the:",
+   "options": [
+    "Pectoralis minor",
+    "Omohyoid",
+    "Latissimus dorsi",
+    "Levator scapulae"
+   ],
+   "notes": [
+    "Pectoralis minor inserts on the coracoid process.",
+    "Omohyoid attaches near the scapular notch.",
+    "",
+    "Levator scapulae takes the superomedial angle."
+   ],
+   "miss": [
+    "scapula - inferomedial angle - pectoralis minor",
+    "scapula - inferomedial angle - omohyoid",
+    null,
+    "scapula - inferomedial angle - levator scapulae"
+   ],
+   "why": "Latissimus dorsi picks up an attachment on the inferomedial angle as it climbs toward the humerus.",
+   "tags": [
+    "scapula - inferomedial angle"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 2
+  },
+  {
+   "q": "The long head of the triceps brachii arises from the:",
+   "options": [
+    "Infraglenoid tubercle",
+    "Supraglenoid tubercle",
+    "Coracoid process",
+    "Acromion"
+   ],
+   "notes": [
+    "",
+    "The supraglenoid tubercle gives the long head of biceps.",
+    "The coracoid gives coracobrachialis and the short head of biceps.",
+    "The acromion gives part of the deltoid."
+   ],
+   "miss": [
+    null,
+    "scapula - infraglenoid tubercle - supraglenoid tubercle",
+    "scapula - infraglenoid tubercle - coracoid process",
+    "scapula - infraglenoid tubercle - acromion"
+   ],
+   "why": "Below the glenoid cavity, the infraglenoid tubercle gives origin to the long head of triceps.",
+   "tags": [
+    "scapula - infraglenoid tubercle"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 0
+  },
+  {
+   "q": "The intertubercular groove of the humerus lodges the:",
+   "options": [
+    "Radial nerve",
+    "Tendon of supraspinatus",
+    "Ulnar nerve",
+    "Tendon of the long head of biceps brachii"
+   ],
+   "notes": [
+    "The radial nerve runs in the radial groove on the posterior shaft.",
+    "Supraspinatus ends on the greater tubercle.",
+    "The ulnar nerve passes behind the medial epicondyle.",
+    ""
+   ],
+   "miss": [
+    "humerus - intertubercular groove - radial nerve",
+    "humerus - intertubercular groove - tendon of supraspinatus",
+    "humerus - intertubercular groove - ulnar nerve",
+    null
+   ],
+   "why": "The groove between the two tubercles holds the long head tendon of biceps.",
+   "tags": [
+    "humerus - intertubercular groove"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 3
+  },
+  {
+   "q": "The olecranon fossa of the humerus:",
+   "options": [
+    "Lies on the back of the distal end",
+    "Receives the olecranon during elbow extension",
+    "Receives the head of the radius",
+    "Lies below the greater tubercle"
+   ],
+   "notes": [
+    "",
+    "",
+    "The radial head meets the capitulum.",
+    "It belongs to the distal end, not the proximal end."
+   ],
+   "miss": [
+    null,
+    null,
+    "humerus - olecranon fossa - receives the head of the radius",
+    "humerus - olecranon fossa - lies below the greater tubercle"
+   ],
+   "why": "The olecranon fossa is the posterior hollow of the distal humerus that takes the olecranon when the elbow extends.",
+   "tags": [
+    "humerus - olecranon fossa"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true
   }
  ],
  "cards": [
@@ -2805,6 +2928,141 @@ SINA.lectures["anat1-shoulder"] = {
     "diagram-medial-wall"
    ],
    "followUps": {}
+  },
+  {
+   "q": "The anterolateral cord of the brachial plexus gives:",
+   "options": [
+    "The musculocutaneous nerve",
+    "The lateral branch of the median nerve",
+    "The ulnar nerve",
+    "The axillary nerve",
+    "The radial nerve"
+   ],
+   "notes": [
+    "",
+    "",
+    "The ulnar nerve comes from the anteromedial cord.",
+    "The axillary nerve comes from the posterior cord.",
+    "The radial nerve comes from the posterior cord."
+   ],
+   "miss": [
+    null,
+    null,
+    "brachial plexus - anterolateral cord - the ulnar nerve",
+    "brachial plexus - anterolateral cord - the axillary nerve",
+    "brachial plexus - anterolateral cord - the radial nerve"
+   ],
+   "why": "The anterolateral cord supplies the musculocutaneous nerve and the lateral contribution to the median nerve.",
+   "tags": [
+    "brachial plexus - anterolateral cord"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true
+  },
+  {
+   "q": "The subclavius muscle:",
+   "options": [
+    "Lowers the clavicle",
+    "Protects the subclavian vessels",
+    "Raises the clavicle",
+    "Inserts on the coracoid process",
+    "Inserts on the superior surface of the first rib"
+   ],
+   "notes": [
+    "",
+    "",
+    "It pulls the clavicle down.",
+    "Pectoralis minor does.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "subclavius - insertion and action - raises the clavicle",
+    "subclavius - insertion and action - inserts on the coracoid process",
+    null
+   ],
+   "why": "Subclavius runs from the groove under the clavicle to the first rib; it lowers the clavicle and shields the subclavian vessels.",
+   "tags": [
+    "subclavius - insertion and action"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true
+  },
+  {
+   "q": "The pectoralis minor muscle:",
+   "options": [
+    "Rotates the arm medially",
+    "Arises from the third to fifth ribs",
+    "Lowers the scapula",
+    "Can raise the ribs in inspiration",
+    "Arises from the clavicle"
+   ],
+   "notes": [
+    "It does not cross the shoulder joint.",
+    "",
+    "",
+    "",
+    "The clavicular origin belongs to pectoralis major."
+   ],
+   "miss": [
+    "pectoralis minor - origin and action - rotates the arm medially",
+    null,
+    null,
+    null,
+    "pectoralis minor - origin and action - arises from the clavicle"
+   ],
+   "why": "Pectoralis minor runs from ribs 3 to 5 to the coracoid; it lowers the scapula or, with the scapula fixed, raises the ribs.",
+   "tags": [
+    "pectoralis minor - origin and action"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true
+  },
+  {
+   "q": "Which nerve perforates the coracobrachialis muscle?",
+   "options": [
+    "Radial nerve",
+    "Musculocutaneous nerve",
+    "Median nerve",
+    "Axillary nerve"
+   ],
+   "notes": [
+    "The radial nerve goes to the back of the arm.",
+    "",
+    "The median nerve passes beside the muscle.",
+    "The axillary nerve leaves through the quadrangular space."
+   ],
+   "miss": [
+    "musculocutaneous nerve - course - radial nerve",
+    null,
+    "musculocutaneous nerve - course - median nerve",
+    "musculocutaneous nerve - course - axillary nerve"
+   ],
+   "why": "The musculocutaneous nerve pierces coracobrachialis and supplies it on the way.",
+   "tags": [
+    "musculocutaneous nerve - course"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 1
   }
  ],
  "cards": [
@@ -5194,6 +5452,34 @@ SINA.lectures["anat1-arm"] = {
     "diagram-humerus"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A patient cannot extend the elbow because the nerve to triceps brachii is damaged. Which nerve is it?",
+   "options": [
+    "Ulnar nerve",
+    "Median nerve",
+    "Radial nerve",
+    "Musculocutaneous nerve"
+   ],
+   "notes": [
+    "The ulnar nerve gives no motor supply in the arm.",
+    "The median nerve gives no motor supply in the arm.",
+    "",
+    "It supplies the flexors of the anterior compartment."
+   ],
+   "miss": [
+    "triceps - nerve supply - ulnar nerve",
+    "triceps - nerve supply - median nerve",
+    null,
+    "triceps - nerve supply - musculocutaneous nerve"
+   ],
+   "why": "Triceps brachii, the only muscle of the posterior compartment of the arm, is supplied by the radial nerve.",
+   "tags": [
+    "triceps - nerve supply"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "answer": 2
   }
  ],
  "cards": [
@@ -5665,47 +5951,6 @@ SINA.lectures["anat1-cubital-fold"] = {
    "followUps": {}
   },
   {
-   "q": "Which muscle belongs to the lateral epicondylar group of the cubital fold?",
-   "options": [
-    "Flexor digitorum superficialis",
-    "Extensor carpi radialis brevis",
-    "Anconeus",
-    "Extensor carpi ulnaris"
-   ],
-   "answer": 1,
-   "why": "The lateral epicondylar muscles of the cubital fold are brachioradialis, extensor carpi radialis longus and extensor carpi radialis brevis.",
-   "notes": [
-    "Flexor digitorum superficialis arises partly from the medial epicondyle and lies deep to the epicondylar muscles, on the medial side.",
-    "",
-    "Anconeus is behind the elbow, in the posterior compartment of the forearm.",
-    "Extensor carpi ulnaris belongs to the superficial posterior forearm, not the lateral group of the fold."
-   ],
-   "tags": [
-    "lateral epicondylar muscles"
-   ],
-   "level": "recall",
-   "sec": "s1",
-   "miss": [
-    "medial-vs-lateral-origin",
-    null,
-    "posterior-extensor-as-lateral-group",
-    "posterior-extensor-as-lateral-group"
-   ],
-   "slides": [
-    {
-     "src": "files/slides/anat1-cubital-fold/01.jpg",
-     "lec": "The cubital fold (antecubital fossa)",
-     "n": 1
-    },
-    {
-     "src": "files/slides/anat1-cubital-fold/02.jpg",
-     "lec": "The cubital fold (antecubital fossa)",
-     "n": 2
-    }
-   ],
-   "followUps": {}
-  },
-  {
    "q": "The median muscle group of the cubital fold is formed by the terminal tendons of:",
    "options": [
     "Triceps brachii",
@@ -5788,7 +6033,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    "q": "The medial bicipital groove is closed in front by:",
    "options": [
     "The common tendon of the epicondylar muscles",
-    "The medial intermuscular septum of the arm",
+    "The lower end of the medial intermuscular septum",
     "An aponeurotic expansion of the biceps brachii",
     "An aponeurotic expansion of the brachialis"
    ],
@@ -6393,42 +6638,6 @@ SINA.lectures["anat1-cubital-fold"] = {
    "level": "recall",
    "sec": "s1",
    "answer": 1
-  },
-  {
-   "q": "The brachial artery in the medial bicipital groove:",
-   "options": [
-    "Is accompanied by two veins",
-    "Lies lateral to the median nerve",
-    "Divides about 2 cm below the elbow joint line",
-    "Lies in the lateral bicipital groove",
-    "Is palpated for the pulse at the elbow"
-   ],
-   "notes": [
-    "",
-    "The median nerve lies medial to the brachial artery.",
-    "",
-    "The lateral bicipital groove transmits the radial nerve.",
-    ""
-   ],
-   "miss": [
-    null,
-    "brachial artery - lateral to median nerve",
-    null,
-    "brachial artery - lateral bicipital groove",
-    null
-   ],
-   "why": "The brachial artery runs with two venae comitantes in the medial bicipital groove, where its pulse is felt, and divides about 2 cm below the elbow joint line into the radial and ulnar arteries. The median nerve lies medial to it.",
-   "tags": [
-    "brachial artery - course at the elbow"
-   ],
-   "level": "understanding",
-   "sec": "s1",
-   "answers": [
-    0,
-    2,
-    4
-   ],
-   "multi": true
   },
   {
    "q": "The lateral epicondylar muscles of the cubital fold are:",
@@ -7217,42 +7426,6 @@ SINA.lectures["anat1-forearm"] = {
    "followUps": {}
   },
   {
-   "q": "Flexor pollicis longus:",
-   "options": [
-    "Arises from the posterior ulna and inserts on the base of the distal phalanx of the thumb",
-    "Arises from the posterior radius and inserts on the base of the proximal phalanx of the thumb",
-    "Arises from the anterior ulnar shaft and inserts on the base of the distal phalanx of the thumb",
-    "Arises from the anterior radial shaft and inserts on the base of the distal phalanx of the thumb"
-   ],
-   "answer": 3,
-   "why": "Flexor pollicis longus, in the third layer, runs from the anterior radial shaft to the base of the distal phalanx of the thumb and flexes it over the proximal phalanx. Median nerve.",
-   "notes": [
-    "That is extensor pollicis longus, in the deep posterior layer.",
-    "That is extensor pollicis brevis, in the deep posterior layer.",
-    "The anterior ulnar shaft is the origin of flexor digitorum profundus, its neighbour in the third layer.",
-    ""
-   ],
-   "tags": [
-    "flexor pollicis longus - attachments"
-   ],
-   "level": "recall",
-   "sec": "s1",
-   "miss": [
-    "fpl-vs-epl",
-    "fpl-vs-epb",
-    "fpl-vs-fdp-origin",
-    null
-   ],
-   "slides": [
-    {
-     "src": "files/slides/anat1-forearm/04.jpg",
-     "lec": "Topographic anatomy of the forearm",
-     "n": 4
-    }
-   ],
-   "followUps": {}
-  },
-  {
    "q": "From the epicondylar-olecranon groove, the ulnar nerve runs down to the wrist:",
    "options": [
     "Under flexor carpi ulnaris",
@@ -7700,41 +7873,6 @@ SINA.lectures["anat1-forearm"] = {
    "followUps": {}
   },
   {
-   "q": "The ulnar nerve supplies the flexor digitorum profundus of the:",
-   "options": [
-    "Fifth finger",
-    "Second finger",
-    "Third finger",
-    "Thumb",
-    "Fourth finger"
-   ],
-   "notes": [
-    "",
-    "The second and third fingers are supplied by the median nerve.",
-    "The second and third fingers are supplied by the median nerve.",
-    "The thumb's flexor, flexor pollicis longus, is a median nerve muscle.",
-    ""
-   ],
-   "miss": [
-    null,
-    "flexor digitorum profundus - median for index",
-    "flexor digitorum profundus - median for middle",
-    "flexor pollicis longus - ulnar nerve",
-    null
-   ],
-   "why": "The lateral half of flexor digitorum profundus (index and middle fingers) is median; the medial half (ring and little fingers) is ulnar. Flexor pollicis longus, for the thumb, is median.",
-   "tags": [
-    "flexor digitorum profundus - nerve supply"
-   ],
-   "level": "understanding",
-   "sec": "s1",
-   "answers": [
-    0,
-    4
-   ],
-   "multi": true
-  },
-  {
    "q": "Pronator quadratus is supplied by the:",
    "options": [
     "Median nerve",
@@ -7945,6 +8083,182 @@ SINA.lectures["anat1-forearm"] = {
    "level": "recall",
    "sec": "s1",
    "answer": 0
+  },
+  {
+   "q": "Flexor carpi radialis inserts on the:",
+   "options": [
+    "Pisiform",
+    "Palmar aponeurosis",
+    "Base of the distal phalanx of the thumb",
+    "Palmar base of the second metacarpal"
+   ],
+   "notes": [
+    "That is flexor carpi ulnaris.",
+    "That is palmaris longus.",
+    "That is flexor pollicis longus.",
+    ""
+   ],
+   "miss": [
+    "flexor carpi radialis - insertion - pisiform",
+    "flexor carpi radialis - insertion - palmar aponeurosis",
+    "flexor carpi radialis - insertion - base of the distal phalanx of the thumb",
+    null
+   ],
+   "why": "Flexor carpi radialis ends on the front of the base of the second metacarpal.",
+   "tags": [
+    "flexor carpi radialis - insertion"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 3
+  },
+  {
+   "q": "The flexor digitorum superficialis flexes the:",
+   "options": [
+    "Distal phalanx on the middle phalanx",
+    "Distal phalanx of the thumb",
+    "Forearm in pronation",
+    "Middle phalanx on the proximal phalanx"
+   ],
+   "notes": [
+    "That is flexor digitorum profundus.",
+    "That is flexor pollicis longus.",
+    "Pronation belongs to the two pronators.",
+    ""
+   ],
+   "miss": [
+    "flexor digitorum superficialis - action - distal phalanx on the middle phalanx",
+    "flexor digitorum superficialis - action - distal phalanx of the thumb",
+    "flexor digitorum superficialis - action - forearm in pronation",
+    null
+   ],
+   "why": "Its tendons stop on the middle phalanges, so it flexes the middle phalanx on the proximal one.",
+   "tags": [
+    "flexor digitorum superficialis - action"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "answer": 3
+  },
+  {
+   "q": "The flexor digitorum profundus arises from the:",
+   "options": [
+    "Anterior surface of the radial shaft",
+    "Lateral epicondyle",
+    "Anterior surface of the ulnar shaft",
+    "Medial epicondyle"
+   ],
+   "notes": [
+    "That is the origin of flexor pollicis longus.",
+    "The lateral epicondyle serves extensors and supinator.",
+    "",
+    "The medial epicondyle serves the first and second layers."
+   ],
+   "miss": [
+    "flexor digitorum profundus - origin - anterior surface of the radial shaft",
+    "flexor digitorum profundus - origin - lateral epicondyle",
+    null,
+    "flexor digitorum profundus - origin - medial epicondyle"
+   ],
+   "why": "Flexor digitorum profundus is a third-layer muscle arising from the front of the ulna.",
+   "tags": [
+    "flexor digitorum profundus - origin"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 2
+  },
+  {
+   "q": "The anconeus muscle:",
+   "options": [
+    "Is supplied by the radial nerve",
+    "Flexes the elbow",
+    "Belongs to the anterior compartment",
+    "Arises from the lateral epicondyle",
+    "Inserts on the lateral border of the olecranon"
+   ],
+   "notes": [
+    "",
+    "It helps to extend the elbow.",
+    "It is in the superficial posterior layer.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "anconeus - attachments and action - flexes the elbow",
+    "anconeus - attachments and action - belongs to the anterior compartment",
+    null,
+    null
+   ],
+   "why": "Anconeus runs from the lateral epicondyle to the side of the olecranon, extends the elbow and is supplied by the radial nerve.",
+   "tags": [
+    "anconeus - attachments and action"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true
+  },
+  {
+   "q": "The radial nerve passes to the front of the limb, toward the lateral bicipital groove, about:",
+   "options": [
+    "10 cm above the lateral epicondyle",
+    "2 cm below the elbow joint line",
+    "4 cm below the lateral epicondyle",
+    "At the wrist"
+   ],
+   "notes": [
+    "",
+    "That is where the brachial artery divides.",
+    "The nerve has already crossed to the front above the elbow.",
+    "Only skin branches reach the hand."
+   ],
+   "miss": [
+    null,
+    "radial nerve - crossing level - 2 cm below the elbow joint line",
+    "radial nerve - crossing level - 4 cm below the lateral epicondyle",
+    "radial nerve - crossing level - at the wrist"
+   ],
+   "why": "About 10 cm above the lateral epicondyle the radial nerve leaves the back of the arm and comes forward.",
+   "tags": [
+    "radial nerve - crossing level"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 0
+  },
+  {
+   "q": "The extensor pollicis longus inserts on the base of the:",
+   "options": [
+    "First metacarpal",
+    "Second metacarpal",
+    "Distal phalanx of the thumb",
+    "Proximal phalanx of the thumb"
+   ],
+   "notes": [
+    "That is abductor pollicis longus.",
+    "The thumb muscles do not end on the second metacarpal.",
+    "",
+    "That is extensor pollicis brevis."
+   ],
+   "miss": [
+    "extensor pollicis longus - insertion - first metacarpal",
+    "extensor pollicis longus - insertion - second metacarpal",
+    null,
+    "extensor pollicis longus - insertion - proximal phalanx of the thumb"
+   ],
+   "why": "The three deep thumb muscles end step by step: metacarpal, proximal phalanx, then distal phalanx for extensor pollicis longus.",
+   "tags": [
+    "extensor pollicis longus - insertion"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 2
   }
  ],
  "cards": [
@@ -8877,34 +9191,6 @@ SINA.lectures["anat1-hand-muscles"] = {
    "multi": true
   },
   {
-   "q": "Which nerve supplies all the muscles of the hypothenar compartment?",
-   "options": [
-    "Radial nerve",
-    "Anterior interosseous nerve",
-    "Ulnar nerve",
-    "Median nerve"
-   ],
-   "notes": [
-    "The radial nerve supplies the extensor muscles.",
-    "The anterior interosseous nerve supplies deep flexors of the forearm, not the hand.",
-    "",
-    "The median nerve supplies the thenar muscles, not the hypothenar."
-   ],
-   "miss": [
-    "hypothenar - radial nerve",
-    "hypothenar - anterior interosseous",
-    null,
-    "hypothenar - median nerve"
-   ],
-   "why": "All four hypothenar muscles are supplied by the ulnar nerve, which is why a claw-like hand with loss of little-finger movement follows a lesion of the ulnar nerve.",
-   "tags": [
-    "hypothenar compartment - nerve supply"
-   ],
-   "level": "recall",
-   "sec": "s1",
-   "answer": 2
-  },
-  {
    "q": "The lumbrical muscles of the hand arise from the:",
    "options": [
     "Hamate",
@@ -8931,6 +9217,90 @@ SINA.lectures["anat1-hand-muscles"] = {
    "level": "recall",
    "sec": "s2",
    "answer": 1
+  },
+  {
+   "q": "The palmar interossei act to:",
+   "options": [
+    "Extend the wrist",
+    "Adduct the fingers",
+    "Abduct the fingers",
+    "Oppose the thumb"
+   ],
+   "notes": [
+    "They do not cross the wrist.",
+    "",
+    "That is the dorsal interossei.",
+    "That is opponens pollicis."
+   ],
+   "miss": [
+    "palmar interossei - action - extend the wrist",
+    null,
+    "palmar interossei - action - abduct the fingers",
+    "palmar interossei - action - oppose the thumb"
+   ],
+   "why": "Palmar interossei draw the fingers together; dorsal interossei spread them.",
+   "tags": [
+    "palmar interossei - action"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 1
+  },
+  {
+   "q": "Superficial to deep, the deepest muscle of the hypothenar compartment is the:",
+   "options": [
+    "Abductor digiti minimi",
+    "Flexor digiti minimi",
+    "Opponens digiti minimi",
+    "Palmaris brevis"
+   ],
+   "notes": [
+    "It is the second layer.",
+    "It lies above opponens.",
+    "",
+    "Palmaris brevis is the most superficial."
+   ],
+   "miss": [
+    "hypothenar muscles - order - abductor digiti minimi",
+    "hypothenar muscles - order - flexor digiti minimi",
+    null,
+    "hypothenar muscles - order - palmaris brevis"
+   ],
+   "why": "The order is palmaris brevis, abductor, flexor, then opponens digiti minimi.",
+   "tags": [
+    "hypothenar muscles - order"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 2
+  },
+  {
+   "q": "The deep head of flexor pollicis brevis is supplied by the:",
+   "options": [
+    "Median nerve",
+    "Radial nerve",
+    "Musculocutaneous nerve",
+    "Ulnar nerve"
+   ],
+   "notes": [
+    "The median thenar branch supplies the superficial head.",
+    "The radial nerve supplies no hand muscle.",
+    "It stops at the forearm skin.",
+    ""
+   ],
+   "miss": [
+    "flexor pollicis brevis - deep head - median nerve",
+    "flexor pollicis brevis - deep head - radial nerve",
+    "flexor pollicis brevis - deep head - musculocutaneous nerve",
+    null
+   ],
+   "why": "Flexor pollicis brevis has a double supply: median for the superficial head, ulnar for the deep head.",
+   "tags": [
+    "flexor pollicis brevis - deep head"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 3
   }
  ],
  "cards": [
@@ -9407,42 +9777,6 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
      "src": "files/slides/anat1-hand-vessels-nerves/01.jpg",
      "lec": "Vascularisation and innervation of the hand",
      "n": 1
-    }
-   ],
-   "followUps": {}
-  },
-  {
-   "q": "The superficial palmar arch is formed by the anastomosis of the:",
-   "options": [
-    "Radial artery and ulnopalmar artery",
-    "Radiopalmar artery and ulnopalmar artery",
-    "Radial artery and ulnar artery",
-    "Radiopalmar artery and ulnar artery"
-   ],
-   "answer": 3,
-   "why": "The superficial palmar arch joins the radiopalmar artery, a wrist branch of the radial artery, to the ulnar artery. The deep palmar arch joins the radial artery itself to the ulnopalmar branch of the ulnar artery.",
-   "notes": [
-    "The radial artery and the ulnopalmar artery form the deep palmar arch.",
-    "Each arch has one main artery and one branch; the two branches never join each other.",
-    "Each arch joins one main artery to the other artery's branch, not the two main trunks.",
-    ""
-   ],
-   "tags": [
-    "superficial palmar arch - formation"
-   ],
-   "level": "recall",
-   "sec": "s1",
-   "miss": [
-    "arches-swapped",
-    "arch-two-branches",
-    "arch-two-trunks",
-    null
-   ],
-   "slides": [
-    {
-     "src": "files/slides/anat1-hand-vessels-nerves/02.jpg",
-     "lec": "Vascularisation and innervation of the hand",
-     "n": 2
     }
    ],
    "followUps": {}
@@ -10096,34 +10430,6 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    "answer": 2
   },
   {
-   "q": "The ulnar nerve in Guyon's canal is accompanied by the:",
-   "options": [
-    "Ulnar artery",
-    "Radial artery",
-    "Posterior interosseous artery",
-    "Brachial artery"
-   ],
-   "notes": [
-    "",
-    "The radial artery lies in the pulse groove, not in Guyon's canal.",
-    "The posterior interosseous artery is in the posterior forearm.",
-    "The brachial artery divides in the cubital fold."
-   ],
-   "miss": [
-    null,
-    "ulnar nerve - radial artery",
-    "ulnar nerve - posterior interosseous artery",
-    "ulnar nerve - brachial artery"
-   ],
-   "why": "The ulnar nerve passes lateral to the pisiform through Guyon's canal, accompanied by the ulnar artery. The two are therefore both at risk at the wrist.",
-   "tags": [
-    "ulnar nerve - Guyon canal"
-   ],
-   "level": "recall",
-   "sec": "s2",
-   "answer": 0
-  },
-  {
    "q": "A lesion of the deep branch of the ulnar nerve at the wrist paralyses:",
    "options": [
     "Palmar interossei",
@@ -10186,70 +10492,6 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "level": "recall",
    "sec": "s1"
-  },
-  {
-   "q": "The ulnar nerve passes through Guyon's canal, protected by the:",
-   "options": [
-    "Scaphoid",
-    "Trapezium",
-    "Hamate",
-    "Pisiform"
-   ],
-   "notes": [
-    "The scaphoid forms the floor of the anatomical snuffbox, not a wall of Guyon's canal.",
-    "The trapezium lies on the radial side of the wrist.",
-    "The hamate is on the ulnar side but is not the protecting bone.",
-    ""
-   ],
-   "miss": [
-    "Guyon's canal - scaphoid",
-    "Guyon's canal - trapezium",
-    "Guyon's canal - hamate",
-    null
-   ],
-   "why": "The ulnar nerve and artery pass lateral to the pisiform, which protects them as they enter Guyon's canal.",
-   "tags": [
-    "Guyon's canal - protection"
-   ],
-   "level": "recall",
-   "sec": "s2",
-   "answer": 3
-  },
-  {
-   "q": "The tendinous boundaries of the anatomical snuffbox are formed by:",
-   "options": [
-    "Extensor carpi ulnaris",
-    "Abductor pollicis longus",
-    "Extensor pollicis brevis",
-    "Extensor pollicis longus",
-    "Flexor carpi radialis"
-   ],
-   "notes": [
-    "Extensor carpi ulnaris lies on the ulnar side of the wrist.",
-    "",
-    "",
-    "",
-    "Flexor carpi radialis is on the palmar side of the wrist."
-   ],
-   "miss": [
-    "snuffbox boundary - extensor carpi ulnaris",
-    null,
-    null,
-    null,
-    "snuffbox boundary - flexor carpi radialis"
-   ],
-   "why": "The radial boundary is abductor pollicis longus and extensor pollicis brevis, and the ulnar boundary is extensor pollicis longus. The floor is the scaphoid.",
-   "tags": [
-    "anatomical snuffbox - boundaries"
-   ],
-   "level": "recall",
-   "sec": "s1",
-   "answers": [
-    1,
-    2,
-    3
-   ],
-   "multi": true
   }
  ],
  "cards": [
@@ -24597,42 +24839,6 @@ SINA.lectures["anat1-surface-joints"] = {
     "synovium-outside-capsule",
     null,
     "cartilage-secretes-fluid"
-   ],
-   "slides": [
-    {
-     "src": "files/slides/anat1-surface-joints/04.jpg",
-     "lec": "Surface anatomy and joints of the upper limb",
-     "n": 4
-    }
-   ],
-   "followUps": {}
-  },
-  {
-   "q": "The glenoid bulge that enlarges the glenoid cavity of the scapula is a:",
-   "options": [
-    "Bony lip of the scapula",
-    "Capsular ligament",
-    "Fibrocartilaginous ring",
-    "Synovial fold"
-   ],
-   "answer": 2,
-   "why": "The scapulohumeral joint surfaces are the humeral head and the glenoid cavity, enlarged by the glenoid bulge or labrum, a fibrocartilaginous ring around the cavity. It is one of the extra fibrocartilaginous elements some synovial joints have.",
-   "notes": [
-    "The bulge is fibrocartilage added around the bony rim, not part of the bone.",
-    "The capsular ligaments are the coracohumeral and glenohumeral ligaments reinforcing the capsule; the bulge is fibrocartilage on the rim.",
-    "",
-    "The synovium lines the capsule and secretes fluid; it does not enlarge the cavity."
-   ],
-   "tags": [
-    "glenoid labrum - nature"
-   ],
-   "level": "recall",
-   "sec": "s2",
-   "miss": [
-    "labrum-as-bone",
-    "labrum-as-ligament",
-    null,
-    "labrum-as-synovium"
    ],
    "slides": [
     {
