@@ -1265,6 +1265,328 @@ SINA.lectures["anat1-upper-skeleton"] = {
     "diagram-ulna"
    ],
    "followUps": {}
+  },
+  {
+   "q": "Which features are found on the posterior surface of the scapula?",
+   "options": [
+    "Subscapular fossa",
+    "Spine of the scapula",
+    "Coracoid process",
+    "Supraspinous fossa",
+    "Infraspinous fossa"
+   ],
+   "notes": [
+    "The subscapular fossa is on the anterior surface, where subscapularis inserts.",
+    "",
+    "The coracoid process projects from the superior border.",
+    "",
+    ""
+   ],
+   "miss": [
+    "scapula - subscapular fossa on posterior surface",
+    null,
+    "scapula - coracoid on posterior surface",
+    null,
+    null
+   ],
+   "why": "The spine divides the posterior surface into the supraspinous and infraspinous fossae, and continues laterally as the acromion. The subscapular fossa is anterior and the coracoid process rises from the superior border.",
+   "tags": [
+    "scapula - posterior surface",
+    "scapula - spine"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true
+  },
+  {
+   "q": "The long head of the biceps brachii arises from the:",
+   "options": [
+    "Supraglenoid tubercle",
+    "Infraglenoid tubercle",
+    "Coracoid process",
+    "Lesser tubercle of the humerus"
+   ],
+   "notes": [
+    "",
+    "The infraglenoid tubercle gives the long head of triceps.",
+    "The coracoid process gives the short head of biceps.",
+    "The lesser tubercle is the insertion of subscapularis."
+   ],
+   "miss": [
+    null,
+    "biceps long head - infraglenoid tubercle",
+    "biceps long head - coracoid",
+    "biceps long head - lesser tubercle"
+   ],
+   "why": "The long head of biceps leaves the supraglenoid tubercle of the scapula, above the glenoid cavity. The infraglenoid tubercle, below the cavity, gives the long head of triceps.",
+   "tags": [
+    "biceps brachii - long head origin"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 0
+  },
+  {
+   "q": "The radial groove on the posterior surface of the humerus:",
+   "options": [
+    "Lies on the posterior surface of the shaft",
+    "Lodges the ulnar nerve",
+    "Lies on the anterior surface of the shaft",
+    "Lodges the radial nerve",
+    "Lodges the deep brachial artery"
+   ],
+   "notes": [
+    "",
+    "The ulnar nerve runs behind the elbow in the epicondylo-olecranon groove, not in the radial groove.",
+    "The radial groove lies on the posterior surface, not the anterior.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "radial groove - ulnar nerve",
+    "radial groove - anterior surface",
+    null,
+    null
+   ],
+   "why": "The radial groove runs obliquely down the posterior humeral shaft. It carries the radial nerve together with the deep brachial artery.",
+   "tags": [
+    "humerus - radial groove"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true
+  },
+  {
+   "q": "The suprascapular nerve reaches the supraspinous fossa through the:",
+   "options": [
+    "Scapular notch",
+    "Quadrangular space",
+    "Triangular interval",
+    "Subscapular fossa"
+   ],
+   "notes": [
+    "",
+    "The quadrangular space transmits the axillary nerve and the posterior humeral circumflex vessels.",
+    "The triangular interval transmits the circumflex scapular vessels.",
+    "The subscapular fossa lies on the anterior surface, where subscapularis is."
+   ],
+   "miss": [
+    null,
+    "suprascapular nerve - quadrangular space",
+    "suprascapular nerve - triangular interval",
+    "suprascapular nerve - subscapular fossa"
+   ],
+   "why": "The suprascapular nerve passes through the scapular notch on the superior border, above the transverse scapular ligament, into the supraspinous fossa.",
+   "tags": [
+    "scapula - suprascapular notch"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 0
+  },
+  {
+   "q": "Which structures insert on the ulna?",
+   "options": [
+    "Interosseous membrane on the lateral border of the shaft",
+    "Triceps brachii on the olecranon",
+    "Brachialis on the coronoid process",
+    "Biceps brachii on the radial tuberosity",
+    "Flexor pollicis longus on the anterior shaft"
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "The biceps inserts on the radius, not the ulna.",
+    "Flexor pollicis longus arises from the radius, not the ulna."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "ulna - biceps insertion",
+    "ulna - flexor pollicis longus"
+   ],
+   "why": "The olecranon takes triceps, the coronoid process takes brachialis, and the interosseous membrane attaches to the lateral border of the ulnar shaft. Biceps and flexor pollicis longus belong to the radius.",
+   "tags": [
+    "ulna - insertions",
+    "radius - insertions"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true
+  },
+  {
+   "q": "Which muscle inserts on the radial tuberosity?",
+   "options": [
+    "Triceps brachii",
+    "Biceps brachii",
+    "Brachialis",
+    "Pronator teres"
+   ],
+   "notes": [
+    "Triceps inserts on the olecranon of the ulna.",
+    "",
+    "Brachialis inserts on the coronoid process of the ulna.",
+    "Pronator teres ends on the upper, lateral part of the anterior surface of the radius."
+   ],
+   "miss": [
+    "radial tuberosity - triceps",
+    null,
+    "radial tuberosity - brachialis",
+    "radial tuberosity - pronator teres"
+   ],
+   "why": "The biceps tendon inserts on the radial tuberosity, which is the bony landmark of the proximal radius. The other three muscles insert on the ulna or on a different part of the radius.",
+   "tags": [
+    "radius - radial tuberosity"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "answer": 1
+  },
+  {
+   "q": "The pisiform bone:",
+   "options": [
+    "Forms the radial wall of the carpal tunnel",
+    "Is a sesamoid bone in the tendon of flexor carpi ulnaris",
+    "Belongs to the proximal row of the carpus",
+    "Articulates with the triquetrum",
+    "Belongs to the distal row of the carpus"
+   ],
+   "notes": [
+    "The radial wall of the carpal tunnel is formed by the scaphoid and trapezium.",
+    "",
+    "",
+    "",
+    "The distal row is trapezium, trapezoid, capitate and hamate."
+   ],
+   "miss": [
+    "pisiform - radial wall of carpal tunnel",
+    null,
+    null,
+    null,
+    "pisiform - distal row"
+   ],
+   "why": "The pisiform is the medial bone of the proximal carpal row. It is a sesamoid in the flexor carpi ulnaris tendon and sits on the triquetrum. The distal row contains trapezium, trapezoid, capitate and hamate.",
+   "tags": [
+    "carpus - pisiform",
+    "carpus - proximal row"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true
+  },
+  {
+   "q": "The distal end of the ulna shows the:",
+   "options": [
+    "Ulnar styloid process",
+    "Trochlear notch",
+    "Radial notch",
+    "Radial styloid process",
+    "Ulnar head"
+   ],
+   "notes": [
+    "",
+    "The trochlear notch is on the proximal ulna, where it meets the humeral trochlea.",
+    "The radial notch is on the proximal ulna, where it meets the radial head.",
+    "The radial styloid belongs to the radius.",
+    ""
+   ],
+   "miss": [
+    null,
+    "ulna - trochlear notch is distal",
+    "ulna - radial notch is distal",
+    "ulna - radial styloid",
+    null
+   ],
+   "why": "The distal ulna has the ulnar head, which articulates with the radius, and the ulnar styloid. The trochlear and radial notches are on the proximal end; the radial styloid belongs to the radius.",
+   "tags": [
+    "ulna - distal extremity"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "answers": [
+    0,
+    4
+   ],
+   "multi": true
+  },
+  {
+   "q": "The extensor carpi radialis brevis inserts on the posterior base of the:",
+   "options": [
+    "Third metacarpal",
+    "Fifth metacarpal",
+    "Proximal phalanx of the thumb",
+    "Second metacarpal"
+   ],
+   "notes": [
+    "",
+    "The fifth metacarpal is the insertion of extensor carpi ulnaris.",
+    "The thumb's proximal phalanx is the insertion of extensor pollicis brevis.",
+    "The second metacarpal is the insertion of extensor carpi radialis longus."
+   ],
+   "miss": [
+    null,
+    "ECRB - fifth metacarpal",
+    "ECRB - thumb phalanx",
+    "ECRB - second metacarpal"
+   ],
+   "why": "Extensor carpi radialis longus goes to M2 and extensor carpi radialis brevis to M3; extensor carpi ulnaris goes to M5.",
+   "tags": [
+    "extensor carpi radialis brevis - insertion"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "answer": 0
+  },
+  {
+   "q": "The supinator inserts on the:",
+   "options": [
+    "Posterior surface of the ulna",
+    "Olecranon of the ulna",
+    "Medial surface of the humerus",
+    "Upper part of the lateral surface of the radius"
+   ],
+   "notes": [
+    "The posterior surface of the ulna receives extensor carpi ulnaris.",
+    "The olecranon takes the triceps brachii tendon.",
+    "The medial surface of the humerus gives origin to some forearm muscles, not supinator.",
+    ""
+   ],
+   "miss": [
+    "supinator - ulna",
+    "supinator - olecranon",
+    "supinator - humerus",
+    null
+   ],
+   "why": "The supinator wraps around the proximal radius and inserts on the upper part of its lateral surface.",
+   "tags": [
+    "supinator - insertion"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "answer": 3
   }
  ],
  "cards": [
@@ -1386,6 +1708,27 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "kind": "Website",
    "why": "Interactive 3D anatomy.",
    "note": ""
+  },
+  {
+   "title": "Practical session 1 (Pr. Zryouil): shoulder girdle and humerus",
+   "url": "https://drive.google.com/file/d/1asDkFq2N3svlaSUzGR5yW4RFvAtQMV36/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
+  },
+  {
+   "title": "Practical session 2 (Pr. Zryouil): forearm and hand bones",
+   "url": "https://drive.google.com/file/d/1boDcThawhPDezDmysrBaqi6bK7e45ToO/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
+  },
+  {
+   "title": "Practical session 3 (Pr. Zryouil): myology of the upper limb",
+   "url": "https://drive.google.com/file/d/1Hsh7QHIcdkIqgsT-MYPc-v68xwpzUpXR/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
   }
  ],
  "checks": [],
@@ -2563,6 +2906,20 @@ SINA.lectures["anat1-shoulder"] = {
    "kind": "Article",
    "why": "Roots, trunks, cords and branches.",
    "note": ""
+  },
+  {
+   "title": "Practical session 1 (Pr. Zryouil): shoulder girdle and humerus",
+   "url": "https://drive.google.com/file/d/1asDkFq2N3svlaSUzGR5yW4RFvAtQMV36/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
+  },
+  {
+   "title": "Practical session 3 (Pr. Zryouil): myology of the upper limb",
+   "url": "https://drive.google.com/file/d/1Hsh7QHIcdkIqgsT-MYPc-v68xwpzUpXR/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
   }
  ],
  "checks": [],
@@ -3752,6 +4109,34 @@ SINA.lectures["anat1-scapular"] = {
     "diagram-triangular-space"
    ],
    "followUps": {}
+  },
+  {
+   "q": "The omotricipital triangle transmits the:",
+   "options": [
+    "Circumflex scapular artery",
+    "Axillary nerve",
+    "Radial nerve",
+    "Suprascapular nerve"
+   ],
+   "notes": [
+    "",
+    "The axillary nerve passes through the quadrilateral space.",
+    "The radial nerve passes through the spiral groove of the humerus.",
+    "The suprascapular nerve passes through the scapular notch."
+   ],
+   "miss": [
+    null,
+    "omotricipital triangle - axillary nerve",
+    "omotricipital triangle - radial nerve",
+    "omotricipital triangle - suprascapular nerve"
+   ],
+   "why": "The omotricipital triangle is bounded by teres minor, teres major and the long head of triceps. It transmits the circumflex scapular vessels.",
+   "tags": [
+    "omotricipital triangle - contents"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 0
   }
  ],
  "cards": [
@@ -3848,6 +4233,13 @@ SINA.lectures["anat1-scapular"] = {
    "kind": "Article",
    "why": "Boundaries and contents.",
    "note": ""
+  },
+  {
+   "title": "Practical session 3 (Pr. Zryouil): myology of the upper limb",
+   "url": "https://drive.google.com/file/d/1Hsh7QHIcdkIqgsT-MYPc-v68xwpzUpXR/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
   }
  ],
  "checks": [],
@@ -4897,6 +5289,13 @@ SINA.lectures["anat1-arm"] = {
    "kind": "Article",
    "why": "Course and branches.",
    "note": ""
+  },
+  {
+   "title": "Practical session 3 (Pr. Zryouil): myology of the upper limb",
+   "url": "https://drive.google.com/file/d/1Hsh7QHIcdkIqgsT-MYPc-v68xwpzUpXR/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
   }
  ],
  "checks": [],
@@ -5966,6 +6365,106 @@ SINA.lectures["anat1-cubital-fold"] = {
     "diagram-lateral-group"
    ],
    "followUps": {}
+  },
+  {
+   "q": "The ulnar nerve passes behind the elbow in the:",
+   "options": [
+    "Radial groove",
+    "Epicondylo-olecranon groove",
+    "Medial bicipital groove",
+    "Lateral bicipital groove"
+   ],
+   "notes": [
+    "The radial groove of the humerus lodges the radial nerve in the arm.",
+    "",
+    "The medial bicipital groove transmits the brachial artery and the median nerve.",
+    "The lateral bicipital groove transmits the radial nerve."
+   ],
+   "miss": [
+    "ulnar nerve - radial groove",
+    null,
+    "ulnar nerve - medial bicipital groove",
+    "ulnar nerve - lateral bicipital groove"
+   ],
+   "why": "Behind the elbow the ulnar nerve runs in the epicondylo-olecranon groove, which is why it is at risk in elbow trauma. The bicipital grooves lie in front of the elbow.",
+   "tags": [
+    "ulnar nerve - course at the elbow"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 1
+  },
+  {
+   "q": "The brachial artery in the medial bicipital groove:",
+   "options": [
+    "Is accompanied by two veins",
+    "Lies lateral to the median nerve",
+    "Divides about 2 cm below the elbow joint line",
+    "Lies in the lateral bicipital groove",
+    "Is palpated for the pulse at the elbow"
+   ],
+   "notes": [
+    "",
+    "The median nerve lies medial to the brachial artery.",
+    "",
+    "The lateral bicipital groove transmits the radial nerve.",
+    ""
+   ],
+   "miss": [
+    null,
+    "brachial artery - lateral to median nerve",
+    null,
+    "brachial artery - lateral bicipital groove",
+    null
+   ],
+   "why": "The brachial artery runs with two venae comitantes in the medial bicipital groove, where its pulse is felt, and divides about 2 cm below the elbow joint line into the radial and ulnar arteries. The median nerve lies medial to it.",
+   "tags": [
+    "brachial artery - course at the elbow"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true
+  },
+  {
+   "q": "The lateral epicondylar muscles of the cubital fold are:",
+   "options": [
+    "Extensor carpi radialis brevis",
+    "Flexor carpi ulnaris",
+    "Pronator teres",
+    "Brachioradialis",
+    "Extensor carpi radialis longus"
+   ],
+   "notes": [
+    "",
+    "Flexor carpi ulnaris is a medial epicondylar muscle.",
+    "Pronator teres is a medial epicondylar muscle.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "lateral epicondylar - flexor carpi ulnaris",
+    "lateral epicondylar - pronator teres",
+    null,
+    null
+   ],
+   "why": "The lateral epicondylar group is brachioradialis and the two extensor carpi radialis muscles. The medial group is pronator teres, flexor carpi radialis, palmaris longus and flexor carpi ulnaris.",
+   "tags": [
+    "lateral epicondylar muscles"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true
   }
  ],
  "cards": [
@@ -6055,6 +6554,13 @@ SINA.lectures["anat1-cubital-fold"] = {
    "kind": "Article",
    "why": "The cubital fossa in practice.",
    "note": ""
+  },
+  {
+   "title": "Practical session 3 (Pr. Zryouil): myology of the upper limb",
+   "url": "https://drive.google.com/file/d/1Hsh7QHIcdkIqgsT-MYPc-v68xwpzUpXR/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
   }
  ],
  "checks": [],
@@ -7192,6 +7698,253 @@ SINA.lectures["anat1-forearm"] = {
     "diagram-skeleton"
    ],
    "followUps": {}
+  },
+  {
+   "q": "The ulnar nerve supplies the flexor digitorum profundus of the:",
+   "options": [
+    "Fifth finger",
+    "Second finger",
+    "Third finger",
+    "Thumb",
+    "Fourth finger"
+   ],
+   "notes": [
+    "",
+    "The second and third fingers are supplied by the median nerve.",
+    "The second and third fingers are supplied by the median nerve.",
+    "The thumb's flexor, flexor pollicis longus, is a median nerve muscle.",
+    ""
+   ],
+   "miss": [
+    null,
+    "flexor digitorum profundus - median for index",
+    "flexor digitorum profundus - median for middle",
+    "flexor pollicis longus - ulnar nerve",
+    null
+   ],
+   "why": "The lateral half of flexor digitorum profundus (index and middle fingers) is median; the medial half (ring and little fingers) is ulnar. Flexor pollicis longus, for the thumb, is median.",
+   "tags": [
+    "flexor digitorum profundus - nerve supply"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "answers": [
+    0,
+    4
+   ],
+   "multi": true
+  },
+  {
+   "q": "Pronator quadratus is supplied by the:",
+   "options": [
+    "Median nerve",
+    "Ulnar nerve",
+    "Posterior interosseous nerve",
+    "Musculocutaneous nerve"
+   ],
+   "notes": [
+    "",
+    "In the forearm the ulnar nerve supplies only flexor carpi ulnaris and the medial half of flexor digitorum profundus.",
+    "The posterior interosseous nerve supplies the posterior compartment.",
+    "The musculocutaneous nerve supplies the flexors of the arm, not the forearm."
+   ],
+   "miss": [
+    null,
+    "pronator quadratus - ulnar nerve",
+    "pronator quadratus - posterior interosseous",
+    "pronator quadratus - musculocutaneous"
+   ],
+   "why": "Pronator quadratus is the deepest muscle of the anterior compartment and is supplied by the median nerve, like pronator teres.",
+   "tags": [
+    "pronator quadratus - nerve supply"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 0
+  },
+  {
+   "q": "The flexor pollicis longus:",
+   "options": [
+    "Extends the distal phalanx of the thumb",
+    "Is supplied by the radial nerve",
+    "Arises from the anterior surface of the radial shaft",
+    "Is supplied by the median nerve",
+    "Inserts on the base of the distal phalanx of the thumb"
+   ],
+   "notes": [
+    "Extension of the thumb's distal phalanx is done by extensor pollicis longus.",
+    "It is a median nerve muscle; the radial nerve supplies the posterior compartment.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "flexor pollicis longus - extends distal phalanx",
+    "flexor pollicis longus - radial nerve",
+    null,
+    null,
+    null
+   ],
+   "why": "Flexor pollicis longus lies in the third layer of the anterior compartment. It arises from the anterior radius, is supplied by the median nerve, and flexes the distal phalanx of the thumb.",
+   "tags": [
+    "flexor pollicis longus - attachments and action"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true
+  },
+  {
+   "q": "Extensor pollicis brevis inserts on the:",
+   "options": [
+    "Base of the second metacarpal",
+    "Base of the proximal phalanx of the thumb",
+    "Base of the first metacarpal",
+    "Base of the distal phalanx of the thumb"
+   ],
+   "notes": [
+    "The base of the second metacarpal is the insertion of extensor carpi radialis brevis.",
+    "",
+    "The base of the first metacarpal is the insertion of abductor pollicis longus.",
+    "The base of the distal phalanx is the insertion of extensor pollicis longus."
+   ],
+   "miss": [
+    "extensor pollicis brevis - extensor carpi radialis brevis",
+    null,
+    "extensor pollicis brevis - abductor pollicis longus insertion",
+    "extensor pollicis brevis - extensor pollicis longus insertion"
+   ],
+   "why": "Extensor pollicis brevis extends the proximal phalanx of the thumb, inserting on its base. The three thumb extensors and abductor pollicis longus all sit in the deep posterior layer.",
+   "tags": [
+    "extensor pollicis brevis - insertion"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 1
+  },
+  {
+   "q": "Which deep posterior muscle inserts on the base of the first metacarpal?",
+   "options": [
+    "Abductor pollicis longus",
+    "Extensor pollicis longus",
+    "Extensor indicis",
+    "Extensor pollicis brevis"
+   ],
+   "notes": [
+    "",
+    "Extensor pollicis longus inserts on the distal phalanx of the thumb.",
+    "Extensor indicis joins the extensor tendon of the index finger.",
+    "Extensor pollicis brevis inserts on the proximal phalanx of the thumb."
+   ],
+   "miss": [
+    null,
+    "abductor pollicis longus - extensor pollicis longus insertion",
+    "abductor pollicis longus - extensor indicis",
+    "abductor pollicis longus - extensor pollicis brevis"
+   ],
+   "why": "Abductor pollicis longus abducts the thumb and inserts on the base of the first metacarpal. The other deep thumb muscles insert on the phalanges.",
+   "tags": [
+    "abductor pollicis longus - insertion"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 0
+  },
+  {
+   "q": "The superficial layer of the posterior compartment of the forearm contains:",
+   "options": [
+    "Extensor digitorum",
+    "Extensor carpi ulnaris",
+    "Abductor pollicis longus",
+    "Flexor pollicis longus",
+    "Anconeus"
+   ],
+   "notes": [
+    "",
+    "",
+    "Abductor pollicis longus is in the deep layer of the posterior compartment.",
+    "Flexor pollicis longus is in the anterior compartment.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "posterior superficial layer - abductor pollicis longus",
+    "posterior superficial layer - flexor pollicis longus",
+    null
+   ],
+   "why": "The superficial posterior layer holds anconeus, extensor digitorum, extensor digiti minimi and extensor carpi ulnaris. The deep layer holds the thumb and index extensors and abductor pollicis longus; flexor pollicis longus is anterior.",
+   "tags": [
+    "posterior compartment - superficial layer"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true
+  },
+  {
+   "q": "Which muscle is supplied by the posterior branch of the radial nerve?",
+   "options": [
+    "Extensor digitorum",
+    "Brachioradialis",
+    "Flexor carpi radialis",
+    "Pronator teres"
+   ],
+   "notes": [
+    "",
+    "Brachioradialis is supplied by the radial nerve before it divides.",
+    "Flexor carpi radialis is supplied by the median nerve.",
+    "Pronator teres is supplied by the median nerve."
+   ],
+   "miss": [
+    null,
+    "posterior branch of radial nerve - brachioradialis",
+    "posterior branch of radial nerve - flexor carpi radialis",
+    "posterior branch of radial nerve - pronator teres"
+   ],
+   "why": "The posterior (deep) branch of the radial nerve pierces supinator and supplies supinator and all muscles of the posterior compartment. Brachioradialis is in the lateral compartment and is supplied before the nerve divides.",
+   "tags": [
+    "radial nerve - posterior branch muscles"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 0
+  },
+  {
+   "q": "Palmaris longus inserts on the:",
+   "options": [
+    "Palmar aponeurosis",
+    "Pisiform",
+    "Base of the second metacarpal",
+    "Medial epicondyle"
+   ],
+   "notes": [
+    "",
+    "The pisiform is the insertion of flexor carpi ulnaris.",
+    "The base of the second metacarpal is the insertion of flexor carpi radialis.",
+    "The medial epicondyle is the origin of palmaris longus, not its insertion."
+   ],
+   "miss": [
+    null,
+    "palmaris longus - pisiform",
+    "palmaris longus - second metacarpal",
+    "palmaris longus - epicondyle"
+   ],
+   "why": "Palmaris longus, a first-layer muscle of the anterior compartment, ends in the palmar aponeurosis of the hand.",
+   "tags": [
+    "palmaris longus - insertion"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 0
   }
  ],
  "cards": [
@@ -7293,6 +8046,20 @@ SINA.lectures["anat1-forearm"] = {
    "kind": "Article",
    "why": "Extensor compartment.",
    "note": ""
+  },
+  {
+   "title": "Practical session 2 (Pr. Zryouil): forearm and hand bones",
+   "url": "https://drive.google.com/file/d/1boDcThawhPDezDmysrBaqi6bK7e45ToO/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
+  },
+  {
+   "title": "Practical session 3 (Pr. Zryouil): myology of the upper limb",
+   "url": "https://drive.google.com/file/d/1Hsh7QHIcdkIqgsT-MYPc-v68xwpzUpXR/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
   }
  ],
  "checks": [],
@@ -8010,6 +8777,160 @@ SINA.lectures["anat1-hand-muscles"] = {
     null
    ],
    "followUps": {}
+  },
+  {
+   "q": "Which thenar muscle is supplied by the ulnar nerve?",
+   "options": [
+    "Opponens pollicis",
+    "Superficial head of flexor pollicis brevis",
+    "Adductor pollicis",
+    "Abductor pollicis brevis"
+   ],
+   "notes": [
+    "Opponens pollicis is supplied by the thenar branch of the median nerve.",
+    "The superficial head is supplied by the median nerve; the deep head is ulnar.",
+    "",
+    "Abductor pollicis brevis is supplied by the thenar branch of the median nerve."
+   ],
+   "miss": [
+    "opponens pollicis - ulnar nerve",
+    "flexor pollicis brevis superficial head - ulnar nerve",
+    null,
+    "adductor pollicis - median nerve"
+   ],
+   "why": "Adductor pollicis is the one thenar muscle supplied by the ulnar nerve, through its deep branch. The other thenar muscles, except the deep head of flexor pollicis brevis, are median.",
+   "tags": [
+    "adductor pollicis - nerve supply"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 2
+  },
+  {
+   "q": "The hypothenar compartment contains:",
+   "options": [
+    "Palmaris brevis",
+    "Adductor pollicis",
+    "Opponens pollicis",
+    "Dorsal interossei",
+    "Abductor digiti minimi"
+   ],
+   "notes": [
+    "",
+    "Adductor pollicis is in the thenar compartment.",
+    "Opponens pollicis is in the thenar compartment.",
+    "The dorsal interossei lie in the middle palmar compartment.",
+    ""
+   ],
+   "miss": [
+    null,
+    "hypothenar - adductor pollicis",
+    "hypothenar - opponens pollicis",
+    "hypothenar - dorsal interossei",
+    null
+   ],
+   "why": "The hypothenar compartment has four muscles: palmaris brevis, abductor digiti minimi, flexor digiti minimi and opponens digiti minimi. All are ulnar nerve muscles.",
+   "tags": [
+    "hypothenar compartment - muscles"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answers": [
+    0,
+    4
+   ],
+   "multi": true
+  },
+  {
+   "q": "A complete cut of the median nerve at the wrist paralyses:",
+   "options": [
+    "Dorsal interossei",
+    "Abductor pollicis brevis",
+    "Opponens pollicis",
+    "Adductor pollicis",
+    "Abductor digiti minimi"
+   ],
+   "notes": [
+    "The dorsal interossei are supplied by the ulnar nerve.",
+    "",
+    "",
+    "Adductor pollicis is supplied by the ulnar nerve.",
+    "Abductor digiti minimi is supplied by the ulnar nerve."
+   ],
+   "miss": [
+    "median cut - dorsal interossei",
+    null,
+    null,
+    "median cut - adductor pollicis",
+    "median cut - abductor digiti minimi"
+   ],
+   "why": "The thenar branch of the median nerve is given off inside the carpal tunnel. Its muscles, abductor pollicis brevis and opponens pollicis, lose opposition and abduction of the thumb if it is cut. The muscles on the ulnar side are spared.",
+   "tags": [
+    "thenar branch of median nerve - lesion at the wrist"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true
+  },
+  {
+   "q": "Which nerve supplies all the muscles of the hypothenar compartment?",
+   "options": [
+    "Radial nerve",
+    "Anterior interosseous nerve",
+    "Ulnar nerve",
+    "Median nerve"
+   ],
+   "notes": [
+    "The radial nerve supplies the extensor muscles.",
+    "The anterior interosseous nerve supplies deep flexors of the forearm, not the hand.",
+    "",
+    "The median nerve supplies the thenar muscles, not the hypothenar."
+   ],
+   "miss": [
+    "hypothenar - radial nerve",
+    "hypothenar - anterior interosseous",
+    null,
+    "hypothenar - median nerve"
+   ],
+   "why": "All four hypothenar muscles are supplied by the ulnar nerve, which is why a claw-like hand with loss of little-finger movement follows a lesion of the ulnar nerve.",
+   "tags": [
+    "hypothenar compartment - nerve supply"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 2
+  },
+  {
+   "q": "The lumbrical muscles of the hand arise from the:",
+   "options": [
+    "Hamate",
+    "Tendons of flexor digitorum profundus",
+    "Tendons of flexor digitorum superficialis",
+    "Shafts of the metacarpals"
+   ],
+   "notes": [
+    "The hamate is a carpal bone and gives no origin to lumbricals.",
+    "",
+    "The superficialis tendons are not the origin of the lumbricals.",
+    "The metacarpal shafts give origin to the interossei, not the lumbricals."
+   ],
+   "miss": [
+    "lumbricals - hamate",
+    null,
+    "lumbricals - superficialis",
+    "lumbricals - metacarpals"
+   ],
+   "why": "The lumbricals arise from the tendons of flexor digitorum profundus in the middle palmar compartment and insert on the extensor expansions of the fingers.",
+   "tags": [
+    "lumbrical muscles - origin"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 1
   }
  ],
  "cards": [
@@ -8093,6 +9014,20 @@ SINA.lectures["anat1-hand-muscles"] = {
    "kind": "Article",
    "why": "Intrinsic hand muscles.",
    "note": ""
+  },
+  {
+   "title": "Practical session 3 (Pr. Zryouil): myology of the upper limb",
+   "url": "https://drive.google.com/file/d/1Hsh7QHIcdkIqgsT-MYPc-v68xwpzUpXR/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
+  },
+  {
+   "title": "Pr. Zryouil notice: sessions 3 and 4, joints and myology",
+   "url": "https://drive.google.com/file/d/1gJ9OgDVAXBRNazCvzCGVjAQPTA-SA__q/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
   }
  ],
  "checks": [],
@@ -9095,6 +10030,226 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
     "diagram-radial-artery"
    ],
    "followUps": {}
+  },
+  {
+   "q": "The superficial palmar arch:",
+   "options": [
+    "Lies in an anterior plane, in front of the flexor tendons",
+    "Is formed by the radiopalmar artery and the ulnar artery",
+    "Gives interdigital arteries to the finger spaces",
+    "Lies deep to the flexor tendons",
+    "Is formed by the radial artery and the ulnopalmar artery"
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "The deep palmar arch lies deep to the flexor tendons.",
+    "The radial artery and ulnopalmar artery form the deep palmar arch."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "superficial arch - deep to flexor tendons",
+    "superficial arch - radial and ulnopalmar"
+   ],
+   "why": "The superficial arch lies in front of the flexor tendons, in the middle palmar compartment, and is made by the radiopalmar and ulnar arteries. It gives the interdigital arteries. The deep arch, made by the radial and ulnopalmar arteries, lies behind the tendons.",
+   "tags": [
+    "superficial palmar arch - formation and plane"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true
+  },
+  {
+   "q": "The ulnopalmar artery passes through:",
+   "options": [
+    "The Guyon canal",
+    "The first web space",
+    "The deep part of the anterior wrist",
+    "The anatomical snuffbox"
+   ],
+   "notes": [
+    "The Guyon canal transmits the ulnar nerve with the ulnar artery.",
+    "The radial artery returns to the front of the hand at the first web space.",
+    "",
+    "The anatomical snuffbox is crossed by the radial artery."
+   ],
+   "miss": [
+    "ulnopalmar artery - Guyon canal",
+    "ulnopalmar artery - first web space",
+    null,
+    "ulnopalmar artery - anatomical snuffbox"
+   ],
+   "why": "The ulnopalmar artery is the collateral branch of the ulnar artery at the wrist. It passes through the deep part of the anterior wrist to join the radial artery in the deep palmar arch.",
+   "tags": [
+    "ulnopalmar artery - course"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answer": 2
+  },
+  {
+   "q": "The ulnar nerve in Guyon's canal is accompanied by the:",
+   "options": [
+    "Ulnar artery",
+    "Radial artery",
+    "Posterior interosseous artery",
+    "Brachial artery"
+   ],
+   "notes": [
+    "",
+    "The radial artery lies in the pulse groove, not in Guyon's canal.",
+    "The posterior interosseous artery is in the posterior forearm.",
+    "The brachial artery divides in the cubital fold."
+   ],
+   "miss": [
+    null,
+    "ulnar nerve - radial artery",
+    "ulnar nerve - posterior interosseous artery",
+    "ulnar nerve - brachial artery"
+   ],
+   "why": "The ulnar nerve passes lateral to the pisiform through Guyon's canal, accompanied by the ulnar artery. The two are therefore both at risk at the wrist.",
+   "tags": [
+    "ulnar nerve - Guyon canal"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 0
+  },
+  {
+   "q": "A lesion of the deep branch of the ulnar nerve at the wrist paralyses:",
+   "options": [
+    "Palmar interossei",
+    "Abductor pollicis brevis",
+    "Flexor pollicis longus",
+    "Adductor pollicis",
+    "Dorsal interossei"
+   ],
+   "notes": [
+    "",
+    "Abductor pollicis brevis is supplied by the median nerve.",
+    "Flexor pollicis longus is supplied by the median nerve.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "deep ulnar branch - abductor pollicis brevis",
+    "deep ulnar branch - flexor pollicis longus",
+    null,
+    null
+   ],
+   "why": "The deep branch of the ulnar nerve supplies the adductor pollicis, the interossei and the hypothenar muscles. Abductor pollicis brevis and flexor pollicis longus are median nerve muscles and are spared.",
+   "tags": [
+    "ulnar nerve - deep branch"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true
+  },
+  {
+   "q": "The floor of the anatomical snuffbox is formed by the:",
+   "options": [
+    "Triquetrum",
+    "Pisiform",
+    "Scaphoid",
+    "Hamate"
+   ],
+   "notes": [
+    "The triquetrum is on the ulnar side of the carpus and does not form the snuffbox.",
+    "The pisiform is the ulnar sesamoid of the flexor carpi ulnaris tendon.",
+    "",
+    "The hamate lies on the ulnar side of the distal carpal row."
+   ],
+   "miss": [
+    "snuffbox floor - triquetrum",
+    "snuffbox floor - pisiform",
+    null,
+    "snuffbox floor - hamate"
+   ],
+   "answer": 2,
+   "why": "The floor of the anatomical snuffbox is the scaphoid bone, over which the radial artery passes on its way to the back of the hand.",
+   "tags": [
+    "anatomical snuffbox - floor"
+   ],
+   "level": "recall",
+   "sec": "s1"
+  },
+  {
+   "q": "The ulnar nerve passes through Guyon's canal, protected by the:",
+   "options": [
+    "Scaphoid",
+    "Trapezium",
+    "Hamate",
+    "Pisiform"
+   ],
+   "notes": [
+    "The scaphoid forms the floor of the anatomical snuffbox, not a wall of Guyon's canal.",
+    "The trapezium lies on the radial side of the wrist.",
+    "The hamate is on the ulnar side but is not the protecting bone.",
+    ""
+   ],
+   "miss": [
+    "Guyon's canal - scaphoid",
+    "Guyon's canal - trapezium",
+    "Guyon's canal - hamate",
+    null
+   ],
+   "why": "The ulnar nerve and artery pass lateral to the pisiform, which protects them as they enter Guyon's canal.",
+   "tags": [
+    "Guyon's canal - protection"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 3
+  },
+  {
+   "q": "The tendinous boundaries of the anatomical snuffbox are formed by:",
+   "options": [
+    "Extensor carpi ulnaris",
+    "Abductor pollicis longus",
+    "Extensor pollicis brevis",
+    "Extensor pollicis longus",
+    "Flexor carpi radialis"
+   ],
+   "notes": [
+    "Extensor carpi ulnaris lies on the ulnar side of the wrist.",
+    "",
+    "",
+    "",
+    "Flexor carpi radialis is on the palmar side of the wrist."
+   ],
+   "miss": [
+    "snuffbox boundary - extensor carpi ulnaris",
+    null,
+    null,
+    null,
+    "snuffbox boundary - flexor carpi radialis"
+   ],
+   "why": "The radial boundary is abductor pollicis longus and extensor pollicis brevis, and the ulnar boundary is extensor pollicis longus. The floor is the scaphoid.",
+   "tags": [
+    "anatomical snuffbox - boundaries"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true
   }
  ],
  "cards": [
@@ -9191,6 +10346,13 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    "kind": "Article",
    "why": "Palmar arches and digital arteries.",
    "note": ""
+  },
+  {
+   "title": "Practical session 3 (Pr. Zryouil): myology of the upper limb",
+   "url": "https://drive.google.com/file/d/1Hsh7QHIcdkIqgsT-MYPc-v68xwpzUpXR/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
   }
  ],
  "checks": [],
@@ -24196,6 +25358,243 @@ SINA.lectures["anat1-surface-joints"] = {
     "diagram-scapulohumeral-joint"
    ],
    "followUps": {}
+  },
+  {
+   "q": "The glenoid labrum:",
+   "options": [
+    "Is attached to the rim of the glenoid cavity",
+    "Is made of fibrocartilage",
+    "Forms part of the coracoacromial arch",
+    "Deepens the glenoid cavity"
+   ],
+   "notes": [
+    "",
+    "",
+    "The coracoacromial arch is formed by the coracoid process, the coracoacromial ligament and the acromion, not by the labrum.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "glenoid labrum - coracoacromial arch",
+    null
+   ],
+   "why": "The glenoid labrum is a fibrocartilage ring attached to the rim of the glenoid cavity that deepens the socket. It does not form the coracoacromial arch.",
+   "tags": [
+    "glenohumeral joint - glenoid labrum"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true
+  },
+  {
+   "q": "The triangular fibrocartilage complex (TFCC) lies at the:",
+   "options": [
+    "Glenohumeral joint",
+    "Distal radioulnar joint",
+    "Proximal radioulnar joint",
+    "Elbow joint"
+   ],
+   "notes": [
+    "The glenohumeral joint is deepened by the glenoid labrum.",
+    "",
+    "The proximal radioulnar joint is held by the annular ligament.",
+    "The elbow joint is reinforced by the medial and lateral collateral ligaments."
+   ],
+   "miss": [
+    "TFCC - glenohumeral",
+    null,
+    "TFCC - proximal radioulnar joint",
+    "TFCC - elbow"
+   ],
+   "why": "The triangular fibrocartilage complex, sometimes called the triangular ligament, closes the distal radioulnar joint on the ulnar side and separates it from the carpus.",
+   "tags": [
+    "distal radioulnar joint - TFCC"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 1
+  },
+  {
+   "q": "Which are interosseous diastasis of the carpus?",
+   "options": [
+    "Lunotriquetral diastasis",
+    "Trapeziometacarpal dislocation",
+    "Metacarpophalangeal dislocation",
+    "Scapholunate diastasis"
+   ],
+   "notes": [
+    "",
+    "The trapeziometacarpal joint is a joint between the carpus and the first metacarpal, not an intercarpal joint.",
+    "The metacarpophalangeal joints are joints of the hand, not of the carpus.",
+    ""
+   ],
+   "miss": [
+    null,
+    "diastasis - trapeziometacarpal",
+    "diastasis - metacarpophalangeal",
+    null
+   ],
+   "why": "A diastasis is a separation between two carpal bones at their ligamentous junction. The scapholunate and lunotriquetral ligaments are the two classic sites.",
+   "tags": [
+    "carpus - interosseous diastasis"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true
+  },
+  {
+   "q": "The trapeziometacarpal joint has articular surfaces shaped like a:",
+   "options": [
+    "Double saddle",
+    "Ball and socket",
+    "Simple hinge",
+    "Pivot"
+   ],
+   "notes": [
+    "",
+    "A ball and socket joint is the glenohumeral joint.",
+    "A simple hinge is the interphalangeal joint.",
+    "A pivot joint is the proximal radioulnar joint."
+   ],
+   "miss": [
+    null,
+    "trapeziometacarpal - ball and socket",
+    "trapeziometacarpal - hinge",
+    "trapeziometacarpal - pivot"
+   ],
+   "why": "The double saddle shape of the trapeziometacarpal joint gives the thumb its high mobility, including opposition.",
+   "tags": [
+    "trapeziometacarpal joint - shape"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 0
+  },
+  {
+   "q": "Gill's lines of the carpus are used to:",
+   "options": [
+    "Measure the carrying angle of the elbow",
+    "Measure the abduction of the shoulder",
+    "Grade osteoarthritis of the knee",
+    "Check the alignment of the carpal bones on a radiograph"
+   ],
+   "notes": [
+    "The carrying angle is measured between the arm and the forearm.",
+    "Shoulder abduction is measured as a range of movement, not by Gill's lines.",
+    "Knee osteoarthritis is graded on knee radiographs.",
+    ""
+   ],
+   "miss": [
+    "Gill's lines - carrying angle",
+    "Gill's lines - shoulder abduction",
+    "Gill's lines - knee",
+    null
+   ],
+   "why": "Gill's lines are smooth curves drawn across the proximal and distal rows of the carpus on a radiograph. A break in the curve shows an abnormal carpal alignment.",
+   "tags": [
+    "carpus - Gill's lines"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 3
+  },
+  {
+   "q": "The proximal radioulnar joint is held together by the:",
+   "options": [
+    "Posterior radioulnar ligament",
+    "Triangular ligament",
+    "Annular ligament",
+    "Anterior radioulnar ligament"
+   ],
+   "notes": [
+    "The posterior radioulnar ligament belongs to the distal radioulnar joint.",
+    "The triangular ligament closes the distal radioulnar joint.",
+    "",
+    "The anterior radioulnar ligament belongs to the distal radioulnar joint."
+   ],
+   "miss": [
+    "proximal radioulnar joint - posterior ligament",
+    "proximal radioulnar joint - triangular ligament",
+    null,
+    "proximal radioulnar joint - anterior ligament"
+   ],
+   "why": "The annular ligament wraps around the radial head and holds it in the radial notch of the ulna. The radioulnar ligaments and the triangular ligament belong to the distal joint.",
+   "tags": [
+    "proximal radioulnar joint - means of union"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 2
+  },
+  {
+   "q": "The ligaments of the elbow joint include the:",
+   "options": [
+    "Triangular ligament",
+    "Coracohumeral ligament",
+    "Medial collateral ligament",
+    "Lateral collateral ligament"
+   ],
+   "notes": [
+    "The triangular ligament belongs to the distal radioulnar joint.",
+    "The coracohumeral ligament belongs to the shoulder.",
+    "",
+    ""
+   ],
+   "miss": [
+    "elbow - triangular ligament",
+    "elbow - coracohumeral ligament",
+    null,
+    null
+   ],
+   "why": "The elbow joint capsule is reinforced by a medial and a lateral collateral ligament. The triangular and coracohumeral ligaments belong to other joints.",
+   "tags": [
+    "elbow joint - ligaments"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true
+  },
+  {
+   "q": "The interphalangeal joints of the fingers are:",
+   "options": [
+    "Hinge joints",
+    "Ball and socket joints",
+    "Saddle joints",
+    "Pivot joints"
+   ],
+   "notes": [
+    "",
+    "Ball and socket joints are the glenohumeral and coxal joints.",
+    "Saddle joints are the trapeziometacarpal joints.",
+    "Pivot joints are the proximal radioulnar joint and the atlanto-axial joint."
+   ],
+   "miss": [
+    null,
+    "interphalangeal joints - ball and socket",
+    "interphalangeal joints - saddle",
+    "interphalangeal joints - pivot"
+   ],
+   "why": "The proximal and distal interphalangeal joints are hinge joints that allow flexion and extension only.",
+   "tags": [
+    "interphalangeal joints - type"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "answer": 0
   }
  ],
  "cards": [
@@ -24296,6 +25695,13 @@ SINA.lectures["anat1-surface-joints"] = {
    "kind": "Article",
    "why": "Glenohumeral joint structure and movements.",
    "note": ""
+  },
+  {
+   "title": "Pr. Zryouil notice: sessions 3 and 4, joints and myology",
+   "url": "https://drive.google.com/file/d/1gJ9OgDVAXBRNazCvzCGVjAQPTA-SA__q/view?usp=drivesdk",
+   "kind": "Handout",
+   "why": "Tutorial practical; matches this lecture's content.",
+   "note": "Tutorial practical handout from the Drive folder. It is not the exam itself and does not show the exam's questions."
   }
  ],
  "checks": [],
