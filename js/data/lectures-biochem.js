@@ -4210,6 +4210,12 @@ SINA.lectures["biochem-adrenal-medulla"] = {
     "kind": "past",
     "paper": "biochem-final-2324",
     "label": "Final exam 2023-24"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=H1qUpuf0ZP4",
+    "start": 0,
+    "end": 160,
+    "caption": "Catecholamine synthesis from tyrosine: tyrosine hydroxylase, dopa, dopamine, noradrenaline, adrenaline"
    }
   },
   {
@@ -45842,7 +45848,13 @@ SINA.lectures["biochem-thyroid"] = {
     "paper": "biochem-mock-2026",
     "label": "Mock exam 2026"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=4HfxLLZgqmY",
+    "start": 0,
+    "end": 160,
+    "caption": "Thyroid hormone synthesis step by step: iodide uptake, thyroglobulin, TPO iodination, coupling"
+   }
   },
   {
    "q": "The iodine removed from thyroid hormone derivatives during their catabolism:",
@@ -46006,7 +46018,13 @@ SINA.lectures["biochem-thyroid"] = {
     "paper": "biochem-final-2324",
     "label": "Final exam 2023-24"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=4HfxLLZgqmY",
+    "start": 0,
+    "end": 160,
+    "caption": "Thyroglobulin in the follicle: iodination, storage in the colloid, hormone release"
+   }
   },
   {
    "q": "Iodination of the tyrosines of thyroglobulin:",

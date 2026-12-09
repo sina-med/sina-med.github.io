@@ -3622,7 +3622,13 @@ SINA.lectures["pubhealth1-approaches"] = {
     "paper": "y1-pubhealth-mock-biostat",
     "label": "Public health mock"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=TlGe80Mi85U",
+    "start": 0,
+    "end": 115,
+    "caption": "Primary, secondary and tertiary prevention"
+   }
   },
   {
    "q": "Among the following interventions, which correspond to tertiary prevention?",
@@ -3667,7 +3673,13 @@ SINA.lectures["pubhealth1-approaches"] = {
     "paper": "y1-pubhealth-mock-biostat",
     "label": "Public health mock"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=TlGe80Mi85U",
+    "start": 0,
+    "end": 115,
+    "caption": "Primary, secondary and tertiary prevention"
+   }
   },
   {
    "q": "Health promotion:",
@@ -7022,7 +7034,13 @@ SINA.lectures["pubhealth1-epidemiology"] = {
     "paper": "y1-pubhealth-exam",
     "label": "Public health exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=1mt_ZKwdWHA",
+    "start": 0,
+    "end": 170,
+    "caption": "Cohort versus case-control studies: how they differ"
+   }
   },
   {
    "q": "In a cohort study, the risk ratio of developing diabetes was HR = 0.86 [0.79-0.91] when comparing consumers of tea (the exposed) to those who did not drink tea (the unexposed). Which one statement is correct?",
@@ -7183,7 +7201,13 @@ SINA.lectures["pubhealth1-epidemiology"] = {
      "n": 34
     }
    ],
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=1mt_ZKwdWHA",
+    "start": 0,
+    "end": 170,
+    "caption": "Cohort versus case-control studies: how they differ"
+   }
   },
   {
    "q": "In 'On Airs, Waters, and Places', what did Hippocrates suggest?",
@@ -8989,7 +9013,13 @@ SINA.lectures["pubhealth1-biostat"] = {
      "n": 8
     }
    ],
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=nj2u4UbPvgE",
+    "start": 0,
+    "end": 48,
+    "caption": "Mean, median and mode: what each measures"
+   }
   },
   {
    "q": "Suppose the following data represent the length of stay (in days) in a hospital for 10 patients suffering from diabetes-related complications: 10, 15, 6, 7, 16, 20, 22, 9, 8, 13. Compute the arithmetic mean, median and range and choose the correct answers:",
@@ -9042,7 +9072,13 @@ SINA.lectures["pubhealth1-biostat"] = {
      "n": 9
     }
    ],
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=nj2u4UbPvgE",
+    "start": 0,
+    "end": 48,
+    "caption": "Mean, median and mode: what each measures"
+   }
   },
   {
    "q": "Which pair of variables does the marked branch stand for?",

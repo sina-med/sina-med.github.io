@@ -4219,7 +4219,13 @@ SINA.lectures["biochem1-enzymes"] = {
     "paper": "bio1-tut-structural-1",
     "label": "Biochemistry tutorial 2025-2026"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ueup2PTkFW8",
+    "start": 0,
+    "end": 117,
+    "caption": "Enzymes and activation energy"
+   }
   },
   {
    "q": "Which enzyme class sits in the box at the arrow?",
@@ -10025,7 +10031,13 @@ SINA.lectures["biochem1-carb-metabolism"] = {
     "paper": "y1-biochem-correction",
     "label": "Biochemistry exam, first session"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=8Kn6BVGqKd8",
+    "start": 0,
+    "end": 191,
+    "caption": "Glycolysis: an overview (NDSU Virtual Cell animation)"
+   }
   },
   {
    "q": "Mutation in which of the following enzymes leads to a glycogen storage disease known as Tarui’s disease?",
@@ -10105,7 +10117,13 @@ SINA.lectures["biochem1-carb-metabolism"] = {
     "paper": "y1-biochem-correction",
     "label": "Biochemistry exam, first session"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=8Kn6BVGqKd8",
+    "start": 0,
+    "end": 191,
+    "caption": "Glycolysis: an overview (NDSU Virtual Cell animation)"
+   }
   },
   {
    "q": "Which of the following metabolite negatively regulates pyruvate kinase?",
@@ -10454,7 +10472,13 @@ SINA.lectures["biochem1-carb-metabolism"] = {
      "n": 29
     }
    ],
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=F6vQKrRjQcQ",
+    "start": 0,
+    "end": 198,
+    "caption": "The citric acid cycle: an overview (NDSU Virtual Cell animation)"
+   }
   },
   {
    "q": "The mobile electron carriers of the respiratory chain are:",
@@ -10872,7 +10896,13 @@ SINA.lectures["biochem1-carb-metabolism"] = {
      "n": 39
     }
    ],
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=eTc6A3Kds_w",
+    "start": 0,
+    "end": 180,
+    "caption": "Gluconeogenesis in 3 minutes: substrates and site"
+   }
   },
   {
    "q": "In gluconeogenesis, the irreversible phosphofructokinase-1 step of glycolysis is bypassed by:",
@@ -11031,7 +11061,13 @@ SINA.lectures["biochem1-carb-metabolism"] = {
      "n": 40
     }
    ],
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=31uywaexSfk",
+    "start": 0,
+    "end": 168,
+    "caption": "The pentose phosphate pathway and what it produces"
+   }
   },
   {
    "q": "The highlighted box stands for which process?",
@@ -11109,7 +11145,13 @@ SINA.lectures["biochem1-carb-metabolism"] = {
      "n": 40
     }
    ],
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=31uywaexSfk",
+    "start": 0,
+    "end": 168,
+    "caption": "The pentose phosphate pathway and what it produces"
+   }
   },
   {
    "q": "Among the following propositions concerning the pentose pathway only one is false; which one?",
@@ -11153,7 +11195,13 @@ SINA.lectures["biochem1-carb-metabolism"] = {
      "n": 40
     }
    ],
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=31uywaexSfk",
+    "start": 0,
+    "end": 168,
+    "caption": "The pentose phosphate pathway and what it produces"
+   }
   },
   {
    "q": "Glucose-6-Phosphate dehydrogenase is allosterically activated by:",
@@ -12251,7 +12299,13 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     "paper": "bio1-tut-lipids",
     "label": "Biochemistry lipids tutorial"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=B8U2XAKuWWQ",
+    "start": 0,
+    "end": 121,
+    "caption": "Ketogenesis and ketone bodies in 2 minutes"
+   }
   },
   {
    "q": "Ketogenesis occurs in the:",
@@ -12304,7 +12358,13 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     "paper": "bio1-tut-lipids",
     "label": "Biochemistry lipids tutorial"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=B8U2XAKuWWQ",
+    "start": 0,
+    "end": 121,
+    "caption": "Ketogenesis and ketone bodies in 2 minutes"
+   }
   },
   {
    "q": "Which cells cannot use ketone bodies for energy?",
@@ -12564,7 +12624,13 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     "paper": "bio1-tut-lipids",
     "label": "Biochemistry lipids tutorial"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=sTk3DLGG3Fo",
+    "start": 0,
+    "end": 99,
+    "caption": "Fatty acid synthesis from malonyl-CoA"
+   }
   },
   {
    "q": "The activation phase of fatty acid synthesis carboxylates acetyl-CoA into:",
@@ -12701,7 +12767,13 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     "paper": "bio1-tut-lipids",
     "label": "Biochemistry lipids tutorial"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=sTk3DLGG3Fo",
+    "start": 0,
+    "end": 99,
+    "caption": "Fatty acid synthesis from malonyl-CoA"
+   }
   },
   {
    "q": "Pick the helix involved in fatty acids synthesis:",
@@ -12942,7 +13014,13 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     "paper": "y1-biochem-correction",
     "label": "Biochemistry exam, first session"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=rv_yT0Trslg",
+    "start": 0,
+    "end": 111,
+    "caption": "HMG-CoA reductase and how statins block it"
+   }
   },
   {
    "q": "Which of the following raise HMG-CoA reductase activity?",
@@ -14104,7 +14182,13 @@ SINA.lectures["biochem1-aa-metabolism"] = {
     "paper": "y1-biochem-correction",
     "label": "Biochemistry exam, first session"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=esy71xSFY8U",
+    "start": 0,
+    "end": 179,
+    "caption": "Urea cycle in 3 minutes: how ammonia is cleared"
+   }
   },
   {
    "q": "Which item of the scheme does the arrow indicate?",

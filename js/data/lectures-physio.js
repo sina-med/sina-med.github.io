@@ -926,7 +926,13 @@ SINA.lectures["physio-intro-neuro"] = {
     "paper": "physio-neuro-practice-2",
     "label": "Neuro practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=M-rL8XdHo6Q",
+    "start": 0,
+    "end": 204,
+    "caption": "Gate control theory of pain (animation)"
+   }
   },
   {
    "q": "Electrophysiology records neuronal events from the molar to the cellular level. Which method sits at the molar end of that range?",
@@ -2379,7 +2385,13 @@ SINA.lectures["physio-neurons"] = {
     "paper": "physio-neuro-practice-1",
     "label": "Neuro practice 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ILj8ZG-Wv8k",
+    "start": 0,
+    "end": 119,
+    "caption": "Resting membrane potential explained in under 2 minutes"
+   }
   },
   {
    "q": "The equilibrium potential of Na⁺ in a typical neuron is approximately",
@@ -2423,7 +2435,13 @@ SINA.lectures["physio-neurons"] = {
     "paper": "physio-neuro-practice-1",
     "label": "Neuro practice 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ILj8ZG-Wv8k",
+    "start": 0,
+    "end": 119,
+    "caption": "Resting membrane potential explained in under 2 minutes"
+   }
   },
   {
    "q": "A toxin removes the inactivation gate of voltage-gated Na⁺ channels but leaves activation intact. The most likely effect on the action potential is",
@@ -2467,7 +2485,13 @@ SINA.lectures["physio-neurons"] = {
     "paper": "physio-neuro-practice-1",
     "label": "Neuro practice 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=AYexQpFX9Y0",
+    "start": 0,
+    "end": 230,
+    "caption": "Animation of the neuronal action potential phases"
+   }
   },
   {
    "q": "Saltatory conduction is possible because voltage-gated channels are concentrated at the",
@@ -2516,7 +2540,13 @@ SINA.lectures["physio-neurons"] = {
     "paper": "physio-neuro-practice-1",
     "label": "Neuro practice 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=8yC--NvBn_M",
+    "start": 0,
+    "end": 96,
+    "caption": "Saltatory conduction along a myelinated fibre (animation)"
+   }
   },
   {
    "q": "In a typical multipolar neuron, the action potential is initiated at the",
@@ -2673,7 +2703,13 @@ SINA.lectures["physio-neurons"] = {
     "paper": "physio-neuro-practice-1",
     "label": "Neuro practice 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=AYexQpFX9Y0",
+    "start": 0,
+    "end": 230,
+    "caption": "Animation of the neuronal action potential phases"
+   }
   },
   {
    "q": "Mature neurons cannot divide because they lack",
@@ -2820,7 +2856,13 @@ SINA.lectures["physio-neurons"] = {
     "paper": "physio-neuro-practice-2",
     "label": "Neuro practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ILj8ZG-Wv8k",
+    "start": 0,
+    "end": 119,
+    "caption": "Resting membrane potential explained in under 2 minutes"
+   }
   },
   {
    "q": "A stimulus depolarizes a neuron's axon hillock from -70 mV to -62 mV. What happens?",
@@ -2869,7 +2911,13 @@ SINA.lectures["physio-neurons"] = {
     "paper": "physio-neuro-practice-2",
     "label": "Neuro practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=AYexQpFX9Y0",
+    "start": 0,
+    "end": 230,
+    "caption": "Animation of the neuronal action potential phases"
+   }
   },
   {
    "q": "Myelin in the central nervous system is formed by",
@@ -2918,7 +2966,13 @@ SINA.lectures["physio-neurons"] = {
     "paper": "physio-neuro-practice-2",
     "label": "Neuro practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=8yC--NvBn_M",
+    "start": 0,
+    "end": 96,
+    "caption": "Saltatory conduction along a myelinated fibre (animation)"
+   }
   },
   {
    "q": "An action potential normally travels in only one direction along the axon because",
@@ -13824,7 +13878,13 @@ SINA.lectures["physio-vision"] = {
     "paper": "physio-covasa-extra",
     "label": "Covasa extra questions"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=JQNEc8H4oUE",
+    "start": 0,
+    "end": 235,
+    "caption": "Accommodation: lens change when focusing on near objects"
+   }
   },
   {
    "q": "Regarding accommodation:",
@@ -20199,7 +20259,13 @@ SINA.lectures["physio-chemical"] = {
     "paper": "physio-neuro-practice-1",
     "label": "Neuro practice 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=FIIK2Gp5WzU",
+    "start": 0,
+    "end": 120,
+    "caption": "Calcium-triggered neurotransmitter release at the synapse"
+   }
   },
   {
    "q": "The main inhibitory neurotransmitter in the brain is",
@@ -20478,7 +20544,13 @@ SINA.lectures["physio-chemical"] = {
     "paper": "physio-neuro-practice-1",
     "label": "Neuro practice 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=R45w3Y5Js4o",
+    "start": 0,
+    "end": 120,
+    "caption": "Brown-Sequard syndrome: what a spinal cord hemisection causes"
+   }
   },
   {
    "q": "Which event directly triggers the exocytosis of synaptic vesicles?",
@@ -20527,7 +20599,13 @@ SINA.lectures["physio-chemical"] = {
     "paper": "physio-neuro-practice-2",
     "label": "Neuro practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=FIIK2Gp5WzU",
+    "start": 0,
+    "end": 120,
+    "caption": "Calcium-triggered neurotransmitter release at the synapse"
+   }
   },
   {
    "q": "Acetylcholine excites skeletal muscle but slows the heart. This is because",
@@ -20819,7 +20897,13 @@ SINA.lectures["physio-chemical"] = {
     "paper": "physio-covasa-extra",
     "label": "Covasa extra questions"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=R45w3Y5Js4o",
+    "start": 0,
+    "end": 120,
+    "caption": "Brown-Sequard syndrome: what a spinal cord hemisection causes"
+   }
   },
   {
    "q": "After a painful skin injury, a patient has an exaggerated response to later stimulation. In a model of synaptic sensitization, serotonin activates a cAMP pathway that reduces K⁺ conductance in a presynaptic sensory terminal. Which additional finding would most directly explain the larger postsynaptic response?",
@@ -22280,7 +22364,13 @@ SINA.lectures["physio-muscle-1"] = {
     "paper": "physio-neuro-practice-1",
     "label": "Neuro practice 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=BVcgO4p88AA",
+    "start": 0,
+    "end": 169,
+    "caption": "Cross-bridge cycle and sliding filament animation"
+   }
   },
   {
    "q": "A triad in skeletal muscle is made of",
@@ -22510,7 +22600,13 @@ SINA.lectures["physio-muscle-1"] = {
     "paper": "physio-neuro-practice-2",
     "label": "Neuro practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=3Wc7I-H5stQ",
+    "start": 0,
+    "end": 134,
+    "caption": "DHP and ryanodine receptors in excitation-contraction coupling"
+   }
   },
   {
    "q": "Which statement about the sliding filament mechanism is correct?",
@@ -22559,7 +22655,13 @@ SINA.lectures["physio-muscle-1"] = {
     "paper": "physio-neuro-practice-2",
     "label": "Neuro practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=BVcgO4p88AA",
+    "start": 0,
+    "end": 169,
+    "caption": "Cross-bridge cycle and sliding filament animation"
+   }
   },
   {
    "q": "After six months of strength training, a weightlifter's biceps is much larger. This is mainly due to",

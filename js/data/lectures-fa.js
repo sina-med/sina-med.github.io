@@ -4085,7 +4085,13 @@ SINA.lectures["fa-cardiac-arrest"] = {
     "paper": "fa-vital-mock-correction",
     "label": "Mock exam correction"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=TnX6dlE09bM",
+    "start": 0,
+    "end": 49,
+    "caption": "Rescue breaths with a bag-mask"
+   }
   },
   {
    "q": "The rate of chest compressions should be:",
@@ -4126,7 +4132,13 @@ SINA.lectures["fa-cardiac-arrest"] = {
     "paper": "fa-vital-mock-correction",
     "label": "Mock exam correction"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=-HUz7U0J0D0",
+    "start": 0,
+    "end": 33,
+    "caption": "Adult chest compression rate demonstrated"
+   }
   },
   {
    "q": "The depth of chest compressions in adults should be:",
@@ -4167,7 +4179,13 @@ SINA.lectures["fa-cardiac-arrest"] = {
     "paper": "fa-vital-mock-correction",
     "label": "Mock exam correction"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=j5qOpVcaKtA",
+    "start": 0,
+    "end": 61,
+    "caption": "How deep to push during adult chest compressions"
+   }
   },
   {
    "q": "Where does the right AED pad go in an adult?",
@@ -4365,7 +4383,13 @@ SINA.lectures["fa-cardiac-arrest"] = {
     "paper": "fa-vital-mock-correction",
     "label": "Mock exam correction"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=C5Ps_YGSxrg",
+    "start": 0,
+    "end": 55,
+    "caption": "The two shockable rhythms an AED treats: VF and pulseless VT"
+   }
   },
   {
    "q": "The rhythm check in an unresponsive woman shows asystole. What follows?",
@@ -5365,6 +5389,12 @@ SINA.lectures["fa-bleeding"] = {
     "kind": "mock",
     "paper": "fa-vital-mock-correction",
     "label": "Vital Functions mock"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=IIP9q-Nj9Qo",
+    "start": 0,
+    "end": 71,
+    "caption": "Stop the Bleed: firm direct pressure first, tourniquet only if pressure fails"
    }
   },
   {
@@ -9558,7 +9588,13 @@ SINA.lectures["fa-neural"] = {
     "paper": "fa-vital-midterm-2526",
     "label": "Midterm 2025-26"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=PCgT3pNI1po",
+    "start": 0,
+    "end": 223,
+    "caption": "Signs of raised intracranial pressure and the Cushing response"
+   }
   },
   {
    "q": "What are the etiologies of raised ICP?",
@@ -9739,7 +9775,13 @@ SINA.lectures["fa-neural"] = {
     "paper": "fa-vital-mock-correction",
     "label": "Mock exam correction"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=PCgT3pNI1po",
+    "start": 0,
+    "end": 223,
+    "caption": "Cushing triad: hypertension, bradycardia, irregular breathing in raised ICP"
+   }
   },
   {
    "q": "What is the normal ICP in a healthy adult?",
@@ -11897,7 +11939,13 @@ SINA.lectures["fa-cardiovascular"] = {
     "paper": "fa-vital-midterm-2526",
     "label": "Midterm 2025-26"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ogBCtf33ORQ",
+    "start": 0,
+    "end": 153,
+    "caption": "Haemorrhagic shock and the body compensation"
+   }
   },
   {
    "q": "Cardiac output decreases in haemorrhagic shock because of:",
@@ -11942,7 +11990,13 @@ SINA.lectures["fa-cardiovascular"] = {
     "paper": "fa-vital-midterm-2526",
     "label": "Midterm 2025-26"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ogBCtf33ORQ",
+    "start": 0,
+    "end": 153,
+    "caption": "Haemorrhagic shock: falling venous return and cardiac output"
+   }
   },
   {
    "q": "Which clinical findings are typical markers of global hypoperfusion in shock?",
@@ -12133,7 +12187,13 @@ SINA.lectures["fa-cardiovascular"] = {
     "paper": "fa-vital-mock-correction",
     "label": "Mock exam correction"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ogBCtf33ORQ",
+    "start": 0,
+    "end": 153,
+    "caption": "Haemorrhagic shock: poor oxygen delivery, anaerobic metabolism, acidosis"
+   }
   },
   {
    "q": "Shock is best defined as a state in which:",
@@ -19633,7 +19693,13 @@ SINA.lectures["fa-endocrine"] = {
     "paper": "fa-vital-mock-2",
     "label": "Mock exam 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=r2tXTjb7EqU",
+    "start": 0,
+    "end": 239,
+    "caption": "DKA pathophysiology: insulin lack, hyperglycaemia, osmotic diuresis, ketones"
+   }
   },
   {
    "q": "Which are actions of insulin?",
@@ -21460,7 +21526,13 @@ SINA.lectures["fa-immune"] = {
     "paper": "fa-vital-mock-2",
     "label": "Vital Functions mock 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=pOqSjiU7e58",
+    "start": 0,
+    "end": 120,
+    "caption": "Giving intramuscular adrenaline with an auto-injector in anaphylaxis"
+   }
   },
   {
    "q": "Regarding the autoimmune diseases described in the lecture: (choose all)",
@@ -23823,7 +23895,13 @@ SINA.lectures["fa-digestive"] = {
     "paper": "fa-vital-midterm",
     "label": "Vital Functions midterm"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=oqObyyEJssI",
+    "start": 0,
+    "end": 190,
+    "caption": "Paracetamol poisoning: how N-acetylcysteine rescues the liver"
+   }
   },
   {
    "q": "Which acetaminophen doses are toxic after a single ingestion?",
@@ -23925,7 +24003,13 @@ SINA.lectures["fa-digestive"] = {
     "paper": "fa-vital-midterm",
     "label": "Vital Functions midterm"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=oqObyyEJssI",
+    "start": 0,
+    "end": 190,
+    "caption": "Paracetamol poisoning: toxic metabolite NAPQI, glutathione depletion and liver injury"
+   }
   },
   {
    "q": "Which statements about biliary acute pancreatitis are correct?",

@@ -31951,6 +31951,12 @@ SINA.lectures["anat3-larynx"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=yP8nj8fsGas",
+    "start": 0,
+    "end": 59,
+    "caption": "Intrinsic muscles of the larynx"
    }
   },
   {
@@ -38024,6 +38030,12 @@ SINA.lectures["anat3-thyroid"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=cAGAldyHnXg",
+    "start": 0,
+    "end": 187,
+    "caption": "Superior and inferior thyroid arteries and where they are tied in surgery"
    }
   },
   {
@@ -58208,6 +58220,12 @@ SINA.lectures["anat3-cerebrum"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=OD2KPSGZ1No",
+    "start": 0,
+    "end": 119,
+    "caption": "The basal ganglia nuclei and their role in movement"
    }
   },
   {
@@ -58282,6 +58300,12 @@ SINA.lectures["anat3-cerebrum"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=OD2KPSGZ1No",
+    "start": 0,
+    "end": 119,
+    "caption": "The basal ganglia nuclei and their role in movement"
    }
   },
   {
@@ -58478,6 +58502,12 @@ SINA.lectures["anat3-cerebrum"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=OD2KPSGZ1No",
+    "start": 0,
+    "end": 119,
+    "caption": "The basal ganglia nuclei and their role in movement"
    }
   },
   {
@@ -68837,6 +68867,12 @@ SINA.lectures["anat3-descending-tracts"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=QZzpE1gACoY",
+    "start": 0,
+    "end": 172,
+    "caption": "The corticospinal tract from cortex to spinal cord"
    }
   },
   {
@@ -69339,6 +69375,12 @@ SINA.lectures["anat3-descending-tracts"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=QZzpE1gACoY",
+    "start": 0,
+    "end": 172,
+    "caption": "The corticospinal tract from cortex to spinal cord"
    }
   },
   {
@@ -73293,6 +73335,12 @@ SINA.lectures["anat3-pns"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=NRRBVMFTSWI",
+    "start": 0,
+    "end": 195,
+    "caption": "Sympathetic versus parasympathetic divisions"
    }
   },
   {
@@ -73516,6 +73564,12 @@ SINA.lectures["anat3-pns"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=NRRBVMFTSWI",
+    "start": 0,
+    "end": 195,
+    "caption": "Sympathetic versus parasympathetic divisions"
    }
   },
   {
@@ -73668,6 +73722,12 @@ SINA.lectures["anat3-pns"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=NRRBVMFTSWI",
+    "start": 0,
+    "end": 195,
+    "caption": "Sympathetic versus parasympathetic divisions"
    }
   },
   {
@@ -73762,6 +73822,12 @@ SINA.lectures["anat3-pns"] = {
       "level": "understanding"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=VOx1sfoclCo",
+    "start": 0,
+    "end": 261,
+    "caption": "The sympathetic pathway to the eye and what Horner syndrome shows"
    }
   },
   {
@@ -74171,6 +74237,12 @@ SINA.lectures["anat3-pns"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=VOx1sfoclCo",
+    "start": 0,
+    "end": 261,
+    "caption": "The sympathetic pathway to the eye and what Horner syndrome shows"
    }
   },
   {
@@ -74741,6 +74813,12 @@ SINA.lectures["anat3-pns"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=NRRBVMFTSWI",
+    "start": 0,
+    "end": 195,
+    "caption": "Sympathetic versus parasympathetic divisions"
    }
   },
   {
@@ -79325,6 +79403,12 @@ SINA.lectures["anat3-ventricles"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=kaOphkMv2pM",
+    "start": 0,
+    "end": 181,
+    "caption": "How CSF is made in the ventricles and flows to the subarachnoid space"
    }
   },
   {
@@ -79389,6 +79473,12 @@ SINA.lectures["anat3-ventricles"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=kaOphkMv2pM",
+    "start": 0,
+    "end": 181,
+    "caption": "How CSF is made in the ventricles and flows to the subarachnoid space"
    }
   },
   {
@@ -79428,6 +79518,12 @@ SINA.lectures["anat3-ventricles"] = {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
     "label": "Pr Rghioui test"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=kaOphkMv2pM",
+    "start": 0,
+    "end": 181,
+    "caption": "How CSF is made in the ventricles and flows to the subarachnoid space"
    }
   },
   {
@@ -79755,6 +79851,12 @@ SINA.lectures["anat3-ventricles"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=kaOphkMv2pM",
+    "start": 0,
+    "end": 181,
+    "caption": "How CSF is made in the ventricles and flows to the subarachnoid space"
    }
   },
   {
@@ -80292,6 +80394,12 @@ SINA.lectures["anat3-ventricles"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=JLNI2upLi7I",
+    "start": 0,
+    "end": 118,
+    "caption": "Hydrocephalus: CSF build-up and its causes"
    }
   },
   {
@@ -102574,6 +102682,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=nQfRUehU4zQ",
+    "start": 0,
+    "end": 121,
+    "caption": "Touch and the dorsal columns-medial lemniscus pathway"
    }
   },
   {
@@ -102647,6 +102761,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=nQfRUehU4zQ",
+    "start": 0,
+    "end": 121,
+    "caption": "Touch and the dorsal columns-medial lemniscus pathway"
    }
   },
   {
@@ -102786,6 +102906,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=nQfRUehU4zQ",
+    "start": 0,
+    "end": 121,
+    "caption": "Touch and the dorsal columns-medial lemniscus pathway"
    }
   },
   {
@@ -103164,6 +103290,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=nQfRUehU4zQ",
+    "start": 0,
+    "end": 121,
+    "caption": "Touch and the dorsal columns-medial lemniscus pathway"
    }
   },
   {
@@ -103292,6 +103424,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=gcOqv0uzyAQ",
+    "start": 0,
+    "end": 124,
+    "caption": "Pain and the anterolateral (spinothalamic) system"
    }
   },
   {
@@ -103356,6 +103494,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=gcOqv0uzyAQ",
+    "start": 0,
+    "end": 124,
+    "caption": "Pain and the anterolateral (spinothalamic) system"
    }
   },
   {
@@ -103395,6 +103539,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
     "kind": "mock",
     "paper": "anat3-fliyou-test1",
     "label": "Mock exam"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=gcOqv0uzyAQ",
+    "start": 0,
+    "end": 124,
+    "caption": "Pain and the anterolateral (spinothalamic) system"
    }
   },
   {
@@ -103522,6 +103672,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=gcOqv0uzyAQ",
+    "start": 0,
+    "end": 124,
+    "caption": "Pain and the anterolateral (spinothalamic) system"
    }
   },
   {
