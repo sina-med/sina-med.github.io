@@ -3,6 +3,7 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "9 December 2026", items: [
+    "Added: the Year 1 Anatomy tutorial on 11 December to the upcoming exams.",
     "Added: more Year 1 Anatomy questions for the nine upper limb lectures, with the tutorial practical handouts linked.",
     "Fixed: 1 reported question, Medical Terminology, Medical terminology exam."
   ]},
