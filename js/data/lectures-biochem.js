@@ -48153,6 +48153,44 @@ SINA.lectures["biochem-thyroid"] = {
    "followUps": {}
   },
   {
+   "q": "The causes of cretinism include:",
+   "options": [
+    "Hypothyroidism during fetal development",
+    "Cortisol deficiency",
+    "Agenesis of the thyroid gland",
+    "Hypothyroidism occurring at menopause"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Cretinism is the picture of a thyroid hormone lack from fetal life, with dwarfism and intellectual deficit. It follows congenital agenesis or ectopia of the thyroid gland, or hypothyroidism during fetal development.",
+   "notes": [
+    "",
+    "Cortisol is an adrenal hormone; cretinism comes from a lack of thyroid hormones.",
+    "",
+    "Hypothyroidism in an adult gives myxoedema, not cretinism: cretinism needs the lack to start in fetal life."
+   ],
+   "miss": [
+    null,
+    "cretinism-cortisol",
+    null,
+    "cretinism-menopause"
+   ],
+   "tags": [
+    "Hypothyroidism - other causes"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "origin": {
+    "kind": "past",
+    "paper": "biochem-kamal-2026",
+    "label": "Kamal exam 2026"
+   },
+   "followUps": {}
+  },
+  {
    "q": "A man has a goitre, tremor and tachycardia. FT4 is high and TSH is high. The most likely cause:",
    "options": [
     "Iodine deficiency",
