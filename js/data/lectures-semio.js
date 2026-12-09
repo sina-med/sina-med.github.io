@@ -16771,7 +16771,13 @@ SINA.lectures["semio-cv-intro"] = {
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
     }
-   ]
+   ],
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=g1oYRZAhYzU",
+    "start": 0,
+    "end": 31,
+    "caption": "Osler nodes on the fingers, a classic sign of infective endocarditis."
+   }
   },
   {
    "q": "Indicate the clinical signs that must be sought in a patient at risk for cardiovascular diseases:",
@@ -17121,6 +17127,12 @@ SINA.lectures["semio-cv-intro"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=eh35OeRrPqE",
+    "start": 0,
+    "end": 31,
+    "caption": "Roth spots: retinal haemorrhages with a pale centre."
    }
   },
   {
@@ -17164,7 +17176,13 @@ SINA.lectures["semio-cv-intro"] = {
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
-   ]
+   ],
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=TD8No4nCa2k",
+    "start": 0,
+    "end": 124,
+    "caption": "Osler nodes are painful, Janeway lesions are not."
+   }
   },
   {
    "q": "A patient in a hospital bed needs vital signs. Indicate the correct steps:",
@@ -18473,7 +18491,13 @@ SINA.lectures["semio-cv-lhf"] = {
      "t": "Wikipedia: Pulmonary edema",
      "u": "https://en.wikipedia.org/wiki/Pulmonary_edema"
     }
-   ]
+   ],
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=Q0QzIGPnhAE",
+    "start": 0,
+    "end": 29,
+    "caption": "Why left heart failure causes crackles in the lungs."
+   }
   },
   {
    "q": "Indicate the possible causes of left heart failure:",
@@ -20205,6 +20229,12 @@ SINA.lectures["semio-cv-rhf"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=gAfM9Y4fTvs",
+    "start": 0,
+    "end": 54,
+    "caption": "Right heart failure backs blood up: raised jugular venous pressure."
    }
   },
   {
@@ -20269,7 +20299,13 @@ SINA.lectures["semio-cv-rhf"] = {
      "t": "Wikipedia: Heart failure",
      "u": "https://en.wikipedia.org/wiki/Heart_failure"
     }
-   ]
+   ],
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=gAfM9Y4fTvs",
+    "start": 0,
+    "end": 54,
+    "caption": "Right heart failure backs blood up: raised jugular venous pressure."
+   }
   },
   {
    "q": "Indicate the possible causes of right heart failure:",
