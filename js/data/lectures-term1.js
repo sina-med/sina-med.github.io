@@ -2280,7 +2280,13 @@ SINA.lectures["term1-cardio"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=n8P3n6GKBSY",
+    "start": 0,
+    "end": 48,
+    "caption": "3D animation of a heart attack: a blocked coronary artery and the infarcted muscle."
+   }
   },
   {
    "q": "Check the correct answer(s):",
@@ -9081,7 +9087,13 @@ SINA.lectures["term1-repro"] = {
     "paper": "y1-term-exam",
     "label": "Medical terminology exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ch6_3o_3S_g",
+    "start": 0,
+    "end": 69,
+    "caption": "Amniocentesis: sampling amniotic fluid with a needle under ultrasound."
+   }
   },
   {
    "q": "Concerning the colposcopy:",
@@ -9124,7 +9136,13 @@ SINA.lectures["term1-repro"] = {
     "paper": "y1-term-exam",
     "label": "Medical terminology exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=iLRFqwWYv0A",
+    "start": 0,
+    "end": 118,
+    "caption": "Colposcopy: examining the cervix with a colposcope."
+   }
   },
   {
    "q": "Concerning the hysterectomy:",

@@ -1021,7 +1021,13 @@ SINA.lectures["genetics1-intro"] = {
     "paper": "y1-molbio-jan23",
     "label": "Molecular biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=Top20VxcN1U",
+    "start": 0,
+    "end": 267,
+    "caption": "Chargaff's rule: A pairs with T and G with C, so purines equal pyrimidines."
+   }
   },
   {
    "q": "RNA",
@@ -4588,7 +4594,13 @@ SINA.lectures["genetics1-replication"] = {
     "paper": "y1-molbio-jan23",
     "label": "Molecular biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=DtSMHTKq4zc",
+    "start": 0,
+    "end": 116,
+    "caption": "Telomeres and how telomerase extends the chromosome ends."
+   }
   },
   {
    "q": "Some PCR experiment reagents are :",
@@ -4630,7 +4642,13 @@ SINA.lectures["genetics1-replication"] = {
     "paper": "y1-molbio-jan23",
     "label": "Molecular biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=Q2847XA-Rfk",
+    "start": 0,
+    "end": 126,
+    "caption": "PCR animation: denaturation, primer annealing and extension with dNTPs."
+   }
   },
   {
    "q": "Major enzymes and proteins in DNA replication",
@@ -4679,7 +4697,13 @@ SINA.lectures["genetics1-replication"] = {
     "paper": "y1-molbio-jan23",
     "label": "Molecular biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ESQepJ-On-U",
+    "start": 0,
+    "end": 86,
+    "caption": "The main enzymes of DNA replication and what each one does."
+   }
   },
   {
    "q": "Replication origin",
@@ -6558,7 +6582,13 @@ SINA.lectures["genetics1-transcription"] = {
     "paper": "y1-molbio-jan23",
     "label": "Molecular biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=2uka13By3mk",
+    "start": 0,
+    "end": 181,
+    "caption": "Lac operon animation: allolactose binds the repressor and switches the genes on."
+   }
   },
   {
    "q": "Transcription factors are often classified based on the tertiary structure of",
@@ -11869,7 +11899,13 @@ SINA.lectures["genetics1-chromosomal"] = {
     "paper": "y1-molbio-jan23",
     "label": "Molecular biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=Ehzf_LuhTvk",
+    "start": 0,
+    "end": 143,
+    "caption": "Triploidy compared with trisomy: whole extra set of chromosomes versus one extra chromosome."
+   }
   },
   {
    "q": "A constitutional chromosomal anomaly:",

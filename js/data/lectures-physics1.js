@@ -2042,7 +2042,13 @@ SINA.lectures["physics1-states"] = {
     "paper": "biophys1-tut-mcq-bio-phys",
     "label": "Professor's MCQ tutorial"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=vSHqgUHzxKw",
+    "start": 0,
+    "end": 26,
+    "caption": "Animation of the states of matter and the phase transitions between them."
+   }
   },
   {
    "q": "The process of sublimation is defined as the direct transition from:",
@@ -2086,7 +2092,13 @@ SINA.lectures["physics1-states"] = {
     "paper": "biophys1-tut-mcq-bio-phys",
     "label": "Professor's MCQ tutorial"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=vSHqgUHzxKw",
+    "start": 0,
+    "end": 26,
+    "caption": "Animation of the states of matter and the phase transitions between them."
+   }
   },
   {
    "q": "Name the interaction the arrow points to.",

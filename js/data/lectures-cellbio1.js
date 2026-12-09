@@ -2360,7 +2360,13 @@ SINA.lectures["cellbio1-membrane"] = {
     "paper": "y1-cellbio-jan23",
     "label": "Cell biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=XIdBJm8DaFo",
+    "start": 0,
+    "end": 247,
+    "caption": "GPCR signalling: G protein, adenylyl cyclase, cAMP and PKA activation."
+   }
   },
   {
    "q": "MAPKinase signaling pathway involves:",
@@ -2459,7 +2465,13 @@ SINA.lectures["cellbio1-membrane"] = {
     "paper": "y1-cellbio-jan23",
     "label": "Cell biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=Miu2vEyfSXM",
+    "start": 0,
+    "end": 245,
+    "caption": "Receptor tyrosine kinase signalling: dimerisation, autophosphorylation and the Ras pathway."
+   }
   },
   {
    "q": "In numerous types of cancer:",
@@ -2501,7 +2513,13 @@ SINA.lectures["cellbio1-membrane"] = {
     "paper": "y1-cellbio-jan23",
     "label": "Cell biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=zDujNlMFJFw",
+    "start": 0,
+    "end": 50,
+    "caption": "The MAPK cascade from Ras to cell proliferation, in one minute."
+   }
   },
   {
    "q": "The passive membrane transport:",
@@ -2599,7 +2617,13 @@ SINA.lectures["cellbio1-membrane"] = {
     "paper": "y1-cellbio-jan23",
     "label": "Cell biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=J0SMjoMJ03s",
+    "start": 0,
+    "end": 81,
+    "caption": "The sodium potassium pump using ATP to move ions against their gradients."
+   }
   },
   {
    "q": "Exocytosis mechanism involves:",
@@ -3050,7 +3074,13 @@ SINA.lectures["cellbio1-membrane"] = {
     "paper": "cell1-practice-mcq-midterm",
     "label": "Cell biology practice MCQs"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=J0SMjoMJ03s",
+    "start": 0,
+    "end": 81,
+    "caption": "The sodium potassium pump using ATP to move ions against their gradients."
+   }
   },
   {
    "q": "The MDR pump:",
@@ -3146,7 +3176,13 @@ SINA.lectures["cellbio1-membrane"] = {
     "paper": "cell1-practice-mcq-midterm",
     "label": "Cell biology practice MCQs"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=18kXAnFOx_w",
+    "start": 0,
+    "end": 145,
+    "caption": "Endocytosis, exocytosis, phagocytosis and pinocytosis."
+   }
   },
   {
    "q": "The exocytosis:",
@@ -3244,7 +3280,13 @@ SINA.lectures["cellbio1-membrane"] = {
     "paper": "cell1-practice-mcq-midterm",
     "label": "Cell biology practice MCQs"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=18kXAnFOx_w",
+    "start": 0,
+    "end": 145,
+    "caption": "Endocytosis, exocytosis, phagocytosis and pinocytosis."
+   }
   },
   {
    "q": "The red cell membrane is made of:",
@@ -6382,7 +6424,13 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
     "paper": "y1-cellbio-jan23",
     "label": "Cell biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=HmrobDrD8xI",
+    "start": 0,
+    "end": 151,
+    "caption": "How DNA damage activates p53 and stops the cell cycle at the checkpoint."
+   }
   },
   {
    "q": "Which proteins inhibit cyclin/CDK complexes?",

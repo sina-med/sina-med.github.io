@@ -439,7 +439,13 @@ SINA.lectures["chem1-matter"] = {
     "paper": "y1-chem-correction",
     "label": "General chemistry exam, first session"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ATfRdOMm9Pc",
+    "start": 0,
+    "end": 123,
+    "caption": "Mass number, atomic number and isotopes explained."
+   }
   },
   {
    "q": "An atom of Uranium-235 (²³⁵₉₂U) has:",
@@ -562,7 +568,13 @@ SINA.lectures["chem1-matter"] = {
     "paper": "chem1-mcq1",
     "label": "General chemistry MCQ practice 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ATfRdOMm9Pc",
+    "start": 0,
+    "end": 123,
+    "caption": "Mass number, atomic number and isotopes explained."
+   }
   },
   {
    "q": "Which of the following pairs represents isotopes?",
@@ -603,7 +615,13 @@ SINA.lectures["chem1-matter"] = {
     "paper": "chem1-mcq2",
     "label": "General chemistry MCQ practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ATfRdOMm9Pc",
+    "start": 0,
+    "end": 123,
+    "caption": "Mass number, atomic number and isotopes explained."
+   }
   },
   {
    "q": "The mass defect of an atomic nucleus is a result of:",
@@ -1912,7 +1930,13 @@ SINA.lectures["chem1-bohr"] = {
     "paper": "chem1-mcq1",
     "label": "General chemistry MCQ practice 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=JTSYxsWscf4",
+    "start": 0,
+    "end": 208,
+    "caption": "Animation of the hydrogen emission spectrum: electron jumps between levels emit photons as discrete lines."
+   }
   },
   {
    "q": "Which of the following best describes the emission spectrum of hydrogen?",
@@ -1953,7 +1977,13 @@ SINA.lectures["chem1-bohr"] = {
     "paper": "chem1-mcq1",
     "label": "General chemistry MCQ practice 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=JTSYxsWscf4",
+    "start": 0,
+    "end": 208,
+    "caption": "Animation of the hydrogen emission spectrum: electron jumps between levels emit photons as discrete lines."
+   }
   },
   {
    "q": "The main defect of Rutherford's atomic model was that it:",

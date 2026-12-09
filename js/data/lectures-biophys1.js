@@ -270,7 +270,13 @@ SINA.lectures["biophys1-radioactivity"] = {
     "paper": "y1-biophys-23",
     "label": "Biophysics exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=7Q192buuIYI",
+    "start": 0,
+    "end": 213,
+    "caption": "The three types of radioactive decay (alpha, beta, gamma) and what each emits."
+   }
   },
   {
    "q": "A radioactive disintegration (decay) is a reaction that:",
@@ -313,7 +319,13 @@ SINA.lectures["biophys1-radioactivity"] = {
     "paper": "y1-biophys-23",
     "label": "Biophysics exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=7Q192buuIYI",
+    "start": 0,
+    "end": 213,
+    "caption": "The three types of radioactive decay (alpha, beta, gamma) and what each emits."
+   }
   },
   {
    "q": "Which number of an atom decides its chemical properties?",
@@ -767,7 +779,13 @@ SINA.lectures["biophys1-radioactivity"] = {
     "paper": "biophys1-tut-exercises-1",
     "label": "Biophysics exercises I"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=GHLBcCv4rqk",
+    "start": 0,
+    "end": 93,
+    "caption": "Animation of how a PET scan works, from positron annihilation to the two 511 keV photons detected."
+   }
   },
   {
    "q": "In electron capture:",
@@ -2778,7 +2796,13 @@ SINA.lectures["biophys1-interactions"] = {
     "paper": "biophys1-tut-exercises-1",
     "label": "Biophysics exercises I"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=m7gzIcRhv88",
+    "start": 0,
+    "end": 261,
+    "caption": "Animation of the gamma camera: collimator, scintillation crystal and photomultiplier tubes forming the image."
+   }
   },
   {
    "q": "A whole-body counter is used to:",
@@ -3578,7 +3602,13 @@ SINA.lectures["biophys1-radiobiology"] = {
     "paper": "y1-biophys-23",
     "label": "Biophysics exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ox7F00cZ3NI",
+    "start": 0,
+    "end": 206,
+    "caption": "Radiolysis of water: ionising radiation splits water into reactive free radicals."
+   }
   },
   {
    "q": "The advantages of fractionation in radiation therapy are:",
