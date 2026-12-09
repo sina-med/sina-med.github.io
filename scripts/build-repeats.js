@@ -94,7 +94,9 @@ const yearOf = p => { const m = /(20\d\d)/.exec((p.year || "") + " " + p.title);
 const onTopic = (re, q) => re.test(q.q) || (q.options || []).filter(o => re.test(o)).length >= 2;
 const lecSubject = id => ((S.lectures || {})[id] || {}).subject;
 
-const isSource = p => p.questions && p.questions.length && !p.repeats && !/-sina-/.test(p.id);
+/* practice files that are not exams (partly chatbot-written): their rewordings are not repeats */
+const NOT_EXAMS = new Set(["y1-anat1-practice-all"]);
+const isSource = p => p.questions && p.questions.length && !p.repeats && !/-sina-/.test(p.id) && !NOT_EXAMS.has(p.id);
 const itemsOf = subjects => {
   const out = [];
   S.papers.filter(p => subjects.includes(p.subject) && isSource(p)).forEach(p => p.questions.forEach(q => {

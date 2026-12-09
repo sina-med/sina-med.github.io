@@ -20782,6 +20782,19 @@ SINA.papers = SINA.papers.concat([
   ]
  },
  {
+  "id": "y1-anat1-practice-all",
+  "subject": "anat1",
+  "title": "Anatomy practice: all thorax chapters",
+  "year": "Practice",
+  "note": "76 questions in four sets: 1 to 13, 14 to 26, then 27 to 76, which the file says were made with ChatGPT. The file's third set is the first half of the Anatomy 1 exam, so open that exam for it. The answers are the file's own key, checked against the slides, with two answers corrected.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1ME29_oYyKL0vi97NUecZWkbS_-em4w-I/view?usp=sharing"
+   }
+  ]
+ },
+ {
   "id": "y1-cellbio-jan23",
   "subject": "cellbio1",
   "title": "Cell biology exam",
