@@ -112,7 +112,13 @@ SINA.lectures["semio-resp-symptoms"] = {
     "paper": "semio-cr-jan-2023",
     "label": "Past exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=8m1-js_cCFI",
+    "start": 0,
+    "end": 72,
+    "caption": "Common causes of chronic cough."
+   }
   },
   {
    "q": "Indicate the lung diseases which can be associated with chronic cough in young patients (less than 12 years old):",
@@ -153,7 +159,13 @@ SINA.lectures["semio-resp-symptoms"] = {
     "paper": "semio-cr-jan-2023",
     "label": "Past exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=8m1-js_cCFI",
+    "start": 0,
+    "end": 72,
+    "caption": "Common causes of chronic cough."
+   }
   },
   {
    "q": "You can conclude to the existence of an acute cough when the patient has been coughing for less than:",
@@ -499,6 +511,12 @@ SINA.lectures["semio-resp-symptoms"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=8m1-js_cCFI",
+    "start": 0,
+    "end": 72,
+    "caption": "Common causes of chronic cough."
    }
   },
   {
@@ -14984,6 +15002,12 @@ SINA.lectures["semio-resp-syndromes"] = {
       "level": "application"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=7UII9zW8at8",
+    "start": 0,
+    "end": 119,
+    "caption": "Pneumothorax: hyperresonance to percussion and reduced breath sounds."
    }
   },
   {
@@ -15029,6 +15053,12 @@ SINA.lectures["semio-resp-syndromes"] = {
     "kind": "past",
     "paper": "semio-final-2025",
     "label": "Past exam 2025"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=ykhLPL_sQps",
+    "start": 0,
+    "end": 213,
+    "caption": "Lung consolidation: the auscultation findings."
    }
   },
   {
@@ -15098,6 +15128,12 @@ SINA.lectures["semio-resp-syndromes"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=7UII9zW8at8",
+    "start": 0,
+    "end": 119,
+    "caption": "Pneumothorax: hyperresonance to percussion and reduced breath sounds."
    }
   },
   {
@@ -15185,6 +15221,12 @@ SINA.lectures["semio-resp-syndromes"] = {
     "kind": "past",
     "paper": "semio-resp-retake",
     "label": "Past exam 2023"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=c7GRbDgfQ3M",
+    "start": 0,
+    "end": 247,
+    "caption": "Checking that the chest X-ray was taken in full inspiration."
    }
   },
   {
@@ -26953,6 +26995,12 @@ SINA.lectures["semio-gi-exam"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=1C0KUZR2K1k",
+    "start": 0,
+    "end": 123,
+    "caption": "Appendicitis: pain starts around the navel, then settles in the right lower abdomen."
    }
   },
   {
@@ -27050,6 +27098,12 @@ SINA.lectures["semio-gi-exam"] = {
     "kind": "past",
     "paper": "semio-gi-endo-retake-2023",
     "label": "Past exam 2023"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=jW0jaUl2Zj8",
+    "start": 0,
+    "end": 218,
+    "caption": "Biliary colic and cholecystitis: right upper abdominal pain, felt in the right shoulder."
    }
   },
   {
@@ -27180,6 +27234,12 @@ SINA.lectures["semio-gi-exam"] = {
     "kind": "past",
     "paper": "semio-gi-midterm-2023",
     "label": "Past exam 2023"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=1C0KUZR2K1k",
+    "start": 0,
+    "end": 123,
+    "caption": "Appendicitis: pain starts around the navel, then settles in the right lower abdomen."
    }
   },
   {
@@ -42606,6 +42666,12 @@ SINA.lectures["semio-endo-thyroid"] = {
     "kind": "lecturer",
     "paper": "semio-endo-hristov",
     "label": "Pr Hristov MCQs"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=7j3NaUgrM8Y",
+    "start": 0,
+    "end": 170,
+    "caption": "Graves disease: the symptoms and signs."
    }
   },
   {
@@ -42682,6 +42748,12 @@ SINA.lectures["semio-endo-thyroid"] = {
       "level": "recall"
      }
     ]
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=7j3NaUgrM8Y",
+    "start": 0,
+    "end": 170,
+    "caption": "Graves disease: the symptoms and signs."
    }
   },
   {
@@ -43395,6 +43467,12 @@ SINA.lectures["semio-endo-thyroid"] = {
     "kind": "lecturer",
     "paper": "semio-endo-hristov",
     "label": "Pr Hristov MCQs"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=7j3NaUgrM8Y",
+    "start": 0,
+    "end": 170,
+    "caption": "Graves disease: the symptoms and signs."
    }
   },
   {
@@ -46591,6 +46669,12 @@ SINA.lectures["semio-endo-thyroid"] = {
     "kind": "past",
     "paper": "semio-gi-endo-retake-2023",
     "label": "Past exam 2023"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=YjHQ2EMi92E",
+    "start": 0,
+    "end": 122,
+    "caption": "Ultrasound-guided fine needle aspiration of a thyroid nodule."
    }
   }
  ],
@@ -64118,6 +64202,12 @@ SINA.lectures["semio-endo-diabetes"] = {
     "kind": "past",
     "paper": "semio-gi-endo-retake-2023",
     "label": "Past exam 2023"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=VoF4OaBa9ak",
+    "start": 0,
+    "end": 67,
+    "caption": "Diabetic ketoacidosis in type 1 diabetes: how to recognise it."
    }
   },
   {
@@ -64167,6 +64257,12 @@ SINA.lectures["semio-endo-diabetes"] = {
     "kind": "past",
     "paper": "semio-gi-endo-retake-2023",
     "label": "Past exam 2023"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=VoF4OaBa9ak",
+    "start": 0,
+    "end": 67,
+    "caption": "Diabetic ketoacidosis in type 1 diabetes: how to recognise it."
    }
   },
   {
@@ -64227,6 +64323,12 @@ SINA.lectures["semio-endo-diabetes"] = {
     "kind": "past",
     "paper": "semio-gi-endo-retake-2023",
     "label": "Past exam 2023"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=VoF4OaBa9ak",
+    "start": 0,
+    "end": 67,
+    "caption": "Diabetic ketoacidosis in type 1 diabetes: how to recognise it."
    }
   },
   {
@@ -64276,6 +64378,12 @@ SINA.lectures["semio-endo-diabetes"] = {
     "kind": "past",
     "paper": "semio-final-2025",
     "label": "Past exam 2025"
+   },
+   "clip": {
+    "url": "https://www.youtube.com/watch?v=VoF4OaBa9ak",
+    "start": 0,
+    "end": 67,
+    "caption": "Diabetic ketoacidosis in type 1 diabetes: how to recognise it."
    }
   },
   {
