@@ -22,12 +22,12 @@ SINA.lectures["term1-intro"] = {
   {
    "id": "s2",
    "title": "Roots, combining forms and word building",
-   "html": "<p>Roots usually, but not always, name the body part: <strong>cardi</strong> heart, <strong>nephr</strong> kidney, <strong>gastr</strong> stomach, <strong>thyr</strong> thyroid, <strong>cephal</strong> head, <strong>lingu</strong> tongue, <strong>dent</strong> tooth, <strong>dermat</strong> skin, <strong>pancreat</strong> pancreas, <strong>gyne</strong> woman, <strong>chondr</strong> cartilage, <strong>lip/o</strong> fat, <strong>my/o</strong> muscle, <strong>oste/o</strong> bone, <strong>myel/o</strong> spinal cord, <strong>arthr/o</strong> joint, <strong>enter/o</strong> small intestine.</p><table><tr><th>Colour</th><th>Meaning</th><th>Example</th></tr><tr><td>cyan/o</td><td>blue</td><td>cyanosis</td></tr><tr><td>erythr/o</td><td>red</td><td>erythrocyte</td></tr><tr><td>leuk/o</td><td>white</td><td>leukocyte</td></tr><tr><td>melan/o</td><td>black</td><td>melanosis</td></tr></table><p>Gastr/o/dynia and gastr/algia both mean stomach pain. Gastr/o/enter/itis is inflammation of the stomach and small intestine; gastritis is the stomach alone.</p><table><tr><th>Rule</th><th>Statement</th><th>Example</th></tr><tr><td>1</td><td>A root links a suffix that begins with a vowel</td><td>gastr/itis</td></tr><tr><td>2</td><td>A combining form (root + o) links a suffix that begins with a consonant</td><td>gastr/o/dynia</td></tr><tr><td>3</td><td>A combining form links a root to another root, even if the next root begins with a vowel</td><td>gastr/o/enter/itis; oto/rhino/laryng/ology</td></tr></table>"
+   "html": "<p>Roots usually, but not always, name the body part: <strong>cardi</strong> heart, <strong>nephr</strong> kidney, <strong>gastr</strong> stomach, <strong>thyr</strong> thyroid, <strong>cephal</strong> head, <strong>lingu(a)</strong> tongue, <strong>dent</strong> tooth, <strong>dermat</strong> skin, <strong>pancreat</strong> pancreas, <strong>gyne</strong> woman, <strong>chondr</strong> cartilage, <strong>lip/o</strong> fat, <strong>my/o</strong> muscle, <strong>oste/o</strong> bone, <strong>myel/o</strong> spinal cord, <strong>arthr/o</strong> joint, <strong>enter/o</strong> small intestine, <strong>neur/o</strong> nerve, <strong>ot/o</strong> ear, <strong>rhin/o</strong> nose, <strong>laryng</strong> throat, <strong>nat</strong> birth.</p><table><tr><th>Colour</th><th>Meaning</th><th>Example</th></tr><tr><td>cyan/o</td><td>blue</td><td>cyanosis</td></tr><tr><td>erythr/o</td><td>red</td><td>erythrocyte</td></tr><tr><td>leuk/o</td><td>white</td><td>leukocyte</td></tr><tr><td>melan/o</td><td>black</td><td>melanosis</td></tr></table><p>Gastr/o/dynia and gastr/algia both mean stomach pain. Gastr/o/enter/itis is inflammation of the stomach and small intestine; gastritis is the stomach alone.</p><table><tr><th>Rule</th><th>Statement</th><th>Example</th></tr><tr><td>1</td><td>A root links a suffix that begins with a vowel</td><td>gastr/itis</td></tr><tr><td>2</td><td>A combining form (root + o) links a suffix that begins with a consonant</td><td>gastr/o/dynia</td></tr><tr><td>3</td><td>A combining form links a root to another root, even if the next root begins with a vowel</td><td>gastr/o/enter/itis; oto/rhino/laryng/ology</td></tr></table><p>Other word parts from the slides: <strong>-cyte</strong> cell, <strong>-ology</strong> study of, cyt/o cell, cephal/o head, caud/o lower part of the body, <strong>endo-</strong> within, <strong>exo-</strong> out of, <strong>dia-</strong> through.</p>"
   },
   {
    "id": "s3",
    "title": "Suffixes",
-   "html": "<p><strong>Pertaining to</strong>: -ac, -al, -an, -ar, -ary, -eal, -ical, -ial, -ic, -ine, -ior, -ory, -ous, -tic.</p><table><tr><th>Suffix</th><th>Meaning</th></tr><tr><td>-algia</td><td>pain, painful condition</td></tr><tr><td>-ectomy</td><td>surgical removal, cutting out</td></tr><tr><td>-itis</td><td>inflammation</td></tr><tr><td>-osis</td><td>abnormal condition, disease</td></tr><tr><td>-ostomy</td><td>surgical creation of an artificial opening to the body surface</td></tr><tr><td>-otomy</td><td>cutting, surgical incision</td></tr><tr><td>-plasty</td><td>surgical repair</td></tr><tr><td>-rrhage, -rrhagia</td><td>bleeding, abnormal excessive fluid discharge (hemorrhage)</td></tr><tr><td>-rrhaphy</td><td>surgical suturing (myorrhaphy, a muscle wound)</td></tr><tr><td>-rrhea</td><td>flow or discharge (diarrhea: dia- through)</td></tr><tr><td>-rrhexis</td><td>rupture</td></tr><tr><td>-sclerosis</td><td>abnormal hardening (arteriosclerosis)</td></tr><tr><td>-pathy</td><td>disease (myopathy, myelopathy)</td></tr></table><p>Look-alikes: myopathy is disease of muscle, myelopathy of the spinal cord, pyelitis is inflammation of the renal pelvis; arthralgia is joint pain, arthritis joint inflammation.</p>"
+   "html": "<p><strong>Pertaining to</strong>: -ac, -al, -an, -ar, -ary, -eal, -ical, -ial, -ic, -ine, -ior, -ory, -ous, -tic.</p><table><tr><th>Suffix</th><th>Meaning</th></tr><tr><td>-algia</td><td>pain, painful condition</td></tr><tr><td>-ectomy</td><td>surgical removal, cutting out</td></tr><tr><td>-itis</td><td>inflammation</td></tr><tr><td>-osis</td><td>abnormal condition, disease</td></tr><tr><td>-ostomy</td><td>surgical creation of an artificial opening to the body surface</td></tr><tr><td>-otomy</td><td>cutting, surgical incision</td></tr><tr><td>-plasty</td><td>surgical repair</td></tr><tr><td>-rrhage, -rrhagia</td><td>bleeding, abnormal excessive fluid discharge (hemorrhage)</td></tr><tr><td>-rrhaphy</td><td>surgical suturing (myorrhaphy, a muscle wound)</td></tr><tr><td>-rrhea</td><td>flow or discharge (diarrhea: dia- through)</td></tr><tr><td>-rrhexis</td><td>rupture</td></tr><tr><td>-sclerosis</td><td>abnormal hardening (arteriosclerosis)</td></tr><tr><td>-pathy</td><td>disease (myopathy, myelopathy)</td></tr><tr><td>-gram</td><td>a picture or record (angiogram)</td></tr><tr><td>-scopy</td><td>visual examination (arthroscopy)</td></tr></table><p>Look-alikes: myopathy is disease of muscle, myelopathy of the spinal cord, pyelitis is inflammation of the renal pelvis; arthralgia is joint pain, arthritis joint inflammation.</p><p>Terms from the exercises: myorrhexis (rupture of a muscle), gastrosis (abnormal condition of the stomach), pyoderma (acute, inflammatory, pus-forming bacterial skin infection), dermatologist (physician for skin disorders).</p>"
   },
   {
    "id": "s4",
@@ -37,7 +37,7 @@ SINA.lectures["term1-intro"] = {
   {
    "id": "s5",
    "title": "Everyday terms, regions and abbreviations",
-   "html": "<table><tr><th>Term</th><th>Meaning</th><th>Example</th></tr><tr><td>Symptom</td><td>felt by the patient</td><td>pain</td></tr><tr><td>Sign</td><td>observed or measured</td><td>fever</td></tr><tr><td>Syndrome</td><td>a set of signs and symptoms</td><td></td></tr><tr><td>Prognosis</td><td>predicted course and outcome of a disorder</td><td></td></tr><tr><td>Edema</td><td>swelling from abnormal fluid accumulation in cells, tissues or cavities</td><td></td></tr><tr><td>Acute</td><td>rapid onset</td><td></td></tr><tr><td>Leukocyte</td><td>white blood cell</td><td></td></tr><tr><td>Supination</td><td>turning the palm upward</td><td></td></tr></table><table><tr><th>Region</th><th>Location</th></tr><tr><td>Epigastric</td><td>above the stomach</td></tr><tr><td>Umbilical</td><td>belly button area</td></tr><tr><td>Hypochondriac</td><td>below the ribs</td></tr><tr><td>Hypogastric</td><td>below the stomach</td></tr><tr><td>Iliac</td><td>hip bone area</td></tr></table><p>Slide exercises circle <em>symptom</em> for fever and <em>gastritis</em> for inflammation of stomach and small intestine; the standard answers are <strong>sign</strong> and <strong>gastroenteritis</strong>.</p><p>Abbreviations: <strong>TPR</strong> temperature, pulse, respiration (vital signs); <strong>ASD</strong> atrial septal defect; <strong>HTN</strong> hypertension; <strong>HDL</strong> high-density lipoprotein; <strong>SBE</strong> subacute bacterial endocarditis.</p>"
+   "html": "<table><tr><th>Term</th><th>Meaning</th><th>Example</th></tr><tr><td>Symptom</td><td>felt by the patient</td><td>pain</td></tr><tr><td>Sign</td><td>observed or measured</td><td>fever</td></tr><tr><td>Syndrome</td><td>a set of signs and symptoms</td><td></td></tr><tr><td>Prognosis</td><td>predicted course and outcome of a disorder</td><td></td></tr><tr><td>Edema</td><td>swelling from abnormal fluid accumulation in cells, tissues or cavities</td><td></td></tr><tr><td>Acute</td><td>rapid onset</td><td></td></tr><tr><td>Leukocyte</td><td>white blood cell</td><td></td></tr><tr><td>Supination</td><td>turning the palm upward</td><td></td></tr></table><table><tr><th>Region</th><th>Location</th></tr><tr><td>Epigastric</td><td>above the stomach</td></tr><tr><td>Umbilical</td><td>belly button area</td></tr><tr><td>Hypochondriac</td><td>below the ribs</td></tr><tr><td>Hypogastric</td><td>below the stomach</td></tr><tr><td>Iliac</td><td>hip bone area</td></tr></table><p>Some slide exercises circle <em>symptom</em> for fever, <em>gastritis</em> for inflammation of the stomach and small intestine and, on one slide, <em>arthritis</em> for joint pain; the standard answers are <strong>sign</strong>, <strong>gastroenteritis</strong> and <strong>arthralgia</strong>.</p><p>Abbreviations: <strong>TPR</strong> temperature, pulse, respiration (vital signs); <strong>ASD</strong> atrial septal defect; <strong>HTN</strong> hypertension; <strong>HDL</strong> high-density lipoprotein; <strong>SBE</strong> subacute bacterial endocarditis.</p>"
   }
  ],
  "exam": [
@@ -274,7 +274,14 @@ SINA.lectures["term1-intro"] = {
     "vowel-meaning",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/12.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "A combining form is made by adding a vowel, usually o, to:",
@@ -303,7 +310,14 @@ SINA.lectures["term1-intro"] = {
     null,
     "cf-built-on-term"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/13.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "A prefix usually indicates:",
@@ -332,7 +346,14 @@ SINA.lectures["term1-intro"] = {
     "prefix-vs-suffix",
     "prefix-vs-root"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/15.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "When you take a medical term apart, you should start:",
@@ -361,7 +382,14 @@ SINA.lectures["term1-intro"] = {
     "decode-direction",
     "decode-direction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/08.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Why is the term written gastritis and not gastroitis?",
@@ -390,7 +418,14 @@ SINA.lectures["term1-intro"] = {
     "rule1-vs-rule3",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/25.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Check the terms built by rule 2, a combining form before a suffix that begins with a consonant:",
@@ -423,7 +458,14 @@ SINA.lectures["term1-intro"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/25.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "In gastr/o/enter/itis, the o after gastr stays because:",
@@ -452,7 +494,14 @@ SINA.lectures["term1-intro"] = {
     null,
     "rule1-vs-rule3"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/25.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Which suffix means the surgical creation of an artificial opening to the body surface?",
@@ -481,7 +530,14 @@ SINA.lectures["term1-intro"] = {
     "ectomy-vs-ostomy",
     "plasty-vs-ostomy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/32.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Pericardiectomy refers to:",
@@ -510,7 +566,14 @@ SINA.lectures["term1-intro"] = {
     "ectomy-vs-rrhaphy",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/11.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Check the correct meanings of these suffixes:",
@@ -543,7 +606,14 @@ SINA.lectures["term1-intro"] = {
     "rrh-confusion",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/32.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "The term myelopathy describes any pathologic change or disease in the:",
@@ -601,7 +671,14 @@ SINA.lectures["term1-intro"] = {
     null,
     "unrelated-term"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/37.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Supracostal describes a position:",
@@ -630,7 +707,14 @@ SINA.lectures["term1-intro"] = {
     "supra-vs-sub",
     "supra-vs-intra"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/37.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "A fever is considered to be a:",
@@ -702,7 +786,7 @@ SINA.lectures["term1-intro"] = {
    "why": "Arthr/o is joint and -algia is pain, so arthralgia is joint pain.",
    "notes": [
     "",
-    "-itis means inflammation, not pain.",
+    "-itis means inflammation, not pain. One exercise slide circles arthritis, but another circles arthralgia, which is right.",
     "-centesis is puncture of a joint to withdraw fluid.",
     "That is hardening of arteries from fatty plaque, a look-alike of arthr/o."
    ],
@@ -750,7 +834,14 @@ SINA.lectures["term1-intro"] = {
     "colour-swap",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/26.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "Check the correct root meanings:",
@@ -783,7 +874,19 @@ SINA.lectures["term1-intro"] = {
     null,
     "root-swap"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/23.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 23
+    },
+    {
+     "src": "files/slides/term1-intro/24.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "The region of the abdomen above the stomach is the:",
@@ -812,7 +915,14 @@ SINA.lectures["term1-intro"] = {
     "gastric-region-swap",
     "gastric-region-swap"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/39.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "The prediction of the probable course and outcome of a disorder is called a:",
@@ -841,7 +951,14 @@ SINA.lectures["term1-intro"] = {
     "sign-vs-syndrome",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/42.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Check the correct answer(s) about the abbreviations:",
@@ -924,7 +1041,14 @@ SINA.lectures["term1-intro"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/15.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "In the term myopathy the suffix -pathy means:",
@@ -1004,7 +1128,14 @@ SINA.lectures["term1-intro"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/15.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Identify the word part the arrow points to.",
@@ -2683,22 +2814,27 @@ SINA.lectures["term1-resp"] = {
   {
    "id": "s0",
    "title": "Respiratory system: outcomes, word analysis and specialists",
-   "html": "<p>The respiratory system delivers air to the lungs, transfers oxygen to the blood and expels carbon dioxide. Learning outcomes: identify its structures and physiology, describe common diseases, diagnostic, medical and surgical procedures and drugs, give the meanings of word parts and abbreviations, and divide and build respiratory words.</p><p><strong>Polysomnography</strong> = poly- (many) / somn/o (sleep) / -graphy (recording): the recording of physiological activity during sleep, most often done to detect nocturnal breathing defects such as sleep apnea.</p><p><strong>Otolaryngologist</strong> = ot/o (ear) + laryng/o (larynx) + -ologist (specialist), also called an ENT (ear, nose, throat) physician, who diagnoses and treats disorders of the head and neck. A pulmonologist treats the lungs (pulmon = lung).</p>"
+   "html": "<p>The respiratory system delivers air to the lungs, transfers oxygen to the blood and expels carbon dioxide. Learning outcomes: identify its structures and physiology, describe common diseases, diagnostic, medical and surgical procedures and drugs, give the meanings of word parts and abbreviations, and divide and build respiratory words.</p><p><strong>Polysomnography</strong> = poly- (many) / somn/o (sleep) / -graphy (recording): the recording of physiological activity during sleep, most often done to detect nocturnal breathing defects such as sleep apnea.</p><p><strong>Otolaryngologist</strong> = ot/o (ear) + laryng/o (larynx) + -ologist (specialist), also called an ENT (ear, nose, throat) physician, who diagnoses and treats disorders of the head and neck. A pulmonologist treats the lungs (pulmon = lung).</p><p>A thoracic surgeon operates on organs in the chest, including the heart, lungs and esophagus.</p>"
   },
   {
    "id": "s1",
    "title": "Word elements and structures",
-   "html": "<table><tr><th>Element</th><th>Meaning</th></tr><tr><td>nas/o, rhin/o</td><td>nose</td></tr><tr><td>pharyng/o</td><td>throat (pharynx)</td></tr><tr><td>laryng/o</td><td>larynx</td></tr><tr><td>trache/o</td><td>trachea</td></tr><tr><td>bronch/o, bronch/i</td><td>bronchus</td></tr><tr><td>pneum/o, pneumon/o, pulmon/o</td><td>lung</td></tr><tr><td>pleur/o</td><td>pleura</td></tr><tr><td>ox/o</td><td>oxygen</td></tr><tr><td>capn</td><td>carbon dioxide</td></tr><tr><td>phon/o</td><td>sound or voice</td></tr><tr><td>somn/o</td><td>sleep</td></tr><tr><td>-pnea</td><td>breathing</td></tr><tr><td>-thorax</td><td>chest</td></tr><tr><td>-ectasis</td><td>stretching or enlargement</td></tr><tr><td>py/o</td><td>pus</td></tr></table><p><strong>Structures</strong>: the <strong>epiglottis</strong> acts as a lid over the entrance to the laryngopharynx. The smallest divisions of the bronchial tree are the <strong>bronchioles</strong>, ending in the alveoli. The <strong>mediastinum</strong> holds the heart, aorta, esophagus and trachea. The innermost layer of the pleura is the <strong>visceral pleura</strong>; the parietal pleura is the outer layer. The pleural cavity is the space between them.</p>"
+   "html": "<table><tr><th>Element</th><th>Meaning</th></tr><tr><td>nas/o, rhin/o</td><td>nose</td></tr><tr><td>pharyng/o</td><td>throat (pharynx)</td></tr><tr><td>laryng/o</td><td>larynx</td></tr><tr><td>trache/o</td><td>trachea</td></tr><tr><td>bronch/o, bronch/i</td><td>bronchus</td></tr><tr><td>pneum/o, pneumon/o, pulmon/o</td><td>lung</td></tr><tr><td>pleur/o</td><td>pleura</td></tr><tr><td>ox/o</td><td>oxygen</td></tr><tr><td>capn</td><td>carbon dioxide</td></tr><tr><td>phon/o</td><td>sound or voice</td></tr><tr><td>somn/o</td><td>sleep</td></tr><tr><td>-pnea</td><td>breathing</td></tr><tr><td>-thorax</td><td>chest</td></tr><tr><td>-ectasis</td><td>stretching or enlargement</td></tr><tr><td>py/o</td><td>pus</td></tr><tr><td>spir/o</td><td>to breathe</td></tr><tr><td>epiglott/o</td><td>epiglottis</td></tr><tr><td>sept/o</td><td>septum</td></tr><tr><td>hem/o</td><td>blood</td></tr><tr><td>coni</td><td>dust</td></tr><tr><td>-ia</td><td>abnormal condition</td></tr><tr><td>-emia</td><td>blood</td></tr><tr><td>-plegia</td><td>paralysis</td></tr><tr><td>-stenosis</td><td>abnormal narrowing</td></tr><tr><td>-scopy</td><td>direct visual examination</td></tr><tr><td>-meter</td><td>to measure</td></tr></table><p><strong>Structures</strong>: the <strong>epiglottis</strong> acts as a lid over the entrance to the laryngopharynx. The smallest divisions of the bronchial tree are the <strong>bronchioles</strong>, ending in the alveoli. The <strong>mediastinum</strong> holds the heart, aorta, esophagus and trachea. The innermost layer of the pleura is the <strong>visceral pleura</strong>; the parietal pleura is the outer layer. The pleural cavity is the space between them.</p><p>The frontal sinuses lie just above the eyebrows. The diaphragm is relaxed during exhalation.</p>"
   },
   {
    "id": "s2",
    "title": "Symptoms and physical examination",
-   "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Eupnea</td><td>Easy or normal breathing (eu- good); the baseline for judging breathing disorders; opposite of apnea</td></tr><tr><td>Apnea</td><td>Temporary absence of spontaneous respiration (a- without); common in premature infants</td></tr><tr><td>Bradypnea</td><td>Abnormally slow rate, usually less than 10 breaths per minute</td></tr><tr><td>Tachypnea</td><td>Abnormally rapid rate, usually more than 20 breaths per minute</td></tr><tr><td>Cheyne-Stokes respiration</td><td>Irregular pattern: rapid or shallow breathing alternating with slower breathing or apnea; comatose patients or those nearing death</td></tr><tr><td>Epistaxis</td><td>Nosebleed, from dry air, injury, anticoagulant medication or high blood pressure</td></tr><tr><td>Aphonia</td><td>Loss of the ability of the larynx to produce normal speech sounds (a- without, phon voice)</td></tr><tr><td>Dysphonia</td><td>Any impairment of the voice: hoarseness, weakness, or the cracking of a boy's voice at puberty</td></tr><tr><td>Laryngitis</td><td>Inflammation of the larynx, also used for voice loss from it</td></tr><tr><td>Asphyxiation</td><td>Suffocation: oxygen falls and carbon dioxide rises quickly; death or brain damage within minutes unless breathing is restored</td></tr><tr><td>Cyanosis</td><td>Bluish discoloration of skin and mucous membranes from lack of oxygen (cyan/o blue)</td></tr><tr><td>Hypercapnia</td><td>Abnormal buildup of carbon dioxide in the blood (hyper- excessive, capn carbon dioxide)</td></tr></table>"
+   "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Eupnea</td><td>Easy or normal breathing (eu- good); the baseline for judging breathing disorders; opposite of apnea</td></tr><tr><td>Apnea</td><td>Temporary absence of spontaneous respiration (a- without); common in premature infants</td></tr><tr><td>Bradypnea</td><td>Abnormally slow rate, usually less than 10 breaths per minute</td></tr><tr><td>Tachypnea</td><td>Abnormally rapid rate, usually more than 20 breaths per minute</td></tr><tr><td>Cheyne-Stokes respiration</td><td>Irregular pattern: rapid or shallow breathing alternating with slower breathing or apnea; comatose patients or those nearing death</td></tr><tr><td>Epistaxis</td><td>Nosebleed, from dry air, injury, anticoagulant medication or high blood pressure</td></tr><tr><td>Aphonia</td><td>Loss of the ability of the larynx to produce normal speech sounds (a- without, phon voice)</td></tr><tr><td>Dysphonia</td><td>Any impairment of the voice: hoarseness, weakness, or the cracking of a boy's voice at puberty</td></tr><tr><td>Laryngitis</td><td>Inflammation of the larynx, also used for voice loss from it</td></tr><tr><td>Asphyxiation</td><td>Suffocation: oxygen falls and carbon dioxide rises quickly; death or brain damage within minutes unless breathing is restored</td></tr><tr><td>Cyanosis</td><td>Bluish discoloration of skin and mucous membranes from lack of oxygen (cyan/o blue)</td></tr><tr><td>Hypercapnia</td><td>Abnormal buildup of carbon dioxide in the blood (hyper- excessive, capn carbon dioxide)</td></tr><tr><td>Hypoxemia</td><td>Low oxygen level in the blood (hyp- deficient, ox oxygen, -emia blood)</td></tr><tr><td>Respiratory failure (RF)</td><td>Dangerously low oxygen or high carbon dioxide in the blood; a medical emergency. The slide also calls it respiratory acidosis</td></tr><tr><td>Hemoptysis</td><td>Spitting blood or blood-stained sputum</td></tr><tr><td>Respiratory rate and sounds</td><td>Breaths per minute, a vital sign; rale, rhonchi and stridor</td></tr></table>"
   },
   {
    "id": "s3",
    "title": "Diseases and procedures",
-   "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Upper respiratory infection, acute nasopharyngitis</td><td>The common cold; any of about 200 viruses, most often rhinovirus</td></tr><tr><td>Allergic rhinitis</td><td>Allergic reaction to airborne allergens with increased flow of mucus</td></tr><tr><td>Croup</td><td>Acute infection in children and infants: laryngeal obstruction, hoarseness, swelling around the vocal cords, barking cough and stridor (harsh high-pitched sound when breathing in)</td></tr><tr><td>Diphtheria</td><td>Acute bacterial infection of the throat and upper respiratory tract; toxins damage heart muscle and peripheral nerves; largely prevented by immunization</td></tr><tr><td>Influenza</td><td>Acute, highly contagious viral infection: respiratory inflammation, fever, chills, muscle pain; spread by droplets; epidemics in colder months; annual immunization</td></tr><tr><td>Pertussis (whooping cough)</td><td>Contagious bacterial infection with paroxysmal (sudden, spasmlike) cough then a noisy inspiration; DPT vaccine</td></tr><tr><td>Rhinorrhea</td><td>Runny nose: watery flow of mucus (-rrhea discharge)</td></tr><tr><td>Sinusitis</td><td>Inflammation of the sinuses</td></tr><tr><td>Tracheorrhagia</td><td>Bleeding from the trachea</td></tr><tr><td>Bronchiectasis</td><td>Permanent dilation of the bronchi from chronic infection and inflammation</td></tr><tr><td>Bronchorrhea</td><td>Excessive discharge of mucus from the bronchi</td></tr><tr><td>Pleurodynia</td><td>Sharp pain as inflamed pleural membranes rub together with each inhalation</td></tr><tr><td>Pleural effusion</td><td>Excess fluid in the pleural space; prevents the lung from fully expanding, causing breathlessness</td></tr><tr><td>Pyothorax, empyema</td><td>Pus in the pleural cavity between the layers of the pleura</td></tr><tr><td>Atelectasis</td><td>Collapsed lung: incomplete expansion of part or all of a lung from blocked air passages or pneumothorax (atel incomplete)</td></tr><tr><td>Pulmonary edema</td><td>Fluid in lung tissue, especially the alveoli; often a symptom of heart failure</td></tr><tr><td>Pulmonary embolism</td><td>Sudden blockage of a pulmonary artery by foreign matter or an embolus from the leg or pelvic region</td></tr><tr><td>Pneumorrhagia</td><td>Bleeding from the lungs</td></tr><tr><td>Pneumonia</td><td>Serious inflammation of the lungs, alveoli and air passages filling with pus and fluid</td></tr><tr><td>Bronchopneumonia</td><td>Localized pneumonia, often of the bronchioles; often leads to lobar pneumonia</td></tr><tr><td>Lobar pneumonia</td><td>Affects larger areas, one or more lobes; double pneumonia involves both lungs</td></tr></table><p><strong>Tracheostomy</strong> is the surgical creation of a stoma into the trachea to insert a breathing tube; <strong>tracheotomy</strong> is an incision into the trachea; thoracotomy is an incision into the chest. The diaphragm relaxes during exhalation. Asthma is a chronic allergic disorder with episodes of severe breathing difficulty, coughing and wheezing.</p>"
+   "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Upper respiratory infection, acute nasopharyngitis</td><td>The common cold; any of about 200 viruses, most often rhinovirus</td></tr><tr><td>Allergic rhinitis</td><td>Allergic reaction to airborne allergens with increased flow of mucus</td></tr><tr><td>Croup</td><td>Acute infection in children and infants: laryngeal obstruction, hoarseness, swelling around the vocal cords, barking cough and stridor (harsh high-pitched sound when breathing in)</td></tr><tr><td>Diphtheria</td><td>Acute bacterial infection of the throat and upper respiratory tract; toxins damage heart muscle and peripheral nerves; largely prevented by immunization</td></tr><tr><td>Influenza</td><td>Acute, highly contagious viral infection: respiratory inflammation, fever, chills, muscle pain; spread by droplets; epidemics in colder months; annual immunization</td></tr><tr><td>Pertussis (whooping cough)</td><td>Contagious bacterial infection with paroxysmal (sudden, spasmlike) cough then a noisy inspiration; DPT vaccine</td></tr><tr><td>Rhinorrhea</td><td>Runny nose: watery flow of mucus (-rrhea discharge)</td></tr><tr><td>Sinusitis</td><td>Inflammation of the sinuses</td></tr><tr><td>Tracheorrhagia</td><td>Bleeding from the trachea</td></tr><tr><td>Bronchiectasis</td><td>Permanent dilation of the bronchi from chronic infection and inflammation</td></tr><tr><td>Bronchorrhea</td><td>Excessive discharge of mucus from the bronchi</td></tr><tr><td>Pleurodynia</td><td>Sharp pain as inflamed pleural membranes rub together with each inhalation</td></tr><tr><td>Pleural effusion</td><td>Excess fluid in the pleural space; prevents the lung from fully expanding, causing breathlessness</td></tr><tr><td>Pyothorax, empyema</td><td>Pus in the pleural cavity between the layers of the pleura</td></tr><tr><td>Atelectasis</td><td>Collapsed lung: incomplete expansion of part or all of a lung from blocked air passages or pneumothorax (atel incomplete)</td></tr><tr><td>Pulmonary edema</td><td>Fluid in lung tissue, especially the alveoli; often a symptom of heart failure</td></tr><tr><td>Pulmonary embolism</td><td>Sudden blockage of a pulmonary artery by foreign matter or an embolus from the leg or pelvic region</td></tr><tr><td>Pneumorrhagia</td><td>Bleeding from the lungs</td></tr><tr><td>Pneumonia</td><td>Serious inflammation of the lungs, alveoli and air passages filling with pus and fluid</td></tr><tr><td>Bronchopneumonia</td><td>Localized pneumonia, often of the bronchioles; often leads to lobar pneumonia</td></tr><tr><td>Lobar pneumonia</td><td>Affects larger areas, one or more lobes; double pneumonia involves both lungs</td></tr><tr><td>Pneumothorax</td><td>Air in the pleural space; the lung fully or partly collapses</td></tr><tr><td>Hemothorax</td><td>Blood in the pleural cavity, often from chest trauma</td></tr><tr><td>ARDS</td><td>Acute respiratory distress syndrome: usually from trauma, pneumonia, smoke or fumes, inhaled vomit or sepsis</td></tr><tr><td>Tuberculosis (TB)</td><td>Mycobacterium tuberculosis, usually in the lungs; pleurisy and hemoptysis; latent in some healthy people</td></tr><tr><td>Aspiration pneumonia</td><td>A foreign substance such as vomit is inhaled</td></tr><tr><td>Bacterial pneumonia</td><td>Most often Streptococcus pneumoniae; a vaccine exists for pneumococcal pneumonia</td></tr><tr><td>Community-, hospital-acquired pneumonia</td><td>Caught outside, or during a stay in, a hospital; hospital-acquired = nosocomial</td></tr><tr><td>Walking pneumonia</td><td>Mycoplasma pneumonia: milder but longer lasting</td></tr><tr><td>Pneumocystis pneumonia</td><td>Opportunistic fungal infection (Pneumocystis carinii on the slide, now P. jirovecii)</td></tr><tr><td>Viral pneumonia</td><td>About a third of all pneumonias</td></tr><tr><td>Interstitial lung disease, pulmonary fibrosis</td><td>Inflammation and scarring around the alveoli; less oxygen reaches the blood</td></tr><tr><td>Pneumoconiosis</td><td>Lung fibrosis from dust: anthracosis (coal, black lung), asbestosis, silicosis (silica)</td></tr><tr><td>Sleep apnea</td><td>Breathing repeatedly stops and starts in sleep; obstructive type from relaxed throat muscles; snoring can be a sign</td></tr></table><p><strong>Tracheostomy</strong> is the surgical creation of a stoma into the trachea to insert a breathing tube; <strong>tracheotomy</strong> is an incision into the trachea; thoracotomy is an incision into the chest. The diaphragm relaxes during exhalation. Asthma is a chronic allergic disorder with episodes of severe breathing difficulty, coughing and wheezing.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Tests, treatments, built words and abbreviations",
+   "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Tuberculin skin test, Mantoux PPD</td><td>TB screening; Mantoux is more accurate and is read after 48 to 72 hours</td></tr><tr><td>Phlegm, sputum</td><td>Thick airway mucus; sputum is phlegm ejected through the mouth, examined by sputum cytology</td></tr><tr><td>Bronchoscopy, laryngoscopy</td><td>Visual examination of the bronchi; of the larynx and vocal cords</td></tr><tr><td>Chest x-ray (CXR)</td><td>Chest imaging</td></tr><tr><td>Spirometer</td><td>Records the volume of air inhaled or exhaled and the time per breath</td></tr><tr><td>Peak flow meter</td><td>Lets asthma patients measure air flowing out of the lungs</td></tr><tr><td>Pulse oximeter</td><td>Fingertip or earlobe monitor of oxygen saturation</td></tr><tr><td>Bronchodilator</td><td>Relaxes and widens the bronchi; given by metered-dose inhaler (MDI) or nebulizer (mist)</td></tr><tr><td>Endotracheal intubation (ETT)</td><td>Tube through the mouth into the trachea to keep the airway open</td></tr><tr><td>Laryngectomy, laryngotomy</td><td>Removal of the larynx; incision into the larynx</td></tr><tr><td>Septoplasty</td><td>Surgical repair of the nasal septum</td></tr></table><p>Word building: pharyngorrhea (discharge from the pharynx), pneumonitis (lung inflammation), laryngologist, laryngorrhagia (bleeding from the larynx), tracheostenosis (narrowing of the trachea), bronchoplasty, epiglottitis, bronchoplegia (paralysis of the bronchial walls).</p><p>Abbreviations: ARDS, Br chronic bronchitis, CSB Cheyne-Stokes breathing, COPD chronic obstructive pulmonary disease, CF cystic fibrosis, ETT, FESS functional endoscopic sinus surgery, HBOT hyperbaric oxygen therapy, PFT pulmonary function tests, RF respiratory failure, SIDS sudden infant death syndrome, TB, URI.</p>"
   }
  ],
  "exam": [
@@ -2977,7 +3113,14 @@ SINA.lectures["term1-resp"] = {
     null,
     "somno-vs-phono"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/07.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Check the correct combining forms:",
@@ -3039,7 +3182,14 @@ SINA.lectures["term1-resp"] = {
     "specialist-swap",
     "specialist-swap"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/12.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which structure acts as a lid over the entrance to the laryngopharynx?",
@@ -3068,7 +3218,14 @@ SINA.lectures["term1-resp"] = {
     "airway-structures",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/16.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "The smallest divisions of the bronchial tree are the:",
@@ -3097,7 +3254,14 @@ SINA.lectures["term1-resp"] = {
     "alveoli-vs-bronchioles",
     "airway-structures"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/17.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "The heart, aorta, esophagus and trachea are located in the:",
@@ -3184,7 +3348,14 @@ SINA.lectures["term1-resp"] = {
     "tachy-vs-apnea",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/24.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Irregular breathing with alternating rapid or shallow breaths and slower breaths or apnea, seen in comatose patients, is:",
@@ -3213,7 +3384,14 @@ SINA.lectures["term1-resp"] = {
     null,
     "cs-vs-asphyxia"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/24.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "The term meaning any voice impairment is:",
@@ -3242,7 +3420,14 @@ SINA.lectures["term1-resp"] = {
     "dysphonia-vs-laryngospasm",
     "aphonia-vs-dysphonia"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/25.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Epistaxis is the medical term for a:",
@@ -3271,7 +3456,14 @@ SINA.lectures["term1-resp"] = {
     "epistaxis-vs-rhinorrhea",
     "epistaxis-vs-sinusitis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/24.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Hypercapnia is the abnormal buildup of:",
@@ -3300,7 +3492,14 @@ SINA.lectures["term1-resp"] = {
     "capn-vs-rrhea",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/27.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "A harsh, high-pitched sound heard when breathing in with a barking cough in a child points to:",
@@ -3329,7 +3528,14 @@ SINA.lectures["term1-resp"] = {
     null,
     "croup-vs-pertussis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/29.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Whooping cough is the common name of:",
@@ -3358,7 +3564,14 @@ SINA.lectures["term1-resp"] = {
     "pertussis-vs-croup",
     "pertussis-vs-diphtheria"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/30.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "The toxins of diphtheria can damage the:",
@@ -3387,7 +3600,14 @@ SINA.lectures["term1-resp"] = {
     "diphtheria-target",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/29.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Bronchiectasis is the:",
@@ -3416,7 +3636,14 @@ SINA.lectures["term1-resp"] = {
     "ectasis-vs-itis",
     "ectasis-vs-rrhea"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/31.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Fluid escaping into the chest cavity around the lung and preventing full expansion is:",
@@ -3445,7 +3672,14 @@ SINA.lectures["term1-resp"] = {
     null,
     "effusion-vs-edema"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/32.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Atelectasis, or collapsed lung, is:",
@@ -3474,7 +3708,14 @@ SINA.lectures["term1-resp"] = {
     "atelectasis-vs-pneumorrhagia",
     "atelectasis-vs-embolism"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/35.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Sudden blockage of a pulmonary artery by an embolus that formed in the leg or pelvic region is:",
@@ -3503,7 +3744,14 @@ SINA.lectures["term1-resp"] = {
     "embolism-vs-effusion",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/35.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Which description fits bronchopneumonia?",
@@ -3532,7 +3780,14 @@ SINA.lectures["term1-resp"] = {
     null,
     "broncho-vs-double"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/37.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "The surgical creation of a stoma into the trachea to insert a breathing tube is:",
@@ -3594,7 +3849,19 @@ SINA.lectures["term1-resp"] = {
     null,
     "rrhagia-vs-itis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/31.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 31
+    },
+    {
+     "src": "files/slides/term1-resp/32.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Identify the structure named by the combining forms nas/o and rhin/o, marked by the arrow.",
@@ -3974,17 +4241,17 @@ SINA.lectures["term1-gi"] = {
   {
    "id": "s2",
    "title": "Pharynx, esophagus and stomach",
-   "html": "<table><tr><th>Element</th><th>Meaning</th><th>Example</th></tr><tr><td>pharyng/o</td><td>pharynx (throat)</td><td>pharyngotonsillitis: inflammation of the pharynx and tonsils</td></tr><tr><td>esophag/o</td><td>esophagus</td><td>esophagoscope: instrument for examining the esophagus</td></tr><tr><td>gastr/o</td><td>stomach</td><td>gastroscopy: visual examination of the stomach with a flexible fiberoptic gastroscope</td></tr><tr><td>carcin/o</td><td>cancer</td><td>carcinoma: cancerous or malignant tumor, mostly solid tumors from epithelial tissue; -ous pertaining to</td></tr><tr><td>hemat/o</td><td>blood</td><td>hematemesis: vomiting blood, from acute gastritis or peptic ulcer</td></tr><tr><td>aer/o</td><td>air</td><td>aerophagia: swallowing air, usually followed by belching and gastric distention</td></tr><tr><td>epi-</td><td>above, upon</td><td>epigastric: pertaining to above the stomach</td></tr></table><table><tr><th>Suffix</th><th>Meaning</th><th>Example</th></tr><tr><td>-algia, -dynia</td><td>pain</td><td>gastralgia, gastrodynia: pain in the stomach</td></tr><tr><td>-emesis</td><td>vomiting</td><td>hyperemesis: excessive vomiting</td></tr><tr><td>-megaly</td><td>enlargement</td><td>gastromegaly: enlargement of the stomach</td></tr><tr><td>-orexia</td><td>appetite</td><td>anorexia: loss of appetite (an- without)</td></tr><tr><td>-pepsia</td><td>digestion</td><td>dyspepsia: difficult or painful digestion, indigestion; a symptom, not a disease</td></tr><tr><td>-phagia</td><td>swallowing, eating</td><td>dysphagia: difficulty swallowing or eating</td></tr><tr><td>-rrhea</td><td>discharge, flow</td><td>diarrhea: discharge or flow of watery stools (dia- through)</td></tr></table><p>The bolus is moved to the stomach by involuntary muscle contractions, <strong>peristalsis</strong>. Gastric juices and mechanical churning turn the bolus into a semiliquid mass, <strong>chyme</strong>. Sphincters: gastroesophageal and pyloric. <strong>Gastrectomy</strong> removes all or, more commonly, part of the stomach; <strong>gastrotomy</strong> is an incision. Gastr/o/enter/o/anastomosis, also gastroenterostomy, creates a passage between the stomach and the small intestine, for example a gastrojejunostomy (Billroth II).</p>"
+   "html": "<table><tr><th>Element</th><th>Meaning</th><th>Example</th></tr><tr><td>pharyng/o</td><td>pharynx (throat)</td><td>pharyngotonsillitis: inflammation of the pharynx and tonsils</td></tr><tr><td>esophag/o</td><td>esophagus</td><td>esophagoscope: instrument for examining the esophagus</td></tr><tr><td>gastr/o</td><td>stomach</td><td>gastroscopy: visual examination of the stomach with a flexible fiberoptic gastroscope</td></tr><tr><td>carcin/o</td><td>cancer</td><td>carcinoma: cancerous or malignant tumor, mostly solid tumors from epithelial tissue; -ous pertaining to</td></tr><tr><td>hemat/o</td><td>blood</td><td>hematemesis: vomiting blood, from acute gastritis or peptic ulcer</td></tr><tr><td>aer/o</td><td>air</td><td>aerophagia: swallowing air, usually followed by belching and gastric distention</td></tr><tr><td>epi-</td><td>above, upon</td><td>epigastric: pertaining to above the stomach</td></tr></table><table><tr><th>Suffix</th><th>Meaning</th><th>Example</th></tr><tr><td>-algia, -dynia</td><td>pain</td><td>gastralgia, gastrodynia: pain in the stomach</td></tr><tr><td>-emesis</td><td>vomiting</td><td>hyperemesis: excessive vomiting</td></tr><tr><td>-megaly</td><td>enlargement</td><td>gastromegaly: enlargement of the stomach</td></tr><tr><td>-orexia</td><td>appetite</td><td>anorexia: loss of appetite (an- without)</td></tr><tr><td>-pepsia</td><td>digestion</td><td>dyspepsia: difficult or painful digestion, indigestion; a symptom, not a disease</td></tr><tr><td>-phagia</td><td>swallowing, eating</td><td>dysphagia: difficulty swallowing or eating</td></tr><tr><td>-rrhea</td><td>discharge, flow</td><td>diarrhea: discharge or flow of watery stools (dia- through)</td></tr></table><p>The bolus is moved to the stomach by involuntary muscle contractions, <strong>peristalsis</strong>. Gastric juices and mechanical churning turn the bolus into a semiliquid mass, <strong>chyme</strong>. Sphincters: gastroesophageal and pyloric. <strong>Gastrectomy</strong> removes all or, more commonly, part of the stomach; <strong>gastrotomy</strong> is an incision. Gastr/o/enter/o/anastomosis, also gastroenterostomy, creates a passage between the stomach and the small intestine, for example a gastrojejunostomy (Billroth II).</p><p><strong>Peptic ulcer disease (PUD)</strong>: ulcers are named by site, esophageal, gastric or duodenal. <strong>tom</strong> relates to incision: esophagotomy is an incision of the esophagus wall, an esophagotome the cutting instrument. Throat: pharyngitis, pharyngodynia or pharyngalgia.</p>"
   },
   {
    "id": "s3",
    "title": "Lower GI tract and accessory organs",
-   "html": "<table><tr><th>Element</th><th>Meaning</th></tr><tr><td>enter/o</td><td>small intestine</td></tr><tr><td>duoden/o</td><td>duodenum</td></tr><tr><td>col/o, colon/o</td><td>large intestine, colon</td></tr><tr><td>rect/o</td><td>rectum</td></tr><tr><td>an/o</td><td>anus</td></tr><tr><td>hepat/o</td><td>liver</td></tr><tr><td>chol/e</td><td>bile, gall</td></tr><tr><td>cholecyst/o</td><td>gallbladder</td></tr><tr><td>pancreat/o</td><td>pancreas</td></tr><tr><td>-lithiasis</td><td>presence of stones</td></tr></table><p><strong>Liver</strong>: hepatitis is an inflammatory condition of the liver, caused by bacterial or viral infection, parasites, alcohol, drugs, toxins or incompatible blood transfusion, and may enlarge the liver. <strong>Hepatomegaly</strong> is an enlarged liver and may be a symptom of a malignant tumor, <strong>hepatoma</strong>.</p><p><strong>Gallbladder</strong>: chol/e/liths are gallstones, mostly cholesterol, formed in the gallbladder or bile ducts; chol/e/lith/iasis is the abnormal condition of gallstones.</p><p><strong>Colon</strong>: colon/itis inflammation, colon/o/scope the instrument, colon/o/scopy the visual examination.</p>"
+   "html": "<table><tr><th>Element</th><th>Meaning</th></tr><tr><td>enter/o</td><td>intestine, usually the small one</td></tr><tr><td>duoden/o</td><td>duodenum, first part of the small intestine</td></tr><tr><td>col/o, colon/o</td><td>large intestine, colon</td></tr><tr><td>rect/o</td><td>rectum</td></tr><tr><td>an/o</td><td>anus</td></tr><tr><td>hepat/o</td><td>liver</td></tr><tr><td>chol/e</td><td>bile, gall</td></tr><tr><td>cholecyst/o</td><td>gallbladder</td></tr><tr><td>pancreat/o</td><td>pancreas</td></tr><tr><td>-lithiasis</td><td>presence of stones</td></tr><tr><td>jejun/o</td><td>jejunum, second part of the small intestine</td></tr><tr><td>ile/o</td><td>ileum, third part of the small intestine</td></tr><tr><td>append/o, appendic/o</td><td>appendix</td></tr><tr><td>sigmoid/o</td><td>sigmoid colon</td></tr><tr><td>proct/o</td><td>anus and rectum</td></tr><tr><td>cholangi/o</td><td>bile vessel</td></tr><tr><td>choledoch/o</td><td>bile duct</td></tr><tr><td>cyst/o</td><td>bladder</td></tr><tr><td>jaund/o</td><td>yellow</td></tr><tr><td>-lith</td><td>stone, calculus</td></tr><tr><td>-stomy</td><td>forming an opening (mouth)</td></tr><tr><td>-rrhaphy</td><td>suture</td></tr><tr><td>-cele</td><td>hernia, swelling</td></tr><tr><td>-pexy</td><td>surgical fixation</td></tr><tr><td>-cyte, -emia</td><td>cell; blood</td></tr></table><p><strong>Liver</strong>: hepatitis is an inflammatory condition of the liver, caused by bacterial or viral infection, parasites, alcohol, drugs, toxins or incompatible blood transfusion, and may enlarge the liver. <strong>Hepatomegaly</strong> is an enlarged liver and may be a symptom of a malignant tumor, <strong>hepatoma</strong>.</p><p><strong>Gallbladder</strong>: chol/e/liths are gallstones, mostly cholesterol, formed in the gallbladder or bile ducts; chol/e/lith/iasis is the abnormal condition of gallstones.</p><p><strong>Colon</strong>: colon/itis inflammation, colon/o/scope the instrument, colon/o/scopy the visual examination.</p><p>Bile (gall) is yellow-green, made by the liver, stored in the gallbladder, coloured by bilirubin; it emulsifies fats and reaches the duodenum through the common bile duct. <strong>Jaundice</strong>: yellow skin and eyes from hyperbilirubinemia. <strong>Cholecystitis</strong>: gallbladder inflammation, usually from obstructing gallstones, with right upper quadrant (RUQ) pain.</p><p>Examples: enteropathy, appendectomy, proctologist, rectocele (proctocele), rectocolitis, proctalgia (rectalgia), hepatocyte, hepatorrhaphy, hepatolith, pancreatolith, cholecystolithiasis, cholangioma, cholangitis, cholangiography, choledochitis, choledochoplasty. The vowel e in chol/e is an exception to the combining o.</p>"
   },
   {
    "id": "s4",
    "title": "Surgery and treatments",
-   "html": "<p><strong>Cholecystectomy</strong> (cholecyst/ectomy, excision of the gallbladder) is done by laparoscopic or open surgery. If bile ducts are obstructed, a classic gallbladder attack, properly <strong>biliary colic</strong>, causes pain in the right upper quadrant, with possible nausea and vomiting.</p><table><tr><th>Term</th><th>Meaning</th></tr><tr><td>bil/i/ary</td><td>pertaining to bile or gall</td></tr><tr><td>lapar/o/scop/ic</td><td>pertaining to visual examination of the abdomen</td></tr><tr><td>gastrectomy</td><td>removal of all or part of the stomach</td></tr><tr><td>gastrotomy</td><td>incision of the stomach</td></tr></table>"
+   "html": "<p><strong>Cholecystectomy</strong> (cholecyst/ectomy, excision of the gallbladder) is done by laparoscopic or open surgery. If bile ducts are obstructed, a classic gallbladder attack, properly <strong>biliary colic</strong>, causes pain in the right upper quadrant, with possible nausea and vomiting.</p><table><tr><th>Term</th><th>Meaning</th></tr><tr><td>bil/i/ary</td><td>pertaining to bile or gall</td></tr><tr><td>lapar/o/scop/ic</td><td>pertaining to visual examination of the abdomen</td></tr><tr><td>gastrectomy</td><td>removal of all or part of the stomach</td></tr><tr><td>gastrotomy</td><td>incision of the stomach</td></tr><tr><td>sigmoidoscopy, colonoscopy</td><td>examination of the lower third, or the whole length, of the colon</td></tr><tr><td>proctoscopy</td><td>visual examination of the anus and rectum</td></tr><tr><td>colostomy</td><td>opening from the colon through the abdominal wall, temporary or permanent; feces collect in a bag</td></tr><tr><td>ileostomy, duodenostomy, jejunostomy</td><td>opening into the ileum, duodenum or jejunum</td></tr><tr><td>sigmoidectomy, sigmoidotomy, sigmoiditis</td><td>removal, incision, inflammation of the sigmoid colon</td></tr><tr><td>pancreatectomy</td><td>removal of part or all of the pancreas; not usually total</td></tr><tr><td>gastrorrhaphy, gastropexy, colorrhaphy</td><td>suture of the stomach; fixation of the stomach; suture of the colon</td></tr><tr><td>esophagogastrectomy, gastroenterocolitis</td><td>removal of esophagus and stomach; inflammation of stomach, small intestine and colon</td></tr></table><p>Abbreviations: BMI body mass index, COL colonoscopy, EGD esophagogastroduodenoscopy, GERD gastroesophageal reflux disease, GI gastrointestinal, IH inguinal hernia, IBD inflammatory bowel disease, IBS irritable bowel syndrome, NG tube nasogastric tube, PUD peptic ulcer disease, TPN total parenteral nutrition, UC ulcerative colitis.</p>"
   }
  ],
  "exam": [
@@ -4216,7 +4483,14 @@ SINA.lectures["term1-gi"] = {
     "plasty-vs-scopy",
     "plasty-vs-ectomy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/05.jpg",
+     "lec": "Digestive system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Check the correct combining forms:",
@@ -4278,7 +4552,14 @@ SINA.lectures["term1-gi"] = {
     "oral-roots",
     "oral-roots"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/09.jpg",
+     "lec": "Digestive system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Sublingual means:",
@@ -4307,7 +4588,14 @@ SINA.lectures["term1-gi"] = {
     null,
     "lingu-vs-dent"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/10.jpg",
+     "lec": "Digestive system terminology",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Sialorrhea, also called ptyalism or hypersalivation, is an excessive flow of:",
@@ -4336,7 +4624,14 @@ SINA.lectures["term1-gi"] = {
     "rrhea-vs-diarrhea",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/11.jpg",
+     "lec": "Digestive system terminology",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Pharyngotonsillitis is inflammation of the:",
@@ -4365,7 +4660,14 @@ SINA.lectures["term1-gi"] = {
     "tonsill-vs-gloss",
     "tonsill-vs-esophag"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/12.jpg",
+     "lec": "Digestive system terminology",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "An esophagoscope is:",
@@ -4394,7 +4696,14 @@ SINA.lectures["term1-gi"] = {
     "scope-vs-itis",
     "scope-vs-scopy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/12.jpg",
+     "lec": "Digestive system terminology",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Check the correct meanings:",
@@ -4427,7 +4736,19 @@ SINA.lectures["term1-gi"] = {
     null,
     "otomy-vs-ectomy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/12.jpg",
+     "lec": "Digestive system terminology",
+     "n": 12
+    },
+    {
+     "src": "files/slides/term1-gi/13.jpg",
+     "lec": "Digestive system terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Hematemesis means:",
@@ -4456,7 +4777,14 @@ SINA.lectures["term1-gi"] = {
     "emesis-meaning",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/26.jpg",
+     "lec": "Digestive system terminology",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "Dyspepsia, also called indigestion, is:",
@@ -4485,7 +4813,14 @@ SINA.lectures["term1-gi"] = {
     null,
     "pepsia-vs-emesis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/27.jpg",
+     "lec": "Digestive system terminology",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Dysphagia is:",
@@ -4514,7 +4849,14 @@ SINA.lectures["term1-gi"] = {
     "phagia-vs-sialo",
     "phagia-vs-pepsia"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/14.jpg",
+     "lec": "Digestive system terminology",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Aerophagia is a condition of:",
@@ -4543,7 +4885,14 @@ SINA.lectures["term1-gi"] = {
     "phagia-vs-emesis",
     "aer-meaning"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/28.jpg",
+     "lec": "Digestive system terminology",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Which combining form means gallbladder?",
@@ -4572,7 +4921,14 @@ SINA.lectures["term1-gi"] = {
     "hepat-vs-cholecyst",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/56.jpg",
+     "lec": "Digestive system terminology",
+     "n": 56
+    }
+   ]
   },
   {
    "q": "The suffix -lithiasis means the:",
@@ -4601,7 +4957,14 @@ SINA.lectures["term1-gi"] = {
     null,
     "lithiasis-vs-itis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/65.jpg",
+     "lec": "Digestive system terminology",
+     "n": 65
+    }
+   ]
   },
   {
    "q": "The semiliquid mass formed from the bolus by gastric juices and churning is:",
@@ -4630,7 +4993,14 @@ SINA.lectures["term1-gi"] = {
     "chyme-vs-bile",
     "chyme-vs-bolus"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/18.jpg",
+     "lec": "Digestive system terminology",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "The involuntary muscle contractions that carry the bolus to the stomach are called:",
@@ -4659,7 +5029,14 @@ SINA.lectures["term1-gi"] = {
     "peristalsis-vs-chyme",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/18.jpg",
+     "lec": "Digestive system terminology",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "A carcinoma is a tumor that is:",
@@ -4688,7 +5065,14 @@ SINA.lectures["term1-gi"] = {
     "carcinoma-vs-infection",
     "carcinoma-benign"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/23.jpg",
+     "lec": "Digestive system terminology",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Epigastric means pertaining to:",
@@ -4717,7 +5101,14 @@ SINA.lectures["term1-gi"] = {
     null,
     "epi-vs-hypo"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/24.jpg",
+     "lec": "Digestive system terminology",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Gastrectomy is the:",
@@ -4746,7 +5137,14 @@ SINA.lectures["term1-gi"] = {
     "ectomy-vs-otomy",
     "ectomy-vs-plasty"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/22.jpg",
+     "lec": "Digestive system terminology",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Gastro/entero/stomy, also called gastroenteroanastomosis, is performed to:",
@@ -4775,7 +5173,14 @@ SINA.lectures["term1-gi"] = {
     "ostomy-vs-ectomy",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/52.jpg",
+     "lec": "Digestive system terminology",
+     "n": 52
+    }
+   ]
   },
   {
    "q": "Hepatomegaly means:",
@@ -4804,7 +5209,14 @@ SINA.lectures["term1-gi"] = {
     "megaly-vs-oma",
     "megaly-vs-algia"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/60.jpg",
+     "lec": "Digestive system terminology",
+     "n": 60
+    }
+   ]
   },
   {
    "q": "The visual examination of the colon is called:",
@@ -4833,7 +5245,14 @@ SINA.lectures["term1-gi"] = {
     null,
     "scopy-vs-itis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/71.jpg",
+     "lec": "Digestive system terminology",
+     "n": 71
+    }
+   ]
   },
   {
    "q": "Excision of the gallbladder is called:",
@@ -4862,7 +5281,14 @@ SINA.lectures["term1-gi"] = {
     "ectomy-vs-itis",
     "ectomy-vs-lithiasis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/76.jpg",
+     "lec": "Digestive system terminology",
+     "n": 76
+    }
+   ]
   },
   {
    "q": "Laparoscopic describes a procedure pertaining to the visual examination of the:",
@@ -4891,7 +5317,14 @@ SINA.lectures["term1-gi"] = {
     "lapar-vs-cholecyst",
     "lapar-vs-colon"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/76.jpg",
+     "lec": "Digestive system terminology",
+     "n": 76
+    }
+   ]
   },
   {
    "q": "The arrow marks the region named by or/o, stomat/o, dent/o and gingiv/o. What is it?",
@@ -5208,7 +5641,7 @@ SINA.lectures["term1-endocrine"] = {
   {
    "id": "s3",
    "title": "Pineal, islets and adrenal hormones",
-   "html": "<p><strong>Pineal</strong>: <strong>melatonin</strong> influences the sleep-wakefulness part of the <strong>circadian cycle</strong>, the biological functions within a <strong>24-hour</strong> period.</p><p><strong>Pancreatic islets</strong> control blood <strong>glucose</strong>, the body's basic energy form.</p><table><tr><th>Hormone</th><th>Cells</th><th>Released when</th><th>Effect</th></tr><tr><td><strong>Glucagon</strong></td><td>Alpha</td><td>Glucose is low</td><td>Liver converts glycogen into glucose: glucose rises</td></tr><tr><td><strong>Insulin</strong></td><td>Beta</td><td>Glucose is high</td><td>Lets glucose enter cells for energy; liver stores extra glucose as glycogen</td></tr></table><p><strong>Adrenals</strong> control <strong>electrolytes</strong> (sodium, potassium). <strong>Corticosteroids</strong> come from the adrenal cortex; <strong>aldosterone</strong> regulates salt and water by increasing sodium reabsorption. <strong>Thyroid</strong>: T3, T4. <strong>Gonads</strong>: testosterone; oestrogen and progesterone.</p>"
+   "html": "<p><strong>Pineal</strong>: <strong>melatonin</strong> influences the sleep-wakefulness part of the <strong>circadian cycle</strong>, the biological functions within a <strong>24-hour</strong> period.</p><p><strong>Pancreatic islets</strong> control blood <strong>glucose</strong>, the body's basic energy form.</p><table><tr><th>Hormone</th><th>Cells</th><th>Released when</th><th>Effect</th></tr><tr><td><strong>Glucagon</strong></td><td>Alpha</td><td>Glucose is low</td><td>Liver converts glycogen into glucose: glucose rises</td></tr><tr><td><strong>Insulin</strong></td><td>Beta</td><td>Glucose is high</td><td>Lets glucose enter cells for energy; liver stores extra glucose as glycogen</td></tr></table><p><strong>Adrenals</strong> control <strong>electrolytes</strong> (sodium, potassium). <strong>Corticosteroids</strong> come from the adrenal cortex; <strong>aldosterone</strong> regulates salt and water by increasing sodium reabsorption. <strong>Thyroid</strong>: T3, T4. <strong>Gonads</strong>: testosterone; oestrogen and progesterone.</p><p>The adrenals also help regulate metabolism and act with the sympathetic nervous system in stress. <strong>Androgens</strong> are sex hormones from the gonads, adrenal cortex and fat cells. The gonads drive the secondary sex characteristics at <strong>puberty</strong>; precocious puberty is usually before age 8 in girls, 9 in boys.</p>"
   },
   {
    "id": "s4",
@@ -5218,7 +5651,12 @@ SINA.lectures["term1-endocrine"] = {
   {
    "id": "s5",
    "title": "Word parts for building terms",
-   "html": "<table><tr><th>Word part</th><th>Meaning</th><th>Example</th></tr><tr><td>hyper-</td><td>excessive, above</td><td>hyperglycemia: high blood sugar</td></tr><tr><td>hypo-</td><td>below, deficient</td><td>hypoglycemia (glyc/o sugar, -emia blood condition)</td></tr><tr><td>para-</td><td>next to</td><td>parathyroid: beside the thyroid</td></tr><tr><td>-ectomy</td><td>surgical removal</td><td>thyroidectomy</td></tr><tr><td>-megaly</td><td>enlargement</td><td>thyromegaly</td></tr></table><p>Splitting a term: <strong>hyper</strong> (prefix) + <strong>para</strong> (prefix) + <strong>thyroid</strong> (root) names overactivity of the glands next to the thyroid.</p>"
+   "html": "<table><tr><th>Word part</th><th>Meaning</th><th>Example</th></tr><tr><td>hyper-</td><td>excessive, above</td><td>hyperglycemia: high blood sugar</td></tr><tr><td>hypo-</td><td>below, deficient</td><td>hypoglycemia (glyc/o sugar, -emia blood condition)</td></tr><tr><td>para-</td><td>next to</td><td>parathyroid: beside the thyroid</td></tr><tr><td>-ectomy</td><td>surgical removal</td><td>thyroidectomy</td></tr><tr><td>-megaly</td><td>enlargement</td><td>thyromegaly</td></tr><tr><td>acr/o</td><td>extremities</td><td></td></tr><tr><td>crin/o</td><td>to secrete</td><td>endocrinology: study of endocrine glands and their secretions</td></tr><tr><td>-dipsia</td><td>thirst</td><td>polydipsia: excessive thirst</td></tr><tr><td>-ism</td><td>condition</td><td>hypothyroidism</td></tr><tr><td>poly-</td><td>many</td><td>polyphagia: excessive hunger</td></tr><tr><td>-uria</td><td>urination</td><td>polyuria</td></tr><tr><td>calc</td><td>calcium</td><td>hypercalcemia</td></tr><tr><td>-itis, -oma</td><td>inflammation; tumor</td><td>thyroiditis, insulinoma</td></tr><tr><td>-otomy</td><td>surgical incision</td><td>pancreatotomy, thyroidotomy</td></tr><tr><td>-pathy</td><td>disease</td><td>adrenopathy, thymopathy, pinealopathy</td></tr></table><p>Splitting a term: <strong>hyper</strong> (prefix) + <strong>para</strong> (prefix) + <strong>thyroid</strong> (root) names overactivity of the glands next to the thyroid.</p><p>Other built words: adrenomegaly, hyperinsulinemia (high insulin in the blood), pancreatectomy.</p>"
+  },
+  {
+   "id": "s6",
+   "title": "Pathology",
+   "html": "<table><tr><th>Condition</th><th>Meaning</th></tr><tr><td>Short stature; gigantism</td><td>Too little growth hormone; too much before puberty</td></tr><tr><td>Pituitary adenoma</td><td>Slow-growing benign tumor; functioning (excess hormones) or nonfunctioning</td></tr><tr><td>Prolactinoma, galactorrhea</td><td>Benign prolactin-secreting pituitary tumor; spontaneous milk from excess prolactin</td></tr><tr><td>Hashimoto’s disease</td><td>Autoimmune thyroiditis, often leading to hypothyroidism</td></tr><tr><td>Hypothyroidism: cretinism, myxedema</td><td>Underactive thyroid; congenital form; severe adult form</td></tr><tr><td>Hyperthyroidism (thyrotoxicosis)</td><td>Excess thyroid hormones; most often Graves’ disease</td></tr><tr><td>Thyroid storm</td><td>Rare, life-threatening, exaggerated hyperthyroidism</td></tr><tr><td>Goiter (thyromegaly), exophthalmos</td><td>Non-malignant thyroid enlargement; protruding eyeballs</td></tr><tr><td>Thyroid nodules, thyroid carcinoma</td><td>Mostly benign lumps; the most common endocrine cancer</td></tr><tr><td>Hyperparathyroidism, hypoparathyroidism</td><td>Cause hypercalcemia; hypocalcemia and, if severe, tetany</td></tr><tr><td>Thymitis, pancreatitis, insulinoma</td><td>Inflamed thymus; inflamed pancreas, often alcohol; benign insulin-secreting tumor causing hypoglycemia</td></tr><tr><td>Hyperinsulinism</td><td>Excess insulin; can cause hypoglycemia</td></tr><tr><td>Hyperglycemia</td><td>High blood glucose: polydipsia, polyphagia, polyuria</td></tr><tr><td>Type 1 diabetes</td><td>Autoimmune loss of beta cells; insulin replacement</td></tr><tr><td>Type 2 diabetes, prediabetes</td><td>Insulin resistance; diet, exercise, oral drugs such as metformin; prediabetes is raised sugar below the diabetes level</td></tr><tr><td>Diabetic coma (ketoacidosis); insulin shock</td><td>Very high sugar, give insulin; very low sugar, give oral glucose</td></tr><tr><td>Diabetic complications</td><td>Retinopathy, heart disease, kidney disease, peripheral neuropathy</td></tr><tr><td>Metabolic syndrome</td><td>High blood pressure, high insulin, waist fat, abnormal cholesterol</td></tr><tr><td>Aldosteronism, Conn’s syndrome</td><td>Excess aldosterone; Conn’s is a primary form</td></tr><tr><td>Pheochromocytoma</td><td>Benign adrenal tumor releasing excess epinephrine and norepinephrine</td></tr><tr><td>Cushing’s syndrome</td><td>Hypercortisolism; rounded moon face</td></tr><tr><td>Addison’s disease</td><td>Adrenals make too little cortisol</td></tr><tr><td>Diabetes insipidus</td><td>Too little ADH or kidneys not responding: thirst and polyuria</td></tr><tr><td>SIADH</td><td>Too much ADH: water retention and low blood sodium</td></tr></table>"
   }
  ],
  "exam": [
@@ -5447,7 +5885,14 @@ SINA.lectures["term1-endocrine"] = {
     null,
     "exocrine-vs-endocrine"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/04.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "'Homeostasis' is built from:",
@@ -5476,7 +5921,14 @@ SINA.lectures["term1-endocrine"] = {
     "hem-vs-home",
     "homeostasis-root"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/04.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which combining form refers to the adrenal glands?",
@@ -5505,7 +5957,14 @@ SINA.lectures["term1-endocrine"] = {
     "gonad-form",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/06.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The parathyroid glands regulate:",
@@ -5534,7 +5993,14 @@ SINA.lectures["term1-endocrine"] = {
     "islets-vs-parathyroid",
     "pineal-function"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/06.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The pineal gland influences the:",
@@ -5563,7 +6029,14 @@ SINA.lectures["term1-endocrine"] = {
     null,
     "pineal-function"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/12.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which gland secretes hormones that control the activity of the other endocrine glands?",
@@ -5592,7 +6065,14 @@ SINA.lectures["term1-endocrine"] = {
     "thymus-function",
     "master-gland"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/08.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "ACTH stimulates the:",
@@ -5621,7 +6101,14 @@ SINA.lectures["term1-endocrine"] = {
     "prolactin-function",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/09.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Growth hormone is also called:",
@@ -5650,7 +6137,14 @@ SINA.lectures["term1-endocrine"] = {
     null,
     "adh-vs-gh"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/09.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Prolactin is also known as:",
@@ -5679,7 +6173,14 @@ SINA.lectures["term1-endocrine"] = {
     "msh-function",
     "gh-name"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/10.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "MSH causes:",
@@ -5708,7 +6209,14 @@ SINA.lectures["term1-endocrine"] = {
     "adh-function",
     "msh-vs-lh"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/10.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "ADH acts by:",
@@ -5737,7 +6245,14 @@ SINA.lectures["term1-endocrine"] = {
     "adh-vs-glucagon",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/11.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Oxytocin:",
@@ -5771,7 +6286,14 @@ SINA.lectures["term1-endocrine"] = {
     null,
     "adh-vs-oxytocin"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/11.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which structure secretes ADH before it is stored in the pituitary gland?",
@@ -5800,7 +6322,14 @@ SINA.lectures["term1-endocrine"] = {
     null,
     "adh-source"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/11.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which hormone raises the blood glucose level?",
@@ -5829,7 +6358,14 @@ SINA.lectures["term1-endocrine"] = {
     "insulin-direction",
     "islet-hormones"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/13.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Insulin:",
@@ -5862,7 +6398,14 @@ SINA.lectures["term1-endocrine"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/13.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Glucagon is secreted by which cells, in response to which blood glucose level?",
@@ -5891,7 +6434,14 @@ SINA.lectures["term1-endocrine"] = {
     "alpha-beta",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/13.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "The circadian cycle refers to biological functions that occur within:",
@@ -5920,7 +6470,14 @@ SINA.lectures["term1-endocrine"] = {
     "circadian-length",
     "circadian-length"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/12.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Aldosterone regulates the salt and water levels in the body by increasing the reabsorption of:",
@@ -5949,7 +6506,14 @@ SINA.lectures["term1-endocrine"] = {
     null,
     "islet-hormones"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/14.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "The ____ hormone stimulates ovulation in the female.",
@@ -5978,7 +6542,14 @@ SINA.lectures["term1-endocrine"] = {
     "msh-function",
     "lh-vs-lth"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/10.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Pitocin is a synthetic form of:",
@@ -6007,7 +6578,14 @@ SINA.lectures["term1-endocrine"] = {
     "pitocin",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/11.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which pairs of abbreviation and meaning are correct?",
@@ -6041,7 +6619,14 @@ SINA.lectures["term1-endocrine"] = {
     "abbrev-di-dm",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/40.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "Surgical removal of the thyroid gland is called:",
@@ -6099,7 +6684,14 @@ SINA.lectures["term1-endocrine"] = {
     "emia-uria",
     "hypo-hyper"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/31.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "In the word 'hyperparathyroidy':",
@@ -6426,12 +7018,12 @@ SINA.lectures["term1-nervous"] = {
  "title": "Nervous system terminology",
  "sourceFile": "5 - Medical Terminology Nervous system FM1E 2025.pdf (Medical Terminology, Pr Hicham Benyoussef)",
  "sourceUrl": "https://drive.google.com/file/d/1BwH49JUsuxNkw-BlJq4NcWIkGJtja5R5/view?usp=drivesdk",
- "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "s0",
    "title": "Two divisions and two specialties",
-   "html": "<p>The <strong>central nervous system (CNS)</strong> is the <strong>brain and spinal cord</strong>, which receive and process information. The <strong>peripheral nervous system (PNS)</strong> is the <strong>12 pairs of cranial nerves</strong> and <strong>31 pairs of spinal nerves</strong> that carry signals to and from the CNS.</p><table><tr><th>Specialty</th><th>Concerned with</th></tr><tr><td><strong>Neurology</strong></td><td>Diagnosis and treatment of diseases of the nervous system: brain, spinal cord and peripheral nerves</td></tr><tr><td><strong>Psychiatry</strong></td><td>Diagnosis and treatment of mental, emotional and behavioural disorders; a branch of medicine, different from neurology</td></tr></table><p>The brain and cord are protected by the meninges (next section). Word analysis splits a term into root, combining vowel and suffix; the nervous-system terms below are built that way.</p>"
+   "html": "<p>The <strong>central nervous system (CNS)</strong> is the <strong>brain and spinal cord</strong>, which receive and process information. The <strong>peripheral nervous system (PNS)</strong> is the <strong>12 pairs of cranial nerves</strong> and <strong>31 pairs of spinal nerves</strong> that carry signals to and from the CNS.</p><table><tr><th>Specialty</th><th>Concerned with</th></tr><tr><td><strong>Neurology</strong></td><td>Diagnosis and treatment of diseases of the nervous system: brain, spinal cord and peripheral nerves</td></tr><tr><td><strong>Psychiatry</strong></td><td>Diagnosis and treatment of mental, emotional and behavioural disorders; a branch of medicine, different from neurology</td></tr></table><p>The brain and cord are protected by the meninges (next section). Word analysis splits a term into root, combining vowel and suffix; the nervous-system terms below are built that way.</p><p>With the brain as its centre, the nervous system coordinates and controls all bodily activities; the peripheral nervous system also includes the sensory receptors.</p>"
   },
   {
    "id": "s1",
@@ -6441,12 +7033,22 @@ SINA.lectures["term1-nervous"] = {
   {
    "id": "s2",
    "title": "Combining forms",
-   "html": "<table><tr><th>Form</th><th>Meaning</th><th>Example</th></tr><tr><td><strong>cerebr/o</strong></td><td>cerebrum</td><td>cerebrospinal: pertaining to the brain and spinal cord (-al pertaining to)</td></tr><tr><td><strong>encephal/o</strong></td><td>brain</td><td>encephalitis: inflammation of the brain</td></tr><tr><td><strong>gli/o</strong></td><td>glue, neuroglial tissue</td><td>glioma: tumour of neuroglia</td></tr><tr><td><strong>mening/o</strong></td><td>meninges</td><td>meningocele: sac-like protrusion of the meninges through the skull or vertebral column (-cele hernia, swelling)</td></tr><tr><td><strong>myel/o</strong></td><td>spinal cord or bone marrow</td><td>myelalgia: pain of the spinal cord or its membranes; myeloma: bone marrow tumour; myelomalacia: softening of the cord</td></tr><tr><td><strong>neur/o</strong></td><td>nerve</td><td>neurolysis: destruction of a nerve (-lysis separation, destruction, loosening); neuralgia: nerve pain; neuritis; neuroma</td></tr></table><p>A combining form is the root plus a combining vowel (myel/o); in <strong>neurolysis</strong> the suffix is -lysis, not a prefix.</p>"
+   "html": "<table><tr><th>Form</th><th>Meaning</th><th>Example</th></tr><tr><td><strong>cerebr/o</strong></td><td>cerebrum</td><td>cerebrospinal: pertaining to the brain and spinal cord (-al pertaining to)</td></tr><tr><td><strong>encephal/o</strong></td><td>brain</td><td>encephalitis: inflammation of the brain</td></tr><tr><td><strong>gli/o</strong></td><td>glue, neuroglial tissue</td><td>glioma: tumour of neuroglia</td></tr><tr><td><strong>mening/o</strong></td><td>meninges</td><td>meningocele: sac-like protrusion of the meninges through the skull or vertebral column (-cele hernia, swelling)</td></tr><tr><td><strong>myel/o</strong></td><td>spinal cord or bone marrow</td><td>myelalgia: pain of the spinal cord or its membranes; myeloma: bone marrow tumour; myelomalacia: softening of the cord</td></tr><tr><td><strong>neur/o</strong></td><td>nerve</td><td>neurolysis: destruction of a nerve (-lysis separation, destruction, loosening); neuralgia: nerve pain; neuritis; neuroma</td></tr></table><p>A combining form is the root plus a combining vowel (myel/o); in <strong>neurolysis</strong> the suffix is -lysis, not a prefix.</p><table><tr><th>Word</th><th>Meaning</th></tr><tr><td>neuralgia / neuritis</td><td>pain in a nerve / inflammation of a nerve</td></tr><tr><td>neuroma / neuropathy</td><td>tumour of a nerve / any disease of a nerve</td></tr><tr><td>myelitis / myelomalacia</td><td>inflammation / softening of the spinal cord</td></tr><tr><td>myeloma / myelopathy</td><td>bone marrow tumour / any disease of the spinal cord</td></tr><tr><td>myelotome</td><td>instrument to cut the spinal cord</td></tr><tr><td>aneurysmectomy</td><td>excision of an aneurysm</td></tr></table>"
   },
   {
    "id": "s3",
    "title": "Suffixes and word building",
    "html": "<table><tr><th>Suffix</th><th>Meaning</th><th>Example</th></tr><tr><td><strong>-paresis</strong></td><td>partial paralysis</td><td><strong>hemi</strong>paresis: one half of the body (hemi one half)</td></tr><tr><td><strong>-phasia</strong></td><td>speech</td><td><strong>a</strong>phasia: absence of speech (a- without)</td></tr><tr><td><strong>-plegia</strong></td><td>paralysis</td><td><strong>quadri</strong>plegia: all four extremities (quadri four)</td></tr><tr><td><strong>-malacia</strong></td><td>softening</td><td>meningomalacia: softening of the meninges</td></tr><tr><td><strong>-sclerosis</strong></td><td>hardening</td><td>cerebrosclerosis: hardening of the cerebrum</td></tr><tr><td><strong>-algia, -itis, -oma</strong></td><td>pain, inflammation, tumour</td><td>neuralgia; polyneuritis (poly- many): inflammation of many nerves; neuroma</td></tr></table><p>Splitting a term: <strong>hemi/paresis</strong> (one half + partial paralysis), <strong>a/phasia</strong> (without + speech), <strong>quadri/plegia</strong> (four + paralysis), <strong>poly/neur/itis</strong> (many + nerve + inflammation). The slide's own spelling of the suffix as 'paresia' is a typo for -paresis; paresis is partial, plegia complete paralysis. Do not confuse -phasia (speech) with -phagia (swallowing).</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Cerebrospinal fluid, procedures and conditions",
+   "html": "<p><strong>Cerebrospinal (spinal) fluid</strong> is made by special capillaries in the <strong>four ventricles</strong> of the brain. It is clear, colourless and watery, flows around the brain and cord, <strong>cools and cushions</strong> them and <strong>nourishes</strong> them by carrying nutrients and chemical messengers.</p><table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Brain MRI</td><td>cross-sectional images of the brain in several planes, using a magnetic field and radio waves</td></tr><tr><td>Craniotomy</td><td>surgical opening of the skull to reach the brain</td></tr><tr><td>Lumbar puncture</td><td>needle into the subarachnoid space, at the level of the fourth intervertebral space, to withdraw CSF for diagnosis or treatment</td></tr><tr><td>Seizure</td><td>convulsion or other detectable event from a sudden electrical discharge in the brain; partial or generalised; the typical symptom of epilepsy</td></tr><tr><td>Spina bifida</td><td>congenital neural tube defect: the spinal canal does not close fully; cord and meninges may or may not protrude</td></tr></table>"
+  },
+  {
+   "id": "s5",
+   "title": "Word parts and word building from the exercises",
+   "html": "<table><tr><th>Word part</th><th>Meaning</th></tr><tr><td>radicul/o</td><td>nerve root</td></tr><tr><td>psych/o</td><td>mind</td></tr><tr><td>esthet/o, -esthesia</td><td>feeling, sensation</td></tr><tr><td>contus/o / concuss/o</td><td>bruise / shaken together</td></tr><tr><td>-graphy</td><td>process of producing a picture</td></tr><tr><td>poly- / -pathy</td><td>many / any disease</td></tr></table><p>Built words: neuromyelitis (nerves and cord), meningoencephalitis (meninges and brain), meningoencephalomyelitis (meninges, brain and cord), encephalomalacia, meningomalacia, neuromalacia (softening), encephalopathy, myelopathy (disease), neuroma (benign tumour of nerve tissue), polyneuralgia (pain in many nerves).</p><p>The deck also drills eye and ear parts: blephar/o eyelid, irid/o iris, lacrim/o tear duct, ophthalm/o and opt/o eye or vision, retin/o retina, kerat/o cornea or hard, labyrinth/o inner ear, myring/o eardrum, presby/o old age, -opia vision condition, -cusis hearing, -metry to measure, -edema swelling, -otomy incision. Examples: iridalgia, blepharitis, blepharoedema, blepharopathy, ophthalmology, labyrinthotomy, retinectomy.</p>"
   }
  ],
  "exam": [
@@ -6456,7 +7058,8 @@ SINA.lectures["term1-nervous"] = {
   "cerebr/o cerebrum; encephal/o brain; mening/o meninges; myel/o spinal cord or marrow; neur/o nerve; gli/o neuroglia.",
   "-paresis partial paralysis; -plegia paralysis; -phasia speech; -malacia softening; -sclerosis hardening; -cele hernia; -lysis destruction.",
   "Hemiparesis: one half; quadriplegia: four extremities; aphasia: absence of speech.",
-  "Neurology (nervous system diseases) differs from psychiatry (mental, emotional, behavioural disorders)."
+  "Neurology (nervous system diseases) differs from psychiatry (mental, emotional, behavioural disorders).",
+  "CSF: made in the four ventricles; cools, cushions and nourishes. Lumbar puncture takes it from the subarachnoid space; radicul/o = nerve root."
  ],
  "visual": {
   "kind": "model",
@@ -6631,7 +7234,14 @@ SINA.lectures["term1-nervous"] = {
     "cns-vs-pns",
     "cns-vs-pns"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/05.jpg",
+     "lec": "Nervous system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The peripheral nervous system includes:",
@@ -6664,7 +7274,14 @@ SINA.lectures["term1-nervous"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/05.jpg",
+     "lec": "Nervous system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which is the thick, tough, outermost membrane of the meninges?",
@@ -6693,7 +7310,14 @@ SINA.lectures["term1-nervous"] = {
     "meninges-order",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Cerebrospinal fluid is found in the:",
@@ -6722,7 +7346,14 @@ SINA.lectures["term1-nervous"] = {
     null,
     "subdural-vs-subarachnoid"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The epidural space contains:",
@@ -6751,7 +7382,14 @@ SINA.lectures["term1-nervous"] = {
     "space-vs-layer",
     "epidural-content"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The pia mater:",
@@ -6784,7 +7422,14 @@ SINA.lectures["term1-nervous"] = {
     null,
     "pia-vs-arachnoid"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "'Arachnoid' means having to do with:",
@@ -6813,7 +7458,14 @@ SINA.lectures["term1-nervous"] = {
     "meninges-etymology",
     "meninges-etymology"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The plural of 'meninx' is:",
@@ -6842,7 +7494,14 @@ SINA.lectures["term1-nervous"] = {
     "plural-form",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "'Encephalitis' means inflammation of the:",
@@ -6871,7 +7530,14 @@ SINA.lectures["term1-nervous"] = {
     "encephal-vs-neur",
     "encephal-vs-myel"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/09.jpg",
+     "lec": "Nervous system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "A glioma is a tumour of:",
@@ -6900,7 +7566,14 @@ SINA.lectures["term1-nervous"] = {
     null,
     "gli-vs-mening"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/10.jpg",
+     "lec": "Nervous system terminology",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "A meningocele is a:",
@@ -6929,7 +7602,14 @@ SINA.lectures["term1-nervous"] = {
     "cele-vs-itis",
     "cele-vs-oma"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/11.jpg",
+     "lec": "Nervous system terminology",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "The combining form myel/o can refer to:",
@@ -6962,7 +7642,14 @@ SINA.lectures["term1-nervous"] = {
     "myel-vs-neur",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/12.jpg",
+     "lec": "Nervous system terminology",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Softening of the meninges is called:",
@@ -7020,7 +7707,14 @@ SINA.lectures["term1-nervous"] = {
     "paresis-vs-phasia",
     "paresis-vs-plegia"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/14.jpg",
+     "lec": "Nervous system terminology",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "'Quadriplegia' means paralysis of:",
@@ -7049,7 +7743,14 @@ SINA.lectures["term1-nervous"] = {
     "quadri-vs-para",
     "quadri-vs-hemi"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/14.jpg",
+     "lec": "Nervous system terminology",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "'Aphasia' means:",
@@ -7078,7 +7779,14 @@ SINA.lectures["term1-nervous"] = {
     "phasia-meaning",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/14.jpg",
+     "lec": "Nervous system terminology",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Pain along a nerve is called:",
@@ -7107,7 +7815,14 @@ SINA.lectures["term1-nervous"] = {
     null,
     "algia-vs-pathy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/15.jpg",
+     "lec": "Nervous system terminology",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "'Myelalgia' means:",
@@ -7136,7 +7851,14 @@ SINA.lectures["term1-nervous"] = {
     "algia-vs-itis",
     "algia-vs-malacia"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/12.jpg",
+     "lec": "Nervous system terminology",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Neurology is the branch of medicine concerned with:",
@@ -7165,7 +7887,14 @@ SINA.lectures["term1-nervous"] = {
     "neurology-vs-psychiatry",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/07.jpg",
+     "lec": "Nervous system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Hardening of the cerebrum is called:",
@@ -7194,7 +7923,14 @@ SINA.lectures["term1-nervous"] = {
     "sclerosis-vs-algia",
     "sclerosis-vs-itis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/17.jpg",
+     "lec": "Nervous system terminology",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "'Polyneuritis' means:",
@@ -7260,7 +7996,14 @@ SINA.lectures["term1-nervous"] = {
     "paper": "y1-term-exam",
     "label": "Terminology final exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/16.jpg",
+     "lec": "Nervous system terminology",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Psychiatry:",
@@ -7301,7 +8044,14 @@ SINA.lectures["term1-nervous"] = {
     "paper": "y1-term-exam",
     "label": "Terminology final exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/07.jpg",
+     "lec": "Nervous system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "In the word « Neurolysis »:",
@@ -7342,7 +8092,14 @@ SINA.lectures["term1-nervous"] = {
     "paper": "y1-term-exam",
     "label": "Terminology final exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/13.jpg",
+     "lec": "Nervous system terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which layer or space does the arrow mark?",
@@ -8805,17 +9562,17 @@ SINA.lectures["term1-repro"] = {
  "title": "Reproductive system terminology",
  "sourceFile": "7 - Medical Terminology Reproductive system FM1E 2025.pdf (Medical Terminology, Pr Hicham Benyoussef)",
  "sourceUrl": "https://drive.google.com/file/d/1XetxOkD66COHuiaqgOySLljOJUG8LYAe/view?usp=drivesdk",
- "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "s0",
    "title": "Genitalia, perineum and male system",
-   "html": "<p><strong>Genitalia</strong> are the organs of reproduction and their associated structures. <strong>External</strong> genitalia lie outside the body cavity; <strong>internal</strong> genitalia are protected within it. The <strong>perineum</strong> is the external surface region in both sexes between the <strong>pubic symphysis and the coccyx</strong>: in the male it runs from the scrotum to the area around the anus, in the female from the pubic symphysis to the area around the anus.</p><p><strong>Male system.</strong> External: <strong>penis</strong> and <strong>scrotum</strong> (contains two testicles). Internal: epididymis, vas deferens, seminal vesicle, ejaculatory duct, prostate gland, bulbourethral gland, urethra. Its main job is to <strong>produce sperm</strong> and deliver them into the female body so one sperm can unite with a single ovum; some male structures also belong to the urinary system. A <strong>urologist</strong> treats the male genitourinary and female urinary systems (ur = urine); an <strong>obstetrician</strong> cares for pregnancy and birth.</p>"
+   "html": "<p><strong>Genitalia</strong> are the organs of reproduction and their associated structures. <strong>External</strong> genitalia lie outside the body cavity; <strong>internal</strong> genitalia are protected within it. The <strong>perineum</strong> is the external surface region in both sexes between the <strong>pubic symphysis and the coccyx</strong>: in the male it runs from the scrotum to the area around the anus, in the female from the pubic symphysis to the area around the anus.</p><p><strong>Male system.</strong> External: <strong>penis</strong> and <strong>scrotum</strong> (contains two testicles). Internal: epididymis, vas deferens, seminal vesicle, ejaculatory duct, prostate gland, bulbourethral gland, urethra. Its main job is to <strong>produce sperm</strong> and deliver them into the female body so one sperm can unite with a single ovum; some male structures also belong to the urinary system. A <strong>urologist</strong> treats the male genitourinary and female urinary systems (ur = urine); an <strong>obstetrician</strong> cares for pregnancy and birth.</p><p><strong>Scrotum</strong>: sac that holds the testicles. <strong>Testicles (testes)</strong> develop in the fetal abdomen and descend before or soon after birth; sperm form in the <strong>seminiferous tubules</strong>; the <strong>epididymis</strong>, a coiled tube on top of each testicle, narrows into the vas deferens.</p>"
   },
   {
    "id": "s1",
    "title": "Structures and combining forms",
-   "html": "<table><tr><th>Structure</th><th>Combining forms</th><th>Note</th></tr><tr><td>Penis</td><td>pen/i, phall/i</td><td></td></tr><tr><td>Testicle</td><td>orch/o, orchid/o, test/i, test/o</td><td>sperm and testosterone</td></tr><tr><td>Ovary</td><td>oophor/o, ovari/o</td><td>ova and hormones</td></tr><tr><td>Fallopian tube</td><td>salping/o</td><td>catches the ovum; site of fertilisation</td></tr><tr><td>Uterus</td><td>hyster/o, metr/o, metri/o, uter/o</td><td>protects the developing child</td></tr><tr><td>Vagina</td><td>vagin/o, colp/o</td><td>intercourse, menstrual flow, birth canal</td></tr><tr><td>Cervix</td><td>cervic/o</td><td>extends into the vagina via the cervical canal and os</td></tr><tr><td>Placenta</td><td>placent/o</td><td>nutrient and waste exchange</td></tr><tr><td>Breast</td><td>mast/o</td><td>mastalgia, mastopexy</td></tr><tr><td>Menstruation</td><td>men/o</td><td>menarche, amenorrhea</td></tr><tr><td>Egg</td><td>ov/o</td><td>ovum</td></tr><tr><td>Woman</td><td>gynec/o</td><td>gynecology</td></tr></table><p>Uterine layers from outside in: <strong>perimetrium</strong>, <strong>myometrium</strong> (muscular middle), <strong>endometrium</strong> (inner). Suffixes: <strong>-gravida</strong> pregnant; <strong>-para</strong> to give birth (nulligravida never pregnant, nullipara never given birth); <strong>-pexy</strong> surgical fixation; <strong>-rrhea</strong> flow or discharge; <strong>-rrhagia</strong> abnormal bleeding; <strong>-rrhexis</strong> rupture; <strong>-centesis</strong> puncture to remove fluid; <strong>-ectomy</strong> excision; <strong>-tomy</strong> incision; <strong>-scopy</strong> visual examination; <strong>-gram</strong> record.</p>"
+   "html": "<table><tr><th>Structure</th><th>Combining forms</th><th>Note</th></tr><tr><td>Penis</td><td>pen/i, phall/i</td><td></td></tr><tr><td>Testicle</td><td>orch/o, orchid/o, test/i, test/o</td><td>sperm and testosterone</td></tr><tr><td>Ovary</td><td>oophor/o, ovari/o</td><td>ova and hormones</td></tr><tr><td>Fallopian tube</td><td>salping/o</td><td>catches the ovum; site of fertilisation</td></tr><tr><td>Uterus</td><td>hyster/o, metr/o, metri/o, uter/o</td><td>protects the developing child</td></tr><tr><td>Vagina</td><td>vagin/o, colp/o</td><td>intercourse, menstrual flow, birth canal</td></tr><tr><td>Cervix</td><td>cervic/o</td><td>extends into the vagina via the cervical canal and os</td></tr><tr><td>Placenta</td><td>placent/o</td><td>nutrient and waste exchange</td></tr><tr><td>Breast</td><td>mast/o</td><td>mastalgia, mastopexy</td></tr><tr><td>Menstruation</td><td>men/o</td><td>menarche, amenorrhea</td></tr><tr><td>Egg</td><td>ov/o</td><td>ovum</td></tr><tr><td>Woman</td><td>gynec/o</td><td>gynecology</td></tr></table><p>Uterine layers from outside in: <strong>perimetrium</strong>, <strong>myometrium</strong> (muscular middle), <strong>endometrium</strong> (inner). Suffixes: <strong>-gravida</strong> pregnant; <strong>-para</strong> to give birth (nulligravida never pregnant, nullipara never given birth); <strong>-pexy</strong> surgical fixation; <strong>-rrhea</strong> flow or discharge; <strong>-rrhagia</strong> abnormal bleeding; <strong>-rrhexis</strong> rupture; <strong>-centesis</strong> puncture to remove fluid; <strong>-ectomy</strong> excision; <strong>-tomy</strong> incision; <strong>-scopy</strong> visual examination; <strong>-gram</strong> record.</p><p>From the word-building exercise: vulv/o vulva, episi/o vulva, -cele hernia, -dynia pain, -plasty surgical repair, -rrhaphy suturing. Words: vaginocele, orchidoplasty, endometritis, oophoroplasty, vaginodynia, hysterorrhaphy, hysterocele, oophoropexy, hysterorrhexis, vulvovaginitis.</p>"
   },
   {
    "id": "s2",
@@ -8846,6 +9603,26 @@ SINA.lectures["term1-repro"] = {
    "id": "s7",
    "title": "Male treatment procedures",
    "html": "<table><tr><th>Procedure</th><th>Meaning</th></tr><tr><td>Circumcision</td><td>removal of the foreskin, usually within days of birth</td></tr><tr><td>Orchidectomy (orchiectomy)</td><td>removal of one or both testicles</td></tr><tr><td>Orchiopexy</td><td>repair of an undescended testicle: fixation in the scrotum, before age 1 year</td></tr><tr><td>Varicocelectomy</td><td>removal of part of an enlarged vein to relieve a varicocele (varic/o varicose vein, -cele swelling)</td></tr><tr><td>Castration</td><td>removal or destruction of both testicles (bilateral orchidectomy)</td></tr><tr><td>Vasectomy</td><td>small part of the vas deferens removed; sperm cannot enter semen, semen volume unchanged</td></tr></table>"
+  },
+  {
+   "id": "s8",
+   "title": "Menstrual cycle and the newborn",
+   "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Menstruation (menses)</td><td>periodic discharge of the endometrial lining and unfertilised egg; average cycle 28 days</td></tr><tr><td>Menopause</td><td>normal end of menstruation, confirmed after 1 year without a period (-pause stopping)</td></tr><tr><td>Perimenopause</td><td>transition from regular periods to none; can last up to 10 years: irregular cycles, hot flashes, mood swings, poor sleep</td></tr><tr><td>Apgar score</td><td>newborn status at 1 and 5 minutes: heart rate, breathing, muscle tone, response to stimulation, skin colour, each 0 to 2; 8 to 10 is best (total runs 0 to 10; the slide says 1 to 10)</td></tr></table>"
+  },
+  {
+   "id": "s9",
+   "title": "More female conditions and childbirth",
+   "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Pyosalpinx</td><td>pus collected in a fallopian tube</td></tr><tr><td>Ovarian cancer</td><td>starts in ovarian cells; can spread through the abdomen or blood</td></tr><tr><td>Uterine fibroid (myoma)</td><td>benign tumour of muscle and fibrous tissue in the uterine wall</td></tr><tr><td>Uterine prolapse (pelvic floor hernia)</td><td>uterus slides down and sags into the vagina</td></tr><tr><td>Cervical cancer</td><td>caused by HPV; vaccine prevents it, Pap test detects it early</td></tr><tr><td>Cervical dysplasia</td><td>precancerous cells in the cervical lining</td></tr><tr><td>Cervicitis / endocervicitis</td><td>inflammation of the cervix / of its inner mucous lining</td></tr><tr><td>Cesarean section (C-section)</td><td>delivery through an incision in the abdominal and uterine walls; VBAC = vaginal birth after cesarean</td></tr></table>"
+  },
+  {
+   "id": "s10",
+   "title": "Male pathology",
+   "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Balanitis</td><td>inflammation of the glans penis (balan/o)</td></tr><tr><td>Phimosis</td><td>narrow foreskin that cannot be retracted</td></tr><tr><td>Erectile dysfunction (impotence)</td><td>cannot get or keep an erection</td></tr><tr><td>Peyronie's disease</td><td>penis curved during erection</td></tr><tr><td>Priapism</td><td>painful erection lasting 4 hours or more</td></tr><tr><td>Premature ejaculation</td><td>climax too soon</td></tr><tr><td>Andropause (ADAM)</td><td>fall of testosterone with age (andr/o male)</td></tr><tr><td>Epididymitis</td><td>inflammation of the epididymis, often infection spread from urethra or bladder</td></tr><tr><td>Hydrocele</td><td>fluid-filled sac in the scrotum (hydr/o water)</td></tr><tr><td>Spermatocele</td><td>cyst of the epididymis containing sperm</td></tr><tr><td>Varicocele</td><td>knot of varicose veins on one side of the scrotum</td></tr><tr><td>Testicular torsion</td><td>twisting of the vas deferens and vessels: sharp scrotal pain</td></tr><tr><td>Testitis (orchitis)</td><td>inflammation of one or both testicles</td></tr><tr><td>Testicular cancer</td><td>commonest cancer in American men aged 15 to 34; very treatable if found early</td></tr></table><p><strong>Sperm count</strong>: normal 20 to 120 million or more per mL. <strong>Oligospermia</strong>: below 20 million per mL, a common cause of male infertility. <strong>Azoospermia</strong>: no sperm in the semen.</p>"
+  },
+  {
+   "id": "s11",
+   "title": "Sexually transmitted diseases",
+   "html": "<p><strong>STDs (STIs, venereal diseases)</strong> are bacterial or viral infections spread by sexual contact; a mother can pass them to the baby at birth, so newborns get antibiotic eye ointment against <strong>ophthalmia neonatorum</strong> (conjunctivitis from chlamydia or gonorrhea bacteria). <strong>Chlamydia</strong> (<em>Chlamydia trachomatis</em>) is the most reported STD in the United States: often silent in women but can cause infertility; a cause of urethritis in men.</p>"
   }
  ],
  "exam": [
@@ -8857,7 +9634,9 @@ SINA.lectures["term1-repro"] = {
   "-gravida pregnant; -para gave birth: nulligravida vs nullipara.",
   "Zygote, embryo to week 8, fetus from week 9.",
   "Menstrual terms: amenorrhea, dysmenorrhea, hypermenorrhea (menorrhagia), oligomenorrhea, menometrorrhagia.",
-  "Orchiopexy fixes an undescended testicle; vasectomy cuts the vas deferens; condom also stops STDs."
+  "Orchiopexy fixes an undescended testicle; vasectomy cuts the vas deferens; condom also stops STDs.",
+  "Pyosalpinx: pus in a tube. Myoma: uterine fibroid. Cervical cancer: HPV, Pap test.",
+  "Normal sperm count 20 to 120 million/mL; oligospermia below 20 million; azoospermia none. Varicocele, hydrocele, phimosis, balanitis, priapism."
  ],
  "visual": {
   "kind": "model",
@@ -9093,7 +9872,14 @@ SINA.lectures["term1-repro"] = {
     "start": 0,
     "end": 69,
     "caption": "Amniocentesis: sampling amniotic fluid with a needle under ultrasound."
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/28.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Concerning the colposcopy:",
@@ -9142,7 +9928,14 @@ SINA.lectures["term1-repro"] = {
     "start": 0,
     "end": 118,
     "caption": "Colposcopy: examining the cervix with a colposcope."
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/45.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 45
+    }
+   ]
   },
   {
    "q": "Concerning the hysterectomy:",
@@ -9341,7 +10134,14 @@ SINA.lectures["term1-repro"] = {
     null,
     "perineum-abdomen"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/04.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which combining form means testicle?",
@@ -9370,7 +10170,14 @@ SINA.lectures["term1-repro"] = {
     "colp-vagina",
     "oophor-ovary"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/07.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which is NOT a combining form for the uterus?",
@@ -9400,7 +10207,14 @@ SINA.lectures["term1-repro"] = {
     "metr-not-uterus",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/07.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A nullipara is a woman who:",
@@ -9430,7 +10244,14 @@ SINA.lectures["term1-repro"] = {
     "para-as-gravida",
     "para-as-gravida"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/08.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Menarche is the:",
@@ -9459,7 +10280,14 @@ SINA.lectures["term1-repro"] = {
     null,
     "menarche-as-menopause"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/16.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "A mastopexy is:",
@@ -9489,7 +10317,14 @@ SINA.lectures["term1-repro"] = {
     "pexy-as-algia",
     "pexy-as-gram"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/08.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Orchiopexy is performed to correct:",
@@ -9518,7 +10353,14 @@ SINA.lectures["term1-repro"] = {
     "pexy-as-infection",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/34.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "An episiotomy is an:",
@@ -9529,7 +10371,7 @@ SINA.lectures["term1-repro"] = {
     "Excision of the uterus after childbirth"
    ],
    "answer": 2,
-   "why": "-tomy means incision: an episiotomy is a cut of the perineum at birth to enlarge the vaginal opening.",
+   "why": "Episi/o means vulva and -tomy incision: an episiotomy is a cut of the perineum at birth to enlarge the vaginal opening.",
    "notes": [
     "Fixation is -pexy; no such procedure is named by episiotomy.",
     "Puncture of the amniotic sac is amniocentesis.",
@@ -9547,7 +10389,14 @@ SINA.lectures["term1-repro"] = {
     null,
     "episiotomy-as-hysterectomy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/37.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Galactorrhea is:",
@@ -9576,7 +10425,14 @@ SINA.lectures["term1-repro"] = {
     "galactorrhea-as-mastalgia",
     "galactorrhea-as-leukorrhea"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/25.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "The single cell formed at the moment of conception is the:",
@@ -9605,7 +10461,14 @@ SINA.lectures["term1-repro"] = {
     "zygote-as-gamete",
     "zygote-as-fetus"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/18.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "From implantation through the 8th week of pregnancy, the developing child is called the:",
@@ -9635,7 +10498,14 @@ SINA.lectures["term1-repro"] = {
     "embryo-as-zygote",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/18.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Concerning an ectopic pregnancy:",
@@ -9672,7 +10542,14 @@ SINA.lectures["term1-repro"] = {
     "ectopic-normal-site",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/27.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "A vasectomy involves removal of a small portion of the:",
@@ -9701,7 +10578,14 @@ SINA.lectures["term1-repro"] = {
     null,
     "vasectomy-varicocelectomy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/34.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Dyspareunia is:",
@@ -9731,7 +10615,14 @@ SINA.lectures["term1-repro"] = {
     "dyspareunia-as-amenorrhea",
     "dyspareunia-as-mastalgia"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/24.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Which term means an absence of menstrual periods for 90 days or more?",
@@ -9761,7 +10652,14 @@ SINA.lectures["term1-repro"] = {
     "amenorrhea-as-hypomenorrhea",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/26.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "Menorrhagia is another name for:",
@@ -9790,7 +10688,14 @@ SINA.lectures["term1-repro"] = {
     "hyper-hypo-swap",
     "menorrhagia-as-dysmenorrhea"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/26.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "A profuse whitish discharge from the uterus and vagina is called:",
@@ -9820,7 +10725,14 @@ SINA.lectures["term1-repro"] = {
     null,
     "leukorrhea-as-amenorrhea"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/24.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -10140,17 +11052,17 @@ SINA.lectures["term1-msk"] = {
  "title": "Musculoskeletal system terminology",
  "sourceFile": "8 - Medical Terminology Musculo skeletal system FM1E 2025.pdf (Medical Terminology, Pr Hicham Benyoussef)",
  "sourceUrl": "https://drive.google.com/file/d/1Csu1JLqQyy1O0caf9ijWmoe7eXoFaDYR/view?usp=drivesdk",
- "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "s0",
    "title": "Skeleton: structures and functions",
-   "html": "<p>The skeletal system comprises bones, bone marrow, cartilage, joints, ligaments, synovial membrane, synovial fluid and bursae. Functions: <strong>framework</strong>; <strong>support and protection</strong> of internal organs; <strong>movement</strong>, with muscles, ligaments and tendons; <strong>calcium storage</strong> (needed for normal nerve and muscle function); <strong>blood-cell formation</strong> in red bone marrow, which lies within spongy bone.</p><table><tr><th>Part of a long bone</th><th>Notes</th></tr><tr><td>Proximal and distal epiphysis</td><td>ends; spongy bone with red marrow</td></tr><tr><td>Diaphysis</td><td>shaft; compact bone around the medullary cavity</td></tr><tr><td>Medullary cavity</td><td>yellow marrow</td></tr><tr><td>Periosteum / endosteum</td><td>outer membrane / inner lining</td></tr><tr><td>Articular cartilage</td><td>covers the joint surface</td></tr></table><p><strong>Hydarthrosis</strong> is swelling of a joint from excessive synovial fluid (hydr- fluid + arthr/o + -osis). A <strong>bursa</strong> is a fluid-filled sac between a bone and a tendon or muscle.</p>"
+   "html": "<p>The skeletal system comprises bones, bone marrow, cartilage, joints, ligaments, synovial membrane, synovial fluid and bursae. Functions: <strong>framework</strong>; <strong>support and protection</strong> of internal organs; <strong>movement</strong>, with muscles, ligaments and tendons; <strong>calcium storage</strong> (needed for normal nerve and muscle function); <strong>blood-cell formation</strong> in red bone marrow, which lies within spongy bone.</p><table><tr><th>Part of a long bone</th><th>Notes</th></tr><tr><td>Proximal and distal epiphysis</td><td>ends; spongy bone with red marrow</td></tr><tr><td>Diaphysis</td><td>shaft; compact bone around the medullary cavity</td></tr><tr><td>Medullary cavity</td><td>yellow marrow</td></tr><tr><td>Periosteum / endosteum</td><td>outer membrane / inner lining</td></tr><tr><td>Articular cartilage</td><td>covers the joint surface</td></tr></table><p><strong>Hydarthrosis</strong> is swelling of a joint from excessive synovial fluid (hydr- fluid + arthr/o + -osis). A <strong>bursa</strong> is a fluid-filled sac between a bone and a tendon or muscle.</p><p>The musculoskeletal system includes bones, muscles, tendons, ligaments and soft tissues, which support body weight and allow movement. Synovial fluid is a clear, sticky fluid from the synovial membrane that lubricates joints and tendons.</p>"
   },
   {
    "id": "s1",
    "title": "Roots",
-   "html": "<table><tr><th>Root</th><th>Meaning</th><th>Example</th></tr><tr><td>arthr/o</td><td>joint</td><td>arthritis (joint inflammation); arthrogram (X-ray after contrast injection); arthroscopy (minimally invasive look inside the joint with a lighted optic tube)</td></tr><tr><td>burs/o</td><td>bursa</td><td>bursitis (overuse, swelling, irritation)</td></tr><tr><td>oste/o, oss/e, oss/i, ost/o</td><td>bone</td><td>osteoporosis (bone no longer replaced as quickly as removed)</td></tr><tr><td>my/o</td><td>muscle</td><td>myology</td></tr><tr><td>chondr/o, chondr/i</td><td>cartilage</td><td>chondropathy</td></tr><tr><td>lip/o</td><td>fat</td><td>lipoma (benign, slow-growing fatty lump)</td></tr><tr><td>myel/o</td><td>bone marrow or spinal cord</td><td>myeloma (marrow cancer); myelopathy (spinal cord injury)</td></tr><tr><td>hem/a</td><td>blood</td><td>haemarthrosis (blood in a joint)</td></tr><tr><td>neur/o</td><td>nerve</td><td>neurolysis (freeing a nerve)</td></tr><tr><td>ten/o</td><td>tendon</td><td>tendonitis; tenolysis (release of a tendon from adhesions)</td></tr><tr><td>ankyl/o</td><td>crooked, bent, stiff</td><td></td></tr><tr><td>cost/o</td><td>rib</td><td></td></tr><tr><td>crani/o</td><td>skull</td><td></td></tr><tr><td>kyph/o</td><td>bent, hump</td><td></td></tr><tr><td>lord/o</td><td>curve, swayback</td><td></td></tr><tr><td>scoli/o</td><td>curved, bent</td><td></td></tr><tr><td>spondyl/o</td><td>vertebrae, backbone</td><td></td></tr><tr><td>synovi/o, synov/o</td><td>synovial membrane or fluid</td><td></td></tr></table><p>Regional parts: <strong>cleido-</strong> clavicle (collarbone); gleno- glenoid cavity; om/o- scapula; humero- humerus; brachio- arm; carpo- carpal bone; palmar palm; digital and <strong>-dactyly</strong> finger (syndactyly, hexadactyly).</p>"
+   "html": "<table><tr><th>Root</th><th>Meaning</th><th>Example</th></tr><tr><td>arthr/o</td><td>joint</td><td>arthritis (joint inflammation); arthrogram (X-ray after contrast injection); arthroscopy (minimally invasive look inside the joint with a lighted optic tube)</td></tr><tr><td>burs/o</td><td>bursa</td><td>bursitis (overuse, swelling, irritation)</td></tr><tr><td>oste/o, oss/e, oss/i, ost/o</td><td>bone</td><td>osteoporosis (bone no longer replaced as quickly as removed)</td></tr><tr><td>my/o</td><td>muscle</td><td>myology</td></tr><tr><td>chondr/o, chondr/i</td><td>cartilage</td><td>chondropathy</td></tr><tr><td>lip/o</td><td>fat</td><td>lipoma (benign, slow-growing fatty lump)</td></tr><tr><td>myel/o</td><td>bone marrow or spinal cord</td><td>myeloma (marrow cancer); myelopathy (spinal cord injury)</td></tr><tr><td>hem/a</td><td>blood</td><td>haemarthrosis (blood in a joint)</td></tr><tr><td>neur/o</td><td>nerve</td><td>neurolysis (freeing a nerve)</td></tr><tr><td>ten/o</td><td>tendon</td><td>tendonitis; tenolysis (release of a tendon from adhesions)</td></tr><tr><td>ankyl/o</td><td>crooked, bent, stiff</td><td></td></tr><tr><td>cost/o</td><td>rib</td><td></td></tr><tr><td>crani/o</td><td>skull</td><td></td></tr><tr><td>kyph/o</td><td>bent, hump</td><td></td></tr><tr><td>lord/o</td><td>curve, swayback, bent backward</td><td></td></tr><tr><td>scoli/o</td><td>curved, bent</td><td></td></tr><tr><td>spondyl/o</td><td>vertebrae, backbone</td><td></td></tr><tr><td>synovi/o, synov/o</td><td>synovial membrane or fluid</td><td></td></tr></table><p>Regional parts: <strong>cleido-</strong> clavicle (collarbone); gleno- glenoid cavity; om/o- scapula; humero- humerus; brachio- arm; carpo- carpal bone; palmar palm; digital and <strong>-dactyly</strong> finger (syndactyly, hexadactyly).</p>"
   },
   {
    "id": "s2",
@@ -10166,6 +11078,21 @@ SINA.lectures["term1-msk"] = {
    "id": "s4",
    "title": "Bone and spine pathology",
    "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Craniostenosis</td><td>skull malformation from premature closure of cranial sutures (-stenosis, narrowing)</td></tr><tr><td>Fibrous dysplasia</td><td>bone replaced by scarlike fibrous tissue; uneven growth, brittleness, deformity</td></tr><tr><td>Ostealgia (osteodynia)</td><td>bone pain (-algia)</td></tr><tr><td>Osteitis (ostitis)</td><td>bone inflammation (-itis)</td></tr><tr><td>Osteomalacia</td><td>abnormal softening of adult bone (adult rickets; vitamin D, calcium or phosphate deficiency)</td></tr><tr><td>Osteomyelitis</td><td>inflammation of bone marrow and adjacent bone; bacteria usually reach it through the blood</td></tr><tr><td>Osteonecrosis</td><td>death of bone tissue from insufficient blood supply (-necrosis)</td></tr><tr><td>Paget disease (osteitis deformans)</td><td>excessive bone breakdown, then abnormal formation of enlarged, weak bone full of new vessels</td></tr><tr><td>Osteoporosis</td><td>marked loss of bone density with more porosity, linked to aging (por = small opening, -osis condition)</td></tr><tr><td>Osteopenia</td><td>thinner-than-average bone density; at risk of osteoporosis but not yet affected</td></tr><tr><td>Herniated disk (slipped, ruptured)</td><td>intervertebral disk breaks apart and presses on spinal nerve roots</td></tr><tr><td>Lumbago</td><td>low back pain (lumb = lumbar, -ago diseased condition)</td></tr><tr><td>Spondylolisthesis</td><td>forward slipping of a lower lumbar vertebra on the one below or on the sacrum (-listhesis, slipping)</td></tr></table>"
+  },
+  {
+   "id": "s5",
+   "title": "Specialists",
+   "html": "<table><tr><th>Specialist</th><th>Role</th></tr><tr><td>Orthopedic surgeon (orthopedist)</td><td>diseases and injuries of bones, joints and muscles</td></tr><tr><td>Rheumatologist</td><td>arthritis, osteoporosis, fibromyalgia, tendinitis</td></tr><tr><td>Chiropractor (DC)</td><td>manipulation for disorders from spinal misalignment</td></tr><tr><td>Osteopath (DO)</td><td>usual medical treatment plus spinal manipulation; osteopathy also means any bone disease</td></tr><tr><td>Podiatrist (DPM)</td><td>foot disorders (pod = foot)</td></tr></table>"
+  },
+  {
+   "id": "s6",
+   "title": "Fractures, curvatures and arthritis",
+   "html": "<table><tr><th>Fracture</th><th>Meaning</th></tr><tr><td>Closed (simple, complete)</td><td>broken bone, skin intact</td></tr><tr><td>Open (compound)</td><td>broken bone with an open wound</td></tr><tr><td>Comminuted</td><td>splintered or crushed into small pieces</td></tr><tr><td>Greenstick (incomplete)</td><td>bent and partly broken; mainly children</td></tr><tr><td>Oblique</td><td>at an angle across the bone</td></tr><tr><td>Pathologic</td><td>weakened bone breaks under normal strain</td></tr><tr><td>Colles</td><td>fracture of the distal radius</td></tr></table><table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Kyphosis (humpback)</td><td>increased outward curve of the thoracic spine</td></tr><tr><td>Lordosis (swayback)</td><td>increased forward curve of the lumbar spine</td></tr><tr><td>Scoliosis</td><td>sideways curve of the spine</td></tr><tr><td>Rheumatoid arthritis</td><td>chronic autoimmune attack on joints (synovial membranes) and some organs</td></tr><tr><td>Ankylosing spondylitis</td><td>stiffening inflammation of the joints between vertebrae; the slide calls it a form of rheumatoid arthritis, but it is classed as a separate disease</td></tr><tr><td>Juvenile rheumatoid arthritis</td><td>autoimmune, age 16 or less</td></tr></table>"
+  },
+  {
+   "id": "s7",
+   "title": "Injuries, imaging and word building",
+   "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>ACL</td><td>knee ligament controlling rotation and forward movement of the tibia</td></tr><tr><td>Carpal tunnel syndrome</td><td>median nerve compressed in the wrist</td></tr><tr><td>Dislocation / contusion</td><td>bone ends forced apart, out of the joint / bruise</td></tr><tr><td>R.I.C.E.</td><td>rest, ice, compression, elevation</td></tr><tr><td>MRI / ultrasound / X-ray</td><td>magnets and radio waves / high-frequency sound / electromagnetic beams</td></tr></table><table><tr><th>Word parts</th><th>Built words</th></tr><tr><td>arthr/o</td><td>arthralgia, arthritis, arthrocentesis (puncture), arthropathy, arthroplasty (reconstruction), arthrotomy, arthrectomy, arthrology, polyarthritis</td></tr><tr><td>chondr/o</td><td>chondromalacia, chondroma (benign tumour), chondrocyte (cell), chondritis, chondropathy</td></tr><tr><td>oste/o</td><td>osteitis, osteoma, osteosarcoma (malignant), osteomalacia, osteosclerosis, osteoarthropathy</td></tr><tr><td>cost/o, crani/o, epi-</td><td>costectomy, costotomy, craniomalacia, epicondylitis</td></tr></table><p>Also from the matching list: -cyte cell, -sarcoma malignant tumour of connective tissue, -centesis puncture, -plasty reconstruction, ped/o child, orth/o straight.</p>"
   }
  ],
  "exam": [
@@ -10177,7 +11104,9 @@ SINA.lectures["term1-msk"] = {
   "-penia deficiency; -desis fusion; -lysis freeing; -malacia softening; -necrosis tissue death.",
   "Auto- self, allo- same species, xeno- other species.",
   "Osteoporosis: bone loss outpaces formation; osteopenia: thinner bone, at risk; osteomalacia: soft adult bone.",
-  "Tetraplegia: four limbs; paraplegia: legs."
+  "Tetraplegia: four limbs; paraplegia: legs.",
+  "Fractures: closed, open, comminuted, greenstick, oblique, pathologic; Colles = distal radius.",
+  "Kyphosis thoracic, lordosis lumbar, scoliosis sideways."
  ],
  "visual": {
   "kind": "model",
@@ -10353,7 +11282,14 @@ SINA.lectures["term1-msk"] = {
     "skeleton-calcium",
     "skeleton-protection"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/05.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Red bone marrow is found within:",
@@ -10382,7 +11318,14 @@ SINA.lectures["term1-msk"] = {
     "marrow-periosteum",
     "marrow-compact"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/05.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The shaft of a long bone is the:",
@@ -10411,7 +11354,14 @@ SINA.lectures["term1-msk"] = {
     "diaphysis-endosteum",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/05.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Hydarthrosis is:",
@@ -10441,7 +11391,14 @@ SINA.lectures["term1-msk"] = {
     null,
     "hydr-as-ankyl"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/16.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Haemarthrosis means:",
@@ -10501,7 +11458,14 @@ SINA.lectures["term1-msk"] = {
     "scopy-as-desis",
     "scopy-as-gram"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/06.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Bursitis is inflammation of a:",
@@ -10531,7 +11495,14 @@ SINA.lectures["term1-msk"] = {
     "burs-as-tendon",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/06.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Osteoporosis develops when bone:",
@@ -10560,7 +11531,14 @@ SINA.lectures["term1-msk"] = {
     null,
     "osteoporosis-as-malacia"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/07.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "spondyl/o refers to the:",
@@ -10589,7 +11567,14 @@ SINA.lectures["term1-msk"] = {
     "spondyl-as-crani",
     "spondyl-as-arthr"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/09.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "kyph/o means:",
@@ -10618,7 +11603,14 @@ SINA.lectures["term1-msk"] = {
     "kyph-as-spondyl",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/09.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Tenolysis is the:",
@@ -10648,7 +11640,14 @@ SINA.lectures["term1-msk"] = {
     "lysis-as-rrhaphy",
     "lysis-as-ectomy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/08.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "An autograft comes from the:",
@@ -10678,7 +11677,14 @@ SINA.lectures["term1-msk"] = {
     null,
     "auto-as-synthetic"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/16.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Tetraplegia is paralysis of:",
@@ -10708,7 +11714,14 @@ SINA.lectures["term1-msk"] = {
     "tetra-as-para",
     "tetra-as-hemi"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/16.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "The suffix -desis means:",
@@ -10737,7 +11750,14 @@ SINA.lectures["term1-msk"] = {
     "desis-as-lysis",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/09.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Brachydactyly means:",
@@ -10767,7 +11787,14 @@ SINA.lectures["term1-msk"] = {
     "brachy-as-syndactyly",
     "brachy-as-dolicho"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/15.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Osteomalacia is the:",
@@ -10797,7 +11824,14 @@ SINA.lectures["term1-msk"] = {
     "malacia-as-porosis",
     "malacia-as-itis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/25.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Concerning osteomyelitis:",
@@ -10835,7 +11869,14 @@ SINA.lectures["term1-msk"] = {
     "itis-as-oma",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/25.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "The suffix -necrosis means:",
@@ -10865,7 +11906,14 @@ SINA.lectures["term1-msk"] = {
     null,
     "necrosis-as-listhesis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/28.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Spondylolisthesis is the:",
@@ -10895,7 +11943,14 @@ SINA.lectures["term1-msk"] = {
     "spondylolisthesis-as-herniation",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/30.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Craniostenosis is a skull malformation caused by:",
@@ -10925,7 +11980,14 @@ SINA.lectures["term1-msk"] = {
     "stenosis-as-delay",
     "stenosis-as-necrosis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/25.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Cleido- refers to the:",
@@ -10955,7 +12017,14 @@ SINA.lectures["term1-msk"] = {
     "cleido-as-omo",
     "cleido-as-humero"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/20.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Concerning osteopenia:",
@@ -10993,7 +12062,14 @@ SINA.lectures["term1-msk"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/29.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Osteitis deformans is another name for:",
@@ -11022,7 +12098,14 @@ SINA.lectures["term1-msk"] = {
     "paget-as-malacia",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/28.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Lumbago is another term for:",
@@ -11051,7 +12134,14 @@ SINA.lectures["term1-msk"] = {
     "lumbago-as-arthralgia",
     "lumbar-as-neck"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/30.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -11371,7 +12461,7 @@ SINA.lectures["term1-skin"] = {
  "title": "Integumentary system terminology",
  "sourceFile": "9 - Medical Terminology Integumentary system FM1E 2025.pdf (Medical Terminology, Pr Hicham Benyoussef)",
  "sourceUrl": "https://drive.google.com/file/d/1a7O2yCuVQV-TVRQgXa9KDKenBJvg9o9x/view?usp=drivesdk",
- "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "s0",
@@ -11381,7 +12471,7 @@ SINA.lectures["term1-skin"] = {
   {
    "id": "s1",
    "title": "Structures and combining forms",
-   "html": "<table><tr><th>Structure</th><th>Combining forms</th><th>Function</th></tr><tr><td>Skin</td><td>cutane/o, dermat/o, derm/o</td><td>first line of defence; waterproofs; touch receptor</td></tr><tr><td>Sebaceous glands</td><td>seb/o</td><td>secrete sebum (oil) that lubricates the skin and discourages bacteria</td></tr><tr><td>Sweat glands</td><td>hidr/o</td><td>secrete sweat to regulate temperature and water; excrete some metabolic waste</td></tr><tr><td>Hair</td><td>pil/i, pil/o</td><td>helps control loss of body heat</td></tr><tr><td>Nails</td><td>onych/o, ungu/o</td><td>protect the dorsal surface of the last bone of each finger and toe</td></tr></table><p>Layers: epidermis (outer), dermis (glands, follicles, nerves), subcutaneous layer (fat). Other roots: <strong>hirsut/o</strong> hairy; <strong>kerat/o</strong> horny, hard; <strong>lip/o</strong> fat; <strong>melan/o</strong> black; <strong>myc/o</strong> fungus; <strong>py/o</strong> pus; <strong>rhytid/o</strong> wrinkle; <strong>urtic/o</strong> rash, hives; <strong>xer/o</strong> dry; <strong>erythr/o</strong> red; <strong>trich/o</strong> hair. Example: <strong>onychomycosis</strong> = fungal nail infection (onych/o + myc + -osis).</p>"
+   "html": "<table><tr><th>Structure</th><th>Combining forms</th><th>Function</th></tr><tr><td>Skin</td><td>cutane/o, dermat/o, derm/o</td><td>first line of defence; waterproofs; touch receptor</td></tr><tr><td>Sebaceous glands</td><td>seb/o</td><td>secrete sebum (oil) that lubricates the skin and discourages bacteria</td></tr><tr><td>Sweat glands</td><td>hidr/o</td><td>secrete sweat to regulate temperature and water; excrete some metabolic waste</td></tr><tr><td>Hair</td><td>pil/i, pil/o</td><td>helps control loss of body heat</td></tr><tr><td>Nails</td><td>onych/o, ungu/o</td><td>protect the dorsal surface of the last bone of each finger and toe</td></tr></table><p>Layers: epidermis (outer), dermis (glands, follicles, nerves), subcutaneous layer (fat). Other roots: <strong>hirsut/o</strong> hairy, rough; <strong>kerat/o</strong> horny, hard; <strong>lip/o</strong> fat; <strong>melan/o</strong> black; <strong>myc/o</strong> fungus; <strong>py/o</strong> pus; <strong>rhytid/o</strong> wrinkle; <strong>urtic/o</strong> rash, hives; <strong>xer/o</strong> dry; <strong>erythr/o</strong> red; <strong>trich/o</strong> hair. Example: <strong>onychomycosis</strong> = fungal nail infection (onych/o + myc + -osis).</p><p>Nail parts: nail body, free edge, nail bed, cuticle, lunula (pale half-moon). The arrector pili muscle is attached to the hair follicle.</p>"
   },
   {
    "id": "s2",
@@ -11392,17 +12482,29 @@ SINA.lectures["term1-skin"] = {
    "id": "s3",
    "title": "Hair disorders and infections",
    "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Folliculitis</td><td>inflammation of hair follicles (follicul + -itis); arms, legs, beard; hot tub folliculitis from poorly chlorinated water</td></tr><tr><td>Trichomycosis axillaris</td><td>superficial bacterial infection of hair shafts in sweaty areas such as the armpits (trich/o hair, myc fungus, -osis condition; axill = armpit)</td></tr><tr><td>Hirsutism</td><td>excessive body and facial hair in women, male pattern; hereditary or hormonal (hirsut = hairy, -ism condition)</td></tr><tr><td>Candidiasis</td><td>fungal infection by Candida albicans; curdy discharge</td></tr></table>"
+  },
+  {
+   "id": "s4",
+   "title": "Sweat, hair loss and nails",
+   "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Heat rash (prickly heat)</td><td>itchy rash from sweat glands blocked by bacteria and dead cells</td></tr><tr><td>Hyperhidrosis / sleep hyperhidrosis</td><td>excessive sweating / night sweats</td></tr><tr><td>Diaphoresis / anhidrosis</td><td>profuse sweating / no sweating</td></tr><tr><td>Alopecia (baldness)</td><td>partial or complete hair loss</td></tr><tr><td>Alopecia areata</td><td>autoimmune, well-defined bald patches; often starts in childhood</td></tr><tr><td>Alopecia totalis</td><td>loss of all scalp hair</td></tr><tr><td>Clubbing</td><td>abnormally curved nails, large fingertips; usually low oxygen from heart or lung disease</td></tr><tr><td>Koilonychia (spoon nail)</td><td>concave nail; often iron-deficiency anaemia</td></tr><tr><td>Onychia (onychitis)</td><td>inflamed nail matrix</td></tr><tr><td>Onychocryptosis</td><td>ingrown toenail (crypt = hidden)</td></tr><tr><td>Onychomycosis</td><td>fungal nail infection</td></tr><tr><td>Onychophagia</td><td>nail biting</td></tr><tr><td>Paronychia</td><td>infection of the skin fold around a nail</td></tr></table>"
+  },
+  {
+   "id": "s5",
+   "title": "Pigment, bleeding and bacterial infections",
+   "html": "<table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Albinism</td><td>genetic lack of pigment in skin, hair and irises</td></tr><tr><td>Chloasma (melasma)</td><td>brown spots on the face, mask of pregnancy</td></tr><tr><td>Vitiligo</td><td>white patches from destruction of melanocytes</td></tr><tr><td>Contusion</td><td>injury without broken skin, with discolouration and pain</td></tr><tr><td>Ecchymosis (bruise)</td><td>large irregular purple area of bleeding under the skin</td></tr><tr><td>Purpura</td><td>several purple spots, smaller than ecchymosis, larger than petechiae</td></tr><tr><td>Hematoma</td><td>swelling of clotted blood trapped in tissues</td></tr><tr><td>Cicatrix</td><td>normal scar</td></tr><tr><td>Carbuncle</td><td>cluster of connected furuncles (boils)</td></tr><tr><td>Cellulitis</td><td>rapidly spreading bacterial infection of connective tissue: swelling, warmth, red streaks, malaise</td></tr><tr><td>Impetigo</td><td>very contagious, mostly children; pustules that crust and rupture</td></tr><tr><td>Necrotizing fasciitis</td><td>Group A strep, flesh-eating; can be fatal</td></tr></table><p>Built words: onychomalacia, hypohidrosis (little sweat), anhidrosis, onychoma (nail bed tumour), melanopathy, dermatopathy (any skin disease), mycosis (fungal disease), melanodermatitis.</p>"
   }
  ],
  "exam": [
   "Integument = to cover; skin is the largest organ (about 2 square yards).",
   "Skin functions: protection, waterproofing, immune barrier, touch, vitamin D.",
   "Skin: cutane/o, dermat/o, derm/o; sebum: seb/o; sweat: hidr/o; hair: pil/o; nail: onych/o, ungu/o.",
-  "hirsut/o hairy; kerat/o horny; melan/o black; myc/o fungus; rhytid/o wrinkle; urtic/o hives; xer/o dry.",
+  "hirsut/o hairy, rough; kerat/o horny; melan/o black; myc/o fungus; rhytid/o wrinkle; urtic/o hives; xer/o dry.",
   "Acne vulgaris: sebum overproduction, pustules.",
   "Comedo: closed = whitehead; open = blackhead.",
   "Macule flat under 1 cm; papule small raised; vesicle small blister; bulla large blister.",
-  "Folliculitis, trichomycosis axillaris, hirsutism: hair disorders."
+  "Folliculitis, trichomycosis axillaris, hirsutism: hair disorders.",
+  "Nails: koilonychia spoon, onychocryptosis ingrown, onychophagia biting, paronychia fold infection.",
+  "Alopecia hair loss; vitiligo lost melanocytes; ecchymosis larger than purpura, larger than petechiae; cellulitis spreading infection."
  ],
  "visual": {
   "kind": "model",
@@ -11620,7 +12722,14 @@ SINA.lectures["term1-skin"] = {
     "integument-heal",
     "integument-touch"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/04.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which vitamin does the skin help the body to synthesise?",
@@ -11649,7 +12758,14 @@ SINA.lectures["term1-skin"] = {
     "skin-vit-a",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/04.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which combining form means sweat?",
@@ -11678,7 +12794,14 @@ SINA.lectures["term1-skin"] = {
     "seb-as-sweat",
     "xer-dry"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/05.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which combining form means nail?",
@@ -11707,7 +12830,14 @@ SINA.lectures["term1-skin"] = {
     null,
     "rhytid-as-nail"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/05.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "rhytid/o means:",
@@ -11736,7 +12866,14 @@ SINA.lectures["term1-skin"] = {
     "rhytid-as-urtic",
     "rhytid-as-myc"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/06.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "urtic/o means:",
@@ -11765,7 +12902,14 @@ SINA.lectures["term1-skin"] = {
     "urtic-as-lip",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/06.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Xeroderma is a condition of:",
@@ -11795,7 +12939,14 @@ SINA.lectures["term1-skin"] = {
     null,
     "xer-as-rhytid"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/06.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Onychomycosis is a:",
@@ -11824,7 +12975,14 @@ SINA.lectures["term1-skin"] = {
     "myc-as-bacteria",
     "osis-as-itis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/17.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "An open comedo is a:",
@@ -11853,7 +13011,14 @@ SINA.lectures["term1-skin"] = {
     "comedo-as-papule",
     "comedo-as-cyst"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/12.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Seborrhea means:",
@@ -11882,7 +13047,14 @@ SINA.lectures["term1-skin"] = {
     "seb-as-hidr",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/12.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "A macule is a:",
@@ -11912,7 +13084,14 @@ SINA.lectures["term1-skin"] = {
     null,
     "macule-as-papule"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/13.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Hair helps the body to:",
@@ -11941,7 +13120,14 @@ SINA.lectures["term1-skin"] = {
     "hair-lubricate",
     "hair-excrete"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/05.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which of these is the largest organ of the body?",
@@ -11970,7 +13156,14 @@ SINA.lectures["term1-skin"] = {
     "brain-largest",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/04.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "A bulla is a:",
@@ -12000,7 +13193,14 @@ SINA.lectures["term1-skin"] = {
     "bulla-as-wheal",
     "bulla-as-pustule"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/13.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "A pustule is a small circumscribed lesion containing:",
@@ -12029,7 +13229,14 @@ SINA.lectures["term1-skin"] = {
     null,
     "pustule-as-comedo"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/13.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Folliculitis is an inflammation of the:",
@@ -12058,7 +13265,14 @@ SINA.lectures["term1-skin"] = {
     "follic-as-hidr",
     "follic-as-onych"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/15.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Hirsutism is the presence of:",
@@ -12087,7 +13301,14 @@ SINA.lectures["term1-skin"] = {
     "hirsut-as-alopecia",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/15.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Concerning trichomycosis axillaris:",
@@ -12124,7 +13345,14 @@ SINA.lectures["term1-skin"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/15.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "A sebaceous cyst is a:",
@@ -12153,7 +13381,14 @@ SINA.lectures["term1-skin"] = {
     null,
     "cyst-as-acne"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/12.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "In acne vulgaris, vulgaris means:",
@@ -12182,7 +13417,14 @@ SINA.lectures["term1-skin"] = {
     "vulgaris-as-pustular",
     "vulgaris-as-chronic"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/12.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "The suffix -plasty means:",
@@ -12211,7 +13453,14 @@ SINA.lectures["term1-skin"] = {
     "plasty-as-ectomy",
     "plasty-as-pexy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/09.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which are functions of intact skin?",
@@ -12248,7 +13497,14 @@ SINA.lectures["term1-skin"] = {
     "skin-calcium",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/04.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -12448,7 +13704,7 @@ SINA.lectures["term1-skin"] = {
    "id": "x2",
    "type": "text",
    "front": "Descriptive skin roots?",
-   "back": "hirsut/o hairy, kerat/o horny, lip/o fat, melan/o black, myc/o fungus, py/o pus, rhytid/o wrinkle, urtic/o hives, xer/o dry."
+   "back": "hirsut/o hairy or rough, kerat/o horny, lip/o fat, melan/o black, myc/o fungus, py/o pus, rhytid/o wrinkle, urtic/o hives, xer/o dry."
   },
   {
    "id": "x3",
