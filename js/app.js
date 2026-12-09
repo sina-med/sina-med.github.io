@@ -2256,7 +2256,7 @@
       return ans.map(function (n) { return LET[n] + ". " + q.options[n]; }).join(" and ");
     }
     function feedback(q, ok, skipped, pts) {
-      return whyHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<p class="rep-line"><button type="button" class="linkbtn" id="rep">Report a mistake in this question</button></p>';
+      return whyHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<p class="rep-line"><button type="button" class="linkbtn" id="rep">Report a mistake in this question</button></p>';
     }
     function render() {
       if (i >= qs.length) {
@@ -3707,9 +3707,11 @@
   function prepLinksHTML(q, lid) {
     var out = [], k = secSection(q, lid), L = S.lectures[q._lid || lid];
     if (k > -1) out.push('<li><a href="#/lecture/' + esc(L.id) + "/summary/" + k + '">Read this in the summary: ' + esc(L.summary[k].title) + "</a></li>");
-    if (q.clip && q.clip.url) out.push('<li><a href="' + esc(clipWatchURL(q.clip)) + '" target="_blank" rel="noopener">Watch the explanation (' + clipRange(q.clip) + ")</a></li>");
+    if (q.clip && q.clip.url && !ytId(q.clip.url)) out.push('<li><a href="' + esc(clipWatchURL(q.clip)) + '" target="_blank" rel="noopener">Watch the explanation (' + clipRange(q.clip) + ")</a></li>");
     return out.length ? '<div class="q-refs q-prep"><ul>' + out.join("") + "</ul></div>" : "";
   }
+  /* a short clip for a question that comes up often: shown under the explanation, loads only when tapped */
+  function qClipHTML(q) { return q && q.clip && q.clip.url && ytId(q.clip.url) ? sumClipsHTML({ clips: [q.clip] }) : ""; }
   /* summary sections with clips: a trimmed YouTube embed that loads only when tapped (privacy-enhanced youtube-nocookie.com, allowed by the CSP) */
   function sumClipsHTML(sec) {
     return (sec.clips || []).map(function (c) {
