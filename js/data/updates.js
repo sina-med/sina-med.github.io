@@ -2,6 +2,9 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "9 December 2026", items: [
+    "Fixed: 1 reported question, Medical Terminology, Medical terminology exam."
+  ]},
   { date: "8 December 2026", items: [
     "Fixed: 1 reported question, Vital Functions & First Aid, Protection and alert."
   ]},
