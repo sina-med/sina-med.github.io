@@ -10245,3 +10245,2135 @@ SINA.lectures["pubhealth1-biostat"] = {
   "styleNote": "Public health exam: short stems, five options, choose all; asked here: measures of central tendency, a worked mean, median and range on ten values, the design that gives prevalence, independent events, a proportion with its 95% confidence interval. Mock: choose-all items on test choice and conditions (Student's t-test, Pearson correlation), p below 0.05, what a histogram shows, and reading a BMI histogram with quartiles. The study guide adds variable types, Shapiro-Wilk, IQR and outliers, skewness and the best diagram per variable."
  }
 };
+SINA.lectures["pubhealth1-health-system"] = {
+ "id": "pubhealth1-health-system",
+ "subject": "pubhealth1",
+ "group": "Public health",
+ "title": "The Moroccan health system and the WHO building blocks",
+ "sourceFile": "EFM-Lectures-Pr Z. Belrhiti 2024-2025-Final.pdf (Public Health, Pr. Zakaria Belrhiti)",
+ "sourceUrl": "https://drive.google.com/file/d/18VKbZsWEKcqy2WJeIBB3AL6l-4inFANf/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides and the lecturer's textbook.</strong> The slides are mostly titles and figures, so the text comes largely from the textbook, and figures are not covered. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "What is a health system?",
+   "html": "<p>A <strong>system</strong> is a collection of interacting parts organised to serve a specific purpose. Systems are often self-organised, constantly evolving, governed by nonlinear feedbacks and dependent on context and time.</p><table><tr><th>Source</th><th>Definition</th></tr><tr><td><strong>Roemer, 1993</strong></td><td>The combination of <strong>resources, organisation, funding and management</strong> that results in the delivery of health services to the population.</td></tr><tr><td><strong>Morocco, 2015</strong></td><td>All human, material and financial resources, institutions and activities intended to ensure the <strong>promotion, protection, restoration and rehabilitation</strong> of the population's health.</td></tr><tr><td><strong>WHO, 2000</strong></td><td>All activities whose <strong>primary purpose is to promote, restore or maintain health</strong>: official services, traditional healers, all medication whether prescribed or not, and home care.</td></tr><tr><td><strong>Health care system, WHO 2003</strong></td><td>The institutions, people and resources involved in the <strong>delivery of health care</strong>.</td></tr></table><p>A health system is <strong>not the same as a health care system</strong>. It also covers health promotion and disease prevention, including action such as road safety and the environment. The course treats it as a <strong>dynamic, complex social system</strong> built on actors, institutions and their interactions.</p><ul><li>It rests on its components <strong>and their interrelationships</strong>.</li><li>It includes the <strong>population</strong> it targets (needs and demand), not only supply.</li><li>It is judged by its objectives: better health, equity, meeting legitimate expectations, respect for dignity, fair funding.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Objectives and guiding principles in Morocco",
+   "html": "<p><strong>Objectives of the National Health System</strong></p><ul><li>Easier access to care and better quality.</li><li>Equitable, balanced distribution of services across the country.</li><li>Territorial provision of public care and better governance through <strong>territorial healthcare groups</strong>.</li><li><strong>Sovereignty in medicines</strong>; availability, safety and quality of health products.</li><li>Stronger detection and prevention of health risks.</li><li>Reorganised care pathways and a <strong>digitised</strong> system.</li><li>Staffing up to WHO standards; better status for health professionals.</li><li><strong>Public-private partnership</strong> and complementarity.</li><li>Scientific research and innovation.</li></ul><p><strong>Guiding principles</strong>: equal access; continuity of services; fair territorial distribution of resources; good governance; a <strong>gender-sensitive</strong> approach; results-based management linking responsibility with accountability; <strong>pooling of resources</strong>; mobilisation of citizens, public and private bodies and civil society.</p>"
+  },
+  {
+   "id": "s2",
+   "title": "The WHO six building blocks",
+   "html": "<p>WHO framework (2010):</p><table><tr><th>Building block</th><th>What it ensures</th></tr><tr><td><strong>Service delivery</strong></td><td>Available, effective, safe, people-centred services</td></tr><tr><td><strong>Health workforce</strong></td><td>Trained, motivated, well-performing staff that responds to needs</td></tr><tr><td><strong>Health information systems</strong></td><td>Reliable, timely data for decisions at all levels</td></tr><tr><td><strong>Essential medicines</strong> and health products</td><td>Equitable access to safe, effective, quality, affordable products</td></tr><tr><td><strong>Financing</strong></td><td>Adequate funds and protection from financial risk</td></tr><tr><td><strong>Leadership and governance</strong></td><td>Oversight, regulation and accountability</td></tr></table>"
+  },
+  {
+   "id": "s3",
+   "title": "Governance and leadership",
+   "html": "<p>Governance (stewardship) means strategic frameworks combined with supervision, performance monitoring, alliance building, regulation, system design and accountability to citizens. It does not determine the system but can strongly influence its performance.</p><p>Three aspects:</p><ul><li>Setting, applying and monitoring the <strong>rules of the game</strong>.</li><li>Ensuring adequate treatment of all actors (purchasers, providers, patients).</li><li>Defining the <strong>strategic directions</strong> of the whole system.</li></ul><p><strong>Roberts' control knobs</strong>, the levers the State uses: <strong>financing</strong> (who pays, who benefits), <strong>payment</strong> of providers (salary, capitation, performance), <strong>regulation</strong>, <strong>organisation</strong>, <strong>behaviour</strong> change.</p><p>The <strong>Ministry of Health and Social Protection</strong> is the main steward: headed by the Minister with the Secretary General, with central directorates and regional health directorates.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Health workforce",
+   "html": "<p>A good workforce is sufficient, equitably distributed, competent, responsive and productive. Morocco has an <strong>acute shortage</strong>:</p><ul><li>Below the WHO 2006 threshold of <strong>2.6 health staff per 1,000</strong> inhabitants (80% coverage of supervised childbirth).</li><li>Far from the 2016 threshold of <strong>4.5 per 1,000</strong> for the Sustainable Development Goals.</li><li>Poor distribution; <strong>more than 50% of specialists</strong> work exclusively in the private sector.</li><li><strong>Dual practice</strong> by public doctors is widespread although prohibited, except for professors of medicine on two afternoons a week.</li><li>Low motivation: public-private income gap, overlapping jobs, rigid pay, weak management and accountability.</li><li>Weakly regulated training (more than 130 private schools for nurses and paramedics).</li><li>Migration: at least 7,000 Moroccan doctors in OECD countries.</li></ul>"
+  },
+  {
+   "id": "s5",
+   "title": "Service delivery and organisation of care",
+   "html": "<p>Good services deliver effective, safe, quality personal and non-personal interventions when and where needed, with minimal waste.</p><p><strong>Sectors</strong>: public; health services of the Royal Armed Forces; local authorities; mutual, insurance and public institutions; private non-profit; private for-profit; traditional.</p><p><strong>Four connected networks</strong>: hospitals, primary health care, medico-social institutions, integrated medical emergencies.</p><p><strong>Pyramid of care</strong>: primary health care centres and clinics are the <strong>first level of recourse</strong>, then local and provincial hospitals, then regional hospitals, then university hospitals.</p><ul><li>Primary care gives preventive, promotional and outpatient care. Free services include vaccination, diarrhoeal and respiratory diseases, pregnancy monitoring, STDs and tuberculosis.</li><li><strong>20%</strong> of the population lives more than <strong>10 km</strong> from a primary care centre.</li><li>The private sector has grown since the 1980s and 1990s, mainly in large cities. <strong>Law 131-13</strong> opened private clinics to investors who are not doctors.</li></ul>"
+  },
+  {
+   "id": "s6",
+   "title": "Information system and medicines",
+   "html": "<p><strong>Health information system</strong>: production, analysis, dissemination and use of reliable, timely information on health determinants, system performance and health status. Morocco's is guided by a 2005 Master Plan, updated by the digitalisation strategy of the 2020-2025 plan. Problems: data quality, completeness, little data analytics, many separate information systems.</p><p><strong>Medicines, vaccines and technologies</strong>: equitable access to products of assured quality, safety, efficacy and cost-effectiveness. Morocco aims for sovereignty and better governance through a new agency for medicines and medical equipment.</p><table><tr><th>Strengths</th><th>Weaknesses</th></tr><tr><td>Developed laws; national drug industry (nearly 40 factories); WHO-prequalified quality control laboratory; political will for universal access</td><td>Prices <strong>2 to 3 times</strong> higher than in most neighbouring countries, mainly for lack of competition from quality generics; drugs take <strong>40%</strong> of health expenditure; laws not applied; poorly managed distribution; conflicts of interest</td></tr></table><p><strong>Threats</strong>: lobbying power of the sector, poor transparency, slow law-making.</p>"
+  },
+  {
+   "id": "s7",
+   "title": "Financing and health coverage",
+   "html": "<p>A good financing system raises enough money, lets people use services without <strong>catastrophic or impoverishing</strong> spending, and gives providers and users incentives to be efficient.</p><p>Universal health coverage: <strong>Law 65-00</strong> on basic medical coverage (2002), reaffirmed by <strong>Article 31</strong> of the 2011 Constitution. Its two principles: equitable access to an essential set of services, and risk sharing based on contributions.</p><table><tr><th>Body or scheme</th><th>Role</th></tr><tr><td><strong>AMO</strong>, from 2005</td><td>Contributory social health insurance based on risk pooling</td></tr><tr><td><strong>CNOPS</strong></td><td>Public sector employees, pensioners and dependants</td></tr><tr><td><strong>CNSS</strong></td><td>Formal private sector employees and pensioners; now also informal workers and former RAMED members</td></tr><tr><td><strong>RAMED</strong></td><td>Medical assistance for the poor and vulnerable, funded by the State and local authorities; piloted 2008, generalised 2012, described in the textbook as now embedded in AMO</td></tr><tr><td><strong>ANAM</strong></td><td>Regulator: applies the law and watches the solvency of the compulsory schemes</td></tr></table><p><strong>CNOPS cover</strong>: public hospital care in full, 90% of private hospitalisation, 80% of outpatient care, 70% of medicines.</p>"
+  }
+ ],
+ "exam": [
+  "WHO 2000: all activities whose primary purpose is to promote, restore or maintain health.",
+  "A health system is wider than a health care system; it is dynamic, complex and includes the population.",
+  "Six building blocks: service delivery, workforce, information, medicines, financing, leadership and governance.",
+  "Roberts' control knobs: financing, payment, regulation, organisation, behaviour.",
+  "Thresholds per 1,000 inhabitants: 2.6 health staff (2006), 4.5 (SDGs, 2016).",
+  "Referral: primary care, local or provincial, regional, then university hospital.",
+  "Four networks: hospitals, primary care, medico-social, medical emergencies.",
+  "AMO is contributory; CNOPS covers the public sector, CNSS the private sector; ANAM regulates.",
+  "Drug prices 2 to 3 times higher than neighbours, mainly for lack of generic competition."
+ ],
+ "mcqs": [
+  {
+   "q": "Health systems are defined “as all institutions, people, resources (i.e., Human, financial, material) and activities that ensures",
+   "options": [
+    "Exclusively, the delivery of care to individual patients\"",
+    "Promotion, protection, restoration and rehabilitation of the health of populations\"",
+    "Appropriate governance and administration of healthcare”",
+    "Appropriate distribution of human workforce”",
+    "None of the above"
+   ],
+   "answers": [
+    1
+   ],
+   "multi": true,
+   "why": "The Moroccan National Health System is all human, material and financial resources, institutions and activities intended to ensure the promotion, protection, restoration and rehabilitation of the population's health.",
+   "notes": [
+    "A health system serves the whole population and does more than deliver care to individual patients.",
+    "",
+    "Governance is one function of the system, not the purpose given in the definition.",
+    "Workforce distribution concerns one building block, not the purpose of the system.",
+    "One of the statements completes the definition: promotion, protection, restoration and rehabilitation."
+   ],
+   "miss": [
+    "system-as-care-only",
+    null,
+    "function-as-purpose",
+    "function-as-purpose",
+    "definition-not-recognised"
+   ],
+   "tags": [
+    "national health system - definition"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "A health system is defined as:",
+   "options": [
+    "A collection of doctors, nurses, and medicines",
+    "All activities whose main purpose is to promote, restore, or maintain health",
+    "A network of hospitals and clinics providing medical care only",
+    "The Ministry of Health and public health institutions"
+   ],
+   "answers": [
+    1
+   ],
+   "multi": true,
+   "why": "WHO, 2000: a health system is all activities whose primary purpose is to promote, restore or maintain health.",
+   "notes": [
+    "Doctors, nurses and medicines are resources, not the whole system.",
+    "",
+    "A health system is wider than curative care delivered by hospitals and clinics.",
+    "The ministry and public institutions are only some of the actors."
+   ],
+   "miss": [
+    "system-as-resources",
+    null,
+    "system-as-care-only",
+    "system-as-public-sector"
+   ],
+   "tags": [
+    "health system - WHO 2000 definition"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "A health system is best described as:",
+   "options": [
+    "A dynamic and complex system",
+    "Static and linear",
+    "Centrally controlled only",
+    "Limited to public institutions"
+   ],
+   "answers": [
+    0
+   ],
+   "multi": true,
+   "why": "Health systems are dynamic, complex social systems: actors and institutions interact, and the system keeps evolving with nonlinear feedbacks.",
+   "notes": [
+    "",
+    "Systems evolve constantly and their feedbacks are nonlinear.",
+    "Many actors, public and private, interact; the system is not run from one centre alone.",
+    "Private providers, traditional healers and home care are also part of it."
+   ],
+   "miss": [
+    null,
+    "system-static-linear",
+    "system-centrally-controlled",
+    "system-as-public-sector"
+   ],
+   "tags": [
+    "health system - complex dynamic system"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Roemer, 1993, describes a health system as the combination of which elements?",
+   "options": [
+    "Hospitals, health centres, pharmacies and laboratories",
+    "Promotion, protection, restoration and rehabilitation",
+    "Resources, organisation, funding and management",
+    "Leadership, information, workforce and medical technology"
+   ],
+   "answer": 2,
+   "why": "Roemer: the health system is the combination of resources, organisation, funding and management that results in the delivery of health services to the population.",
+   "notes": [
+    "These are facilities; Roemer names resources, organisation, funding and management.",
+    "These are the aims in the Moroccan definition of the national health system.",
+    "",
+    "These echo the WHO building blocks, not Roemer's definition."
+   ],
+   "miss": [
+    "system-as-facilities",
+    "roemer-vs-moroccan-definition",
+    null,
+    "roemer-vs-building-blocks"
+   ],
+   "tags": [
+    "Roemer definition of a health system"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "Under the WHO 2000 definition, which of these belong to the health system?",
+   "options": [
+    "Only the services of licensed providers",
+    "Medicines taken without a prescription",
+    "Traditional healers",
+    "Care given at home"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "WHO, 2000, includes official services, institutional or individual providers, traditional healers, all medication whether or not prescribed, and home care.",
+   "notes": [
+    "The definition also takes in traditional healers, self-medication and home care.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "system-official-only",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "WHO 2000 definition - what it includes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "Which description fits a health care system rather than the wider health system?",
+   "options": [
+    "Institutions, people and resources that deliver care",
+    "All activities mainly meant to promote or maintain health",
+    "Care together with prevention, road safety and the environment",
+    "Actors, institutions and population in a complex social system"
+   ],
+   "answer": 0,
+   "why": "Health care systems are the institutions, people and resources involved in delivering health care (WHO, 2003). The health system is broader.",
+   "notes": [
+    "",
+    "This is the WHO 2000 definition of a health system.",
+    "Action such as road safety and the environment belongs to the broader health system.",
+    "This is how the course describes a health system."
+   ],
+   "miss": [
+    null,
+    "care-system-vs-health-system",
+    "care-system-vs-health-system",
+    "care-system-vs-health-system"
+   ],
+   "tags": [
+    "health care system vs health system"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "Besides the institutions that supply services, what must an analysis of a health system include?",
+   "options": [
+    "The foreign donors, with their budget cycles",
+    "The drug makers, with their sales targets",
+    "The hospital sector, with its bed capacity",
+    "The population, with its needs and demand"
+   ],
+   "answer": 3,
+   "why": "A health system is not limited to supply: it includes the population it targets, that is, needs and demand.",
+   "notes": [
+    "The course stresses the population the system targets, not donors.",
+    "Industry is one actor; the demand side is the population.",
+    "Hospital beds are still part of supply.",
+    ""
+   ],
+   "miss": [
+    "population-side-missed",
+    "population-side-missed",
+    "supply-only-view",
+    null
+   ],
+   "tags": [
+    "health system - population side"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "Which are guiding principles of the Moroccan health system?",
+   "options": [
+    "Continuity of healthcare services",
+    "Priority according to ability to pay",
+    "A gender-sensitive approach",
+    "Strict separation of public and private care",
+    "Pooling of resources"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The principles include equal access, continuity, fair territorial distribution, good governance, a gender-sensitive approach, results-based management with accountability, pooling of resources and mobilisation of all actors.",
+   "notes": [
+    "",
+    "The principle is equal access to services and benefits.",
+    "",
+    "Public and private bodies are mobilised together.",
+    ""
+   ],
+   "miss": [
+    null,
+    "access-by-income",
+    null,
+    "public-private-separation",
+    null
+   ],
+   "tags": [
+    "guiding principles of the Moroccan health system"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "Which are objectives of the Moroccan National Health System?",
+   "options": [
+    "Sovereignty in medicines and health products",
+    "Digitisation of the healthcare system",
+    "Concentration of services in the main cities",
+    "Replacement of private care by public care",
+    "Partnership between public and private sectors"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The objectives include medicine sovereignty, digitisation and reorganised care pathways, public-private partnership and complementarity, and equitable territorial distribution.",
+   "notes": [
+    "",
+    "",
+    "The objective is an equitable, balanced distribution across the whole territory.",
+    "The objective is cooperation and complementarity between the two sectors.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "centralised-distribution",
+    "public-private-separation",
+    null
+   ],
+   "tags": [
+    "objectives of the National Health System"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "Which is not a WHO health system building block?",
+   "options": [
+    "Health workforce",
+    "Leadership and governance",
+    "Health information systems",
+    "Healthcare accreditation"
+   ],
+   "answers": [
+    3
+   ],
+   "multi": true,
+   "why": "The six building blocks are service delivery, health workforce, health information systems, essential medicines, financing, and leadership and governance. Accreditation is not one of them.",
+   "notes": [
+    "One of the six WHO building blocks.",
+    "One of the six WHO building blocks.",
+    "One of the six WHO building blocks.",
+    ""
+   ],
+   "miss": [
+    "building-block-missed",
+    "building-block-missed",
+    "building-block-missed",
+    null
+   ],
+   "tags": [
+    "WHO building blocks"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Which of the following are the health system building blocks? (Multiple answers)",
+   "options": [
+    "Information",
+    "Human Respiratory Diseases",
+    "Leadership and Governance",
+    "Finalist",
+    "Service Delivery"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Information, leadership and governance, and service delivery are three of the six WHO building blocks; the other three are health workforce, essential medicines and financing.",
+   "notes": [
+    "",
+    "Respiratory diseases are a health problem, not a building block.",
+    "",
+    "Finalist is not a component of the WHO framework.",
+    ""
+   ],
+   "miss": [
+    null,
+    "disease-as-building-block",
+    null,
+    "invented-block",
+    null
+   ],
+   "tags": [
+    "WHO building blocks"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "How do countries strengthen common functions of health systems? (Multiple answers)",
+   "options": [
+    "Leadership",
+    "Health policies based on needs",
+    "Promotions actioned",
+    "Health financing",
+    "Subordinates’ ratings"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Countries strengthen health systems through their core functions: leadership, policies set according to the population's needs, and adequate financing.",
+   "notes": [
+    "",
+    "",
+    "This is not one of the functions of a health system.",
+    "",
+    "Ratings given by subordinates are a staff management matter, not a health system function."
+   ],
+   "miss": [
+    null,
+    null,
+    "function-not-recognised",
+    null,
+    "function-not-recognised"
+   ],
+   "tags": [
+    "strengthening health system functions"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Oversight, regulation and accountability describe which WHO building block?",
+   "options": [
+    "Health service delivery",
+    "Leadership and governance",
+    "Health system financing",
+    "Health information systems"
+   ],
+   "answer": 1,
+   "why": "Leadership and governance means effective oversight, regulation and accountability in managing the health system.",
+   "notes": [
+    "Service delivery concerns available, effective, safe and people-centred services.",
+    "",
+    "Financing concerns adequate funds and protection from financial risk.",
+    "Information systems supply reliable, timely data for decisions."
+   ],
+   "miss": [
+    "block-function-swap",
+    null,
+    "block-function-swap",
+    "block-function-swap"
+   ],
+   "tags": [
+    "building block - leadership and governance"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Which pairings of a building block and its aim are correct?",
+   "options": [
+    "Governance: protection from financial risk",
+    "Health workforce: motivated staff meeting needs",
+    "Financing: reliable and timely data for decisions",
+    "Service delivery: safe, people-centred services"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Each block has its aim: safe people-centred services, a motivated workforce, timely data, affordable essential medicines, financial protection, and oversight with accountability.",
+   "notes": [
+    "Protection from financial risk is the aim of health financing.",
+    "",
+    "Reliable, timely data is the aim of health information systems.",
+    ""
+   ],
+   "miss": [
+    "block-function-swap",
+    null,
+    "block-function-swap",
+    null
+   ],
+   "tags": [
+    "building blocks and their aims"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Which are among the three main aspects of governance in a health system?",
+   "options": [
+    "Defining the strategic directions of the system",
+    "Providing curative care to individual patients",
+    "Setting and monitoring the rules of the game",
+    "Ensuring adequate treatment of all actors",
+    "Collecting contributions from insured workers"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Governance sets, applies and monitors the rules of the game, ensures adequate treatment of purchasers, providers and patients, and defines strategic directions.",
+   "notes": [
+    "",
+    "Care for patients belongs to service delivery.",
+    "",
+    "",
+    "Raising contributions belongs to financing."
+   ],
+   "miss": [
+    null,
+    "governance-vs-delivery",
+    null,
+    null,
+    "governance-vs-financing"
+   ],
+   "tags": [
+    "governance - three aspects"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "Which of these is NOT one of the control knobs described by Roberts?",
+   "options": [
+    "Regulation",
+    "Organisation",
+    "Information",
+    "Financing"
+   ],
+   "answer": 2,
+   "why": "Roberts' five control knobs are financing, payment, regulation, organisation and behaviour. Information is a WHO building block.",
+   "notes": [
+    "Regulation is one of the five control knobs.",
+    "Organisation is one of the five control knobs.",
+    "",
+    "Financing is a control knob: who pays and who benefits."
+   ],
+   "miss": [
+    "control-knob-missed",
+    "control-knob-missed",
+    null,
+    "control-knob-missed"
+   ],
+   "tags": [
+    "Roberts control knobs"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "A government moves doctors from a fixed salary to pay linked to performance. Which control knob is it using?",
+   "options": [
+    "Payment",
+    "Organisation",
+    "Regulation",
+    "Financing"
+   ],
+   "answer": 0,
+   "why": "The payment knob is the way providers are paid: salary, capitation or performance.",
+   "notes": [
+    "",
+    "Organisation concerns how providers are structured, not how they are paid.",
+    "Regulation sets rules; this changes how providers are remunerated.",
+    "Financing is about who pays into the system and who benefits."
+   ],
+   "miss": [
+    null,
+    "payment-vs-organisation",
+    "payment-vs-regulation",
+    "payment-vs-financing"
+   ],
+   "tags": [
+    "control knob - payment"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "Which body is the main steward of the health system in Morocco?",
+   "options": [
+    "The National Social Security Fund",
+    "The Ministry of Health and Social Protection",
+    "The National Health Insurance Agency",
+    "The General Secretariat of the Government"
+   ],
+   "answer": 1,
+   "why": "The Ministry of Health and Social Protection is the main steward, headed by the Minister with the Secretary General.",
+   "notes": [
+    "The CNSS administers insurance for the private sector.",
+    "",
+    "ANAM regulates the compulsory health insurance schemes only.",
+    "The main steward is the ministry in charge of health."
+   ],
+   "miss": [
+    "steward-vs-fund",
+    null,
+    "steward-vs-insurance-regulator",
+    "steward-not-recognised"
+   ],
+   "tags": [
+    "steward of the Moroccan health system"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "What density of health staff per 1,000 inhabitants did WHO set in 2016 for reaching the Sustainable Development Goals?",
+   "options": [
+    "9.5",
+    "2.6",
+    "1.5",
+    "4.5"
+   ],
+   "answer": 3,
+   "why": "The 2016 threshold is 4.5 health staff per 1,000 inhabitants; the 2006 threshold was 2.6.",
+   "notes": [
+    "The 2016 threshold is less than half of this.",
+    "2.6 is the 2006 threshold, linked to 80% coverage of supervised childbirth.",
+    "This is below even the 2006 threshold.",
+    ""
+   ],
+   "miss": [
+    "threshold-value-wrong",
+    "threshold-2006-vs-2016",
+    "threshold-value-wrong",
+    null
+   ],
+   "tags": [
+    "health workforce threshold - SDGs"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "q": "Which statements about the health workforce in Morocco are correct?",
+   "options": [
+    "Public doctors may all practise privately",
+    "Poor distribution worsens the shortage",
+    "Staff density exceeds the 2016 WHO standard",
+    "There is an acute shortage of staff",
+    "Most specialists work only in private practice"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Morocco has an acute shortage made worse by poor distribution, and more than 50% of specialists work exclusively in the private sector.",
+   "notes": [
+    "Dual practice is prohibited, with a limited exception for professors of medicine.",
+    "",
+    "Morocco is far below that standard, and even below the 2006 one.",
+    "",
+    ""
+   ],
+   "miss": [
+    "dual-practice-allowed",
+    null,
+    "no-shortage",
+    null,
+    null
+   ],
+   "tags": [
+    "health workforce in Morocco"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "q": "Dual practice by public doctors is prohibited in Morocco. Which exception applies?",
+   "options": [
+    "General practitioners, on two full days a week",
+    "All public specialists, after their working hours",
+    "Professors of medicine, on two afternoons a week",
+    "Surgeons of provincial hospitals, at weekends only"
+   ],
+   "answer": 2,
+   "why": "Dual practice is allowed only to professors of medicine, and only for two afternoons a week.",
+   "notes": [
+    "The exception does not cover general practitioners.",
+    "Specialists as a group have no such permission.",
+    "",
+    "The exception does not cover provincial surgeons."
+   ],
+   "miss": [
+    "dual-practice-exception",
+    "dual-practice-allowed",
+    null,
+    "dual-practice-exception"
+   ],
+   "tags": [
+    "dual practice - exception"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "q": "In Morocco, which governance structure does not belong to the private sector in Morocco?",
+   "options": [
+    "Non profit healthcare networks",
+    "Health maintenance organisation",
+    "Multidisciplinary clinics between 30 and 99 beds",
+    "Monodisciplinary clinics under 30 beds"
+   ],
+   "answers": [
+    1
+   ],
+   "multi": true,
+   "why": "Morocco's system has a private non-profit sector and a private for-profit sector, which includes the private clinics. Health maintenance organisations, a form of managed care known from the United States, are not among them.",
+   "notes": [
+    "Non-profit structures form the private non-profit sector.",
+    "",
+    "Private clinics belong to the private for-profit sector.",
+    "Private clinics belong to the private for-profit sector."
+   ],
+   "miss": [
+    "non-profit-not-private",
+    null,
+    "clinic-not-private",
+    "clinic-not-private"
+   ],
+   "tags": [
+    "sectors - private sector structures"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Besides the hospital network, which networks make up the organisation of care delivery in Morocco?",
+   "options": [
+    "Private health insurers",
+    "Medico-social institutions",
+    "Integrated medical emergencies",
+    "Primary health care"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The hospital network is closely connected to the primary health care network, the medico-social institutions and the integrated network of medical emergencies.",
+   "notes": [
+    "Insurers finance care; they are not one of the care networks.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "financer-as-care-network",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "four care networks"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "q": "Which facilities are the first level of recourse for patients in the Moroccan pyramid of care?",
+   "options": [
+    "Primary health care centres and clinics",
+    "Local and provincial hospitals",
+    "Regional hospitals",
+    "University hospitals"
+   ],
+   "answer": 0,
+   "why": "Public and private primary health care centres and clinics are the first level of recourse, giving prevention and outpatient curative care.",
+   "notes": [
+    "",
+    "These are the first referral level above primary care.",
+    "Regional hospitals sit above local and provincial ones.",
+    "University hospitals are the top level of referral."
+   ],
+   "miss": [
+    null,
+    "referral-level-swap",
+    "referral-level-swap",
+    "referral-level-swap"
+   ],
+   "tags": [
+    "first level of recourse"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "q": "Which sequence gives the hospital referral levels above primary care, from lowest to highest?",
+   "options": [
+    "University, regional, local or provincial",
+    "Local or provincial, regional, university",
+    "Regional, local or provincial, university",
+    "Local or provincial, university, regional"
+   ],
+   "answer": 1,
+   "why": "Referral goes from local and provincial hospitals to regional hospitals, then to university hospitals.",
+   "notes": [
+    "This runs from highest to lowest.",
+    "",
+    "Local and provincial hospitals come before regional ones.",
+    "University hospitals are above regional hospitals."
+   ],
+   "miss": [
+    "referral-order-reversed",
+    null,
+    "referral-level-swap",
+    "referral-level-swap"
+   ],
+   "tags": [
+    "referral levels"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "q": "Which services are provided free of charge at the primary care level?",
+   "options": [
+    "Pregnancy monitoring",
+    "Treatment of tuberculosis",
+    "Long-stay inpatient care",
+    "Specialised surgery",
+    "Vaccination"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Free primary services include vaccination, management of diarrhoeal and respiratory diseases, pregnancy monitoring, and prevention and treatment of STDs and tuberculosis.",
+   "notes": [
+    "",
+    "",
+    "Primary facilities give preventive, promotional and outpatient care.",
+    "Surgery is hospital care, not part of the primary care package.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "hospital-service-at-primary",
+    "hospital-service-at-primary",
+    null
+   ],
+   "tags": [
+    "free services at primary level"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "q": "What share of the Moroccan population lives more than 10 km from a primary care centre?",
+   "options": [
+    "45%",
+    "70%",
+    "5%",
+    "20%"
+   ],
+   "answer": 3,
+   "why": "20% of the population lives more than 10 km from a primary care centre.",
+   "notes": [
+    "The figure is one in five, not nearly half.",
+    "Most of the population lives within 10 km.",
+    "The gap is much larger: one person in five.",
+    ""
+   ],
+   "miss": [
+    "access-distance-value",
+    "access-distance-value",
+    "access-distance-value",
+    null
+   ],
+   "tags": [
+    "distance to primary care"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "q": "How did Law 131-13 change the private sector in Morocco?",
+   "options": [
+    "Investors who are not doctors may own private clinics",
+    "Private clinics came under the control of local authorities",
+    "Public sector doctors may work freely in private clinics",
+    "Foreign investors were barred from owning private clinics"
+   ],
+   "answer": 0,
+   "why": "Law 131-13 opened the capital of private clinics, so national and international investors can build and manage them without their being owned by doctors.",
+   "notes": [
+    "",
+    "The law opened their capital to investors.",
+    "Dual practice stays restricted; the law concerns clinic capital.",
+    "International as well as national investors may now invest."
+   ],
+   "miss": [
+    null,
+    "clinic-law-content",
+    "clinic-law-vs-dual-practice",
+    "clinic-law-reversed"
+   ],
+   "tags": [
+    "private clinics - Law 131-13"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "q": "Which are the main challenges of the health information system in Morocco?",
+   "options": [
+    "Many separate information systems",
+    "Limited use of data analytics",
+    "No master plan to guide the system",
+    "Poor data quality and completeness"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The main problems are data quality and completeness, little use of analytics and a multitude of information systems at regional and local levels.",
+   "notes": [
+    "",
+    "",
+    "A Master Plan for the national health information system was drawn up in 2005.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "no-master-plan",
+    null
+   ],
+   "tags": [
+    "health information system - challenges"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "followUps": {}
+  },
+  {
+   "q": "Which are weaknesses of the medicines sector in Morocco?",
+   "options": [
+    "Drug spending near 40% of health expenditure",
+    "The lack of a national drug industry",
+    "Conflicts of interest in selection committees",
+    "The lack of a quality control laboratory",
+    "Laws and regulations that are not applied"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Weaknesses include high prices, drug spending that is too high at about 40%, unapplied rules, poor distribution management and conflicts of interest.",
+   "notes": [
+    "",
+    "The national industry is highly developed, with nearly 40 factories: a strength.",
+    "",
+    "A quality control laboratory prequalified by WHO is a strength.",
+    ""
+   ],
+   "miss": [
+    null,
+    "strength-as-weakness",
+    null,
+    "strength-as-weakness",
+    null
+   ],
+   "tags": [
+    "medicines sector - weaknesses"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "followUps": {}
+  },
+  {
+   "q": "Drug prices in Morocco are 2 to 3 times higher than in most neighbouring countries. What is the main reason?",
+   "options": [
+    "The absence of any national drug industry",
+    "A lack of public investment in buying drugs",
+    "Too little competition from quality generics",
+    "The absence of laws regulating medicines"
+   ],
+   "answer": 2,
+   "why": "The high prices come mainly from the lack of competition from quality generic products.",
+   "notes": [
+    "Morocco has nearly 40 pharmaceutical factories.",
+    "Public investment in buying medicines is considerable.",
+    "",
+    "Many laws exist; the problem is that they are not applied."
+   ],
+   "miss": [
+    "no-drug-industry",
+    "no-public-investment",
+    null,
+    "no-drug-laws"
+   ],
+   "tags": [
+    "drug prices - cause"
+   ],
+   "level": "understanding",
+   "sec": "s6",
+   "followUps": {}
+  },
+  {
+   "q": "What does a good health financing system do?",
+   "options": [
+    "Raises sufficient funds for health",
+    "Makes patients bear the full cost when they use care",
+    "Gives providers and users incentives for efficiency",
+    "Protects people from catastrophic expenses"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Good financing mobilises enough funds, lets people use services while protected from catastrophic or impoverishing spending, and rewards efficiency.",
+   "notes": [
+    "",
+    "This exposes people to impoverishment, which financing should prevent.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "out-of-pocket-as-goal",
+    null,
+    null
+   ],
+   "tags": [
+    "aims of a good financing system"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "followUps": {}
+  },
+  {
+   "q": "Which two principles did Law 65-00 on basic medical coverage establish for financing health services?",
+   "options": [
+    "Risk sharing based on individual contributions",
+    "Free choice among competing private insurers",
+    "Free care for all, paid for by taxes alone",
+    "Equitable access to an essential set of services"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Law 65-00 set the right to health through equitable access to an essential set of services, and risk-sharing mechanisms based on individual contributions.",
+   "notes": [
+    "",
+    "This describes a liberal model, not the Moroccan law.",
+    "The law relies on contributory risk sharing.",
+    ""
+   ],
+   "miss": [
+    null,
+    "liberal-model-for-morocco",
+    "tax-only-coverage",
+    null
+   ],
+   "tags": [
+    "Law 65-00 principles"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "followUps": {}
+  },
+  {
+   "q": "What kind of scheme is the Mandatory Health Insurance, AMO?",
+   "options": [
+    "Direct payment by patients, later repaid by the State",
+    "Contributory social insurance with pooled risk",
+    "Tax-funded medical assistance for the indigent",
+    "Voluntary private insurance chosen by contract"
+   ],
+   "answer": 1,
+   "why": "AMO is a contributory social health insurance based on risk pooling, aimed at people able to pay contributions.",
+   "notes": [
+    "AMO pools contributions in advance.",
+    "",
+    "That was the role of RAMED.",
+    "AMO is compulsory."
+   ],
+   "miss": [
+    "amo-as-out-of-pocket",
+    null,
+    "amo-vs-ramed",
+    "amo-voluntary"
+   ],
+   "tags": [
+    "AMO - nature"
+   ],
+   "level": "understanding",
+   "sec": "s7",
+   "followUps": {}
+  },
+  {
+   "q": "A salaried employee of a private company in the formal sector is insured under AMO. Which body manages this cover?",
+   "options": [
+    "RAMED",
+    "CNOPS",
+    "ANAM",
+    "CNSS"
+   ],
+   "answer": 3,
+   "why": "The CNSS administers the compulsory scheme for employees and pensioners of the formal private sector.",
+   "notes": [
+    "RAMED is an assistance scheme for poor and vulnerable people, not an insurer of employees.",
+    "CNOPS covers public sector employees, pensioners and their dependants.",
+    "ANAM regulates the schemes; it does not manage this insurance.",
+    ""
+   ],
+   "miss": [
+    "amo-vs-ramed",
+    "cnss-cnops-swap",
+    "fund-vs-regulator",
+    null
+   ],
+   "tags": [
+    "CNSS - population covered"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "followUps": {}
+  },
+  {
+   "q": "What is the role of the National Health Insurance Agency, ANAM?",
+   "options": [
+    "Regulating the compulsory schemes and their solvency",
+    "Managing the insurance scheme of public employees",
+    "Collecting the contributions of private sector workers",
+    "Running public hospitals and their drug supplies"
+   ],
+   "answer": 0,
+   "why": "ANAM, created under Law 65-00, ensures the law is applied and that the compulsory schemes stay financially solvent, with technical and regulatory support.",
+   "notes": [
+    "",
+    "That is the role of CNOPS.",
+    "The private sector scheme is run by the CNSS.",
+    "ANAM is a health insurance regulator, not a care provider."
+   ],
+   "miss": [
+    null,
+    "fund-vs-regulator",
+    "fund-vs-regulator",
+    "regulator-as-provider"
+   ],
+   "tags": [
+    "ANAM - role"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "followUps": {}
+  },
+  {
+   "q": "A civil servant covered by CNOPS is hospitalised in a private institution. What share of the hospitalisation cost is covered?",
+   "options": [
+    "100%",
+    "90%",
+    "70%",
+    "80%"
+   ],
+   "answer": 1,
+   "why": "CNOPS covers public hospital care in full, 90% of private hospitalisation, 80% of outpatient care and 70% of medicines.",
+   "notes": [
+    "Full cover applies to care in public hospitals.",
+    "",
+    "70% is the share covered for medicines.",
+    "80% is the share covered for outpatient care."
+   ],
+   "miss": [
+    "cnops-rate-swap",
+    null,
+    "cnops-rate-swap",
+    "cnops-rate-swap"
+   ],
+   "tags": [
+    "CNOPS coverage rates"
+   ],
+   "level": "application",
+   "sec": "s7",
+   "followUps": {}
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "WHO 2000 definition of a health system?",
+   "back": "All activities whose primary purpose is to promote, restore or maintain health."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Roemer's definition?",
+   "back": "The combination of resources, organisation, funding and management that results in the delivery of health services to the population."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "The six WHO building blocks?",
+   "back": "Service delivery, health workforce, information systems, essential medicines, financing, leadership and governance."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Roberts' five control knobs?",
+   "back": "Financing, payment, regulation, organisation, behaviour."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Health staff thresholds per 1,000 inhabitants?",
+   "back": "2.6 in 2006 for supervised childbirth; 4.5 in 2016 for the Sustainable Development Goals."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Four care networks in Morocco?",
+   "back": "Hospitals, primary health care, medico-social institutions, integrated medical emergencies."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Referral levels above primary care?",
+   "back": "Local and provincial hospitals, then regional, then university hospitals."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "CNOPS, CNSS, ANAM?",
+   "back": "CNOPS: public sector. CNSS: formal private sector. ANAM: regulator of the compulsory schemes."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Why are drug prices high in Morocco?",
+   "back": "Mainly lack of competition from quality generic products."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "9 Dec 2026",
+ "examProfile": {
+  "weight": 0.1,
+  "target": 37,
+  "styleNote": "Past exam and mock: choose-all style on the definition of a health system, the six building blocks, strengthening system functions and the Moroccan sectors; distractors are narrow views of the system and invented blocks."
+ }
+};
+SINA.lectures["pubhealth1-health-system-performance"] = {
+ "id": "pubhealth1-health-system-performance",
+ "subject": "pubhealth1",
+ "group": "Public health",
+ "title": "Health system performance and typologies",
+ "sourceFile": "EFM-Lectures-Pr Z. Belrhiti 2024-2025-Final.pdf (Public Health, Pr. Zakaria Belrhiti)",
+ "sourceUrl": "https://drive.google.com/file/d/18VKbZsWEKcqy2WJeIBB3AL6l-4inFANf/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides and the lecturer's textbook.</strong> The slides are mostly titles and figures, so the text comes largely from the textbook, and figures are not covered. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Measuring health system performance",
+   "html": "<p><strong>Performance</strong> is the ability of a health system to fulfil the missions it is held responsible for. It depends on the care system's capacity to deliver quality access, and on the system's ability to <strong>adapt</strong> to the population's needs and to its regional, national and international context. The central question: why do systems with similar resources get very different results?</p><p><strong>Five measures</strong> used to assess a system:</p><ol><li>General level of health</li><li>Distribution of health in the population</li><li>Level and distribution of responsiveness</li><li>Distribution of the financial contribution</li><li>Health expenditure per capita</li></ol><p>The Institute for Health Metrics and Evaluation proposes proxy measures such as the <strong>Healthcare Access and Quality (HAQ) index</strong>, which compares countries on quality of care and health improvement across groups of diseases. Morocco ranked <strong>112th</strong> (Fullman, 2018).</p>"
+  },
+  {
+   "id": "s1",
+   "title": "Dimensions of performance",
+   "html": "<table><tr><th>Dimension</th><th>Meaning</th></tr><tr><td><strong>Responsiveness</strong></td><td>Meeting the population's legitimate expectations: respect for people (dignity, ethics) and attention to the patient (satisfaction beyond the health result)</td></tr><tr><td><strong>Relevance</strong></td><td>Giving priority to the most important health problems and targeting services at those who need them most</td></tr><tr><td><strong>Quality</strong></td><td>The set of diagnostic and therapeutic acts giving the best health result under current science, at the best cost for that result, with the least iatrogenic risk and the greatest patient satisfaction</td></tr><tr><td><strong>Efficiency</strong></td><td>Making the best use of available resources, knowing the cost and effectiveness of services</td></tr><tr><td><strong>Equity</strong></td><td>Guaranteed access for everyone to a minimum set of appropriate services meeting their needs, without discrimination by race, sex, age, ethnic or religious group or socio-economic level</td></tr></table>"
+  },
+  {
+   "id": "s2",
+   "title": "Performance challenges in Morocco",
+   "html": "<p>Health indicators have improved, but large <strong>urban-rural gaps</strong> remain in infant and child mortality, malnutrition, chronic disease and maternal care. The changing disease burden will raise the need for long-term care, costly treatments and diagnostic procedures.</p><ul><li><strong>Unequal access to primary care</strong>: facilities too far, short of staff, long waits (organisational barrier), or out of line with cultural preferences and gender (cultural barrier).</li><li><strong>Quality</strong> variable and often poor, with no quality assurance or accreditation programmes.</li><li><strong>Private sector</strong> grown but poorly regulated: problems of quality and cost.</li><li>Rising expectations of a better-informed population.</li><li>In some regions, understaffing, absenteeism and corruption.</li></ul><p>Expected to help primary care: access control mechanisms, larger drug budgets, rehabilitated and better equipped facilities, family medicine, and the <strong>Quality Competition</strong>, which rewards facilities that improve quality.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Typologies of health systems",
+   "html": "<table><tr><th></th><th>Bismarckian</th><th>Beveridgian</th><th>Liberal</th></tr><tr><td>Origin</td><td>Germany, 1883</td><td>England: proposed 1942, set up 1948</td><td>United States</td></tr><tr><td>Principle</td><td>Compulsory insurance by occupation</td><td>Universal protection without affiliation</td><td>State limited to rules and controls, plus help for the disadvantaged</td></tr><tr><td>Funding</td><td>Employer and employee contributions, proportional to salary</td><td><strong>Taxes</strong></td><td>Mostly voluntary private insurance; public programmes</td></tr><tr><td>Who is covered</td><td>Workers</td><td>All citizens, same benefit whatever the risk</td><td>Depends on the contract chosen; part of the population uninsured</td></tr><tr><td>Management</td><td>Decentralised funds run by the social partners</td><td>The State</td><td>Competing private insurers; wide autonomy</td></tr></table><p>Beveridge's <strong>3 U</strong>: <strong>Universality</strong>, <strong>Unity</strong> (one national insurance managed by the State), <strong>Uniformity</strong> of benefits. In the United States, <strong>Medicaid</strong> is tax-funded and managed by the states; the Obama reform introduced a Bismarckian-type compulsory insurance.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Organisations: hardware and software",
+   "html": "<p>Understanding the organisations in which doctors work and hold power (adapted from Aragon, 2010):</p><table><tr><th>Hardware</th><th>Tangible software</th><th>Intangible software</th></tr><tr><td>Organisational hierarchy, staff establishment, technology, finance</td><td>Management knowledge and skills, formal management processes</td><td>Values and norms, informal rules, relationships, communication; capabilities to commit and engage, adapt and self-renew, balance diversity and coherence</td></tr></table>"
+  }
+ ],
+ "exam": [
+  "Five measures: level of health, its distribution, responsiveness, distribution of the financial contribution, expenditure per capita.",
+  "Responsiveness: legitimate expectations. Relevance: priorities. Efficiency: best use of resources. Equity: access by need without discrimination.",
+  "Morocco ranked 112th on the HAQ index.",
+  "Challenges: urban-rural inequity, variable quality, poorly regulated private sector.",
+  "Bismarck, Germany 1883: compulsory contributions by occupation.",
+  "Beveridge, England 1942-1948: universal, tax-funded, 3 U.",
+  "Liberal, United States: private insurance, limited State role.",
+  "Aragon: hardware, tangible software, intangible software."
+ ],
+ "mcqs": [
+  {
+   "q": "Which are among the five measures used to assess a health system?",
+   "options": [
+    "Size of the national drug industry",
+    "Distribution of the financial contribution",
+    "Number of university hospital centres",
+    "Health expenditure per capita",
+    "Distribution of health in the population"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The five measures are the general level of health, its distribution, the level and distribution of responsiveness, the distribution of financial contribution and health expenditure per capita.",
+   "notes": [
+    "Industrial capacity is not one of the five measures.",
+    "",
+    "A count of facilities is not one of the five measures.",
+    "",
+    ""
+   ],
+   "miss": [
+    "input-as-performance",
+    null,
+    "input-as-performance",
+    null,
+    null
+   ],
+   "tags": [
+    "five measures of performance"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "What does the performance of a health system refer to?",
+   "options": [
+    "The total amount of money that it spends on health",
+    "Its ability to fulfil the missions assigned to it",
+    "The number of staff and facilities that it can deploy",
+    "The volume of medical procedures that it carries out"
+   ],
+   "answer": 1,
+   "why": "Performance is the ability of the system to fulfil the missions for which it is considered responsible.",
+   "notes": [
+    "Spending is a resource; systems with similar resources get different results.",
+    "",
+    "Staff and facilities are inputs, not performance.",
+    "Activity volume does not show that the missions are met."
+   ],
+   "miss": [
+    "performance-as-spending",
+    null,
+    "performance-as-inputs",
+    "performance-as-activity"
+   ],
+   "tags": [
+    "definition of performance"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "On the Healthcare Access and Quality index reported by Fullman in 2018, where did Morocco rank?",
+   "options": [
+    "12th",
+    "62nd",
+    "182nd",
+    "112th"
+   ],
+   "answer": 3,
+   "why": "Morocco ranked 112th in the world on the HAQ index.",
+   "notes": [
+    "This would place Morocco among the very best systems.",
+    "Morocco ranked much lower, outside the first hundred.",
+    "This would place Morocco near the bottom of the table.",
+    ""
+   ],
+   "miss": [
+    "haq-rank-wrong",
+    "haq-rank-wrong",
+    "haq-rank-wrong",
+    null
+   ],
+   "tags": [
+    "HAQ index - Morocco"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "A hospital cures its patients well, but they are examined without privacy and spoken to with little respect. Which dimension is weak?",
+   "options": [
+    "Relevance",
+    "Effectiveness",
+    "Responsiveness",
+    "Efficiency"
+   ],
+   "answer": 2,
+   "why": "Responsiveness is the ability to meet the population's legitimate expectations, including respect for people and attention to the patient.",
+   "notes": [
+    "Relevance concerns choosing priority problems and targeting those in need.",
+    "Effectiveness concerns health results, which are good here.",
+    "",
+    "Efficiency concerns the use of resources."
+   ],
+   "miss": [
+    "responsiveness-vs-relevance",
+    "responsiveness-vs-effectiveness",
+    null,
+    "responsiveness-vs-efficiency"
+   ],
+   "tags": [
+    "responsiveness"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "A region identifies its most important health problems and directs services to the groups who need them most. Which dimension does this show?",
+   "options": [
+    "Relevance",
+    "Efficiency",
+    "Responsiveness",
+    "Quality"
+   ],
+   "answer": 0,
+   "why": "Relevance is the ability to give priority to the most important needs and to target services at those who need them most.",
+   "notes": [
+    "",
+    "Efficiency is the best use of resources, weighing cost against effectiveness.",
+    "Responsiveness concerns legitimate expectations such as dignity.",
+    "Quality concerns the diagnostic and therapeutic acts given to each patient."
+   ],
+   "miss": [
+    null,
+    "relevance-vs-efficiency",
+    "responsiveness-vs-relevance",
+    "relevance-vs-quality"
+   ],
+   "tags": [
+    "relevance"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "Two programmes give the same health result, and a district chooses the one that uses fewer resources. Which dimension guides this choice?",
+   "options": [
+    "Equity",
+    "Efficiency",
+    "Responsiveness",
+    "Relevance"
+   ],
+   "answer": 1,
+   "why": "Efficiency is the best possible use of available resources, taking the cost and effectiveness of services into account.",
+   "notes": [
+    "Equity concerns guaranteed access without discrimination.",
+    "",
+    "Responsiveness concerns the population's legitimate expectations.",
+    "Relevance concerns which problems come first."
+   ],
+   "miss": [
+    "efficiency-vs-equity",
+    null,
+    "efficiency-vs-responsiveness",
+    "relevance-vs-efficiency"
+   ],
+   "tags": [
+    "efficiency"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "According to the definition of quality of care, the procedures offered to a patient should provide:",
+   "options": [
+    "The best cost for the same result",
+    "The least risk of iatrogenic harm",
+    "The largest possible number of investigations",
+    "The best health result under current science"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Quality means the mix of acts giving the best result under current science, at the best cost for that result, with the least iatrogenic risk and the greatest patient satisfaction.",
+   "notes": [
+    "",
+    "",
+    "More procedures add cost and iatrogenic risk without defining quality.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "quality-as-quantity",
+    null
+   ],
+   "tags": [
+    "quality of care - definition"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The percentage of government financing that reach out to the poorest quintile is an indicator of the following dimension",
+   "options": [
+    "Effectiveness",
+    "Efficiency",
+    "Utilisation",
+    "Equity",
+    "None of the above"
+   ],
+   "answers": [
+    3
+   ],
+   "multi": true,
+   "why": "Equity means access for every person to appropriate services according to need, without discrimination by socio-economic level. Tracking how much government funding reaches the poorest fifth measures this.",
+   "notes": [
+    "Effectiveness concerns the health results obtained.",
+    "Efficiency concerns the best use of resources, not who receives them.",
+    "Utilisation concerns how much services are used, not the share of funding reaching the poor.",
+    "",
+    "One of the dimensions listed fits: equity."
+   ],
+   "miss": [
+    "equity-vs-effectiveness",
+    "efficiency-vs-equity",
+    "equity-vs-utilisation",
+    null,
+    "equity-not-recognised"
+   ],
+   "tags": [
+    "equity indicator"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "A major health system performance challenge in Morocco is:",
+   "options": [
+    "Excess funding above 10% of GDP",
+    "Urban-rural inequities",
+    "Over-regulation",
+    "Low service demand"
+   ],
+   "answers": [
+    1
+   ],
+   "multi": true,
+   "why": "A major challenge is inequity: health outcomes and access to services differ greatly between urban and rural areas.",
+   "notes": [
+    "Excess funding is not among Morocco's challenges.",
+    "",
+    "The problem is the opposite: the private sector is poorly regulated.",
+    "A better-informed population has growing expectations and demand."
+   ],
+   "miss": [
+    "excess-funding",
+    null,
+    "over-regulation",
+    "low-demand"
+   ],
+   "tags": [
+    "performance challenge - inequity"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "origin": {
+    "kind": "mock",
+    "paper": "y1-pubhealth-mock-biostat",
+    "label": "Public health mock"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Which are key performance challenges of the Moroccan health system?",
+   "options": [
+    "Accreditation programmes that are too strict",
+    "A poorly regulated private sector",
+    "Understaffing and absenteeism in some regions",
+    "Variable and often poor quality of care",
+    "Falling expectations among the population"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The challenges include unequal access, variable quality without accreditation, a poorly regulated private sector, rising expectations, understaffing, absenteeism and corruption.",
+   "notes": [
+    "There are no quality assurance or accreditation programmes.",
+    "",
+    "",
+    "",
+    "Expectations are rising as the population is better informed."
+   ],
+   "miss": [
+    "over-regulation",
+    null,
+    null,
+    null,
+    "low-demand"
+   ],
+   "tags": [
+    "performance challenges"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "A health centre close to the village is short of staff, and patients wait for hours before being seen. Which barrier to access is this?",
+   "options": [
+    "Cultural",
+    "Geographical",
+    "Financial",
+    "Organisational"
+   ],
+   "answer": 3,
+   "why": "Lack of staff and long waiting times are an organisational barrier to primary care.",
+   "notes": [
+    "A cultural barrier is a mismatch with preferences or gender specificities.",
+    "The centre is close; distance is not the problem here.",
+    "Nothing here concerns the cost of care.",
+    ""
+   ],
+   "miss": [
+    "barrier-type-swap",
+    "barrier-type-swap",
+    "barrier-type-swap",
+    null
+   ],
+   "tags": [
+    "barrier to access - organisational"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "What are the different types of access to care?",
+   "options": [
+    "Financial",
+    "Physical",
+    "Geographical",
+    "From a distance",
+    "Cultural"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Financial access is being able to use care without catastrophic spending; geographical access is having services within reach; cultural access is care that fits cultural preferences and gender specificities. Physical access largely overlaps geographical access, and care from a distance is a way of delivering care.",
+   "notes": [
+    "",
+    "Physical access largely overlaps geographical access, which is the term to choose here.",
+    "",
+    "Care from a distance is a way of delivering care, not a type of access.",
+    ""
+   ],
+   "miss": [
+    null,
+    "physical-vs-geographical",
+    null,
+    "delivery-mode-as-access",
+    null
+   ],
+   "tags": [
+    "types of access to care"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Which measures are expected to improve primary care services in Morocco?",
+   "options": [
+    "The trend towards family medicine",
+    "Rehabilitation of primary care facilities",
+    "Larger budgets for medicines",
+    "Removal of access control mechanisms"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Access control mechanisms, larger drug budgets, rehabilitated and better equipped facilities and family medicine are expected to improve primary care.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Access control mechanisms are listed among the measures expected to help."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "access-control-removed"
+   ],
+   "tags": [
+    "improving primary care"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "The Bismarkien system is characterized by a health coverage for:",
+   "options": [
+    "All employees",
+    "All citizens",
+    "Citizens according to their choice",
+    "All employees and all poor people",
+    "All the poor"
+   ],
+   "answers": [
+    0
+   ],
+   "multi": true,
+   "why": "The Bismarckian system rests on compulsory social insurance linked to occupation and meant to protect workers.",
+   "notes": [
+    "",
+    "Cover for all citizens without affiliation is the Beveridgian model.",
+    "Free choice of an insurance contract is the liberal model.",
+    "Help for the poor is not what defines the Bismarckian system, which rests on occupation.",
+    "A scheme limited to the poor is assistance, not Bismarckian insurance."
+   ],
+   "miss": [
+    null,
+    "bismarck-vs-beveridge",
+    "bismarck-vs-liberal",
+    "insurance-vs-assistance",
+    "insurance-vs-assistance"
+   ],
+   "tags": [
+    "Bismarckian system - coverage"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Among these countries, which adopt a Beveridgien health model:",
+   "options": [
+    "France",
+    "Germany",
+    "Morocco",
+    "United States",
+    "No answer is right"
+   ],
+   "answers": [
+    4
+   ],
+   "multi": true,
+   "why": "The Beveridgian model is England's universal, tax-funded system. Germany is the Bismarckian example, the United States the liberal one, and Morocco's mandatory health insurance is contributory, so none of the countries listed fits.",
+   "notes": [
+    "France relies mainly on social insurance, the Bismarckian logic.",
+    "Germany is where the Bismarckian system began.",
+    "Morocco's mandatory insurance is based on contributions, not a Beveridgian model.",
+    "The United States is the example of the liberal model.",
+    ""
+   ],
+   "miss": [
+    "bismarck-vs-beveridge",
+    "bismarck-vs-beveridge",
+    "morocco-model",
+    "beveridge-vs-liberal",
+    null
+   ],
+   "tags": [
+    "Beveridgian model - countries"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-pubhealth-exam",
+    "label": "Public health exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Which features describe the Bismarckian system?",
+   "options": [
+    "Contributions proportional to salary",
+    "Funding drawn directly from general taxation",
+    "No obligation for anyone to be insured",
+    "Compulsory insurance based on occupation",
+    "Funds managed by the social partners"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Bismarckian insurance is compulsory, tied to occupation, financed by employers' and employees' contributions and run by decentralised funds.",
+   "notes": [
+    "",
+    "Tax funding defines the Beveridgian system.",
+    "Lack of an insurance obligation marks the liberal model.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "bismarck-vs-beveridge",
+    "bismarck-vs-liberal",
+    null,
+    null
+   ],
+   "tags": [
+    "Bismarckian system - features"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "In the Beveridgian 3 U rule, what is the term for a single national insurance managed by the State?",
+   "options": [
+    "Unity",
+    "Universality",
+    "Utility",
+    "Uniformity"
+   ],
+   "answer": 0,
+   "why": "The 3 U are Universality, Unity, a single national insurance managed by the State, and Uniformity of benefits.",
+   "notes": [
+    "",
+    "Universality means that all citizens are covered.",
+    "Utility is not one of the three terms.",
+    "Uniformity means the same benefits for everyone."
+   ],
+   "miss": [
+    null,
+    "3u-term-swap",
+    "3u-term-wrong",
+    "3u-term-swap"
+   ],
+   "tags": [
+    "Beveridge 3 U rule"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "What is the role of the State in the liberal model of health care?",
+   "options": [
+    "Financing universal cover for all citizens out of taxes",
+    "Imposing occupational insurance funded by contributions",
+    "Setting rules and controls, and aiding the disadvantaged",
+    "Owning the insurers and giving everyone the same benefits"
+   ],
+   "answer": 2,
+   "why": "In the liberal model the State's role is limited to defining the rules of the game and regulatory controls, plus assistance for disadvantaged families.",
+   "notes": [
+    "This is the Beveridgian model.",
+    "This is the Bismarckian model.",
+    "",
+    "Insurers are private and competing, and benefits depend on the contract."
+   ],
+   "miss": [
+    "beveridge-vs-liberal",
+    "bismarck-vs-liberal",
+    null,
+    "liberal-state-run"
+   ],
+   "tags": [
+    "liberal model - role of the State"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "In the description of organisations adapted from Aragon, which elements are intangible software?",
+   "options": [
+    "Relationships and communication",
+    "Formal management processes",
+    "Informal rules",
+    "Organisational hierarchy",
+    "Values and norms"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Intangible software covers values, norms, informal rules, relationships and communication.",
+   "notes": [
+    "",
+    "Formal processes are tangible software.",
+    "",
+    "Hierarchy is part of the hardware.",
+    ""
+   ],
+   "miss": [
+    null,
+    "tangible-vs-intangible",
+    null,
+    "hardware-vs-software",
+    null
+   ],
+   "tags": [
+    "intangible software"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "q": "A hospital reform buys new equipment and increases the budget. Which part of the organisation does it change?",
+   "options": [
+    "The intangible software",
+    "The hardware",
+    "The tangible software",
+    "The informal rules"
+   ],
+   "answer": 1,
+   "why": "Hardware is the organisational hierarchy, staff establishment, technology and finance.",
+   "notes": [
+    "Intangible software is values, informal rules and relationships.",
+    "",
+    "Tangible software is management skills and formal processes.",
+    "Informal rules are part of the intangible software."
+   ],
+   "miss": [
+    "hardware-vs-software",
+    null,
+    "hardware-vs-software",
+    "hardware-vs-software"
+   ],
+   "tags": [
+    "organisational hardware"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Five measures for assessing a health system?",
+   "back": "Level of health, distribution of health, level and distribution of responsiveness, distribution of financial contribution, health expenditure per capita."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Responsiveness?",
+   "back": "The ability to meet the population's legitimate expectations: respect for people and attention to the patient."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Relevance versus efficiency?",
+   "back": "Relevance: priority to the most important needs. Efficiency: best use of available resources."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Equity?",
+   "back": "Guaranteed access for every person to a minimum set of appropriate services, without discrimination."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Morocco's HAQ rank?",
+   "back": "112th (Fullman, 2018)."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Bismarckian system?",
+   "back": "Germany 1883: compulsory occupational insurance, employer and employee contributions."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Beveridgian system?",
+   "back": "England 1942-1948: universal, tax-funded; Universality, Unity, Uniformity."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Liberal system?",
+   "back": "United States: private insurance, free choice; State sets rules and helps the disadvantaged."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "9 Dec 2026",
+ "examProfile": {
+  "weight": 0.05,
+  "target": 20,
+  "styleNote": "Past exam and mock: choose-all style on equity indicators, types of access, Bismarckian and Beveridgian coverage and countries, and the urban-rural inequity challenge."
+ }
+};

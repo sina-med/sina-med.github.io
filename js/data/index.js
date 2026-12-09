@@ -314,7 +314,9 @@ SINA.subjects.push(
       { name: "Public health", items: [
         { id: "pubhealth1-intro", title: "Introduction to public health" },
         { id: "pubhealth1-determinants", title: "Determinants of health" },
-        { id: "pubhealth1-approaches", title: "Public health approaches: prevention and health promotion" }
+        { id: "pubhealth1-approaches", title: "Public health approaches: prevention and health promotion" },
+        { id: "pubhealth1-health-system", title: "The Moroccan health system and the WHO building blocks" },
+        { id: "pubhealth1-health-system-performance", title: "Health system performance and typologies" }
       ]},
       { name: "Epidemiology and biostatistics", items: [
         { id: "pubhealth1-indicators", title: "Health indicators and measures of disease frequency" },
