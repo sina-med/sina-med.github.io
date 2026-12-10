@@ -1710,6 +1710,187 @@ SINA.lectures["anat1-upper-skeleton"] = {
     1
    ],
    "multi": true
+  },
+  {
+   "q": "A 22-year-old rugby player falls onto the point of his shoulder. The X-ray shows the coracoid process broken off near its base and pulled downward. Which muscle attachments have been torn away with the fragment? (choose all)",
+   "options": [
+    "Pectoralis minor",
+    "Long head of biceps brachii",
+    "Coracobrachialis",
+    "Short head of biceps brachii",
+    "Long head of triceps brachii"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The coracoid process projects from the superior border of the scapula and gives attachment to three muscles: pectoralis minor, coracobrachialis and the short head of biceps. The two long heads arise elsewhere, from the tubercles above and below the glenoid cavity on the superolateral angle. A coracoid fragment therefore carries only the first three, and their pull explains why it is displaced downward.",
+   "notes": [
+    "",
+    "Only the short head of biceps arises from the coracoid. The long head arises from the supraglenoid tubercle, just above the glenoid cavity, so it stays attached.",
+    "",
+    "",
+    "The long head of triceps arises from the infraglenoid tubercle, below the glenoid cavity, well away from the coracoid."
+   ],
+   "miss": [
+    null,
+    "biceps-long-head-on-coracoid",
+    null,
+    null,
+    "triceps-long-head-on-coracoid"
+   ],
+   "tags": [
+    "clinical-case",
+    "Coracoid process attachments"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Another patient has a small fracture of the supraglenoid tubercle. Which tendon is pulled off with the fragment?",
+      "options": [
+       "Short head of biceps brachii",
+       "Long head of triceps brachii",
+       "Long head of biceps brachii",
+       "Coracobrachialis"
+      ],
+      "answer": 2,
+      "why": "The supraglenoid tubercle sits just above the glenoid cavity and gives origin to the long head of biceps. The short head of biceps and coracobrachialis arise from the coracoid process, and the long head of triceps from the infraglenoid tubercle below the cavity.",
+      "notes": [
+       "The short head arises from the coracoid process, not from the glenoid region.",
+       "The long head of triceps arises from the infraglenoid tubercle, below the cavity.",
+       "",
+       "Coracobrachialis arises from the coracoid process."
+      ],
+      "tags": [
+       "Supraglenoid tubercle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 63-year-old woman slips and lands on her outstretched hand. The X-ray shows a fracture line that runs into the inferior articular surface of the radius. Which carpal bones articulate directly with that surface, so their joint may be damaged?",
+   "options": [
+    "Scaphoid and lunate",
+    "Lunate and triquetrum",
+    "Scaphoid, lunate and triquetrum",
+    "Triquetrum and pisiform",
+    "Trapezium and scaphoid"
+   ],
+   "answer": 0,
+   "why": "The inferior surface of the radius articulates with the scaphoid and the lunate, the two lateral bones of the proximal carpal row. The triquetrum reaches the wrist joint only through the articular disc under the ulnar head, and the pisiform takes no part. The trapezium lies in the distal row, away from the radius.",
+   "notes": [
+    "",
+    "The lunate is right, but the triquetrum does not touch the radius: it meets only the articular disc.",
+    "The triquetrum belongs to the wrist joint, but through the articular disc below the ulna, not the radial surface. A fracture of the radius does not involve its joint.",
+    "The pisiform takes no part in the wrist joint, and the triquetrum meets only the disc.",
+    "The trapezium is in the distal row and does not reach the radius."
+   ],
+   "miss": [
+    null,
+    "triquetrum-on-radius",
+    "triquetrum-and-scaphoid-lunate",
+    "pisiform-in-wrist-joint",
+    "distal-row-on-radius"
+   ],
+   "tags": [
+    "clinical-case",
+    "Distal radius and the carpus"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "At the wrist joint, what does the triquetrum articulate with?",
+      "options": [
+       "The inferior surface of the radius",
+       "The articular disc below the ulnar head",
+       "The ulnar notch of the radius",
+       "The pisiform only"
+      ],
+      "answer": 1,
+      "why": "The radius meets the scaphoid and the lunate. The triquetrum, the next bone medially, touches only the articular disc that lies under the ulnar head. The pisiform sits in front of the triquetrum and is not part of the wrist joint.",
+      "notes": [
+       "Only the scaphoid and the lunate meet the inferior surface of the radius.",
+       "",
+       "The ulnar notch of the radius receives the head of the ulna, not a carpal bone.",
+       "The pisiform takes no part in the wrist joint, so it cannot be the triquetrum's only partner there."
+      ],
+      "tags": [
+       "Wrist joint surfaces"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 19-year-old cyclist falls and breaks his right clavicle at the junction of its middle and lateral thirds. Which attachments stay on the lateral fragment? (choose all)",
+   "options": [
+    "Deltoid",
+    "Trapezius",
+    "Sternocleidomastoid",
+    "Conoid and trapezoid ligaments",
+    "Costoclavicular ligament"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Sort each attachment by its third of the clavicle. Anterior border: pectoralis major on the medial two-thirds, deltoid on the lateral third. Posterior border: sternocleidomastoid medially, trapezius laterally. Inferior surface: costoclavicular ligament medially, subclavius groove in the middle, conoid and trapezoid ligaments laterally. A break between the middle and lateral thirds leaves the deltoid, trapezius and the conoid and trapezoid ligaments on the lateral piece.",
+   "notes": [
+    "",
+    "",
+    "Sternocleidomastoid attaches to the medial part of the posterior border, so it stays with the medial fragment.",
+    "",
+    "The costoclavicular ligament holds the medial end of the clavicle to the first rib, so it stays with the medial fragment."
+   ],
+   "miss": [
+    null,
+    null,
+    "scm-lateral-clavicle",
+    null,
+    "costoclavicular-lateral"
+   ],
+   "tags": [
+    "clinical-case",
+    "Clavicle attachments"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which muscles attach to the posterior border of the clavicle, from medial to lateral?",
+      "options": [
+       "Sternocleidomastoid, then trapezius",
+       "Trapezius, then sternocleidomastoid",
+       "Pectoralis major, then deltoid",
+       "Subclavius, then trapezius"
+      ],
+      "answer": 0,
+      "why": "The posterior border carries sternocleidomastoid medially and trapezius laterally. The anterior border carries pectoralis major medially and deltoid laterally, and subclavius sits in a groove on the inferior surface.",
+      "notes": [
+       "",
+       "The order is reversed: trapezius reaches the lateral third, sternocleidomastoid the medial part.",
+       "These two attach to the anterior border.",
+       "Subclavius lies in the groove on the inferior surface, not on the posterior border."
+      ],
+      "tags": [
+       "Clavicle - posterior border"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -3063,6 +3244,182 @@ SINA.lectures["anat1-shoulder"] = {
    "level": "recall",
    "sec": "s1",
    "answer": 1
+  },
+  {
+   "q": "A 48-year-old woman has her axillary lymph nodes removed for breast cancer. The surgeon worked along the medial wall of the axilla. Afterwards she cannot push her arm forward against a wall as strongly as before, because her scapula no longer moves forward on the chest. Which nerve was cut, and which muscle lost its supply?",
+   "options": [
+    "Pectoral nerves, pectoralis major",
+    "Subscapular nerve, subscapularis",
+    "Pectoral nerves, pectoralis minor",
+    "Long thoracic nerve, serratus anterior",
+    "Musculocutaneous nerve, coracobrachialis"
+   ],
+   "answer": 3,
+   "why": "Moving the scapula forward on the chest is protraction. The muscle that does it is serratus anterior, which runs from the vertebral border of the scapula to the first eight ribs and forms the medial wall of the axilla. It is supplied by the long thoracic nerve, which lies on that wall and is at risk when the axilla is cleared.",
+   "notes": [
+    "Pectoralis major forms the anterior wall and moves the humerus, adducting and medially rotating it; it does not move the scapula forward.",
+    "Subscapularis forms the posterior wall and rotates the arm medially.",
+    "Pectoralis minor also acts on the scapula, but serratus anterior is the main protractor, and pectoralis minor lies in the anterior wall, not along the medial one.",
+    "",
+    "Coracobrachialis forms the lateral wall and flexes the arm at the shoulder; it does not protract the scapula."
+   ],
+   "miss": [
+    "pec-major-protracts",
+    "subscapularis-protracts",
+    "pec-minor-protracts",
+    null,
+    "lateral-wall-for-medial"
+   ],
+   "tags": [
+    "clinical-case",
+    "Long thoracic nerve and serratus anterior"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "In the description of the axillary walls, what are the actions of pectoralis minor?",
+      "options": [
+       "It raises the scapula and lowers the ribs",
+       "It lowers the scapula and raises the ribs",
+       "It adducts and medially rotates the arm",
+       "It lowers the clavicle and protects the subclavian vessels"
+      ],
+      "answer": 1,
+      "why": "Pectoralis minor runs from ribs 3 to 5 to the coracoid process. Pulling on the coracoid it lowers the scapula; pulling the other way it raises the ribs. It lies in the anterior wall and can help protraction, but the main protractor is serratus anterior on the medial wall; adduction and medial rotation of the arm to pectoralis major, and lowering the clavicle to subclavius.",
+      "notes": [
+       "The directions are reversed: it pulls the scapula down and the ribs up.",
+       "",
+       "These are actions of pectoralis major on the humerus.",
+       "These are the actions of subclavius."
+      ],
+      "tags": [
+       "Pectoralis minor"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 55-year-old man has a tumour at the apex of the axilla. Nerve studies show that it compresses only the anteromedial cord of the brachial plexus. Which statements are correct? (choose all)",
+   "options": [
+    "The ulnar nerve loses its fibres",
+    "The median nerve loses all of its fibres",
+    "The skin supplied by the medial brachial and antebrachial cutaneous nerves is affected",
+    "The musculocutaneous nerve is spared",
+    "The axillary nerve loses its fibres"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The anteromedial cord gives the ulnar nerve, the medial brachial and antebrachial cutaneous nerves and the medial branch of the median nerve. The median nerve also receives a lateral branch from the anterolateral cord, so it is only partly affected. The musculocutaneous nerve comes from the anterolateral cord and the axillary and radial nerves from the posterior cord, so all three are spared.",
+   "notes": [
+    "",
+    "Only its medial branch comes from this cord. The lateral branch comes from the anterolateral cord, so the median nerve keeps part of its fibres.",
+    "",
+    "",
+    "The axillary nerve comes from the posterior cord, with the radial nerve."
+   ],
+   "miss": [
+    null,
+    "median-from-one-cord",
+    null,
+    null,
+    "axillary-from-anteromedial"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cords of the brachial plexus"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which cord gives the lateral branch of the median nerve?",
+      "options": [
+       "Anteromedial cord",
+       "Posterior cord",
+       "Anterolateral cord",
+       "None: it branches from the ulnar nerve"
+      ],
+      "answer": 2,
+      "why": "The median nerve forms from two branches: a lateral branch from the anterolateral cord, which also gives the musculocutaneous nerve, and a medial branch from the anteromedial cord. A lesion of one cord therefore spares part of the median nerve.",
+      "notes": [
+       "The anteromedial cord gives the medial branch, not the lateral one.",
+       "The posterior cord gives the axillary and radial nerves only.",
+       "",
+       "The ulnar nerve is a separate branch of the anteromedial cord and does not form the median nerve."
+      ],
+      "tags": [
+       "Median nerve roots"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man needs a long catheter passed toward his heart from the cephalic vein on the anterolateral side of his right arm. The catheter moves easily up the arm and then catches near the top of the deltopectoral groove. Which route must it follow from there?",
+   "options": [
+    "Straight into the subclavian vein, passing above the clavicle",
+    "Through the clavipectoroaxillary aponeurosis into the axillary vein, then the subclavian vein",
+    "Into the axillary vein below pectoralis major, then down into the brachial veins",
+    "Into the subclavian vein first, which then continues as the axillary vein",
+    "Behind pectoralis minor into the axillary artery, then the subclavian vein"
+   ],
+   "answer": 1,
+   "why": "The cephalic vein climbs the anterolateral arm into the deltopectoral groove. At the top of the groove it pierces the clavipectoroaxillary aponeurosis, the deep fascia closing the anterior wall of the axilla, which is why a catheter can catch there. It then ends in the axillary vein, which runs upward into the subclavian vein.",
+   "notes": [
+    "The cephalic vein does not cross the clavicle: it turns deep through the fascia at the top of the groove to reach the axillary vein.",
+    "",
+    "The brachial veins lie below, in the arm; blood in the axillary vein runs upward to the subclavian, not down.",
+    "The order is reversed: the axillary vein runs upward and becomes the subclavian vein.",
+    "A vein cannot drain into an artery; it is the thoracoacromial artery that passes through the same fascia."
+   ],
+   "miss": [
+    "cephalic-over-clavicle",
+    null,
+    "axillary-drains-down",
+    "axillary-subclavian-order",
+    "vein-into-artery"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cephalic vein route"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "In the axilla, how does the axillary vein lie and where does it drain?",
+      "options": [
+       "Lateral to the artery; it drains down into the brachial veins",
+       "Medial to the artery; it runs upward into the subclavian vein",
+       "Behind the artery; it drains into the cephalic vein",
+       "Medial to the artery; it starts from the subclavian vein"
+      ],
+      "answer": 1,
+      "why": "The axillary vein lies medial to the axillary artery and runs upward into the subclavian vein. It receives veins named like the arteries and the cephalic vein, so the cephalic vein drains into it, not the reverse.",
+      "notes": [
+       "It lies medial to the artery, and its blood runs upward, away from the arm.",
+       "",
+       "The cephalic vein drains into the axillary vein, not the other way.",
+       "The direction is reversed: the axillary vein ends in the subclavian vein."
+      ],
+      "tags": [
+       "Axillary vein"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -4395,6 +4752,181 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s2",
    "answer": 0
+  },
+  {
+   "q": "A 35-year-old volleyball player has a cyst that compresses the suprascapular nerve above the scapula. Which findings are expected? (choose all)",
+   "options": [
+    "Weaker abduction of the shoulder",
+    "Weaker lateral rotation of the arm",
+    "Complete loss of lateral rotation of the arm",
+    "Weaker medial rotation of the arm",
+    "Loss of the rounded contour of the shoulder"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The suprascapular nerve supplies supraspinatus, an abductor, and infraspinatus, a lateral rotator. Both movements weaken but neither disappears: the deltoid still abducts, and teres minor, supplied by the axillary nerve, still rotates the arm laterally. Medial rotators and the deltoid keep their own nerves.",
+   "notes": [
+    "",
+    "",
+    "Teres minor also rotates the arm laterally and is supplied by the axillary nerve, so lateral rotation is weakened, not lost.",
+    "Teres major and latissimus dorsi rotate the arm medially; their nerves are the lower subscapular and thoracodorsal, not the suprascapular.",
+    "The rounded contour is the deltoid, supplied by the axillary nerve, which is intact."
+   ],
+   "miss": [
+    null,
+    null,
+    "teres-minor-forgotten",
+    "medial-rotators-suprascapular",
+    "deltoid-suprascapular"
+   ],
+   "tags": [
+    "clinical-case",
+    "Suprascapular nerve lesion"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "After a suprascapular nerve lesion, which muscle can still rotate the arm laterally, and what is its nerve?",
+      "options": [
+       "Teres major, lower subscapular nerve",
+       "Teres minor, axillary nerve",
+       "Infraspinatus, axillary nerve",
+       "Latissimus dorsi, thoracodorsal nerve"
+      ],
+      "answer": 1,
+      "why": "Teres minor arises near the axillary border of the scapula, inserts on the greater tubercle and rotates the arm laterally. It is supplied by the axillary nerve, so it keeps working when the suprascapular nerve fails.",
+      "notes": [
+       "Teres major rotates the arm medially, not laterally.",
+       "",
+       "Infraspinatus is a lateral rotator, but its nerve is the suprascapular, the injured one.",
+       "Latissimus dorsi adducts and rotates the arm medially."
+      ],
+      "tags": [
+       "Teres minor"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "During surgery on the back of the chest, a 50-year-old man's thoracodorsal nerve is cut. He can still pull his arm to his side and turn it inward, though less strongly than before. Which muscle of the scapular region still does this, and through which nerve?",
+   "options": [
+    "Teres minor, axillary nerve",
+    "Rhomboids, dorsal scapular nerve",
+    "Teres major, lower subscapular nerve",
+    "Infraspinatus, suprascapular nerve",
+    "Supraspinatus, suprascapular nerve"
+   ],
+   "answer": 2,
+   "why": "The thoracodorsal nerve supplies latissimus dorsi, which adducts and medially rotates the arm. Teres major has the same two actions, inserts on the humerus just medial to latissimus, and is supplied by a different nerve, the lower subscapular. So these movements are weakened but kept.",
+   "notes": [
+    "Teres minor rotates the arm laterally, the opposite of what he still does.",
+    "The rhomboids adduct the scapula toward the spine, not the arm toward the trunk.",
+    "",
+    "Infraspinatus rotates the arm laterally.",
+    "Supraspinatus abducts the shoulder."
+   ],
+   "miss": [
+    "teres-minor-medial-rotation",
+    "scapular-adduction-for-arm",
+    null,
+    "infraspinatus-medial-rotation",
+    "supraspinatus-adducts"
+   ],
+   "tags": [
+    "clinical-case",
+    "Thoracodorsal nerve lesion"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "The rhomboids are said to adduct the scapula. What does this movement do?",
+      "options": [
+       "Brings the arm against the side of the trunk",
+       "Pulls the scapula toward the vertebral column",
+       "Raises the scapula toward the neck",
+       "Turns the arm inward"
+      ],
+      "answer": 1,
+      "why": "The rhomboids run from the spinous processes to the medial border of the scapula. Adduction of the scapula means retraction: pulling it toward the vertebral column. Adduction of the arm is a different movement, done at the shoulder by latissimus dorsi and teres major.",
+      "notes": [
+       "That is adduction of the arm, by latissimus dorsi and teres major.",
+       "",
+       "Raising the scapula is the action of levator scapulae.",
+       "Medial rotation of the arm is done by latissimus dorsi and teres major."
+      ],
+      "tags": [
+       "Rhomboids"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 28-year-old man is stabbed in the back of the shoulder. The blade enters just below the lower border of teres major, between the long head of triceps and the humerus. Which structure passes through this gap and is most at risk?",
+   "options": [
+    "Axillary nerve",
+    "Posterior circumflex humeral artery",
+    "Suprascapular nerve",
+    "Radial nerve",
+    "Thoracodorsal nerve"
+   ],
+   "answer": 3,
+   "why": "The long head of triceps divides the gap between teres minor and teres major into the quadrangular space, with the axillary nerve and posterior circumflex humeral artery, and the triangular space. Below teres major lies a third gap, the humerotricipital fissure or triangular interval, and the radial nerve passes through it. A wound below teres major therefore reaches the radial nerve.",
+   "notes": [
+    "The axillary nerve passes through the quadrangular space, which lies above teres major, not below it.",
+    "This artery runs with the axillary nerve through the quadrangular space, above teres major.",
+    "The suprascapular nerve supplies supraspinatus and infraspinatus, far above this gap.",
+    "",
+    "The thoracodorsal nerve supplies latissimus dorsi and does not pass through these spaces in this lecture."
+   ],
+   "miss": [
+    "quadrangular-for-triangular-interval",
+    "quadrangular-for-triangular-interval",
+    "suprascapular-low",
+    null,
+    "thoracodorsal-in-space"
+   ],
+   "tags": [
+    "clinical-case",
+    "Triangular interval"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which space contains the axillary nerve, and where is it?",
+      "options": [
+       "Quadrangular space, between teres minor above and teres major below, lateral to the long head of triceps",
+       "Triangular interval, below teres major",
+       "Triangular space, medial to the long head of triceps",
+       "Radial groove, on the back of the humerus"
+      ],
+      "answer": 0,
+      "why": "The axillary nerve and posterior circumflex humeral artery pass through the quadrangular, humerotricipital space. It lies between teres minor and teres major, on the humerus side of the long head of triceps. The radial nerve passes below, in the triangular interval.",
+      "notes": [
+       "",
+       "The triangular interval below teres major carries the radial nerve.",
+       "The triangular, omotricipital space is the other half of the gap; the axillary nerve is not in it.",
+       "The radial groove carries the radial nerve and the deep brachial artery."
+      ],
+      "tags": [
+       "Quadrangular space"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -5480,6 +6012,182 @@ SINA.lectures["anat1-arm"] = {
    "level": "application",
    "sec": "s1",
    "answer": 2
+  },
+  {
+   "q": "A 26-year-old man is stabbed on the medial side of his arm, in its upper third. The blade passes in front of the medial intermuscular septum without reaching the bone. Which structures lie in this space and are at risk? (choose all)",
+   "options": [
+    "Brachial artery",
+    "Median nerve",
+    "Radial nerve",
+    "Ulnar nerve",
+    "Musculocutaneous nerve"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The space on the medial side of the arm in front of the medial septum is the brachial canal. It holds the brachial artery with its two veins, the median nerve and the ulnar nerve. The ulnar nerve leaves the canal only in the distal third, where it passes behind the septum, so in the upper third it is still at risk.",
+   "notes": [
+    "",
+    "",
+    "The radial nerve lies in the posterior compartment, in the radial groove on the back of the humerus.",
+    "",
+    "The musculocutaneous nerve lies in the anterior compartment with the flexors, not in the brachial canal."
+   ],
+   "miss": [
+    null,
+    null,
+    "radial-in-brachial-canal",
+    null,
+    "musculocutaneous-in-canal"
+   ],
+   "tags": [
+    "clinical-case",
+    "Brachial canal"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "Where does the radial nerve run in the arm?",
+      "options": [
+       "In the brachial canal, medial to the brachial artery",
+       "In a groove on the back of the humerus, with the deep brachial artery",
+       "Behind the medial intermuscular septum in the distal third",
+       "In the anterior compartment, with the flexors"
+      ],
+      "answer": 1,
+      "why": "The radial nerve belongs to the posterior compartment. It runs in the radial groove on the back of the humerus, between the lateral head of triceps above and the medial head below, with the deep brachial artery.",
+      "notes": [
+       "The brachial canal holds the median and ulnar nerves, not the radial.",
+       "",
+       "That is the course of the ulnar nerve.",
+       "The anterior compartment is supplied by the musculocutaneous nerve."
+      ],
+      "tags": [
+       "Radial nerve in the arm"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 32-year-old man has a deep cut that divides the musculocutaneous nerve in his upper arm. Biceps and brachialis are paralysed. Weeks later he can still bend his elbow, though weakly. Which muscle allows this, and which nerve supplies it?",
+   "options": [
+    "Brachialis, radial nerve",
+    "Coracobrachialis, musculocutaneous nerve",
+    "Brachioradialis, radial nerve",
+    "Triceps brachii, radial nerve",
+    "Biceps brachii, median nerve"
+   ],
+   "answer": 2,
+   "why": "The musculocutaneous nerve supplies all three anterior compartment muscles: biceps, brachialis and coracobrachialis. Elbow flexion survives through brachioradialis, which flexes the elbow and is supplied by the radial nerve, a nerve the cut does not reach.",
+   "notes": [
+    "Brachialis is supplied by the musculocutaneous nerve, so it is paralysed too.",
+    "Coracobrachialis flexes the arm at the shoulder, not the elbow, and its nerve is the one that was cut.",
+    "",
+    "Triceps is supplied by the radial nerve, but it extends the elbow.",
+    "Biceps is supplied by the musculocutaneous nerve in this course, so it is paralysed."
+   ],
+   "miss": [
+    "brachialis-radial",
+    "coracobrachialis-flexes-elbow",
+    null,
+    "triceps-flexes",
+    "biceps-median"
+   ],
+   "tags": [
+    "clinical-case",
+    "Musculocutaneous nerve lesion"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which nerve supplies brachialis in this course?",
+      "options": [
+       "Radial nerve",
+       "Median nerve",
+       "Musculocutaneous nerve",
+       "Ulnar nerve"
+      ],
+      "answer": 2,
+      "why": "All three muscles of the anterior compartment of the arm, brachialis, biceps and coracobrachialis, are supplied by the musculocutaneous nerve. The radial nerve supplies the posterior compartment, triceps.",
+      "notes": [
+       "The radial nerve supplies triceps in the arm and brachioradialis.",
+       "The median nerve gives no branch to the arm muscles in this lecture.",
+       "",
+       "The ulnar nerve gives no branch to the arm muscles in this lecture."
+      ],
+      "tags": [
+       "Brachialis innervation"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old man feels a sudden pop at the front of the elbow while lifting a heavy box. Examination shows the biceps tendon torn from the radial tuberosity; brachialis is intact. Which pair of movements is weakened?",
+   "options": [
+    "Elbow flexion and pronation",
+    "Elbow extension and supination",
+    "Elbow flexion and supination",
+    "Flexion of the arm at the shoulder and elbow flexion",
+    "Elbow flexion only; supination is unaffected"
+   ],
+   "answer": 2,
+   "why": "Biceps inserts on the radial tuberosity, so it acts on the radius: it flexes the elbow and supinates the forearm. When its tendon tears, both actions weaken. Elbow flexion is weakened rather than lost, because brachialis, inserting on the coronoid process of the ulna, still flexes.",
+   "notes": [
+    "Biceps supinates, the opposite of pronation.",
+    "Elbow extension is the action of triceps, which is intact.",
+    "",
+    "Flexion of the arm at the shoulder, antepulsion, belongs to coracobrachialis, which is intact.",
+    "Biceps is a supinator as well as a flexor, so supination is weakened too."
+   ],
+   "miss": [
+    "biceps-pronates",
+    "biceps-extends",
+    null,
+    "biceps-antepulsion",
+    "biceps-flexor-only"
+   ],
+   "tags": [
+    "clinical-case",
+    "Distal biceps rupture"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Where does biceps brachii insert, and what does its pull do to the forearm?",
+      "options": [
+       "Coronoid process of the ulna; it flexes the elbow only",
+       "Radial tuberosity; it pronates the forearm",
+       "Olecranon; it extends the elbow",
+       "Radial tuberosity; it supinates the forearm and flexes the elbow"
+      ],
+      "answer": 3,
+      "why": "Biceps arises by a short head from the coracoid and a long head from the supraglenoid tubercle and inserts on the radial tuberosity. It flexes the elbow and supinates the forearm. Brachialis is the one that inserts on the coronoid process.",
+      "notes": [
+       "The coronoid process receives brachialis, not biceps.",
+       "Biceps supinates; it does not pronate.",
+       "The olecranon receives triceps, the elbow extensor.",
+       ""
+      ],
+      "tags": [
+       "Biceps brachii"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -6674,6 +7382,157 @@ SINA.lectures["anat1-cubital-fold"] = {
     4
    ],
    "multi": true
+  },
+  {
+   "q": "A 25-year-old student gives blood. The needle, aimed at a vein on the medial side of the elbow crease, goes too deep and pierces the aponeurotic expansion of biceps. Bright red blood spurts into the syringe and he feels an electric pain running down the forearm. Which structures lie just beneath that expansion? (choose all)",
+   "options": [
+    "Brachial artery",
+    "Median nerve",
+    "Radial nerve",
+    "Ulnar nerve",
+    "The two veins accompanying the brachial artery"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The aponeurotic expansion of biceps closes the medial bicipital groove in front. Under it run the brachial artery with its two accompanying veins and the median nerve. Bright red, spurting blood means the artery; the electric pain means the median nerve. The superficial M-shaped venous network used for sampling lies above the aponeurosis.",
+   "notes": [
+    "",
+    "",
+    "The radial nerve runs in the lateral bicipital groove, on the other side of the biceps tendon.",
+    "The ulnar nerve passes behind the elbow, in the epicondylar-olecranon groove, not in front.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "radial-in-medial-groove",
+    "ulnar-in-front",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Medial bicipital groove"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "Where does the ulnar nerve pass at the elbow?",
+      "options": [
+       "In the medial bicipital groove, with the brachial artery",
+       "In the lateral bicipital groove",
+       "Behind, in the epicondylar-olecranon groove",
+       "Through the supinator muscle"
+      ],
+      "answer": 2,
+      "why": "The ulnar nerve is the only one of the four structures checked after elbow trauma that passes behind the joint, in the groove between the medial epicondyle and the olecranon. The median nerve and brachial artery are in the medial bicipital groove, the radial nerve in the lateral one.",
+      "notes": [
+       "The medial bicipital groove holds the brachial artery and the median nerve.",
+       "The lateral bicipital groove holds the radial nerve.",
+       "",
+       "The posterior motor branch of the radial nerve pierces supinator."
+      ],
+      "tags": [
+       "Ulnar nerve at the elbow"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man is cut by glass on the front of the elbow, 3 cm below the joint line, in line with the medial bicipital groove. The surgeon finds not one but two pulsating arteries bleeding side by side. Why two?",
+   "options": [
+    "The cut lies below the point where the brachial artery divides into the radial and ulnar arteries",
+    "Each bicipital groove carries its own artery, and both were cut",
+    "The cephalic and basilic veins pulsate at the elbow",
+    "The brachial artery divides about 4 cm above the joint line, at the upper limit of the fold",
+    "The brachial artery is doubled along its whole course in the groove"
+   ],
+   "answer": 0,
+   "why": "The brachial artery runs with two veins in the medial bicipital groove and divides about 2 cm below the elbow joint line into the radial and ulnar arteries. A cut 3 cm below the joint line is beyond that division, so it opens both branches.",
+   "notes": [
+    "",
+    "The lateral bicipital groove carries the radial nerve, not an artery.",
+    "These are superficial veins of the M network; veins do not spurt or pulsate.",
+    "Four centimetres above the joint line is the upper limit of the cubital fold, not where the artery divides.",
+    "The brachial artery is a single vessel accompanied by two veins; it divides only below the joint line."
+   ],
+   "miss": [
+    null,
+    "artery-in-lateral-groove",
+    "veins-pulsate",
+    "division-level",
+    "doubled-brachial"
+   ],
+   "tags": [
+    "clinical-case",
+    "Division of the brachial artery"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "What passes through the lateral bicipital groove?",
+      "options": [
+       "The brachial artery and two veins",
+       "The median nerve",
+       "The radial nerve, which divides into an anterior and a posterior branch",
+       "The ulnar nerve"
+      ],
+      "answer": 2,
+      "why": "The lateral bicipital groove lies between the lateral epicondylar muscles and the median tendons. The radial nerve runs in it and divides into an anterior sensory branch and a posterior motor branch. The brachial artery and median nerve are in the medial groove.",
+      "notes": [
+       "The brachial artery and its veins are in the medial groove.",
+       "The median nerve is in the medial groove.",
+       "",
+       "The ulnar nerve passes behind the elbow."
+      ],
+      "tags": [
+       "Lateral bicipital groove"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 10-year-old boy falls onto his bent elbow. The front of the elbow is normal, but there is a deep wound with bruising over the groove between the olecranon and the medial epicondyle. Of the structures that must be checked after any elbow trauma, which is most at risk here?",
+   "options": [
+    "Median nerve",
+    "Brachial artery",
+    "Radial nerve",
+    "Ulnar nerve",
+    "Basilic vein"
+   ],
+   "answer": 3,
+   "why": "After elbow trauma four structures must be checked: the brachial artery and the median, radial and ulnar nerves. Three of them lie in front, in the bicipital grooves. Only the ulnar nerve passes behind the joint, in the epicondylar-olecranon groove, right under this wound.",
+   "notes": [
+    "The median nerve lies in front, in the medial bicipital groove, which is uninjured.",
+    "The brachial artery lies in front, in the medial bicipital groove.",
+    "The radial nerve lies in front, in the lateral bicipital groove.",
+    "",
+    "The basilic vein is a superficial vein on the front of the medial elbow, part of the M network, and not one of the four structures to check."
+   ],
+   "miss": [
+    "median-behind",
+    "artery-behind",
+    "radial-behind",
+    null,
+    "superficial-vein"
+   ],
+   "tags": [
+    "clinical-case",
+    "Elbow trauma check"
+   ],
+   "level": "application",
+   "sec": "s2"
   }
  ],
  "cards": [
@@ -8259,6 +9118,178 @@ SINA.lectures["anat1-forearm"] = {
    "level": "recall",
    "sec": "s2",
    "answer": 2
+  },
+  {
+   "q": "A 34-year-old man is stabbed at the front of the elbow and his median nerve is divided. He cannot bend the tips of his index and middle fingers, but he can still bend the tips of his ring and little fingers. What explains the difference?",
+   "options": [
+    "Flexor digitorum superficialis bends the fingertips and is supplied by the ulnar nerve",
+    "The parts of flexor digitorum profundus for the ring and little fingers are supplied by the ulnar nerve",
+    "Flexor carpi ulnaris inserts on the distal phalanges of the ring and little fingers",
+    "The median nerve was cut below its branches to the ring and little finger tendons"
+   ],
+   "answer": 1,
+   "why": "Bending a fingertip, the distal phalanx over the middle one, is the work of flexor digitorum profundus. This muscle has a double supply: the median nerve for the index and middle fingers, the ulnar nerve for the ring and little fingers. A median lesion therefore leaves the ring and little fingertips working.",
+   "notes": [
+    "Superficialis flexes the middle phalanx, not the fingertip, and it is supplied by the median nerve.",
+    "",
+    "Flexor carpi ulnaris inserts on the pisiform and flexes the wrist; it does not reach the fingers.",
+    "The median nerve gives no branch to the ring and little finger parts of profundus; the ulnar nerve does."
+   ],
+   "miss": [
+    "fds-tips-ulnar",
+    null,
+    "fcu-to-fingers",
+    "median-supplies-fdp-4-5"
+   ],
+   "tags": [
+    "clinical-case",
+    "Double supply of flexor digitorum profundus"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which muscle flexes the middle phalanx on the proximal one, and which flexes the distal phalanx on the middle one?",
+      "options": [
+       "Profundus the middle phalanx, superficialis the distal phalanx",
+       "Superficialis the middle phalanx, profundus the distal phalanx",
+       "Superficialis both phalanges",
+       "Flexor pollicis longus the distal phalanges of all fingers"
+      ],
+      "answer": 1,
+      "why": "Flexor digitorum superficialis inserts on the sides of the middle phalanges 2 to 5 and flexes them on the proximal phalanges. Flexor digitorum profundus inserts on the distal phalanges 2 to 5 and flexes them on the middle phalanges.",
+      "notes": [
+       "The roles are reversed: the deeper muscle reaches farther, to the distal phalanx.",
+       "",
+       "Superficialis stops at the middle phalanx.",
+       "Flexor pollicis longus acts on the thumb only."
+      ],
+      "tags": [
+       "Finger flexors"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old woman has a lesion of the posterior branch of the radial nerve at the point where it pierces supinator. She cannot extend her fingers, but she can still extend her wrist, which drifts toward the thumb side as she does so. Which muscles still extend her wrist? (choose all)",
+   "options": [
+    "Extensor carpi radialis longus",
+    "Extensor carpi radialis brevis",
+    "Extensor carpi ulnaris",
+    "Extensor digitorum",
+    "Brachioradialis"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The two radial wrist extensors belong to the lateral compartment and are supplied by the radial nerve itself, not its posterior branch, so they survive. Extensor carpi ulnaris and extensor digitorum are posterior compartment muscles supplied by the posterior branch, so they are paralysed. With only the radial extensors pulling on the 2nd and 3rd metacarpals, the wrist extends and drifts toward the thumb.",
+   "notes": [
+    "",
+    "",
+    "Extensor carpi ulnaris lies in the posterior compartment and is supplied by the posterior branch, so it is paralysed. Its loss is why the wrist drifts toward the thumb.",
+    "Extensor digitorum is a posterior compartment muscle supplied by the posterior branch; it is the reason she cannot extend her fingers.",
+    "Brachioradialis keeps its radial nerve supply, but it flexes the elbow; it does not extend the wrist."
+   ],
+   "miss": [
+    null,
+    null,
+    "ecu-lateral-compartment",
+    "extensor-digitorum-spared",
+    "brachioradialis-extends-wrist"
+   ],
+   "tags": [
+    "clinical-case",
+    "Posterior branch of the radial nerve"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which nerve supplies extensor carpi ulnaris?",
+      "options": [
+       "The ulnar nerve, as its name suggests",
+       "The posterior branch of the radial nerve",
+       "The radial nerve itself, like the lateral compartment",
+       "The median nerve"
+      ],
+      "answer": 1,
+      "why": "Extensor carpi ulnaris lies in the superficial layer of the posterior compartment. All posterior compartment muscles are supplied by the posterior motor branch of the radial nerve. Its name refers to its position on the ulnar side, not to its nerve.",
+      "notes": [
+       "The name gives its position; the ulnar nerve supplies only flexor carpi ulnaris and part of profundus in the forearm.",
+       "",
+       "The radial nerve itself supplies the lateral compartment: brachioradialis and the two radial wrist extensors.",
+       "The median nerve supplies most of the anterior compartment, not extensors."
+      ],
+      "tags": [
+       "Extensor carpi ulnaris"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old woman wore tight handcuffs for several hours. She now has numbness over the lateral part of the back of her hand and the back of the first web space. Grip, wrist extension, finger extension and thumb movements are all normal. Which nerve was compressed?",
+   "options": [
+    "Posterior motor branch of the radial nerve",
+    "Median nerve at the wrist",
+    "Anterior sensory branch of the radial nerve",
+    "Ulnar nerve at the wrist",
+    "Radial nerve in the radial groove of the humerus"
+   ],
+   "answer": 2,
+   "why": "The skin of the lateral dorsum of the hand and the dorsal first web space is supplied by the anterior sensory branch of the radial nerve. A purely sensory deficit with normal muscles points to this branch alone, since it carries no motor fibres to the forearm muscles.",
+   "notes": [
+    "The posterior branch is motor: its lesion would stop finger extension and would leave this skin normal.",
+    "The median nerve supplies the palmar side of the lateral fingers, not the back of the hand.",
+    "",
+    "The ulnar nerve supplies the medial side of the hand.",
+    "A lesion this high would also weaken the wrist and finger extensors, and her strength is normal."
+   ],
+   "miss": [
+    "motor-branch-sensory",
+    "median-dorsum",
+    null,
+    "ulnar-lateral-hand",
+    "high-radial-pure-sensory"
+   ],
+   "tags": [
+    "clinical-case",
+    "Anterior sensory branch of the radial nerve"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "4": [
+     {
+      "q": "If the radial nerve were compressed higher, in the radial groove of the humerus, what would you expect beyond the numb skin?",
+      "options": [
+       "Loss of thumb flexion",
+       "Weak wrist and finger extension",
+       "Weak finger spreading",
+       "Loss of pronation"
+      ],
+      "answer": 1,
+      "why": "In the radial groove the radial nerve still carries the fibres for its lateral compartment muscles and its posterior branch. A lesion there weakens the wrist and finger extensors as well as numbing the skin. Thumb flexion and pronation depend on the median nerve.",
+      "notes": [
+       "Thumb flexion is done by flexor pollicis longus, supplied by the median nerve.",
+       "",
+       "Finger spreading is done by small muscles inside the hand, not by forearm muscles supplied by the radial nerve.",
+       "Pronation is done by pronator teres and pronator quadratus, supplied by the median nerve."
+      ],
+      "tags": [
+       "Radial nerve - level of lesion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -9301,6 +10332,183 @@ SINA.lectures["anat1-hand-muscles"] = {
    "level": "recall",
    "sec": "s1",
    "answer": 3
+  },
+  {
+   "q": "A 29-year-old carpenter cuts deeply into the thenar eminence. Weeks later the eminence is flattened and he cannot bring the pulp of his thumb across the palm to meet the little finger. Yet he still presses his thumb firmly against the side of his index. Which nerve was cut?",
+   "options": [
+    "Ulnar nerve at the wrist",
+    "Thenar branch of the median nerve",
+    "Both the thenar branch of the median nerve and the ulnar nerve",
+    "Radial nerve"
+   ],
+   "answer": 1,
+   "why": "Bringing the thumb across to the little finger is opposition, and the flattened eminence means the median-supplied thenar muscles are paralysed. Pressing the thumb against the index is adduction, by adductor pollicis, which is supplied by the ulnar nerve. A working adductor shows the ulnar nerve is intact, so the cut is in the thenar branch of the median nerve alone.",
+   "notes": [
+    "The ulnar nerve supplies adductor pollicis, which still works, and it does not supply the opponens.",
+    "",
+    "If the ulnar nerve were cut too, adductor pollicis would be paralysed and he could not press the thumb against the index.",
+    "The radial nerve supplies no muscle of the thenar compartment."
+   ],
+   "miss": [
+    "ulnar-for-thenar-branch",
+    null,
+    "adductor-forgotten",
+    "radial-thenar"
+   ],
+   "tags": [
+    "clinical-case",
+    "Thenar branch of the median nerve"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which thumb muscles are supplied by the ulnar nerve? (choose all)",
+      "options": [
+       "Adductor pollicis",
+       "Deep head of flexor pollicis brevis",
+       "Opponens pollicis",
+       "Abductor pollicis brevis"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "multi": true,
+      "why": "All four thenar muscles take the thenar branch of the median nerve, except adductor pollicis and the deep head of flexor pollicis brevis, which take the ulnar nerve.",
+      "notes": [
+       "",
+       "",
+       "Opponens pollicis is supplied by the thenar branch of the median nerve.",
+       "Abductor pollicis brevis is supplied by the thenar branch of the median nerve."
+      ],
+      "tags": [
+       "Thenar innervation"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 19-year-old crushes his right hand in a machine. On testing, a card held between his straightened index and middle fingers is pulled out with almost no resistance, yet he spreads his fingers apart strongly. Which muscles are weak?",
+   "options": [
+    "Dorsal interossei",
+    "Adductor pollicis",
+    "Abductor digiti minimi",
+    "Palmar interossei",
+    "Opponens digiti minimi"
+   ],
+   "answer": 3,
+   "why": "Gripping a card between two straight fingers means pressing them together, which is adduction of the fingers. Adduction is the work of the palmar interossei; the dorsal interossei abduct, spreading the fingers apart. Strong spreading with weak gripping points to the palmar interossei.",
+   "notes": [
+    "The dorsal interossei spread the fingers, and spreading is strong.",
+    "Adductor pollicis adducts the thumb, not the index and middle fingers.",
+    "Abductor digiti minimi moves only the little finger, away from the others.",
+    "",
+    "Opponens digiti minimi acts on the little finger and plays no part in holding a card between the index and middle fingers."
+   ],
+   "miss": [
+    "dorsal-adduct",
+    "thumb-adductor-for-fingers",
+    "hypothenar-for-interossei",
+    null,
+    "hypothenar-for-interossei"
+   ],
+   "tags": [
+    "clinical-case",
+    "Palmar interossei"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "What do the dorsal and palmar interossei do?",
+      "options": [
+       "Dorsal adduct, palmar abduct the fingers",
+       "Dorsal abduct, palmar adduct the fingers",
+       "Both flex the fingers",
+       "Dorsal extend, palmar flex the fingers"
+      ],
+      "answer": 1,
+      "why": "The interossei lie in the middle palmar compartment and move the fingers sideways: the dorsal interossei abduct, spreading the fingers, and the palmar interossei adduct, bringing them together. A memory aid: DAB and PAD.",
+      "notes": [
+       "The roles are reversed.",
+       "",
+       "The lecture gives them sideways movements, abduction and adduction.",
+       "The lecture gives them sideways movements, not extension and flexion."
+      ],
+      "tags": [
+       "Interossei actions"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 33-year-old woman cuts the front of her wrist on broken glass. Only the ulnar nerve is divided; the median nerve is intact. Which thumb muscles keep their full nerve supply? (choose all)",
+   "options": [
+    "Abductor pollicis brevis",
+    "Opponens pollicis",
+    "Adductor pollicis",
+    "Superficial head of flexor pollicis brevis",
+    "Deep head of flexor pollicis brevis"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The thenar muscles take the thenar branch of the median nerve, with two exceptions supplied by the ulnar nerve: adductor pollicis and the deep head of flexor pollicis brevis. After an ulnar cut, abductor pollicis brevis, opponens pollicis and the superficial head of flexor pollicis brevis keep their supply.",
+   "notes": [
+    "",
+    "",
+    "Adductor pollicis is the deepest thenar muscle and is supplied by the ulnar nerve, so it is paralysed.",
+    "",
+    "The deep head of flexor pollicis brevis is supplied by the ulnar nerve, so it is paralysed; only the superficial head keeps working."
+   ],
+   "miss": [
+    null,
+    null,
+    "adductor-median",
+    null,
+    "fpb-all-median"
+   ],
+   "tags": [
+    "clinical-case",
+    "Ulnar nerve and the thumb"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "Adductor pollicis lies in the thenar compartment. Why is it paralysed after an ulnar nerve cut?",
+      "options": [
+       "It is a hypothenar muscle",
+       "It is one of the two thumb muscles that take the ulnar nerve",
+       "It lies in the middle palmar compartment with the interossei",
+       "It is supplied by the radial nerve, which runs with the ulnar"
+      ],
+      "answer": 1,
+      "why": "The thenar compartment holds four thumb muscles, superficial to deep: abductor pollicis brevis, opponens pollicis, flexor pollicis brevis and adductor pollicis. The thenar branch of the median nerve supplies them except adductor pollicis and the deep head of flexor pollicis brevis, which take the ulnar nerve.",
+      "notes": [
+       "It is the deepest thenar muscle, not a hypothenar one.",
+       "",
+       "The lecture places it in the thenar compartment.",
+       "The radial nerve supplies no thenar muscle."
+      ],
+      "tags": [
+       "Adductor pollicis"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -10492,6 +11700,177 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "level": "recall",
    "sec": "s1"
+  },
+  {
+   "q": "A 52-year-old woman wakes at night with tingling in her right hand. Compression of the median nerve in the carpal tunnel is suspected. Which finding would argue against that site?",
+   "options": [
+    "Numb pulp of the index finger",
+    "Weak opposition of the thumb",
+    "Numb palmar skin of the little finger",
+    "Numb lateral half of the ring finger",
+    "Tingling of the thumb pulp"
+   ],
+   "answer": 2,
+   "why": "The median nerve in the carpal tunnel supplies the palmar skin of the thumb, index, middle finger and lateral half of the ring finger, and it gives the thenar branch inside the tunnel. The little finger belongs to the ulnar nerve, which passes through Guyon's canal, outside the tunnel. A numb little finger therefore does not fit.",
+   "notes": [
+    "The index pulp is median territory, so this fits.",
+    "The thenar branch arises inside the tunnel and supplies opponens pollicis, so weak opposition fits.",
+    "",
+    "The lateral half of the ring finger is median territory; it is the medial half that is ulnar.",
+    "The thumb pulp is median territory, so this fits."
+   ],
+   "miss": [
+    "index-not-median",
+    "thenar-branch-outside-tunnel",
+    null,
+    "ring-finger-all-ulnar",
+    "thumb-not-median"
+   ],
+   "tags": [
+    "clinical-case",
+    "Carpal tunnel - which finding does not fit"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Where does the median nerve give off its thenar branch?",
+      "options": [
+       "In the forearm, well above the wrist",
+       "Inside the carpal tunnel",
+       "In Guyon's canal",
+       "At the first web space"
+      ],
+      "answer": 1,
+      "why": "The median nerve passes through the carpal tunnel and gives the thenar branch inside it, to abductor pollicis brevis, opponens pollicis and the superficial head of flexor pollicis brevis. Compression in the tunnel can therefore weaken opposition.",
+      "notes": [
+       "The lecture places its origin inside the tunnel.",
+       "",
+       "Guyon's canal carries the ulnar nerve and artery.",
+       "At its distal end the median nerve gives the interdigital nerves, not the thenar branch."
+      ],
+      "tags": [
+       "Thenar branch origin"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 24-year-old man slashes the medial side of his wrist and the ulnar artery is tied off. His fingers stay pink and warm. Which explains the preserved supply to the palm?",
+   "options": [
+    "The radial artery enters the carpal tunnel and takes over the superficial arch",
+    "The radial artery forms the deep arch, and its radiopalmar branch joins the superficial arch",
+    "The deep arch is formed by the ulnar artery and the radiopalmar artery",
+    "The interdigital arteries arise directly from the radial artery in the snuffbox",
+    "The ulnopalmar artery is a branch of the radial artery"
+   ],
+   "answer": 1,
+   "why": "Each arch joins one main artery to a branch of the other. The superficial arch is the ulnar artery plus the radiopalmar branch of the radial; the deep arch is the radial artery plus the ulnopalmar branch of the ulnar. With the ulnar artery tied, the radial artery still fills the deep arch directly and the superficial arch through its radiopalmar branch.",
+   "notes": [
+    "The radial artery never enters the carpal tunnel: it passes through the snuffbox to the back of the hand.",
+    "",
+    "This describes the superficial arch, not the deep one.",
+    "The interdigital arteries come from the arches, not straight from the radial artery.",
+    "The ulnopalmar artery is a branch of the ulnar artery, which goes deep."
+   ],
+   "miss": [
+    "radial-in-tunnel",
+    null,
+    "arches-swapped",
+    "interdigital-from-radial",
+    "ulnopalmar-from-radial"
+   ],
+   "tags": [
+    "clinical-case",
+    "Palmar arches"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which vessels form the superficial palmar arch?",
+      "options": [
+       "Radial artery and ulnopalmar artery",
+       "Ulnar artery and radiopalmar artery",
+       "Radial and ulnar arteries directly",
+       "Interdigital arteries of the 1st to 3rd spaces"
+      ],
+      "answer": 1,
+      "why": "The superficial arch, in front of the flexor tendons, is the ulnar artery joined by the radiopalmar branch of the radial. The deep arch, behind the tendons, is the radial artery joined by the ulnopalmar branch of the ulnar.",
+      "notes": [
+       "This pair forms the deep arch.",
+       "",
+       "Each arch joins one main artery with a branch of the other, not two main arteries.",
+       "The interdigital arteries arise from the arches; they do not form them."
+      ],
+      "tags": [
+       "Superficial palmar arch"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 31-year-old cuts his palm just above the web between the ring and little fingers, dividing the interdigital nerve of the 4th space before it splits. Which skin goes numb, and which nerve gives this branch?",
+   "options": [
+    "Facing sides of the ring and little fingers; median nerve",
+    "The whole little finger; deep branch of the ulnar nerve",
+    "Facing sides of the ring and little fingers; superficial branch of the ulnar nerve",
+    "Facing sides of the middle and ring fingers; median nerve",
+    "Facing sides of the ring and little fingers; deep branch of the ulnar nerve"
+   ],
+   "answer": 2,
+   "why": "Each interdigital nerve divides slightly above its web space into digital collateral nerves for the two facing sides of the fingers bounding that space. The median nerve gives the nerves of the 1st, 2nd and 3rd spaces. The 4th space nerve comes from the superficial branch of the ulnar nerve, which also gives the medial collateral nerve of the little finger.",
+   "notes": [
+    "The median nerve gives the interdigital nerves of the 1st to 3rd spaces only.",
+    "The medial side of the little finger has its own collateral nerve, which this cut spares; and the deep branch is motor.",
+    "",
+    "That is the 3rd space, a median nerve territory.",
+    "The deep branch of the ulnar nerve is motor; it passes behind the flexor tendons to the interossei, adductor pollicis and hypothenar muscles."
+   ],
+   "miss": [
+    "4th-space-median",
+    "whole-little-finger",
+    null,
+    "space-numbering",
+    "deep-branch-sensory"
+   ],
+   "tags": [
+    "clinical-case",
+    "Interdigital nerves"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "4": [
+     {
+      "q": "What does the deep branch of the ulnar nerve supply?",
+      "options": [
+       "The skin of the 4th space and the medial side of the little finger",
+       "The thenar muscles except adductor pollicis",
+       "The interossei, adductor pollicis and the hypothenar muscles",
+       "Flexor carpi ulnaris"
+      ],
+      "answer": 2,
+      "why": "The deep branch of the ulnar nerve is motor. It passes behind the flexor tendons and supplies the palmar and dorsal interossei, adductor pollicis and the hypothenar muscles. The skin is the job of the superficial branch.",
+      "notes": [
+       "This skin is supplied by the superficial branch.",
+       "Most thenar muscles take the thenar branch of the median nerve; the deep ulnar branch supplies only adductor pollicis among them.",
+       "",
+       "Flexor carpi ulnaris is supplied in the forearm, long before the hand."
+      ],
+      "tags": [
+       "Deep branch of the ulnar nerve"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -12298,6 +13677,177 @@ SINA.lectures["anat1-thorax-overview"] = {
     null,
     "plane-vs-compartment"
    ]
+  },
+  {
+   "q": "A 20-year-old man is stabbed just above the medial third of his right clavicle. The wound looks shallow and lies in the neck, yet within minutes he is short of breath and breath sounds are reduced over the right chest. How can a neck wound reach the pleural cavity?",
+   "options": [
+    "The costodiaphragmatic recess extends up behind the clavicle",
+    "The pleural cavities lie inside the mediastinum, which opens into the neck",
+    "Each pleural cavity rises 2 to 3 cm above rib 1 into the root of the neck",
+    "The superior thoracic aperture lies horizontally, level with the clavicles",
+    "The axillary inlet opens straight into the pleural cavity"
+   ],
+   "answer": 2,
+   "why": "The superior thoracic aperture opens into the root of the neck, and the top of each pleural cavity rises 2 to 3 cm above rib 1 into it. A wound just above the medial clavicle can therefore open the pleural cavity, letting air in and the lung collapse.",
+   "notes": [
+    "The costodiaphragmatic recess is the lowest part of the cavity, between the wall and the diaphragm.",
+    "The mediastinum lies between the two pleural cavities; the lungs and pleural cavities are outside it.",
+    "",
+    "The aperture is oblique, facing forward, because rib 1 slopes down from T1 to the manubrium; this is not why the pleura reaches the neck.",
+    "The axillary inlet passes over rib 1 and the top of the pleural cavity; it carries limb vessels and nerves and does not open into the cavity."
+   ],
+   "miss": [
+    "recess-up-high",
+    "pleura-in-mediastinum",
+    null,
+    "aperture-horizontal",
+    "axillary-inlet-opens-pleura"
+   ],
+   "tags": [
+    "clinical-case",
+    "Pleural cavity in the root of the neck"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {
+    "1": [
+     {
+      "q": "What are the compartments of the thoracic cavity, and where are the lungs?",
+      "options": [
+       "Three: two pleural cavities and the mediastinum; each lung lies in a pleural cavity",
+       "Two: the mediastinum, which holds both lungs, and the pericardium",
+       "Three: the mediastinum holds the lungs, and the two pleural cavities hold only fluid",
+       "One cavity shared by the heart and lungs"
+      ],
+      "answer": 0,
+      "why": "The cavity enclosed by the wall and the diaphragm has three compartments: a right and a left pleural cavity, each around a lung, and the mediastinum between them, which holds the heart, oesophagus, trachea, major nerves and vessels but not the lungs.",
+      "notes": [
+       "",
+       "The lungs are not in the mediastinum.",
+       "The lungs lie in the pleural cavities, not the mediastinum.",
+       "The mediastinum separates the two pleural cavities completely."
+      ],
+      "tags": [
+       "Compartments of the thorax"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 25-year-old footballer is kicked in the left flank from behind and fractures his left 11th and 12th ribs. Blood then appears in his urine. Which organ, resting on the diaphragm just in front of these ribs, was most likely bruised?",
+   "options": [
+    "Liver",
+    "Superior pole of the left kidney",
+    "Superior pole of the right kidney",
+    "Spleen",
+    "Left lung"
+   ],
+   "answer": 1,
+   "why": "The thoracic cage protects some abdominal organs. The superior poles of the kidneys rest on the diaphragm in front of rib 12 on the right and ribs 11 and 12 on the left. A left-sided fracture of ribs 11 and 12, with blood in the urine, points to the left kidney.",
+   "notes": [
+    "The liver lies under the right dome, on the other side.",
+    "",
+    "The right kidney lies in front of the right rib 12, on the other side of the body.",
+    "The spleen also lies on the left under the diaphragm, but injuring it would not put blood in the urine.",
+    "The lung lies above the diaphragm, and a bruised lung would not cause blood in the urine."
+   ],
+   "miss": [
+    "liver-left",
+    null,
+    "wrong-side-kidney",
+    "spleen-haematuria",
+    "lung-haematuria"
+   ],
+   "tags": [
+    "clinical-case",
+    "Kidneys behind the lower ribs"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which ribs lie behind the superior pole of each kidney?",
+      "options": [
+       "Right: rib 12; left: ribs 11 and 12",
+       "Right: ribs 11 and 12; left: rib 12",
+       "Both: ribs 10 to 12",
+       "Both: rib 12 only"
+      ],
+      "answer": 0,
+      "why": "The superior poles of the kidneys rest on the diaphragm in front of rib 12 on the right and ribs 11 and 12 on the left. The left kidney sits a little higher, so it is covered by one more rib.",
+      "notes": [
+       "",
+       "The sides are reversed: the left kidney reaches rib 11.",
+       "Rib 10 is not listed in front of the kidneys.",
+       "On the left, rib 11 also covers the kidney."
+      ],
+      "tags": [
+       "Kidney levels"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man has air under tension in his right pleural cavity. The doctor must insert a needle in the 2nd intercostal space on the midclavicular line, and she cannot see the ribs under his chest muscles. How should she find this point?",
+   "options": [
+    "Find the jugular notch, take the first rib felt beside it as rib 2, and use the space below it",
+    "Count up from the costal margin to the second rib above it",
+    "Find the sternal angle, follow rib 2 laterally to the space below it, on a line through the middle of the clavicle",
+    "Find the xiphoid process at T9 and count up eight spaces",
+    "Find the sternal angle, follow rib 2 laterally to the space below it, on the anterior axillary line"
+   ],
+   "answer": 2,
+   "why": "The sternal angle, the palpable ridge at the junction of manubrium and body, is where rib 2 joins the sternum, so it is the reference for counting ribs. The space just below rib 2 is the 2nd intercostal space. The midclavicular line drops from the middle of the clavicle, just medial to the nipple. Within the space the needle passes just above rib 3, away from the vessels and nerve under rib 2.",
+   "notes": [
+    "The jugular notch lies between the clavicles; ribs are counted from the sternal angle, where rib 2 joins.",
+    "The costal margin is made of cartilages 7 to 10, so counting from it is unreliable and does not reach rib 2.",
+    "",
+    "The xiphoid process is a landmark for T9, not a starting point for counting ribs.",
+    "The space is right, but the anterior axillary line drops from the anterior axillary fold, far lateral to the midclavicular line."
+   ],
+   "miss": [
+    "count-from-jugular-notch",
+    "count-from-costal-margin",
+    null,
+    "count-from-xiphoid",
+    "wrong-vertical-line"
+   ],
+   "tags": [
+    "clinical-case",
+    "Counting ribs from the sternal angle"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "4": [
+     {
+      "q": "Where do the vertical lines of the chest wall run?",
+      "options": [
+       "Midclavicular: from the middle of the clavicle, just medial to the nipple",
+       "Midclavicular: through the anterior axillary fold",
+       "Anterior axillary: through the centre of the sternum",
+       "Posterior axillary: through the anterior axillary fold"
+      ],
+      "answer": 0,
+      "why": "The midclavicular line drops from the middle of the clavicle, just medial to the nipple. Within the space the needle passes just above rib 3, away from the vessels and nerve under rib 2. The anterior axillary line follows the anterior axillary fold, made by pectoralis major, and the posterior axillary line the posterior fold, made by latissimus dorsi. The midsternal line runs through the centre of the sternum.",
+      "notes": [
+       "",
+       "The anterior axillary fold gives the anterior axillary line.",
+       "The centre of the sternum gives the midsternal line.",
+       "The posterior axillary line follows the posterior fold, made by latissimus dorsi."
+      ],
+      "tags": [
+       "Vertical lines of the chest"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -14051,6 +15601,177 @@ SINA.lectures["anat1-thorax-osteology"] = {
     null,
     "classes-vs-nerve"
    ]
+  },
+  {
+   "q": "A 50-year-old man needs a chest drain through his right 5th intercostal space. Where in the space should the drain pass, and why?",
+   "options": [
+    "Just below the lower border of rib 5, because the costal groove shields the bundle",
+    "In the middle of the space, because the bundle runs between the two ribs",
+    "Just above the upper border of rib 6, away from the main intercostal bundle",
+    "Just below rib 5, because only the intercostal vein runs there",
+    "Just above rib 6, because the intercostal nerve runs along that border"
+   ],
+   "answer": 2,
+   "why": "The main intercostal vein, artery and nerve run along the inferior margin of the rib above, in the costal groove, with the nerve lowest and often outside the groove. Only small collateral branches run just above the rib below. A drain passed just above the upper border of rib 6 therefore avoids the main bundle of the 5th space.",
+   "notes": [
+    "This is where the main bundle runs, and the nerve, lowest, is often not protected by the groove.",
+    "The bundle hugs the rib above; the middle of the space is safer than the top, but not the safest place.",
+    "",
+    "The vein, artery and nerve all lie under rib 5, vein highest and nerve lowest.",
+    "The main intercostal nerve runs under the rib above; only small collateral branches run above the rib below."
+   ],
+   "miss": [
+    "groove-protects",
+    "bundle-mid-space",
+    null,
+    "only-vein-under-rib",
+    "nerve-above-lower-rib"
+   ],
+   "tags": [
+    "clinical-case",
+    "Safe site for a chest drain"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which member of the intercostal bundle lies lowest and is least protected by the costal groove?",
+      "options": [
+       "The intercostal vein",
+       "The intercostal artery",
+       "The intercostal nerve",
+       "The collateral artery"
+      ],
+      "answer": 2,
+      "why": "In the costal groove the order from top to bottom is vein, artery, nerve. The nerve is lowest and often lies below the groove, so it is the structure most at risk when an object enters the upper part of a space.",
+      "notes": [
+       "The vein is the highest, deepest in the groove.",
+       "The artery lies between the vein and the nerve.",
+       "",
+       "Collateral branches run just above the rib below, not in the costal groove."
+      ],
+      "tags": [
+       "Intercostal bundle order"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old motorcyclist fractures his left first rib just behind the scalene tubercle. A large vessel lying in the groove at the fracture site is torn and he bleeds heavily. Which vessel is it?",
+   "options": [
+    "Subclavian vein",
+    "Internal thoracic artery",
+    "Brachiocephalic vein",
+    "Subclavian artery",
+    "Axillary vein"
+   ],
+   "answer": 3,
+   "why": "The upper surface of rib 1 carries the scalene tubercle, where the anterior scalene attaches. In front of the tubercle is the groove for the subclavian vein; behind it is the groove for the subclavian artery. A fracture just behind the tubercle therefore threatens the artery.",
+   "notes": [
+    "The groove for the subclavian vein lies in front of the scalene tubercle, not behind it.",
+    "The internal thoracic artery runs on the inner surface of the cage beside the sternum.",
+    "The brachiocephalic vein forms behind the clavicle's medial end, not in a groove on rib 1.",
+    "",
+    "The axillary vein lies beyond rib 1, in the axilla."
+   ],
+   "miss": [
+    "vein-behind-tubercle",
+    "internal-thoracic-on-rib-1",
+    "brachiocephalic-on-rib-1",
+    null,
+    "axillary-on-rib-1"
+   ],
+   "tags": [
+    "clinical-case",
+    "Grooves of the first rib"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "On the upper surface of rib 1, what lies in front of and behind the scalene tubercle?",
+      "options": [
+       "Front: subclavian vein; behind: subclavian artery",
+       "Front: subclavian artery; behind: subclavian vein",
+       "Front and behind: subclavian artery",
+       "Front: anterior scalene; behind: subclavian vein"
+      ],
+      "answer": 0,
+      "why": "The scalene tubercle receives the anterior scalene. The groove in front of it carries the subclavian vein and the groove behind it the subclavian artery, so the muscle separates the two vessels.",
+      "notes": [
+       "",
+       "The vessels are reversed: the vein is in front.",
+       "There are two grooves, one for each vessel.",
+       "The anterior scalene attaches to the tubercle itself, between the grooves."
+      ],
+      "tags": [
+       "Scalene tubercle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 35-year-old woman is struck on the lower chest. Imaging shows that the costal cartilage of her right 9th rib has torn away from the cartilage of the 8th rib above it. What has the 9th rib lost?",
+   "options": [
+    "Nothing in front, since rib 9 is a floating rib",
+    "Its direct joint with the body of the sternum",
+    "Its joint with the xiphoid process",
+    "Its costotransverse joint with T9",
+    "Its only anterior link to the sternum"
+   ],
+   "answer": 4,
+   "why": "Ribs 8 to 10 are false, vertebrochondral ribs: each costal cartilage joins the cartilage immediately above instead of reaching the sternum. Rib 9 is linked to the sternum only through the cartilages above it, so tearing that junction leaves it with no anterior connection. Its joints with the vertebrae behind are untouched.",
+   "notes": [
+    "The floating ribs are 11 and 12; rib 9 is a false rib with an anterior link.",
+    "Only the upper seven cartilages join the sternum directly.",
+    "The xiphoid process receives the lower end of cartilage 7, not cartilage 9.",
+    "The costotransverse joint is at the back, at the tubercle of the rib; a tear in front does not affect it.",
+    ""
+   ],
+   "miss": [
+    "rib-9-floating",
+    "false-rib-direct",
+    "xiphoid-takes-9",
+    "front-tear-hits-back",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "False ribs"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which costal cartilages articulate directly with the sternum?",
+      "options": [
+       "The upper seven",
+       "The upper ten",
+       "All twelve",
+       "Only the first and second"
+      ],
+      "answer": 0,
+      "why": "Ribs 1 to 7 are true ribs, joined directly to the sternum by their own cartilages at the sternocostal joints. Cartilages 8 to 10 join the cartilage above, and ribs 11 and 12 float.",
+      "notes": [
+       "",
+       "Cartilages 8 to 10 join the cartilage above, not the sternum.",
+       "Ribs 11 and 12 have no anterior attachment at all.",
+       "Cartilages 3 to 7 also reach the sternum directly."
+      ],
+      "tags": [
+       "True ribs"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -15693,6 +17414,189 @@ SINA.lectures["anat1-thorax-myology"] = {
     "phrenic-vs-origins"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 19-year-old dives into shallow water and injures his cervical spinal cord. The team must decide whether he will be able to breathe with his diaphragm. A complete cord injury at which level would paralyse both halves of the diaphragm?",
+   "options": [
+    "At C7, because the diaphragm is supplied by the lower cervical nerves",
+    "At C2, above the segments that form the phrenic nerves",
+    "At T8, where the caval opening lies",
+    "At C8 to T1, the segments of the medial pectoral nerve",
+    "At any thoracic level, because the intercostal nerves move the diaphragm"
+   ],
+   "answer": 1,
+   "why": "The diaphragm is supplied by the right and left phrenic nerves, which arise from C3, C4 and C5. A complete injury above these segments, at C2, cuts them off from the brain and paralyses the diaphragm. An injury below C5 leaves the phrenic nerves working.",
+   "notes": [
+    "C7 lies below the phrenic segments, so the diaphragm keeps its nerve supply.",
+    "",
+    "T8 is a vertebral level for the caval opening, not the origin of the diaphragm's nerve.",
+    "C8 to T1 supply pectoralis major and minor, not the diaphragm.",
+    "The intercostal nerves supply the intercostal muscles and the costal pleura; the diaphragm takes the phrenic nerves."
+   ],
+   "miss": [
+    "phrenic-lower-cervical",
+    null,
+    "opening-level-for-nerve",
+    "pectoral-for-phrenic",
+    "intercostal-to-diaphragm"
+   ],
+   "tags": [
+    "clinical-case",
+    "Phrenic nerve segments"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "From which spinal segments do the phrenic nerves arise?",
+      "options": [
+       "C1 to C2",
+       "C3, C4 and C5",
+       "C5 to C7",
+       "T1 to T6"
+      ],
+      "answer": 1,
+      "why": "Each phrenic nerve arises from C3, C4 and C5, descends on the anterior scalene, enters the thorax between the subclavian vein and artery and passes in front of the lung root to the diaphragm.",
+      "notes": [
+       "These segments lie above the phrenic nerve's origin.",
+       "",
+       "C5 to C7 is the lateral pectoral nerve, not the phrenic.",
+       "Thoracic segments give the intercostal nerves."
+      ],
+      "tags": [
+       "Phrenic nerve"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 62-year-old man has a tumour growing around his oesophagus exactly where it passes through the diaphragm, at the level of T10. Which other structures share this opening and may be caught by the tumour? (choose all)",
+   "options": [
+    "Right and left vagus nerves",
+    "Oesophageal branches of the left gastric artery",
+    "Inferior vena cava",
+    "Thoracic duct",
+    "Tributaries of the left gastric vein"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The oesophageal opening, at T10 left of the midline in the fibres of the right crus, transmits the oesophagus, the left and right vagus nerves, the oesophageal branches of the left gastric artery and tributaries of the left gastric vein. The inferior vena cava uses the caval opening at T8, and the thoracic duct passes with the aorta behind the crura at T12.",
+   "notes": [
+    "",
+    "",
+    "The inferior vena cava passes through the central tendon at T8, two levels higher.",
+    "The thoracic duct passes through the aortic opening at T12, with the aorta and azygos vein.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "ivc-oesophageal-opening",
+    "thoracic-duct-oesophageal-opening",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Oesophageal opening of the diaphragm"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which structures pass through the aortic opening of the diaphragm at T12? (choose all)",
+      "options": [
+       "Aorta",
+       "Azygos vein",
+       "Thoracic duct",
+       "Hemiazygos vein",
+       "Greater splanchnic nerve"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "multi": true,
+      "why": "The aortic opening is a gap behind the two crura at T12. It transmits the aorta, the azygos vein and the thoracic duct. The hemiazygos vein passes through the left crus, and the splanchnic nerves pass deep to the crura.",
+      "notes": [
+       "",
+       "",
+       "",
+       "The hemiazygos vein passes through the left crus.",
+       "The greater and lesser splanchnic nerves pass deep to both crura, not through the aortic opening."
+      ],
+      "tags": [
+       "Aortic opening"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "During surgery, a 55-year-old woman's 4th intercostal space is opened right beside the sternum. Under pectoralis major, the most superficial intercostal layer turns out to be a thin membrane with no muscle fibres. What is this layer, and which muscle lies just deep to it?",
+   "options": [
+    "Internal intercostal membrane; the external intercostal muscle lies deep to it",
+    "External intercostal membrane; the internal intercostal muscle lies deep to it",
+    "External intercostal membrane; the innermost intercostal muscle lies deep to it",
+    "The external intercostal is missing; the innermost intercostal lies deep to it",
+    "Parietal pleura; the lung lies deep to it"
+   ],
+   "answer": 1,
+   "why": "The external intercostal muscle runs from the rib tubercles behind only as far as the costochondral joints; from there to the sternum it is replaced by the external intercostal membrane. The internal intercostal muscle runs from the sternum back to the rib angle, so beside the sternum it is the first muscle met under the membrane. The innermost layer lies deeper still.",
+   "notes": [
+    "The internal intercostal is replaced by membrane at the back, between the rib angle and the vertebral column, not beside the sternum.",
+    "",
+    "The internal intercostal lies between the external membrane and the innermost layer, so it comes first.",
+    "The membrane is the normal anterior part of the external layer, not an absent muscle.",
+    "The pleura lies deep to all three intercostal layers, not just under pectoralis major."
+   ],
+   "miss": [
+    "internal-membrane-front",
+    null,
+    "skips-middle-layer",
+    "membrane-is-absence",
+    "pleura-superficial"
+   ],
+   "tags": [
+    "clinical-case",
+    "Intercostal layers near the sternum"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Where is the internal intercostal layer only a membrane?",
+      "options": [
+       "Between the costochondral joint and the sternum",
+       "Between the rib angle and the vertebral column",
+       "Along the whole space",
+       "Nowhere; it is muscle throughout"
+      ],
+      "answer": 1,
+      "why": "The internal intercostal muscle runs from the sternum to the angle of the rib; behind the angle, as far as the vertebral column, it is replaced by the internal intercostal membrane. In front the opposite happens: the external layer becomes membrane between the costochondral joint and the sternum.",
+      "notes": [
+       "This is where the external layer becomes membrane.",
+       "",
+       "The internal intercostal is muscle from the sternum to the rib angle.",
+       "Behind the rib angle the internal layer is only a membrane."
+      ],
+      "tags": [
+       "Internal intercostal membrane"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -17470,6 +19374,182 @@ SINA.lectures["anat1-thorax-walls"] = {
    "level": "recall",
    "sec": "s1",
    "followUps": {}
+  },
+  {
+   "q": "A 45-year-old woman has a carcinoma in the medial part of her right breast, beside the sternum. Through which nodes and channels is lymph from this tumour most likely to pass? (choose all)",
+   "options": [
+    "Parasternal nodes along the internal thoracic artery",
+    "Intercostal nodes near the heads of the ribs",
+    "Right lymphatic duct",
+    "Thoracic duct",
+    "The junction of the internal jugular and subclavian veins"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Lymph from the medial breast follows the perforating vessels to the parasternal nodes along the internal thoracic artery, which drain to the junction of the internal jugular and subclavian veins. On the right this lymph joins the right lymphatic duct; the thoracic duct takes the left breast.",
+   "notes": [
+    "",
+    "Intercostal nodes drain the intercostal spaces and parietal pleura, toward the cisterna chyli or thoracic duct, not the breast.",
+    "",
+    "The thoracic duct receives lymph from the left breast; this tumour is on the right.",
+    ""
+   ],
+   "miss": [
+    null,
+    "intercostal-nodes-breast",
+    null,
+    "thoracic-duct-right",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Lymph drainage of the medial breast"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "A tumour lies in the lateral part of the left breast. Where does most of its lymph go first, and which large channel does it reach?",
+      "options": [
+       "Parasternal nodes, then the right lymphatic duct",
+       "Pectoral group of axillary nodes, then the thoracic duct",
+       "Intercostal nodes, then the azygos vein",
+       "Phrenic nodes, then the mediastinal nodes"
+      ],
+      "answer": 1,
+      "why": "The lateral breast drains mainly to the pectoral group of axillary nodes, which receive most of the breast's lymph. On the left the lymph ends in the thoracic duct; on the right in the right lymphatic duct.",
+      "notes": [
+       "The parasternal nodes drain the medial breast, and the left side does not use the right lymphatic duct.",
+       "",
+       "Intercostal nodes drain the spaces and pleura, and lymph does not empty into the azygos vein.",
+       "Phrenic nodes drain the pericardium, diaphragm and liver."
+      ],
+      "tags": [
+       "Lymph drainage of the lateral breast"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 58-year-old woman has a hard lump in her breast. With her arms relaxed the lump slides over the chest wall, but when she presses her hands on her hips to tighten pectoralis major, it no longer moves. What does this suggest?",
+   "options": [
+    "The tumour is confined to a lactiferous duct near the nipple",
+    "The suspensory ligaments are pulling on the skin above the lump",
+    "The tumour has spread through the retromammary space to the fascia of pectoralis major",
+    "The tumour has spread to the parasternal nodes",
+    "This is normal, because the breast is fused to the fascia of pectoralis major"
+   ],
+   "answer": 2,
+   "why": "The breast lies on the deep fascia of pectoralis major and serratus anterior, separated from it by the loose retromammary space, which is what lets it move over the chest wall. A lump that becomes fixed when the muscle tightens has crossed that space and reached the muscle's fascia.",
+   "notes": [
+    "A tumour confined to a duct would still move freely with the breast.",
+    "The suspensory ligaments run from the dermis to the superficial fascia; pulling on them affects the skin, not the attachment to the muscle.",
+    "",
+    "Spread to nodes does not fix the breast to the muscle beneath it.",
+    "The normal breast is separated from the fascia by the loose retromammary space, so it moves."
+   ],
+   "miss": [
+    "duct-fixed",
+    "cooper-fixes-to-muscle",
+    null,
+    "nodes-fix-breast",
+    "breast-normally-fixed"
+   ],
+   "tags": [
+    "clinical-case",
+    "Retromammary space"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "4": [
+     {
+      "q": "What allows the normal breast to move over the chest wall?",
+      "options": [
+       "The suspensory ligaments",
+       "The loose retromammary space between the gland and the deep fascia",
+       "The axillary tail",
+       "The smooth muscle at the base of the nipple"
+      ],
+      "answer": 1,
+      "why": "The breast lies within the superficial fascia, on the deep fascia of pectoralis major and serratus anterior. Between them is the loose retromammary space, which gives the breast its mobility.",
+      "notes": [
+       "The suspensory ligaments separate the lobes and tie the dermis to the superficial fascia; they do not make the breast mobile.",
+       "",
+       "The axillary tail is an extension of the gland into the axilla.",
+       "This smooth muscle erects the nipple."
+      ],
+      "tags": [
+       "Breast mobility"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man is stabbed in the front of the left 8th intercostal space. The surgeon ties the cut anterior intercostal artery on the sternal side, but the other cut end keeps bleeding briskly. Why, and from which artery did that anterior intercostal artery arise?",
+   "options": [
+    "It anastomoses with the superior epigastric artery; it arose from the subclavian artery",
+    "It anastomoses with a posterior intercostal artery from the thoracic aorta; it arose from the internal thoracic artery directly",
+    "The bleeding comes from the intercostal vein; it arose from the musculophrenic artery",
+    "It anastomoses with a posterior intercostal artery from the thoracic aorta; it arose from the musculophrenic artery",
+    "It anastomoses with the supreme intercostal artery; it arose from the costocervical trunk"
+   ],
+   "answer": 3,
+   "why": "Anterior intercostal arteries run back between the ribs to meet the posterior intercostal arteries, which arise from the thoracic aorta in spaces 3 to 11. So a cut vessel fills from both ends. In spaces 7 to 9 the anterior intercostal arteries come from the musculophrenic artery, the lateral terminal branch of the internal thoracic artery.",
+   "notes": [
+    "The superior epigastric runs in the rectus sheath, not along the 8th space, and nothing here arises straight from the subclavian.",
+    "The anastomosis is right, but in spaces 7 to 9 the parent is the musculophrenic artery; the internal thoracic gives the anterior intercostals of the upper spaces.",
+    "Brisk bleeding from a cut end that keeps pumping comes from the artery's anastomosis, not from a vein.",
+    "",
+    "The supreme intercostal artery gives only the posterior intercostals of spaces 1 and 2."
+   ],
+   "miss": [
+    "epigastric-for-intercostal",
+    "upper-space-parent",
+    "venous-bleed",
+    null,
+    "supreme-low-spaces"
+   ],
+   "tags": [
+    "clinical-case",
+    "Intercostal artery anastomosis"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which artery gives the anterior intercostal arteries of spaces 7 to 9?",
+      "options": [
+       "Internal thoracic artery, directly",
+       "Musculophrenic artery",
+       "Superior epigastric artery",
+       "Thoracic aorta"
+      ],
+      "answer": 1,
+      "why": "The internal thoracic artery gives the anterior intercostals of the upper spaces, then ends as the musculophrenic and superior epigastric arteries. The musculophrenic follows the costal arch and gives two anterior intercostal arteries in each of spaces 7 to 9.",
+      "notes": [
+       "It supplies the upper spaces directly; by the 7th space it has already divided.",
+       "",
+       "The superior epigastric runs down in the rectus sheath to meet the inferior epigastric.",
+       "The thoracic aorta gives the posterior intercostals, not the anterior ones."
+      ],
+      "tags": [
+       "Musculophrenic artery"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -19339,6 +21419,182 @@ SINA.lectures["anat1-heart"] = {
    "level": "recall",
    "sec": "s6",
    "followUps": {}
+  },
+  {
+   "q": "A 60-year-old man is known to have a left-dominant heart: his circumflex artery gives the posterior interventricular artery. A clot blocks the circumflex near its origin. Which regions lose their arterial supply? (choose all)",
+   "options": [
+    "Posterolateral wall of the left ventricle",
+    "Posterior part of the interventricular septum",
+    "Posteromedial papillary muscle",
+    "Anterior part of the interventricular septum",
+    "Right ventricular wall along the acute margin"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Dominance is set by the artery that gives the posterior interventricular artery. The circumflex always supplies the posterolateral left ventricle. In a left-dominant heart it also gives the posterior interventricular artery, which supplies the inferior wall, the posterior septum and the posteromedial papillary muscle, so these are lost too. The anterior septum belongs to the LAD and the acute margin to the right marginal branch of the right coronary.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The anterior septum is supplied by the anterior interventricular artery, the LAD, which arises before the circumflex block.",
+    "The acute margin is supplied by the right marginal artery, a branch of the right coronary."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "lad-territory-to-circumflex",
+    "right-marginal-to-circumflex"
+   ],
+   "tags": [
+    "clinical-case",
+    "Coronary dominance - circumflex occlusion"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which artery supplies the anterior part of the interventricular septum and the apex?",
+      "options": [
+       "Circumflex artery",
+       "Right coronary artery",
+       "Anterior interventricular artery, the LAD",
+       "Posterior interventricular artery"
+      ],
+      "answer": 2,
+      "why": "The LAD runs in the anterior interventricular groove and supplies the anterior left ventricle: the anterolateral myocardium, the apex, the anterior septum and the anterolateral papillary muscle.",
+      "notes": [
+       "The circumflex wraps round to the back and supplies the posterolateral left ventricle.",
+       "The right coronary supplies the right heart and the nodes.",
+       "",
+       "The posterior interventricular artery supplies the posterior septum, not the anterior one."
+      ],
+      "tags": [
+       "LAD territory"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old woman has a large collection of fluid around her heart that is compressing it. A doctor drains it with a needle passed from outside the heart sac inward. In which order does the needle cross the layers before it reaches the fluid?",
+   "options": [
+    "Serous parietal layer, fibrous pericardium, pericardial space",
+    "Fibrous pericardium, visceral pericardium, pericardial space",
+    "Fibrous pericardium, serous parietal layer, pericardial space",
+    "Fibrous pericardium, serous parietal layer, epicardium, pericardial space",
+    "Epicardium, myocardium, pericardial space"
+   ],
+   "answer": 2,
+   "why": "The outermost layer is the strong fibrous pericardium. Its inner surface is lined by the serous parietal layer. The pericardial space, where fluid collects, lies between that serous parietal layer and the visceral pericardium, which is the epicardium on the heart surface. So the needle meets the fibrous layer, then the serous parietal layer, then the fluid.",
+   "notes": [
+    "The order is reversed: the fibrous pericardium is the outer layer and the serous parietal layer lines its inside.",
+    "The visceral pericardium lies on the heart, on the far side of the space; the needle should never reach it.",
+    "",
+    "The epicardium is the visceral layer on the heart surface, deep to the space, so crossing it would put the needle in the heart wall.",
+    "These are layers of the heart wall itself; the fluid lies outside them."
+   ],
+   "miss": [
+    "serous-outside-fibrous",
+    "visceral-before-space",
+    null,
+    "epicardium-before-space",
+    "through-heart-wall"
+   ],
+   "tags": [
+    "clinical-case",
+    "Layers of the pericardium"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "A pericardial effusion is fluid in the pericardial space. Between which two layers does it collect?",
+      "options": [
+       "Between the fibrous pericardium and the serous parietal layer",
+       "Between the serous parietal layer and the visceral pericardium",
+       "Between the epicardium and the myocardium",
+       "Between the myocardium and the endocardium"
+      ],
+      "answer": 1,
+      "why": "The fibrous pericardium is lined on its inner surface by the serous parietal layer. The serous layer reflects onto the heart as the visceral pericardium, or epicardium. The pericardial space between these two serous layers is where fluid collects.",
+      "notes": [
+       "The serous parietal layer lines the fibrous pericardium directly; there is no space between them.",
+       "",
+       "These are two layers of the heart wall itself, the epicardium being its outer layer.",
+       "These are the inner layers of the heart wall; the endocardium lines the chambers."
+      ],
+      "tags": [
+       "Pericardial space"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 65-year-old man has a blocked posterior descending artery, which arises from the right coronary in his heart. Three days later a papillary muscle in the damaged area ruptures, and blood leaks back into an atrium with each systole. Which papillary muscle ruptured, and which valve now leaks?",
+   "options": [
+    "Anterolateral papillary muscle; mitral valve",
+    "Posteromedial papillary muscle; aortic valve",
+    "Anterior papillary muscle of the right ventricle; tricuspid valve",
+    "Posteromedial papillary muscle; mitral valve",
+    "Posteromedial papillary muscle; pulmonary valve"
+   ],
+   "answer": 3,
+   "why": "The posterior descending artery supplies the inferior wall, the posterior septum and the posteromedial papillary muscle of the left ventricle. Papillary muscles and chordae tendineae hold the cusps of the atrioventricular valves so they do not prolapse into the atria in systole. A left ventricular papillary muscle holds the mitral valve, so the mitral valve leaks back into the left atrium.",
+   "notes": [
+    "The anterolateral papillary muscle is supplied by the LAD, not the posterior descending artery.",
+    "The semilunar valves have no papillary muscles; they are closed by blood falling back in diastole.",
+    "The papillary muscles of the right ventricle hold the tricuspid valve, but the posterior descending artery supplies the posteromedial papillary muscle of the left ventricle.",
+    "",
+    "The pulmonary valve is a semilunar valve with no papillary muscles."
+   ],
+   "miss": [
+    "anterolateral-from-pda",
+    "semilunar-papillary",
+    "right-ventricle-papillary",
+    null,
+    "semilunar-papillary"
+   ],
+   "tags": [
+    "clinical-case",
+    "Papillary muscle and the posterior descending artery"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which valves are held by chordae tendineae and papillary muscles?",
+      "options": [
+       "The aortic and pulmonary valves",
+       "The tricuspid and mitral valves",
+       "All four valves",
+       "The mitral valve only"
+      ],
+      "answer": 1,
+      "why": "Chordae tendineae tie the cusps of the atrioventricular valves, tricuspid and mitral, to papillary muscles, so the cusps do not prolapse into the atria when the ventricles contract. The aortic and pulmonary semilunar valves close when blood falls back into their cusps in diastole.",
+      "notes": [
+       "The semilunar valves have no chordae; blood filling their cusps closes them.",
+       "",
+       "Only the two atrioventricular valves have chordae and papillary muscles.",
+       "The tricuspid valve is also held by papillary muscles, in the right ventricle."
+      ],
+      "tags": [
+       "Chordae tendineae"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -20515,6 +22771,181 @@ SINA.lectures["anat1-aorta"] = {
     "diagram-thymus"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 45-year-old woman has a clot that blocks her inferior vena cava below the heart. Over the following months she stays well, and veins on her trunk enlarge. Through which route does most blood from the lower body now reach the heart?",
+   "options": [
+    "Ascending lumbar veins, thoracic duct, left subclavian vein",
+    "Hemiazygos vein, straight into the right atrium",
+    "Ascending lumbar veins, azygos system, superior vena cava",
+    "Pulmonary veins, then the left atrium",
+    "Internal thoracic veins, then the coronary sinus"
+   ],
+   "answer": 2,
+   "why": "The azygos vein arises from the right ascending lumbar and right subcostal veins, and the hemiazygos from the same veins on the left; the hemiazygos crosses into the azygos. The azygos ascends on the right and arches over the root of the right lung into the superior vena cava. This makes the azygos system a bypass that can return blood from the lower body if the inferior vena cava is blocked.",
+   "notes": [
+    "The thoracic duct carries lymph, not venous blood, from the cisterna chyli to the left venous angle.",
+    "The hemiazygos does not reach the heart: it crosses behind the aorta into the azygos vein.",
+    "",
+    "The pulmonary veins bring blood from the lungs, not from the lower body.",
+    "The coronary sinus drains the heart wall, not the chest wall veins."
+   ],
+   "miss": [
+    "thoracic-duct-veins",
+    "hemiazygos-to-heart",
+    null,
+    "pulmonary-veins-systemic",
+    "coronary-sinus-systemic"
+   ],
+   "tags": [
+    "clinical-case",
+    "Azygos system as a bypass"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "What does the thoracic duct carry, and where does it end?",
+      "options": [
+       "Venous blood from the lower body, into the azygos vein",
+       "Lymph, into the junction of the left subclavian and left internal jugular veins",
+       "Lymph, into the superior vena cava at TIV",
+       "Venous blood from the intercostal spaces, into the left brachiocephalic vein"
+      ],
+      "answer": 1,
+      "why": "The thoracic duct is the main lymph channel. It starts at the cisterna chyli at LII, enters the thorax through the aortic hiatus, ascends behind the oesophagus, crosses to the left at TV and ends at the junction of the left subclavian and left internal jugular veins.",
+      "notes": [
+       "It carries lymph, and it does not drain into the azygos vein.",
+       "",
+       "The azygos vein, not the thoracic duct, joins the superior vena cava at about TIV.",
+       "This describes intercostal veins, not the duct."
+      ],
+      "tags": [
+       "Thoracic duct"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man is stabbed just behind the upper edge of his right sternoclavicular joint, where the brachiocephalic trunk divides. Which arteries arise from the trunk there and are at risk? (choose all)",
+   "options": [
+    "Right common carotid artery",
+    "Right subclavian artery",
+    "Left common carotid artery",
+    "Left subclavian artery",
+    "Right coronary artery"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The brachiocephalic trunk is the branch of the arch that ascends to the right, behind the manubrium. It divides at the upper edge of the right sternoclavicular joint into the right common carotid and right subclavian arteries. The left common carotid and left subclavian arise separately from the arch, and the coronary arteries arise from the ascending aorta.",
+   "notes": [
+    "",
+    "",
+    "The left common carotid arises directly from the arch and runs up the left side of the trachea.",
+    "The left subclavian arises directly from the arch and supplies the left upper limb.",
+    "The right coronary arises from the right aortic sinus of the ascending aorta, inside the pericardial sac."
+   ],
+   "miss": [
+    null,
+    null,
+    "left-carotid-from-trunk",
+    "left-subclavian-from-trunk",
+    "coronary-from-arch"
+   ],
+   "tags": [
+    "clinical-case",
+    "Brachiocephalic trunk"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which arch branch is the main supply of the left upper limb, and where does it arise?",
+      "options": [
+       "Left subclavian artery, directly from the arch",
+       "Left subclavian artery, from the brachiocephalic trunk",
+       "Left common carotid artery, from the brachiocephalic trunk",
+       "Brachiocephalic trunk, which divides behind the left sternoclavicular joint"
+      ],
+      "answer": 0,
+      "why": "The left subclavian artery arises from the arch just left of and slightly behind the left common carotid, runs along the left side of the trachea and is the main supply of the left upper limb. The brachiocephalic trunk serves only the right side.",
+      "notes": [
+       "",
+       "The brachiocephalic trunk divides on the right; the left subclavian has its own origin.",
+       "The left common carotid also arises directly from the arch, and it does not supply the limb.",
+       "The trunk divides behind the right sternoclavicular joint, not the left."
+      ],
+      "tags": [
+       "Left subclavian artery"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 58-year-old man with long-standing vascular disease develops a sudden tearing chest pain. Imaging shows a dissection, a split between the intima and media, starting in the ascending aorta just above the aortic valve. Minutes later his ECG shows a myocardial infarction. Why can a dissection at this site cause an infarction?",
+   "options": [
+    "The coronary arteries arise from the arch, beside the brachiocephalic trunk",
+    "The coronary sinus opens into the ascending aorta and is torn",
+    "The pulmonary trunk shares a sheath with the ascending aorta and supplies the heart muscle",
+    "The coronary arteries arise from sinuses just above the valve, so the false channel can cut off their flow",
+    "The ligamentum arteriosum is torn and pulls on the heart"
+   ],
+   "answer": 3,
+   "why": "Just above the aortic valve the ascending aorta has three sinuses, and the right and left coronary arteries arise from the right and left ones. A dissection in this segment creates a false channel that can block the coronary origins and stop blood flow to the heart muscle. A dissection in the arch can instead cut off the arteries to the brain and cause a stroke.",
+   "notes": [
+    "The coronary arteries arise from the ascending aorta, inside the pericardial sac; the arch gives the vessels to the head and upper limbs.",
+    "The coronary sinus is a vein that drains the heart wall into the right atrium.",
+    "The pulmonary trunk shares a sheath with the ascending aorta but carries deoxygenated blood to the lungs.",
+    "",
+    "The ligamentum arteriosum is a fixed point where deceleration tears occur; it does not supply the heart."
+   ],
+   "miss": [
+    "coronary-from-arch",
+    "coronary-sinus-in-aorta",
+    "pulmonary-trunk-supplies-heart",
+    null,
+    "ligamentum-infarct"
+   ],
+   "tags": [
+    "clinical-case",
+    "Aortic dissection and the coronary arteries"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "From which part of the aorta do the coronary arteries arise?",
+      "options": [
+       "The right and left aortic sinuses of the ascending aorta",
+       "The arch of the aorta",
+       "The posterior aortic sinus only",
+       "The thoracic aorta at TIV"
+      ],
+      "answer": 0,
+      "why": "The ascending aorta bulges just above the valve cusps into posterior, right and left aortic sinuses. The right coronary artery arises from the right sinus and the left coronary artery from the left sinus.",
+      "notes": [
+       "",
+       "The arch gives the brachiocephalic trunk, left common carotid and left subclavian arteries.",
+       "No coronary artery arises from the posterior sinus.",
+       "The thoracic aorta gives posterior intercostal, bronchial and oesophageal branches."
+      ],
+      "tags": [
+       "Aortic sinuses"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -22276,6 +24707,177 @@ SINA.lectures["anat1-respiratory"] = {
     null
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 70-year-old man has fluid in his right pleural cavity. The doctor wants to insert a needle in the midaxillary line into the costodiaphragmatic recess, below the lower margin of the lung but above the lower margin of the pleura, during quiet breathing. At which rib level should the needle go?",
+   "options": [
+    "Rib VI",
+    "Rib VIII",
+    "Rib IX",
+    "Rib XI",
+    "Rib XII"
+   ],
+   "answer": 2,
+   "why": "In quiet breathing, along the midaxillary line, the lower margin of the lung crosses rib VIII and the lower margin of the pleura crosses rib X. The costodiaphragmatic recess is the gap between them, where fluid collects. Rib IX lies in this gap, so a needle there enters fluid without hitting lung or going below the pleura.",
+   "notes": [
+    "Rib VI is where the lung margin crosses the midclavicular line; in the midaxillary line the needle would enter lung.",
+    "Rib VIII is the lower margin of the lung itself in the midaxillary line, so the needle may still hit lung.",
+    "",
+    "Rib XI lies below the pleural margin at rib X, so the needle would miss the cavity.",
+    "Rib XII is the pleural margin at the vertebral column, not in the midaxillary line, and here it is below the cavity."
+   ],
+   "miss": [
+    "midclavicular-line-for-midaxillary",
+    "lung-margin-as-target",
+    null,
+    "below-pleura",
+    "vertebral-line-level"
+   ],
+   "tags": [
+    "clinical-case",
+    "Costodiaphragmatic recess"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "In quiet breathing, where do the lower margins of the lung and pleura cross the midaxillary line?",
+      "options": [
+       "Lung rib VI, pleura rib VIII",
+       "Lung rib VIII, pleura rib X",
+       "Lung rib X, pleura rib XII",
+       "Both at rib VIII"
+      ],
+      "answer": 1,
+      "why": "The pleura reaches two ribs lower than the lung on every line: rib VI and VIII on the midclavicular line, rib VIII and X on the midaxillary line, TX and TXII at the vertebral column. The gap between them is the costodiaphragmatic recess.",
+      "notes": [
+       "These are the levels on the midclavicular line.",
+       "",
+       "These are the vertebral levels at the column, TX and TXII.",
+       "The pleura always reaches lower than the lung, leaving the recess."
+      ],
+      "tags": [
+       "Lung and pleural margins"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A surgeon removes a single bronchopulmonary segment that holds a small tumour in a 55-year-old woman's lung. Which structures does she tie at the apex of the segment, and which does she find running along its margins?",
+   "options": [
+    "Segmental bronchus and pulmonary vein at the apex; pulmonary artery branches at the margins",
+    "Segmental bronchus and pulmonary artery branch at the apex; pulmonary vein tributaries at the margins",
+    "Lobar bronchus and bronchial artery at the apex; pulmonary veins at the margins",
+    "Segmental bronchus alone at the apex; arteries and veins both at the margins",
+    "Pulmonary artery and vein at the apex; segmental bronchi at the margins"
+   ],
+   "answer": 1,
+   "why": "A bronchopulmonary segment is the area supplied by one segmental bronchus and its accompanying branch of the pulmonary artery, which enter at the apex of the cone-shaped segment. The pulmonary vein tributaries run between segments, around their margins. Because it has its own airway and artery, a segment can be removed without harming its neighbours.",
+   "notes": [
+    "The artery, not the vein, travels with the segmental bronchus; the veins drain between segments.",
+    "",
+    "One lobar bronchus serves a whole lobe, and the bronchial arteries nourish the bronchial walls; neither defines a segment.",
+    "The pulmonary artery branch runs with the bronchus into the segment, not along its margin.",
+    "The segmental bronchus enters at the apex; it is the veins that run at the margins."
+   ],
+   "miss": [
+    "vein-with-bronchus",
+    null,
+    "lobar-for-segmental",
+    "artery-intersegmental",
+    "bronchi-at-margins"
+   ],
+   "tags": [
+    "clinical-case",
+    "Bronchopulmonary segment"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Where do the pulmonary vein tributaries run in relation to the bronchopulmonary segments?",
+      "options": [
+       "With the segmental bronchus at the apex of each segment",
+       "Along the edges of each segment, between it and its neighbours",
+       "Inside the bronchial walls",
+       "Only at the hilum, not in the lung"
+      ],
+      "answer": 1,
+      "why": "Each segment is entered at its apex by a segmental bronchus and a branch of the pulmonary artery. The pulmonary vein tributaries run between the segments, around their margins, and join to form the two pulmonary veins of each lung.",
+      "notes": [
+       "The pulmonary artery branch, not the vein, travels with the bronchus.",
+       "",
+       "The bronchial walls are nourished by the bronchial vessels.",
+       "The tributaries run through the lung before the veins form at the hilum."
+      ],
+      "tags": [
+       "Intersegmental veins"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man has paralysed abdominal wall muscles after a nerve disease, but his diaphragm and intercostal muscles work. He breathes in and out quietly without difficulty, yet he cannot blow out forcefully. Why is only forced expiration lost?",
+   "options": [
+    "Quiet expiration needs the diaphragm to contract, and his diaphragm works",
+    "Forced expiration is done by the external intercostals, which are paralysed",
+    "Quiet expiration is passive recoil, while forced expiration needs the abdominal muscles to push the diaphragm up",
+    "Forced expiration works by increasing thoracic volume, which needs the abdominal muscles",
+    "His lungs have lost their elasticity, so air cannot leave them"
+   ],
+   "answer": 2,
+   "why": "In quiet expiration no muscle is needed: the inspiratory muscles relax and the elastic lungs and wall recoil, so volume falls and air flows out. Forced expiration is active: the obliques, transversus and rectus abdominis raise abdominal pressure, push the diaphragm up and pull the rib cage down, so thoracic volume falls sharply. Without these muscles only the passive phase remains.",
+   "notes": [
+    "In expiration the diaphragm relaxes and rises; its contraction is inspiration.",
+    "The external intercostals lift the ribs in inspiration, and his intercostals work.",
+    "",
+    "Forced expiration decreases thoracic volume, which raises the pressure in the lungs and pushes air out.",
+    "If elastic recoil were lost, quiet expiration would fail too, and his quiet breathing is normal."
+   ],
+   "miss": [
+    "diaphragm-expires",
+    "external-intercostals-expire",
+    null,
+    "forced-expiration-increases-volume",
+    "elasticity-lost"
+   ],
+   "tags": [
+    "clinical-case",
+    "Quiet and forced expiration"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "3": [
+     {
+      "q": "In forced expiration, what happens to the volume of the thoracic cavity and the pressure in the lungs?",
+      "options": [
+       "Volume increases, pressure falls",
+       "Volume decreases, pressure rises",
+       "Volume decreases, pressure falls",
+       "Volume stays the same, pressure rises"
+      ],
+      "answer": 1,
+      "why": "Pressure changes inversely with volume. The abdominal muscles push the diaphragm up and pull the ribs down, so thoracic volume falls, pressure in the lungs rises above atmospheric, and air is forced out.",
+      "notes": [
+       "Increasing volume and falling pressure is what happens in inspiration.",
+       "",
+       "Pressure changes inversely with volume, so a smaller volume raises the pressure.",
+       "The pressure rises because the volume falls."
+      ],
+      "tags": [
+       "Volume and pressure in breathing"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -24033,6 +26635,125 @@ SINA.lectures["anat1-intro"] = {
    "level": "recall",
    "sec": "s3",
    "followUps": {}
+  },
+  {
+   "q": "A 45-year-old man has severe flank pain. A plain X-ray shows a small dense spot in the line of the kidney, and doctors suspect a calcium stone. A CT scan is then planned. Which statements are correct? (choose all)",
+   "options": [
+    "The stone looks white because calcium absorbs most X-rays",
+    "Air in the lungs on the same film looks black because it lets X-rays through",
+    "The plain X-ray gives several cross-sections through the kidney",
+    "The CT scan builds cross-sections from a narrow X-ray beam rotating around the patient",
+    "MRI would show the stone by passing an X-ray beam in several planes"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "On a plain X-ray, bone, calcium stones and heavy metals absorb most X-rays and are radiopaque, so they look white; air and fat let X-rays through and look dark. A plain film is a single projection. CT rotates a narrow X-ray beam in a full arc and a computer builds cross-sections. MRI uses electromagnetic energy, with no X-ray beam.",
+   "notes": [
+    "",
+    "",
+    "A plain X-ray is one projection onto film; cross-sections come from CT or MRI.",
+    "",
+    "MRI gives multiplanar images, but with electromagnetic energy, not an X-ray beam."
+   ],
+   "miss": [
+    null,
+    null,
+    "plain-film-sections",
+    null,
+    "mri-uses-x-rays"
+   ],
+   "tags": [
+    "clinical-case",
+    "Radiopaque and radiotransparent"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "4": [
+     {
+      "q": "How does MRI differ from CT?",
+      "options": [
+       "MRI uses electromagnetic energy with no X-ray beam; CT uses a rotating X-ray beam",
+       "MRI uses a rotating X-ray beam; CT uses electromagnetic energy",
+       "Both use X-rays, but MRI uses a wider beam",
+       "MRI gives one projection, like a plain X-ray"
+      ],
+      "answer": 0,
+      "why": "CT, computerized axial tomography, rotates a narrow X-ray beam in a full arc around the patient and a computer builds cross-sections. MRI gives multiplanar cross-sectional images using electromagnetic energy, without an X-ray beam.",
+      "notes": [
+       "",
+       "The techniques are swapped.",
+       "MRI uses no X-rays at all.",
+       "MRI gives multiplanar cross-sections, not a single projection."
+      ],
+      "tags": [
+       "CT and MRI"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man is examined lying prone, his hands resting palm down on the table. The doctor notes a cut on the lateral border of the dorsal surface of the right hand, distal to the wrist. Where exactly is the cut?",
+   "options": [
+    "On the back of the hand, along the little finger side",
+    "On the palm, along the thumb side",
+    "On the back of the hand, along the thumb side",
+    "On the palm, along the little finger side",
+    "On the back of the forearm, near the elbow"
+   ],
+   "answer": 2,
+   "why": "Directional terms always refer to the anatomical position, whatever the patient's real posture. In that position the palms face forward with the thumbs pointing away from the body, so lateral is the thumb side. Dorsal names the back of the hand, and distal means farther from the limb root, beyond the wrist.",
+   "notes": [
+    "This reads lateral from the patient's current posture; terms refer to the anatomical position, where the thumb is lateral.",
+    "Dorsal names the back of the hand, not the palm.",
+    "",
+    "The palm is the anterior surface and the little finger side is medial.",
+    "Distal to the wrist means in the hand, farther from the shoulder, not toward the elbow."
+   ],
+   "miss": [
+    "lateral-from-posture",
+    "dorsal-is-palm",
+    null,
+    "dorsal-and-lateral-both-wrong",
+    "distal-toward-root"
+   ],
+   "tags": [
+    "clinical-case",
+    "Directional terms and the anatomical position"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "In the anatomical position, which way do the palms and thumbs point?",
+      "options": [
+       "Palms facing anteriorly, thumbs pointing away from the body",
+       "Palms facing the thighs, thumbs pointing forward",
+       "Palms facing posteriorly, thumbs pointing toward the body",
+       "Palms facing anteriorly, thumbs pointing toward the body"
+      ],
+      "answer": 0,
+      "why": "In the anatomical position the body stands erect, feet flat, toes and eyes forward, with the palms facing anteriorly and the thumbs pointing away from the body. All directional terms refer to it, so the thumb side of the hand is lateral.",
+      "notes": [
+       "",
+       "Palms facing the thighs is a common resting posture, not the anatomical position.",
+       "Palms facing posteriorly is the pronated position.",
+       "With the palms forward, the thumbs point away from the body, not toward it."
+      ],
+      "tags": [
+       "Anatomical position"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -25801,6 +28522,182 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "answer": 0
+  },
+  {
+   "q": "A 9-year-old girl falls on her hand and her right elbow is swollen and painful. The doctor feels the olecranon and the two epicondyles on both sides, first with the elbow bent to 90° and then straight. Which finding points to an elbow dislocation?",
+   "options": [
+    "With the elbow bent to 90°, the three points form an isosceles triangle",
+    "With the elbow straight, the three points lie on one horizontal line",
+    "With the elbow bent to 90°, the three points no longer form an isosceles triangle",
+    "The deltopectoral groove has disappeared",
+    "The radial pulse is felt between flexor carpi radialis and brachioradialis"
+   ],
+   "answer": 2,
+   "why": "Behind the elbow, the olecranon and the medial and lateral epicondyles form an isosceles triangle when the elbow is bent to 90° and a horizontal line when it is straight. A dislocation displaces the olecranon relative to the epicondyles, so the triangle is lost. The other findings are normal or belong to another joint.",
+   "notes": [
+    "This is the normal relationship in flexion; finding it argues against a dislocation.",
+    "This is the normal relationship in extension.",
+    "",
+    "Loss of the deltopectoral groove is a sign of shoulder dislocation.",
+    "This is the normal site of the radial pulse at the wrist and says nothing about the elbow."
+   ],
+   "miss": [
+    "normal-triangle-as-sign",
+    "normal-line-as-sign",
+    null,
+    "shoulder-sign-at-elbow",
+    "pulse-for-dislocation"
+   ],
+   "tags": [
+    "clinical-case",
+    "Elbow landmarks in dislocation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "What do the olecranon and the two epicondyles normally form?",
+      "options": [
+       "A horizontal line at 90° flexion and an isosceles triangle in extension",
+       "An isosceles triangle at 90° flexion and a horizontal line in extension",
+       "An isosceles triangle in both positions",
+       "A vertical line in extension"
+      ],
+      "answer": 1,
+      "why": "Behind the elbow the olecranon lies between the two epicondyles. With the elbow bent to 90° the three points form an isosceles triangle; with the elbow straight they line up horizontally. A change in this relationship suggests a dislocation.",
+      "notes": [
+       "The positions are reversed.",
+       "",
+       "In extension the olecranon rises to the level of the epicondyles, so they form a line.",
+       "The line in extension is horizontal."
+      ],
+      "tags": [
+       "Posterior elbow landmarks"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 22-year-old handball player feels her shoulder give way while throwing. Front and side X-rays of the shoulder are normal, but the doctor still suspects a tear of the glenoid labrum or the capsule. Why can normal X-rays not rule this out?",
+   "options": [
+    "The labrum is a bony rim hidden behind the acromion on both views",
+    "The shoulder can be judged only on a side view, not a front view",
+    "X-rays show the bones and the joint space, not the soft tissues around them",
+    "The labrum is part of the humeral head and moves out of view",
+    "Cartilage absorbs most X-rays and hides the structures around it"
+   ],
+   "answer": 2,
+   "why": "The glenoid labrum is a ring of fibrocartilage that enlarges the glenoid cavity, and the capsule and ligaments are soft tissue. X-rays show the bone ends, their relationships and the joint space, but not the capsule, ligaments or cartilage. A labral or capsular tear can therefore hide behind normal films.",
+   "notes": [
+    "The labrum is fibrocartilage, not bone.",
+    "Front and side views are both used; neither shows soft tissue.",
+    "",
+    "The labrum is attached to the glenoid cavity of the scapula, not to the humeral head.",
+    "Cartilage does not show on X-ray; it is not radiopaque."
+   ],
+   "miss": [
+    "labrum-is-bone",
+    "view-choice",
+    null,
+    "labrum-on-humerus",
+    "cartilage-radiopaque"
+   ],
+   "tags": [
+    "clinical-case",
+    "What X-rays show at a joint"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "What is the glenoid labrum?",
+      "options": [
+       "A fibrocartilaginous ring that enlarges the socket of the scapula",
+       "A bony rim of the humeral head",
+       "A ligament running from the coracoid to the humerus",
+       "The synovium lining the shoulder capsule"
+      ],
+      "answer": 0,
+      "why": "The glenoid labrum, or glenoid bulge, is a ring of fibrocartilage on the edge of the glenoid cavity. It deepens and enlarges the socket for the humeral head, yet the shoulder still has little interlocking and dislocates easily.",
+      "notes": [
+       "",
+       "It belongs to the glenoid cavity of the scapula and is fibrocartilage, not bone.",
+       "That is the coracohumeral ligament.",
+       "The synovium lines the inside of the capsule and secretes synovial fluid."
+      ],
+      "tags": [
+       "Glenoid labrum"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "After an infection, a 40-year-old carpenter's humeroulnar joint has fused solid. His radial head and both radioulnar joints are healthy. Which movement can he still perform?",
+   "options": [
+    "Elbow flexion",
+    "Elbow extension",
+    "Flexion only, through the humeroradial joint",
+    "Pronation and supination of the forearm",
+    "No movement at the elbow or forearm"
+   ],
+   "answer": 3,
+   "why": "The elbow joint itself is a hinge with one degree of freedom, flexion and extension, which a fused humeroulnar joint blocks. Pronation and supination happen at the superior and inferior radioulnar joints, with the radial head turning on the humeral condyle. These are healthy, so he can still turn his palm up and down.",
+   "notes": [
+    "Flexion needs the trochlea to move in the large sigmoid cavity of the ulna, which is fused.",
+    "Extension also happens at the fused humeroulnar joint.",
+    "The humeroradial joint shares one capsule with the humeroulnar joint and cannot hinge on its own once the ulna is fixed.",
+    "",
+    "The radioulnar joints are healthy, so prono-supination is kept."
+   ],
+   "miss": [
+    "flexion-after-fusion",
+    "extension-after-fusion",
+    "humeroradial-hinges-alone",
+    null,
+    "prono-supination-at-elbow"
+   ],
+   "tags": [
+    "clinical-case",
+    "Elbow and prono-supination"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which joints take part in pronation and supination? (choose all)",
+      "options": [
+       "Superior radioulnar joint",
+       "Inferior radioulnar joint",
+       "Humeroradial joint",
+       "Humeroulnar joint"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "multi": true,
+      "why": "Pronation and supination, about 180°, involve the superior and inferior radioulnar joints and the humeroradial joint, where the radial head turns; the handout also lists the radiocarpal joint. The humeroulnar joint is the hinge for flexion and extension.",
+      "notes": [
+       "",
+       "",
+       "",
+       "The humeroulnar joint only flexes and extends."
+      ],
+      "tags": [
+       "Prono-supination joints"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
