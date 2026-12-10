@@ -22,12 +22,12 @@ SINA.lectures["fa-protection"] = {
   {
    "id": "s2",
    "title": "The three Cs and the primary survey",
-   "html": "<p>Once the scene is safe: <strong>Check</strong> the victim, <strong>Call</strong> the EMS, <strong>Care</strong> for the victim. The check is the <strong>primary survey (ABCDE)</strong>: Airway, Breathing, Circulation, Disability (neurological status including neck injury), Exposure/Environment. Call early and give an exact location (map, phone, GPS, landmarks); the Moroccan emergency number taught is <strong>15</strong>.</p><p><strong>A</strong>: is the airway open? After a fall or major trauma, suspect the cervical spine and apply spinal motion restriction; do not move the person unless unsafe. <strong>B</strong>: look, listen, feel for normal breathing for at most 10 seconds; listen for wheeze or stridor; look for swelling, choking and cyanosis; use pulse oximetry if available.</p>"
+   "html": "<p>Once the scene is safe: <strong>Check</strong> the victim, <strong>Call</strong> the EMS, <strong>Care</strong> for the victim. The check is the <strong>primary survey (ABCDE)</strong>: Airway, Breathing, Circulation, Disability (neurological status including neck injury), Exposure/Environment. Call early and give an exact location (map, phone, GPS, landmarks); the Moroccan emergency number taught is <strong>15</strong>.</p><p><strong>A</strong>: is the airway open? After a fall or major trauma, suspect the cervical spine and apply spinal motion restriction; do not move the person unless unsafe. Current guidelines differ: if vomit or blood threatens the airway, roll the victim onto the side with head, neck and body kept in line; the airway comes before the neck. <strong>B</strong>: look, listen, feel for normal breathing for at most 10 seconds; listen for wheeze or stridor; look for swelling, choking and cyanosis; use pulse oximetry if available.</p>"
   },
   {
    "id": "s3",
    "title": "The unresponsive victim",
-   "html": "<p>In a supine unresponsive victim the tongue can fall back and block the airway. Open it with a <strong>head tilt and chin lift</strong> (hand on forehead, fingertips under the chin) or a <strong>jaw thrust</strong> (modified jaw thrust in trauma); an improvised nasopharyngeal airway can help. Clear blood, vomit, loose dentures and debris with a two-finger sweep without pushing them deeper. If breathing adequately, turn the victim into the <strong>recovery position</strong> (arm bent or straight; prone variant; <strong>left side in pregnancy</strong>) and keep checking breathing until EMS arrives.</p>"
+   "html": "<p>In a supine unresponsive victim the tongue can fall back and block the airway. Open it with a <strong>head tilt and chin lift</strong> (hand on forehead, fingertips under the chin) or a <strong>jaw thrust</strong> (modified jaw thrust in trauma); an improvised nasopharyngeal airway can help. Clear blood, vomit, loose dentures and debris with a two-finger sweep without pushing them deeper. Current guidelines differ: no blind finger sweeps; remove only an object you can see. If breathing adequately, turn the victim into the <strong>recovery position</strong> (arm bent or straight; prone variant; <strong>left side in pregnancy</strong>) and keep checking breathing until EMS arrives.</p>"
   },
   {
    "id": "s4",
@@ -1212,7 +1212,7 @@ SINA.lectures["fa-protection"] = {
     "Keep the head and neck still, and move him only if the scene turns unsafe"
    ],
    "answer": 3,
-   "why": "Slide 20: after a fall from a height or major trauma, consider a cervical spine injury, apply spinal motion restriction, and do not move the person unless they are in an unsafe situation.",
+   "why": "Slide 20: after a fall from a height or major trauma, consider a cervical spine injury, apply spinal motion restriction, and do not move the person unless they are in an unsafe situation. Current guidelines differ: if vomit or blood threatens the airway, roll the victim onto the side with head, neck and body kept in line; the airway comes before the neck.",
    "notes": [
     "Wrong: tilting moves the neck.",
     "Wrong: do not move him while the scene is safe.",
@@ -1469,7 +1469,7 @@ SINA.lectures["fa-protection"] = {
     "The position for any trauma victim, even with a suspected neck injury"
    ],
    "answer": 0,
-   "why": "Slides 22 and 32 to 35: an unresponsive victim who breathes adequately goes on the side (left side in pregnancy) and breathing is checked until the EMS arrive.",
+   "why": "Slides 22 and 32 to 35: an unresponsive victim who breathes adequately goes on the side (left side in pregnancy) and breathing is checked until the EMS arrive. Current guidelines differ: if vomit or blood threatens the airway, roll the victim onto the side with head, neck and body kept in line; the airway comes before the neck.",
    "notes": [
     "Correct: keeps the airway open and drains vomit.",
     "Wrong: CPR is done on the back.",
@@ -1961,7 +1961,7 @@ SINA.lectures["fa-protection"] = {
     "Sweep the mouth with two fingers, taking care not to push anything deeper"
    ],
    "answer": 3,
-   "why": "Slide 31: keep the airway clear of blood, vomit, loose dentures and debris by sweeping the mouth with two fingers, taking care not to force objects deeper into the throat.",
+   "why": "Slide 31: keep the airway clear of blood, vomit, loose dentures and debris by sweeping the mouth with two fingers, taking care not to force objects deeper into the throat. Current guidelines differ: no blind finger sweeps; remove only an object you can see.",
    "notes": [
     "Wrong: not for an adult; only a small choking child is held face down.",
     "Wrong: liquid can be aspirated.",
@@ -2891,7 +2891,7 @@ SINA.lectures["fa-protection"] = {
     4
    ],
    "multi": true,
-   "why": "A fall makes a neck injury possible, so the lecture asks for spinal motion restriction and no movement unless the scene is unsafe. Snoring in a supine unresponsive victim does mean the tongue has fallen back, but in trauma the airway is opened with a jaw thrust, not a head tilt. Vomit you can see is cleared without pushing it deeper, and breathing is checked until the EMS arrives.",
+   "why": "A fall makes a neck injury possible, so the lecture asks for spinal motion restriction and no movement unless the scene is unsafe. Snoring in a supine unresponsive victim does mean the tongue has fallen back, but in trauma the airway is opened with a jaw thrust, not a head tilt. Vomit you can see is cleared without pushing it deeper, and breathing is checked until the EMS arrives. Current guidelines differ: if vomit or blood threatens the airway, roll the victim onto the side with head, neck and body kept in line; the airway comes before the neck.",
    "notes": [
     "The reading of the snoring is right, but the head tilt moves the neck, and after a fall the neck may be injured: use a jaw thrust.",
     "",
@@ -3022,7 +3022,7 @@ SINA.lectures["fa-protection"] = {
    "id": "c4",
    "type": "text",
    "front": "How do you manage an unresponsive breathing victim?",
-   "back": "Check breathing for up to 10 s; open the airway (head tilt-chin lift, or jaw thrust if trauma); clear blood, vomit and dentures with a finger sweep; place in the recovery position (left side if pregnant); keep checking breathing."
+   "back": "Check breathing for up to 10 s; open the airway (head tilt-chin lift, or jaw thrust if trauma); clear blood, vomit and dentures with a finger sweep; place in the recovery position (left side if pregnant); keep checking breathing. Current guidelines differ: no blind finger sweeps; remove only an object you can see."
   },
   {
    "id": "c5",
@@ -3070,7 +3070,7 @@ SINA.lectures["fa-protection"] = {
    "id": "x6",
    "type": "text",
    "front": "How do you clear the airway of debris?",
-   "back": "Sweep the mouth with two fingers to remove blood, vomit, loose dentures and debris, without pushing objects deeper."
+   "back": "Sweep the mouth with two fingers to remove blood, vomit, loose dentures and debris, without pushing objects deeper. Current guidelines differ: no blind finger sweeps; remove only an object you can see."
   },
   {
    "id": "x7",
@@ -5293,7 +5293,7 @@ SINA.lectures["fa-bleeding"] = {
   {
    "id": "s3",
    "title": "Tourniquet",
-   "html": "<p>Indicated for <strong>massive, life-threatening limb bleeding</strong>, ideally by a trained person, and only when direct pressure fails. It is a band so tight that all distal flow stops. Rescue teams should carry commercial models such as the <strong>CAT</strong> (Combat Application Tourniquet) or <strong>SOFT</strong>; improvised ones can be made from clothing, towels or tent material.</p><p><strong>How</strong>: wide, flat, non-stretch band <strong>7.5 to 10 cm</strong> (never wire or rope); wrap several times <strong>as close above the wound as possible</strong>; overhand knot, stick on the knot, second knot; twist until bleeding stops; tie or tape the stick; <strong>note the time</strong>. More than an hour from care: loosen very slowly at 60 minutes while pressing the wound; retighten if heavy bleeding returns; if manageable, leave it loose in place.</p>"
+   "html": "<p>Indicated for <strong>massive, life-threatening limb bleeding</strong>, ideally by a trained person, and only when direct pressure fails. It is a band so tight that all distal flow stops. Rescue teams should carry commercial models such as the <strong>CAT</strong> (Combat Application Tourniquet) or <strong>SOFT</strong>; improvised ones can be made from clothing, towels or tent material.</p><p><strong>How</strong>: wide, flat, non-stretch band <strong>7.5 to 10 cm</strong> (never wire or rope); wrap several times <strong>as close above the wound as possible</strong>; overhand knot, stick on the knot, second knot; twist until bleeding stops; tie or tape the stick; <strong>note the time</strong>. More than an hour from care: loosen very slowly at 60 minutes while pressing the wound; retighten if heavy bleeding returns; if manageable, leave it loose in place. Current guidelines differ: a first aider does not loosen or remove a tourniquet; that is left to medical care.</p>"
   },
   {
    "id": "s4",
@@ -5310,7 +5310,7 @@ SINA.lectures["fa-bleeding"] = {
   "Band 7.5 to 10 cm, wide and flat, never wire or rope.",
   "Place as close above the wound as possible.",
   "Note the time of application.",
-  "Over 1 hour from care: loosen slowly at 60 min while pressing.",
+  "Over 1 hour from care: loosen slowly at 60 min while pressing. Current guidelines differ: a first aider does not loosen or remove a tourniquet; that is left to medical care.",
   "Commercial tourniquets: CAT, SOFT.",
   "Pelvic sling centred on the greater trochanters."
  ],
@@ -6612,7 +6612,7 @@ SINA.lectures["fa-bleeding"] = {
     "The width of the band"
    ],
    "answer": 1,
-   "why": "Slide 12: note the time the tourniquet was applied; it guides the 60-minute rule and the hospital.",
+   "why": "Slide 12: note the time the tourniquet was applied; it guides the 60-minute rule and the hospital. Current guidelines differ: a first aider does not loosen or remove a tourniquet; that is left to medical care.",
    "notes": [
     "Wrong: not what slide 12 asks you to note.",
     "Correct: slide 12.",
@@ -6657,7 +6657,7 @@ SINA.lectures["fa-bleeding"] = {
     "Loosen it very slowly while pressing on the wound"
    ],
    "answer": 3,
-   "why": "Slide 12: when care is more than an hour away, loosen the tourniquet very slowly at the end of 60 minutes while keeping direct pressure on the wound.",
+   "why": "Slide 12: when care is more than an hour away, loosen the tourniquet very slowly at the end of 60 minutes while keeping direct pressure on the wound. Current guidelines differ: a first aider does not loosen or remove a tourniquet; that is left to medical care.",
    "notes": [
     "Wrong: not the lecture's advice.",
     "Wrong: loosen slowly, do not remove.",
@@ -6724,7 +6724,7 @@ SINA.lectures["fa-bleeding"] = {
     "Raise the limb and wait"
    ],
    "answer": 0,
-   "why": "Slide 12: if bleeding is again heavy after loosening, retighten the tourniquet.",
+   "why": "Slide 12: if bleeding is again heavy after loosening, retighten the tourniquet. Current guidelines differ: a first aider does not loosen or remove a tourniquet; that is left to medical care.",
    "notes": [
     "Correct: slide 12.",
     "Wrong: below the wound is useless.",
@@ -6769,7 +6769,7 @@ SINA.lectures["fa-bleeding"] = {
     "Tighten it fully again at once, as a precaution against more bleeding"
    ],
    "answer": 1,
-   "why": "Slide 12: if bleeding is manageable with direct pressure alone, leave the tourniquet in place but do not tighten it again unless severe bleeding starts.",
+   "why": "Slide 12: if bleeding is manageable with direct pressure alone, leave the tourniquet in place but do not tighten it again unless severe bleeding starts. Current guidelines differ: a first aider does not loosen or remove a tourniquet; that is left to medical care.",
    "notes": [
     "Wrong: it stays above the wound.",
     "Correct: slide 12.",
@@ -7174,7 +7174,7 @@ SINA.lectures["fa-bleeding"] = {
     "Loosen it for a minute every 15 minutes to let blood reach the foot"
    ],
    "answer": 1,
-   "why": "Care arrived after 35 minutes, so the tourniquet stays tight and the time noted at application is handed to the crew. The lecture also describes loosening it at 60 minutes when care is far away; current first-aid guidance is that a first aider does not loosen a tourniquet.",
+   "why": "Care arrived after 35 minutes, so the tourniquet stays tight and the time noted at application is handed to the crew. The lecture also describes loosening it at 60 minutes when care is far away. Current guidelines differ: a first aider does not loosen or remove a tourniquet; that is left to medical care.",
    "notes": [
     "Care has arrived after 35 minutes, so there is no reason to release it; loosening risks the massive bleeding starting again.",
     "",
@@ -7382,7 +7382,7 @@ SINA.lectures["fa-bleeding"] = {
    "id": "c2",
    "type": "text",
    "front": "How is a tourniquet applied?",
-   "back": "Wide flat non-stretch band 7.5 to 10 cm, wrapped several times just above the wound, overhand knot, stick on the knot, second knot, twist until bleeding stops, secure the stick, note the time. If over an hour from care, loosen slowly at 60 min with direct pressure; retighten if bleeding restarts."
+   "back": "Wide flat non-stretch band 7.5 to 10 cm, wrapped several times just above the wound, overhand knot, stick on the knot, second knot, twist until bleeding stops, secure the stick, note the time. If over an hour from care, loosen slowly at 60 min with direct pressure; retighten if bleeding restarts. Current guidelines differ: a first aider does not loosen or remove a tourniquet; that is left to medical care."
   },
   {
    "id": "c3",
@@ -7412,7 +7412,7 @@ SINA.lectures["fa-bleeding"] = {
    "id": "x3",
    "type": "text",
    "front": "What do you do with a tourniquet more than an hour from care?",
-   "back": "Loosen very slowly at 60 min while pressing the wound; retighten if heavy bleeding returns; if controlled, leave it loose in place."
+   "back": "Loosen very slowly at 60 min while pressing the wound; retighten if heavy bleeding returns; if controlled, leave it loose in place. Current guidelines differ: a first aider does not loosen or remove a tourniquet; that is left to medical care."
   },
   {
    "id": "x4",
@@ -7520,7 +7520,7 @@ SINA.lectures["fa-trauma-burns"] = {
   {
    "id": "s1",
    "title": "Primary survey in trauma",
-   "html": "<p>Purpose: <strong>identify and begin managing life-threatening conditions</strong>, in order.</p><table><tr><th>ABCDE</th><th>Meaning</th></tr><tr><td>A</td><td>Airway with <strong>cervical spine stabilisation</strong></td></tr><tr><td>B</td><td>Breathing</td></tr><tr><td>C</td><td>Circulation with <strong>control of external haemorrhage</strong></td></tr><tr><td>D</td><td>Disability: neurological status</td></tr><tr><td>E</td><td>Exposure: <strong>undress completely</strong>, prevent hypothermia</td></tr></table><p>Circulation: <strong>pulses first</strong>, then skin colour. A palpable pulse gives a minimum systolic pressure: <strong>radial 80, femoral 70, carotid 60 mmHg</strong>. <strong>Major haemorrhage</strong>: chest, abdomen, retroperitoneum, thigh, external. Only external bleeding is visible.</p>"
+   "html": "<p>Purpose: <strong>identify and begin managing life-threatening conditions</strong>, in order.</p><table><tr><th>ABCDE</th><th>Meaning</th></tr><tr><td>A</td><td>Airway with <strong>cervical spine stabilisation</strong></td></tr><tr><td>B</td><td>Breathing</td></tr><tr><td>C</td><td>Circulation with <strong>control of external haemorrhage</strong></td></tr><tr><td>D</td><td>Disability: neurological status</td></tr><tr><td>E</td><td>Exposure: <strong>undress completely</strong>, prevent hypothermia</td></tr></table><p>Circulation: <strong>pulses first</strong>, then skin colour. A palpable pulse gives a minimum systolic pressure: <strong>radial 80, femoral 70, carotid 60 mmHg</strong>. Current guidelines differ: studies show these pulse figures can overestimate the pressure, so measure it. <strong>Major haemorrhage</strong>: chest, abdomen, retroperitoneum, thigh, external. Only external bleeding is visible.</p>"
   },
   {
    "id": "s2",
@@ -7545,7 +7545,7 @@ SINA.lectures["fa-trauma-burns"] = {
  ],
  "exam": [
   "Trauma ABCDE: airway with C-spine, circulation with haemorrhage control, exposure without hypothermia.",
-  "Palpable pulse ≈ minimum SBP: radial 80, femoral 70, carotid 60 mmHg.",
+  "Palpable pulse ≈ minimum SBP: radial 80, femoral 70, carotid 60 mmHg. Current guidelines differ: studies show these pulse figures can overestimate the pressure, so measure it.",
   "Five sites of major haemorrhage: chest, abdomen, retroperitoneum, thigh, external.",
   "Alert victim holds own neck; never force a position; unresponsive: kneel behind the head.",
   "Splint the joint above and below; check neurovascular status before and after.",
@@ -7887,7 +7887,7 @@ SINA.lectures["fa-trauma-burns"] = {
     "60 mmHg"
    ],
    "answer": 0,
-   "why": "A palpable pulse gives a rough minimum systolic pressure: radial 80, femoral 70, carotid 60 mmHg. A femoral pulse without a radial pulse puts the pressure at about 70 or a little more, but under 80.",
+   "why": "A palpable pulse gives a rough minimum systolic pressure: radial 80, femoral 70, carotid 60 mmHg. A femoral pulse without a radial pulse puts the pressure at about 70 or a little more, but under 80. Current guidelines differ: studies show these pulse figures can overestimate the pressure, so measure it.",
    "notes": [
     "",
     "No pulse site in the lecture stands for 100; without a radial pulse the pressure is below about 80.",
@@ -7933,7 +7933,7 @@ SINA.lectures["fa-trauma-burns"] = {
     2
    ],
    "multi": true,
-   "why": "Circulation: assess peripheral and central pulses first, and look at skin colour. A palpable pulse gives a minimum systolic pressure: radial 80, femoral 70, carotid 60 mmHg.",
+   "why": "Circulation: assess peripheral and central pulses first, and look at skin colour. A palpable pulse gives a minimum systolic pressure: radial 80, femoral 70, carotid 60 mmHg. Current guidelines differ: studies show these pulse figures can overestimate the pressure, so measure it.",
    "notes": [
     "Pulses, peripheral and central, are assessed first; skin colour is also looked at.",
     "",
@@ -9630,7 +9630,7 @@ SINA.lectures["fa-trauma-burns"] = {
     "Systolic at least 70 but under 80 mmHg; chest, abdomen, retroperitoneum or thigh"
    ],
    "answer": 0,
-   "why": "A palpable pulse gives a minimum systolic pressure: radial 80, femoral 70, carotid 60 mmHg. A carotid pulse without a femoral one puts the systolic at 60 or more but below 70. The sites of major haemorrhage are the chest, abdomen, retroperitoneum, thigh and the outside, and only the external bleeding can be seen. Treat these figures as a rough bedside estimate: they can overstate the pressure.",
+   "why": "A palpable pulse gives a minimum systolic pressure: radial 80, femoral 70, carotid 60 mmHg. A carotid pulse without a femoral one puts the systolic at 60 or more but below 70. The sites of major haemorrhage are the chest, abdomen, retroperitoneum, thigh and the outside, and only the external bleeding can be seen. Current guidelines differ: studies show these pulse figures can overestimate the pressure, so measure it.",
    "notes": [
     "",
     "No radial pulse means the systolic is below 80, and no external bleeding says nothing about the chest, abdomen, retroperitoneum or thighs.",
@@ -9660,7 +9660,7 @@ SINA.lectures["fa-trauma-burns"] = {
        "90 mmHg"
       ],
       "answer": 0,
-      "why": "The lecture's figures are radial 80, femoral 70 and carotid 60 mmHg: the further the pulse from the heart, the higher the pressure needed to feel it.",
+      "why": "The lecture's figures are radial 80, femoral 70 and carotid 60 mmHg: the further the pulse from the heart, the higher the pressure needed to feel it. Current guidelines differ: studies show these pulse figures can overestimate the pressure, so measure it.",
       "notes": [
        "",
        "70 mmHg is the femoral figure.",
@@ -9865,7 +9865,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "id": "c1",
    "type": "text",
    "front": "How is circulation assessed in trauma?",
-   "back": "Peripheral and central pulses and skin colour. Palpable pulse approximates minimum systolic BP: radial 80, femoral 70, carotid 60 mmHg. Major haemorrhage sites: chest, abdomen, retroperitoneum, thigh, external."
+   "back": "Peripheral and central pulses and skin colour. Palpable pulse approximates minimum systolic BP: radial 80, femoral 70, carotid 60 mmHg. Major haemorrhage sites: chest, abdomen, retroperitoneum, thigh, external. Current guidelines differ: studies show these pulse figures can overestimate the pressure, so measure it."
   },
   {
    "id": "c2",
@@ -9907,7 +9907,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "id": "x1",
    "type": "text",
    "front": "Minimum systolic pressure by palpable pulse?",
-   "back": "Radial about 80, femoral about 70, carotid about 60 mmHg."
+   "back": "Radial about 80, femoral about 70, carotid about 60 mmHg. Current guidelines differ: studies show these pulse figures can overestimate the pressure, so measure it."
   },
   {
    "id": "x2",
@@ -19902,7 +19902,7 @@ SINA.lectures["fa-endocrine"] = {
   {
    "id": "s2",
    "title": "Endocrine pancreas and DKA",
-   "html": "<p>Insulin, glucagon and somatostatin regulate blood glucose. Insulin lack or insensitivity gives diabetes; severe hypoglycaemia causes confusion, seizures and coma.</p>\n<table><thead><tr><th>Islet cell</th><th>Hormone</th><th>Role</th></tr></thead><tbody>\n<tr><td>Alpha</td><td>Glucagon</td><td>Mobilises glucose stores into the blood</td></tr>\n<tr><td>Beta</td><td>Insulin</td><td>Drives glucose transport into cells</td></tr>\n<tr><td>Delta</td><td>Somatostatin</td><td>Inhibits secretion of both insulin and glucagon</td></tr>\n</tbody></table>\n<table><thead><tr><th>Process</th><th>Insulin</th><th>Glucagon</th></tr></thead><tbody>\n<tr><td>Glucose entry into cells</td><td>Increases</td><td>-</td></tr>\n<tr><td>Glycogen</td><td>Increases synthesis; inhibits glycogenolysis</td><td>Increases glycogenolysis, releasing glucose</td></tr>\n<tr><td>Gluconeogenesis</td><td>Inhibits</td><td>Increases</td></tr>\n<tr><td>Hepatic glycolysis</td><td>-</td><td>Inhibits</td></tr>\n<tr><td>Lipolysis</td><td>Inhibits hormone-sensitive lipase: fewer free fatty acids</td><td>-</td></tr>\n<tr><td>Fatty-acid oxidation</td><td>Inhibits, mainly in the liver: fewer keto acids</td><td>Increases beta-oxidation</td></tr>\n<tr><td>Blood glucose</td><td>Falls rapidly</td><td>Rises rapidly</td></tr>\n</tbody></table>\n<p><strong>Diabetic ketoacidosis</strong> is a critical hyperglycaemic state with <strong>hyperketonaemia and acidosis</strong>:</p>\n<ul><li>Without insulin the cells starve despite high glucose, so fatty acids are used to make ketones: ketoacidosis.</li><li>Glucose spills into the urine: osmotic diuresis, dehydration and electrolyte derangement.</li><li>Acidosis shifts K+ out of cells: serum <strong>hyperkalaemia</strong>, while K+ and bicarbonate lost in the urine deplete <strong>whole-body potassium</strong>; the bicarbonate loss worsens the acidosis.</li><li>Insulin drives K+ back into cells, so serum potassium can fall fast once treatment starts.</li></ul>\n<table><thead><tr><th>Classic presentation</th><th>Critical presentation</th></tr></thead><tbody>\n<tr><td>Polyuria, polydipsia, polyphagia, dizziness, weakness; abdominal pain, nausea, vomiting; altered mental status; deep <strong>Kussmaul breathing with a fruity odour</strong></td><td>Profound hypotension from severe dehydration; coma needing airway protection; acidaemia with its compensatory mechanisms</td></tr>\n</tbody></table>\n<p><strong>Treatment</strong>: IV insulin for the insulin deficiency; replete water and salt; repair electrolytes; decrease acidosis and ketosis and control hyperglycaemia; monitor clinical state and labs closely; <strong>avoid hypokalaemia</strong>; prevent acute and chronic complications, including severe <strong>cerebral oedema</strong>.</p>"
+   "html": "<p>Insulin, glucagon and somatostatin regulate blood glucose. Insulin lack or insensitivity gives diabetes; severe hypoglycaemia causes confusion, seizures and coma.</p>\n<table><thead><tr><th>Islet cell</th><th>Hormone</th><th>Role</th></tr></thead><tbody>\n<tr><td>Alpha</td><td>Glucagon</td><td>Mobilises glucose stores into the blood</td></tr>\n<tr><td>Beta</td><td>Insulin</td><td>Drives glucose transport into cells</td></tr>\n<tr><td>Delta</td><td>Somatostatin</td><td>Inhibits secretion of both insulin and glucagon</td></tr>\n</tbody></table>\n<table><thead><tr><th>Process</th><th>Insulin</th><th>Glucagon</th></tr></thead><tbody>\n<tr><td>Glucose entry into cells</td><td>Increases</td><td>-</td></tr>\n<tr><td>Glycogen</td><td>Increases synthesis; inhibits glycogenolysis</td><td>Increases glycogenolysis, releasing glucose</td></tr>\n<tr><td>Gluconeogenesis</td><td>Inhibits</td><td>Increases</td></tr>\n<tr><td>Hepatic glycolysis</td><td>-</td><td>Inhibits</td></tr>\n<tr><td>Lipolysis</td><td>Inhibits hormone-sensitive lipase: fewer free fatty acids</td><td>-</td></tr>\n<tr><td>Fatty-acid oxidation</td><td>Inhibits, mainly in the liver: fewer keto acids</td><td>Increases beta-oxidation</td></tr>\n<tr><td>Blood glucose</td><td>Falls rapidly</td><td>Rises rapidly</td></tr>\n</tbody></table>\n<p><strong>Diabetic ketoacidosis</strong> is a critical hyperglycaemic state with <strong>hyperketonaemia and acidosis</strong>:</p>\n<ul><li>Without insulin the cells starve despite high glucose, so fatty acids are used to make ketones: ketoacidosis.</li><li>Glucose spills into the urine: osmotic diuresis, dehydration and electrolyte derangement.</li><li>Acidosis shifts K+ out of cells: serum <strong>hyperkalaemia</strong>, while K+ and bicarbonate lost in the urine deplete <strong>whole-body potassium</strong>; the bicarbonate loss worsens the acidosis.</li><li>Insulin drives K+ back into cells, so serum potassium can fall fast once treatment starts.</li></ul>\n<table><thead><tr><th>Classic presentation</th><th>Critical presentation</th></tr></thead><tbody>\n<tr><td>Polyuria, polydipsia, polyphagia, dizziness, weakness; abdominal pain, nausea, vomiting; altered mental status; deep <strong>Kussmaul breathing with a fruity odour</strong></td><td>Profound hypotension from severe dehydration; coma needing airway protection; acidaemia with its compensatory mechanisms</td></tr>\n</tbody></table>\n<p><strong>Treatment</strong>: IV insulin for the insulin deficiency; replete water and salt; repair electrolytes; decrease acidosis and ketosis and control hyperglycaemia; monitor clinical state and labs closely; <strong>avoid hypokalaemia</strong>; prevent acute and chronic complications, including severe <strong>cerebral oedema</strong>. Current guidelines differ: if serum potassium is below 3.5 mmol/L, potassium is replaced first and insulin waits.</p>"
   },
   {
    "id": "s3",
@@ -20963,7 +20963,7 @@ SINA.lectures["fa-endocrine"] = {
     3
    ],
    "multi": true,
-   "why": "DKA treatment: IV insulin for the insulin deficiency, replete water and salt, repair electrolytes, decrease acidosis and ketosis and control hyperglycaemia, monitor closely, avoid hypokalaemia, and avoid complications including severe cerebral oedema.",
+   "why": "DKA treatment: IV insulin for the insulin deficiency, replete water and salt, repair electrolytes, decrease acidosis and ketosis and control hyperglycaemia, monitor closely, avoid hypokalaemia, and avoid complications including severe cerebral oedema. Current guidelines differ: if serum potassium is below 3.5 mmol/L, potassium is replaced first and insulin waits.",
    "notes": [
     "Glucagon raises glucose and increases fatty-acid oxidation, making ketosis worse.",
     "",
@@ -21870,7 +21870,7 @@ SINA.lectures["fa-endocrine"] = {
     "Adrenal crisis"
    ],
    "answer": 0,
-   "why": "The arrow points to: DKA treatment. IV insulin, water and salt, correct electrolytes, avoid hypokalaemia and cerebral oedema.",
+   "why": "The arrow points to: DKA treatment. IV insulin, water and salt, correct electrolytes, avoid hypokalaemia and cerebral oedema. Current guidelines differ: if serum potassium is below 3.5 mmol/L, potassium is replaced first and insulin waits.",
    "notes": [
     "",
     "The adrenal crisis treatment box: saline, cortisol and ACTH samples, hydrocortisone.",
@@ -21983,7 +21983,7 @@ SINA.lectures["fa-endocrine"] = {
     "He has too much potassium inside his cells, which insulin will release"
    ],
    "answer": 2,
-   "why": "Acidosis shifts K⁺ out of the cells, so in DKA the serum value usually runs high while urinary losses empty the body's stores. A low serum value before treatment means the depletion is so deep that the shift cannot hide it. Insulin drives K⁺ back into the cells, so it will fall fast: the treatment plan is to avoid hypokalaemia. At 3.2 mmol/L, current guidance (not on the slides) replaces potassium first and holds insulin until it is at least 3.5 mmol/L.",
+   "why": "Acidosis shifts K⁺ out of the cells, so in DKA the serum value usually runs high while urinary losses empty the body's stores. A low serum value before treatment means the depletion is so deep that the shift cannot hide it. Insulin drives K⁺ back into the cells, so it will fall fast: the treatment plan is to avoid hypokalaemia. Current guidelines differ: at 3.2 mmol/L, potassium is replaced first and insulin waits until it is at least 3.5 mmol/L.",
    "notes": [
     "Insulin lowers serum K⁺ by driving it into the cells; it does not raise it.",
     "The serum value reflects both the shift and the losses; a low value means the losses outweigh the shift, not that the acidosis is mild.",
@@ -22192,7 +22192,7 @@ SINA.lectures["fa-endocrine"] = {
    "id": "c7",
    "type": "text",
    "front": "Explain diabetic ketoacidosis.",
-   "back": "No insulin: cells starve despite high glucose, fatty acids make ketones (acidosis); glycosuria causes osmotic diuresis and dehydration; acidosis shifts K+ out (serum high) while urine depletes K+ and bicarbonate. Presents with polyuria, polydipsia, abdominal pain, vomiting, confusion, Kussmaul breathing with fruity odour; critical: hypotension, coma. Treat with IV insulin, water and salt, electrolytes, monitoring; avoid hypokalaemia and cerebral oedema."
+   "back": "No insulin: cells starve despite high glucose, fatty acids make ketones (acidosis); glycosuria causes osmotic diuresis and dehydration; acidosis shifts K+ out (serum high) while urine depletes K+ and bicarbonate. Presents with polyuria, polydipsia, abdominal pain, vomiting, confusion, Kussmaul breathing with fruity odour; critical: hypotension, coma. Treat with IV insulin, water and salt, electrolytes, monitoring; avoid hypokalaemia and cerebral oedema. Current guidelines differ: if serum potassium is below 3.5 mmol/L, potassium is replaced first and insulin waits."
   },
   {
    "id": "c8",
@@ -22240,7 +22240,7 @@ SINA.lectures["fa-endocrine"] = {
    "id": "x6",
    "type": "text",
    "front": "DKA treatment goals?",
-   "back": "IV insulin, replete water and salt, correct electrolytes, avoid hypokalaemia, reduce acidosis and ketosis, control glucose, prevent cerebral oedema."
+   "back": "IV insulin, replete water and salt, correct electrolytes, avoid hypokalaemia, reduce acidosis and ketosis, control glucose, prevent cerebral oedema. Current guidelines differ: if serum potassium is below 3.5 mmol/L, potassium is replaced first and insulin waits."
   },
   {
    "id": "x7",
@@ -22288,7 +22288,7 @@ SINA.lectures["fa-endocrine"] = {
    "type": "image",
    "target": "rx2",
    "front": "What is at the arrow, and why does it matter?",
-   "back": "DKA treatment. IV insulin, water and salt, correct electrolytes, avoid hypokalaemia and cerebral oedema."
+   "back": "DKA treatment. IV insulin, water and salt, correct electrolytes, avoid hypokalaemia and cerebral oedema. Current guidelines differ: if serum potassium is below 3.5 mmol/L, potassium is replaced first and insulin waits."
   },
   {
    "id": "img-rx3",
@@ -22305,7 +22305,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "title": "Why insulin can make DKA potassium fall dangerously",
-   "html": "<p>In DKA potassium is pushed out of cells by acidosis and lost in the urine, so the blood level looks high while the body is depleted. Insulin drives potassium back into cells within hours, unmasking the deficit and risking arrhythmias. Hence 'avoid hypokalaemia' in the treatment list.</p><p class='src'>Source: the lecture's DKA pathophysiology and treatment slides.</p>"
+   "html": "<p>In DKA potassium is pushed out of cells by acidosis and lost in the urine, so the blood level looks high while the body is depleted. Insulin drives potassium back into cells within hours, unmasking the deficit and risking arrhythmias. Hence 'avoid hypokalaemia' in the treatment list. Current guidelines differ: if serum potassium is below 3.5 mmol/L, potassium is replaced first and insulin waits.</p><p class='src'>Source: the lecture's DKA pathophysiology and treatment slides.</p>"
   }
  ],
  "resources": [
@@ -24635,7 +24635,7 @@ SINA.lectures["fa-digestive"] = {
   {
    "id": "s4",
    "title": "Management",
-   "html": "<p><strong>Supportive care</strong> for all three, aiming to resuscitate respiratory, haemodynamic and renal function: <strong>oxygen, IV fluids, vasopressors</strong>, correction of <strong>electrolytes and acid-base</strong> balance, correction of <strong>coagulation</strong> disorders. Corticosteroids are not part of it.</p><table><tr><th>Emergency</th><th>Specific care</th></tr><tr><td>Drug-induced ALF</td><td><strong>Remove the offending agent</strong> promptly. <strong>N-acetylcysteine</strong>, the antidote for acetaminophen, is given to everyone at risk of hepatotoxicity; indication: <strong>acetaminophen ingestion plus evidence of any liver injury</strong>. Then <strong>liver transplantation</strong>. Monitor for cerebral oedema.</td></tr><tr><td>Mesenteric ischaemia</td><td>Restore flow <strong>before infarction</strong>, remove infarcted bowel, <strong>preserve bowel length</strong>, minimise reperfusion injury. <strong>Endovascular</strong> treatment if there is <strong>no bowel necrosis</strong>; <strong>surgical resection</strong> if there is. Infarction carries a poor prognosis.</td></tr><tr><td>Acute pancreatitis</td><td>Supportive care; <strong>biliary obstruction: ERCP</strong>, which clears the stone; MRCP only images it.</td></tr></table><p>The take-home measures for ALF are the first two: remove the drug and give NAC. The slides list transplantation without a timing; in practice a transplant centre is contacted early in ALF.</p><p>Not on the slides: when the time of ingestion is unknown, NAC is also given for a detectable acetaminophen level above <strong>10 µg/mL</strong>.</p>"
+   "html": "<p><strong>Supportive care</strong> for all three, aiming to resuscitate respiratory, haemodynamic and renal function: <strong>oxygen, IV fluids, vasopressors</strong>, correction of <strong>electrolytes and acid-base</strong> balance, correction of <strong>coagulation</strong> disorders. Corticosteroids are not part of it.</p><table><tr><th>Emergency</th><th>Specific care</th></tr><tr><td>Drug-induced ALF</td><td><strong>Remove the offending agent</strong> promptly. <strong>N-acetylcysteine</strong>, the antidote for acetaminophen, is given to everyone at risk of hepatotoxicity; indication: <strong>acetaminophen ingestion plus evidence of any liver injury</strong>. Then <strong>liver transplantation</strong>. Monitor for cerebral oedema.</td></tr><tr><td>Mesenteric ischaemia</td><td>Restore flow <strong>before infarction</strong>, remove infarcted bowel, <strong>preserve bowel length</strong>, minimise reperfusion injury. <strong>Endovascular</strong> treatment if there is <strong>no bowel necrosis</strong>; <strong>surgical resection</strong> if there is. Infarction carries a poor prognosis.</td></tr><tr><td>Acute pancreatitis</td><td>Supportive care; <strong>biliary obstruction: ERCP</strong>, which clears the stone; MRCP only images it.</td></tr></table><p>The take-home measures for ALF are the first two: remove the drug and give NAC. The slides list transplantation without a timing. Current guidelines differ: a transplant centre is contacted early, as part of initial management.</p><p>Not on the slides: when the time of ingestion is unknown, NAC is also given for a detectable acetaminophen level above <strong>10 µg/mL</strong>.</p>"
   }
  ],
  "exam": [
@@ -24649,7 +24649,7 @@ SINA.lectures["fa-digestive"] = {
   "Mesenteric ischaemia: pain out of proportion; CT angiography first.",
   "Watershed zones: Griffiths' and Sudeck's points.",
   "Pancreatitis: 80% gallstones or alcohol; ERCP for biliary obstruction.",
-  "ALF first measures: remove the drug and give NAC to anyone with acetaminophen ingestion and any liver injury."
+  "ALF first measures: remove the drug and give NAC to anyone with acetaminophen ingestion and any liver injury. Current guidelines differ: a transplant centre is contacted early, as part of initial management."
  ],
  "visual": {
   "kind": "model",
@@ -26296,7 +26296,7 @@ SINA.lectures["fa-digestive"] = {
     3
    ],
    "multi": true,
-   "why": "Recognising and removing the offending drug as fast as possible can stop the progression to hepatitis or liver failure, and N-acetylcysteine is the antidote, given to anyone who has taken acetaminophen and shows any liver injury. These are the two measures the lecture's take-home message names. Liver transplantation is on the lecture's list of specific therapies, with no place in the order. In practice a transplant centre is contacted early in acute liver failure, but the mock's key, like the lecture's summary, counts only the first two as initial management.",
+   "why": "Recognising and removing the offending drug as fast as possible can stop the progression to hepatitis or liver failure, and N-acetylcysteine is the antidote, given to anyone who has taken acetaminophen and shows any liver injury. These are the two measures the lecture's take-home message names. Liver transplantation is on the lecture's list of specific therapies, with no place in the order. The mock's key, like the lecture's summary, counts only the first two as initial management. Current guidelines differ: a transplant centre is contacted early, as part of initial management.",
    "notes": [
     "The lecture lists liver transplantation as a specific therapy but not among its first measures, which are removing the drug and N-acetylcysteine. Guidelines do advise contacting a transplant centre early; the mock's key does not count it.",
     "Steroids are not part of the management described for drug-induced liver failure.",
@@ -26904,7 +26904,7 @@ SINA.lectures["fa-digestive"] = {
    "id": "c6",
    "type": "text",
    "front": "Describe drug-induced acute liver failure.",
-   "back": "Commonest from paracetamol; also antibiotics, NSAIDs, antiepileptics, antituberculosis drugs, herbs. Mechanisms: toxic metabolites, immune attack on P450 adducts, apoptosis, mitochondrial failure (steatosis), bile duct damage (cholestasis). Brain oedema from ammonia and inflammation. Stop the drug, give N-acetylcysteine, consider transplant."
+   "back": "Commonest from paracetamol; also antibiotics, NSAIDs, antiepileptics, antituberculosis drugs, herbs. Mechanisms: toxic metabolites, immune attack on P450 adducts, apoptosis, mitochondrial failure (steatosis), bile duct damage (cholestasis). Brain oedema from ammonia and inflammation. Stop the drug, give N-acetylcysteine, consider transplant. Current guidelines differ: a transplant centre is contacted early, as part of initial management."
   },
   {
    "id": "c7",
@@ -26958,7 +26958,7 @@ SINA.lectures["fa-digestive"] = {
    "id": "x6",
    "type": "text",
    "front": "Management of the three GI emergencies?",
-   "back": "Supportive care; NAC and transplantation for ALF; revascularisation or resection for mesenteric ischaemia; ERCP for biliary pancreatitis."
+   "back": "Supportive care; NAC and transplantation for ALF; revascularisation or resection for mesenteric ischaemia; ERCP for biliary pancreatitis. Current guidelines differ: a transplant centre is contacted early, as part of initial management."
   },
   {
    "id": "img-liver",

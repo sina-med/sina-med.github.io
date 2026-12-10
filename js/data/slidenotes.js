@@ -446,6 +446,20 @@ SINA.slideNotes = {
      "url": "https://www.nhs.uk/conditions/burns-and-scalds/treatment/"
     }
    ]
+  },
+  {
+   "slide": "Slide 5",
+   "text": "The slide reads a minimum systolic pressure from the pulses (radial 80, femoral 70, carotid 60 mmHg); studies show this can overestimate the pressure, so measure it.",
+   "refs": [
+    {
+     "name": "BestBETs: Radial pulse and blood pressure in trauma",
+     "url": "https://www.bestbets.org/?p=5951"
+    },
+    {
+     "name": "LITFL: Major haemorrhage in trauma",
+     "url": "https://litfl.com/major-haemorrhage-in-trauma/"
+    }
+   ]
   }
  ],
  "fa-endocrine": [
@@ -480,6 +494,20 @@ SINA.slideNotes = {
     {
      "name": "StatPearls: Hashimoto thyroiditis",
      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459262/"
+    }
+   ]
+  },
+  {
+   "slide": "Slide 35",
+   "text": "The DKA treatment slide gives no potassium limit for starting insulin; current guidelines differ: below 3.5 mmol/L, replace potassium first and delay insulin.",
+   "refs": [
+    {
+     "name": "Cleveland Clinic Journal of Medicine: 2024 hyperglycaemic crises consensus",
+     "url": "https://www.ccjm.org/content/92/3/152"
+    },
+    {
+     "name": "BMJ Best Practice: Diabetic ketoacidosis",
+     "url": "https://bestpractice.bmj.com/topics/en-us/162/treatment-algorithm"
     }
    ]
   }
@@ -1554,6 +1582,92 @@ SINA.slideNotes = {
     {
      "name": "StatPearls: Acute coronary syndrome",
      "url": "https://www.statpearls.com/articlelibrary/viewarticle/20023"
+    }
+   ]
+  }
+ ],
+ "fa-bleeding": [
+  {
+   "slide": "Slide 12",
+   "text": "The slide says to loosen the tourniquet at 60 minutes if care is far away; current guidelines differ: a first aider does not loosen or remove it, that is left to medical care.",
+   "refs": [
+    {
+     "name": "ERC Guidelines 2025: First aid",
+     "url": "https://www.erc.edu/media/i2vllpae/gl2025-12-faid-e.pdf"
+    },
+    {
+     "name": "Resuscitation Council UK: First aid guidelines 2025",
+     "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+    },
+    {
+     "name": "Stop the Bleed (Uniformed Services University)",
+     "url": "https://stopthebleed.usuhs.edu/pdf/jit.pdf"
+    }
+   ]
+  }
+ ],
+ "fa-protection": [
+  {
+   "slide": "Slide 31",
+   "text": "The slide advises a two-finger sweep of the mouth; current guidelines differ: no blind finger sweeps, remove only an object you can see.",
+   "refs": [
+    {
+     "name": "ERC Guidelines 2025: First aid",
+     "url": "https://www.erc.edu/media/i2vllpae/gl2025-12-faid-e.pdf"
+    },
+    {
+     "name": "Resuscitation Council UK: First aid guidelines 2025",
+     "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+    }
+   ]
+  },
+  {
+   "slide": "Slide 20",
+   "text": "The slide says not to move a person with a possible neck injury unless the scene is unsafe; current guidance differs when vomit or blood threatens the airway: roll them onto the side, head, neck and body in line.",
+   "refs": [
+    {
+     "name": "St John Ambulance: Recovery position",
+     "url": "https://www.sja.org.uk/first-aid-advice/recovery-position/"
+    },
+    {
+     "name": "St John Ambulance Australia: Spinal and neck injury",
+     "url": "https://stjohn.org.au/app/uploads/2025/08/Fact-sheets_spinal-and-neck-injury.pdf"
+    },
+    {
+     "name": "World Rugby: Airway with blood or vomit",
+     "url": "https://passport.world.rugby/player-welfare-medical/world-rugby-first-aid-in-rugby/chapter-4-managing-the-airway-in-an-injured-athlete/partially-obstructed-airways-with-blood-or-vomit/"
+    }
+   ]
+  }
+ ],
+ "fa-digestive": [
+  {
+   "slide": "Slides 45 and 48",
+   "text": "The slides leave a liver transplant centre out of the first measures in acute liver failure; current guidelines differ: contact one early.",
+   "refs": [
+    {
+     "name": "AASLD: Management of acute liver failure",
+     "url": "https://www.aasld.org/sites/default/files/2023-03/Acute%20Liver%20Failure%20Update2011.pdf"
+    },
+    {
+     "name": "EASL: Acute liver failure guideline",
+     "url": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf"
+    }
+   ]
+  }
+ ],
+ "semio-gi-dysphagia": [
+  {
+   "slide": "Slide 20",
+   "text": "The slide's red flags (such as age over 50) suggest some new dysphagia can wait; current guidelines differ: any new dysphagia, at any age, needs urgent referral for upper GI endoscopy.",
+   "refs": [
+    {
+     "name": "British Society of Gastroenterology: NICE suspected cancer referral",
+     "url": "https://www.bsg.org.uk/clinical-resource/suspected-cancer-recognition-and-referral"
+    },
+    {
+     "name": "NHS Lothian: Dysphagia referral guidance",
+     "url": "https://apps.nhslothian.scot/refhelp/guidelines/gastrointestinal/dysphagia/"
     }
    ]
   }

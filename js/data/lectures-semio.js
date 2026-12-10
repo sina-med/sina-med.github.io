@@ -55482,7 +55482,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
   {
    "id": "s4",
    "title": "Red flags and complications",
-   "html": "<p>Urgent referral: age over 50, rapidly progressive dysphagia, weight loss over 5 kg, iron-deficiency anaemia, history of caustic ingestion, GERD or radiation.</p><p>Complications: aspiration pneumonia, severe malnutrition and dehydration, complete obstruction (aphagia), cancer progression or perforation. Not complications: varices (portal hypertension), hiatal hernia (a cause of reflux); beyond the slides.</p>"
+   "html": "<p>Urgent referral: age over 50, rapidly progressive dysphagia, weight loss over 5 kg, iron-deficiency anaemia, history of caustic ingestion, GERD or radiation. Current guidelines differ: any new dysphagia, at any age, needs urgent referral for upper GI endoscopy.</p><p>Complications: aspiration pneumonia, severe malnutrition and dehydration, complete obstruction (aphagia), cancer progression or perforation. Not complications: varices (portal hypertension), hiatal hernia (a cause of reflux); beyond the slides.</p>"
   }
  ],
  "exam": [
@@ -55493,7 +55493,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
   "Solids then liquids → organic; liquids ≥ solids (paradoxical) → motor.",
   "Achalasia: absent peristalsis + non-relaxing LES on manometry.",
   "Examine cranial nerves IX to XII.",
-  "Red flags: > 50 years, rapid progression, weight loss > 5 kg, iron-deficiency anaemia.",
+  "Red flags: > 50 years, rapid progression, weight loss > 5 kg, iron-deficiency anaemia. Current guidelines differ: any new dysphagia, at any age, needs urgent referral for upper GI endoscopy.",
   "Complications: aspiration pneumonia, malnutrition, aphagia, perforation."
  ],
  "visual": {
@@ -56625,7 +56625,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
     1,
     2
    ],
-   "why": "Urgent referral: age over 50, rapidly progressive dysphagia, weight loss over 5 kg, iron deficiency anaemia, and a history of caustic ingestion, GERD or radiation.",
+   "why": "Urgent referral: age over 50, rapidly progressive dysphagia, weight loss over 5 kg, iron deficiency anaemia, and a history of caustic ingestion, GERD or radiation. Current guidelines differ: any new dysphagia, at any age, needs urgent referral for upper GI endoscopy.",
    "notes": [
     "",
     "",
@@ -57032,7 +57032,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
     3
    ],
    "multi": true,
-   "why": "The lecture's red flags for urgent referral are age over 50, rapidly progressive dysphagia, weight loss over 5 kg, iron-deficiency anaemia, and a history of caustic ingestion, GERD or radiation. At 46 she is under the age threshold, and an intermittent course suggests a functional or motor cause rather than a red flag. Beyond the slides: current practice sends any new dysphagia, at any age, for a prompt endoscopy.",
+   "why": "The lecture's red flags for urgent referral are age over 50, rapidly progressive dysphagia, weight loss over 5 kg, iron-deficiency anaemia, and a history of caustic ingestion, GERD or radiation. At 46 she is under the age threshold, and an intermittent course suggests a functional or motor cause rather than a red flag. Current guidelines differ: any new dysphagia, at any age, needs urgent referral for upper GI endoscopy.",
    "notes": [
     "",
     "",
@@ -57280,7 +57280,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
    "id": "x7",
    "type": "text",
    "front": "Red flags for dysphagia?",
-   "back": "Age > 50, rapidly progressive, weight loss > 5 kg, iron-deficiency anaemia, history of caustics, GERD or radiation."
+   "back": "Age > 50, rapidly progressive, weight loss > 5 kg, iron-deficiency anaemia, history of caustics, GERD or radiation. Current guidelines differ: any new dysphagia, at any age, needs urgent referral for upper GI endoscopy."
   },
   {
    "id": "img-oral",
