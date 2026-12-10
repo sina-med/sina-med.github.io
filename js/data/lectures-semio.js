@@ -10242,6 +10242,185 @@ SINA.lectures["semio-resp-exam"] = {
    ],
    "level": "recall",
    "sec": "s4"
+  },
+  {
+   "q": "A 52-year-old has had a fever of 39 °C and a productive cough for 4 days. Percussion at the right base is dull. A colleague thinks of a pleural effusion. Which further findings over the dull area would point to a consolidation instead?",
+   "options": [
+    "Vocal resonance decreased over the dull area",
+    "Tactile fremitus increased compared with the left",
+    "Bronchial breathing over the dull zone",
+    "Breath sounds abolished at the base",
+    "Coarse crackles"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Consolidation and effusion are both dull, so dullness cannot separate them. Solid lung carries the voice and breath sounds to the wall: fremitus is increased, breathing is bronchial, coarse crackles are heard and vocal resonance is increased. Fluid in the pleura holds the lung away from the wall: fremitus is decreased, breath sounds are abolished and vocal resonance is decreased.",
+   "notes": [
+    "Decreased vocal resonance belongs to the effusion column of the table; a consolidation increases it.",
+    "",
+    "",
+    "Abolished breath sounds fit fluid between the lung and the wall; a consolidation gives bronchial breathing instead.",
+    ""
+   ],
+   "miss": [
+    "effusion-vocal-resonance",
+    null,
+    null,
+    "abolished-sounds-consolidation",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "consolidation-vs-effusion"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "If the dull right base were a pleural effusion, which set of findings would you expect?",
+      "options": [
+       "Decreased fremitus, abolished breath sounds, decreased vocal resonance",
+       "Increased fremitus, bronchial breathing, increased vocal resonance",
+       "Hyperresonance, abolished breath sounds, decreased vocal resonance",
+       "Normal percussion, normal breath sounds, fine crackles"
+      ],
+      "answer": 0,
+      "why": "Fluid between the lung and the chest wall damps the voice and the breath sounds: fremitus and vocal resonance fall and breath sounds are abolished over the dull zone.",
+      "notes": [
+       "Right: this is the effusion row, with a dull note.",
+       "This is the consolidation picture: solid lung carries sound better.",
+       "Hyperresonance means excess air: this is the pneumothorax row.",
+       "Normal percussion and breath sounds with fine crackles fit fibrosis or pulmonary oedema."
+      ],
+      "tags": [
+       "clinical-case",
+       "consolidation-vs-effusion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 68-year-old ex-smoker has been treated for asthma for 2 months because of noisy breathing, without any benefit. You hear a loud, musical sound of a single pitch on every inspiration, loudest over the neck, and the breath sounds are reduced equally over both lungs. How should these findings be read?",
+   "options": [
+    "Narrowed small bronchi of asthma, explaining both the noise and the quiet chest",
+    "Advanced emphysema, which reduces breath sounds over both lungs",
+    "An upper airway obstruction, such as a tracheal stenosis or compression",
+    "A pleural effusion on each side, muffling both lungs",
+    "Pulmonary oedema, heard as noisy breathing at both bases"
+   ],
+   "answer": 2,
+   "why": "A loud, musical, single-pitched sound on inspiration is stridor, the noise of a narrowed larynx or trachea. Breath sounds reduced equally over both lungs fit the same level: an obstruction above the bronchi lets less air reach both lungs, and the lecture lists laryngeal or tracheal stenosis or compression among the causes of a global decrease. Two months without benefit from asthma treatment is one more reason to look higher. Beyond the slides: stridor needs urgent airway assessment.",
+   "notes": [
+    "Asthma can reduce breath sounds on both sides, but its noise is a whistling wheeze from the airways in the chest, not an inspiratory stridor loudest over the neck.",
+    "Advanced emphysema reduces breath sounds on both sides, but it makes no loud inspiratory sound.",
+    "",
+    "Effusions are dull and abolish breath sounds at each base; they make no noise at the neck.",
+    "Pulmonary oedema gives fine crackles, with normal breath sounds in the lecture's table."
+   ],
+   "miss": [
+    "stridor-as-asthma",
+    "emphysema-noise",
+    null,
+    "bilateral-effusion-noise",
+    "oedema-noise"
+   ],
+   "tags": [
+    "clinical-case",
+    "stridor-upper-airway"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which feature separates stridor from the wheeze of asthma?",
+      "options": [
+       "It is a whistling sound",
+       "It is heard during an attack of breathlessness",
+       "It is loud, of a single pitch and heard on inspiration",
+       "It comes with reduced breath sounds"
+      ],
+      "answer": 2,
+      "why": "Stridor is an inspiratory, musical, very loud, monophonic wheeze from the larynx or trachea. A wheeze is a whistling from narrowed airways, and both can come with breathlessness and reduced breath sounds.",
+      "notes": [
+       "Both are musical; whistling is how the lecture describes the ordinary wheeze.",
+       "Both can come with breathlessness.",
+       "Right: inspiratory, loud and monophonic is stridor.",
+       "Breath sounds can fall in severe asthma and in an upper airway obstruction alike."
+      ],
+      "tags": [
+       "clinical-case",
+       "stridor-upper-airway"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 41-year-old was treated 2 years ago for a tuberculous pleurisy on the right. He is now breathless on exertion. On inspection his right hemithorax is flattened and sunken and moves less than the left; percussion over it is dull. What is the most likely explanation?",
+   "options": [
+    "A right pneumothorax with the lung collapsed",
+    "A new right pleural effusion, filling the whole hemithorax",
+    "Emphysema of the right lung with trapped air",
+    "Pachypleuritis, a thick pleura shrinking the hemithorax",
+    "A parietal tumour raising one region of the wall"
+   ],
+   "answer": 3,
+   "why": "Retraction and distension point in opposite directions. A hemithorax that is retracted and dull after a pleurisy is pachypleuritis: the pleura has healed thick and pulls the wall in. A new effusion is dull too, but fluid distends the hemithorax instead of sinking it. Pneumothorax and emphysema hold extra air, so they are hyperresonant, and emphysema gives a barrel chest on both sides.",
+   "notes": [
+    "A pneumothorax is hyperresonant, not dull.",
+    "An effusion is dull too, but fluid distends the hemithorax; this one is sunken.",
+    "Emphysema is hyperresonant and widens both sides into a barrel chest.",
+    "",
+    "A parietal tumour raises one region of the wall; here the whole side is sunken."
+   ],
+   "miss": [
+    "pneumothorax-dull",
+    "effusion-retraction",
+    "emphysema-unilateral",
+    null,
+    "tumour-retraction"
+   ],
+   "tags": [
+    "clinical-case",
+    "pachypleuritis-retraction"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "If his dull right chest held a large new effusion, what would inspection show?",
+      "options": [
+       "The right hemithorax retracted",
+       "The right hemithorax distended",
+       "A barrel chest on both sides",
+       "A bulge over one small region of the right chest"
+      ],
+      "answer": 1,
+      "why": "Fluid takes up room: a large pleurisy distends the whole hemithorax. Retraction of one side, total or partial, is the mark of pachypleuritis.",
+      "notes": [
+       "Retraction is what this patient has, and it points to pachypleuritis.",
+       "Right: unilateral distension of a hemithorax is given for pleurisy.",
+       "A barrel chest on both sides is emphysema or asthma.",
+       "A bulge over one region points to a parietal tumour."
+      ],
+      "tags": [
+       "clinical-case",
+       "pachypleuritis-retraction"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -18737,6 +18916,199 @@ SINA.lectures["semio-cv-intro"] = {
      "n": 14
     }
    ]
+  },
+  {
+   "q": "A 71-year-old woman with long-standing chronic bronchitis has had swollen ankles for a month. Which further findings would support right heart failure as the cause of her swelling?",
+   "options": [
+    "An enlarged liver and ascites",
+    "A jugular column that rises to 6 cm on liver pressure, then falls back at once",
+    "Loss of appetite with digestive discomfort",
+    "A right jugular column held 7 cm above the sternal angle after liver pressure",
+    "Yellow plaques on both eyelids"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "A failing right heart backs blood up into the systemic veins: the jugular veins distend, the liver and the gut congest, and fluid collects in the dependent tissues and the peritoneum. The jugular test is positive only with a sustained rise of more than 4 cm above the sternal angle; a column that falls back at once is negative. Xanthelasmas may signify hypercholesterolaemia, a risk factor, and say nothing about congestion. Right heart failure from a chronic lung disease is a cor pulmonale.",
+   "notes": [
+    "",
+    "Only a sustained rise counts; a column that falls back at once is a negative test.",
+    "",
+    "",
+    "Xanthelasmas may signify hypercholesterolaemia, a cardiovascular risk factor, not venous congestion."
+   ],
+   "miss": [
+    null,
+    "transient-jvd-rise",
+    null,
+    null,
+    "xanthelasma-congestion"
+   ],
+   "tags": [
+    "clinical-case",
+    "right-heart-failure-signs"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which result of the jugular venous distension test is positive?",
+      "options": [
+       "A rise to 6 cm above the sternal angle that falls back at once",
+       "A rise to 3 cm above the sternal angle that is sustained",
+       "A rise to 5 cm above the sternal angle that is sustained",
+       "A rise to 4 cm above the sternal angle that falls back at once"
+      ],
+      "answer": 2,
+      "why": "A positive test needs both conditions: a vertical height of more than 4 cm above the sternal angle, and a rise that is sustained after the pressure on the liver.",
+      "notes": [
+       "High enough, but not sustained: negative.",
+       "Sustained, but not above 4 cm: negative.",
+       "Right: more than 4 cm and sustained.",
+       "Neither above 4 cm nor sustained."
+      ],
+      "tags": [
+       "clinical-case",
+       "right-heart-failure-signs"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 63-year-old man has had diabetes for 15 years and poorly controlled hypertension. At a routine eye check, the ophthalmologist sees several red spots with white centres on his retina. He has no fever, no new murmur and no lesions on his hands or feet. A colleague wants to admit him for infective endocarditis. What is the best reading?",
+   "options": [
+    "Endocarditis is proven, since Roth spots are its classic sign",
+    "The spots signify hypercholesterolaemia, common in diabetes, so lipids come next",
+    "Endocarditis is likely, since most patients who have it show Roth spots",
+    "Non-specific spots, which his own vascular diseases can explain",
+    "The spots reflect chronic hypoxaemia from lung disease, like clubbing"
+   ],
+   "answer": 3,
+   "why": "Roth spots, a red ring around a white centre, are the classic sign of infective endocarditis, but they appear in only about 2% of patients with it and are not specific: retinal microvascular injury from diabetes, hypertension or autoimmune and vascular disease gives the same picture. With no fever, no new murmur and none of the hand and foot lesions of endocarditis, his own diseases are the likelier cause.",
+   "notes": [
+    "Classic does not mean proof: Roth spots are not specific for endocarditis.",
+    "Yellow plaques around the eyelids may signify hypercholesterolaemia; Roth spots are in the retina and mean something else.",
+    "Only about 2% of patients with endocarditis have Roth spots.",
+    "",
+    "Clubbing is the sign of lung disease or chronic hypoxaemia; Roth spots come from retinal microvascular injury."
+   ],
+   "miss": [
+    "roth-proves-ie",
+    "roth-xanthelasma",
+    "roth-frequency",
+    null,
+    "roth-hypoxaemia"
+   ],
+   "tags": [
+    "clinical-case",
+    "roth-spots-non-specific"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which findings on his hands and feet would make infective endocarditis more likely?",
+      "options": [
+       "Raised, painful red nodules",
+       "Swelling of the hands and fingers",
+       "Small, flat, painless red spots",
+       "Short dark lines under the nails",
+       "Yellow plaques on the eyelids"
+      ],
+      "answers": [
+       0,
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "The lecture's endocarditis lesions of the hands and feet are Osler nodes, raised, painful and red, from immune complexes; Janeway lesions, small, red and painless; and splinter haemorrhages, short dark lines under the nails from microemboli.",
+      "notes": [
+       "Right: Osler nodes.",
+       "Swollen hands and fingers are listed under right heart failure.",
+       "Right: Janeway lesions.",
+       "Right: splinter haemorrhages.",
+       "Xanthelasmas point to hypercholesterolaemia."
+      ],
+      "tags": [
+       "clinical-case",
+       "roth-spots-non-specific"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 59-year-old woman had a left mastectomy with removal of the axillary nodes 3 years ago. She arrives late and out of breath, has blood drawn from her right arm, and a minute later the nurse measures her blood pressure on the left arm through her thin sleeve: 164/98 mmHg. What should you do?",
+   "options": [
+    "Repeat at once on the left arm with the sleeve rolled up",
+    "After 3 to 5 minutes of rest, repeat on her bare right arm",
+    "Record hypertension, since the value is well above normal",
+    "Repeat at once on the right arm through the sleeve",
+    "After 5 minutes of rest, repeat on the bare left arm"
+   ],
+   "answer": 1,
+   "why": "The reading broke four rules: no rest, a blood draw just before, a measurement through clothing, and the mastectomy side, where the cuff can trigger breast cancer-related lymphoedema. The right arm is the one to use, bare, after she has rested 3 to 5 minutes. A single value taken this way cannot label her hypertensive.",
+   "notes": [
+    "Rolling up the sleeve fixes one error, but this is the mastectomy side and she has not rested.",
+    "",
+    "The value was taken without rest, just after a blood draw, through clothing and on the mastectomy side: it cannot be trusted.",
+    "The right arm is allowed, but she has not rested and the cuff must sit on a bare arm.",
+    "Rest is right, but the cuff must not go on the mastectomy side, where it can trigger lymphoedema."
+   ],
+   "miss": [
+    "mastectomy-side",
+    null,
+    "single-flawed-reading",
+    "through-clothing",
+    "mastectomy-side-rested"
+   ],
+   "tags": [
+    "clinical-case",
+    "blood-pressure-technique"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which conditions must be met before a blood pressure reading in the clinic can be trusted?",
+      "options": [
+       "The patient has rested for 3 to 5 minutes",
+       "The patient lies flat, as in a hospital bed",
+       "No blood has been drawn just before",
+       "The cuff sits on a bare arm",
+       "The procedure is not explained, so the patient stays calm"
+      ],
+      "answers": [
+       0,
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "The patient rests comfortably for 3 to 5 minutes, has had no blood draw before, and is measured on a bare arm without a medical problem. In the clinic the patient sits; lying supine is for hospitalised patients in bed. The lecture asks you to explain what you are doing.",
+      "notes": [
+       "Right: 3 to 5 minutes of rest.",
+       "Lying supine is for patients in a hospital bed; in the clinic the patient sits.",
+       "Right: no blood draw before the measurement.",
+       "Right: never through clothing.",
+       "The lecture asks you to explain to the patient what you are doing."
+      ],
+      "tags": [
+       "clinical-case",
+       "blood-pressure-technique"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -26592,6 +26964,171 @@ SINA.lectures["semio-cv-revision"] = {
      "n": 30
     }
    ]
+  },
+  {
+   "q": "A 41-year-old woman who smokes has had several episodes of tight chest pain at around 5 a.m., while lying in bed. During one episode the ECG shows ST-segment elevation, which returns to normal within minutes; coronary angiography later shows no significant plaque. Which reading fits?",
+   "options": [
+    "Stable angina, a fixed plaque that starves the subendocardium",
+    "Unstable angina, a clot on a plaque with subendocardial ischaemia",
+    "Vasospastic angina, transmural ischaemia from a spasm",
+    "A heart attack, since ST elevation means permanent damage"
+   ],
+   "answer": 2,
+   "why": "Pain at rest, at any hour, with ST elevation that resolves within minutes and no fixed plaque is vasospastic or Prinzmetal angina: the smooth muscle of the coronary wall constricts and the ischaemia involves all layers, so the ST segment rises instead of falling. Stable and unstable angina both cause subendocardial ischaemia with ST depression. All three are reversible, and the lecture treats the vasospastic form with nitroglycerin plus calcium channel blockers.",
+   "notes": [
+    "Stable angina comes on exertion or stress, settles with rest and gives ST depression.",
+    "Unstable angina also comes at rest, but it gives ST depression and needs a clot on a plaque; there was no plaque.",
+    "",
+    "Infarction means permanent damage; here the ST segment returned to normal within minutes and the coronaries were clear."
+   ],
+   "miss": [
+    "stable-angina-rest",
+    "rest-pain-unstable",
+    null,
+    "st-elevation-infarct"
+   ],
+   "tags": [
+    "clinical-case",
+    "vasospastic-angina"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "In the lecture's comparison, what does each kind of angina show on the ECG during pain?",
+      "options": [
+       "All three: ST depression",
+       "Stable and unstable: ST depression; vasospastic: ST elevation",
+       "Stable: ST depression; unstable and vasospastic: ST elevation",
+       "Unstable: ST elevation; stable and vasospastic: ST depression"
+      ],
+      "answer": 1,
+      "why": "Stable and unstable angina make the subendocardium ischaemic, which gives ST depression. Vasospasm makes the whole wall ischaemic, transmural, which gives ST elevation.",
+      "notes": [
+       "The vasospastic form is transmural and raises the ST segment.",
+       "Right: subendocardial ischaemia depresses ST, transmural ischaemia raises it.",
+       "Unstable angina is subendocardial, like stable angina, so its ST segment is depressed.",
+       "This swaps the two: unstable is subendocardial, vasospastic transmural."
+      ],
+      "tags": [
+       "clinical-case",
+       "vasospastic-angina"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 77-year-old woman with long-standing hypertension is breathless on exertion and cannot lie flat; crackles are heard at both lung bases. Echocardiography shows a small left ventricle with thick, stiff walls that empties normally. What is the mechanism of her heart failure?",
+   "options": [
+    "The ventricle cannot fill: stiff, thick chambers",
+    "The ventricle cannot pump: stretched, thin chambers",
+    "The right ventricle fails first behind a lung disease",
+    "A coronary spasm makes the wall transiently ischaemic"
+   ],
+   "answer": 0,
+   "why": "A thick, stiff left ventricle cannot fill properly, so the pressure backs up into the lungs: breathlessness, orthopnoea and crackles, while the ventricle still empties normally. That is diastolic failure, and high blood pressure is one of the lecture's causes of heart failure. Systolic failure is the opposite picture: a stretched, thin chamber that cannot pump, as after a large heart attack.",
+   "notes": [
+    "",
+    "Stretched, thin chambers that cannot pump describe systolic failure; this ventricle is thick and empties normally.",
+    "Her signs are pulmonary congestion from the left heart; nothing points to a lung disease or to a right ventricle failing first.",
+    "Spasm gives episodes of angina, not a permanently thick, stiff wall with pulmonary congestion."
+   ],
+   "miss": [
+    null,
+    "diastolic-as-systolic",
+    "cor-pulmonale",
+    "spasm-heart-failure"
+   ],
+   "tags": [
+    "clinical-case",
+    "diastolic-heart-failure"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which echocardiographic picture would show systolic heart failure?",
+      "options": [
+       "Thick, stiff chambers that fill poorly",
+       "A small chamber that empties normally",
+       "Stretched, thin chambers that empty poorly",
+       "A normal left ventricle with a large right atrium"
+      ],
+      "answer": 2,
+      "why": "In systolic failure the heart cannot pump hard enough: its chambers are stretched and thin. In diastolic failure the heart cannot fill: its chambers are stiff and thick.",
+      "notes": [
+       "Thick, stiff chambers that fill poorly are diastolic failure.",
+       "A chamber that empties normally has no systolic failure.",
+       "Right: stretched, thin chambers that cannot pump.",
+       "A normal left ventricle rules out left systolic failure."
+      ],
+      "tags": [
+       "clinical-case",
+       "diastolic-heart-failure"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 79-year-old man with right heart failure had 8 mm pits at his ankles when he was up and walking. After 10 days confined to bed, pressure at the ankles leaves only a 2 mm pit, yet his weight is unchanged and his neck veins are still distended. How should the change be read?",
+   "options": [
+    "Grade 4 has fallen to grade 1, so the failure is improving",
+    "The ankles now hold grade 2 oedema, a moderate improvement",
+    "Bed rest has moved the fluid into the lungs instead",
+    "Gravity has moved the fluid toward his sacrum"
+   ],
+   "answer": 3,
+   "why": "Pitting oedema follows gravity: standing, the fluid backs up to the legs and feet; lying down, it backs up to the sacrum. Ten days in bed explain the smaller ankle pit, and an unchanged weight with still-distended neck veins says the fluid has not gone, only moved. A pit of 8 mm is grade 4 and one of 2 mm grade 1, so the ankle grade alone would wrongly suggest a large improvement; the sacrum must be examined.",
+   "notes": [
+    "The grades are right, but a lower grade at the ankles means improvement only if the fluid has gone; his weight and neck veins say it has not.",
+    "A 2 mm pit is grade 1, and the fluid has moved rather than gone.",
+    "Fluid in the lungs is the pulmonary oedema of left heart failure; his signs are right-sided, and lying down sends dependent oedema to the sacrum.",
+    ""
+   ],
+   "miss": [
+    "grade-improvement",
+    "pitting-grade-scale",
+    "rhf-lungs",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "pitting-oedema-gravity"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why does pitting oedema of heart failure move from the feet to the sacrum when the patient stays in bed?",
+      "options": [
+       "The heart pumps much better when the patient lies flat",
+       "Fluid follows gravity to the lowest part of the body",
+       "The sacral veins are the first to congest in heart failure",
+       "The kidneys clear the fluid from the legs first at rest"
+      ],
+      "answer": 1,
+      "why": "The oedema is fluid that gravity pulls to the lowest parts: the feet when standing, the sacrum when lying. Its site depends on posture, not on any change in the failure itself.",
+      "notes": [
+       "Lying flat does not cure the failure; the fluid simply moves.",
+       "Right: gravity decides where the fluid collects.",
+       "The sacrum swells because it is lowest in bed, not because its veins congest first.",
+       "The fluid has not been cleared; his weight is unchanged."
+      ],
+      "tags": [
+       "clinical-case",
+       "pitting-oedema-gravity"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -27920,6 +28457,181 @@ SINA.lectures["semio-cv-onsite"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 74-year-old has a murmur loudest at the apex. Feeling his carotid pulse while you listen, you find that the murmur fills the whole interval in which the pulse is felt, at an even loudness from S1 to S2. Which lesion fits?",
+   "options": [
+    "Mitral stenosis",
+    "Mitral regurgitation",
+    "Aortic stenosis",
+    "Aortic regurgitation",
+    "Tricuspid stenosis"
+   ],
+   "answer": 1,
+   "why": "The pulse is felt between S1 and S2, during ejection, so a murmur heard with the pulse is systolic. In systole the atrioventricular valves should be shut and the arterial valves open: a systolic murmur comes from a leaky mitral or tricuspid valve or a narrowed aortic or pulmonary valve. Flat from S1 to S2 and loudest at the apex is mitral regurgitation, blood leaking from the left ventricle back into the left atrium. Aortic stenosis is systolic too, but it rises and falls like a diamond and is loudest at the aortic area.",
+   "notes": [
+    "A narrowed mitral valve murmurs while it should be open, in diastole, when no pulse is felt.",
+    "",
+    "Aortic stenosis is also systolic, but its murmur rises then falls, a diamond, and is loudest at the base, right of the sternum.",
+    "Aortic regurgitation is diastolic and starts just after S2.",
+    "A narrowed tricuspid valve murmurs in diastole, and its area is the lower end of the sternum."
+   ],
+   "miss": [
+    "ms-systolic",
+    null,
+    "as-flat-apex",
+    "ar-systolic",
+    "ts-systolic"
+   ],
+   "tags": [
+    "clinical-case",
+    "systolic-murmur-timing"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "2": [
+     {
+      "q": "What would you expect if this systolic murmur came from aortic stenosis?",
+      "options": [
+       "A flat murmur from S1 to S2, loudest at the apex",
+       "A murmur that starts just after S2",
+       "A murmur that rises then falls, loudest right of the sternum at the base",
+       "A murmur heard only while the carotid pulse is not felt"
+      ],
+      "answer": 2,
+      "why": "Blood forced through a narrow aortic valve in systole gives a diamond-shaped murmur between S1 and S2, loudest at the aortic area, at the base right of the sternum.",
+      "notes": [
+       "Flat and apical is mitral regurgitation.",
+       "A murmur starting just after S2 is diastolic, as in aortic regurgitation.",
+       "Right: a diamond-shaped systolic murmur at the aortic area.",
+       "A murmur without the pulse is diastolic; aortic stenosis murmurs during ejection."
+      ],
+      "tags": [
+       "clinical-case",
+       "systolic-murmur-timing"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 46-year-old woman has a diastolic murmur, and her blood pressure is 118/76 mmHg. One colleague suspects mitral stenosis, the other aortic regurgitation. Which findings would favour mitral stenosis?",
+   "options": [
+    "The murmur is heard while the carotid pulse is not felt",
+    "The murmur is loudest at the apex",
+    "The murmur starts immediately after S2",
+    "Imaging shows a large left ventricle with a thick wall",
+    "Her pulse pressure is normal"
+   ],
+   "answers": [
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Both lesions murmur in diastole, so the timing alone cannot separate them. Mitral stenosis is blood squeezed from the left atrium into the left ventricle through a narrow valve, heard at the mitral area, the apex. In aortic regurgitation blood falls back from the aorta into the left ventricle: the murmur starts just after S2, the ventricle fills from two sides and grows larger with a thicker wall, and the lecture's diagram shows a wide pulse pressure of 160/60 mmHg. Her 118/76 argues against a large leak.",
+   "notes": [
+    "Any diastolic murmur is heard while the pulse is absent; this does not separate the two.",
+    "",
+    "A murmur that begins right after S2 is the aortic regurgitation pattern.",
+    "A larger left ventricle with a thicker wall is what the lecture's aortic regurgitation diagram shows.",
+    ""
+   ],
+   "miss": [
+    "shared-diastolic-timing",
+    null,
+    "early-diastolic-ms",
+    "lv-enlarged-ms",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "mitral-stenosis-vs-aortic-regurgitation"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "2": [
+     {
+      "q": "In which valve lesion does the lecture's diagram show an aortic pressure of 160/60 mmHg and a larger left ventricle?",
+      "options": [
+       "Mitral stenosis",
+       "Aortic regurgitation",
+       "Aortic stenosis",
+       "Mitral regurgitation"
+      ],
+      "answer": 1,
+      "why": "In aortic regurgitation blood leaks back from the aorta in diastole: the diastolic pressure falls, the pulse pressure widens to 160/60, and the left ventricle, filled from both the atrium and the aorta, grows larger with a thicker wall.",
+      "notes": [
+       "Mitral stenosis obstructs filling of the left ventricle; it does not widen the pulse pressure.",
+       "Right: a leaking aortic valve widens the pulse pressure.",
+       "Aortic stenosis obstructs ejection; it does not drop the diastolic pressure.",
+       "Mitral regurgitation leaks into the left atrium in systole."
+      ],
+      "tags": [
+       "clinical-case",
+       "mitral-stenosis-vs-aortic-regurgitation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "During coronary angiography in a 63-year-old smoker with diabetes, acetylcholine is injected into a coronary artery. Instead of widening, the artery narrows. What does this response show?",
+   "options": [
+    "A healthy endothelium, since acetylcholine constricts arteries",
+    "A fixed plaque, which narrows the lumen whatever is injected",
+    "An excess of NO, which makes the smooth muscle contract",
+    "A damaged endothelium, so acetylcholine contracts the muscle"
+   ],
+   "answer": 3,
+   "why": "With a healthy endothelium, acetylcholine raises calcium in the endothelial cell, NO synthase makes NO, and NO relaxes the smooth muscle: the artery widens. When the endothelium is damaged, no NO is made; acetylcholine then acts directly on the smooth muscle, raises its calcium and makes it contract. The lecture calls the endothelium a brake on vessel tone, and here the brake has gone.",
+   "notes": [
+    "In a healthy vessel acetylcholine acts through the endothelium and NO, and the artery widens.",
+    "A fixed plaque narrows the lumen all the time; it does not explain a narrowing that appears with the injection.",
+    "NO relaxes vascular smooth muscle; it never makes it contract.",
+    ""
+   ],
+   "miss": [
+    "ach-constricts-normally",
+    "plaque-ach",
+    "no-contracts",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "endothelial-dysfunction-acetylcholine"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "In an artery with a healthy endothelium, which step links acetylcholine to vasodilatation?",
+      "options": [
+       "Calcium rises in the smooth muscle cell and contracts it",
+       "Calcium rises in the endothelial cell and activates NO synthase",
+       "The smooth muscle cell makes NO for itself",
+       "Acetylcholine blocks calcium entry into the smooth muscle"
+      ],
+      "answer": 1,
+      "why": "Acetylcholine acts on the endothelial cell: its calcium rises, NO synthase is activated, and NO, the endothelium-derived relaxing factor, diffuses to the smooth muscle and relaxes it.",
+      "notes": [
+       "Calcium rising in the smooth muscle is the damaged-endothelium pathway, ending in contraction.",
+       "Right: the endothelium makes the NO.",
+       "NO comes from the endothelium, not from the smooth muscle.",
+       "Acetylcholine works through the endothelium and NO, not by blocking calcium entry."
+      ],
+      "tags": [
+       "clinical-case",
+       "endothelial-dysfunction-acetylcholine"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -32014,6 +32726,178 @@ SINA.lectures["semio-gi-exam"] = {
    ],
    "level": "recall",
    "sec": "s1"
+  },
+  {
+   "q": "A 23-year-old has had diarrhoea with abdominal pain for 5 months and has lost weight. In his mouth you find small, painful, round sores on the inside of the cheeks, and painful cracks at both corners of the lips. In the lecture's list of oral signs, what do these two findings suggest?",
+   "options": [
+    "An inflammatory bowel disease",
+    "A vitamin B12 deficiency",
+    "An oral fungal infection",
+    "An iron deficiency anaemia",
+    "A herpes infection of the lips"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Small, painful, round sores of the oral mucosa are aphthous ulcers, which the lecture links to inflammatory bowel disease, and months of diarrhoea, pain and weight loss fit it. Cracks at the corners of the mouth are angular cheilitis, which points to iron deficiency anaemia. Each oral sign answers a different question, so read them one by one. Beyond the slides: cracks at the lip corners can also come from B vitamin deficiency or Candida, so blood tests confirm the cause.",
+   "notes": [
+    "",
+    "Vitamin B12 deficiency shows on the tongue as atrophic glossitis; cracks at the lip corners point to iron deficiency.",
+    "Oral candidiasis is a white plaque on the tongue; he has neither a plaque nor a tongue lesion.",
+    "",
+    "Herpes gives vesicles on the lips; round sores inside the cheeks are aphthous ulcers."
+   ],
+   "miss": [
+    null,
+    "cheilitis-b12",
+    "aphthae-candida",
+    null,
+    "aphthae-herpes"
+   ],
+   "tags": [
+    "clinical-case",
+    "oral-signs-digestive"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which oral finding would point to a vitamin B12 deficiency?",
+      "options": [
+       "Cracks at the corners of the mouth",
+       "A white plaque on the tongue",
+       "Small, painful, round sores inside the cheeks",
+       "An inflamed, atrophic tongue"
+      ],
+      "answer": 3,
+      "why": "Atrophic glossitis, an inflammation of the tongue, is the lecture's sign of vitamin B12 deficiency. Angular cheilitis points to iron deficiency, a white plaque to candidiasis and aphthous ulcers to inflammatory bowel disease.",
+      "notes": [
+       "Angular cheilitis points to iron deficiency anaemia.",
+       "A white plaque on the tongue is oral candidiasis.",
+       "Aphthous ulcers point to inflammatory bowel disease.",
+       "Right: atrophic glossitis."
+      ],
+      "tags": [
+       "clinical-case",
+       "oral-signs-digestive"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 61-year-old man has had trouble swallowing solids for 2 months and has lost 7 kg. You feel a hard, painless lump just above the left clavicle, at the side of the neck. When he swallows, the lump does not move. How should the lump be read?",
+   "options": [
+    "A thyroid nodule, given its place at the base of the neck",
+    "A left supraclavicular node, a site of digestive cancer spread",
+    "The oesophagus itself, thickened and felt through the neck",
+    "A reactive node draining a mouth infection such as candidiasis"
+   ],
+   "answer": 1,
+   "why": "The thyroid is recognised on examination because it moves with swallowing; this lump does not. The left supraclavicular node is the one the lecture singles out, because digestive cancers metastasise there, and dysphagia with weight loss gives a digestive cancer to explain it. The oesophagus itself cannot be examined; in the neck one can only look for a mass.",
+   "notes": [
+    "A thyroid lump moves with swallowing; this one stays still.",
+    "",
+    "The oesophagus is not accessible to physical examination.",
+    "The lecture singles out the left supraclavicular node for digestive cancer, and dysphagia with weight loss point that way, not to a mouth infection."
+   ],
+   "miss": [
+    "fixed-thyroid",
+    null,
+    "palpable-oesophagus",
+    "reactive-node"
+   ],
+   "tags": [
+    "clinical-case",
+    "left-supraclavicular-node"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "On cervical examination, how is a lump recognised as part of the thyroid?",
+      "options": [
+       "It moves when the patient swallows",
+       "It lies just above the left clavicle",
+       "It is hard and painless",
+       "It pulses under the fingers"
+      ],
+      "answer": 0,
+      "why": "The thyroid is attached to the larynx and trachea and is mobile with swallowing; that is the lecture's way to recognise it.",
+      "notes": [
+       "Right: the thyroid rises with swallowing.",
+       "Above the left clavicle is the site of the supraclavicular node.",
+       "Hardness and pain do not tell a thyroid lump from a node.",
+       "A pulsating lump suggests a vessel, which vascular auscultation of the neck would assess."
+      ],
+      "tags": [
+       "clinical-case",
+       "left-supraclavicular-node"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Ultrasound shows a liver of 17 cm in a 58-year-old, yet a student palpating under the right ribs felt no edge. He pressed with a flat hand while the patient breathed out slowly and held his breath at the end. What should the student change?",
+   "options": [
+    "Press harder at the end of expiration, when the liver is lowest",
+    "Give up palpation, since an enlarged liver is found by percussion alone",
+    "Straighten the patient's legs so the abdominal wall is firm",
+    "Wait for a deep inspiration, which lowers the liver onto his fingers"
+   ],
+   "answer": 3,
+   "why": "A deep breath fills the lungs, flattens the diaphragm and pushes the liver down toward the abdomen, so its edge meets the fingertips of a flat hand, or a hooked hand, under the right ribs. At the end of expiration the diaphragm is high and the liver rises out of reach. The knees are bent, not straight, to relax the abdominal wall.",
+   "notes": [
+    "At the end of expiration the diaphragm is high and the liver rises; pressing harder will not bring it down.",
+    "Palpation is how a hepatomegaly is found; percussion completes it.",
+    "Straight legs tighten the abdominal wall; the knees are bent to relax it.",
+    ""
+   ],
+   "miss": [
+    "expiration-palpation",
+    "percussion-only",
+    "legs-straight",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "liver-palpation-inspiration"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why does a deep breath in help the examiner feel the liver?",
+      "options": [
+       "It relaxes the muscles of the abdominal wall",
+       "It flattens the diaphragm, which pushes the liver down",
+       "It empties the lungs, which lets the liver rise",
+       "It shifts the liver toward the left ribs"
+      ],
+      "answer": 1,
+      "why": "On a deep inspiration the lungs fill and the diaphragm flattens, lowering the liver toward the abdomen and onto the examining fingers.",
+      "notes": [
+       "The abdominal wall is relaxed by bending the knees, not by breathing in.",
+       "Right: the flattened diaphragm lowers the liver.",
+       "Breathing in fills the lungs; it is breathing out that lets the liver rise.",
+       "The liver moves down with breathing, not to the left."
+      ],
+      "tags": [
+       "clinical-case",
+       "liver-palpation-inspiration"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -36196,6 +37080,190 @@ SINA.lectures["semio-gi-hepatomegaly"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 62-year-old with chronic hepatitis C has an enlarged liver that is hard, with a sharp, irregular border and a nodular surface. In the lecture's table, which further finding on palpation would make you fear a tumour rather than the cirrhosis alone?",
+   "options": [
+    "A hard consistency throughout",
+    "A nodular, irregular surface",
+    "A sharp lower border",
+    "Pain when the liver is palpated"
+   ],
+   "answer": 3,
+   "why": "In the lecture's table, the cirrhotic and the neoplastic liver are both hard, irregular and nodular. What separates them is pain: absent in cirrhosis, present in a neoplastic liver. His hardness, sharp border and nodules are already explained by the cirrhosis, so pain is the finding that should raise the fear; ultrasound, the first-line test, would look for the tumour. Beyond the slides: no pain does not exclude cancer. Liver cancer on cirrhosis is often silent, so these patients have a surveillance ultrasound every 6 months.",
+   "notes": [
+    "Both cirrhotic and tumoural livers are hard; hardness cannot tell them apart.",
+    "A nodular surface belongs to both cirrhosis and a neoplastic liver.",
+    "A sharp border is a cirrhosis feature in the table; it does not point to a tumour.",
+    ""
+   ],
+   "miss": [
+    "hardness-separates",
+    "nodules-separate",
+    "sharp-border-tumour",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "cirrhosis-vs-tumour-liver"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "In the lecture's table, which features does a cirrhotic liver share with a neoplastic one?",
+      "options": [
+       "A hard consistency",
+       "A nodular surface",
+       "Pain on palpation",
+       "An irregular border"
+      ],
+      "answers": [
+       0,
+       1,
+       3
+      ],
+      "multi": true,
+      "why": "Cirrhotic and neoplastic livers can both be hard, with an irregular border and a nodular surface. Pain is present in the neoplastic liver and absent in cirrhosis, so it is the feature that separates them.",
+      "notes": [
+       "Right: both can be hard.",
+       "Right: both can be nodular.",
+       "Pain is the difference: present with a tumour, absent in cirrhosis.",
+       "Right: both can have an irregular border."
+      ],
+      "tags": [
+       "clinical-case",
+       "cirrhosis-vs-tumour-liver"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 47-year-old has a diffusely enlarged liver, with a span of 16 cm on the midclavicular line. It is firm, with a regular border and a smooth surface, and palpation is not painful. Which causes fit this liver in the lecture's table?",
+   "options": [
+    "Cardiac congestion",
+    "Cholestasis",
+    "A liver abscess",
+    "A storage disease",
+    "Cirrhosis"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "A span over 12 cm is a hepatomegaly. Cholestasis and storage disease share one row of the table: diffuse enlargement, firm or soft, a regular border, a smooth surface and no pain. The cardiac liver looks the same on palpation but is painful. An abscess gives a localized enlargement with intense pain, and cirrhosis a hard liver with a sharp, irregular border and a nodular surface.",
+   "notes": [
+    "A congested cardiac liver is also diffuse, regular and smooth, but it is painful.",
+    "",
+    "An abscess is a localized, intensely painful enlargement.",
+    "",
+    "A cirrhotic liver is hard, with a sharp irregular border and a nodular surface."
+   ],
+   "miss": [
+    "cardiac-painless",
+    null,
+    "abscess-painless",
+    null,
+    "cirrhosis-smooth"
+   ],
+   "tags": [
+    "clinical-case",
+    "smooth-painless-hepatomegaly"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "What would you expect on palpation if this enlarged liver were congested by heart failure?",
+      "options": [
+       "A hard liver with a nodular surface",
+       "A smooth, regular liver that is tender",
+       "A localized, intensely painful swelling",
+       "A liver felt below the ribs with a normal span"
+      ],
+      "answer": 1,
+      "why": "The cardiac liver is diffusely enlarged, soft or firm, regular and smooth, like the cholestatic one, but it is painful.",
+      "notes": [
+       "Hard and nodular fits cirrhosis or a tumour.",
+       "Right: the same smooth liver, but painful.",
+       "A localized, intensely painful swelling is an abscess.",
+       "A liver pushed down with a normal span is a ptosis, not a hepatomegaly."
+      ],
+      "tags": [
+       "clinical-case",
+       "smooth-painless-hepatomegaly"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 66-year-old has a firm mass in the epigastrium that moves down when he breathes in. A colleague calls it an enlarged left lobe of the liver, but you are not sure the mass belongs to the liver at all. Which test comes first?",
+   "options": [
+    "Liver biopsy, to get a histological diagnosis",
+    "Abdominal ultrasound, the first-line imaging",
+    "Abdominal CT, the most detailed imaging",
+    "Liver tests and viral hepatitis serologies"
+   ],
+   "answer": 1,
+   "why": "An epigastric mass may be the left liver or one of its mimics: a mass of the stomach, the transverse colon or the pancreatic body. Abdominal ultrasound is the first-line test: it shows which organ the mass belongs to and what it looks like. CT comes next if needed; liver tests, serologies and biopsy look for the cause once the liver is known to be involved.",
+   "notes": [
+    "Biopsy comes late, for the cause, once imaging has shown what and where the lesion is.",
+    "",
+    "CT is the second step, after ultrasound.",
+    "Liver tests and serologies look for the cause of a hepatomegaly; first make sure the mass is the liver."
+   ],
+   "miss": [
+    "biopsy-first",
+    null,
+    "ct-first",
+    "labs-before-imaging"
+   ],
+   "tags": [
+    "clinical-case",
+    "epigastric-mass-left-liver"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which masses can mimic an enlarged left lobe of the liver?",
+      "options": [
+       "A mass of the stomach",
+       "An enlarged gallbladder",
+       "A mass of the transverse colon",
+       "A mass of the right kidney",
+       "A mass of the pancreatic body"
+      ],
+      "answers": [
+       0,
+       2,
+       4
+      ],
+      "multi": true,
+      "why": "The left liver lies in the epigastrium, so its mimics are the organs there: the stomach, the transverse colon and the body of the pancreas. The gallbladder, the right kidney and the right colic flexure mimic the right liver.",
+      "notes": [
+       "Right: a gastric mass.",
+       "An enlarged gallbladder mimics the right liver.",
+       "Right: a mass of the transverse colon.",
+       "The right kidney mimics the right liver.",
+       "Right: a mass of the pancreatic body."
+      ],
+      "tags": [
+       "clinical-case",
+       "epigastric-mass-left-liver"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -38679,6 +39747,197 @@ SINA.lectures["semio-gi-constipation"] = {
      "n": 15
     }
    ]
+  },
+  {
+   "q": "A 66-year-old woman was found to have an iron deficiency anaemia two months ago and started iron tablets. Since then she has been constipated, with hard stools. Her doctor blames the iron and suggests a laxative. What is the right step?",
+   "options": [
+    "Colonoscopy, to look for an organic cause",
+    "Stop the iron and treat the constipation as drug-induced",
+    "A colonic transit study, to look for slow transit",
+    "Anorectal manometry, to look for an outlet disorder",
+    "A laxative trial first, with tests only if it fails"
+   ],
+   "answer": 0,
+   "why": "Iron supplements do cause constipation, but the reason she takes them matters more: anaemia is one of the lecture's alarm symptoms. A red flag sends the patient down the secondary branch of the algorithm, to colonoscopy, imaging and laboratory tests, here above all to rule out a colorectal cancer. Beyond the slides: iron deficiency anaemia at her age usually calls for an upper endoscopy too. Functional tests are for primary constipation without alarm symptoms.",
+   "notes": [
+    "",
+    "Iron can constipate, but the anaemia that led to the iron is a red flag and must be explained first.",
+    "Functional tests type a primary constipation; with an alarm symptom the organic causes come first.",
+    "Manometry explores an outlet disorder in primary constipation; it cannot find a tumour.",
+    "Waiting on a laxative delays the work-up that a red flag demands."
+   ],
+   "miss": [
+    null,
+    "drug-cause-hides-flag",
+    "functional-before-organic",
+    "manometry-red-flag",
+    "laxative-trial-red-flag"
+   ],
+   "tags": [
+    "clinical-case",
+    "anaemia-red-flag-constipation"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "In a constipated patient, which findings are red flags that call for colonoscopy, imaging and laboratory tests?",
+      "options": [
+       "Rectal bleeding",
+       "Hard, pellet-like stools",
+       "Anaemia",
+       "A family history of colorectal cancer",
+       "Abdominal bloating"
+      ],
+      "answers": [
+       0,
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "The lecture's alarm symptoms are rectal bleeding, weight loss, anaemia, severe abdominal pain and a family history of colorectal cancer or inflammatory bowel disease. Hard stools and bloating describe constipation itself.",
+      "notes": [
+       "Right: rectal bleeding.",
+       "Hard stools are part of constipation, not an alarm.",
+       "Right: anaemia, even when a drug could explain the constipation.",
+       "Right: a family history of colorectal cancer.",
+       "Bloating is common in slow-transit constipation."
+      ],
+      "tags": [
+       "clinical-case",
+       "anaemia-red-flag-constipation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 48-year-old woman who has had three vaginal deliveries has strained at stool for 2 years. She feels incompletely emptied and often presses on the back wall of her vagina to empty her rectum. She has no bleeding, weight loss or anaemia, and her family history is clear. Which steps fit her work-up?",
+   "options": [
+    "Colonoscopy with biopsies",
+    "A pelvic examination",
+    "Defecography",
+    "Abdominal CT",
+    "Anorectal manometry"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Straining, a feeling of incomplete evacuation and manual manoeuvres describe a defecatory disorder, an outlet problem, whose causes include rectocele and internal rectal prolapse. Without red flags, she follows the primary branch: functional tests, with defecography to show a prolapse or a structural defect and anorectal manometry to diagnose an outlet dysfunction. In a woman the pelvic examination looks for gynaecological causes such as pelvic organ prolapse. Colonoscopy and CT are for red flags or a suspected tumour.",
+   "notes": [
+    "Colonoscopy rules out an organic disease when there are alarm symptoms; she has none.",
+    "",
+    "",
+    "CT is for a suspected obstruction or tumour; nothing points to one.",
+    ""
+   ],
+   "miss": [
+    "colonoscopy-no-flag",
+    null,
+    null,
+    "ct-no-flag",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "defecatory-disorder-workup"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "In a primary constipation without red flags, what are the tests for?",
+      "options": [
+       "To rule out a colorectal cancer",
+       "To confirm that the patient is constipated",
+       "To tell slow transit from a defecatory disorder",
+       "To measure the daily weight of stool"
+      ],
+      "answer": 2,
+      "why": "Tests have two aims: to rule out a secondary constipation, which red flags make urgent, and, in a primary constipation, to tell slow transit from a defecatory disorder. The second aim belongs to the functional tests.",
+      "notes": [
+       "Ruling out an organic cause is the job of colonoscopy, imaging and laboratory tests when there are red flags.",
+       "The diagnosis of constipation is clinical.",
+       "Right: transit studies, defecography and manometry type the mechanism.",
+       "Stool weight belongs to the definition, not to the tests."
+      ],
+      "tags": [
+       "clinical-case",
+       "defecatory-disorder-workup"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 33-year-old woman has had one or two hard stools a week since her teens, with bloating. A colleague calls it slow-transit constipation and plans functional tests. Which further findings would send her to colonoscopy first?",
+   "options": [
+    "Abdominal pain that comes with the bloating",
+    "Blood on the stools for the past month",
+    "Stools like hard lumps",
+    "A mother treated for Crohn's disease",
+    "A weight loss of 6 kg in 3 months"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Fewer than 3 stools a week, bloating, abdominal pain and hard stools are the picture of slow transit itself. The red flags are rectal bleeding, weight loss, anaemia, severe abdominal pain, and a family history of colorectal cancer or inflammatory bowel disease, such as Crohn's disease. Any of them sends the patient down the secondary branch, to colonoscopy, imaging and laboratory tests, before functional tests.",
+   "notes": [
+    "Abdominal pain with bloating is part of slow-transit constipation; only severe abdominal pain is a red flag.",
+    "",
+    "Hard, lumpy stools describe constipation itself, not an alarm.",
+    "",
+    ""
+   ],
+   "miss": [
+    "mild-pain-red-flag",
+    null,
+    "hard-stool-red-flag",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "red-flags-in-slow-transit"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which kind of pain in the abdomen counts as a red flag in a constipated patient?",
+      "options": [
+       "Cramps with bloating",
+       "Severe abdominal pain",
+       "Discomfort with infrequent stools",
+       "Pain on passing hard stools"
+      ],
+      "answer": 1,
+      "why": "Slow-transit constipation and constipation-predominant irritable bowel syndrome both cause abdominal pain, discomfort and cramps. The lecture lists only severe abdominal pain among the alarm symptoms.",
+      "notes": [
+       "Cramps and bloating are common in irritable bowel syndrome and slow transit.",
+       "Right: severe abdominal pain is an alarm symptom.",
+       "Discomfort with infrequent stools fits irritable bowel syndrome.",
+       "Pain from hard stools is part of the constipation; perianal causes are looked for on inspection."
+      ],
+      "tags": [
+       "clinical-case",
+       "red-flags-in-slow-transit"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -43258,6 +44517,196 @@ SINA.lectures["semio-gi-dysentery"] = {
      "n": 8
     }
    ]
+  },
+  {
+   "q": "A 74-year-old woman finished a course of amoxicillin-clavulanate for pneumonia 5 days ago. She now has fever, cramps in the left iliac fossa, tenesmus and frequent small evacuations of mucus and blood. She has not travelled, her blood pressure is normal and her abdomen has no guarding. Which tests are indicated now?",
+   "options": [
+    "HIV testing",
+    "Blood count, CRP, electrolytes and renal function",
+    "A Clostridium difficile toxin assay",
+    "Abdominal CT",
+    "Stool microscopy and culture"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Blood tests, a blood count, CRP, electrolytes and renal function, are systematic in dysentery, and every evaluation needs a stool examination, with a digital rectal examination and a rectosigmoidoscopy. Her recent antibiotics add the Clostridium difficile toxin assay. HIV testing is kept for recurrent or persistent infections, and CT for severe or atypical symptoms, suspected complications or an inconclusive first work-up, none of which she has yet.",
+   "notes": [
+    "HIV and immunodeficiency testing is for recurrent or persistent infections; this is a first episode with a clear trigger.",
+    "",
+    "",
+    "CT is for severe or atypical symptoms, a suspected perforation or abscess, or an inconclusive first work-up.",
+    ""
+   ],
+   "miss": [
+    "hiv-first-episode",
+    null,
+    null,
+    "ct-routine",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "dysentery-after-antibiotics"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "In a patient with dysentery, which situations make an abdominal CT necessary?",
+      "options": [
+       "Guarding that raises the fear of a perforation",
+       "A recent course of antibiotics",
+       "An initial work-up that remains inconclusive",
+       "Mucus and blood in the stools",
+       "Severe or atypical symptoms"
+      ],
+      "answers": [
+       0,
+       2,
+       4
+      ],
+      "multi": true,
+      "why": "The lecture gives three indications for abdominal CT in dysentery: severe or atypical symptoms, a suspected complication such as perforation or abscess, and an inconclusive initial diagnosis.",
+      "notes": [
+       "Right: a suspected complication.",
+       "Recent antibiotics call for the Clostridium difficile toxin assay, not CT.",
+       "Right: an inconclusive initial diagnosis.",
+       "Mucus and blood define dysentery itself.",
+       "Right: severe or atypical symptoms."
+      ],
+      "tags": [
+       "clinical-case",
+       "dysentery-after-antibiotics"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 69-year-old man has had frequent small evacuations of mucus and blood with false urges for 3 months, and has lost 6 kg. He has no fever, has not travelled and has taken no antibiotics. On digital rectal examination there is a hard, irregular mass about 6 cm from the anus. Which test comes next?",
+   "options": [
+    "Stool culture for Shigella and Salmonella",
+    "A Clostridium difficile toxin assay",
+    "Colonoscopy with targeted biopsies",
+    "Stool microscopy for Entamoeba",
+    "HIV and immunodeficiency testing"
+   ],
+   "answer": 2,
+   "why": "Dysentery reflects the reaction of the rectum to inflammatory, infectious or neoplastic disorders. Three months of symptoms with weight loss, no fever, no travel and no antibiotics, and a hard, irregular rectal mass, point to the neoplastic cause, colorectal cancer. Colonoscopy or sigmoidoscopy shows the lesion and takes targeted biopsies; the infectious tests answer other histories.",
+   "notes": [
+    "Culture looks for bacteria in an infectious dysentery; nothing here suggests infection, and culture cannot explain a mass.",
+    "The toxin assay is for recent antibiotic use, which he has not had.",
+    "",
+    "Microscopy for Entamoeba follows travel to an endemic area.",
+    "HIV testing is for recurrent or persistent infections."
+   ],
+   "miss": [
+    "culture-for-mass",
+    "cdiff-no-antibiotics",
+    null,
+    "amoeba-no-travel",
+    "hiv-routine"
+   ],
+   "tags": [
+    "clinical-case",
+    "neoplastic-dysentery"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which history would make stool culture the key test in a patient with dysentery?",
+      "options": [
+       "Pelvic radiotherapy a year ago",
+       "A course of antibiotics last week",
+       "Several people ill after a shared meal",
+       "Weight loss with a rectal mass"
+      ],
+      "answer": 2,
+      "why": "Contacts with the same symptoms and possibly contaminated food point to an infectious proctitis, and stool culture identifies bacteria such as Shigella, Salmonella, Campylobacter and E. coli.",
+      "notes": [
+       "Past pelvic radiotherapy points to radiation colitis.",
+       "Recent antibiotics call for the Clostridium difficile toxin assay.",
+       "Right: a shared meal points to a bacterial infection.",
+       "Weight loss with a rectal mass points to a cancer and to colonoscopy with biopsies."
+      ],
+      "tags": [
+       "clinical-case",
+       "neoplastic-dysentery"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 35-year-old with ulcerative colitis has passed mucus and blood 12 times a day for a week. Today he is lethargic, with a temperature of 39.4 °C, a pulse of 124 and a blood pressure of 84/50 mmHg; his abdomen is tender, with guarding. Fluids and antibiotics have been started and a surgeon called. Which reading and next investigation fit?",
+   "options": [
+    "A severe form with possible perforation; abdominal CT now",
+    "A simple flare; colonoscopy now confirms it and guides treatment",
+    "An infectious proctitis; stool culture comes first and settles it",
+    "Ischaemic colitis, which the low blood pressure explains"
+   ],
+   "answer": 0,
+   "why": "Each finding is one of the lecture's markers of severity: lethargy, fever, tachycardia, and a hypotension that points to severe dehydration or septic shock; guarding appears in severe or complicated cases. Abdominal CT is indicated for severe symptoms and suspected complications such as perforation or abscess. Colonoscopy confirms dysentery and guides treatment, but it cannot answer the urgent question of a perforation, and standard practice avoids a full colonoscopy when one is feared.",
+   "notes": [
+    "",
+    "This is not a simple flare: shock, lethargy and guarding call first for a search for complications.",
+    "Stool culture belongs to the work-up, but it cannot show a perforation or an abscess.",
+    "His low blood pressure comes from dehydration or sepsis after a week of severe colitis; it is a consequence, not a new cause."
+   ],
+   "miss": [
+    null,
+    "severe-as-flare",
+    "culture-in-shock",
+    "hypotension-ischaemic"
+   ],
+   "tags": [
+    "clinical-case",
+    "severe-dysentery-ct"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "In a patient with dysentery, which findings point to a severe or complicated form?",
+      "options": [
+       "Hypotension",
+       "Hyperactive bowel sounds",
+       "Guarding",
+       "False bowel urges",
+       "Confusion or lethargy"
+      ],
+      "answers": [
+       0,
+       2,
+       4
+      ],
+      "multi": true,
+      "why": "Hypotension may come from severe dehydration or septic shock, guarding appears in severe or complicated cases, and confusion or lethargy occur in severe dehydration or systemic infection. Hyperactive bowel sounds and false urges belong to dysentery itself.",
+      "notes": [
+       "Right: severe dehydration or septic shock.",
+       "Hyperactive sounds reflect increased peristalsis, common in any dysentery.",
+       "Right: guarding marks a severe or complicated case.",
+       "False urges define the syndrome; they do not grade it.",
+       "Right: a sign of severity."
+      ],
+      "tags": [
+       "clinical-case",
+       "severe-dysentery-ct"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -59361,6 +60810,184 @@ SINA.lectures["semio-gi-gerd"] = {
    ],
    "level": "recall",
    "sec": "s3"
+  },
+  {
+   "q": "A 56-year-old man has had a burning that rises behind his sternum after meals, with acid regurgitation, for 4 months. He has no difficulty or pain on swallowing, no bleeding, no weight loss and no anaemia. Which approach fits?",
+   "options": [
+    "Diagnosis on symptoms alone, since the form is typical",
+    "24-hour pH-metry as the first test",
+    "Upper GI endoscopy, because he is over 50",
+    "A barium swallow to look for a hiatal hernia",
+    "Oesophageal manometry to measure the sphincter"
+   ],
+   "answer": 2,
+   "why": "Heartburn with regurgitation is the typical form, diagnosed clinically when there is no reason for tests. Age over 50 is one of those reasons: the lecture lists it among the indications for upper GI endoscopy, with alarm signs, atypical or extra-digestive forms and resistance to treatment. pH-metry is for atypical forms and non-erosive disease, and barium swallow and manometry answer narrower questions.",
+   "notes": [
+    "A typical form is diagnosed clinically, but age over 50 is itself an indication for endoscopy.",
+    "pH-metry is the reference test for acid reflux in atypical forms or non-erosive disease, not the first test here.",
+    "",
+    "Barium swallow looks for complications such as stenosis or a hernia; it is not the test the lecture indicates for age.",
+    "Manometry assesses sphincter pressure and motility; it does not look for lesions."
+   ],
+   "miss": [
+    "typical-over-50",
+    "phmetry-first",
+    null,
+    "barium-first",
+    "manometry-first"
+   ],
+   "tags": [
+    "clinical-case",
+    "gerd-endoscopy-age"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "A 32-year-old woman has the same typical heartburn and regurgitation for 4 months, with no alarm sign and no extra-digestive symptom. Which approach fits?",
+      "options": [
+       "Upper GI endoscopy",
+       "24-hour pH-metry",
+       "Diagnosis on symptoms alone",
+       "Barium swallow"
+      ],
+      "answer": 2,
+      "why": "In a typical form, heartburn plus regurgitation, the diagnosis is clinical. Tests are kept for atypical or extra-digestive forms, alarm signs, a poor response to treatment, age over 50 or long-standing reflux; she has none of them.",
+      "notes": [
+       "Endoscopy would be indicated by an alarm sign, an atypical form, age over 50 or resistance to treatment.",
+       "pH-metry is for atypical forms and non-erosive disease.",
+       "Right: a typical form under 50 without red flags is diagnosed clinically.",
+       "Barium swallow looks for complications such as stenosis or a hernia."
+      ],
+      "tags": [
+       "clinical-case",
+       "gerd-endoscopy-age"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 47-year-old woman has a chronic cough and a bitter taste in her mouth after meals, which persist despite treatment. Upper GI endoscopy is normal. On 24-hour pH-metry, the pH is below 4 for 3% of the time. Which test can still show reflux?",
+   "options": [
+    "None: a pH below 4 for under 5% of the time excludes reflux",
+    "Oesophageal manometry, which records reflux episodes",
+    "Repeat endoscopy, since a normal one misses erosions",
+    "Barium swallow, which measures reflux over the day",
+    "Impedancemetry, which detects non-acid reflux"
+   ],
+   "answer": 4,
+   "why": "pH-metry counts only acid reflux: GERD is confirmed when the pH is below 4 for more than 5% of the time, and 3% does not reach that. It says nothing about reflux that is not acid, which impedancemetry detects. Manometry measures sphincter pressure and motility, not reflux episodes, and a normal endoscopy is expected in non-erosive reflux disease.",
+   "notes": [
+    "Under 5% rules out pathological acid reflux only; non-acid reflux escapes pH-metry.",
+    "Manometry measures sphincter pressure and motility, not reflux episodes.",
+    "A normal endoscopy is common in non-erosive reflux; repeating it will not show reflux.",
+    "Barium swallow looks for stenosis or a hernia; it does not measure reflux over 24 hours.",
+    ""
+   ],
+   "miss": [
+    "ph-excludes-all",
+    "manometry-reflux",
+    "repeat-endoscopy",
+    "barium-reflux",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "non-acid-reflux-impedance"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "On 24-hour oesophageal pH-metry, which result confirms pathological acid reflux?",
+      "options": [
+       "pH below 4 for 3% of the time",
+       "pH below 5 for 4% of the time",
+       "pH below 4 for 8% of the time",
+       "pH below 6 for 8% of the time"
+      ],
+      "answer": 2,
+      "why": "The lecture's threshold has two parts: a pH below 4, for more than 5% of the recording time. Only one result meets both.",
+      "notes": [
+       "Below 4, but for less than 5% of the time.",
+       "Neither part of the threshold is met.",
+       "Right: below 4 for more than 5% of the time.",
+       "More than 5% of the time, but pH 6 is not acid enough."
+      ],
+      "tags": [
+       "clinical-case",
+       "non-acid-reflux-impedance"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 39-year-old man has had typical reflux for 2 years, well controlled on treatment. At today's visit he lists some new complaints. Which of them call for upper GI endoscopy?",
+   "options": [
+    "Pain each time food goes down",
+    "Saliva filling his mouth after meals",
+    "Black, tarry stools twice last week",
+    "Belching and bloating after large meals",
+    "Burning when he bends forward to tie his shoes"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Alarm signs suggest a complication or another disease and require endoscopy, whatever the age: dysphagia, odynophagia, haematemesis or melaena, iron deficiency anaemia, weight loss or anorexia, and vomiting or obstruction. Pain as food goes down is odynophagia, and black, tarry stools are melaena. Water brash, belching, bloating and heartburn on bending forward are ordinary signs of reflux.",
+   "notes": [
+    "",
+    "A mouth filling with saliva is water brash, a common digestive sign of reflux, not an alarm.",
+    "",
+    "Belching and bloating are among the ordinary digestive signs of GERD.",
+    "Heartburn triggered by bending forward is typical pyrosis."
+   ],
+   "miss": [
+    null,
+    "water-brash-alarm",
+    null,
+    "belching-alarm",
+    "bending-alarm"
+   ],
+   "tags": [
+    "clinical-case",
+    "gerd-alarm-signs"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which complaint is odynophagia?",
+      "options": [
+       "Food that sticks on its way down",
+       "Saliva that fills the mouth",
+       "Pain as food goes down",
+       "A lump in the throat with normal swallowing"
+      ],
+      "answer": 2,
+      "why": "Odynophagia is pain during swallowing, an alarm sign. Food that sticks is dysphagia, also an alarm sign; water brash and globus belong to ordinary or extra-digestive reflux.",
+      "notes": [
+       "Food that sticks is dysphagia.",
+       "Saliva filling the mouth is water brash.",
+       "Right: pain on swallowing.",
+       "A lump in the throat with normal swallowing is globus pharyngeus."
+      ],
+      "tags": [
+       "clinical-case",
+       "gerd-alarm-signs"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -72079,6 +73706,184 @@ SINA.lectures["semio-endo-parathyroid"] = {
     "physio1-ecg"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 57-year-old woman has a calcium of 11.3 mg/dl on a routine panel, confirmed on fasting samples three days in a row with a normal albumin. Her PTH is 58 pg/ml, inside the laboratory's normal range, and her 24-hour urine calcium is high. A resident concludes that the parathyroids are not involved. What are the right reading and next step?",
+   "options": [
+    "Parathyroids excluded; look for a cancer releasing calcium",
+    "Normal PTH; repeat the calcium in 6 months",
+    "Imaging of the neck first, to decide whether it is parathyroid",
+    "Primary hyperparathyroidism; then locate the gland by imaging",
+    "Secondary hyperparathyroidism from a lack of vitamin D"
+   ],
+   "answer": 3,
+   "why": "A high calcium should switch PTH off. A PTH that stays in the normal range despite a verified hypercalcaemia is inappropriate: high calcium with a high or normal PTH means hyperparathyroidism, and about 20% of primary cases have a normal PTH. The high urine calcium argues against familial hypocalciuric hypercalcaemia, which can look the same in the blood and needs no surgery. The diagnosis is biological; only then do localization studies, cervical ultrasound and sestamibi scintigraphy, look for the gland. The hypercalcaemia of malignancy has a low PTH, and vitamin D deficiency a low or normal calcium.",
+   "notes": [
+    "Humoral hypercalcaemia of malignancy suppresses PTH to a low value; a normal PTH here is inappropriate, not reassuring.",
+    "A PTH in the normal range is not normal when the calcium is high.",
+    "Imaging locates the gland after the biological diagnosis; it does not make the diagnosis.",
+    "",
+    "Secondary disease has a low or normal calcium; hers is high."
+   ],
+   "miss": [
+    "normal-pth-excludes",
+    "normal-pth-reassures",
+    "imaging-diagnoses",
+    null,
+    "secondary-high-calcium"
+   ],
+   "tags": [
+    "clinical-case",
+    "inappropriate-normal-pth"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which pattern fits the humoral hypercalcaemia of malignancy?",
+      "options": [
+       "High calcium with a normal PTH",
+       "High calcium with a low PTH",
+       "High calcium with a high PTH",
+       "Low calcium with a high PTH"
+      ],
+      "answer": 1,
+      "why": "When the calcium rises from a cause outside the parathyroids, the normal glands switch off and PTH is low. A normal or high PTH with a high calcium points to the parathyroids themselves.",
+      "notes": [
+       "A normal PTH despite a high calcium is inappropriate and fits hyperparathyroidism.",
+       "Right: the glands are switched off.",
+       "A high PTH with a high calcium is hyperparathyroidism.",
+       "A low calcium with a high PTH is secondary hyperparathyroidism."
+      ],
+      "tags": [
+       "clinical-case",
+       "inappropriate-normal-pth"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 49-year-old man who has passed one kidney stone has a single calcium of 10.9 mg/dl, taken in the afternoon after lunch; no protein level was measured. His PTH is 70 pg/ml. A colleague asks for a sestamibi scan. What should come first?",
+   "options": [
+    "Sestamibi scintigraphy, to find a possibly ectopic adenoma",
+    "Fasting samples on three days in a row, adjusted to albumin",
+    "Cervical ultrasound, looking for a dark mass behind the thyroid",
+    "Parathyroid surgery, since the stone and PTH settle it",
+    "MRI of the neck"
+   ],
+   "answer": 1,
+   "why": "Primary hyperparathyroidism is a biological diagnosis, and it starts with a hypercalcaemia that is real: a fasting serum sample, verified three times on three days in a row, with a normal protein level and adjusted to albumin. One non-fasting value without albumin is not yet a verified hypercalcaemia. Localization studies come only after the biological diagnosis.",
+   "notes": [
+    "Sestamibi locates an adenoma once the diagnosis is made; it does not prove the hypercalcaemia.",
+    "",
+    "Ultrasound is a localization study, which also comes after the diagnosis.",
+    "Neither a stone nor a PTH of 70 makes the diagnosis without a verified hypercalcaemia.",
+    "MRI is kept for difficult localization cases."
+   ],
+   "miss": [
+    "localise-before-confirm",
+    null,
+    "ultrasound-first",
+    "surgery-early",
+    "mri-first"
+   ],
+   "tags": [
+    "clinical-case",
+    "verify-hypercalcaemia"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Once primary hyperparathyroidism is proven biologically, what does sestamibi scintigraphy add?",
+      "options": [
+       "It confirms that the calcium is truly high",
+       "It shows the adenoma, even in an ectopic site",
+       "It measures how much PTH the glands release",
+       "It replaces the cervical ultrasound in every case"
+      ],
+      "answer": 1,
+      "why": "Sestamibi scintigraphy is a localization study: it visualises the adenoma, including an ectopic one. It plays no part in proving the diagnosis.",
+      "notes": [
+       "The calcium is verified by repeated fasting samples adjusted to albumin.",
+       "Right: it finds the gland, including an ectopic one.",
+       "PTH is measured in the blood.",
+       "Ultrasound and scintigraphy are complementary localization studies."
+      ],
+      "tags": [
+       "clinical-case",
+       "verify-hypercalcaemia"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 46-year-old woman had a total thyroidectomy 3 years ago. She now has tingling around her lips and in her fingers, and tapping over her facial nerve makes her face twitch. Her calcium is low. Which further results would argue against hypoparathyroidism as the cause?",
+   "options": [
+    "A high serum phosphate",
+    "A high PTH",
+    "A calciuria of 60 mg per 24 hours",
+    "A low serum phosphate",
+    "An undetectable PTH"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Hypoparathyroidism is a lack of PTH: the calcium falls, and the phosphate rises because the phosphaturic effect of PTH is lost; PTH is low or undetectable and calciuria is low. A high PTH means the glands are working and reacting to the low calcium, as in secondary hyperparathyroidism, and a low phosphate fits a vitamin D deficiency rather than a missing PTH. Thyroid surgery is the commonest cause of hypoparathyroidism, but the history alone does not prove it.",
+   "notes": [
+    "A high phosphate is what hypoparathyroidism gives, since the kidney no longer loses phosphate under PTH.",
+    "",
+    "A calciuria under 100 mg per 24 hours is expected in hypoparathyroidism.",
+    "",
+    "A low or undetectable PTH is the core of hypoparathyroidism."
+   ],
+   "miss": [
+    "high-phosphate-against",
+    null,
+    "low-calciuria-against",
+    null,
+    "low-pth-against"
+   ],
+   "tags": [
+    "clinical-case",
+    "hypoparathyroidism-labs"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why is the serum phosphate high in hypoparathyroidism?",
+      "options": [
+       "The low calcium releases phosphate from bone",
+       "PTH normally makes the kidney lose phosphate, and that effect is lost",
+       "Vitamin D becomes overactive without PTH",
+       "The intestine absorbs more phosphate when calcium is low"
+      ],
+      "answer": 1,
+      "why": "PTH is phosphaturic: it makes the kidney excrete phosphate. Without PTH, phosphate is kept, so the blood phosphate rises while the urinary phosphate falls.",
+      "notes": [
+       "PTH is what releases mineral from bone; without it bone resorption falls.",
+       "Right: the phosphaturic effect of PTH is lost.",
+       "PTH activates vitamin D, so a lack of PTH lowers its activation.",
+       "Lower vitamin D activation reduces intestinal absorption rather than raising it."
+      ],
+      "tags": [
+       "clinical-case",
+       "hypoparathyroidism-labs"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -73729,6 +75534,184 @@ SINA.lectures["semio-endo-lipids"] = {
    ],
    "level": "recall",
    "sec": "s6"
+  },
+  {
+   "q": "A 58-year-old man has had type 2 diabetes for 12 years, now with retinopathy and protein in his urine. He has never had a heart attack or a stroke. His LDL-C is 130 mg/dL. On the lecture's 2019 ESC chart, what is his LDL-C goal?",
+   "options": [
+    "Below 116 mg/dL",
+    "Below 70 mg/dL",
+    "Below 100 mg/dL",
+    "Below 55 mg/dL",
+    "Below 40 mg/dL"
+   ],
+   "answer": 3,
+   "why": "Diabetes with target organ damage, here the eye and the kidney, places him at very high risk even without a vascular event, and the very-high-risk goal is an LDL-C below 55 mg/dL with at least a 50% reduction from baseline. Diabetes of more than 10 years without organ damage would be high risk, with a goal below 70; below 40 is kept for a second event within 2 years.",
+   "notes": [
+    "Below 116 mg/dL is the low-risk goal, for a SCORE under 1%.",
+    "Below 70 mg/dL is the high-risk goal, which covers diabetes over 10 years without target organ damage.",
+    "Below 100 mg/dL is the moderate-risk goal, which includes young diabetics without other risk factors.",
+    "",
+    "Below 40 mg/dL is kept for a second vascular event within 2 years."
+   ],
+   "miss": [
+    "low-risk-goal",
+    "dm-without-damage-goal",
+    "young-diabetic-goal",
+    null,
+    "second-event-goal"
+   ],
+   "tags": [
+    "clinical-case",
+    "ldl-goal-diabetes-organ-damage"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "1": [
+     {
+      "q": "Another man has had type 2 diabetes for 12 years, with no retinopathy, no kidney damage and no other risk factor. Which risk class does the lecture's chart give him?",
+      "options": [
+       "Low",
+       "Moderate",
+       "High",
+       "Very high"
+      ],
+      "answer": 2,
+      "why": "On the chart, diabetes of more than 10 years without target organ damage is high risk, with an LDL-C goal below 70 mg/dL. Target organ damage would make it very high; a young diabetic without other risk factors would be moderate.",
+      "notes": [
+       "Low risk is a SCORE under 1%; long-standing diabetes rules it out.",
+       "Moderate covers young diabetics, type 2 under 50, without other risk factors.",
+       "Right: diabetes over 10 years without organ damage.",
+       "Very high needs target organ damage, a vascular event or another listed criterion."
+      ],
+      "tags": [
+       "clinical-case",
+       "ldl-goal-diabetes-organ-damage"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 27-year-old man has a greyish-white ring at the edge of both corneas and thickened Achilles tendons with firm nodules. His fasting LDL-C is 2.60 g/L and his triglycerides 1.10 g/L, and his serum stays clear after a night at 4 °C. Which reading fits?",
+   "options": [
+    "Type I, with chylomicrons raised and a pancreatitis risk",
+    "Type IIb, with LDL and VLDL both raised",
+    "Familial hypercholesterolaemia, type IIa, at high risk",
+    "Type IV, with VLDL raised and a moderate risk",
+    "Severe hypertriglyceridaemia, as in eruptive xanthomas"
+   ],
+   "answer": 2,
+   "why": "In a young person a corneal arcus is very suggestive of familial hypercholesterolaemia, and xanthomas over the Achilles tendons belong to the same disease. The laboratory agrees: LDL raised with normal triglycerides is type IIa, and a clear serum after a night at 4 °C points to a disorder of LDL catabolism. Type IIa carries a high risk of atherosclerosis.",
+   "notes": [
+    "Type I raises chylomicrons, which leave a creamy layer on the serum, and the triglycerides would be very high.",
+    "Type IIb raises the triglycerides too, and VLDL would make the serum turbid; his triglycerides are normal and his serum clear.",
+    "",
+    "Type IV raises VLDL and triglycerides; his triglycerides are normal.",
+    "Eruptive xanthomas are small papules on the buttocks and back in severe hypertriglyceridaemia; his are on the tendons."
+   ],
+   "miss": [
+    "arcus-type-i",
+    "iib-normal-tg",
+    null,
+    "tendon-type-iv",
+    "tendon-vs-eruptive"
+   ],
+   "tags": [
+    "clinical-case",
+    "familial-hypercholesterolaemia-iia"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "A patient's LDL-C and triglycerides are both raised, and his serum is turbid after a night at 4 °C. Which Fredrickson type fits?",
+      "options": [
+       "Type IIa",
+       "Type I",
+       "Type IIb",
+       "Type IV"
+      ],
+      "answer": 2,
+      "why": "Type IIb raises both LDL and VLDL, so cholesterol and triglycerides are both up, and VLDL makes the serum turbid. Type IIa raises LDL alone with normal triglycerides.",
+      "notes": [
+       "Type IIa has normal triglycerides and a clear serum.",
+       "Type I raises chylomicrons, with a creamy layer and no rise in LDL.",
+       "Right: LDL and VLDL together.",
+       "Type IV raises VLDL without the LDL rise."
+      ],
+      "tags": [
+       "clinical-case",
+       "familial-hypercholesterolaemia-iia"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Two days after starting chemotherapy for a bulky lymphoma, a 52-year-old man has a serum uric acid of 13 mg/dL. His kidney function is still normal and he takes no diuretic. A student argues that, since under-excretion causes 90% of hyperuricaemia, it must be the mechanism here. What is the mechanism?",
+   "options": [
+    "Under-excretion, as in 90% of patients",
+    "Overproduction from a diet rich in purines",
+    "Under-excretion through increased urinary reabsorption",
+    "Overproduction from a purine salvage enzyme defect",
+    "Overproduction from the breakdown of tumour cells"
+   ],
+   "answer": 4,
+   "why": "A proportion describes a population, not this patient. Uric acid comes from purines, whose source is DNA, and killing a large tumour floods the blood with it: malignancy and tumour lysis are overproduction causes. With normal kidneys and no diuretic, nothing points to under-excretion, even though it explains 90% of hyperuricaemia overall.",
+   "notes": [
+    "Under-excretion is the commonest mechanism overall, but his kidneys are normal, he takes no diuretic, and something else has just changed: tumour cells are dying.",
+    "Dietary purines raise uric acid slowly; a rise to 13 within 2 days of chemotherapy points to dying tumour cells.",
+    "Increased urinary reabsorption is an under-excretion cause linked to alcohol or genetic defects; nothing suggests it here.",
+    "Salvage enzyme defects such as HGPRT deficiency are inherited and would not appear 2 days after chemotherapy.",
+    ""
+   ],
+   "miss": [
+    "base-rate-mechanism",
+    "diet-purine",
+    "reabsorption",
+    "salvage-defect",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "tumour-lysis-uric-acid"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which causes raise uric acid through under-excretion?",
+      "options": [
+       "Diuretic treatment",
+       "Tumour lysis after chemotherapy",
+       "Renal failure",
+       "A diet rich in beef and shrimps"
+      ],
+      "answers": [
+       0,
+       2
+      ],
+      "multi": true,
+      "why": "Under-excretion comes from low urinary excretion, as with diuretics or renal failure, or from increased urinary reabsorption. Tumour lysis and dietary purines add purines: they are overproduction causes.",
+      "notes": [
+       "Right: diuretics lower urinary excretion.",
+       "Tumour lysis is an overproduction cause.",
+       "Right: failing kidneys excrete less uric acid.",
+       "Dietary purines are an overproduction cause."
+      ],
+      "tags": [
+       "clinical-case",
+       "tumour-lysis-uric-acid"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -75184,6 +77167,181 @@ SINA.lectures["semio-endo-gonads"] = {
      "n": 38
     }
    ]
+  },
+  {
+   "q": "A 19-year-old man, 1.92 m tall, consults for swelling of both breasts. He rarely needs to shave, and both testes are small and firm. His testosterone is low, and his LH and FSH are high. Which test confirms the most likely diagnosis?",
+   "options": [
+    "Pituitary MRI",
+    "A smell test",
+    "Serum prolactin",
+    "A karyotype"
+   ],
+   "answer": 3,
+   "why": "Low testosterone with high LH and FSH puts the fault in the testes: a primary, hypergonadotropic hypogonadism, in which the lost feedback drives the gonadotropins up. Tall stature, gynaecomastia, sparse body hair and small, firm testes from testicular fibrosis are the picture of Klinefelter syndrome, an extra X chromosome in a male, which the karyotype confirms. MRI, smell testing and prolactin look for central causes, which give low or normal LH and FSH.",
+   "notes": [
+    "MRI looks for a pituitary cause, which would give low or normal LH and FSH.",
+    "Anosmia points to Kallmann syndrome, a hypothalamic cause with low LH and FSH.",
+    "Hyperprolactinaemia is a pituitary cause with low or normal gonadotropins.",
+    ""
+   ],
+   "miss": [
+    "mri-primary-hypogonadism",
+    "smell-test-primary",
+    "prolactin-primary",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "klinefelter-karyotype"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which hormone pattern would a pituitary cause of male hypogonadism give?",
+      "options": [
+       "Low testosterone with high LH and FSH",
+       "Low testosterone with low or normal LH and FSH",
+       "High testosterone with low LH and FSH",
+       "Normal testosterone with high LH and FSH"
+      ],
+      "answer": 1,
+      "why": "In secondary, hypogonadotropic hypogonadism the hypothalamus or pituitary fails to drive the testes: LH and FSH are low or normal and testosterone is low. High LH and FSH with low testosterone place the fault in the testes.",
+      "notes": [
+       "High gonadotropins with low testosterone are the primary, testicular pattern.",
+       "Right: the secondary pattern.",
+       "High testosterone is not hypogonadism.",
+       "A normal testosterone is not hypogonadism."
+      ],
+      "tags": [
+       "clinical-case",
+       "klinefelter-karyotype"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 27-year-old woman has had no period for 4 months after years of regular cycles. She has noticed a milky discharge from both nipples and has occasional headaches, and she asks for a pituitary MRI. Which test comes first?",
+   "options": [
+    "Serum prolactin and a pituitary MRI",
+    "A βhCG pregnancy test",
+    "FSH and LH, for ovarian insufficiency",
+    "TSH, FT3 and FT4, for hypothyroidism",
+    "Free testosterone and DHEAS"
+   ],
+   "answer": 1,
+   "why": "The lecture's work-up of amenorrhoea starts with pregnancy, by βhCG, before any other cause is sought. Pregnancy itself stops the periods and changes the breasts, so the discharge that suggests a prolactinoma does not change the order; prolactin and MRI come once the test is negative.",
+   "notes": [
+    "Prolactin and MRI fit a suspected prolactinoma, but pregnancy must be excluded first.",
+    "",
+    "FSH and LH look for ovarian insufficiency, later in the work-up.",
+    "Thyroid tests belong to the work-up, after a pregnancy test.",
+    "Free testosterone and DHEAS look for hyperandrogenism; nothing here points to it, and pregnancy comes first."
+   ],
+   "miss": [
+    "prolactin-before-hcg",
+    null,
+    "fsh-first",
+    "tsh-first",
+    "androgens-first"
+   ],
+   "tags": [
+    "clinical-case",
+    "amenorrhoea-hcg-first"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "0": [
+     {
+      "q": "Her βhCG is negative. Which tests now look for a prolactinoma?",
+      "options": [
+       "FSH and LH",
+       "Morning cortisol and ACTH",
+       "Prolactin and a pituitary MRI",
+       "Free testosterone and DHEAS"
+      ],
+      "answer": 2,
+      "why": "In the lecture's amenorrhoea work-up, a suspected prolactinoma is explored with prolactin and MRI, once pregnancy has been excluded.",
+      "notes": [
+       "FSH and LH look for ovarian insufficiency.",
+       "Morning cortisol and ACTH look for hypercortisolism.",
+       "Right: prolactin and MRI.",
+       "Free testosterone and DHEAS look for hyperandrogenism."
+      ],
+      "tags": [
+       "clinical-case",
+       "amenorrhoea-hcg-first"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 35-year-old woman treated with chemotherapy for a lymphoma 4 years ago has had no period for 8 months, and she has vaginal dryness. Her estradiol is low. A colleague suggests a functional hypothalamic amenorrhoea from the stress of her illness. Which findings point to the ovaries instead?",
+   "options": [
+    "A low estradiol",
+    "FSH 82 mIU/ml and LH 47 mIU/ml",
+    "Vaginal dryness",
+    "Her past chemotherapy",
+    "No period for 8 months"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "A low oestrogen is common to both: it stops the periods and dries the vagina whether the ovaries fail or the hypothalamus stops driving them. The gonadotropins decide: in ovarian insufficiency the lost negative feedback makes FSH and LH high, far above the reproductive-age ranges, while functional hypothalamic amenorrhoea has low or low-normal LH and FSH. Chemotherapy is a listed acquired cause of premature ovarian failure, the ovaries stopping before 40.",
+   "notes": [
+    "Estradiol is low in both ovarian and hypothalamic amenorrhoea.",
+    "",
+    "Vaginal dryness follows a low oestrogen, whatever its origin.",
+    "",
+    "Amenorrhoea is the shared complaint; its length does not point to a level."
+   ],
+   "miss": [
+    "low-e2-level",
+    null,
+    "dryness-level",
+    null,
+    "duration-level"
+   ],
+   "tags": [
+    "clinical-case",
+    "premature-ovarian-insufficiency"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which hormone results would you expect if this were a functional hypothalamic amenorrhoea?",
+      "options": [
+       "Low estradiol with high LH and FSH",
+       "High estradiol with low LH and FSH",
+       "Low estradiol with low or low-normal LH and FSH",
+       "Normal estradiol with high FSH"
+      ],
+      "answer": 2,
+      "why": "In functional hypothalamic amenorrhoea the GnRH pulses are suppressed, so LH and FSH are low or low-normal and the ovaries, left undriven, make little estradiol. High gonadotropins with a low estradiol mean the ovaries have failed.",
+      "notes": [
+       "High LH and FSH with a low estradiol are the ovarian insufficiency pattern.",
+       "A high estradiol does not fit any hypogonadism.",
+       "Right: the hypothalamic pattern.",
+       "A normal estradiol would not explain her vaginal dryness."
+      ],
+      "tags": [
+       "clinical-case",
+       "premature-ovarian-insufficiency"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
