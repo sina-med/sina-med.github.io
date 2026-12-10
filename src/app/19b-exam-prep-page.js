@@ -71,7 +71,10 @@
     var EXAMS = new Date(2027, 0, 8), t0 = new Date(); t0.setHours(0, 0, 0, 0);
     var dEx = Math.round((EXAMS - t0) / 864e5);
     var tabs = "";
-    var subs = progSubjects().filter(function (x) { return subLectures(x).length; }), pick = store.get("sinaui:prepSub", ""), chosen = subs[0] || null;
+    var subs = progSubjects().filter(function (x) { return subLectures(x).length; });
+    /* the January exams cover this semester only: S1 for 1st year, S3 for 2nd year */
+    var semSubs = subs.filter(function (x) { return x.semester === "S1" || x.semester === "S3"; }); if (semSubs.length) subs = semSubs;
+    var pick = store.get("sinaui:prepSub", ""), chosen = subs[0] || null;
     subs.forEach(function (x) { if (x.id === pick) chosen = x; });
     var lm = chosen ? { subject: chosen.id, groups: [{ items: subLectures(chosen).map(function (x) { return x.id; }) }] } : null;
     var show = '<label class="pp-show"><span class="sr-only">Show lectures from</span><select id="pp-sub">' + 
