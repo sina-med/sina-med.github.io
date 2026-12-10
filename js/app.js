@@ -3053,6 +3053,19 @@
     var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/progress">My progress</a> / Redo my mistakes</p><h1>Redo my mistakes</h1>' +
       '<p class="meta">Every question you got wrong, from any quiz. Answer it right and it leaves the list.</p>';
     if (!list.length) { setView(html + '<p class="empty-note">No mistakes to redo. Do some quizzes and the ones you miss will show up here.</p></div>', "Redo my mistakes"); return; }
+    /* topics you keep missing: wrong questions grouped by the summary section that teaches them (2 or more) */
+    var topics = {};
+    list.forEach(function (m) {
+      var L = S.lectures[m.e.lid], k = L && L.summary ? secSection(m.e.q, m.e.lid) : -1; if (k < 0) return;
+      var id = m.e.lid + "#" + k; (topics[id] = topics[id] || { lid: m.e.lid, k: k, items: [] }).items.push(m);
+    });
+    var tops = Object.keys(topics).map(function (id) { return topics[id]; }).filter(function (t) { return t.items.length >= 2; })
+      .sort(function (a, b) { return b.items.length - a.items.length; }).slice(0, 8);
+    if (tops.length) html += '<section class="mk-topics" aria-labelledby="mk-top-h"><h2 id="mk-top-h">Topics you keep missing</h2><p class="meta">The same idea, missed in several questions.</p><ul>' +
+      tops.map(function (t, i) {
+        var L = S.lectures[t.lid];
+        return '<li><div class="mt-t"><b>' + esc(L.summary[t.k].title) + "</b><span>" + esc(srcTitle(t.lid)) + " \u00b7 " + t.items.length + ' questions wrong</span></div><div class="mt-b"><a class="btn small" href="#/lecture/' + esc(t.lid) + "/summary/" + t.k + '">Read it</a><button class="btn small primary" type="button" data-top="' + i + '">Drill these</button></div></li>';
+      }).join("") + "</ul></section>";
     html += '<div class="row" style="margin:0.4rem 0 1rem"><button class="btn primary" id="mk-all">Redo all ' + list.length + '</button><button class="btn" id="mk-clear">Clear the list</button></div><ul class="mk-list">' +
       Object.keys(by).sort(function (a, b) { return by[b].length - by[a].length; }).map(function (lid) {
         return '<li><button class="mk-row" data-l="' + esc(lid) + '"><span>' + esc(srcTitle(lid)) + '</span><span class="qn">' + by[lid].length + "</span></button></li>";
@@ -3060,12 +3073,13 @@
     setView(html, "Redo my mistakes");
     function start(items) {
       var pool = shuffle(items).map(function (m) { var c = shuffleQ(m.e.q); var d = {}; for (var k in c) d[k] = c[k]; d._k = m.k; d._lid = m.e.lid; d._fig = m.e.fig; d._from = srcTitle(m.e.lid); return d; });
-      var box = document.getElementById("mkq"); app.querySelectorAll(".mk-list, .row").forEach(function (el) { el.hidden = true; });
+      var box = document.getElementById("mkq"); app.querySelectorAll(".mk-list, .row, .mk-topics").forEach(function (el) { el.hidden = true; });
       questionsPanel(box, { id: "mistakes", mcqs: pool }); box.scrollIntoView({ block: "start" });
     }
     document.getElementById("mk-all").onclick = function () { start(list); };
     document.getElementById("mk-clear").onclick = function () { if (confirm("Clear all saved mistakes?")) { store.set("sina:mistakes", {}); mistakesView(); } };
     app.querySelectorAll(".mk-row").forEach(function (b) { b.onclick = function () { start(by[b.dataset.l]); }; });
+    app.querySelectorAll("[data-top]").forEach(function (b) { b.onclick = function () { start(tops[+b.dataset.top].items); }; });
   }
 
   /* ---------- weak spots: the lectures you get wrong most, then a quiz built from them ---------- */
@@ -4235,7 +4249,8 @@
   function pomoStep() {
     var p = pomo(); if (!p) return pomoPaint();
     if (p.pausedLeft == null && Date.now() >= p.end) {
-      if (p.phase === "focus") { p.phase = "break"; p.end = Date.now() + BREAK_MIN * 6e4; p.done = (p.done || 0) + 1; awayEnd(p); var on = Math.max(0, Math.round(FOCUS_MIN - (p.away || 0) / 6e4)); toast("Focus session done: " + on + " of " + FOCUS_MIN + " minutes on Sina. Take a " + BREAK_MIN + "-minute break.", 6000); p.away = 0; leaveFull(); }
+      if (p.phase === "focus") { p.phase = "break"; p.end = Date.now() + BREAK_MIN * 6e4; p.done = (p.done || 0) + 1; awayEnd(p);
+        if (p.lec) { var pn = store.get("sina:pomoN", {}); pn[p.lec] = (pn[p.lec] || 0) + 1; store.set("sina:pomoN", pn); }   /* focus sessions per lecture, shown on the checklist */ var on = Math.max(0, Math.round(FOCUS_MIN - (p.away || 0) / 6e4)); toast("Focus session done: " + on + " of " + FOCUS_MIN + " minutes on Sina. Take a " + BREAK_MIN + "-minute break.", 6000); p.away = 0; leaveFull(); }
       else { toast("Break over. Start another focus session when you’re ready."); return pomoSet(null); }
       store.set(POMO, p);
     }
@@ -4278,7 +4293,7 @@
     }
     var tabs = ms.length > 1 ? '<div class="mt-tabs" role="tablist" aria-label="Upcoming midterms">' + ms.map(function (x, i) {
       return '<a role="tab" class="mt-tab" href="#/prep/' + i + '" aria-selected="' + (i === at) + '">' + esc(x.title) + "</a>"; }).join("") + "</div>" : "";
-    var rows = m ? midRows(m) : [], rev = store.get("sina:revised", {}), ex = store.get("sina:explain", {});
+    var rows = m ? midRows(m) : [], rev = store.get("sina:revised", {}), ex = store.get("sina:explain", {}), pn = store.get("sina:pomoN", {});
     var dl = m ? midDaysLeft(m) : null, st = m ? midStats(m) : null;
     var head = '<div class="pp-head"><div><h1>Exam preparation</h1><p class="pp-sub">' + (m ? esc(m.title) : "No midterm is listed for this year yet") + "</p></div>" +
       (m && dl !== null && dl >= 0 ? '<div class="pp-when"><b>' + (dl === 0 ? "Today" : dl === 1 ? "Tomorrow" : dl + " days") + "</b><span>" + st.pct + "% of midterm questions right</span></div>" : "") + "</div>";
@@ -4287,7 +4302,7 @@
       '<table class="pp-tbl"><thead><tr><th scope="col">Lecture</th><th scope="col">Revised</th><th scope="col">Questions right</th><th scope="col">Can explain</th></tr></thead><tbody>' +
       rows.map(function (r) {
         var pct = r.total ? Math.round(r.right / r.total * 100) : 0, sub = (S.lectures[r.id] && S.lectures[r.id].subject) || m.subject;
-        return '<tr><th scope="row"><a href="#/lecture/' + r.id + '">' + esc(r.title) + '</a></th>' +
+        return '<tr><th scope="row"><a href="#/lecture/' + r.id + '">' + esc(r.title) + '</a>' + (pn[r.id] ? '<span class="pp-pn">' + pn[r.id] + " focus session" + (pn[r.id] > 1 ? "s" : "") + "</span>" : "") + '</th>' +
           '<td><button type="button" class="pp-box' + (rev[r.id] ? " on" : "") + '" data-k="revised" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!rev[r.id] + '" aria-label="Revised: ' + esc(r.title) + '"></button></td>' +
           '<td><a class="pp-bar" href="#/subject/' + sub + "/questions/" + r.id + '" title="' + r.right + " of " + r.total + ' right"><span><i style="width:' + pct + '%"></i></span><em>' + pct + "%</em></a></td>" +
           '<td><button type="button" class="pp-box' + (ex[r.id] ? " on" : "") + '" data-k="explain" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!ex[r.id] + '" aria-label="Can explain: ' + esc(r.title) + '"></button></td></tr>';

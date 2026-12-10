@@ -680,3 +680,13 @@ a, a:hover, .linkbtn, .linkbtn:hover, button, button:hover { text-decoration: no
 /* focus mode: only the page and the timer */
 .focus-mode .site-header, .focus-mode #tabbar, .focus-mode .tabbar { display: none !important; }
 .focus-mode body { padding-top: 0; }
+
+/* Redo my mistakes: topics you keep missing */
+.mk-topics { margin: .6rem 0 1.4rem; }
+.mk-topics h2 { font-size: 1.15rem; margin: 0; }
+.mk-topics ul { list-style: none; padding: 0; margin: .6rem 0 0; }
+.mk-topics li { display: flex; justify-content: space-between; align-items: center; gap: .8rem; flex-wrap: wrap; padding: .7rem .9rem; border: 1px solid var(--line); border-radius: 12px; margin-bottom: .5rem; }
+.mk-topics .mt-t b { display: block; }
+.mk-topics .mt-t span { font-size: .82rem; color: var(--muted); }
+.mk-topics .mt-b { display: flex; gap: .4rem; }
+.pp-pn { display: block; font-size: .74rem; color: var(--muted); font-weight: 400; margin-top: .1rem; }
