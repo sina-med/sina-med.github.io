@@ -3345,6 +3345,342 @@ SINA.lectures["biochem-preanalytical"] = {
      "n": 60
     }
    ]
+  },
+  {
+   "q": "An 80-year-old woman has a glucose infusion running in her left forearm. The nurse draws blood from the same arm, just above the drip, and writes nothing about the infusion. Glucose is 4.8 g/L, sodium 128 mmol/L and potassium 3.3 mmol/L. She is not known to be diabetic, and her capillary glucose an hour earlier was normal. What do you do?",
+   "options": [
+    "Repeat on the same arm after a dry pilot tube, with the tourniquet above the drip",
+    "Resample from the opposite arm and note the drip and its type on the request",
+    "Diagnose diabetes on this glucose and start treatment",
+    "Correct the low sodium and potassium first, then recheck the glucose"
+   ],
+   "answer": 1,
+   "why": "A very high glucose in a patient whose capillary glucose was normal, with sodium and potassium both diluted, is the pattern of blood mixed with the glucose drip. The perfused vein is never sampled: use the opposite arm, and write on the prescription that the patient is infused and with what. If the infused side cannot be avoided, stop the drip, wait 2 minutes, sample below the site with the tourniquet below it, and discard a first dry tube of 3 to 5 mL.",
+   "notes": [
+    "Close, but the tourniquet and the puncture go below the site, after stopping the drip for 2 minutes; and her other arm is free, so use it.",
+    "",
+    "Not on this sample: blood taken above a glucose drip measures the drip, not the patient.",
+    "The sodium and potassium are diluted by the same contamination; correcting them would treat the drip."
+   ],
+   "miss": [
+    "tourniquet-above-infusion",
+    null,
+    "contaminated-glucose-read-as-diabetes",
+    "treat-diluted-electrolytes"
+   ],
+   "tags": [
+    "clinical-case",
+    "Infused patient - sampling"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "A patient's only usable veins are on the side of his saline infusion. Which plan follows the lecture?",
+      "options": [
+       "Keep the drip running, puncture below the site, use the first tube for the tests",
+       "Stop the drip, wait 2 minutes, tourniquet above the site, puncture the infused vein",
+       "Stop the drip, wait 2 minutes, tourniquet and puncture below the site, discard a first 3 to 5 mL dry tube",
+       "Stop the drip, wait 20 minutes, puncture above the site with no tourniquet"
+      ],
+      "answer": 2,
+      "why": "On the infused side: stop the infusion and wait 2 minutes, sample below the site with the tourniquet below it, choose a vein other than the infused one, discard a first dry pilot tube of 3 to 5 mL, and state on the request that the sample comes from an infusion site and the type of infusion.",
+      "notes": [
+       "The drip must be stopped for 2 minutes and the first tube discarded, since it carries the infusion.",
+       "The tourniquet goes below the site, and the infused vein itself is avoided.",
+       "",
+       "The wait is 2 minutes, and the sample is taken below the site, not above it."
+      ],
+      "tags": [
+       "Infused patient - sampling steps"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old man has a lipid profile at 3 p.m., two hours after lunch; the request does not say he has eaten. His serum is opalescent and his triglycerides are 2.40 g/L, laboratory reference below 1.50 g/L. A meal raises triglycerides by at most about 21%. What can you conclude?",
+   "options": [
+    "Subtracting 0.21 g/L for the meal gives a fasting value near 2.19 g/L, so it is high",
+    "The meal can add up to 21%, which accounts for all of the excess, so the result can safely be ignored",
+    "The opalescent serum alone proves a lipid disorder, so no repeat is needed",
+    "Removing the meal's largest effect leaves about 1.98 g/L, still high; repeat fasting to confirm"
+   ],
+   "answer": 3,
+   "why": "Between 1 and 6 hours after a meal triglycerides rise by 10 to 21%, so his fasting value is at least 2.40 / 1.21, about 1.98 g/L, still above 1.50. The meal cannot explain all of it, but the value cannot be read as it stands either. Since the non-fasting state was not written, the biologist cannot tell a post-meal opalescence from a pathological one: the profile is repeated between 7 and 9 a.m. after at least 8 hours of fasting.",
+   "notes": [
+    "The 21% is a proportion of the fasting value, not 0.21 g/L; divide by 1.21 rather than subtract.",
+    "A 21% rise on a fasting 1.50 g/L gives about 1.82 at most; 2.40 is beyond what the meal can add.",
+    "Opalescence can follow a meal or reflect a disease; without the fasting status the biologist cannot tell which.",
+    ""
+   ],
+   "miss": [
+    "percent-subtracted-as-grams",
+    "meal-explains-everything",
+    "opalescence-always-pathological",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Fasting - lipid rise after a meal"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "A non-fasting triglyceride is 1.70 g/L, reference below 1.50 g/L, and a meal raises it by at most about 21%. What does this allow?",
+      "options": [
+       "It is normal for certain, since a meal raised it",
+       "It is abnormal for certain, since it is above 1.50 g/L",
+       "The meal could explain the whole excess; repeat fasting before calling it abnormal",
+       "The fasting value was exactly 1.49 g/L"
+      ],
+      "answer": 2,
+      "why": "1.70 / 1.21 is about 1.40 g/L, below 1.50: a fasting value in the reference range plus a meal could give this result. Nothing is certain either way, so the profile is repeated fasting.",
+      "notes": [
+       "The meal can raise it by 10 to 21%: the fasting value lies somewhere between about 1.40 and 1.55, so it may be normal or not.",
+       "A meal alone could have lifted a normal value to 1.70.",
+       "",
+       "The rise varies between 10 and 21%; the fasting value cannot be pinned down exactly."
+      ],
+      "tags": [
+       "Fasting - lipid rise after a meal"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 60-year-old man walks briskly into the laboratory and is sampled at once, standing, with a tourniquet left on for 3 minutes because his veins are hard to find. Total calcium is 2.68 mmol/L and total proteins are raised. Which factors can have raised these results?",
+   "options": [
+    "Sampling upright straight after walking, with no 15 minutes of rest in one position",
+    "Prolonged venous stasis from the tourniquet",
+    "The brisk walk, which raises calcium as it raises creatine kinase",
+    "The tourniquet, through the ionised calcium alone, leaving the total unchanged"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "Stasis concentrates cells and large molecules at the puncture site: total proteins rise about 5% in 1 to 3 minutes, and since half of serum calcium is protein-bound, total calcium rises with them; the tourniquet is avoided for calcium. Moving from lying to upright also raises proteins and calcium by up to about 20%, hence 15 minutes of rest in one position first. Exercise mainly changes muscle enzymes; calcium moves little. He should be resampled at rest, without a prolonged tourniquet.",
+   "notes": [
+    "",
+    "",
+    "After a jog creatine kinase rises about fourfold, but calcium is among the values that change little.",
+    "Stasis concentrates the proteins and the calcium bound to them, so the total rises."
+   ],
+   "miss": [
+    null,
+    null,
+    "exercise-raises-calcium",
+    "stasis-spares-total-calcium"
+   ],
+   "tags": [
+    "clinical-case",
+    "Tourniquet and posture - calcium and proteins"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "A man jogged to the laboratory. His creatine kinase is about four times his usual value and his calcium is unchanged. What do you advise?",
+      "options": [
+       "Repeat after 12 hours of rest",
+       "Repeat after 15 minutes of rest",
+       "Accept it: moderate exercise does not change creatine kinase",
+       "Look for a muscle disease first, since calcium did not move"
+      ],
+      "answer": 0,
+      "why": "Even moderate exercise changes muscle enzymes: after a jog creatine kinase rises about fourfold, while calcium changes little. The lecture asks for 12 hours of rest before sampling after physical activity.",
+      "notes": [
+       "",
+       "15 minutes is the rest for posture; after exercise the wait is 12 hours.",
+       "Running to the laboratory is exactly the moderate exercise that changes muscle enzymes.",
+       "An unchanged calcium is expected after exercise; it does not point to a disease."
+      ],
+      "tags": [
+       "Physical activity - muscle enzymes"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A jaundiced man's dry tube travels in a clear bag on a sunny window sill and reaches the laboratory 5 hours after sampling, unseparated, at room temperature. Bilirubin comes back almost normal, potassium is 5.9 mmol/L, glucose is low and transaminases are higher than the day before. Which results are unreliable for the reason given?",
+   "options": [
+    "Bilirubin, falsely low because daylight degrades it",
+    "None of them, provided the tube travelled upright",
+    "Glucose, falsely low because the blood cells consumed it",
+    "Transaminases, falsely low from degradation in the light",
+    "Potassium, falsely high from leakage out of the blood cells"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Two errors stack. Beyond 2 hours the blood cells consume glucose and leak potassium and transaminases into the serum, so glucose falls and potassium and transaminases rise. Daylight degrades bilirubin, so a jaundiced patient's value can wrongly look normal. The sample is redrawn, protected from light, and analysed within 2 hours.",
+   "notes": [
+    "",
+    "Upright transport keeps the clot off the wall and stopper; it neither stops the cells exchanging with the serum nor protects bilirubin from light.",
+    "",
+    "Transaminases are unreliable too, but in the other direction: they leave the cells and rise with the delay.",
+    ""
+   ],
+   "miss": [
+    null,
+    "upright-tube-is-enough",
+    null,
+    "transaminases-fall-with-delay",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Transport delay and light"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "If this blood had to wait before analysis, which tube would have protected the glucose and potassium results?",
+      "options": [
+       "A dry tube left longer to clot",
+       "A tube transported lying flat",
+       "A citrate tube",
+       "A tube with separator gel"
+      ],
+      "answer": 3,
+      "why": "Separator gel puts the serum or plasma above the gel and the cells below it, stopping exchanges between them: the cells can no longer consume the glucose of the serum or release their potassium into it.",
+      "notes": [
+       "Leaving the cells longer in contact with the serum is what causes the error.",
+       "Lying flat spreads the clot along the wall; it does not separate the cells from the serum.",
+       "Citrate is the haemostasis tube; it does not separate cells from plasma.",
+       ""
+      ],
+      "tags": [
+       "Separator gel tubes"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 35-year-old woman is tested for a possible cortisol deficiency. Her blood is drawn at 10 p.m. in the emergency department, and the request gives no time. Cortisol is about half the laboratory's morning reference value. What is the right reading?",
+   "options": [
+    "Repeat at 10 p.m. after 15 minutes of rest, to remove posture effects",
+    "Read it against a reference for her sex, which changes cortisol most",
+    "It is a deficiency, since the value is half the reference",
+    "It cannot be called low: repeat at 7 a.m., with the time written"
+   ],
+   "answer": 3,
+   "why": "Cortisol has a nycthemeral rhythm: highest in the morning, 5 to 8 h, lowest at night, 21 to 3 h, about doubling between the two. A late-evening value at half the morning reference is what a healthy person shows. The time of sampling belongs on the prescription, and the test is repeated in the morning.",
+   "notes": [
+    "Rest matters for posture-sensitive tests, but the problem is the hour: another night sample gives the same trough.",
+    "Sex is the key information for testosterone; for cortisol it is the time of day.",
+    "Half the morning reference at 10 p.m. is the expected nightly trough, not a deficiency.",
+    ""
+   ],
+   "miss": [
+    "posture-instead-of-time",
+    "sex-instead-of-time",
+    "ignores-nycthemeral-rhythm",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Nycthemeral rhythm - cortisol"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which pair is highest in the morning and lowest at night, in the lecture's table?",
+      "options": [
+       "Aldosterone and renin",
+       "Testosterone and aldosterone",
+       "Growth hormone and TSH",
+       "Cortisol and ACTH"
+      ],
+      "answer": 3,
+      "why": "Cortisol peaks at 5 to 8 h and ACTH at 6 to 10 h; both are lowest around midnight. Aldosterone, renin and testosterone peak at night, and growth hormone and TSH in the evening or night.",
+      "notes": [
+       "Both peak at night: aldosterone at 2 to 4 h, renin at 0 to 6 h.",
+       "Both peak at night, at 2 to 4 h.",
+       "Growth hormone peaks at 21 to 23 h and TSH at 20 to 2 h.",
+       ""
+      ],
+      "tags": [
+       "Nycthemeral rhythm - table"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 13-year-old boy has a check-up before a sports camp. The request gives no age, and the laboratory flags his alkaline phosphatase at about three times its adult upper limit. He is well, with no complaint. What best explains the result?",
+   "options": [
+    "Training before the camp, since physical effort raises muscle enzymes",
+    "Bone ALP from growth, read against an adult reference interval",
+    "A liver disease, since ALP is mainly a liver-cell enzyme",
+    "A non-fasting sample, since a meal raises serum enzymes"
+   ],
+   "answer": 1,
+   "why": "ALP comes mainly from bone and liver cells. During growth bone cells are active, so children and adolescents have higher ALP than adults, and one value can be normal in a child and high in an adult. That is why age belongs on the prescription: without it the laboratory applied the adult interval to a growing boy.",
+   "notes": [
+    "Exercise raises muscle enzymes such as creatine kinase; ALP is a bone and liver enzyme.",
+    "",
+    "ALP is in liver cells too, but in a well adolescent the growing bone is the expected source; the missing age is the problem.",
+    "A meal raises the lipids and makes serum opalescent; it is not the reason ALP is high."
+   ],
+   "miss": [
+    "alp-muscle-enzyme",
+    null,
+    "alp-liver-only",
+    "meal-raises-alp"
+   ],
+   "tags": [
+    "clinical-case",
+    "Age - alkaline phosphatase"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "A laboratory receives an ALP request. Which piece of information on the prescription most changes how the result is read?",
+      "options": [
+       "The brand of the tube",
+       "The time of sampling",
+       "The patient's blood group",
+       "The patient's age"
+      ],
+      "answer": 3,
+      "why": "ALP is higher in children than in adults because bone cells are active during growth; a value normal in a child can be high in an adult. The time of sampling is the key information for analytes with a daily rhythm, such as cortisol.",
+      "notes": [
+       "The brand of the tube is not clinical information.",
+       "Time matters for analytes with a nycthemeral rhythm, such as cortisol or iron.",
+       "The blood group has no bearing on ALP.",
+       ""
+      ],
+      "tags": [
+       "Prescription - clinical information"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -13050,6 +13386,337 @@ SINA.lectures["biochem-hepatic"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 67-year-old man has painless jaundice, itching, pale stools and weight loss. Total bilirubin is 180 µmol/L and free bilirubin 20 µmol/L; ALP and GGT are markedly raised, ALT mildly raised, and albumin is 41 g/L. His prothrombin time is prolonged by 5 seconds. What best explains the prolonged prothrombin time?",
+   "options": [
+    "Hepatocellular insufficiency, with no clotting-factor synthesis",
+    "A tube left in daylight before the assay",
+    "A lack of vitamins A, D and E from the steatorrhoea",
+    "Vitamin K malabsorption, with bile missing from the gut"
+   ],
+   "answer": 3,
+   "why": "Conjugated bilirubin = 180 - 20 = 160 µmol/L: a conjugated jaundice, and with ALP, GGT, itching and pale stools, a cholestasis. Without bile in the gut, fats and the vitamins A, D, E and K are poorly absorbed; the lack of vitamin K gives the bleeding tendency and lengthens the prothrombin time. His normal albumin shows the hepatocytes still synthesise proteins, which makes liver failure the less likely explanation.",
+   "notes": [
+    "Liver failure also lengthens the prothrombin time, but it lowers albumin too; his is 41 g/L.",
+    "Light degrades bilirubin in the tube; it does not change a clotting time.",
+    "Those vitamins are malabsorbed too, but the bleeding tendency of cholestasis comes from vitamin K.",
+    ""
+   ],
+   "miss": [
+    "long-pt-means-liver-failure",
+    "light-affects-clotting",
+    "wrong-fat-soluble-vitamin",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Cholestasis - prothrombin time"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which result best separates hepatocellular insufficiency from cholestasis as the cause of a long prothrombin time?",
+      "options": [
+       "A raised ALP",
+       "A raised conjugated bilirubin",
+       "A low albumin",
+       "A raised GGT"
+      ],
+      "answer": 2,
+      "why": "Both syndromes lengthen the prothrombin time: liver failure stops clotting-factor synthesis, and cholestasis blocks vitamin K absorption. Only liver failure also lowers albumin, which the liver alone makes; ALP, GGT and conjugated bilirubin are the markers of cholestasis.",
+      "notes": [
+       "A raised ALP is a cholestasis marker; it does not show failing synthesis.",
+       "Conjugated bilirubin rises in cholestasis.",
+       "",
+       "GGT rises with ALP in cholestasis."
+      ],
+      "tags": [
+       "Hepatocellular insufficiency - albumin"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 24-year-old has yellow eyes and skin. Total bilirubin is 63 µmol/L and conjugated bilirubin 3 µmol/L; AST, ALT, ALP and GGT are normal, and his stools look normal. Which statements are right?",
+   "options": [
+    "His unconjugated bilirubin is about 60 µmol/L",
+    "This is a cholestatic jaundice",
+    "His conjugated bilirubin is above its reference value",
+    "The level is high enough for jaundice in the skin, not only the conjunctiva",
+    "A tube left in daylight would explain the high value"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Unconjugated bilirubin = total minus conjugated = 63 - 3 = 60 µmol/L; the conjugated 3 µmol/L is within 0 to 3.4. Jaundice shows in the conjunctiva above 30 µmol/L and in the skin above 50. Jaundice is classified by the bilirubin that rises: here the free one, from the breakdown of red cells, not the conjugated one that flows back in cholestasis, and ALP and GGT are normal.",
+   "notes": [
+    "",
+    "Cholestasis raises conjugated bilirubin with ALP and GGT; all three are normal.",
+    "3 µmol/L lies within the conjugated range of 0 to 3.4.",
+    "",
+    "Daylight degrades bilirubin and lowers the result; it cannot create a high value."
+   ],
+   "miss": [
+    null,
+    "jaundice-always-cholestatic",
+    "conjugated-range-misread",
+    null,
+    "light-raises-bilirubin"
+   ],
+   "tags": [
+    "clinical-case",
+    "Jaundice - unconjugated"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "A jaundiced patient has total bilirubin 150 µmol/L and free bilirubin 15 µmol/L, with raised ALP and GGT. The conjugated bilirubin and the syndrome are:",
+      "options": [
+       "15 µmol/L; cholestasis",
+       "135 µmol/L; cholestasis",
+       "135 µmol/L; cytolysis",
+       "165 µmol/L; cholestasis"
+      ],
+      "answer": 1,
+      "why": "Conjugated = total minus free = 150 - 15 = 135 µmol/L. A conjugated jaundice with raised ALP and GGT is a cholestasis: bile flows back into the blood.",
+      "notes": [
+       "15 µmol/L is the free fraction, not the conjugated one.",
+       "",
+       "Cytolysis is shown by the transaminases; ALP and GGT point to cholestasis.",
+       "The fractions are subtracted, not added: free plus conjugated makes the total."
+      ],
+      "tags": [
+       "Bilirubin - fractions"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old with alcoholic cirrhosis is admitted in severe liver failure: albumin 22 g/L, prothrombin time prolonged by 8 seconds, ammonaemia 1.8 mg/L. Ceruloplasmin comes back very low, and a junior doctor suggests Wilson's disease. What is the soundest reading?",
+   "options": [
+    "The low ceruloplasmin reflects an acute inflammation",
+    "A very low ceruloplasmin proves Wilson's disease, whatever the state of the liver",
+    "The low ceruloplasmin points to an alpha1-antitrypsin deficiency",
+    "The low ceruloplasmin is expected, since a failing liver no longer makes it"
+   ],
+   "answer": 3,
+   "why": "Ceruloplasmin, the copper carrier, is made by the liver. It collapses in Wilson's disease, but also in liver failure, simply because synthesis stops: the same reason his albumin is low and his prothrombin time long. In severe liver failure a low ceruloplasmin cannot on its own point to Wilson's disease. As an acute-phase protein, it would rise with inflammation, not fall.",
+   "notes": [
+    "Ceruloplasmin is an acute-phase protein: inflammation raises it.",
+    "Wilson's disease is one of the two causes the lecture gives; liver failure is the other, and he has it.",
+    "Alpha1-antitrypsin is a separate protein whose hereditary deficiency leads to cirrhosis; it says nothing about ceruloplasmin.",
+    ""
+   ],
+   "miss": [
+    "acute-phase-falls",
+    "low-ceruloplasmin-always-wilson",
+    "confuses-specific-markers",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Ceruloplasmin - liver failure"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "In this patient, which other result is abnormal for the same reason as his ceruloplasmin?",
+      "options": [
+       "Ammonaemia",
+       "ALP",
+       "Alpha-fetoprotein",
+       "Albumin"
+      ],
+      "answer": 3,
+      "why": "Albumin is made only by the liver; like ceruloplasmin and the clotting factors, it falls when hepatocyte synthesis fails. Ammonaemia is also abnormal in liver failure, but it rises, because urea synthesis fails.",
+      "notes": [
+       "Ammonaemia rises, from failed urea synthesis, not falls from failed protein synthesis.",
+       "ALP is a membrane enzyme that rises in cholestasis.",
+       "Alpha-fetoprotein rises again in hepatocellular carcinoma.",
+       ""
+      ],
+      "tags": [
+       "Hepatocellular insufficiency - synthesis"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old with no symptoms has a routine liver panel drawn by syringe after a difficult puncture. The serum is pink. AST is 95 IU/L and LDH 620 IU/L, while ALT, ALP, GGT and bilirubin are normal. He has no chest pain and has not exercised. What do you do?",
+   "options": [
+    "Redraw without haemolysis, since red cells hold about 20 times the plasma AST",
+    "Investigate an acute viral or toxic hepatitis, since AST measures cytolysis",
+    "Look for a myocardial infarction, since AST alone is raised",
+    "Order the LDH isoenzymes to find the source"
+   ],
+   "answer": 0,
+   "why": "Pink serum is haemolysis. Red cells hold about 20 times the plasma AST and also contain LDH, so their lysis raises both with no tissue damage, while ALT stays normal. An isolated AST rise can come from heart or muscle, but he has no chest pain and has not exercised: the first step is a clean sample, without haemolysis.",
+   "notes": [
+    "",
+    "A hepatitis raises ALT, the more liver-specific enzyme; his ALT is normal.",
+    "An isolated AST can come from the heart, but a pink sample in a man with no chest pain needs redrawing first.",
+    "The isoenzyme study is not used in practice, and a haemolysed sample must be redrawn first anyway."
+   ],
+   "miss": [
+    null,
+    "ast-equals-liver",
+    "haemolysis-read-as-mi",
+    "isoenzymes-routine"
+   ],
+   "tags": [
+    "clinical-case",
+    "AST - haemolysis"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which statement on the transaminases is right?",
+      "options": [
+       "Both are equally specific to the liver",
+       "Both are mainly red cell enzymes",
+       "ALT is the more liver-specific; AST is mainly in heart and muscle",
+       "AST is the more liver-specific; ALT is mainly in heart and muscle"
+      ],
+      "answer": 2,
+      "why": "AST sits mainly in heart and skeletal muscle and is non-specific for the liver; ALT is more liver-specific. That is why an isolated AST rise points first to heart, muscle or the sample.",
+      "notes": [
+       "AST is non-specific; ALT is the more liver-specific one.",
+       "Red cells hold much AST, but neither enzyme is mainly a red cell enzyme.",
+       "",
+       "The roles are swapped: AST is the heart and muscle enzyme."
+      ],
+      "tags": [
+       "Transaminases - specificity"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 3-day-old boy becomes drowsy and vomits after starting milk feeds. Ammonaemia is 3.5 mg/L, reference 0.3 to 0.7. AST, ALT, bilirubin and albumin are normal for his age, and so is his prothrombin time. Which cause fits best?",
+   "options": [
+    "An acute hepatitis with massive cytolysis",
+    "A severe hepatocellular insufficiency",
+    "A hereditary deficiency of a urea-cycle enzyme",
+    "A neonatal cholestasis from atresia of the bile ducts"
+   ],
+   "answer": 2,
+   "why": "Ammonia comes from protein breakdown and from gut bacteria acting on dietary protein, and the liver turns it into urea through the urea cycle. Hyperammonaemia is acquired, from severe hepatocellular insufficiency, or hereditary, from a urea-cycle enzyme deficiency. A normal albumin and prothrombin time show the liver still synthesises, and normal transaminases and bilirubin exclude cytolysis and cholestasis: the defect is in the urea cycle, revealed by the protein of the milk.",
+   "notes": [
+    "Cytolysis raises the transaminases; his are normal.",
+    "Liver failure would also lower albumin and clotting factors and lengthen the prothrombin time; both are normal.",
+    "",
+    "Cholestasis raises conjugated bilirubin and the bile enzymes; his bilirubin is normal."
+   ],
+   "miss": [
+    "cytolysis-hyperammonaemia",
+    "hyperammonaemia-always-liver-failure",
+    null,
+    "cholestasis-hyperammonaemia"
+   ],
+   "tags": [
+    "clinical-case",
+    "Hyperammonaemia - hereditary"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which set of results fits a severe hepatocellular insufficiency?",
+      "options": [
+       "High AST alone with a high LDH",
+       "High ALP and GGT, normal albumin",
+       "High ammonaemia, normal albumin, normal prothrombin time",
+       "High ammonaemia, low albumin, long prothrombin time"
+      ],
+      "answer": 3,
+      "why": "When hepatocytes fail, synthesis falls, so albumin and clotting factors drop and the prothrombin time lengthens, and the urea cycle slows, so ammonia accumulates.",
+      "notes": [
+       "That fits haemolysis or a heart or muscle source, not liver failure.",
+       "That is a cholestasis pattern.",
+       "Normal synthesis with high ammonia is the pattern of a urea-cycle enzyme deficiency.",
+       ""
+      ],
+      "tags": [
+       "Hepatocellular insufficiency - pattern"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 72-year-old woman broke her hip three weeks ago and is recovering well. A routine panel shows ALP at twice its upper limit, while GGT, AST, ALT and bilirubin are normal. What is the most likely source of the ALP?",
+   "options": [
+    "Bone, from consolidation of the fracture",
+    "A liver metastasis, since ALP rises in liver cancers",
+    "The liver, from a cytolysis",
+    "The liver, from a cholestasis"
+   ],
+   "answer": 0,
+   "why": "ALP comes mainly from liver and bone. In liver and bile duct disease GGT is the most sensitive marker and rises with ALP; here GGT and bilirubin are normal, which points away from the liver. Fracture consolidation raises bone ALP for about 40 days, and her fracture is three weeks old.",
+   "notes": [
+    "",
+    "A liver cause would bring GGT up with ALP; with a normal GGT and a recent fracture, bone is the likely source.",
+    "Cytolysis raises the transaminases; hers are normal, and ALP is not a cytolysis marker.",
+    "In cholestasis GGT rises with ALP and is the most sensitive marker; hers is normal."
+   ],
+   "miss": [
+    null,
+    "alp-tumour-first",
+    "alp-as-cytolysis",
+    "alp-always-liver"
+   ],
+   "tags": [
+    "clinical-case",
+    "ALP - bone or liver"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "The same woman's ALP is still twice its upper limit, but now her GGT is five times its upper limit and her conjugated bilirubin is raised. The ALP now most likely comes from:",
+      "options": [
+       "The liver and bile ducts, in a cholestasis",
+       "The heart",
+       "Red cells, from haemolysis",
+       "Bone, from the fracture alone"
+      ],
+      "answer": 0,
+      "why": "GGT rises with ALP in cholestasis and is its most sensitive marker, and conjugated bilirubin flows back into the blood when bile is retained. The bone source no longer explains the whole picture.",
+      "notes": [
+       "",
+       "The heart is a source of AST and LDH, not of ALP and GGT.",
+       "Haemolysis raises free bilirubin, not GGT.",
+       "Bone raises ALP but not GGT or conjugated bilirubin."
+      ],
+      "tags": [
+       "ALP - GGT pairing"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -24707,6 +25374,347 @@ SINA.lectures["biochem-renal"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "A well 40-year-old man of normal build has a serum creatinine of 11 mg/L. His 24-hour urine measures 0.72 L, with a urinary creatinine of 1100 mg/L. Using Clearance = U x V / P, what is his creatinine clearance, and what is the likeliest explanation?",
+   "options": [
+    "100 mL/min, normal once the diuresis is counted as 1 mL/min",
+    "50 mL/min, falsely low because creatinine clearance depends on the diuresis",
+    "50 mL/min, falsely low: only about 0.8 g of creatinine was collected, so urine was lost",
+    "50 mL/min, a true fall in filtration that his normal serum creatinine has failed to show"
+   ],
+   "answer": 2,
+   "why": "V goes in mL/min: 720 mL over 1440 minutes is 0.5 mL/min. U/P = 1100 / 11 = 100, so clearance = 100 x 0.5 = 50 mL/min, against 130 +/- 20 in men. But his serum creatinine is normal, and the collection holds only 1.1 g/L x 0.72 L, about 0.8 g of creatinine, below the 1 to 2 g a day his muscle mass excretes. Urine was lost, by an incomplete collection or a bladder not fully emptied, the main source of error, which makes the clearance falsely low.",
+   "notes": [
+    "The diuresis is converted first: 0.72 L over 24 hours is 0.5 mL/min, not 1.",
+    "Creatinine clearance is independent of diuresis; a small volume lowers it only when urine is missing from the collection.",
+    "",
+    "A true clearance of 50 mL/min would come with a raised serum creatinine; his is normal, and his urine holds too little creatinine for a whole day."
+   ],
+   "miss": [
+    "diuresis-conversion-error",
+    "clearance-depends-on-diuresis",
+    null,
+    "trust-clearance-over-creatinine"
+   ],
+   "tags": [
+    "clinical-case",
+    "Creatinine clearance - collection error"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which finding best shows that a 24-hour urine collection was incomplete?",
+      "options": [
+       "A serum creatinine of 10 mg/L",
+       "A diuresis of 1.6 L/24 h",
+       "A total urinary creatinine of 0.6 g/24 h in a man of normal muscle mass",
+       "A urinary creatinine of 12 mmol/24 h"
+      ],
+      "answer": 2,
+      "why": "Urinary creatinine reflects muscle mass and is normally 1 to 2 g, or 8.8 to 17.5 mmol, per 24 hours. A man of normal build who excretes only 0.6 g has lost part of his urine from the collection.",
+      "notes": [
+       "A normal serum creatinine says nothing about how the urine was collected.",
+       "1.6 L lies in the normal 0.75 to 2 L and says nothing about missing urine.",
+       "",
+       "12 mmol/24 h lies within 8.8 to 17.5 mmol/24 h: a complete collection."
+      ],
+      "tags": [
+       "Urinary creatinine - 24-hour excretion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 62-year-old man with long-standing kidney disease has a serum creatinine of 60 mg/L, a urinary creatinine of 600 mg/L and a 24-hour diuresis of 1.73 L, about 1.2 mL/min. K+ is 6.8 mmol/L, bicarbonate 15 mmol/L, calcium low, phosphate high and PTH high. Which statements are right?",
+   "options": [
+    "His creatinine clearance is about 12 mL/min, a severe renal failure",
+    "Low calcium with a high PTH is a secondary hypoparathyroidism",
+    "His potassium is high but below the level that engages the vital prognosis",
+    "His low bicarbonate reflects lost HCO3- and reduced tubular NH4+ secretion",
+    "His normal diuresis argues against a severe renal failure"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "U/P = 600 / 60 = 10, times 1.2 mL/min, gives 12 mL/min: between 5 and 20, a severe renal failure in which most biological disorders are present. Diuresis can stay normal while filtration falls. Potassium above 6.5 mmol/L engages the vital prognosis. The acidosis of chronic renal failure comes from HCO3- loss and reduced NH4+ secretion, and the failing kidney no longer activates vitamin D, giving renal osteodystrophy: calcium down, phosphate up, PTH up.",
+   "notes": [
+    "",
+    "PTH is high: the parathyroids respond to the low calcium, a secondary hyperparathyroidism.",
+    "6.8 mmol/L is above 6.5 mmol/L, the level at which the vital prognosis is engaged.",
+    "",
+    "Water excretion can be kept while filtration collapses; a normal diuresis does not mean normal renal function."
+   ],
+   "miss": [
+    null,
+    "secondary-hypoparathyroidism",
+    "potassium-threshold-6-5",
+    null,
+    "normal-diuresis-normal-kidney"
+   ],
+   "tags": [
+    "clinical-case",
+    "Chronic renal failure - clearance and biology"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "4": [
+     {
+      "q": "A patient passes 1.8 L of urine a day. What does this tell you about his glomerular filtration?",
+      "options": [
+       "Nothing on its own: the GFR can fall while water excretion is kept",
+       "It is normal, since diuresis is between 0.75 and 2 L",
+       "It is raised, since polyuria starts at 1.5 L",
+       "It is low, since diuresis is the first thing to fall in renal failure"
+      ],
+      "answer": 0,
+      "why": "Diuresis measures water excretion, not filtration. A normal volume does not mean normal renal function; creatinine and its clearance assess the GFR.",
+      "notes": [
+       "",
+       "A normal volume is compatible with a low GFR.",
+       "Polyuria starts above 2.5 L/24 h.",
+       "Diuresis can stay normal, and chronic renal failure can even cause polyuria."
+      ],
+      "tags": [
+       "Diuresis - limits"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 70-year-old with chronic renal failure has Na+ 140, K+ 5, urea 40 and glucose 5 mmol/L. Using [(Na + K) x 2] + urea + glucose, reference 290 +/- 5 mOsmol/L, what is his osmolality, and what raises it?",
+   "options": [
+    "295 mOsmol/L, normal, since his sodium is normal",
+    "335 mOsmol/L, raised by the urea he cannot excrete",
+    "335 mOsmol/L, raised by a hidden excess of plasma sodium",
+    "190 mOsmol/L, low, from a dilution of sodium"
+   ],
+   "answer": 1,
+   "why": "(140 + 5) x 2 = 290, plus urea 40 and glucose 5, gives 335 mOsmol/L, well above 290 +/- 5. His sodium is normal, so the excess comes from urea, which depends on the GFR and accumulates when the kidney fails. Natremia usually mirrors osmolality, but not when another solute such as urea or glucose piles up.",
+   "notes": [
+    "Natremia alone misses the urea: with urea at 40 mmol/L the sum is 335.",
+    "",
+    "Sodium is 140, in its range; the extra osmoles are urea.",
+    "The cations are doubled to count their anions; 190 comes from forgetting that step."
+   ],
+   "miss": [
+    "natremia-equals-osmolality",
+    null,
+    "osmolality-always-sodium",
+    "cations-not-doubled"
+   ],
+   "tags": [
+    "clinical-case",
+    "Osmolality - urea in renal failure"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which patient has the highest calculated osmolality? All values in mmol/L.",
+      "options": [
+       "Na 145, K 4, urea 5, glucose 5",
+       "Na 140, K 4, urea 30, glucose 5",
+       "Na 138, K 5, urea 6, glucose 20",
+       "Na 132, K 4, urea 8, glucose 6"
+      ],
+      "answer": 1,
+      "why": "[(Na + K) x 2] + urea + glucose gives 298 + 10 = 308 for the first, 288 + 35 = 323 for the second, then 286 + 26 = 312 and 272 + 14 = 286. The highest sodium is not the highest osmolality: urea and glucose count too.",
+      "notes": [
+       "308 mOsmol/L: the highest sodium, but little urea or glucose.",
+       "",
+       "312 mOsmol/L: glucose adds, but less than the urea of the patient at 323.",
+       "286 mOsmol/L: the lowest of the four."
+      ],
+      "tags": [
+       "Osmolality - calculation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Twelve hours after major surgery complicated by low blood pressure, a 55-year-old man has passed only 0.2 L of urine. His serum creatinine is still 11 mg/L, as before surgery, and the team concludes his kidneys are fine. Which test best detects an early fall in his glomerular filtration?",
+   "options": [
+    "Serum cystatin C",
+    "A 24-hour measured creatinine clearance",
+    "Serum uric acid",
+    "A urine strip for proteinuria",
+    "A repeat serum creatinine in one hour"
+   ],
+   "answer": 0,
+   "why": "A collapsing urine output after hypotension points to an acute renal failure, and at its start serum creatinine has not yet risen. Cystatin C depends on the GFR, is more accurate than creatinine and is an early marker of a falling GFR in acute renal failure. Its cost keeps it second-line, but this is one of its stated uses.",
+   "notes": [
+    "",
+    "A 24-hour collection takes a day and is error-prone; it is not an early test.",
+    "Uric acid rises in renal failure but depends on diet, age and the time of day; it is not an early GFR marker.",
+    "A strip screens for proteinuria, a sign of kidney damage; it does not measure filtration.",
+    "Creatinine has not had time to rise; an hour later it will still lag."
+   ],
+   "miss": [
+    null,
+    "clearance-for-early-aki",
+    "uric-acid-gfr-marker",
+    "proteinuria-measures-gfr",
+    "creatinine-early-marker"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cystatin C - early acute renal failure"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "4": [
+     {
+      "q": "In which patient is cystatin C more useful than serum creatinine?",
+      "options": [
+       "A healthy adult at a routine yearly check-up",
+       "A patient on high-dose corticosteroids",
+       "A first-line screen in general practice",
+       "A malnourished 85-year-old with little muscle"
+      ],
+      "answer": 3,
+      "why": "Creatinine reflects muscle mass, so it underestimates renal failure when muscle is scarce: children, cirrhotic, elderly and malnourished subjects. Cystatin C is little affected by muscle mass, but costs more and is raised by corticosteroids.",
+      "notes": [
+       "In routine practice creatinine is the first test; cystatin C is second-line because of its cost.",
+       "Corticosteroids raise cystatin C in a dose-dependent way, which makes it less reliable here.",
+       "Cystatin C is not current first-line practice.",
+       ""
+      ],
+      "tags": [
+       "Cystatin C - indications"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old man with recurrent gout attacks is sampled fasting after 3 days of a purine-free diet. His uric acid is drawn in the grey oxalate-fluoride tube used for his glucose and comes back at 12 mg/L, reference 30 to 70 mg/L. What is the best next step?",
+   "options": [
+    "Accept the low value as the expected effect of the three purine-free days",
+    "Repeat on a plain serum tube: the grey tube additive inhibits uricase",
+    "Repeat on the same grey tube after a longer fast",
+    "Conclude that uric acid is not the cause of his attacks"
+   ],
+   "answer": 1,
+   "why": "A uric acid far below the range in a man with gout does not fit, so check the sample first. The assay relies on the enzyme uricase, and oxalate-fluoride inhibits it, which is why the grey tube is avoided for uric acid. Fasting and 3 days without purines were correct; the tube was not.",
+   "notes": [
+    "A purine-free diet removes the dietary part; it does not bring uric acid to well under half its lower limit.",
+    "",
+    "Fasting was already respected; the grey tube is the error, and the same tube repeats it.",
+    "The value is an artefact of the tube; it cannot exclude anything."
+   ],
+   "miss": [
+    "diet-explains-artefact",
+    null,
+    "repeat-wrong-tube",
+    "artefact-excludes-diagnosis"
+   ],
+   "tags": [
+    "clinical-case",
+    "Uric acid - sampling"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which preparation does the lecture set for a serum uric acid?",
+      "options": [
+       "Fasting, after 3 days of a protein-rich diet",
+       "No fasting, since uric acid does not vary with diet",
+       "Fasting, after 3 days of a purine-free diet",
+       "A morning sample with no change of diet"
+      ],
+      "answer": 2,
+      "why": "Uric acid is the final catabolite of purine bases and varies with diet, age and the nycthemeral cycle: the patient fasts after 3 days without purines, and the oxalate-fluoride tube is avoided.",
+      "notes": [
+       "Purines, not proteins, are what the diet removes.",
+       "Uric acid depends on diet, which is why the purine-free days are needed.",
+       "",
+       "Without the diet change, dietary purines raise the result."
+      ],
+      "tags": [
+       "Uric acid - preparation"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 48-year-old woman has had type 2 diabetes for eight years. Her serum creatinine is 8 mg/L, diuresis 1.6 L/24 h, and 24-hour urinary albumin 180 mg. Which statements are right?",
+   "options": [
+    "This albumin result predicts a diabetic nephropathy despite her normal creatinine",
+    "This is a functional proteinuria, since no renal lesion is proven",
+    "Above 150 mg per 24 hours, her albumin excretion is already a frank proteinuria",
+    "Her albumin excretion is a microalbuminuria, a sign of glomerular damage",
+    "With a normal creatinine and diuresis, her kidneys can be called healthy"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Albumin excretion of 30 to 300 mg/24 h, between the physiological 30 and frank proteinuria above 300, is microalbuminuria. It signals glomerular damage and predicts nephropathy, the lecture's example being diabetes, before creatinine moves. A normal diuresis says nothing about filtration, and a normal creatinine does not exclude early damage.",
+   "notes": [
+    "",
+    "Functional proteinuria is moderate and intermittent, with orthostatism, effort or hypertension; a diabetic's microalbuminuria is the early sign of nephropathy.",
+    "150 mg/24 h is the threshold for total proteinuria; for albumin, frank proteinuria starts above 300 mg/24 h.",
+    "",
+    "Microalbuminuria marks glomerular damage before creatinine rises; a normal diuresis does not mean normal renal function."
+   ],
+   "miss": [
+    null,
+    "microalbuminuria-as-functional",
+    "albumin-threshold-confused",
+    null,
+    "normal-creatinine-healthy-kidney"
+   ],
+   "tags": [
+    "clinical-case",
+    "Microalbuminuria - diabetes"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "A diabetic patient's 24-hour urinary albumin is 420 mg. This is:",
+      "options": [
+       "A frank proteinuria",
+       "A microalbuminuria",
+       "A functional proteinuria",
+       "A physiological albuminuria"
+      ],
+      "answer": 0,
+      "why": "Physiological albumin excretion is about 30 mg/24 h, microalbuminuria 30 to 300 mg/24 h, and frank proteinuria above 300 mg/24 h.",
+      "notes": [
+       "",
+       "Microalbuminuria stops at 300 mg/24 h.",
+       "Functional proteinuria is moderate and intermittent, without a renal lesion; this is a large, diabetic albuminuria.",
+       "Physiological albumin excretion is about 30 mg/24 h."
+      ],
+      "tags": [
+       "Albuminuria - thresholds"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -37673,6 +38681,337 @@ SINA.lectures["biochem-calcium"] = {
    ],
    "level": "recall",
    "sec": "s3"
+  },
+  {
+   "q": "A 70-year-old woman with cirrhosis and poor nutrition has a total calcium of 1.95 mmol/L, albumin 25 g/L and phosphate 35 mg/L. She has no tingling or cramps. With corrected calcium = measured + (40 - albumin) / 40, reference 2.25 to 2.60 mmol/L, what is the right reading?",
+   "options": [
+    "Corrected about 2.33 mmol/L: normal, the low total reflects her low albumin",
+    "A true hypocalcaemia from a lack of calcitriol",
+    "Corrected about 1.58 mmol/L: a severe hypocalcaemia that needs urgent treatment",
+    "A hypocalcaemia from a lack of PTH, whatever her albumin"
+   ],
+   "answer": 0,
+   "why": "Half of serum calcium is protein-bound, 80% of it to albumin, so a low albumin lowers the total without touching the ionised calcium. 1.95 + (40 - 25) / 40 = 1.95 + 0.375, about 2.33 mmol/L, inside 2.25 to 2.60. Her phosphate, 35 mg/L, is normal too, so nothing points to a hormonal disorder.",
+   "notes": [
+    "",
+    "Calcitriol lack lowers calcium and phosphate; her corrected calcium and her phosphate are both normal.",
+    "Low albumin makes the measured value too low, so the correction adds 0.375, it does not subtract it.",
+    "Without PTH calcium falls and phosphate rises; her phosphate and corrected calcium are normal."
+   ],
+   "miss": [
+    null,
+    "low-total-calcium-is-true",
+    "correction-sign-reversed",
+    "uncorrected-hypocalcaemia-as-pth-loss"
+   ],
+   "tags": [
+    "clinical-case",
+    "Corrected calcium - low albumin"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "2": [
+     {
+      "q": "A patient has a total calcium of 2.00 mmol/L with an albumin of 28 g/L. With measured + (40 - albumin) / 40, the corrected calcium is:",
+      "options": [
+       "2.30 mmol/L",
+       "1.70 mmol/L",
+       "2.70 mmol/L",
+       "2.12 mmol/L"
+      ],
+      "answer": 0,
+      "why": "(40 - 28) / 40 = 0.30, added to 2.00: 2.30 mmol/L. A low albumin always raises the corrected value above the measured one.",
+      "notes": [
+       "",
+       "That subtracts the correction; a low albumin needs it added.",
+       "That adds 0.70; the difference in albumin is 12 g/L, not 28.",
+       "That adds 0.12; the albumin gap of 12 g/L must be divided by 40, which gives 0.30."
+      ],
+      "tags": [
+       "Corrected calcium - calculation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 70-year-old woman, housebound for years on a very poor diet, has cramps. Total calcium is 1.95 mmol/L, albumin 41 g/L and phosphate 24 mg/L, adult reference 30 to 40. With corrected calcium = measured + (40 - albumin) / 40, what is the right reading?",
+   "options": [
+    "A loss of parathyroid function, which lowers the calcium level",
+    "An excess of PTH, which lowers phosphate",
+    "A true hypocalcaemia with low phosphate: a lack of calcitriol",
+    "A normal calcium once it is corrected for albumin"
+   ],
+   "answer": 2,
+   "why": "With albumin at 41 g/L the correction changes almost nothing: 1.95 + (40 - 41) / 40, about 1.93 mmol/L, a true hypocalcaemia. Phosphate is low as well. Calcitriol raises the intestinal absorption and renal reabsorption of both calcium and phosphorus, so its lack lowers both; PTH excess would raise calcium, and loss of PTH would raise phosphate.",
+   "notes": [
+    "Without PTH calcium falls but phosphate rises; hers is low.",
+    "PTH excess lowers phosphate but raises calcium; hers is low.",
+    "",
+    "The correction matters when albumin is far from 40; at 41 g/L it subtracts 0.025."
+   ],
+   "miss": [
+    "pth-loss-low-phosphate",
+    "pth-excess-low-calcium",
+    null,
+    "correct-whatever-albumin"
+   ],
+   "tags": [
+    "clinical-case",
+    "Calcitriol lack - low calcium and phosphate"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "In which patient does correcting the calcium for albumin change the reading most?",
+      "options": [
+       "Albumin 40 g/L, total calcium 2.10 mmol/L",
+       "Albumin 38 g/L, total calcium 2.70 mmol/L",
+       "Albumin 22 g/L, total calcium 1.90 mmol/L",
+       "Albumin 42 g/L, total calcium 2.20 mmol/L"
+      ],
+      "answer": 2,
+      "why": "The correction is (40 - albumin) / 40. At 22 g/L it adds 0.45, turning 1.90 into 2.35, a normal value. The others move by 0.05 at most, so a low or high value stays low or high.",
+      "notes": [
+       "At 40 g/L the correction is zero: 2.10 stays low.",
+       "At 38 g/L it adds 0.05: 2.75, still high.",
+       "",
+       "At 42 g/L it subtracts 0.05: 2.15, still low."
+      ],
+      "tags": [
+       "Corrected calcium - when it matters"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old man is sampled after a tourniquet left on for 3 minutes. Total calcium is 2.70 mmol/L, total proteins 84 g/L and phosphate 35 mg/L. With corrected calcium = measured / (0.55 + proteins / 160), reference 2.25 to 2.60 mmol/L, what is the best reading and next step?",
+   "options": [
+    "A true hypercalcaemia, whatever the tourniquet: measure PTH and then vitamin D at once",
+    "About 2.51 mmol/L: likely stasis; repeat in the morning without a long tourniquet",
+    "Corrected about 2.90 mmol/L: confirm with a vitamin D assay",
+    "Repeat on an EDTA tube, which removes the stasis effect"
+   ],
+   "answer": 1,
+   "why": "0.55 + 84 / 160 = 1.075, and 2.70 / 1.075 is about 2.51 mmol/L, inside 2.25 to 2.60. High proteins carry more bound calcium, so the total rises with no change in the free calcium, and prolonged stasis concentrates proteins and falsely raises calcium. Before any hormone assay, repeat in the morning, fasting, with a short, loose tourniquet.",
+   "notes": [
+    "PTH is assayed in a true hypercalcaemia; corrected for proteins, this one disappears.",
+    "",
+    "High proteins make the measured value too high, so the correction lowers it, to about 2.51.",
+    "EDTA complexes calcium and is forbidden for a calcaemia; the fix for stasis is a short tourniquet."
+   ],
+   "miss": [
+    "uncorrected-hypercalcaemia",
+    null,
+    "correction-sign-reversed",
+    "edta-for-calcium"
+   ],
+   "tags": [
+    "clinical-case",
+    "Corrected calcium - high proteins and stasis"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which tube can be used for a calcaemia?",
+      "options": [
+       "Citrate",
+       "Oxalate",
+       "Heparin",
+       "EDTA"
+      ],
+      "answer": 2,
+      "why": "Calcium is measured on serum or heparinised plasma. EDTA, citrate and oxalate complex calcium and falsify the result.",
+      "notes": [
+       "Citrate complexes calcium.",
+       "Oxalate complexes calcium.",
+       "",
+       "EDTA complexes calcium."
+      ],
+      "tags": [
+       "Calcaemia - tube"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A well 30-year-old has a routine check-up. To save a puncture, the laboratory measures his calcium on the plasma left in his blood-count EDTA tube: 1.10 mmol/L, with albumin 42 g/L. He has no tingling, cramps or other complaint. What is the best next step?",
+   "options": [
+    "Repeat on a citrate tube, a gentler anticoagulant",
+    "Measure PTH to look for a parathyroid failure",
+    "Correct the calcium for albumin, then treat the hypocalcaemia",
+    "Redraw on a serum or heparin tube, since EDTA complexes calcium"
+   ],
+   "answer": 3,
+   "why": "A calcium this low in a well man points to the sample. EDTA, like citrate and oxalate, complexes calcium and is forbidden for a calcaemia; serum or heparinised plasma is used. With albumin at 42 g/L the correction would change almost nothing, and no hormone assay should rest on an artefact.",
+   "notes": [
+    "Citrate complexes calcium just as EDTA does.",
+    "PTH cannot be read against a calcium the tube itself has lowered.",
+    "Albumin is normal, so the correction barely moves the value; the problem is the tube.",
+    ""
+   ],
+   "miss": [
+    "citrate-for-calcium",
+    "hormone-before-sample-check",
+    "treat-artefact",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Calcaemia - anticoagulant artefact"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "On a correct sample with a normal albumin, which pattern fits the loss of PTH after removal of the parathyroids?",
+      "options": [
+       "Low calcium, high phosphate",
+       "Low calcium, low phosphate",
+       "High calcium, low phosphate",
+       "High calcium, high phosphate"
+      ],
+      "answer": 0,
+      "why": "PTH raises calcium and lowers renal phosphate reabsorption. Without it, calcium falls and phosphate rises.",
+      "notes": [
+       "",
+       "Low calcium with low phosphate is a lack of calcitriol.",
+       "High calcium with low phosphate is an excess of PTH.",
+       "High calcium with high phosphate is an excess of calcitriol."
+      ],
+      "tags": [
+       "Hormone patterns - PTH loss"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 55-year-old woman has had two kidney stones this year. Her fasting morning calcium is 2.85 mmol/L with albumin 40 g/L, and her phosphate is 24 mg/L, adult reference 30 to 40. Which hormone assay comes first, and why?",
+   "options": [
+    "PTH, since high calcium with low phosphate is the pattern of its excess",
+    "Cortisol, since it changes calcium absorption",
+    "Calcitonin, since it governs the blood calcium level",
+    "Vitamin D, since calcitriol excess raises calcium and phosphate"
+   ],
+   "answer": 0,
+   "why": "Albumin is 40 g/L, so 2.85 mmol/L is a true hypercalcaemia. PTH raises calcium through bone decalcification, intestinal absorption and renal reabsorption, while it cuts renal phosphate reabsorption: high calcium with low phosphate. Calcitriol excess would raise both. PTH is the hormone assayed in hypercalcaemia.",
+   "notes": [
+    "",
+    "Cortisol lowers calcium absorption and mineralisation; it is not part of this exploration.",
+    "Calcitonin lowers calcium; it is not the assay of a hypercalcaemia.",
+    "Calcitriol excess raises calcium and phosphate together; her phosphate is low."
+   ],
+   "miss": [
+    null,
+    "cortisol-assay",
+    "calcitonin-in-hypercalcaemia",
+    "calcitriol-ignores-phosphate"
+   ],
+   "tags": [
+    "clinical-case",
+    "Hypercalcaemia - PTH excess"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "A patient with a normal albumin has a calcium of 2.80 mmol/L and a phosphate of 50 mg/L. Which excess fits both results?",
+      "options": [
+       "Calcitriol",
+       "PTH",
+       "Calcitonin",
+       "Cortisol"
+      ],
+      "answer": 0,
+      "why": "Calcitriol raises the intestinal absorption and renal reabsorption of calcium and phosphorus: both rise. PTH raises calcium but lowers phosphate.",
+      "notes": [
+       "",
+       "PTH lowers phosphate by cutting its renal reabsorption.",
+       "Calcitonin lowers calcium and phosphate.",
+       "Cortisol lowers calcium absorption."
+      ],
+      "tags": [
+       "Hormone patterns - calcitriol excess"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 25-year-old woman hyperventilates during a panic attack and develops tingling around her mouth and fingers. Her arterial pH is 7.55. Total calcium is 2.40 mmol/L with albumin 42 g/L. Which statements are right?",
+   "options": [
+    "The albumin correction will reveal her hypocalcaemia",
+    "Her total calcium must have fallen for her to have symptoms",
+    "Acidosis would lower the ionised fraction in the same way",
+    "Her total calcium is within the reference values",
+    "Alkalosis moves calcium out of the ionised fraction, so the active calcium falls"
+   ],
+   "answers": [
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Serum calcium is half protein-bound and about 45% ionised, and pH moves calcium between the two: alkalosis lowers the ionised fraction, acidosis raises it. Hyperventilation causes an alkalosis, so ionised calcium, the fraction that acts on neuromuscular excitability, falls while the total stays at 2.40 mmol/L. The albumin formula corrects only for the amount of protein, so it cannot show a shift caused by pH.",
+   "notes": [
+    "With albumin at 42 g/L the correction gives about 2.35, still normal: it adjusts for protein amount, not for pH.",
+    "The total can stay normal while the ionised fraction falls, and that shift is enough for symptoms.",
+    "Acidosis does the opposite: it raises the ionised fraction.",
+    "",
+    ""
+   ],
+   "miss": [
+    "albumin-correction-for-ph",
+    "symptoms-need-low-total",
+    "acidosis-lowers-ionised",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Ionised calcium - pH"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "A patient has a total serum calcium of 2.50 mmol/L. About how much of it is ionised?",
+      "options": [
+       "About 1.1 mmol/L",
+       "About 2.5 mmol/L",
+       "About 0.1 mmol/L",
+       "About 2.0 mmol/L"
+      ],
+      "answer": 0,
+      "why": "Half of serum calcium is diffusible, 45% ionised and 5% complexed; the other half is bound to proteins. 45% of 2.50 is about 1.1 mmol/L.",
+      "notes": [
+       "",
+       "Not all calcium is ionised: half is bound to proteins.",
+       "0.1 mmol/L is about the complexed 5%, not the ionised fraction.",
+       "That would be 80%; the protein-bound half is not ionised."
+      ],
+      "tags": [
+       "Serum calcium - fractions"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -40927,6 +42266,345 @@ SINA.lectures["biochem-iron"] = {
     "id-hepcidin-as-transferrin",
     "id-hepcidin-as-iron-stores"
    ]
+  },
+  {
+   "q": "A 30-year-old woman with heavy periods has Hb 98 g/L and MCV 72 fL. She took iron tablets until yesterday. Her serum iron, drawn this morning, is 26 µmol/L, women's reference 8 to 28, and her doctor concludes she is not iron deficient. What is the best next step?",
+   "options": [
+    "Measure transferrin saturation, which is the first-line test of iron deficiency",
+    "Measure ferritin, the first-line test; this serum iron reflects the tablets",
+    "Look for another cause of anaemia, since her iron is normal",
+    "Repeat the serum iron alone after a week off the tablets"
+   ],
+   "answer": 1,
+   "why": "Serum iron must be drawn at least one week after stopping iron treatment, or it is misread, and isolated serum iron is of no interest in any case. For a suspected deficiency HAS makes ferritin the first-line test: a low ferritin establishes the deficiency, and in an adult a ferritin below 30 µg/L with anaemia is enough for iron deficiency anaemia. Her microcytic anaemia and heavy periods make that the question to answer.",
+   "notes": [
+    "Saturation falls only at advanced stages and is a poor diagnostic test; it is the test to request when overload is suspected.",
+    "",
+    "Her serum iron was drawn a day after an iron tablet, so it cannot exclude a deficiency.",
+    "Stopping the tablets for a week is right, but isolated serum iron is still of no interest; ferritin answers the question."
+   ],
+   "miss": [
+    "saturation-first-line",
+    null,
+    "serum-iron-excludes-deficiency",
+    "isolated-serum-iron"
+   ],
+   "tags": [
+    "clinical-case",
+    "Iron deficiency - first-line ferritin"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which test does the lecture recommend for each suspicion?",
+      "options": [
+       "Transferrin saturation for deficiency; ferritin for overload",
+       "Ferritin for deficiency; transferrin saturation for overload",
+       "Hepcidin for both",
+       "Serum iron alone for both"
+      ],
+      "answer": 1,
+      "why": "The lecture's conclusion: abandon isolated serum iron, request ferritin when deficiency is suspected and transferrin saturation when overload is suspected. Saturation is increased in every overload, while ferritin rises only late in haemochromatosis.",
+      "notes": [
+       "Saturation falls only late in deficiency, and ferritin rises only late in haemochromatosis: the pairs are swapped.",
+       "",
+       "The clinical value of measuring hepcidin is not yet established.",
+       "Isolated serum iron is of no interest in current practice."
+      ],
+      "tags": [
+       "Iron balance - which test"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 38-year-old man has fatigue and joint pain. Serum iron is 36 µmol/L and transferrin 1.8 g/L; ferritin is 250 µg/L, men's reference 30 to 300. Using TIBC = transferrin x 25 and saturation = iron / TIBC x 100, which statements are right?",
+   "options": [
+    "His normal ferritin does not exclude a primary haemochromatosis",
+    "His TIBC of 45 µmol/L lies above the adult range",
+    "His transferrin saturation is 80%, above the 45% screening threshold",
+    "His low transferrin points to an iron deficiency",
+    "He already meets the HAS confirmation criteria for a man"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "TIBC = 1.8 x 25 = 45 µmol/L, and saturation = 36 / 45 x 100 = 80%, well above 45%, the HAS screening threshold; saturation is increased in every iron overload. In primary haemochromatosis transferrin is reduced and plasma ferritin rises only at advanced stages, so 250 µg/L does not exclude it. Confirmation needs a saturation above 45% with a ferritin above 300 µg/L in a man, and the HFE mutation study is the central element.",
+   "notes": [
+    "",
+    "45 µmol/L is below the adult 60 to 95: his transferrin is low, as in overload.",
+    "",
+    "Falling reserves raise transferrin synthesis; overload lowers it, and his iron and saturation are high.",
+    "The man's criterion pairs the saturation with a ferritin above 300 µg/L; his 250 does not reach it yet."
+   ],
+   "miss": [
+    null,
+    "tibc-range-misread",
+    null,
+    "low-transferrin-as-deficiency",
+    "confirmation-threshold-ignored"
+   ],
+   "tags": [
+    "clinical-case",
+    "Haemochromatosis - saturation before ferritin"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "4": [
+     {
+      "q": "HAS confirmation of an iron overload in a woman needs:",
+      "options": [
+       "A saturation below 16% with a ferritin below 30 µg/L",
+       "A saturation above 45% with a ferritin above 200 µg/L",
+       "A ferritin above 200 µg/L on its own",
+       "A saturation above 45% with a ferritin above 300 µg/L"
+      ],
+      "answer": 1,
+      "why": "The HAS criterion pairs a transferrin saturation above 45% with a ferritin above 200 µg/L in women or 300 µg/L in men. An isolated high ferritin cannot diagnose overload, though it helps monitor treatment.",
+      "notes": [
+       "Those are values of deficiency, not overload.",
+       "",
+       "An isolated high ferritin cannot make the diagnosis.",
+       "300 µg/L is the threshold for men."
+      ],
+      "tags": [
+       "Haemochromatosis - HAS criteria"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 65-year-old woman with active rheumatoid arthritis and an inflammatory syndrome has Hb 105 g/L. Serum iron is 7 µmol/L, transferrin 2.0 g/L and ferritin 180 µg/L. Her doctor sees a low saturation and diagnoses iron deficiency. With TIBC = transferrin x 25, what is her saturation, and which test settles whether deficiency contributes?",
+   "options": [
+    "14%; the soluble transferrin receptor, which rises in deficiency",
+    "14%; nothing more, since a low saturation proves the iron deficiency",
+    "35%; ferritin, which is already in range",
+    "14%; a repeat serum iron and transferrin in the afternoon"
+   ],
+   "answer": 0,
+   "why": "TIBC = 2.0 x 25 = 50 µmol/L, and saturation = 7 / 50 x 100 = 14%. Saturation is neither sensitive nor specific, a poor diagnostic test, and her ferritin is within range. In an inflammatory syndrome the lecture's tool for revealing an iron-deficiency component of the anaemia is the soluble transferrin receptor, which follows the marrow's iron demand and rises in deficiency.",
+   "notes": [
+    "",
+    "Saturation falls late and is not specific: a low value alone does not prove a deficiency.",
+    "7 / 50 is 0.14, not 0.35; and in inflammation the question is answered by the soluble receptor.",
+    "Isolated serum iron is of no interest, and it varies through the day; it cannot settle this."
+   ],
+   "miss": [
+    null,
+    "low-saturation-proves-deficiency",
+    "saturation-arithmetic",
+    "isolated-serum-iron"
+   ],
+   "tags": [
+    "clinical-case",
+    "Inflammatory anaemia - soluble transferrin receptor"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "1": [
+     {
+      "q": "Why is transferrin saturation a poor test to diagnose iron deficiency?",
+      "options": [
+       "It falls only at advanced stages, once anaemia is present",
+       "It has the same reference values at every age",
+       "It cannot be calculated without ferritin",
+       "It rises in deficiency, hiding it"
+      ],
+      "answer": 0,
+      "why": "Saturation falls below 16% only in advanced deficiency, once anaemia is established, and it is neither sensitive nor specific. Ferritin is the first-line test.",
+      "notes": [
+       "",
+       "Its reference values differ by sex and age.",
+       "It is calculated from plasma iron and transferrin.",
+       "It falls in deficiency; it is increased in overload."
+      ],
+      "tags": [
+       "Transferrin saturation - limits"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 28-year-old woman in her third trimester eats a balanced diet providing about 15 mg of iron a day, yet her ferritin has fallen to 12 µg/L. About 10% of dietary iron is absorbed. Why does her diet fall short?",
+   "options": [
+    "She absorbs about 1.5 mg a day, which already covers a pregnancy need of 1 mg a day",
+    "She absorbs about 1.5 mg a day; her need of 10 mg would take 100 mg of food iron",
+    "Her ferritin is still normal, so her diet does not fall short",
+    "She absorbs all 15 mg, so the fall must come from bleeding"
+   ],
+   "answer": 1,
+   "why": "Only about 10% of dietary iron is absorbed: 15 mg gives about 1.5 mg a day. In the third trimester the need rises to 10 mg a day, so covering it from food would take about 100 mg of dietary iron, which no diet supplies. Pregnancy causes deficiency by intensive use, and her falling ferritin shows the reserves being drawn on.",
+   "notes": [
+    "1 mg a day is a man's need; in the third trimester it is 10 mg.",
+    "",
+    "12 µg/L is below the women's 20 to 200 µg/L: her reserves are low.",
+    "About 10% of dietary iron is absorbed, not all of it."
+   ],
+   "miss": [
+    "pregnancy-need-understated",
+    null,
+    "ferritin-range-misread",
+    "full-iron-absorption"
+   ],
+   "tags": [
+    "clinical-case",
+    "Iron needs - pregnancy"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which daily iron need matches the lecture?",
+      "options": [
+       "First trimester of pregnancy: 10 mg",
+       "Third trimester of pregnancy: 10 mg",
+       "Adult woman: 1 mg",
+       "Adult man: 10 mg"
+      ],
+      "answer": 1,
+      "why": "Needs are about 1 mg a day in men, 2 mg in women, 3 mg in the first two trimesters of pregnancy and 10 mg in the third. With 10% absorbed, intake should be ten times the need.",
+      "notes": [
+       "The first two trimesters need 3 mg a day.",
+       "",
+       "A woman needs about 2 mg a day.",
+       "10 mg is a man's intake, not his need, which is 1 mg."
+      ],
+      "tags": [
+       "Iron needs"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A healthy 8-year-old girl has a check-up. The request gives neither age nor sex, and the laboratory flags her ferritin of 18 µg/L and transferrin saturation of 17% as low against adult male values. Read against the lecture's reference values for a child, what do the results show?",
+   "options": [
+    "A normal ferritin for her age but a low saturation",
+    "An iron deficiency, since ferritin is below 30 µg/L",
+    "A deficiency confirmed by the low saturation",
+    "Both lie within the ranges for a child of her age"
+   ],
+   "answer": 3,
+   "why": "From 1 to 15 years the ferritin reference is 15 to 100 µg/L, and from 1 year to puberty the saturation reference is 15 to 40%; both results lie inside. An iron balance is always read according to age and sex as well as the clinical context: against adult male values, ferritin 30 to 300 and saturation 20 to 40%, a normal child looks deficient.",
+   "notes": [
+    "17% lies within the child range of 15 to 40%.",
+    "30 µg/L is the adult threshold; a child's ferritin runs from 15 to 100 µg/L.",
+    "A child's saturation runs from 15 to 40%, so 17% is in range, and saturation is a poor test of deficiency anyway.",
+    ""
+   ],
+   "miss": [
+    "child-saturation-range",
+    "adult-ferritin-threshold-in-child",
+    "adult-saturation-in-child",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Iron balance - age reference values"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "A 35-year-old woman has a ferritin of 25 µg/L. Against the reference values for her age and sex, it is:",
+      "options": [
+       "Above the women's range",
+       "Below the women's range",
+       "Within the women's range of 20 to 200 µg/L",
+       "Not interpretable without a serum iron"
+      ],
+      "answer": 2,
+      "why": "Ferritin references are 30 to 300 µg/L in men, 20 to 200 µg/L in women and 15 to 100 µg/L from 1 to 15 years. 25 µg/L is inside the women's range.",
+      "notes": [
+       "200 µg/L is the women's upper limit.",
+       "It would be below the men's 30 µg/L, not the women's 20.",
+       "",
+       "Ferritin is read on its own; isolated serum iron is of no interest."
+      ],
+      "tags": [
+       "Ferritin - reference values"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 26-year-old woman with heavy periods feels tired. Hb is 128 g/L, MCV 84 fL, transferrin saturation 24% and ferritin 9 µg/L. Her doctor reassures her because her haemoglobin and saturation are normal. Which statements are right?",
+   "options": [
+    "A normal saturation excludes an iron deficiency",
+    "Her low ferritin is enough to establish an iron deficiency",
+    "Her deficiency is at a stage before anaemia",
+    "She meets the rule of a ferritin below 30 µg/L with anaemia",
+    "She is not anaemic by the WHO criteria"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "HAS makes ferritin the first-line test, and a low ferritin establishes the deficiency with no other marker needed. Deficiency sets in gradually, latent and proven before anaemia, and saturation falls only at advanced stages, once anaemia is established. With Hb 128 g/L, above the WHO 120 for women, and a normal MCV, she has an iron deficiency without anaemia, from chronic genital bleeding.",
+   "notes": [
+    "Saturation falls only late, once anaemia is present; a normal value does not exclude an early deficiency.",
+    "",
+    "",
+    "The rule needs both; her ferritin is low, but with Hb 128 g/L she is not anaemic.",
+    ""
+   ],
+   "miss": [
+    "normal-saturation-excludes",
+    null,
+    null,
+    "anaemia-assumed",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Iron deficiency without anaemia"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "As an iron deficiency sets in, which change comes first?",
+      "options": [
+       "A fall in haemoglobin",
+       "A fall in MCV",
+       "A fall in ferritin",
+       "A fall in transferrin saturation"
+      ],
+      "answer": 2,
+      "why": "The reserves are used first, and plasma ferritin reflects them well, so ferritin falls in the latent stage. Saturation falls only in advanced stages, and microcytic anaemia comes last.",
+      "notes": [
+       "Anaemia is the last of the three stages.",
+       "Microcytosis comes with the anaemia, at the end.",
+       "",
+       "Saturation falls only at advanced stages."
+      ],
+      "tags": [
+       "Iron deficiency - stages"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -44970,6 +46648,341 @@ SINA.lectures["biochem-water"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 68-year-old with poorly controlled diabetes has drunk little and passed a lot of urine for a week. Na+ 148, K+ 4, urea 10 and glucose 40 mmol/L. With osmolality = (Na + K) x 2 + urea + glucose, reference 280 to 300 mOsm/kg, which statements are right?",
+   "options": [
+    "His calculated osmolality is about 354 mOsm/kg",
+    "His natremia alone reflects his osmolality well here",
+    "Water is leaving his cells toward the more concentrated plasma",
+    "His water disorder is mainly an extracellular hyperhydration",
+    "Glucose does not enter the calculation, being undissociated"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "(148 + 4) x 2 = 304, plus urea 10 and glucose 40, gives 354 mOsm/kg, far above 280 to 300. Osmolality counts every osmotically active particle, dissociated or not, so glucose adds 40 here. Water follows osmosis toward the more concentrated medium, so it leaves the cells: an intracellular dehydration, fed by the renal water loss that hyperglycaemia causes. Natremia usually mirrors osmolality, but here it misses the glucose.",
+   "notes": [
+    "",
+    "Sodium accounts for about 304 of the 354; with glucose at 40 mmol/L the natremia understates the osmolality.",
+    "",
+    "Extracellular hyperhydration is a sodium gain with oedema; he has lost water.",
+    "Osmolality counts undissociated molecules such as glucose and urea, not only ions."
+   ],
+   "miss": [
+    null,
+    "natremia-always-enough",
+    null,
+    "water-loss-read-as-gain",
+    "glucose-not-osmotic"
+   ],
+   "tags": [
+    "clinical-case",
+    "Osmolality - hyperglycaemia"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which particles does plasma osmolality count?",
+      "options": [
+       "Sodium and chloride only",
+       "Ions only",
+       "Ions and undissociated molecules such as glucose and urea",
+       "Plasma proteins only"
+      ],
+      "answer": 2,
+      "why": "Osmolality is the number of osmotically active particles per kg of water: ions and undissociated molecules alike. That is why the formula adds urea and glucose to the doubled cations.",
+      "notes": [
+       "Potassium, urea and glucose count as well, and doubling the cations already counts their anions.",
+       "Glucose and urea are not ions, yet both are in the formula.",
+       "",
+       "Proteins are not in the formula; the main particles are ions, glucose and urea."
+      ],
+      "tags": [
+       "Osmolality - definition"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 70-year-old man with back pain has total proteins of 115 g/L. His natremia is 126 mmol/L, yet he has no neurological signs, and his osmolality measured by osmometer is 292 mOsm/kg, reference 280 to 300. What is the best reading of his natremia?",
+   "options": [
+    "A loss of sodium of renal or digestive origin",
+    "A false hyponatraemia, an artefact of his hyperprotidaemia",
+    "An intracellular hyperhydration, with water entering his cells",
+    "A hyponatraemia from ADH hypersecretion retaining pure water"
+   ],
+   "answer": 1,
+   "why": "Natremia normally reflects osmolality, so a true natremia of 126 would come with a low osmolality and water moving into the cells. His measured osmolality is normal: the particles in his plasma water are normal. Hyperprotidaemia, like the lactescent serum of hypertriglyceridaemia, is a cause of false hyponatraemia: the number reported is low, the patient's sodium status is not.",
+   "notes": [
+    "A true sodium loss would lower the osmolality as well.",
+    "",
+    "Intracellular hyperhydration needs a fall in plasma osmolarity; his is 292 mOsm/kg.",
+    "ADH hypersecretion retains water and lowers the osmolality; his measured osmolality is normal."
+   ],
+   "miss": [
+    "pseudo-read-as-sodium-loss",
+    null,
+    "pseudo-read-as-hyperhydration",
+    "pseudo-read-as-adh"
+   ],
+   "tags": [
+    "clinical-case",
+    "False hyponatraemia - hyperprotidaemia"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which of these causes a false hyponatraemia on the ionogram?",
+      "options": [
+       "Hypertriglyceridaemia with a lactescent serum",
+       "Hypersecretion of ADH",
+       "Renal sodium loss",
+       "A high intake of pure water"
+      ],
+      "answer": 0,
+      "why": "A false hyponatraemia is a low reported sodium with no real water or sodium disorder: the lecture names hypertriglyceridaemia, with a lactescent serum, and hyperprotidaemia. The other three cause true hyponatraemia.",
+      "notes": [
+       "",
+       "ADH hypersecretion retains water: a true hyponatraemia.",
+       "Losing sodium lowers it truly.",
+       "Drinking pure water dilutes sodium: a true hyponatraemia."
+      ],
+      "tags": [
+       "False hyponatraemia - causes"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Three days after surgery, a 60-year-old woman who has received large volumes of hypotonic fluid becomes confused. She has no oedema and a normal blood pressure. Na+ 120, K+ 4, urea 4 and glucose 6 mmol/L. Using (Na + K) x 2 + urea + glucose, reference 280 to 300 mOsm/kg, what is her water disorder?",
+   "options": [
+    "Intracellular hyperhydration: osmolality about 258, water enters the cells",
+    "Extracellular hyperhydration: a gain of sodium with its water",
+    "Intracellular dehydration: osmolality about 258, so water leaves the cells and they shrink",
+    "Extracellular dehydration: a loss of isotonic fluid"
+   ],
+   "answer": 0,
+   "why": "(120 + 4) x 2 = 248, plus urea 4 and glucose 6, gives 258 mOsm/kg, well below 280. A high intake of hypotonic water dilutes the sodium. Water moves from the less concentrated plasma into the relatively more concentrated cells: a fall in plasma osmolarity with low extracellular sodium, the definition of intracellular hyperhydration.",
+   "notes": [
+    "",
+    "That disorder shows as oedema with a normal natremia; she has neither.",
+    "The number is right but the direction is wrong: water moves toward the more concentrated side, here the cells.",
+    "Extracellular dehydration is an isotonic loss with a normal natremia; hers is 120 and she has lost no fluid."
+   ],
+   "miss": [
+    null,
+    "hyponatraemia-as-sodium-gain",
+    "osmosis-direction-reversed",
+    "hyponatraemia-as-isotonic-loss"
+   ],
+   "tags": [
+    "clinical-case",
+    "Intracellular hyperhydration - hypotonic water"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "2": [
+     {
+      "q": "Red blood cells are placed in a solution more concentrated than plasma. What happens?",
+      "options": [
+       "They lose water and shrink",
+       "Nothing, the membrane being impermeable to water",
+       "They take up water and swell",
+       "They take up sodium and swell"
+      ],
+      "answer": 0,
+      "why": "Free water crosses the cell membrane by osmosis, from the less concentrated, hypotonic, medium to the more concentrated, hypertonic, one. In a hypertonic solution water leaves the cells.",
+      "notes": [
+       "",
+       "The membrane lets water through; only its permeability to solutes is limited.",
+       "Swelling happens in a hypotonic solution, where water enters.",
+       "Sodium is pumped out of cells; water, not sodium, moves here."
+      ],
+      "tags": [
+       "Osmosis - direction"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 75-year-old with heart failure has gained 5 kg in ten days and has swollen legs. His natremia is 138 mmol/L: an extracellular hyperhydration. Which new result would make it a global hyperhydration?",
+   "options": [
+    "A further 3 kg weight gain at exactly the same natremia",
+    "A natremia rising to 150 mmol/L",
+    "A serum potassium of 5.8 mmol/L",
+    "A natremia falling to 125 mmol/L with a low osmolality"
+   ],
+   "answer": 3,
+   "why": "Extracellular hyperhydration is a gain of sodium with its water: natremia stays normal and the excess sits outside the cells as oedema. Global hyperhydration adds an intracellular part, oedema with a low osmolarity that draws water into the cells. Only a falling natremia and osmolality show that step; more weight at the same natremia is more of the same extracellular gain.",
+   "notes": [
+    "More weight with an unchanged natremia is a bigger extracellular gain, still isotonic.",
+    "A high natremia raises osmolality and pulls water out of the cells, the opposite of an intracellular gain.",
+    "Potassium does not classify water disorders; natremia and osmolality do.",
+    ""
+   ],
+   "miss": [
+    "weight-defines-global",
+    "hypernatraemia-as-cell-gain",
+    "potassium-classifies-water",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Global hyperhydration"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "A patient with renal failure who excretes little sodium has swollen legs and a natremia of 140 mmol/L. His water disorder is:",
+      "options": [
+       "Extracellular hyperhydration",
+       "Global hyperhydration",
+       "Extracellular dehydration",
+       "Intracellular hyperhydration"
+      ],
+      "answer": 0,
+      "why": "Less sodium excreted means more extracellular sodium and water: oedema with a normal natremia, an extracellular hyperhydration. Renal failure is one of the lecture's causes.",
+      "notes": [
+       "",
+       "Global hyperhydration needs a low osmolarity as well; his natremia is normal.",
+       "He has gained fluid, not lost it.",
+       "Intracellular hyperhydration follows a fall in osmolarity, without oedema from sodium gain."
+      ],
+      "tags": [
+       "Extracellular hyperhydration"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "An 88-year-old woman living alone is found after three days of fever, drinking almost nothing. She is confused, with dry mucous membranes, and has had no vomiting or diarrhoea. Na+ 158, K+ 4.5, urea 12 and glucose 6 mmol/L. Using (Na + K) x 2 + urea + glucose, what is her osmolality and her water disorder?",
+   "options": [
+    "About 180 mOsm/kg; intracellular hyperhydration from low osmolality",
+    "About 343 mOsm/kg; intracellular dehydration from a pure water deficit",
+    "About 325 mOsm/kg; intracellular dehydration, since urea and glucose are left out",
+    "About 343 mOsm/kg; extracellular dehydration from a loss of water and sodium together"
+   ],
+   "answer": 1,
+   "why": "(158 + 4.5) x 2 = 325, plus urea 12 and glucose 6, gives about 343 mOsm/kg. Fever adds insensible losses through skin and lungs, the elderly hold less body water, and she could not drink: a pure water deficit. Natremia rises, the plasma becomes hypertonic, and water leaves the cells: intracellular dehydration.",
+   "notes": [
+    "The cations are doubled to count their anions, and a natremia of 158 cannot go with a low osmolality.",
+    "",
+    "The disorder is right, but urea and glucose belong in the formula, so the number is 343.",
+    "Extracellular dehydration is an isotonic loss with a normal natremia, as in vomiting and diarrhoea; hers is 158."
+   ],
+   "miss": [
+    "cations-not-doubled",
+    null,
+    "urea-glucose-omitted",
+    "water-deficit-as-isotonic-loss"
+   ],
+   "tags": [
+    "clinical-case",
+    "Intracellular dehydration - water deficit"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which situation gives an extracellular dehydration with a normal natremia?",
+      "options": [
+       "Two days of vomiting and diarrhoea",
+       "Diabetes insipidus after pituitary surgery",
+       "Inability to drink after a head injury",
+       "Respiratory losses during a long intubation"
+      ],
+      "answer": 0,
+      "why": "Vomiting and diarrhoea lose an isotonic fluid, water and sodium together, from the extracellular sector: natremia stays normal. The other three lose water alone, raise natremia and dehydrate the cells.",
+      "notes": [
+       "",
+       "Diabetes insipidus loses free water: natremia rises, an intracellular dehydration.",
+       "Not drinking is a pure water deficit: an intracellular dehydration.",
+       "Respiratory losses are pure water: an intracellular dehydration."
+      ],
+      "tags": [
+       "Extracellular dehydration - causes"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "After resuscitation with 6 L of sodium chloride infusion, a 35-year-old trauma patient has Na+ 146, Cl- 118 and HCO3- 17 mmol/L. He has had no diarrhoea. Which statements are right?",
+   "options": [
+    "His low bicarbonate fits chloride varying opposite to bicarbonates",
+    "Chloride varies opposite to sodium, so his high sodium should have lowered it",
+    "His hyperchloraemia fits the sodium chloride infusion",
+    "Vomiting is the classic cause of this ionogram"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Chloride is the main extracellular anion; it varies in parallel with sodium and opposite to bicarbonates, which keeps the plasma electrically neutral. An infusion of NaCl is a cause of hyperchloraemia, above 110 mmol/L, and the extra chloride takes the place of bicarbonate, which falls. Vomiting does the reverse: chloride falls and bicarbonate rises.",
+   "notes": [
+    "",
+    "Chloride varies in parallel with sodium; it is bicarbonate that moves the other way.",
+    "",
+    "Vomiting loses hydrochloric acid: chloride falls and bicarbonate rises, the mirror image of his result."
+   ],
+   "miss": [
+    null,
+    "chloride-opposite-sodium",
+    null,
+    "vomiting-raises-chloride"
+   ],
+   "tags": [
+    "clinical-case",
+    "Hyperchloraemia - saline infusion"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which of these is a cause of hypochloraemia?",
+      "options": [
+       "Some diuretics",
+       "A sodium chloride infusion",
+       "A potassium chloride infusion",
+       "Concentration of the plasma in dehydration"
+      ],
+      "answer": 0,
+      "why": "Hypochloraemia, below 90 mmol/L, comes from digestive loss, as in vomiting, or urinary loss with some diuretics. Chloride infusions and dehydration raise chloride.",
+      "notes": [
+       "",
+       "Infusing NaCl raises chloride.",
+       "Infusing KCl raises chloride.",
+       "Dehydration concentrates chloride and raises it."
+      ],
+      "tags": [
+       "Hypochloraemia - causes"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -48338,6 +50351,460 @@ SINA.lectures["biochem-acid-base"] = {
    ],
    "level": "recall",
    "sec": "s4"
+  },
+  {
+   "q": "A 40-year-old man has had profuse watery diarrhoea for three days. Arterial blood gas on arrival: pH 7.10, HCO3- 12 mmol/L, PaCO2 40 mmHg. Using pH = 6.1 + log [HCO3-] / 0.03 PCO2, with log 10 = 1 and log 20 = 1.3: at this bicarbonate, which PaCO2 would bring his pH back to 7.40, and which organ can produce it?",
+   "options": [
+    "40 mmHg, since his PaCO2 is already in its range",
+    "30 mmHg, by alveolar hyperventilation",
+    "20 mmHg, by alveolar hyperventilation",
+    "80 mmHg, by alveolar hypoventilation",
+    "20 mmHg, by renal excretion of carbon dioxide"
+   ],
+   "answer": 2,
+   "why": "The pH follows the ratio HCO3- / 0.03 PCO2: here 12 / 1.2 = 10, log 10 = 1, pH 7.10. To return to 7.40 the ratio must return to 20, so 0.03 x PCO2 must fall to 0.6, a PaCO2 of 20 mmHg. Only the lungs set PaCO2: the medullary centres sense the acidosis and drive alveolar hyperventilation, the compensation of a metabolic acidosis. At 40 mmHg his lungs are not yet compensating.",
+   "notes": [
+    "A PaCO2 inside its reference range is not the PaCO2 he needs: with HCO3- at 12 it leaves the ratio at 10 and the pH at 7.10.",
+    "30 mmHg gives 12 / 0.9, a ratio of about 13: the pH improves but does not get back to 7.40.",
+    "",
+    "Raising PaCO2 lowers the ratio further and deepens the acidosis; hypoventilation is the response to a metabolic alkalosis.",
+    "The value is right but the organ is wrong: CO2 leaves through the lungs, while the kidney handles HCO3- and H+."
+   ],
+   "miss": [
+    "normal-paco2-is-adequate",
+    "ratio-not-restored",
+    null,
+    "hypoventilation-compensates-acidosis",
+    "kidney-eliminates-co2"
+   ],
+   "tags": [
+    "clinical-case",
+    "Henderson-Hasselbalch - compensation by PaCO2"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "With pH = 6.1 + log [HCO3-] / 0.03 PCO2 and log 10 = 1, a patient has HCO3- 24 mmol/L and PaCO2 80 mmHg. His pH and the cause are:",
+      "options": [
+       "7.70, from the rise in PaCO2",
+       "7.10, from a fall in bicarbonate",
+       "7.10, from the rise in PaCO2",
+       "7.40, since his bicarbonate is normal"
+      ],
+      "answer": 2,
+      "why": "24 / (0.03 x 80) = 24 / 2.4 = 10, log 10 = 1, so pH = 7.10. Bicarbonate is normal: the acidosis comes from the raised PaCO2. A normal value of one term does not make the pH normal; only the ratio counts.",
+      "notes": [
+       "More CO2 lowers the ratio and the pH; it cannot raise it.",
+       "His bicarbonate is 24, normal; the ratio fell because PCO2 doubled.",
+       "",
+       "A normal HCO3- with a doubled PCO2 halves the ratio, so the pH falls."
+      ],
+      "tags": [
+       "Henderson-Hasselbalch - calculation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 22-year-old with type 1 diabetes stopped his insulin two days ago. He breathes deeply and fast. Arterial blood gas: pH 7.14, HCO3- 8 mmol/L, PaCO2 24 mmHg. K+ 6.3 mmol/L; the urine strip is strongly positive for ketone bodies. Which statements are right?",
+   "options": [
+    "His kidneys respond by raising ammonium excretion, which acidosis and hyperkalaemia both stimulate",
+    "Part of his hyperkalaemia comes from the H+/K+ exchange that acidosis drives",
+    "The low PaCO2 is compensation, not a second disorder",
+    "Ketone bodies are volatile acids, which the lungs blow off as CO2",
+    "Both values are abnormal, so this is a mixed disorder"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "pH below 7.38 with HCO3- below 22 is a metabolic acidosis, here from ketone bodies, fixed organic acids. PaCO2 has moved in the same direction as HCO3-, which is the respiratory compensation by hyperventilation, so the disorder is simple. In the tubule H+ and K+ are exchanged, so acidosis goes with hyperkalaemia. Ammonium, which carries two thirds of the acid load, is stimulated by acidosis and by hyperkalaemia.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Ketone bodies are fixed organic acids eliminated by the kidney; CO2 is the only volatile acid.",
+    "A mixed acidosis has PaCO2 up and HCO3- down. Here both are down, the same direction: the PaCO2 is compensating."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "ketones-are-volatile",
+    "same-direction-read-as-mixed"
+   ],
+   "tags": [
+    "clinical-case",
+    "Metabolic acidosis - compensation and potassium"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which arterial blood gas shows a mixed acidosis?",
+      "options": [
+       "pH 7.10, HCO3- 15 mmol/L, PaCO2 55 mmHg",
+       "pH 7.33, HCO3- 30 mmol/L, PaCO2 60 mmHg",
+       "pH 7.48, HCO3- 32 mmol/L, PaCO2 45 mmHg",
+       "pH 7.25, HCO3- 12 mmol/L, PaCO2 28 mmHg"
+      ],
+      "answer": 0,
+      "why": "In a simple disorder the compensation moves the other value in the same direction as the primary one. A mixed acidosis has the two in opposite directions, both acidifying: PaCO2 up and HCO3- down, as in the first gas.",
+      "notes": [
+       "",
+       "Both values high with a low pH: a respiratory acidosis with renal compensation.",
+       "Both values high with a high pH: a metabolic alkalosis with its hypoventilation.",
+       "Both values low: a metabolic acidosis with its respiratory compensation."
+      ],
+      "tags": [
+       "Mixed acid-base disorders"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 66-year-old is admitted drowsy and weak after several days of illness. Arterial blood gas: pH 7.22, HCO3- 12 mmol/L, PaCO2 29 mmHg. Ionogram: Na+ 140, K+ 4, Cl- 102 meq/L. With the lecture's anion gap, reference 12 +/- 2 meq/L, what does the ionogram show, and what is the next useful test?",
+   "options": [
+    "A normal gap, with chloride replacing the bicarbonate lost from the digestive tract; look for diarrhoea",
+    "A respiratory disorder, since PaCO2 is out of range; repeat the gas on ice",
+    "A gap of 30 meq/L from excess chloride; stop any sodium chloride infusion",
+    "A gap of 30 meq/L from unmeasured anions; measure lactate and look for ketone bodies"
+   ],
+   "answer": 3,
+   "why": "pH 7.22 with HCO3- 12 is a metabolic acidosis, and the low PaCO2 is its compensation. Anion gap = (140 + 4) - (102 + 12) = 30 meq/L, far above 12 +/- 2: the lost bicarbonate has been replaced by anions the ionogram does not measure. The unmeasured fixed acids of the lecture are lactic acid and ketone bodies, so lactate, normally 1 to 2 mmol/L, and ketone bodies come next.",
+   "notes": [
+    "That pattern needs chloride to rise as bicarbonate falls; here chloride is 102, in its range, and the gap is 30.",
+    "PaCO2 is low and moves with HCO3-: it is the compensation of a metabolic acidosis, not the primary disorder.",
+    "Chloride is on the subtracted side of the formula: excess chloride closes the gap, it does not open it.",
+    ""
+   ],
+   "miss": [
+    "normal-gap-assumed",
+    "compensation-read-as-primary",
+    "chloride-opens-gap",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Anion gap - raised"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "A patient with a metabolic acidosis has Na+ 138, K+ 4, Cl- 114 and HCO3- 16 meq/L. The anion gap and its meaning:",
+      "options": [
+       "12 meq/L, raised: unmeasured anions are present",
+       "28 meq/L, raised: lactate is likely",
+       "12 meq/L, normal: chloride has taken bicarbonate's place",
+       "4 meq/L, low: bicarbonate has been gained"
+      ],
+      "answer": 2,
+      "why": "(138 + 4) - (114 + 16) = 142 - 130 = 12 meq/L, the normal value. Bicarbonate is low but chloride is high: the anion lost was replaced by a measured one, the pattern of bicarbonate loss such as diarrhoea.",
+      "notes": [
+       "12 is the reference value itself, not a raised gap.",
+       "The arithmetic is wrong: subtract chloride and bicarbonate together from sodium plus potassium.",
+       "",
+       "The gap is 12, and a low HCO3- is a loss, not a gain."
+      ],
+      "tags": [
+       "Anion gap - calculation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 66-year-old is admitted drowsy and weak after several days of illness. Arterial blood gas: pH 7.22, HCO3- 12 mmol/L, PaCO2 29 mmHg. Ionogram: Na+ 140, K+ 4, Cl- 120 meq/L. With the lecture's anion gap, reference 12 +/- 2 meq/L, what does the ionogram show?",
+   "options": [
+    "A normal gap of 12 meq/L: chloride has replaced lost bicarbonate, as in diarrhoea",
+    "A normal gap, which rules out a digestive cause of the acidosis",
+    "A normal gap, so despite the low bicarbonate there is no acidosis",
+    "A raised gap of unmeasured anions; lactate and ketone bodies explain the acidosis"
+   ],
+   "answer": 0,
+   "why": "(140 + 4) - (120 + 12) = 12 meq/L, inside 12 +/- 2. The acidosis is real, pH 7.22 with HCO3- 12, but no unmeasured anion has taken bicarbonate's place: chloride has risen instead, keeping the plasma electrically neutral. That is the picture of bicarbonate lost from the body, the lecture's example being diarrhoea; lactate or ketone bodies would have opened the gap.",
+   "notes": [
+    "",
+    "It is the other way round: a normal gap with high chloride is the pattern of digestive bicarbonate loss.",
+    "The gap does not decide whether there is an acidosis: the pH of 7.22 and the HCO3- of 12 do.",
+    "Lactate and ketone bodies add unmeasured anions and widen the gap; a gap of 12 says they are not the cause."
+   ],
+   "miss": [
+    null,
+    "normal-gap-excludes-diarrhoea",
+    "gap-defines-acidosis",
+    "acidosis-always-raised-gap"
+   ],
+   "tags": [
+    "clinical-case",
+    "Anion gap - normal"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which ionogram, in a patient with a metabolic acidosis, points to unmeasured anions such as lactate?",
+      "options": [
+       "Na+ 136, K+ 5, Cl- 96, HCO3- 10 meq/L",
+       "Na+ 135, K+ 3, Cl- 110, HCO3- 16 meq/L",
+       "Na+ 138, K+ 4, Cl- 112, HCO3- 18 meq/L",
+       "Na+ 140, K+ 4, Cl- 118, HCO3- 14 meq/L"
+      ],
+      "answer": 0,
+      "why": "Only the first gives a raised gap: (136 + 5) - (96 + 10) = 35 meq/L. The other three each give 12, because chloride rose as bicarbonate fell.",
+      "notes": [
+       "",
+       "(135 + 3) - (110 + 16) = 12: normal gap.",
+       "(138 + 4) - (112 + 18) = 12: normal gap.",
+       "(140 + 4) - (118 + 14) = 12: normal gap, chloride replaced bicarbonate."
+      ],
+      "tags": [
+       "Anion gap - calculation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old woman has vomited for five days. Arterial blood gas: pH 7.53, HCO3- 38 mmol/L, PaCO2 47 mmHg. K+ 2.9 mmol/L, Cl- 84 mmol/L. Which statements are right?",
+   "options": [
+    "PaCO2 is above 42 mmHg, so a respiratory acidosis is also present",
+    "Her low potassium fits the H+/K+ exchange: alkalosis goes with hypokalaemia",
+    "Her kidneys will raise ammonium excretion to correct the pH",
+    "Loss of gastric acid is what has raised her plasma bicarbonate",
+    "The raised PaCO2 is compensation by hypoventilation"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "pH above 7.42 with HCO3- above 26 is a metabolic alkalosis, from acid lost in the vomit. PaCO2 has risen in the same direction: the alkalosis depresses the respiratory centres, a compensating hypoventilation. H+ and K+ are exchanged in the tubule, so alkalosis goes with hypokalaemia, here on top of the digestive loss.",
+   "notes": [
+    "A second respiratory acidosis would need PaCO2 and HCO3- to move in opposite directions; both are up here, so the PaCO2 is compensation.",
+    "",
+    "Ammonium excretion is stimulated by acidosis and hyperkalaemia, the opposite of her state; each ammonium would also add a new bicarbonate.",
+    "",
+    ""
+   ],
+   "miss": [
+    "compensation-read-as-second-disorder",
+    null,
+    "ammonium-in-alkalosis",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Metabolic alkalosis - compensation, potassium, renal bicarbonate"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "In which patient is urinary ammonium excretion most stimulated?",
+      "options": [
+       "Prolonged vomiting with HCO3- 36 mmol/L and K+ 2.9 mmol/L",
+       "Anxiety with hyperventilation and pH 7.52",
+       "Diabetic ketoacidosis with K+ 6.0 mmol/L",
+       "A bicarbonate infusion that brought HCO3- to 34 mmol/L"
+      ],
+      "answer": 2,
+      "why": "Ammonium carries two thirds of the acid the kidney excretes, and its production is stimulated by acidosis and by hyperkalaemia. Ketoacidosis with a high potassium has both; the other three are alkaloses.",
+      "notes": [
+       "A metabolic alkalosis with hypokalaemia: neither stimulus is present.",
+       "A respiratory alkalosis: no acid load for ammonium to carry.",
+       "",
+       "Here the kidney excretes bicarbonate, since HCO3- is above 28 mmol/L."
+      ],
+      "tags": [
+       "Renal ammonium excretion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A man has had a metabolic acidosis for a week. His urine pH is 4.5, yet his kidneys must still excrete a large daily acid load. How do they do it?",
+   "options": [
+    "Mainly as H+ bound to ammonium, each regenerating a bicarbonate",
+    "Mainly as titratable acidity, which carries two thirds of the bound H+",
+    "By excreting the filtered bicarbonate instead of reabsorbing it",
+    "By lowering the urine pH further with more free H+"
+   ],
+   "answer": 0,
+   "why": "Free H+ is a small part of the excreted acid: urine pH cannot go much below 4.4, because below that H+ diffuses back. The bulk leaves bound to buffers: one third as titratable acidity, H2PO4-, and two thirds as ammonium, whose production acidosis stimulates. For each mmol of H+ excreted in these two forms the tubular cell makes a new mmol of HCO3-, replacing the bicarbonate the acid consumed.",
+   "notes": [
+    "",
+    "The right route with the wrong share: titratable acidity is one third, ammonium two thirds.",
+    "Losing bicarbonate would deepen the acidosis; the kidney does that only above 28 mmol/L of plasma HCO3-.",
+    "Below about 4.4, H+ back-diffuses, so free H+ cannot carry more; it was a small quantity anyway."
+   ],
+   "miss": [
+    null,
+    "titratable-two-thirds",
+    "excrete-bicarbonate-in-acidosis",
+    "free-h-unlimited"
+   ],
+   "tags": [
+    "clinical-case",
+    "Renal acid excretion - ammonium and titratable acidity"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "A patient excretes 60 mmol of bound H+ a day. Using the lecture's shares, about how much leaves as ammonium, and how much new bicarbonate does this bound H+ produce?",
+      "options": [
+       "60 mmol as ammonium; 120 mmol of new HCO3-",
+       "40 mmol as ammonium; 40 mmol of new HCO3-",
+       "20 mmol as ammonium; 20 mmol of new HCO3-",
+       "40 mmol as ammonium; 60 mmol of new HCO3-"
+      ],
+      "answer": 3,
+      "why": "Ammonium is two thirds of the bound H+, 40 of 60 mmol; titratable acidity is the other third, 20 mmol. Every mmol excreted in either form gives one new mmol of HCO3-, so 60 mmol in all.",
+      "notes": [
+       "Ammonium is two thirds, not all of it, and each H+ gives one HCO3-, not two.",
+       "Titratable acidity also regenerates bicarbonate, so the total is 60, not 40.",
+       "20 mmol is the titratable third, not the ammonium share.",
+       ""
+      ],
+      "tags": [
+       "Renal acid excretion - shares"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A ward sends a venous sample for plasma bicarbonate in an EDTA tube. The result is 15 mmol/L, but the patient feels well, breathes normally, and his sodium, potassium and chloride are normal. Before acting on a metabolic acidosis, what is the best next step?",
+   "options": [
+    "Start bicarbonate replacement and recheck tomorrow",
+    "Repeat the bicarbonate on a citrate tube instead",
+    "Repeat on a second EDTA tube first, before ordering any arterial gas",
+    "Calculate the anion gap and order a lactate",
+    "Redraw at the bend of the elbow into a heparin tube and repeat"
+   ],
+   "answer": 4,
+   "why": "A result that does not fit the patient should first make you question the sample. Plasma bicarbonate is drawn by venipuncture at the bend of the elbow into a heparin tube; EDTA, citrate and oxalate are contraindicated, so this value cannot be interpreted. Redraw correctly before building a diagnosis or a treatment on it.",
+   "notes": [
+    "Treating a number from an unsuitable tube risks treating an artefact in a well patient.",
+    "Citrate is contraindicated like EDTA and oxalate; heparin is the tube.",
+    "A second EDTA tube repeats the same error.",
+    "Not yet: an anion gap built on an unreliable bicarbonate is unreliable too.",
+    ""
+   ],
+   "miss": [
+    "treat-artefact",
+    "citrate-acceptable",
+    "repeat-wrong-tube",
+    "interpret-before-checking-sample",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Plasma bicarbonate - pre-analytical"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which tube suits a plasma bicarbonate assay?",
+      "options": [
+       "Heparin",
+       "Oxalate",
+       "Citrate",
+       "EDTA"
+      ],
+      "answer": 0,
+      "why": "Plasma bicarbonate is drawn by venipuncture at the bend of the elbow into a heparin tube. The non-selective anticoagulants, EDTA, citrate and oxalate, are contraindicated.",
+      "notes": [
+       "",
+       "Oxalate is one of the contraindicated anticoagulants.",
+       "Citrate is one of the contraindicated anticoagulants.",
+       "EDTA is one of the contraindicated anticoagulants."
+      ],
+      "tags": [
+       "Plasma bicarbonate - tube"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 28-year-old is found unconscious after an opioid overdose. He has lain on the floor for several hours, breathing slowly. Arterial blood gas: pH 7.02, PaCO2 64 mmHg, HCO3- 16 mmol/L; lactate 6 mmol/L. How do you read it?",
+   "options": [
+    "A respiratory acidosis with renal compensation",
+    "A respiratory acidosis alone; the low HCO3- shows the kidney has not acted yet",
+    "A mixed acidosis: hypoventilation plus a lactic metabolic acidosis",
+    "A metabolic acidosis with respiratory compensation"
+   ],
+   "answer": 2,
+   "why": "pH 7.02 is an acidosis. PaCO2 above 42 mmHg is a primary respiratory acidosis from the slow breathing. Compensation would push HCO3- up, in the same direction; here it is down, below 22, and lactate is 6 mmol/L against 1 to 2: a second, metabolic acidosis from a fixed organic acid. PaCO2 up with HCO3- down is a mixed acidosis, which is why the pH is so low.",
+   "notes": [
+    "Renal compensation of a respiratory acidosis raises HCO3-; his is low.",
+    "A kidney that has not acted yet leaves HCO3- normal; it does not bring it down to 16. The low HCO3- needs its own cause, the lactate.",
+    "",
+    "Respiratory compensation of a metabolic acidosis lowers PaCO2; his is 64 mmHg."
+   ],
+   "miss": [
+    "compensation-direction-reversed",
+    "delay-lowers-bicarbonate",
+    null,
+    "high-paco2-as-compensation"
+   ],
+   "tags": [
+    "clinical-case",
+    "Mixed acidosis"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which arterial blood gas fits a respiratory acidosis that the kidney has had several days to compensate?",
+      "options": [
+       "pH 7.48, PaCO2 48 mmHg, HCO3- 35 mmol/L",
+       "pH 7.10, PaCO2 60 mmHg, HCO3- 18 mmol/L",
+       "pH 7.30, PaCO2 30 mmHg, HCO3- 14 mmol/L",
+       "pH 7.35, PaCO2 58 mmHg, HCO3- 31 mmol/L"
+      ],
+      "answer": 3,
+      "why": "Primary rise in PaCO2 with a low pH is a respiratory acidosis; the renal compensation raises HCO3-, in the same direction, and pulls the pH back toward normal.",
+      "notes": [
+       "A high pH with both values up: a metabolic alkalosis with hypoventilation.",
+       "PaCO2 up with HCO3- down is a mixed acidosis.",
+       "Both values low with a low pH: a metabolic acidosis with respiratory compensation.",
+       ""
+      ],
+      "tags": [
+       "Respiratory acidosis - renal compensation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
