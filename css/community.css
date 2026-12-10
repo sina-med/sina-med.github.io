@@ -647,7 +647,7 @@ a, a:hover, .linkbtn, .linkbtn:hover, button, button:hover { text-decoration: no
 .pp-clk { font-family: var(--serif, Georgia, serif); font-size: 3rem; line-height: 1.05; font-variant-numeric: tabular-nums; }
 .pp-ph { font-size: .82rem; color: var(--muted); margin: .1rem 0 .8rem; }
 .pp-lbl { display: block; font-size: .8rem; color: var(--muted); margin-bottom: .25rem; }
-.pp-pomo select { width: 100%; height: 36px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink); padding: 0 .5rem; font: inherit; font-size: .9rem; margin-bottom: .8rem; }
+.pp-pomo select, .pp-show select { width: 100%; height: 36px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink); padding: 0 .5rem; font: inherit; font-size: .9rem; margin-bottom: .8rem; }
 .pp-sw { display: flex; justify-content: space-between; align-items: center; gap: .8rem; margin-bottom: .8rem; }
 .pp-sw b { display: block; font-size: .9rem; font-weight: 600; }
 .pp-sw span { font-size: .76rem; color: var(--muted); }
@@ -690,3 +690,24 @@ a, a:hover, .linkbtn, .linkbtn:hover, button, button:hover { text-decoration: no
 .mk-topics .mt-t span { font-size: .82rem; color: var(--muted); }
 .mk-topics .mt-b { display: flex; gap: .4rem; }
 .pp-pn { display: block; font-size: .74rem; color: var(--muted); font-weight: 400; margin-top: .1rem; }
+
+.pp-show { display: block; margin: 0 0 .8rem; }
+.pp-show select { margin-bottom: 0; }
+.wrap.pp-page { max-width: 68rem; }
+@media (max-width: 760px) { .site-header .prep-hbtn { display: none !important; } }
+@media (max-width: 760px) {
+  .pp-head { align-items: flex-start; margin-bottom: 1rem; }
+  .pp-when { text-align: left; display: flex; align-items: baseline; gap: .5rem; flex-wrap: wrap; }
+  .pp-when b { display: inline; font-size: 1.25rem; }
+  .pp-side { display: contents; }              /* phones: timer, then checklist, then who is studying */
+  .pp-pomo { order: -1; }
+  .pp-hall { order: 1; }
+  .pp-card { padding: .9rem .8rem; }
+  .pp-tbl { font-size: .88rem; }
+  .pp-tbl thead th:first-child { width: 46%; }
+  .pp-tbl thead th { font-size: .7rem; line-height: 1.25; }
+  .pp-tbl th, .pp-tbl td { padding: .5rem .2rem; }
+  .pp-bar { justify-content: center; }
+  .pp-bar > span { display: none; }             /* too narrow for a bar: the percentage is enough */
+  .pp-bar em { width: auto; }
+}

@@ -40,7 +40,7 @@
   }
   function pomoToggle() {
     var p = pomo(); if (!p) return;
-    if (p.pausedLeft != null) { p.end = Date.now() + p.pausedLeft; delete p.pausedLeft; } else p.pausedLeft = Math.max(0, p.end - Date.now());
+    if (p.pausedLeft != null) { p.end = Date.now() + p.pausedLeft; delete p.pausedLeft; if (p.focus && p.phase === "focus") goFull(); } else { p.pausedLeft = Math.max(0, p.end - Date.now()); leaveFull(); }
     pomoSet(p);
   }
   function paintPrepClock() {
@@ -57,7 +57,7 @@
      and the time spent on other tabs or apps is counted and shown when they come back and at the end */
   var wentFull = false;
   function goFull() { var d = document.documentElement, f = d.requestFullscreen || d.webkitRequestFullscreen; if (f && !document.fullscreenElement) { try { var r = f.call(d); wentFull = true; if (r && r.catch) r.catch(function () { wentFull = false; }); } catch (e) { wentFull = false; } } }
-  function leaveFull() { if (!wentFull) return; wentFull = false; var x = document.exitFullscreen || document.webkitExitFullscreen; if (x && (document.fullscreenElement || document.webkitFullscreenElement)) { try { var r = x.call(document); if (r && r.catch) r.catch(function () {}); } catch (e) {} } }
+  function leaveFull() { wentFull = false; var x = document.exitFullscreen || document.webkitExitFullscreen; if (x && (document.fullscreenElement || document.webkitFullscreenElement)) { try { var r = x.call(document); if (r && r.catch) r.catch(function () {}); } catch (e) {} } }
   function awayEnd(p) { if (p && p.awaySince) { p.away = (p.away || 0) + (Date.now() - p.awaySince); delete p.awaySince; } }
   document.addEventListener("visibilitychange", function () {
     var p = pomo(); if (!p || p.phase !== "focus" || p.pausedLeft != null || !p.focus) return;
@@ -75,30 +75,34 @@
     }
     var tabs = ms.length > 1 ? '<div class="mt-tabs" role="tablist" aria-label="Upcoming midterms">' + ms.map(function (x, i) {
       return '<a role="tab" class="mt-tab" href="#/prep/' + i + '" aria-selected="' + (i === at) + '">' + esc(x.title) + "</a>"; }).join("") + "</div>" : "";
-    var rows = m ? midRows(m) : [], rev = store.get("sina:revised", {}), ex = store.get("sina:explain", {}), pn = store.get("sina:pomoN", {});
+    var subs = progSubjects().filter(function (x) { return subLectures(x).length; }), pick = store.get("sinaui:prepSub", ""), chosen = null;
+    subs.forEach(function (x) { if (x.id === pick) chosen = x; });
+    var lm = chosen ? { subject: chosen.id, groups: [{ items: subLectures(chosen).map(function (x) { return x.id; }) }] } : m;
+    var show = '<label class="pp-show"><span class="sr-only">Show lectures from</span><select id="pp-sub">' + (m ? '<option value="">Next midterm: ' + esc(m.title) + "</option>" : '<option value="">Choose a subject</option>') +
+      subs.map(function (x) { return '<option value="' + x.id + '"' + (chosen === x ? " selected" : "") + ">" + esc(x.name || x.id) + "</option>"; }).join("") + "</select></label>";
+    var rows = lm ? midRows(lm) : [], rev = store.get("sina:revised", {}), ex = store.get("sina:explain", {}), pn = store.get("sina:pomoN", {});
     var dl = m ? midDaysLeft(m) : null, st = m ? midStats(m) : null;
     var head = '<div class="pp-head"><div><h1>Exam preparation</h1><p class="pp-sub">' + (m ? esc(m.title) : "No midterm is listed for this year yet") + "</p></div>" +
       (m && dl !== null && dl >= 0 ? '<div class="pp-when"><b>' + (dl === 0 ? "Today" : dl === 1 ? "Tomorrow" : dl + " days") + "</b><span>" + st.pct + "% of midterm questions right</span></div>" : "") + "</div>";
     var nEx = rows.filter(function (r) { return ex[r.id]; }).length;
-    var list = !m ? '<p class="meta">When a midterm is announced, its lectures show here.</p>' :
-      '<table class="pp-tbl"><thead><tr><th scope="col">Lecture</th><th scope="col">Revised</th><th scope="col">Questions right</th><th scope="col">Can explain</th></tr></thead><tbody>' +
+    var list = !lm ? '<p class="meta">Choose a subject above to see its lectures.</p>' :
+      '<table class="pp-tbl"><thead><tr><th scope="col">Lecture</th><th scope="col">Revised</th><th scope="col">Questions right</th><th scope="col" title="Tick when you can teach the main idea without your notes">Can explain</th></tr></thead><tbody>' +
       rows.map(function (r) {
-        var pct = r.total ? Math.round(r.right / r.total * 100) : 0, sub = (S.lectures[r.id] && S.lectures[r.id].subject) || m.subject;
+        var pct = r.total ? Math.round(r.right / r.total * 100) : 0, sub = (S.lectures[r.id] && S.lectures[r.id].subject) || lm.subject;
         return '<tr><th scope="row"><a href="#/lecture/' + r.id + '">' + esc(r.title) + '</a>' + (pn[r.id] ? '<span class="pp-pn">' + pn[r.id] + " focus session" + (pn[r.id] > 1 ? "s" : "") + "</span>" : "") + '</th>' +
           '<td><button type="button" class="pp-box' + (rev[r.id] ? " on" : "") + '" data-k="revised" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!rev[r.id] + '" aria-label="Revised: ' + esc(r.title) + '"></button></td>' +
           '<td><a class="pp-bar" href="#/subject/' + sub + "/questions/" + r.id + '" title="' + r.right + " of " + r.total + ' right"><span><i style="width:' + pct + '%"></i></span><em>' + pct + "%</em></a></td>" +
           '<td><button type="button" class="pp-box' + (ex[r.id] ? " on" : "") + '" data-k="explain" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!ex[r.id] + '" aria-label="Can explain: ' + esc(r.title) + '"></button></td></tr>';
-      }).join("") + "</tbody></table>" +
-      '<p class="pp-note">Revised and questions right fill in by themselves. Tick <b>Can explain</b> when you can teach the main idea without your notes.</p>';
+      }).join("") + "</tbody></table>";
     var opts = rows.map(function (r) { return '<option value="' + r.id + '">' + esc(r.title) + "</option>"; }).join("");
     var timer = '<section class="pp-card pp-pomo" aria-labelledby="pp-pomo-h"><p class="pp-k" id="pp-pomo-h">Pomodoro</p><div class="pp-clk" id="pomo-clk">25:00</div><p class="pp-ph" id="pomo-ph"></p>' +
       (opts ? '<label class="pp-lbl" for="pomo-lec">Lecture</label><select id="pomo-lec">' + opts + "</select>" : "") +
-      '<div class="pp-sw"><div><b>Focus mode</b><span>Full screen, no menus, and time away from Sina is counted</span></div><button type="button" class="pp-tg" id="pomo-focus" role="switch" aria-checked="false" aria-label="Focus mode"></button></div>' +
+      '<div class="pp-sw"><div><b>Focus mode</b><span>Full screen, menus hidden</span></div><button type="button" class="pp-tg" id="pomo-focus" role="switch" aria-checked="false" aria-label="Focus mode"></button></div>' +
       '<button type="button" class="btn primary pp-go" id="pomo-go">Start focus session</button><div class="pp-row2"><button type="button" class="pp-stop" id="pomo-bar" hidden>Show the timer bar</button><button type="button" class="pp-stop" id="pomo-stop" hidden>Stop</button></div></section>';
     var hall = window.SinaHall && SinaHall.on() ? '<section class="pp-card pp-hall" aria-labelledby="pp-hall-h"><h2 id="pp-hall-h">Studying with you</h2><div id="pp-hall"><p class="meta">Loading…</p></div>' +
       '<div class="pp-sw pp-me"><div><b>Show me in this list</b><span id="pp-me-s"></span></div><button type="button" class="pp-tg" id="pp-me" role="switch" aria-label="Show me in this list"></button></div></section>' : "";
     setView('<div class="wrap pp-page"><p class="crumbs"><a href="#/">Home</a> / Exam preparation</p>' + tabs + head +
-      '<div class="pp-grid"><section class="pp-card pp-list" aria-labelledby="pp-list-h"><div class="pp-lh"><h2 id="pp-list-h">Lecture checklist</h2>' + (m ? '<span>' + nEx + " of " + rows.length + " explained</span>" : "") + "</div>" + list + "</section>" +
+      '<div class="pp-grid"><section class="pp-card pp-list" aria-labelledby="pp-list-h"><div class="pp-lh"><h2 id="pp-list-h">Lecture checklist</h2>' + (lm ? '<span>' + nEx + " of " + rows.length + " explained</span>" : "") + "</div>" + show + list + "</section>" +
       '<div class="pp-side">' + timer + hall + "</div></div></div>", "Exam preparation");
     try { if (m) localStorage.setItem("sinaui:mid", String(at)); } catch (e) {}
 
@@ -111,6 +115,7 @@
         var c = app.querySelector(".pp-lh span"); if (c) c.textContent = rows.filter(function (r) { return store.get("sina:explain", {})[r.id]; }).length + " of " + rows.length + " explained";
       };
     });
+    var ps = document.getElementById("pp-sub"); if (ps) ps.onchange = function () { store.set("sinaui:prepSub", ps.value); prepView(which); };
     /* pomodoro */
     var fo = document.getElementById("pomo-focus"), sel = document.getElementById("pomo-lec"), p0 = pomo();
     var wantFocus = store.get("sinaui:focusPref", false);
