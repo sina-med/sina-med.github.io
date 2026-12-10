@@ -61,10 +61,10 @@
       { el: "#home-search", t: "Search", b: "<p>Find any lecture, subject or past paper by typing a few letters.</p>" },
       { el: "#subjects", t: "Your subjects", b: "<p>Open a subject, then a lecture. A good routine: read the summary, then test yourself on the questions straight away.</p>" },
       { el: ".quick", t: "Shortcuts", b: "<p>Pick up where you left off, do the reviews due today, redo your mistakes and follow your progress.</p>" },
-      { el: 'a.qtile[href="#/mistakes"]', t: "How scores work", b: "<ul><li>Tick <b>every</b> correct option, then <b>Check my answer</b>. Some questions have more than one.</li>" +
+      { el: 'a.qtile[href="#/mistakes"]', t: "How scores work", b: "<ul><li>Tick <b>every</b> correct option, then <b>Check</b>. Some questions have more than one.</li>" +
           "<li>All right = 1 point. Some right, none wrong = part of a point. Any wrong pick = 0.</li>" +
           "<li>Missed questions land <b>here</b>, and come back for review after 1, 3, 7, 16 and 35 days.</li></ul>" },
-      { el: "#chk", t: "Explain your reasoning", b: "<p>This is a question. Once you tap <b>Check my answer</b>, a light-bulb button (<b>Explain your reasoning</b>) appears under it: write <i>why</i> the answer is right, and Sina shows which key ideas you mentioned.</p><p>Practice only: it never changes your score.</p>", go: toQuestion, wait: 450 },
+      { el: "#chk", t: "Explain your reasoning", b: "<p>This is a question. Once you tap <b>Check</b>, a light-bulb button (<b>Explain your reasoning</b>) appears under it: write <i>why</i> the answer is right, and Sina shows which key ideas you mentioned.</p><p>Practice only: it never changes your score.</p>", go: toQuestion, wait: 450 },
       { el: '#settings-menu a[href="#/install"]', menu: "settings", t: "Add Sina to your home screen", b: "<p>It then opens full screen like an app and works offline.</p>" + inst,
         a: [installEvt && !standalone() ? { id: "inst", label: "Install Sina" } : null] },
       { el: '#settings-menu a[href="#/reminders"]', menu: "settings", t: "Daily reminders", b: "<p>One notification a day at your time: reviews when some are due, otherwise a nudge to practise.</p>" +

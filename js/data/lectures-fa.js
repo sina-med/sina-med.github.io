@@ -1181,6 +1181,13 @@ SINA.lectures["fa-protection"] = {
     "Correct: is the victim responsive?",
     "Correct: stop it at once."
    ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/17.jpg",
+     "lec": "Protection and alert",
+     "n": 17
+    }
+   ],
    "tags": [
     "primary survey - life threats"
    ],
@@ -2627,17 +2634,17 @@ SINA.lectures["fa-protection"] = {
    "q": "What is being done to this baby?",
    "options": [
     "The recovery position for an infant, lying face down along the forearm",
-    "Back blows for a choking infant: face down, head lower than the body",
+    "Chest thrusts for a choking infant, after the back blows",
     "Burping a baby after a feed, held face down along the arm",
     "Infant CPR, with two fingers pressing on the breastbone"
    ],
    "answer": 1,
-   "why": "Slide 44: a choking infant is laid face down along the forearm, head low and supported; give 5 back blows, then turn and give 5 chest thrusts.",
+   "why": "Slide 44: a choking infant first gets 5 back blows face down on the forearm, then is turned over and given 5 quick chest thrusts. The picture shows this second step: the infant lies on its back along the forearm, head supported and lower than the body, with two fingers on the breastbone.",
    "notes": [
-    "Wrong: the infant is being struck on the back, not rested.",
-    "Correct: then turn and give 5 chest thrusts.",
-    "Wrong: the head is held low on purpose, to expel an object.",
-    "Wrong: CPR is done on the back."
+    "Wrong: the infant is on its back, not face down, and is being given thrusts.",
+    "Correct: the second step on slide 44, after 5 back blows.",
+    "Wrong: the infant is on its back with fingers on the breastbone.",
+    "Wrong: same two fingers, but the infant is held on the forearm, head low, as in the choking manoeuvre on slide 44."
    ],
    "tags": [
     "choking - infant"

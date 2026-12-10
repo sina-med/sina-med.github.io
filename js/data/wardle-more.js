@@ -1,4 +1,14 @@
 /* More Clinidle cases (5 December 2026): 10 for the 1st year, 7 for the 2nd year, after the existing ones. Same format as js/data/wardle.js. */
+/* Answers for the 7 December fixes: steroid diabetes, the ascites tap and infected ascites, and a blood gas slip. */
+(function (W) {
+  W.lists.dx.push(["Secondary diabetes", ["steroid-induced diabetes", "diabetes from Cushing's", "secondary diabetes mellitus"], "Endocrine"], ["Spontaneous bacterial peritonitis", ["SBP", "infected ascites", "ascitic fluid infection"], "Digestive"]);
+  W.attr.dx.v["Secondary diabetes"] = ["Endocrine", "Hormone excess", "Subacute"];
+  W.attr.dx.v["Spontaneous bacterial peritonitis"] = ["Digestive", "Infective", "Acute"];
+  W.lists.test.push(["Diagnostic paracentesis", ["paracentesis", "ascitic tap", "abdominal tap", "ascitic fluid analysis"], "Sample"]);
+  W.attr.test.v["Diagnostic paracentesis"] = ["Sample", "Yes", "Abdomen"];
+  W.slips.diar = ["BLOOD GAS · ARTERIAL", "Room air", [["pH", "7.28", "7.38–7.42", 1], ["PaCO₂", "28 mmHg", "37–43", 1], ["HCO₃⁻", "13 mmol/L", "24–28", 1]], "Collected 14:20"];
+})(SINA.wardle);
+
 SINA.wardle.tracks.y1.cases = SINA.wardle.tracks.y1.cases.concat([
  {
   "title": "Fell on her hand",
@@ -2435,7 +2445,7 @@ SINA.wardle.tracks.y1.cases = SINA.wardle.tracks.y1.cases.concat([
     "label": "Passage",
     "list": "axwall",
     "q": "Vessels and plexus pass into the axilla through which part?",
-    "ev": "Between the clavicle, the first rib and the scapula.",
+    "ev": "The vessels and the brachial plexus pass right behind the fracture on their way to the arm.",
     "hints": [
      "It is the top of the axilla.",
      "Bounded by the clavicle in front.",
@@ -2516,6 +2526,1256 @@ SINA.wardle.tracks.y1.cases = SINA.wardle.tracks.y1.cases.concat([
    }
   ],
   "n": 24
+ },
+ {
+  "title": "Can't start lifting her arm",
+  "who": "Woman, 58",
+  "tag": "Clinic",
+  "vit": [
+   [
+    "HR",
+    "76"
+   ],
+   [
+    "BP",
+    "132/84"
+   ],
+   [
+    "RR",
+    "14"
+   ],
+   [
+    "SpO₂",
+    "99%"
+   ],
+   [
+    "T",
+    "36.8"
+   ]
+  ],
+  "line": "Fell on her outstretched arm two weeks ago. Pain on the outer shoulder, worse at night. Reaching up to a shelf is a struggle.",
+  "dx": "Tear of the supraspinatus tendon at the greater tubercle",
+  "outcome": "Physiotherapy first; a surgical repair of the tendon was planned when it did not improve.",
+  "takeaways": [
+   "Supraspinatus starts abduction; the deltoid carries it on.",
+   "Supraspinatus inserts on the top of the greater tubercle.",
+   "Supraspinatus and infraspinatus: suprascapular nerve. Deltoid: axillary nerve."
+  ],
+  "stages": [
+   {
+    "id": "m",
+    "label": "Movement",
+    "list": "move",
+    "q": "Which movement is weak?",
+    "ev": "She cannot start moving her arm away from her side. If you lift it past the first 15 degrees, she can carry on by herself.",
+    "hints": [
+     "The movement takes the arm away from the body.",
+     "In the plane of the scapula, out to the side.",
+     "Only the first part is lost.",
+     "Once started, another muscle takes over.",
+     "The opposite of adduction."
+    ],
+    "answer": "Shoulder abduction",
+    "key": 2,
+    "why": "Moving the arm away from the side is abduction. Losing only its first 15 degrees points to the muscle that starts it.",
+    "contenders": [
+     [
+      "Shoulder abduction",
+      "Arm away from the side."
+     ],
+     [
+      "Shoulder lateral rotation",
+      "Turning the arm outward."
+     ],
+     [
+      "Shoulder medial rotation",
+      "Turning the arm inward."
+     ],
+     [
+      "Scapular protraction",
+      "Pushing the shoulder blade forward."
+     ]
+    ],
+    "src": [
+     [
+      "anat1-scapular",
+      "The scapular region and deltoid",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "u",
+    "label": "Muscle",
+    "list": "muscle",
+    "q": "Which muscle is torn?",
+    "ev": "An ultrasound shows a torn rotator cuff tendon.",
+    "hints": [
+     "It belongs to the rotator cuff.",
+     "It lies above the spine of the scapula.",
+     "It starts abduction, the first 15 degrees.",
+     "Its tendon passes under the acromion.",
+     "It fills the supraspinous fossa."
+    ],
+    "answer": "Supraspinatus",
+    "key": 2,
+    "why": "Supraspinatus starts abduction; the deltoid continues it. A torn supraspinatus leaves her unable to start the movement, though she can hold the arm up once it is lifted.",
+    "contenders": [
+     [
+      "Supraspinatus",
+      "Starts abduction."
+     ],
+     [
+      "Deltoid",
+      "Its loss would weaken the whole range, not only the start."
+     ],
+     [
+      "Infraspinatus",
+      "Lateral rotation."
+     ],
+     [
+      "Teres major",
+      "Adduction and medial rotation."
+     ]
+    ],
+    "src": [
+     [
+      "anat1-scapular",
+      "The scapular region and deltoid",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "b",
+    "label": "Insertion",
+    "list": "bone",
+    "q": "Where does the torn tendon attach?",
+    "ev": "The tear is at the tendon's insertion on the humerus.",
+    "hints": [
+     "On the upper end of the humerus.",
+     "On its lateral side.",
+     "Infraspinatus and teres minor insert on the same prominence.",
+     "Supraspinatus takes its top facet.",
+     "The larger of the two tubercles."
+    ],
+    "answer": "Greater tubercle",
+    "key": 2,
+    "why": "Supraspinatus runs from the supraspinous fossa to the top of the greater tubercle; infraspinatus and teres minor insert just below it.",
+    "contenders": [
+     [
+      "Greater tubercle",
+      "Supraspinatus, infraspinatus, teres minor."
+     ],
+     [
+      "Anatomical neck of humerus",
+      "The joint capsule attaches here."
+     ],
+     [
+      "Acromion",
+      "The roof over the tendon, not its insertion."
+     ],
+     [
+      "Coracoid process",
+      "Pectoralis minor, coracobrachialis, short head of biceps."
+     ]
+    ],
+    "src": [
+     [
+      "anat1-scapular",
+      "The scapular region and deltoid",
+      1
+     ],
+     [
+      "anat1-upper-skeleton",
+      "The skeleton of the upper limb",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "n",
+    "label": "Nerve",
+    "list": "nerve",
+    "q": "Which nerve supplies the torn muscle?",
+    "ev": "You check that the weakness is not from a nerve injury.",
+    "hints": [
+     "It supplies two rotator cuff muscles.",
+     "The other one rotates the arm laterally.",
+     "It is not the axillary nerve, which supplies the deltoid and teres minor.",
+     "It reaches the scapula from above.",
+     "Named after the region above the scapula."
+    ],
+    "answer": "Suprascapular nerve",
+    "key": 1,
+    "why": "The suprascapular nerve supplies supraspinatus and infraspinatus. Testing lateral rotation checks the nerve: it is normal here, so the problem is the tendon.",
+    "contenders": [
+     [
+      "Suprascapular nerve",
+      "Supraspinatus and infraspinatus."
+     ],
+     [
+      "Axillary nerve",
+      "Deltoid and teres minor."
+     ],
+     [
+      "Dorsal scapular nerve",
+      "Rhomboids and levator scapulae."
+     ],
+     [
+      "Long thoracic nerve",
+      "Serratus anterior."
+     ]
+    ],
+    "src": [
+     [
+      "anat1-scapular",
+      "The scapular region and deltoid",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "d",
+    "label": "Takes over",
+    "list": "muscle",
+    "q": "Which muscle holds her arm up once it is past 15 degrees?",
+    "ev": "That is why she can keep the arm up once it has been lifted for her.",
+    "hints": [
+     "It covers the shoulder like a cap.",
+     "It is supplied by the axillary nerve.",
+     "It goes from the clavicle, acromion and scapular spine to the humerus.",
+     "Its middle fibres abduct the arm.",
+     "Named after a Greek letter."
+    ],
+    "answer": "Deltoid",
+    "key": 3,
+    "why": "Once supraspinatus has started the movement, the deltoid's middle fibres carry on abducting the arm.",
+    "contenders": [
+     [
+      "Deltoid",
+      "Continues abduction."
+     ],
+     [
+      "Trapezius",
+      "Elevates and retracts the scapula."
+     ],
+     [
+      "Serratus anterior",
+      "Rotates the scapula to raise the arm above the head."
+     ],
+     [
+      "Teres minor",
+      "Lateral rotation."
+     ]
+    ],
+    "src": [
+     [
+      "anat1-scapular",
+      "The scapular region and deltoid",
+      1
+     ]
+    ]
+   }
+  ],
+  "n": 25
+ },
+ {
+  "title": "Brown patches on his skin",
+  "who": "Boy, 9",
+  "tag": "Clinic",
+  "vit": [
+   [
+    "HR",
+    "86"
+   ],
+   [
+    "BP",
+    "104/64"
+   ],
+   [
+    "RR",
+    "18"
+   ],
+   [
+    "SpO₂",
+    "99%"
+   ],
+   [
+    "T",
+    "36.7"
+   ]
+  ],
+  "line": "Six flat coffee-coloured patches, each wider than 1.5 cm, and freckles in both armpits. His father has soft lumps on his skin but feels well.",
+  "dx": "Neurofibromatosis type 1, inherited from his father",
+  "outcome": "Yearly checks of his skin, eyes, blood pressure and growth. The family was offered genetic counselling.",
+  "takeaways": [
+   "NF1: café-au-lait spots, neurofibromas, Lisch nodules; autosomal dominant.",
+   "Same variant, different severity: variable expressivity.",
+   "Affected parent with an unaffected partner: 50% risk for each child."
+  ],
+  "stages": [
+   {
+    "id": "g",
+    "label": "Diagnosis",
+    "list": "gdx",
+    "q": "Which genetic disease?",
+    "ev": "Looking closely at his eyes, you see tiny brown spots on the iris.",
+    "hints": [
+     "The patches are café-au-lait spots.",
+     "Freckles in the armpits.",
+     "His father has soft skin tumours: neurofibromas.",
+     "Pigmented spots on the iris: Lisch nodules.",
+     "An autosomal dominant disease of the skin and nerves."
+    ],
+    "answer": "Neurofibromatosis type 1",
+    "key": 2,
+    "why": "Café-au-lait spots, neurofibromas and Lisch nodules: neurofibromatosis type 1, one of the lecture's autosomal dominant examples.",
+    "contenders": [
+     [
+      "Neurofibromatosis type 1",
+      "Café-au-lait spots and neurofibromas."
+     ],
+     [
+      "Marfan syndrome",
+      "Tall, lens and aortic problems."
+     ],
+     [
+      "Albinism",
+      "Too little pigment, not patches."
+     ],
+     [
+      "Osteogenesis imperfecta",
+      "Fragile bones, blue sclerae."
+     ]
+    ],
+    "src": [
+     [
+      "genetics1-heredity",
+      "Hereditary disease transmission",
+      1
+     ]
+    ],
+    "enrich": "Freckling in the armpits or groin is one of the diagnostic criteria for NF1."
+   },
+   {
+    "id": "i",
+    "label": "Inheritance",
+    "list": "inh",
+    "q": "How is it inherited?",
+    "ev": "His father, his grandmother and an aunt are affected, men and women alike.",
+    "hints": [
+     "Every generation is affected.",
+     "Both sexes are affected.",
+     "An affected father passed it to his son.",
+     "One faulty copy is enough.",
+     "A vertical pedigree."
+    ],
+    "answer": "Autosomal dominant",
+    "key": 2,
+    "why": "Vertical, both sexes, and father-to-son transmission, which rules out X-linked inheritance: autosomal dominant.",
+    "contenders": [
+     [
+      "Autosomal dominant",
+      "Vertical, both sexes, father to son."
+     ],
+     [
+      "X-linked dominant",
+      "An affected father passes it to all his daughters and none of his sons."
+     ],
+     [
+      "Autosomal recessive",
+      "Horizontal, healthy carrier parents."
+     ],
+     [
+      "Mitochondrial",
+      "From the mother only."
+     ]
+    ],
+    "src": [
+     [
+      "genetics1-heredity",
+      "Hereditary disease transmission",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "c",
+    "label": "Severity",
+    "list": "gconcept",
+    "q": "Same variant, but the boy has many patches and his father mainly lumps. What explains it?",
+    "ev": "The genetic test finds the same NF1 variant in both.",
+    "hints": [
+     "Both carry the same variant.",
+     "Both show signs of the disease.",
+     "The signs and their severity differ.",
+     "It is about how much the disease shows, not whether it shows.",
+     "Incomplete penetrance would mean a carrier with no signs at all."
+    ],
+    "answer": "Variable expressivity",
+    "key": 3,
+    "why": "The same genotype giving different features or severity in different people is variable expressivity. Penetrance is whether a carrier shows any sign at all.",
+    "contenders": [
+     [
+      "Variable expressivity",
+      "Same variant, different severity."
+     ],
+     [
+      "Incomplete penetrance",
+      "A carrier with no signs."
+     ],
+     [
+      "Pleiotropy",
+      "One gene, several traits: true of NF1, but it doesn't explain the difference."
+     ],
+     [
+      "Germline mosaicism",
+      "Several affected children of unaffected parents."
+     ]
+    ],
+    "src": [
+     [
+      "genetics1-heredity",
+      "Hereditary disease transmission",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "r",
+    "label": "Risk",
+    "list": "risk",
+    "q": "When he grows up and has a child with an unaffected partner, what is the risk the child is affected?",
+    "ev": "He asks you at his last paediatric visit, aged 17.",
+    "hints": [
+     "He has one faulty copy and one normal copy.",
+     "His partner has two normal copies.",
+     "Each child gets one of his two copies.",
+     "One faulty copy is enough to be affected.",
+     "A coin toss for each pregnancy."
+    ],
+    "answer": "50%",
+    "key": 2,
+    "why": "Aa × aa: half the children get the faulty copy, and in a dominant disease one copy is enough. The risk is 50% for every pregnancy.",
+    "contenders": [
+     [
+      "50%",
+      "Aa × aa."
+     ],
+     [
+      "25%",
+      "Two carrier parents, recessive."
+     ],
+     [
+      "100%",
+      "Only if he had two faulty copies."
+     ],
+     [
+      "Low, not zero",
+      "For a de novo case with unaffected parents."
+     ]
+    ],
+    "src": [
+     [
+      "genetics1-heredity",
+      "Hereditary disease transmission",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "t",
+    "label": "Test",
+    "list": "gtest",
+    "q": "Which test found the variant in the NF1 gene?",
+    "ev": "The variant is a small change inside one exon of a large gene.",
+    "hints": [
+     "It reads the DNA sequence.",
+     "A karyotype is far too coarse.",
+     "MLPA counts exon copies but misses small changes in the sequence.",
+     "It can read a whole gene, or many genes, at once.",
+     "Next-generation sequencing."
+    ],
+    "answer": "NGS",
+    "key": 2,
+    "why": "A small change inside a gene needs sequencing; NGS reads large genes quickly. Karyotype and FISH look at chromosomes, and MLPA at exon copy number.",
+    "contenders": [
+     [
+      "NGS",
+      "Reads the sequence."
+     ],
+     [
+      "MLPA",
+      "Exon deletions and duplications."
+     ],
+     [
+      "Karyotype",
+      "Whole chromosomes."
+     ],
+     [
+      "FISH",
+      "One targeted chromosome region."
+     ]
+    ],
+    "src": [
+     [
+      "genetics1-chromosomal",
+      "Chromosomal anomalies: detection and diagnosis",
+      1
+     ]
+    ]
+   }
+  ],
+  "n": 26
+ },
+ {
+  "title": "Diarrhoea for a week",
+  "who": "Man, 22",
+  "tag": "Emergency",
+  "vit": [
+   [
+    "HR",
+    "112"
+   ],
+   [
+    "BP",
+    "98/60"
+   ],
+   [
+    "RR",
+    "28"
+   ],
+   [
+    "SpO₂",
+    "99%"
+   ],
+   [
+    "T",
+    "37.4"
+   ]
+  ],
+  "line": "Profuse watery diarrhoea for a week after a trip. Weak and thirsty. Breathing fast and deep.",
+  "dx": "Metabolic acidosis from bicarbonate lost in diarrhoea, with respiratory compensation",
+  "outcome": "IV fluids and potassium. His blood gas was normal within three days.",
+  "takeaways": [
+   "Diarrhoea loses HCO₃⁻: metabolic acidosis. Vomiting loses acid: metabolic alkalosis.",
+   "The lungs compensate in minutes by blowing off CO₂.",
+   "The kidneys excrete H⁺ with phosphate and ammonia and regenerate HCO₃⁻, over days."
+  ],
+  "stages": [
+   {
+    "id": "g",
+    "label": "Blood gas",
+    "list": "gas",
+    "q": "How do you read this gas?",
+    "slip": "diar",
+    "ev": "Arterial gas, room air.",
+    "hints": [
+     "pH 7.28 is low.",
+     "Bicarbonate 13 mmol/L is low.",
+     "PaCO₂ 28 mmHg is low too.",
+     "A low bicarbonate with a low pH: the primary problem is metabolic.",
+     "The low PaCO₂ is the body's response."
+    ],
+    "answer": "Metabolic acidosis with respiratory compensation",
+    "key": 3,
+    "why": "Low pH with low HCO₃⁻ is a metabolic acidosis; the low PCO₂ is respiratory compensation by hyperventilation.",
+    "contenders": [
+     [
+      "Metabolic acidosis with respiratory compensation",
+      "pH, HCO₃⁻ and PCO₂ all low."
+     ],
+     [
+      "Metabolic acidosis",
+      "Uncompensated: PCO₂ would be normal."
+     ],
+     [
+      "Compensated respiratory alkalosis",
+      "pH would be near normal or high."
+     ],
+     [
+      "Mixed acidosis",
+      "PCO₂ would be high."
+     ]
+    ],
+    "src": [
+     [
+      "physics1-acid-base",
+      "Acid-base balance",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "b",
+    "label": "Loss",
+    "list": "buffer",
+    "q": "Which buffer base has he been losing in his stool?",
+    "ev": "Gut secretions below the stomach are alkaline.",
+    "hints": [
+     "Pancreatic and intestinal juices are rich in it.",
+     "It is the main buffer of plasma.",
+     "Its loss is the lecture's example of a metabolic acidosis.",
+     "pKa 6.1, an open system.",
+     "HCO₃⁻."
+    ],
+    "answer": "Bicarbonate",
+    "key": 2,
+    "why": "Diarrhoea loses bicarbonate-rich gut fluid, so plasma HCO₃⁻ falls: a metabolic acidosis.",
+    "contenders": [
+     [
+      "Bicarbonate",
+      "Lost in diarrhoea."
+     ],
+     [
+      "Phosphate",
+      "Mainly a cell and urine buffer."
+     ],
+     [
+      "Haemoglobin",
+      "The main red-cell buffer."
+     ],
+     [
+      "Plasma proteins",
+      "Not lost in diarrhoea."
+     ]
+    ],
+    "src": [
+     [
+      "physics1-acid-base",
+      "Acid-base balance",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "l",
+    "label": "Response",
+    "list": "organ",
+    "q": "Which organ is lowering his PaCO₂?",
+    "ev": "He is breathing 28 times a minute, deeply.",
+    "hints": [
+     "It acts within minutes.",
+     "It controls the acid side of the ratio.",
+     "He is breathing fast and deep.",
+     "Blowing off CO₂ brings the pH back toward normal.",
+     "Compensation acts on the other term of the ratio."
+    ],
+    "answer": "Lungs",
+    "key": 3,
+    "why": "The lungs compensate within minutes: hyperventilation lowers PCO₂, so the ratio and the pH move back toward normal.",
+    "contenders": [
+     [
+      "Lungs",
+      "Minutes, through PCO₂."
+     ],
+     [
+      "Kidneys",
+      "Hours to days."
+     ],
+     [
+      "Blood buffers",
+      "Seconds, but they don't change PCO₂."
+     ],
+     [
+      "Liver",
+      "Minor role."
+     ]
+    ],
+    "src": [
+     [
+      "physics1-acid-base",
+      "Acid-base balance",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "k",
+    "label": "Correction",
+    "list": "organ",
+    "q": "Which organ restores the bicarbonate itself, over days?",
+    "ev": "Once he is rehydrated, his gas improves over the next few days.",
+    "hints": [
+     "It acts over hours to days.",
+     "It excretes H⁺ in the urine.",
+     "It reabsorbs and regenerates HCO₃⁻.",
+     "It needs a good blood flow, so rehydration helps it.",
+     "It makes urine."
+    ],
+    "answer": "Kidneys",
+    "key": 2,
+    "why": "The kidneys excrete H⁺ and reabsorb or regenerate HCO₃⁻ over hours to days; they correct the cause of a metabolic acidosis, while the lungs only compensate.",
+    "contenders": [
+     [
+      "Kidneys",
+      "Hours to days, through H⁺ and HCO₃⁻."
+     ],
+     [
+      "Lungs",
+      "Compensate, but can't restore HCO₃⁻."
+     ],
+     [
+      "Bone",
+      "Slow, minor buffer."
+     ],
+     [
+      "Liver",
+      "Minor role."
+     ]
+    ],
+    "src": [
+     [
+      "physics1-acid-base",
+      "Acid-base balance",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "a",
+    "label": "Urine",
+    "list": "buffer",
+    "q": "In the urine, which buffer lets the kidney excrete most of the extra acid?",
+    "ev": "His urine pH is 5.0 and he is still excreting acid.",
+    "hints": [
+     "It is a urinary buffer.",
+     "The kidney can make more of it when acid builds up.",
+     "It takes up H⁺ to form an ion that stays in the urine.",
+     "Its pKa is about 9.2.",
+     "It leaves as ammonium, NH₄⁺."
+    ],
+    "answer": "Ammonia",
+    "key": 2,
+    "why": "The kidneys excrete H⁺ bound to phosphate and to ammonia, as ammonium. Ammonia production rises in acidosis, so it carries most of the extra acid.",
+    "contenders": [
+     [
+      "Ammonia",
+      "Leaves as ammonium."
+     ],
+     [
+      "Phosphate",
+      "A urinary buffer too, but limited by how much is filtered."
+     ],
+     [
+      "Bicarbonate",
+      "Reabsorbed, not excreted, in acidosis."
+     ],
+     [
+      "Haemoglobin",
+      "Stays in red cells."
+     ]
+    ],
+    "src": [
+     [
+      "physics1-acid-base",
+      "Acid-base balance",
+      1
+     ]
+    ],
+    "enrich": "Tubule cells make ammonia from glutamine and raise its production over several days of acidosis; phosphate excretion can't rise much."
+   }
+  ],
+  "n": 27
+ },
+ {
+  "title": "Yellow after the bean dinner",
+  "who": "Boy, 6",
+  "tag": "Emergency",
+  "vit": [
+   [
+    "HR",
+    "124"
+   ],
+   [
+    "BP",
+    "98/60"
+   ],
+   [
+    "RR",
+    "24"
+   ],
+   [
+    "SpO₂",
+    "98%"
+   ],
+   [
+    "T",
+    "37.0"
+   ]
+  ],
+  "line": "Pale, tired and yellow, two days after eating fresh fava beans at a family dinner. He was well before.",
+  "dx": "Acute haemolysis from G6PD deficiency, triggered by fava beans",
+  "outcome": "One transfusion; he recovered within a week. The family was given a list of beans and drugs to avoid.",
+  "takeaways": [
+   "G6PD makes NADPH to keep glutathione reduced; without it, oxidants damage the red cell.",
+   "Fava beans, some drugs and infections trigger the haemolysis.",
+   "X-linked recessive: a carrier mother has a 50% risk for each son; an affected father never passes it to his sons."
+  ],
+  "stages": [
+   {
+    "id": "h",
+    "label": "Blood",
+    "list": "dx",
+    "q": "Hb 7.8 g/dL, reticulocytes high, haptoglobin low. What is happening?",
+    "ev": "His blood count and smear are back.",
+    "hints": [
+     "He is anaemic.",
+     "The marrow is responding: reticulocytes are high.",
+     "Haptoglobin is used up mopping free haemoglobin.",
+     "LDH and unconjugated bilirubin are high.",
+     "Red cells are destroyed early."
+    ],
+    "answer": "Haemolytic anaemia",
+    "key": 2,
+    "why": "Anaemia with high reticulocytes, low haptoglobin and high LDH and unconjugated bilirubin: haemolytic anaemia.",
+    "contenders": [
+     [
+      "Haemolytic anaemia",
+      "Destroyed red cells, marrow responding."
+     ],
+     [
+      "Iron-deficiency anaemia",
+      "Low reticulocytes, small cells."
+     ],
+     [
+      "Pernicious anaemia",
+      "Large cells, low reticulocytes."
+     ],
+     [
+      "Immune thrombocytopenia",
+      "Low platelets, not red cells."
+     ]
+    ],
+    "src": [
+     [
+      "hemato1-anaemias",
+      "Anaemias",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "g",
+    "label": "Cause",
+    "list": "gdx",
+    "q": "Which inherited disease?",
+    "ev": "The smear shows bite cells, and a special stain shows small dark clumps inside the red cells.",
+    "hints": [
+     "It started after fava beans.",
+     "The clumps are Heinz bodies: oxidised haemoglobin.",
+     "An enzyme of the hexose monophosphate shunt is missing.",
+     "Without it, the cell can't make NADPH to keep glutathione reduced.",
+     "The commonest red-cell enzyme deficiency."
+    ],
+    "answer": "G6PD deficiency",
+    "key": 2,
+    "why": "G6PD makes NADPH, which keeps glutathione reduced and protects haemoglobin from oxidation. Oxidants from fava beans overwhelm cells that lack it: Heinz bodies, bite cells and haemolysis.",
+    "contenders": [
+     [
+      "G6PD deficiency",
+      "Oxidant trigger, Heinz bodies."
+     ],
+     [
+      "Sickle cell disease",
+      "Sickled cells, painful crises."
+     ],
+     [
+      "Beta-thalassaemia",
+      "Small cells, lifelong anaemia."
+     ],
+     [
+      "Haemophilia A",
+      "Bleeding, not haemolysis."
+     ]
+    ],
+    "src": [
+     [
+      "hemato1-rbc",
+      "Red blood cells and erythropoiesis",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "i",
+    "label": "Inheritance",
+    "list": "inh",
+    "q": "How is it inherited?",
+    "ev": "His maternal uncle had the same reaction as a child. His parents and sister are well.",
+    "hints": [
+     "Mostly boys are affected.",
+     "An affected uncle on the mother's side.",
+     "His mother is healthy.",
+     "It skips generations through women.",
+     "The gene is on the X chromosome."
+    ],
+    "answer": "X-linked recessive",
+    "key": 1,
+    "why": "Affected males related through healthy women: X-linked recessive. The mother is a carrier.",
+    "contenders": [
+     [
+      "X-linked recessive",
+      "Boys, through carrier mothers."
+     ],
+     [
+      "Autosomal recessive",
+      "Both sexes equally, carrier parents."
+     ],
+     [
+      "X-linked dominant",
+      "Affected women too, often milder."
+     ],
+     [
+      "Autosomal dominant",
+      "Vertical, affected parent."
+     ]
+    ],
+    "src": [
+     [
+      "genetics1-heredity",
+      "Hereditary disease transmission",
+      1
+     ]
+    ],
+    "enrich": "The G6PD gene is on the X chromosome, so G6PD deficiency is X-linked recessive."
+   },
+   {
+    "id": "r",
+    "label": "Risk",
+    "list": "risk",
+    "q": "His mother is a carrier. What is the risk that her next son is affected?",
+    "ev": "His parents are planning another child.",
+    "hints": [
+     "She has one normal and one faulty X.",
+     "A son gets his only X from his mother.",
+     "His father gives him a Y.",
+     "Either of her two X chromosomes, equally likely.",
+     "A coin toss for each son."
+    ],
+    "answer": "50%",
+    "key": 1,
+    "why": "A son gets one of his mother's two X chromosomes, so a carrier mother has a 50% risk for each son. Daughters have a 50% chance of being carriers.",
+    "contenders": [
+     [
+      "50%",
+      "One of her two X chromosomes."
+     ],
+     [
+      "25%",
+      "Risk for any child, before you know the sex."
+     ],
+     [
+      "100%",
+      "Only if she had two faulty copies."
+     ],
+     [
+      "0%",
+      "Only for a non-carrier mother."
+     ]
+    ],
+    "src": [
+     [
+      "genetics1-heredity",
+      "Hereditary disease transmission",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "f",
+    "label": "His sons",
+    "list": "risk",
+    "q": "When he grows up, what is the risk that his own sons are affected, with a non-carrier partner?",
+    "ev": "His father asks whether the boy will pass it on.",
+    "hints": [
+     "He has one X, and it carries the faulty gene.",
+     "He gives his X to all his daughters.",
+     "He gives his Y to all his sons.",
+     "There is no father-to-son transmission in X-linked disease.",
+     "His sons get their only X from their mother."
+    ],
+    "answer": "0%",
+    "key": 3,
+    "why": "A father gives his Y, not his X, to his sons, so an affected man can't pass an X-linked disease to them. All his daughters will be carriers.",
+    "contenders": [
+     [
+      "0%",
+      "Sons get his Y."
+     ],
+     [
+      "50%",
+      "The risk for a carrier mother's sons."
+     ],
+     [
+      "100%",
+      "The chance his daughters are carriers."
+     ],
+     [
+      "25%",
+      "Two carrier parents, autosomal recessive."
+     ]
+    ],
+    "src": [
+     [
+      "genetics1-heredity",
+      "Hereditary disease transmission",
+      1
+     ]
+    ]
+   }
+  ],
+  "n": 28
+ },
+ {
+  "title": "Weak arm after breast surgery",
+  "who": "Woman, 47",
+  "tag": "Clinic",
+  "vit": [
+   [
+    "HR",
+    "72"
+   ],
+   [
+    "BP",
+    "124/78"
+   ],
+   [
+    "RR",
+    "14"
+   ],
+   [
+    "SpO₂",
+    "99%"
+   ],
+   [
+    "T",
+    "36.6"
+   ]
+  ],
+  "line": "Three weeks after breast cancer surgery with removal of the lymph nodes of her armpit. She can no longer pull herself out of the pool or reach into her back pocket.",
+  "dx": "Thoracodorsal nerve injury during axillary lymph node clearance",
+  "outcome": "Physiotherapy built up her other adductors; she was swimming again within four months.",
+  "takeaways": [
+   "Latissimus dorsi: thoracodorsal nerve; adduction, medial rotation and extension.",
+   "Posterior wall of the axilla: subscapularis, teres major, latissimus.",
+   "Teres major works alongside latissimus dorsi."
+  ],
+  "stages": [
+   {
+    "id": "n",
+    "label": "Nerve",
+    "list": "nerve",
+    "q": "Which nerve was most likely injured?",
+    "ev": "Her shoulder blade lies flat against her chest wall, and she can lift her arm normally.",
+    "hints": [
+     "It runs in the axilla, where the nodes were cleared.",
+     "It is not the long thoracic nerve: there is no winging.",
+     "It supplies a large flat muscle of the back.",
+     "That muscle adducts and medially rotates the arm.",
+     "Named after the back of the thorax."
+    ],
+    "answer": "Thoracodorsal nerve",
+    "key": 3,
+    "why": "Weak pulling and reaching behind, with no winging, point to latissimus dorsi, whose nerve is the thoracodorsal nerve.",
+    "contenders": [
+     [
+      "Thoracodorsal nerve",
+      "Latissimus dorsi."
+     ],
+     [
+      "Long thoracic nerve",
+      "Serratus anterior: winging."
+     ],
+     [
+      "Axillary nerve",
+      "Deltoid: abduction."
+     ],
+     [
+      "Musculocutaneous nerve",
+      "Elbow flexion."
+     ]
+    ],
+    "src": [
+     [
+      "anat1-scapular",
+      "The scapular region and deltoid",
+      1
+     ]
+    ],
+    "enrich": "The thoracodorsal and long thoracic nerves both run in the axilla, so surgeons look for them during a node clearance."
+   },
+   {
+    "id": "m",
+    "label": "Muscle",
+    "list": "muscle",
+    "q": "Which muscle is weak?",
+    "ev": "The back below her shoulder blade looks flatter on that side.",
+    "hints": [
+     "A large, flat muscle of the back.",
+     "From the thoracolumbar fascia and iliac crest.",
+     "It inserts into the bicipital groove of the humerus.",
+     "Adduction and medial rotation.",
+     "The climbing muscle."
+    ],
+    "answer": "Latissimus dorsi",
+    "key": 2,
+    "why": "Latissimus dorsi runs from the thoracolumbar fascia and iliac crest to the bicipital groove; it adducts and medially rotates the arm, and pulls the body up when climbing.",
+    "contenders": [
+     [
+      "Latissimus dorsi",
+      "Thoracodorsal nerve."
+     ],
+     [
+      "Trapezius",
+      "Spinal accessory nerve."
+     ],
+     [
+      "Teres major",
+      "Same actions, but a different nerve."
+     ],
+     [
+      "Serratus anterior",
+      "Holds the scapula to the chest wall."
+     ]
+    ],
+    "src": [
+     [
+      "anat1-scapular",
+      "The scapular region and deltoid",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "v",
+    "label": "Movement",
+    "list": "move",
+    "q": "Which movement of the arm is weaker against resistance?",
+    "ev": "You test her arm with the elbow bent at 90 degrees, pressing her hand toward her belly.",
+    "hints": [
+     "The hand moves toward the belly.",
+     "The arm turns around its long axis.",
+     "Its opposite is done by infraspinatus and teres minor.",
+     "Subscapularis does it too.",
+     "Inward rotation."
+    ],
+    "answer": "Shoulder medial rotation",
+    "key": 2,
+    "why": "Pressing the hand toward the belly with the elbow bent is medial rotation, an action of latissimus dorsi along with subscapularis, teres major and pectoralis major.",
+    "contenders": [
+     [
+      "Shoulder medial rotation",
+      "Hand toward the belly."
+     ],
+     [
+      "Shoulder lateral rotation",
+      "Infraspinatus and teres minor."
+     ],
+     [
+      "Shoulder abduction",
+      "Deltoid and supraspinatus."
+     ],
+     [
+      "Elbow flexion",
+      "Biceps and brachialis."
+     ]
+    ],
+    "src": [
+     [
+      "anat1-scapular",
+      "The scapular region and deltoid",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "w",
+    "label": "Axilla",
+    "list": "axwall",
+    "q": "The tendon of this muscle helps to form which wall of the axilla?",
+    "ev": "You picture the axilla as a pyramid with four walls.",
+    "hints": [
+     "It lies behind the axillary vessels.",
+     "Subscapularis forms most of it.",
+     "Teres major lies at its lower edge.",
+     "It is opposite the pectoral muscles.",
+     "At the back."
+    ],
+    "answer": "Posterior wall of the axilla",
+    "key": 1,
+    "why": "The posterior wall is subscapularis, teres major and latissimus dorsi; the anterior wall is the pectoral muscles, the medial wall serratus anterior.",
+    "contenders": [
+     [
+      "Posterior wall of the axilla",
+      "Subscapularis, teres major, latissimus."
+     ],
+     [
+      "Anterior wall of the axilla",
+      "Pectoralis major and minor."
+     ],
+     [
+      "Medial wall of the axilla",
+      "Serratus anterior."
+     ],
+     [
+      "Lateral wall of the axilla",
+      "Coracobrachialis and biceps, at the bicipital groove."
+     ]
+    ],
+    "src": [
+     [
+      "anat1-shoulder",
+      "The shoulder: pectoral region and axilla",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "t",
+    "label": "Partner",
+    "list": "muscle",
+    "q": "Which muscle does the same job and still works, so she keeps some strength?",
+    "ev": "She can still rotate her arm inward, only more weakly.",
+    "hints": [
+     "It also adducts and medially rotates the arm.",
+     "It runs from the lower angle of the scapula.",
+     "It forms the lower border of the quadrangular space.",
+     "Its tendon lies beside the latissimus tendon.",
+     "The big round muscle."
+    ],
+    "answer": "Teres major",
+    "key": 2,
+    "why": "Teres major adducts and medially rotates the arm with latissimus dorsi, and its nerve was spared, so some strength remains.",
+    "contenders": [
+     [
+      "Teres major",
+      "Same actions, nerve spared."
+     ],
+     [
+      "Teres minor",
+      "Lateral rotation."
+     ],
+     [
+      "Infraspinatus",
+      "Lateral rotation."
+     ],
+     [
+      "Deltoid",
+      "Abduction."
+     ]
+    ],
+    "src": [
+     [
+      "anat1-scapular",
+      "The scapular region and deltoid",
+      1
+     ]
+    ]
+   }
+  ],
+  "n": 29
  }
 ]);
 SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
@@ -2990,36 +4250,36 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
     "ev": "Fasting glucose 1.40 g/L.",
     "hints": [
      "Cortisol drives gluconeogenesis.",
-     "And reduces glucose uptake.",
-     "Insulin resistance.",
-     "It improves when cortisol falls.",
-     "A secondary form of diabetes."
+     "It also causes insulin resistance.",
+     "The lecture lists diabetes among the metabolic signs of Cushing's.",
+     "It often improves once cortisol falls.",
+     "Diabetes caused by another disease."
     ],
-    "answer": "Type 2 diabetes",
-    "key": 4,
-    "why": "Cortisol causes insulin resistance and gluconeogenesis: a secondary diabetes that behaves like type 2.",
+    "answer": "Secondary diabetes",
+    "key": 2,
+    "why": "Cortisol drives gluconeogenesis and insulin resistance, so Cushing's raises the glucose: a secondary diabetes that often improves once the cortisol is brought down.",
     "contenders": [
      [
+      "Secondary diabetes",
+      "Caused by the cortisol excess."
+     ],
+     [
       "Type 2 diabetes",
-      "Insulin resistance."
+      "A disease of its own, not explained by the cortisol."
      ],
      [
       "Type 1 diabetes",
-      "Autoimmune, no insulin."
+      "Autoimmune loss of insulin, usually in thin young people."
      ],
      [
-      "Diabetic ketoacidosis",
-      "Acute, acidosis."
-     ],
-     [
-      "Insulinoma",
-      "Low glucose."
+      "Hyperosmolar state",
+      "An emergency with very high glucose and dehydration."
      ]
     ],
     "src": [
      [
-      "biochem-tutorial-3",
-      "Tutorial 3: steroid hormones",
+      "semio-endo-adrenal",
+      "Adrenal semiology",
       2
      ]
     ],
@@ -3956,8 +5216,8 @@ SINA.wardle.tracks.y2.cases = SINA.wardle.tracks.y2.cases.concat([
     "id": "x",
     "label": "Crisis",
     "list": "dx",
-    "q": "After an infection: 41 °C, AF at 160, confused. What is it?",
-    "ev": "Two weeks later she stops her tablets.",
+    "q": "Two weeks after stopping her tablets she catches a chest infection: 41 °C, AF at 160, confused. What is it?",
+    "ev": "Her flatmate brings her in.",
     "hints": [
      "High fever.",
      "Very fast heart.",

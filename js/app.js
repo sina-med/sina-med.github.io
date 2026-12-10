@@ -1283,7 +1283,7 @@
       var n = 0; m.groups.forEach(function (g) { n += g.items.length; });
       var dl = midDaysLeft(m), cram = dl !== null && dl >= 0 && dl <= 7, nx = mids[(mi + 1) % mids.length], nxSub = nx && subjectById(nx.subject);
       var swap = mids.length > 1 ? '<button type="button" class="mid-next" data-go="' + ((mi + 1) % mids.length) + '" aria-label="Show the next midterm: ' + esc(nx.title) + " (" + (mi + 1) + " of " + mids.length + ')"><span class="mn-n">' + (mi + 1) + "/" + mids.length + '</span><span class="mn-t">Next: ' + esc(nx.title) + '</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' : "";
-      midHTML += '<div class="mid-card' + (cram ? " cram" + (dl <= 1 ? " cram-red" : "") : "") + (mids.length > 1 ? " mid-swap" : "") + '" data-mid="' + mi + '"' + (mids.length > 1 && mi !== midAt ? " hidden" : "") + ">" + '<div class="mid-main"><div class="mid-top"><p class="mid-eyebrow">' + (cram ? (dl === 0 ? "Midterm today" : dl === 1 ? "Midterm tomorrow" : "Midterm week") : "Upcoming") + '</p>' + swap + '</div><h2>' + esc(m.title) + '</h2>' + midCountdown(m) + '<p class="meta">' + esc(midLine(m)) + '</p><div class="row">' +
+      midHTML += '<div class="mid-card' + (cram ? " cram" + (dl <= 1 ? " cram-red" : "") : "") + (mids.length > 1 ? " mid-swap" : "") + '" data-mid="' + mi + '"' + (mids.length > 1 && mi !== midAt ? " hidden" : "") + ">" + '<div class="mid-main"><div class="mid-top"><p class="mid-eyebrow">' + (cram ? (dl === 0 ? "Midterm today" : dl === 1 ? "Midterm tomorrow" : "Midterm week") : "Upcoming") + '</p>' + swap + '</div><h2>' + esc(m.title) + '</h2>' + examNote(m) + midCountdown(m) + '<p class="meta">' + esc(midLine(m)) + '</p><div class="row">' +
         (n === 1 ? '<a class="btn primary" href="#/lecture/' + m.groups[0].items[0] + '">Revise the lecture</a>' : '<a class="btn primary" href="#/midterm/' + mi + '">Revise the lectures</a>') + midSubs(m).map(function (sid) { var sb = subjectById(sid); return '<a class="btn" href="#/practice/' + sid + '/lectures/midterm">' + (midSubs(m).length > 1 && sb ? esc(sb.name) + " questions" : "Practice questions") + "</a>"; }).join("") + '<a class="btn" href="#/weak/midterm">Weak-spot quiz</a>' +
         (midSubs(m).length === 1 && (S.papers || []).some(function (x) { return x.subject === m.subject; }) ? '<a class="btn" href="#/practice/' + m.subject + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" + midWidgets(m) + (cram ? cramPlan(m, dl) : "") + "</div>";
     });
@@ -1321,6 +1321,7 @@
 
 
   /* Midterms */
+  function examNote(m) { var t = (S.examNotes || {})[m.title]; return t ? '<p class="meta">' + esc(t) + "</p>" : ""; }
   function progMidterms() { var t = today(); return (S.midterms || []).filter(function (m) { return (m.program || S.DEFAULT_PROGRAM) === PROG && (!m.date || m.date >= t); }); }
   function midSubs(m) { return m.subjects || [m.subject]; }
   /* "Endocrine: 4 lectures set. Digestive: exact lectures not announced yet." */
@@ -1376,7 +1377,7 @@
         }).join("") + "</ul>";
       }).join("") + "</section>";
     setView('<div class="wrap mt-page"><p class="crumbs"><a href="#/">Home</a> / Midterms</p>' + tabs +
-      '<div class="mt-head"><div><h1>' + esc(m.title) + '</h1><p class="mt-meta">' + lids.length + (lids.length === 1 ? " lecture" : " lectures") + " \u00b7 " + st.total + " practice questions</p></div>" + exam + "</div>" +
+      '<div class="mt-head"><div><h1>' + esc(m.title) + '</h1><p class="mt-meta">' + lids.length + (lids.length === 1 ? " lecture" : " lectures") + " \u00b7 " + st.total + " practice questions</p>" + examNote(m) + "</div>" + exam + "</div>" +
       '<div class="mt-grid"><div class="mt-col">' + prep + lec + '</div><div class="mt-talk-box" data-l="' + esc(lids.join(",")) + '"></div></div></div>', m.title);
     var box = app.querySelector(".mt-talk-box");
     if (window.SinaChat && SinaChat.midCard) SinaChat.midCard(box, lids); else box.remove();
@@ -2319,7 +2320,7 @@
         ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "q" + i }) + "</div>"
         : "";
       p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
-        (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + (multi ? '<button class="btn primary" id="chk" type="button">Check my answer</button>' : "") + '<div id="fb"></div>';
+        (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + '<div id="fb"></div>' + (multi ? '<div class="qdock"><button class="btn primary" id="chk" type="button" disabled>Check</button></div>' : "");
       centerTarget(p); m3dMount(p, q);
       var opts = p.querySelectorAll(".opt");
       function finish(chosen, skipped) {
@@ -2340,7 +2341,8 @@
           if (ans.indexOf(n) > -1) x.classList.add("correct"); else if (chosen.indexOf(n) > -1) x.classList.add("wrong");
           var on = optNote(q, n); if (on) x.insertAdjacentHTML("beforeend", '<span class="onote">' + (/^(correct|wrong)\b/i.test(on) ? "" : ans.indexOf(n) > -1 ? "Correct. " : "Wrong. ") + esc(on) + "</span>");
         });
-        var c = p.querySelector("#chk"); if (c) c.remove();
+        var c = p.querySelector("#chk");
+        if (c) { var nx = document.createElement("button"); nx.className = "btn primary"; nx.id = "qnext"; nx.type = "button"; nx.innerHTML = (i + 1 < qs.length ? "Next question" : "See score") + " &rarr;"; nx.onclick = function () { p.querySelector("#fwd").click(); }; c.replaceWith(nx); }
         if (q.origin && !p.querySelector(".qhead .qorigin")) p.querySelector(".qhead").insertAdjacentHTML("beforeend", originHTML(q));
         if (fresh && !skipped) answerFx(opts, ans, chosen, ok);
         var ot = p.querySelector(".otile.q"); if (ot) { ot.classList.add("show"); ot.textContent = ""; }
@@ -2354,10 +2356,10 @@
         saveResume();
         var qe = p.querySelector(".qecg"); if (qe) qe.outerHTML = ecgProgress(done.filter(Boolean).length / qs.length);
         var fw = p.querySelector("#fwd"); fw.classList.add("primary"); fw.innerHTML = (i + 1 < qs.length ? "Next" : "See score") + " &rarr;";
-        if (!skipped) fw.focus({ preventScroll: true });
+        if (!skipped) (p.querySelector("#qnext") || fw).focus({ preventScroll: true });
       }
       if (multi) {
-        opts.forEach(function (b) { b.addEventListener("click", function () { var on = b.getAttribute("aria-pressed") !== "true"; if (on && q._fmt === "single") opts.forEach(function (x) { x.setAttribute("aria-pressed", "false"); x.classList.remove("picked"); }); b.setAttribute("aria-pressed", String(on)); b.classList.toggle("picked", on); }); });
+        opts.forEach(function (b) { b.addEventListener("click", function () { var on = b.getAttribute("aria-pressed") !== "true"; if (on && q._fmt === "single") opts.forEach(function (x) { x.setAttribute("aria-pressed", "false"); x.classList.remove("picked"); }); b.setAttribute("aria-pressed", String(on)); b.classList.toggle("picked", on); sync(); }); });
         p.querySelector("#chk").addEventListener("click", function () {
           var chosen = []; opts.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") chosen.push(+b.dataset.n); });
           finish(chosen);
@@ -2384,6 +2386,9 @@
         document.getElementById("fb").scrollIntoView({ behavior: "smooth", block: "nearest" });
       };
       if (!done[i] && drafts[i] && multi) opts.forEach(function (b) { if (drafts[i].indexOf(+b.dataset.n) > -1) { b.setAttribute("aria-pressed", "true"); b.classList.add("picked"); } });
+      /* Check stays greyed out until an option is ticked */
+      function sync() { var c = p.querySelector("#chk"); if (c) c.disabled = !p.querySelector('.opt[aria-pressed="true"]'); }
+      sync();
       /* coming back to an answered question: show it as answered */
       if (done[i]) finish(done[i].chosen, done[i].skipped);
     }

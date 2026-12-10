@@ -208,7 +208,7 @@ SINA.wardle = {
    ["Testicular torsion",["torsion of the testis"],"Reproductive"],
    ["Pelvic inflammatory disease",["PID","salpingitis"],"Reproductive"],
    ["Pre-eclampsia",["preeclampsia","eclampsia"],"Reproductive"],
-   ["Pernicious anaemia",["B12 deficiency","vitamin B12 deficiency","Biermer"],"Blood"],
+   ["Pernicious anaemia",["Biermer","Biermer's disease","intrinsic factor deficiency"],"Blood"],
    ["Hereditary spherocytosis",["spherocytosis"],"Blood"],
    ["Acute myeloid leukaemia",["AML","acute leukaemia","acute leukemia"],"Blood"],
    ["Chronic lymphocytic leukaemia",["CLL"],"Blood"],

@@ -2,14 +2,23 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "9 December 2026", items: [
+    "Added: the Year 1 Anatomy tutorial on 11 December to the upcoming exams.",
+    "Added: more Year 1 Anatomy questions for the nine upper limb lectures, with the tutorial practical handouts linked.",
+    "Fixed: 1 reported question, Medical Terminology, Medical terminology exam."
+  ]},
+  { date: "8 December 2026", items: [
+    "Fixed: 1 reported question, Vital Functions & First Aid, Protection and alert."
+  ]},
   { date: "7 December 2026", items: [
     "Changed: the neuroanatomy tutorial and First Aid midterms moved to Wednesday 9 December.",
     "Changed: the skull tutorial rewritten and expanded to 160 questions covering the vault, the base and the limits of each fossa, fontanelles and what passes through each foramen, with Pr Rghioui's test questions; First Aid protection, alert and bleeding now cover every slide, with repeated questions removed.",
-    "Changed: every Anatomy 3 lecture rewritten in the new Exam Prep style: past-paper and mock questions marked with their source, an explanation under every option, follow-up questions on wrong answers, keys checked against the slides, and revised summaries that correct the slide errors."
+    "Fixed: 1 reported question, Medical Terminology, Introduction to medical terminology.",
+    "Fixed: 1 reported question, Vital Functions & First Aid, Protection and alert.",
+    "Fixed: 1 reported question, Clinical Biochemistry, Hepatic biochemical exploration."
   ] },
   { date: "5 December 2026", items: [
-    "Added: the missing lectures from the Drive: the neuroanatomy skull tutorial and ascending tracts, parathyroid, dyslipidaemia and gonad semiology, ascites, the renal on-site revision, the muscle workshop and the three clinical biochemistry tutorials, each with a summary, questions and a PDF to download; and 1st-year organic chemistry: five lectures and the five tutorial series, built from the solutions.",
-    "Added: questions from past papers and mocks now show where they came from after you answer, wrong answers offer follow-up questions on the same mistake, and missed questions come back later under Review missed. Paranasal sinuses and the ventricles are the first lectures rewritten this way.",
+    "Added: the missing lectures from the Drive: the neuroanatomy skull tutorial and ascending tracts, parathyroid, dyslipidaemia and gonad semiology, ascites, the renal on-site revision, the muscle workshop and the three clinical biochemistry tutorials, each with a summary, questions and a PDF to download.",
     "Changed: the 8 December midterm is now the neuroanatomy tutorial (osteology of the skull) with First Aid; cardiovascular and respiratory semiology is no longer on it.",
     "Changed: every option of the repeated past-paper questions now has its own explanation.",
     "Added: 17 new Clinidle patients, 10 for the 1st year and 7 for the 2nd year."

@@ -37,7 +37,7 @@ SINA.lectures["term1-intro"] = {
   {
    "id": "s5",
    "title": "Everyday terms, regions and abbreviations",
-   "html": "<table><tr><th>Term</th><th>Meaning</th><th>Example</th></tr><tr><td>Symptom</td><td>felt by the patient</td><td>pain</td></tr><tr><td>Sign</td><td>observed or measured</td><td>fever</td></tr><tr><td>Syndrome</td><td>a set of signs and symptoms</td><td></td></tr><tr><td>Prognosis</td><td>predicted course and outcome of a disorder</td><td></td></tr><tr><td>Edema</td><td>swelling from abnormal fluid accumulation in cells, tissues or cavities</td><td></td></tr><tr><td>Acute</td><td>rapid onset</td><td></td></tr><tr><td>Leukocyte</td><td>white blood cell</td><td></td></tr><tr><td>Supination</td><td>turning the palm upward</td><td></td></tr></table><table><tr><th>Region</th><th>Location</th></tr><tr><td>Epigastric</td><td>above the stomach</td></tr><tr><td>Umbilical</td><td>belly button area</td></tr><tr><td>Hypochondriac</td><td>below the ribs</td></tr><tr><td>Hypogastric</td><td>below the stomach</td></tr><tr><td>Iliac</td><td>hip bone area</td></tr></table><p>Some slide exercises circle <em>symptom</em> for fever, <em>gastritis</em> for inflammation of the stomach and small intestine and, on one slide, <em>arthritis</em> for joint pain; the standard answers are <strong>sign</strong>, <strong>gastroenteritis</strong> and <strong>arthralgia</strong>.</p><p>Abbreviations: <strong>TPR</strong> temperature, pulse, respiration (vital signs); <strong>ASD</strong> atrial septal defect; <strong>HTN</strong> hypertension; <strong>HDL</strong> high-density lipoprotein; <strong>SBE</strong> subacute bacterial endocarditis.</p>"
+   "html": "<table><tr><th>Term</th><th>Meaning</th><th>Example</th></tr><tr><td>Symptom</td><td>felt by the patient</td><td>pain</td></tr><tr><td>Sign</td><td>observed or measured</td><td>a rash</td></tr><tr><td>Syndrome</td><td>a set of signs and symptoms</td><td></td></tr><tr><td>Prognosis</td><td>predicted course and outcome of a disorder</td><td></td></tr><tr><td>Edema</td><td>swelling from abnormal fluid accumulation in cells, tissues or cavities</td><td></td></tr><tr><td>Acute</td><td>rapid onset</td><td></td></tr><tr><td>Leukocyte</td><td>white blood cell</td><td></td></tr><tr><td>Supination</td><td>turning the palm upward</td><td></td></tr></table><table><tr><th>Region</th><th>Location</th></tr><tr><td>Epigastric</td><td>above the stomach</td></tr><tr><td>Umbilical</td><td>belly button area</td></tr><tr><td>Hypochondriac</td><td>below the ribs</td></tr><tr><td>Hypogastric</td><td>below the stomach</td></tr><tr><td>Iliac</td><td>hip bone area</td></tr></table><p>Slide 21 circles <em>symptom</em> for fever: follow the lecture for the exam, though many textbooks call fever a sign because it is measured. Some slide exercises also circle <em>gastritis</em> for inflammation of the stomach and small intestine and, on one slide, <em>arthritis</em> for joint pain; the standard answers are <strong>gastroenteritis</strong> and <strong>arthralgia</strong>.</p><p>Abbreviations: <strong>TPR</strong> temperature, pulse, respiration (vital signs); <strong>ASD</strong> atrial septal defect; <strong>HTN</strong> hypertension; <strong>HDL</strong> high-density lipoprotein; <strong>SBE</strong> subacute bacterial endocarditis.</p>"
   }
  ],
  "exam": [
@@ -724,25 +724,25 @@ SINA.lectures["term1-intro"] = {
     "Syndrome",
     "Sign"
    ],
-   "answer": 3,
-   "why": "A sign, such as fever, can be observed and measured by someone else; a symptom, such as pain, is felt by the patient.",
+   "answer": 0,
+   "why": "Slide 21 (exercise 1.52) circles symptom as the answer, so follow the lecture for the exam. Many textbooks class fever as a sign, because it is measured.",
    "notes": [
-    "A symptom, such as pain, is felt and reported by the patient; fever is observed and measured. The slide exercise circles symptom for fever, which is not the standard classification.",
-    "A prognosis is the predicted course and outcome of a disorder.",
-    "A syndrome is a set of signs and symptoms that occur together.",
-    ""
-   ],
+  "",
+  "A prognosis is the predicted course and outcome of a disorder.",
+  "A syndrome is a set of signs and symptoms that occur together.",
+  "Many textbooks call fever a sign because it is measured, but slide 21 circles symptom: follow the lecture."
+ ],
    "tags": [
     "sign vs symptom"
    ],
    "level": "understanding",
    "sec": "s5",
    "miss": [
-    "sign-vs-symptom",
-    "sign-vs-prognosis",
-    "sign-vs-syndrome",
-    null
-   ],
+  null,
+  "sign-vs-prognosis",
+  "sign-vs-syndrome",
+  "fever-sign-vs-lecture"
+ ],
    "followUps": {}
   },
   {
@@ -1347,7 +1347,7 @@ SINA.lectures["term1-intro"] = {
    "id": "x10",
    "type": "text",
    "front": "Sign vs symptom vs syndrome?",
-   "back": "Symptom: felt by the patient (pain). Sign: observed (fever). Syndrome: a set of signs and symptoms."
+   "back": "Symptom: felt by the patient (pain). Sign: observed (e.g. a rash). Syndrome: a set of signs and symptoms."
   },
   {
    "id": "x11",
