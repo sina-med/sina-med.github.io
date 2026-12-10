@@ -51355,6 +51355,176 @@ SINA.lectures["anat3-spinal-cord"] = {
     "Not at the arrow; this is the shallow groove on the back of the cord.",
     "Not at the arrow; this is the broad front horn of motor neurons."
    ]
+  },
+  {
+   "q": "A 40-year-old roofer falls and fractures the body of the L3 vertebra; a bone fragment is pushed back into the spinal canal. Which nervous structure lies at that level and is at risk?",
+   "options": [
+    "The lateral horns of the lumbar cord",
+    "The conus medullaris, where the cord ends",
+    "The roots of the cauda equina",
+    "The lumbar enlargement of the cord"
+   ],
+   "answer": 2,
+   "why": "In the adult the cord ends at the L1/L2 disc as the conus medullaris, so no cord lies at L3. Below the conus the canal holds only lumbar and sacral roots running obliquely down, the cauda equina, inside the meninges and CSF. A fragment at L3 therefore hits roots, not cord.",
+   "notes": [
+    "Lateral horns are cord grey matter of segments T1 to L2, all above the cord's end at L1/L2.",
+    "The conus lies at the L1/L2 disc in the adult, higher than L3.",
+    "",
+    "The lumbar enlargement is cord tissue, so it lies above the cord's end at L1/L2; cord segments sit higher than the vertebrae of the same name."
+   ],
+   "miss": [
+    "segment-for-vertebra",
+    "adult-conus-level",
+    null,
+    "segment-for-vertebra"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cord level - cauda equina below L1/L2"
+   ],
+   "level": "application",
+   "sec": "external",
+   "followUps": {
+    "1": [
+     {
+      "q": "Why do the lower spinal roots run obliquely down as the cauda equina?",
+      "options": [
+       "The cord shrinks back after birth",
+       "The cord stops growing before the column does",
+       "The filum terminale pulls the roots downwards",
+       "The roots grow faster than the vertebral column"
+      ],
+      "answer": 1,
+      "why": "Growth disproportion: the cord stops growing at about 4 years and the column at 14 to 18, so the cord's end rises, from S1 at 6 fetal months to L3 at birth and the L1/L2 disc in the adult. The roots must run down to their foramina.",
+      "notes": [
+       "The cord does not shrink; it simply stops growing earlier than the column.",
+       "",
+       "The filum terminale anchors the conus to Co1; it does not shape the roots.",
+       "It is the column that outgrows the cord, not the roots."
+      ],
+      "tags": [
+       "Cord level - growth disproportion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A trainee must take CSF from a febrile newborn. He knows that in an adult a needle at the L3 level meets only roots that slip aside. Why can he not rely on that at the L3 level in this baby?",
+   "options": [
+    "At birth the roots are not yet formed, so nothing pushes them aside",
+    "At birth the meninges end at L3, so no CSF lies at that level",
+    "At birth the cord still reaches L3, so cord tissue may lie in the path",
+    "At birth the cord still reaches S1, so no lumbar level is free of cord"
+   ],
+   "answer": 2,
+   "why": "The cord stops growing at about 4 years while the column keeps growing, so its end rises: S1 at 6 fetal months, L3 at birth, the L1/L2 disc in the adult. At L3 a newborn may still have cord, not only cauda equina roots, so the adult landmark does not carry over.",
+   "notes": [
+    "The roots are present at birth; the danger is that the end of the cord itself still sits at L3.",
+    "The meninges and CSF continue below the end of the cord; that is why the adult puncture finds CSF.",
+    "",
+    "S1 is the level at 6 months of fetal life; by birth the end has risen to L3."
+   ],
+   "miss": [
+    "roots-for-cord",
+    "meninges-end-with-cord",
+    null,
+    "fetal-level-for-birth"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cord level - newborn"
+   ],
+   "level": "application",
+   "sec": "embryo",
+   "followUps": {
+    "3": [
+     {
+      "q": "At what stage does the end of the spinal cord lie at S1?",
+      "options": [
+       "At the time of birth",
+       "At 6 months of fetal life",
+       "In the adult, after growth",
+       "At about 4 years of age"
+      ],
+      "answer": 1,
+      "why": "The end of the cord rises with growth: S1 at 6 fetal months, L3 at birth, the L1/L2 disc in the adult. Four years is when the cord stops growing.",
+      "notes": [
+       "At birth it has risen to L3.",
+       "",
+       "In the adult it ends at the L1/L2 disc.",
+       "Four years is when the cord stops growing; after birth its end never lies as low as S1."
+      ],
+      "tags": [
+       "Cord level - fetal ascent"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man has months of weakness and wasting in his right forearm and hand. Touch, pain and vibration are normal everywhere, and his trunk muscles are strong. MRI shows a lesion confined to the grey matter on one side of the cord. Which statements fit? (choose all)",
+   "options": [
+    "It lies within the lumbar enlargement, L1 to S3",
+    "It involves the medial group of motor neurons",
+    "The lesion lies in the right anterior horn",
+    "It lies within the cervical enlargement, C4 to T1",
+    "It involves the lateral group of motor neurons"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Pure weakness with normal sensation means motor neurons are lost while the sensory posterior horn is spared: the anterior horn, whose motor fibres leave by the ventral root on the same side. Forearm and hand are limb muscles, served by the lateral group; the trunk, served by the medial group, is strong. The upper limb is supplied from the cervical enlargement, C4 to T1.",
+   "notes": [
+    "The lumbar enlargement supplies the lower limb; this weakness is in the forearm and hand.",
+    "The medial group serves the trunk, head and neck, and his trunk is strong.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "lumbar-for-cervical-enlargement",
+    "medial-group-for-limbs",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Anterior horn - motor neuron groups"
+   ],
+   "level": "application",
+   "sec": "internal",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which muscles do the medial motor neurons of the anterior horn supply?",
+      "options": [
+       "Smooth muscle of the viscera",
+       "The limbs",
+       "The upper limb only",
+       "Trunk, head and neck"
+      ],
+      "answer": 3,
+      "why": "The anterior horn has a lateral group for the limbs and a medial group for the trunk, head and neck. Visceral outflow comes from the lateral horn.",
+      "notes": [
+       "Viscera receive autonomic outflow from the lateral horn, not the anterior horn.",
+       "The limbs are served by the lateral group.",
+       "The upper limb is served by the lateral group of the cervical enlargement.",
+       ""
+      ],
+      "tags": [
+       "Anterior horn - medial group"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -54790,6 +54960,171 @@ SINA.lectures["anat3-brainstem"] = {
       ],
       "tags": [
        "brainstem - alternating syndrome"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old woman has a tumour in the right cerebellopontine angle, beside the foramen of Luschka. Which combination of deficits can compression at this exact site produce?",
+   "options": [
+    "Right hearing loss and right facial weakness",
+    "Right facial weakness and right tongue weakness",
+    "Right hearing loss and weak abduction of the right eye",
+    "Left hearing loss and left facial weakness"
+   ],
+   "answer": 0,
+   "why": "The cerebellopontine angle, where pons, medulla and cerebellum meet around the foramen of Luschka, is where CN VII and VIII emerge, VIII lateral to VII. A mass there compresses VIII, hearing, and VII, the face muscles. CN VI leaves the same groove but near the midline, and XII leaves the medulla between pyramid and olive. Cranial nerve signs appear on the side of the lesion.",
+   "notes": [
+    "",
+    "CN XII leaves the front of the medulla between the pyramid and the olive, far from the angle.",
+    "CN VI leaves the bulbopontine groove near the midline, away from the angle.",
+    "A cranial nerve lesion gives signs on its own side; only the long tracts give crossed signs."
+   ],
+   "miss": [
+    null,
+    "hypoglossal-at-cpa",
+    "abducens-at-cpa",
+    "crossed-cranial-nerve"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cerebellopontine angle - VII and VIII"
+   ],
+   "level": "application",
+   "sec": "external",
+   "followUps": {
+    "2": [
+     {
+      "q": "What would you expect from a small lesion at the bulbopontine groove right beside the midline?",
+      "options": [
+       "Loss of hearing in the ear on that side",
+       "Weak abduction of the eye on that side",
+       "Weak tongue on that side",
+       "Weak eye depression on that side"
+      ],
+      "answer": 1,
+      "why": "Near the midline of the bulbopontine groove the abducens nerve, CN VI, emerges; it supplies the lateral rectus. VII and VIII leave further out at the cerebellopontine angle, XII from the medulla and IV from the back of the midbrain.",
+      "notes": [
+       "Hearing is CN VIII, which leaves laterally at the cerebellopontine angle.",
+       "",
+       "The tongue is CN XII, which leaves the medulla between the pyramid and the olive.",
+       "The superior oblique is CN IV, which leaves the back of the midbrain."
+      ],
+      "tags": [
+       "Cranial nerve emergence - abducens"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 68-year-old man wakes with weakness of his right arm and leg. The left half of his tongue is weak, while his face, eye movements and hearing are normal. Where is the single lesion?",
+   "options": [
+    "Left pons, near the exits of CN VI and VII",
+    "Left medulla, near the pyramid and the exit of CN XII",
+    "Right medulla, near the pyramid and the exit of CN XII",
+    "Left midbrain, between the cerebral peduncles"
+   ],
+   "answer": 1,
+   "why": "A cranial nerve palsy on one side with hemiplegia on the other is an alternating syndrome: the nerve is hit on the lesion's side, and the corticospinal fibres are hit above their crossing in the lower medulla, so the opposite limbs are weak. The nerve gives the level: CN XII leaves the medulla between the pyramid and the olive, beside the pyramidal fibres. Left tongue plus right limbs means a left medullary lesion.",
+   "notes": [
+    "A pontine lesion would show itself through CN VI or VII, and his eyes and face are normal.",
+    "",
+    "A right lesion would weaken the right tongue and, above the crossing, the left limbs.",
+    "CN III leaves between the cerebral peduncles; a midbrain lesion would affect the eye, not the tongue."
+   ],
+   "miss": [
+    "wrong-level",
+    null,
+    "limb-side-for-lesion-side",
+    "wrong-level"
+   ],
+   "tags": [
+    "clinical-case",
+    "Alternating syndrome - medulla"
+   ],
+   "level": "application",
+   "sec": "vessels",
+   "followUps": {
+    "2": [
+     {
+      "q": "Why are the limbs weak on the side opposite a brainstem lesion?",
+      "options": [
+       "The corticospinal fibres cross in the midbrain",
+       "The cerebellum controls the opposite side",
+       "The cranial nerves cross before leaving the brainstem",
+       "The corticospinal fibres are hit above their crossing"
+      ],
+      "answer": 3,
+      "why": "The corticospinal fibres cross at the pyramidal decussation in the lower medulla. A brainstem lesion above that point hits fibres that will still cross, so the limbs opposite the lesion are weak, while the cranial nerve is hit on the lesion's own side.",
+      "notes": [
+       "Most corticospinal fibres cross in the lower medulla, not the midbrain.",
+       "Cerebellar control is of the same side, and weakness is a corticospinal sign.",
+       "The nerve palsy is on the side of the lesion, so the nerve has not crossed.",
+       ""
+      ],
+      "tags": [
+       "Alternating syndrome - crossing"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 72-year-old man is found in a coma. MRI shows a basilar artery infarct in the core of the upper pons and midbrain on both sides; the cerebral peduncles at the front, the hemispheres and the medulla are spared. Which damaged structure best explains the coma?",
+   "options": [
+    "The substantia nigra",
+    "The cerebral peduncles",
+    "The middle cerebellar peduncles",
+    "The reticular formation",
+    "The medullary respiratory centres"
+   ],
+   "answer": 3,
+   "why": "The reticular formation is a network running from the cord through the brainstem to the subthalamus, hypothalamus and thalamus, and it integrates arousal, consciousness and the sleep-wake cycle. The basilar artery and its branches supply the brainstem, so a bilateral infarct of its core switches off arousal even with healthy hemispheres. The other structures carry motor or cerebellar traffic, or were spared.",
+   "notes": [
+    "The substantia nigra belongs with the basal ganglia and movement, not with arousal.",
+    "The cerebral peduncles were spared, and they carry descending motor fibres; damage there paralyses rather than causes coma.",
+    "The middle cerebellar peduncles carry pontine fibres into the cerebellum, for coordination, not arousal.",
+    "",
+    "The respiratory and cardiovascular centres are in the medulla, which was spared; losing them would stop breathing."
+   ],
+   "miss": [
+    "nigra-for-arousal",
+    "peduncle-for-arousal",
+    "cerebellar-for-arousal",
+    null,
+    "medulla-for-consciousness"
+   ],
+   "tags": [
+    "clinical-case",
+    "Reticular formation - coma"
+   ],
+   "level": "application",
+   "sec": "internal",
+   "followUps": {
+    "1": [
+     {
+      "q": "What does a lesion of one cerebral peduncle mainly damage?",
+      "options": [
+       "The superior colliculi",
+       "The network that keeps us conscious",
+       "Descending motor fibres from the cortex",
+       "The cerebral aqueduct joining two ventricles"
+      ],
+      "answer": 2,
+      "why": "The cerebral peduncles carry the corticospinal and corticobulbar fibres down from the cortex, so damage gives weakness of the opposite limbs. Arousal belongs to the reticular formation, and the aqueduct and colliculi lie behind, in the tegmentum and tectum.",
+      "notes": [
+       "The colliculi form the tectum on the back of the midbrain.",
+       "Consciousness depends on the reticular formation, not on the peduncles.",
+       "",
+       "The aqueduct runs behind, through the midbrain, not in the peduncle."
+      ],
+      "tags": [
+       "Midbrain - cerebral peduncle"
       ],
       "level": "application"
      }
@@ -60594,6 +60929,176 @@ SINA.lectures["anat3-cerebrum"] = {
      }
     ]
    }
+  },
+  {
+   "q": "A 58-year-old right-handed man suddenly struggles to produce words, though he follows spoken commands well. His right face and right hand are weak, but his right leg is strong. Where is the lesion?",
+   "options": [
+    "Left temporal cortex: Wernicke's area and the nearby auditory area",
+    "Left internal capsule, where all the motor fibres are packed together",
+    "Right frontal cortex: Broca's area and the nearby motor strip",
+    "Left frontal cortex: Broca's area and the nearby motor strip"
+   ],
+   "answer": 3,
+   "why": "Effortful speech with good comprehension is Broca's aphasia, from the inferior frontal gyrus. The weakness is non-proportional, face and hand but not leg, which points to the cortex, where face, arm and leg fibres are spread along the precentral gyrus. Language is in the left hemisphere in about 92% of people, and the left hemisphere moves the right side, so one left frontal cortical lesion explains everything.",
+   "notes": [
+    "Wernicke's area gives fluent speech with poor comprehension; he understands but cannot speak fluently.",
+    "A capsular lesion hits face, arm and leg together, a proportional hemiplegia, and would not explain this aphasia.",
+    "A right hemisphere lesion would weaken the left side, and in a right-handed man language is on the left.",
+    ""
+   ],
+   "miss": [
+    "wernicke-for-broca",
+    "capsule-for-cortex",
+    "ipsilateral-cortex",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Localising signs - Broca with non-proportional hemiplegia"
+   ],
+   "level": "application",
+   "sec": "clinical",
+   "followUps": {
+    "1": [
+     {
+      "q": "What would you expect from a small lesion of the left internal capsule?",
+      "options": [
+       "Right leg weak, face and arm spared",
+       "Right face and arm weak, leg spared",
+       "Left face, arm and leg all equally weak",
+       "Right face, arm and leg equally weak"
+      ],
+      "answer": 3,
+      "why": "In the internal capsule the face, arm and leg fibres are packed together, so one small lesion weakens all three to the same degree on the opposite side: a proportional hemiplegia.",
+      "notes": [
+       "Sparing face and arm is an uneven pattern, which points to the cortex.",
+       "That uneven pattern is cortical, where the fibres spread out along the precentral gyrus.",
+       "Each hemisphere controls the opposite side of the body.",
+       ""
+      ],
+      "tags": [
+       "Proportional hemiplegia - internal capsule"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 66-year-old woman with Parkinson's disease asks what has gone wrong in her brain. Her neurologist explains that one group of neurons has died, and proposes deep brain stimulation of a different nucleus. Which pair is correct?",
+   "options": [
+    "Lost: putamen in the forebrain; stimulated: the subthalamic nucleus",
+    "Lost: nigra pars compacta in the midbrain; stimulated: subthalamic nucleus",
+    "Lost: subthalamic nucleus in the diencephalon; stimulated: pars compacta",
+    "Lost: nigra pars reticulata in the midbrain; stimulated: the caudate nucleus"
+   ],
+   "answer": 1,
+   "why": "In Parkinson's disease the dopamine neurons of the substantia nigra pars compacta, in the midbrain, die, and the basal ganglia loop, which needs dopamine at its input nuclei, fails. The lecture names the subthalamic nucleus, at the diencephalon-midbrain junction, as the neurostimulation target. The pars reticulata is an output nucleus, and the putamen receives dopamine rather than making it.",
+   "notes": [
+    "The putamen is an input nucleus that needs dopamine; the cells that die are in the midbrain.",
+    "",
+    "The subthalamic nucleus is the stimulation target, not the cells that die.",
+    "The pars reticulata is an output nucleus projecting to the thalamus; the dopamine comes from the pars compacta."
+   ],
+   "miss": [
+    "input-for-source",
+    null,
+    "target-for-lesion",
+    "reticulata-for-compacta"
+   ],
+   "tags": [
+    "clinical-case",
+    "Basal ganglia - Parkinson's disease"
+   ],
+   "level": "application",
+   "sec": "basal",
+   "followUps": {
+    "2": [
+     {
+      "q": "What role does the lecture give the subthalamic nucleus in Parkinson's disease?",
+      "options": [
+       "It is the usual target of neurostimulation",
+       "It is where the dopamine neurons die",
+       "It makes the dopamine for the striatum",
+       "It is the main output nucleus to the thalamus"
+      ],
+      "answer": 0,
+      "why": "The dopamine neurons that die are in the substantia nigra pars compacta. The subthalamic nucleus, Luys' body, below the thalamus, is the target of neurostimulation. The output nuclei are the GPi and SNr.",
+      "notes": [
+       "",
+       "The dying dopamine neurons are in the pars compacta of the substantia nigra.",
+       "Dopamine for the striatum comes from the pars compacta.",
+       "The output nuclei are the internal globus pallidus and the pars reticulata."
+      ],
+      "tags": [
+       "Basal ganglia - subthalamic nucleus"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "During removal of a tumour beneath the corpus callosum, both fornices of a 45-year-old man are cut. Afterwards he cannot form new memories, while his speech, strength and vision are normal. Which statements explain his deficit? (choose all)",
+   "options": [
+    "The fornix is the largest output pathway of the hippocampus",
+    "The amygdala, the limbic centre for memory, has been disconnected",
+    "Hippocampus and fornix belong to the limbic system, which serves memory",
+    "As a commissure, the fornix links the two motor cortices, so cutting it causes amnesia",
+    "Its anterior columns run to the mammillary bodies, so that link is cut"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The fornix is the C-shaped bundle in the concavity of the corpus callosum and the largest hippocampal pathway: posterior columns from the hippocampus, anterior columns to the mammillary bodies. These are limbic structures, and the limbic system serves memory, so cutting both fornices breaks the circuit: new memories fail while movement, speech and vision are spared.",
+   "notes": [
+    "",
+    "The amygdala is the limbic centre for emotion and motivation; memory runs through the hippocampus and fornix.",
+    "",
+    "The fornix carries hippocampal, limbic traffic; the motor cortices are linked by the corpus callosum, and his strength is normal.",
+    ""
+   ],
+   "miss": [
+    null,
+    "amygdala-for-memory",
+    null,
+    "fornix-motor",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Fornix - memory circuit"
+   ],
+   "level": "application",
+   "sec": "commissures",
+   "followUps": {
+    "1": [
+     {
+      "q": "What would you expect from damage limited to the amygdala?",
+      "options": [
+       "Changes in emotion and motivation",
+       "Loss of the ability to form new memories",
+       "Loss of vision in one field",
+       "Weakness of the opposite limbs"
+      ],
+      "answer": 0,
+      "why": "The lecture makes the amygdala, where the caudate tail ends, the centre for emotion and motivation. Memory runs through the hippocampus and fornix, movement through the motor cortex, and vision through the occipital lobe.",
+      "notes": [
+       "",
+       "New memory depends on the hippocampus and fornix.",
+       "Vision belongs to the occipital lobe.",
+       "Limb weakness comes from the motor cortex or its tracts."
+      ],
+      "tags": [
+       "Limbic system - amygdala"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -65158,6 +65663,176 @@ SINA.lectures["anat3-diencephalon"] = {
     "Not at the arrow; this is the gland hanging from the infundibulum in the sella.",
     "Not at the arrow; this is the region below the thalamus forming the floor of the third ventricle."
    ]
+  },
+  {
+   "q": "A 30-year-old man has a tumour growing in the floor of the third ventricle, around the stalk of the pituitary. Over months he gains weight, his body temperature swings, and his sex drive falls. Which statements fit? (choose all)",
+   "options": [
+    "Pituitary control may also fail, since the hypothalamus reaches it through the infundibulum",
+    "The tumour involves the thalamus, which forms the floor of the third ventricle",
+    "The tumour involves the hypothalamus, which forms the floor of the third ventricle",
+    "Violent flinging of one arm is likely, from hypothalamic damage",
+    "Thirst and appetite may also be disturbed, as part of the homeostasis it controls"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The hypothalamus forms the floor of the third ventricle and ends in the infundibulum, the stalk of the pituitary. It controls homeostasis, including hunger, thirst, temperature, blood pressure and heart rate, regulates sexual activity, and through the pituitary links the nervous and endocrine systems. The lecture lists weight change, hypothermia or hyperthermia and altered sex drive among the effects of hypothalamic damage.",
+   "notes": [
+    "",
+    "The thalamus forms the lateral walls of the third ventricle; the floor is the hypothalamus.",
+    "",
+    "Flinging movements, hemiballismus, follow a lesion of the subthalamic nucleus, not the hypothalamus.",
+    ""
+   ],
+   "miss": [
+    null,
+    "thalamus-for-hypothalamus",
+    null,
+    "subthalamus-for-hypothalamus",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Hypothalamus - floor of the third ventricle"
+   ],
+   "level": "application",
+   "sec": "hypothalamus",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which structure forms the lateral walls of the third ventricle?",
+      "options": [
+       "The epithalamus",
+       "The hypothalamus",
+       "The thalamus",
+       "The subthalamus"
+      ],
+      "answer": 2,
+      "why": "The thalamus forms the lateral walls of the third ventricle, the hypothalamus its floor, and the epithalamus is related to the back of its roof. The subthalamus lies between thalamus and midbrain.",
+      "notes": [
+       "The epithalamus is at the back of the roof.",
+       "The hypothalamus forms the floor.",
+       "",
+       "The subthalamus lies below the thalamus, between it and the midbrain."
+      ],
+      "tags": [
+       "Third ventricle - walls"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 14-year-old boy has a tumour that has destroyed the small gland lying in the groove between the two superior colliculi, below the splenium. Which change do you expect, and what does it disturb?",
+   "options": [
+    "Less melatonin, disturbing the sleep-wake rhythm",
+    "Less melatonin, disturbing the visual relay to the occipital cortex",
+    "Fewer pituitary hormones, disturbing other endocrine glands",
+    "Less melatonin, disturbing body temperature and thirst"
+   ],
+   "answer": 0,
+   "why": "The gland between the superior colliculi, below the splenium on the back wall of the third ventricle, is the pineal gland of the epithalamus, the epiphysis cerebri. Its pinealocytes secrete melatonin in darkness, and melatonin sets the circadian sleep-wake rhythm; the lecture also links low melatonin to mood disorders. Temperature and thirst belong to the hypothalamus, pituitary hormones to the hypophysis.",
+   "notes": [
+    "",
+    "Vision is relayed by the lateral geniculate body; the pineal gland is endocrine, not a visual relay.",
+    "That is the pituitary, the hypophysis, under the hypothalamus; the gland between the colliculi is the epiphysis.",
+    "Melatonin sets the circadian rhythm; temperature and thirst are hypothalamic homeostasis."
+   ],
+   "miss": [
+    null,
+    "pineal-as-visual-relay",
+    "hypophysis-for-epiphysis",
+    "melatonin-for-hypothalamic-homeostasis"
+   ],
+   "tags": [
+    "clinical-case",
+    "Pineal gland - melatonin"
+   ],
+   "level": "application",
+   "sec": "epithalamus",
+   "followUps": {
+    "2": [
+     {
+      "q": "How is the pituitary gland, the hypophysis, connected to the brain?",
+      "options": [
+       "By the habenular commissure",
+       "By a stalk between the superior colliculi",
+       "By the back wall of the third ventricle",
+       "By the infundibulum from the hypothalamus"
+      ],
+      "answer": 3,
+      "why": "The hypothalamus ends in the infundibulum, the tubular stalk to the pituitary. The gland between the superior colliculi, on the back wall of the third ventricle, is the pineal, the epiphysis.",
+      "notes": [
+       "The habenular commissure links limbic structures of the two sides.",
+       "That is the position of the pineal gland, not the pituitary.",
+       "The pineal gland grows from the back wall of the third ventricle.",
+       ""
+      ],
+      "tags": [
+       "Pituitary - infundibulum"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 55-year-old woman has a small haemorrhage in the posterior inferior thalamus, near the midbrain. Her hearing and touch are normal, but part of her vision is lost. Which thalamic structure is damaged, and which pathway runs through it?",
+   "options": [
+    "Medial geniculate body: inferior colliculus input, output to the temporal auditory cortex",
+    "Lateral geniculate body: optic tract input, optic radiations to the occipital cortex",
+    "Medial geniculate body: optic tract input, optic radiations to the occipital cortex",
+    "Lateral geniculate body: inferior colliculus input, output to the occipital cortex"
+   ],
+   "answer": 1,
+   "why": "Both geniculate bodies sit on the posterior inferior thalamus near the midbrain, so the site alone does not decide; the deficit does. Vision is relayed by the lateral geniculate body: retina via the optic tract in, optic radiations out to the primary visual cortex of the occipital lobe. The medial geniculate body relays hearing, from the inferior colliculus to the temporal auditory cortex, and her hearing is normal.",
+   "notes": [
+    "That is the correct hearing relay, but her hearing is normal and her vision is not.",
+    "",
+    "The medial body relays hearing and takes no optic tract input.",
+    "The inferior colliculus feeds the medial body; the lateral body's input is the optic tract."
+   ],
+   "miss": [
+    "hearing-relay-for-vision",
+    null,
+    "medial-for-lateral-geniculate",
+    "wrong-geniculate-input"
+   ],
+   "tags": [
+    "clinical-case",
+    "Thalamus - geniculate bodies"
+   ],
+   "level": "application",
+   "sec": "thalamus",
+   "followUps": {
+    "2": [
+     {
+      "q": "What does the medial geniculate body receive, and where does it send it?",
+      "options": [
+       "From the retina, to the temporal auditory cortex",
+       "From the superior colliculus, to the frontal cortex",
+       "From the inferior colliculus, to the temporal auditory cortex",
+       "From the optic tract, to the primary visual cortex of the occipital lobe"
+      ],
+      "answer": 2,
+      "why": "The medial geniculate body is the hearing relay: input from the inferior colliculus, output to the primary auditory cortex of the temporal lobe. The optic tract feeds the lateral geniculate body.",
+      "notes": [
+       "Retinal input reaches the lateral body, which projects to the occipital cortex.",
+       "Neither geniculate body projects to the frontal cortex in the lecture.",
+       "",
+       "That is the lateral geniculate body, the visual relay."
+      ],
+      "tags": [
+       "Thalamus - medial geniculate body"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -70773,6 +71448,176 @@ SINA.lectures["anat3-descending-tracts"] = {
     "Not at the arrow. The ventral horn holds the lower motor neurons on which the tract ends.",
     "Not at the arrow. The primary motor cortex is the precentral gyrus, Brodmann area 4; the Betz cells of layer V start the tract."
    ]
+  },
+  {
+   "q": "A 49-year-old woman has a small infarct that destroys the right red nucleus; the cerebral peduncle in front of it is spared. Which deficit does the lecture's account of the tract from this nucleus predict?",
+   "options": [
+    "Weakness of the left arm and the left leg",
+    "Poor fine control of the right hand, with normal strength",
+    "Loss of anti-gravity tone in the right leg",
+    "Poor fine control of the left hand, with normal strength"
+   ],
+   "answer": 3,
+   "why": "The rubrospinal tract starts in the red nucleus of the midbrain and its fibres cross as soon as they emerge, so it serves the opposite side; it is thought to aid fine control of hand movements. The corticospinal fibres in the cerebral peduncle are spared, so there is no hemiplegia. A right red nucleus lesion therefore affects fine hand control on the left. In real patients this tract is small, and a red nucleus lesion usually also causes tremor and clumsiness of the opposite limbs from cerebellar fibres passing through it.",
+   "notes": [
+    "Hemiplegia needs the pyramidal fibres, which run in the spared cerebral peduncle.",
+    "The rubrospinal fibres cross as they leave the red nucleus, so the deficit is on the opposite side.",
+    "Anti-gravity tone belongs to the uncrossed vestibulospinal tracts, from the vestibular nuclei.",
+    ""
+   ],
+   "miss": [
+    "extrapyramidal-for-pyramidal",
+    "rubrospinal-uncrossed",
+    "vestibulospinal-for-rubrospinal",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Rubrospinal tract - red nucleus lesion"
+   ],
+   "level": "application",
+   "sec": "eptracts",
+   "followUps": {
+    "1": [
+     {
+      "q": "Where do the rubrospinal fibres cross the midline?",
+      "options": [
+       "At their own segment in the cord",
+       "At the pyramidal decussation in the lower medulla",
+       "They stay on the same side",
+       "As they emerge from the red nucleus"
+      ],
+      "answer": 3,
+      "why": "The rubrospinal tract leaves the red nucleus of the midbrain and its fibres decussate as they emerge, so it gives contralateral innervation. The pyramidal decussation is the corticospinal crossing, and segmental crossing belongs to the anterior corticospinal tract.",
+      "notes": [
+       "Crossing at the segment is the anterior corticospinal tract.",
+       "That is where the lateral corticospinal fibres cross, in the lower medulla.",
+       "The uncrossed tracts are the vestibulospinal, reticulospinal and olivospinal.",
+       ""
+      ],
+      "tags": [
+       "Rubrospinal tract - crossing"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 70-year-old man has a small lesion of the vestibular nuclei on the left; his pyramidal tracts are intact. Which effects do you predict? (choose all)",
+   "options": [
+    "Preserved voluntary strength",
+    "Loss of reflex head turning towards visual stimuli",
+    "Reduced anti-gravity tone on the right, as the tract crosses",
+    "Reduced anti-gravity tone on the left, as in the leg extensors",
+    "Impaired balance and posture"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The vestibulospinal tracts arise from the vestibular nuclei, which receive input from the organs of balance, and they stay uncrossed, so they act on the same side. They keep balance and posture through the anti-gravity muscles, the arm flexors and leg extensors. Voluntary movement depends on the pyramidal tracts, which are intact.",
+   "notes": [
+    "",
+    "Turning the head towards a visual stimulus is the tectospinal tract, from the superior colliculus.",
+    "The vestibulospinal tracts do not cross; only the rubrospinal and tectospinal tracts do.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "tectospinal-for-vestibulospinal",
+    "vestibulospinal-crossed",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Vestibulospinal tracts - lesion"
+   ],
+   "level": "application",
+   "sec": "eptracts",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which extrapyramidal tracts stay on the same side?",
+      "options": [
+       "Reticulospinal and tectospinal only",
+       "Vestibulospinal, reticulospinal and olivospinal",
+       "Vestibulospinal, rubrospinal, tectospinal and olivospinal",
+       "Rubrospinal and tectospinal only"
+      ],
+      "answer": 1,
+      "why": "Three extrapyramidal tracts stay uncrossed: vestibulospinal, reticulospinal and olivospinal. Only the rubrospinal and tectospinal tracts cross and give contralateral innervation.",
+      "notes": [
+       "The tectospinal tract crosses quickly after leaving the superior colliculus.",
+       "",
+       "The rubrospinal and tectospinal tracts both cross.",
+       "These are the two tracts that cross."
+      ],
+      "tags": [
+       "Extrapyramidal tracts - uncrossed"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In a 63-year-old man a lesion destroys the lateral reticulospinal tract on one side, while the medial reticulospinal tract is intact. What happens to muscle tone on that side, according to the lecture's account?",
+   "options": [
+    "It rises: the pontine tract that lowers tone is lost, leaving the medullary one",
+    "It falls: the medullary tract that raises tone is lost, leaving the pontine one",
+    "It falls: the pontine tract that raises tone is lost, leaving the medullary one",
+    "It rises: the medullary tract that lowers tone is lost, leaving the pontine one"
+   ],
+   "answer": 3,
+   "why": "The two reticulospinal tracts pull in opposite directions. The medial tract, from the pons, facilitates voluntary movement and increases tone; the lateral tract, from the medulla, inhibits voluntary movement and reduces tone. Losing the lateral tract removes the brake while the pontine drive continues, so tone should rise; both tracts are uncrossed, so it is the same side.",
+   "notes": [
+    "The tone does rise, but the roles are swapped: the lost lateral tract is medullary, and the intact pontine tract is the one that raises tone.",
+    "The medullary, lateral tract lowers tone; it is the pontine, medial tract that raises it.",
+    "The pontine, medial tract is the one left intact here.",
+    ""
+   ],
+   "miss": [
+    "medial-lateral-swap",
+    "medial-lateral-swap",
+    "wrong-tract-lost",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Reticulospinal tracts - tone"
+   ],
+   "level": "application",
+   "sec": "eptracts",
+   "followUps": {
+    "1": [
+     {
+      "q": "Where does the lateral reticulospinal tract arise, and what does it do?",
+      "options": [
+       "Pons; inhibits voluntary movement and reduces tone",
+       "Medulla; facilitates voluntary movement and raises tone",
+       "Medulla; inhibits voluntary movement and reduces tone",
+       "Pons; facilitates voluntary movement and increases tone"
+      ],
+      "answer": 2,
+      "why": "The lateral reticulospinal tract arises from the medulla and inhibits voluntary movement, reducing tone. The medial tract arises from the pons and does the opposite.",
+      "notes": [
+       "The pontine tract facilitates; inhibition is the medullary tract.",
+       "The medullary tract inhibits; facilitation is the pontine tract.",
+       "",
+       "That is the medial reticulospinal tract."
+      ],
+      "tags": [
+       "Reticulospinal tracts - lateral"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -75417,6 +76262,176 @@ SINA.lectures["anat3-pns"] = {
     "Not at the arrow. The thoracic nerves, T1 to T12, run between the ribs without forming a plexus.",
     "Not at the arrow. The brachial plexus, from the ventral rami of C5 to T1, supplies the upper limb."
    ]
+  },
+  {
+   "q": "A 33-year-old man wakes with his whole left half-face weak: he cannot wrinkle the left forehead or close the left eye tightly. Taste on the left of his tongue is also lost, but his hearing is normal. Where is the lesion most likely?",
+   "options": [
+    "Left facial nerve in the mastoid segment, below the origin of the chorda tympani",
+    "Left facial nerve in the temporal bone, above the origin of the chorda tympani",
+    "Left facial nerve inside the parotid gland, among its five branches",
+    "Genu of the right internal capsule, on the corticobulbar fibres"
+   ],
+   "answer": 1,
+   "why": "Weakness of the whole half-face, forehead included, means the nerve itself is damaged: a stroke spares the forehead, because the upper face receives input from both hemispheres. Taste travels in the chorda tympani, which leaves the facial nerve in its mastoid segment, so lost taste puts the lesion above that branch, inside the temporal bone. Below the chorda only motor fibres remain.",
+   "notes": [
+    "Below the chorda tympani the taste fibres have already left, so taste would be normal.",
+    "",
+    "In the parotid only the five motor branches remain, so taste would be normal.",
+    "A stroke at the genu spares the forehead, which has input from both sides, and leaves taste alone."
+   ],
+   "miss": [
+    "below-chorda",
+    null,
+    "parotid-level",
+    "central-for-peripheral-palsy"
+   ],
+   "tags": [
+    "clinical-case",
+    "Facial nerve - level of lesion"
+   ],
+   "level": "application",
+   "sec": "cranial",
+   "followUps": {
+    "3": [
+     {
+      "q": "What would you expect from a small stroke in the genu of the right internal capsule?",
+      "options": [
+       "Weak right lower face, forehead spared",
+       "Weak left half-face, forehead included",
+       "Weak right half-face, forehead included",
+       "Weak left lower face, forehead spared"
+      ],
+      "answer": 3,
+      "why": "Corticobulbar fibres to the facial nucleus run through the genu of the internal capsule. The upper face receives input from both sides and the lower face from the opposite side only, so a right genu lesion weakens the left lower face and spares the forehead.",
+      "notes": [
+       "The lower face is driven by the opposite hemisphere.",
+       "A whole half-face palsy, forehead included, is a nerve lesion such as Bell's palsy.",
+       "A same-side whole half-face palsy is a nerve lesion, not a stroke.",
+       ""
+      ],
+      "tags": [
+       "Facial palsy - central"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 42-year-old woman keeps bumping into people on both sides. Testing shows she has lost the outer half of the visual field in each eye. Imaging shows a mass rising from the pituitary fossa. Which fibres are damaged?",
+   "options": [
+    "Fibres of the right optic tract, behind the chiasm",
+    "Fibres of both optic nerves, in front of the chiasm",
+    "Crossing nasal fibres at the optic chiasm",
+    "Uncrossed temporal fibres at the optic chiasm"
+   ],
+   "answer": 2,
+   "why": "The optic chiasm lies above the pituitary, and the lecture gives a pituitary tumour as the classic cause of its compression. At the chiasm nasal fibres cross and temporal fibres stay uncrossed; the crossing nasal fibres carry the outer, temporal fields, so compressing them gives bitemporal hemianopia.",
+   "notes": [
+    "An optic tract lesion gives a homonymous hemianopia of the opposite field, such as the left field for the right tract.",
+    "An optic nerve lesion blinds that eye; both nerves would cause near-total blindness, not two outer half-fields.",
+    "",
+    "Temporal fibres stay uncrossed at the chiasm, and they carry the inner, nasal fields, which she keeps."
+   ],
+   "miss": [
+    "tract-for-chiasm",
+    "nerve-for-chiasm",
+    null,
+    "temporal-fibres-cross"
+   ],
+   "tags": [
+    "clinical-case",
+    "Visual pathway - optic chiasm"
+   ],
+   "level": "application",
+   "sec": "cranial",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which visual field does the left optic tract carry?",
+      "options": [
+       "The temporal fields of both eyes",
+       "The left field of both eyes",
+       "The whole field of the left eye",
+       "The right field of both eyes"
+      ],
+      "answer": 3,
+      "why": "Behind the chiasm each optic tract carries the opposite field of both eyes: the right tract the left field, the left tract the right field. That is why a tract lesion gives a contralateral homonymous hemianopia.",
+      "notes": [
+       "The temporal fields of both eyes cross together at the chiasm.",
+       "The left field of both eyes travels in the right optic tract.",
+       "One eye's whole field travels in its optic nerve, in front of the chiasm.",
+       ""
+      ],
+      "tags": [
+       "Visual pathway - optic tract"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 28-year-old man is stabbed deep in the buttock, just below the piriformis. His hamstrings and every muscle of his leg and foot are paralysed, while the muscles at the front of his thigh work. Which statements fit? (choose all)",
+   "options": [
+    "The sciatic nerve is cut near its exit from the greater sciatic foramen",
+    "The injured nerve belongs to the lumbar plexus, like the femoral nerve",
+    "Leg and foot fail because the cut lies above the tibial and fibular division",
+    "The front of the thigh is spared as it is served by the femoral nerve",
+    "Only the common fibular nerve is cut, since the sciatic divides in the buttock"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The sciatic nerve, from the sacral plexus, leaves the pelvis through the greater sciatic foramen, usually below the piriformis, and runs deep to gluteus maximus down the back of the thigh. It supplies the hamstrings and divides only near the popliteal fossa into the tibial and common fibular nerves for the leg and foot, so a buttock wound takes out all of them. The front of the thigh belongs to the lumbar plexus and its femoral nerve.",
+   "notes": [
+    "",
+    "The sciatic nerve comes from the sacral plexus, L4 to S3; the femoral nerve of the lumbar plexus is the one that still works.",
+    "",
+    "",
+    "The sciatic nerve divides near the popliteal fossa, so in the buttock it is still one nerve; the hamstrings and whole foot are out."
+   ],
+   "miss": [
+    null,
+    "lumbar-for-sacral-plexus",
+    null,
+    null,
+    "high-sciatic-division"
+   ],
+   "tags": [
+    "clinical-case",
+    "Sciatic nerve - injury in the buttock"
+   ],
+   "level": "application",
+   "sec": "spinal",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which plexus gives the sciatic nerve?",
+      "options": [
+       "The brachial plexus",
+       "The sacral plexus",
+       "The lumbar plexus",
+       "The cervical plexus"
+      ],
+      "answer": 1,
+      "why": "The sacral plexus, from L4, L5 and S1 to S4, gives the sciatic nerve, a combination of the tibial and fibular nerves. The lumbar plexus gives the femoral nerve.",
+      "notes": [
+       "The brachial plexus supplies the upper limb.",
+       "",
+       "The lumbar plexus gives the femoral nerve to the front of the lower limb.",
+       "The cervical plexus supplies the neck and gives the phrenic nerve."
+      ],
+      "tags": [
+       "Plexuses - sacral"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -81221,6 +82236,179 @@ SINA.lectures["anat3-ventricles"] = {
      }
     ]
    }
+  },
+  {
+   "q": "A 35-year-old woman has headaches. MRI shows a small mass plugging the left interventricular foramen of Monro; the right foramen is open. Which cavities do you expect to enlarge?",
+   "options": [
+    "The third ventricle only",
+    "Both lateral ventricles",
+    "Both lateral ventricles and the third ventricle",
+    "All four ventricles",
+    "The left lateral ventricle only"
+   ],
+   "answer": 4,
+   "why": "CSF flows one way, from the lateral ventricles through the foramina of Monro into the third ventricle, and a block dilates only the cavities upstream of it. Each lateral ventricle has its own foramen. With the left foramen plugged, only the left lateral ventricle is trapped; the right one drains through its open foramen.",
+   "notes": [
+    "The third ventricle is downstream of the block, so it receives less CSF, not more.",
+    "The right lateral ventricle still drains through its own open foramen.",
+    "That is the pattern of a block lower down, at the cerebral aqueduct.",
+    "All four enlarge when the exits of the fourth ventricle are blocked or when absorption fails, not with a block this high.",
+    ""
+   ],
+   "miss": [
+    "downstream-dilation",
+    "bilateral-monro",
+    "aqueduct-pattern",
+    "communicating-pattern",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Hydrocephalus - foramen of Monro"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "How does each lateral ventricle drain into the third ventricle?",
+      "options": [
+       "Through its own foramen of Monro",
+       "Through the septum pellucidum",
+       "Through the opposite lateral ventricle",
+       "Through the cerebral aqueduct"
+      ],
+      "answer": 0,
+      "why": "Each lateral ventricle joins the third ventricle by its own interventricular foramen of Monro. The septum pellucidum is a thin sheet between the two frontal horns, and the aqueduct leads on from the third to the fourth ventricle.",
+      "notes": [
+       "",
+       "The septum pellucidum is a thin wall between the frontal horns, not a channel.",
+       "The two lateral ventricles do not drain through each other; each has its own foramen.",
+       "The aqueduct joins the third to the fourth ventricle."
+      ],
+      "tags": [
+       "Ventricles - foramina of Monro"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 4-year-old girl has a posterior fossa mass that closes the median aperture of Magendie and both apertures of Luschka. Which statements are correct? (choose all)",
+   "options": [
+    "The ventricles enlarge because the choroid plexus makes extra CSF",
+    "The fourth ventricle stays normal, since the block lies at its exits",
+    "An endoscopic third ventriculostomy could bypass this block",
+    "The fourth ventricle is enlarged",
+    "The lateral ventricles, third ventricle and aqueduct are enlarged"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "CSF leaves the fourth ventricle through Magendie and the two foramina of Luschka into the subarachnoid space. With all three closed it is trapped, and every cavity upstream dilates: lateral ventricles, third ventricle, aqueduct and the fourth ventricle itself. An endoscopic third ventriculostomy opens the floor of the third ventricle into the interpeduncular cistern, so CSF reaches the subarachnoid space and bypasses a block below.",
+   "notes": [
+    "Production is unchanged; the cause is a blocked outflow, not overproduction as with a choroid plexus papilloma.",
+    "The fourth ventricle lies upstream of its own exits, so it fills and dilates too.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "overproduction-for-block",
+    "fourth-spared-at-outlet",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Hydrocephalus - fourth ventricle outlets"
+   ],
+   "level": "application",
+   "sec": "s9",
+   "followUps": {
+    "1": [
+     {
+      "q": "A block sits at the cerebral aqueduct instead. Which cavity stays normal in size?",
+      "options": [
+       "The third ventricle",
+       "The left lateral ventricle",
+       "The fourth ventricle",
+       "The right lateral ventricle"
+      ],
+      "answer": 2,
+      "why": "A block dilates only the cavities upstream of it. With the aqueduct blocked, the lateral and third ventricles enlarge, while the fourth ventricle, downstream, does not.",
+      "notes": [
+       "The third ventricle drains into the aqueduct, so it is upstream and enlarges.",
+       "The lateral ventricles are upstream and enlarge.",
+       "",
+       "The lateral ventricles are upstream and enlarge."
+      ],
+      "tags": [
+       "Hydrocephalus - aqueduct block"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Months after a subarachnoid haemorrhage, a 60-year-old man's MRI shows all four ventricles enlarged. The aqueduct and the apertures of the fourth ventricle are open, and there is no choroid plexus tumour. Where is the fault, and which treatment fits?",
+   "options": [
+    "Arachnoid granulations; a ventriculoperitoneal shunt",
+    "Choroid plexus; a ventriculoperitoneal shunt",
+    "Arachnoid granulations; an endoscopic third ventriculostomy",
+    "Cerebral aqueduct; an endoscopic third ventriculostomy"
+   ],
+   "answer": 0,
+   "why": "All four ventricles are large and the whole pathway is open, so this is communicating hydrocephalus. With no tumour making extra fluid, the fault is absorption through the arachnoid granulations into the venous sinuses. A ventriculoperitoneal shunt drains CSF out to the peritoneal cavity. A ventriculostomy only lets ventricular CSF reach the subarachnoid space, which it already reaches; the trouble lies after that.",
+   "notes": [
+    "",
+    "Overproduction needs a cause such as a choroid plexus papilloma, and none was found.",
+    "The fault is right, but a ventriculostomy only bypasses a block inside the ventricles; here CSF already reaches the subarachnoid space and cannot leave it.",
+    "The aqueduct is open, and an aqueduct block would leave the fourth ventricle normal."
+   ],
+   "miss": [
+    null,
+    "overproduction-for-absorption",
+    "etv-for-communicating",
+    "aqueduct-for-absorption"
+   ],
+   "tags": [
+    "clinical-case",
+    "Hydrocephalus - communicating"
+   ],
+   "level": "application",
+   "sec": "s9",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which hydrocephalus can an endoscopic third ventriculostomy relieve, and how?",
+      "options": [
+       "Overproduction, by reducing the choroid plexus",
+       "A block below the third ventricle, by bypassing it",
+       "Poor absorption, by improving the arachnoid granulations",
+       "A block at one foramen of Monro, by opening it"
+      ],
+      "answer": 1,
+      "why": "The ventriculostomy opens the floor of the third ventricle into the interpeduncular cistern, so CSF reaches the subarachnoid space while avoiding a block below the third ventricle, such as at the aqueduct. It changes neither absorption nor production, and a foramen of Monro lies above the third ventricle.",
+      "notes": [
+       "The opening does not touch the choroid plexus.",
+       "",
+       "Absorption happens after the subarachnoid space, which the opening does not change.",
+       "The foramen of Monro is above the third ventricle, so an opening in its floor does not drain the trapped lateral ventricle."
+      ],
+      "tags": [
+       "Hydrocephalus - ventriculostomy"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -83822,6 +85010,182 @@ SINA.lectures["anat3-cerebellum"] = {
        "cerebellum - tonsillar herniation"
       ],
       "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 52-year-old man's right hand overshoots when he reaches for a cup, and his right finger-to-nose test is clumsy. Strength, tone and sensation are normal on both sides. Which lesion fits best?",
+   "options": [
+    "Right cerebellar hemisphere, lateral zone with the dentate",
+    "Left precentral gyrus, the primary motor area of the cortex",
+    "Flocculonodular lobe, with its vestibular connections",
+    "Left cerebellar hemisphere, lateral zone with the dentate",
+    "Vermis, with its fastigial nucleus"
+   ],
+   "answer": 0,
+   "why": "Overshooting with normal strength is a coordination error, not weakness: the cerebellum does not start movement, it corrects it. Errors in skilled, planned limb movement come from the lateral zone, the cerebrocerebellum, whose output leaves through the dentate. Each cerebellar hemisphere controls the same side, so right-hand signs point to the right hemisphere, unlike the crossed control of the motor cortex.",
+   "notes": [
+    "",
+    "A left motor cortex lesion would weaken the right hand; his strength is normal.",
+    "The flocculonodular lobe serves equilibrium; its damage alters gait, not the aim of one hand.",
+    "Cerebellar signs are ipsilateral; a left hemisphere lesion would make the left hand clumsy.",
+    "The vermis serves trunk, posture and gait, not the aim of one hand."
+   ],
+   "miss": [
+    null,
+    "weakness-for-incoordination",
+    "vestibulocerebellum-for-limb",
+    "crossed-cerebellar-control",
+    "vermis-for-limb"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cerebellar lesion - ipsilateral dysmetria"
+   ],
+   "level": "application",
+   "sec": "s8",
+   "followUps": {
+    "3": [
+     {
+      "q": "A lesion of the left cerebellar hemisphere makes which limbs clumsy?",
+      "options": [
+       "None; it affects only the trunk",
+       "The right limbs",
+       "All four limbs",
+       "The left limbs"
+      ],
+      "answer": 3,
+      "why": "Each cerebellar hemisphere controls the same side of the body, so its signs are ipsilateral. Crossed control belongs to the motor cortex. Trunk and gait are the vermis.",
+      "notes": [
+       "The trunk is the job of the midline vermis; the hemispheres coordinate the limbs.",
+       "Crossed signs come from the cerebral cortex, not the cerebellum.",
+       "One hemisphere serves one side only.",
+       ""
+      ],
+      "tags": [
+       "Cerebellum - same-side control"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 64-year-old woman suddenly becomes unsteady, and her left arm and leg move clumsily. Angiography shows a blocked left posterior inferior cerebellar artery. Which statements are correct? (choose all)",
+   "options": [
+    "The blocked artery is a branch of the basilar, like the superior cerebellar",
+    "The infarct lies on the inferior surface of the left cerebellum",
+    "Her clumsy limbs are on the same side as the infarct",
+    "The blocked artery is a branch of the left vertebral artery",
+    "The infarct lies on the superior surface, under the tentorium"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The PICA is the vertebral branch among the three cerebellar arteries; the SCA and AICA come from the basilar. It runs beside the medulla to the inferior surface of the cerebellum. Each cerebellar hemisphere controls the same side of the body, so a left inferior cerebellar infarct makes the left limbs clumsy.",
+   "notes": [
+    "The basilar gives the SCA and the AICA; the PICA comes from the vertebral artery.",
+    "",
+    "",
+    "",
+    "The superior surface is supplied by the superior cerebellar artery, which winds round the upper pons and midbrain."
+   ],
+   "miss": [
+    "pica-from-basilar",
+    null,
+    null,
+    null,
+    "pica-superior-surface"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cerebellar arteries - PICA"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which cerebellar arteries arise from the basilar artery?",
+      "options": [
+       "Superior and posterior inferior cerebellar",
+       "All three cerebellar arteries",
+       "Posterior and anterior inferior cerebellar",
+       "Superior and anterior inferior cerebellar"
+      ],
+      "answer": 3,
+      "why": "The SCA, near the top of the basilar, and the AICA both arise from the basilar artery. The PICA is a branch of the vertebral artery.",
+      "notes": [
+       "The PICA comes from the vertebral artery.",
+       "The PICA is the exception: it comes from the vertebral artery.",
+       "The PICA comes from the vertebral artery.",
+       ""
+      ],
+      "tags": [
+       "Cerebellar arteries - basilar branches"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 47-year-old man has a small infarct that destroys the right inferior olivary nucleus in the medulla. In the following months he finds it hard to learn new motor skills. Which cerebellar input has he lost, and on which side?",
+   "options": [
+    "Mossy fibres to the granule cells of the right cerebellum",
+    "Parallel fibres to the Purkinje cells of the left cerebellum",
+    "Mossy fibres to the granule cells of the left cerebellum",
+    "Climbing fibres to the Purkinje cells of the right cerebellum",
+    "Climbing fibres to the Purkinje cells of the left cerebellum"
+   ],
+   "answer": 4,
+   "why": "Climbing fibres arise only from the contralateral inferior olivary nucleus; each makes hundreds of powerful excitatory synapses on one Purkinje cell and signals movement errors for motor learning. The right olive therefore feeds the left cerebellum. Mossy fibres come from the cord, vestibular nuclei and pontine nuclei and end on granule cells, so they survive this lesion.",
+   "notes": [
+    "Mossy fibres do not come from the olive, and the olive's fibres reach the opposite side.",
+    "Parallel fibres are the axons of granule cells inside the cerebellar cortex; they do not come from the medulla.",
+    "Mossy fibres come from the cord, vestibular nuclei and pontine nuclei, not from the olive.",
+    "The olive feeds the opposite side: the right olive sends its climbing fibres to the left cerebellum.",
+    ""
+   ],
+   "miss": [
+    "mossy-for-climbing",
+    "parallel-for-climbing",
+    "mossy-for-climbing",
+    "olive-ipsilateral",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Cerebellar afferents - climbing fibres"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which sources send mossy fibres to the cerebellum?",
+      "options": [
+       "Only the inferior olivary nucleus of the opposite side",
+       "The red nucleus and the thalamus",
+       "Only the dentate nucleus",
+       "Spinal cord, vestibular nuclei and pontine nuclei"
+      ],
+      "answer": 3,
+      "why": "Mossy fibres come from many sources, the spinal cord, vestibular nuclei and pontine nuclei, and end on granule cells. The inferior olive sends climbing fibres; the dentate, red nucleus and thalamus lie on the output side.",
+      "notes": [
+       "The olive sends climbing fibres, not mossy fibres.",
+       "The red nucleus and thalamus receive cerebellar output through the superior peduncle.",
+       "The dentate is a deep nucleus that sends output, not input.",
+       ""
+      ],
+      "tags": [
+       "Cerebellar afferents - mossy fibres"
+      ],
+      "level": "application"
      }
     ]
    }
@@ -87070,6 +88434,179 @@ SINA.lectures["anat3-neuro-intro"] = {
     "The arches fail to close over the cord.",
     null
    ]
+  },
+  {
+   "q": "A scan at 20 weeks shows a fetus with an open defect over the lower back. Nervous tissue lies exposed under a thin membrane that looks like skin, and the legs barely move. Which step of development failed, and by about which day should it have been complete?",
+   "options": [
+    "Closure of the anterior neuropore, by about day 25",
+    "Formation of the cervical flexure, by about week 4",
+    "Closure of the posterior neuropore, by about day 18",
+    "Division into five secondary vesicles, by week 5",
+    "Closure of the posterior neuropore, by about day 27"
+   ],
+   "answer": 4,
+   "why": "An open defect of the caudal neural tube is spina bifida, the failure of the posterior neuropore to close. The tube closes between days 18 and 28: the anterior neuropore around day 25, the posterior around day 27. The thin 'skin' is the meninges, and the leg palsy comes from the exposed caudal tube.",
+   "notes": [
+    "The anterior neuropore is the cranial end; its failure gives anencephaly, with no survival. This defect is in the lower back.",
+    "The cervical flexure is a temporary bend between hindbrain and cord; a missing bend leaves no tissue exposed.",
+    "Day 18 is when closure begins; the posterior neuropore closes last, around day 27.",
+    "The vesicles form at the cranial end of the tube; an open lower back is a failure of closure, not of vesicle division.",
+    ""
+   ],
+   "miss": [
+    "anterior-for-posterior-neuropore",
+    "flexure-for-closure",
+    "closure-start-for-end",
+    "vesicles-for-tube-closure",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Spina bifida - posterior neuropore"
+   ],
+   "level": "application",
+   "sec": "s9",
+   "followUps": {
+    "0": [
+     {
+      "q": "If the anterior neuropore had failed to close instead, what would you expect?",
+      "options": [
+       "Anencephaly, with no survival",
+       "Weakness of both legs alone",
+       "Spina bifida with leg palsy",
+       "A meningeal sac over the lumbar spine"
+      ],
+      "answer": 0,
+      "why": "The anterior neuropore is the cranial end of the neural tube. When it stays open the brain, brainstem included, is affected: anencephaly, which the lecture says allows no survival.",
+      "notes": [
+       "",
+       "Leg palsy comes from the caudal tube, which the anterior neuropore does not form.",
+       "Spina bifida follows failure of the posterior, caudal neuropore.",
+       "A sac over the lower back is the caudal defect, spina bifida."
+      ],
+      "tags": [
+       "Anencephaly - anterior neuropore"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 35-year-old woman develops tingling and weakness in both legs over several weeks. Nerve studies show that the myelin of her peripheral nerves is being destroyed, while MRI of the brain and spinal cord shows normal white matter. Which statements fit? (choose all)",
+   "options": [
+    "The cells under attack are satellite cells, which wrap peripheral nerve fibres",
+    "The cells under attack are Schwann cells",
+    "Her CNS white matter is spared because oligodendrocytes make its myelin",
+    "The cells under attack are oligodendrocytes, which myelinate every axon",
+    "Repair of her damaged axons may suffer, as these cells also help axons regenerate"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "In the PNS, Schwann cells make the myelin around axons and help axons regenerate; in the CNS oligodendrocytes make the myelin. Damaged peripheral myelin with normal brain and cord white matter therefore points to Schwann cells, and losing them also removes help for axon regrowth.",
+   "notes": [
+    "Satellite cells support neuron cell bodies inside ganglia and regulate their surroundings; they do not myelinate nerve fibres.",
+    "",
+    "",
+    "Oligodendrocytes myelinate CNS axons only; if they were the target, the brain and cord white matter would be abnormal.",
+    ""
+   ],
+   "miss": [
+    "satellite-for-schwann",
+    null,
+    null,
+    "oligodendrocyte-for-schwann",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Glial cells - Schwann versus oligodendrocyte"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which cells would a disease have to attack to damage the white matter of the corpus callosum?",
+      "options": [
+       "Satellite cells",
+       "Oligodendrocytes",
+       "Schwann cells",
+       "Microglial cells"
+      ],
+      "answer": 1,
+      "why": "The corpus callosum is CNS white matter, made of myelinated axons whose myelin comes from oligodendrocytes. Schwann and satellite cells belong to the PNS, and microglia are the immune cells of the CNS.",
+      "notes": [
+       "Satellite cells sit around cell bodies in peripheral ganglia.",
+       "",
+       "Schwann cells myelinate PNS axons only.",
+       "Microglia remove debris by phagocytosis; they make no myelin."
+      ],
+      "tags": [
+       "Glial cells - CNS myelin"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 60-year-old man has a small stroke deep in the left hemisphere, in the internal capsule; the cortex above it is intact. He cannot move his right arm or leg. What kind of tissue was destroyed, and why is the weakness on the right?",
+   "options": [
+    "Grey matter: neuron cell bodies of the left thalamus, which drive the right side",
+    "Grey matter: cell bodies of the left motor cortex, whose axons control the right side",
+    "White matter: myelinated axons of the left pyramidal tract, which controls the right side",
+    "White matter: axons of the corpus callosum, which link the left hemisphere to the right one"
+   ],
+   "answer": 2,
+   "why": "The internal capsule is white matter: myelinated axons that link grey matter regions, and here the cortex was spared. The lecture's example pathway is the pyramidal tract, which controls voluntary movement, and the left tract controls the right side of the body. A left capsular lesion therefore cuts motor axons and weakens the right limbs.",
+   "notes": [
+    "The thalamus is grey matter, but the lesion was in the internal capsule, which is white matter.",
+    "The cortex was intact; the internal capsule holds axons, not cell bodies.",
+    "",
+    "The corpus callosum is white matter too, but it joins the two hemispheres; cutting it does not paralyse one side."
+   ],
+   "miss": [
+    "thalamus-for-capsule",
+    "grey-for-white",
+    null,
+    "wrong-white-matter-tract"
+   ],
+   "tags": [
+    "clinical-case",
+    "White matter - pyramidal tract lesion"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "1": [
+     {
+      "q": "What makes up the internal capsule?",
+      "options": [
+       "Neuron cell bodies and synapses",
+       "Cerebrospinal fluid",
+       "Glial cells lining a cavity",
+       "Myelinated axons"
+      ],
+      "answer": 3,
+      "why": "The internal capsule is one of the lecture's examples of white matter: myelinated axons giving fast, long-range links between grey matter regions. Cell bodies and synapses make grey matter.",
+      "notes": [
+       "Cell bodies, dendrites and synapses make grey matter, such as the cortex.",
+       "CSF fills the ventricles and subarachnoid space, not the capsule.",
+       "Ependymal cells line the ventricles; they do not form the capsule.",
+       ""
+      ],
+      "tags": [
+       "White matter - internal capsule"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -105348,6 +106885,168 @@ SINA.lectures["anat3-ascending-tracts"] = {
        "spinocerebellar tracts"
       ],
       "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 61-year-old woman has a small infarct in the upper medulla that destroys the left medial lemniscus and nothing else. Which sensory deficit do you expect in her trunk and limbs?",
+   "options": [
+    "Right side: loss of pain and temperature; fine touch spared",
+    "Right side: loss of every modality, from fine touch to pain and temperature",
+    "Right side: loss of fine touch, vibration and position sense; pain spared",
+    "Left side: loss of fine touch, vibration and position sense; pain spared"
+   ],
+   "answer": 2,
+   "why": "The medial lemniscus carries second-order DCML fibres that have already crossed, as the internal arcuate fibres of the medulla, so the left lemniscus carries the right side of the body. It carries fine touch, vibration and conscious proprioception. Pain and temperature travel in the spinothalamic tract, a separate tract that crossed in the cord, so they are spared.",
+   "notes": [
+    "Pain and temperature run in the spinothalamic tract, not in the medial lemniscus.",
+    "Losing every modality needs a lesion where both pathways meet, such as the thalamic VPL.",
+    "",
+    "In the cord, below the crossing, a DCML lesion is ipsilateral; the medial lemniscus lies above the crossing and carries the opposite side."
+   ],
+   "miss": [
+    "spinothalamic-for-lemniscus",
+    "lemniscus-carries-all",
+    null,
+    "lemniscus-ipsilateral"
+   ],
+   "tags": [
+    "clinical-case",
+    "DCML - medial lemniscus lesion"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Where would a lesion have to be to cause a left-sided loss of vibration and position sense?",
+      "options": [
+       "In the left dorsal columns of the cord",
+       "In the left medial lemniscus",
+       "In the left lateral spinothalamic tract",
+       "In the right dorsal columns of the cord"
+      ],
+      "answer": 0,
+      "why": "DCML fibres ascend on the same side in the dorsal columns and cross only in the medulla. A left cord lesion of the dorsal columns gives a left-sided loss; above the crossing, the left medial lemniscus carries the right side.",
+      "notes": [
+       "",
+       "The left medial lemniscus has crossed and carries the right side.",
+       "The spinothalamic tract carries pain and temperature, not vibration or position sense.",
+       "The right dorsal columns carry the right side; they have not crossed yet."
+      ],
+      "tags": [
+       "DCML - side of lesion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 70-year-old man has a small infarct in the left ventral posterolateral nucleus of the thalamus. His strength is normal. Which sensory picture do you expect in his trunk and limbs?",
+   "options": [
+    "Right side: loss of fine touch and vibration; pain and temperature spared",
+    "Right side: touch lost; left side: pain and temperature lost",
+    "Left side: loss of touch, vibration, position, pain and temperature",
+    "Right side: loss of touch, vibration, position, pain and temperature"
+   ],
+   "answer": 3,
+   "why": "Both conscious pathways, the DCML and the spinothalamic tract, have crossed before they reach the thalamus, and both relay in the VPL, where the third-order neurons start. A VPL lesion therefore removes all general sensation, touch, vibration, position, pain and temperature, from the opposite side of the trunk and limbs. Above their crossings the two pathways no longer give split sides.",
+   "notes": [
+    "The spinothalamic tract also relays in the VPL, so pain and temperature are lost too.",
+    "A split pattern needs a cord lesion, below the crossing of the dorsal column pathway, as in a hemisection.",
+    "Both pathways have crossed below the thalamus, the DCML in the medulla and the spinothalamic in the cord, so the left VPL serves the right side.",
+    ""
+   ],
+   "miss": [
+    "vpl-dcml-only",
+    "split-above-crossings",
+    "thalamus-ipsilateral",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Thalamic VPL - convergence of pathways"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Where must a lesion be to cause loss of touch on one side and loss of pain on the other?",
+      "options": [
+       "In the medial lemniscus",
+       "In the postcentral gyrus of the cortex",
+       "In the thalamic VPL",
+       "In one half of the spinal cord"
+      ],
+      "answer": 3,
+      "why": "Only in the cord do the two pathways lie on different sides: the DCML is still uncrossed while the spinothalamic fibres have crossed at entry. A hemisection, Brown-Sequard syndrome, gives same-side touch loss and opposite-side pain loss. Above the medulla both pathways serve the same, opposite side.",
+      "notes": [
+       "The medial lemniscus carries only DCML modalities from the opposite side.",
+       "The cortex receives both pathways from the same, opposite side.",
+       "In the VPL both pathways have crossed, so all modalities are lost on one side.",
+       ""
+      ],
+      "tags": [
+       "Ascending tracts - Brown-Sequard"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 38-year-old man's left leg moves clumsily when he walks, though its strength is normal and he feels the position of his toes and a vibrating fork normally; his arms are normal. A small lesion is found in the left inferior cerebellar peduncle. Which input has been cut?",
+   "options": [
+    "Cuneocerebellar tract: unconscious proprioception from the upper limb",
+    "Medial lemniscus: conscious proprioception, crossed in the medulla",
+    "Posterior spinocerebellar tract: unconscious proprioception, uncrossed",
+    "Anterior spinocerebellar tract: unconscious proprioception, crossed twice"
+   ],
+   "answer": 2,
+   "why": "Normal position and vibration sense mean the conscious DCML path is intact; the clumsiness comes from lost unconscious proprioception. The posterior spinocerebellar tract carries it from the lower limb, rises from Clarke's column on the same side and enters the cerebellum through the inferior peduncle. The anterior spinocerebellar tract also serves the leg and ends on the same side, but it enters through the superior peduncle.",
+   "notes": [
+    "The cuneocerebellar tract does use the inferior peduncle, but it carries the upper limb, and his arms are normal.",
+    "The medial lemniscus goes to the thalamus, not the cerebellum, and his conscious position sense is normal.",
+    "",
+    "It also carries the leg and ends on the same side, but it enters by the superior peduncle, not the inferior one."
+   ],
+   "miss": [
+    "upper-for-lower-limb",
+    "conscious-for-unconscious",
+    null,
+    "anterior-for-posterior-spinocerebellar"
+   ],
+   "tags": [
+    "clinical-case",
+    "Spinocerebellar tracts - inferior peduncle"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "3": [
+     {
+      "q": "How does the anterior spinocerebellar tract end up on the same side?",
+      "options": [
+       "It never crosses at any level",
+       "It crosses once, in the midbrain",
+       "It crosses once, in the medulla, and then stays crossed",
+       "It crosses twice, in the cord and in the cerebellum"
+      ],
+      "answer": 3,
+      "why": "The anterior spinocerebellar tract, from the spinal border cells of the lumbar cord, crosses in the cord and again in the cerebellum, so it ends on the same side. It enters through the superior peduncle.",
+      "notes": [
+       "The posterior spinocerebellar tract is the one that rises uncrossed.",
+       "A single crossing would leave it on the opposite side.",
+       "A single crossing would leave it on the opposite side.",
+       ""
+      ],
+      "tags": [
+       "Spinocerebellar tracts - anterior"
+      ],
+      "level": "application"
      }
     ]
    }
