@@ -11912,7 +11912,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {}
   },
   {
-   "q": "Red blood cells are placed in NaCl at 400 mmol/L. They:",
+   "q": "Red blood cells are placed in a solution of osmolarity 400 mmol/L. They:",
    "options": [
     "Burst and release haemoglobin",
     "Lose water and shrink",
@@ -11941,7 +11941,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {}
   },
   {
-   "q": "Which of these NaCl solutions are hypotonic to red blood cells? Choose all that apply.",
+   "q": "Which of these solution osmolarities are hypotonic to red blood cells? Choose all that apply.",
    "options": [
     "310 mmol/L",
     "400 mmol/L",
@@ -11974,7 +11974,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {}
   },
   {
-   "q": "In NaCl at 150 mmol/L, which is below 160 mmol/L, red blood cells:",
+   "q": "In a solution of osmolarity 150 mmol/L, below the 160 mmol/L threshold, red blood cells:",
    "options": [
     "Swell but stay intact",
     "Shrink with loss of water",
