@@ -2759,6 +2759,238 @@ SINA.lectures["fa-protection"] = {
     }
    ],
    "img": "files/slides/fa-protection/q-chestthrust.jpg"
+  },
+  {
+   "q": "A woman 34 weeks pregnant is eating in a restaurant when a piece of meat goes down the wrong way. At first she coughs hard and says she is fine. A minute later she cannot speak or cough, makes no sound, holds her throat with both hands, and her lips are turning blue. Which statements about her care are right?",
+   "options": [
+    "While she could still talk and cough hard, encouraging her to cough and watching her was the right care",
+    "Now that she cannot cough or speak, sharp back blows between the shoulder blades come first",
+    "If the back blows fail, the thrusts go to the upper abdomen just below the ribs, as in other adults",
+    "Her silence shows the object has passed below the vocal cords, so thrusts can no longer help",
+    "Losing her voice and cough means the obstruction is now complete, and untreated it ends in cardiac arrest"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Choking is an obstruction of the upper airway above the vocal cords. While she spoke and coughed forcefully the obstruction was partial, and the care is to encourage coughing and watch. Silence, no cough and the hands at the neck mean a complete obstruction, which untreated leads to hypoxic cardiac arrest: give 2 to 4 sharp back blows, then thrusts. In a pregnant victim the thrusts go on the breastbone, not on the abdomen.",
+   "notes": [
+    "",
+    "",
+    "That is the site for most adults, but for a pregnant or an obese victim the lecture gives chest thrusts on the breastbone instead.",
+    "The lecture places choking above the vocal cords, and silence with no cough is its sign of a complete obstruction: the very situation the blows and thrusts are for.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "abdominal-thrusts-in-pregnancy",
+    "silence-means-below-cords",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Choking - partial to complete, pregnant victim"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "2": [
+     {
+      "q": "A very obese man is choking: he cannot speak or cough, and 4 back blows have not cleared it. Where do the thrusts go?",
+      "options": [
+       "On the breastbone, in the centre of the chest",
+       "In the upper abdomen, just below the ribs",
+       "Low on the abdomen, just above the navel",
+       "Between the shoulder blades, as more back blows"
+      ],
+      "answer": 0,
+      "why": "For an obese or a pregnant victim the lecture replaces abdominal thrusts with chest thrusts on the breastbone. Back blows come first and, when they fail, thrusts follow; only the site of the thrusts changes.",
+      "notes": [
+       "",
+       "That is the site for other adults; obesity moves the thrusts to the chest.",
+       "The abdomen is the wrong site in an obese victim, and the navel is lower than even the usual site just below the ribs.",
+       "The back blows have already failed; the next step is thrusts, not more blows."
+      ],
+      "tags": [
+       "Choking - thrust site in obesity"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In a workshop, a man lies motionless next to a frayed power cable in a pool of water. A colleague shouts that he is not breathing and runs towards him to pull him clear. You are the first trained person there. What is your first action?",
+   "options": [
+    "Start chest compressions where he lies, since he may be in cardiac arrest",
+    "Check his breathing for 10 seconds, since the primary survey comes first",
+    "Hold everyone back and have the power cut before anyone touches him",
+    "Pull him out by his dry clothing, so that the current cannot reach you"
+   ],
+   "answer": 2,
+   "why": "Before acting, the first responder secures the scene. Electricity and water are both on the lecture's list of hazards, and a rescuer who touches him while the current flows becomes a second victim. The priorities are the safety of yourself, then your team, then the victim. Only once the power is off do the three Cs start: check him, call 15, care.",
+   "notes": [
+    "He may well need CPR, but nobody may touch him while the cable is live: the scene comes before the victim.",
+    "The primary survey is the check of the victim, and it begins only once the scene is safe.",
+    "",
+    "This is the colleague's mistake with a reason added: the lecture says eliminate the danger before acting, not work around it."
+   ],
+   "miss": [
+    "victim-before-scene",
+    "survey-before-scene",
+    null,
+    "improvised-protection-from-current"
+   ],
+   "tags": [
+    "clinical-case",
+    "Scene safety - electrical hazard"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "A victim lies motionless in a road where cars are still passing. In what order does the lecture put your actions?",
+      "options": [
+       "Secure the scene, check the victim, call 15, give care",
+       "Check the victim, call 15, secure the scene, give care",
+       "Call 15, give care, check the victim, secure the scene",
+       "Give care, secure the scene, call 15, check the victim"
+      ],
+      "answer": 0,
+      "why": "Scene safety comes first: emotional self-control, then the safety of yourself, your team and the victim. Once the scene is safe, the three Cs follow in order: check, call, care.",
+      "notes": [
+       "",
+       "Checking a victim while cars still pass puts you both at risk; the scene is secured first.",
+       "Calling early is right, but care before the check, and before the scene is safe, puts the rescuer at risk.",
+       "Care is the last of the three Cs, and never comes before the scene is safe."
+      ],
+      "tags": [
+       "Scene safety - order of actions"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A young man is found at the foot of a staircase after a fall. He does not respond, lies on his back, breathes with a loud snoring sound, and there is vomit in his mouth. The area is safe and 15 has been called. Which actions are right?",
+   "options": [
+    "Tilt the head well back, since snoring means the tongue is blocking the airway",
+    "Open the airway with a jaw thrust rather than a head tilt",
+    "Remove the vomit you can see in his mouth, without pushing it deeper",
+    "Sit him up against the wall so that the vomit can drain out",
+    "Keep his head and neck still, and keep checking his breathing"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "A fall makes a neck injury possible, so the lecture asks for spinal motion restriction and no movement unless the scene is unsafe. Snoring in a supine unresponsive victim does mean the tongue has fallen back, but in trauma the airway is opened with a jaw thrust, not a head tilt. Vomit you can see is cleared without pushing it deeper, and breathing is checked until the EMS arrives.",
+   "notes": [
+    "The reading of the snoring is right, but the head tilt moves the neck, and after a fall the neck may be injured: use a jaw thrust.",
+    "",
+    "",
+    "Sitting him up moves a possibly injured spine; the lecture says do not move the victim unless the scene is unsafe.",
+    ""
+   ],
+   "miss": [
+    "head-tilt-in-trauma",
+    null,
+    null,
+    "sit-up-to-drain",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Unresponsive trauma victim - airway with neck protection"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which unresponsive victim can have the airway opened with a head tilt and chin lift?",
+      "options": [
+       "A man found in bed by his wife, with no injury",
+       "A rider thrown from a horse who landed on his head",
+       "A worker found lying below the scaffold he fell from",
+       "A driver slumped over the wheel after a road crash"
+      ],
+      "answer": 0,
+      "why": "The head tilt moves the neck, so it is kept for victims with no reason to suspect a spinal injury. A fall from a height, a road crash or a throw onto the head all make a neck injury possible, and then the jaw thrust is used.",
+      "notes": [
+       "",
+       "Landing on the head is a classic mechanism of neck injury: use a jaw thrust.",
+       "A fall from a height means a possible neck injury, even with no visible wound.",
+       "A road crash is one of the mechanisms for suspecting the cervical spine."
+      ],
+      "tags": [
+       "Airway opening - when to avoid the head tilt"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A man is led out of a smoky kitchen fire. He is awake and talks in a hoarse voice, but each breath in makes a high-pitched noise, his lips look bluish, and the back of one hand is red and blistered. The scene is now safe. What does the primary survey make your priority?",
+   "options": [
+    "His burned hand: cool it first, since a burn deepens with every minute",
+    "His airway and breathing: call 15 now and keep checking his breathing",
+    "His neurological status: test it before anything, since he inhaled smoke",
+    "Exposure: undress him fully to look for other burns before anything else"
+   ],
+   "answer": 1,
+   "why": "The primary survey takes ABCDE in order, because a threat to the airway kills first. A high-pitched noise on breathing in is stridor, which the lecture tells you to listen for under B, and bluish lips are cyanosis. He can talk now, but these findings set the priority: call 15 early with the exact location and keep checking his breathing. The hand comes later.",
+   "notes": [
+    "The burn needs cooling, but a burned hand does not kill in minutes; the airway and breathing come first in ABCDE.",
+    "",
+    "D comes after A, B and C; he is talking, and his noisy breathing with blue lips is the more urgent finding.",
+    "E is the last letter; undressing him before dealing with his breathing reverses the order."
+   ],
+   "miss": [
+    "visible-injury-first",
+    null,
+    "disability-first",
+    "exposure-first"
+   ],
+   "tags": [
+    "clinical-case",
+    "Primary survey - airway before the visible injury"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "After a fall from his bike, a cyclist has a deformed, painful wrist and is gagging on fragments of a broken tooth. Which do you deal with first?",
+      "options": [
+       "The airway, by clearing what blocks it",
+       "The wrist, by splinting it at once",
+       "His neurological status, the D of ABCDE",
+       "A search for hidden injuries"
+      ],
+      "answer": 0,
+      "why": "ABCDE puts the airway first because an obstruction kills within minutes; a deformed wrist is painful but not a threat to life. The visible injury draws the eye, the airway problem sets the priority.",
+      "notes": [
+       "",
+       "The splint can wait; a wrist injury does not threaten life in the next minutes.",
+       "D comes after the airway, breathing and circulation.",
+       "Exposure, the search under the clothing, is the last letter of ABCDE."
+      ],
+      "tags": [
+       "Primary survey - order"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -4647,6 +4879,230 @@ SINA.lectures["fa-cardiac-arrest"] = {
     "bls-sequence"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 56-year-old man collapses in a supermarket. For about 20 seconds his arms and legs jerk; then he lies still. He does not respond when you tap his shoulders and shout, and every few seconds he takes a slow, irregular gasp. A bystander says it was an epileptic fit and he should be put on his side. 15 has been called on speaker. What do you do now?",
+   "options": [
+    "Put him in the recovery position and watch him closely, since he is still breathing",
+    "Start chest compressions now, treating the gasps as a sign of cardiac arrest",
+    "Wait until the gasps stop completely before starting chest compressions",
+    "Feel for his carotid pulse for a full minute before deciding anything"
+   ],
+   "answer": 1,
+   "why": "Brief seizure-like activity can mark the onset of cardiac arrest, and the lecture says to assess breathing once it stops. Slow, irregular gasping is agonal breathing: absent or abnormal breathing in an unresponsive person signals cardiac arrest. In any doubt, assume arrest and start CPR, and attach an AED as soon as one arrives.",
+   "notes": [
+    "The recovery position is for an unresponsive victim who breathes normally; agonal gasps are not normal breathing.",
+    "",
+    "The gasps are already a sign of arrest; waiting for them to stop wastes the minutes CPR is meant to save.",
+    "A pulse check is for health care providers and lasts 10 seconds at most; a minute delays CPR."
+   ],
+   "miss": [
+    "gasps-as-breathing",
+    null,
+    "wait-for-gasps-to-stop",
+    "long-pulse-check"
+   ],
+   "tags": [
+    "clinical-case",
+    "Recognition - seizure-like onset and agonal gasps"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which unresponsive person needs CPR rather than the recovery position?",
+      "options": [
+       "A man who breathes quietly at 14 breaths a minute",
+       "A woman who gasps slowly and irregularly",
+       "A teenager who breathes normally after a faint",
+       "A man who cannot be woken after drinking and breathes regularly"
+      ],
+      "answer": 1,
+      "why": "Agonal gasping, slow and irregular, is a sign of cardiac arrest, not breathing. An unresponsive person who breathes normally goes into the recovery position and is watched.",
+      "notes": [
+       "Quiet breathing at a normal rate is normal breathing: recovery position and close watching.",
+       "",
+       "Normal breathing after a faint calls for the recovery position, not compressions.",
+       "Regular breathing is not a sign of arrest; he needs the recovery position and repeated checks."
+      ],
+      "tags": [
+       "Recognition - agonal breathing"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Two bystanders give CPR to a woman who collapsed at a bus stop. The AED analyses her rhythm and announces that no shock is advised. She is still unresponsive and not breathing normally. One bystander stops compressing and says the AED has found her heart is fine. What is right?",
+   "options": [
+    "Her heart has a normal rhythm again: put her on her side and wait for the EMS",
+    "The AED has failed: remove the pads and continue CPR without them until help comes",
+    "No shock means a non-shockable rhythm such as asystole: restart CPR for 2 minutes",
+    "Give two rescue breaths, then ask the AED to analyse the rhythm again at once"
+   ],
+   "answer": 2,
+   "why": "The AED shocks only VF and pulseless VT. No shock means the rhythm is non-shockable, asystole or PEA, and both are cardiac arrest: she is still unresponsive and not breathing normally. The rule is CPR for 2 minutes without a shock, then a new rhythm check.",
+   "notes": [
+    "A heart beating usefully again would bring back signs of life; she is still unresponsive and not breathing normally.",
+    "The AED did its job; the pads stay on so that it can check the rhythm again after 2 minutes.",
+    "",
+    "Analysing again at once interrupts CPR; the next rhythm check comes after 2 minutes of CPR."
+   ],
+   "miss": [
+    "no-shock-means-recovery",
+    "no-shock-means-device-failure",
+    null,
+    "immediate-reanalysis"
+   ],
+   "tags": [
+    "clinical-case",
+    "Defibrillation - non-shockable rhythm"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which rhythms will an AED not shock, although the victim is in cardiac arrest?",
+      "options": [
+       "Asystole and pulseless electrical activity",
+       "Ventricular fibrillation and pulseless VT",
+       "Ventricular fibrillation and asystole",
+       "Pulseless VT and pulseless electrical activity"
+      ],
+      "answer": 0,
+      "why": "VF and pulseless VT are shockable. Asystole and PEA are non-shockable, but the victim is just as much in arrest: CPR goes on for 2 minutes before the next rhythm check.",
+      "notes": [
+       "",
+       "These are the two shockable rhythms.",
+       "VF is shockable; only asystole of this pair is not.",
+       "Pulseless VT is shockable; only PEA of this pair is not."
+      ],
+      "tags": [
+       "Defibrillation - shockable and non-shockable rhythms"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A man collapses in his bedroom and his wife starts CPR on the soft mattress. She pushes about 3 to 4 cm deep, at about 140 a minute, leans on his chest between pushes, and stops every 15 compressions to listen for breathing. Which corrections are right?",
+   "options": [
+    "Move him onto the floor or another firm surface",
+    "Push at least 5 cm deep, but no more than 6 cm",
+    "Slow down to 100 to 120 compressions a minute",
+    "Keep a little weight on the chest between pushes, to save effort",
+    "Pause after every 30 compressions to feel for a pulse for 10 seconds"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "High-quality compressions are given on a firm surface whenever feasible, at least 5 cm and no more than 6 cm deep, at 100 to 120 a minute, with complete recoil and as few interruptions as possible. Leaning on the chest prevents the complete recoil. A pause after 30 compressions is for 2 rescue breaths if the rescuer is trained, never for a pulse check by a lay rescuer.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Complete recoil after each compression is part of high-quality CPR; leaning on the chest prevents it.",
+    "The 30 belongs to the rescue-breath cycle; pulse checks are for health care providers, and interruptions are kept as few as possible."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "leaning-on-chest",
+    "pulse-check-pauses"
+   ],
+   "tags": [
+    "clinical-case",
+    "High-quality CPR - correcting a bystander"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "4": [
+     {
+      "q": "Who checks the pulse when recognising a cardiac arrest, and for how long?",
+      "options": [
+       "Health care providers only, for 10 seconds at most",
+       "Any rescuer, for a full minute",
+       "Any rescuer, for 10 seconds after every 2 minutes of CPR",
+       "Health care providers only, for 30 seconds"
+      ],
+      "answer": 0,
+      "why": "Pulse checks are for health care providers and last 10 seconds at most; no definite pulse means arrest. Lay rescuers judge by responsiveness and breathing, and keep interruptions to compressions as few as possible.",
+      "notes": [
+       "",
+       "Lay rescuers do not check a pulse, and a minute without compressions is far too long.",
+       "Lay rescuers do not check a pulse; the 2-minute mark is the AED's rhythm check.",
+       "The lecture caps the pulse check at 10 seconds."
+      ],
+      "tags": [
+       "Recognition - pulse check"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A man is pulled from a swimming pool unresponsive and not breathing normally. CPR is under way when an AED arrives. His chest is wet and he is wearing a T-shirt. Before the AED analyses his rhythm, which preparation is right?",
+   "options": [
+    "Leave the chest wet, since water helps the current, and put both pads side by side on the sternum",
+    "Put the pads on over the T-shirt to save time, one on each side of the sternum, apart from each other",
+    "Cut off the T-shirt and dry the chest; one pad below the right collarbone, the other below the left armpit",
+    "Dry the chest, then put both pads on the left side, one above the other, overlapping a little over the heart"
+   ],
+   "answer": 2,
+   "why": "The lecture asks you to remove the clothes and dry a wet chest before the pads go on. The right pad goes on the right upper chest, just below the collarbone and above the nipple; the left pad on the left side, below the armpit, over the lower ribs. The pads must not touch or overlap, which reduces the effectiveness of the shock.",
+   "notes": [
+    "The lecture says to dry a wet chest, and two pads side by side on the sternum are not the adult positions.",
+    "Clothes come off before the pads go on, and the sternum is not where either pad belongs.",
+    "",
+    "Drying is right, but the pads go apart, right upper chest and left side, and overlapping pads weaken the shock."
+   ],
+   "miss": [
+    "wet-chest-conducts",
+    "pads-over-clothes",
+    null,
+    "overlapping-pads"
+   ],
+   "tags": [
+    "clinical-case",
+    "Defibrillation - preparing the chest and placing the pads"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Why must the two AED pads not touch or overlap?",
+      "options": [
+       "It reduces the effectiveness of the shock",
+       "It would burn the rescuer's hands",
+       "The AED cannot switch on until they separate",
+       "It makes the shock too strong for the heart"
+      ],
+      "answer": 0,
+      "why": "The lecture gives one reason: pads that touch or overlap reduce the effectiveness of the shock. They go apart, the right one below the right collarbone and the left one below the left armpit over the lower ribs.",
+      "notes": [
+       "",
+       "The lecture's reason concerns the shock reaching the heart, not the rescuer's hands.",
+       "Nothing in the lecture links pad spacing to switching the device on.",
+       "Overlap weakens the shock; it does not strengthen it."
+      ],
+      "tags": [
+       "Defibrillation - pad placement"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -6708,6 +7164,205 @@ SINA.lectures["fa-bleeding"] = {
     "bleeding sequence"
    ],
    "level": "recall"
+  },
+  {
+   "q": "At 10:05 a bystander puts an improvised tourniquet on a man's thigh after direct pressure and packing have failed, and notes the time. The ambulance arrives at 10:40. What should happen to the tourniquet before the handover?",
+   "options": [
+    "Loosen it slowly at 10:35, after 30 minutes, while pressing on the wound",
+    "Leave it tight, and tell the crew the time it was applied",
+    "Take it off once the bleeding has stopped, to protect the leg",
+    "Loosen it for a minute every 15 minutes to let blood reach the foot"
+   ],
+   "answer": 1,
+   "why": "Care arrived after 35 minutes, so the tourniquet stays tight and the time noted at application is handed to the crew. The lecture also describes loosening it at 60 minutes when care is far away; current first-aid guidance is that a first aider does not loosen a tourniquet.",
+   "notes": [
+    "Care has arrived after 35 minutes, so there is no reason to release it; loosening risks the massive bleeding starting again.",
+    "",
+    "Removing it lets massive bleeding restart; taking a tourniquet off belongs to the medical team.",
+    "The lecture has no repeated loosening; each release risks the massive bleeding that made the tourniquet necessary."
+   ],
+   "miss": [
+    "early-loosening",
+    null,
+    "remove-when-dry",
+    "intermittent-release"
+   ],
+   "tags": [
+    "clinical-case",
+    "Tourniquet - timing and handover"
+   ],
+   "level": "application",
+   "sec": "s3"
+  },
+  {
+   "q": "A glazier cuts his forearm on a pane of glass. Bright red blood spurts from the wound in time with his pulse. A co-worker pulls off his own belt to make a tourniquet at once. The scene is safe and you have gloves. What is the right sequence?",
+   "options": [
+    "Belt tourniquet first, since spurting blood is arterial, then call 15",
+    "Call 15, then wait for the crew to arrive, since a tourniquet needs training",
+    "Gloves, call 15, dressing with firm pressure; tourniquet only if that fails",
+    "Gloves, then a belt tourniquet above the elbow, then press on the wound"
+   ],
+   "answer": 2,
+   "why": "Spurting bright red blood is arterial and severe, but the steps stay in order: protect yourself, call the EMS, apply a dressing and press. Packing follows if pressure is not enough, and a tourniquet is the last resort for massive limb bleeding that direct pressure cannot stop.",
+   "notes": [
+    "Arterial bleeding is serious, but the lecture keeps the tourniquet as a last resort, when direct pressure fails.",
+    "A trained person is best for a tourniquet, but direct pressure needs no special training and must start now.",
+    "",
+    "Gloves first is right, but a tourniquet before trying pressure skips the first step."
+   ],
+   "miss": [
+    "tourniquet-first",
+    "wait-for-ems",
+    null,
+    "tourniquet-before-pressure"
+   ],
+   "tags": [
+    "clinical-case",
+    "Bleeding control - order of the steps"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which bleeding victim needs a tourniquet?",
+      "options": [
+       "A thigh wound still pouring despite pressure and packing",
+       "A scalp wound that bleeds heavily but slows with pressure",
+       "A forearm wound spurting blood before anyone has pressed on it",
+       "A nosebleed that has gone on for 20 minutes despite pinching"
+      ],
+      "answer": 0,
+      "why": "A tourniquet is for massive, life-threatening limb bleeding, and only when direct pressure fails. A spurting wound that nobody has pressed yet starts with pressure, and a scalp or nose bleed is not a limb.",
+      "notes": [
+       "",
+       "Not a limb, and it responds to pressure.",
+       "Pressure has not been tried yet; it comes first, even for arterial bleeding.",
+       "A nosebleed is not limb bleeding; a tourniquet has no place there."
+      ],
+      "tags": [
+       "Tourniquet - indication"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A motorcyclist has hit a wall. He is conscious, pale and sweaty, with a fast pulse, pain in his pelvis and no visible wound. He wears a heavy belt and has keys and a phone in his trouser pockets. A pelvic sling is to be improvised from a sheet. Which steps are right?",
+   "options": [
+    "Remove the belt and empty his pockets first",
+    "Centre the sheet on the iliac crests, where the pelvis is widest",
+    "Centre the sheet over the greater trochanters",
+    "Cross it over the front of the pelvis, pull both ends, then knot, clamp or tape it",
+    "Tighten it by twisting a stick on the knot, as for a tourniquet"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Pale, sweaty skin and a fast pulse after pelvic trauma with no wound point to bleeding inside the pelvis, which the sling limits by closing the pelvic ring. Belts and pocket items come out first, so the sheet does not press them into the pelvis. The sheet is slid under the buttocks, centred on the greater trochanters, crossed over the front, pulled at both ends and held with a knot, a clamp or duct tape.",
+   "notes": [
+    "",
+    "The iliac crests are higher, at the waist; the lecture centres the sling lower, on the bony prominences of the hips, the greater trochanters.",
+    "",
+    "",
+    "The stick on the knot belongs to the tourniquet; the sling is tightened by crossing it and pulling both ends."
+   ],
+   "miss": [
+    null,
+    "sling-on-iliac-crests",
+    null,
+    null,
+    "windlass-on-sling"
+   ],
+   "tags": [
+    "clinical-case",
+    "Pelvic sling - preparation and landmarks"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "A first aider ties a sheet around a patient's waist, at the level of the iliac crests, for a suspected pelvic fracture. What should change?",
+      "options": [
+       "Move it down to centre it on the greater trochanters",
+       "Move it up to the level of the lower ribs",
+       "Leave it there, since the iliac crests are the right landmark",
+       "Replace it with tourniquets on both thighs"
+      ],
+      "answer": 0,
+      "why": "The lecture centres an improvised pelvic sling on the greater trochanters, the bony prominences of the hips, which lie below the iliac crests.",
+      "notes": [
+       "",
+       "Higher takes it further from the right landmark; the trochanters lie below the crests.",
+       "The iliac crests are not the landmark the lecture uses.",
+       "Tourniquets are for massive limb bleeding, not for bleeding inside the pelvis."
+      ],
+      "tags": [
+       "Pelvic sling - landmark"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A cyclist's thigh is gashed by a car door. Blood keeps pouring out despite firm pressure and packing, and help is 20 minutes away. Bystanders offer four things for the band of a tourniquet, to be tightened with a stick. Which choice and placement are right?",
+   "options": [
+    "A thin phone-charging cable, wound tightly close above the wound",
+    "A crepe elastic bandage, wound tightly a hand's width below the wound",
+    "A folded scarf about 8 cm wide, wrapped close above the wound",
+    "A firm leather belt about 8 cm wide, wrapped high at the very top of the thigh"
+   ],
+   "answer": 2,
+   "why": "A tourniquet must be wide, flat and non-stretch, 7.5 to 10 cm, so that it does not crush the tissue, and it goes as close above the wound as possible. A cable cuts the skin, an elastic bandage stretches, and a band at the root of the limb is not where the lecture places it.",
+   "notes": [
+    "Wire and rope are never used: thin material cuts the skin and crushes the tissue.",
+    "An elastic bandage gives instead of holding, and below the wound is on the wrong side of the bleeding.",
+    "",
+    "The width and the material are right, but the lecture places it as close above the wound as possible, not at the root of the limb."
+   ],
+   "miss": [
+    "thin-material",
+    "elastic-or-distal",
+    null,
+    "root-of-limb"
+   ],
+   "tags": [
+    "clinical-case",
+    "Tourniquet - material and placement"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Where does an improvised tourniquet go for a bleeding wound in the middle of the calf?",
+      "options": [
+       "Just above the wound, on the upper calf",
+       "High on the thigh, at the root of the limb",
+       "Directly over the wound, on the dressing",
+       "Just below the wound, near the ankle"
+      ],
+      "answer": 0,
+      "why": "The lecture wraps the band several times around the limb as close above the wound as possible, between the wound and the heart.",
+      "notes": [
+       "",
+       "The root of the limb is far from the wound; the lecture places it as close above the wound as possible.",
+       "Over the wound it presses the dressing, not the vessels above the bleeding point.",
+       "Below the wound is on the far side from the heart, so it cannot stop the flow into the wound."
+      ],
+      "tags": [
+       "Tourniquet - placement"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -8965,6 +9620,238 @@ SINA.lectures["fa-trauma-burns"] = {
    "level": "recall",
    "sec": "s5",
    "followUps": {}
+  },
+  {
+   "q": "A pedestrian hit by a car is pale and cold. You cannot feel his radial or his femoral pulse, but his carotid pulse is present. There is no external bleeding. What do the pulses tell you, and where may the blood be?",
+   "options": [
+    "Systolic at least 60 but under 70 mmHg; chest, abdomen, retroperitoneum or thigh",
+    "Systolic at least 80 mmHg; with no visible bleeding there is no major haemorrhage",
+    "Systolic at least 90 mmHg; the blood loss must be inside the skull",
+    "Systolic at least 70 but under 80 mmHg; chest, abdomen, retroperitoneum or thigh"
+   ],
+   "answer": 0,
+   "why": "A palpable pulse gives a minimum systolic pressure: radial 80, femoral 70, carotid 60 mmHg. A carotid pulse without a femoral one puts the systolic at 60 or more but below 70. The sites of major haemorrhage are the chest, abdomen, retroperitoneum, thigh and the outside, and only the external bleeding can be seen. Treat these figures as a rough bedside estimate: they can overstate the pressure.",
+   "notes": [
+    "",
+    "No radial pulse means the systolic is below 80, and no external bleeding says nothing about the chest, abdomen, retroperitoneum or thighs.",
+    "The carotid figure is 60, not 90, and the skull is not among the lecture's sites of major haemorrhage.",
+    "That reading needs a palpable femoral pulse; his is absent."
+   ],
+   "miss": [
+    null,
+    "no-wound-no-bleeding",
+    "carotid-90",
+    "femoral-present-reading"
+   ],
+   "tags": [
+    "clinical-case",
+    "Primary survey - pulses and hidden haemorrhage"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "A trauma victim has a palpable radial pulse. What is the lowest systolic pressure this implies?",
+      "options": [
+       "80 mmHg",
+       "70 mmHg",
+       "60 mmHg",
+       "90 mmHg"
+      ],
+      "answer": 0,
+      "why": "The lecture's figures are radial 80, femoral 70 and carotid 60 mmHg: the further the pulse from the heart, the higher the pressure needed to feel it.",
+      "notes": [
+       "",
+       "70 mmHg is the femoral figure.",
+       "60 mmHg is the carotid figure.",
+       "The lecture links no pulse to 90 mmHg; the radial figure is 80."
+      ],
+      "tags": [
+       "Primary survey - pulse and systolic pressure"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Two trained first aiders start to remove the full-face helmet of a motorcyclist who is breathing and drowsy. The second rescuer has cut the strap and holds the head in line from below. As the first spreads the helmet over the ears, the rider says that both his arms are tingling. What now?",
+   "options": [
+    "Finish quickly in one smooth pull, since the strap is already cut",
+    "Stop and leave the helmet on, keeping the head and neck in line",
+    "Tilt the helmet forward over the chin to free it faster",
+    "Carry on, since tingling is only a relative contraindication"
+   ],
+   "answer": 1,
+   "why": "Neck pain or paraesthesias that come with the procedure are an absolute contraindication to removing the helmet: stop, leave it on and keep the in-line stabilisation. The relative contraindications are an unfamiliar technique, too few helpers and a risk of worsening spinal alignment.",
+   "notes": [
+    "Speed does not remove the danger; new tingling during the manoeuvre is a reason to stop.",
+    "",
+    "The lecture tilts the helmet back over the nose, never forward, and here it should not move at all.",
+    "Unfamiliarity, too few helpers and the alignment risk are the relative ones; paraesthesias with the procedure are absolute."
+   ],
+   "miss": [
+    "finish-fast",
+    null,
+    "tilt-forward",
+    "paraesthesia-relative"
+   ],
+   "tags": [
+    "clinical-case",
+    "Helmet removal - absolute contraindication during the procedure"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which reason to keep a helmet on is only a relative contraindication to removing it?",
+      "options": [
+       "The rescuers are unfamiliar with the technique",
+       "Neck pain that starts as soon as the helmet moves",
+       "An object impaled through the helmet",
+       "Tingling in the arms as the helmet moves"
+      ],
+      "answer": 0,
+      "why": "The absolute contraindications are neck pain or paraesthesias with the procedure and an impaled object. The relative ones are an unfamiliar technique, too few helpers and a risk of worsening spinal alignment.",
+      "notes": [
+       "",
+       "Pain with the procedure is absolute.",
+       "An impaled object makes removal impossible: absolute.",
+       "Paraesthesias with the procedure are absolute."
+      ],
+      "tags": [
+       "Helmet removal - contraindications"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A skateboarder falls on his outstretched arm. His forearm is swollen and deformed halfway between the elbow and the wrist, no blood shows, and his sleeve covers it. You have a padded splint. Which actions are right?",
+   "options": [
+    "Check the pulse, colour and feeling in the hand before splinting",
+    "Leave the sleeve on, so that the arm stays warm and covered",
+    "Immobilise both the elbow and the wrist",
+    "Immobilise the wrist only, the joint nearest the deformity",
+    "Recheck the hand after splinting, and often afterwards"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The splinting rules: remove the clothing and look, check the neurovascular status before and after, immobilise the joint above and the joint below the fracture, cool and elevate, and reassess often. A mid-forearm fracture lies between the elbow and the wrist, so both are held.",
+   "notes": [
+    "",
+    "Clothing is removed so that the injury can be seen; under a sleeve, a wound or a change in colour is missed.",
+    "",
+    "One joint lets the fragments move; the rule is the joint above and the joint below.",
+    ""
+   ],
+   "miss": [
+    null,
+    "keep-clothing-on",
+    null,
+    "one-joint-only",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Splinting - forearm fracture"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which joints does the splint hold for a fracture of the middle of the femur?",
+      "options": [
+       "The hip and the knee",
+       "The knee and the ankle",
+       "The knee only",
+       "The hip only"
+      ],
+      "answer": 0,
+      "why": "The joint above a mid-femur fracture is the hip and the joint below is the knee; both are immobilised.",
+      "notes": [
+       "",
+       "The ankle lies below the tibia; the femur lies between the hip and the knee.",
+       "One joint is not enough; the joint above, the hip, is held too.",
+       "The joint below, the knee, must be held as well."
+      ],
+      "tags": [
+       "Splinting - joint above and below"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A man has been rolled on the ground to put out his burning shirt, and his clothes are no longer burning. He had been in a smoke-filled garage. Both forearms and hands are red and blistered, and he wears a wedding ring and a metal watch. Which steps are right?",
+   "options": [
+    "Take off the ring and the watch early",
+    "Do a primary survey before cooling the burns",
+    "Skip the primary survey, since only his arms are burned",
+    "Leave the ring on, since removing it may tear the skin",
+    "Remove hot clothing and debris that are not stuck to the skin"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Once the burning has stopped, hot clothing, jewellery and debris come off, to prevent further injury and to see the extent; anything stuck to the skin is left in place (standard first aid). Rings come off early, because swelling would make removal hard and the ring would then act as a tourniquet. A primary survey comes before cooling: a man from a smoke-filled room may have threats you cannot see.",
+   "notes": [
+    "",
+    "",
+    "The visible burns are on the arms, but he was in smoke; the primary survey looks for the threats you cannot see before the burns are cooled.",
+    "Waiting lets the fingers swell, and a trapped ring then acts as a tourniquet.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "skip-survey-visible-burn",
+    "leave-ring",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Burns - first steps after the flames are out"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "3": [
+     {
+      "q": "A woman scalds the back of her hand with boiling water. She wears three rings. What happens if they are left on for the next hours?",
+      "options": [
+       "Swelling traps them, and they act as tourniquets",
+       "The metal holds the heat and burns the skin deeper",
+       "The rings protect the burned skin from infection",
+       "Nothing, since a scalded hand does not swell"
+      ],
+      "answer": 0,
+      "why": "Burned tissue swells. A ring that was easy to take off becomes trapped, and around a swollen finger it acts as a tourniquet, which is why the lecture removes rings early.",
+      "notes": [
+       "",
+       "The lecture's reason is the swelling, not heat held in the metal.",
+       "Rings give no protection; they trap the swelling finger.",
+       "Burned hands do swell; that is why the rings come off early."
+      ],
+      "tags": [
+       "Burns - rings"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -11367,6 +12254,222 @@ SINA.lectures["fa-neural"] = {
     null,
     "diagram-label"
    ]
+  },
+  {
+   "q": "After a fall, a 40-year-old man has an ICP monitor reading 30 mmHg and a blood pressure of 100/60 mmHg. Taking MAP as the diastolic plus one third of the difference between systolic and diastolic, what is his CPP, and what does it mean?",
+   "options": [
+    "About 43 mmHg: below 60, so flow falls with pressure and the brain is ischaemic",
+    "About 50 mmHg: below 60, so flow falls with pressure and the brain is ischaemic",
+    "About 70 mmHg: inside the autoregulated range, so flow stays constant",
+    "About 103 mmHg: inside the autoregulated range, so flow stays constant"
+   ],
+   "answer": 0,
+   "why": "MAP = 60 + (100 − 60) / 3, about 73 mmHg; CPP = MAP − ICP = 73 − 30, about 43 mmHg. Below 60 mmHg autoregulation is lost and cerebral blood flow falls in a straight line with CPP, so the brain is ischaemic. Ischaemia then swells the brain and pushes the ICP higher: the vicious circle.",
+   "notes": [
+    "",
+    "That takes the plain average of 100 and 60 as the MAP; the lecture's MAP is the diastolic plus one third of the difference, about 73.",
+    "That subtracts the ICP from the systolic pressure; CPP uses the mean pressure.",
+    "The ICP is subtracted, not added: a high ICP lowers perfusion."
+   ],
+   "miss": [
+    null,
+    "map-as-average",
+    "cpp-from-systolic",
+    "icp-added"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cerebral perfusion pressure - calculation and meaning"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "A patient has a blood pressure of 120/60 mmHg and an ICP of 25 mmHg. What is his CPP?",
+      "options": [
+       "About 55 mmHg",
+       "About 65 mmHg",
+       "About 95 mmHg",
+       "About 105 mmHg"
+      ],
+      "answer": 0,
+      "why": "MAP = 60 + (120 − 60) / 3 = 80 mmHg. CPP = 80 − 25 = 55 mmHg, just below the 60 mmHg above which autoregulation holds.",
+      "notes": [
+       "",
+       "That takes 90, the plain average, as the MAP.",
+       "That subtracts the ICP from the systolic pressure.",
+       "That adds the ICP to the MAP instead of subtracting it."
+      ],
+      "tags": [
+       "Cerebral perfusion pressure - calculation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Two hours after a head injury, a 30-year-old woman becomes drowsy. Her blood pressure has risen from 125/80 to 185/100 mmHg, her heart rate has fallen from 88 to 50 a minute, and her breathing has become irregular. A colleague says the high pressure rules out anything serious. What is the right reading?",
+   "options": [
+    "Reassuring: the pressure is high, not low, and the slow pulse shows she is calm",
+    "A hypertensive crisis: lower the blood pressure quickly to protect the brain",
+    "Raised ICP compressing the brainstem: an emergency that needs help at once",
+    "Pain from the head wound: give analgesia and check the vital signs later"
+   ],
+   "answer": 2,
+   "why": "A raised blood pressure, a slow heart rate and irregular breathing together form the Cushing triad, which the lecture links to brainstem compression from raised ICP. Coming with drowsiness after a head injury, it means the brain is being compressed. A high, not a low, pressure is exactly what this triad shows.",
+   "notes": [
+    "The triad pairs a high pressure with a slow pulse; together, after a head injury, they are a danger sign, not reassurance.",
+    "Lowering the MAP would lower CPP = MAP − ICP in a brain already short of perfusion.",
+    "",
+    "Pain does not explain a falling heart rate with irregular breathing; the three together form the Cushing triad."
+   ],
+   "miss": [
+    "high-bp-reassuring",
+    "lower-bp-in-raised-icp",
+    null,
+    "pain-explains-vitals"
+   ],
+   "tags": [
+    "clinical-case",
+    "Raised ICP - Cushing triad after head injury"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "A patient has an ICP of 25 mmHg. A drug lowers his MAP from 90 to 75 mmHg. What happens to his CPP?",
+      "options": [
+       "It falls from 65 to 50 mmHg, below the autoregulated range",
+       "It stays at 65 mmHg, since autoregulation holds it constant",
+       "It rises from 65 to 80 mmHg, since the gap with the ICP narrows",
+       "It falls from 115 to 100 mmHg, still inside the range"
+      ],
+      "answer": 0,
+      "why": "CPP = MAP − ICP: 90 − 25 = 65 mmHg before, 75 − 25 = 50 mmHg after. Below 60 mmHg flow falls with pressure, so lowering the blood pressure of a patient with raised ICP can make the brain ischaemic.",
+      "notes": [
+       "",
+       "Autoregulation keeps the flow constant between 60 and 160 mmHg of CPP; the CPP itself still follows the MAP.",
+       "A lower MAP lowers the CPP; it cannot raise it.",
+       "That adds the ICP; CPP is MAP minus ICP."
+      ],
+      "tags": [
+       "Cerebral perfusion pressure - effect of lowering MAP"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A man with a head injury and cerebral oedema on CT has signs of raised ICP. He is intubated and his blood pressure is supported. Which of these orders would make his ICP worse?",
+   "options": [
+    "Raise the head of the bed above 30 degrees",
+    "Give an infusion of mannitol",
+    "Run a hypotonic fluid to keep him well hydrated",
+    "Give hypertonic saline and monitor the serum sodium"
+   ],
+   "answer": 2,
+   "why": "The lecture says to avoid hypotonic fluids in raised ICP: they make the plasma hypo-osmotic, free water passes into the brain, and the oedema worsens. Head elevation lowers the venous blood volume, while mannitol and hypertonic saline draw water out of the brain along an osmotic gradient.",
+   "notes": [
+    "Head elevation above 30 degrees promotes venous return and lowers the blood volume in the skull.",
+    "Mannitol sets up an osmotic gradient that moves fluid from the brain into the vessels.",
+    "",
+    "Hypertonic saline raises the tonicity of the blood, the same gradient as mannitol; the sodium is monitored."
+   ],
+   "miss": [
+    "head-up-harms",
+    "mannitol-harms",
+    null,
+    "hypertonic-harms"
+   ],
+   "tags": [
+    "clinical-case",
+    "Raised ICP - the fluid that harms"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which ICP treatment works by drawing water out of the brain tissue?",
+      "options": [
+       "Hypertonic saline",
+       "Acetazolamide",
+       "Head elevation above 30 degrees",
+       "A ventricular shunt"
+      ],
+      "answer": 0,
+      "why": "Mannitol and hypertonic saline raise the tonicity of the blood, so fluid moves from the brain's extracellular space into the vessels. Acetazolamide and a shunt act on the CSF, and head elevation on the venous blood.",
+      "notes": [
+       "",
+       "Acetazolamide decreases CSF production.",
+       "Head elevation lowers the venous blood volume.",
+       "A shunt drains CSF in hydrocephalus."
+      ],
+      "tags": [
+       "Raised ICP - osmotic therapy"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Two patients have raised ICP from brain swelling. Patient A has a brain tumour with swelling around it. Patient B has a large ischaemic stroke. For which patient does the lecture support steroids, and why?",
+   "options": [
+    "Patient A: steroids restore membrane permeability in vasogenic oedema",
+    "Patient B: steroids restart the failing sodium pump in cytotoxic oedema",
+    "Both patients: steroids shrink any brain swelling, whatever its cause",
+    "Neither patient: steroids only help by decreasing CSF in hydrocephalus"
+   ],
+   "answer": 0,
+   "why": "Oedema around a tumour is vasogenic: the blood-brain barrier leaks and plasma ultrafiltrate collects outside the cells. Steroids help that form: they stabilise membranes, restore normal permeability and decrease CSF production. Ischaemic stroke gives cytotoxic oedema, from loss of energy and failure of the Na⁺/K⁺ pump, which is not the oedema the lecture treats with steroids.",
+   "notes": [
+    "",
+    "Ischaemia gives cytotoxic oedema from loss of energy and pump failure; the lecture gives steroids for vasogenic oedema, the oedema of tumours.",
+    "The lecture ties steroids to one form, vasogenic oedema; the oedema types differ in mechanism.",
+    "Decreasing CSF production is one of their effects, but the lecture's indication is the vasogenic oedema of brain tumours."
+   ],
+   "miss": [
+    null,
+    "steroids-cytotoxic",
+    "steroids-any-oedema",
+    "steroids-hydrocephalus-only"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cerebral oedema - when steroids help"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which cause gives a vasogenic, rather than a cytotoxic, cerebral oedema?",
+      "options": [
+       "A brain abscess",
+       "Cerebral ischaemia",
+       "Water intoxication",
+       "Hepatic failure"
+      ],
+      "answer": 0,
+      "why": "Vasogenic oedema comes from a leaky blood-brain barrier: tumours, brain injury, infection such as an abscess, and inflammation. Ischaemia, water intoxication and hepatic failure cause cytotoxic oedema, with swollen cells.",
+      "notes": [
+       "",
+       "Ischaemia stops the Na⁺/K⁺ pump: cytotoxic.",
+       "The lecture lists water intoxication among the causes of cytotoxic oedema.",
+       "Hepatic failure is on the lecture's list of cytotoxic causes."
+      ],
+      "tags": [
+       "Cerebral oedema - vasogenic causes"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -13658,6 +14761,230 @@ SINA.lectures["fa-cardiovascular"] = {
     null
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 25-year-old with a closed femur fracture after a motorbike crash has a blood pressure of 118/76 mmHg, a heart rate of 124 a minute, cold pale hands, a capillary refill of 4 seconds and a lactate of 3.6 mmol/L. His neck veins are flat. A colleague says his normal pressure rules out shock. What is the right reading?",
+   "options": [
+    "No shock yet: his MAP is well above 65 mmHg, so his tissues are perfused",
+    "Compensated hypovolaemic shock: reflexes hold the pressure as flow falls",
+    "Distributive shock: a preserved pressure with a fast pulse means a low SVR",
+    "Irreversible shock: a lactate above 2 means his cells are already dying"
+   ],
+   "answer": 1,
+   "why": "Shock is a failure of perfusion, not a low pressure. In early haemorrhage the baroreflex raises the heart rate and the SVR, so MAP is maintained while flow falls; cold hands, a slow refill and a lactate above 2 mmol/L show the cells are under-perfused. A femur fracture with flat neck veins is the lecture's picture of hypovolaemic shock, here at the compensated stage.",
+   "notes": [
+    "A MAP below 65 is often a late sign; a normal pressure does not rule out shock when the skin and the lactate say otherwise.",
+    "",
+    "Distributive shock gives warm skin early and a low SVR; his cold hands show vasoconstriction, a high SVR.",
+    "A raised lactate marks under-perfusion, not irreversibility; irreversible shock is cell death that goes on even after the circulation is restored."
+   ],
+   "miss": [
+    "normal-bp-no-shock",
+    null,
+    "tachycardia-means-distributive",
+    "lactate-means-irreversible"
+   ],
+   "tags": [
+    "clinical-case",
+    "Shock - compensated haemorrhage with a normal pressure"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "In early haemorrhage, how do cardiac output, SVR and MAP behave?",
+      "options": [
+       "CO falls, SVR rises sharply, MAP is maintained",
+       "CO falls, SVR falls, MAP falls at once",
+       "CO rises, SVR falls sharply, MAP falls",
+       "CO is unchanged, SVR is unchanged, and MAP falls"
+      ],
+      "answer": 0,
+      "why": "MAP = CO × SVR. In early haemorrhage CO falls, but reflex arteriolar constriction raises SVR enough to hold MAP, which hides the loss of flow. That is why a normal pressure does not rule out shock.",
+      "notes": [
+       "",
+       "SVR rises in haemorrhage, as the baroreflex constricts the arterioles.",
+       "That is the pattern of septic shock.",
+       "The reflexes act within seconds: CO falls and SVR rises."
+      ],
+      "tags": [
+       "Shock - early haemorrhage haemodynamics"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 70 kg woman with pneumonia has a temperature of 39.4 °C, a blood pressure of 84/44 mmHg with a MAP of 57 mmHg, warm hands, a bounding pulse and a lactate of 4.2 mmol/L. She has passed 60 mL of urine in the last 3 hours. Which statements are right?",
+   "options": [
+    "Her urine output is about 0.3 mL/kg/h, a sign of renal hypoperfusion",
+    "Her warm hands show that her tissues are well perfused",
+    "Her SVR is low while her cardiac output is normal or high",
+    "Support with fluids and noradrenaline, and give antibiotics with source control",
+    "Dobutamine is her first drug, to raise her SVR"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "60 mL over 3 hours is 20 mL/h; divided by 70 kg it is about 0.29 mL/kg/h, below 0.5: the kidney window shows hypoperfusion, as do the MAP below 65 and the lactate above 2. Pneumonia with warm hands and a bounding pulse is septic, distributive shock: SVR low, CO normal or high. Support is fluids with noradrenaline, which raises SVR, and the cause is treated with antibiotics and source control.",
+   "notes": [
+    "",
+    "Early distributive shock is warm; her lactate of 4.2 and her low urine output show the cells are still starving.",
+    "",
+    "",
+    "Dobutamine raises contractility, for a failing pump; noradrenaline is the drug that raises SVR."
+   ],
+   "miss": [
+    null,
+    "warm-means-perfused",
+    null,
+    null,
+    "dobutamine-raises-svr"
+   ],
+   "tags": [
+    "clinical-case",
+    "Septic shock - urine output and support"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "1": [
+     {
+      "q": "A septic patient has warm, flushed skin, a MAP of 60 mmHg and a lactate of 5 mmol/L. What does the warm skin mean?",
+      "options": [
+       "It fits early distributive shock, with starving cells",
+       "It shows good perfusion, so the lactate must be an error",
+       "It shows cardiogenic shock with a failing pump",
+       "It shows a high SVR from strong vasoconstriction"
+      ],
+      "answer": 0,
+      "why": "In distributive shock the vessels dilate, so the skin is warm early while the cells starve: CO may be high, yet MAP falls and lactate rises. Cold skin belongs to the three shocks with a high SVR.",
+      "notes": [
+       "",
+       "A lactate above 2 means under-perfusion even when the skin is warm.",
+       "A failing pump gives cold skin and a high SVR.",
+       "Vasoconstriction makes the skin cold, not warm."
+      ],
+      "tags": [
+       "Distributive shock - warm skin"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Two patients have a blood pressure of 80/50 mmHg, a heart rate of 120 a minute and cold skin. Patient A has had severe vomiting and diarrhoea for two days, with flat neck veins and clear lungs. Patient B had crushing chest pain this morning, with distended neck veins and crackles in both lungs. Who should get large volumes of fluid?",
+   "options": [
+    "Both, since their blood pressure and heart rate are the same",
+    "Patient B, since crackles show that the lungs need fluid to fill",
+    "Patient A only: B's high preload shows a failing pump",
+    "Neither, since vasopressors come before any fluid in shock"
+   ],
+   "answer": 2,
+   "why": "The pressure and pulse are the same, but the preload is not. Flat neck veins after GI losses mean an empty tank: hypovolaemic shock, treated with fluids. Distended neck veins and crackles after chest pain mean the blood is backing up behind a failing pump: cardiogenic shock, treated with dobutamine, cautious fluids and reopening the coronary artery. A lot of fluid helps an empty tank but can drown a failing pump.",
+   "notes": [
+    "The vital signs match, but the neck veins split them: one tank is empty, the other is backing up.",
+    "Crackles mean fluid is already backing up into the lungs; more fluid worsens the congestion.",
+    "",
+    "In hypovolaemic shock fluids are the support; the lecture does not put vasopressors first."
+   ],
+   "miss": [
+    "same-vitals-same-treatment",
+    "crackles-need-fluid",
+    null,
+    "pressors-before-fluid"
+   ],
+   "tags": [
+    "clinical-case",
+    "Shock - fluids for the empty tank, not the failing pump"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which finding shows a raised preload in a patient in shock?",
+      "options": [
+       "Distended neck veins",
+       "Flat neck veins",
+       "Warm hands",
+       "A capillary refill of 4 seconds"
+      ],
+      "answer": 0,
+      "why": "The preload tells you whether the tank is empty or the blood is backing up. Distended neck veins mean a raised CVP, as in cardiogenic or obstructive shock; flat neck veins mean a low preload, as in hypovolaemia.",
+      "notes": [
+       "",
+       "Flat veins mean a low preload, an empty tank.",
+       "Warm hands reflect a low SVR, not the preload.",
+       "A slow refill shows skin hypoperfusion in any cold shock; it does not measure preload."
+      ],
+      "tags": [
+       "Shock - reading the preload"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Two patients in shock both have a lactate of 5 mmol/L. Patient A is bleeding from a duodenal ulcer and has an SvO₂ of 50%. Patient B has septic shock and an SvO₂ of 80%. A resident says B's tissues must be getting enough oxygen. What is the right reading?",
+   "options": [
+    "In B, extraction fails: the high SvO₂ hides cells still short of O₂",
+    "B is adequately perfused, since an SvO₂ above 70 to 75% is normal",
+    "A's low SvO₂ shows that her lungs are failing to oxygenate her blood",
+    "A's tissues extract less O₂ than normal, and that is why her SvO₂ is low"
+   ],
+   "answer": 0,
+   "why": "When flow falls, as in haemorrhage, the tissues extract more O₂, so the venous blood returns with less: SvO₂ falls below the normal 70 to 75%. In septic shock the problem is extraction, so SvO₂ may be normal or high. The lactate of 5 mmol/L says the cells of both patients are under-perfused.",
+   "notes": [
+    "",
+    "A normal or high SvO₂ in sepsis reflects failed extraction, not enough oxygen; the lactate settles it.",
+    "SvO₂ is a venous value; her low reading comes from more extraction as flow falls, and her blood loss lowers the O₂ content as well.",
+    "Low flow makes the tissues extract more, not less; that is why the venous blood returns depleted."
+   ],
+   "miss": [
+    null,
+    "normal-svo2-means-perfused",
+    "low-svo2-lung-failure",
+    "low-flow-less-extraction"
+   ],
+   "tags": [
+    "clinical-case",
+    "Shock - reading SvO2 with lactate"
+   ],
+   "level": "application",
+   "sec": "s1b",
+   "followUps": {
+    "1": [
+     {
+      "q": "In which shock may the SvO₂ be normal or high while the cells are short of oxygen?",
+      "options": [
+       "Septic shock",
+       "Haemorrhagic shock",
+       "Cardiogenic shock",
+       "Obstructive shock"
+      ],
+      "answer": 0,
+      "why": "In hypovolaemic, cardiogenic and obstructive shock the flow falls, the tissues extract more O₂ and SvO₂ falls. In septic shock extraction fails, so SvO₂ may be normal or high while the lactate rises.",
+      "notes": [
+       "",
+       "Low flow raises extraction, so SvO₂ falls.",
+       "A failing pump lowers flow, so the tissues extract more and SvO₂ falls.",
+       "An obstructed circuit lowers flow, so SvO₂ falls."
+      ],
+      "tags": [
+       "Shock - SvO2 by type"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -15684,6 +17011,230 @@ SINA.lectures["fa-respiratory"] = {
      "n": 41
     }
    ]
+  },
+  {
+   "q": "A 35-year-old with Guillain–Barré syndrome breathes 30 times a minute with small breaths. On room air his PaCO₂ is 60 mmHg and his PaO₂ is 70 mmHg. With PAO₂ = 150 − PaCO₂ / 0.8, what are his A–a gradient and the mechanism?",
+   "options": [
+    "About 5 mmHg: normal, so pump failure with hypoventilation",
+    "About 80 mmHg: high, so a shunt from aspiration pneumonia",
+    "About 5 mmHg: normal, so low inspired oxygen, as at altitude",
+    "About 20 mmHg: high, so a diffusion block that spares CO₂"
+   ],
+   "answer": 0,
+   "why": "PAO₂ = 150 − 60 / 0.8 = 150 − 75 = 75 mmHg; A–a = 75 − 70 = 5 mmHg, normal. A normal gradient with a high PaCO₂ means hypoventilation, and in Guillain–Barré the failing component is the pump. His fast, small breaths make it worse: more of each breath fills dead space, so alveolar ventilation falls although he breathes quickly.",
+   "notes": [
+    "",
+    "That leaves out the CO₂ term: 150 − 70 ignores the CO₂ that takes up alveolar space.",
+    "The gradient is right, but he breathes room air at sea level; a high PaCO₂ with a normal gradient means hypoventilation.",
+    "That subtracts the PaCO₂ without dividing it by 0.8; done right, the gradient is about 5 mmHg."
+   ],
+   "miss": [
+    null,
+    "forgets-paco2-term",
+    "normal-gradient-altitude",
+    "no-rq-division"
+   ],
+   "tags": [
+    "clinical-case",
+    "Hypoxaemia - A-a gradient in pump failure"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "On room air, a patient has a PaCO₂ of 40 mmHg and a PaO₂ of 90 mmHg. What is his A–a gradient?",
+      "options": [
+       "About 10 mmHg",
+       "About 60 mmHg",
+       "About 20 mmHg",
+       "About 0 mmHg"
+      ],
+      "answer": 0,
+      "why": "PAO₂ = 150 − 40 / 0.8 = 100 mmHg; A–a = 100 − 90 = 10 mmHg, inside the normal range of under 10 to 15.",
+      "notes": [
+       "",
+       "That leaves out the CO₂ term: alveolar O₂ is about 100 mmHg, not 150.",
+       "That subtracts the PaCO₂ without dividing it by 0.8.",
+       "The gradient is small but not zero: 100 − 90."
+      ],
+      "tags": [
+       "A-a gradient - calculation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 22-year-old in a severe asthma attack had a PaCO₂ of 30 mmHg on arrival. Two hours later, despite salbutamol and ipratropium, she is exhausted, her wheeze is quieter, her SpO₂ is 93% on oxygen and her PaCO₂ is now 44 mmHg. What does this change mean?",
+   "options": [
+    "Recovery: her PaCO₂ is back in the normal range and her wheeze is fading",
+    "Fatigue: a rising, now normal PaCO₂ is a danger sign; escalate early",
+    "Too much oxygen: lower it, since her SpO₂ is above the 92% mark",
+    "Nothing yet: hypercapnia starts above 45 mmHg, so she is still safe"
+   ],
+   "answer": 1,
+   "why": "In an asthma attack the fast breathing keeps the PaCO₂ low, as hers was on arrival. A PaCO₂ climbing back to normal or above in an attack means fatigue, a danger sign. The plan for the first hour is to escalate early, to NIV or intubation, rather than wait for frank hypercapnia.",
+   "notes": [
+    "A normal value is not normal for her: two hours ago it was 30 while she fought to breathe, and an exhausted patient with a rising PaCO₂ is tiring, not recovering.",
+    "",
+    "93% is inside the 92 to 96% target for most patients; the problem is her ventilation, not her oxygen.",
+    "44 is under the hypercapnia threshold, but the danger sign in asthma is a normal or rising PaCO₂, before frank hypercapnia."
+   ],
+   "miss": [
+    "normal-paco2-reassuring",
+    null,
+    "oxygen-is-problem",
+    "wait-for-hypercapnia"
+   ],
+   "tags": [
+    "clinical-case",
+    "Asthma - rising PaCO2 as fatigue"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "In which patient is a PaCO₂ of 42 mmHg a warning sign?",
+      "options": [
+       "A woman tiring in a severe asthma attack",
+       "A healthy student resting after a lecture",
+       "A man with a mild cold and no breathlessness",
+       "A runner resting an hour after a race"
+      ],
+      "answer": 0,
+      "why": "In an asthma attack the PaCO₂ should be low from fast breathing; a normal or rising value means the patient is tiring. In a healthy person at rest, 42 mmHg is simply normal.",
+      "notes": [
+       "",
+       "Healthy and at rest, 42 mmHg is a normal value.",
+       "Without breathlessness, a normal PaCO₂ needs no alarm.",
+       "Once recovered from exercise, a normal PaCO₂ is expected."
+      ],
+      "tags": [
+       "Asthma - PaCO2 in context"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man has had a worsening sore throat for a day. He now sits forward drooling, cannot swallow his saliva, and makes a harsh high-pitched noise on every breath in, even at rest. His SpO₂ is 95%. A colleague prepares nebulised salbutamol for his noisy breathing. What is the right reading?",
+   "options": [
+    "Lower airway narrowing: salbutamol and ipratropium will open it up again",
+    "Reassuring: an SpO₂ of 95% shows that his breathing is adequate",
+    "Kussmaul breathing from an acidosis: check a blood gas first",
+    "Upper airway obstruction with red flags: airway first, escalate early"
+   ],
+   "answer": 3,
+   "why": "A harsh noise on breathing in is stridor, an upper airway sign; wheeze is the lower airway sign that salbutamol treats. Drooling, stridor at rest and a rapidly worsening course are the lecture's red flags. The first hour starts with ABC, the airway first, and early escalation; an SpO₂ of 95% now does not measure how narrow his airway is.",
+   "notes": [
+    "Salbutamol opens the lower airways, which give wheeze; stridor comes from the upper airway.",
+    "SpO₂ measures oxygenation at this moment; drooling and stridor at rest are red flags whatever the saturation.",
+    "Kussmaul breathing is deep and fast, from metabolic acidosis, without a noise on breathing in.",
+    ""
+   ],
+   "miss": [
+    "stridor-as-wheeze",
+    "normal-spo2-safe-airway",
+    "noisy-as-kussmaul",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Upper airway - stridor and red flags"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which breath sound points to an obstruction of the upper airway rather than the lower airways?",
+      "options": [
+       "Stridor",
+       "Wheeze",
+       "Crackles",
+       "A pleural rub"
+      ],
+      "answer": 0,
+      "why": "Stridor is the upper airway sound; wheeze comes from the lower airways, as in asthma and COPD. Crackles and a rub come from the lung and the pleura, not the airway.",
+      "notes": [
+       "",
+       "Wheeze comes from the lower airways.",
+       "Crackles come from the lung itself, not from the airway.",
+       "A rub comes from the pleura, not from the airway."
+      ],
+      "tags": [
+       "Assessment - stridor and wheeze"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 72-year-old with COPD and known CO₂ retention comes in with a chest infection. On room air his SpO₂ is 84%. A nurse proposes high-flow oxygen to bring it up to 99%. Which statements are right?",
+   "options": [
+    "His SpO₂ target is 88 to 92%",
+    "Oxygen should be withheld, to protect his drive to breathe",
+    "A blood gas is needed, since SpO₂ says nothing about CO₂",
+    "An SpO₂ of 99% would show that his ventilation is now adequate",
+    "If his PaCO₂ rises with acidosis, escalate early to non-invasive ventilation"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "With a risk of CO₂ retention the target is 88 to 92%, not the 92 to 96% of other patients: high-flow oxygen to 99% can make his PaCO₂ rise. Oxygen is still given, to that lower target. SpO₂ reports oxygenation only, so a blood gas tells you about his CO₂, and a rising PaCO₂ with acidosis is a reason to escalate early to NIV.",
+   "notes": [
+    "",
+    "Withholding oxygen leaves him at 84%; the lecture gives oxygen to a lower target, 88 to 92%, not none.",
+    "",
+    "SpO₂ says nothing about CO₂; a high saturation can hide a rising hypercapnia.",
+    ""
+   ],
+   "miss": [
+    null,
+    "withhold-oxygen-copd",
+    null,
+    "spo2-shows-ventilation",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "COPD - oxygen target and CO2 retention"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "A COPD patient with chronic CO₂ retention has an SpO₂ of 82% on room air. Which oxygen plan fits the lecture?",
+      "options": [
+       "Oxygen to an SpO₂ of 88 to 92%",
+       "No oxygen, to protect his drive",
+       "High-flow oxygen to an SpO₂ of 99%",
+       "Oxygen to an SpO₂ of 92 to 96%"
+      ],
+      "answer": 0,
+      "why": "Patients at risk of CO₂ retention get oxygen to 88 to 92%; the 92 to 96% target is for most other acutely ill patients. Withholding oxygen leaves the hypoxaemia untreated, and a saturation of 99% can push the PaCO₂ up.",
+      "notes": [
+       "",
+       "Hypoxaemia at 82% is dangerous; oxygen is given, to a lower target.",
+       "Pushing to 99% can make the PaCO₂ rise in CO₂ retainers.",
+       "That is the target for most patients, not for those at risk of CO₂ retention."
+      ],
+      "tags": [
+       "COPD - oxygen target"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -17907,6 +19458,229 @@ SINA.lectures["fa-renal"] = {
     "diagram-box"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 45-year-old woman gave one of her kidneys to her brother years ago. She now has sudden severe flank pain, has passed almost no urine for 18 hours, and her creatinine has tripled. Ultrasound shows a stone blocking the ureter of her remaining kidney. A student says that one blocked ureter cannot cause AKI. What is right?",
+   "options": [
+    "Prerenal AKI from the pain and poor intake: give fluids and watch her",
+    "Intrinsic AKI, since a stone in the ureter injures the tubules",
+    "Postrenal AKI, since nothing else filters: relieve the obstruction",
+    "No AKI from the stone, so look for a nephrotoxic drug instead"
+   ],
+   "answer": 2,
+   "why": "Ureteric obstruction causes AKI when it is bilateral, or unilateral with a solitary functioning kidney or CKD; with two healthy kidneys the other keeps filtering. She has one kidney, so this stone causes a postrenal AKI. The treatment is to relieve the obstruction, with nephrostomy tubes or a stent; relief usually brings a prompt return of GFR if the obstruction has not lasted too long.",
+   "notes": [
+    "Fluids treat prerenal azotaemia; her urine cannot leave the kidney, whatever her volume.",
+    "A calculus blocks the ureter from within its lumen, a postrenal cause; only blockage inside the tubules counts as intrinsic.",
+    "",
+    "The student's rule holds only with two working kidneys; with one, a single blocked ureter is enough."
+   ],
+   "miss": [
+    "obstruction-as-prerenal",
+    "ureteric-stone-intrinsic",
+    null,
+    "unilateral-never-aki"
+   ],
+   "tags": [
+    "clinical-case",
+    "Postrenal AKI - solitary kidney"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "In which patient can a stone blocking one ureter cause postrenal AKI?",
+      "options": [
+       "A man with chronic kidney disease",
+       "A teenager with two healthy kidneys",
+       "A runner with normal renal function",
+       "A woman with two normal kidneys and a past stone"
+      ],
+      "answer": 0,
+      "why": "With two healthy kidneys the other kidney keeps filtering, so one blocked ureter does not cause AKI. With CKD or a solitary functioning kidney, one blocked ureter is enough.",
+      "notes": [
+       "",
+       "Two healthy kidneys: the other one keeps filtering.",
+       "Normal function in both kidneys means the other one compensates.",
+       "A past stone does not change the rule; with two normal kidneys one ureter is not enough."
+      ],
+      "tags": [
+       "Postrenal AKI - unilateral obstruction"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 68-year-old man had severe diarrhoea for 4 days and arrived with a blood pressure of 75/40 mmHg. After 24 hours of fluid resuscitation his blood pressure is 130/75 mmHg and his neck veins are normal, but he is still oliguric and his creatinine keeps rising. What best explains this?",
+   "options": [
+    "Prerenal AKI still under-filled: keep giving fluid boluses until urine flows",
+    "Ischaemic tubular necrosis after prolonged hypoperfusion: now intrinsic",
+    "Postrenal AKI, since a urine output that stays low means an obstruction",
+    "A nephrotoxic drug, since prerenal azotaemia never progresses to ATN"
+   ],
+   "answer": 1,
+   "why": "Prerenal azotaemia reverses rapidly once perfusion is restored, because the parenchyma is intact. His perfusion has been restored, yet the kidney has not recovered: severe, prolonged hypoperfusion has caused ischaemia and acute tubular necrosis, the commonest cause of intrinsic AKI. More fluid would now only risk overload.",
+   "notes": [
+    "His pressure and neck veins show he is refilled; a prerenal kidney would already be recovering, and more fluid risks overload.",
+    "",
+    "A low urine output alone does not mean obstruction; his story is one of hypoperfusion, with nothing pointing to the bladder or ureters.",
+    "Prerenal azotaemia can progress to ATN when the hypoperfusion is severe and prolonged."
+   ],
+   "miss": [
+    "more-fluid-for-atn",
+    null,
+    "oliguria-means-obstruction",
+    "prerenal-never-atn"
+   ],
+   "tags": [
+    "clinical-case",
+    "AKI - prerenal turning into ATN"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Fluid resuscitation restores a patient's blood pressure. Which course shows that his AKI was prerenal?",
+      "options": [
+       "Urine flow returns and creatinine falls rapidly",
+       "Oliguria persists and creatinine keeps climbing",
+       "Creatinine keeps rising despite better urine flow",
+       "Anuria appears together with flank pain"
+      ],
+      "answer": 0,
+      "why": "Prerenal azotaemia leaves the parenchyma intact, so it reverses rapidly once perfusion is restored. Persistent oliguria with a rising creatinine after refilling points to ATN; anuria with flank pain points to obstruction.",
+      "notes": [
+       "",
+       "This is what happens once ATN has set in: restoring perfusion no longer reverses it.",
+       "A creatinine still climbing after perfusion returns is not the rapid reversal of prerenal azotaemia.",
+       "Flank pain with anuria suggests obstruction, a postrenal cause."
+      ],
+      "tags": [
+       "Prerenal azotaemia - response to fluids"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "On day 5 of an AKI, a 60-year-old has chest pain and a pericardial rub from uraemic pericarditis. His ankle oedema is going down well on a diuretic. His creatinine has doubled since admission, his blood gas shows a severe metabolic acidosis with a pH of 7.05, and he passed 350 mL of urine yesterday. Which findings are indications for renal replacement therapy?",
+   "options": [
+    "The uraemic pericarditis",
+    "The oedema, which responds to the diuretic",
+    "The doubling of the creatinine",
+    "The severe metabolic acidosis",
+    "The urine output below 400 mL a day"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "The indications for RRT are refractory fluid overload, uraemic pericarditis, and severe electrolyte or acid-base disturbances. His pericarditis and his pH of 7.05 qualify. Overload that still responds to diuretics does not; a rise in creatinine is the AKI itself, not an indication on its own; and a urine output under 400 mL a day marks a worse prognosis.",
+   "notes": [
+    "",
+    "Only overload refractory to treatment calls for RRT; his responds to the diuretic.",
+    "A rising creatinine defines the AKI, but the indications are its dangerous consequences, not the number.",
+    "",
+    "Under 400 mL a day marks a worse prognosis; it is not on the lecture's list of RRT indications."
+   ],
+   "miss": [
+    null,
+    "responsive-overload-rrt",
+    "creatinine-alone-rrt",
+    null,
+    "oliguria-is-rrt-indication"
+   ],
+   "tags": [
+    "clinical-case",
+    "AKI - indications for renal replacement therapy"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "A patient with AKI has pulmonary oedema. When does the lecture call for renal replacement therapy?",
+      "options": [
+       "When it no longer responds to treatment",
+       "As soon as any oedema is seen",
+       "Once the creatinine has doubled",
+       "Never, since diuretics are always enough on their own"
+      ],
+      "answer": 0,
+      "why": "Diuretics are for the short-term treatment of hypervolaemia. If the overload is refractory to them, RRT is indicated; overload that still responds does not need it.",
+      "notes": [
+       "",
+       "Overload that responds to diuretics does not need RRT.",
+       "The creatinine level alone is not an indication.",
+       "Refractory overload is one of the lecture's indications for RRT."
+      ],
+      "tags": [
+       "RRT - fluid overload"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 60 kg woman has AKI after a week of vomiting. She has dry mucous membranes, cool hands, an orthostatic fall in blood pressure and no oedema. She passed 108 mL of urine in the last 6 hours, and she has been taking ibuprofen for back pain. Which proposed order would harm her?",
+   "options": [
+    "Furosemide, to bring her urine output up to 0.5 to 1 mL/kg/h",
+    "Fluid resuscitation, to restore her effective arterial volume",
+    "Stopping the ibuprofen and avoiding other nephrotoxic drugs",
+    "Measuring her urine output often, now about 0.3 mL/kg/h"
+   ],
+   "answer": 0,
+   "why": "Her signs are those of hypovolaemia, so this is prerenal AKI, treated by restoring the effective arterial volume with fluids. Diuretics are only for the short-term treatment of fluid overload, and without overload they may worsen outcomes; in a dry patient they deepen the volume loss. Her output, 108 mL over 6 hours for 60 kg, is 0.3 mL/kg/h and needs close watching, and NSAIDs are among the nephrotoxins to stop.",
+   "notes": [
+    "",
+    "This is the treatment of prerenal azotaemia: restore the effective arterial volume.",
+    "NSAIDs are on the lecture's list of nephrotoxins to avoid in high-risk patients.",
+    "Frequent monitoring of urine output is part of good care; 108 / 6 / 60 is 0.3 mL/kg/h."
+   ],
+   "miss": [
+    null,
+    "fluids-harm-prerenal",
+    "stopping-nsaid-harms",
+    "monitoring-harms"
+   ],
+   "tags": [
+    "clinical-case",
+    "Prerenal AKI - diuretics as harm"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which AKI patient needs fluid resuscitation as the treatment of the cause?",
+      "options": [
+       "A man with sunken eyes and low pressure after diarrhoea",
+       "A woman with leg oedema and weight gain in heart failure",
+       "A man with a distended bladder and an enlarged prostate",
+       "A woman with fever and a rash after a new antibiotic"
+      ],
+      "answer": 0,
+      "why": "Signs of hypovolaemia after fluid losses mean prerenal azotaemia, treated by restoring the effective arterial volume. Overload needs the opposite, obstruction needs a catheter, and interstitial nephritis needs the drug stopped.",
+      "notes": [
+       "",
+       "Oedema and weight gain are signs of overload; more fluid would worsen it.",
+       "A distended bladder is a postrenal cause: a Foley catheter relieves it.",
+       "Fever and rash after a new drug suggest interstitial nephritis: stop the drug."
+      ],
+      "tags": [
+       "AKI - treating the cause"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -20145,6 +21919,230 @@ SINA.lectures["fa-endocrine"] = {
    "level": "recall",
    "sec": "s3",
    "followUps": {}
+  },
+  {
+   "q": "A 58-year-old woman has taken prednisone 10 mg a day for 8 months for arthritis. After 2 days of vomiting she is confused, with a blood pressure of 72/40 mmHg despite 3 litres of saline and a rising dose of noradrenaline, and a heart rate of 84. Her sodium is 127 mmol/L and her glucose 3.0 mmol/L. Blood cultures are taken and antibiotics started. What is the next step?",
+   "options": [
+    "Wait for the cortisol result, then give hydrocortisone if it is low",
+    "Send cortisol and ACTH, then give hydrocortisone without waiting",
+    "Add a second vasopressor, since this is septic shock until proven otherwise",
+    "Restrict fluids, since her low sodium comes from water retention"
+   ],
+   "answer": 1,
+   "why": "Prednisone above 7.5 mg a day for more than 3 weeks puts her at risk, and the vomiting is her stressor. Hypotension refractory to fluids and vasopressors, no reflex tachycardia, a low sodium and a low glucose point to adrenal crisis. The order of care: ABCs, a saline bolus, rule out sepsis with antibiotic cover, vasopressors as needed, then send cortisol and ACTH and give hydrocortisone without waiting for the results.",
+   "notes": [
+    "Waiting for the result delays the one treatment that corrects the shock; the lecture gives hydrocortisone at once.",
+    "",
+    "Sepsis is already covered; hypotension that resists vasopressors is the lecture's pointer to adrenal crisis.",
+    "Her ADH-driven water retention is real, but she is in shock; the lecture's step is a saline bolus, not fluid restriction."
+   ],
+   "miss": [
+    "wait-for-cortisol",
+    null,
+    "more-pressors",
+    "restrict-fluids-adrenal"
+   ],
+   "tags": [
+    "clinical-case",
+    "Adrenal crisis - steroid user in refractory shock"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "A patient in shock stays hypotensive despite fluids and two vasopressors, and her heart rate is only 82. What do these features point to?",
+      "options": [
+       "Adrenal crisis",
+       "Thyroid storm",
+       "Diabetic ketoacidosis",
+       "Haemorrhagic shock"
+      ],
+      "answer": 0,
+      "why": "Refractory hypotension is the key sign of adrenal crisis, and the missing reflex tachycardia fits: cortisol lack blunts vasoconstriction and catecholamine synthesis. Thyroid storm runs fast, often over 140 a minute.",
+      "notes": [
+       "",
+       "Thyroid storm gives a marked tachycardia, often over 140.",
+       "DKA is marked by hyperglycaemia, ketones and acidosis; refractory hypotension without tachycardia is not its sign.",
+       "Blood loss drives a reflex tachycardia."
+      ],
+      "tags": [
+       "Adrenal crisis - refractory hypotension"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 19-year-old with type 1 diabetes has polyuria, vomiting and deep, sighing breaths. His glucose is 30 mmol/L, his urine ketones are strongly positive, and his serum potassium is 3.2 mmol/L before any treatment. A colleague wants to start intravenous insulin straight away. What does the potassium tell you?",
+   "options": [
+    "Little: acidosis raises serum K⁺, so his potassium will rise with insulin",
+    "His acidosis must be mild, since it has not raised the serum potassium",
+    "His body stores are severely depleted, and insulin will lower K⁺ further",
+    "He has too much potassium inside his cells, which insulin will release"
+   ],
+   "answer": 2,
+   "why": "Acidosis shifts K⁺ out of the cells, so in DKA the serum value usually runs high while urinary losses empty the body's stores. A low serum value before treatment means the depletion is so deep that the shift cannot hide it. Insulin drives K⁺ back into the cells, so it will fall fast: the treatment plan is to avoid hypokalaemia. At 3.2 mmol/L, current guidance (not on the slides) replaces potassium first and holds insulin until it is at least 3.5 mmol/L.",
+   "notes": [
+    "Insulin lowers serum K⁺ by driving it into the cells; it does not raise it.",
+    "The serum value reflects both the shift and the losses; a low value means the losses outweigh the shift, not that the acidosis is mild.",
+    "",
+    "Insulin moves K⁺ into the cells, not out of them."
+   ],
+   "miss": [
+    "insulin-raises-k",
+    "low-k-mild-acidosis",
+    null,
+    "insulin-releases-k"
+   ],
+   "tags": [
+    "clinical-case",
+    "DKA - low potassium before insulin"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "In DKA, what happens to the serum potassium once intravenous insulin starts?",
+      "options": [
+       "It falls fast, as insulin drives K⁺ into cells",
+       "It rises, as insulin releases K⁺ from cells",
+       "It stays the same until the glucose is back to normal",
+       "It rises, as the acidosis gets worse"
+      ],
+      "answer": 0,
+      "why": "Insulin drives K⁺ back into the cells, so the serum value can fall fast once treatment starts, while the body's stores are already depleted by urinary losses. Avoiding hypokalaemia is part of the treatment.",
+      "notes": [
+       "",
+       "Insulin moves K⁺ into the cells, not out.",
+       "The shift begins with the insulin, not when the glucose has normalised.",
+       "Treatment decreases the acidosis; the fall in K⁺ comes from insulin."
+      ],
+      "tags": [
+       "DKA - insulin and potassium"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old woman with Graves disease is brought in a day after a car crash in which she hurt her neck. She is agitated and confused, at 40.8 °C, in atrial fibrillation at 160 a minute. Which belong to her management?",
+   "options": [
+    "Aggressive cooling and fluids",
+    "Beta-blockade for the peripheral toxic effects",
+    "Iodine, to stop T4 being converted to T3",
+    "Propylthiouracil or methimazole, to block further synthesis",
+    "Levothyroxine, to restore the hormone balance"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "A fever over 40 °C, a pulse of 160 and confusion in Graves disease after neck trauma, a listed precipitant, make a thyroid storm. Management: ABCs, fluids, control of agitation, aggressive cooling and treatment of the precipitant, then a drug for each target: beta-blockade for the peripheral effects, propylthiouracil or methimazole for synthesis, dexamethasone for the conversion of T4 to T3, and iodine for hormone release.",
+   "notes": [
+    "",
+    "",
+    "Iodine is in the plan, but its target is hormone release; dexamethasone blocks the conversion of T4 to T3.",
+    "",
+    "Levothyroxine is thyroid hormone; she already has too much."
+   ],
+   "miss": [
+    null,
+    null,
+    "iodine-blocks-conversion",
+    null,
+    "give-thyroxine"
+   ],
+   "tags": [
+    "clinical-case",
+    "Thyroid storm - management after a precipitant"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "In thyroid storm, which drug targets the peripheral conversion of T4 to T3?",
+      "options": [
+       "Dexamethasone",
+       "Iodine",
+       "Methimazole",
+       "A beta-blocker"
+      ],
+      "answer": 0,
+      "why": "Each drug has its target: beta-blockade the peripheral toxic effects, propylthiouracil or methimazole further synthesis, dexamethasone the peripheral conversion of T4 to T3, and iodine hormone release.",
+      "notes": [
+       "",
+       "Iodine blocks hormone release.",
+       "Methimazole blocks further synthesis.",
+       "Beta-blockade treats the peripheral toxic effects."
+      ],
+      "tags": [
+       "Thyroid storm - drug targets"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old woman is brought in with vomiting, abdominal pain, confusion and a blood pressure of 80/50 mmHg. Her serum potassium is 5.9 mmol/L. The team is weighing adrenal crisis against diabetic ketoacidosis. Which single result would point most clearly to adrenal crisis?",
+   "options": [
+    "A potassium of 5.9 mmol/L",
+    "A blood glucose of 2.7 mmol/L",
+    "A blood pressure of 80/50 mmHg",
+    "Abdominal pain with vomiting"
+   ],
+   "answer": 1,
+   "why": "Both crises can bring vomiting, abdominal pain, hypotension, confusion and a high serum potassium: in DKA the acidosis shifts K⁺ out of the cells, in adrenal crisis aldosterone is lacking. The glucose separates them: DKA is a hyperglycaemic state, while cortisol lack and a poor appetite give hypoglycaemia in adrenal crisis.",
+   "notes": [
+    "A high potassium occurs in both: acidosis shifts K⁺ out of the cells in DKA, and aldosterone lack raises it in adrenal crisis.",
+    "",
+    "Both can cause profound hypotension, from dehydration in DKA and from cortisol lack in adrenal crisis.",
+    "Both list abdominal pain and vomiting among their symptoms."
+   ],
+   "miss": [
+    "hyperkalaemia-specific",
+    null,
+    "hypotension-specific",
+    "gi-symptoms-specific"
+   ],
+   "tags": [
+    "clinical-case",
+    "Endocrine crises - the result that separates them"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {
+    "0": [
+     {
+      "q": "By which mechanism does DKA raise the serum potassium?",
+      "options": [
+       "Acidosis shifts K⁺ out of the cells",
+       "Insulin excess pushes K⁺ out of cells",
+       "Aldosterone lack stops K⁺ excretion",
+       "The kidneys keep K⁺ in the osmotic diuresis"
+      ],
+      "answer": 0,
+      "why": "In DKA the acidosis moves K⁺ from the cells into the blood, so the serum value rises even as urinary losses deplete the body's stores. Aldosterone lack is the mechanism of adrenal crisis.",
+      "notes": [
+       "",
+       "DKA is a state of insulin lack, not excess.",
+       "That is how adrenal crisis raises potassium.",
+       "In DKA the urine loses K⁺; it does not keep it."
+      ],
+      "tags": [
+       "DKA - hyperkalaemia mechanism"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -22174,6 +24172,230 @@ SINA.lectures["fa-immune"] = {
    "level": "recall",
    "sec": "s4",
    "followUps": {}
+  },
+  {
+   "q": "At a picnic, a man stung by a wasp develops hives, swollen lips, wheezing and dizziness within minutes; his blood pressure is 80/45 mmHg. His wife carries his antihistamine tablets and an adrenaline auto-injector, and suggests trying the tablets first, since the injection is for emergencies. What comes first?",
+   "options": [
+    "The antihistamine tablets, then adrenaline if he gets worse",
+    "Intramuscular adrenaline into his thigh, now",
+    "A corticosteroid, since it stops the reaction at its source",
+    "Sit him upright with oxygen, then decide on the injection"
+   ],
+   "answer": 1,
+   "why": "Skin, respiratory and cardiovascular signs within minutes of a sting make anaphylaxis, a medical emergency. Intramuscular adrenaline in the thigh comes first and without delay; antihistamines and corticosteroids never replace it. Then he lies supine with his legs raised, and oxygen, fluids, antihistamines, corticosteroids and hospital monitoring follow.",
+   "notes": [
+    "Antihistamines come later in the order and never replace adrenaline; with a low pressure and wheeze, he is already in the emergency the injection is for.",
+    "",
+    "Corticosteroids follow adrenaline; the lecture says they never replace it.",
+    "Oxygen belongs to a later step, the lecture's position is supine with the legs raised, and adrenaline is not delayed."
+   ],
+   "miss": [
+    "antihistamine-first",
+    null,
+    "steroids-first",
+    "position-before-adrenaline"
+   ],
+   "tags": [
+    "clinical-case",
+    "Anaphylaxis - first treatment"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "In the lecture's order of treatment for anaphylaxis, where do antihistamines come?",
+      "options": [
+       "After adrenaline and the supine position",
+       "First, before adrenaline is considered",
+       "Instead of adrenaline, if he can swallow",
+       "Only once he has left the hospital"
+      ],
+      "answer": 0,
+      "why": "Intramuscular adrenaline in the thigh comes first, then the supine position with the legs raised, then oxygen, fluids, antihistamines and corticosteroids, then hospital monitoring. Antihistamines never replace adrenaline.",
+      "notes": [
+       "",
+       "Adrenaline is first and without delay.",
+       "The lecture says antihistamines never replace adrenaline.",
+       "They are given during the immediate treatment, before hospital monitoring."
+      ],
+      "tags": [
+       "Anaphylaxis - order of treatment"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 25-year-old woman was stung by a bee last summer and had only local pain. Today a second bee sting gives her widespread hives, wheezing and a low blood pressure within 10 minutes. Which statements explain her reaction?",
+   "options": [
+    "Her first sting sensitised her, and IgE was produced without symptoms",
+    "Today, her mast cells and basophils degranulated on meeting the venom",
+    "Histamine and leukotrienes caused the vasodilation and the bronchospasm",
+    "T cells had to multiply first, which is why it took 10 minutes",
+    "Neutrophils released the histamine that caused her hives"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Type I hypersensitivity is IgE-mediated. At the first exposure the allergen sensitises: IgE is produced and no reaction follows. At the second, mast cells and basophils degranulate and release histamine and leukotrienes: vasodilation, bronchospasm, itching and oedema, within minutes.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Type I reactions come within minutes because the IgE is already made; lymphocytes multiplying would take days.",
+    "Histamine comes from mast cells and basophils, not neutrophils."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "t-cells-in-type-1",
+    "neutrophil-histamine"
+   ],
+   "tags": [
+    "clinical-case",
+    "Type I hypersensitivity - sensitisation and second exposure"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "3": [
+     {
+      "q": "Why does a type I allergic reaction appear within minutes of a second exposure?",
+      "options": [
+       "The IgE from the first exposure is already there",
+       "New lymphocytes multiply within minutes",
+       "Complement is made only at the second exposure to it",
+       "Neutrophils act without any previous contact"
+      ],
+      "answer": 0,
+      "why": "The first exposure sensitises: IgE is produced. At the second exposure mast cells and basophils degranulate at once, which is why the reaction comes within minutes rather than the several days an adaptive response takes to build.",
+      "notes": [
+       "",
+       "Proliferation of lymphocytes takes several days.",
+       "Complement is not the trigger of a type I reaction.",
+       "Neutrophils are not the cells that degranulate in a type I reaction."
+      ],
+      "tags": [
+       "Type I hypersensitivity - speed"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old receives a kidney transplant. The graft makes urine at once and works well for 10 days. In the third week its function starts to fall. Which mechanism best fits this timing?",
+   "options": [
+    "Preformed antibodies causing immediate thrombosis of the graft",
+    "Progressive inflammation and fibrosis of the graft",
+    "NK cells killing graft cells that lack MHC class I",
+    "T lymphocytes activated against the donor's MHC"
+   ],
+   "answer": 3,
+   "why": "The timing of rejection tells the mechanism. Hyperacute rejection, from preformed antibodies, thromboses the graft within minutes to hours, so this graft would never have worked for 10 days. Chronic rejection, progressive inflammation and fibrosis, takes months to years. A graft failing over days to weeks after working well is acute rejection, by T lymphocytes activated against donor MHC antigens.",
+   "notes": [
+    "Preformed antibodies act within minutes to hours; a graft that worked for 10 days is past that stage.",
+    "Inflammation and fibrosis are the chronic form, over months to years.",
+    "NK cells sensing missing MHC class I belong to tumour surveillance and homeostasis, not to the lecture's types of rejection.",
+    ""
+   ],
+   "miss": [
+    "hyperacute-late",
+    "chronic-early",
+    "nk-rejection",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Graft rejection - timing"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which rejection shows within the first hours after a graft is connected?",
+      "options": [
+       "Hyperacute, from preformed antibodies",
+       "Acute, from T cells against donor MHC",
+       "Chronic, from inflammation and fibrosis",
+       "None, since rejection always takes days"
+      ],
+      "answer": 0,
+      "why": "Hyperacute rejection comes within minutes to hours, from preformed antibodies that thrombose the graft at once. Acute rejection takes days to weeks, chronic rejection months to years.",
+      "notes": [
+       "",
+       "Acute rejection takes days to weeks.",
+       "Chronic rejection takes months to years.",
+       "Hyperacute rejection comes within minutes to hours."
+      ],
+      "tags": [
+       "Graft rejection - hyperacute"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 35-year-old woman with systemic lupus has taken high-dose corticosteroids and an immunosuppressant for a year. In the last months she has had shingles, then a reactivated tuberculosis. As a child she was healthy. How is her susceptibility to infection best classified?",
+   "options": [
+    "A primary immunodeficiency revealed by her infections",
+    "A loss of tolerance, with her lupus attacking her defences",
+    "A secondary immunodeficiency acquired from her treatment",
+    "Selective IgA deficiency, the commonest immunodeficiency"
+   ],
+   "answer": 2,
+   "why": "Secondary immunodeficiencies are acquired, and prolonged corticosteroids and immunosuppressants are among the lecture's causes. Their picture is frequent, unusual or severe infections with reactivation of tuberculosis or herpes, as here. Lupus itself is an autoimmune disease with anti-DNA antibodies; her infections came after a year of the drugs that suppress it.",
+   "notes": [
+    "Primary deficiencies are genetic, present from birth and usually found in early childhood; she was healthy as a child.",
+    "Lupus is autoimmunity, with anti-DNA antibodies damaging the skin, kidneys and joints; the infections follow the drugs used to suppress it.",
+    "",
+    "IgA deficiency is a primary deficiency with ENT and gut infections, often silent; it does not explain reactivations after a year of immunosuppression."
+   ],
+   "miss": [
+    "adult-primary",
+    "autoimmunity-causes-infection",
+    null,
+    "iga-deficiency"
+   ],
+   "tags": [
+    "clinical-case",
+    "Immunodeficiency - secondary to treatment"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which picture points to a primary rather than a secondary immunodeficiency?",
+      "options": [
+       "Severe infections from the first months of life",
+       "Infections that start after chemotherapy",
+       "Reactivated herpes in a patient on long-term steroids",
+       "Infections after HIV destroys CD4+ T cells"
+      ],
+      "answer": 0,
+      "why": "Primary immunodeficiencies are genetic, present from birth and often found in early childhood. Infections that begin after chemotherapy, steroids or HIV are secondary: acquired from a disease or a treatment.",
+      "notes": [
+       "",
+       "Chemotherapy is a cause of secondary immunodeficiency.",
+       "Prolonged corticosteroids cause secondary immunodeficiency, and reactivations are its typical picture.",
+       "HIV is the lecture's main example of a secondary immunodeficiency."
+      ],
+      "tags": [
+       "Immunodeficiency - primary or secondary"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -24415,6 +26637,230 @@ SINA.lectures["fa-digestive"] = {
    "level": "recall",
    "sec": "s4",
    "followUps": {}
+  },
+  {
+   "q": "A 45-year-old man who drinks heavily has had severe epigastric pain going through to his back for 6 days, and only now comes to hospital. His amylase is normal; his lipase is five times the upper limit. A junior says the normal amylase rules out pancreatitis. What is the right reading?",
+   "options": [
+    "Still likely: amylase normalises in 3 to 5 days, lipase stays up 8 to 14",
+    "Ruled out: amylase is the more sensitive and specific of the two enzymes",
+    "The lipase comes from his salivary glands, so the pain lies elsewhere",
+    "Both enzymes should stay raised for 2 weeks, so the lab must have erred"
+   ],
+   "answer": 0,
+   "why": "Amylase rises 2 to 12 hours after the pain begins and returns to normal in 3 to 5 days, with its short half-life; lipase stays raised for 8 to 14 days, which is why it finds late presenters. Six days after the onset, a normal amylase with a high lipase fits pancreatitis. Lipase is also the more sensitive and specific of the two.",
+   "notes": [
+    "",
+    "The reverse is true: lipase is more sensitive and more specific, and less affected by other conditions.",
+    "Salivary disease raises amylase, not lipase; lipase is the enzyme less affected by non-pancreatic conditions.",
+    "Amylase is back to normal by 3 to 5 days; only lipase lasts 8 to 14."
+   ],
+   "miss": [
+    null,
+    "amylase-more-specific",
+    "lipase-salivary",
+    "both-enzymes-persist"
+   ],
+   "tags": [
+    "clinical-case",
+    "Acute pancreatitis - late presenter, amylase and lipase"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "A patient with abdominal pain has a raised amylase and a normal lipase. Which condition can explain the amylase without the pancreas?",
+      "options": [
+       "Salivary gland disease",
+       "Acute pancreatitis that began 2 days ago",
+       "Pancreatitis from hypertriglyceridaemia",
+       "A late presentation of pancreatitis"
+      ],
+      "answer": 0,
+      "why": "Amylase is not pancreas-specific: salivary disease, renal failure, gynaecological disease and intestinal ischaemia can raise it. Lipase, the more specific enzyme, stays normal.",
+      "notes": [
+       "",
+       "Two days into pancreatitis, lipase would be raised too.",
+       "In pancreatitis from hypertriglyceridaemia it is the amylase that may stay normal.",
+       "In a late presenter the amylase is back to normal and the lipase still high, the reverse of this pattern."
+      ],
+      "tags": [
+       "Amylase - non-pancreatic causes"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Two patients have drug-induced liver injury. Patient A has an ALT of 2,400 IU/L, a normal prothrombin time and a normal albumin, and is alert. Patient B has an ALT of 600 IU/L and a markedly prolonged prothrombin time, and is drowsy and confused. Who has the worse liver function, and why?",
+   "options": [
+    "Both equally, since both have a drug injury, whatever the prothrombin time",
+    "B, since the prothrombin time measures synthesis, and enzymes do not",
+    "A, since an ALT of 2,400 means more cells have died and less function is left",
+    "Neither can be judged until the GGT and ALP have been measured"
+   ],
+   "answer": 1,
+   "why": "Damaged hepatocytes release their enzymes, and the size of the rise reflects the damage, but enzymes only signify altered function: they do not track synthetic activity. The true tests of liver function are the prothrombin time and albumin. B's prolonged prothrombin time shows failed synthesis of clotting factors, and his confusion shows that ammonia is no longer turned into urea: B is in liver failure.",
+   "notes": [
+    "Both are injured, but only B shows failed synthesis and encephalopathy, the marks of failure.",
+    "",
+    "The size of the ALT rise reflects the damage, not the function left; A still makes clotting factors and albumin.",
+    "GGT and ALP point to biliary disease; the prothrombin time and albumin are the tests of function."
+   ],
+   "miss": [
+    "equal-injury-equal-function",
+    null,
+    "alt-measures-function",
+    "biliary-tests-for-function"
+   ],
+   "tags": [
+    "clinical-case",
+    "Liver tests - damage versus function"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which result shows that a liver can no longer make proteins?",
+      "options": [
+       "A prolonged prothrombin time",
+       "An ALT ten times the normal",
+       "A raised GGT",
+       "An AST/ALT ratio well above one"
+      ],
+      "answer": 0,
+      "why": "Clotting factors are made largely in the liver, so a prolonged prothrombin time marks failed synthesis, as does a low albumin. ALT, AST and their ratio measure damage; GGT points to biliary disease.",
+      "notes": [
+       "",
+       "ALT measures damage to hepatocytes, not their synthesis.",
+       "GGT is a marker of biliary disease.",
+       "The AST/ALT ratio is a marker of damage, not of synthesis."
+      ],
+      "tags": [
+       "Liver tests - synthesis"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 74-year-old man has had sudden, severe, crampy central abdominal pain for 3 hours. He is writhing, yet his abdomen is soft and only mildly tender, with no guarding. Which statements are right?",
+   "options": [
+    "Pain out of proportion to the examination is the hallmark of mesenteric ischaemia",
+    "His soft abdomen makes a vascular emergency unlikely, so observe him",
+    "CT angiography is the first imaging to ask for",
+    "Wait for peritoneal signs to confirm the diagnosis before imaging",
+    "If the bowel is not yet necrotic, flow is restored by an endovascular route"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Acute mesenteric ischaemia hurts out of proportion to the examination: crampy visceral pain with minimal tenderness. Delay can be disastrous, because untreated it goes on to transmural ischaemia, full-thickness necrosis, peritonitis, a rigid abdomen and sepsis. CT angiography is the first imaging; the aim is to restore flow before infarction, endovascularly if the bowel is not necrotic, with resection if it is.",
+   "notes": [
+    "",
+    "A soft abdomen is exactly what this disease shows early; the mismatch between the pain and the examination is the warning.",
+    "",
+    "Peritonitis and a rigid abdomen mean full-thickness necrosis has set in; waiting for them throws away the window.",
+    ""
+   ],
+   "miss": [
+    null,
+    "soft-abdomen-reassuring",
+    null,
+    "wait-for-peritonism",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Acute mesenteric ischaemia - recognition and first steps"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "Where does an untreated occlusion of the superior mesenteric artery lead?",
+      "options": [
+       "Necrosis, then peritonitis and sepsis",
+       "Peritonitis first, then ischaemia",
+       "Healing once the collaterals open",
+       "Ischaemia that settles without any treatment"
+      ],
+      "answer": 0,
+      "why": "Untreated SMA occlusion brings a pro-inflammatory state and transmural ischaemia, then full-thickness necrosis, diffuse peritonitis with a rigid abdomen, and sepsis. The soft abdomen of the first hours is the stage before the necrosis.",
+      "notes": [
+       "",
+       "The ischaemia comes first; peritonitis follows the necrosis.",
+       "The lecture gives no such recovery; untreated, it ends in necrosis and sepsis.",
+       "Untreated, it does not settle; it goes on to necrosis."
+      ],
+      "tags": [
+       "Mesenteric ischaemia - natural course"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old woman has acute pancreatitis. She is jaundiced, ultrasound shows gallstones with a dilated common bile duct, and an MRCP confirms a stone stuck in the lower end of the duct. Supportive care has begun. Which procedure treats the cause?",
+   "options": [
+    "A second MRCP, to follow the stone",
+    "Echo-endoscopy, to stage the pancreas",
+    "High-dose corticosteroids, to calm the gland",
+    "ERCP, to clear the stone from the duct"
+   ],
+   "answer": 3,
+   "why": "A gallstone causes pancreatitis by passing through the ampulla of Vater, where oedema or spasm blocks the pancreatic duct. With a stone still obstructing the duct, the specific care is ERCP, which clears the stone; MRCP only images it. Supportive care continues, and corticosteroids are not part of it.",
+   "notes": [
+    "MRCP shows the stone but does nothing to it, and it has already done its job here.",
+    "Echo-endoscopy diagnoses and stages pancreatic cancer and finds stones; it does not clear the duct.",
+    "Corticosteroids are not part of the supportive care of these emergencies.",
+    ""
+   ],
+   "miss": [
+    "mrcp-treats",
+    "eus-treats",
+    "steroids-pancreatitis",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Biliary pancreatitis - treating the obstruction"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "In biliary pancreatitis, what separates MRCP from ERCP?",
+      "options": [
+       "MRCP images the stone; ERCP can clear it",
+       "MRCP clears the stone; ERCP only images it",
+       "Both clear the stone equally well",
+       "Neither of them shows the bile duct"
+      ],
+      "answer": 0,
+      "why": "MRCP is the imaging for suspected choledocholithiasis; it shows the stone. ERCP is the procedure that clears it when the biliary tree is obstructed.",
+      "notes": [
+       "",
+       "That reverses their roles.",
+       "Only ERCP clears a stone; MRCP is imaging.",
+       "Both show the bile duct; only one can clear it."
+      ],
+      "tags": [
+       "Biliary pancreatitis - MRCP and ERCP"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
