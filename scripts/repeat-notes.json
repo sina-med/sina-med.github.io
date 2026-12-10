@@ -493,5 +493,11 @@
   "False: the extrinsic pathway starts it in vivo.",
   "True: factor XII and partners.",
   "False: it is the slower pathway."
+ ],
+ "Hyperuricemia:|Weight loss|A gout arthritis|Urolithiasis|Xanthelasma": [
+  "Not a feature of hyperuricaemia; weight loss points to catabolic states such as diabetes, hyperthyroidism or cancer.",
+  "Urate crystals deposit in joints and trigger acute gout, classically at the big toe.",
+  "Uric acid stones form in acid urine when urate is high.",
+  "Yellow eyelid plaques reflect high cholesterol, not high uric acid."
  ]
 }

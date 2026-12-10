@@ -258,8 +258,10 @@
   function setPending(v) { try { if (v) sessionStorage.setItem(PENDING, JSON.stringify(v)); else sessionStorage.removeItem(PENDING); } catch (e) {} }
   /* under every answered question: "Still confused? Ask the chat" */
   document.addEventListener("sina:feedback", function (e) {
-    var d = e.detail || {}; if (!FIREBASE || !d.el || !d.lec || !d.key || d.el.querySelector(".ask-line")) return;
-    d.el.insertAdjacentHTML("beforeend", '<p class="ask-line"><button type="button" class="ask-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5h16a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5H10l-5 4v-4H4A1.5 1.5 0 0 1 2.5 15V5A1.5 1.5 0 0 1 4 3.5z"/></svg>I\u2019m confused, ask the chat</button></p>');
+    var d = e.detail || {}; if (!FIREBASE || !d.el || !d.lec || !d.key || d.el.querySelector(".ask-btn")) return;
+    var acts = d.el.querySelector(".q-acts");
+    if (acts) { var rp = acts.querySelector(".q-rep"); acts.insertAdjacentHTML("beforeend", '<button type="button" class="ask-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5h16a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5H10l-5 4v-4H4A1.5 1.5 0 0 1 2.5 15V5A1.5 1.5 0 0 1 4 3.5z"/></svg>I\u2019m confused, ask the chat</button>'); if (rp) acts.appendChild(rp); }
+    else d.el.insertAdjacentHTML("beforeend", '<p class="ask-line"><button type="button" class="ask-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5h16a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5H10l-5 4v-4H4A1.5 1.5 0 0 1 2.5 15V5A1.5 1.5 0 0 1 4 3.5z"/></svg>I\u2019m confused, ask the chat</button></p>');
     d.el.querySelector(".ask-btn").onclick = function () {
       setPending({ l: d.lec, k: d.key });
       var y = year(); location.hash = "#/chat" + (y && myRooms().indexOf(y) > -1 ? "/" + y : "");

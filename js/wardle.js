@@ -217,7 +217,9 @@
       var lb = box.querySelector("#wl-lb"), g = box.querySelector("#wl-g"), b = box.querySelector(".wl-field button");
       if (!lb) return;
       var html = listHTML();
-      lb.innerHTML = html; lb.hidden = !html;
+      var was = !lb.hidden; lb.innerHTML = html; lb.hidden = !html;
+      if (window.sinaLenis && html !== lb._h) { lb._h = html; sinaLenis.resize(); }   /* the open list makes the page longer: let the smooth scroller reach its end */
+      if (html && !was) { var r = lb.getBoundingClientRect(); if (r.bottom > innerHeight) var dy = r.bottom - innerHeight + 16; if (window.sinaLenis) sinaLenis.scrollTo(scrollY + dy); else scrollBy({ top: dy, behavior: "smooth" }); }   /* opening: bring the whole list on screen */
       g.setAttribute("aria-expanded", String(!!html));
       var cur = lb.querySelector('[aria-selected="true"]'); if (cur) g.setAttribute("aria-activedescendant", cur.id); else g.removeAttribute("aria-activedescendant");
       b.disabled = !ui.pick;

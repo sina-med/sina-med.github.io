@@ -1785,7 +1785,7 @@ nav.quick { max-width: none; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .wl-field input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .wl-field button { min-height: 50px; padding: 0 18px; border: 0; border-radius: 10px; background: var(--accent); color: var(--accent-ink); font: 700 1rem var(--sans); cursor: pointer; }
 .wl-field button[disabled] { opacity: 0.45; cursor: default; }
-.wl-list { position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 20; margin: 0; padding: 4px; list-style: none; background: var(--bg); border: 1px solid var(--line-strong); border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.14); max-height: 300px; overflow-y: auto; }
+.wl-list { position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 20; margin: 0; padding: 4px; list-style: none; background: var(--bg); border: 1px solid var(--line-strong); border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.14); }   /* no inner scrolling: matches() returns at most 8 suggestions */
 .wl-list li { padding: 10px 12px; border-radius: 7px; cursor: pointer; display: flex; justify-content: space-between; gap: 10px; }
 .wl-list li small { color: var(--muted); font-size: 0.78rem; text-align: right; }
 .wl-list li[aria-selected="true"], .wl-list li[data-v]:hover { background: var(--surface-2); }

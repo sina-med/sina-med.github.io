@@ -128,9 +128,10 @@
       '<div class="rsn-body" id="' + id + '" hidden><label class="rsn-lbl" for="' + id + 't">In a sentence or two, explain <em>why</em>: the mechanism, not just the answer.</label>' +
       '<textarea id="' + id + 't" class="rsn-txt" rows="3" maxlength="800" placeholder="e.g. Because … which leads to …"></textarea>' +
       '<div class="row"><button type="button" class="btn small primary rsn-go">Check my reasoning</button></div><div class="rsn-out" aria-live="polite"></div></div></div>';
-    var rep = box.querySelector(".rep-line");
+    var rep = box.querySelector(".q-acts") || box.querySelector(".rep-line");
     if (rep) rep.insertAdjacentHTML("beforebegin", html); else box.insertAdjacentHTML("beforeend", html);
     var root = box.querySelector(".rsn"), open = root.querySelector(".rsn-open"), body = root.querySelector(".rsn-body"), ta = root.querySelector("textarea"), out = root.querySelector(".rsn-out");
+    if (rep && rep.classList.contains("q-acts")) { rep.insertBefore(open, rep.firstChild); rep.parentNode.insertBefore(root, rep.nextSibling); }   /* link in the action row, its box under the row */
     open.onclick = function () { var o = body.hidden; body.hidden = !o; open.setAttribute("aria-expanded", String(o)); if (o) ta.focus({ preventScroll: true }); };
     root.querySelector(".rsn-go").onclick = function () {
       var t = ta.value.trim();
