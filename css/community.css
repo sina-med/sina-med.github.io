@@ -711,3 +711,6 @@ a, a:hover, .linkbtn, .linkbtn:hover, button, button:hover { text-decoration: no
   .pp-bar > span { display: none; }             /* too narrow for a bar: the percentage is enough */
   .pp-bar em { width: auto; }
 }
+.pp-q { width: 17px; height: 17px; border-radius: 50%; border: 1px solid var(--line-strong); background: none; color: var(--muted); font-size: .68rem; line-height: 1; padding: 0; cursor: pointer; vertical-align: 1px; }
+.pp-q:hover { color: var(--ink); border-color: var(--ink); }
+.pp-tbl tr.pp-grp th { text-align: left; font-size: .72rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); padding: .9rem .3rem .35rem; border-bottom: 1px solid var(--line); background: none; }

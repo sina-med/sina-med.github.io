@@ -68,28 +68,27 @@
 
   function prepView(which) {
     if (prepStop) { prepStop(); prepStop = null; }
-    var ms = progMidterms(), m = null, at = 0;
-    if (ms.length) {
-      at = which != null && which !== "" && !isNaN(+which) ? +which : (function () { try { return +localStorage.getItem("sinaui:mid") || 0; } catch (e) { return 0; } })();
-      at = Math.max(0, Math.min(ms.length - 1, at)); m = ms[at];
-    }
-    var tabs = ms.length > 1 ? '<div class="mt-tabs" role="tablist" aria-label="Upcoming midterms">' + ms.map(function (x, i) {
-      return '<a role="tab" class="mt-tab" href="#/prep/' + i + '" aria-selected="' + (i === at) + '">' + esc(x.title) + "</a>"; }).join("") + "</div>" : "";
-    var subs = progSubjects().filter(function (x) { return subLectures(x).length; }), pick = store.get("sinaui:prepSub", ""), chosen = null;
+    var EXAMS = new Date(2027, 0, 8), t0 = new Date(); t0.setHours(0, 0, 0, 0);
+    var dEx = Math.round((EXAMS - t0) / 864e5);
+    var tabs = "";
+    var subs = progSubjects().filter(function (x) { return subLectures(x).length; }), pick = store.get("sinaui:prepSub", ""), chosen = subs[0] || null;
     subs.forEach(function (x) { if (x.id === pick) chosen = x; });
-    var lm = chosen ? { subject: chosen.id, groups: [{ items: subLectures(chosen).map(function (x) { return x.id; }) }] } : m;
-    var show = '<label class="pp-show"><span class="sr-only">Show lectures from</span><select id="pp-sub">' + (m ? '<option value="">Next midterm: ' + esc(m.title) + "</option>" : '<option value="">Choose a subject</option>') +
+    var lm = chosen ? { subject: chosen.id, groups: [{ items: subLectures(chosen).map(function (x) { return x.id; }) }] } : null;
+    var show = '<label class="pp-show"><span class="sr-only">Show lectures from</span><select id="pp-sub">' + 
       subs.map(function (x) { return '<option value="' + x.id + '"' + (chosen === x ? " selected" : "") + ">" + esc(x.name || x.id) + "</option>"; }).join("") + "</select></label>";
     var rows = lm ? midRows(lm) : [], rev = store.get("sina:revised", {}), ex = store.get("sina:explain", {}), pn = store.get("sina:pomoN", {});
-    var dl = m ? midDaysLeft(m) : null, st = m ? midStats(m) : null;
-    var head = '<div class="pp-head"><div><h1>Exam preparation</h1><p class="pp-sub">' + (m ? esc(m.title) : "No midterm is listed for this year yet") + "</p></div>" +
-      (m && dl !== null && dl >= 0 ? '<div class="pp-when"><b>' + (dl === 0 ? "Today" : dl === 1 ? "Tomorrow" : dl + " days") + "</b><span>" + st.pct + "% of midterm questions right</span></div>" : "") + "</div>";
+    var head = '<div class="pp-head"><h1>Exam preparation</h1>' +
+      (dEx >= 0 ? '<div class="pp-when"><b>' + (dEx === 0 ? "Today" : dEx === 1 ? "1 day" : dEx + " days") + "</b><span>" + (dEx === 0 ? "exams start" : "until exams start") + "</span></div>" : "") + "</div>";
+    var grp = {}, lastG = null, gset = {};
+    if (chosen) subLectures(chosen).forEach(function (x) { grp[x.id] = x.group; gset[x.group] = 1; });
+    var nGroups = Object.keys(gset).length;
     var nEx = rows.filter(function (r) { return ex[r.id]; }).length;
     var list = !lm ? '<p class="meta">Choose a subject above to see its lectures.</p>' :
-      '<table class="pp-tbl"><thead><tr><th scope="col">Lecture</th><th scope="col">Revised</th><th scope="col">Questions right</th><th scope="col" title="Tick when you can teach the main idea without your notes">Can explain</th></tr></thead><tbody>' +
+      '<table class="pp-tbl"><thead><tr><th scope="col">Lecture</th><th scope="col">Revised</th><th scope="col">Questions right</th><th scope="col">Can explain <button type="button" class="pp-q" id="pp-q" aria-label="What Can explain means">?</button></th></tr></thead><tbody>' +
       rows.map(function (r) {
+        var g = grp[r.id], gh = g && g !== lastG && nGroups > 1 ? '<tr class="pp-grp"><th colspan="4" scope="colgroup">' + esc(g) + "</th></tr>" : ""; lastG = g;
         var pct = r.total ? Math.round(r.right / r.total * 100) : 0, sub = (S.lectures[r.id] && S.lectures[r.id].subject) || lm.subject;
-        return '<tr><th scope="row"><a href="#/lecture/' + r.id + '">' + esc(r.title) + '</a>' + (pn[r.id] ? '<span class="pp-pn">' + pn[r.id] + " focus session" + (pn[r.id] > 1 ? "s" : "") + "</span>" : "") + '</th>' +
+        return gh + '<tr><th scope="row"><a href="#/lecture/' + r.id + '">' + esc(r.title) + '</a>' + (pn[r.id] ? '<span class="pp-pn">' + pn[r.id] + " focus session" + (pn[r.id] > 1 ? "s" : "") + "</span>" : "") + '</th>' +
           '<td><button type="button" class="pp-box' + (rev[r.id] ? " on" : "") + '" data-k="revised" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!rev[r.id] + '" aria-label="Revised: ' + esc(r.title) + '"></button></td>' +
           '<td><a class="pp-bar" href="#/subject/' + sub + "/questions/" + r.id + '" title="' + r.right + " of " + r.total + ' right"><span><i style="width:' + pct + '%"></i></span><em>' + pct + "%</em></a></td>" +
           '<td><button type="button" class="pp-box' + (ex[r.id] ? " on" : "") + '" data-k="explain" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!ex[r.id] + '" aria-label="Can explain: ' + esc(r.title) + '"></button></td></tr>';
@@ -104,7 +103,6 @@
     setView('<div class="wrap pp-page"><p class="crumbs"><a href="#/">Home</a> / Exam preparation</p>' + tabs + head +
       '<div class="pp-grid"><section class="pp-card pp-list" aria-labelledby="pp-list-h"><div class="pp-lh"><h2 id="pp-list-h">Lecture checklist</h2>' + (lm ? '<span>' + nEx + " of " + rows.length + " explained</span>" : "") + "</div>" + show + list + "</section>" +
       '<div class="pp-side">' + timer + hall + "</div></div></div>", "Exam preparation");
-    try { if (m) localStorage.setItem("sinaui:mid", String(at)); } catch (e) {}
 
     /* checklist ticks */
     app.querySelectorAll(".pp-box").forEach(function (b) {
@@ -116,6 +114,7 @@
       };
     });
     var ps = document.getElementById("pp-sub"); if (ps) ps.onchange = function () { store.set("sinaui:prepSub", ps.value); prepView(which); };
+    var pq = document.getElementById("pp-q"); if (pq) pq.onclick = function () { toast("Tick Can explain when you can teach the lecture's main idea without your notes.", 4500); };
     /* pomodoro */
     var fo = document.getElementById("pomo-focus"), sel = document.getElementById("pomo-lec"), p0 = pomo();
     var wantFocus = store.get("sinaui:focusPref", false);
