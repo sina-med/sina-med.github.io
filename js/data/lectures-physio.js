@@ -6232,6 +6232,177 @@ SINA.lectures["physio-myotatic"] = {
    ],
    "level": "recall",
    "sec": "spindle"
+  },
+  {
+   "q": "A 60-year-old man with long-standing alcoholism has weak legs. Before testing his reflexes, you weigh two sites: the two-neuron reflex arc, or the descending motor pathways. Which set of findings would place the lesion in the descending pathways?",
+   "options": [
+    "Ankle jerks absent on both sides, a known effect of alcoholism",
+    "Knee jerks graded 2+, and all toes flexing on stroking the sole",
+    "Knee jerks absent, after damage to the L2 to L4 segments",
+    "Ankle jerks graded 1+, and all five toes flexing when the lateral sole is stroked",
+    "Clonic ankle jerks graded 4+, and a great toe that extends on stroking the sole"
+   ],
+   "answer": 4,
+   "why": "Reflex changes help place a lesion. Absent or diminished reflexes point to the two-neuron arc: receptor, root, nerve or segment, which alcoholism and diabetes can damage. Brisk or clonic reflexes point above the arc, to the corticospinal or other descending pathways. In an adult, a great toe that extends when the lateral sole is stroked, the Babinski sign, means a corticospinal lesion; plantar flexion of all toes is the normal response.",
+   "notes": [
+    "Hyporeflexia places the lesion in the arc; alcoholism is one of the listed causes of a lost Achilles reflex.",
+    "This is a normal reflex and a normal adult plantar response.",
+    "Damage to the knee jerk centre, L2 to L4, abolishes the reflex: an arc lesion.",
+    "A diminished reflex with a normal plantar response points to the arc, not to the descending pathways.",
+    ""
+   ],
+   "miss": [
+    "absent-reflex-as-central",
+    "normal-findings-as-lesion",
+    "segment-damage-as-central",
+    "hyporeflexia-as-central",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Reflexes - localising a lesion"
+   ],
+   "level": "application",
+   "sec": "myotatic",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why does disease of a peripheral nerve weaken a tendon reflex, while a lesion of the descending motor tracts makes it brisk?",
+      "options": [
+       "Both break the reflex arc, only at different levels of the spinal cord",
+       "Both remove control from above, but to different degrees",
+       "The nerve is part of the arc; the tracts only control it from above",
+       "The nerve controls the arc from above; the tracts form the arc"
+      ],
+      "answer": 2,
+      "why": "The myotatic arc is two neurons: the Ia afferent and the alpha motor neuron, both running in the peripheral nerve. Break either and the reflex is lost or weak. Descending pathways are not part of the arc; they modulate it, so losing them leaves the arc working without restraint, and the reflex becomes brisk or clonic.",
+      "notes": [
+       "A descending lesion leaves the arc intact, which is why the reflex can still be elicited, and briskly.",
+       "A nerve lesion breaks the arc itself rather than removing control from above.",
+       "",
+       "This reverses the roles of the nerve and the tracts."
+      ],
+      "tags": [
+       "Hyporeflexia and hyperreflexia"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old woman has back pain spreading down the back of her left leg, and her left ankle jerk is diminished. Electrical stimulation at her left popliteal fossa gives a normal early M wave over the soleus, but no later H wave. Where is the problem most likely?",
+   "options": [
+    "In the descending corticospinal pathways that control the arc",
+    "At the neuromuscular junctions of her soleus",
+    "In the motor axons that supply her soleus",
+    "On the Ia afferent side of the arc, such as a dorsal root",
+    "In the muscle fibres of her soleus"
+   ],
+   "answer": 3,
+   "why": "The stimulus fires the motor axons directly, giving the early M wave, and also sends a Ia volley up to the cord, where one synapse on the motoneuron produces the later H wave. A normal M wave shows that the motor axons, neuromuscular junctions and soleus fibres work. A lost H wave with an intact M wave puts the break on the reflex part of the path: the Ia afferents, the dorsal root or the cord synapse.",
+   "notes": [
+    "A descending lesion leaves the arc intact and makes reflexes brisk, not absent.",
+    "The M wave depends on the neuromuscular junction; it would not be normal.",
+    "Damage to the motor axons in the leg would shrink or abolish the M wave, which is normal.",
+    "",
+    "The muscle produces the M wave; a normal M wave shows the fibres respond."
+   ],
+   "miss": [
+    "central-lesion-abolishes-reflex",
+    "nmj-with-normal-m-wave",
+    "motor-axon-with-normal-m-wave",
+    null,
+    "muscle-with-normal-m-wave"
+   ],
+   "tags": [
+    "clinical-case",
+    "H-reflex - localising"
+   ],
+   "level": "application",
+   "sec": "exploration",
+   "followUps": {
+    "2": [
+     {
+      "q": "In an H-reflex study of the soleus, which result shows that the motor axons, end plates and muscle fibres all work?",
+      "options": [
+       "A normal early M wave",
+       "A normal ankle jerk on the other side",
+       "A brisk knee jerk on the same side",
+       "An absent H wave"
+      ],
+      "answer": 0,
+      "why": "The M wave comes from direct stimulation of the motor axons, which excite the soleus through its neuromuscular junctions; it bypasses the cord. A normal M wave therefore shows that this motor half of the path is intact.",
+      "notes": [
+       "",
+       "The other leg's reflex says nothing about the motor axons of this soleus.",
+       "The knee jerk tests a different muscle and segment, L2 to L4.",
+       "An absent H wave shows a break somewhere in the reflex loop; on its own it does not say which part."
+      ],
+      "tags": [
+       "H-reflex - M wave"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 3-year-old boy is brought in for clumsiness of his right leg. Stroking the lateral sole of his right foot makes the great toe extend; on the left all the toes flex. His right knee jerk is graded 4+. How do you read these findings?",
+   "options": [
+    "Normal for his age, as corticospinal myelination is incomplete",
+    "Damage to his right L2 to L4 segments, the knee jerk centre",
+    "A lesion of the corticospinal pathway to his right leg",
+    "Disease of the two-neuron reflex arc of his right leg",
+    "A normal variant, since 4+ means only stronger than average"
+   ],
+   "answer": 2,
+   "why": "The Babinski sign, extension of the great toe when the lateral sole is stroked, is normal only until about 1.5 years, while corticospinal myelination is incomplete. At 3 years it means a corticospinal lesion. A 4+ knee jerk is hyperactive, which also points above the arc, to the descending pathways. Damage to the arc or to L2 to L4 would weaken or abolish the knee jerk, not exaggerate it.",
+   "notes": [
+    "That reading holds only up to about 1.5 years; he is 3.",
+    "Damage to the knee jerk centre abolishes the reflex rather than making it 4+.",
+    "",
+    "Arc disease gives hyporeflexia; his reflex is hyperactive.",
+    "On the 0 to 4+ scale, 3+ is stronger than average and 4+ is hyperactive."
+   ],
+   "miss": [
+    "babinski-age-limit",
+    "segment-damage-hyperreflexia",
+    null,
+    "arc-disease-hyperreflexia",
+    "reflex-grade-misread"
+   ],
+   "tags": [
+    "clinical-case",
+    "Babinski sign - age"
+   ],
+   "level": "application",
+   "sec": "other",
+   "followUps": {
+    "0": [
+     {
+      "q": "Up to about what age is extension of the great toe, on stroking the lateral sole, a normal finding?",
+      "options": [
+       "1.5 years",
+       "4.5 years",
+       "6 months",
+       "12 years"
+      ],
+      "answer": 0,
+      "why": "Until about 1.5 years the corticospinal tracts are not fully myelinated, so the Babinski response is normal. After that it means a corticospinal lesion; the normal adult response is plantar flexion of all toes.",
+      "notes": [
+       "",
+       "By 4.5 years an extending great toe is abnormal.",
+       "It stays normal well beyond 6 months, up to about 1.5 years.",
+       "By 12 years an extending great toe is abnormal."
+      ],
+      "tags": [
+       "Babinski sign - age"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -8423,6 +8594,177 @@ SINA.lectures["physio-muscle-2"] = {
    "level": "recall",
    "sec": "ec",
    "followUps": {}
+  },
+  {
+   "q": "A 60-year-old man has weakness of his hip and shoulder muscles. In an end plate recording from his muscle, a single vesicle gives a miniature end plate potential of 0.5 mV, as normal, but one nerve impulse gives an end plate potential of only 15 mV. What does this show?",
+   "options": [
+    "Normal release, with the potential cut short by overactive AChE",
+    "About 30 vesicles per impulse, not 100: a presynaptic release failure",
+    "About 30 vesicles per impulse, each acting too weakly: a receptor failure",
+    "About 100 vesicles per impulse, with too few end plate receptors",
+    "About 300 vesicles per impulse, each acting too weakly at the end plate"
+   ],
+   "answer": 1,
+   "why": "A miniature end plate potential is the response to one vesicle, about 0.5 mV; his is normal, so his receptors respond normally to a vesicle's ACh. A full end plate potential of about 50 mV takes about 100 vesicles; 15 / 0.5 = 30, so each impulse releases only about 30. Too few vesicles with normal receptors is a presynaptic failure, as in Lambert-Eaton syndrome, where antibodies block the voltage-gated Ca2+ channels so less ACh is exocytosed.",
+   "notes": [
+    "AChE activity is not regulated, and a small potential with normal vesicles points to fewer vesicles released.",
+    "",
+    "The count is right, but a normal 0.5 mV miniature potential shows each vesicle acts normally.",
+    "15 mV from 100 vesicles would mean 0.15 mV each, but his miniature potential is a normal 0.5 mV.",
+    "15 / 0.5 is 30, not 300."
+   ],
+   "miss": [
+    "ache-overactive",
+    null,
+    "normal-mepp-misread",
+    "postsynaptic-with-normal-mepp",
+    "vesicle-arithmetic"
+   ],
+   "tags": [
+    "clinical-case",
+    "End plate potential - presynaptic failure"
+   ],
+   "level": "application",
+   "sec": "disease",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which end plate result would point to myasthenia gravis rather than Lambert-Eaton syndrome?",
+      "options": [
+       "Fewer vesicles released per impulse, each giving 0.5 mV",
+       "Miniature end plate potentials much smaller than 0.5 mV",
+       "A normal end plate potential with no muscle action potential",
+       "Normal miniature and full end plate potentials"
+      ],
+      "answer": 1,
+      "why": "In myasthenia gravis autoantibodies suppress the postsynaptic nicotinic receptors, so the ACh of one vesicle has less to act on and each miniature potential is small. In Lambert-Eaton the receptors are normal but fewer vesicles are released.",
+      "notes": [
+       "This is the Lambert-Eaton pattern: release fails, receptors are normal.",
+       "",
+       "A normal end plate potential rules out both, as both reduce it.",
+       "Normal results at the end plate rule out both diseases."
+      ],
+      "tags": [
+       "Myasthenia gravis versus Lambert-Eaton"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old woman has muscle weakness. In an end plate recording from her muscle, one nerve impulse gives an end plate potential of only 15 mV, and a single vesicle gives a miniature end plate potential of only 0.15 mV. Which conclusion and treatment fit?",
+   "options": [
+    "Normal release of about 100 vesicles, few receptors: an AChE inhibitor cannot help",
+    "Only about 30 vesicles are released, so her terminal Ca2+ channels are failing",
+    "Release and receptors are normal, so the fault lies in the ryanodine receptors",
+    "Normal release of about 100 vesicles, few receptors: an AChE inhibitor should help",
+    "Too much ACh is released, holding the end plate depolarised"
+   ],
+   "answer": 3,
+   "why": "One vesicle normally gives about 0.5 mV; hers gives 0.15 mV, so each vesicle's ACh has a smaller effect at the end plate. 15 / 0.15 = 100, the normal number of vesicles, so release is intact. Normal release with a small response per vesicle points to the receptors: in myasthenia gravis autoantibodies suppress the postsynaptic nicotinic receptors. AChE inhibitors keep ACh longer in the cleft to act on the receptors that remain.",
+   "notes": [
+    "The diagnosis is right, but AChE inhibitors help precisely by letting ACh act longer on the remaining receptors.",
+    "This divides by the normal 0.5 mV; her own miniature potential is 0.15 mV, so 100 vesicles are released.",
+    "Her end plate potential is small, so the fault is at the end plate, before the ryanodine receptors.",
+    "",
+    "Excess ACh is not suggested: her end plate potential is small."
+   ],
+   "miss": [
+    "ache-inhibitor-useless",
+    "uses-normal-mepp",
+    "ec-coupling-fault",
+    null,
+    "excess-ach"
+   ],
+   "tags": [
+    "clinical-case",
+    "End plate potential - postsynaptic failure"
+   ],
+   "level": "application",
+   "sec": "disease",
+   "followUps": {
+    "1": [
+     {
+      "q": "What does the size of a miniature end plate potential reflect?",
+      "options": [
+       "The end plate's response to the ACh of one vesicle",
+       "The number of vesicles released by one impulse of the nerve",
+       "The amount of Ca2+ entering the nerve terminal",
+       "The speed of the muscle action potential"
+      ],
+      "answer": 0,
+      "why": "A miniature end plate potential is what one vesicle of ACh produces, about 0.5 mV. Its size depends on how well the end plate receptors respond; the number of vesicles released per impulse is found by dividing the full end plate potential by it.",
+      "notes": [
+       "",
+       "That is the full end plate potential divided by the miniature one.",
+       "Ca2+ entry sets how many vesicles are released per impulse, not the effect of one vesicle.",
+       "The muscle action potential arises beyond the end plate and is all-or-none."
+      ],
+      "tags": [
+       "Miniature end plate potential"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 16-year-old boy has had slowly worsening weakness of his hip and shoulder girdles since about age 8, with enlarged calves. He still walks. His CK-MM is markedly raised, and immunohistochemistry of his muscle shows that dystrophin is present, though abnormal. What is the most likely diagnosis?",
+   "options": [
+    "McArdle disease",
+    "Duchenne muscular dystrophy",
+    "Becker muscular dystrophy",
+    "Myasthenia gravis",
+    "Amyotrophic lateral sclerosis"
+   ],
+   "answer": 2,
+   "why": "Girdle weakness, calf hypertrophy and a markedly raised CK point to a dystrophin dystrophy. In Duchenne, dystrophin is absent on immunohistochemistry and walking is usually lost at about 10 years. Here dystrophin is present and he still walks at 16: a partly functional dystrophin with a milder course, which is Becker.",
+   "notes": [
+    "McArdle disease gives cramps and myoglobinuria on exercise, not progressive girdle weakness.",
+    "Duchenne fits the girdle weakness and calves, but its dystrophin is absent and walking is usually lost at about 10.",
+    "",
+    "Myasthenia gravis is an autoimmune attack on end plate receptors; dystrophin is normal.",
+    "ALS is a motor neuron degeneration, with no dystrophin defect."
+   ],
+   "miss": [
+    "mcardle-for-dystrophy",
+    "duchenne-for-becker",
+    null,
+    "myasthenia-for-dystrophy",
+    "als-for-dystrophy"
+   ],
+   "tags": [
+    "clinical-case",
+    "Becker versus Duchenne"
+   ],
+   "level": "application",
+   "sec": "disease",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which finding would favour Duchenne over Becker muscular dystrophy?",
+      "options": [
+       "A markedly raised CK-MM in the blood from early childhood",
+       "Enlarged calves",
+       "No dystrophin on immunohistochemistry",
+       "Weak hip and shoulder girdles"
+      ],
+      "answer": 2,
+      "why": "Duchenne has no dystrophin; Becker has a partly functional dystrophin and a milder course. Calf hypertrophy, a high CK and girdle weakness occur in both.",
+      "notes": [
+       "A raised CK occurs in both.",
+       "Calf hypertrophy occurs in both.",
+       "",
+       "Girdle weakness occurs in both."
+      ],
+      "tags": [
+       "Becker versus Duchenne"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -10640,6 +10982,182 @@ SINA.lectures["physio-pain"] = {
    "level": "recall",
    "sec": "path",
    "followUps": {}
+  },
+  {
+   "q": "A 50-year-old man has a neuropathy that has destroyed most of the small myelinated A-delta fibres in his feet, while his unmyelinated C fibres are spared. A pin is pressed firmly into his sole. What does he most likely feel?",
+   "options": [
+    "A sharp prick delayed by about a second, still well localised",
+    "No pain at all, since a pinprick is felt only through A-delta fibres",
+    "A sharp prick at once, followed by a stronger burning ache",
+    "A delayed, burning ache that he can place only roughly in his foot",
+    "A sharp prick at once, well localised, with no later ache"
+   ],
+   "answer": 3,
+   "why": "Fast, sharp pain travels in A-delta fibres at 6 to 30 m/s into the neospinothalamic tract, which localises it precisely. Slow pain travels in C fibres at 0.5 to 2 m/s into the paleospinothalamic tract; it begins after 1 s or more, burns and aches, and is localised only to a major body part. Without A-delta fibres the first, sharp pain is lost and only the slow second pain is left.",
+   "notes": [
+    "The delay is right, but C-fibre pain is burning and poorly localised, not sharp.",
+    "A pinprick also excites C fibres; it is their slow pain that follows the sharp first pain.",
+    "This is normal double pain, which needs both fibre types.",
+    "",
+    "This is what A-delta fibres alone would give: the fibres he has lost."
+   ],
+   "miss": [
+    "slow-pain-well-localised",
+    "pinprick-only-a-delta",
+    "double-pain-without-a-delta",
+    null,
+    "fibre-types-reversed"
+   ],
+   "tags": [
+    "clinical-case",
+    "Fast and slow pain - fibres"
+   ],
+   "level": "application",
+   "sec": "path",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why is pain carried by C fibres poorly localised?",
+      "options": [
+       "C fibres carry only visceral pain, never pain from the skin",
+       "C fibres conduct too slowly for the cortex to read their signals",
+       "Few paleospinothalamic fibres reach the thalamus; most end in the brainstem",
+       "C-fibre signals never cross the midline of the spinal cord on their way up"
+      ],
+      "answer": 2,
+      "why": "The paleospinothalamic pathway ends mainly in the reticular nuclei of the medulla, pons and midbrain, the tectal area and the periaqueductal grey; only a tenth to a quarter of its fibres reach the thalamus. So slow pain is localised only to a major body part, such as an arm or a leg.",
+      "notes": [
+       "Slow pain can arise in the skin and in almost any deep tissue.",
+       "Speed sets when the pain arrives, not where it is felt.",
+       "",
+       "Second-order pain axons cross in the anterior commissure for both pathways."
+      ],
+      "tags": [
+       "Paleospinothalamic pathway"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "After a knee operation, a 35-year-old woman receives a cyclooxygenase inhibitor and an opioid. Which statements about how the two drugs reduce her pain are right?",
+   "options": [
+    "The cyclooxygenase inhibitor lowers PGE2, so her nociceptors are less sensitised",
+    "The cyclooxygenase inhibitor stops PGE2 from directly firing her nociceptors",
+    "The opioid cuts Ca2+ entry into nociceptor terminals, reducing transmitter release",
+    "The opioid blocks bradykinin receptors on her free nerve endings",
+    "The opioid opens K+ channels on second-order neurons, hyperpolarising them"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "PGE2, made from arachidonic acid by cyclooxygenase, is a sensitiser: it raises the sensitivity of pain endings without exciting them, so blocking the enzyme reduces sensitisation. Opioids act as enkephalin does in the dorsal horn. At the first-order terminal they cut Ca2+ entry, shorten the action potential and reduce transmitter release; on the second-order neuron they open K+ channels and hyperpolarise it. The net result is a smaller EPSP from each nociceptor signal.",
+   "notes": [
+    "",
+    "Prostaglandins only sensitise pain endings; they do not excite them.",
+    "",
+    "Opioids act on the first- and second-order neurons in the dorsal horn, not on bradykinin at the endings.",
+    ""
+   ],
+   "miss": [
+    null,
+    "pge2-excites-nociceptors",
+    null,
+    "opioid-blocks-bradykinin",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Analgesia - sensitisation and opioids"
+   ],
+   "level": "application",
+   "sec": "mod",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which substances raise the sensitivity of pain endings without exciting them?",
+      "options": [
+       "K+ and acids",
+       "Serotonin, acetylcholine and proteolytic enzymes",
+       "Prostaglandins and substance P",
+       "Bradykinin and histamine"
+      ],
+      "answer": 2,
+      "why": "Prostaglandins and substance P are sensitisers only. Bradykinin, serotonin, histamine, K+, acids, acetylcholine and proteolytic enzymes excite chemical pain endings directly.",
+      "notes": [
+       "Both directly excite chemical pain endings.",
+       "Both directly excite chemical pain endings.",
+       "",
+       "Both directly excite chemical pain endings; bradykinin may be the most painful agent."
+      ],
+      "tags": [
+       "Pain mediators - sensitisers"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 65-year-old woman has a neuropathy that has destroyed most of the large A-beta touch fibres in her leg, so light touch is lost there; her C fibres still work. She has a burning pain in the leg, and rubbing the area, which used to ease such pain, no longer helps. Why?",
+   "options": [
+    "Rubbing now fires C fibres, which excite the inhibitory interneuron",
+    "Without A-beta input, rubbing cannot excite the inhibitory interneuron",
+    "Rubbing acts through the raphe magnus, which her neuropathy has destroyed",
+    "Her pain receptors have adapted fully and no longer respond",
+    "Rubbing eases only visceral pain, never pain felt in a limb"
+   ],
+   "answer": 1,
+   "why": "In the gate circuit of the dorsal horn, A-beta touch fibres excite an inhibitory interneuron that inhibits the projection neuron, while C fibres excite the projection neuron and inhibit the interneuron. Rubbing near a pain works by this local lateral inhibition, as TENS does. With her A-beta fibres gone, touch cannot close the gate, and her C input keeps it open.",
+   "notes": [
+    "C fibres inhibit the interneuron; that is how strong C input holds the gate open.",
+    "",
+    "Rubbing works locally in the dorsal horn; the raphe magnus belongs to the central analgesia system in the brainstem.",
+    "Pain receptors adapt very little or not at all; her pain persists.",
+    "Rubbing near a pain is the everyday example of tactile inhibition of skin pain."
+   ],
+   "miss": [
+    "c-fibre-excites-interneuron",
+    null,
+    "rubbing-via-raphe",
+    "nociceptors-adapt",
+    "rubbing-visceral-only"
+   ],
+   "tags": [
+    "clinical-case",
+    "Gate circuit - tactile inhibition"
+   ],
+   "level": "application",
+   "sec": "mod",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which treatment relies on the same mechanism as rubbing near a painful spot?",
+      "options": [
+       "A GABA analogue",
+       "A cyclooxygenase inhibitor to lower prostaglandin E2",
+       "TENS, electrical stimulation of the skin",
+       "An NMDA receptor inhibitor"
+      ],
+      "answer": 2,
+      "why": "Rubbing and TENS both excite large A-beta fibres, which depress pain transmission from the same area through the inhibitory interneuron of the dorsal horn.",
+      "notes": [
+       "GABA analogues are used for neuropathic pain, by another route.",
+       "This lowers PGE2 and so reduces sensitisation of the endings.",
+       "",
+       "NMDA receptor inhibitors are used for neuropathic pain, by another route."
+      ],
+      "tags": [
+       "Tactile inhibition - TENS"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -12642,6 +13160,187 @@ SINA.lectures["physio-stress"] = {
    "level": "recall",
    "sec": "hpa",
    "followUps": {}
+  },
+  {
+   "q": "A 68-year-old man has damage to his hippocampus. After a stressful hospital admission, his cortisol stays high for much longer than in other patients. Which statements are right?",
+   "options": [
+    "His PVN is likely to overexpress CRH mRNA",
+    "His hippocampus can no longer switch off the HPA axis through its circuit to the PVN",
+    "His high glucocorticoids may damage his hippocampus further",
+    "Removing the stressor should end his response as fast as in a healthy man",
+    "The extra cortisol comes from his adrenal medulla, not his cortex"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Cortisol ends the stress response by inhibiting CRH and ACTH and by acting on the hippocampus, which turns the HPA axis off through its circuit to the PVN. Lesions of this circuit cause CRH mRNA overexpression in the PVN and long stress responses. Raised glucocorticoids in turn damage the hippocampus, so the loss feeds on itself.",
+   "notes": [
+    "",
+    "",
+    "",
+    "With the hippocampal brake gone, his response outlasts the stressor.",
+    "Cortisol comes from the adrenal cortex; the medulla makes catecholamines."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "normal-termination",
+    "cortisol-from-medulla"
+   ],
+   "tags": [
+    "clinical-case",
+    "HPA axis - termination by the hippocampus"
+   ],
+   "level": "application",
+   "sec": "hpa",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which structure switches off the HPA stress response through a circuit to the paraventricular nucleus?",
+      "options": [
+       "Locus coeruleus",
+       "Hippocampus",
+       "Raphe nuclei",
+       "Amygdala"
+      ],
+      "answer": 1,
+      "why": "Cortisol acts on the hippocampus, which turns the HPA axis off through its circuit to the PVN; damage there prolongs stress responses.",
+      "notes": [
+       "The locus coeruleus is the norepinephrine system that raises arousal.",
+       "",
+       "The raphe nuclei are the serotonin system.",
+       "The amygdala feeds sensory and emotional input to the hypothalamus; it does not switch the axis off."
+      ],
+      "tags": [
+       "HPA axis - termination"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old cyclist is hit by a car and bleeds heavily from a thigh wound. Which changes are expected in the first minutes of his stress response?",
+   "options": [
+    "His blood glucose rises",
+    "His HPA axis gives the first and fastest part of the response",
+    "Blood flow to his kidneys and gut falls",
+    "His parasympathetic activity rises, slowing his heart",
+    "His blood coagulates faster, limiting the loss"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Haemorrhage is a physical stressor, handled by the brainstem and hypothalamus almost reflexively. The first phase is autonomic, through the SN and SAM, and fast; the HPA phase is sluggish but amplified and protracted. Fight or flight raises heart rate and arterial pressure, moves blood to active muscle and heart and away from the GI tract and kidneys, raises blood glucose through liver and muscle glycolysis, and speeds coagulation, which limits blood loss.",
+   "notes": [
+    "",
+    "The HPA axis is the second, sluggish phase; the SN and SAM respond first.",
+    "",
+    "In acute stress parasympathetic activity typically falls, and heart rate rises.",
+    ""
+   ],
+   "miss": [
+    null,
+    "hpa-first",
+    null,
+    "parasympathetic-rises",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Fight or flight - physical stressor"
+   ],
+   "level": "application",
+   "sec": "ff",
+   "followUps": {
+    "1": [
+     {
+      "q": "Seconds after a sudden threat, which response of the stress reaction comes first?",
+      "options": [
+       "Epinephrine release from the adrenal medulla",
+       "ACTH release from the anterior pituitary gland",
+       "Cortisol release from the adrenal cortex",
+       "CRH gene expression in the PVN"
+      ],
+      "answer": 0,
+      "why": "The autonomic phase, SN and SAM, is rapid: sympathetic fibres trigger epinephrine release from the adrenal medulla within seconds. The HPA chain of CRH, ACTH and cortisol is sluggish but protracted.",
+      "notes": [
+       "",
+       "ACTH is the middle step of the slow HPA chain.",
+       "Cortisol comes at the end of the slow HPA chain.",
+       "Changes in gene expression are slower still."
+      ],
+      "tags": [
+       "Stress response - two phases"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 52-year-old man with type 2 diabetes has had six months of severe work stress. His blood glucose control has worsened and his blood pressure has risen. Which pair of cortisol actions best explains both changes?",
+   "options": [
+    "More insulin secretion, and direct dilation of the arterioles",
+    "Anti-insulin action, and more alpha receptors for catecholamines",
+    "Anti-inflammatory action, and less aldosterone from the zona glomerulosa",
+    "Anti-insulin action, and less catecholamine release",
+    "Blocking glucagon's action, and constriction by cortisol acting alone"
+   ],
+   "answer": 1,
+   "why": "Cortisol is anti-insulin and permissive for glucagon and catecholamines, so blood glucose rises. On vessels it is permissive for catecholamines by increasing alpha receptors, so the same sympathetic output constricts more. Chronic stress lists hypertension among its cardiovascular effects.",
+   "notes": [
+    "Cortisol opposes insulin; it does not raise its secretion or dilate arterioles.",
+    "",
+    "The anti-inflammatory action does not explain either change, and aldosterone is not the cortisol effect at work here.",
+    "The metabolic half is right, but cortisol makes catecholamines act more strongly rather than lowering them.",
+    "Cortisol is permissive for glucagon, not a blocker, and its vascular action works through catecholamines."
+   ],
+   "miss": [
+    "cortisol-pro-insulin",
+    null,
+    "irrelevant-cortisol-action",
+    "cortisol-lowers-catecholamines",
+    "cortisol-blocks-glucagon"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cortisol - metabolic and vascular actions"
+   ],
+   "level": "application",
+   "sec": "hpa",
+   "followUps": {
+    "3": [
+     {
+      "q": "What does it mean that cortisol is permissive for catecholamines on blood vessels?",
+      "options": [
+       "It constricts vessels by itself, without catecholamines",
+       "It lowers catecholamine release from the adrenal medulla during stress",
+       "It blocks alpha receptors, so vessels dilate",
+       "It increases alpha receptors, so catecholamines act more strongly"
+      ],
+      "answer": 3,
+      "why": "A permissive hormone allows another to act fully. Cortisol increases alpha receptors on vessels, so the same catecholamine signal produces more constriction.",
+      "notes": [
+       "Permissive means enabling another hormone's action, not acting alone.",
+       "Cortisol strengthens catecholamine action rather than reducing release.",
+       "It increases alpha receptors; it does not block them.",
+       ""
+      ],
+      "tags": [
+       "Cortisol - permissive action"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -14751,6 +15450,177 @@ SINA.lectures["physio-vision"] = {
    ],
    "level": "recall",
    "sec": "s5"
+  },
+  {
+   "q": "After a blow to the right side of the head, a 30-year-old man's pupils are equal in dim light. Light shone into his right eye constricts neither pupil; light shone into his left eye constricts both. Where is the lesion?",
+   "options": [
+    "Left optic nerve",
+    "Right optic nerve",
+    "Left Edinger-Westphal nucleus",
+    "Right visual cortex",
+    "Right oculomotor nerve"
+   ],
+   "answer": 1,
+   "why": "The light reflex runs from the optic nerve to the pretectal area and both Edinger-Westphal nuclei, then out through each oculomotor nerve, so light in one eye constricts both pupils. Light in the left eye constricts both, so both oculomotor nerves work. Light in the right eye constricts neither, so its signal never gets in: the afferent limb, the right optic nerve, is damaged.",
+   "notes": [
+    "Light in the left eye works normally, so the left optic nerve is intact.",
+    "",
+    "The left pupil constricts when the left eye is lit, so its Edinger-Westphal pathway works.",
+    "The light reflex bypasses the lateral geniculate nucleus and visual cortex.",
+    "A right oculomotor lesion would leave the right pupil still in both tests while the left constricted."
+   ],
+   "miss": [
+    "wrong-side-afferent",
+    null,
+    "efferent-for-afferent",
+    "cortex-in-light-reflex",
+    "efferent-for-afferent"
+   ],
+   "tags": [
+    "clinical-case",
+    "Pupillary light reflex - afferent lesion"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "4": [
+     {
+      "q": "If the right oculomotor nerve were cut instead, what would light shone into the right eye do?",
+      "options": [
+       "Constrict the right pupil only",
+       "Constrict both pupils",
+       "Constrict the left pupil only",
+       "Constrict neither pupil"
+      ],
+      "answer": 2,
+      "why": "The right optic nerve would still carry the signal to both Edinger-Westphal nuclei. The left oculomotor nerve would constrict the left pupil, the consensual reflex, but the cut right oculomotor nerve could not constrict the right pupil.",
+      "notes": [
+       "The right pupil's efferent path is the nerve that has been cut.",
+       "The right pupil cannot constrict without its oculomotor nerve.",
+       "",
+       "That is the pattern of an afferent, optic nerve lesion."
+      ],
+      "tags": [
+       "Pupillary light reflex - efferent lesion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old woman reports numbness of the right side of her face. When a wisp of cotton touches her right cornea she does not blink and the eye does not water, yet she can close her right eye tightly on command. Which nerve is most likely affected?",
+   "options": [
+    "Right facial nerve",
+    "Right optic nerve",
+    "Right trigeminal nerve",
+    "Right oculomotor nerve",
+    "Left facial nerve"
+   ],
+   "answer": 2,
+   "why": "In the corneal reflex the trigeminal nerve senses touch on the cornea, and its sensory nucleus excites the facial motor nucleus; the facial nerve closes the eye and drives lacrimation. She can close the eye on command, so her facial nerve works. The reflex fails because the touch is never sensed, which fits her numb face: the afferent limb, the right trigeminal nerve, is damaged.",
+   "notes": [
+    "The facial nerve closes the eye, and she can close it tightly on command.",
+    "The optic nerve carries light, not touch on the cornea.",
+    "",
+    "The oculomotor nerve is not part of the corneal reflex.",
+    "The right eye's closure is the right facial nerve's job, and it works."
+   ],
+   "miss": [
+    "efferent-for-afferent",
+    "optic-in-corneal-reflex",
+    null,
+    "wrong-reflex-nerve",
+    "wrong-side-efferent"
+   ],
+   "tags": [
+    "clinical-case",
+    "Corneal reflex - afferent lesion"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which finding would point to a lesion of the right facial nerve instead?",
+      "options": [
+       "She cannot see the cotton as it approaches her eye",
+       "She feels the cotton on her right cornea but cannot close her right eye",
+       "She does not feel the cotton but can close her right eye tightly on command",
+       "Her right pupil does not constrict when light is shone into it"
+      ],
+      "answer": 1,
+      "why": "The facial nerve is the efferent limb: it closes the eye and drives lacrimation. If it fails, the touch is felt through the trigeminal nerve, but the eye cannot close.",
+      "notes": [
+       "Seeing the cotton depends on the visual pathway, not the corneal reflex.",
+       "",
+       "This is the trigeminal, afferent pattern.",
+       "The pupillary light reflex uses the optic and oculomotor nerves."
+      ],
+      "tags": [
+       "Corneal reflex - efferent limb"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old man stands 20 feet from a letter chart. With his right eye he reads only the line that a normal eye reads at 40 feet. Looking through a tiny hole in a card, which narrows the beam like a small pupil, he reads the line a normal eye reads at 20 feet. What is his acuity, and where is the problem?",
+   "options": [
+    "40/20, twice normal; no disease, since he improves with the card",
+    "20/400, a tenth of normal; an optical, refractive cause",
+    "20/40, half of normal; damage to his optic nerve",
+    "20/40, half of normal; a retinal cause such as macular degeneration",
+    "20/40, half of normal; an optical, refractive cause"
+   ],
+   "answer": 4,
+   "why": "Acuity = test distance / the distance at which a normal eye reads the line: 20/40, or 0.5. A small aperture lets rays pass through a small area and focus at once, the effect of a small pupil on depth of focus. If narrowing the beam restores normal acuity, light was being focused wrongly: an optical, refractive problem of the cornea or lens. A retinal or optic nerve problem would not be fixed by better focusing.",
+   "notes": [
+    "The test distance goes on top: 20/40, not 40/20.",
+    "20/400 would mean a normal eye reads his line at 400 feet; it reads it at 40.",
+    "The calculation is right, but better focusing cannot restore a damaged nerve.",
+    "The calculation is right, but sharper focus cannot restore a damaged macula.",
+    ""
+   ],
+   "miss": [
+    "acuity-fraction-inverted",
+    "acuity-calculation",
+    "nerve-cause-corrected-by-pinhole",
+    "retinal-cause-corrected-by-pinhole",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Visual acuity - optical factors"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which of the factors behind visual acuity does narrowing the beam of light improve?",
+      "options": [
+       "Retinal: conversion of light into electrical signals",
+       "Stimulus: the intensity of the light",
+       "Stimulus: similarity of the colours being compared",
+       "Optical: focusing of rays by the cornea and lens"
+      ],
+      "answer": 3,
+      "why": "A narrow beam passes through a small area of the cornea and lens and is focused at once, so it improves the optical factor. It cannot improve how well the retina converts light, or change the stimulus itself.",
+      "notes": [
+       "The retina's conversion of light is not changed by how the beam is focused.",
+       "A smaller aperture lets in less light, not more.",
+       "Colour similarity is a property of the stimulus.",
+       ""
+      ],
+      "tags": [
+       "Visual acuity - factors"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -16520,6 +17390,179 @@ SINA.lectures["physio-vestibular"] = {
    ],
    "level": "recall",
    "sec": "s1"
+  },
+  {
+   "q": "A 30-year-old woman with multiple sclerosis is asked to look to her left. Neither eye moves past the midline: her left eye does not abduct and her right eye does not adduct. Gaze to the right is normal, and there is no nystagmus. Where is the lesion most likely?",
+   "options": [
+    "Left lateral semicircular canal",
+    "Flocculus of the cerebellum",
+    "Left abducens nucleus",
+    "Left medial longitudinal fasciculus",
+    "Right medial longitudinal fasciculus"
+   ],
+   "answer": 2,
+   "why": "The MLF links the abducens nucleus with the oculomotor nucleus so the two eyes move together. In internuclear ophthalmoplegia, an MLF lesion, only adduction of one eye fails, while the abducting eye still moves and shows nystagmus. Here both eyes fail to move to the left: a horizontal gaze palsy, which points to the abducens nucleus rather than the MLF.",
+   "notes": [
+    "Canal input drives reflex eye movements; it does not abolish voluntary gaze to one side.",
+    "The flocculus adapts the vestibulo-ocular reflex over time; it does not cause a gaze palsy.",
+    "",
+    "An MLF lesion spares abduction; here the left eye cannot abduct either.",
+    "A right MLF lesion would stop only the right eye's adduction, with the left eye abducting in nystagmus."
+   ],
+   "miss": [
+    "canal-for-gaze-palsy",
+    "flocculus-gaze-palsy",
+    null,
+    "ino-for-gaze-palsy",
+    "ino-for-gaze-palsy"
+   ],
+   "tags": [
+    "clinical-case",
+    "Horizontal gaze palsy versus INO"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which pattern on looking to the left would point to a lesion of the right medial longitudinal fasciculus?",
+      "options": [
+       "The right eye fails to adduct; the left eye abducts with nystagmus",
+       "Neither eye moves to the left of the midline",
+       "The left eye fails to abduct, while the right eye still adducts normally",
+       "Both eyes move fully, with no nystagmus or diplopia"
+      ],
+      "answer": 0,
+      "why": "On left gaze the left abducens nucleus abducts the left eye and, through the MLF, drives the right medial rectus. A right MLF lesion cuts that link: the right eye fails to adduct, the left eye abducts in nystagmus, and the patient has diplopia.",
+      "notes": [
+       "",
+       "This is a horizontal gaze palsy, from the abducens nucleus.",
+       "The MLF lesion affects adduction, not abduction.",
+       "That is normal gaze."
+      ],
+      "tags": [
+       "Internuclear ophthalmoplegia"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old man suddenly loses all function of his right vestibular nerve. With his head still, his left lateral canal afferents fire at their resting rate of about 90 spikes/s, while the right fire none. What is his brain most likely to read from this?",
+   "options": [
+    "A turn of the head to the left",
+    "No movement, since the left side fires at its normal rate",
+    "A turn of the head to the right",
+    "A held tilt of the head, as the otolith organs signal"
+   ],
+   "answer": 0,
+   "why": "The two lateral canals respond in opposite directions, and some neurons compare the two sides. At rest both fire about 90 spikes/s; a turn to the right raises the right to about 180 and drops the left to about 10, so a turn is coded as one side firing more than the other. With the right silent and the left at 90, the left now fires far more than the right: the pattern of a turn to the left, though his head is still.",
+   "notes": [
+    "",
+    "Direction is read by comparing the two sides; a normal rate on one side does not mean no movement when the other is silent.",
+    "A turn to the right needs the right side to fire more than the left; here the right is silent.",
+    "Rotation is signalled by the canals; tilt comes from the maculae, which this comparison does not involve."
+   ],
+   "miss": [
+    null,
+    "one-side-read-alone",
+    "turn-toward-lesion",
+    "canal-codes-tilt"
+   ],
+   "tags": [
+    "clinical-case",
+    "Semicircular canals - side comparison"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "The head turns to the left. What do the lateral canal afferents do?",
+      "options": [
+       "Left rises to about 180, right falls to about 10 spikes/s",
+       "Both rise to about 180 spikes/s",
+       "Right rises to about 180, left falls to about 10 spikes/s",
+       "Both stay at about 90 spikes/s"
+      ],
+      "answer": 0,
+      "why": "A turn to the right drives the right lateral canal afferents up to about 180 and the left down to about 10. A turn to the left is the mirror image: the left rises and the right falls.",
+      "notes": [
+       "",
+       "The canals of a pair respond in opposite directions, which is how they code direction.",
+       "That is the pattern for a turn to the right.",
+       "The rates stay at rest only when the head is not accelerating."
+      ],
+      "tags": [
+       "Semicircular canals - firing rates"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 20-year-old figure skater spins to the right at a steady speed for 30 seconds, then stops abruptly. Which statements about her lateral semicircular canals are right?",
+   "options": [
+    "During the steady spin, her endolymph keeps lagging, so she feels the turn strongly",
+    "During the steady spin, her cupulae are back at rest",
+    "On stopping, her canals signal a turn to the left, against the real spin",
+    "On stopping, her cristae tilt the same way as she had been spinning",
+    "On stopping, her cristae tilt opposite to the spin, as they did at its start"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "At the start of a spin the endolymph lags and tilts the crista opposite to the rotation. At steady velocity, friction with the canal walls brings the endolymph up to speed, so the cupula returns to rest and the canals stop signalling the turn. On stopping, the endolymph keeps moving and tilts the crista the same way as the rotation, the reverse of its tilt at the start. The afferent pattern reverses too, which the brain reads as a turn to the left.",
+   "notes": [
+    "At steady speed friction matches the endolymph to the canal, so the cupula is at rest.",
+    "",
+    "",
+    "",
+    "That was the tilt at the start of the spin; on stopping the tilt is reversed."
+   ],
+   "miss": [
+    "steady-spin-keeps-signalling",
+    null,
+    null,
+    null,
+    "stop-tilt-same-as-start"
+   ],
+   "tags": [
+    "clinical-case",
+    "Semicircular canals - start and stop of rotation"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "On a merry-go-round turning at a constant speed, a passenger stops feeling the turn after some seconds. Why?",
+      "options": [
+       "The endolymph keeps lagging behind, but the brain learns to ignore its signal",
+       "Friction brings the endolymph to the canal's speed; the cupula rights itself",
+       "The otoconia settle onto the macula and damp the canal",
+       "The hair cells run out of transmitter and stop signalling"
+      ],
+      "answer": 1,
+      "why": "The canals sense angular acceleration. At constant velocity, friction with the canal walls brings the endolymph to the speed of the canal, the counter-flow stops, and the cupula returns to rest.",
+      "notes": [
+       "The endolymph stops lagging; that is why the cupula returns to rest.",
+       "",
+       "Otoconia belong to the otolithic organs; the cupula has none.",
+       "The signal stops because the cupula returns to rest, not because the hair cells fail."
+      ],
+      "tags": [
+       "Semicircular canals - constant velocity"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -19829,6 +20872,182 @@ SINA.lectures["physio-renal-gfr"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 40-year-old woman's plasma proteins have fallen well below normal. Her glomerular blood hydrostatic pressure is still 55 mmHg and her capsular hydrostatic pressure 15 mmHg, but the colloid osmotic pressure of her glomerular blood has dropped from 30 to 25 mmHg. Her Kf is unchanged, and her GFR was 105 mL/min. What are her net filtration pressure and GFR now?",
+   "options": [
+    "20 mmHg, and a GFR of about 210 mL/min",
+    "10 mmHg, and a GFR still at 105 mL/min",
+    "15 mmHg, and a GFR of about 110 mL/min",
+    "15 mmHg, and a GFR of about 158 mL/min",
+    "5 mmHg, and a GFR of about 52 mL/min"
+   ],
+   "answer": 3,
+   "why": "Colloid osmotic pressure pulls fluid into the capillary, so it opposes filtration; when it falls, filtration rises. NFP = 55 − 25 − 15 = 15 mmHg, up from 10. GFR = NFP × Kf, and Kf has not changed, so GFR rises in proportion: 105 × 15 / 10 ≈ 158 mL/min.",
+   "notes": [
+    "The 5 mmHg fall is counted twice. A change in one pressure shifts NFP by the same amount: 10 + 5 = 15 mmHg.",
+    "Plasma proteins are what make the colloid osmotic pressure; a 5 mmHg fall in it changes NFP by the same 5 mmHg.",
+    "Right pressure, but GFR is proportional to NFP: a rise from 10 to 15 mmHg raises GFR by half, not by 5 mL/min.",
+    "",
+    "This treats colloid osmotic pressure as a force that favours filtration. It opposes it, so a fall in it raises NFP."
+   ],
+   "miss": [
+    "pressure-change-doubled",
+    "protein-ignored-in-nfp",
+    "gfr-not-proportional-to-nfp",
+    null,
+    "colloid-pressure-direction"
+   ],
+   "tags": [
+    "clinical-case",
+    "Net filtration pressure - colloid osmotic pressure"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "4": [
+     {
+      "q": "Capsular hydrostatic pressure falls from 15 to 10 mmHg, while glomerular blood pressure stays at 55 and colloid osmotic pressure at 30 mmHg. What happens to net filtration pressure?",
+      "options": [
+       "It rises to 15 mmHg",
+       "It rises to 20 mmHg",
+       "It stays at 10 mmHg",
+       "It falls to 5 mmHg"
+      ],
+      "answer": 0,
+      "why": "Capsular pressure pushes into the capillary and opposes filtration, like colloid osmotic pressure. NFP = 55 − 30 − 10 = 15 mmHg: a fall in an opposing pressure raises NFP by the same amount.",
+      "notes": [
+       "",
+       "The 5 mmHg fall is counted twice.",
+       "Every pressure in the balance counts; a 5 mmHg change moves NFP by 5 mmHg.",
+       "That would be true if capsular pressure favoured filtration; it opposes it."
+      ],
+      "tags": [
+       "Net filtration pressure - opposing pressures"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A new drug strongly dilates the efferent arterioles of both kidneys and has no other effect; arterial pressure stays normal. Over the following days, which changes are expected?",
+   "options": [
+    "GFR falls",
+    "Urine output rises, with dehydration and electrolyte loss",
+    "Blood urea rises as wastes are retained",
+    "Kf rises, so filtration climbs",
+    "Glomerular capillary pressure falls"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "By Q = P / R, the efferent arteriole is the outflow resistance of the glomerulus. Dilate it and blood drains out faster, so glomerular capillary pressure, NFP and GFR fall. Too low a GFR leaves wastes in the blood, so urea rises: azotemia, with little urine. Dilation raises GFR only on the afferent side, where more blood enters.",
+   "notes": [
+    "",
+    "That is the picture of too high a GFR, as after afferent dilation; efferent dilation lowers GFR.",
+    "",
+    "Kf depends on the permeability and surface area of the barrier, which arteriolar tone does not change.",
+    ""
+   ],
+   "miss": [
+    null,
+    "efferent-dilation-raises-gfr",
+    null,
+    "tone-changes-kf",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Arteriolar tone and GFR"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which single change in arteriolar tone can raise GFR so far that urine output rises, with dehydration and electrolyte depletion?",
+      "options": [
+       "Constricting the afferent arteriole",
+       "Dilating the efferent arteriole",
+       "A fall in arterial pressure",
+       "Dilating the afferent arteriole"
+      ],
+      "answer": 3,
+      "why": "Afferent dilation lets more blood into the glomerulus, so glomerular pressure and GFR rise. Filtrate then flows too fast to be reabsorbed, urine output rises, and water and electrolytes are lost.",
+      "notes": [
+       "Afferent constriction lets less blood in, lowering GFR.",
+       "Efferent dilation lets blood drain out faster, so glomerular pressure and GFR fall.",
+       "Lower arterial pressure means less inflow and a lower NFP.",
+       ""
+      ],
+      "tags": [
+       "GFR too high"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 60-year-old man has lost half of his filtering surface to kidney disease, so his Kf is halved. His glomerular blood pressure has risen from 55 to 60 mmHg; colloid osmotic pressure stays at 30 and capsular pressure at 15 mmHg. His GFR was 120 mL/min before the disease. What is his GFR now, and what is the concern?",
+   "options": [
+    "About 180 mL/min, so the danger is now dehydration and salt loss",
+    "About 120 mL/min, as the pressure rise has fully restored filtration",
+    "About 90 mL/min, and the high pressure can itself scar the glomeruli",
+    "About 60 mL/min, as a pressure rise cannot offset a halved Kf",
+    "About 90 mL/min, and the raised pressure protects the remaining glomeruli"
+   ],
+   "answer": 2,
+   "why": "NFP = 60 − 30 − 15 = 15 mmHg, one and a half times the normal 10. GFR = NFP × Kf, so 120 × 1.5 × 0.5 = 90 mL/min. The compensation has a price: high glomerular blood pressure can rupture capillaries and scar the kidney, nephrosclerosis, ending in renal failure.",
+   "notes": [
+    "This counts the rise in NFP but forgets that Kf has halved.",
+    "A 5 mmHg rise in pressure is a 50% rise in NFP, but halving Kf still wins: 1.5 × 0.5 = 0.75.",
+    "",
+    "This halves GFR but ignores the pressure rise: NFP has gone from 10 to 15 mmHg.",
+    "The number is right, but high glomerular pressure harms the glomeruli; it leads to nephrosclerosis."
+   ],
+   "miss": [
+    "kf-ignored",
+    "full-compensation",
+    null,
+    "pressure-rise-ignored",
+    "high-glomerular-pressure-protective"
+   ],
+   "tags": [
+    "clinical-case",
+    "GFR = NFP x Kf"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "With Kf unchanged, glomerular blood pressure rises from 55 to 60 mmHg; colloid osmotic pressure stays at 30 and capsular pressure at 15 mmHg. A GFR of 120 mL/min becomes about:",
+      "options": [
+       "180 mL/min",
+       "132 mL/min",
+       "120 mL/min",
+       "125 mL/min"
+      ],
+      "answer": 0,
+      "why": "NFP rises from 10 to 15 mmHg, by half. GFR = NFP × Kf, so with Kf fixed GFR rises by half too: 120 × 1.5 = 180 mL/min.",
+      "notes": [
+       "",
+       "That is a 10% rise; NFP has risen by 50%.",
+       "A change in any one pressure changes NFP, and GFR with it.",
+       "GFR does not rise by the same number of units as the pressure; it rises in proportion to NFP."
+      ],
+      "tags": [
+       "GFR = NFP x Kf"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -21824,6 +23043,187 @@ SINA.lectures["physio-chemical"] = {
    "level": "recall",
    "sec": "s6",
    "followUps": {}
+  },
+  {
+   "q": "A 40-year-old farmer is exposed to an insecticide that inhibits acetylcholinesterase. Which effects are expected?",
+   "options": [
+    "A fast heart rate, as ACh excites every tissue it reaches",
+    "ACh stays bound to its receptors for longer",
+    "Twitching of skeletal muscle, where ACh excites through nicotinic receptors",
+    "A slow heart rate, as ACh inhibits cardiac muscle through muscarinic receptors",
+    "Faster clearance of ACh, as more choline is taken back up"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Acetylcholinesterase in the cleft splits ACh into acetate and choline, which ends its action; a postsynaptic potential lasts as long as the transmitter stays bound. Inhibit the enzyme and ACh lingers. Its effect depends on the receptor: nicotinic receptors at the neuromuscular junction excite skeletal muscle, giving twitching, while muscarinic receptors in cardiac muscle inhibit it, slowing the heart.",
+   "notes": [
+    "ACh can excite or inhibit depending on the receptor; in the heart it is inhibitory.",
+    "",
+    "",
+    "",
+    "With the enzyme blocked, less ACh is split, so less choline is made; ACh is cleared more slowly, not faster."
+   ],
+   "miss": [
+    "ach-always-excitatory",
+    null,
+    null,
+    null,
+    "choline-uptake-clears-ach"
+   ],
+   "tags": [
+    "clinical-case",
+    "Acetylcholinesterase inhibition"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "0": [
+     {
+      "q": "A drug that blocks muscarinic receptors is given to this farmer. Which effect of his excess ACh would it reverse?",
+      "options": [
+       "The slow heart rate",
+       "The longer binding of ACh at the end plate",
+       "The muscle twitching",
+       "The fall in choline production"
+      ],
+      "answer": 0,
+      "why": "ACh slows the heart through muscarinic receptors in cardiac muscle, so blocking them reverses the slow heart rate. Muscle twitching comes from nicotinic receptors at the neuromuscular junction, which the drug does not block.",
+      "notes": [
+       "",
+       "End plate receptors are nicotinic, and the drug does not restore the enzyme.",
+       "Twitching comes from nicotinic receptors at the neuromuscular junction.",
+       "Choline comes from AChE splitting ACh; a receptor blocker does not change that."
+      ],
+      "tags": [
+       "Acetylcholine - receptor types"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A spinal motor neuron rests at −70 mV and fires at a threshold of −55 mV; each postsynaptic potential is about 10 mV. It normally receives two EPSPs from different synapses and one IPSP from an inhibitory interneuron at the same moment. In tetanus, the toxin stops that interneuron releasing its inhibitory transmitter. What happens to the motor neuron?",
+   "options": [
+    "Fires only with the toxin, through temporal summation of the two EPSPs",
+    "Silent at about −80 mV normally; still silent with the toxin, at about −60 mV",
+    "Silent at about −60 mV normally; fires with the toxin, at about −50 mV",
+    "Fires both normally and with the toxin, as two EPSPs always reach threshold",
+    "Silent in both cases, as it needs at least three EPSPs to reach threshold"
+   ],
+   "answer": 2,
+   "why": "The axon hillock adds EPSPs and subtracts IPSPs. Normally −70 + 10 + 10 − 10 = −60 mV, short of the −55 mV threshold, so the inhibitory input keeps the neuron silent. With the inhibitory transmitter blocked, −70 + 10 + 10 = −50 mV, past threshold, so it fires; two synapses acting at once is spatial summation. Motor neurons freed from inhibition fire without opposition: the spasms and lockjaw of tetanus.",
+   "notes": [
+    "The outcome is right, but two synapses firing at once is spatial summation; temporal summation is one neuron firing repeatedly.",
+    "EPSPs depolarise: two EPSPs and an IPSP move the membrane from −70 to −60 mV, not to −80.",
+    "",
+    "The IPSP counts: the algebraic sum, −60 mV, stays below threshold.",
+    "Two EPSPs give −50 mV, which is past the −55 mV threshold once nothing subtracts from them."
+   ],
+   "miss": [
+    "temporal-for-spatial",
+    "epsp-direction",
+    null,
+    "ipsp-ignored",
+    "epsp-count-wrong"
+   ],
+   "tags": [
+    "clinical-case",
+    "Summation - EPSPs and IPSPs"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "A neuron at −70 mV with a threshold of −55 mV receives three EPSPs and two IPSPs of about 10 mV each, all at once. What happens?",
+      "options": [
+       "It hyperpolarises to about −90 mV",
+       "It fires, since its EPSPs outnumber its IPSPs",
+       "It fires, since the largest single input is excitatory",
+       "It reaches about −60 mV and does not fire"
+      ],
+      "answer": 3,
+      "why": "The axon hillock keeps score: −70 + 30 − 20 = −60 mV, below threshold, so no action potential. Neither the number of active synapses nor the largest single input decides it; only the algebraic sum does.",
+      "notes": [
+       "This counts the EPSPs as hyperpolarising.",
+       "Outnumbering is not enough: the sum must reach −55 mV.",
+       "The size of any one input does not decide firing; the sum does.",
+       ""
+      ],
+      "tags": [
+       "Summation - algebraic sum"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "After a partial nerve injury, only a few of the pressure receptors in a patch of a 35-year-old man's palm still connect to his CNS. A firm press on the patch now feels like a light one, but he still feels it as pressure. Which statements explain this?",
+   "options": [
+    "Each surviving fibre still fires action potentials of normal size",
+    "He still feels pressure because the signal reaches the same pathway and cortical area",
+    "A harder press can no longer feel stronger, as each fibre fires at one fixed rate",
+    "Fewer receptors are stimulated, and intensity is coded partly by their number",
+    "His surviving fibres fire smaller action potentials, read as a lighter press"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Stimulus intensity is coded by the number of receptors stimulated and the frequency of their action potentials. With fewer receptors left, the same press recruits fewer of them, so it feels lighter; a harder press can still raise the firing frequency. Action potentials are all-or-none, so they do not shrink. The modality is set by the pathway and the cortical area the signal reaches, so it is still felt as pressure.",
+   "notes": [
+    "",
+    "",
+    "A stronger stimulus gives a larger receptor potential and more action potentials per second.",
+    "",
+    "Action potentials are all-or-none and keep the same size; intensity is coded by their number and frequency."
+   ],
+   "miss": [
+    null,
+    null,
+    "fixed-firing-rate",
+    null,
+    "ap-size-codes-intensity"
+   ],
+   "tags": [
+    "clinical-case",
+    "Coding stimulus intensity"
+   ],
+   "level": "application",
+   "sec": "s7",
+   "followUps": {
+    "4": [
+     {
+      "q": "A stronger stimulus acts on a single sensory receptor. What changes?",
+      "options": [
+       "Larger action potentials at the same frequency",
+       "A larger receptor potential and more action potentials per second",
+       "A smaller receptor potential, with longer action potentials at the same rate",
+       "Nothing, since receptor potentials are all-or-none"
+      ],
+      "answer": 1,
+      "why": "Receptor potentials are graded: a stronger stimulus gives a larger one, which fires more action potentials per second. The action potentials themselves are all-or-none and keep the same size.",
+      "notes": [
+       "Action potentials are all-or-none: their size does not change.",
+       "",
+       "A stronger stimulus gives a larger receptor potential, not a smaller one.",
+       "Receptor potentials are graded; it is action potentials that are all-or-none."
+      ],
+      "tags": [
+       "Receptor potential versus action potential"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -28671,6 +30071,182 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    ],
    "level": "recall",
    "sec": "s5"
+  },
+  {
+   "q": "A 72-year-old man takes a drug that blocks angiotensin-converting enzyme. After three days of severe diarrhoea his blood pressure is low, and his GFR has fallen much further than in other patients with the same fluid loss. Which explains the extra fall?",
+   "options": [
+    "His afferent arterioles cannot dilate, as the myogenic response needs angiotensin II",
+    "His macula densa senses too much NaCl and constricts the afferent arterioles",
+    "His aldosterone is high, so too much Na+ is retained in the collecting duct",
+    "Without angiotensin II, his efferent arterioles stay relaxed instead of constricting",
+    "His granular cells cannot release renin, so the whole system is silent"
+   ],
+   "answer": 3,
+   "why": "Renin turns angiotensinogen into angiotensin I, and ACE, in the endothelium of the lungs and kidneys, turns it into angiotensin II. When blood pressure is low, angiotensin II constricts the efferent arteriole and so holds glomerular pressure and GFR up. Block ACE and renin still rises, but no angiotensin II is made, so this support is lost. The intrinsic mechanisms still work.",
+   "notes": [
+    "The myogenic mechanism is intrinsic: it works in a kidney without nerves or hormones.",
+    "With a low GFR less NaCl reaches the macula densa, and tubuloglomerular feedback dilates the afferent arteriole.",
+    "Without angiotensin II, the stimulus for aldosterone is lost, so aldosterone falls, not rises.",
+    "",
+    "Renin release is upstream of ACE and is driven up by low volume and sympathetic activity; it is the conversion to angiotensin II that fails."
+   ],
+   "miss": [
+    "myogenic-needs-hormone",
+    "tgf-direction-low-gfr",
+    "aldosterone-high-with-ace-block",
+    null,
+    "ace-block-stops-renin"
+   ],
+   "tags": [
+    "clinical-case",
+    "Angiotensin II - efferent constriction"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "4": [
+     {
+      "q": "In a patient whose ACE is blocked and whose blood volume has fallen, what happens to renin secretion?",
+      "options": [
+       "It is unchanged, as only the adrenal cortex responds to low volume",
+       "It stops, because renin needs angiotensin II to act",
+       "It rises, driven by sympathetic activity and less stretch",
+       "It falls, because ACE is blocked"
+      ],
+      "answer": 2,
+      "why": "A fall in blood volume raises renin: more renal sympathetic activity, less stretch of the juxtaglomerular cells and less NaCl at the macula densa all stimulate the granular cells. ACE acts later, on angiotensin I, so blocking it does not stop renin release.",
+      "notes": [
+       "The granular cells of the kidney respond to low volume; the adrenal cortex acts only further down the chain.",
+       "Renin acts on angiotensinogen; it does not need angiotensin II.",
+       "",
+       "ACE comes after renin in the chain; blocking it leaves renin release intact."
+      ],
+      "tags": [
+       "Renin secretion - stimuli"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 35-year-old woman has a transplanted kidney, which has no nerve supply. During an operation for another problem, her mean arterial pressure falls from 100 to 80 mmHg, and later to 55 mmHg. Which predictions for the transplanted kidney are right?",
+   "options": [
+    "At 80 mmHg, flow is held only because sympathetic nerves constrict the efferent arterioles",
+    "At 80 mmHg, its afferent arterioles dilate",
+    "Without nerves it cannot autoregulate, so flow falls at both pressures",
+    "At 55 mmHg, its renal blood flow falls with the pressure",
+    "At 80 mmHg, its renal blood flow stays close to normal"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Autoregulation is intrinsic: the myogenic mechanism and tubuloglomerular feedback work in a kidney with no nerves and no hormones. Between about 70 and 175 mmHg renal blood flow is nearly flat: when pressure falls, the afferent arteriole dilates and flow stays stable. Below 70 mmHg the arteriole is already fully dilated, so at 55 mmHg flow follows pressure and falls.",
+   "notes": [
+    "The transplanted kidney has no nerves; its flow is held by intrinsic autoregulation.",
+    "",
+    "Autoregulation is defined as working without external, nervous or hormonal, control.",
+    "",
+    ""
+   ],
+   "miss": [
+    "autoregulation-needs-nerves",
+    null,
+    "denervated-no-autoregulation",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Renal autoregulation - range"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "Arterial pressure rises from 100 to 150 mmHg in a kidney that has no nerve supply. What does its afferent arteriole do?",
+      "options": [
+       "It constricts only once angiotensin II reaches it",
+       "It stays as it is, since constriction needs its sympathetic nerves to fire",
+       "It is stretched, then constricts, so glomerular flow barely changes",
+       "It dilates passively, so glomerular flow rises by half"
+      ],
+      "answer": 2,
+      "why": "Smooth muscle contracts when stretched: the Bayliss effect. A rise in arterial pressure stretches the afferent arteriole, which then constricts, so flow into the glomerulus does not change. This happens inside the arteriole itself, with no nerves or hormones.",
+      "notes": [
+       "The myogenic response needs no hormone.",
+       "The myogenic response is intrinsic and needs no nerves.",
+       "",
+       "150 mmHg is inside the plateau, where the arteriole constricts and flow stays stable."
+      ],
+      "tags": [
+       "Myogenic mechanism"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old man's blood tests show a raised aldosterone, while his renin and angiotensin II are normal. His blood pressure is normal. Which other result best explains this pattern?",
+   "options": [
+    "Increased renal sympathetic activity",
+    "A raised plasma K+",
+    "A recent fall in blood volume",
+    "A large rise in blood volume",
+    "A raised ANP from a distended heart"
+   ],
+   "answer": 1,
+   "why": "A rise in K+ stimulates the adrenal cortex directly, so aldosterone rises while renin and angiotensin II do not change. A fall in blood volume and sympathetic activity raise renin, angiotensin II and aldosterone together; a rise in volume and ANP lower all three. Only K+ separates aldosterone from renin.",
+   "notes": [
+    "Sympathetic activity raises renin through β receptors, so all three would rise together.",
+    "",
+    "Low volume raises renin first, so renin and angiotensin II would be high along with aldosterone.",
+    "A rise in volume lowers all three, aldosterone included.",
+    "ANP lowers renin, angiotensin II and aldosterone."
+   ],
+   "miss": [
+    "sympathetic-aldosterone-only",
+    null,
+    "volume-loss-aldosterone-only",
+    "volume-rise-raises-aldosterone",
+    "anp-raises-aldosterone"
+   ],
+   "tags": [
+    "clinical-case",
+    "Aldosterone - K+ stimulus"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "2": [
+     {
+      "q": "Blood volume falls after a haemorrhage. Which pattern is expected?",
+      "options": [
+       "Renin unchanged, angiotensin II unchanged, aldosterone ↑",
+       "Renin ↑, angiotensin II ↑, aldosterone ↑",
+       "Renin ↑, angiotensin II unchanged, aldosterone unchanged",
+       "Renin ↓, angiotensin II ↓, aldosterone ↓"
+      ],
+      "answer": 1,
+      "why": "Low blood volume acts through the renal baroreceptors: granular cells release renin, which leads to more angiotensin II and, through it, more aldosterone. All three rise together.",
+      "notes": [
+       "This is the pattern of a high plasma K+, which acts on the adrenal cortex directly.",
+       "",
+       "Renin raises angiotensin II, which in turn stimulates aldosterone; they move together.",
+       "This is the pattern of a rise in blood volume."
+      ],
+      "tags": [
+       "Renin-angiotensin-aldosterone - blood volume"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -30376,6 +31952,182 @@ SINA.lectures["physio-renal-reabs"] = {
    ],
    "level": "recall",
    "sec": "s4"
+  },
+  {
+   "q": "A 30-year-old man has a GFR of 125 mL/min and passes 1 mL/min of urine. A toxin slightly damages his proximal tubules, so that tubular reabsorption falls by 2 percent of the filtered load while GFR stays at 125 mL/min. Which statements are right?",
+   "options": [
+    "Before the toxin he reabsorbed about 99 percent of his filtrate",
+    "His GFR must have risen for urine to rise this much",
+    "His urine output has risen by about 2 percent, in step with reabsorption",
+    "His urine flow is now about 3.5 mL/min, about 5 L a day",
+    "His urine output has risen about 3.5-fold"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Urine = filtration − reabsorption. Before: 125 − 124 = 1 mL/min, so he reabsorbed 124 of 125, about 99 percent. Two percent of 125 is 2.5 mL/min, so reabsorption falls to 121.5 and urine rises to 3.5 mL/min: 3.5 × 1 440 ≈ 5 L a day, three and a half times his old output. Because almost all filtrate is reabsorbed, a small fall in reabsorption changes urine output a great deal.",
+   "notes": [
+    "",
+    "GFR is fixed in the stem; the rise comes entirely from reduced reabsorption.",
+    "The 2 percent is of the filtered load, 2.5 mL/min, which is two and a half times his whole urine flow.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "urine-rise-needs-gfr-rise",
+    "reabsorption-fall-small-effect",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Urine output = filtration - reabsorption"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {
+    "2": [
+     {
+      "q": "Filtration is 120 mL/min and reabsorption 119 mL/min. Reabsorption then falls by 1 mL/min. What happens to urine output?",
+      "options": [
+       "It is unchanged, as the filtration rate has not changed at all",
+       "It rises by about 1 percent",
+       "It doubles, from about 1.4 to about 2.9 L a day",
+       "It falls, as less water returns to the blood"
+      ],
+      "answer": 2,
+      "why": "Urine = 120 − 119 = 1 mL/min, about 1.4 L a day. With reabsorption at 118, urine = 2 mL/min, about 2.9 L a day. A fall of under 1 percent in reabsorption doubles the urine.",
+      "notes": [
+       "Urine is filtration minus reabsorption; less reabsorption means more urine even at the same filtration.",
+       "The fall is under 1 percent of reabsorption but equals the whole urine flow, which therefore doubles.",
+       "",
+       "Water not reabsorbed stays in the tubule and leaves as urine."
+      ],
+      "tags": [
+       "Urine output = filtration - reabsorption"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 55-year-old woman has a disease that destroys the deep renal medulla, including the long loops of her juxtamedullary nephrons. Her renal cortex and cortical nephrons are spared. What is her main problem with water balance, and why?",
+   "options": [
+    "She loses the 65 percent of salt and water reabsorption done in the loops",
+    "Glucose spills into her urine, as SGLT works mainly in the long loops",
+    "Her urine becomes too concentrated, as less water reaches the collecting duct",
+    "She loses most of her filtration, since 85 percent of nephrons are juxtamedullary",
+    "She cannot concentrate her urine, as the medullary salt gradient is lost"
+   ],
+   "answer": 4,
+   "why": "Juxtamedullary nephrons, about 15 percent, have very long loops that reach deep into the medulla and maintain its salinity gradient, from 300 mOsm in the cortex to about 1 200-1 400 mOsm at the tip. That gradient is what lets the kidney conserve water and make concentrated urine. Without it water stops leaving the tubule in the medulla, so the urine stays dilute.",
+   "notes": [
+    "The 65 percent is reabsorbed by the proximal convoluted tubule, not the loop.",
+    "SGLT sits in the apical membrane of the proximal tubule, not the loop.",
+    "Losing the gradient does the opposite: less water can be drawn out, so the urine is dilute.",
+    "The shares are the other way round: 85 percent of nephrons are cortical and 15 percent juxtamedullary.",
+    ""
+   ],
+   "miss": [
+    "loop-does-65-percent",
+    "sglt-in-loop",
+    "gradient-loss-concentrates",
+    "nephron-type-shares-reversed",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Juxtamedullary nephrons - concentrating urine"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "A nephron's efferent arteriole branches into the vasa recta around a very long loop. Which statement fits this nephron?",
+      "options": [
+       "It belongs to the 85 percent that make up most of the nephrons",
+       "Its peritubular capillaries wrap only its PCT and DCT",
+       "It belongs to the 15 percent best at concentrating urine",
+       "Its loop is short and stays close to the cortex"
+      ],
+      "answer": 2,
+      "why": "Vasa recta around a very long loop mark a juxtamedullary nephron. These make up about 15 percent of nephrons, maintain the medullary salinity gradient and are better at making concentrated urine.",
+      "notes": [
+       "The 85 percent are cortical nephrons, with short loops.",
+       "Peritubular capillaries around the PCT and DCT come from the efferent arteriole of a cortical nephron.",
+       "",
+       "A short loop belongs to a cortical nephron."
+      ],
+      "tags": [
+       "Two types of nephrons"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 25-year-old man has a GFR of 120 mL/min, about 173 L a day. A disease removes all hormonal control of water reabsorption, so none of the water that reaches the late nephron is reclaimed; his proximal tubules and descending limbs work normally. About how much urine could he pass in a day?",
+   "options": [
+    "About 1.5 L, as the proximal tubule reclaims most of the water",
+    "About 35 L, the 20 percent that leaves the descending limb",
+    "About 26 L, the 15 percent left after the proximal tubule and loop",
+    "About 147 L, since only the hormone-controlled segment reabsorbs water",
+    "About 60 L, the 35 percent not taken by the proximal tubule"
+   ],
+   "answer": 2,
+   "why": "The proximal tubule reabsorbs about 65 percent of the filtered water and the descending limb a further 20 percent, both without hormonal control. Only the final 15 percent is hormone-controlled. If none of it is reclaimed, urine is 15 percent of 173 L, about 26 L a day, against a normal 1.5 L. The hormonal segment is a small share, but it sets the daily urine volume.",
+   "notes": [
+    "1.5 L is normal output, which needs the final 15 percent to be almost all reabsorbed.",
+    "The 20 percent from the descending limb is reabsorbed, so it does not end in the urine.",
+    "",
+    "This is the 85 percent that is reclaimed without hormones, not what is left.",
+    "This forgets the 20 percent taken continuously by the descending limb."
+   ],
+   "miss": [
+    "pct-reclaims-all",
+    "descending-share-as-urine",
+    null,
+    "shares-inverted",
+    "descending-limb-forgotten"
+   ],
+   "tags": [
+    "clinical-case",
+    "Hormonal control - final 15 percent"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {
+    "4": [
+     {
+      "q": "Of 100 mL of glomerular filtrate, about how much water is still in the tubule after the descending limb of the loop?",
+      "options": [
+       "About 20 mL",
+       "About 15 mL",
+       "About 1 mL",
+       "About 35 mL"
+      ],
+      "answer": 1,
+      "why": "The proximal tubule reabsorbs about 65 mL and the descending limb about 20 mL more, leaving about 15 mL for the hormone-controlled late nephron.",
+      "notes": [
+       "20 mL is what the descending limb removes, not what remains.",
+       "",
+       "About 1 mL is what finally leaves as urine, after the late nephron.",
+       "35 mL is left after the proximal tubule alone; the descending limb then takes 20 mL more."
+      ],
+      "tags": [
+       "Where the filtered water goes"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -31932,6 +33684,182 @@ SINA.lectures["physio-renal-acidbase"] = {
    ],
    "level": "recall",
    "sec": "s2"
+  },
+  {
+   "q": "A 25-year-old man has a metabolic acid gain. His arterial HCO3− is 12 mEq/L and his PCO2 40 mmHg. Using pH = 6.1 + log [HCO3−] / (0.03 × PCO2), with log 10 = 1, which statements are right?",
+   "options": [
+    "His pH is about 7.1, an acidosis",
+    "Raising his PCO2 would bring his pH back towards normal",
+    "His plasma K+ is likely to rise as K+ leaves his cells",
+    "His acid blood should stimulate breathing, lowering his PCO2",
+    "His kidneys are his fastest line of defence and will correct it first"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "0.03 × 40 = 1.2, and 12 / 1.2 = 10; log 10 = 1, so pH = 6.1 + 1 = 7.1, below 7.35. Acidosis moves H+ into cells, where low pH slows K+ uptake by the Na+-K+ pump and H+ displaces K+ from proteins, so K+ leaves the cells and plasma K+ rises. Acid blood stimulates ventilation, which removes CO2 and raises pH; the kidneys help too, but they are the slowest of the three lines of defence.",
+   "notes": [
+    "",
+    "PCO2 is the denominator: raising it lowers pH further.",
+    "",
+    "",
+    "Buffers act fastest, then the lungs; the kidneys are the slowest, though the only way to remove acids other than carbonic acid."
+   ],
+   "miss": [
+    null,
+    "pco2-direction",
+    null,
+    null,
+    "kidneys-fastest"
+   ],
+   "tags": [
+    "clinical-case",
+    "Henderson-Hasselbalch - acidosis"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which order runs from the fastest to the slowest line of defence against a change in blood pH?",
+      "options": [
+       "Kidneys, lungs, chemical buffers",
+       "Lungs, chemical buffers, kidneys",
+       "Chemical buffers, kidneys, lungs",
+       "Chemical buffers, lungs, kidneys"
+      ],
+      "answer": 3,
+      "why": "Buffers bind excess H+ or OH− at once; the lungs adjust CO2 through ventilation, faster than the kidneys; the kidneys are slowest but the only route for acids other than carbonic acid.",
+      "notes": [
+       "This is the order reversed.",
+       "Buffers act before ventilation changes.",
+       "The lungs work faster than the kidneys.",
+       ""
+      ],
+      "tags": [
+       "Three lines of defence"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 25-year-old man with a metabolic acid gain has an arterial HCO3− of 12 mEq/L, half the normal 24. Deep, fast breathing has lowered his PCO2 to 25 mmHg. Using pH = 6.1 + log [HCO3−] / (0.03 × PCO2), with log 16 ≈ 1.2, what is his pH, and what does it show?",
+   "options": [
+    "About 6.9: a low PCO2 adds a second acidosis",
+    "About 7.6: his lungs have overcorrected into alkalosis",
+    "About 7.1: pH is set by HCO3− alone, and his HCO3− has not changed",
+    "About 7.4: any fall in PCO2 fully cancels a fall in HCO3−",
+    "About 7.3: lowering PCO2 has pulled his pH most of the way back"
+   ],
+   "answer": 4,
+   "why": "0.03 × 25 = 0.75, and 12 / 0.75 = 16; log 16 ≈ 1.2, so pH ≈ 7.3. With a PCO2 of 40 mmHg the ratio would be 10 and the pH 7.1. pH follows the ratio of HCO3− to PCO2, so lowering PCO2 raised the ratio towards the normal 20. His HCO3− is still half normal: the lungs have compensated, but the acid gain is still there for the kidneys to correct.",
+   "notes": [
+    "CO2 is the acid side of the equation: lowering it raises pH.",
+    "A ratio of 16 is still below the normal 20, so pH is still below 7.4.",
+    "PCO2 is the denominator of the ratio; when it falls, pH rises even with HCO3− unchanged.",
+    "pH returns to 7.4 only when the ratio is back at 20; here it is 16.",
+    ""
+   ],
+   "miss": [
+    "low-pco2-acidifies",
+    "overcorrection",
+    "ph-set-by-bicarbonate-alone",
+    "full-compensation-assumed",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Henderson-Hasselbalch - ratio"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "HCO3− and PCO2 have both fallen to half normal: HCO3− 12 mEq/L, PCO2 20 mmHg. Using pH = 6.1 + log [HCO3−] / (0.03 × PCO2), with log 20 ≈ 1.3, the pH is about:",
+      "options": [
+       "7.4",
+       "6.8",
+       "7.1",
+       "7.7"
+      ],
+      "answer": 0,
+      "why": "0.03 × 20 = 0.6, and 12 / 0.6 = 20, the normal ratio, so pH = 6.1 + 1.3 = 7.4. pH follows the ratio: change both terms by the same factor and pH does not change.",
+      "notes": [
+       "",
+       "A ratio of 20 gives the normal pH, not an acidosis.",
+       "7.1 would need a ratio of 10, as when HCO3− halves with PCO2 still at 40.",
+       "7.7 would need a ratio of about 40, as when PCO2 halves with HCO3− still at 24."
+      ],
+      "tags": [
+       "Henderson-Hasselbalch - ratio"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old woman has a heavy, continuing acid load. Her kidneys are secreting H+ at a high rate, and her urine pH has reached 4.5. Which change would let her kidneys go on excreting more H+?",
+   "options": [
+    "Less carbonic anhydrase, so less HCO3− is reclaimed",
+    "More ammonia from amino acids, trapping H+ as NH4+",
+    "A further fall in urine pH, to about 3.5",
+    "More filtered HCO3− to carry H+ out in the urine",
+    "Faster breathing to blow off the extra H+ as CO2"
+   ],
+   "answer": 1,
+   "why": "Nephrons cannot make urine below pH 4.5, so free H+ in her urine is at its limit. To secrete more, the H+ must be buffered in the lumen: ammonia from the deamination of amino acids takes it up as NH4+, and filtered phosphate as H2PO4−. Trapped H+ does not lower urine pH, so secretion can continue.",
+   "notes": [
+    "Blocking carbonic anhydrase loses HCO3− in the urine, which worsens an acidosis.",
+    "",
+    "Nephrons cannot produce urine below pH 4.5.",
+    "Filtered HCO3− combines with secreted H+ only to be reclaimed: the CO2 re-enters the cell and the H+ is secreted again, so no H+ is excreted.",
+    "The lungs remove only carbonic acid, as CO2; the kidneys are the only route for other acids."
+   ],
+   "miss": [
+    "ca-block-helps-acidosis",
+    null,
+    "urine-ph-below-floor",
+    "bicarbonate-as-urinary-buffer",
+    "lungs-remove-fixed-acid"
+   ],
+   "tags": [
+    "clinical-case",
+    "Urinary buffers - ammonia"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which acids can the lungs eliminate, and which only the kidneys?",
+      "options": [
+       "Lungs and kidneys: all acids alike, at the same speed and in the same way",
+       "Lungs: carbonic acid only, as CO2; kidneys: the other acids",
+       "Lungs: all acids; kidneys: only carbonic acid",
+       "Lungs: none; kidneys: all acids including carbonic acid"
+      ],
+      "answer": 1,
+      "why": "Ventilation acts on the CO2 end of CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3−, so the lungs remove carbonic acid. The kidneys, though slowest, are the only way to eliminate acids other than carbonic acid.",
+      "notes": [
+       "The kidneys are slower than the lungs and handle different acids.",
+       "",
+       "This reverses the roles.",
+       "The lungs remove CO2, and with it carbonic acid."
+      ],
+      "tags": [
+       "Kidneys - non-carbonic acids"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -40074,6 +42002,179 @@ SINA.lectures["physio-bioen-balance"] = {
    "level": "recall",
    "sec": "s5",
    "followUps": {}
+  },
+  {
+   "q": "Two patients arrive with poisoning of oxidative phosphorylation, one by cyanide and one by DNP. Both have low cellular ATP. Which single measurement best tells them apart?",
+   "options": [
+    "The amount of ATP the mitochondria make",
+    "The size of the mitochondrial proton gradient",
+    "Whether ATP synthase itself is blocked",
+    "Whole-body O2 consumption"
+   ],
+   "answer": 3,
+   "why": "Cyanide blocks complex IV, so electron transport stops and O2 consumption falls sharply. DNP lets H+ leak back across the inner membrane without passing ATP synthase, so the chain speeds up and O2 consumption rises, with heat. Both lower the proton gradient and ATP synthesis, so those cannot tell them apart; O2 use moves in opposite directions.",
+   "notes": [
+    "ATP synthesis falls with both, more with cyanide, so it does not separate them cleanly.",
+    "The gradient falls with both poisons: cyanide stops the pumping and DNP lets the pumped H+ leak back.",
+    "Neither poison blocks ATP synthase: cyanide acts on complex IV and DNP on the H+ gradient.",
+    ""
+   ],
+   "miss": [
+    "atp-separates",
+    "gradient-differs",
+    "atp-synthase-blocked",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Cyanide versus DNP"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Why does the mitochondrial proton gradient fall in both cyanide and DNP poisoning?",
+      "options": [
+       "Both make the inner membrane impermeable to H+",
+       "Cyanide and DNP both stop electron transport at complex IV",
+       "Both block ATP synthase, so the pumped H+ cannot return to the matrix",
+       "Cyanide stops the pumping; DNP lets the pumped H+ leak back"
+      ],
+      "answer": 3,
+      "why": "With cyanide, electron transport stops at complex IV, so the complexes stop pumping H+. With DNP the chain runs faster, but DNP carries H+ back into the matrix across the inner membrane, so the gradient is lost as heat.",
+      "notes": [
+       "DNP does the opposite: it makes the membrane leaky to H+.",
+       "Only cyanide acts on complex IV; with DNP electron transport speeds up.",
+       "Neither blocks ATP synthase; if H+ could not return, the gradient would build up, not fall.",
+       ""
+      ],
+      "tags": [
+       "Proton gradient - poisons"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 4-year-old girl has had severe obesity and constant hunger since infancy. Her fat stores are large, yet no leptin can be detected in her blood. Which statements about her are right?",
+   "options": [
+    "Her constant hunger shows her stomach is making too much leptin",
+    "Her POMC neurons get little stimulation, so her α-MSH output is low",
+    "Her insulin, also an index of fat stores, fully makes up for the missing leptin",
+    "Her arcuate NPY and AgRP neurons lack their normal brake from leptin",
+    "Giving her leptin would be expected to lower her appetite"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Leptin from adipocytes tells the brain how much fat is stored, and its level rises with fat stores. In the arcuate nucleus it inhibits the NPY/AgRP hunger network and stimulates the POMC satiety network, whose α-MSH acts on MC3 and MC4 receptors. Without leptin the hunger network is unopposed and the satiety network under-stimulated, as in ob/ob mice, which lack leptin and are obese. Leptin acting on Ob-R lowers appetite and body weight.",
+   "notes": [
+    "Leptin comes from adipocytes, not the stomach, and it is a satiety signal; the stomach's hunger hormone is ghrelin.",
+    "",
+    "Insulin is also an index of fat stores, but its effect on appetite is weaker than leptin's.",
+    "",
+    ""
+   ],
+   "miss": [
+    "leptin-from-stomach",
+    null,
+    "insulin-replaces-leptin",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Leptin deficiency - arcuate nucleus"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "2": [
+     {
+      "q": "How does insulin's effect on appetite compare with leptin's?",
+      "options": [
+       "Insulin is a short-term hunger signal, like ghrelin",
+       "Insulin stimulates the NPY and AgRP neurons of the arcuate nucleus",
+       "Both signal fat stores, but insulin acts more weakly",
+       "Insulin acts only on the gut, never on the brain"
+      ],
+      "answer": 2,
+      "why": "Insulin from pancreatic beta cells has receptors in the brain and, like leptin, is a long-term index of fat stores, but its effect on appetite is weaker. In the arcuate nucleus it inhibits the NPY/AgRP neurons.",
+      "notes": [
+       "Insulin is a long-term satiety signal; ghrelin is the short-term hunger signal.",
+       "Insulin inhibits the NPY/AgRP neurons.",
+       "",
+       "Insulin has receptors in the brain."
+      ],
+      "tags": [
+       "Insulin - appetite"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 25-year-old man has had severe obesity and a large appetite since childhood. His leptin is high, in proportion to his fat stores, and his POMC neurons release plenty of α-MSH. Where is the defect most likely?",
+   "options": [
+    "Leptin secretion by his adipocytes",
+    "Y1 and Y5 receptors in the paraventricular nucleus",
+    "Ghrelin secretion from the gastric fundus",
+    "Processing of POMC into α-MSH by the arcuate neurons",
+    "MC3 and MC4 receptors in the paraventricular nucleus"
+   ],
+   "answer": 4,
+   "why": "The satiety signal runs from leptin to the arcuate POMC neurons, which release α-MSH; α-MSH acts on MC3 and MC4 receptors in the paraventricular nucleus to cut food intake and raise energy expenditure. His leptin and α-MSH are both present, so the chain fails at its last step: the receptors.",
+   "notes": [
+    "His leptin is high, in proportion to his fat.",
+    "NPY stimulates Y1 and Y5; losing them would lower appetite, not raise it.",
+    "Ghrelin is a short-term hunger signal; it does not explain a satiety signal that is present but has no effect.",
+    "His POMC neurons release plenty of α-MSH.",
+    ""
+   ],
+   "miss": [
+    "leptin-deficiency-with-high-leptin",
+    "y-receptor-loss-raises-appetite",
+    "ghrelin-as-cause",
+    "pomc-defect-with-high-msh",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Melanocortin receptors - satiety"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "1": [
+     {
+      "q": "NPY from the arcuate hunger network acts on which receptors, and with what effect?",
+      "options": [
+       "Ob-R in the paraventricular nucleus, lowering appetite",
+       "Y2 in the arcuate nucleus, ending a meal",
+       "MC3 and MC4 in the paraventricular nucleus, raising appetite",
+       "Y1 and Y5 in the paraventricular nucleus, raising appetite"
+      ],
+      "answer": 3,
+      "why": "NPY and AgRP are the potent appetite stimulants of the arcuate hunger network. NPY stimulates Y1 and Y5 receptors in the paraventricular nucleus; AgRP blocks MC3 and MC4 there.",
+      "notes": [
+       "Ob-R is the leptin receptor.",
+       "Y2 is the receptor of PYY3-36, a satiety signal.",
+       "MC3 and MC4 receive α-MSH, which lowers appetite; AgRP blocks them.",
+       ""
+      ],
+      "tags": [
+       "NPY - receptors"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
