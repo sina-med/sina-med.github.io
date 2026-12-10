@@ -146,7 +146,9 @@ SINA.subjects = [
       { name: "Tutorials", items: [
         { id: "biochem-tutorial-1", title: "Tutorial 1: preanalytical phase" },
         { id: "biochem-tutorial-2", title: "Tutorial 2: thyroid hormones" },
-        { id: "biochem-tutorial-3", title: "Tutorial 3: steroid hormones" }
+        { id: "biochem-tutorial-3", title: "Tutorial 3: steroid hormones" },
+        { id: "biochem-tutorial-4", title: "Tutorial 4: serum proteins" },
+        { id: "biochem-tutorial-6", title: "Tutorial 6: liver and kidney exploration" }
       ]}
     ] },
   { id: "firstaid", name: "Vital Functions & First Aid", aliases: ["First Aid", "First Aid and Vital Functions", "Vital Functions and First Aid"], semester: "S3", status: "live",

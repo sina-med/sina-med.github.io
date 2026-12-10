@@ -50945,3 +50945,2221 @@ SINA.lectures["biochem-tutorial-3"] = {
   "styleNote": "Tutorial: three case questions from Pr Lahlou home here (Cushing's signs, amyotrophy, tests for the positive diagnosis); the tutorial's four QCMs copy final 2023-24 questions and live in the steroids lecture. The five cases teach reading the clinical picture and the profile of Cushing's, Addison's and 21-hydroxylase deficiency, the immunosuppressive and hyperglycaemic actions of corticosteroids, and the hormone therapy of breast cancer. Short vignettes, mostly 2 or 3 true options of 4."
  }
 };
+SINA.lectures["biochem-tutorial-4"] = {
+ "id": "biochem-tutorial-4",
+ "subject": "biochem",
+ "group": "Tutorials",
+ "title": "Tutorial 4: serum proteins",
+ "sourceFile": "serum tp.pdf (Clinical Biochemistry, Pr. N. Kamal / Pr. F.Z. Lahlou, 2025-2026)",
+ "sourceUrl": "https://drive.google.com/file/d/1p33_SgTc5u0XUcDTBMT0tA9rR7HXhVNt/view",
+ "sourcePdf": "files/src/biochem-tutorial-4.pdf",
+ "buildNote": "<strong>Built from the tutorial and its correction</strong> (2025-2026 edition). The correction is short: it writes no answer for the orientation and support questions or for the two application MCQs, and these follow the Serum protein electrophoresis lecture. Where it is unclear, the explanation says so. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Before the cases: sample, fractions, indications",
+   "html": "<p>Use <strong>fresh serum</strong>, kept less than one week at 4 °C, never haemolysed. <strong>Capillary zone electrophoresis</strong> is the newer technique: fast, fully automated, each patient's serum run independently.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Fraction</th><th scope='col'>Proteins on slide 3</th></tr></thead><tbody><tr><th scope='row'>Ahead of albumin</th><td>Prealbumin</td></tr><tr><th scope='row'>Albumin</th><td>Albumin</td></tr><tr><th scope='row'>Alpha-1</th><td>Alpha-1 glycoprotein (orosomucoid), alpha-1 antitrypsin</td></tr><tr><th scope='row'>Alpha-2</th><td>Haptoglobin, alpha-2 macroglobulin</td></tr><tr><th scope='row'>Beta-1</th><td>Haemopexin, transferrin</td></tr><tr><th scope='row'>Beta-2</th><td>C3 complement; the case 1 correction adds C4</td></tr><tr><th scope='row'>Gamma</th><td>Immunoglobulins</td></tr></tbody></table></div><p>Request an electrophoresis for: high blood protein; unexplained rise of the sedimentation rate; recurrent, mainly bacterial, infections (hypogammaglobulinaemia); bone pain or hypercalcaemia (myeloma); suspected inflammation or cirrhosis.</p><p>Reading order used in the cases: orient the migration, name the support, interpret the profile, list the proteins that may be disrupted, suggest diagnoses, choose the first analyses.</p>"
+  },
+  {
+   "id": "s1",
+   "title": "Case 1: raised beta-1, low beta-2",
+   "html": "<p>Mr B, 72: pallor, asthenia, digestive signs. The <strong>anode</strong> is on the albumin side, the cathode on the gamma side. The support is a gel (agarose), though the correction does not say and a capillary trace looks similar.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Finding</th><th scope='col'>Meaning</th><th scope='col'>First analyses</th></tr></thead><tbody><tr><th scope='row'>Beta-1 raised</th><td>Anomaly of iron metabolism: more transferrin</td><td>Ferritin and transferrin</td></tr><tr><th scope='row'>Beta-2 low</th><td>C3 and C4 complement</td><td>C3 and C4 assay</td></tr></tbody></table></div>"
+  },
+  {
+   "id": "s2",
+   "title": "Case 2: low alpha-2",
+   "html": "<p>Mr Z, 49: asthenia, abdominal pain, splenomegaly. <strong>Alpha-2 is low</strong>. It holds haptoglobin and alpha-2 macroglobulin; start with <strong>haptoglobin</strong>. It is below 0.1 g/L (0.3-2.0): <strong>intravascular haemolysis</strong>.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Case 3: tuberculosis, inflammation",
+   "html": "<p>Mr MS, 31, disseminated tuberculosis. On graph 3 the arrowed sharp peak lies within alpha-2, and gamma forms a broad polyclonal dome. Order <strong>CRP</strong>, and <strong>still measure the immunoglobulins</strong>.</p><p>CRP shows on a trace only from <strong>100-150 mg/L</strong>, in the gamma zone. The correction illustrates this with another trace, not graph 3, and does not write out the reading of graph 3.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Case 4: cirrhosis",
+   "html": "<p>Alcohol, ascites, spider angiomas. The trace shows <strong>hypoalbuminaemia</strong> and a <strong>beta-gamma block</strong>: <strong>liver cirrhosis</strong>. Albumin falls with hepatic synthesis; polyclonal IgA fills the trough between beta and gamma.</p>"
+  },
+  {
+   "id": "s5",
+   "title": "Case 5: monoclonal component",
+   "html": "<p>A 65-year-old woman with spine and rib pain. A clear narrow <strong>peak in gamma</strong> with a fall of the polyclonal immunoglobulins: a <strong>monoclonal component</strong>. Type it (immunofixation).</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Monoclonal isotype</th><th scope='col'>Diagnosis</th></tr></thead><tbody><tr><th scope='row'>IgG, IgA, light chains alone</th><td>Myeloma</td></tr><tr><th scope='row'>IgM</th><td>Waldenström disease or non-Hodgkin lymphoma</td></tr></tbody></table></div><p>The red remark under the trace on slide 13 is not part of the correction.</p>"
+  },
+  {
+   "id": "s6",
+   "title": "Application QCMs",
+   "html": "<p>Separation runs under a constant electric field; band intensity is proportional to protein concentration; a band groups proteins by migration, not by function.</p><p>Albumin falls pathologically in malnutrition, renal failure and hepatic insufficiency. It also falls in pregnancy, which is physiological. The slide prints no answers.</p>"
+  }
+ ],
+ "exam": [
+  "Anode on the albumin side: all serum proteins migrate towards it at alkaline pH.",
+  "Higher beta-1: iron metabolism, order ferritin and transferrin.",
+  "Low beta-2: order C3 and C4.",
+  "Low alpha-2: haptoglobin first; below 0.1 g/L means intravascular haemolysis.",
+  "CRP appears in the gamma zone from 100-150 mg/L; still measure the immunoglobulins.",
+  "Low albumin with a beta-gamma block: cirrhosis.",
+  "Narrow gamma peak: type it; IgG, IgA, light chains give myeloma, IgM gives Waldenström disease or lymphoma.",
+  "Fresh serum, under one week at 4 °C, never haemolysed."
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/05.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/02.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 2
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/05.jpg",
+   "q": "Mr B, 72, is in gastroenterology for pallor, asthenia, abdominal pain, diarrhoea and vomiting. His serum protein electrophoresis is graph 1, shown with a normal profile. How is the electrophoretic migration oriented on this graph?",
+   "options": [
+    "Anode on the gamma side, cathode on the albumin side",
+    "Anode on the albumin side, cathode on the gamma side",
+    "Anode in the middle, with the globulins moving to both sides of it",
+    "Cathode at both ends, with the anode at the application point"
+   ],
+   "answer": 1,
+   "why": "At the alkaline pH of the buffer every serum protein is negatively charged and migrates towards the anode, the positive pole. Albumin travels farthest, so the albumin peak on the left marks the anodic end, and the gamma globulins stay nearest the cathode. The correction writes no answer to this question; the answer follows the principle of the technique, drawn on slide 2.",
+   "notes": [
+    "Albumin travels farthest towards the positive pole, so its side is the anode, not the cathode.",
+    "",
+    "At the alkaline pH of the buffer every serum protein is an anion, so all move the same way from the application point.",
+    "There is one anode and one cathode, at opposite ends of the support; the current runs between them."
+   ],
+   "miss": [
+    "electrodes-swapped",
+    null,
+    "proteins-migrate-both-ways",
+    "electrode-layout-wrong"
+   ],
+   "tags": [
+    "Serum protein electrophoresis - direction of migration",
+    "Anode and cathode - orientation of the trace"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/05.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/02.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 2
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/05.jpg",
+   "q": "Mr B, 72, is in gastroenterology for pallor, asthenia, abdominal pain, diarrhoea and vomiting. His serum protein electrophoresis is graph 1, shown with a normal profile. Which support was used for this electrophoresis?",
+   "options": [
+    "Blotting paper",
+    "Cellulose acetate strip",
+    "Agarose gel",
+    "Polyacrylamide gel"
+   ],
+   "answer": 2,
+   "why": "Agarose gel is the support in routine use, read with a densitometer to give a trace like this one. The correction writes no answer to this question, and a curve alone cannot tell a gel from a capillary run: capillary zone electrophoresis, the newer automated technique, gives similar results. This trace splits beta into beta-1 and beta-2, a finer cut than the five fractions of the basic profile.",
+   "notes": [
+    "Blotting paper was the first support; gel, which is more sensitive, replaced it.",
+    "Cellulose acetate is an older support; routine serum runs use agarose gel or a capillary.",
+    "",
+    "Polyacrylamide gel is used for finer research separations, not for routine serum protein electrophoresis."
+   ],
+   "miss": [
+    "paper-still-used",
+    "cellulose-acetate-routine",
+    null,
+    "polyacrylamide-routine"
+   ],
+   "tags": [
+    "Serum protein electrophoresis - support",
+    "Agarose gel"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/05.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/06.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 6
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/05.jpg",
+   "q": "Mr B, 72, is in gastroenterology for pallor, asthenia, abdominal pain, diarrhoea and vomiting. His serum protein electrophoresis is graph 1, shown with a normal profile. How do you interpret the two arrowed fractions?",
+   "options": [
+    "Lowered beta-1 with a raised beta-2",
+    "Raised beta-1 and beta-2, forming a beta-gamma block",
+    "Raised alpha-2 with a lowered gamma fraction",
+    "Raised beta-1 with a lowered beta-2"
+   ],
+   "answer": 3,
+   "why": "The class reads beta as two fractions. Compared with the normal profile, the beta-1 peak at the red arrow is increased, and the beta-2 fraction at the blue arrow is decreased.",
+   "notes": [
+    "The reverse: the peak at the red arrow stands higher than normal and the zone at the blue arrow is nearly flat.",
+    "A beta-gamma block is a continuous bridge from beta to gamma; here beta-2 is almost flat.",
+    "The arrows sit in the beta region, past alpha-2; the alpha-2 and gamma zones look close to normal.",
+    ""
+   ],
+   "miss": [
+    "beta1-beta2-swapped",
+    "block-from-one-peak",
+    "beta-read-as-alpha2",
+    null
+   ],
+   "tags": [
+    "Electrophoretic profile - raised beta-1",
+    "Electrophoretic profile - low beta-2"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/05.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/06.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 6
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/03.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 3
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/05.jpg",
+   "q": "Mr B, 72, is in gastroenterology for pallor, asthenia, abdominal pain, diarrhoea and vomiting. His serum protein electrophoresis is graph 1, shown with a normal profile. Which proteins can be disrupted to explain this profile?",
+   "options": [
+    "Transferrin",
+    "Haptoglobin",
+    "Complement C3",
+    "Alpha-1 antitrypsin",
+    "Complement C4"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Transferrin migrates in beta-1, so it explains the higher peak there. The correction places the complement fractions C3 and C4 in beta-2, so their fall explains the low beta-2.",
+   "notes": [
+    "",
+    "Haptoglobin migrates in alpha-2, which is not one of the arrowed fractions.",
+    "",
+    "Alpha-1 antitrypsin migrates in alpha-1, far from the arrowed zones.",
+    ""
+   ],
+   "miss": [
+    null,
+    "haptoglobin-in-beta",
+    null,
+    "antitrypsin-in-beta",
+    null
+   ],
+   "tags": [
+    "Beta-1 globulins - transferrin",
+    "Beta-2 globulins - complement C3 and C4"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/05.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/06.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 6
+    }
+   ],
+   "q": "Mr B, 72, is in gastroenterology for pallor, asthenia, abdominal pain, diarrhoea and vomiting. His serum protein electrophoresis is graph 1, shown with a normal profile. What does the change in beta-1 suggest in this pale, tired man?",
+   "options": [
+    "A monoclonal gammopathy from one plasma cell clone",
+    "A disorder of iron metabolism, with more transferrin",
+    "Intravascular haemolysis with consumption of haptoglobin",
+    "Liver cirrhosis with a high production of polyclonal IgA"
+   ],
+   "answer": 1,
+   "why": "Transferrin, the iron carrier, migrates in beta-1, and the correction links the higher beta-1 to an anomaly of iron metabolism without naming it further. With pallor and asthenia, iron deficiency is the first thought, since transferrin rises when iron is lacking; ferritin settles it.",
+   "notes": [
+    "A monoclonal component is a narrow peak, usually in gamma, with a fall of the other immunoglobulins.",
+    "",
+    "Haemolysis lowers haptoglobin, which shows as a low alpha-2, not as a higher beta-1.",
+    "Cirrhosis gives low albumin and a beta-gamma block, not an isolated higher beta-1."
+   ],
+   "miss": [
+    "beta1-as-monoclonal",
+    null,
+    "haemolysis-for-iron",
+    "cirrhosis-for-beta1"
+   ],
+   "tags": [
+    "Beta-1 globulins - iron metabolism",
+    "Iron deficiency - raised transferrin"
+   ],
+   "level": "vignette",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/05.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/06.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 6
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/05.jpg",
+   "q": "Mr B, 72, is in gastroenterology for pallor, asthenia, abdominal pain, diarrhoea and vomiting. His serum protein electrophoresis is graph 1, shown with a normal profile. Which analyses should be proposed first?",
+   "options": [
+    "Immunotyping",
+    "Transferrin",
+    "Ferritin",
+    "Fractions C3 and C4 of complement",
+    "Free light chains",
+    "Haptoglobin"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The tests follow the abnormal fractions. A higher beta-1 calls for transferrin and ferritin, to explore iron metabolism. A low beta-2 calls for the C3 and C4 fractions of complement.",
+   "notes": [
+    "Immunotyping types a monoclonal component; this trace shows no narrow abnormal peak in gamma.",
+    "",
+    "",
+    "",
+    "Free light chains are sought when a plasma cell disorder is suspected; nothing here shows one.",
+    "Haptoglobin explores alpha-2, which is not the abnormal zone here."
+   ],
+   "miss": [
+    "immunotyping-without-peak",
+    null,
+    null,
+    null,
+    "light-chains-without-peak",
+    "haptoglobin-for-beta"
+   ],
+   "tags": [
+    "Choice of first analyses - ferritin and transferrin",
+    "Low beta-2 - C3 and C4 assay"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-4",
+    "label": "Tutorial 4"
+   },
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/07.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 7
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/08.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 8
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/03.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 3
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/07.jpg",
+   "q": "Mr Z, 49, consults for asthenia and abdominal pain; examination finds splenomegaly. His serum protein electrophoresis is graph 2. What does this profile show?",
+   "options": [
+    "The alpha-2 fraction is lowered",
+    "A narrow monoclonal peak sits in the gamma fraction",
+    "Haptoglobin is one of the proteins that may be involved",
+    "Alpha-2 macroglobulin is one of the proteins that may be involved",
+    "The albumin peak has collapsed"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The arrow points to a flattened alpha-2 fraction. Two proteins migrate there that can account for it, haptoglobin and alpha-2 macroglobulin.",
+   "notes": [
+    "",
+    "The gamma zone is a low broad dome, with no narrow tall peak.",
+    "",
+    "",
+    "Albumin is still by far the tallest peak; the arrow points to the flat zone further along."
+   ],
+   "miss": [
+    null,
+    "dome-read-as-monoclonal",
+    null,
+    null,
+    "albumin-low-misread"
+   ],
+   "tags": [
+    "Electrophoretic profile - low alpha-2",
+    "Alpha-2 globulins - haptoglobin and alpha-2 macroglobulin"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/07.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 7
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/08.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 8
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/07.jpg",
+   "q": "Mr Z, 49, consults for asthenia and abdominal pain; examination finds splenomegaly. His serum protein electrophoresis is graph 2. Which analysis should be proposed first?",
+   "options": [
+    "Orosomucoid",
+    "Alpha-2 macroglobulin",
+    "IgA",
+    "Fractions C3 and C4 of complement",
+    "Haptoglobin"
+   ],
+   "answer": 4,
+   "why": "Alpha-2 holds alpha-2 macroglobulin and haptoglobin, and it makes sense to start with haptoglobin: it falls when red cells burst in the circulation, and this patient has asthenia and splenomegaly.",
+   "notes": [
+    "Orosomucoid, the alpha-1 acid glycoprotein, migrates in alpha-1, not in the arrowed zone.",
+    "It does migrate in alpha-2, but the correction starts with the other alpha-2 protein, whose collapse reveals haemolysis.",
+    "IgA is an immunoglobulin of the beta and gamma region and does not explain a low alpha-2.",
+    "C3 and C4 are the tests for a low beta-2, not a low alpha-2.",
+    ""
+   ],
+   "miss": [
+    "orosomucoid-for-alpha2",
+    "macroglobulin-first",
+    "iga-for-alpha2",
+    "complement-for-alpha2",
+    null
+   ],
+   "tags": [
+    "Choice of first analyses - haptoglobin",
+    "Low alpha-2 - haptoglobin assay"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-4",
+    "label": "Tutorial 4"
+   },
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/08.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 8
+    }
+   ],
+   "q": "Mr Z, 49, with asthenia, splenomegaly and a low alpha-2 fraction, has a haptoglobin below 0.1 g/L, reference 0.3 to 2.0 g/L. What does this indicate?",
+   "options": [
+    "Intravascular haemolysis",
+    "An acute inflammatory syndrome",
+    "A nephrotic syndrome",
+    "An iron deficiency"
+   ],
+   "answer": 0,
+   "why": "Haptoglobin binds free haemoglobin, and the complex is cleared from the blood. When red cells break down inside the vessels, haptoglobin is used up, so a level below 0.1 g/L indicates intravascular haemolysis.",
+   "notes": [
+    "",
+    "Haptoglobin is an inflammation protein and rises in an acute inflammatory syndrome, raising alpha-2.",
+    "Nephrotic syndrome raises alpha-2 through alpha-2 macroglobulin, beside a very low albumin.",
+    "Iron deficiency raises transferrin in beta-1; it does not consume haptoglobin."
+   ],
+   "miss": [
+    null,
+    "haptoglobin-falls-in-inflammation",
+    "nephrotic-lowers-alpha2",
+    "iron-deficiency-lowers-haptoglobin"
+   ],
+   "tags": [
+    "Haptoglobin - intravascular haemolysis",
+    "Haptoglobin reference 0.3 to 2.0 g/L"
+   ],
+   "level": "vignette",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/09.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 9
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/03.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 3
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/09.jpg",
+   "q": "Mr MS, 31, is in the infectious diseases department for follow-up of disseminated tuberculosis. His serum protein electrophoresis is graph 3. What does this profile show?",
+   "options": [
+    "The gamma fraction is almost absent",
+    "The alpha-2 fraction is raised, with a sharp peak at the arrow",
+    "The alpha-2 fraction has collapsed",
+    "The gamma fraction is broadly raised, a polyclonal pattern"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "On this graph the arrowed peak falls inside the alpha-2 marks, the zone of the inflammation protein haptoglobin. The gamma fraction forms a wide, high dome: many plasma cell clones responding to a long infection. The correction does not write out this reading; its slide 10 comments on CRP with a different trace.",
+   "notes": [
+    "The gamma zone is a large broad dome, higher than usual.",
+    "",
+    "The tallest peak after albumin stands inside alpha-2, so this fraction is increased.",
+    ""
+   ],
+   "miss": [
+    "gamma-low-in-infection",
+    null,
+    "alpha2-low-misread",
+    null
+   ],
+   "tags": [
+    "Inflammatory profile - raised alpha-2",
+    "Polyclonal hypergammaglobulinaemia - chronic infection"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/09.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 9
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/10.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 10
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/09.jpg",
+   "q": "Mr MS, 31, is in the infectious diseases department for follow-up of disseminated tuberculosis. His serum protein electrophoresis is graph 3. Which analysis should be proposed first?",
+   "options": [
+    "Orosomucoid",
+    "Alpha-2 macroglobulin",
+    "Immunotyping",
+    "C-reactive protein",
+    "Haptoglobin"
+   ],
+   "answer": 3,
+   "why": "In an infection the first analysis is C-reactive protein, the sensitive marker of inflammation, and the immunoglobulin assay should still be done. The correction does not tick a letter: it comments on CRP and warns not to skip the immunoglobulins.",
+   "notes": [
+    "Orosomucoid rises in inflammation too, but it is not the marker the correction turns to here.",
+    "Alpha-2 macroglobulin is not the marker used to explore an infectious inflammation.",
+    "Immunotyping types a monoclonal component; the gamma rise here is a broad polyclonal dome.",
+    "",
+    "Haptoglobin sits in alpha-2 and rises in inflammation, but the correction proposes the faster, more sensitive marker."
+   ],
+   "miss": [
+    "orosomucoid-first-in-infection",
+    "macroglobulin-for-infection",
+    "immunotyping-for-polyclonal",
+    null,
+    "haptoglobin-first-in-infection"
+   ],
+   "tags": [
+    "Infection - CRP assay",
+    "Choice of first analyses - tuberculosis"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-4",
+    "label": "Tutorial 4"
+   },
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/10.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 10
+    }
+   ],
+   "q": "Which statements about C-reactive protein on a serum protein electrophoresis are right?",
+   "options": [
+    "It shows on the trace only from about 100 to 150 mg/L",
+    "A visible CRP peak makes the immunoglobulin assay unnecessary",
+    "When visible, it lies in the gamma globulin zone",
+    "It forms its peak just ahead of albumin"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "CRP is visible on the trace only when it is very high, from about 100 to 150 mg/L, and then appears in the gamma globulin fraction, where it can mimic an immunoglobulin peak. The immunoglobulins should still be measured.",
+   "notes": [
+    "",
+    "The correction insists on the opposite: still measure the immunoglobulins.",
+    "",
+    "The zone just ahead of albumin is prealbumin; CRP appears far from it, in gamma."
+   ],
+   "miss": [
+    null,
+    "crp-replaces-ig-assay",
+    null,
+    "crp-near-albumin"
+   ],
+   "tags": [
+    "CRP - visibility threshold on electrophoresis",
+    "Gamma fraction - CRP peak pitfall"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/11.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 11
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/12.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 12
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/11.jpg",
+   "q": "A 50-year-old man with ongoing alcohol intoxication has ascites and spider angiomas. His trace, the dark line, is drawn over a normal one, shaded. How do you interpret this profile?",
+   "options": [
+    "A narrow monoclonal peak in gamma",
+    "Hypoalbuminaemia",
+    "A raised albumin fraction",
+    "A beta-gamma block",
+    "A flat gamma fraction"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The albumin peak is lower than the normal one, and beta and gamma have merged into one raised block with no return to the baseline between them.",
+   "notes": [
+    "The gamma rise is wide and continuous with beta, not a narrow-based peak.",
+    "",
+    "The dark albumin peak stands well below the shaded normal one.",
+    "",
+    "The dark line runs well above the normal gamma zone."
+   ],
+   "miss": [
+    "block-read-as-monoclonal",
+    null,
+    "albumin-direction-swapped",
+    null,
+    "gamma-low-in-cirrhosis"
+   ],
+   "tags": [
+    "Electrophoretic profile - beta-gamma block",
+    "Cirrhosis - hypoalbuminaemia"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/11.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 11
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/12.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 12
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/11.jpg",
+   "q": "A 50-year-old man with ongoing alcohol intoxication has ascites and spider angiomas. His trace, the dark line, is drawn over a normal one, shaded. Which diagnosis do you suggest?",
+   "options": [
+    "Nephrotic syndrome",
+    "Multiple myeloma",
+    "Cirrhosis of the liver",
+    "Acute inflammatory syndrome"
+   ],
+   "answer": 2,
+   "why": "Low albumin with a beta-gamma block is the signature of liver cirrhosis, and the alcohol history, ascites and spider angiomas agree.",
+   "notes": [
+    "Nephrotic syndrome lowers albumin but raises alpha-2 and does not bridge beta with gamma.",
+    "Myeloma gives a narrow monoclonal peak, not a broad bridge from beta to gamma.",
+    "",
+    "Acute inflammation raises alpha-1 and alpha-2; it does not produce a beta-gamma block."
+   ],
+   "miss": [
+    "nephrotic-for-cirrhosis",
+    "myeloma-for-cirrhosis",
+    null,
+    "inflammation-for-cirrhosis"
+   ],
+   "tags": [
+    "Cirrhosis - electrophoretic signature",
+    "Alcoholic cirrhosis - diagnosis"
+   ],
+   "level": "vignette",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/11.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 11
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/12.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 12
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/11.jpg",
+   "q": "A 50-year-old man with ongoing alcohol intoxication has ascites and spider angiomas. His trace, the dark line, is drawn over a normal one, shaded. Which proteins explain this profile?",
+   "options": [
+    "Albumin, made less by the failing liver",
+    "Immunoglobulins, with IgA bridging beta and gamma",
+    "Haptoglobin, which forms the bridge between beta and gamma",
+    "Transferrin, which rises enough to hide the whole gamma zone"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "Albumin falls because the cirrhotic liver synthesises less of it. The bridge between beta and gamma comes from a polyclonal rise of immunoglobulins, especially IgA, which migrates between the two zones. The correction names the two abnormalities without listing the proteins.",
+   "notes": [
+    "",
+    "",
+    "Haptoglobin migrates in alpha-2, ahead of the beta fraction.",
+    "Transferrin makes the beta-1 peak, and the liver that makes it is failing."
+   ],
+   "miss": [
+    null,
+    null,
+    "haptoglobin-forms-block",
+    "transferrin-forms-block"
+   ],
+   "tags": [
+    "Beta-gamma block - polyclonal IgA",
+    "Cirrhosis - low albumin synthesis"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/13.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 13
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/14.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 14
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/13-graph.jpg",
+   "q": "A 65-year-old woman has acute low back pain, insomnia, and for 3 months increasing pain in the ribs and the whole spine. This is her serum protein electrophoresis. How do you interpret it?",
+   "options": [
+    "A clear narrow peak in the gamma globulins",
+    "A broad polyclonal rise of the gamma globulins",
+    "A fall of the polyclonal immunoglobulins",
+    "A monoclonal component",
+    "A beta-gamma block"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "A tall, narrow-based peak in gamma is a monoclonal component: one clone makes one immunoglobulin. Around it the usual polyclonal immunoglobulins are depressed, so the rest of the gamma zone is flat. The red remark under the trace, asking to send it back to the laboratory, is not part of the correction.",
+   "notes": [
+    "",
+    "A polyclonal rise is a wide dome; this peak is tall with a narrow base.",
+    "",
+    "",
+    "The trace returns to the baseline between beta and the peak, so there is no bridge."
+   ],
+   "miss": [
+    null,
+    "narrow-peak-as-polyclonal",
+    null,
+    null,
+    "spike-read-as-block"
+   ],
+   "tags": [
+    "Monoclonal component - narrow gamma peak",
+    "Monoclonal gammopathy - low polyclonal immunoglobulins"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/13.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 13
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/14.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 14
+    }
+   ],
+   "img": "files/slides/biochem-tutorial-4/13-graph.jpg",
+   "q": "A 65-year-old woman has acute low back pain, insomnia, and for 3 months increasing pain in the ribs and the whole spine. This is her serum protein electrophoresis. Which analysis should be proposed next?",
+   "options": [
+    "Haptoglobin and C-reactive protein",
+    "Fractions C3 and C4 of complement",
+    "Ferritin and transferrin",
+    "Immunotyping by immunofixation"
+   ],
+   "answer": 3,
+   "why": "Electrophoresis shows that the peak is monoclonal but cannot identify the immunoglobulin. Immunotyping, for instance by immunofixation with antisera against IgG, IgA, IgM, kappa and lambda, gives the isotype, and the isotype orients the diagnosis. The correction goes straight to the list of isotypes.",
+   "notes": [
+    "These explore alpha-2 and inflammation; they cannot say which immunoglobulin forms the peak.",
+    "C3 and C4 explore a low beta-2, not a narrow gamma peak.",
+    "These explore iron metabolism and a higher beta-1, not a gamma peak.",
+    ""
+   ],
+   "miss": [
+    "inflammation-tests-for-spike",
+    "complement-for-spike",
+    "iron-tests-for-spike",
+    null
+   ],
+   "tags": [
+    "Immunofixation - typing a monoclonal component",
+    "Monoclonal gammopathy - next analysis"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/14.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 14
+    }
+   ],
+   "q": "A 65-year-old woman with spine and rib pain has a monoclonal component, now to be typed. Which isotype results are correctly matched with a disease?",
+   "options": [
+    "A monoclonal IgG points to myeloma",
+    "A monoclonal IgA points to Waldenström disease",
+    "Light chains alone point to myeloma",
+    "A monoclonal IgM points to Waldenström disease or lymphoma",
+    "A monoclonal IgM is the usual isotype of myeloma"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "IgG, IgA or light chains alone point to myeloma. IgM points to Waldenström disease or a non-Hodgkin lymphoma.",
+   "notes": [
+    "",
+    "IgA, like IgG, points to myeloma; Waldenström disease is the IgM disorder.",
+    "",
+    "",
+    "Myeloma isotypes are IgG, IgA or light chains alone; IgM suggests Waldenström disease or non-Hodgkin lymphoma."
+   ],
+   "miss": [
+    null,
+    "iga-waldenstrom",
+    null,
+    null,
+    "igm-myeloma"
+   ],
+   "tags": [
+    "Myeloma - isotypes",
+    "Waldenström disease - monoclonal IgM"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/15.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 15
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/02.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 2
+    }
+   ],
+   "q": "Concerning the separation of proteins from serum by gel electrophoresis:",
+   "options": [
+    "It takes place under the action of a constant electric field",
+    "This results in completely identical bands",
+    "Each band groups together proteins with the same biological functions",
+    "The intensity of the coloring of each band is proportional to the concentration of the proteins which compose it"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Proteins separate under a constant electric field according to their charge and size, not their function. After staining, the intensity of each band is proportional to the amount of protein it holds, which the densitometer turns into peaks. The slide gives the options without answers; these follow the electrophoresis lecture.",
+   "notes": [
+    "",
+    "The bands differ in position, width and intensity; the albumin band is by far the strongest.",
+    "A band groups proteins with similar migration, whatever their functions: transferrin carries iron, C3 belongs to complement.",
+    ""
+   ],
+   "miss": [
+    null,
+    "bands-identical",
+    "band-groups-by-function",
+    null
+   ],
+   "tags": [
+    "Serum protein electrophoresis - principle",
+    "Band intensity and protein concentration"
+   ],
+   "level": "understanding",
+   "sec": "s6",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-4",
+    "label": "Tutorial 4"
+   },
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-4/15.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 15
+    }
+   ],
+   "q": "Albumin concentration may decrease in the following pathological situations:",
+   "options": [
+    "Malnutrition",
+    "Pregnancy",
+    "Renal failure",
+    "Hepatic insufficiency"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Hypoalbuminaemia comes from low intake as in malnutrition, low synthesis as in hepatic insufficiency, or loss through a diseased kidney. Pregnancy lowers albumin too, but it is not a disease. The slide gives the options without answers; these follow the electrophoresis lecture.",
+   "notes": [
+    "",
+    "Albumin does fall in pregnancy, but as a physiological variation, and the question asks for pathological situations.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "pregnancy-as-pathological",
+    null,
+    null
+   ],
+   "tags": [
+    "Hypoalbuminaemia - causes",
+    "Albumin - physiological and pathological falls"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-4",
+    "label": "Tutorial 4"
+   },
+   "followUps": {}
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Which pole is on the albumin side of a serum electrophoresis?",
+   "back": "The anode: serum proteins are anions at alkaline pH."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Proteins of beta-1 and beta-2 in the tutorial?",
+   "back": "Beta-1: transferrin. Beta-2: complement C3, C4."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Raised beta-1: first analyses?",
+   "back": "Ferritin and transferrin."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Low alpha-2: which assay first, and what does a collapse mean?",
+   "back": "Haptoglobin; below 0.1 g/L: intravascular haemolysis."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "From what level is CRP visible on the trace, and where?",
+   "back": "100-150 mg/L, in the gamma zone."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Electrophoretic signature of cirrhosis?",
+   "back": "Hypoalbuminaemia and a beta-gamma block."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Monoclonal IgM suggests?",
+   "back": "Waldenström disease or non-Hodgkin lymphoma."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Sample rules for serum protein electrophoresis?",
+   "back": "Fresh serum, under one week at 4 °C, never haemolysed."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "10 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 20,
+  "styleNote": "Tutorial: five electrophoresis cases read in a fixed order (orientation, support, profile, proteins, diagnosis, first analyses), then two application QCMs. Trace questions show the case slide; several answers of 4 to 6 are often true."
+ }
+};
+SINA.lectures["biochem-tutorial-6"] = {
+ "id": "biochem-tutorial-6",
+ "subject": "biochem",
+ "group": "Tutorials",
+ "title": "Tutorial 6: liver and kidney exploration",
+ "sourceFile": "Tutorial 6, hepatic and kidney exploration, with correction 2025-2026 (Clinical Biochemistry, Pr. N. Kamal / Pr. F.Z. Lahlou)",
+ "sourceUrl": "https://drive.google.com/file/d/1yTyCbW9qM-2v0gmOkGgTo4TneozdGDbV/view",
+ "sourcePdf": "files/src/biochem-tutorial-6.pdf",
+ "buildNote": "<strong>Built from the tutorial and its correction</strong> (2025-2026 edition). Case 6 prints two different answers and is keyed on the enzymes; the third question of case 1 has no written answer. Where the correction is unclear or incomplete, the explanation says so. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s1",
+   "title": "Case 1: cytolysis, then cirrhosis",
+   "html": "<p>Pain in the right hypochondrium, bilirubin 40 mg/L, AST 250, ALT 420 IU/L.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Enzyme</th><th scope='col'>Tissue</th><th scope='col'>Cell</th></tr></thead><tbody><tr><th scope='row'>AST</th><td>Liver, heart, muscle, kidney</td><td>Cytoplasm and mitochondria</td></tr><tr><th scope='row'>ALT</th><td>Liver</td><td>Cytoplasm</td></tr></tbody></table></div><p>To consider (correction): acute viral hepatitis, cirrhosis, liver cancer. Then low albumin with a <strong>beta-gamma block</strong>, normal alpha-fetoprotein and negative serology: <strong>cirrhosis</strong>. The slides write no answer to this last question.</p>"
+  },
+  {
+   "id": "s2",
+   "title": "Case 2: primary biliary cirrhosis",
+   "html": "<p>39 years old, no alcohol or drugs, jaundice and pruritus for 5 months, GGT 30 times normal, transaminases 4-5 times, conjugated bilirubin, high cholesterol. To consider: viral hepatitis, obstruction, primary biliary cirrhosis.</p><p>No dilated bile duct, raised beta and gamma globulins, negative B and C serology: <strong>primary biliary cirrhosis</strong> (now called primary biliary cholangitis).</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Case 3: cholestasis from an extrahepatic obstacle",
+   "html": "<p>Disturbed: glucose, total and conjugated bilirubin, alkaline phosphatase (the correction's list omits total bilirubin). <strong>Conjugated = total - free</strong> = 50 - 8 = 42 mg/L: conjugated jaundice. Confirm with <strong>GGT</strong>. Normal transaminases: a <strong>cholestasis</strong> syndrome.</p><p>Extrahepatic obstruction: common bile duct lithiasis, bile duct cancer, cancer of the head of the pancreas.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Case 4: mixed jaundice with cytolysis",
+   "html": "<p>Conjugated bilirubin 85 - 35 = 50 mg/L, with a high free fraction: <strong>mixed jaundice</strong>. Raised transaminases and LDH: <strong>cytolysis</strong>. Follow with repeated transaminases, in particular <strong>ALT</strong>. Outside the tutorial, severity of liver failure is judged on the prothrombin time.</p>"
+  },
+  {
+   "id": "s5",
+   "title": "Case 5: obstructive pattern",
+   "html": "<p>AST 105, ALT 95, alkaline phosphatase 450, GGT 520 IU/L: ALP and GGT dominate, transaminases are moderate. Correction: <strong>jaundice by obstruction</strong>. No bilirubin is given.</p>"
+  },
+  {
+   "id": "s6",
+   "title": "Case 6: acute alcoholic hepatitis",
+   "html": "<p>AST 320, ALT 105, CK 18, GGT 800 IU/L: <strong>AST well above ALT</strong> with a very high GGT, and no muscle source: <strong>acute alcoholic hepatitis</strong> (slide 21). Slide 22 prints \"jaundice by obstruction\" for the same figures, repeating the case 5 answer.</p>"
+  },
+  {
+   "id": "s7",
+   "title": "Case 7: plasma osmolarity",
+   "html": "<p>High glucose, sodium and urea, low bicarbonate.</p><p><strong>Osmolarity = (Na + K) x 2 + glucose + urea</strong>, all in mmol/L = 309.6 + 20 + 8 = <strong>337.6</strong>, above the tutorial's normal of 300-310 (the renal lecture gives 290 ± 5), from hyperglycaemia and hypernatraemia.</p>"
+  },
+  {
+   "id": "s8",
+   "title": "Case 8: creatinine clearance and anion gap",
+   "html": "<p><strong>Clearance</strong>: mL of plasma completely purified of a substance per minute. CL = U x V / P. It reflects glomerular filtration and classifies renal failure. Here 900/30 x 180/1440 = <strong>3.75 mL/min</strong>.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Chronic renal failure</th><th scope='col'>Clearance, mL/min</th><th scope='col'>Picture</th></tr></thead><tbody><tr><th scope='row'>Discrete</th><td>50-70</td><td>Usually no clinical impact</td></tr><tr><th scope='row'>Moderate</th><td>20-50</td><td>No signs without anaemia, cardiovascular signs or nephrotic syndrome</td></tr><tr><th scope='row'>Severe</th><td>Below 20</td><td>Most biological disorders</td></tr><tr><th scope='row'>Dialysis or transplant</th><td>Below 5</td><td>No adaptation keeps water and sodium balance</td></tr></tbody></table></div><p><strong>Anion gap</strong> (unmeasured anions) = (Na + K) - (Cl + HCO3) = 151 - 110 = <strong>41 mmol/L</strong>, above 15: enlarged, explained by diabetic acidosis; renal failure adds to it.</p>"
+  }
+ ],
+ "exam": [
+  "AST: liver, heart, muscle, kidney; cytoplasm and mitochondria. ALT: liver, cytoplasm.",
+  "Conjugated bilirubin = total minus free.",
+  "Cytolysis: transaminases and LDH, follow ALT. Cholestasis: ALP and GGT, transaminases normal or modest.",
+  "AST well above ALT with very high GGT: alcoholic hepatitis.",
+  "Pruritus, very high GGT, no duct dilatation, raised beta and gamma: primary biliary cirrhosis.",
+  "Osmolarity = (Na + K) x 2 + glucose + urea, in mmol/L.",
+  "Creatinine clearance = U x V / P with V in mL/min; below 20 severe, below 5 dialysis.",
+  "Anion gap = (Na + K) - (Cl + HCO3); above 15 mmol/L is enlarged."
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/02.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 2
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/03.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 3
+    }
+   ],
+   "q": "A 50-year-old has right hypochondrium pain, asthenia and a transit disorder, without fever. Total bilirubin 40 mg/L, normal 0-12; AST 250 IU/L, normal up to 40; ALT 420 IU/L, normal up to 45; glucose and urea are at the upper limit of normal. Where are the transaminases located, in tissues and in cells?",
+   "options": [
+    "AST is found in liver, heart, muscle and kidney",
+    "ALT is found only in the mitochondria",
+    "ALT is found mainly in the liver",
+    "AST is in both the cytoplasm and the mitochondria",
+    "ALT is found mainly in heart and skeletal muscle"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "AST is spread over liver, heart, muscle and kidney, in both cytoplasm and mitochondria. ALT is essentially hepatic and cytoplasmic, so it is the more liver-specific of the two.",
+   "notes": [
+    "",
+    "ALT is a cytoplasmic enzyme; it is AST that also sits in mitochondria.",
+    "",
+    "",
+    "Heart and muscle are major sites of AST; ALT is the liver-oriented transaminase."
+   ],
+   "miss": [
+    null,
+    "alt-mitochondrial",
+    null,
+    null,
+    "ast-alt-tissues-swapped"
+   ],
+   "tags": [
+    "Transaminases - tissue localisation",
+    "Transaminases - cellular localisation"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/04.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 4
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/05.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 5
+    }
+   ],
+   "q": "A 50-year-old has right hypochondrium pain, asthenia and a transit disorder, without fever. Total bilirubin 40 mg/L, normal 0-12; AST 250 IU/L, normal up to 40; ALT 420 IU/L, normal up to 45; glucose and urea are at the upper limit of normal. What are the diagnoses to consider?",
+   "options": [
+    "Jaundice by obstruction",
+    "Acute viral hepatitis",
+    "Chronic viral hepatitis",
+    "Liver cirrhosis",
+    "Liver cancer"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The raised transaminases with raised bilirubin show damage to hepatocytes. The correction retains acute viral hepatitis, cirrhosis and liver cancer, to be separated by electrophoresis, alpha-fetoprotein and viral serology. Leaving chronic viral hepatitis out is debatable, since it can flare, though its usual rise is moderate.",
+   "notes": [
+    "Obstruction gives a cholestasis picture led by ALP and GGT; this assessment is led by the transaminases.",
+    "",
+    "The correction leaves it out; chronic hepatitis usually raises transaminases only moderately.",
+    "",
+    ""
+   ],
+   "miss": [
+    "cytolysis-as-obstruction",
+    null,
+    "chronic-hepatitis-high-rise",
+    null,
+    null
+   ],
+   "tags": [
+    "Cytolysis - differential diagnosis",
+    "Raised transaminases - first hypotheses"
+   ],
+   "level": "vignette",
+   "sec": "s1",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-6",
+    "label": "Tutorial 6"
+   },
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/05.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 5
+    }
+   ],
+   "q": "A 50-year-old has right hypochondrium pain, asthenia and a transit disorder, without fever. Total bilirubin 40 mg/L, normal 0-12; AST 250 IU/L, normal up to 40; ALT 420 IU/L, normal up to 45; glucose and urea are at the upper limit of normal. Electrophoresis then shows low albumin and a beta-gamma block; alpha-fetoprotein is normal and viral serology negative. What is your diagnosis?",
+   "options": [
+    "Acute viral hepatitis",
+    "Liver cancer",
+    "Jaundice by obstruction",
+    "Liver cirrhosis"
+   ],
+   "answer": 3,
+   "why": "Low albumin with a beta-gamma block is the electrophoretic signature of cirrhosis. Negative serology and a normal alpha-fetoprotein, the cancer marker, leave cirrhosis as the diagnosis. The slides leave this third question unanswered.",
+   "notes": [
+    "The negative viral serology argues against it, and acute hepatitis gives no beta-gamma block.",
+    "A normal alpha-fetoprotein argues against it, although it cannot exclude a cancer on its own.",
+    "Obstruction does not lower albumin with a beta-gamma block in this way.",
+    ""
+   ],
+   "miss": [
+    "block-in-acute-hepatitis",
+    "afp-normal-still-cancer",
+    "block-in-obstruction",
+    null
+   ],
+   "tags": [
+    "Cirrhosis - beta-gamma block",
+    "Alpha-fetoprotein - cancer work-up"
+   ],
+   "level": "vignette",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/06.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 6
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/07.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 7
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/08.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 8
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/09.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 9
+    }
+   ],
+   "q": "A 39-year-old with no history, no alcohol and no hepatotoxic drug has had jaundice, asthenia and generalised pruritus for 5 months, without fever, with stage I splenomegaly. Sedimentation rate 86 mm, high cholesterol, GGT 30 times normal, AST 4 times, ALT 5 times, mainly conjugated hyperbilirubinaemia. What are the diagnoses to consider?",
+   "options": [
+    "Drug induced hepatitis",
+    "Alcoholic hepatitis",
+    "Viral hepatitis",
+    "Jaundice by obstruction",
+    "Primary biliary cirrhosis"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The history removes drugs and alcohol. Jaundice, pruritus, a very high GGT and conjugated bilirubin with moderately raised transaminases still allow viral hepatitis, an obstruction of the bile ducts and primary biliary cirrhosis, which serology and ultrasound then separate.",
+   "notes": [
+    "No hepatotoxic drug has been taken, which sets this cause aside.",
+    "There is no alcohol intake, so a very high GGT alone does not make it alcoholic.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "history-ignored-drug",
+    "high-ggt-means-alcohol",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "Cholestasis - differential diagnosis",
+    "Jaundice with pruritus - history"
+   ],
+   "level": "vignette",
+   "sec": "s2",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-6",
+    "label": "Tutorial 6"
+   },
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/10.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 10
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/11.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 11
+    }
+   ],
+   "q": "A 39-year-old with no history, no alcohol and no hepatotoxic drug has had jaundice, asthenia and generalised pruritus for 5 months, without fever, with stage I splenomegaly. Sedimentation rate 86 mm, high cholesterol, GGT 30 times normal, AST 4 times, ALT 5 times, mainly conjugated hyperbilirubinaemia. Ultrasound shows a normal liver, a gallbladder without stones and no dilatation of any bile duct. Beta and gamma globulins are raised; hepatitis B and C serologies are negative. What is your diagnosis?",
+   "options": [
+    "Drug induced hepatitis",
+    "Alcoholic hepatitis",
+    "Viral hepatitis",
+    "Jaundice by obstruction",
+    "Primary biliary cirrhosis"
+   ],
+   "answer": 4,
+   "why": "A months-long cholestasis with pruritus and a very high GGT, no dilated ducts, raised beta and gamma globulins and negative serology gives primary biliary cirrhosis, a disease of the small bile ducts inside the liver, now called primary biliary cholangitis.",
+   "notes": [
+    "No hepatotoxic drug was taken.",
+    "No alcohol is taken, and alcoholic hepatitis has AST above ALT.",
+    "Hepatitis B and C serologies are negative.",
+    "No intrahepatic or extrahepatic bile duct is dilated, which argues against a mechanical obstacle.",
+    ""
+   ],
+   "miss": [
+    "history-ignored-drug",
+    "high-ggt-means-alcohol",
+    "serology-negative-still-viral",
+    "obstruction-without-dilatation",
+    null
+   ],
+   "tags": [
+    "Primary biliary cirrhosis - diagnosis",
+    "Cholestasis without duct dilatation"
+   ],
+   "level": "vignette",
+   "sec": "s2",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-6",
+    "label": "Tutorial 6"
+   },
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/12.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 12
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/13.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 13
+    }
+   ],
+   "q": "A 50-year-old has jaundice and right hypochondrium pain. Fasting sugar 2.0 g/L, normal 0.7-1.10; urea 0.3 g/L, normal 0.15-0.45; total bilirubin 50 mg/L, normal 2-12; free bilirubin 8 mg/L, normal 2-10; AST 25 and ALT 30 IU/L, normal below 40; alkaline phosphatase 300 IU/L, normal 40-150. Which parameters are disturbed?",
+   "options": [
+    "Fasting blood sugar",
+    "Urea",
+    "Total bilirubin",
+    "Transaminases",
+    "Alkaline phosphatase",
+    "Conjugated bilirubin, once calculated"
+   ],
+   "answers": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "multi": true,
+   "why": "Glucose is double the upper limit, total bilirubin is about four times it, alkaline phosphatase is double, and the conjugated bilirubin, total minus free, is high. The correction lists glucose, conjugated bilirubin and alkaline phosphatase; total bilirubin at 50 mg/L is plainly above 12 as well.",
+   "notes": [
+    "",
+    "Urea at 0.3 g/L sits inside 0.15-0.45 g/L.",
+    "",
+    "AST 25 and ALT 30 IU/L are both below 40, so they are normal.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "normal-urea-flagged",
+    null,
+    "normal-transaminases-flagged",
+    null,
+    null
+   ],
+   "tags": [
+    "Liver assessment - disturbed parameters",
+    "Total and conjugated bilirubin"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/12.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 12
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/13.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 13
+    }
+   ],
+   "q": "A 50-year-old has jaundice and right hypochondrium pain. Fasting sugar 2.0 g/L, normal 0.7-1.10; urea 0.3 g/L, normal 0.15-0.45; total bilirubin 50 mg/L, normal 2-12; free bilirubin 8 mg/L, normal 2-10; AST 25 and ALT 30 IU/L, normal below 40; alkaline phosphatase 300 IU/L, normal 40-150. What is the conjugated bilirubin, and what type of jaundice is this?",
+   "options": [
+    "42 mg/L: jaundice with conjugated bilirubin",
+    "58 mg/L: jaundice with conjugated bilirubin",
+    "42 mg/L: jaundice with free bilirubin",
+    "8 mg/L: jaundice with free bilirubin"
+   ],
+   "answer": 0,
+   "why": "Conjugated bilirubin equals total minus free: 50 - 8 = 42 mg/L. Free bilirubin is normal, so the jaundice is due to conjugated bilirubin.",
+   "notes": [
+    "",
+    "Conjugated bilirubin is total minus free, 50 - 8, not the sum of the two.",
+    "The 42 mg/L is the conjugated part; free bilirubin is 8 mg/L, which is normal.",
+    "8 mg/L is the free bilirubin given, and it lies within 2-10 mg/L."
+   ],
+   "miss": [
+    null,
+    "bilirubin-added",
+    "free-conjugated-swapped",
+    "free-read-as-conjugated"
+   ],
+   "tags": [
+    "Conjugated bilirubin - calculation",
+    "Conjugated jaundice"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/12.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 12
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/13.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 13
+    }
+   ],
+   "q": "A 50-year-old has jaundice and right hypochondrium pain. Fasting sugar 2.0 g/L, normal 0.7-1.10; urea 0.3 g/L, normal 0.15-0.45; total bilirubin 50 mg/L, normal 2-12; free bilirubin 8 mg/L, normal 2-10; AST 25 and ALT 30 IU/L, normal below 40; alkaline phosphatase 300 IU/L, normal 40-150. Which statements about the syndrome and its confirmation are right?",
+   "options": [
+    "It is a cytolysis syndrome",
+    "It is a cholestasis syndrome",
+    "Gamma-GT can be measured to confirm it",
+    "Creatine kinase is the marker that confirms it",
+    "The normal transaminases argue against cytolysis"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Raised alkaline phosphatase and conjugated bilirubin with normal transaminases make a cholestasis syndrome. Gamma-GT rises with alkaline phosphatase when bile flow is blocked and confirms the hepatic origin.",
+   "notes": [
+    "Cytolysis raises the transaminases, and they are normal here.",
+    "",
+    "",
+    "Creatine kinase is a muscle enzyme and says nothing about bile flow.",
+    ""
+   ],
+   "miss": [
+    "cytolysis-with-normal-transaminases",
+    null,
+    null,
+    "ck-for-cholestasis",
+    null
+   ],
+   "tags": [
+    "Cholestasis syndrome - ALP and GGT",
+    "Gamma-GT - confirmation"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/14.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 14
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/15.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 15
+    }
+   ],
+   "q": "A 50-year-old has jaundice and right hypochondrium pain. Fasting sugar 2.0 g/L, normal 0.7-1.10; urea 0.3 g/L, normal 0.15-0.45; total bilirubin 50 mg/L, normal 2-12; free bilirubin 8 mg/L, normal 2-10; AST 25 and ALT 30 IU/L, normal below 40; alkaline phosphatase 300 IU/L, normal 40-150. Imaging then shows an obstruction of the extrahepatic bile ducts. Which diagnoses should be considered?",
+   "options": [
+    "Common bile duct lithiasis",
+    "Cancer of the bile ducts",
+    "Acute viral hepatitis",
+    "Cancer of the head of the pancreas",
+    "Primary biliary cirrhosis"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "An extrahepatic obstacle is a stone in the common bile duct, a cancer of the bile ducts, or a cancer of the head of the pancreas, which the common bile duct crosses.",
+   "notes": [
+    "",
+    "",
+    "Hepatitis damages hepatocytes inside the liver and does not block the extrahepatic ducts.",
+    "",
+    "It affects the small ducts inside the liver, not the extrahepatic ducts."
+   ],
+   "miss": [
+    null,
+    null,
+    "hepatitis-as-extrahepatic",
+    null,
+    "pbc-as-extrahepatic"
+   ],
+   "tags": [
+    "Extrahepatic obstruction - causes",
+    "Cholestasis - lithiasis and cancers"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/16.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 16
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/17.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 17
+    }
+   ],
+   "q": "A 65-year-old has had jaundice, right hypochondrium pain and dark urine for a month, without fever, with an enlarged liver. Total bilirubin 85 mg/L, free bilirubin 35 mg/L, AST 240 IU/L, ALT 450 IU/L, LDH 650 IU/L with normal 100-240. What is the conjugated bilirubin, and what type of jaundice is this?",
+   "options": [
+    "50 mg/L: purely conjugated jaundice",
+    "120 mg/L: mixed jaundice",
+    "35 mg/L: free bilirubin jaundice",
+    "50 mg/L: mixed jaundice"
+   ],
+   "answer": 3,
+   "why": "Conjugated bilirubin equals total minus free: 85 - 35 = 50 mg/L. Both the conjugated and the free fractions are raised, so the jaundice is mixed.",
+   "notes": [
+    "Free bilirubin at 35 mg/L is far above normal too, so the jaundice is not purely conjugated.",
+    "Conjugated bilirubin is total minus free, 85 - 35, not the sum.",
+    "35 mg/L is the free bilirubin given; the conjugated part is 85 - 35 and is raised as well.",
+    ""
+   ],
+   "miss": [
+    "mixed-read-as-conjugated",
+    "bilirubin-added",
+    "free-read-as-conjugated",
+    null
+   ],
+   "tags": [
+    "Conjugated bilirubin - calculation",
+    "Mixed jaundice"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/16.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 16
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/17.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 17
+    }
+   ],
+   "q": "A 65-year-old has had jaundice, right hypochondrium pain and dark urine for a month, without fever, with an enlarged liver. Total bilirubin 85 mg/L, free bilirubin 35 mg/L, AST 240 IU/L, ALT 450 IU/L, LDH 650 IU/L with normal 100-240. Which syndrome is present, and how do you follow its course?",
+   "options": [
+    "A cytolysis syndrome",
+    "A pure cholestasis syndrome",
+    "Repeated transaminase assays, above all ALT",
+    "Repeated urea assays as the prognostic marker",
+    "One LDH assay at diagnosis, with no later control"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Raised transaminases and LDH make a cytolysis syndrome. The correction follows it with repeated transaminase assays, ALT in particular, the more liver-specific enzyme. Beyond this tutorial, the severity of liver failure is judged mainly on the prothrombin time rather than on the ALT level.",
+   "notes": [
+    "",
+    "The picture is led by transaminases and LDH, and no cholestasis enzyme is given.",
+    "",
+    "Urea is normal here and does not follow liver cell lysis.",
+    "Follow-up needs repeated assays, and LDH is poorly specific for the liver."
+   ],
+   "miss": [
+    null,
+    "cytolysis-as-cholestasis",
+    null,
+    "urea-follows-cytolysis",
+    "single-assay-follow-up"
+   ],
+   "tags": [
+    "Cytolysis syndrome - transaminases and LDH",
+    "ALT - follow-up"
+   ],
+   "level": "vignette",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/18.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 18
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/19.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 19
+    }
+   ],
+   "q": "A 45-year-old has AST 105 IU/L, ALT 95 IU/L, alkaline phosphatase 450 IU/L and GGT 520 IU/L. What pathology does this assessment evoke?",
+   "options": [
+    "Acute viral hepatitis",
+    "Acute alcoholic hepatitis",
+    "Jaundice by obstruction",
+    "Myocardial infarction"
+   ],
+   "answer": 2,
+   "why": "Alkaline phosphatase and GGT dominate while the transaminases are only moderately raised: a cholestasis picture, which the correction reads as jaundice by obstruction. No bilirubin is given, so the numbers themselves show the cholestasis rather than the jaundice.",
+   "notes": [
+    "Acute viral hepatitis is led by large rises of the transaminases, ALT above AST.",
+    "Alcoholic hepatitis has AST well above ALT; here the two are close and alkaline phosphatase is high.",
+    "",
+    "An infarction raises AST with creatine kinase, not alkaline phosphatase and GGT."
+   ],
+   "miss": [
+    "cholestasis-as-hepatitis",
+    "high-ggt-means-alcohol",
+    null,
+    "infarction-for-cholestasis"
+   ],
+   "tags": [
+    "Cholestasis - enzyme pattern",
+    "Obstructive jaundice"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/20.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 20
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/21.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 21
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/22.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 22
+    }
+   ],
+   "q": "A patient who reports no hepatotoxic drug has AST 320 IU/L, ALT 105 IU/L, creatine kinase 18 IU/L and GGT 800 IU/L. What pathology does this assessment evoke?",
+   "options": [
+    "Acute alcoholic hepatitis",
+    "Jaundice by obstruction",
+    "Acute viral hepatitis",
+    "Rhabdomyolysis of skeletal muscle"
+   ],
+   "answer": 0,
+   "why": "AST about three times ALT with a very high GGT is the pattern of acute alcoholic hepatitis, and the low creatine kinase shows the AST does not come from muscle. The correction prints two answers: slide 21 says acute alcoholic hepatitis and slide 22 says jaundice by obstruction. The enzymes fit alcoholic hepatitis.",
+   "notes": [
+    "",
+    "Obstruction is led by alkaline phosphatase and GGT, not by AST three times ALT; no alkaline phosphatase or bilirubin is given.",
+    "Viral hepatitis has ALT above AST; here the ratio is the other way round.",
+    "Muscle damage would raise creatine kinase, which is not raised here."
+   ],
+   "miss": [
+    null,
+    "ast-over-alt-as-obstruction",
+    "viral-ast-over-alt",
+    "muscle-despite-normal-ck"
+   ],
+   "tags": [
+    "Alcoholic hepatitis - AST above ALT",
+    "GGT and alcohol"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/23.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 23
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/24.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 24
+    }
+   ],
+   "q": "A 55-year-old woman arrives by ambulance. Na 150 mmol/L, normal 135-145; K 4.8, normal 3.6-5; bicarbonate 20, normal 22-30; urea 8, normal 3.6-6.7; blood sugar 20, normal 2.8-6; all in mmol/L. Which parameters are disturbed?",
+   "options": [
+    "Blood sugar",
+    "Sodium",
+    "Potassium",
+    "Bicarbonate",
+    "Urea"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Glucose, sodium and urea are above their ranges and bicarbonate is below its range; potassium is normal.",
+   "notes": [
+    "",
+    "",
+    "Potassium at 4.8 mmol/L lies within 3.6-5.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "high-normal-potassium-flagged",
+    null,
+    null
+   ],
+   "tags": [
+    "Plasma ionogram - disturbed parameters",
+    "Hyperglycaemia and hypernatraemia"
+   ],
+   "level": "application",
+   "sec": "s7",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/23.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 23
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/24.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 24
+    }
+   ],
+   "q": "A 55-year-old woman arrives by ambulance. Na 150 mmol/L, normal 135-145; K 4.8, normal 3.6-5; bicarbonate 20, normal 22-30; urea 8, normal 3.6-6.7; blood sugar 20, normal 2.8-6; all in mmol/L. Which formula and value give her plasma osmolarity in mmol/L?",
+   "options": [
+    "Na + K + glucose + urea = 182.8",
+    "2 x Na + 2 x K - glucose - urea = 281.6",
+    "2 x Na + 2 x K + glucose + urea = 337.6",
+    "2 x Na + glucose = 320"
+   ],
+   "answer": 2,
+   "why": "Plasma osmolarity is twice the sum of sodium and potassium, plus glucose and urea, all in mmol/L: 2 x 154.8 + 20 + 8 = 337.6.",
+   "notes": [
+    "Sodium and potassium must be doubled to count the anions that go with them.",
+    "Glucose and urea are dissolved particles too, so they are added, not subtracted.",
+    "",
+    "The tutorial's formula also includes potassium and urea."
+   ],
+   "miss": [
+    "cations-not-doubled",
+    "solutes-subtracted",
+    null,
+    "terms-omitted"
+   ],
+   "tags": [
+    "Plasma osmolarity - formula",
+    "Plasma osmolarity - calculation"
+   ],
+   "level": "application",
+   "sec": "s7",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/23.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 23
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/24.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 24
+    }
+   ],
+   "q": "A 55-year-old woman arrives by ambulance. Na 150 mmol/L, normal 135-145; K 4.8, normal 3.6-5; bicarbonate 20, normal 22-30; urea 8, normal 3.6-6.7; blood sugar 20, normal 2.8-6; all in mmol/L. Her calculated osmolarity is 337.6 mmol/L. How do you interpret it?",
+   "options": [
+    "Raised, explained by hyperglycaemia and hypernatraemia",
+    "Raised, explained by the low bicarbonate level",
+    "Normal, because potassium is within its range",
+    "Lowered, explained by water retention and plasma dilution"
+   ],
+   "answer": 0,
+   "why": "The tutorial takes 300-310 mmol/L as normal, so 337.6 is raised, through the high glucose and sodium. The renal lecture quotes a lower reference, 290 plus or minus 5; she is hyperosmolar by either.",
+   "notes": [
+    "",
+    "A low bicarbonate does not raise osmolarity, and it is not a term of the formula.",
+    "The value is above the normal range, whatever the potassium.",
+    "337.6 is above the normal range, so the plasma is hyperosmolar, not diluted."
+   ],
+   "miss": [
+    null,
+    "bicarbonate-raises-osmolarity",
+    "normal-potassium-normal-osmolarity",
+    "high-value-read-low"
+   ],
+   "tags": [
+    "Hyperosmolarity - causes",
+    "Plasma osmolarity - interpretation"
+   ],
+   "level": "vignette",
+   "sec": "s7",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/25.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 25
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/26.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 26
+    }
+   ],
+   "q": "Which statements about creatinine clearance are right?",
+   "options": [
+    "Its formula is P x V / U, with P the plasma level",
+    "It is the volume of plasma, in mL, cleared of creatinine per minute",
+    "Its formula is U x V / P, with V the urine flow",
+    "It measures the concentrating power of the tubules",
+    "It informs on glomerular filtration and grades renal failure"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "A clearance is the volume of plasma completely purified of a substance per minute. For creatinine it is U x V / P, with U the urine concentration, P the plasma concentration and V the urine flow in mL/min. It reflects glomerular filtration and so lets renal failure be classified.",
+   "notes": [
+    "The formula is U x V / P: the urine concentration is on top and the plasma concentration divides.",
+    "",
+    "",
+    "Creatinine clearance explores glomerular filtration; concentrating power is tested by water restriction.",
+    ""
+   ],
+   "miss": [
+    "clearance-ratio-inverted",
+    null,
+    null,
+    "clearance-tests-tubules",
+    null
+   ],
+   "tags": [
+    "Creatinine clearance - definition and formula",
+    "Creatinine clearance - interest"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/25.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 25
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/26.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 26
+    }
+   ],
+   "q": "A 50-year-old man: fasting glucose 3.0 g/L, urea 1.0 g/L, Na 145, K 6, Cl 100, HCO3 10 mEq/L, plasma creatinine 30 mg/L, urine creatinine 900 mg/L, diuresis 180 mL in 24 h. What is his creatinine clearance?",
+   "options": [
+    "37.5 mL/min",
+    "5400 mL/min",
+    "0.0042 mL/min",
+    "3.75 mL/min"
+   ],
+   "answer": 3,
+   "why": "U / P = 900 / 30 = 30. The urine flow is 180 mL over 1440 minutes, 0.125 mL/min. The clearance is 30 x 0.125 = 3.75 mL/min.",
+   "notes": [
+    "This is ten times too high: 180 mL in 24 h is 0.125 mL/min, and 30 x 0.125 = 3.75.",
+    "The diuresis must be converted to mL per minute before multiplying.",
+    "This divides plasma by urine concentration; the ratio is urine over plasma.",
+    ""
+   ],
+   "miss": [
+    "decimal-slip",
+    "diuresis-not-converted",
+    "clearance-ratio-inverted",
+    null
+   ],
+   "tags": [
+    "Creatinine clearance - calculation",
+    "Urine flow in mL per minute"
+   ],
+   "level": "application",
+   "sec": "s8",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/25.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 25
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/26.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 26
+    }
+   ],
+   "q": "A 50-year-old man: fasting glucose 3.0 g/L, urea 1.0 g/L, Na 145, K 6, Cl 100, HCO3 10 mEq/L, plasma creatinine 30 mg/L, urine creatinine 900 mg/L, diuresis 180 mL in 24 h. His creatinine clearance is 3.75 mL/min. How do you interpret it?",
+   "options": [
+    "Moderate renal failure",
+    "Severe renal failure",
+    "Discrete renal failure, usually without clinical impact",
+    "A level that calls for haemodialysis or transplantation"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "A clearance below 20 mL/min is severe renal failure, and below 5 mL/min the kidney can no longer keep water and sodium balance, so haemodialysis or transplantation is needed. The correction's answer quotes a threshold of 10 mL/min, which does not appear in the classification on the next slide.",
+   "notes": [
+    "The tutorial's moderate band is 20 to 50 mL/min.",
+    "",
+    "Discrete failure is a clearance of 50 to 70 mL/min.",
+    ""
+   ],
+   "miss": [
+    "stage-too-mild",
+    null,
+    "stage-too-mild",
+    null
+   ],
+   "tags": [
+    "Chronic renal failure - severe stage",
+    "Dialysis threshold"
+   ],
+   "level": "vignette",
+   "sec": "s8",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/26.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 26
+    }
+   ],
+   "q": "In the tutorial's classification of chronic renal failure, a creatinine clearance of 35 mL/min corresponds to:",
+   "options": [
+    "Discrete renal failure",
+    "Moderate renal failure",
+    "Severe renal failure",
+    "Normal kidney function"
+   ],
+   "answer": 1,
+   "why": "The tutorial's bands are: discrete 50-70, moderate 20-50, severe below 20, and below 5 mL/min dialysis or transplantation. The renal lecture names the upper bands differently, calling 50-70 moderate and 20-50 significant.",
+   "notes": [
+    "Discrete failure is a clearance between 50 and 70 mL/min.",
+    "",
+    "Severe failure begins below 20 mL/min.",
+    "A normal clearance is far higher, about 130 mL/min in men and 110 in women."
+   ],
+   "miss": [
+    "stage-bands-shifted",
+    null,
+    "stage-bands-shifted",
+    "reduced-clearance-normal"
+   ],
+   "tags": [
+    "Chronic renal failure - classification"
+   ],
+   "level": "recall",
+   "sec": "s8",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/25.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 25
+    },
+    {
+     "src": "files/slides/biochem-tutorial-6/26.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 26
+    }
+   ],
+   "q": "A 50-year-old man: fasting glucose 3.0 g/L, urea 1.0 g/L, Na 145, K 6, Cl 100, HCO3 10 mEq/L, plasma creatinine 30 mg/L, urine creatinine 900 mg/L, diuresis 180 mL in 24 h. What is his anion gap?",
+   "options": [
+    "Na + K - Cl + HCO3 = 61 mmol/L",
+    "Na + Cl - K - HCO3 = 229 mmol/L",
+    "Na + K - Cl - HCO3 = 41 mmol/L",
+    "Na - K - Cl - HCO3 = 29 mmol/L"
+   ],
+   "answer": 2,
+   "why": "The anion gap stands for the anions that the ionogram does not measure. It is the measured cations minus the measured anions: 145 + 6 - 100 - 10 = 41 mmol/L.",
+   "notes": [
+    "Bicarbonate is a measured anion, so it is subtracted along with chloride.",
+    "Chloride is an anion and cannot be added to the cations.",
+    "",
+    "Potassium is a cation, so it is added to sodium."
+   ],
+   "miss": [
+    "bicarbonate-added",
+    "ions-mixed",
+    null,
+    "potassium-subtracted"
+   ],
+   "tags": [
+    "Anion gap - formula",
+    "Anion gap - calculation"
+   ],
+   "level": "application",
+   "sec": "s8",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-6/25.jpg",
+     "lec": "Tutorial 6: liver and kidney exploration",
+     "n": 25
+    }
+   ],
+   "q": "A 50-year-old man: fasting glucose 3.0 g/L, urea 1.0 g/L, Na 145, K 6, Cl 100, HCO3 10 mEq/L, plasma creatinine 30 mg/L, urine creatinine 900 mg/L, diuresis 180 mL in 24 h. His anion gap is 41 mmol/L. What does it show?",
+   "options": [
+    "An enlarged gap from metabolic acidosis, here diabetic",
+    "A normal gap, since chloride is within its range",
+    "An enlarged gap from respiratory acidosis with carbon dioxide retention",
+    "A lowered gap from loss of bicarbonate in the urine"
+   ],
+   "answer": 0,
+   "why": "A gap above 15 mmol/L is enlarged: unmeasured acids have consumed bicarbonate. With a glucose of 3 g/L the correction explains it by diabetic acidosis. No ketones are reported, and his severe renal failure also retains acids, so it contributes.",
+   "notes": [
+    "",
+    "The tutorial takes 15 mmol/L as the limit; 41 is far above it.",
+    "Retained carbon dioxide raises bicarbonate by compensation and adds no unmeasured anion.",
+    "41 is above the limit, not below it, and a bicarbonate loss alone is compensated by chloride."
+   ],
+   "miss": [
+    null,
+    "normal-chloride-normal-gap",
+    "respiratory-widens-gap",
+    "high-value-read-low"
+   ],
+   "tags": [
+    "Enlarged anion gap - metabolic acidosis",
+    "Diabetic acidosis"
+   ],
+   "level": "vignette",
+   "sec": "s8",
+   "followUps": {}
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Cellular location of AST and ALT?",
+   "back": "AST: cytoplasm and mitochondria. ALT: cytoplasm."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "How is conjugated bilirubin calculated?",
+   "back": "Total minus free bilirubin."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Enzymes of cytolysis and of cholestasis?",
+   "back": "Cytolysis: AST, ALT, LDH. Cholestasis: ALP, GGT."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Pattern of acute alcoholic hepatitis?",
+   "back": "AST well above ALT, very high GGT."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Three extrahepatic causes of obstruction?",
+   "back": "Common bile duct stone, bile duct cancer, cancer of the pancreatic head."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Plasma osmolarity formula?",
+   "back": "(Na + K) x 2 + glucose + urea, all in mmol/L."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Creatinine clearance formula?",
+   "back": "U x V / P, V being the urine flow in mL/min."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Anion gap formula and limit used in the tutorial?",
+   "back": "(Na + K) - (Cl + HCO3); enlarged above 15 mmol/L."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Clearance bands of chronic renal failure in the tutorial?",
+   "back": "50-70 discrete, 20-50 moderate, below 20 severe, below 5 dialysis."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "10 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 22,
+  "styleNote": "Tutorial: six liver cases and two kidney cases. Reading enzyme patterns into a syndrome, and short calculations: conjugated bilirubin, plasma osmolarity, creatinine clearance, anion gap."
+ }
+};
