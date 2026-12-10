@@ -2265,7 +2265,7 @@
       return ans.map(function (n) { return LET[n] + ". " + q.options[n]; }).join(" and ");
     }
     function feedback(q, ok, skipped, pts) {
-      return whyHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="linkbtn q-rep" id="rep">Report a mistake in this question</button></div>';
+      return whyHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
     }
     function render() {
       if (i >= qs.length) {

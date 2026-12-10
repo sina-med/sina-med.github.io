@@ -124,7 +124,7 @@
     var ideas = keyIdeas(q, d.key, q._lid || d.lec);
     if (ideas.length < 2) return;
     var id = "rsn" + (++uid);
-    var html = '<div class="rsn"><button type="button" class="linkbtn rsn-open" aria-expanded="false" aria-controls="' + id + '">Explain the reasoning (optional)</button>' +
+    var html = '<div class="rsn"><button type="button" class="ico-btn rsn-open" aria-expanded="false" aria-controls="' + id + '" aria-label="Explain your reasoning (optional)" data-tip="Explain your reasoning (optional)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
       '<div class="rsn-body" id="' + id + '" hidden><label class="rsn-lbl" for="' + id + 't">In a sentence or two, explain <em>why</em>: the mechanism, not just the answer.</label>' +
       '<textarea id="' + id + 't" class="rsn-txt" rows="3" maxlength="800" placeholder="e.g. Because … which leads to …"></textarea>' +
       '<div class="row"><button type="button" class="btn small primary rsn-go">Check my reasoning</button></div><div class="rsn-out" aria-live="polite"></div></div></div>';

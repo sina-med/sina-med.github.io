@@ -600,8 +600,16 @@ a.mt-lec:hover b { text-decoration: underline; }
 
 /* answer actions on one line: reasoning, chat, report (pushed right) */
 .q-acts { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.1rem; margin: .9rem 0 .4rem; text-align: left; }
-.q-acts .rsn-open { font-size: .92rem; }
-.q-acts .q-rep { margin-left: auto; }
+.q-acts .ask-btn { order: 0; }
+.q-acts .rsn-open { order: 1; margin-left: auto; }
+.q-acts .q-rep { order: 2; margin-left: auto; }
+.q-acts .rsn-open ~ .q-rep { margin-left: 0; }
+/* icon buttons with a label on hover or keyboard focus (also read out by screen readers) */
+.ico-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line-strong); background: none; color: var(--muted); cursor: pointer; padding: 0; }
+.ico-btn svg { width: 18px; height: 18px; }
+.ico-btn:hover, .ico-btn:focus-visible, .ico-btn[aria-expanded="true"] { color: var(--accent); border-color: var(--accent); }
+.ico-btn[data-tip]::after { content: attr(data-tip); position: absolute; bottom: calc(100% + 8px); right: 0; white-space: nowrap; font-size: .78rem; font-weight: 500; color: var(--bg); background: var(--ink); padding: .3rem .55rem; border-radius: 6px; pointer-events: none; opacity: 0; transform: translateY(3px); transition: opacity .12s, transform .12s; z-index: 5; }
+.ico-btn[data-tip]:hover::after, .ico-btn[data-tip]:focus-visible::after { opacity: 1; transform: none; }
 /* no underlines anywhere: links and link buttons change colour instead */
 a, a:hover, .linkbtn, .linkbtn:hover, button, button:hover { text-decoration: none !important; }
 
