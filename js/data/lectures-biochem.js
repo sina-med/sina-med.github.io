@@ -6574,6 +6574,367 @@ SINA.lectures["biochem-adrenal-medulla"] = {
     "metanephrines-essential-hta",
     "metanephrines-hyperaldosteronism"
    ]
+  },
+  {
+   "q": "A 42-year-old man has bouts of headache, palpitations and sweating; between bouts his blood pressure is 128/82 mmHg. A pheochromocytoma is being considered. Which single result would argue most strongly against it?",
+   "options": [
+    "A normal blood pressure between the hypertensive bouts",
+    "Normal plasma metaepinephrine and normetanephrine",
+    "A normal 24-hour urinary dopamine",
+    "A normal-looking adrenal medulla on imaging",
+    "A normal plasma neuron-specific enolase"
+   ],
+   "answer": 1,
+   "why": "In pheochromocytoma the excess catecholamines are turned, preferentially by COMT, into plasma metaepinephrine and normetanephrine. This plasma test is the first-line test because it is very sensitive and specific, so a normal result argues most against the diagnosis. Hypertension in fits, normal adrenals on imaging and normal neuroblastoma markers all remain compatible with it.",
+   "notes": [
+    "Hypertension is in fits in about 30% of pheochromocytomas, so a normal pressure between bouts fits the disease.",
+    "",
+    "Urinary dopamine is a neuroblastoma parameter; it says little about a pheochromocytoma in an adult.",
+    "About 10% of pheochromocytomas lie outside the adrenal medulla, so normal adrenals do not exclude it.",
+    "NSE is the tumour marker of neuroblastoma, not of pheochromocytoma."
+   ],
+   "miss": [
+    "paroxysmal-excludes-pheo",
+    null,
+    "dopamine-for-pheo",
+    "pheo-always-adrenal",
+    "nse-for-pheo"
+   ],
+   "tags": [
+    "clinical-case",
+    "pheochromocytoma"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "In pheochromocytoma, how is the arterial hypertension distributed?",
+      "options": [
+       "Always in fits, never permanent",
+       "Permanent in about 70%, in fits in about 30%",
+       "Absent in most patients, as symptoms are not very specific",
+       "Permanent in about 30%, in fits in about 70%"
+      ],
+      "answer": 1,
+      "why": "Arterial hypertension is the symptom of pheochromocytoma: permanent in about 70% of cases and in fits in about 30%. A normal pressure between bouts therefore does not argue against the diagnosis.",
+      "notes": [
+       "Permanent hypertension is the commoner form.",
+       "Right: most patients have permanent hypertension; a third have it in fits.",
+       "Non-specific symptoms describe neuroblastoma; pheochromocytoma presents with arterial hypertension.",
+       "The proportions are reversed: fits are the minority form."
+      ],
+      "tags": [
+       "clinical-case",
+       "pheochromocytoma"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 2-year-old boy has a firm abdominal mass. His 24-hour urine contains 14 mg of VMA, and urinary dopamine is high. Which statements are correct?",
+   "options": [
+    "Plasma metaepinephrine would have been the better first sample",
+    "His VMA output is several times the usual daily amount",
+    "Plasma neuron-specific enolase can be measured as a tumour marker",
+    "Like pheochromocytoma, this tumour is benign in about 90% of cases",
+    "The tumour must lie in the adrenal medulla"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "VMA is about 80% of urinary catecholamine products, normally 2 to 4 mg a day, so 14 mg is several times the usual output. In a young child with a mass, high urinary dopamine and VMA point to neuroblastoma, explored first on 24-hour urine, with plasma NSE as tumour marker. Neuroblastoma is malignant and lies in the adrenal medulla in only about a third of cases.",
+   "notes": [
+    "Plasma metaepinephrine and normetanephrine are the first-line test for pheochromocytoma. For neuroblastoma the first-line sample is the 24-hour urine.",
+    "",
+    "",
+    "Benign in 90% describes pheochromocytoma; neuroblastoma is malignant.",
+    "Only about a third of neuroblastomas lie in the adrenal medulla; another third lie along the abdominal sympathetic tract, and a third in the thorax or neck."
+   ],
+   "miss": [
+    "plasma-first-for-neuroblastoma",
+    null,
+    null,
+    "neuroblastoma-benign",
+    "neuroblastoma-always-adrenal"
+   ],
+   "tags": [
+    "clinical-case",
+    "neuroblastoma"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "For which tumour is plasma the first-line sample, and what is measured?",
+      "options": [
+       "Neuroblastoma: metaepinephrine and normetanephrine",
+       "Pheochromocytoma: metaepinephrine and normetanephrine",
+       "Neuroblastoma: dopamine and VMA",
+       "Pheochromocytoma: dopamine and neuron-specific enolase"
+      ],
+      "answer": 1,
+      "why": "Pheochromocytoma: plasma metaepinephrine and normetanephrine, very sensitive and specific. Neuroblastoma: 24-hour urine dopamine and VMA, with plasma NSE as tumour marker.",
+      "notes": [
+       "These are the pheochromocytoma parameters, measured in plasma.",
+       "Right: plasma metanephrines are very sensitive and specific for pheochromocytoma.",
+       "Dopamine and VMA are measured for neuroblastoma, but in the 24-hour urine.",
+       "These belong to neuroblastoma; pheochromocytoma is explored by metaepinephrine and normetanephrine."
+      ],
+      "tags": [
+       "clinical-case",
+       "neuroblastoma"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "During a hypertensive crisis, a woman with a pheochromocytoma is pale and sweating, with a pulse of 130 per minute, and over the next hours she has difficulty passing urine. Which signs are matched to the right mechanism?",
+   "options": [
+    "Raised blood pressure: alpha-2 vasoconstriction of skin and viscera",
+    "Pallor: alpha-1 vasoconstriction in the skin",
+    "Sweating: sweat glands are the exception among the glands catecholamines inhibit",
+    "Pulse of 130: beta-1 stimulation of heart rate",
+    "Difficulty passing urine: beta-2 contraction of the bladder wall"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Beta-1 receptors raise heart rate and force. Alpha-1 receptors constrict the vessels of skin, mucosa, kidneys and viscera, which gives pallor and raises peripheral resistance. Catecholamines inhibit all glands except the sweat glands. In the bladder, beta-2 relaxes the wall and the sphincters contract, which explains retention; alpha-2 receptors inhibit noradrenaline release at nerve endings.",
+   "notes": [
+    "Vasoconstriction of skin, mucosa, kidneys and viscera is alpha-1. Alpha-2 receptors sit on axon terminals and inhibit noradrenaline release.",
+    "",
+    "",
+    "",
+    "Near-true: catecholamines do hold urine, but beta-2 relaxes the bladder wall while the sphincters contract."
+   ],
+   "miss": [
+    "alpha2-vasoconstriction",
+    null,
+    null,
+    null,
+    "beta2-contracts-bladder"
+   ],
+   "tags": [
+    "clinical-case",
+    "adrenergic-receptors"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which pair explains why catecholamines favour holding urine in the bladder?",
+      "options": [
+       "The bladder wall contracts through beta-2 while the sphincters relax",
+       "The bladder wall and the sphincters both contract",
+       "The bladder wall relaxes through beta-2 and the sphincters contract",
+       "The sphincters relax through alpha-2 stimulation"
+      ],
+      "answer": 2,
+      "why": "Under catecholamines the bladder wall relaxes, through beta-2, and the sphincters contract. Together these favour retention, and beta-2 mimetics are indicated in urinary incontinence.",
+      "notes": [
+       "That is the pattern of emptying, the opposite of the catecholamine effect.",
+       "A contracting wall would push urine out; the wall relaxes.",
+       "Right: a relaxed wall and closed sphincters hold urine; beta-2 mimetics are used in incontinence for this reason.",
+       "Sphincters contract under catecholamines; alpha-2 acts on axon terminals."
+      ],
+      "tags": [
+       "clinical-case",
+       "adrenergic-receptors"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 3-year-old child is investigated for a rare inherited disorder. The first catecholamine of the synthesis chain is raised in plasma, while the second and third are almost undetectable. If a single enzyme of the synthesis chain is missing, which one is it?",
+   "options": [
+    "Dopamine beta-hydroxylase",
+    "Phenylethanolamine N-methyltransferase",
+    "Dopa decarboxylase",
+    "Tyrosine hydroxylase",
+    "Phenylalanine hydroxylase"
+   ],
+   "answer": 0,
+   "why": "The chain is phenylalanine, tyrosine, dopa, dopamine, noradrenaline, adrenaline. A product present in excess with everything after it missing marks the block just after it: dopamine piles up and noradrenaline and adrenaline vanish, so the missing step is dopamine to noradrenaline, made by dopamine beta-hydroxylase.",
+   "notes": [
+    "",
+    "PNMT turns noradrenaline into adrenaline; without it, noradrenaline would be present and only adrenaline would be missing.",
+    "Dopa decarboxylase makes dopamine; its loss would lower dopamine as well, not raise it.",
+    "Tyrosine hydroxylase acts before dopamine; its loss would lower all three catecholamines.",
+    "A block this early would lower dopamine along with everything after it; it cannot leave dopamine high."
+   ],
+   "miss": [
+    null,
+    "pnmt-blocks-noradrenaline",
+    "decarboxylase-raises-dopamine",
+    "early-block-raises-dopamine",
+    "phenylalanine-block"
+   ],
+   "tags": [
+    "clinical-case",
+    "catecholamine-synthesis"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "If PNMT alone were missing, which plasma pattern would you expect?",
+      "options": [
+       "All three catecholamines absent",
+       "Noradrenaline present, adrenaline absent",
+       "Dopamine and noradrenaline absent",
+       "Adrenaline present, noradrenaline absent"
+      ],
+      "answer": 1,
+      "why": "PNMT acts last, methylating noradrenaline into adrenaline. Its absence removes adrenaline only, and noradrenaline accumulates in its place.",
+      "notes": [
+       "Only the last step would fail; dopamine and noradrenaline would still be made.",
+       "Right: PNMT methylates noradrenaline into adrenaline, the last step of the chain.",
+       "These are made before PNMT acts and would still be formed.",
+       "Adrenaline is made from noradrenaline, so it cannot be present without it."
+      ],
+      "tags": [
+       "clinical-case",
+       "catecholamine-synthesis"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 64-year-old man with Parkinson's disease takes a drug that blocks COMT. He now has bouts of hypertension and sweating, and his plasma metaepinephrine and normetanephrine are reported normal. Why could this result be falsely reassuring?",
+   "options": [
+    "They are formed by MAO in nerve endings, which his drug spares",
+    "In an adult only the 24-hour urine is a valid sample",
+    "COMT handles only about 20% of catecholamine inactivation",
+    "His drug blocks tyrosine hydroxylase, so no catecholamine is made",
+    "These metabolites are formed by COMT, which his drug blocks"
+   ],
+   "answer": 4,
+   "why": "COMT inactivates circulating catecholamines by methylation, about 70% of chemical inactivation, turning adrenaline into metaepinephrine and noradrenaline into normetanephrine. In pheochromocytoma these are formed preferentially by COMT. A drug that blocks COMT lowers their formation, so a normal value in this man cannot be trusted to exclude the tumour.",
+   "notes": [
+    "MAO deaminates, mainly noradrenaline in nerve endings, and gives VMA and MHPG; metaepinephrine and normetanephrine come from COMT methylation.",
+    "Plasma is the first-line sample for pheochromocytoma; the 24-hour urine is first line for neuroblastoma.",
+    "Right enzymes, wrong share: COMT handles about 70% and MAO about 20%.",
+    "COMT is an inactivation enzyme; blocking it leaves synthesis, and tyrosine hydroxylase, untouched.",
+    ""
+   ],
+   "miss": [
+    "mao-forms-metanephrines",
+    "urine-first-for-pheo",
+    "comt-share",
+    "comt-in-synthesis",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "catecholamine-metabolism"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which enzyme carries most of the chemical inactivation of circulating catecholamines, and in what share?",
+      "options": [
+       "COMT, about 70%",
+       "MAO, about 80%",
+       "COMT, about 20%",
+       "MAO, about 70%"
+      ],
+      "answer": 0,
+      "why": "COMT handles about 70% of chemical inactivation, mainly of circulating catecholamines; MAO about 20%, mainly of noradrenaline in nerve endings. VMA makes up about 80% of the urinary products.",
+      "notes": [
+       "Right: COMT methylation is the main route for circulating catecholamines.",
+       "80% is the share of VMA in 24-hour urinary products, not of an enzyme.",
+       "20% is MAO's share.",
+       "MAO handles about 20%, mainly noradrenaline in nerve endings."
+      ],
+      "tags": [
+       "clinical-case",
+       "catecholamine-metabolism"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 36-year-old woman with permanent hypertension has plasma metaepinephrine and normetanephrine four times the upper limit on two samples. Imaging shows two normal adrenal glands. What is the best reading?",
+   "options": [
+    "A pheochromocytoma remains likely, as about 10% lie outside the adrenals",
+    "Pheochromocytoma is excluded, and the pattern points instead to a neuroblastoma",
+    "Both results must be false positives, since the adrenals look normal",
+    "The tumour must be malignant, since benign ones stay in the adrenal",
+    "Confirm first with a 24-hour urinary dopamine before going further"
+   ],
+   "answer": 0,
+   "why": "Plasma metaepinephrine and normetanephrine, raised twice, are very sensitive and specific for pheochromocytoma, and she is in the usual 20 to 50 age range with permanent hypertension. Pheochromocytoma lies in the adrenal medulla in 90% of cases and elsewhere in 10%, so normal adrenal glands do not exclude it.",
+   "notes": [
+    "",
+    "Neuroblastoma is a tumour of early childhood explored by urinary dopamine and VMA; a 36-year-old with raised plasma metanephrines fits pheochromocytoma.",
+    "The test is very sensitive and specific and was raised twice; normal adrenals are explained by the 10% of tumours found elsewhere.",
+    "Location and malignancy are separate figures: 90% benign, 90% adrenal. An extra-adrenal site does not make it malignant.",
+    "Urinary dopamine belongs to neuroblastoma; it adds nothing to a raised plasma metanephrine pair in an adult."
+   ],
+   "miss": [
+    null,
+    "extra-adrenal-means-neuroblastoma",
+    "normal-adrenals-false-positive",
+    "extra-adrenal-means-malignant",
+    "dopamine-for-pheo"
+   ],
+   "tags": [
+    "clinical-case",
+    "pheochromocytoma"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which features separate neuroblastoma from pheochromocytoma?",
+      "options": [
+       "Neuroblastoma typically causes permanent hypertension",
+       "Neuroblastoma appears in early childhood",
+       "Neuroblastoma lies in the adrenal medulla in about 90% of cases",
+       "Neuroblastoma is malignant"
+      ],
+      "answers": [
+       1,
+       3
+      ],
+      "multi": true,
+      "why": "Neuroblastoma is a malignant tumour of early childhood, a third in the adrenal medulla, with non-specific symptoms and a 24-hour urine work-up. Pheochromocytoma is benign in 90%, adrenal in 90%, appears at 20 to 50 years and causes hypertension.",
+      "notes": [
+       "Hypertension is the symptom of pheochromocytoma; neuroblastoma symptoms are not very specific.",
+       "Right: pheochromocytoma appears in adults of 20 to 50 years.",
+       "That is pheochromocytoma; neuroblastoma is spread about one third each between the adrenal, the abdominal sympathetic tract and the thorax or neck.",
+       "Right: pheochromocytoma is benign in 90% of cases."
+      ],
+      "tags": [
+       "clinical-case",
+       "neuroblastoma"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -8902,6 +9263,364 @@ SINA.lectures["biochem-insulin"] = {
    ],
    "level": "vignette",
    "sec": "s3"
+  },
+  {
+   "q": "A 34-year-old nurse with no diabetes is found confused at work; her capillary glucose is 0.32 g/l. Blood drawn before treatment shows a very high insulin and an undetectable C-peptide. What does this pair of results show?",
+   "options": [
+    "Her beta cells secrete insulin but keep the C-peptide for recycling",
+    "Hypoglycaemia has blocked C-peptide release while insulin release went on",
+    "The insulin was injected; it is not coming from her own beta cells",
+    "Her own beta cells are overproducing insulin without any stimulus",
+    "A tablet closing beta-cell potassium channels is forcing secretion"
+   ],
+   "answer": 2,
+   "why": "A proteinase cuts the C part out of proinsulin, and the stimulated beta cell secretes insulin and C-peptide together. Any insulin from her own beta cells, whatever drives it, therefore brings C-peptide with it. Injected insulin contains no C-peptide, so a very high insulin with an undetectable C-peptide means the insulin was injected.",
+   "notes": [
+    "C-peptide is not recycled inside the cell: the stimulated beta cell secretes insulin plus C-peptide into the blood.",
+    "Insulin and C-peptide leave the same granules together; nothing releases one without the other.",
+    "",
+    "Insulin from her own beta cells comes with C-peptide, secreted together into the blood; an undetectable C-peptide rules out her beta cells as the source.",
+    "Closing K-ATP channels makes her own beta cells secrete, so C-peptide would rise with insulin."
+   ],
+   "miss": [
+    "c-peptide-recycled",
+    "separate-release",
+    null,
+    "endogenous-without-c-peptide",
+    "katp-drug-low-c-peptide"
+   ],
+   "tags": [
+    "clinical-case",
+    "c-peptide"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "4": [
+     {
+      "q": "If a tablet that closes beta-cell K-ATP channels were causing the hypoglycaemia, which pair of results would you expect?",
+      "options": [
+       "High insulin and high C-peptide",
+       "Low insulin and low C-peptide",
+       "Low insulin with high C-peptide",
+       "High insulin with undetectable C-peptide"
+      ],
+      "answer": 0,
+      "why": "Closing K-ATP channels depolarises the beta cell, opens calcium channels and triggers exocytosis of granules holding insulin and C-peptide. Both rise together, which separates the drug from an insulin injection.",
+      "notes": [
+       "Right: the drug makes her own beta cells secrete, and they release insulin and C-peptide together.",
+       "That would fit hypoglycaemia without excess insulin, not a drug forcing secretion.",
+       "The beta cell cannot release C-peptide without insulin; they leave together.",
+       "That is the pattern of injected insulin, which carries no C-peptide."
+      ],
+      "tags": [
+       "clinical-case",
+       "c-peptide"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 61-year-old man is found with a blood glucose of 0.38 g/l. He has never injected insulin. Before glucose is given, his plasma insulin is high and his C-peptide is also high. Which statements fit these results?",
+   "options": [
+    "A hidden insulin injection could explain them",
+    "The insulin is coming from his own beta cells",
+    "At this glucose his secretion should be minimal, so it is inappropriate",
+    "The high C-peptide means insulin is being cleared too slowly",
+    "A tablet that closes beta-cell potassium channels could explain them"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Insulin and C-peptide rising together means the beta cells are secreting. Insulin secretion follows high blood sugar and food, so at 0.38 g/l it should be switched off; secretion at this level is inappropriate. A drug that closes the K-ATP channels has the same effect as glucose on the beta cell and would fit, whereas injected insulin would leave C-peptide low.",
+   "notes": [
+    "Injected insulin has no C-peptide; it would give high insulin with low C-peptide.",
+    "",
+    "",
+    "C-peptide reflects secretion: it is released with insulin from the beta cell. It says nothing about clearance of insulin.",
+    ""
+   ],
+   "miss": [
+    "injection-raises-c-peptide",
+    null,
+    null,
+    "c-peptide-clearance",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "c-peptide"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why does an insulin injection not raise plasma C-peptide?",
+      "options": [
+       "Injected insulin carries C-peptide too, but the kidney clears all of it within minutes",
+       "C-peptide is cut from proinsulin inside beta cells; injected insulin carries none",
+       "C-peptide is released only with glucagon, never with insulin",
+       "C-peptide is made from injected insulin in the liver"
+      ],
+      "answer": 1,
+      "why": "Proinsulin is cut by a proteinase into insulin and C-peptide, which the beta cell secretes together. Injected insulin has no C-peptide, so plasma C-peptide measures only the patient's own secretion.",
+      "notes": [
+       "Injected insulin has no C-peptide to remove.",
+       "Right: C-peptide is the C part of proinsulin, released only by the beta cell along with its own insulin.",
+       "C-peptide is secreted with insulin; glucagon is merely one of the stimuli of the granules.",
+       "C-peptide comes from proinsulin, not from insulin; the liver makes none."
+      ],
+      "tags": [
+       "clinical-case",
+       "c-peptide"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 47-year-old man with diabetes had his treatment intensified three weeks ago. Since then his fasting glucose has fallen from 2.1 to 1.3 g/l, but an HbA1c done today has barely moved. How should the HbA1c be read?",
+   "options": [
+    "A haemoglobinopathy is likely, so switch to fructosamines",
+    "The new treatment is failing, since the HbA1c has not fallen",
+    "HbA1c should now be repeated every 15 days to follow the change",
+    "His fasting values are falsely low, so the HbA1c should be trusted instead",
+    "Too early to judge: HbA1c reflects mean glycaemia over 2 to 3 months"
+   ],
+   "answer": 4,
+   "why": "HbA1c, glycated haemoglobin, gives the mean glycaemia of the past 2 to 3 months, which is why it is checked only every 2 to 3 months. Three weeks after a change in treatment it still mostly reflects the earlier, poorer control. The falling fasting glucose shows the response now; the HbA1c will follow at the next check.",
+   "notes": [
+    "Fructosamines replace HbA1c when HPLC reveals a haemoglobinopathy; nothing here suggests one. The lag is explained by timing.",
+    "HbA1c integrates the past 2 to 3 months; three weeks of better control barely shift it, so an unchanged value is expected.",
+    "Right test interval, wrong test: every 15 days is the rhythm for fructosamines. HbA1c is repeated every 2 to 3 months.",
+    "Fasting glucose is monitored monthly and reflects the present; there is no reason to doubt it.",
+    ""
+   ],
+   "miss": [
+    "hba1c-lag-means-hb-variant",
+    "hba1c-reflects-recent-weeks",
+    "hba1c-every-15-days",
+    "distrust-fasting-glucose",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "hba1c"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "In a treated diabetic patient, when are fructosamines used instead of HbA1c?",
+      "options": [
+       "When the fasting glucose is above 1.26 g/l",
+       "When ketones appear on the urine strip",
+       "When HPLC reveals a haemoglobinopathy",
+       "Whenever control has changed in the last month"
+      ],
+      "answer": 2,
+      "why": "HbA1c is measured by HPLC, which can also reveal a haemoglobinopathy. When it does, HbA1c is unreliable and fructosamines, glycated serum proteins checked every 15 days, take its place.",
+      "notes": [
+       "A high fasting glucose concerns diagnosis; it does not change the monitoring test.",
+       "Ketonuria is read on strips; it does not call for fructosamines.",
+       "Right: fructosamines, glycated serum proteins, are the alternative test in haemoglobinopathy.",
+       "The lecture gives one indication: a haemoglobinopathy found by the HPLC technique."
+      ],
+      "tags": [
+       "clinical-case",
+       "fructosamines"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 49-year-old woman has a fasting glucose of 1.45 g/l at a routine check. Her urine strip the same morning is negative for glucose. What is the right next step, and why?",
+   "options": [
+    "Measure C-peptide to see whether her beta cells still work",
+    "Repeat the fasting glucose; no glycosuria is expected below 1.7 g/l",
+    "Repeat the strip tomorrow, as glycosuria appears from 1.10 g/l",
+    "Do an oral glucose load next, as her fasting value is in the pre-diabetic band",
+    "Reassure her: without glycosuria, diabetes is excluded"
+   ],
+   "answer": 1,
+   "why": "Normal fasting glucose is 0.70 to 1.10 g/l; 1.10 to 1.25 g/l is the pre-diabetic band, and diabetes needs a fasting glucose found high twice, at 1.26 g/l or more. Her 1.45 g/l must therefore be confirmed by a second fasting measurement. A negative strip is expected, because glycosuria appears only above the renal threshold of about 1.7 g/l.",
+   "notes": [
+    "C-peptide estimates a treated patient's own secretion; it is not part of making the diagnosis.",
+    "",
+    "1.10 g/l is the upper limit of normal fasting glucose, not the renal threshold, which is about 1.7 g/l.",
+    "The oral load explores pre-diabetic states, with fasting glucose of 1.10 to 1.25 g/l. At 1.45 g/l she is above that band.",
+    "Glucose reaches the urine only above the renal threshold of about 1.7 g/l, so a negative strip at 1.45 g/l excludes nothing."
+   ],
+   "miss": [
+    "c-peptide-for-diagnosis",
+    null,
+    "renal-threshold-value",
+    "prediabetes-band",
+    "no-glycosuria-no-diabetes"
+   ],
+   "tags": [
+    "clinical-case",
+    "diabetes-diagnosis"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "For which fasting glucose is the oral glucose load the logical next test?",
+      "options": [
+       "1.15 g/l",
+       "0.95 g/l",
+       "2.10 g/l",
+       "1.45 g/l"
+      ],
+      "answer": 0,
+      "why": "Hyperglycaemia induced per os is the lecture's test for pre-diabetic states, a fasting glucose between 1.10 and 1.25 g/l. Normal values need nothing more, and values of 1.26 g/l or more are confirmed by a second fasting glucose.",
+      "notes": [
+       "Right: 1.15 g/l lies in the pre-diabetic band of 1.10 to 1.25 g/l, which the oral load explores.",
+       "0.95 g/l is a normal fasting value, between 0.70 and 1.10 g/l.",
+       "2.10 g/l is well into the diabetic range; it needs confirmation, not an oral load.",
+       "1.45 g/l is above the pre-diabetic band; the next step is a second fasting glucose."
+      ],
+      "tags": [
+       "clinical-case",
+       "diabetes-diagnosis"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 16-year-old has had diabetes since the age of 9, and his C-peptide is undetectable. A relative suggests replacing his insulin by a tablet that closes the ATP-dependent potassium channels of beta cells. What would that tablet do for him?",
+   "options": [
+    "Lower his glucose, since closing K+ channels depolarises the beta cell",
+    "Raise his C-peptide while leaving his insulin unchanged",
+    "Very little: it only makes beta cells secrete, and his secrete nothing",
+    "Restore his reserves through the autocrine effect on the insulin gene",
+    "Lower his glucose by blocking hepatic glycogenolysis directly"
+   ],
+   "answer": 2,
+   "why": "In the beta cell, glucose raises ATP, which closes the K-ATP channels, depolarises the membrane, opens voltage-gated calcium channels and triggers exocytosis. A drug that closes the channels copies this, but only in beta cells able to secrete. His undetectable C-peptide shows he has no secretion of his own, so the tablet has nothing to act on and he still needs insulin.",
+   "notes": [
+    "The mechanism is right, but it needs working beta cells. An undetectable C-peptide shows he has no secretion of his own to trigger.",
+    "Insulin and C-peptide come from the same proinsulin and are secreted together; one cannot rise alone.",
+    "",
+    "The autocrine effect is insulin released by a beta cell acting on its own receptor; with no secretion there is nothing to start it.",
+    "The drug acts on the beta-cell potassium channel; any effect on the liver would come through insulin, which he cannot make."
+   ],
+   "miss": [
+    "katp-drug-without-beta-cells",
+    "c-peptide-alone",
+    null,
+    "autocrine-without-secretion",
+    "katp-drug-acts-on-liver"
+   ],
+   "tags": [
+    "clinical-case",
+    "insulin-secretion"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "In a working beta cell, what directly follows the closure of the K-ATP channels?",
+      "options": [
+       "A fall in ATP inside the cell, followed by a burst of potassium release from it",
+       "Fusion of insulin granules with the membrane, without any calcium",
+       "Depolarisation of the membrane, then opening of voltage-gated calcium channels",
+       "Hyperpolarisation, then calcium leaving the cell through its channels"
+      ],
+      "answer": 2,
+      "why": "Glucose metabolism raises ATP, which inhibits K+ release; the membrane depolarises, voltage-gated calcium channels open, intracellular calcium rises and contractile systems move insulin vesicles to the membrane for exocytosis.",
+      "notes": [
+       "ATP rises first and is what closes the channels; potassium release is inhibited.",
+       "Exocytosis needs the rise in intracellular calcium, which moves the vesicles to the membrane.",
+       "Right: less K+ leaves, the membrane depolarises, and voltage-gated calcium channels open.",
+       "Holding K+ in depolarises the cell; calcium then enters, it does not leave."
+      ],
+      "tags": [
+       "clinical-case",
+       "insulin-secretion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A man with repeated hypoglycaemia from excess insulin secretion is given a drug that holds the beta-cell ATP-dependent potassium channels open. He then eats a meal and his glucose rises. Which effects are expected?",
+   "options": [
+    "His beta-cell membrane stays polarised despite the meal",
+    "Glucose no longer raises ATP inside his beta cells",
+    "Lipolysis in his adipocytes is inhibited more strongly",
+    "The voltage-gated calcium channels of his beta cells stay mostly closed",
+    "Less insulin is secreted, so his glycogenolysis is less restrained"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The secretion chain is glucose, more ATP, K-ATP channels close, depolarisation, calcium channels open, calcium enters, exocytosis. Holding the K+ channels open breaks the chain after the ATP step: potassium keeps leaving, the membrane does not depolarise and the calcium channels stay shut, so less insulin is released. With less insulin, glycogenolysis, gluconeogenesis and lipolysis are less restrained.",
+   "notes": [
+    "",
+    "Near-true: glucose is still metabolised and ATP still rises. The drug acts one step later, keeping the channels open whatever the ATP.",
+    "Insulin is what inhibits lipolysis; with less insulin, lipolysis is less restrained, not more.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "katp-opener-blocks-atp",
+    "less-insulin-less-lipolysis",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "insulin-secretion"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "In the beta cell, what does the rise in ATP from glucose metabolism do?",
+      "options": [
+       "It activates the proteinase that frees C-peptide",
+       "It opens the calcium channels directly",
+       "It inhibits the release of potassium",
+       "It moves insulin vesicles to the membrane"
+      ],
+      "answer": 2,
+      "why": "Glucose metabolism in the beta cell raises ATP, which inhibits K+ release; the resulting depolarisation opens the voltage-gated calcium channels, and calcium drives the vesicles to the membrane.",
+      "notes": [
+       "The lecture links the proteinase to stimulation of the granules, not to the ATP step of the cascade.",
+       "Calcium channels are voltage-gated; they open because of depolarisation, not because of ATP.",
+       "Right: ATP closes the K-ATP channels, so K+ release is inhibited and the membrane depolarises.",
+       "Vesicles are moved by contractile systems stimulated by calcium, at the end of the chain."
+      ],
+      "tags": [
+       "clinical-case",
+       "insulin-secretion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -17907,6 +18626,359 @@ SINA.lectures["biochem-steroids"] = {
     "pseudoherm-dht-excess",
     null
    ]
+  },
+  {
+   "q": "A newborn girl has ambiguous external genitalia. Blood shows low cortisol, high ACTH and high androstenedione. Which additional finding would point to 11β-hydroxylase deficiency rather than 21-hydroxylase deficiency?",
+   "options": [
+    "Episodes of dehydration that resist rehydration",
+    "Hypertension with raised deoxycorticosterone",
+    "Raised ACTH driving an enlarged adrenal cortex",
+    "Very high 17α-hydroxyprogesterone in blood",
+    "Low aldosterone along with the low cortisol"
+   ],
+   "answer": 1,
+   "why": "Both blocks cut cortisol, so ACTH rises, the cortex enlarges and precursors are diverted to androgens, virilising a girl. In 11β-hydroxylase deficiency the block lies after DOC, which accumulates and, with its mineralocorticoid activity, raises blood pressure. In 21-hydroxylase deficiency the block lies before DOC: 17α-OH progesterone accumulates and the lack of aldosterone causes salt-losing dehydration.",
+   "notes": [
+    "Salt-losing dehydration comes from the lack of aldosterone in 21-hydroxylase deficiency; in the 11β block, DOC accumulates and raises blood pressure instead.",
+    "",
+    "Both deficiencies lower cortisol, lift the feedback and raise ACTH, so this does not separate them.",
+    "Accumulated 17α-OH progesterone is the hallmark of the 21-hydroxylase block, the very enzyme that would convert it.",
+    "Near-true for 11β-hydroxylase deficiency, but aldosterone is also decreased or absent in 21-hydroxylase deficiency, so it does not separate them."
+   ],
+   "miss": [
+    "salt-loss-in-11b",
+    null,
+    "acth-separates-cah",
+    "17ohp-in-11b",
+    "low-aldosterone-separates"
+   ],
+   "tags": [
+    "clinical-case",
+    "congenital-adrenal-hyperplasia"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why does 21-hydroxylase deficiency cause dehydration that does not respond to rehydration?",
+      "options": [
+       "Excess DOC drives water out in the urine",
+       "Excess androgens block water reabsorption",
+       "Excess cortisol causes diuresis",
+       "Aldosterone is lacking, so sodium is lost"
+      ],
+      "answer": 3,
+      "why": "21-hydroxylase is needed for both cortisol and the mineralocorticoid branch, through DOC. With no aldosterone, sodium is lost in the urine, and rehydration alone cannot correct a dehydration driven by ongoing salt loss.",
+      "notes": [
+       "DOC accumulates in the 11β block and retains sodium, raising blood pressure; it is not made in excess here.",
+       "The androgen excess explains virilisation, not salt loss.",
+       "Cortisol is low in this deficiency.",
+       "Right: without aldosterone the distal tubule cannot retain sodium."
+      ],
+      "tags": [
+       "clinical-case",
+       "congenital-adrenal-hyperplasia"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 38-year-old woman has fatigue, a blood pressure of 90/60 mmHg and darkening of her skin creases. Blood shows low cortisol, sodium 128 mmol/l and potassium 6.1 mmol/l. What ACTH level do you expect, and why?",
+   "options": [
+    "Low: a pituitary failure would explain both the low cortisol and the low aldosterone",
+    "Normal: in a primary disease only the adrenal gland is affected",
+    "High: ACTH rises because the loss of aldosterone raises renin",
+    "Low: the high potassium inhibits the corticotroph cells",
+    "High: low cortisol lifts feedback, and MSH from ACTH's precursor darkens skin"
+   ],
+   "answer": 4,
+   "why": "Low cortisol with low sodium and high potassium means both cortisol and aldosterone are lacking, a total primary hypocorticism: Addison's disease. With no cortisol to exert negative feedback, the pituitary hypersecretes ACTH, and MSH, which shares ACTH's precursor, causes the pigmentation. A pituitary cause would lower ACTH, spare aldosterone and leave the skin unchanged.",
+   "notes": [
+    "A pituitary failure lowers ACTH and cortisol but spares aldosterone, which runs on the renin-angiotensin system; it would not raise potassium or darken the skin.",
+    "The pituitary is intact, which is exactly why it responds to the loss of cortisol feedback by secreting more ACTH.",
+    "Renin acts through angiotensin on aldosterone, not on the pituitary. ACTH rises because cortisol feedback is lost.",
+    "Potassium does not control ACTH; cortisol feedback does.",
+    ""
+   ],
+   "miss": [
+    "central-explains-hyperkalaemia",
+    "primary-normal-acth",
+    "renin-raises-acth",
+    "potassium-controls-acth",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "addison"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "In a central, pituitary hypocorticism, which pair of results is expected?",
+      "options": [
+       "Cortisol low, ACTH high",
+       "Cortisol low, ACTH low",
+       "Cortisol high, ACTH low",
+       "Cortisol high, ACTH high"
+      ],
+      "answer": 1,
+      "why": "When the pituitary or hypothalamus fails, ACTH falls and so does cortisol. A high ACTH with low cortisol places the failure in the adrenal itself.",
+      "notes": [
+       "That is the primary pattern, as in Addison's disease.",
+       "Right: the pituitary fails to stimulate the adrenal, so both are low.",
+       "That fits a cortisol-secreting adrenal tumour, a Cushing's syndrome.",
+       "That fits an ACTH-secreting pituitary adenoma, a central hypercorticism."
+      ],
+      "tags": [
+       "clinical-case",
+       "hypocorticism"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old woman has fatigue, low blood pressure and a low blood cortisol, but no darkening of her skin. Sodium is 138 mmol/l and potassium 4.2 mmol/l. Which reading fits best?",
+   "options": [
+    "A central hypocorticism, with a low ACTH expected",
+    "A 21-hydroxylase deficiency revealed in adulthood",
+    "An isolated hypoaldosteronism with normal ACTH",
+    "Addison's disease at an early stage, with a high ACTH",
+    "A central hypocorticism, with a high ACTH expected"
+   ],
+   "answer": 0,
+   "why": "Low cortisol with normal sodium and potassium means aldosterone is preserved. Aldosterone follows blood volume through the renin-angiotensin system, not ACTH, so a pituitary or hypothalamic failure spares it. No pigmentation means no excess of the precursor shared by ACTH and MSH. Both point to a central hypocorticism, with cortisol and ACTH both low.",
+   "notes": [
+    "",
+    "This congenital block shows at birth or in adolescence with virilisation and salt loss, and raises ACTH.",
+    "Isolated hypoaldosteronism keeps cortisol normal and raises potassium; here cortisol is low and potassium normal.",
+    "Addison's disease lowers aldosterone too, raising potassium and lowering sodium, and its high ACTH comes with pigmentation; neither is present.",
+    "Right place, wrong hormone level: in a central hypocorticism the failing pituitary or hypothalamus lowers ACTH."
+   ],
+   "miss": [
+    null,
+    "cah-adult-picture",
+    "isolated-hypoaldo-low-cortisol",
+    "addison-normal-electrolytes",
+    "central-high-acth"
+   ],
+   "tags": [
+    "clinical-case",
+    "hypocorticism"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which pair of findings would turn this woman's picture into Addison's disease?",
+      "options": [
+       "Low ACTH and normal potassium",
+       "High potassium and skin pigmentation",
+       "High glucose and high blood pressure",
+       "High DHEA and hirsutism"
+      ],
+      "answer": 1,
+      "why": "Addison's disease is a total primary hypocorticism: cortisol and aldosterone are low, so potassium rises, and the unrestrained pituitary secretes ACTH, whose shared precursor gives MSH and pigmentation.",
+      "notes": [
+       "That is the central picture she already has.",
+       "Right: high potassium shows aldosterone is lost too, and pigmentation shows ACTH is high.",
+       "These belong to Cushing's syndrome; Addison's disease gives hypoglycaemia and hypotension.",
+       "That points to adrenal hyperandrogenism, not hypocorticism."
+      ],
+      "tags": [
+       "clinical-case",
+       "addison"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 44-year-old man has moderate hypertension, and primary hyperaldosteronism from a zona glomerulosa adenoma is suspected. Which result would make you doubt this diagnosis?",
+   "options": [
+    "A blood pressure of 165/100 mmHg",
+    "A low blood H+ concentration",
+    "Blood sodium of 146 mmol/l",
+    "A normal morning blood cortisol",
+    "Blood potassium of 5.8 mmol/l"
+   ],
+   "answer": 4,
+   "why": "Aldosterone acts on the distal tubule to retain sodium and eliminate potassium. An aldosterone-secreting adenoma therefore raises sodium and lowers potassium and H+, with moderate hypertension and normal cortisol. A raised potassium goes the wrong way: it fits a lack of aldosterone, not an excess.",
+   "notes": [
+    "Conn syndrome gives moderate hypertension, which this is.",
+    "Aldosterone excess eliminates H+ as well as K+; a low H+ fits the diagnosis.",
+    "Aldosterone retains sodium, so a high-normal or raised sodium fits Conn syndrome.",
+    "The adenoma lies in the glomerular zone, which makes mineralocorticoids, not cortisol; a normal cortisol fits.",
+    ""
+   ],
+   "miss": [
+    "conn-severe-bp",
+    "conn-high-h",
+    "conn-low-sodium",
+    "conn-needs-high-cortisol",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "conn-syndrome"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Why is blood cortisol normal in Conn syndrome?",
+      "options": [
+       "The adenoma lies in the glomerular zone, which makes mineralocorticoids",
+       "Cortisol is measured in the evening, when it is lowest",
+       "Excess cortisol is turned into aldosterone",
+       "Excess aldosterone exerts negative feedback on pituitary ACTH secretion"
+      ],
+      "answer": 0,
+      "why": "Mineralocorticoids are made only in the glomerular zone and glucocorticoids only in the fascicular zone. A glomerular adenoma raises aldosterone and leaves cortisol normal.",
+      "notes": [
+       "Right: cortisol comes only from the fascicular zone, which the adenoma does not involve.",
+       "Timing does not explain a normal cortisol; the adenoma simply does not make it.",
+       "Cortisol is not a precursor of aldosterone; the mineralocorticoid pathway runs through DOC and corticosterone.",
+       "Aldosterone runs on the renin-angiotensin system; it does not feed back on ACTH."
+      ],
+      "tags": [
+       "clinical-case",
+       "conn-syndrome"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 61-year-old woman, ten years past menopause, has a body mass index of 37 kg/m² and is being assessed for breast cancer risk. Which chain best explains why her oestrogen exposure exceeds that of a lean woman of her age?",
+   "options": [
+    "Her ovaries keep making oestradiol, stimulated by the excess fat",
+    "Adipose aromatase turns testosterone into oestriol",
+    "Adipose aromatase turns androstenedione into oestrone",
+    "Her glomerular zone switches to oestrogen production",
+    "Her adipose tissue makes oestradiol directly from cholesterol"
+   ],
+   "answer": 2,
+   "why": "Oestrogens are made only from androgens, by aromatases: oestrone from androstenedione, oestradiol from testosterone. After menopause the liver, breasts and above all adipose tissue take over, and oestrone becomes 99% of oestrogens. More adipose tissue means more aromatisation, which is why obesity after menopause is a risk factor for hormone-dependent cancers such as breast cancer.",
+   "notes": [
+    "After menopause the ovary no longer leads; peripheral tissues take over and oestrone becomes 99% of oestrogens.",
+    "Oestriol is made only in pregnancy, by the feto-placental unit; aromatase gives oestradiol from testosterone and oestrone from androstenedione.",
+    "",
+    "The glomerular zone makes mineralocorticoids only.",
+    "Oestrogens are made only from androgens, by aromatisation; fat cells do not run the whole chain from cholesterol."
+   ],
+   "miss": [
+    "ovary-after-menopause",
+    "aromatase-makes-oestriol",
+    null,
+    "glomerular-oestrogen",
+    "oestrogen-from-cholesterol"
+   ],
+   "tags": [
+    "clinical-case",
+    "oestrogen-synthesis"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "Where is oestriol made, and when?",
+      "options": [
+       "In the ovary, during the luteal phase of each cycle",
+       "In adipose tissue, after menopause",
+       "In the reticular zone, from puberty",
+       "In the feto-placental unit, only in pregnancy"
+      ],
+      "answer": 3,
+      "why": "Oestriol, E3, is made only in pregnancy by the feto-placental unit. Oestradiol dominates in genitally active women and oestrone after menopause.",
+      "notes": [
+       "The ovary makes oestradiol and progesterone through the cycle.",
+       "After menopause adipose tissue makes oestrone, which becomes 99% of oestrogens.",
+       "The reticular zone makes mainly androgens, from DHEA.",
+       "Right: fetal adrenal DHEA-S, hydroxylated by the fetal liver, is turned into oestriol by the placenta."
+      ],
+      "tags": [
+       "clinical-case",
+       "oestrogen-synthesis"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "At 34 weeks of pregnancy, a woman's oestriol output is followed as a window on the pregnancy. For oestriol to be made at this stage, which tissues must be working?",
+   "options": [
+    "The fetal adrenal",
+    "The fetal liver",
+    "The maternal corpus luteum",
+    "The placenta",
+    "The maternal adrenal reticular zone"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "From the second trimester the feto-placental unit makes the oestrogens. The fetal adrenal makes DHEA sulphate, the fetal liver hydroxylates it to 16α-OH DHEA, and the placenta converts it through 16α-OH androstenedione into oestriol for the mother. Oestriol therefore depends on fetus and placenta together.",
+   "notes": [
+    "",
+    "",
+    "Near-true for early pregnancy: the corpus luteum, driven by hCG, is the source only in the first trimester. From the second trimester the feto-placental unit takes over.",
+    "",
+    "Oestriol is built from fetal adrenal DHEA sulphate, not from maternal adrenal androgens."
+   ],
+   "miss": [
+    null,
+    null,
+    "corpus-luteum-late-pregnancy",
+    null,
+    "maternal-adrenal-oestriol"
+   ],
+   "tags": [
+    "clinical-case",
+    "feto-placental-unit"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "In the first trimester, what keeps the corpus luteum making oestrogen and progesterone?",
+      "options": [
+       "hCG, made by the embryo and then the placenta",
+       "The mid-cycle LH surge",
+       "ACTH secreted by the maternal anterior pituitary",
+       "Oestriol from the fetal liver"
+      ],
+      "answer": 0,
+      "why": "In the first trimester the ovary's corpus luteum is the source of oestrogen and progesterone, stimulated by hCG made by the embryo, then the placenta. From the second trimester the feto-placental unit takes over.",
+      "notes": [
+       "Right: hCG stimulates the corpus luteum until the feto-placental unit takes over.",
+       "The LH rise triggers ovulation; it does not sustain the corpus luteum through pregnancy.",
+       "ACTH drives the adrenal cortex, not the corpus luteum.",
+       "Oestriol is made later, by the feto-placental unit, and does not stimulate the corpus luteum."
+      ],
+      "tags": [
+       "clinical-case",
+       "feto-placental-unit"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -19917,6 +20989,363 @@ SINA.lectures["biochem-cardiac"] = {
     "ldh-risk",
     null
    ]
+  },
+  {
+   "q": "A 63-year-old man comes to clinic on Thursday morning. On Sunday night, about 96 hours ago, he had 40 minutes of crushing chest pain and stayed at home. Today his ECG is abnormal and his cardiac troponin I is within the reference range. How should this troponin result be read?",
+   "options": [
+    "It does not exclude infarction: cTnI can clear by 75 hours, cTnT lasts over ten days",
+    "It points away from infarction and towards a non-ischaemic myocardial attack",
+    "It excludes an infarction, since both troponins stay raised for more than ten days and his is normal",
+    "It rules out infarction, as a hypersensitive cTnI would have stayed positive longer",
+    "It was drawn too early to turn positive; repeat the cTnI two hours from now"
+   ],
+   "answer": 0,
+   "why": "Cardiac troponins peak around the 14th hour; cTnI then stays high for 75 to 140 hours, cTnT for more than ten days. At 96 hours a cTnI may already be back to normal, so a normal value cannot exclude an infarction on Sunday night. For a late presentation the marker that persists longest, cTnT, is the one to request.",
+   "notes": [
+    "",
+    "Myocarditis or drug toxicity raise troponin; a normal troponin cannot point towards them. The normal cTnI is explained by its kinetics.",
+    "Tempting because troponins are known to persist, but only cTnT lasts more than ten days; cTnI stays high for 75 to 140 hours, so at 96 hours it may already be normal.",
+    "The hypersensitive test detects the early rise from 2 hours; it does not lengthen the 75 to 140 hours during which cTnI stays high.",
+    "The 2-hour and 4-hour delays concern the start of the rise after pain. Ninety-six hours after the pain the problem is the end of the curve, not the beginning."
+   ],
+   "miss": [
+    null,
+    "normal-troponin-means-myocarditis",
+    "ctni-lasts-ten-days",
+    "hs-troponin-lasts-longer",
+    "troponin-too-early-late-patient"
+   ],
+   "tags": [
+    "clinical-case",
+    "troponin-kinetics"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "A patient is first seen 8 days after a suspected infarction. Which marker is still expected to be raised?",
+      "options": [
+       "Myoglobin",
+       "Cardiac troponin T",
+       "Cardiac troponin I",
+       "Troponin C"
+      ],
+      "answer": 1,
+      "why": "After the peak around the 14th hour, cTnI stays high for 75 to 140 hours and cTnT for more than ten days. Eight days is 192 hours, so only cTnT can be relied on.",
+      "notes": [
+       "Myoglobin rises first and clears soonest; it is long gone after 8 days.",
+       "Right: cTnT stays high for more than ten days, so it covers an 8-day delay.",
+       "cTnI stays high for 75 to 140 hours; 8 days is 192 hours, past its window.",
+       "Troponin C is common to all striated muscles and is of no use in cardiology."
+      ],
+      "tags": [
+       "clinical-case",
+       "troponin-kinetics"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 24-year-old man has had fever and a sore throat for a week, then chest pain since this morning. His ECG is abnormal and a hypersensitive cardiac troponin is raised. His CRP is 95 mg/l. Before any imaging, which statements are correct?",
+   "options": [
+    "A troponin C assay would confirm that the troponin comes from the heart",
+    "The raised troponin alone does not prove an acute coronary syndrome",
+    "Myocarditis can raise cardiac troponin without any coronary obstruction",
+    "His CRP shows a raised cardiovascular risk, to be graded by its value",
+    "A CK-MB assay would settle the question, as it is specific to infarction"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Troponin is cardiac-specific but not cause-specific: it also rises in non-ischaemic attacks of the myocardium such as myocarditis, and in pericarditis. A young man with a febrile illness, chest pain and a raised troponin may therefore have myocarditis rather than an acute coronary syndrome. The old markers cannot settle this, troponin C is not cardiac, and a CRP of 95 mg/l reflects acute inflammation, not coronary risk.",
+   "notes": [
+    "Troponin C has a single isoform shared by all striated muscles, so it cannot point to the heart; only cTnT and cTnI are cardiac-specific.",
+    "",
+    "",
+    "Near-true: CRP grades cardiovascular risk only as a low value, below 10 mg/l, persisting after inflammation has settled. A CRP of 95 mg/l during a febrile illness is an acute-phase response.",
+    "CK-MB is one of the five older markers, and none of them is specific to infarction; that is why troponins replaced them."
+   ],
+   "miss": [
+    "troponin-c-cardiac",
+    null,
+    null,
+    "acute-crp-as-risk",
+    "ckmb-specific"
+   ],
+   "tags": [
+    "clinical-case",
+    "troponin-non-ischaemic"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "4": [
+     {
+      "q": "Why are myoglobin, CPK, CK-MB, ASAT and LDH no longer requested routinely for a suspected infarction?",
+      "options": [
+       "None of them is specific to the myocardium",
+       "All of them clear within a few hours",
+       "All of them rise only several days after the chest pain",
+       "Their assays differ between laboratories"
+      ],
+      "answer": 0,
+      "why": "The five previous markers of infarction are not specific to the myocardium, so they are no longer the routine investigation. Troponins, more specific, are now required, read with chest pain and the ECG.",
+      "notes": [
+       "Right: these five older markers are not specific to infarction, so troponins replaced them.",
+       "LDH rises last and stays raised longest; rapid clearance is not the reason.",
+       "Myoglobin is the first marker to rise; slowness is not the reason.",
+       "That caution is given for troponin assays, which are not standardized; it is not why the old markers were dropped."
+      ],
+      "tags": [
+       "clinical-case",
+       "old-cardiac-markers"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 71-year-old woman with long-standing renal insufficiency has had increasing breathlessness for three months. Her doctor wants a natriuretic peptide to look for chronic heart failure. Which assay is the sounder choice for her, and why?",
+   "options": [
+    "NT-proBNP, because it is the more practical assay and has the same diagnostic value",
+    "NT-proBNP, because as the inactive fragment it is not handled by the kidney",
+    "Ultrasensitive CRP, because renal disease keeps a low inflammation going",
+    "BNP, because NT-proBNP assays suffer analytical interference when the kidneys fail",
+    "Hypersensitive troponin, because it detects heart damage at very low levels"
+   ],
+   "answer": 3,
+   "why": "BNP and NT-proBNP have the same diagnostic value, and NT-proBNP is usually the more practical assay. Its weak point is renal insufficiency, where analytical interferences can distort the result, so BNP is the safer choice here. Even then, renal insufficiency, age and female sex all raise natriuretic peptides by themselves, so her value must be read with care.",
+   "notes": [
+    "True in general, which is why it is tempting, but the lecture's exception is renal insufficiency, where NT-proBNP results can be distorted by analytical interferences.",
+    "Being inactive says nothing about assay reliability; the lecture warns precisely that NT-proBNP is the one with interferences in renal insufficiency.",
+    "CRPus is a prognostic marker of coronary risk, not a diagnostic test for heart failure.",
+    "",
+    "Very low detection serves the early diagnosis of acute coronary syndrome. Chronic heart failure is explored with BNP or NT-proBNP."
+   ],
+   "miss": [
+    "ntprobnp-always-best",
+    "inactive-means-kidney-proof",
+    "crpus-for-heart-failure",
+    null,
+    "troponin-for-heart-failure"
+   ],
+   "tags": [
+    "clinical-case",
+    "natriuretic-peptides"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Apart from heart failure itself, which of these raise a patient's BNP and NT-proBNP?",
+      "options": [
+       "Older age",
+       "Renal insufficiency",
+       "A high body mass index",
+       "Female sex"
+      ],
+      "answers": [
+       0,
+       1,
+       3
+      ],
+      "multi": true,
+      "why": "Natriuretic peptides rise physiologically with age, are higher in women, and rise in renal insufficiency. They are inversely proportional to body mass index, so overweight lowers them.",
+      "notes": [
+       "Right: natriuretic peptides rise physiologically with age.",
+       "Right: renal insufficiency raises both peptides, besides distorting NT-proBNP assays.",
+       "Body mass index works the other way: values are inversely proportional to it, so overweight lowers them.",
+       "Right: concentrations are higher in women."
+      ],
+      "tags": [
+       "clinical-case",
+       "natriuretic-peptides"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 68-year-old man with chronic heart failure had a BNP of 420 pg/ml in the hospital laboratory in March. In June his family doctor sends an NT-proBNP to a private laboratory: 1,150 pg/ml. He says he feels no worse. What can be concluded about his heart failure?",
+   "options": [
+    "It has worsened, unless his body mass index has risen since March",
+    "It is stable, as the two peptides have the same diagnostic value in practice",
+    "It has worsened, as the value has nearly tripled in three months",
+    "It has improved, since NT-proBNP is only the inactive fragment",
+    "Nothing yet: a trend needs the same peptide, measured in the same place"
+   ],
+   "answer": 4,
+   "why": "BNP and NT-proBNP have the same diagnostic value but are different molecules measured by different assays. The lecture's rule for monitoring is to repeat the same natriuretic peptide in the same laboratory each time. A March BNP and a June NT-proBNP from another laboratory say nothing about the trend.",
+   "notes": [
+    "Body mass index does lower natriuretic peptides, but the first problem is that two different peptides from two laboratories are being compared.",
+    "Same diagnostic value means either can make the diagnosis, not that their numbers are interchangeable for following a trend.",
+    "The numbers look like a rise, but a BNP and an NT-proBNP measured in two laboratories are not on the same scale and cannot be compared.",
+    "Being inactive does not make a high NT-proBNP reassuring; both peptides rise in heart failure and carry the same diagnostic value.",
+    ""
+   ],
+   "miss": [
+    "bmi-explains-trend",
+    "same-value-same-numbers",
+    "compare-bnp-ntprobnp",
+    "inactive-fragment-reassuring",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "natriuretic-peptides-follow-up"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "To follow this man's heart failure from now on, which plan is right?",
+      "options": [
+       "Choose one peptide and one laboratory and keep to both",
+       "Use whichever peptide is cheaper, in any laboratory nearby",
+       "Alternate the two peptides so that each checks the other",
+       "Switch to troponin, whose assays are standardized"
+      ],
+      "answer": 0,
+      "why": "When chronic heart failure is followed with natriuretic peptides, the assay must always be the same peptide, BNP or NT-proBNP, in the same laboratory.",
+      "notes": [
+       "Right: the same natriuretic peptide in the same laboratory each time.",
+       "Changing peptide or laboratory breaks the series and makes values incomparable.",
+       "Alternating guarantees that consecutive values cannot be compared.",
+       "Troponins are for infarction, and their assays are not standardized either."
+      ],
+      "tags": [
+       "clinical-case",
+       "natriuretic-peptides-follow-up"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 52-year-old smoker with no symptoms asks for an assessment of his coronary risk. Four days ago he had a dental abscess drained. An ultrasensitive CRP today is 38 mg/l. What is the right next step?",
+   "options": [
+    "Accept it, since the ultrasensitive assay reads up to a few tens of mg/l",
+    "Measure troponin, as a CRP this high suggests myocardial damage",
+    "Repeat the ultrasensitive CRP once the infection has fully settled",
+    "Repeat it within 6 to 7 hours to catch the real peak",
+    "Class him as high cardiovascular risk, graded by this value"
+   ],
+   "answer": 2,
+   "why": "CRP is an acute-phase protein: it rises 6 to 7 hours after an inflammation starts, peaks at 48 to 72 hours and returns below 6 mg/l after about a week. Four days after an abscess, 38 mg/l reflects that episode. Only a low value, below 10 mg/l, that persists after inflammation has settled means cardiovascular risk, so the test must be repeated well after the infection.",
+   "notes": [
+    "The assay can read the number; the problem is that the number reflects the abscess, not the dull persistent inflammation that signals risk.",
+    "CRP is a non-specific acute-phase protein made by the liver; a high value points to inflammation, here the abscess, not to the myocardium.",
+    "",
+    "Right numbers, wrong use: CRP starts rising 6 to 7 hours after an inflammation begins and peaks at 48 to 72 hours. Catching a peak is not the aim here.",
+    "CRPus grades risk from a low value, below 10 mg/l, persisting after inflammation settles. Four days after an abscess, 38 mg/l is the acute-phase response."
+   ],
+   "miss": [
+    "assay-range-equals-validity",
+    "crp-means-myocardium",
+    null,
+    "crp-peak-timing",
+    "acute-crp-as-risk"
+   ],
+   "tags": [
+    "clinical-case",
+    "crp-us"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "4": [
+     {
+      "q": "Seven weeks later, with no new infection, his ultrasensitive CRP is 7 mg/l. How is this read?",
+      "options": [
+       "The tail end of the abscess, since CRP takes about two months to clear",
+       "A dull, persistent inflammation that signals cardiovascular risk",
+       "A value too low for any assay to measure reliably",
+       "A normal value that calls for no comment"
+      ],
+      "answer": 1,
+      "why": "Once acute inflammation has settled, CRP falls below 6 mg/l within about a week. A low concentration below 10 mg/l that persists reflects a dull, persistent inflammation and is read as cardiovascular risk, graded by its exact value on the ultrasensitive assay.",
+      "notes": [
+       "CRP is back to normal about a week after an acute inflammation ends; seven weeks on, the abscess no longer explains it.",
+       "Right: a low value below 10 mg/l persisting after inflammation has settled reflects cardiovascular risk, graded by the exact value.",
+       "The ultrasensitive assay measures from 0.01 to a few tens of mg/l.",
+       "After a week CRP should be below 6 mg/l; a persistent 7 mg/l is exactly the low value the ultrasensitive assay is used to grade."
+      ],
+      "tags": [
+       "clinical-case",
+       "crp-us"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 59-year-old woman had chest pain three days ago and did not seek care. Her ECG is abnormal. Today myoglobin and CK-MB are both within normal limits, while cardiac troponin T is clearly raised. What is the best reading of this pattern?",
+   "options": [
+    "A fresh infarction of a few hours, before CK-MB has had time to rise",
+    "Skeletal muscle injury, as troponin T also exists in skeletal muscle isoforms",
+    "No infarction, since myoglobin is the first marker to rise",
+    "A laboratory error, since CK-MB and troponin always rise and fall together",
+    "An infarction days old: myoglobin and CK-MB have cleared, cTnT persists"
+   ],
+   "answer": 4,
+   "why": "On the kinetic curves, myoglobin rises first and clears soonest, and CK-MB peaks within the first day, so both can be back to normal three days after an infarction. Cardiac troponins peak around the 14th hour and cTnT stays high for more than ten days. A raised cTnT with chest pain three days ago and an abnormal ECG therefore fits an infarction a few days old.",
+   "notes": [
+    "A few hours after an infarction, myoglobin, the first marker to rise, would be raised; a normal myoglobin with a high cTnT fits a later stage.",
+    "Skeletal isoforms of troponin T exist, but the assay measures cardiac troponin T, which is cardiac-specific.",
+    "Myoglobin rises first but also clears soonest; three days later a normal value is expected after an infarction.",
+    "Their curves differ: CK-MB peaks within the first day, while cTnT stays high for more than ten days.",
+    ""
+   ],
+   "miss": [
+    "fresh-infarct-pattern",
+    "ctnt-skeletal",
+    "early-marker-excludes-late",
+    "markers-move-together",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "cardiac-marker-kinetics"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "On the kinetic curves after an infarction, which marker is the first to rise?",
+      "options": [
+       "LDH",
+       "Myoglobin",
+       "Cardiac troponin T on a classic assay",
+       "CK-MB"
+      ],
+      "answer": 1,
+      "why": "On the kinetic curves myoglobin rises first and clears soonest, total CK and CK-MB peak within the first day, and LDH rises last and stays raised longest. So an early infarction raises myoglobin, while a late one may leave only troponin and LDH raised.",
+      "notes": [
+       "LDH rises last and stays raised longest of the old markers.",
+       "Right: myoglobin rises first and clears soonest.",
+       "A classic troponin test turns positive only 4 hours after the pain.",
+       "CK-MB peaks within the first day, after myoglobin has risen."
+      ],
+      "tags": [
+       "clinical-case",
+       "cardiac-marker-kinetics"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -32884,6 +34313,364 @@ SINA.lectures["biochem-lipids"] = {
    ],
    "level": "recall",
    "sec": "s3"
+  },
+  {
+   "q": "A 56-year-old man who smokes has a lipid profile after a 12-hour fast: total cholesterol 6.2 mmol/l, HDL cholesterol 1.0 mmol/l, triglycerides 2.2 mmol/l. What is his LDL cholesterol, and how does it compare with his target?",
+   "options": [
+    "4.76 mmol/l, above his target of 2.6 mmol/l",
+    "5.2 mmol/l, above his target of 2.6 mmol/l",
+    "4.2 mmol/l, just above his target of 4 mmol/l",
+    "Not calculable, as his triglycerides are too high",
+    "4.2 mmol/l, above his target of 2.6 mmol/l"
+   ],
+   "answer": 4,
+   "why": "In mmol/l, Friedewald's formula is LDL = TC - HDL - TG/2.2 = 6.2 - 1.0 - 1.0 = 4.2 mmol/l, valid because triglycerides are below 4 mmol/l. He has two risk factors, a man over 50 and a smoker, so his LDL target is below 2.6 mmol/l rather than 4 mmol/l.",
+   "notes": [
+    "This divides triglycerides by 5, the divisor for g/l. In mmol/l the formula uses TG/2.2.",
+    "This subtracts HDL but forgets the triglyceride term, which stands for VLDL cholesterol.",
+    "The calculation is right, but the target of 4 mmol/l is for people with no risk factor. He is a man over 50 and a smoker, so his target is below 2.6 mmol/l.",
+    "Friedewald's formula stays valid below 4 mmol/l of triglycerides, or 3.5 g/l; 2.2 mmol/l is well below.",
+    ""
+   ],
+   "miss": [
+    "friedewald-divisor-units",
+    "friedewald-forget-tg",
+    "ldl-target-no-risk",
+    "friedewald-limit",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "friedewald"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which of these patients has an LDL target below 4 mmol/l rather than below 2.6 mmol/l?",
+      "options": [
+       "A 45-year-old man, non-smoker, normotensive, not diabetic, HDL 0.9 mmol/l",
+       "A 40-year-old woman, smoker, normotensive, not diabetic, HDL 1.5 mmol/l",
+       "A 45-year-old man, non-smoker, normotensive, not diabetic, HDL 1.3 mmol/l",
+       "A 52-year-old man, non-smoker, normotensive, not diabetic, HDL 1.3 mmol/l"
+      ],
+      "answer": 2,
+      "why": "The target is below 4 mmol/l only with no risk factor. Risk factors are age over 50 in men or 60 in women, early coronary disease in the history, infarction in a parent, tobacco, high blood pressure, type II diabetes, HDL below 1 mmol/l and microalbuminuria.",
+      "notes": [
+       "HDL cholesterol below 1 mmol/l is itself a risk factor.",
+       "Tobacco is a risk factor, whatever her age.",
+       "Right: none of the listed risk factors is present.",
+       "Age over 50 in a man is itself a risk factor."
+      ],
+      "tags": [
+       "clinical-case",
+       "ldl-target"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old man's fasting profile shows total cholesterol 2.90 g/l, HDL cholesterol 0.38 g/l and triglycerides 4.80 g/l. A resident calculates LDL as 2.90 - 0.38 - 0.96 = 1.56 g/l and calls it reassuring. What is wrong?",
+   "options": [
+    "He should have added TG/5, since triglycerides raise LDL",
+    "The formula is invalid at this triglyceride level; LDL must be measured",
+    "He should have divided triglycerides by 2.2, giving an LDL near 0.34 g/l",
+    "The sample must be repeated after a fast of at least 24 hours",
+    "Nothing: the arithmetic is correct and 1.56 g/l is a reassuring value"
+   ],
+   "answer": 1,
+   "why": "Friedewald's formula, LDL = TC - HDL - TG/5 in g/l, is valid only when triglycerides are below 3.5 g/l, or 4 mmol/l. At 4.80 g/l the TG/5 term no longer estimates VLDL cholesterol, so 1.56 g/l is meaningless. LDL must then be measured on an automaton or calculated by Planella's formula, which uses apo B.",
+   "notes": [
+    "The TG/5 term estimates VLDL cholesterol, which is subtracted from total cholesterol, not added.",
+    "",
+    "TG/2.2 is the divisor for mmol/l; these results are in g/l. The real problem is that no divisor is valid at this triglyceride level.",
+    "A 12-hour fast is the requirement; a longer fast does not repair a formula used beyond its limit.",
+    "The arithmetic is correct, but Friedewald's formula is valid only when triglycerides are below 3.5 g/l; at 4.80 g/l the result means nothing."
+   ],
+   "miss": [
+    "friedewald-sign",
+    null,
+    "friedewald-divisor-units",
+    "longer-fast",
+    "friedewald-always-valid"
+   ],
+   "tags": [
+    "clinical-case",
+    "friedewald"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "4": [
+     {
+      "q": "Besides measuring LDL on an automaton, which formula can estimate it when triglycerides exceed 3.5 g/l, and what does it add?",
+      "options": [
+       "Planella's formula, which adds apo AI",
+       "Planella's formula, which adds apo B",
+       "Friedewald's formula with TG/2.2",
+       "The total to HDL cholesterol ratio"
+      ],
+      "answer": 1,
+      "why": "Above 3.5 g/l of triglycerides, LDL is measured on an automaton or calculated by Planella's formula: LDL = 0.41 x TC - 0.32 x TG + 1.7 x apo B - 0.27.",
+      "notes": [
+       "Planella uses apo B, the apoprotein of LDL, not apo AI.",
+       "Right: Planella uses total cholesterol and triglycerides in mmol/l, with apo B in g/l.",
+       "TG/2.2 is Friedewald in mmol/l; the formula is still invalid above 4 mmol/l.",
+       "This ratio is a risk factor; it does not estimate LDL."
+      ],
+      "tags": [
+       "clinical-case",
+       "planella"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 47-year-old man's fasting serum is left to stand. Next morning it shows a creamy layer on top, and the serum beneath stays cloudy. Triglycerides are 14 g/l. Which Fredrickson type fits this appearance?",
+   "options": [
+    "Type I, with excess chylomicrons alone",
+    "Type IIb, with excess LDL and VLDL",
+    "Type IV, with excess VLDL alone",
+    "Type III, with excess IDL and chylomicron remnants",
+    "Type V, with excess VLDL and chylomicrons"
+   ],
+   "answer": 4,
+   "why": "Two features must be read separately. A creamy supernatant means chylomicrons, which float. A cloudy, opalescent serum means VLDL or IDL. Cloudy serum under a creamy layer is therefore an excess of VLDL and chylomicrons, Fredrickson type V.",
+   "notes": [
+    "The creamy layer does mean chylomicrons, but the cloudy serum beneath adds VLDL; chylomicrons alone would not explain it.",
+    "LDL do not cloud serum or form a layer, and IIb has no chylomicrons to make the creamy top.",
+    "VLDL alone gives a cloudy serum with no creamy layer; the layer on top adds chylomicrons.",
+    "IDL can cloud serum, but the creamy supernatant points to whole chylomicrons together with VLDL.",
+    ""
+   ],
+   "miss": [
+    "creamy-means-type-1",
+    "iib-creamy",
+    "cloudy-means-type-4",
+    "type3-creamy",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "serum-appearance"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "After standing, what would the serum look like in a pure excess of VLDL, type IV?",
+      "options": [
+       "Cloudy, with a creamy layer on top",
+       "Clear, with a creamy layer on top",
+       "Clear throughout",
+       "Cloudy, with no creamy layer"
+      ],
+      "answer": 3,
+      "why": "Cloudy or opalescent serum points to VLDL or IDL; a lactescent serum or creamy layer points to chylomicrons; cloudy with a creamy supernatant means both.",
+      "notes": [
+       "That combination is VLDL plus chylomicrons.",
+       "A creamy layer means chylomicrons.",
+       "A clear serum is normal or a pure LDL excess.",
+       "Right: VLDL cloud the serum but do not float up as a creamy layer."
+      ],
+      "tags": [
+       "clinical-case",
+       "serum-appearance"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 61-year-old man is seen two weeks after a myocardial infarction. A fasting lipid profile taken today shows total cholesterol 1.25 g/l, with HDL cholesterol and triglycerides in range. What should be done with this result?",
+   "options": [
+    "Diagnose hypocholesterolaemia and look for hyperthyroidism",
+    "Keep it as his baseline, since he fasted for 12 hours",
+    "Repeat the tests 3 to 4 months after the heart attack",
+    "Diagnose hypocholesterolaemia and look for liver damage",
+    "Repeat it next week after a fast of 24 hours"
+   ],
+   "answer": 2,
+   "why": "A lipid profile must be taken far from an acute condition such as a viral illness, hepatitis, surgery or infarction, and after a heart attack the wait is 3 to 4 months. A value taken two weeks after the infarction cannot be read as his usual level, even though 1.25 g/l falls below the 1.30 g/l that defines hypocholesterolaemia.",
+   "notes": [
+    "Hyperthyroidism is a cause of secondary hypocholesterolaemia, but the sample itself is invalid two weeks after an infarction.",
+    "A 12-hour fast is needed but is not enough: the sample must also be taken far from an acute condition.",
+    "",
+    "The value is below 1.30 g/l, but a sample taken so soon after an infarction does not show his usual level, so no diagnosis can be made on it.",
+    "The problem is timing after the infarction, not the length of the fast."
+   ],
+   "miss": [
+    "acute-sample-hypocholesterolaemia",
+    "fasting-enough",
+    null,
+    "acute-sample-hypocholesterolaemia",
+    "longer-fast"
+   ],
+   "tags": [
+    "clinical-case",
+    "lipid-sampling"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which situations also call for postponing a lipid profile?",
+      "options": [
+       "Viral hepatitis",
+       "Well-controlled high blood pressure",
+       "Recent surgery",
+       "A viral infection"
+      ],
+      "answers": [
+       0,
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "The profile is taken far from any acute condition: virosis, viral hepatitis, infarction or surgery, waiting 3 to 4 months after a heart attack. Arterial hypertension is a clinical reason to request it.",
+      "notes": [
+       "Right: an acute condition, so the profile is taken later.",
+       "High blood pressure is a reason to request a lipid profile, not to postpone it.",
+       "Right: surgery is one of the acute conditions listed.",
+       "Right: virosis is listed among the acute conditions."
+      ],
+      "tags": [
+       "clinical-case",
+       "lipid-sampling"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 49-year-old man has total cholesterol 2.60 g/l, HDL cholesterol 0.30 g/l and triglycerides 3.20 g/l after a 12-hour fast. Which statements are correct?",
+   "options": [
+    "LDL must be measured directly, as triglycerides exceed 1.5 g/l",
+    "His atherogenic risk falls as his apo B rises",
+    "Friedewald's formula can still be applied",
+    "An apo AI and apo B assay is indicated",
+    "His total to HDL cholesterol ratio is about 8.7, above the limit for men"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The ratio is 2.60 / 0.30, about 8.7, well above 4.9 for men. High cholesterol with low HDL and high triglycerides is the indication for apo AI and apo B, the most accurate measure of atherogenic risk, which rises with the apo B to apo AI ratio. Triglycerides of 3.20 g/l are high but below 3.5 g/l, so Friedewald still applies: LDL = 2.60 - 0.30 - 0.64 = 1.66 g/l.",
+   "notes": [
+    "Near-true: triglycerides are above the reference range, but the Friedewald limit is 3.5 g/l, not 1.5 g/l.",
+    "The atherogenic risk rises with apo B and with the apo B to apo AI ratio; it falls as apo AI rises.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "friedewald-limit",
+    "apob-protective",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "apolipoproteins"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "Above which triglyceride level does Friedewald's formula stop being valid?",
+      "options": [
+       "5 g/l, or 5.6 mmol/l",
+       "1.5 g/l, the upper reference value",
+       "2 g/l, or 2.2 mmol/l",
+       "3.5 g/l, or 4 mmol/l"
+      ],
+      "answer": 3,
+      "why": "Friedewald's formula is valid only when triglycerides are below 3.5 g/l, or 4 mmol/l; above that, LDL is measured or calculated by Planella's formula.",
+      "notes": [
+       "The limit is lower, at 3.5 g/l.",
+       "That is the upper limit of normal triglycerides, not the formula's limit.",
+       "2.2 is the mmol/l divisor in the formula, not its limit.",
+       "Right: below this level TG/5 in g/l, or TG/2.2 in mmol/l, estimates VLDL cholesterol."
+      ],
+      "tags": [
+       "clinical-case",
+       "friedewald"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 38-year-old woman whose father had an early heart attack has a clear fasting serum. Total cholesterol is 3.10 g/l, HDL cholesterol 0.50 g/l and triglycerides 1.10 g/l. Which reading is correct?",
+   "options": [
+    "LDL cannot be calculated, as cholesterol is above 3 g/l",
+    "The serum is clear, so no dyslipidaemia is present",
+    "LDL about 2.38 g/l; the picture fits type IIa",
+    "LDL about 2.60 g/l; the picture fits type IIa",
+    "LDL about 2.38 g/l; the picture fits type IIb"
+   ],
+   "answer": 2,
+   "why": "Friedewald gives LDL = 3.10 - 0.50 - 1.10/5 = 2.38 g/l, valid because triglycerides are below 3.5 g/l. With normal triglycerides and a clear serum, the excess is LDL alone: Fredrickson type IIa, familial hypercholesterolaemia. A clear serum does not exclude hypercholesterolaemia, because LDL do not cloud the serum.",
+   "notes": [
+    "Friedewald's limit concerns triglycerides, below 3.5 g/l, not total cholesterol.",
+    "A clear serum is normal in appearance but does not exclude hypercholesterolaemia, because LDL do not cloud the serum.",
+    "",
+    "This leaves out the TG/5 term; with triglycerides of 1.10 g/l it is 0.22 g/l.",
+    "The LDL is right, but type IIb adds VLDL, which would raise triglycerides; hers are normal."
+   ],
+   "miss": [
+    "friedewald-limit-cholesterol",
+    "clear-serum-normal",
+    null,
+    "friedewald-forget-tg",
+    "iia-vs-iib"
+   ],
+   "tags": [
+    "clinical-case",
+    "fredrickson"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "1": [
+     {
+      "q": "A clear fasting serum can still hide an excess of which lipoprotein?",
+      "options": [
+       "Chylomicrons",
+       "VLDL and chylomicrons together",
+       "LDL",
+       "VLDL"
+      ],
+      "answer": 2,
+      "why": "Serum appearance reflects triglyceride-rich particles: chylomicrons give a lactescent serum or creamy layer, VLDL or IDL a cloudy serum. LDL leave it clear, so the appearance must always be read with the cholesterol values.",
+      "notes": [
+       "Chylomicrons make the serum lactescent, with a creamy layer.",
+       "This gives a cloudy serum with a creamy supernatant.",
+       "Right: LDL do not cloud the serum, so a clear serum does not exclude hypercholesterolaemia.",
+       "VLDL make the serum cloudy or opalescent."
+      ],
+      "tags": [
+       "clinical-case",
+       "serum-appearance"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -49929,6 +51716,359 @@ SINA.lectures["biochem-thyroid"] = {
    "level": "recall",
    "sec": "s7",
    "followUps": {}
+  },
+  {
+   "q": "A 52-year-old woman has fatigue, weight gain and feels cold. Her FT4 is low, while her ultrasensitive TSH is 1.8 mIU/l, within the reference range. How should these results be read?",
+   "options": [
+    "A central hypothyroidism: a failing thyroid would have pushed TSH up",
+    "Hypothyroidism is excluded, since TSH is normal",
+    "A laboratory error, as FT4 misses the active fraction",
+    "An early Hashimoto's thyroiditis, before TSH has had time to rise",
+    "A peripheral hypothyroidism; anti-thyroglobulin antibodies come next"
+   ],
+   "answer": 0,
+   "why": "FT4 makes the positive diagnosis: hers is low, so she is hypothyroid. When the thyroid itself fails, the fall in T4 releases TRH and then TSH, so TSH rises. A TSH that stays normal or low in front of a low FT4 means the hypothalamus or pituitary is not responding: a central hypothyroidism, where a TRH test then separates pituitary from hypothalamus.",
+   "notes": [
+    "",
+    "FT4, not TSH, makes the positive diagnosis, and hers is low. A normal TSH in front of a low FT4 is itself abnormal.",
+    "FT4 measures the active free fraction directly; that is why it makes the diagnosis.",
+    "Hashimoto's is a peripheral cause: once FT4 has fallen, TSH rises through the axis. A normal TSH with low FT4 points above the thyroid.",
+    "In a peripheral hypothyroidism the fall in T4 releases TRH and TSH, so TSH would be high, not normal."
+   ],
+   "miss": [
+    null,
+    "normal-tsh-excludes",
+    "ft4-not-active",
+    "hashimoto-normal-tsh",
+    "peripheral-normal-tsh"
+   ],
+   "tags": [
+    "clinical-case",
+    "thyroid-tests"
+   ],
+   "level": "application",
+   "sec": "s7",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which test makes the positive diagnosis of hypo- or hyperthyroidism?",
+      "options": [
+       "Anti-thyroglobulin antibodies",
+       "Ultrasensitive TSH",
+       "A TRH test",
+       "FT4"
+      ],
+      "answer": 3,
+      "why": "FT4 makes the positive diagnosis, ultrasensitive TSH locates the dysfunction as central or peripheral, antibodies give the cause, and a TRH test separates pituitary from hypothalamus in central hypothyroidism.",
+      "notes": [
+       "Antibodies serve the etiological diagnosis, such as Hashimoto's thyroiditis.",
+       "TSHus detects small changes and locates the defect as central or peripheral; it does not make the positive diagnosis alone.",
+       "The TRH test separates pituitary from hypothalamic causes once a central defect is found.",
+       "Right: it measures the active free fraction directly."
+      ],
+      "tags": [
+       "clinical-case",
+       "thyroid-tests"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 66-year-old man had a CT scan with iodinated contrast four days ago. Thyroid tests requested afterwards for palpitations come back abnormal. What is the right next step?",
+   "options": [
+    "Repeat the tests well away from the contrast injection",
+    "Accept the results, as contrast affects only amiodarone users",
+    "Request a TRH test to locate the dysfunction",
+    "Start antithyroid treatment straight away on these results",
+    "Measure anti-TSH receptor antibodies to confirm Graves' disease"
+   ],
+   "answer": 0,
+   "why": "Iodinated contrast agents carry iodine, which disturbs thyroid results, and they can also cause an iatrogenic hyperthyroidism. Results taken four days after an injection cannot be trusted, so the thyroid must be explored at a distance from the injection before any diagnosis or treatment. Antibodies and dynamic tests come only once a real dysfunction is established.",
+   "notes": [
+    "",
+    "Amiodarone and iodinated contrast are two separate iodine sources, each able to disturb the thyroid.",
+    "The TRH test separates pituitary from hypothalamic causes of a central hypothyroidism; it does not fix results disturbed by iodine.",
+    "Iodine from the contrast disturbs thyroid results, so these values cannot ground a diagnosis, let alone treatment.",
+    "Antibodies give the cause of a confirmed dysfunction; here the dysfunction itself is not yet established."
+   ],
+   "miss": [
+    null,
+    "contrast-needs-amiodarone",
+    "trh-test-for-iodine",
+    "treat-iodine-disturbed-results",
+    "antibodies-before-confirmation"
+   ],
+   "tags": [
+    "clinical-case",
+    "iodine-iatrogenic"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "3": [
+     {
+      "q": "A patient is about to start amiodarone. Which thyroid plan follows the lecture?",
+      "options": [
+       "Check the thyroid only if symptoms appear",
+       "Check the thyroid before, then every 6 months if euthyroid",
+       "Check the thyroid only once, a year after the drug has been stopped",
+       "Prescribe it even in dysthyroidism, with monthly TSH"
+      ],
+      "answer": 1,
+      "why": "Amiodarone is an iodine-containing antiarrhythmic: the thyroid is explored before it is prescribed, it is contraindicated in dysthyroidism, and a euthyroid patient is checked every 6 months.",
+      "notes": [
+       "The check comes before the prescription, not only once symptoms arise.",
+       "Right: amiodarone contains iodine, so the thyroid is checked before and every 6 months.",
+       "Monitoring starts before the drug and continues every 6 months while euthyroid.",
+       "Amiodarone is contraindicated in a patient with dysthyroidism."
+      ],
+      "tags": [
+       "clinical-case",
+       "iodine-iatrogenic"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old woman whose thyroid was removed starts replacement therapy. She asks why she is given T4 when she has read that T3 is the active hormone and ten times more potent. Which answer is correct?",
+   "options": [
+    "T4 is preferred because only T4 has a hormonal action",
+    "T4 has a one-week half-life, and her tissues' deiodinase turns it into T3",
+    "T3 has a one-week half-life, so it would build up to toxic levels in her blood",
+    "T4 has a one-day half-life, and her tissues' peroxidase turns it into T3",
+    "T4 is about ten times more active than T3 once inside the cell"
+   ],
+   "answer": 1,
+   "why": "The half-life of T3 is about 1 day and that of T4 about 1 week, so T4 can be given once a day, which helps compliance. T4 is not wasted: peripheral tissues convert it by deiodinase into T3, the form that acts, which is how most T3 is made anyway. TPO works only inside the thyroid, on oxidation, iodination and coupling.",
+   "notes": [
+    "Only T3 and T4 have a hormonal action, and T3 is the more active; T4 works mainly by being converted.",
+    "",
+    "The half-lives are reversed: T3 lasts about a day, T4 about a week.",
+    "Two details are swapped: T4's half-life is a week, T3's a day, and TPO works inside the thyroid, which she no longer has. Peripheral conversion uses deiodinase.",
+    "It is the other way round: T3 is about ten times more active than T4."
+   ],
+   "miss": [
+    "only-t4-active",
+    null,
+    "half-lives-swapped",
+    "tpo-peripheral-conversion",
+    "t4-more-active"
+   ],
+   "tags": [
+    "clinical-case",
+    "thyroid-replacement"
+   ],
+   "level": "application",
+   "sec": "s7",
+   "followUps": {
+    "3": [
+     {
+      "q": "Her thyroid has been removed. Which enzyme still provides her T3, and where?",
+      "options": [
+       "Deiodinase, in peripheral cells",
+       "Lysosomal enzymes, in the liver",
+       "Thyroid peroxidase, in the remaining colloid",
+       "Thyroid peroxidase, in peripheral cells"
+      ],
+      "answer": 0,
+      "why": "Most T3 is made outside the thyroid: deiodinase in peripheral cells converts T4 into T3. TPO runs oxidation, iodination and coupling inside the gland only.",
+      "notes": [
+       "Right: peripheral deiodinase converts T4 into T3, which is how most T3 is made.",
+       "Lysosomes free hormones from thyroglobulin inside the thyrocyte; the liver conjugates hormones for catabolism.",
+       "With no thyroid there is no colloid, and TPO does not convert T4 to T3.",
+       "TPO oxidises iodide, iodinates and couples inside the thyroid; it has no peripheral role."
+      ],
+      "tags": [
+       "clinical-case",
+       "deiodinase"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 43-year-old woman has a goitre, weight gain and constipation. Her FT4 is low and her TSH high. Which statements are correct?",
+   "options": [
+    "Anti-thyroglobulin and anti-peroxidase antibodies would point to Hashimoto's thyroiditis",
+    "Her goitre can come from constant stimulation of the gland by TSH",
+    "The defect lies in the thyroid itself, a peripheral hypothyroidism",
+    "A TRH test is needed to tell pituitary from hypothalamic origin",
+    "Anti-TSH receptor antibodies would confirm the cause"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Low FT4 with high TSH is a peripheral hypothyroidism: the axis responds normally to the falling T4. A goitre can accompany it, as constant TSH stimulation enlarges the gland without effective hormone synthesis. In a woman, Hashimoto's thyroiditis is the classic goitrogenic cause, shown by anti-thyroglobulin, antimicrosomal and anti-peroxidase antibodies.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The TRH test is for central hypothyroidism, with low or normal TSH. A high TSH already places the defect in the thyroid.",
+    "Anti-TSH receptor antibodies stimulate the receptor: they belong to Graves' disease, a hyperthyroidism."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "trh-test-peripheral",
+    "anti-tshr-for-hashimoto"
+   ],
+   "tags": [
+    "clinical-case",
+    "hypothyroidism"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "4": [
+     {
+      "q": "Anti-TSH receptor antibodies point to which disease, and what do they do?",
+      "options": [
+       "Hashimoto's thyroiditis; they target and destroy thyroid peroxidase",
+       "Hashimoto's thyroiditis; they block the TSH receptor",
+       "Graves' disease; they destroy thyroglobulin",
+       "Graves' disease; they stimulate the TSH receptor continuously"
+      ],
+      "answer": 3,
+      "why": "In Graves' disease, the most common hyperthyroidism, autoimmune anti-TSH receptor antibodies resemble TSH and stimulate the receptor continuously. Hashimoto's thyroiditis carries anti-thyroglobulin, antimicrosomal and anti-peroxidase antibodies.",
+      "notes": [
+       "Anti-peroxidase antibodies belong to Hashimoto's, but they are not anti-TSH receptor antibodies.",
+       "Hashimoto's antibodies are anti-thyroglobulin, antimicrosomal and anti-peroxidase.",
+       "Graves' antibodies act on the TSH receptor, not on thyroglobulin.",
+       "Right: they resemble TSH and keep the receptor switched on, causing hyperthyroidism."
+      ],
+      "tags": [
+       "clinical-case",
+       "thyroid-antibodies"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 56-year-old woman has weight loss, tremor and palpitations. FT4 is high, TSH is undetectable and anti-TSH receptor antibodies are negative. Examination finds a single localised enlargement of the gland, the rest of it normal. What is the most likely cause?",
+   "options": [
+    "Toxic multiheteronodular goitre",
+    "Graves' disease",
+    "TSH-secreting pituitary adenoma",
+    "Toxic adenoma",
+    "Hashimoto's thyroiditis"
+   ],
+   "answer": 3,
+   "why": "High FT4 with an undetectable TSH places the excess in the thyroid itself, which rules out a TSH-secreting adenoma. Graves' disease is the commonest cause, but its anti-TSH receptor antibodies are absent. A single localised enlargement, rather than several hot and cold nodules, fits a toxic adenoma, more common in women.",
+   "notes": [
+    "This goitre has several nodules, hot and cold; she has one localised enlargement.",
+    "It is the most common hyperthyroidism and suits her symptoms, but it is driven by anti-TSH receptor antibodies, and hers are negative.",
+    "A central hyperthyroidism would raise TSH; hers is undetectable.",
+    "",
+    "Hashimoto's causes hypothyroidism, with low FT4 and high TSH."
+   ],
+   "miss": [
+    "multinodular-single",
+    "graves-most-common",
+    "central-low-tsh",
+    null,
+    "hashimoto-hyper"
+   ],
+   "tags": [
+    "clinical-case",
+    "hyperthyroidism-causes"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "1": [
+     {
+      "q": "In the same woman, which result would have made Graves' disease the likely cause?",
+      "options": [
+       "A high TSH",
+       "Positive anti-thyroid peroxidase antibodies",
+       "A low FT4",
+       "Positive anti-TSH receptor antibodies"
+      ],
+      "answer": 3,
+      "why": "Graves' disease is an autoimmune peripheral hyperthyroidism: anti-TSH receptor antibodies stimulate the receptor, FT4 rises and TSH is suppressed by feedback.",
+      "notes": [
+       "A high TSH with high FT4 points to a central cause, such as a pituitary adenoma.",
+       "Anti-peroxidase antibodies point to Hashimoto's thyroiditis.",
+       "Graves' disease is a hyperthyroidism, with high FT4.",
+       "Right: these autoimmune antibodies stimulate the receptor continuously in Graves' disease."
+      ],
+      "tags": [
+       "clinical-case",
+       "thyroid-antibodies"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man has a low FT4 and a low TSH. A TRH test is done: after the injection, his TSH rises clearly. Where is the lesion most likely to be?",
+   "options": [
+    "In the TSH receptor of the thyrocyte",
+    "In the hypothalamus",
+    "In the pituitary",
+    "In the peripheral conversion of T4 to T3",
+    "In the thyroid gland"
+   ],
+   "answer": 1,
+   "why": "Low FT4 with low TSH is a central hypothyroidism. TRH normally makes the pituitary release TSH, so a clear TSH rise after injected TRH shows the pituitary can respond: what is missing is the hypothalamus's own TRH. A pituitary lesion would leave TSH flat, and a thyroid or receptor defect would give a high TSH from the start.",
+   "notes": [
+    "A receptor insensitive to TSH is a peripheral cause: TSH would be high.",
+    "",
+    "If the pituitary were damaged, it could not answer injected TRH, and TSH would stay flat.",
+    "A conversion defect would not lower FT4 and TSH together.",
+    "A failing thyroid gives a high TSH, not a low one."
+   ],
+   "miss": [
+    "receptor-low-tsh",
+    null,
+    "trh-rise-pituitary",
+    "conversion-central",
+    "thyroid-low-tsh"
+   ],
+   "tags": [
+    "clinical-case",
+    "central-hypothyroidism"
+   ],
+   "level": "application",
+   "sec": "s7",
+   "followUps": {
+    "2": [
+     {
+      "q": "In the same man, which TRH test result would have pointed to the pituitary?",
+      "options": [
+       "A rise in FT4 with no change in TSH",
+       "A clear rise in TSH after TRH",
+       "An exaggerated rise in both TRH and TSH",
+       "No rise in TSH after TRH"
+      ],
+      "answer": 3,
+      "why": "In central hypothyroidism the TRH test reads the pituitary's answer: no TSH rise means the pituitary itself fails, a clear rise means the pituitary works and the hypothalamus is at fault.",
+      "notes": [
+       "FT4 rises only through TSH; without a TSH rise, FT4 cannot rise.",
+       "A clear rise shows a working pituitary and points to the hypothalamus.",
+       "TRH is the injected substance; the test reads the TSH response.",
+       "Right: a damaged pituitary cannot answer TRH."
+      ],
+      "tags": [
+       "clinical-case",
+       "central-hypothyroidism"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
