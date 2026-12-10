@@ -10,7 +10,7 @@ SINA.lectures["pathanat-adaptation"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Cells constantly adjust to stay in <strong>homeostasis</strong>. Under stress they can <strong>adapt</strong> (reversible change in size, number, phenotype or metabolism); if the stress is mild/transient this is reversible <strong>cell injury</strong>, but if severe/progressive it becomes irreversible injury and <strong>cell death</strong> (necrosis or apoptosis). Adaptations can be physiological (normal hormonal stimuli, e.g. breast enlargement) or pathological (the cell's way of escaping injury). Five patterns: <strong>hyperplasia, hypertrophy, atrophy, metaplasia, dysplasia.</strong></p>"
   },
   {

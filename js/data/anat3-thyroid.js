@@ -10,7 +10,7 @@ SINA.lectures["anat3-thyroid"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The thyroid is an endocrine gland wrapped around the top of the trachea. The anatomy matters because thyroid surgery is common, and two neighbours make it dangerous: the <strong>recurrent laryngeal nerves</strong> and the <strong>parathyroid glands</strong>.</p><p>Two facts to hold onto: the gland is tied to the larynx and trachea by the <strong>ligaments of Berry</strong>, which is why a thyroid lump moves when you swallow; and its <strong>venous plexus lies deep to the true capsule</strong>, which is why the capsule comes out with the gland.</p>"
   },
   {

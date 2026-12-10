@@ -10,7 +10,7 @@ SINA.lectures["anat3-ear-2"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The inner ear is a set of tubes inside tubes. The outer <strong>bony labyrinth</strong> holds perilymph; the inner <strong>membranous labyrinth</strong> holds endolymph and carries the sensors.</p><p>Front for hearing, back for balance: the <strong>cochlea</strong> hears, while the <strong>vestibule and semicircular canals</strong> sense position and movement.</p>"
   },
   {

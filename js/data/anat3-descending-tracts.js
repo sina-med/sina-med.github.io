@@ -10,7 +10,7 @@ SINA.lectures["anat3-descending-tracts"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Movement is controlled by two systems working together. The <strong>pyramidal</strong> system is the fast, direct line for voluntary movement: two neurons, cortex to cord. The <strong>extrapyramidal</strong> system works in the background: tone, balance, posture and the automatic parts of movement.</p><p>The one fact to hold onto: the corticospinal tract <strong>crosses in the lower medulla</strong>, which is why a brain lesion weakens the opposite side of the body.</p>"
   },
   {

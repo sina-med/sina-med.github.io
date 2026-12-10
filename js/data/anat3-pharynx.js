@@ -10,7 +10,7 @@ SINA.lectures["anat3-pharynx"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The pharynx is where the airway and the food way cross. A funnel of muscle from the skull base to the oesophagus, it has to route air forward into the larynx and food backward into the oesophagus without ever mixing them up.</p><p>Two things carry the lecture: the <strong>three subdivisions</strong> and what sits in each, and the <strong>swallowing sequence</strong>, which is the anatomy in motion.</p>"
   },
   {

@@ -10,7 +10,7 @@ SINA.lectures["anat3-brainstem"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The brainstem is the stalk connecting the cerebrum to the spinal cord, with the cerebellum hanging behind it. Three parts from top to bottom: <strong>midbrain, pons, medulla</strong>.</p><p>Two things carry the lecture: <strong>where each cranial nerve emerges</strong>, and the fact that the brainstem runs the <strong>vital functions</strong>, breathing, heart rate, blood pressure and consciousness.</p>"
   },
   {

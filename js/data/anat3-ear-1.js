@@ -10,7 +10,7 @@ SINA.lectures["anat3-ear-1"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The ear turns vibrating air into vibrating fluid. The external ear <strong>collects</strong> sound, the middle ear <strong>amplifies</strong> it across the air-to-fluid gap, and the inner ear, covered in Part 2, <strong>transduces</strong> it into nerve signals.</p><p>The middle ear is where most exam questions live: its six walls, each with a dangerous neighbour, and its three ossicles.</p>"
   },
   {

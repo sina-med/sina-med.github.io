@@ -2207,7 +2207,7 @@
     lids.forEach(function (lid) {
       var ix = secIndex(lid); if (!ix.n) return;
       ix.docs.forEach(function (d) {
-        if (/^(key points|the big picture|summary|in short|introduction)$/i.test(d.title)) return;
+        if (/^(key points|the big picture|overview|summary|in short|introduction)$/i.test(d.title)) return;
         var sc = 0; words.forEach(function (w) { if (d.b[w]) sc += (1 + (d.ti[w] ? 1.5 : 0)) * Math.log(1 + ix.n / ix.df[w]); });
         if (!best || sc > best.sc) best = { lid: lid, k: d.k, title: d.title, sc: sc };
       });

@@ -10,7 +10,7 @@ SINA.lectures["anat3-blood-supply"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Almost everything in this region is supplied by one artery: the <strong>external carotid</strong>. Learn where it starts, where it ends and its eight branches, and the arterial half of the lecture is done.</p><p>The venous side runs the other way, and two names carry most of it: the <strong>facial vein</strong> in front and the <strong>retromandibular vein</strong> behind. They meet, split and recombine to feed the internal and external jugular veins.</p>"
   },
   {

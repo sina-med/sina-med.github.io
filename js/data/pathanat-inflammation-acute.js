@@ -10,7 +10,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Inflammation</strong> is the response of living, vascularised tissue to injury, taking place in the vascular connective tissue. It aims to eliminate or isolate the aggressor and repair the tissue. <strong>Acute inflammation</strong> is the immediate, intense vasculo-exudative response to a short, often brutal aggression, dominated by neutrophils, lasting days to weeks and usually resolving. Celsus's four signs: <em>rubor, tumor, calor, dolor</em> (redness, swelling, heat, pain), plus loss of function (Virchow). Biology: leukocytosis, raised ESR and CRP. Causes: exogenous (infection, physical/chemical agents, foreign bodies) or endogenous (ischaemic necrosis, dysregulated immunity, autoimmunity).</p>"
   },
   {

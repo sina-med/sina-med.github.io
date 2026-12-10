@@ -10,7 +10,7 @@ SINA.lectures["pathanat-cell-death"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Two types of cell death: <strong>necrosis</strong> and <strong>apoptosis</strong>. They differ in mechanism, morphology and role in disease. Neither is <strong>autolysis</strong>, the post-mortem digestion of a cell by its own enzymes. Cell death precedes the visible morphological changes (ultrastructural, then microscopic, then gross).</p>"
   },
   {

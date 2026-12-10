@@ -10,7 +10,7 @@ SINA.lectures["anat3-nasal-cavity"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>This is the ENT surgeon's view of the nose, and it is built around one idea: the nasal cavity is a <strong>crossroads</strong>. Its roof is the skull base, its lateral walls touch the orbits, its floor is the palate, and every paranasal sinus drains into it.</p><p>Two things follow, and both are exam favourites. The <strong>rich blood supply</strong> from both carotid systems explains epistaxis. The <strong>drainage sites on the lateral wall</strong> explain sinusitis.</p>"
   },
   {

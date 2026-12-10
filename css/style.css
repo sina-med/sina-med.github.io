@@ -135,8 +135,8 @@ a.btn { text-decoration: none; display: inline-block; }
 .note.announce { position: relative; border-left-color: var(--alert); background: var(--alert-soft); padding-right: 2.6rem; margin-top: 0.4rem; }
 .note.announce p { margin: 0 0 0.5rem; } .note.announce p:last-child { margin: 0; }
 .ann-x { position: absolute; top: 0.35rem; right: 0.45rem; width: 2rem; height: 2rem; border: 0; background: transparent; color: var(--ink); font-size: 1.4rem; line-height: 1; cursor: pointer; border-radius: 6px; }
-.note { border-left: 4px solid var(--sage); background: var(--sage-soft); padding: 0.8rem 1rem; border-radius: 0 var(--radius) var(--radius) 0; font-size: 0.95rem; margin: 1rem 0 1.4rem; }
-.check-item { border-left: 4px solid var(--alert); background: var(--alert-soft); padding: 0.7rem 1rem; border-radius: 0 var(--radius) var(--radius) 0; font-size: 0.95rem; margin: 0 0 0.8rem; }
+.note { border: 1px solid color-mix(in srgb, var(--sage) 35%, transparent); background: var(--sage-soft); padding: 0.8rem 1rem; border-radius: var(--radius); font-size: 0.95rem; margin: 1rem 0 1.4rem; }
+.check-item { border: 1px solid color-mix(in srgb, var(--alert) 35%, transparent); background: var(--alert-soft); padding: 0.7rem 1rem; border-radius: var(--radius); font-size: 0.95rem; margin: 0 0 0.8rem; }
 .src { font-size: 0.85rem; color: var(--muted); }
 
 /* tabs */
@@ -208,7 +208,7 @@ svg.orbit { width: 100%; height: auto; display: block; touch-action: manipulatio
 .opt.correct { border-color: var(--good); background: color-mix(in srgb, var(--good) 16%, var(--surface)); }
 .opt.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 14%, var(--surface)); }
 .opt[disabled] { cursor: default; }
-.why { border-left: 4px solid var(--sage); padding: 0.6rem 1rem; background: var(--sage-soft); border-radius: 0 var(--radius) var(--radius) 0; margin: 0.8rem 0; }
+.why { border: 1px solid color-mix(in srgb, var(--sage) 35%, transparent); padding: 0.6rem 1rem; background: var(--sage-soft); border-radius: var(--radius); margin: 0.8rem 0; }
 .bar-track { height: 6px; background: var(--surface-2); border-radius: 99px; overflow: hidden; margin-bottom: 1.2rem; }
 .bar-fill { height: 100%; background: var(--accent); transition: width var(--t-base); }
 .score { font-family: var(--serif); font-size: 2.4rem; }
@@ -322,7 +322,7 @@ body.noscroll { overflow: hidden; }
 .srclink { font-weight: 600; }
 
 /* PSA */
-.psa { margin-top: 2.6rem; padding: 1rem 1.2rem; border-left: 4px solid var(--sage); background: var(--sage-soft); border-radius: 0 var(--radius) var(--radius) 0; font-size: 0.95rem; }
+.psa { margin-top: 2.6rem; padding: 1rem 1.2rem; border: 1px solid color-mix(in srgb, var(--sage) 35%, transparent); background: var(--sage-soft); border-radius: var(--radius); font-size: 0.95rem; }
 
 /* welcome */
 .welcome { position: fixed; inset: 0; z-index: 60; background: var(--bg); display: grid; place-items: center; padding: 1.5rem; opacity: 1; transition: opacity var(--t-base) ease; }
@@ -1724,7 +1724,7 @@ nav.quick { max-width: none; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .acct-more summary { cursor: pointer; color: var(--muted); }
 .acct-more .fld { margin: .6rem 0; }
 .note.announce.friendly { border-left-color: var(--accent); background: var(--accent-soft); }
-.slide-err { margin: 10px 0 6px; padding: 8px 12px; border-left: 3px solid var(--warn, #e0a100); background: rgba(224,161,0,.12); border-radius: 6px; font-size: .92em; line-height: 1.45; }
+.slide-err { margin: 10px 0 6px; padding: 8px 12px; border: 1px solid rgba(224,161,0,.35); background: rgba(224,161,0,.10); border-radius: 6px; font-size: .92em; line-height: 1.45; }
 .slide-err-tag { font-style: normal; font-size: .8em; color: var(--warn, #c98a00); border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; margin-left: 4px; white-space: nowrap; }
 .qimg { margin: 10px 0 14px; } .qimg img { display: block; max-width: 100%; height: auto; border-radius: 8px; background: #fff; }
 .qimg img { cursor: zoom-in; } .qimg figcaption { font-size: .8em; opacity: .7; margin-top: 4px; text-align: center; }

@@ -11,7 +11,7 @@ SINA.lectures["anat2-abdominal-wall"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The abdomen contains <strong>intraperitoneal</strong> and <strong>retroperitoneal</strong> organs within a wall of overlapping muscle and connective tissue: the <strong>anterolateral wall</strong>, the <strong>inguinal canal</strong> and the <strong>posterior wall</strong>. The wall protects the viscera, maintains their position, helps raise abdominal pressure (coughing, defecation, childbirth) and moves the trunk. The slides are mostly labelled images; this page gives the anatomy they illustrate.</p>"
   },
   {
@@ -1374,7 +1374,7 @@ SINA.lectures["anat2-small-intestine"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The small intestine is the <strong>longest part of the GI tract</strong> (about <strong>6-7 m</strong>), filling most of the abdomen from the <strong>pylorus</strong> to the <strong>ileocaecal junction</strong>. Its roles are <strong>digestion, absorption and motility</strong>. Three parts: <strong>duodenum</strong> (20-30 cm), <strong>jejunum</strong> (about 2.5 m, two fifths) and <strong>ileum</strong> (about 3.5 m, three fifths). Surface area is multiplied by <strong>plicae circulares</strong>, <strong>villi</strong> and <strong>microvilli</strong>. Wall: mucosa, submucosa, muscularis externa, serosa; special cells: <strong>enterocytes</strong>, <strong>goblet cells</strong>, <strong>Paneth cells</strong> (antimicrobial) and <strong>enteroendocrine</strong> cells.</p>"
   },
   {
@@ -1928,7 +1928,7 @@ SINA.lectures["anat2-colon"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The large intestine absorbs <strong>water</strong>, produces <strong>vitamins K and B</strong> (bacterial flora), compacts and stores faeces and moves them toward the rectum. Parts: <strong>caecum</strong> (with appendix), <strong>ascending colon</strong>, hepatic flexure, <strong>transverse colon</strong>, splenic flexure, <strong>descending colon</strong>, <strong>sigmoid colon</strong>, then rectum. Clinical: endoscopic exploration, <strong>colon cancer</strong>, <strong>appendicitis</strong>.</p>"
   },
   {
@@ -2585,7 +2585,7 @@ SINA.lectures["anat2-liver"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The liver is the <strong>largest abdominal organ</strong> (about <strong>2%</strong> of adult body weight, 4-5% in infants), wedge-shaped and reddish brown, a <strong>vital organ</strong> for homeostasis, nutrition and defence (detoxification, protein synthesis, <strong>bile</strong> production, glycogen storage). Its 'hidden' anatomy has a <strong>double inflow</strong> (portal vein and hepatic artery) and a <strong>double outflow</strong> (hepatic veins and bile ducts).</p>"
   },
   {
@@ -3275,7 +3275,7 @@ SINA.lectures["anat2-biliary"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The biliary system is a network of ducts that <strong>transports, stores and releases bile</strong>, crossing the liver, porta hepatis, hepatoduodenal ligament, pancreas and major duodenal papilla. <strong>Bile</strong> (water, electrolytes, bile acids, cholesterol, phospholipids and pigments, mainly <strong>bilirubin</strong> from haemoglobin breakdown) is made continuously by the liver, <strong>600-1000 mL/day</strong>, stored and concentrated in the gallbladder and released when food, especially fat, enters the duodenum. Bile salts are reabsorbed in the <strong>ileum</strong> and return to the liver via the portal vein: the <strong>enterohepatic circulation</strong>.</p>"
   },
   {
@@ -3921,7 +3921,7 @@ SINA.lectures["anat2-pancreas"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>A soft, leaf-shaped, elongated gland <strong>12-20 cm</strong> long with a thin capsule, <strong>retroperitoneal</strong>, lying behind the lesser sac, in front of <strong>L1-L2</strong>, between the duodenum (right) and the spleen (left). It is both <strong>exocrine</strong> (acinar cells → pancreatic juice) and <strong>endocrine</strong> (islets → insulin and glucagon).</p>"
   },
   {
@@ -4583,7 +4583,7 @@ SINA.lectures["anat2-spleen"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>An ovoid, soft, purplish, pulpy organ with a thin capsule, normally <strong>10-12 cm</strong> and <strong>150-200 g</strong> in adults (very variable). It is <strong>intraperitoneal</strong>, suspended by peritoneal folds; only the <strong>hilum</strong> is bare. It is the <strong>largest mass of lymphoid tissue</strong>: lymphocyte proliferation, immune surveillance and defence.</p>"
   },
   {
@@ -7138,7 +7138,7 @@ SINA.lectures["anat2-perineum"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The <strong>pelvic floor</strong> separates the pelvic cavity from the <strong>perineum</strong> and is formed by muscles and fascia: the <strong>levator ani</strong> and <strong>coccygeus</strong>. The <strong>perineum</strong> is the region of soft tissues below the pelvic diaphragm. Functions: <strong>support of the pelvic organs</strong>, <strong>control of urination and defecation</strong>, and <strong>sexual function</strong>. Clinical relevance: examination, <strong>pelvic organ prolapse</strong> and <strong>incontinence</strong>. Much of the lecture is labelled figures; this page summarises them.</p>"
   },
   {

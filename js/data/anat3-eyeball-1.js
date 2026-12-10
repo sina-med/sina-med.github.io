@@ -10,7 +10,7 @@ SINA.lectures["anat3-eyeball-1"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The eyeball is three coats wrapped around a fluid-filled ball: a tough <strong>fibrous</strong> outer layer (sclera and cornea), a <strong>vascular</strong> middle layer (the uvea: iris, ciliary body, choroid) and a <strong>neural</strong> inner layer (the retina).</p><p>Two currents run through it. Light passes through the four refractive media on its way to the retina. Aqueous fluid is made by the ciliary body, flows through the pupil, and drains away again. When that drainage fails, pressure rises: glaucoma.</p>"
   },
   {

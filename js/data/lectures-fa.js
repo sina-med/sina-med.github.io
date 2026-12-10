@@ -11,7 +11,7 @@ SINA.lectures["fa-protection"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>First aid is the immediate care given to an injured or suddenly ill person before professional help arrives. Its three aims: <strong>preserve life, prevent worsening, promote recovery</strong>. It applies to medical emergencies (chest pain, tachycardia, acute dyspnoea, altered mental status), trauma, environmental conditions, respiratory problems, intoxications and envenomations.</p>"
   },
   {
@@ -5284,7 +5284,7 @@ SINA.lectures["fa-bleeding"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Stop bleeding in steps: <strong>direct pressure</strong>, then <strong>wound packing</strong>, then a <strong>tourniquet</strong> for massive limb bleeding. A victim who loses more than <strong>25% of their blood volume</strong> may develop shock. As always: Check, Call, Care.</p>"
   },
   {
@@ -15196,7 +15196,7 @@ SINA.lectures["fa-respiratory"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Every minute the lungs take up about <strong>250 mL of O₂</strong> and remove about <strong>200 mL of CO₂</strong>, keeping <strong>PaO₂ ≈ 95 mmHg</strong> and <strong>PaCO₂ ≈ 40 mmHg</strong>. Four components can fail, each with its own disease: <strong>control and pump</strong> (brainstem, nerves, muscles, chest wall → hypoventilation, ↑ PaCO₂: opioids, Guillain–Barré, flail chest), <strong>airways</strong> (obstruction: asthma, COPD, foreign body), <strong>alveoli and capillaries</strong> (gas-exchange failure, ↓ PaO₂: pneumonia, pulmonary oedema, fibrosis, embolism) and <strong>blood</strong> (tissue hypoxia with normal lungs: anaemia, CO poisoning, shock). Localise the failing level first.</p>"
   },
   {

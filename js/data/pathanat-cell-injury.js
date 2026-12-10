@@ -10,7 +10,7 @@ SINA.lectures["pathanat-cell-injury"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Cells live in a steady state (<strong>homeostasis</strong>). Excess stress forces a new steady state (<strong>adaptation</strong>); if the cell cannot adapt it is <strong>injured</strong>. Mild injury is <strong>reversible</strong> (the cell repairs and heals); severe injury is <strong>irreversible</strong> and ends in <strong>cell death</strong> (necrosis or apoptosis).</p>"
   },
   {

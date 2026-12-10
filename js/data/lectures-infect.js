@@ -11,7 +11,7 @@ SINA.lectures["infect-atb-principles"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Antibiotics</strong> are antimicrobials from organisms (e.g. fungi) or synthesis that <strong>stop bacterial growth or kill bacteria</strong>; they treat <strong>bacterial</strong> infections and are sometimes used for <strong>prevention</strong> (antibioprophylaxis). The goals of therapy: <strong>efficacy, tolerance, minimum cost</strong>. Never prescribe them for viral infections, simple coughs and colds; prefer narrow spectrum and generics.</p>"
   },
   {
@@ -649,7 +649,7 @@ SINA.lectures["infect-antivirals"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Antivirals target specific viral steps, so each virus family has its own drugs: <strong>herpesviruses</strong> (HSV, VZV, CMV), <strong>hepatitis B and C</strong>, <strong>HIV</strong> and <strong>influenza</strong>. Knowing the spectrum, route, monitoring and main toxicity of each is the core of this lecture.</p>"
   },
   {
@@ -1318,7 +1318,7 @@ SINA.lectures["infect-antifungals"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Antifungals destroy fungi by targeting structures that fungal cells have and human cells lack. <strong>Topical</strong> antifungals treat limited, non-recurrent superficial mycoses of skin, scalp and mucosa; <strong>systemic</strong> antifungals treat <strong>invasive</strong> (visceral or septicaemic) mycoses and extensive, recurrent or chronic superficial ones. Invasive fungal infections are a major cause of death in <strong>immunocompromised</strong> patients.</p>"
   },
   {
@@ -1941,7 +1941,7 @@ SINA.lectures["infect-hiv"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>HIV progressively destroys the immune system. Before antiretroviral therapy (ART) it was fatal; with ART it is a <strong>chronic, slowly progressive disease with near-normal life expectancy</strong>, but there is <strong>no cure and no vaccine</strong>, and treatment is <strong>lifelong</strong>. Diagnosis is often late because symptoms are varied and the subject is hard to raise; management is multidisciplinary and <strong>prevention</strong> matters at every stage.</p>"
   },
   {
@@ -2593,7 +2593,7 @@ SINA.lectures["infect-hiv-manifestations"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Beyond Pneumocystis and toxoplasmosis, AIDS brings a set of infections and cancers that should each prompt <strong>HIV screening</strong>: <strong>oro-oesophageal candidiasis, tuberculosis, CMV infection, cryptosporidiosis, Kaposi sarcoma and lymphomas</strong>.</p>"
   },
   {
@@ -3116,7 +3116,7 @@ SINA.lectures["infect-meningitis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Meningitis is <strong>inflammation of the meninges</strong> (bacterial, viral, fungal, parasitic or non-infectious) and is a <strong>medical emergency</strong> because of the nearby brain and spinal cord. Bacteria enter the bloodstream, cross the blood-brain barrier, multiply in the CSF and trigger inflammation. <strong>Meningeal syndrome + fever = meningitis</strong> until proven otherwise; in adults the main bacteria are <strong>pneumococcus and meningococcus</strong>, and first-line treatment is <strong>ceftriaxone or cefotaxime</strong>.</p>"
   },
   {
@@ -3733,7 +3733,7 @@ SINA.lectures["infect-cholera"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Cholera</strong> is an acute diarrhoeal infection caused by <strong><em>Vibrio cholerae</em></strong>, responsible for <strong>epidemics and pandemics</strong> where drinking water and sanitation are lacking. It is a <strong>notifiable disease</strong>. Death comes from dehydration, and <strong>rehydration</strong> saves lives.</p>"
   },
   {
@@ -4242,7 +4242,7 @@ SINA.lectures["infect-tiac"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>A <strong>collective foodborne toxi-infection (TIAC)</strong> is <strong>at least two grouped cases</strong> with similar, usually digestive (gastroenteritis) symptoms, linked to the <strong>same food</strong>. It is a <strong>notifiable disease</strong>. The causes are essentially <strong>bacterial</strong>; the <strong>incubation period</strong> and the presence of <strong>fever</strong> point to the germ.</p>"
   },
   {
@@ -4710,7 +4710,7 @@ SINA.lectures["infect-leptospirosis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Leptospirosis</strong> is a <strong>zoonosis</strong> caused by spirochetes of the genus <em>Leptospira</em>. WHO estimates <strong>873,000 cases and over 40,000 deaths</strong> a year. In Morocco the commonest human serotype is <strong><em>L. icterohaemorrhagiae</em></strong>. Severe (icteric) forms combine fever, jaundice, renal failure and haemorrhage and often need resuscitation.</p>"
   },
   {
@@ -5247,7 +5247,7 @@ SINA.lectures["infect-rickettsiosis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Mediterranean spotted fever</strong> (boutonneuse fever) is a bacterial disease caused by <strong><em>Rickettsia conorii</em></strong>, transmitted by the brown dog tick <strong><em>Rhipicephalus sanguineus</em></strong>, which is both <strong>vector and reservoir</strong>. Diagnosis is <strong>clinical first</strong>: the triad <strong>fever + rash + black eschar</strong>, treated with <strong>doxycycline</strong>.</p>"
   },
   {
@@ -5761,7 +5761,7 @@ SINA.lectures["infect-rabies"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Rabies</strong> is a viral <strong>zoonosis</strong> of domestic and wild animals causing an <strong>encephalomyelitis that is always fatal</strong> once symptoms appear. There is <strong>no curative treatment</strong>: only <strong>prevention</strong> works, made possible by the long incubation.</p>"
   },
   {
@@ -6316,7 +6316,7 @@ SINA.lectures["infect-prolonged-fever"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>A <strong>prolonged (persistent) fever</strong> is a temperature <strong>above 38.3 °C</strong>, observed <strong>repeatedly</strong>, for <strong>3 weeks</strong>, <strong>without an obvious cause</strong> after a clinical examination and routine tests. It is a common reason for consultation and admission and a diagnostic challenge: blind antibiotics breed resistance and delay the diagnosis, and about <strong>25%</strong> of cases remain undiagnosed. The approach is careful history and repeated examination, then tests from simple to complex in two waves.</p>"
   },
   {

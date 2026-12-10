@@ -8363,7 +8363,7 @@ SINA.lectures["history-booklet"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The booklet has three chapters for now: <strong>why study the history of medicine</strong>, the <strong>history of anatomy</strong> and the <strong>history of physiology</strong>. The same idea runs through all three: medical knowledge is produced inside a particular culture, with the methods available at the time, and what one generation takes for granted, the next may find mistaken.</p><p>The professor says it herself: the point is not to memorise a list of dates and names, but to understand how medicine became what it is. Still, the people, the turning points and the lessons drawn from them are what questions are built on.</p>"
   },
   {

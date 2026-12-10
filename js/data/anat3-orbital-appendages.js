@@ -10,7 +10,7 @@ SINA.lectures["anat3-orbital-appendages"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The eyeball is the star of the orbit, but it cannot work alone. This lecture is about everything around it: the eyelids that protect and clean it, the tear film that keeps it wet, the lacrimal gland that makes the tears, and the nerves that turn that gland on and off.</p><p>One theme runs through it all: <strong>keeping the cornea covered in fluid</strong>. Blinking spreads it, glands supply it, and the nasolacrimal system drains it away.</p>"
   },
   {

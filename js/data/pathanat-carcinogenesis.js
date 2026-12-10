@@ -10,7 +10,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Carcinogenesis</strong> (oncogenesis, tumorigenesis) is non-lethal genetic damage acquired from environmental agents (chemicals, radiation, viruses) or inherited in the germ line. A tumour is the <strong>clonal expansion of a single damaged progenitor cell</strong> (tumours are monoclonal) whose alterations give growth and survival advantages. It is a <strong>multistep</strong> process: initiation → promotion → progression, with sub-clones acquiring more aggressive behaviour over time (e.g. colorectal cancer: APC loss (5q) → DNA hypomethylation → RAS mutation (12p) → loss of 18q suppressor → p53 loss (17p)).</p>"
   },
   {

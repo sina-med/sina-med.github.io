@@ -10,7 +10,7 @@ SINA.lectures["anat3-pns"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The peripheral nervous system is everything outside the brain and spinal cord: <strong>12 pairs of cranial nerves</strong> and <strong>31 pairs of spinal nerves</strong>, with their plexuses and ganglia.</p><p>Two ways to split it. <strong>Anatomically</strong>: cranial versus spinal. <strong>Functionally</strong>: somatic (voluntary, one neuron to muscle) versus autonomic (involuntary, two neurons, sympathetic and parasympathetic).</p>"
   },
   {

@@ -10,7 +10,7 @@ SINA.lectures["anat3-ocular-muscles"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Two halves to this lecture. First, the seven muscles that move the eye and lift the lid, with their attachments, nerves and actions. Second, what happens once light lands on the retina: how the signal is generated and how it travels back to the visual cortex.</p><p>Keep hold of <strong>LR6 SO4</strong> for the nerves, and the order <strong>nerve, chiasm, tract, geniculate, radiation, cortex</strong> for the pathway. Everything else hangs off those two.</p>"
   },
   {

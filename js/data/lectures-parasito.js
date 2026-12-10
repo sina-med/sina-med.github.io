@@ -11,7 +11,7 @@ SINA.lectures["parasito-intro"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>A <strong>parasite</strong> is a <strong>eukaryotic</strong> infectious agent that, during its life cycle, develops temporarily or permanently at the expense of another eukaryotic living being, the <strong>host</strong>, harming it without necessarily killing it (unlike a predator). This distinguishes parasites from viruses (akaryotic) and bacteria (prokaryotic). Knowing each parasite's <strong>cycle and actors</strong> explains its pathophysiology and guides diagnosis, treatment and prevention.</p>"
   },
   {
@@ -763,7 +763,7 @@ SINA.lectures["parasito-diagnosis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Parasitological diagnosis combines clinical and epidemiological context, eosinophil and IgE kinetics, and specific tests: the <strong>parasitological examination of stool (PES)</strong>, <strong>blood examination</strong>, and <strong>immunological</strong> and <strong>molecular</strong> techniques. Each parasite is best detected by a technique adapted to it.</p>"
   },
   {
@@ -1445,7 +1445,7 @@ SINA.lectures["parasito-amoebiasis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Amoebiasis</strong> is carriage of <strong><em>Entamoeba histolytica</em></strong>, with or without symptoms. It is strictly human (caecum and sigmoid-rectum), worldwide, linked to the <strong>faecal hazard</strong>, commoner in hot, humid, poorly sanitised regions, and the <strong>3rd parasitic cause of death</strong>. <strong>90% of infections are asymptomatic</strong> (amoebiasis-infection); <strong>10% are symptomatic</strong> (amoebiasis-disease): intestinal (colon) and extra-intestinal (mainly <strong>liver</strong>, then lung). Of the 9 amoebae living in the human gut, <strong>only <em>E. histolytica</em> is pathogenic</strong>; <em>E. dispar</em> and <em>E. moshkovskii</em> look identical but are harmless, as are <em>E. coli</em>, <em>E. hartmanni</em>, <em>Endolimax nana</em> and others.</p>"
   },
   {
@@ -2113,7 +2113,7 @@ SINA.lectures["parasito-flagellates"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Flagellates</strong> are protozoa that move by flagella (sometimes an undulating membrane) and divide by binary fission. Several live in the human gut (<em>Chilomastix mesnili, Trichomonas intestinalis, Enteromonas hominis, Embadomonas</em>) and are well tolerated; only <strong><em>Giardia intestinalis</em></strong> is pathogenic in the gut (giardiasis). <strong><em>Trichomonas vaginalis</em></strong> causes a sexually transmitted genital infection.</p>"
   },
   {
@@ -2755,7 +2755,7 @@ SINA.lectures["parasito-coccidiosis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Coccidia</strong> are <strong>intracellular intestinal protozoa</strong>: <em>Cryptosporidium</em>, <em>Cyclospora</em> and <em>Isospora</em>. They develop in enterocytes in three phases: <strong>schizogony</strong> (asexual multiplication), <strong>gamogony</strong> (macro- and microgametes) and <strong>sporogony</strong> (oocyst passed in stool, the infective form). The pathogenic form is the intracellular trophozoite. They cause watery diarrhoea, self-limited in immunocompetent people (children especially) but <strong>severe and chronic in immunocompromised patients, above all in AIDS</strong>. The <strong>modified Ziehl-Neelsen stain</strong> reveals them. <em>Blastocystis hominis</em> is covered at the end.</p>"
   },
   {
@@ -3389,7 +3389,7 @@ SINA.lectures["parasito-malaria"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Malaria</strong> ('bad air', swamp fever) is caused by protozoa of the genus <strong><em>Plasmodium</em></strong>, transmitted by the bite of the <strong>female <em>Anopheles</em> mosquito</strong>; it is the most important parasitic infectious disease worldwide. Three actors: the parasite, the <strong>human reservoir</strong> (no innate immunity; acquired <strong>premunition</strong> builds over about 5 years and is lost in 1-2 years away from exposure) and the vector (bites at night, 11 p.m.-4 a.m., breeds in fresh stagnant water). <strong>Any fever in someone returning from an endemic area is malaria until proven otherwise.</strong></p>"
   },
   {
@@ -4186,7 +4186,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Toxoplasmosis</strong> is a worldwide zoonosis caused by <strong><em>Toxoplasma gondii</em></strong>, an obligate intracellular coccidian of warm-blooded animals with a preference for reticulo-endothelial cells. Usually <strong>asymptomatic and benign</strong>, it matters in two groups: <strong>non-immune pregnant women</strong> (congenital toxoplasmosis) and <strong>immunocompromised</strong> patients.</p>"
   },
   {
@@ -4974,7 +4974,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Leishmaniases</strong> are anthropozoonoses caused by flagellate protozoa of the genus <strong><em>Leishmania</em></strong>, obligate intracellular parasites of the mononuclear phagocyte system, transmitted by the <strong>sandfly (<em>Phlebotomus</em>)</strong>. A WHO priority disease: 350 million at risk, 12 million cases, 2 million new cases a year. <strong>Notifiable in Morocco since 1995</strong>; cutaneous scars carry social stigma. Three clinical forms: <strong>visceral, cutaneous, mucocutaneous</strong>.</p>"
   },
   {
@@ -5782,7 +5782,7 @@ SINA.lectures["parasito-nematodes"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Three intestinal <strong>nematodes (roundworms)</strong> spread by the <strong>faecal-oral</strong> route: <strong>pinworm</strong> (<em>Enterobius vermicularis</em>), <strong>roundworm</strong> (<em>Ascaris lumbricoides</em>) and <strong>whipworm</strong> (<em>Trichuris trichiura</em>). The key difference is whether eggs are infective at laying (pinworm: short cycle, self-reinfection) or must <strong>mature in soil</strong> (Ascaris, whipworm: long cycle, 'dirty hands' and faecal-hazard diseases).</p>"
   },
   {
@@ -6418,7 +6418,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Two small-intestine nematodes infect humans <strong>through the skin</strong> when bare feet or hands touch <strong>muddy soil contaminated by human faeces</strong>: the blood-sucking <strong>hookworms</strong> (<em>Ancylostoma duodenale</em>, <em>Necator americanus</em>), causing <strong>iron-deficiency anaemia</strong>, and <strong><em>Strongyloides stercoralis</em></strong> (anguillulosis), whose <strong>autoinfection cycle</strong> lets it persist for decades and explode into fatal <strong>malignant strongyloidiasis</strong> under corticosteroids.</p>"
   },
   {
@@ -7075,7 +7075,7 @@ SINA.lectures["parasito-distomatosis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Flukes (trematodes)</strong> are unsegmented, leaf-shaped flatworms with an <strong>incomplete gut (no anus)</strong> and <strong>two suckers</strong> (oral and ventral). Most are <strong>hermaphrodites</strong> with an <strong>indirect cycle</strong> requiring at least one intermediate host, a <strong>freshwater snail</strong>; they lay <strong>operculated, non-embryonated eggs</strong>. Humans are infected by <strong>mouth</strong>, eating <strong>encysted cercariae (metacercariae)</strong> on <strong>wild watercress or dandelion</strong>, or in raw fish, crabs or crayfish. The key disease here is <strong>fasciolosis</strong> (large liver fluke).</p>"
   },
   {
@@ -7708,7 +7708,7 @@ SINA.lectures["parasito-bilharzia"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Schistosomiasis (bilharzia)</strong> is caused by <strong>blood flukes (schistosomes)</strong>: separate-sex worms living in the <strong>venous plexuses</strong>. A disease of <strong>'bare feet'</strong> and fresh water, with heavy morbidity, it spreads with irrigation and dams. Four species infect humans: <strong><em>S. haematobium</em></strong> (urogenital; snail <em>Bulinus</em>), <strong><em>S. mansoni</em></strong> (intestinal; <em>Biomphalaria</em>), <em>S. japonicum</em> (intestinal, with vascular complications; <em>Oncomelania</em>), <em>S. intercalatum</em> (rectal, genital; <em>Bulinus</em>).</p>"
   },
   {
@@ -8436,7 +8436,7 @@ SINA.lectures["parasito-hydatidosis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Hydatidosis</strong> is a cosmopolitan, rural <strong>zoonosis</strong>: the development in humans and herbivores of the larva of a small tapeworm, <strong><em>Echinococcus granulosus</em></strong>, whose adult lives in the <strong>dog's intestine</strong>. It is a major public-health and economic problem in <strong>North Africa and Morocco</strong> (about 2% mortality among diagnosed cases; 15,000 to over 50,000 dirhams per patient). At-risk jobs: vets, farmers, butchers; stray dogs spread it.</p>"
   },
   {
@@ -9229,7 +9229,7 @@ SINA.lectures["parasito-candidiasis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Candidiases</strong> are cosmopolitan infections due to yeasts of the genus <strong><em>Candida</em></strong>, arising when <strong>local or general immunity</strong> fails. They range from <strong>superficial mucocutaneous</strong> forms to <strong>deep or disseminated</strong> candidiasis, which remains serious despite modern antifungals.</p>"
   },
   {
@@ -9966,7 +9966,7 @@ SINA.lectures["parasito-malassezioses"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Malassezioses</strong> are benign, frequent but <strong>recurrent</strong> skin mycoses due to overgrowth of <strong><em>Malassezia</em></strong>, <strong>lipophilic, keratinophilic commensal yeasts</strong> of sebaceous skin. Four pictures: <strong>pityriasis versicolor</strong>, <strong>dandruff</strong> (pityriasis capitis), <strong>seborrhoeic dermatitis</strong> and <strong>folliculitis</strong>.</p>"
   },
   {
@@ -10585,7 +10585,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Cryptococcosis</strong> is a cosmopolitan mycosis due to an <strong>encapsulated yeast</strong>, <strong><em>Cryptococcus neoformans</em></strong>, of exogenous (environmental) origin, with <strong>tropism for the CNS</strong>: <strong>meningoencephalitis</strong>, plus lung, skin, bone and visceral forms. Defence relies on <strong>cellular immunity</strong> (CD4, CD8, NK), so it strikes the immunocompromised, above all <strong>AIDS with CD4 < 100/mm³</strong> (an AIDS-defining illness).</p>"
   },
   {
@@ -11247,7 +11247,7 @@ SINA.lectures["parasito-aspergillosis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Aspergilloses</strong> are diseases due to cosmopolitan, <strong>opportunistic</strong> filamentous fungi of the genus <strong><em>Aspergillus</em></strong>, whose conidia we inhale constantly. The spectrum goes from <strong>immunoallergic</strong> manifestations and localised colonisation (aspergilloma) to severe <strong>invasive</strong> multi-organ disease. Diagnosis is difficult and combines clinical, biological and radiological data.</p>"
   },
   {
@@ -11960,7 +11960,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Pneumocystosis</strong> is an opportunistic pneumonia due to the fungus <strong><em>Pneumocystis jirovecii</em></strong>. It was the <strong>first complication of AIDS</strong> before triple therapy (CD4 < 200/mm³), led to the discovery of the AIDS epidemic, and remains a leading cause of ICU admission in HIV patients. Humans are the reservoir; transmission is <strong>airborne</strong>; the fungus multiplies in the <strong>alveoli</strong>, causing severe pneumonia.</p>"
   },
   {
