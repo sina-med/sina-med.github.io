@@ -1795,6 +1795,181 @@ SINA.lectures["physio-intro-neuro"] = {
    "level": "recall",
    "sec": "cord",
    "followUps": {}
+  },
+  {
+   "q": "A 7-month-old boy's head circumference has crossed two centile lines in a month, and he vomits in the mornings. MRI shows both lateral ventricles, the third ventricle and the fourth ventricle dilated, while the subarachnoid space and the cisterns over his brain are not enlarged. Where is the block in his CSF circulation most likely to be?",
+   "options": [
+    "At the arachnoid granulations, where CSF leaves the subarachnoid space for the superior sagittal sinus",
+    "At the outlet of the fourth ventricle into the subarachnoid space",
+    "At one foramen of Monro, between a lateral ventricle and the third ventricle",
+    "In the choroid plexus, which is making too much CSF",
+    "At the cerebral aqueduct, between the third and fourth ventricles"
+   ],
+   "answer": 1,
+   "why": "A block dilates only the spaces upstream of it. CSF runs from the choroid plexus through the lateral ventricles, the foramen of Monro, the third ventricle, the cerebral aqueduct and the fourth ventricle, then leaves through the foramen of Magendie into the subarachnoid space. All four ventricles are dilated but the subarachnoid space is not, so the block lies between them: at the exit of the fourth ventricle.",
+   "notes": [
+    "A block at the granulations would leave the subarachnoid space and cisterns, which lie upstream of it, enlarged as well; here they are not.",
+    "",
+    "A block at one foramen of Monro dilates only the lateral ventricle behind it; the third and fourth ventricles would stay normal.",
+    "With no block, extra CSF would flow on and fill the subarachnoid space too; ventricles dilated up to one point, with normal spaces beyond, mean a block.",
+    "An aqueduct block dilates the lateral and third ventricles but leaves the fourth, downstream of it, normal; here the fourth is dilated too."
+   ],
+   "miss": [
+    "granulation-block-pattern",
+    null,
+    "monro-block-pattern",
+    "overproduction-pattern",
+    "aqueduct-block-pattern"
+   ],
+   "tags": [
+    "clinical-case",
+    "Hydrocephalus - locating the block"
+   ],
+   "level": "application",
+   "sec": "csf",
+   "followUps": {
+    "4": [
+     {
+      "q": "A tumour blocks a child's cerebral aqueduct. Which pattern do you expect on MRI?",
+      "options": [
+       "All four ventricles dilated",
+       "Lateral and third ventricles dilated, fourth ventricle normal",
+       "Only the subarachnoid space enlarged",
+       "Fourth ventricle dilated, lateral and third ventricles normal"
+      ],
+      "answer": 1,
+      "why": "The aqueduct joins the third ventricle to the fourth. Spaces upstream of a block dilate, those downstream do not: the lateral and third ventricles swell, the fourth does not.",
+      "notes": [
+       "The fourth ventricle lies downstream of the aqueduct, so it does not fill.",
+       "",
+       "The subarachnoid space is further downstream still; it receives less CSF, not more.",
+       "That reverses the flow: CSF reaches the fourth ventricle only through the aqueduct."
+      ],
+      "tags": [
+       "CSF circulation - aqueduct block"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old man takes a drug that blocks every alpha and beta adrenergic receptor in his body. He is then badly frightened, and his sympathetic system fires strongly. Which sympathetic responses still occur?",
+   "options": [
+    "His pupils dilate",
+    "His adrenal medulla releases adrenaline and noradrenaline into the blood",
+    "His bronchi dilate",
+    "His sweat glands secrete",
+    "His heart rate and force rise, driven by adrenaline from the adrenal medulla"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The drug blocks adrenergic receptors only, so whatever works through acetylcholine still happens. Sweat glands receive sympathetic cholinergic postganglionic fibres, and the adrenal medulla is driven by preganglionic fibres releasing ACh onto nicotinic receptors, so both still respond. The adrenaline and noradrenaline it releases act on alpha and beta receptors, which are blocked, so pupils, heart and bronchi do not answer.",
+   "notes": [
+    "Pupil dilation is a noradrenergic sympathetic effect through adrenergic receptors, which the drug blocks.",
+    "",
+    "Bronchodilation is one of the sympathetic effects carried by noradrenaline on adrenergic receptors, so it is blocked.",
+    "",
+    "The adrenal medulla does release its hormones, but they act on the same blocked alpha and beta receptors; the blood route is no way round the block."
+   ],
+   "miss": [
+    "pupil-not-adrenergic",
+    null,
+    "bronchi-not-adrenergic",
+    null,
+    "circulating-adrenaline-bypass"
+   ],
+   "tags": [
+    "clinical-case",
+    "Autonomic transmitters - sympathetic exceptions"
+   ],
+   "level": "application",
+   "sec": "ans",
+   "followUps": {
+    "4": [
+     {
+      "q": "All the adrenergic receptors of a man are blocked, and adrenaline pours into his blood from his adrenal medulla. What does it do to his heart?",
+      "options": [
+       "Slows the heart through muscarinic receptors",
+       "Little: it needs the same alpha or beta receptors, which are blocked",
+       "Raises the rate only, as force depends on noradrenaline",
+       "Raises rate and force, since a hormone in the blood gets round a blocked receptor"
+      ],
+      "answer": 1,
+      "why": "Adrenaline from the adrenal medulla is the same kind of signal as noradrenaline from nerve endings: it works through alpha and beta adrenergic receptors. Arriving by blood does not change the receptor it needs.",
+      "notes": [
+       "Muscarinic receptors answer acetylcholine at parasympathetic endings, not adrenaline.",
+       "",
+       "Rate and force are both adrenergic effects, and both are blocked.",
+       "A hormone still needs its receptor; arriving by blood rather than from a nerve does not help when the receptor is blocked."
+      ],
+      "tags": [
+       "Adrenal medulla - adrenergic receptors"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 35-year-old violinist cut the tip of her left index finger six months ago. On that fingertip she now feels a 200 Hz tuning fork normally and notices at once when the bow starts to slip. But she cannot feel the edges of embossed letters, and the smallest gap between two points she can tell apart there has widened from about 0.5 mm to about 3 mm. Which afferents has she most likely lost from that fingertip?",
+   "options": [
+    "Ruffini afferents",
+    "Merkel afferents",
+    "Meissner afferents",
+    "C fibres ending freely in the epidermis",
+    "Pacinian afferents"
+   ],
+   "answer": 1,
+   "why": "Merkel afferents give the finest spatial acuity, about 0.5 mm, and code edges, points and curvature, the basis of form and texture. Her acuity has fallen to about 3 mm, which is what Meissner afferents give on their own. Vibration at 200 Hz is Pacinian work, and slip detection for grip control is Meissner work; both are still there.",
+   "notes": [
+    "Ruffini endings sense skin stretch, with an acuity of 7 mm or more; losing them would not take away edge detection.",
+    "",
+    "Meissner afferents detect skin motion and control grip, and she still notices slip; their acuity of about 3 mm is what she has left.",
+    "Free nerve endings in the epidermis carry pain and temperature, not edges and points.",
+    "Pacinian corpuscles are most sensitive around 200 Hz, which she still feels; their acuity is poor, 10 mm or more."
+   ],
+   "miss": [
+    "ruffini-function",
+    null,
+    "meissner-densest",
+    "free-endings-touch",
+    "pacinian-acuity"
+   ],
+   "tags": [
+    "clinical-case",
+    "Mechanoreceptors - spatial acuity"
+   ],
+   "level": "application",
+   "sec": "sense",
+   "followUps": {
+    "2": [
+     {
+      "q": "Only the Meissner afferents survive in a man's fingertip. Which task can he still do well?",
+      "options": [
+       "Sense the skin stretching as his hand changes shape",
+       "Notice an object starting to slip from his grip",
+       "Read raised dots with 0.5 mm detail",
+       "Feel 200 Hz vibration from a distant event"
+      ],
+      "answer": 1,
+      "why": "Meissner afferents respond to skin motion and serve motion detection and grip control. Fine form and texture need Merkel afferents, vibration Pacinian corpuscles, and skin stretch Ruffini endings.",
+      "notes": [
+       "Skin stretch and hand shape are Ruffini work.",
+       "",
+       "Detail of 0.5 mm needs Merkel afferents; Meissner acuity is about 3 mm.",
+       "Vibration around 200 Hz is the Pacinian corpuscle's range."
+      ],
+      "tags": [
+       "Mechanoreceptors - Meissner function"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -4094,6 +4269,182 @@ SINA.lectures["physio-neurons"] = {
    "level": "recall",
    "sec": "signals",
    "followUps": {}
+  },
+  {
+   "q": "In a nerve conduction study on a 45-year-old man, a motor axon is stimulated 0.6 m from its muscle; take the whole delay as conduction time. Before his illness the response came after 5 ms. After an inflammatory illness stripped myelin from his peripheral nerves, without cutting the axons, it comes after 30 ms. What is his conduction velocity now, and why has it changed?",
+   "options": [
+    "About 120 m/s: speed is set by axon diameter, and his axons are just as wide",
+    "About 2 m/s: the signal now moves no faster than in a small gut axon",
+    "About 20 m/s: the signal no longer jumps from node to node",
+    "About 20 m/s: oligodendrocytes in his nerves can no longer make myelin",
+    "About 20 m/s: losing its myelin has shrunk the diameter of each axon"
+   ],
+   "answer": 2,
+   "why": "Velocity = distance / time: 0.6 m in 5 ms is 120 m/s, the speed of a large myelinated axon; 0.6 m in 30 ms is 20 m/s. No ions flow beneath the myelin, and the voltage-gated channels sit at the nodes of Ranvier, so the signal jumps from node to node. Strip the myelin and this saltatory conduction is lost, so conduction slows although the axon is as wide as before.",
+   "notes": [
+    "Diameter is one factor, myelination the other; the delay has grown sixfold, so the speed has fallen.",
+    "0.6 m in 30 ms is 0.6 / 0.03 = 20 m/s; 2 m/s would take 300 ms.",
+    "",
+    "Right speed, wrong cell: in peripheral nerves myelin comes from Schwann cells; oligodendrocytes myelinate the CNS.",
+    "The number is right, but the illness removed myelin; nothing says the axons shrank, and diameter is a separate factor."
+   ],
+   "miss": [
+    "diameter-only",
+    "velocity-unit-slip",
+    null,
+    "myelin-cell-pns",
+    "diameter-shrinks"
+   ],
+   "tags": [
+    "clinical-case",
+    "Conduction velocity - demyelination"
+   ],
+   "level": "application",
+   "sec": "conduction",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which cells make the myelin of peripheral nerves?",
+      "options": [
+       "Schwann cells",
+       "Astrocytes",
+       "Microglia",
+       "Oligodendrocytes"
+      ],
+      "answer": 0,
+      "why": "Myelin is made by Schwann cells in the PNS and by oligodendrocytes in the CNS.",
+      "notes": [
+       "",
+       "Astrocytes are glia that support neurons; they do not make myelin.",
+       "Microglia are glia that do not make myelin.",
+       "Oligodendrocytes make myelin in the CNS, not in peripheral nerves."
+      ],
+      "tags": [
+       "Myelin - PNS and CNS"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Before stitching a cut on a 25-year-old's finger, a doctor injects a drug around the digital nerve that blocks its voltage-gated Na+ channels. Which statements about the blocked segment of nerve are right?",
+   "options": [
+    "Action potentials from the fingertip cannot cross it",
+    "The drug works by hyperpolarizing the axon well below −70 mV",
+    "Its resting potential stays near −70 mV",
+    "Touching the fingertip can still open mechanically gated channels in the endings beyond the block",
+    "A much stronger stimulus will push signals through, as in the relative refractory period"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "At rest the voltage-gated Na+ channels are already closed; the resting potential comes from open K+ leak channels, so blocking Na+ channels leaves it near −70 mV. The rising phase of the action potential needs voltage-gated Na+ channels, so no action potential can be made in, or pass through, the blocked segment. The endings in the fingertip lie outside the injection and still make graded potentials through mechanically gated channels; their signals stop at the block.",
+   "notes": [
+    "",
+    "Blocking Na+ channels does not move the resting potential, which depends on K+ leak channels; the block works by stopping the Na+ upstroke.",
+    "",
+    "",
+    "In the relative refractory period a few Na+ channels are available, so a big stimulus works; here they are blocked, and no stimulus can open them."
+   ],
+   "miss": [
+    null,
+    "block-hyperpolarizes",
+    null,
+    null,
+    "stronger-stimulus-overcomes-block"
+   ],
+   "tags": [
+    "clinical-case",
+    "Voltage-gated Na+ channels - block"
+   ],
+   "level": "application",
+   "sec": "signals",
+   "followUps": {
+    "1": [
+     {
+      "q": "What holds a resting neuron's membrane potential near −70 mV?",
+      "options": [
+       "Voltage-gated K+ channels opening slowly",
+       "Open K+ leak channels, keeping it near the K+ equilibrium",
+       "Open voltage-gated Na+ channels",
+       "Na+ leak channels, keeping it near the Na+ equilibrium"
+      ],
+      "answer": 1,
+      "why": "At rest, K+ leak channels are open, so K+ permeability is high and the potential sits near the K+ equilibrium of about −90 mV. Voltage-gated Na+ and K+ channels are closed.",
+      "notes": [
+       "Voltage-gated K+ channels are closed at rest; they open slowly during the action potential.",
+       "",
+       "Voltage-gated Na+ channels are closed at rest and open only at threshold.",
+       "Few Na+ channels are open at rest; near the Na+ equilibrium the cell would sit at about +60 mV."
+      ],
+      "tags": [
+       "Resting potential - K+ leak"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "During a nerve study on a 30-year-old woman, pairs of stimuli are given to a sensory axon. A second stimulus 0.5 ms after the first fires nothing, however strong. At 3 ms, during the afterhyperpolarization, a second stimulus of the usual strength fires nothing, but one several times stronger fires an action potential. What explains the difference?",
+   "options": [
+    "At 0.5 ms the Na+/K+ pumps have not restored the gradients; at 3 ms they have",
+    "At 0.5 ms the two stimuli are too close to sum; at 3 ms their graded potentials add up",
+    "At 0.5 ms the K+ channels have not opened yet; at 3 ms they are open, which makes the axon easier to fire",
+    "At 0.5 ms Na+ channels are open or inactivated; at 3 ms a few are ready, and K+ is still leaving",
+    "At 0.5 ms the axon is hyperpolarized; at 3 ms it is back at its resting potential"
+   ],
+   "answer": 3,
+   "why": "During the rising phase and repolarization the Na+ channels are either maximally open or inactivated, so no second action potential can start at any strength: the absolute refractory period. During the afterhyperpolarization only a few Na+ channels are available again and K+ is still leaving, so only a very large stimulus fires one: the relative refractory period.",
+   "notes": [
+    "The lecture ties both refractory periods to the state of the voltage-gated channels, not to the pump.",
+    "Summation belongs to graded potentials; an action potential has a refractory period and does not add to the one before.",
+    "Open K+ channels let K+ leave and hold the membrane down; they make firing harder, not easier, during the afterhyperpolarization.",
+    "",
+    "It is the other way round: the afterhyperpolarization comes late, at 3 ms; at 0.5 ms the membrane is depolarized in the spike."
+   ],
+   "miss": [
+    "pump-sets-refractory",
+    "ap-summation",
+    "k-channels-ease-firing",
+    null,
+    "ahp-timing"
+   ],
+   "tags": [
+    "clinical-case",
+    "Refractory periods - absolute and relative"
+   ],
+   "level": "application",
+   "sec": "signals",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which part of the action potential matches the relative refractory period?",
+      "options": [
+       "The peak",
+       "The rising phase",
+       "The afterhyperpolarization",
+       "The resting potential before threshold"
+      ],
+      "answer": 2,
+      "why": "The absolute refractory period covers the rising phase and repolarization, when Na+ channels are open or inactivated. The relative refractory period is the afterhyperpolarization, when few Na+ channels are available and K+ is still leaving.",
+      "notes": [
+       "At the peak no second action potential can start at all: absolute refractory period.",
+       "During the rising phase Na+ channels are maximally open: that is the absolute refractory period.",
+       "",
+       "Before threshold the neuron is at rest and not refractory."
+      ],
+      "tags": [
+       "Refractory periods - timing"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -19082,6 +19433,186 @@ SINA.lectures["physio-taste-smell"] = {
     "paper": "physio-covasa-extra",
     "label": "Covasa extra questions"
    }
+  },
+  {
+   "q": "A 40-year-old woman with a right Bell palsy says food tastes odd. On testing she perceives no salt, sugar, acid or quinine on the front two-thirds of the right side of her tongue, while touch and temperature there feel normal. Which further findings are expected?",
+   "options": [
+    "Sour taste on the front of her right tongue is spared, as sour uses an ion channel rather than a G protein",
+    "Quinine on the back third of her right tongue tastes bitter as usual",
+    "The nerve at fault is the chorda tympani, a branch of the facial nerve",
+    "Taste from her right epiglottis is lost too, since the same nerve serves it",
+    "She still feels the heat of soup on the front of her right tongue"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Taste from the front two-thirds of the tongue, the fungiform papillae, runs in the chorda tympani of the facial nerve; the back third, circumvallate papillae, in the glossopharyngeal nerve; the epiglottis in the superior laryngeal branch of the vagus. Texture and temperature travel in the trigeminal nerve, so they survive. All qualities from one region share that region's nerve, whatever their transduction.",
+   "notes": [
+    "Transduction differs inside the taste cell, but every quality from the front two-thirds leaves in the same nerve, so all are lost together.",
+    "",
+    "",
+    "The epiglottis sends taste in the superior laryngeal nerve, a branch of the vagus, not in the facial nerve.",
+    ""
+   ],
+   "miss": [
+    "quality-specific-nerve",
+    null,
+    null,
+    "epiglottis-nerve",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Taste pathways - nerves by region"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "A lesion of the glossopharyngeal nerve alone would remove taste from where?",
+      "options": [
+       "The epiglottis",
+       "The front two-thirds of the tongue, for all qualities",
+       "The back third of the tongue, for bitter only",
+       "The back third of the tongue, for all qualities"
+      ],
+      "answer": 3,
+      "why": "Each region sends all its taste qualities in one nerve. The circumvallate papillae of the back third of the tongue are served by the glossopharyngeal nerve, IX.",
+      "notes": [
+       "The epiglottis is served by the superior laryngeal branch of the vagus.",
+       "The front two-thirds send taste in the chorda tympani of the facial nerve.",
+       "Nerves are organised by region, not by quality; all qualities from the back third travel in IX.",
+       ""
+      ],
+      "tags": [
+       "Taste pathways - glossopharyngeal nerve"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man has an inherited defect that leaves the enzyme PLCβ2 inactive in his taste cells; his tongue, nerves and saliva are otherwise normal. Which taste qualities will he still perceive normally?",
+   "options": [
+    "Sweet",
+    "Sour",
+    "Bitter",
+    "Salty",
+    "Umami"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Sweet, through T1R2 + T1R3, umami, through T1R1 + T1R3, and bitter, through T2R with gustducin, all use G-protein receptors that work through PLCβ2, IP3, Ca2+ and TRPM5, so all three fail together. Salty and sour enter through ion channels, Na+ through the amiloride-sensitive channel and H+ through a proton channel, which depolarize the cell without that cascade.",
+   "notes": [
+    "Sweet runs through T1R2 + T1R3, a G-protein, PLCβ2, IP3, Ca2+ and TRPM5, so the missing enzyme silences it.",
+    "",
+    "Bitter uses its own T2R receptors with gustducin, yet it still signals through PLCβ2 and fails.",
+    "",
+    "Umami uses a different receptor from sweet, T1R1 with T1R3, but the same G-protein, PLCβ2 and IP3 route, so it fails too."
+   ],
+   "miss": [
+    "sweet-not-plc",
+    null,
+    "bitter-separate-path",
+    null,
+    "umami-separate-path"
+   ],
+   "tags": [
+    "clinical-case",
+    "Taste transduction - G-protein versus channel"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which two taste qualities share the T1R3 receptor subunit?",
+      "options": [
+       "Sweet and bitter",
+       "Bitter and sour",
+       "Sweet and umami",
+       "Umami and salty"
+      ],
+      "answer": 2,
+      "why": "Sweet is detected by T1R2 + T1R3 and umami by T1R1 + T1R3. Bitter uses T2R receptors with gustducin; salty and sour use ion channels.",
+      "notes": [
+       "Bitter uses T2R receptors, not T1R3.",
+       "Neither uses T1R3: bitter has T2R, sour a proton channel.",
+       "",
+       "Salty uses a Na+ channel, not a T1R receptor."
+      ],
+      "tags": [
+       "Taste receptors - T1R family"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Three months after a head injury in a bicycle fall, a 45-year-old man says food tastes of nothing and he cannot tell coffee from tea. On his tongue he names salt, sugar, acid and quinine correctly at normal strengths, but he cannot detect strong coffee held under his nose. His nasal passages look normal. Which reading is right?",
+   "options": [
+    "Anosmia with intact taste, and no causal treatment for this cause",
+    "Ageusia, as head trauma is a listed cause of taste loss",
+    "Anosmia with intact taste, treatable causally with corticosteroids",
+    "Olfactory agnosia, as he detects odours but cannot name them",
+    "Hypogeusia, as flavour is diminished while the basic qualities remain"
+   ],
+   "answer": 0,
+   "why": "He names all four test tastants at normal strength, so his taste is intact; what he has lost is smell, since he cannot detect coffee under his nose. Odour strongly shapes perceived taste, which is why food seems flavourless. Causal treatment, surgery or corticosteroids, exists only for nasal causes; his loss follows a head injury and his nose is normal.",
+   "notes": [
+    "",
+    "Head trauma can impair taste, but his tongue tests are normal; the missing flavour comes from smell.",
+    "Right disorder, wrong treatment: only nasal causes have causal treatment, and his loss follows a head injury with a normal nose.",
+    "Agnosia means he would detect the coffee but fail to classify it; he cannot detect it at all.",
+    "Hypogeusia is diminished taste; he tastes the test qualities at normal strengths."
+   ],
+   "miss": [
+    null,
+    "flavour-as-taste",
+    "treatable-non-nasal",
+    "agnosia-vs-anosmia",
+    "flavour-as-hypogeusia"
+   ],
+   "tags": [
+    "clinical-case",
+    "Smell loss - flavour and treatment"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "2": [
+     {
+      "q": "One patient has lost smell through chronic sinonasal disease; another lost it after a viral infection. Which statement is right?",
+      "options": [
+       "Only the second, as viral damage responds to treatment",
+       "Neither has any causal treatment",
+       "Only the first has a causal treatment, surgery or corticosteroids",
+       "Both can be treated causally with corticosteroids"
+      ],
+      "answer": 2,
+      "why": "Of the causes of smell loss, only nasal ones have a causal treatment, surgery or corticosteroids. A viral infection is a cause without one.",
+      "notes": [
+       "Viral smell loss has no causal treatment; the nasal cause does.",
+       "Nasal causes do have a causal treatment.",
+       "",
+       "Corticosteroids are a causal treatment only for nasal causes."
+      ],
+      "tags": [
+       "Smell loss - treatable causes"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -25089,6 +25620,187 @@ SINA.lectures["physio-muscle-1"] = {
    "level": "recall",
    "sec": "s3",
    "followUps": {}
+  },
+  {
+   "q": "A 70-year-old man is rebuilding his quadriceps after knee surgery. First he presses his straight leg hard against a fixed strap without moving it; then he straightens his knee to lift a light weight; then he lowers the weight slowly. Which statements about his quadriceps are right?",
+   "options": [
+    "Lowering, it pushes the weight down by lengthening actively",
+    "Pressing on the strap, its myosin heads rotate and build tension, but the thin filaments cannot slide",
+    "Pressing on the strap, its A bands shorten as the tension rises",
+    "Lowering, it is active while it lengthens, an eccentric contraction",
+    "Lifting, its I bands and H zones narrow while its A bands keep their length"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Muscle only pulls. Against the strap the load is too great for the thin filaments to slide, so the heads make tension without shortening: isometric. Lifting is a shortening: thin filaments slide toward the M line, so I bands and H zones narrow while the A band, the length of the thick filaments, stays the same. Lowering slowly, the active quadriceps lengthens as it brakes the weight: eccentric; gravity moves the weight down.",
+   "notes": [
+    "Muscle can only pull; lengthening under load, it brakes the descent while gravity lowers the weight.",
+    "",
+    "The A band is the length of the thick filaments and never changes; in an isometric hold nothing even slides.",
+    "",
+    ""
+   ],
+   "miss": [
+    "muscle-pushes",
+    null,
+    "a-band-shortens",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Isometric, isotonic and eccentric contraction"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which statement about how muscle produces force is right?",
+      "options": [
+       "It can push when it lengthens actively",
+       "It pushes as its sarcomeres lengthen during relaxation",
+       "It produces force only by pulling, as its filaments slide inward",
+       "It produces force by lengthening its actin and myosin"
+      ],
+      "answer": 2,
+      "why": "Muscle produces force by shortening as thin filaments slide toward the M line; it never produces force by pushing or lengthening. Actin and myosin keep their length.",
+      "notes": [
+       "Even an active, lengthening muscle is pulling against a larger load, not pushing.",
+       "Relaxing sarcomeres lengthen passively; they do not push.",
+       "",
+       "Actin and myosin do not change length; they slide past each other."
+      ],
+      "tags": [
+       "Muscle can only pull"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "An electron micrograph of a muscle biopsy from a 30-year-old woman shows relaxed sarcomeres 2.4 µm long, with A bands of 1.6 µm and H zones of 0.4 µm. In a second sample fixed during contraction, the sarcomeres are 2.0 µm long. If the sliding filament mechanism works normally, what should the I band and H zone measure now?",
+   "options": [
+    "I band 0.6 µm; H zone 0.2 µm, each taking half the loss",
+    "I band 0.4 µm; H zone about 0, as it has closed",
+    "I band 0.8 µm; H zone 0.4 µm, as filament lengths do not change",
+    "I band 0.8 µm; A band 1.2 µm, as the thick filaments shortened",
+    "I band 0.4 µm; H zone 0.4 µm, as only the I band narrows"
+   ],
+   "answer": 1,
+   "why": "Filaments keep their length, so the A band stays 1.6 µm. The I band is the sarcomere minus the A band: 2.4 − 1.6 = 0.8 µm relaxed, 2.0 − 1.6 = 0.4 µm contracted. The thin filaments slide in from both ends by the same 0.4 µm the sarcomere lost, so the H zone, where thick filaments have no overlap, narrows by 0.4 µm too, from 0.4 to about 0.",
+   "notes": [
+    "Each narrows by the full 0.4 µm: the I band loses 0.2 µm at each Z disc, and the H zone 0.2 µm from each side.",
+    "",
+    "Filament lengths are fixed, but their overlap is not; the sarcomere has shortened by 0.4 µm and the bands must account for it.",
+    "This shortens the thick filaments; in the sliding filament mechanism actin and myosin keep their length and the A band stays 1.6 µm.",
+    "The H zone narrows as well: the thin filaments that shrink the I band are the same ones that slide into the H zone."
+   ],
+   "miss": [
+    "split-the-loss",
+    null,
+    "bands-fixed",
+    "filaments-shorten",
+    "h-zone-fixed"
+   ],
+   "tags": [
+    "clinical-case",
+    "Sliding filaments - band widths"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "4": [
+     {
+      "q": "As a skeletal muscle fibre shortens, which parts of the sarcomere narrow?",
+      "options": [
+       "The A band only",
+       "The A band and the H zone",
+       "The I band and the H zone",
+       "The I band only"
+      ],
+      "answer": 2,
+      "why": "Thin filaments slide toward the M line: the thin-only I band and the thick-only H zone both narrow, and can disappear at full contraction. The A band, the length of the thick filaments, does not change.",
+      "notes": [
+       "The A band never changes length.",
+       "The A band is the length of the thick filaments and stays the same.",
+       "",
+       "The H zone narrows too, as thin filaments slide into it."
+      ],
+      "tags": [
+       "Sliding filaments - bands"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "An experimental drug given to a 60-year-old man stops Ca2+ from binding troponin and has no other action. Which effects are expected?",
+   "options": [
+    "His heart is spared, as cardiac muscle draws part of its Ca2+ from the extracellular fluid",
+    "His smooth muscle suffers most, as it is the slowest muscle type",
+    "The smooth muscle of his gut and blood vessels contracts much as before",
+    "His skeletal muscles weaken",
+    "His heart beats more weakly"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Skeletal and cardiac muscle both start contraction when Ca2+ binds troponin, so both weaken. Smooth muscle uses a different Ca2+-binding protein, calmodulin, so it keeps contracting. Where the Ca2+ comes from does not matter if it cannot bind the protein that starts contraction.",
+   "notes": [
+    "Cardiac muscle does take Ca2+ from both the SR and the extracellular fluid, but either way it must bind troponin, which the drug prevents.",
+    "Smooth muscle is slowest because it lacks sarcomeres and has the slowest myosin ATPase; its Ca2+ binds calmodulin, not troponin.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "ca-source-vs-binding",
+    "slowest-most-affected",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Muscle types - Ca2+-binding protein"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which pairing of muscle type and Ca2+-binding protein is right?",
+      "options": [
+       "Cardiac: calmodulin",
+       "Skeletal: calmodulin",
+       "Cardiac: troponin",
+       "Smooth: troponin"
+      ],
+      "answer": 2,
+      "why": "Skeletal and cardiac muscle use troponin; smooth muscle uses calmodulin.",
+      "notes": [
+       "Cardiac muscle is striated and uses troponin, like skeletal muscle.",
+       "Skeletal muscle uses troponin.",
+       "",
+       "Smooth muscle has no sarcomeres and uses calmodulin."
+      ],
+      "tags": [
+       "Ca2+-binding proteins"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -26823,6 +27535,182 @@ SINA.lectures["physio-renal-intro"] = {
    "level": "recall",
    "sec": "s1",
    "followUps": {}
+  },
+  {
+   "q": "A 62-year-old woman with advanced chronic kidney failure is pale and tired. Her haemoglobin is 85 g/L and her serum calcium 7.6 mg/dL, reference 8.5 to 10.2. Which statements are right?",
+   "options": [
+    "Her anaemia makes HIF break down faster, so the signal for EPO is lost",
+    "Her parathyroid glands should be secreting more PTH",
+    "Her thyroid C-cells should answer with more calcitonin to raise her calcium",
+    "Her tissues are short of oxygen, so HIF persists, but her kidneys cannot raise EPO enough",
+    "Her low calcium reflects less calcitriol, so less calcium is absorbed from her gut"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Anaemia lowers the blood's O2-carrying capacity and tissue oxygenation, so HIF escapes breakdown and should drive EPO up; the signal is there, but failing kidneys cannot answer it. The kidney also turns 25-vitamin D into calcitriol, which raises gut calcium absorption, so calcium falls. Low plasma calcium is the stimulus for PTH; calcitonin answers high calcium.",
+   "notes": [
+    "HIF is degraded at normal O2 and persists in hypoxia; anaemia keeps it alive, so the fault lies in the kidney's EPO output.",
+    "",
+    "Calcitonin answers high calcium and inhibits bone resorption, which lowers calcium; low calcium calls on PTH.",
+    "",
+    ""
+   ],
+   "miss": [
+    "hif-direction",
+    null,
+    "calcitonin-raises-ca",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Kidney failure - EPO and calcitriol"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {
+    "0": [
+     {
+      "q": "What happens to HIF when tissue oxygen falls?",
+      "options": [
+       "It moves from the kidney to the marrow",
+       "It stops being made",
+       "It escapes breakdown and persists",
+       "It is broken down faster"
+      ],
+      "answer": 2,
+      "why": "HIF is degraded at normal O2 and persists in hypoxia; the persisting HIF raises EPO, among its other targets.",
+      "notes": [
+       "HIF acts inside cells on its target genes, such as EPO; it is EPO that reaches the marrow.",
+       "HIF rises in hypoxia because it is no longer degraded.",
+       "",
+       "Breakdown is what happens at normal O2; hypoxia stops it."
+      ],
+      "tags": [
+       "HIF - hypoxia"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "After neck surgery, a 45-year-old woman has lost all her parathyroid glands. Her calcium is low and her fingers tingle. Her liver is normal, so 25-vitamin D is made as usual. Which treatment would raise her intestinal calcium absorption most directly, and why?",
+   "options": [
+    "More 25-vitamin D, since the liver step is the one that limits calcitriol production",
+    "Erythropoietin, as her kidneys then make more calcitriol",
+    "Calcitonin, as it acts on the gut to absorb calcium",
+    "Calcitriol, because without PTH her kidneys make little of it from 25-vitamin D",
+    "25-vitamin D, because her gut absorbs calcium directly in response to it"
+   ],
+   "answer": 3,
+   "why": "Calcitriol, 1,25-vitamin D, is the form that binds the VDR in enterocytes and raises calbindin and Ca2+ pumps, so calcium absorption rises. 25-vitamin D from the liver must first be converted in the kidney, and PTH is one of the drives for that renal step. Without PTH, extra precursor is poorly activated; giving calcitriol bypasses the missing step.",
+   "notes": [
+    "Her liver step works normally; the step that PTH drives is the kidney's, so more precursor is poorly converted.",
+    "EPO stimulates red cell production in the marrow; it has no role in calcium.",
+    "Calcitonin answers high calcium by inhibiting bone resorption, which lowers calcium; it does not raise gut absorption.",
+    "",
+    "The enterocyte responds to calcitriol, the 1,25 form, through its VDR; 25-vitamin D still needs the kidney step."
+   ],
+   "miss": [
+    "liver-step-limits",
+    "epo-calcium",
+    "calcitonin-gut",
+    null,
+    "25d-active"
+   ],
+   "tags": [
+    "clinical-case",
+    "Calcitriol - PTH and the kidney step"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which form of vitamin D binds the VDR in enterocytes and raises calcium absorption?",
+      "options": [
+       "Vitamin D as eaten, before any conversion",
+       "25-vitamin D, made in the liver",
+       "25-vitamin D bound to calbindin",
+       "1,25-vitamin D, made in the kidney"
+      ],
+      "answer": 3,
+      "why": "The liver makes 25-vitamin D, and the kidney converts it into calcitriol, 1,25-vitamin D. Calcitriol binds the VDR in the enterocyte and raises calbindin and Ca2+ pumps.",
+      "notes": [
+       "Dietary vitamin D needs both the liver and the kidney steps.",
+       "25-vitamin D is the precursor; it needs the kidney step first.",
+       "Calbindin is a calcium transporter that calcitriol induces; it does not activate vitamin D.",
+       ""
+      ],
+      "tags": [
+       "Vitamin D activation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man has been on a hunger strike, drinking only water, for twelve days. His blood glucose holds at the low end of normal, and his urine still contains urea, although he eats no protein. Which chain explains both findings?",
+   "options": [
+    "His kidneys make glucose from his body's amino acids; their NH2 groups leave as ammonia, which his liver turns into urea",
+    "His liver and kidneys recycle red-cell lactate into glucose, so he breaks down no protein, and his urea comes from creatine phosphate",
+    "His red cells make glucose from lactate, and his urea comes from nucleic acids",
+    "His kidneys make glucose from urea, which they then excrete in his urine",
+    "His kidneys make glucose from amino acids, and his urea comes from the creatine phosphate of his muscles"
+   ],
+   "answer": 0,
+   "why": "In starvation the kidneys make glucose from amino acids, which must come from body protein when none is eaten. Amino acids lose their NH2 groups as ammonia, and the liver turns ammonia into urea, so urea keeps appearing in the urine.",
+   "notes": [
+    "",
+    "Lactate recycling does happen, but it does not explain the urea; creatine phosphate breaks down to creatinine.",
+    "Red cells live on glycolysis and release lactate; liver and kidney turn it back into glucose. Nucleic acids give uric acid, not urea.",
+    "Urea is a nitrogenous waste the kidneys excrete; it is not a source of glucose.",
+    "Right source of glucose, wrong source of urea: creatine phosphate gives creatinine; urea comes from the amino groups."
+   ],
+   "miss": [
+    null,
+    "creatine-urea",
+    "nucleic-acid-urea",
+    "urea-to-glucose",
+    "creatine-urea"
+   ],
+   "tags": [
+    "clinical-case",
+    "Starvation - renal gluconeogenesis and urea"
+   ],
+   "level": "application",
+   "sec": "s7",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which waste does the breakdown of muscle creatine phosphate produce?",
+      "options": [
+       "Urea",
+       "Ammonia",
+       "Creatinine",
+       "Uric acid"
+      ],
+      "answer": 2,
+      "why": "Creatinine comes from creatine phosphate, uric acid from nucleic acids, and urea from the ammonia removed from amino acids.",
+      "notes": [
+       "Urea is made by the liver from the ammonia of amino acids.",
+       "Ammonia comes from amino acids losing their NH2 group.",
+       "",
+       "Uric acid comes from nucleic acids."
+      ],
+      "tags": [
+       "Nitrogenous wastes - origins"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -28412,6 +29300,182 @@ SINA.lectures["physio-renal-nephron"] = {
    ],
    "level": "recall",
    "sec": "s1"
+  },
+  {
+   "q": "A 35-year-old man passes about 10 L of dilute urine a day. His plasma vasopressin is high and his pituitary is normal, yet his urine stays dilute. Which defects in his collecting-duct cells could explain this?",
+   "options": [
+    "A posterior pituitary that releases too little vasopressin",
+    "A vasopressin receptor on the blood side of the cell that cannot bind the hormone",
+    "A block between the receptor's G protein and the making of cAMP",
+    "An apical membrane that already holds too many AQP2 pores",
+    "Storage vesicles that cannot insert AQP2 into the apical membrane"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "High ADH with dilute urine means the kidney resists vasopressin: nephrogenic diabetes insipidus. The hormone arrives from the vasa recta and binds a basolateral receptor; a G protein activates adenylate cyclase, cAMP activates protein kinase A, and vesicles insert AQP2 into the apical membrane. A break at any link leaves the apical membrane closed to water.",
+   "notes": [
+    "Too little vasopressin is central diabetes insipidus; his vasopressin is high.",
+    "",
+    "",
+    "More apical AQP2 would let more water leave the duct and concentrate the urine, the opposite of his problem.",
+    ""
+   ],
+   "miss": [
+    "central-vs-nephrogenic",
+    null,
+    null,
+    "aqp2-direction",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Nephrogenic diabetes insipidus - ADH pathway"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which finding sets nephrogenic diabetes insipidus apart from central diabetes insipidus?",
+      "options": [
+       "Large volumes of dilute urine",
+       "A low ADH level with dilute urine",
+       "A history of head injury",
+       "A high ADH level with dilute urine"
+      ],
+      "answer": 3,
+      "why": "Both pass large volumes of dilute urine. In central diabetes insipidus vasopressin is lacking; in nephrogenic diabetes insipidus it is high, but the kidney resists it.",
+      "notes": [
+       "Large volumes of dilute urine are common to both.",
+       "Low ADH points to central diabetes insipidus, or to suppression by heavy drinking.",
+       "A head injury can stop vasopressin secretion, which is the central form.",
+       ""
+      ],
+      "tags": [
+       "Diabetes insipidus - central versus nephrogenic"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 6-year-old boy has puffy eyelids, and his urine dipstick shows heavy protein. Electron microscopy of a kidney biopsy shows that the foot processes of the cells lining the inner layer of his Bowman's capsule have fused into a flat sheet, with no clefts left between them; the capillary endothelium and basement membrane look normal. Which reading is right?",
+   "options": [
+    "His filtration slits, the last layer before the capsular space, are lost",
+    "His fenestrated endothelium, the first layer of the filter, has failed",
+    "Protein in his urine is normal, as the filter passes solute-rich fluid",
+    "His mesangial cells have stopped engulfing trapped macromolecules",
+    "His basement membrane, the middle layer of the filter, has failed"
+   ],
+   "answer": 0,
+   "why": "The filter runs from fenestrated endothelium to basement membrane to the filtration slits, the clefts between the foot processes of podocytes, which form the capsule's inner layer. His foot processes have fused, so the slits are gone, while the other two layers look normal. Urine should not hold high amounts of protein; heavy protein marks a failing filter.",
+   "notes": [
+    "",
+    "The endothelium looks normal on the biopsy; the change lies in the cells of the capsule's inner layer.",
+    "Fenestrations pass solute-rich fluid, but urine should not hold high amounts of protein; heavy protein is abnormal.",
+    "Mesangial cells lie between the capillaries, not on the capsule's inner layer; the biopsy describes podocytes.",
+    "The basement membrane looks normal; it is the foot processes around it that changed."
+   ],
+   "miss": [
+    null,
+    "filter-layer-order",
+    "proteinuria-normal",
+    "mesangial-vs-podocyte",
+    "filter-layer-order"
+   ],
+   "tags": [
+    "clinical-case",
+    "Glomerular filter - podocytes"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which cells form the filtration slits of the glomerular filter?",
+      "options": [
+       "Endothelial cells, through their fenestrations",
+       "Mesangial cells, through gaps between their bodies",
+       "Podocytes, through the clefts between their foot processes",
+       "Granular cells, through their secretory granules"
+      ],
+      "answer": 2,
+      "why": "Podocytes are branching epithelial cells of the capsule's inner layer; their foot processes surround the basement membrane, and the clefts between them are the filtration slits.",
+      "notes": [
+       "Fenestrations are the first layer of the filter, not the slits.",
+       "Mesangial cells are smooth muscle-like; they regulate flow and engulf trapped macromolecules.",
+       "",
+       "Granular cells belong to the juxtaglomerular apparatus and store renin."
+      ],
+      "tags": [
+       "Podocytes - filtration slits"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 32-year-old woman drinks about 10 L of water a day and passes about 10 L of dilute urine. Her plasma ADH is low. Central diabetes insipidus and primary polydipsia are both possible. Which result would point to primary polydipsia?",
+   "options": [
+    "Her ADH is low again on a second sample taken while she drinks freely",
+    "Her urine stays dilute at about 10 L a day on every collection while she drinks freely",
+    "Her ADH is high and her urine stays dilute",
+    "An injection of vasopressin makes her collecting ducts reabsorb more water and concentrates her urine",
+    "Without drinking for some hours, her ADH rises and her urine falls in volume and concentrates"
+   ],
+   "answer": 4,
+   "why": "Low ADH with dilute urine fits both: in central diabetes insipidus she cannot make vasopressin; in primary polydipsia the water she drinks keeps it down. Water loss normally raises ADH, so stopping her intake tests the gland: if ADH rises and the urine concentrates, gland and kidney both work, and the cause is excess drinking. A vasopressin injection works in both, since the kidney responds in each.",
+   "notes": [
+    "Low ADH while she drinks freely is expected in both, from a failing gland or from suppression by the water.",
+    "Dilute urine of about 10 L a day is the picture both conditions share; it cannot tell them apart.",
+    "High ADH with dilute urine is nephrogenic diabetes insipidus, and it contradicts her low ADH.",
+    "The kidney responds to vasopressin in central diabetes insipidus and in primary polydipsia, so this does not separate them; it only rules out the nephrogenic form.",
+    ""
+   ],
+   "miss": [
+    "shared-picture",
+    "shared-picture",
+    "nephrogenic-pattern",
+    "vasopressin-test-discriminates",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Polyuria - polydipsia versus central DI"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "3": [
+     {
+      "q": "In which patient would an injection of vasopressin fail to concentrate the urine?",
+      "options": [
+       "One with primary polydipsia",
+       "One with central diabetes insipidus",
+       "One with nephrogenic diabetes insipidus",
+       "A healthy person who has had no water for a day"
+      ],
+      "answer": 2,
+      "why": "In nephrogenic diabetes insipidus the kidney resists vasopressin, so extra hormone does nothing. In central diabetes insipidus the hormone is missing but the kidney responds to it; in primary polydipsia and in health the kidney responds too.",
+      "notes": [
+       "In primary polydipsia the kidney still answers vasopressin.",
+       "Central diabetes insipidus lacks the hormone, so giving it works.",
+       "",
+       "A thirsty healthy person already has high ADH and concentrated urine."
+      ],
+      "tags": [
+       "Vasopressin response"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -35375,6 +36439,182 @@ SINA.lectures["physio-bioen-intro"] = {
    "level": "recall",
    "sec": "s0",
    "followUps": {}
+  },
+  {
+   "q": "A 40-year-old man's food diary for one day lists 80 g of protein, 250 g of carbohydrate including 50 g of added sugar, 70 g of fat, and three beers holding 42 g of alcohol in all. About how much energy did he take in?",
+   "options": [
+    "About 1 950 kcal, about 8 150 kJ",
+    "About 2 240 kJ, about 535 kcal",
+    "About 1 890 kcal, about 7 920 kJ",
+    "About 2 240 kcal, about 9 380 kJ",
+    "About 2 390 kcal, about 9 990 kJ"
+   ],
+   "answer": 3,
+   "why": "Protein 80 × 4 = 320, carbohydrate 250 × 4 = 1 000, fat 70 × 9 = 630 and alcohol 42 × 7 = 294 kcal: about 2 240 kcal. Sugar is a carbohydrate at 4 kcal/g; only alcohol gives 7. To convert to kilojoules, multiply by 4.18: about 9 380 kJ.",
+   "notes": [
+    "That leaves out the alcohol. It is an empty calorie, poor in nutrients, but it still yields 7 kcal/g: 294 kcal here.",
+    "The 2 240 belongs to kilocalories; kilojoules are 4.18 times larger, not smaller.",
+    "That counts fat at 4 kcal/g; fat gives 9 kcal/g, a little over twice protein or carbohydrate.",
+    "",
+    "That counts the 50 g of sugar at 7 kcal/g. Sugar gives 4 kcal/g like any carbohydrate, and it is already inside the 250 g; 7 kcal/g belongs to alcohol alone."
+   ],
+   "miss": [
+    "alcohol-no-energy",
+    "kcal-kj-swap",
+    "fat-4-kcal",
+    null,
+    "sugar-7-kcal"
+   ],
+   "tags": [
+    "clinical-case",
+    "Energy intake - kcal per gram"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "4": [
+     {
+      "q": "A soft drink contains 30 g of sugar. About how much energy does the sugar provide?",
+      "options": [
+       "30 kcal",
+       "210 kcal",
+       "270 kcal",
+       "120 kcal"
+      ],
+      "answer": 3,
+      "why": "Sugar is a carbohydrate and gives 4 kcal/g: 30 × 4 = 120 kcal. Alcohol gives 7 kcal/g and fat 9.",
+      "notes": [
+       "A gram of carbohydrate gives 4 kcal, not 1.",
+       "That uses 7 kcal/g, the value for alcohol, not sugar.",
+       "That uses 9 kcal/g, the value for fat.",
+       ""
+      ],
+      "tags": [
+       "Energy of sugar"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old woman has been fed for months through a vein with glucose, amino acids including all nine essential ones, vitamins, minerals and water, but no fat at all. Her energy intake covers her needs. Which essential nutrients is she missing?",
+   "options": [
+    "Iodine and selenium",
+    "Alpha-linolenic acid only, as she can make linoleic acid from it",
+    "Leucine and valine",
+    "None: with her energy needs met, every essential nutrient is covered",
+    "Linoleic acid and alpha-linolenic acid"
+   ],
+   "answer": 4,
+   "why": "Essential nutrients are those the body cannot synthesise, so they must come from the diet. Her feed supplies all nine essential amino acids, vitamins, minerals and water, but no fat, so it lacks the two essential fatty acids: linoleic acid, an omega-6, and alpha-linolenic acid, an omega-3. Covering energy needs says nothing about whether each essential nutrient is there.",
+   "notes": [
+    "These are essential minerals, and her feed contains minerals.",
+    "Both are on the list of essential fatty acids, so the body can make neither; both are missing.",
+    "These are essential amino acids, and her feed contains all nine.",
+    "Energy can come from glucose and amino acids, but essential means the body cannot make it; enough calories does not supply missing essential fatty acids.",
+    ""
+   ],
+   "miss": [
+    "given-minerals",
+    "one-essential-fa",
+    "given-amino-acids",
+    "energy-equals-nutrients",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Essential fatty acids"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which statement defines an essential nutrient?",
+      "options": [
+       "One needed in relatively large quantities",
+       "One the body cannot synthesise, so it must come from the diet",
+       "One that provides energy",
+       "One with a recommended dietary allowance"
+      ],
+      "answer": 1,
+      "why": "Essential nutrients cannot be made by the body and must come from the diet. Being needed in large amounts makes a macronutrient; giving energy or having an RDA does not make a nutrient essential.",
+      "notes": [
+       "That defines a macronutrient, not an essential nutrient.",
+       "",
+       "Many energy sources, such as glucose, can be made by the body.",
+       "An RDA says how much is needed, not whether the body can make it."
+      ],
+      "tags": [
+       "Essential nutrients - definition"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 28-year-old woman, five months pregnant, and her 30-year-old husband ask their doctor about iron. Which statements are right?",
+   "options": [
+    "Iron becomes an essential nutrient only during pregnancy",
+    "Iron is a micronutrient, needed only in small quantities",
+    "Her recommended dietary allowance for iron can differ from his, because RDAs vary with sex and pregnancy",
+    "Her RDA is the exact amount her own body needs, no more and no less",
+    "Iron is an essential nutrient for both of them, as essential nutrients are the same for all humans"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Whether a nutrient is essential is a biological fact, the same for every human: iron, a mineral, cannot be made by the body. How much is needed is a public health guideline, the RDA, which varies with age, sex, pregnancy and other factors. An RDA is a safe estimate that meets the needs of most healthy people, not one person's exact need. Minerals are micronutrients.",
+   "notes": [
+    "Essential describes which nutrients the body cannot make, and that is the same for all humans; pregnancy changes the amount, not the status.",
+    "",
+    "",
+    "An RDA is a safe estimate covering most healthy people, so it sits above what many need; it is not a measure of her own need.",
+    ""
+   ],
+   "miss": [
+    "essential-varies",
+    null,
+    null,
+    "rda-exact",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Essential nutrients versus RDA"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "What does an RDA define, as opposed to the list of essential nutrients?",
+      "options": [
+       "Which nutrients provide energy",
+       "Which nutrients are necessary",
+       "How much of a nutrient is needed",
+       "Which nutrients the body can make"
+      ],
+      "answer": 2,
+      "why": "Essential nutrients are a biological concept that says which nutrients are necessary, the same for all humans. RDAs are a public health guideline that says how much is needed, varying with age, sex and pregnancy.",
+      "notes": [
+       "Energy content is given by kcal per gram, not by an RDA.",
+       "Which nutrients are necessary is what the essential-nutrient concept defines.",
+       "",
+       "Whether the body can make a nutrient decides if it is essential, not its RDA."
+      ],
+      "tags": [
+       "RDA - definition"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -37569,6 +38809,182 @@ SINA.lectures["physio-bioen-regulation"] = {
    "level": "recall",
    "sec": "s5",
    "followUps": {}
+  },
+  {
+   "q": "A 24-year-old woman gets bloating, gas, cramps and diarrhoea within two hours of drinking milk, yet table sugar, bread and fruit cause her no trouble. Which explanation fits?",
+   "options": [
+    "She lacks lactase, so lactose is absorbed whole into her blood",
+    "She lacks the enzyme that digests cellulose, so the fibre ferments in her colon",
+    "She splits and absorbs lactose but cannot convert galactose to glucose",
+    "She lacks lactase, so lactose reaches her colon, where bacteria ferment it",
+    "She lacks sucrase, so the sucrose in her table sugar reaches her colon"
+   ],
+   "answer": 3,
+   "why": "Milk holds lactose, split by lactase into glucose and galactose. Without lactase, lactose is neither split nor absorbed in the small intestine; it passes to the large intestine, where bacterial fermentation makes gas and acids: bloating, cramps, diarrhoea. Sucrose and the maltose from starch have their own enzymes, sucrase and maltase, which she still has.",
+   "notes": [
+    "Unsplit lactose cannot be absorbed; it stays in the gut and passes on to the colon.",
+    "Humans lack that enzyme, so cellulose is never digested by anyone; and milk holds no cellulose.",
+    "Her symptoms are those of colonic fermentation, which needs lactose to reach the colon unsplit; galactose is turned into glucose by the small intestine and liver.",
+    "",
+    "Table sugar causes her no trouble, so her sucrase works; milk is the problem."
+   ],
+   "miss": [
+    "lactose-absorbed",
+    "cellulose-enzyme",
+    "galactose-step",
+    null,
+    "sucrase-deficiency"
+   ],
+   "tags": [
+    "clinical-case",
+    "Lactose intolerance - mechanism"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "What happens to lactose in the small intestine of a person who has no lactase?",
+      "options": [
+       "It is split by sucrase instead",
+       "It is neither split nor absorbed, and passes on to the colon",
+       "It is absorbed whole into the blood",
+       "It is split by maltase instead"
+      ],
+      "answer": 1,
+      "why": "Each disaccharide has its own enzyme: lactase for lactose, sucrase for sucrose, maltase for maltose. Without lactase, lactose is not split, so it cannot be absorbed and passes to the large intestine.",
+      "notes": [
+       "Sucrase splits sucrose into glucose and fructose; it does not split lactose.",
+       "",
+       "Disaccharides must be split before absorption.",
+       "Maltase splits maltose into two glucose molecules; it does not split lactose."
+      ],
+      "tags": [
+       "Disaccharide enzymes"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 65-year-old man's leg artery is suddenly blocked, and his calf muscle has no oxygen. Using the lecture's tally, how much ATP can that muscle get from each glucose now, and how many times more glucose would it need to make the ATP that oxygen allowed?",
+   "options": [
+    "4 ATP per glucose, from glycolysis and the Krebs cycle, so 8 times more glucose",
+    "2 ATP per glucose, so 16 times more glucose",
+    "4 ATP per glucose, so 8 times more glucose",
+    "2 ATP per glucose, so 14 times more glucose",
+    "30 ATP per glucose, as only the oxygen step is lost"
+   ],
+   "answer": 1,
+   "why": "Oxygen is the final electron acceptor, so without it the electron transport chain stops; and pyruvate enters the mitochondria only if oxygen is present, so the Krebs cycle steps are lost as well. Only glycolysis remains: 4 ATP made minus 2 used, a net 2. With oxygen the total is 2 + 2 + 28 = 32, so 32 / 2 = 16 times more glucose is needed.",
+   "notes": [
+    "Pyruvate enters the mitochondria only when oxygen is present, so the Krebs cycle's 2 ATP are lost along with the chain.",
+    "",
+    "Glycolysis makes 4 ATP but uses 2 at its start, so its net gain is 2.",
+    "Right yield, but 14 compares with the chain's 28 alone; the full aerobic total is 32: 2 from glycolysis, 2 from the Krebs cycle and 28 from the chain.",
+    "The chain itself gives 28 of the 32 ATP, and it stops without oxygen; what is left is glycolysis alone."
+   ],
+   "miss": [
+    "krebs-without-o2",
+    null,
+    "gross-glycolysis",
+    "compare-with-chain-only",
+    "o2-step-only"
+   ],
+   "tags": [
+    "clinical-case",
+    "ATP yield without oxygen"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {
+    "0": [
+     {
+      "q": "After glycolysis, where does pyruvate go, and on what condition?",
+      "options": [
+       "Into the mitochondria, whether or not oxygen is present",
+       "Into the mitochondria, if oxygen is present",
+       "Back to glucose in every cell",
+       "Into the electron transport chain directly, if oxygen is absent"
+      ],
+      "answer": 1,
+      "why": "Most of glucose's energy is still in pyruvate after glycolysis, and pyruvate enters the mitochondria for acetyl-CoA formation and the Krebs cycle only if oxygen is present.",
+      "notes": [
+       "Entry depends on oxygen; without it the mitochondrial steps do not run.",
+       "",
+       "Pyruvate can be built back into glucose by gluconeogenesis in liver and kidney, but in a working cell with oxygen it enters the mitochondria.",
+       "Pyruvate is first turned into acetyl-CoA and fed to the Krebs cycle; the chain needs oxygen in any case."
+      ],
+      "tags": [
+       "Pyruvate fate"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 1-year-old boy has an inherited lack of glucose 6-phosphatase. His liver is large and packed with glycogen, yet his blood glucose falls low within a few hours of a meal. Which statements are right?",
+   "options": [
+    "Glucagon will raise his liver's glycogen breakdown, but not his blood glucose",
+    "His glycogen keeps building up because glycogenesis after meals still works",
+    "His muscle glycogen, about three quarters of the store, can make up for the liver",
+    "Glucose cannot enter his cells, because they cannot trap it as G6P",
+    "Gluconeogenesis from lactate, amino acids and glycerol also fails to supply his blood glucose"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Glucose 6-phosphatase is the last step that frees glucose into the blood, and it is found only in liver, kidney and intestinal cells. Glycogenolysis runs glycogen → glucose 1-phosphate → G6P → glucose, and gluconeogenesis also ends with G6P → glucose, so both stall at G6P. Glycogenesis needs hexokinase and glycogen synthase, not this enzyme, so stores keep growing.",
+   "notes": [
+    "",
+    "",
+    "Muscle lacks glucose 6-phosphatase too, so its glycogen serves the muscle itself and cannot release glucose into the blood.",
+    "Hexokinase, present in all cells, still traps glucose as G6P; the missing step is the reverse, freeing glucose from G6P.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "muscle-glycogen-to-blood",
+    "hexokinase-confusion",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Glucose 6-phosphatase - fasting glucose"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which cells can free glucose from G6P into the blood?",
+      "options": [
+       "Skeletal muscle and liver cells",
+       "All cells",
+       "Liver, kidney and intestinal cells",
+       "Skeletal muscle cells only"
+      ],
+      "answer": 2,
+      "why": "Glucose 6-phosphatase is found only in liver, kidney and intestinal cells, so only they can release glucose into the blood. Hexokinase, in all cells, does the opposite and traps glucose as G6P.",
+      "notes": [
+       "Muscle holds most of the glycogen but lacks glucose 6-phosphatase.",
+       "Every cell has hexokinase, which traps glucose; only three cell types can release it.",
+       "",
+       "Muscle cannot release glucose into the blood."
+      ],
+      "tags": [
+       "Glucose 6-phosphatase - location"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -38869,6 +40285,181 @@ SINA.lectures["physio-bioen-lipids"] = {
    "level": "recall",
    "sec": "s4",
    "followUps": {}
+  },
+  {
+   "q": "A 70 kg woman with the average body fat for women starts a hunger strike, drinking only water. She spends about 1 800 kcal a day. Using the lecture's values, about how many days of her energy needs does her fat hold?",
+   "options": [
+    "About 88 days",
+    "About 53 days",
+    "About 68 days",
+    "Less than one day",
+    "About 39 days"
+   ],
+   "answer": 0,
+   "why": "Average body fat for women is 25%: 0.25 × 70 kg = 17.5 kg = 17 500 g. At 9 kcal/g that is about 157 500 kcal, and 157 500 / 1 800 ≈ 88 days. Fat holds over twice the energy of carbohydrate per gram and is stored compactly, without water, which is why it is the body's main energy store.",
+   "notes": [
+    "",
+    "That uses 15%, the average body fat for men; women average 25%.",
+    "That uses 7 kcal/g; fat gives 9 kcal/g.",
+    "That treats 17.5 kg as 17.5 g; convert to grams before multiplying by 9 kcal/g.",
+    "That uses 4 kcal/g, the value for carbohydrate; fat gives 9 kcal/g."
+   ],
+   "miss": [
+    null,
+    "male-fat-share",
+    "fat-7-kcal",
+    "kg-g-slip",
+    "fat-4-kcal"
+   ],
+   "tags": [
+    "clinical-case",
+    "Body fat as an energy store"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {
+    "1": [
+     {
+      "q": "What is the average share of body fat in men and in women?",
+      "options": [
+       "20% in both",
+       "10% in men, 30% in women",
+       "15% in men, 25% in women",
+       "25% in men, 15% in women"
+      ],
+      "answer": 2,
+      "why": "Average body fat is 15% in men and 25% in women.",
+      "notes": [
+       "The averages differ between the sexes.",
+       "The lecture's averages are 15% and 25%.",
+       "",
+       "The two values are swapped: women carry more fat on average."
+      ],
+      "tags": [
+       "Average body fat"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 10-year-old girl has an inherited lack of lipoprotein lipase activity in her capillary walls. After a fatty meal her plasma stays milky for many hours. Which statements are right?",
+   "options": [
+    "The particles left in her plasma are chylomicrons, about 90% triglyceride",
+    "Her gut fails to absorb the fat, which is why the particles pile up",
+    "LDL, mainly cholesterol, is the particle that accumulates",
+    "Less of the meal's fat reaches her adipocytes for storage",
+    "The particles came from her liver, which makes all the lipoproteins"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Chylomicrons are formed in the small intestine, taken up by lymph and drained into the blood. Lipoprotein lipase in the capillary wall then removes their lipids, which are stored in adipocytes or used by other cells. Without it, the large chylomicrons, about 90% triglyceride, stay in the blood and little of the meal's fat reaches adipose tissue.",
+   "notes": [
+    "",
+    "Absorption worked: the particles are in her blood. They pile up because the clearing step after absorption is missing.",
+    "LDL comes from VLDL after its triglycerides are removed; the meal's fat travels as chylomicrons, which lipoprotein lipase clears.",
+    "",
+    "Chylomicrons are formed in the small intestine; the liver makes VLDL and empty HDL shells."
+   ],
+   "miss": [
+    null,
+    "absorption-failure",
+    "ldl-after-meal",
+    null,
+    "liver-makes-all"
+   ],
+   "tags": [
+    "clinical-case",
+    "Chylomicrons - lipoprotein lipase"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "4": [
+     {
+      "q": "Where are chylomicrons formed?",
+      "options": [
+       "In the capillary wall",
+       "In the small intestine",
+       "In adipocytes",
+       "In the liver"
+      ],
+      "answer": 1,
+      "why": "Chylomicrons are formed in the small intestine and absorbed by lymph, which drains into the blood. The liver makes VLDL and empty HDL shells.",
+      "notes": [
+       "Lipoprotein lipase works in the capillary wall, emptying chylomicrons that are already formed.",
+       "",
+       "Adipocytes store the fat that lipoprotein lipase removes; they do not make chylomicrons.",
+       "The liver makes VLDL and HDL shells, not chylomicrons."
+      ],
+      "tags": [
+       "Chylomicrons - origin"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 35-year-old man has an inherited defect: his liver cannot make the empty HDL shells. His HDL is almost undetectable, while his chylomicron and VLDL to LDL pathways work normally. What is the main consequence?",
+   "options": [
+    "Excess cholesterol stays in his tissues and arteries instead of returning to the liver",
+    "His cells cannot receive cholesterol, as HDL delivers it to them",
+    "His liver makes more bile salts, as it receives less HDL",
+    "His low HDL lowers the cholesterol in his arteries, since HDL is a cholesterol carrier in the blood",
+    "His chylomicrons cannot be cleared after a meal"
+   ],
+   "answer": 0,
+   "why": "The liver makes empty HDL shells, which pick up cholesterol and phospholipids from tissues and carry them back to the liver, where the excess cholesterol is excreted, partly as bile salts. Without shells, excess cholesterol is not removed from cells and arteries. Delivery to cells is LDL's job, and it still works.",
+   "notes": [
+    "",
+    "Cells receive cholesterol from LDL by receptor-mediated endocytosis; HDL takes the excess away.",
+    "Less cholesterol returns to the liver, so less, not more, is turned into bile salts.",
+    "High HDL is the beneficial sign, showing cholesterol carried away to the liver; losing it removes that disposal route.",
+    "Lipoprotein lipase clears chylomicrons; HDL plays no part in that pathway, which works normally here."
+   ],
+   "miss": [
+    null,
+    "hdl-delivers",
+    "bile-direction",
+    "low-hdl-good",
+    "hdl-clears-chylomicrons"
+   ],
+   "tags": [
+    "clinical-case",
+    "HDL - reverse cholesterol transport"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which lipoprotein delivers cholesterol to cells, and which takes the excess back to the liver?",
+      "options": [
+       "HDL delivers; LDL takes it back",
+       "Chylomicrons deliver; LDL takes it back",
+       "VLDL delivers; chylomicrons take it back",
+       "LDL delivers; HDL takes it back"
+      ],
+      "answer": 3,
+      "why": "LDL, made from VLDL and mainly cholesterol, delivers cholesterol to cells by receptor-mediated endocytosis. HDL removes excess cholesterol from cells and carries it back to the liver.",
+      "notes": [
+       "The roles are swapped: LDL delivers, HDL removes.",
+       "Chylomicrons carry dietary fat from the gut; LDL delivers rather than removes.",
+       "VLDL carries triglycerides from the liver before becoming LDL; chylomicrons carry dietary fat.",
+       ""
+      ],
+      "tags": [
+       "LDL and HDL roles"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -40353,6 +41944,182 @@ SINA.lectures["physio-bioen-atp"] = {
    "level": "recall",
    "sec": "s3",
    "followUps": {}
+  },
+  {
+   "q": "During a stroke, a 70-year-old woman's cortical neurons lose their blood supply, and their ATP runs out. Which statements are right for these neurons?",
+   "options": [
+    "Their terminals can no longer refill and recycle synaptic vesicles normally",
+    "Action potentials fail at once, since ATP powers the Na+ upstroke",
+    "Their next few action potentials can still fire, since the pump does not make them",
+    "Their gradients hold for good, since ions cross channels without ATP",
+    "Over time Na+ builds up inside and K+ leaks out, as the gradients are no longer restored"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The action potential runs on existing gradients: Na+ flows in, then K+ flows out, down their gradients through channels, with no ATP. The Na+/K+-ATPase restores those gradients by splitting ATP to move 3 Na+ out and 2 K+ in. Without ATP the pump stops while Na+ keeps leaking in and K+ out, so the gradients run down over time. The synaptic vesicle cycle, exocytosis, endocytosis and refilling, also spends ATP.",
+   "notes": [
+    "",
+    "The Na+ upstroke is passive, Na+ moving down its gradient through channels; the pump restores the gradients afterwards.",
+    "",
+    "Leak through channels goes on without ATP; it is the pump that holds the gradients, so they run down.",
+    ""
+   ],
+   "miss": [
+    null,
+    "pump-makes-ap",
+    null,
+    "gradients-permanent",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "ATP loss - neuronal gradients"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which phase of the action potential does the Na+/K+-ATPase produce?",
+      "options": [
+       "Repolarisation, with K+ moving out",
+       "The upstroke, with Na+ moving in",
+       "The refractory period that follows each action potential",
+       "None: it restores the gradients the action potential uses"
+      ],
+      "answer": 3,
+      "why": "Both phases are passive flows through channels: Na+ in for the upstroke, K+ out for repolarisation. The pump does not make the action potential; it restores the gradients.",
+      "notes": [
+       "K+ leaves through channels, down its gradient.",
+       "Na+ enters through voltage-gated channels, down its gradient, with no ATP.",
+       "The refractory period follows from channel states, not from the pump.",
+       ""
+      ],
+      "tags": [
+       "Na+/K+-ATPase - role"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In a 55-year-old man, high levels of a cardiotonic steroid inhibit the Na+/K+-ATPase of his proximal tubule cells. His SGLT transporters are themselves normal, yet less glucose is reabsorbed from his filtrate. Why?",
+   "options": [
+    "GLUT on the basolateral side needs the pump to move glucose out",
+    "Cell Na+ rises, so the Na+ gradient that drives glucose in through SGLT shrinks",
+    "SGLT splits ATP itself, so it stops when the pump stops",
+    "The steroid blocks SGLT directly, as an SGLT2 inhibitor would",
+    "NHE3 stops swapping Na+ for H+, and SGLT needs that H+ exchange to bring glucose into the cell"
+   ],
+   "answer": 1,
+   "why": "The basolateral pump splits ATP to move 3 Na+ out and 2 K+ in, keeping cell Na+ low. That low cell Na+ lets Na+ flow in from the lumen through SGLT, carrying glucose with it: SGLT uses ATP only indirectly. Inhibit the pump and cell Na+ rises, the gradient shrinks, and glucose entry falls although SGLT itself is intact.",
+   "notes": [
+    "Glucose leaves through basolateral GLUT; the problem comes earlier, at entry from the lumen.",
+    "",
+    "SGLT uses ATP only indirectly, through the Na+ gradient the pump makes; it does not split ATP.",
+    "The stem says his SGLT is normal; cardiotonic steroids inhibit the pump, not the transporter.",
+    "NHE3 sends H+ out into the lumen in exchange for Na+; SGLT pairs glucose with Na+, not with H+."
+   ],
+   "miss": [
+    "glut-needs-pump",
+    null,
+    "sglt-splits-atp",
+    "cts-blocks-sglt",
+    "sglt-needs-h"
+   ],
+   "tags": [
+    "clinical-case",
+    "Proximal tubule - secondary active glucose entry"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which transporter of the proximal tubule cell splits ATP itself?",
+      "options": [
+       "SGLT",
+       "NHE3",
+       "GLUT",
+       "The basolateral Na+/K+-ATPase"
+      ],
+      "answer": 3,
+      "why": "Only the basolateral Na+/K+-ATPase splits ATP. SGLT and NHE3 use the Na+ gradient it makes, and glucose leaves through GLUT down its gradient.",
+      "notes": [
+       "SGLT uses ATP only indirectly, through the Na+ gradient.",
+       "NHE3 exchanges Na+ for H+, driven by the Na+ gradient.",
+       "GLUT lets glucose out of the cell; it does not split ATP.",
+       ""
+      ],
+      "tags": [
+       "Proximal tubule transporters"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "An experimental toxin lets ATP bind to myosin but stops myosin from hydrolysing it; ATP supply is normal. A resting fibre, its cross-bridges already energized, is exposed to the toxin and then stimulated repeatedly. After the first cycle, in what state do its cross-bridges end up?",
+   "options": [
+    "Detached as A + M·ATP and unable to re-energize, so the fibre is slack",
+    "Detached as A + M·ADP·Pi, and ready to bind actin again when Ca2+ rises",
+    "Energized as A + M·ADP·Pi and cycling normally",
+    "Locked to actin as A·M and rigid, as in the rigor mortis after death",
+    "Bound to actin as A·M·ADP·Pi, held in the pre-stroke state"
+   ],
+   "answer": 0,
+   "why": "The energized cross-bridge binds actin, makes its stroke and releases ADP + Pi, reaching A·M. ATP binding then detaches it, giving A + M·ATP, which the toxin allows. The next step, hydrolysis of ATP, energizes the cross-bridge for another cycle, and that is blocked. So the heads stay detached and un-energized: the fibre cannot make force and is slack, not rigid. Rigor needs the opposite, no ATP to bind.",
+   "notes": [
+    "",
+    "M·ADP·Pi is made by hydrolysing ATP, which the toxin prevents.",
+    "Energizing the cross-bridge needs ATP hydrolysis, the step the toxin blocks, so the heads cannot return to A + M·ADP·Pi.",
+    "Rigor happens when no ATP is available to bind myosin; here ATP binds and detaches the head, the very step rigor lacks.",
+    "That is the state at the start of the stroke; the first stroke releases ADP and Pi, and the cycle cannot rebuild this state without hydrolysis."
+   ],
+   "miss": [
+    null,
+    "energized-without-hydrolysis",
+    "hydrolysis-ignored",
+    "toxin-as-rigor",
+    "pre-stroke-stuck"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cross-bridge cycle - ATP binding versus hydrolysis"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "3": [
+     {
+      "q": "In the cross-bridge cycle, which event detaches myosin from actin?",
+      "options": [
+       "ATP hydrolysis by myosin",
+       "ATP binding to myosin",
+       "A rise in Ca2+",
+       "Release of ADP and Pi"
+      ],
+      "answer": 1,
+      "why": "After the stroke, ATP binds myosin and the cross-bridge detaches, A + M·ATP. Hydrolysis then energizes it, A + M·ADP·Pi. Without ATP to bind, myosin stays locked to actin, as in rigor mortis.",
+      "notes": [
+       "Hydrolysis comes after detachment and re-energizes the head.",
+       "",
+       "A rise in Ca2+ lets the cross-bridge bind actin; it does not detach it.",
+       "ADP and Pi are released during the stroke, while myosin is still bound."
+      ],
+      "tags": [
+       "Cross-bridge detachment"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -43485,6 +45252,186 @@ SINA.lectures["physio-bioen-revision"] = {
    "level": "recall",
    "sec": "s2",
    "followUps": {}
+  },
+  {
+   "q": "A 40-year-old woman is 1.60 m tall and weighs 70 kg. The recommended weight for her age, sex and height is 55 kg. Which statements are right?",
+   "options": [
+    "Her BMI is about 27, in the overweight band",
+    "She is not obese by any definition, since her BMI is below 30",
+    "Her BMI is about 44, so she is obese",
+    "By the 20% definition she would be obese only above 75 kg",
+    "By the definition of a weight more than 20% above the recommended norm, she is obese"
+   ],
+   "answers": [
+    0,
+    4
+   ],
+   "multi": true,
+   "why": "BMI = weight / height²: 1.60² = 2.56, and 70 / 2.56 ≈ 27, above 25 and below 30, so overweight. The other definition of obesity is a weight more than 20% above the recommended norm: 55 × 1.2 = 66 kg, and she weighs 70 kg. The two measures can disagree, so say which one you use.",
+   "notes": [
+    "",
+    "Below 30 she is not obese by BMI, but she is more than 20% above her recommended weight, which is also obesity.",
+    "That divides by the height without squaring it: 70 / 1.60 ≈ 44. Square the height first.",
+    "20% of 55 kg is 11 kg, so the limit is 66 kg; adding 20 kg confuses a percentage with kilograms.",
+    ""
+   ],
+   "miss": [
+    null,
+    "bmi-only-definition",
+    "height-not-squared",
+    "percent-as-kg",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Obesity - BMI and the 20% definition"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "A man's recommended weight is 70 kg. Above what weight is he obese by the 20% definition?",
+      "options": [
+       "90 kg",
+       "84 kg",
+       "100 kg",
+       "77 kg"
+      ],
+      "answer": 1,
+      "why": "Obesity here is a weight more than 20% above the recommended norm: 70 × 1.2 = 84 kg.",
+      "notes": [
+       "That adds 20 kg instead of 20%.",
+       "",
+       "That would be more than 40% above the norm.",
+       "That adds 10%, not 20%."
+      ],
+      "tags": [
+       "Obesity - 20% definition"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 58-year-old woman had a myocardial infarction last year. Her results, in mmol/L: total cholesterol 4.9, LDL 2.8, HDL 1.1, triglycerides 2.0. Which statements are right?",
+   "options": [
+    "Her total cholesterol is desirable on the general chart but above the target for established heart disease",
+    "Her triglycerides are borderline high",
+    "Her LDL is normal, as it is below 3.3",
+    "Her LDL is above the target for established heart disease",
+    "Her HDL is satisfactory, as it is above 1.0"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "On the general chart, total cholesterol under 5.0 is desirable, LDL 2.6 to 3.3 is low borderline and triglycerides 1.7 to 2.3 are borderline high. With established heart disease the stricter targets apply: total no more than 4.5 and LDL no more than 2.5, so both are above target. The HDL cut-off is 1.0 for men but 1.2 for women, so her 1.1 is too low.",
+   "notes": [
+    "",
+    "",
+    "Normal LDL is below 2.6; 2.6 to 3.3 is low borderline, and with heart disease the target is no more than 2.5.",
+    "",
+    "1.0 is the male cut-off; for women HDL below 1.2 is too low, so her 1.1 is too low."
+   ],
+   "miss": [
+    null,
+    null,
+    "ldl-band-shift",
+    null,
+    "male-hdl-cutoff"
+   ],
+   "tags": [
+    "clinical-case",
+    "Lipid targets - established heart disease"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "4": [
+     {
+      "q": "Below what HDL cholesterol level is HDL too low, for men and for women?",
+      "options": [
+       "1.2 for men, 1.0 for women",
+       "1.0 for men, 1.2 for women",
+       "1.6 for both",
+       "1.0 for both"
+      ],
+      "answer": 1,
+      "why": "On the chart, HDL is too low below 1.0 mmol/L in men and below 1.2 in women; above 1.6 it is desirable.",
+      "notes": [
+       "The cut-offs are swapped: the female one is higher.",
+       "",
+       "1.6 is the threshold for desirable HDL, not for too low.",
+       "Women have a higher cut-off, 1.2."
+      ],
+      "tags": [
+       "HDL cut-offs"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old man has long-standing obesity. His leptin and his insulin are both very high, yet his appetite is unchecked and his glucose control is worsening. He has no ob gene mutation. Which single mechanism in his hypothalamic neurons could blunt both his leptin and his insulin signals?",
+   "options": [
+    "Ghrelin activating his NPY/AgRP neurons through GHS-R",
+    "An abnormal transporter that fails to carry leptin across his blood-brain barrier into the hypothalamus",
+    "STAT3 keeps inducing SOCS3, a brake on the kinase JAK2",
+    "AgRP blocking the MC3/4 receptors of his paraventricular nucleus",
+    "A lack of leptin, which leaves his POMC neurons unstimulated and his insulin unrestrained"
+   ],
+   "answer": 2,
+   "why": "Leptin signals through LepRb, JAK2 and STAT3. STAT3 induces SOCS3, which inhibits JAK2 on LepRb and on the insulin receptor: a negative feedback on both pathways, so a constantly high leptin signal can dull both at once. A transporter defect would block leptin only, ghrelin and AgRP act on appetite rather than on the receptors, and his leptin is high, not absent.",
+   "notes": [
+    "Ghrelin raises appetite through NPY/AgRP neurons, but it is a short-term signal and does not act on the leptin or insulin receptors.",
+    "A transporter defect is one cause of leptin resistance, but it concerns leptin alone; it would not touch insulin signalling.",
+    "",
+    "AgRP drives hunger downstream of the receptors; it does not explain blunted leptin and insulin signalling.",
+    "His leptin is very high, not absent; a lack of leptin is the ob/ob picture."
+   ],
+   "miss": [
+    "ghrelin-receptor-block",
+    "transporter-leptin-only",
+    null,
+    "agrp-upstream",
+    "leptin-absent"
+   ],
+   "tags": [
+    "clinical-case",
+    "Leptin and insulin signalling - SOCS3"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which molecule, induced by STAT3, inhibits JAK2 on the leptin and insulin receptors?",
+      "options": [
+       "SOCS3",
+       "FOXO1",
+       "AKT",
+       "IRS"
+      ],
+      "answer": 0,
+      "why": "STAT3 induces SOCS3 in the nucleus, and SOCS3 inhibits JAK2 on LepRb and the insulin receptor, a negative feedback on both pathways.",
+      "notes": [
+       "",
+       "FOXO1 is where leptin and insulin signals converge to raise POMC and lower NPY.",
+       "AKT is a step of insulin signalling, after IRS and PI3K.",
+       "IRS is the first step of insulin signalling, not an inhibitor."
+      ],
+      "tags": [
+       "SOCS3"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -44655,6 +46602,182 @@ SINA.lectures["physio-renal-onsite"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 45-year-old woman has a blood pressure of 175/105 mmHg. Imaging shows a narrowed artery to her left kidney, so pressure in that kidney's afferent arterioles is low. Which hormone pattern is most likely?",
+   "options": [
+    "Renin high, angiotensin II high, aldosterone high",
+    "Renin high, angiotensin II low, aldosterone low",
+    "Renin low, angiotensin II low, aldosterone low, as her blood pressure is high",
+    "Renin unchanged, angiotensin II unchanged, aldosterone high",
+    "Renin low, angiotensin II low, aldosterone high"
+   ],
+   "answer": 0,
+   "why": "The granular cells are mechanoreceptors for the pressure in their own afferent arteriole; less stretch releases renin directly. Renin turns angiotensinogen into angiotensin I, ACE makes angiotensin II, and angiotensin II drives aldosterone. That kidney reads its own low pressure, not the high pressure elsewhere, so the cascade runs and raises her blood pressure further.",
+   "notes": [
+    "",
+    "High renin with low angiotensin II is the pattern of an ACE block; nothing here stops ACE.",
+    "The granular cells sense the pressure in their own afferent arteriole, which is low beyond the narrowing, not her raised arm pressure.",
+    "Aldosterone rising with renin and angiotensin II unchanged is the pattern of raised K+, acting directly on the adrenal cortex.",
+    "Aldosterone with renin and angiotensin II both low would need a stimulus acting on the adrenal itself; here the low afferent pressure acts on the granular cells."
+   ],
+   "miss": [
+    null,
+    "ace-block-pattern",
+    "systemic-pressure-read",
+    "k-pattern",
+    "adrenal-direct"
+   ],
+   "tags": [
+    "clinical-case",
+    "RAAS - narrowed renal artery"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "2": [
+     {
+      "q": "A narrowed renal artery lowers the afferent pressure in one kidney while the arm pressure is high. Which pressure do that kidney's granular cells respond to?",
+      "options": [
+       "The high pressure in the aorta, upstream of the afferent arteriole",
+       "The low pressure in their own afferent arteriole",
+       "Neither, as they answer only to sympathetic nerves",
+       "The average of the two"
+      ],
+      "answer": 1,
+      "why": "Granular cells wrap the afferent arteriole and are mechanoreceptors for the pressure in it; less stretch releases renin directly. Sympathetic fibres are a separate, added route.",
+      "notes": [
+       "Aortic pressure is read by baroreceptors that act through sympathetic fibres; the granular cells feel their own arteriole.",
+       "",
+       "Sympathetic input is one route, but the granular cells also respond directly to stretch.",
+       "Each granular cell feels only the stretch of the arteriole it wraps."
+      ],
+      "tags": [
+       "Granular cells - mechanoreceptors"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old man takes a drug that blocks the action of adenosine on the cells of his juxtaglomerular apparatus. His GFR then rises, so more NaCl reaches his macula densa. Which step of the normal response fails, and with what result?",
+   "options": [
+    "The macula densa can no longer sense the NaCl, so its cells release no ATP at all",
+    "Renin release rises through the macula densa, and angiotensin II brings GFR back to normal",
+    "Mesangial cells can no longer turn ATP into adenosine, so the afferent arteriole relaxes",
+    "Granular cells are not stimulated, so the afferent arteriole stays open and GFR stays high",
+    "The efferent arteriole fails to dilate, so his GFR rises even further"
+   ],
+   "answer": 3,
+   "why": "In tubuloglomerular feedback the macula densa senses more NaCl and secretes ATP, mesangial cells turn ATP into adenosine, and adenosine stimulates the granular cells, which contract and narrow the afferent arteriole so GFR falls back. Sensing and conversion still happen; it is adenosine's action on the granular cells that is blocked, so the afferent arteriole is not narrowed and GFR stays high.",
+   "notes": [
+    "The drug acts further down the chain: the macula densa still senses NaCl and secretes ATP.",
+    "More NaCl at the macula densa inhibits renin release rather than raising it.",
+    "Mesangial cells still make adenosine; what the drug blocks is adenosine's effect.",
+    "",
+    "This feedback works on the afferent arteriole, not the efferent; and the drug removes a brake rather than pushing GFR up."
+   ],
+   "miss": [
+    "sensing-blocked",
+    "renin-up-with-nacl",
+    "conversion-blocked",
+    null,
+    "efferent-in-tgf"
+   ],
+   "tags": [
+    "clinical-case",
+    "Tubuloglomerular feedback - adenosine"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Blood volume rises and more Na+ reaches the distal tubule. What does the macula densa do to renin release?",
+      "options": [
+       "Has no effect, as only baroreceptors control renin",
+       "Stimulates it, to retain the extra Na+",
+       "Inhibits it",
+       "Stimulates it"
+      ],
+      "answer": 2,
+      "why": "With a higher blood volume, more Na+ in the distal tubule acts through the macula densa to inhibit renin, while the baroreceptors are inhibited too; renin, angiotensin II and aldosterone fall.",
+      "notes": [
+       "The macula densa is one of the three routes controlling renin.",
+       "Retaining Na+ when volume is already high would be the opposite of the feedback.",
+       "",
+       "Renin rises when less NaCl reaches the macula densa, as after a fall in GFR."
+      ],
+      "tags": [
+       "Macula densa - renin"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Over one hour, a 30-year-old man receives 2 L of isotonic saline by vein, so his plasma volume rises while his plasma osmolarity stays the same. Which responses are expected?",
+   "options": [
+    "ANP dilates his afferent arterioles and constricts his efferent ones, raising GFR",
+    "His vasopressin release rises, since his blood volume is higher",
+    "His aldosterone rises to deal with the extra sodium",
+    "His atria are stretched and release more ANP",
+    "His renin, angiotensin II and aldosterone fall"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Rising plasma volume distends the atria and raises ANP, which dilates the afferent and constricts the efferent arteriole, raising GFR, cuts tubular Na+ reabsorption and lowers renin. A higher volume also inhibits the baroreceptors and brings more Na+ to the macula densa, so renin, angiotensin II and aldosterone fall. Vasopressin is triggered by high osmolarity or low volume; here osmolarity is unchanged and volume is high.",
+   "notes": [
+    "",
+    "Vasopressin is released when volume falls or osmolarity rises; a higher volume at normal osmolarity gives no such trigger.",
+    "Aldosterone retains sodium; with volume high the RAAS is switched down, and natriuresis clears the load.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "avp-volume-direction",
+    "aldosterone-for-sodium",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Volume expansion - ANP and RAAS"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which effect of ANP on the renin-angiotensin-aldosterone system is right?",
+      "options": [
+       "It has no effect on the system",
+       "It raises renin and angiotensin II but lowers aldosterone",
+       "It lowers renin, angiotensin II and aldosterone",
+       "It raises aldosterone"
+      ],
+      "answer": 2,
+      "why": "ANP opposes the RAAS: it lowers renin, so angiotensin II and aldosterone fall, while it also cuts tubular Na+ reabsorption and dilates vessels.",
+      "notes": [
+       "ANP directly opposes the RAAS.",
+       "ANP lowers renin, the first step, so all three fall.",
+       "",
+       "ANP causes natriuresis; raising aldosterone would retain Na+."
+      ],
+      "tags": [
+       "ANP - RAAS"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -46319,6 +48442,182 @@ SINA.lectures["physio-muscle-workshop"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 48-year-old man felt a pop at his elbow while lifting a heavy box, and his biceps brachii no longer works; his brachialis, brachioradialis and triceps are intact. Which findings are expected?",
+   "options": [
+    "He can no longer flex the elbow, as the biceps is its main flexor",
+    "A reverse curl with a pronated grip loses most strength, as the biceps does most of that lift",
+    "He can still flex his elbow in every forearm position",
+    "His loss of flexion strength is greatest with the forearm supinated",
+    "Power supination of his forearm is weak"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The brachialis flexes the elbow in every forearm position, so flexion remains. The biceps adds most to flexion with the forearm supinated and least when it is pronated, so the loss shows most in a supinated curl; and the biceps gives power supination, so supination weakens. In a reverse curl the brachialis carries the load anyway.",
+   "notes": [
+    "The brachialis flexes the elbow in every forearm position, helped by the brachioradialis, so flexion survives.",
+    "With a pronated grip the biceps is at its weakest and the brachialis does most of the lifting, so a reverse curl loses least.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "biceps-only-flexor",
+    "reverse-curl-biceps",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Elbow flexors - loss of the biceps"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Why does the biceps add little to elbow flexion in a reverse curl?",
+      "options": [
+       "With the forearm pronated its flexion is weakest, and it tries to supinate the dumbbell",
+       "It contracts eccentrically while the weight rises",
+       "It extends the elbow during the lift",
+       "Its only flexion is at the shoulder"
+      ],
+      "answer": 0,
+      "why": "The biceps flexes the elbow most strongly with the forearm supinated and most weakly when pronated; in a reverse curl it mainly tries to supinate the dumbbell, so the brachialis carries the load.",
+      "notes": [
+       "",
+       "Eccentric work happens while lowering the weight, not lifting it.",
+       "The triceps extends the elbow; the biceps is a flexor.",
+       "The biceps flexes the elbow as well; at the shoulder it gives only weak flexion."
+      ],
+      "tags": [
+       "Biceps - forearm position"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 19-year-old runs a 400 m race in about 50 seconds. Over the last 100 m his legs burn and he slows sharply, although he started with full glycogen stores. Which explains his fatigue best?",
+   "options": [
+    "His type I fibres, which power most of a sprint, have fatigued",
+    "His stored ATP lasted only 1 to 5 seconds, and after that his muscle could make no more ATP",
+    "Fatty acids from his adipose tissue could not reach the muscle fast enough",
+    "Creatine-P ran out after about 10 s; glycolysis to lactate then lowered his muscle pH",
+    "His muscle glycogen ran out, just as a marathon runner's does when he hits the wall"
+   ],
+   "answer": 3,
+   "why": "A sprint uses type II fibres. Stored ATP lasts 1 to 5 s and creatine-P about 10 s more, both fast and without O2; after that ATP comes from muscle glycogen broken down by anaerobic glycolysis to lactate. Lactate lowers sarcoplasmic pH and inhibits the enzymes that make ATP, so ATP use outruns synthesis: fatigue. Fifty seconds is far too short to empty full glycogen stores.",
+   "notes": [
+    "A sprint is powered by type II fibres; type I fibres serve long, slower work for hours.",
+    "Stored ATP does last 1 to 5 s, but creatine-P and then glycolysis go on making ATP; the trouble is the lactate this produces.",
+    "Blood-borne fatty acids fuel the late part of a long jog, not a 50-second sprint.",
+    "",
+    "Glycogen runs out in long endurance work; a 50 s race uses a fraction of full stores, so glycogen is his fuel here, not his limit."
+   ],
+   "miss": [
+    "sprint-type-i",
+    "atp-stops",
+    "fat-in-sprint",
+    null,
+    "hitting-wall-in-sprint"
+   ],
+   "tags": [
+    "clinical-case",
+    "Sprint fuels - lactate and fatigue"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which athlete is most likely to be limited by running out of muscle glycogen?",
+      "options": [
+       "A 100 m sprinter at 8 seconds",
+       "A 400 m runner at 45 seconds",
+       "A weightlifter during one lift",
+       "A runner near the end of a 2-hour race who did no carbohydrate loading"
+      ],
+      "answer": 3,
+      "why": "Hitting the wall is the exhaustion of muscle glycogen late in long endurance work, even with fat left; carbohydrate loading raises the stores so the wall comes later. Short efforts run on stored ATP, creatine-P and glycolysis long before glycogen is spent.",
+      "notes": [
+       "At 8 s a sprinter is on stored ATP and creatine-P.",
+       "At 45 s glycolysis to lactate limits him, not empty glycogen stores.",
+       "One lift lasts seconds and uses stored ATP and creatine-P.",
+       ""
+      ],
+      "tags": [
+       "Hitting the wall"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A needle biopsy of a 28-year-old runner's calf shows mostly small-diameter fibres that are red, packed with mitochondria and myoglobin, and surrounded by many capillaries. Which fibre type are they, and what fuels them most near the end of a 2-hour run?",
+   "options": [
+    "Type IIa; their own glycogen reserves, which are large",
+    "Type IIb; creatine-P and stored ATP",
+    "Type I; blood-borne fatty acids from adipose lipolysis",
+    "Type I; stored ATP, which lasts these fibres for hours",
+    "Type I; muscle glycogen broken down to lactate"
+   ],
+   "answer": 2,
+   "why": "Small, red fibres rich in capillaries, myoglobin and mitochondria are slow-oxidative type I fibres, usable for hours and highly fatigue resistant. In a long jog, glycogen to lactate covers only the first minutes; within 15 to 30 minutes the muscle shifts to fatty acids, and late in the run blood-borne fatty acids from adipose lipolysis predominate.",
+   "notes": [
+    "Large glycogen reserves and few mitochondria describe fast-twitch white fibres, not these red, mitochondria-rich ones.",
+    "Type IIb fibres are large, fast-glycolytic and usable for less than 5 minutes; creatine-P serves the first seconds of a sprint.",
+    "",
+    "Stored ATP lasts only 1 to 5 s in any fibre; hours is how long type I fibres can keep working.",
+    "Right type, but glycogen to lactate covers the first minutes before blood flow rises; late in a long run fatty acids predominate."
+   ],
+   "miss": [
+    "glycogen-fibre",
+    "red-fibre-type",
+    null,
+    "atp-store-duration",
+    "early-vs-late-fuel"
+   ],
+   "tags": [
+    "clinical-case",
+    "Fibre types and endurance fuel"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "4": [
+     {
+      "q": "Early in a long jog the working muscle runs on glycogen to lactate. What lets it move on to aerobic fuels after several minutes?",
+      "options": [
+       "Vasodilation raises blood flow to the muscle",
+       "Creatine-P runs out",
+       "Its type II fibres turn into type I fibres",
+       "Lactate stops being made because the pH falls"
+      ],
+      "answer": 0,
+      "why": "At the start, stored ATP, creatine-P and muscle glycogen to lactate carry the load until vasodilation raises blood flow, which takes several minutes. Then aerobic metabolism of glucose and fatty acids takes over.",
+      "notes": [
+       "",
+       "Creatine-P is spent within seconds; its loss does not bring O2 or blood-borne fuel.",
+       "Fibre types do not change during a run.",
+       "Low pH inhibits ATP-making enzymes and adds to fatigue; it does not switch fuels."
+      ],
+      "tags": [
+       "Jog fuels - blood flow"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
