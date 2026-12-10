@@ -6269,6 +6269,248 @@ SINA.lectures["semio-resp-symptoms"] = {
    "level": "recall",
    "sec": "s5",
    "followUps": {}
+  },
+  {
+   "q": "A 57-year-old man with a known peptic ulcer has had fever and a productive cough for 3 days. He says he 'threw up blood' this morning: about a tablespoon of bright red blood, full of small bubbles, that came up during a bout of coughing. He had felt slightly sick just before. Which findings argue for a respiratory source of the blood?",
+   "options": [
+    "The blood was bright red and full of small bubbles",
+    "Fever and a productive cough for 3 days",
+    "He felt slightly sick just before",
+    "It came up during a bout of coughing",
+    "He has a known peptic ulcer"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Hemoptysis and haematemesis are told apart on three points: the history, respiratory or digestive; the effort, coughing or vomiting; and the blood, bright red and frothy, or dark, not aerated and mixed with food debris. Here the blood is aerated and bright red, it came with coughing, and the recent history is respiratory, so this is hemoptysis. The ulcer and the nausea are digestive decoys: neither changes the effort or the look of the blood.",
+   "notes": [
+    "",
+    "",
+    "Nausea alone does not settle the source. What counts is the effort that brought the blood up, and here it was coughing, not vomiting.",
+    "",
+    "A digestive history is an argument for haematemesis, but here it is only background: the effort and the look of the blood both point to the airway, and a patient can have both conditions."
+   ],
+   "miss": [
+    null,
+    null,
+    "nausea-means-vomit",
+    null,
+    "history-over-effort"
+   ],
+   "tags": [
+    "clinical-case",
+    "hemoptysis-vs-haematemesis"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "4": [
+     {
+      "q": "If this blood had come from his ulcer, what would you expect to see?",
+      "options": [
+       "Dark blood, not aerated, mixed with food debris, brought up by vomiting",
+       "Fresh blood running down the back of the pharynx from the nose, without any effort",
+       "Bright red, frothy blood brought up by coughing",
+       "Pink, frothy sputum with crackles over both lungs"
+      ],
+      "answer": 0,
+      "why": "Haematemesis has a digestive history, comes with the effort of vomiting, and the blood is dark, not aerated and may hold food debris. Bright red frothy blood brought up by coughing is hemoptysis.",
+      "notes": [
+       "Right: the digestive column of the comparison, with vomiting as the effort and dark, non-aerated blood with food debris.",
+       "Blood running down the pharynx suggests a swallowed epistaxis, which the definition of hemoptysis also excludes.",
+       "This is the respiratory column: hemoptysis.",
+       "Frothy, sometimes salmon-pink sputum is the sputum of pulmonary oedema, not of a stomach bleed."
+      ],
+      "tags": [
+       "clinical-case",
+       "hemoptysis-vs-haematemesis"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 27-year-old man has had a sharp retrosternal pain for 2 days. It is worse when he breathes in deeply, coughs or swallows, it spreads to the left side of his neck and his left shoulder, and he has a dry cough. Which finding, if present, would best separate this pain from a pleuritic pain?",
+   "options": [
+    "Pain that becomes sharper on every deep breath in",
+    "A sharp, stabbing quality to the pain",
+    "A dry cough accompanying the pain",
+    "Pain that is eased when he sits leaning forward",
+    "Pain that is still present at rest"
+   ],
+   "answer": 3,
+   "why": "Pericarditis and pleurisy both give a sharp pain made worse by breathing in, and pleurisy blocks inspiration and comes with a dry cough. What belongs to pericarditis alone is relief on leaning forward, with pain worse on swallowing, radiation to the left neck and shoulder, and faint heart sounds. So relief on leaning forward separates them; the shared features do not.",
+   "notes": [
+    "Both pericarditis and pleurisy hurt more on inspiration, so this cannot separate them.",
+    "Sharpness is shared: pericarditis is sharp and pleural pain is stabbing.",
+    "A dry cough goes with pleurisy, and he already coughs, so it cannot tell the two apart.",
+    "",
+    "Neither pain is brought on by effort; pain at rest is expected in both and would rather separate them from angina."
+   ],
+   "miss": [
+    "shared-inspiratory-pain",
+    "sharpness-separates",
+    "dry-cough-separates",
+    null,
+    "rest-pain-separates"
+   ],
+   "tags": [
+    "clinical-case",
+    "pericarditis-vs-pleurisy"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "On examining this man, which finding would add weight to pericarditis?",
+      "options": [
+       "Rusty sputum with herpes on the lip",
+       "Pain reproduced by pressing on a rib",
+       "A swollen, painful calf",
+       "Faint heart sounds"
+      ],
+      "answer": 3,
+      "why": "The lecture's table gives pericarditis a sharp retrosternal pain, worse on cough, swallowing and inspiration, better leaning forward, radiating to the left neck and shoulder, with faint heart sounds. The other findings point to pneumonia, pulmonary embolism and a parietal cause.",
+      "notes": [
+       "Rusty sputum and herpes go with pneumonia.",
+       "Pain on pressing a rib points to a parietal cause such as a rib fracture.",
+       "A swollen, painful calf, a phlebitis, points to pulmonary embolism.",
+       "Right: faint heart sounds are on the pericarditis line of the table."
+      ],
+      "tags": [
+       "clinical-case",
+       "pericarditis-vs-pleurisy"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 63-year-old smoker has coughed up mucous sputum every morning for years. Over the last 2 months his cough has changed: it is now there all day, it has a double tone, and his voice is hoarse. He has lost 5 kg. How should the change be read?",
+   "options": [
+    "The double tone and hoarseness point to asthma triggered by speech and laughter",
+    "It is a subacute cough, because the change is only 2 months old",
+    "A cough present all day points to a sinus infection, which also makes the voice hoarse",
+    "Nothing new: chronic bronchitis explains a cough that is now present all day",
+    "The double tone points to the recurrent nerve, so a bronchial cancer must be sought"
+   ],
+   "answer": 4,
+   "why": "A change in the character of a long-standing cough is itself a signal. A bitonal cough means compression or paralysis of the recurrent nerve, and a chronic cough that becomes permanent, with weight loss, in a smoker fits bronchial cancer. Chronic bronchitis explains the morning sputum, not the new tone, the hoarseness or the weight loss.",
+   "notes": [
+    "An asthma cough is set off by allergens, cold, laughter or speech, but a bitonal cough points to the recurrent nerve, not to asthma.",
+    "Duration counts from the start of the cough, which has lasted years, and any cough over 8 weeks is chronic.",
+    "Sinus infection is one cause of a permanent cough, but it gives neither a bitonal cough nor weight loss.",
+    "Chronic bronchitis gives a productive morning cough; it does not explain a new bitonal cough, hoarseness and weight loss.",
+    ""
+   ],
+   "miss": [
+    "bitonal-asthma",
+    "duration-from-change",
+    "permanent-sinus-only",
+    "old-label-explains-new",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "cough-character-change"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which pattern defines chronic bronchitis?",
+      "options": [
+       "Productive cough with mucous sputum, mainly mornings, at least 3 months a year for 2 years running",
+       "A dry cough lasting more than 8 weeks",
+       "A bitonal cough with a hoarse voice",
+       "Over 100 mL of sputum every morning for years, with finger clubbing and snoring rales on auscultation"
+      ],
+      "answer": 0,
+      "why": "Chronic bronchitis is a productive cough with mucous sputum, mainly in the mornings, at least 3 months a year for 2 consecutive years. It explains a smoker's morning sputum, not a new bitonal cough.",
+      "notes": [
+       "Right: the lecture's definition.",
+       "Over 8 weeks makes any cough chronic; a dry cough does not fit chronic bronchitis, which is productive.",
+       "A bitonal cough points to recurrent nerve compression or paralysis.",
+       "Abundant morning sputum over 100 mL is bronchorrhoea, which points to bronchiectasis."
+      ],
+      "tags": [
+       "clinical-case",
+       "cough-character-change"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 69-year-old hypertensive woman has been increasingly breathless for 3 months. She coughs as soon as she lies flat, and twice this week she woke at night gasping and had to sit up on the edge of the bed. She is also breathless climbing stairs, and her breathlessness is mostly at night. Which features point to the heart rather than to asthma?",
+   "options": [
+    "Breathlessness when climbing stairs",
+    "Breathlessness that comes mostly at night",
+    "A cough that starts when she lies flat",
+    "Waking at night and having to sit up to breathe"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Night-time breathlessness is shared by heart failure, COPD, asthma and sleep apnoea, and exertion brings on both asthma and left heart failure, so neither separates them. What the lecture gives to heart failure is a dyspnoea that wakes the patient and makes her sit up, and a cough that starts on lying supine, from pulmonary oedema, GERD being the other supine cause.",
+   "notes": [
+    "Exercise brings on the cough and breathlessness of asthma as well as those of left heart failure, so it does not separate them.",
+    "Dyspnoea mostly at night is listed for heart failure, COPD, asthma and sleep apnoea alike.",
+    "",
+    ""
+   ],
+   "miss": [
+    "exertion-cardiac-only",
+    "nocturnal-cardiac-only",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "cardiac-vs-asthma-dyspnoea"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which features of a dyspnoea would point to asthma instead?",
+      "options": [
+       "Attacks set off by cold air, odours or laughter",
+       "Breathlessness on moving from lying to standing",
+       "Inspiratory dyspnoea with noisy breathing in",
+       "Expiratory dyspnoea with wheeze"
+      ],
+      "answers": [
+       0,
+       3
+      ],
+      "multi": true,
+      "why": "Expiratory dyspnoea means a low obstruction, as in asthma, and asthma is set off by allergens, irritants, cold, humidity, laughter, speech and odours. Inspiratory dyspnoea means a high, laryngotracheal obstruction, and breathlessness on moving from supine to upright is platypnoea.",
+      "notes": [
+       "Right: these are the asthma triggers in the lecture.",
+       "This is platypnoea, which is not an asthma feature.",
+       "Inspiratory dyspnoea points to a high, laryngotracheal obstruction.",
+       "Right: low obstruction, as in asthma."
+      ],
+      "tags": [
+       "clinical-case",
+       "cardiac-vs-asthma-dyspnoea"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -15828,6 +16070,247 @@ SINA.lectures["semio-resp-syndromes"] = {
      }
     ]
    }
+  },
+  {
+   "q": "A 67-year-old heavy smoker is breathless. The chest X-ray shows a dense, homogeneous opacity filling the whole left hemithorax. The trachea is pulled to the left and the left ribs are crowded together. Percussion of the left chest is dull. What is the most likely mechanism?",
+   "options": [
+    "A non-retracted pneumonia of the whole left lung",
+    "Collapse of the left lung behind a bronchial obstruction, such as a tumour",
+    "A left pneumothorax with the lung collapsed onto the hilum",
+    "A massive left pleural effusion, which thoracentesis in the dull zone will confirm",
+    "A mixed effusion with fluid filling the left pleural space"
+   ],
+   "answer": 1,
+   "why": "An opacity that pulls the trachea and mediastinum toward itself, with crowded ribs, is a retracted opacity: the lung has lost volume. The lecture's causes are bronchial obstruction by a tumour, compression by a node, and parenchymal destruction, and in a heavy smoker a tumour comes first. A large effusion does the opposite: it pushes the mediastinum and trachea away.",
+   "notes": [
+    "A non-retracted consolidation leaves the structures in place; crowded ribs and a pulled trachea mean volume loss.",
+    "",
+    "A pneumothorax is a lucency without lung markings and is hyperresonant, not a dense, dull opacity.",
+    "A large effusion whitens the hemithorax too, but it pushes the trachea and mediastinum to the other side; here they are pulled toward the opacity.",
+    "A mixed effusion shows an opacity under a lucency with a resonant top, and it too pushes the mediastinum away."
+   ],
+   "miss": [
+    "consolidation-no-retraction",
+    null,
+    "pneumothorax-opacity",
+    "white-hemithorax-effusion",
+    "mixed-effusion-pulls"
+   ],
+   "tags": [
+    "clinical-case",
+    "retracted-white-lung"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "If this opacity were a massive left pleural effusion, what would the X-ray show?",
+      "options": [
+       "A homogeneous opacity with the trachea and mediastinum pushed to the right",
+       "An opacity with the trachea pulled to the left and crowded ribs",
+       "A lucency around a thin visceral pleural line",
+       "An opacity with an air bronchogram inside it and the structures left in place"
+      ],
+      "answer": 0,
+      "why": "A large effusion fills the space and pushes the mediastinum and trachea away from it; a retracted consolidation pulls them toward it.",
+      "notes": [
+       "Right: fluid pushes the structures away.",
+       "Pulled structures and crowded ribs mean a retracted opacity, as in this patient.",
+       "A lucency with a visceral pleural line is a pneumothorax.",
+       "An air bronchogram with structures in place is a non-retracted consolidation."
+      ],
+      "tags": [
+       "clinical-case",
+       "retracted-white-lung"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 64-year-old with known bullous emphysema has a barrel chest and is hyperresonant on both sides at his usual visits. Today he has a sudden, stabbing pain under the right shoulder blade and is much more breathless. Which findings point to a new event rather than to his emphysema?",
+   "options": [
+    "Hyperresonance over the right chest",
+    "On X-ray, a thin pleural line with no lung markings beyond it",
+    "A sudden, stabbing pain on one side",
+    "Reduced tactile fremitus on the right",
+    "A wide retrosternal space on the lateral film"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Bullous emphysema and pneumothorax share hyperresonance and reduced fremitus and breath sounds, so these cannot reveal a pneumothorax in this man. What separates them is the onset, progressive in emphysema and sudden in pneumothorax with a stab-like submammary or subscapular pain, and the X-ray: a lucency without markings around a thin visceral pleural line. On prior lung damage such as COPD, the pneumothorax is secondary. Only a new difference between the two sides would make percussion or fremitus useful.",
+   "notes": [
+    "Diffuse hyperresonance is already part of his emphysema; on its own it cannot show air in the pleura.",
+    "",
+    "",
+    "Fremitus is reduced in both emphysema and pneumothorax.",
+    "A wide anteroposterior diameter and retrosternal space are X-ray signs of the emphysema itself."
+   ],
+   "miss": [
+    "shared-hyperresonance",
+    null,
+    null,
+    "shared-fremitus",
+    "emphysema-xray-sign"
+   ],
+   "tags": [
+    "clinical-case",
+    "pneumothorax-on-emphysema"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "In a patient with no known lung disease, which finding separates a pneumothorax from bullous emphysema?",
+      "options": [
+       "Reduced tactile fremitus",
+       "Reduced breath sounds",
+       "Hyperresonance on percussion",
+       "A sudden onset"
+      ],
+      "answer": 3,
+      "why": "The two syndromes share hyperresonance and reduced fremitus and breath sounds. The onset differs: sudden in pneumothorax, progressive in bullous emphysema.",
+      "notes": [
+       "Fremitus is reduced in both.",
+       "Breath sounds are reduced in both.",
+       "Both are hyperresonant.",
+       "Right: the onset column of the comparison table."
+      ],
+      "tags": [
+       "clinical-case",
+       "pneumothorax-on-emphysema"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 26-year-old has had night sweats, fever and a right pleural effusion for 3 weeks. Thoracentesis returns clear, yellow fluid with an albumin of 41 g/L. How should the fluid be read?",
+   "options": [
+    "A transudate, since an exudate would look purulent",
+    "Neither, since albumin cannot classify pleural fluid",
+    "A transudate, since clear yellow fluid comes from a mechanical cause",
+    "A chyliform effusion, given its yellow colour",
+    "An inflammatory exudate, despite its clear serofibrinous look"
+   ],
+   "answer": 4,
+   "why": "The look and the chemistry answer different questions. Clear yellow fluid is serofibrinous, which describes its appearance; exudate or transudate is decided by albumin, over 30 g/L for an inflammatory exudate and under 30 g/L for a mechanical transudate. At 41 g/L this is an exudate, which fits a febrile, sweating young patient.",
+   "notes": [
+    "Purulent fluid is one kind of exudate, not the only one; a clear serofibrinous fluid can be an exudate.",
+    "Albumin is the lecture's criterion: over 30 g/L exudate, under 30 g/L transudate.",
+    "Clear yellow describes a serofibrinous look, which an exudate can have; the albumin of 41 g/L, over 30, makes it an exudate.",
+    "Chyliform fluid is milky, not clear yellow.",
+    ""
+   ],
+   "miss": [
+    "exudate-must-be-pus",
+    "albumin-irrelevant",
+    "clear-means-transudate",
+    "yellow-chyliform",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "exudate-clear"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "Pleural fluid is clear yellow with an albumin of 18 g/L. How is it classified?",
+      "options": [
+       "An exudate, from an inflammatory cause",
+       "A serohaematic pleurisy",
+       "A transudate, from a mechanical cause",
+       "A purulent pleurisy"
+      ],
+      "answer": 2,
+      "why": "Albumin under 30 g/L makes a transudate, mechanical in origin; over 30 g/L an exudate, inflammatory. The look, here clear yellow, does not decide it.",
+      "notes": [
+       "An exudate needs albumin over 30 g/L.",
+       "Serohaematic fluid is blood-stained.",
+       "Right: under 30 g/L.",
+       "Purulent fluid is frank pus, not clear yellow."
+      ],
+      "tags": [
+       "clinical-case",
+       "exudate-clear"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 58-year-old smoker has had headaches, dizziness and ringing in the ears for 2 weeks. His eyelids are puffy each morning and his neck veins are distended. The chest X-ray shows a right upper mediastinal opacity. Which findings would show that this syndrome has moved to its late stage?",
+   "options": [
+    "Turgid jugular veins",
+    "Puffy eyelids on waking",
+    "Permanent swelling of the face, neck and upper chest",
+    "Dilated collateral veins over the chest wall",
+    "Facial cyanosis that worsens on coughing"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Headache, dizziness, tinnitus, eyelid oedema and jugular turgor are the early signs of superior vena cava syndrome. As the obstruction progresses, the late stage adds oedema of the face, neck and thorax, collateral venous circulation, telangiectasia and cyanosis that worsens on coughing. Signs he already has cannot mark a progression.",
+   "notes": [
+    "Jugular turgor is also an early sign.",
+    "Eyelid oedema is an early sign, and he already has it.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "early-as-late",
+    "early-as-late",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "svc-progression"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "1": [
+     {
+      "q": "A patient with a mediastinal mass has eyelid oedema and jugular turgor, but no facial cyanosis or collateral veins. What does this show?",
+      "options": [
+       "The early stage of superior vena cava syndrome",
+       "Compression of the thoracic duct by the mediastinal mass",
+       "The late stage of superior vena cava syndrome",
+       "An inferior vena cava syndrome"
+      ],
+      "answer": 0,
+      "why": "Eyelid oedema and jugular turgor, with headache, dizziness and tinnitus, are early signs; collateral veins, face and neck oedema and cyanosis on coughing are late.",
+      "notes": [
+       "Right: only early signs are present.",
+       "Thoracic duct compression is another circulatory sign, not this picture.",
+       "The late stage needs facial and cervical oedema, collateral veins or cyanosis.",
+       "Inferior vena cava syndrome gives hepatomegaly, ascites and leg oedema."
+      ],
+      "tags": [
+       "clinical-case",
+       "svc-progression"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -20031,6 +20514,245 @@ SINA.lectures["semio-cv-lhf"] = {
      "u": "https://en.wikipedia.org/wiki/Pulmonary_edema"
     }
    ]
+  },
+  {
+   "q": "Two years after an anterior myocardial infarction, a 61-year-old man is breathless on exertion. Echocardiography shows an end-diastolic volume of 160 mL and an end-systolic volume of 112 mL; his heart rate is 75 per minute. What are his ejection fraction and type of failure?",
+   "options": [
+    "Ejection fraction 70%: preserved, so diastolic failure",
+    "Ejection fraction 30%: diastolic failure with a dilated cavity",
+    "Ejection fraction 43%: borderline between systolic failure and normal",
+    "Ejection fraction 30%: reduced, so systolic failure"
+   ],
+   "answer": 3,
+   "why": "Stroke volume is EDV minus ESV: 160 − 112 = 48 mL. Ejection fraction is stroke volume divided by EDV: 48 / 160 = 30%. At 40% or less the ejection fraction is reduced, which is systolic failure, and ischaemic heart disease after an infarction is its main cause.",
+   "notes": [
+    "70% is ESV divided by EDV, the fraction left behind, not the fraction ejected.",
+    "The number is right, but a dilated, weak ventricle with a reduced ejection fraction is systolic failure; diastolic failure has a thick, stiff, small cavity.",
+    "43% is stroke volume divided by ESV; the denominator must be the EDV.",
+    ""
+   ],
+   "miss": [
+    "esv-over-edv",
+    "dilated-diastolic",
+    "sv-over-esv",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "ef-calculation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "Echocardiography shows an EDV of 150 mL and an ESV of 90 mL. What is the ejection fraction?",
+      "options": [
+       "67%",
+       "60%",
+       "50%",
+       "40%"
+      ],
+      "answer": 3,
+      "why": "Stroke volume = 150 − 90 = 60 mL; ejection fraction = 60 / 150 = 40%, the upper limit of systolic failure.",
+      "notes": [
+       "67% is stroke volume / ESV; the denominator must be the EDV.",
+       "60% is ESV / EDV, the fraction left in the ventricle.",
+       "50% has no basis in these volumes.",
+       "Right: 60 / 150."
+      ],
+      "tags": [
+       "clinical-case",
+       "ef-calculation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 72-year-old with ischaemic heart failure is brought in at 3 a.m. He is anxious and sweating, cannot finish his sentences and coughs up pink froth; crackles are heard over both lungs. Which further finding would make you reconsider acute pulmonary oedema as the whole explanation?",
+   "options": [
+    "Pale, cold and clammy skin",
+    "Crackles over both lungs, rising toward the mid-zones",
+    "He cannot lie flat without becoming more breathless",
+    "He woke an hour after falling asleep with a feeling of drowning",
+    "A temperature of 39 °C with crackles confined to one lobe"
+   ],
+   "answer": 4,
+   "why": "Orthopnoea, paroxysmal nocturnal dyspnoea, pink frothy sputum, bilateral crackles, pallor and sweating all belong to acute pulmonary oedema. Fever with focal signs is what pneumonia gives, and asthma gives wheeze, so a high fever with crackles limited to one lobe points to another or an added diagnosis.",
+   "notes": [
+    "Pallor and sweating are on the lecture's list for pulmonary oedema.",
+    "Bilateral crackles are the crackles of pulmonary oedema, from fluid leaking into both lungs.",
+    "Orthopnoea, breathlessness on lying down, is one of the signs of pulmonary oedema.",
+    "Waking 1 to 2 hours after falling asleep with air hunger or a feeling of drowning is paroxysmal nocturnal dyspnoea, a sign of pulmonary oedema.",
+    ""
+   ],
+   "miss": [
+    "pallor-against",
+    "bilateral-crackles-against",
+    "orthopnoea-against",
+    "pnd-against",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "oedema-vs-pneumonia"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which of these are signs of acute pulmonary oedema?",
+      "options": [
+       "Coughing up pink froth",
+       "Fever with crackles over one lobe",
+       "Trouble speaking in full sentences",
+       "Paroxysmal nocturnal dyspnoea"
+      ],
+      "answers": [
+       0,
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "The lecture lists coughing up blood or pink froth, orthopnoea, paroxysmal nocturnal dyspnoea, trouble speaking in full sentences, anxiety, reduced alertness, pallor and sweating. Fever with focal signs belongs to pneumonia.",
+      "notes": [
+       "Right: pink, frothy sputum.",
+       "Fever with focal signs is pneumonia.",
+       "Right: on the list.",
+       "Right: waking 1 to 2 hours after falling asleep with air hunger."
+      ],
+      "tags": [
+       "clinical-case",
+       "oedema-vs-pneumonia"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 68-year-old with heart failure lists his complaints: he wakes at night gasping, cannot lie flat and coughs up pinkish froth. On examination his neck veins are full and his liver is enlarged and tender. Which of his findings come from fluid backing up into the lungs?",
+   "options": [
+    "A large, tender liver",
+    "Coughing up pinkish froth",
+    "Breathlessness when lying flat",
+    "Full, distended neck veins",
+    "Waking at night gasping for air"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "On the left, blood backs up into the pulmonary veins and fluid leaks into the lungs: dyspnoea, orthopnoea, paroxysmal nocturnal dyspnoea, frothy sputum and crackles. Distended jugular veins and a large liver come from systemic venous congestion, which means the right heart is failing too.",
+   "notes": [
+    "Hepatomegaly is also systemic venous congestion from right heart failure.",
+    "",
+    "",
+    "Jugular distension is systemic venous congestion, a right heart sign.",
+    ""
+   ],
+   "miss": [
+    "liver-left",
+    null,
+    null,
+    "jvd-left",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "lung-vs-systemic-congestion"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "In this man, what do the full neck veins and the tender liver tell you?",
+      "options": [
+       "The pulmonary oedema has become more severe",
+       "His left ventricle has recovered",
+       "The right heart is failing as well",
+       "He has developed a pneumonia"
+      ],
+      "answer": 2,
+      "why": "Distended jugular veins, a large liver and spleen, ascites and leg swelling come from systemic venous congestion: right heart failure. Pulmonary oedema gives lung signs, and pneumonia gives fever and focal signs.",
+      "notes": [
+       "Pulmonary oedema shows in the lungs, not in the neck veins and liver.",
+       "Nothing here measures left ventricular function.",
+       "Right: systemic venous congestion.",
+       "Pneumonia gives fever and focal lung signs."
+      ],
+      "tags": [
+       "clinical-case",
+       "lung-vs-systemic-congestion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 34-year-old woman had a flu-like illness 3 weeks ago and is now breathless on exertion. She has no hypertension. Echocardiography shows a dilated left ventricle with thin walls and an ejection fraction of 32%. Which cause fits this ventricle?",
+   "options": [
+    "Restrictive cardiomyopathy",
+    "Long-standing hypertension",
+    "Hypertrophic cardiomyopathy",
+    "Myocarditis",
+    "Aortic stenosis"
+   ],
+   "answer": 3,
+   "why": "A dilated, weak, thin-walled ventricle with an ejection fraction of 40% or less is systolic failure. Its causes in the lecture are ischaemic heart disease, dilated cardiomyopathy and myocarditis, and a recent viral illness in a young woman with no coronary history points to myocarditis. The other options make the wall thick and stiff: diastolic failure.",
+   "notes": [
+    "Restrictive cardiomyopathy impairs filling: diastolic failure.",
+    "Long-standing hypertension is the main cause of diastolic failure, with a thick, stiff, small ventricle.",
+    "Hypertrophic cardiomyopathy gives a thick wall and a small cavity.",
+    "",
+    "Aortic stenosis thickens the wall and causes diastolic failure."
+   ],
+   "miss": [
+    "restrictive-systolic",
+    "htn-systolic",
+    "hcm-systolic",
+    null,
+    "as-systolic"
+   ],
+   "tags": [
+    "clinical-case",
+    "systolic-cause"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "A 74-year-old with long-standing hypertension is breathless. Which ventricle would you expect on echocardiography?",
+      "options": [
+       "A normal ventricle, since long-standing hypertension affects only the arteries and not the heart",
+       "A dilated ventricle with a borderline ejection fraction of 45%",
+       "A dilated, thin-walled ventricle with an ejection fraction of 40% or less",
+       "A thick, stiff ventricle with a small cavity and an ejection fraction of 50% or more"
+      ],
+      "answer": 3,
+      "why": "Long-standing hypertension is the main cause of diastolic failure: the wall thickens and stiffens, the cavity is small, and the ejection fraction is preserved, usually 50% or more.",
+      "notes": [
+       "Hypertension makes the ventricle pump harder and its wall hypertrophy.",
+       "A dilated ventricle is the systolic picture, not the hypertensive one.",
+       "This is systolic failure, whose main cause is ischaemic heart disease.",
+       "Right: diastolic failure with a preserved ejection fraction."
+      ],
+      "tags": [
+       "clinical-case",
+       "systolic-cause"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -21693,6 +22415,241 @@ SINA.lectures["semio-cv-rhf"] = {
      }
     ]
    }
+  },
+  {
+   "q": "A 68-year-old with 40 pack-years and a chronic productive cough now has ankle oedema, distended neck veins and a tender, enlarged liver. Which single finding argues that his right heart failure is not secondary to left heart failure?",
+   "options": [
+    "Distended jugular veins",
+    "A normal left ventricle on echocardiography",
+    "A tender liver enlarged below the costal margin",
+    "Fatigue and loss of appetite",
+    "Pitting oedema of both ankles, leaving 3 to 4 mm pits"
+   ],
+   "answer": 1,
+   "why": "Left heart failure is the commonest cause of right heart failure, so it must be ruled out before blaming the lungs. Oedema, jugular distension, a congested liver and anorexia are signs of systemic congestion whatever the cause. A normal left ventricle removes the commonest cause and, in a heavy smoker with a chronic productive cough, leaves the chain of hypoxia, pulmonary hypertension and right ventricular failure: cor pulmonale.",
+   "notes": [
+    "Jugular distension is shared by every right heart failure, including one caused by the left heart.",
+    "",
+    "A congested liver is a sign of right heart failure of any cause.",
+    "Anorexia and fatigue come from systemic congestion whatever the cause.",
+    "Pitting oedema shows raised peripheral venous pressure, which any right heart failure gives."
+   ],
+   "miss": [
+    "jvd-cause",
+    null,
+    "liver-cause",
+    "gi-cause",
+    "oedema-cause"
+   ],
+   "tags": [
+    "clinical-case",
+    "cor-pulmonale-vs-lhf"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "In chronic lung disease, which chain leads to right heart failure?",
+      "options": [
+       "A left-to-right shunt overloading the right ventricle with volume",
+       "Hypoxia, arteriole constriction, pulmonary hypertension, right ventricular hypertrophy, failure",
+       "Systemic hypertension thickening the right ventricular wall",
+       "Left ventricular failure, then raised pulmonary venous pressure, then pulmonary oedema and fluid in the alveoli"
+      ],
+      "answer": 1,
+      "why": "In COPD, hypoxia constricts the pulmonary arterioles; the diffuse, sustained constriction raises pulmonary vascular resistance, the right ventricle hypertrophies and then fails.",
+      "notes": [
+       "A shunt through a septal defect is a volume load, not a lung cause.",
+       "Right: the lecture's COPD chain.",
+       "Systemic hypertension loads the left ventricle.",
+       "This is left heart failure, the commonest cause overall, but not the lung chain."
+      ],
+      "tags": [
+       "clinical-case",
+       "cor-pulmonale-vs-lhf"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 72-year-old with chronic right heart failure has lost 4 kg in 2 months, although his ankles are more swollen than before. He has little appetite and feels bloated after small meals. How should the weight loss be read?",
+   "options": [
+    "It shows that pulmonary congestion has now set in",
+    "His oedema must be improving, since he weighs less",
+    "Weight loss rules out venous congestion, so his oedema must have another cause",
+    "Congestion of the gut cuts intake while fluid still builds in the tissues"
+   ],
+   "answer": 3,
+   "why": "In right heart failure, raised venous pressure congests the liver and gut, giving anorexia, fatigue and digestive distress, and the comparison places weight loss under right heart failure. Fluid retention adds weight at the same time. The scale shows the sum: tissue lost through poor intake can hide or outweigh retained fluid, so a falling weight does not mean the congestion is better.",
+   "notes": [
+    "Pulmonary congestion gives orthopnoea and dyspnoea, not anorexia, bloating and weight loss.",
+    "His ankles are more swollen, so fluid is building up; the weight lost is tissue, not oedema.",
+    "Weight loss sits under right heart failure in the lecture; it fits congestion of the gut.",
+    ""
+   ],
+   "miss": [
+    "lung-congestion-weight",
+    "weight-down-oedema-better",
+    "weight-loss-excludes-congestion",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "weight-loss-rhf"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "In right heart failure, which complaints come from congestion of the gut and liver?",
+      "options": [
+       "Frothy sputum",
+       "Bloating and digestive distress",
+       "Anorexia",
+       "Orthopnoea"
+      ],
+      "answers": [
+       1,
+       2
+      ],
+      "multi": true,
+      "why": "Peripheral congestion reaches the liver and GI tract: anorexia, GI distress and, in time, weight loss. Orthopnoea and frothy sputum are signs of pulmonary congestion from the left heart.",
+      "notes": [
+       "Frothy sputum is pulmonary oedema.",
+       "Right: GI congestion.",
+       "Right: GI congestion.",
+       "Orthopnoea comes from fluid in the lungs."
+      ],
+      "tags": [
+       "clinical-case",
+       "weight-loss-rhf"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 66-year-old with COPD is admitted restless and anxious, with a heart rate of 118 and a respiratory rate of 30; he is not cyanosed. Two hours later his heart rate is 46, his lips are blue and he is thrashing about in bed. How should the fall in heart rate be read?",
+   "options": [
+    "A sign that his right heart failure is resolving",
+    "An improvement: his heart rate is back toward normal",
+    "Hypoxia deepening into its severe form",
+    "A calming effect as his anxiety settles"
+   ],
+   "answer": 2,
+   "why": "The lecture gives two stages. Hypoxia brings restlessness, anxiety, headache, confusion, dyspnoea, tachycardia and tachypnoea; severe hypoxia brings bradycardia, extreme restlessness and cyanosis. A heart rate falling from 118 to 46 while he turns blue and more agitated is the heart giving way under severe hypoxia, not a recovery.",
+   "notes": [
+    "Nothing in this picture shows less congestion; what has changed is his oxygenation.",
+    "A slower rate with new cyanosis and extreme restlessness is the severe stage, not a recovery.",
+    "",
+    "His agitation has worsened, not settled; here the bradycardia goes with extreme restlessness."
+   ],
+   "miss": [
+    "bradycardia-rhf-better",
+    "bradycardia-improvement",
+    null,
+    "bradycardia-calm"
+   ],
+   "tags": [
+    "clinical-case",
+    "hypoxia-bradycardia"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "A patient with COPD is anxious, with a heart rate of 112, and is not cyanosed. Which change would mark severe hypoxia?",
+      "options": [
+       "His heart rate rising to 125",
+       "A headache",
+       "Bradycardia with cyanosis",
+       "Mild confusion"
+      ],
+      "answer": 2,
+      "why": "The lecture lists bradycardia, extreme restlessness and cyanosis for severe hypoxia; headache, confusion, anxiety and a fast heart rate belong to hypoxia.",
+      "notes": [
+       "A faster rate fits hypoxia; the severe stage brings bradycardia.",
+       "Headache is listed for hypoxia.",
+       "Right: the severe stage.",
+       "Confusion is listed for hypoxia."
+      ],
+      "tags": [
+       "clinical-case",
+       "hypoxia-bradycardia"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 70-year-old has had ischaemic left heart failure for 6 years. He now has distended neck veins, ascites and pitting oedema of the legs. Which statements explain how his right heart came to fail?",
+   "options": [
+    "A left-to-right shunt overloaded the right heart with volume",
+    "Pressure in the pulmonary artery rose behind the failing left heart",
+    "The right ventricle then struggled to pump against it",
+    "Hypoxic pulmonary vasoconstriction from COPD started the process",
+    "Its wall may have stretched and thinned, or thickened"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Right heart failure is most often caused by left heart failure. Blood backs up, pulmonary artery pressure rises and the right ventricle struggles, so less blood reaches the left side and the body. Its wall stretches and thins, a dilatation, or thickens, a hypertrophy, and ischaemic, irritable cells add arrhythmias.",
+   "notes": [
+    "A shunt through an atrial or ventricular septal defect overloads the right heart with volume; he has no such defect.",
+    "",
+    "",
+    "Hypoxic vasoconstriction drives right heart failure in chronic lung disease; nothing in his history points to COPD.",
+    ""
+   ],
+   "miss": [
+    "shunt-default",
+    null,
+    null,
+    "cor-pulmonale-default",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "biventricular-mechanism"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {
+    "3": [
+     {
+      "q": "In chronic lung disease, what starts the chain that ends in right heart failure?",
+      "options": [
+       "A septal defect",
+       "Systemic hypertension",
+       "Hypoxia",
+       "Left ventricular failure"
+      ],
+      "answer": 2,
+      "why": "In COPD, hypoxia constricts the pulmonary arterioles, pulmonary hypertension follows, and the right ventricle hypertrophies and fails.",
+      "notes": [
+       "A septal defect is a volume load from a shunt.",
+       "Systemic hypertension loads the left ventricle.",
+       "Right: the first link.",
+       "Left heart failure is the commonest cause of right heart failure, but it is not the lung chain."
+      ],
+      "tags": [
+       "clinical-case",
+       "biventricular-mechanism"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -22886,6 +23843,237 @@ SINA.lectures["semio-cv-angina"] = {
      "n": 10
     }
    ]
+  },
+  {
+   "q": "A 24-year-old footballer, whose uncle died suddenly at 35, has a squeezing chest pain when he sprints that settles within minutes of rest. Echocardiography shows a markedly thickened left ventricular wall, and coronary angiography shows no plaque. What explains his pain?",
+   "options": [
+    "A thick muscle wall whose oxygen need outruns supply on exertion",
+    "A clot forming on a plaque, as in unstable angina",
+    "Coronary spasm of a normal artery, as in Prinzmetal angina",
+    "A fixed atherosclerotic plaque narrowing the artery by more than 70 percent"
+   ],
+   "answer": 0,
+   "why": "Stable angina classically comes from a fixed plaque, but the lecture also gives causes that thicken the muscle wall: hypertrophic cardiomyopathy, which is genetic, aortic stenosis and hypertension. A thick wall needs more oxygen; when he sprints, demand outruns supply, and rest lowers it again. The family history and the thick wall fit the genetic form, and the clean angiogram rules out a plaque.",
+   "notes": [
+    "",
+    "Unstable angina is unpredictable and comes at rest; his pain is predictable on exertion and settles with rest.",
+    "Vasospastic angina comes at any time, often at night, not predictably on exertion.",
+    "The angiogram shows no plaque, so a fixed stenosis cannot be the cause."
+   ],
+   "miss": [
+    null,
+    "unstable-on-exertion",
+    "spasm-on-exertion",
+    "angina-needs-plaque"
+   ],
+   "tags": [
+    "clinical-case",
+    "hcm-angina"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "A 72-year-old with known severe aortic stenosis has chest pain on exertion, and his coronary arteries are normal. What is the mechanism?",
+      "options": [
+       "Pumping against high pressure thickens the wall, which needs more oxygen",
+       "A fixed plaque narrows a coronary artery",
+       "A clot forming on a plaque blocks flow even at rest, as in unstable angina",
+       "Spasm closes a coronary artery at night"
+      ],
+      "answer": 0,
+      "why": "The lecture's other causes of stable angina thicken the muscle wall: hypertrophic cardiomyopathy, and pumping against high pressure in aortic stenosis or hypertension. The thicker wall needs more oxygen than it can get on exertion.",
+      "notes": [
+       "Right: the aortic stenosis mechanism in the lecture.",
+       "His coronary arteries are normal.",
+       "That is unstable angina, unpredictable and at rest.",
+       "That is vasospastic angina."
+      ],
+      "tags": [
+       "clinical-case",
+       "hcm-angina"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "During a treadmill test, a 60-year-old man develops his usual chest tightness, and the ECG shows ST-segment depression that disappears within minutes of resting. Which part of the heart wall is ischaemic, and why that part?",
+   "options": [
+    "The subendocardium, because it lies closest to the coronary artery",
+    "The subendocardium, the inner layer farthest along the branches",
+    "The epicardium, because the coronary artery runs on its surface",
+    "The whole wall thickness, because the artery is completely blocked"
+   ],
+   "answer": 1,
+   "why": "ST depression in stable and unstable angina reflects subendocardial ischaemia; ST elevation means transmural ischaemia, as in vasospasm. The coronary artery runs on the epicardium and sends its branches inward, so the subendocardium, at the end of those branches, gets less oxygen first when demand rises.",
+   "notes": [
+    "The layer is right but the reason is reversed: the subendocardium is the farthest from the artery on the epicardium.",
+    "",
+    "The epicardium carries the artery, so it is the best supplied layer, not the first to suffer.",
+    "Transmural ischaemia shows as ST elevation, as in vasospastic angina, and here the ECG returns to normal at rest."
+   ],
+   "miss": [
+    "subendo-closest",
+    null,
+    "epicardium-first",
+    "transmural-st-depression"
+   ],
+   "tags": [
+    "clinical-case",
+    "subendocardial"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "During an attack of Prinzmetal angina, the ECG shows ST-segment elevation. Which ischaemia does this reflect?",
+      "options": [
+       "Transmural",
+       "None, as the change is a spasm artefact",
+       "Epicardial only",
+       "Subendocardial"
+      ],
+      "answer": 0,
+      "why": "In the lecture's comparison, stable and unstable angina give subendocardial ischaemia with ST depression; vasospastic angina gives transmural ischaemia with ST elevation.",
+      "notes": [
+       "Right: ST elevation means transmural ischaemia.",
+       "The ST elevation is the sign used to diagnose Prinzmetal angina, not an artefact.",
+       "Ischaemia reaches the inner layer first; the epicardium is never ischaemic alone.",
+       "Subendocardial ischaemia shows as ST depression."
+      ],
+      "tags": [
+       "clinical-case",
+       "subendocardial"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Two men aged 62 both have chest pain from coronary disease, and in both the ECG during pain shows ST-segment depression. Which features would tell you which of them has unstable angina?",
+   "options": [
+    "Pain that now comes at rest, without a trigger",
+    "ST-segment depression during the pain",
+    "Pain that settles neither with rest nor with his tablets",
+    "An atherosclerotic plaque in the culprit artery",
+    "Pain brought on by cold weather or a heavy meal"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Stable and unstable angina both cause subendocardial ischaemia with ST depression, and both rest on a plaque: a fixed plaque in stable angina, a clot on the plaque in unstable angina. What separates them is the pattern. Stable angina is predictable, set off by exertion, stress, cold or heavy meals, and responds to rest and medication; unstable angina is unpredictable, comes even at rest and responds to neither.",
+   "notes": [
+    "",
+    "ST depression is the same in both, so it cannot separate them.",
+    "",
+    "Both rest on a plaque; what differs is the clot on it in unstable angina.",
+    "Cold and heavy meals are classic triggers of stable angina."
+   ],
+   "miss": [
+    null,
+    "st-separates",
+    null,
+    "plaque-separates",
+    "trigger-unstable"
+   ],
+   "tags": [
+    "clinical-case",
+    "stable-vs-unstable"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which ECG change during an attack points to vasospastic angina?",
+      "options": [
+       "ST-segment elevation",
+       "Sawtooth F waves",
+       "Absent P waves",
+       "ST-segment depression"
+      ],
+      "answer": 0,
+      "why": "Vasospastic angina gives transmural ischaemia with ST elevation during attacks; stable and unstable angina give ST depression.",
+      "notes": [
+       "Right: transmural ischaemia.",
+       "Sawtooth waves are atrial flutter.",
+       "Absent P waves are atrial fibrillation.",
+       "ST depression is shared by stable and unstable angina."
+      ],
+      "tags": [
+       "clinical-case",
+       "stable-vs-unstable"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 76-year-old diabetic woman has had a burning discomfort in the upper abdomen for a year. It comes after meals and when she climbs the stairs to her flat, eases within minutes of rest, and sometimes makes her sweat and feel short of breath. Her doctor calls it indigestion. What is the right reading?",
+   "options": [
+    "Angina must be considered: in older patients it can sit in the stomach area after meals",
+    "Angina is excluded, because her pain is neither squeezing nor felt anywhere in the chest itself",
+    "Unstable angina, since the pain is not in the chest",
+    "Reflux disease, since the discomfort is burning and comes after meals"
+   ],
+   "answer": 0,
+   "why": "Angina is classically a squeezing pain or heaviness in the chest, but the lecture warns that the elderly may feel it in the stomach area after meals and that women may describe burning. The pattern gives it away: it comes with exertion and with meals, both of which raise the heart's work, eases with rest, and brings sweating and breathlessness.",
+   "notes": [
+    "",
+    "The lecture lists atypical forms: stomach-area pain in the elderly and burning in women.",
+    "Unstable angina is defined by its pattern, unpredictable and at rest, not by its site; her pain is predictable and settles with rest.",
+    "Burning after meals fits reflux, but reflux is not brought on by climbing stairs and relieved by rest, and it does not cause sweating."
+   ],
+   "miss": [
+    null,
+    "angina-must-squeeze",
+    "atypical-site-unstable",
+    "burning-means-reflux"
+   ],
+   "tags": [
+    "clinical-case",
+    "atypical-angina"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which features of a chest or epigastric pain point to stable angina?",
+      "options": [
+       "Relieved within minutes by rest",
+       "Brought on by exertion",
+       "Wakes the patient at night with ST elevation",
+       "Comes unpredictably at rest"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "multi": true,
+      "why": "Stable angina is predictable, set off by exertion, emotional stress, cold or heavy meals, and relieved by rest and medication. Night pain with ST elevation is vasospastic, and unpredictable pain at rest is unstable.",
+      "notes": [
+       "Right: rest lowers the demand.",
+       "Right: exertion is the classic trigger.",
+       "That is vasospastic angina.",
+       "That is unstable angina."
+      ],
+      "tags": [
+       "clinical-case",
+       "atypical-angina"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -24075,6 +25263,234 @@ SINA.lectures["semio-cv-arrhythmia"] = {
      "n": 18
     }
    ]
+  },
+  {
+   "q": "A 78-year-old man with untreated atrial fibrillation suddenly loses the use of his right arm and his speech. Where did the clot most likely form, and which route did it take?",
+   "options": [
+    "In the right atrium, then the pulmonary artery to the brain",
+    "In the left atrial appendage, then the pulmonary veins to the brain",
+    "In the left atrial appendage, then the aorta and a carotid artery",
+    "In a leg vein, then through the right heart to the brain"
+   ],
+   "answer": 2,
+   "why": "In atrial fibrillation the atria no longer contract in a coordinated way, so blood stagnates in the left atrial appendage and clots. A clot that leaves the left heart travels via the aorta and the carotid arteries to a cerebral artery and kills the tissue beyond. Clots from the veins or the right heart go to the lungs, not the brain.",
+   "notes": [
+    "A right-heart clot also goes to the lungs, not to the brain.",
+    "The source is right, but the pulmonary veins bring blood into the left atrium; they do not carry it out to the brain.",
+    "",
+    "A venous clot passes through the right heart into the pulmonary arteries and lodges in the lungs."
+   ],
+   "miss": [
+    "right-heart-to-brain",
+    "pulm-veins-outflow",
+    null,
+    "venous-to-brain"
+   ],
+   "tags": [
+    "clinical-case",
+    "embolic-path"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which element of Virchow's triad explains the clot that forms in AF?",
+      "options": [
+       "Inflammation of the leg veins after a period of bed rest",
+       "Hypercoagulability of the blood",
+       "Injury to the vessel wall",
+       "Stasis of blood in the left atrial appendage"
+      ],
+      "answer": 3,
+      "why": "Virchow's triad is endothelial injury, abnormal flow, meaning stasis or turbulence, and hypercoagulability. In atrial fibrillation the element is stasis.",
+      "notes": [
+       "Leg-vein clots are venous and travel to the lungs.",
+       "Hypercoagulability is the third element, not the AF one.",
+       "Endothelial injury is another element, not the one at work in AF.",
+       "Right: abnormal flow, as stasis."
+      ],
+      "tags": [
+       "clinical-case",
+       "embolic-path"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 73-year-old with mitral valve disease has palpitations and fatigue, and his pulse is fast. Which ECG finding would show that the rhythm is atrial flutter and not atrial fibrillation?",
+   "options": [
+    "Sawtooth waves at an atrial rate of about 300 per minute",
+    "Chaotic, disorganised atrial activity at about 450 per minute",
+    "An irregularly irregular ventricular rhythm",
+    "No distinct P waves before the QRS complexes"
+   ],
+   "answer": 0,
+   "why": "Atrial flutter is an organised, rapid re-entrant circuit: sawtooth F waves at an atrial rate of 250 to 350 per minute, with ventricles that are often regular. Atrial fibrillation is chaotic and disorganised, at 350 to 600 per minute, with no distinct P waves and an irregularly irregular ventricular rhythm.",
+   "notes": [
+    "",
+    "Chaotic activity at that rate is fibrillation.",
+    "An irregularly irregular rhythm is typical of fibrillation; in flutter the ventricles are often regular.",
+    "Absent distinct P waves are the hallmark of fibrillation."
+   ],
+   "miss": [
+    null,
+    "chaos-flutter",
+    "irregular-flutter",
+    "no-p-flutter"
+   ],
+   "tags": [
+    "clinical-case",
+    "flutter-vs-af"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "An ECG shows no distinct P waves and an irregularly irregular ventricular rhythm. What is the rhythm?",
+      "options": [
+       "Ventricular fibrillation",
+       "Normal sinus rhythm",
+       "Atrial flutter",
+       "Atrial fibrillation"
+      ],
+      "answer": 3,
+      "why": "No distinct P waves with an irregularly irregular ventricular rhythm is atrial fibrillation; flutter shows sawtooth F waves with ventricles that are often regular.",
+      "notes": [
+       "Ventricular fibrillation would not leave organised QRS complexes.",
+       "Sinus rhythm has a P wave before each QRS.",
+       "Flutter shows sawtooth waves, and its ventricles are often regular.",
+       "Right: the two hallmarks of AF."
+      ],
+      "tags": [
+       "clinical-case",
+       "flutter-vs-af"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 75-year-old woman with atrial fibrillation she never noticed is admitted with a stroke. Her family ask how a heart rhythm problem could cause a stroke when she had no symptoms. Which statements are correct?",
+   "options": [
+    "Silent atrial fibrillation carries the same raised stroke risk",
+    "Blood stagnates in the left atrial appendage and clots there",
+    "Coordinated atrial activity is replaced by migrating re-entrant wavelets",
+    "The stroke shows that her fibrillation must have caused symptoms",
+    "The same clot could as easily have lodged in her lungs"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "In atrial fibrillation the sinus node is inhibited and migrating re-entrant wavelets replace coordinated atrial activity. Blood stagnates in the left atrial appendage, the stasis element of Virchow's triad, and a clot can travel to the brain through the aorta and carotids. The stroke risk is about five-fold, and it applies to silent fibrillation too.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Atrial fibrillation can be silent, and silent fibrillation still raises the stroke risk.",
+    "A clot from the left heart stays arterial; only venous or right-heart clots reach the lungs."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "stroke-needs-symptoms",
+    "left-clot-to-lungs"
+   ],
+   "tags": [
+    "clinical-case",
+    "af-clot-formation"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "A 70-year-old with no symptoms has atrial fibrillation on a routine ECG. How does his stroke risk compare with that of a person in sinus rhythm?",
+      "options": [
+       "Unchanged, since he has no symptoms",
+       "Raised only once palpitations start",
+       "About twice as high",
+       "About five times higher"
+      ],
+      "answer": 3,
+      "why": "Atrial fibrillation raises the stroke risk about five-fold, and the lecture stresses that this includes silent AF.",
+      "notes": [
+       "Silent AF still carries the raised risk.",
+       "The risk does not wait for symptoms.",
+       "The lecture gives about five-fold.",
+       "Right: about five-fold, silent AF included."
+      ],
+      "tags": [
+       "clinical-case",
+       "af-clot-formation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 69-year-old's ECG shows no distinct P waves, yet every QRS complex has a normal, narrow shape; only the spacing between them is irregular. Why do the QRS complexes keep their normal shape?",
+   "options": [
+    "The sinus node still drives the ventricles at a normal pace",
+    "Conduction below the atria, through His and Purkinje fibres, is unchanged",
+    "The P waves are hidden inside the QRS complexes",
+    "The ventricles are fibrillating as well, but in step with the chaotic atria"
+   ],
+   "answer": 1,
+   "why": "In atrial fibrillation the disorder is in the atria: the sinus node is inhibited and wavelets replace a coordinated atrial depolarisation, so the P wave, the summation of both atria depolarising, disappears. Impulses that reach the AV node then follow the normal path through the bundle of His and the Purkinje fibres, so each QRS, the ventricular depolarisation, keeps its shape; only its timing is irregular.",
+   "notes": [
+    "The sinus node is inhibited in atrial fibrillation; if it drove the ventricles, the rhythm would be regular with P waves.",
+    "",
+    "There is no coordinated atrial depolarisation to hide: the P wave is absent, not buried.",
+    "If the ventricles fibrillated, their depolarisation would not be coordinated and the QRS could not keep a normal shape."
+   ],
+   "miss": [
+    "sinus-still-drives",
+    null,
+    "hidden-p",
+    "vf-in-af"
+   ],
+   "tags": [
+    "clinical-case",
+    "af-ecg-mechanism"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "In atrial fibrillation, what happens to the sinus node?",
+      "options": [
+       "It takes over the ventricles directly",
+       "It is inhibited",
+       "It fires faster than normal",
+       "It fires in step with the AV node"
+      ],
+      "answer": 1,
+      "why": "In atrial fibrillation the sinus node is inhibited, and migrating re-entrant wavelets replace coordinated atrial activity.",
+      "notes": [
+       "The sinus node never drives the ventricles directly; impulses pass through the AV node.",
+       "Right: as the lecture states.",
+       "A faster sinus node would still give P waves.",
+       "The AV node does not set the sinus node's pace."
+      ],
+      "tags": [
+       "clinical-case",
+       "af-ecg-mechanism"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -33309,6 +34725,243 @@ SINA.lectures["semio-gi-jaundice"] = {
    "level": "recall",
    "sec": "s3",
    "followUps": {}
+  },
+  {
+   "q": "A 68-year-old man has had 6 weeks of itching, dark urine and pale stools, and has lost 7 kg. He has no pain and no fever. Bilirubin is mainly conjugated, with high GGT and ALP. Ultrasound shows dilated intra- and extrahepatic bile ducts down to the head of the pancreas. What is the most likely cause?",
+   "options": [
+    "Intrahepatic cholestasis from chronic liver disease",
+    "Acute cholangitis from a stone lodged in the common bile duct",
+    "Dubin-Johnson syndrome",
+    "A tumour of the pancreatic head blocking the bile duct",
+    "Haemolysis with a secondary rise in bilirubin"
+   ],
+   "answer": 3,
+   "why": "Cholestasis with dilated ducts means an extrahepatic obstruction, and the lecture's examples are a stone and a pancreatic head tumour. Acute cholangitis is pain, fever and jaundice together, and he has neither pain nor fever, while a painless, progressive jaundice with weight loss suggests a malignancy.",
+   "notes": [
+    "Intrahepatic cholestasis leaves the ducts undilated on ultrasound.",
+    "A stone does dilate the ducts, but cholangitis is pain, fever and jaundice, and he has no pain or fever.",
+    "Dubin-Johnson syndrome raises conjugated bilirubin with normal liver tests and undilated ducts.",
+    "",
+    "Haemolysis raises unconjugated bilirubin without cholestasis: no pale stools, normal GGT and ALP."
+   ],
+   "miss": [
+    "dilated-intrahepatic",
+    "stone-without-triad",
+    "dubin-obstruction",
+    null,
+    "haemolysis-cholestasis"
+   ],
+   "tags": [
+    "clinical-case",
+    "painless-obstruction"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "A 55-year-old with gallstones becomes jaundiced. What must come with the jaundice to make it acute cholangitis?",
+      "options": [
+       "Drowsiness and a flapping tremor",
+       "Abdominal pain and fever",
+       "Weight loss and anorexia",
+       "Itching and pale stools"
+      ],
+      "answer": 1,
+      "why": "Acute cholangitis is the association of pain, fever and jaundice. Itching and pale stools describe cholestasis of any cause, and drowsiness with asterixis suggests hepatic encephalopathy.",
+      "notes": [
+       "Drowsiness with asterixis suggests hepatic encephalopathy.",
+       "Right: the cholangitis triad.",
+       "Weight loss points rather to a malignancy.",
+       "These are cholestasis signs, found with any obstruction."
+      ],
+      "tags": [
+       "clinical-case",
+       "painless-obstruction"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 29-year-old has had jaundice for 5 days after a week of tiredness and nausea. ALT is 1,450 IU/L and AST 900 IU/L; ALP is only mildly raised. Which work-up does the differential chart send this pattern to?",
+   "options": [
+    "Genetic tests and family history for Dubin-Johnson",
+    "Viral serology with ANA, ASMA and AMA",
+    "Bile duct ultrasound, then MRCP or ERCP",
+    "ERCP, as the only therapeutic exploration",
+    "A blood film and haemolysis tests"
+   ],
+   "answer": 1,
+   "why": "The chart splits conjugated jaundice by the liver test pattern. Transaminases far above ALP mean hepatocellular injury, and ALT above AST points to viral hepatitis, acute injury, toxins or drugs: viral serology, ANA, ASMA, AMA, transferrin and alpha-1 antitrypsin come next. The bile duct route is for a pattern where ALP and GGT dominate.",
+   "notes": [
+    "That route is for a conjugated jaundice with normal liver tests.",
+    "",
+    "Duct imaging answers a cholestatic pattern with high ALP and GGT; here the transaminases dominate.",
+    "ERCP treats a duct obstruction, and nothing here suggests one.",
+    "Haemolysis tests follow an unconjugated jaundice with raised reticulocytes."
+   ],
+   "miss": [
+    "genetics-for-hepatitis",
+    null,
+    "ducts-for-hepatitis",
+    "ercp-first",
+    "haemolysis-for-hepatitis"
+   ],
+   "tags": [
+    "clinical-case",
+    "alt-gt-ast-workup"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which liver test pattern sends a jaundiced patient to bile duct imaging?",
+      "options": [
+       "Normal liver tests with conjugated bilirubin",
+       "Raised ALP and GGT",
+       "ALT above AST",
+       "Raised LDH with low haptoglobin"
+      ],
+      "answer": 1,
+      "why": "On the chart, raised ALP and GGT lead to a bile duct ultrasound, then MRCP or ERCP, looking for stones, PSC or tumours.",
+      "notes": [
+       "This leads to genetics and histology for Dubin-Johnson or Rotor.",
+       "Right: the cholestatic pattern.",
+       "ALT above AST leads to viral and autoimmune serology.",
+       "This points to haemolysis."
+      ],
+      "tags": [
+       "clinical-case",
+       "alt-gt-ast-workup"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 23-year-old has had several bouts of mild jaundice since adolescence, each settling on its own. Bilirubin is 52 µmol/L, mostly conjugated. ALT, AST, ALP and GGT are normal, the blood count is normal and the ultrasound is normal. Which diagnosis fits best?",
+   "options": [
+    "Gilbert syndrome",
+    "Early viral hepatitis",
+    "Haemolysis from a red cell defect",
+    "Dubin-Johnson syndrome",
+    "Primary sclerosing cholangitis"
+   ],
+   "answer": 3,
+   "why": "Read the fraction first. A conjugated jaundice with entirely normal liver tests and normal ducts sends the chart to genetics, histology and family history: Dubin-Johnson or Rotor syndrome. Gilbert syndrome gives the same young, recurring, benign picture, but with unconjugated bilirubin.",
+   "notes": [
+    "Gilbert syndrome raises unconjugated bilirubin; this one is conjugated.",
+    "Viral hepatitis raises the transaminases, which are normal here.",
+    "Haemolysis raises unconjugated bilirubin, with anaemia and raised reticulocytes; his blood count is normal.",
+    "",
+    "Sclerosing cholangitis raises ALP and GGT."
+   ],
+   "miss": [
+    "recurrent-young-gilbert",
+    "hepatitis-normal-alt",
+    "haemolysis-conjugated",
+    null,
+    "psc-normal-alp"
+   ],
+   "tags": [
+    "clinical-case",
+    "dubin-johnson"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which result pattern fits Gilbert syndrome?",
+      "options": [
+       "Unconjugated bilirubin with raised reticulocytes and low haptoglobin",
+       "Conjugated bilirubin with normal liver tests",
+       "Unconjugated bilirubin, reticulocytes not raised, normal liver tests",
+       "Conjugated bilirubin with raised ALP and GGT"
+      ],
+      "answer": 2,
+      "why": "On the chart, unconjugated bilirubin without raised reticulocytes leads to family history, liver tests and genetics: Gilbert, Crigler-Najjar or neonatal jaundice.",
+      "notes": [
+       "This is haemolysis.",
+       "Conjugated with normal tests is Dubin-Johnson or Rotor.",
+       "Right: the Gilbert branch.",
+       "This is a cholestatic pattern."
+      ],
+      "tags": [
+       "clinical-case",
+       "dubin-johnson"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old woman has jaundice and a haemoglobin of 10.8 g/dL. A colleague suspects haemolysis. Which further findings would argue against a haemolytic jaundice?",
+   "options": [
+    "Raised reticulocytes",
+    "Raised GGT and ALP",
+    "A low haptoglobin",
+    "Itching, with scratch marks on the skin",
+    "Pale, putty-coloured stools"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Haemolysis floods the liver with unconjugated bilirubin, but bile still reaches the gut: the stools stay coloured, there is no cholestatic itching, and GGT and ALP stay normal. Itching, pale stools and raised GGT and ALP mean bile is not reaching the gut: cholestasis. A low haptoglobin and raised reticulocytes support haemolysis.",
+   "notes": [
+    "Raised reticulocytes go with haemolysis on the differential chart.",
+    "",
+    "A low haptoglobin, with a raised LDH, is a marker of haemolysis.",
+    "",
+    ""
+   ],
+   "miss": [
+    "retics-against",
+    null,
+    "haptoglobin-against",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "leave-haemolytic-branch"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "In a jaundiced patient, which pair of results points to haemolysis?",
+      "options": [
+       "LDH up, haptoglobin down",
+       "LDH down, haptoglobin up",
+       "GGT and ALP up",
+       "Conjugated bilirubin with normal liver tests"
+      ],
+      "answer": 0,
+      "why": "The strategy chart asks 'haemolysis?' for a non-cholestatic jaundice and answers it with LDH up and haptoglobin down.",
+      "notes": [
+       "Right: the haemolysis pair.",
+       "This is the reverse of haemolysis.",
+       "These are cholestasis markers.",
+       "This points to Dubin-Johnson or Rotor."
+      ],
+      "tags": [
+       "clinical-case",
+       "leave-haemolytic-branch"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -40044,6 +41697,252 @@ SINA.lectures["semio-gi-vomiting"] = {
    ],
    "level": "vignette",
    "sec": "s6"
+  },
+  {
+   "q": "A 62-year-old man with a long history of duodenal ulcer has vomited every evening for 3 weeks. The vomit is large in volume, holds recognisable food eaten many hours earlier and contains no bile. He has lost 6 kg. What is the most likely cause, and which test comes next?",
+   "options": [
+    "Psychogenic vomiting; no further test is needed",
+    "Bile reflux; upper GI endoscopy to confirm it",
+    "Severe intestinal obstruction, so an abdominal CT comes first",
+    "Pyloric obstruction; upper GI endoscopy, which can take biopsies",
+    "Gastroparesis, so a fasting glucose to look for diabetes comes first"
+   ],
+   "answer": 3,
+   "why": "Late postprandial vomiting points to a duodenal or pyloric obstruction, and undigested food to a gastric outlet obstruction; with an ulcer history this fits a pyloroduodenal stenosis, a chronic digestive cause. Weight loss is an alarm sign. Upper GI endoscopy is indicated for a suspected obstruction or mucosal lesion and allows an immediate biopsy.",
+   "notes": [
+    "Psychogenic vomiting comes during meals, and weight loss is an alarm sign that calls for tests.",
+    "Bile reflux gives green or yellow vomit; this vomit contains no bile.",
+    "Severe bowel obstruction gives feculent vomiting with distension; this vomit is food without bile.",
+    "",
+    "Gastroparesis also brings up undigested food, but with a long ulcer history and no known diabetes, an obstruction at the pylorus must be looked for first."
+   ],
+   "miss": [
+    "weightloss-psychogenic",
+    "bile-reflux-no-bile",
+    "food-means-bowel-obstruction",
+    null,
+    "early-late-confusion"
+   ],
+   "tags": [
+    "clinical-case",
+    "gastric-outlet"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "4": [
+     {
+      "q": "In the lecture's table, which timing of vomiting points to gastroparesis?",
+      "options": [
+       "Late after meals",
+       "During meals",
+       "In the morning, on waking",
+       "Early after meals"
+      ],
+      "answer": 3,
+      "why": "Early postprandial vomiting suggests a gastric emptying disorder, gastroparesis; late postprandial a duodenal or pyloric obstruction; during meals a psychogenic cause; morning vomiting pregnancy or alcohol dependence. Beyond the slides: in practice gastroparesis often brings food back hours after a meal.",
+      "notes": [
+       "Late vomiting points to duodenal or pyloric obstruction.",
+       "During meals suggests a psychogenic cause.",
+       "Morning vomiting suggests pregnancy or alcohol dependence.",
+       "Right: early postprandial."
+      ],
+      "tags": [
+       "clinical-case",
+       "gastric-outlet"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 34-year-old has vomited since last night after a shared meal, and two friends who ate with him are also ill. He feels nauseous before each bout. Which of these further findings would be alarm signs?",
+   "options": [
+    "Each bout is preceded by nausea",
+    "The vomit has turned green",
+    "He cannot keep even sips of water down",
+    "Friends at the same meal are also ill",
+    "His temperature is 38.8 °C"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The shared meal orients toward a common food poisoning, usually benign. Alarm signs change the plan: persistent vomiting or inability to keep oral intake, severe or progressive pain, haematemesis, fever, neurological signs, dehydration, weight loss, bilious or feculent vomiting, an elderly or immunocompromised patient.",
+   "notes": [
+    "Nausea usually precedes vomiting; it is part of the definition, not an alarm.",
+    "",
+    "",
+    "Similar cases in contacts point to a shared infectious or toxic cause; they orient the diagnosis but are not an alarm sign.",
+    ""
+   ],
+   "miss": [
+    "nausea-alarm",
+    null,
+    null,
+    "contacts-alarm",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "alarm-in-case"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which of these is an alarm symptom in a vomiting patient?",
+      "options": [
+       "Nausea before vomiting",
+       "A single episode of vomiting",
+       "Vomiting after a large meal",
+       "Haematemesis"
+      ],
+      "answer": 3,
+      "why": "Haematemesis means active upper GI bleeding and is on the lecture's alarm list, with persistent vomiting, severe pain, fever, neurological signs, dehydration, weight loss, bilious or feculent vomiting, old age and immunosuppression.",
+      "notes": [
+       "Nausea usually precedes vomiting.",
+       "Not on the alarm list.",
+       "Not on the alarm list.",
+       "Right: on the alarm list."
+      ],
+      "tags": [
+       "clinical-case",
+       "alarm-in-case"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 22-year-old woman says she has 'vomited' after almost every meal for 4 months. Within minutes of eating, food comes back into her mouth without effort and without nausea; she often chews it again and swallows it. Her weight is stable. What is the most likely diagnosis?",
+   "options": [
+    "Rumination syndrome",
+    "Gastro-oesophageal reflux, since there is no nausea",
+    "Gastroparesis, since it comes early after meals",
+    "Psychogenic vomiting, since it happens around meals",
+    "Bulimia with self-induced vomiting"
+   ],
+   "answer": 0,
+   "why": "Vomiting is a forceful expulsion, usually preceded by nausea, driven by the abdominal muscles and diaphragm. Food that returns without effort or nausea is regurgitation, and repeated regurgitation into the mouth is rumination syndrome, a differential of vomiting. Gastro-oesophageal regurgitation is defined as backward flow into the oesophagus.",
+   "notes": [
+    "",
+    "Reflux is also without nausea, but the lecture defines it as backward flow into the oesophagus; repeated return of food into the mouth is rumination.",
+    "Gastroparesis gives true vomiting of undigested food, with nausea and effort.",
+    "Psychogenic vomiting is true vomiting, with effort, during meals; hers is effortless and without nausea.",
+    "Bulimia involves induced vomiting; this food comes back without effort and is chewed again."
+   ],
+   "miss": [
+    null,
+    "rumination-as-reflux",
+    "gastroparesis-effortless",
+    "meals-psychogenic",
+    "bulimia"
+   ],
+   "tags": [
+    "clinical-case",
+    "rumination"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which features define vomiting rather than regurgitation?",
+      "options": [
+       "A forceful expulsion",
+       "No effort of the abdominal muscles",
+       "Usually preceded by nausea",
+       "A passive return of food"
+      ],
+      "answers": [
+       0,
+       2
+      ],
+      "multi": true,
+      "why": "Vomiting is the forceful, active expulsion of stomach contents, usually preceded by nausea, by contractions of the abdominal muscles, diaphragm and respiratory muscles. Regurgitation is passive, without nausea or effort.",
+      "notes": [
+       "Right: vomiting is active.",
+       "Lack of effort is regurgitation.",
+       "Right: nausea usually comes first.",
+       "Passive return is regurgitation."
+      ],
+      "tags": [
+       "clinical-case",
+       "rumination"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 66-year-old diabetic smoker has vomited three times in the last hour. He is pale and sweating, with a pulse of 104 and a vague upper abdominal discomfort. His abdomen is soft and not tender, with normal bowel sounds. Which test must come first?",
+   "options": [
+    "Upper GI endoscopy for a mucosal lesion",
+    "Abdominal ultrasound of the gallbladder",
+    "Electrolytes and renal function alone",
+    "A cerebral CT for raised intracranial pressure",
+    "An ECG, looking for a myocardial infarction"
+   ],
+   "answer": 4,
+   "why": "Vomiting is not always digestive, and the lecture lists myocardial infarction among the acute cardiovascular causes. A diabetic smoker who is pale, sweating and tachycardic, with a soft, non-tender abdomen, has nothing that localises to the gut, so the deadly extra-digestive cause must be looked for first, with an ECG.",
+   "notes": [
+    "Endoscopy is for a suspected mucosal lesion, obstruction or bleeding, and nothing here points to one.",
+    "Ultrasound suits suspected biliary disease, but his abdomen is soft and not tender.",
+    "Electrolytes belong to the work-up, but they do not look for the most dangerous cause here.",
+    "Raised intracranial pressure gives headache, papilledema or altered consciousness, which he does not have.",
+    ""
+   ],
+   "miss": [
+    "endoscopy-first",
+    "biliary-first",
+    "labs-only",
+    "cns-first",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "mi-vomiting"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which situations justify an upper GI endoscopy in a vomiting patient?",
+      "options": [
+       "Vomiting with haematemesis",
+       "Vomiting with fever, headache and photophobia",
+       "A suspected mucosal lesion",
+       "A suspected gastric outlet obstruction"
+      ],
+      "answers": [
+       0,
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "Upper GI endoscopy is indicated for a suspected mucosal lesion, an obstruction, or complications such as bleeding, oesophagitis or gastritis, and it allows biopsy. Headache with photophobia and fever is a meningeal syndrome.",
+      "notes": [
+       "Right: bleeding is a complication it explores.",
+       "This points to meningitis, a neurological cause.",
+       "Right: mucosal lesion.",
+       "Right: obstruction."
+      ],
+      "tags": [
+       "clinical-case",
+       "mi-vomiting"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -46676,6 +48575,242 @@ SINA.lectures["semio-endo-thyroid"] = {
     "end": 122,
     "caption": "Ultrasound-guided fine needle aspiration of a thyroid nodule."
    }
+  },
+  {
+   "q": "At a check-up, a 47-year-old woman with no complaints has a TSH of 8.6 mIU/L, reference 0.1 to 4.5, and a normal T4. Her neck feels slightly full. How do you read this, and what helps find the cause?",
+   "options": [
+    "Central hypothyroidism, so a pituitary MRI is the next step",
+    "Normal thyroid function, since the T4 is within range",
+    "Subclinical hypothyroidism; anti-TPO antibodies look for Hashimoto's",
+    "Subclinical hyperthyroidism, so TSH receptor antibodies look for Graves'",
+    "Overt hypothyroidism, and calcitonin will show the cause"
+   ],
+   "answer": 2,
+   "why": "TSH is the key regulator. A high TSH with a normal T4 is subclinical hypothyroidism on the lecture's chart, and a raised TSH means the gland itself is struggling, so the problem is primary. Hashimoto's thyroiditis is a very common cause, with a goitre and positive anti-TPO antibodies, and the aetiology work-up uses anti-TPO and anti-Tg antibodies.",
+   "notes": [
+    "Central hypothyroidism gives a low FT4 with a TSH that is low or normal, not high.",
+    "A high TSH with a normal T4 is itself abnormal: subclinical hypothyroidism.",
+    "",
+    "Subclinical hyperthyroidism is a low TSH with a normal T4; hers is high.",
+    "Overt disease needs a low T4, and calcitonin is a tumour marker for nodules."
+   ],
+   "miss": [
+    "high-tsh-central",
+    "normal-t4-normal",
+    null,
+    "tsh-direction",
+    "calcitonin-cause"
+   ],
+   "tags": [
+    "clinical-case",
+    "subclinical-hypo"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "On the lecture's chart, what does a low TSH with a normal T4 mean?",
+      "options": [
+       "Subclinical hyperthyroidism",
+       "Central hypothyroidism of pituitary origin",
+       "Normal thyroid function",
+       "Subclinical hypothyroidism"
+      ],
+      "answer": 0,
+      "why": "On the synthesis chart, a high TSH with a normal T4 is subclinical hypothyroidism, and a low TSH with a normal T4 subclinical hyperthyroidism.",
+      "notes": [
+       "Right: low TSH, normal T4.",
+       "Central hypothyroidism needs a low FT4.",
+       "A TSH outside its range is abnormal even when T4 is normal.",
+       "That is a high TSH with a normal T4."
+      ],
+      "tags": [
+       "clinical-case",
+       "subclinical-hypo"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 52-year-old woman is thought to be hypothyroid: she is tired, has gained weight, feels the cold and is constipated. On examination you note several further findings. Which of them do not fit hypothyroidism?",
+   "options": [
+    "Irregular periods",
+    "Brisk tendon reflexes",
+    "A goitre",
+    "Muscle weakness",
+    "A resting pulse of 112 per minute"
+   ],
+   "answers": [
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Hypothyroidism slows everything: bradycardia, delayed reflex relaxation, cold intolerance, weight gain, constipation. Resting tachycardia and hyperreflexia belong to hyperthyroidism and should make you look at the tests again. Fatigue, muscle weakness, menstrual irregularity and goitre are shared by both, so they cannot separate them.",
+   "notes": [
+    "Menstrual irregularity occurs in both hypo- and hyperthyroidism.",
+    "",
+    "A goitre is shared by both.",
+    "Muscle weakness is shared by both.",
+    ""
+   ],
+   "miss": [
+    "shared-menses",
+    null,
+    "shared-goitre",
+    "shared-weakness",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "does-not-fit"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "In a patient with a goitre, which finding favours hypothyroidism over hyperthyroidism?",
+      "options": [
+       "Delayed relaxation of the ankle reflex",
+       "Heat intolerance",
+       "Lid lag when the patient looks slowly downward",
+       "A fine tremor of the hands"
+      ],
+      "answer": 0,
+      "why": "Delayed reflex relaxation is part of the hypometabolism of hypothyroidism; fine tremor, heat intolerance and lid lag belong to thyrotoxicosis.",
+      "notes": [
+       "Right: hypometabolism.",
+       "Heat intolerance is vasomotor hyperthyroidism.",
+       "Lid lag is an ocular sign of thyrotoxicosis.",
+       "Fine tremor is a neuromuscular sign of hyperthyroidism."
+      ],
+      "tags": [
+       "clinical-case",
+       "does-not-fit"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 54-year-old man has taken lithium for bipolar disorder for 9 years. He now has fatigue, weight gain and constipation. TSH is 14 mIU/L, reference 0.1 to 4.5, and FT4 is low; anti-TPO antibodies are negative and the thyroid is not tender. What is the most likely cause?",
+   "options": [
+    "Hashimoto's thyroiditis",
+    "Myxoedema coma",
+    "Subacute de Quervain thyroiditis after a virus",
+    "Central hypothyroidism",
+    "A drug-induced, iatrogenic hypothyroidism"
+   ],
+   "answer": 4,
+   "why": "A high TSH with a low FT4 is a primary hypothyroidism. Among its causes, the lecture lists drugs, lithium included, under iatrogenic causes. Negative anti-TPO antibodies argue against Hashimoto's, and a non-tender gland argues against de Quervain's.",
+   "notes": [
+    "Hashimoto's is very common but anti-TPO positive; his antibodies are negative.",
+    "Myxoedema coma is the rare end stage, with stupor, hypothermia and hypoventilation, not a cause.",
+    "De Quervain thyroiditis gives a painful, tender, firm gland after a viral illness.",
+    "Central hypothyroidism gives a TSH that is low or normal; his is high.",
+    ""
+   ],
+   "miss": [
+    "hashimoto-default",
+    "coma-cause",
+    "dequervain-nontender",
+    "high-tsh-central",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "lithium"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which result best supports Hashimoto's thyroiditis?",
+      "options": [
+       "Positive anti-TPO antibodies",
+       "Positive TSH receptor antibodies",
+       "A hot nodule on scintigraphy",
+       "A raised calcitonin"
+      ],
+      "answer": 0,
+      "why": "Hashimoto's thyroiditis is autoimmune and anti-TPO positive, with a goitre. TRAb point to Graves', calcitonin is a tumour marker, and a hot nodule is hyperfunctional.",
+      "notes": [
+       "Right: anti-TPO.",
+       "TRAb are the Graves' antibodies.",
+       "A hot nodule means a hyperfunctioning nodule.",
+       "Calcitonin is a tumour marker in the nodule work-up."
+      ],
+      "tags": [
+       "clinical-case",
+       "lithium"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 29-year-old woman has lost 7 kg in 2 months while eating more, with palpitations, a fine tremor and heat intolerance. She has been taking 'slimming capsules' bought online. TSH is suppressed and FT4 high. Her thyroid cannot be felt and is not tender, and she has no eye signs. Where does the cause sit in the lecture's table?",
+   "options": [
+    "True hyperthyroidism: Graves' disease",
+    "Thyrotoxicosis without hyperthyroidism: a painless silent thyroiditis",
+    "Thyrotoxicosis without hyperthyroidism: thyrotoxicosis factitia",
+    "True hyperthyroidism: a toxic adenoma",
+    "Central hyperthyroidism from a TSH adenoma"
+   ],
+   "answer": 2,
+   "why": "All causes share the thyrotoxicosis syndrome; they differ in goitre, eyes and the gland itself. With no goitre, no eye signs, a non-tender gland and capsules of unknown content, the hormone is most likely coming from outside: thyrotoxicosis factitia, which the table places under thyrotoxicosis without hyperthyroidism, since her gland is not overproducing.",
+   "notes": [
+    "Graves' disease usually gives a diffuse goitre and often eye signs; she has neither.",
+    "Silent thyroiditis does belong to this group, but capsules of unknown content make an outside source of hormone the more likely cause.",
+    "",
+    "A toxic adenoma is an isolated nodule; her thyroid cannot be felt.",
+    "A TSH adenoma raises FT4 with a normal or high TSH; hers is suppressed."
+   ],
+   "miss": [
+    "graves-default",
+    "thyroiditis-vs-factitia",
+    null,
+    "adenoma-impalpable",
+    "central-suppressed-tsh"
+   ],
+   "tags": [
+    "clinical-case",
+    "factitia"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "A thyrotoxic woman has bilateral exophthalmos. What does it tell you about the cause?",
+      "options": [
+       "It fits any cause of thyrotoxicosis",
+       "It points to thyrotoxicosis factitia",
+       "It points to Graves' disease",
+       "It points to a toxic adenoma"
+      ],
+      "answer": 2,
+      "why": "Lid retraction, lid lag and rare blinking can occur in thyrotoxicosis of any cause, but exophthalmos belongs to Graves' ophthalmopathy, part of the Graves' triad with thyrotoxicosis and goitre.",
+      "notes": [
+       "That is true of lid retraction and lid lag, not of exophthalmos.",
+       "Hormone taken from outside does not cause ophthalmopathy.",
+       "Right: exophthalmos is part of the Graves' triad.",
+       "Toxic adenoma has no ocular signs."
+      ],
+      "tags": [
+       "clinical-case",
+       "factitia"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -51272,6 +53407,240 @@ SINA.lectures["semio-endo-adrenal"] = {
     "palpation-vasovagal",
     "palpation-conn"
    ]
+  },
+  {
+   "q": "A 36-year-old woman has 6 months of fatigue that worsens through the day, an 8 kg weight loss, nausea and dizziness on standing. Her blood pressure is 92/58 mmHg. The 8 a.m. serum cortisol is 3 µg/dL. What is the next step, and why?",
+   "options": [
+    "A synacthen test, to confirm the insufficiency",
+    "An 8 a.m. plasma ACTH, to tell an adrenal from a central origin",
+    "Adrenal CT, to look for small glands",
+    "Anti-21-hydroxylase antibodies, which prove Addison's disease directly",
+    "A repeat cortisol at midnight"
+   ],
+   "answer": 1,
+   "why": "A morning cortisol under 5 µg/dL confirms adrenal insufficiency, so no dynamic test is needed. The next question is the level: an 8 a.m. ACTH that is high means a peripheral, adrenal origin, and one that is normal or low means a central origin. Antibodies, adrenal CT and a urinary tree X-ray come after, to find the cause of a primary insufficiency.",
+   "notes": [
+    "The synacthen test is for cortisol values between 5 and 18 µg/dL; under 5 the diagnosis is already confirmed.",
+    "",
+    "CT looks for the cause of a primary insufficiency, after ACTH has placed it in the adrenal.",
+    "Antibodies look for an autoimmune cause once ACTH has shown a primary insufficiency.",
+    "A midnight cortisol tests the lost rhythm of Cushing syndrome, not insufficiency."
+   ],
+   "miss": [
+    "synacthen-under5",
+    null,
+    "ct-before-acth",
+    "antibodies-before-acth",
+    "midnight-for-ai"
+   ],
+   "tags": [
+    "clinical-case",
+    "ai-acth-next"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "In suspected adrenal insufficiency, which 8 a.m. cortisol calls for a synacthen test?",
+      "options": [
+       "22 µg/dL",
+       "Any value, as the test always comes first",
+       "3 µg/dL",
+       "11 µg/dL"
+      ],
+      "answer": 3,
+      "why": "Under 5 µg/dL confirms adrenal insufficiency and over 18 µg/dL excludes it; values in between need the dynamic synacthen test.",
+      "notes": [
+       "Over 18 excludes it.",
+       "The morning cortisol comes first and decides whether a dynamic test is needed.",
+       "Under 5 already confirms it.",
+       "Right: in the grey zone."
+      ],
+      "tags": [
+       "clinical-case",
+       "ai-acth-next"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 36-year-old woman has 6 months of fatigue that worsens through the day, an 8 kg weight loss, nausea and dizziness on standing. Her blood pressure is 92/58 mmHg. The 8 a.m. serum cortisol is 11 µg/dL. How do you proceed?",
+   "options": [
+    "A standard synacthen test, sampling at 0 and 60 minutes",
+    "Adrenal insufficiency is excluded",
+    "Adrenal insufficiency is confirmed",
+    "An 8 a.m. ACTH, to decide between adrenal and central causes first"
+   ],
+   "answer": 0,
+   "why": "A morning cortisol under 5 µg/dL confirms adrenal insufficiency and one over 18 µg/dL excludes it. Between the two, the value may be normal or a latent insufficiency, so a dynamic test is needed: 250 µg of tetracosactide, with cortisol at 0 and 60 minutes; a peak under 18 µg/dL confirms the diagnosis.",
+   "notes": [
+    "",
+    "Exclusion needs a value over 18 µg/dL.",
+    "Confirmation needs a value under 5 µg/dL.",
+    "ACTH locates the level of a confirmed insufficiency, and here the diagnosis is not yet made."
+   ],
+   "miss": [
+    null,
+    "grey-excluded",
+    "grey-confirmed",
+    "acth-before-confirm"
+   ],
+   "tags": [
+    "clinical-case",
+    "ai-grey-zone"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "When does the 8 a.m. ACTH come in the work-up of adrenal insufficiency?",
+      "options": [
+       "Instead of the synacthen test, since it gives the same answer",
+       "Once the deficit is confirmed, to find its level",
+       "Before any cortisol is measured",
+       "Only if the adrenal CT is normal"
+      ],
+      "answer": 1,
+      "why": "The work-up confirms the insufficiency first, with the morning cortisol and if needed the synacthen test; then the 8 a.m. ACTH separates a peripheral from a central origin, and antibodies and imaging follow.",
+      "notes": [
+       "ACTH does not confirm the insufficiency.",
+       "Right: confirm, then locate.",
+       "Cortisol confirms the deficit first.",
+       "CT comes after ACTH, not before it."
+      ],
+      "tags": [
+       "clinical-case",
+       "ai-grey-zone"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 46-year-old man who drinks heavily has central obesity, a red face and hypertension. A 1 mg overnight dexamethasone test fails to suppress his cortisol. Which test best confirms that he truly has cortisol excess?",
+   "options": [
+    "The low-dose dexamethasone test, 2 mg a day for 48 hours",
+    "The high-dose dexamethasone test, to separate pituitary from ectopic",
+    "A pituitary MRI",
+    "A plasma ACTH at 8 a.m.",
+    "An adrenal CT"
+   ],
+   "answer": 0,
+   "why": "The 1 mg overnight test is the best screening test, but in psychiatric illness, morbid obesity or alcoholism the lecture makes the low-dose test, 2 mg a day for 48 hours, the optimal one to confirm cortisol excess. Only once excess is confirmed does an 8-9 a.m. ACTH look for the cause, with the high-dose test and imaging after that.",
+   "notes": [
+    "",
+    "The high-dose test belongs to the cause search, after a high ACTH.",
+    "Pituitary imaging comes at the end of the cause search, not before excess is confirmed.",
+    "ACTH looks for the cause, which only makes sense once cortisol excess is confirmed.",
+    "Adrenal imaging comes after a low ACTH has pointed to the adrenal."
+   ],
+   "miss": [
+    null,
+    "highdose-before-confirm",
+    "mri-before-confirm",
+    "acth-before-confirm",
+    "ct-before-confirm"
+   ],
+   "tags": [
+    "clinical-case",
+    "low-dose-dex"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Cushing syndrome is confirmed and the 8 a.m. ACTH is high. Which test comes next?",
+      "options": [
+       "An adrenal CT",
+       "The high-dose dexamethasone suppression test",
+       "A midnight salivary cortisol",
+       "The low-dose dexamethasone test, 2 mg a day for 48 hours"
+      ],
+      "answer": 1,
+      "why": "A high or inappropriately normal ACTH means an ACTH-secreting tumour, pituitary or ectopic, and the high-dose dexamethasone test comes next.",
+      "notes": [
+       "Adrenal CT follows a low ACTH.",
+       "Right: ACTH-dependent branch.",
+       "Salivary cortisol confirms excess, which is already done.",
+       "The low-dose test confirms excess, which is already done."
+      ],
+      "tags": [
+       "clinical-case",
+       "low-dose-dex"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old with Addison's disease has had diarrhoea and vomiting for 2 days and could not keep his tablets down. He is now confused, with a thready pulse and a blood pressure of 70/40 mmHg. Which laboratory findings do you expect?",
+   "options": [
+    "A low potassium from the diarrhoea",
+    "A high serum potassium, with wide QRS and large T waves",
+    "A low blood glucose",
+    "A high serum sodium from dehydration",
+    "A raised haematocrit and urea"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Stopping treatment and an intercurrent illness are triggers of acute adrenal insufficiency. Its labs are hyponatraemia; hyperkalaemia, which can show on the ECG as wide QRS and large T waves and can kill; haemoconcentration with a high haematocrit, protein and urea; and hypoglycaemia. Hydrocortisone is given at once, without waiting for the hormone results.",
+   "notes": [
+    "Diarrhoea can lower potassium, but without aldosterone the kidney cannot excrete potassium, and the crisis raises it.",
+    "",
+    "",
+    "Sodium falls in an adrenal crisis; here dehydration comes with hyponatraemia.",
+    ""
+   ],
+   "miss": [
+    "diarrhoea-hypokalaemia",
+    null,
+    null,
+    "dehydration-hypernatraemia",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "crisis-labs"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why does primary adrenal insufficiency raise the serum potassium?",
+      "options": [
+       "Renin is suppressed by the adrenal lesion",
+       "Aldosterone, which drives potassium excretion, is lacking",
+       "ACTH acts directly on the kidney to make it retain potassium",
+       "Cortisol in excess shifts potassium out of cells"
+      ],
+      "answer": 1,
+      "why": "Aldosterone, from the glomerulosa, causes sodium and water retention and potassium excretion. A lesion of both adrenals removes it, so potassium rises; in secondary insufficiency aldosterone is renin-driven and normal, so there is no hyperkalaemia.",
+      "notes": [
+       "Renin is driven by renal arterial pressure, not suppressed by the adrenal lesion.",
+       "Right: loss of aldosterone.",
+       "ACTH does not drive aldosterone or act on the kidney.",
+       "Cortisol is low, not in excess."
+      ],
+      "tags": [
+       "clinical-case",
+       "crisis-labs"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -52649,6 +55018,249 @@ SINA.lectures["semio-gi-diarrhoea"] = {
    ],
    "level": "recall",
    "sec": "s3"
+  },
+  {
+   "q": "A 41-year-old has had profuse watery diarrhoea for 3 months, without blood. Admitted for tests, he is kept fasting for 48 hours and still passes about 2 litres of watery stool a day. Which mechanism and cause fit best?",
+   "options": [
+    "Anal incontinence of liquid stools",
+    "Motor diarrhoea from hyperthyroidism, with fast intestinal transit",
+    "Osmotic diarrhoea from lactase deficiency",
+    "Secretory diarrhoea from an endocrine tumour such as a VIPoma"
+   ],
+   "answer": 3,
+   "why": "The fasting test sorts the mechanisms. Osmotic diarrhoea stops with fasting, because the osmotic substance is no longer eaten, and motor diarrhoea improves. Secretory diarrhoea, an active hypersecretion of water and electrolytes, is profuse and persists during fasting, as here: endocrine tumours such as a VIPoma, microscopic colitis, IBD, cholera, colchicine or digitalis.",
+   "notes": [
+    "Incontinence is the involuntary passage of stools, not a large volume; 2 litres a day during a fast is a true, profuse diarrhoea.",
+    "Motor diarrhoea improves with fasting and is post-prandial and imperious.",
+    "Osmotic diarrhoea stops with fasting, since the osmotic substance is no longer taken in.",
+    ""
+   ],
+   "miss": [
+    "incontinence-volume",
+    "motor-persists",
+    "osmotic-persists",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "fasting-secretory"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "A patient's watery diarrhoea stops completely during a 48-hour fast. Which mechanism does this suggest?",
+      "options": [
+       "Osmotic",
+       "Exudative",
+       "Invasive",
+       "Secretory"
+      ],
+      "answer": 0,
+      "why": "Osmotic diarrhoea stops with fasting, because the osmotically active substance is no longer eaten; secretory diarrhoea persists.",
+      "notes": [
+       "Right: it stops with fasting.",
+       "Exudative diarrhoea is a protein loss, diagnosed by alpha-1 antitrypsin clearance, not by a fast.",
+       "Invasive diarrhoea is an acute infectious, dysenteric form.",
+       "Secretory diarrhoea persists during fasting."
+      ],
+      "tags": [
+       "clinical-case",
+       "fasting-secretory"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 41-year-old has had watery diarrhoea for 3 months, without blood, fever or weight loss. Admitted for tests and kept fasting for 48 hours, he passes no stool at all; the diarrhoea returns within hours of a glass of milk. Which cause fits best?",
+   "options": [
+    "Coeliac disease",
+    "A VIPoma",
+    "Lactase deficiency",
+    "Microscopic colitis",
+    "Hyperthyroidism"
+   ],
+   "answer": 2,
+   "why": "Diarrhoea that stops completely with fasting is osmotic: an osmotically active substance draws water into the gut only while it is eaten. Watery stools of moderate volume with no blood and no general deterioration fit, and the return after milk points to lactose, so lactase deficiency. Secretory causes persist during fasting.",
+   "notes": [
+    "Coeliac disease is malabsorptive: greasy, pale, foul stools with weight loss, anaemia and bone pain, none of which he has.",
+    "A VIPoma causes a secretory diarrhoea, which persists during fasting.",
+    "",
+    "Microscopic colitis is also secretory and would persist while fasting.",
+    "Hyperthyroidism gives a motor diarrhoea, post-prandial and imperious, with palpitations and tremor, and milk alone would not set it off."
+   ],
+   "miss": [
+    "coeliac-no-malabsorption",
+    "vipoma-stops",
+    null,
+    "microscopic-stops",
+    "motor-milk"
+   ],
+   "tags": [
+    "clinical-case",
+    "osmotic-milk"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which features point to a malabsorptive diarrhoea?",
+      "options": [
+       "Abundant, greasy, pale, foul-smelling stools",
+       "Food debris, after meals, with urgency",
+       "Blood and mucus with tenesmus",
+       "Weight loss, anaemia and brittle nails"
+      ],
+      "answers": [
+       0,
+       3
+      ],
+      "multi": true,
+      "why": "Malabsorptive diarrhoea gives abundant, greasy, pale, foul-smelling stools with weight loss, anaemia, bone pain and brittle nails. Bloody mucous stools with tenesmus are invasive, and post-prandial imperious stools with food debris are motor.",
+      "notes": [
+       "Right: the stool of malabsorption.",
+       "This is motor diarrhoea.",
+       "This is invasive, dysenteric diarrhoea.",
+       "Right: its general consequences."
+      ],
+      "tags": [
+       "clinical-case",
+       "osmotic-milk"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old has had watery diarrhoea for 2 days after a buffet. He has mild cramps, drinks well and is not dizzy on standing. Which further findings would make tests such as a stool culture and a blood count necessary?",
+   "options": [
+    "He passes six watery stools a day",
+    "Blood and pus mixed with the stools",
+    "He has mild, crampy abdominal pain",
+    "A temperature of 38.9 °C",
+    "He is on chemotherapy for a lymphoma"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Acute diarrhoea is mostly infectious, benign and self-limiting, so tests are not systematic. They are ordered only with severe dehydration, blood or pus, fever over 38 °C, duration over 3 days, an epidemic context or immunosuppression. Frequent watery stools and cramps fit an ordinary acute diarrhoea.",
+   "notes": [
+    "More than 3 stools a day is part of the definition of diarrhoea; frequency alone is not an indication for tests.",
+    "",
+    "Cramps are common in acute infectious diarrhoea and are not on the list of indications.",
+    "",
+    ""
+   ],
+   "miss": [
+    "frequency-tests",
+    null,
+    "cramps-tests",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "acute-tests"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "In acute diarrhoea, which duration on its own makes tests appropriate?",
+      "options": [
+       "Over 12 hours",
+       "Any duration, once there are more than 3 stools a day",
+       "Only once it passes 4 weeks",
+       "Over 3 days"
+      ],
+      "answer": 3,
+      "why": "Among the indications for tests in acute diarrhoea is a duration over 3 days, beside severe dehydration, blood or pus, fever over 38 °C, an epidemic context and immunosuppression.",
+      "notes": [
+       "Half a day is far too short to justify tests.",
+       "Stool frequency defines diarrhoea; it is not an indication.",
+       "Beyond 4 weeks the diarrhoea is chronic, with its own work-up.",
+       "Right: the lecture's threshold."
+      ],
+      "tags": [
+       "clinical-case",
+       "acute-tests"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 35-year-old woman has had diarrhoea for 3 months, with bulky, pale, greasy, foul-smelling stools. She has lost 6 kg and has an iron-deficiency anaemia and brittle nails. Which statements about her work-up are right?",
+   "options": [
+    "A digital rectal examination is part of her examination",
+    "Anti-transglutaminase antibodies belong to the second line",
+    "A stool culture alone is enough, as in acute diarrhoea",
+    "Endoscopy is pointless, since biopsies do not help here",
+    "Calcium, vitamin D, ferritin and albumin assess malabsorption"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Her stools, weight loss, anaemia and nails describe a malabsorptive diarrhoea, and coeliac disease is among its small-bowel causes. The chronic diarrhoea work-up includes a mandatory digital rectal examination; first-line tests for severity and malabsorption, among them calcium, vitamin D, ferritin and albumin; second-line targeted tests such as anti-transglutaminase antibodies; and gastroscopy with duodenal biopsies.",
+   "notes": [
+    "",
+    "",
+    "A chronic malabsorption needs the staged chronic work-up; stool parasitology is only one second-line test.",
+    "Gastroscopy with duodenal biopsies is the endoscopy that looks for coeliac disease.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "acute-workup-chronic",
+    "no-biopsy",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "chronic-malabsorption-workup"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which endoscopy looks for coeliac disease in chronic diarrhoea?",
+      "options": [
+       "Gastroscopy with duodenal biopsies",
+       "Rectoscopy without biopsies",
+       "Colonoscopy with ileal biopsies alone",
+       "No endoscopy, as serology is enough"
+      ],
+      "answer": 0,
+      "why": "The chronic diarrhoea work-up uses gastroscopy with duodenal biopsies for coeliac disease, and colonoscopy with ileal and colonic biopsies for IBD and microscopic colitis.",
+      "notes": [
+       "Right: the duodenum is where coeliac disease is sampled.",
+       "Without biopsies the endoscopy cannot show coeliac disease.",
+       "Ileal and colonic biopsies look for IBD and microscopic colitis.",
+       "Serology is a second-line test; duodenal biopsies are part of the work-up."
+      ],
+      "tags": [
+       "clinical-case",
+       "chronic-malabsorption-workup"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -54342,6 +56954,247 @@ SINA.lectures["semio-gi-dysphagia"] = {
    ],
    "level": "recall",
    "sec": "s3"
+  },
+  {
+   "q": "A 56-year-old man has had heartburn and acid regurgitation for 15 years. For 6 months solid food has slowly started to stick behind his sternum, while liquids pass easily. His weight is stable and he feels well. What is the right next step?",
+   "options": [
+    "A barium swallow, which can also take biopsies",
+    "Laryngoscopy, to look at the pharynx",
+    "Upper GI endoscopy with biopsies, to exclude a cancer",
+    "Treat it as a peptic stricture, which the long reflux history makes certain",
+    "Oesophageal manometry, to look for achalasia"
+   ],
+   "answer": 2,
+   "why": "A long reflux history, a slow course, solids only and no general deterioration all fit a peptic stricture. But progressive dysphagia in an adult is oesophageal cancer until proven otherwise, and reflux is itself a risk factor. Upper GI endoscopy is the first-line test and the gold standard: it shows the mucosa and takes biopsies.",
+   "notes": [
+    "A barium swallow shows motility and diverticula but cannot take biopsies.",
+    "Laryngoscopy looks for oropharyngeal and laryngeal disease; his food sticks behind the sternum.",
+    "",
+    "The picture fits a peptic stricture, but only endoscopy with biopsy can exclude a cancer, and reflux is a risk factor for cancer too.",
+    "Manometry is for motor disorders; dysphagia to solids only, constant and progressive, is a mechanical pattern."
+   ],
+   "miss": [
+    "barium-biopsy",
+    "laryngoscopy-low",
+    null,
+    "history-is-proof",
+    "manometry-mechanical"
+   ],
+   "tags": [
+    "clinical-case",
+    "peptic-stricture-still-scope"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which features point to oesophageal cancer rather than a peptic stricture?",
+      "options": [
+       "A recent, rapidly progressive course",
+       "Weight loss, anorexia and asthenia",
+       "Dysphagia mainly to solids",
+       "A long history of heartburn"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "multi": true,
+      "why": "Cancer of the oesophagus gives a recent, progressive dysphagia, solids then liquids, with weight loss, anorexia and asthenia. A peptic stricture follows a long reflux history and progresses slowly, mainly for solids, without early general deterioration.",
+      "notes": [
+       "Right: recent and fast.",
+       "Right: general deterioration.",
+       "Both start with solids, so this does not separate them.",
+       "A long reflux history is the peptic stricture's background."
+      ],
+      "tags": [
+       "clinical-case",
+       "peptic-stricture-still-scope"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 46-year-old woman has had difficulty swallowing for 2 months, which comes and goes. Which findings in her history or tests call for urgent referral?",
+   "options": [
+    "An iron-deficiency anaemia",
+    "A weight loss of 6 kg",
+    "The intermittent course of her dysphagia",
+    "Drinking a caustic cleaner as a child",
+    "Her age, as she is over 45"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The lecture's red flags for urgent referral are age over 50, rapidly progressive dysphagia, weight loss over 5 kg, iron-deficiency anaemia, and a history of caustic ingestion, GERD or radiation. At 46 she is under the age threshold, and an intermittent course suggests a functional or motor cause rather than a red flag. Beyond the slides: current practice sends any new dysphagia, at any age, for a prompt endoscopy.",
+   "notes": [
+    "",
+    "",
+    "An intermittent course points to a functional or motor disorder; it is not on the red-flag list.",
+    "",
+    "The age red flag is over 50; at 46, her age alone does not qualify."
+   ],
+   "miss": [
+    null,
+    null,
+    "intermittent-red-flag",
+    null,
+    "age-threshold"
+   ],
+   "tags": [
+    "clinical-case",
+    "red-flags"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "2": [
+     {
+      "q": "What does an intermittent dysphagia suggest?",
+      "options": [
+       "A functional or motor disorder",
+       "A foreign body lodged in the oesophagus",
+       "A malignancy",
+       "A peptic stenosis"
+      ],
+      "answer": 0,
+      "why": "The onset and course orient the cause: sudden suggests a foreign body or spasm, progressive a malignancy or peptic stenosis, intermittent a functional or motor disorder.",
+      "notes": [
+       "Right: intermittent means functional or motor.",
+       "A foreign body is sudden.",
+       "Malignancy is progressive.",
+       "A peptic stenosis is progressive."
+      ],
+      "tags": [
+       "clinical-case",
+       "red-flags"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 70-year-old has had slowly progressive difficulty swallowing solids for 3 months. Upper GI endoscopy finds normal mucosa throughout, with a smooth bulge narrowing the mid-oesophagus from outside. Which test comes next?",
+   "options": [
+    "Oesophageal manometry, since the mucosa is normal",
+    "CT or endoscopic ultrasound, to look for a compressing mass",
+    "A barium swallow, to take biopsies of the bulge",
+    "Laryngoscopy, to look for a pharyngeal tumour",
+    "No further test, since a normal mucosa rules out a serious cause"
+   ],
+   "answer": 1,
+   "why": "A smooth bulge under normal mucosa is an extrinsic compression: a mediastinal tumour, a thoracic aortic aneurysm, lymph nodes or, rarely, an enlarged left atrium. CT or endoscopic ultrasound is the test for extrinsic compression and staging: it shows a mass, an aneurysm or nodes.",
+   "notes": [
+    "Manometry studies motor disorders; a fixed narrowing pressed from outside is mechanical.",
+    "",
+    "A barium swallow cannot take biopsies and does not show what lies outside the oesophagus.",
+    "Laryngoscopy looks at the pharynx and larynx; the narrowing is in the mid-oesophagus.",
+    "Normal mucosa only means the lesion is not in the lining; a mass outside can still compress the oesophagus."
+   ],
+   "miss": [
+    "normal-mucosa-motor",
+    null,
+    "barium-biopsy",
+    "laryngoscopy-mid",
+    "normal-mucosa-benign"
+   ],
+   "tags": [
+    "clinical-case",
+    "extrinsic-compression"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "When is oesophageal manometry the right test?",
+      "options": [
+       "A smooth narrowing pressed from outside on endoscopy",
+       "Cough at meals with nasal regurgitation",
+       "Progressive dysphagia with weight loss, before any endoscopy has been done",
+       "Intermittent dysphagia to liquids and solids, with a normal endoscopy"
+      ],
+      "answer": 3,
+      "why": "Manometry measures peristaltic amplitude and lower oesophageal sphincter relaxation, so it serves motor disorders such as achalasia: intermittent, often paradoxical dysphagia.",
+      "notes": [
+       "Extrinsic compression needs CT or endoscopic ultrasound.",
+       "This is oropharyngeal dysphagia, explored by laryngoscopy and neurology.",
+       "Progressive dysphagia needs endoscopy first, to exclude cancer.",
+       "Right: a motor pattern."
+      ],
+      "tags": [
+       "clinical-case",
+       "extrinsic-compression"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 44-year-old man receiving chemotherapy for lymphoma has had pain on swallowing for a week: every mouthful hurts as it goes down. There are white plaques on his palate and tongue. He has not lost weight. Which diagnosis fits best?",
+   "options": [
+    "Infectious oesophagitis, such as Candida",
+    "Peptic stricture",
+    "Globus sensation, a lump in the throat felt between meals",
+    "Achalasia",
+    "Oesophageal cancer"
+   ],
+   "answer": 0,
+   "why": "Pain on swallowing is odynophagia, which points to infection, inflammation or ulceration. Chemotherapy weakens defences, and white plaques in the mouth are oral candidiasis; infectious oesophagitis from Candida, HSV or tuberculosis is on the lecture's list of oesophageal causes.",
+   "notes": [
+    "",
+    "A peptic stricture follows long reflux and gives a slow dysphagia to solids, not acute pain on swallowing.",
+    "Globus is a lump in the throat without true swallowing difficulty, and it does not hurt on swallowing.",
+    "Achalasia gives an intermittent, often paradoxical dysphagia with preserved general condition, not painful swallowing.",
+    "Cancer gives a progressive dysphagia, solids then liquids, with weight loss; odynophagia points first to infection or inflammation."
+   ],
+   "miss": [
+    null,
+    "stricture-pain",
+    "globus-pain",
+    "achalasia-pain",
+    "odynophagia-cancer"
+   ],
+   "tags": [
+    "clinical-case",
+    "odynophagia-infection"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which associated symptom points first to infection, inflammation or ulceration?",
+      "options": [
+       "Weight loss",
+       "Odynophagia",
+       "Hiccups",
+       "Nasal regurgitation"
+      ],
+      "answer": 1,
+      "why": "Among the associated symptoms, odynophagia points to infection, inflammation or ulceration; weight loss to malignancy; night cough or hiccups to reflux or tumour compression; nasal regurgitation to an oropharyngeal cause.",
+      "notes": [
+       "Weight loss suggests malignancy.",
+       "Right: pain on swallowing.",
+       "Hiccups suggest reflux or tumour compression.",
+       "Nasal regurgitation suggests oropharyngeal dysphagia."
+      ],
+      "tags": [
+       "clinical-case",
+       "odynophagia-infection"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -58865,6 +61718,241 @@ SINA.lectures["semio-gi-bleeding"] = {
    ],
    "level": "recall",
    "sec": "s4"
+  },
+  {
+   "q": "A 60-year-old man has vomited a large amount of red blood. He is confused and mottled, with cold extremities, a pulse of 128 and a blood pressure of 82/50 mmHg. What comes first?",
+   "options": [
+    "Gastric aspiration to prove the bleeding is digestive",
+    "A proton pump inhibitor, then home with an endoscopy booked as an outpatient",
+    "Two large-bore IV lines, blood tests with group and crossmatch, and fluids",
+    "Urgent upper GI endoscopy, to find and treat the source",
+    "A colonoscopy, in case the blood came from below"
+   ],
+   "answer": 2,
+   "why": "Hypotension, altered consciousness and mottling are signs of a severe bleed, and the rule is to assess severity and resuscitate first, then find and treat the cause. That means intensive care, two large-bore IV lines for fluids and transfusion, CBC, group and crossmatch, ionogram, creatinine and liver tests, oxygen and monitoring. Endoscopy is urgent, but it comes after stabilisation.",
+   "notes": [
+    "Gastric aspiration helps when no blood has been seen; he has vomited blood, so the bleed is visibly digestive.",
+    "A severe bleed needs intensive care, not discharge.",
+    "",
+    "Endoscopy is first line for the cause and can stop the bleeding, but it comes after stabilisation, not before resuscitation.",
+    "Vomited blood places the source above the angle of Treitz, and no test comes before resuscitation."
+   ],
+   "miss": [
+    "aspiration-needed",
+    "discharge-severe",
+    null,
+    "scope-before-resus",
+    "colonoscopy-haematemesis"
+   ],
+   "tags": [
+    "clinical-case",
+    "resuscitate-first"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "When should upper GI endoscopy be done in a suspected upper GI bleed?",
+      "options": [
+       "Only if a colonoscopy done first turns out to be normal",
+       "Electively, a week later",
+       "Urgently, once the patient is stabilised",
+       "Before any IV line is placed"
+      ],
+      "answer": 2,
+      "why": "Upper GI endoscopy is first line for a suspected upper bleed, urgent after stabilisation; it is diagnostic, prognostic and therapeutic and finds the source in over 90%.",
+      "notes": [
+       "An upper source is explored from above first.",
+       "A suspected upper bleed needs an urgent endoscopy.",
+       "Right: urgent, but after stabilisation.",
+       "Resuscitation always comes first."
+      ],
+      "tags": [
+       "clinical-case",
+       "resuscitate-first"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 74-year-old woman has felt increasingly tired for 3 months. She has seen no blood in her stools or vomit. Her haemoglobin is 8.9 g/dL with small, pale red cells and a low ferritin, and a faecal occult blood test is positive. How should this be read?",
+   "options": [
+    "An occult digestive bleed, whose source could lie anywhere in the gut",
+    "Not a digestive bleed, since no blood has been seen",
+    "An upper digestive bleed, since occult bleeding always comes from the stomach",
+    "A haemorrhoidal bleed, which needs no further exploration at her age"
+   ],
+   "answer": 0,
+   "why": "Occult bleeding is a chronic, minimal loss that is never seen; it is found by a faecal occult blood test or a microcytic, iron-deficiency anaemia, and it can come from anywhere in the gut. In an elderly patient, polyps and cancer are among the causes to look for.",
+   "notes": [
+    "",
+    "Occult bleeding is by definition invisible; the positive test and the iron deficiency show it.",
+    "An occult bleed can come from any level of the gut, upper or lower.",
+    "Nothing points to haemorrhoids, and an unexplained iron deficiency in the elderly calls for a search for polyps or cancer."
+   ],
+   "miss": [
+    null,
+    "invisible-not-bleeding",
+    "occult-upper-only",
+    "haemorrhoid-no-workup"
+   ],
+   "tags": [
+    "clinical-case",
+    "occult-bleeding"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which findings can reveal an occult GI bleed?",
+      "options": [
+       "A positive faecal occult blood test",
+       "Fresh blood on the toilet paper",
+       "Black, tarry stools",
+       "A microcytic iron-deficiency anaemia"
+      ],
+      "answers": [
+       0,
+       3
+      ],
+      "multi": true,
+      "why": "Occult bleeding is a chronic minimal loss found by a faecal occult blood test or a microcytic, iron-deficiency anaemia. Black tarry stools are melaena and fresh red blood is haematochezia: both are visible bleeding.",
+      "notes": [
+       "Right: the stool test.",
+       "Fresh blood is visible, so not occult.",
+       "Melaena is a visible bleed.",
+       "Right: the anaemia."
+      ],
+      "tags": [
+       "clinical-case",
+       "occult-bleeding"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 58-year-old man has vomited blood and passed black stools since yesterday. Which findings in his history and examination point to a peptic ulcer as the source?",
+   "options": [
+    "He has spider angiomas and a distended abdomen with dull flanks",
+    "Repeated violent vomiting of food came before the first blood",
+    "His epigastrium is tender on palpation",
+    "He takes ibuprofen most days for knee pain",
+    "He was treated for a duodenal ulcer 5 years ago"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The etiological history and examination orient the source. Regular NSAID or aspirin use, a known peptic ulcer and epigastric tenderness point to an ulcer or gastritis. Signs of liver disease and portal hypertension point to varices, and bleeding that starts after repeated vomiting points to a Mallory-Weiss tear.",
+   "notes": [
+    "Signs of liver disease and ascites point to portal hypertension and oesophageal or gastric varices.",
+    "Blood that appears after repeated vomiting suggests a Mallory-Weiss tear, a mucosal rupture.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "varices-as-ulcer",
+    "mallory-as-ulcer",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "peptic-source-clues"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "A 55-year-old with cirrhosis and ascites suddenly vomits a large amount of blood. Which source tops the list?",
+      "options": [
+       "Meckel's diverticulum of the small bowel",
+       "Angiodysplasia of the colon",
+       "Haemorrhoids",
+       "Oesophageal or gastric varices"
+      ],
+      "answer": 3,
+      "why": "Varices come from portal hypertension, and signs of portal hypertension in a patient with liver disease point to them. The other causes are lower GI sources.",
+      "notes": [
+       "Meckel's diverticulum is a small-bowel cause in the young.",
+       "Angiodysplasia is a colorectal cause of lower bleeding.",
+       "Haemorrhoids cause anal bleeding, not haematemesis.",
+       "Right: portal hypertension."
+      ],
+      "tags": [
+       "clinical-case",
+       "peptic-source-clues"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Four men aged 64 are admitted on the same night with haematemesis and similar haemoglobin values. Which of them has the worst expected prognosis?",
+   "options": [
+    "The one with a duodenal ulcer and no other illness",
+    "The one with a Mallory-Weiss tear after repeated vomiting during a night of drinking",
+    "The one with aspirin gastritis, who is stable on arrival",
+    "The one bleeding from varices, who also has heart failure"
+   ],
+   "answer": 3,
+   "why": "Prognosis depends on the cause, variceal and malignant bleeds doing worse, on the initial severity, on comorbidities, and on the speed and adequacy of management. A variceal bleed in a patient who also has heart failure combines a worse cause with a serious comorbidity.",
+   "notes": [
+    "A peptic ulcer without comorbidity has a better outlook than a variceal bleed.",
+    "A Mallory-Weiss tear is not among the causes the lecture marks as worse, and he has no comorbidity.",
+    "He is stable on arrival, and his cause is not one of the worse ones.",
+    ""
+   ],
+   "miss": [
+    "ulcer-worse",
+    "mallory-worse",
+    "gastritis-worse",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "prognosis"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "Besides varices, which cause of GI bleeding carries a worse prognosis?",
+      "options": [
+       "A malignant lesion",
+       "Haemorrhoids",
+       "A Mallory-Weiss tear",
+       "An anal fissure"
+      ],
+      "answer": 0,
+      "why": "The lecture names variceal and malignant bleeds as those with a worse prognosis.",
+      "notes": [
+       "Right: malignancy.",
+       "Not named as worse.",
+       "Not named as worse.",
+       "Not named as worse."
+      ],
+      "tags": [
+       "clinical-case",
+       "prognosis"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -62020,6 +65108,234 @@ SINA.lectures["semio-endo-pituitary"] = {
      "n": 35
     }
    ]
+  },
+  {
+   "q": "A 31-year-old woman has a prolactin of 68 ng/mL on a routine panel. Her periods are regular, she has no galactorrhoea, she is not pregnant and she takes no drugs; her TSH is normal. Which step comes next?",
+   "options": [
+    "Visual field testing for chiasm compression",
+    "An IGF-1 for a GH co-secreting tumour",
+    "A repeat assay with PEG precipitation",
+    "A pituitary MRI to look for a prolactinoma"
+   ],
+   "answer": 2,
+   "why": "In the lecture's work-up, prolactin is measured with polyethylene glycol precipitation to exclude macroprolactin, and only then does a pituitary MRI follow. A raised value with no sign of hyperprolactinaemia, no pregnancy, no drug and normal thyroid function is exactly where that check matters before imaging.",
+   "notes": [
+    "Visual fields look for mass effect from a macroadenoma, and nothing suggests one yet.",
+    "IGF-1 is the first test for acromegaly, and she has no acromegalic features.",
+    "",
+    "The MRI comes after prolactin has been checked with PEG precipitation, which excludes macroprolactin."
+   ],
+   "miss": [
+    "fields-first",
+    "igf1-first",
+    null,
+    "mri-before-peg"
+   ],
+   "tags": [
+    "clinical-case",
+    "peg-macroprolactin"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which sequence does the lecture give for investigating a raised prolactin?",
+      "options": [
+       "Prolactin with PEG precipitation, then pituitary MRI",
+       "Pituitary MRI, then prolactin",
+       "IGF-1, then pituitary MRI",
+       "Visual field testing first, then a pituitary MRI if abnormal"
+      ],
+      "answer": 0,
+      "why": "The prolactinoma work-up is a prolactin assay with PEG precipitation, to exclude macroprolactin, then a pituitary MRI.",
+      "notes": [
+       "Right: the lecture's order.",
+       "Imaging comes after the assay.",
+       "IGF-1 is the acromegaly test.",
+       "Fields are for mass effect, not the first step."
+      ],
+      "tags": [
+       "clinical-case",
+       "peg-macroprolactin"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 44-year-old woman's rings no longer fit. She has a prominent jaw, widely spaced teeth, carpal tunnel symptoms, amenorrhoea and a milky discharge from both nipples. IGF-1 is high, prolactin is 240 ng/mL and TSH is normal; MRI shows a single pituitary adenoma. What best explains the whole picture?",
+   "options": [
+    "Two separate tumours: a GH adenoma and a prolactinoma",
+    "Acromegaly, with hypothyroidism raising prolactin",
+    "One adenoma secreting both GH and prolactin",
+    "Acromegaly, with a stalk effect raising prolactin"
+   ],
+   "answer": 2,
+   "why": "Among the pituitary tumours that raise prolactin, the lecture lists acromegaly co-secreting GH and prolactin, which is why prolactin is measured in every acromegaly. A single adenoma with a high IGF-1 and a markedly high prolactin is most simply that tumour. A stalk effect only raises prolactin mildly, and her TSH is normal.",
+   "notes": [
+    "The MRI shows one adenoma, and co-secretion explains both hormones without a second tumour.",
+    "Her TSH is normal, so hypothyroidism does not explain the prolactin.",
+    "",
+    "A stalk effect raises prolactin mildly; 240 ng/mL is far above that."
+   ],
+   "miss": [
+    "two-tumours",
+    "hypothyroid-prolactin",
+    null,
+    "stalk-high-prolactin"
+   ],
+   "tags": [
+    "clinical-case",
+    "cosecretion"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "A non-secreting pituitary macroadenoma presses on the stalk. What happens to prolactin, and why?",
+      "options": [
+       "It falls, as the stalk carries prolactin into the blood",
+       "It rises far above 200 ng/mL, just as it does in a prolactinoma",
+       "It stays unchanged, since the tumour secretes nothing",
+       "It rises mildly, as dopamine no longer reaches the gland"
+      ],
+      "answer": 3,
+      "why": "Hypothalamic dopamine normally restrains prolactin. A mass pressing on the stalk, even a non-secreting one, stops dopamine reaching the gland, so prolactin rises mildly: the stalk effect.",
+      "notes": [
+       "Prolactin is made in the anterior pituitary; the stalk carries dopamine to it.",
+       "The stalk effect gives only a mild rise.",
+       "The tumour need not secrete anything to raise prolactin this way.",
+       "Right: loss of dopamine restraint."
+      ],
+      "tags": [
+       "clinical-case",
+       "cosecretion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 55-year-old man keeps bumping into door frames on both sides. Visual field testing shows loss of the upper outer quarter of the field in each eye. MRI shows a pituitary macroadenoma. Which way has the tumour grown, and how will the defect evolve if it keeps growing?",
+   "options": [
+    "Upward onto the chiasm; the loss will spread to the nasal half of each field",
+    "Sideways into the cavernous sinus; the loss will spread to the lower fields",
+    "Sideways into the cavernous sinus; double vision and ptosis will follow",
+    "Upward onto the chiasm; it will become a full bitemporal hemianopia"
+   ],
+   "answer": 3,
+   "why": "The crossing fibres in the chiasm carry the temporal fields, so suprasellar extension gives a bitemporal loss that starts in the superior fields: a bitemporal superior quadrantanopia, then a bitemporal hemianopia. The cavernous sinus lies to the side and holds nerves III, IV and VI; spread there gives diplopia, ptosis and disturbed eye movements, not field loss.",
+   "notes": [
+    "The chiasm's crossing fibres serve the temporal fields, so the loss stays temporal as it grows.",
+    "Field loss comes from the chiasm above, not from the cavernous sinus at the side.",
+    "Cavernous sinus spread gives diplopia and ptosis; a field defect means the chiasm above.",
+    ""
+   ],
+   "miss": [
+    "nasal-from-chiasm",
+    "fields-cavernous-2",
+    "fields-cavernous",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "chiasm-progression"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "What would spread of a pituitary tumour into the cavernous sinus produce?",
+      "options": [
+       "Galactorrhoea",
+       "Polyuria and polydipsia from loss of vasopressin release",
+       "Diplopia, ptosis and disturbed eye movements",
+       "A bitemporal hemianopia"
+      ],
+      "answer": 2,
+      "why": "Sideways spread into the cavernous sinus compresses cranial nerves III, IV and VI: diplopia, palpebral ptosis and disturbed eye movements. Bitemporal loss is chiasm compression.",
+      "notes": [
+       "Galactorrhoea comes from prolactin excess.",
+       "Polyuria comes from posterior pituitary disease.",
+       "Right: nerves III, IV and VI.",
+       "This is the chiasm, above."
+      ],
+      "tags": [
+       "clinical-case",
+       "chiasm-progression"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 34-year-old woman could not breastfeed after her delivery a year ago and has had no periods since. She is tired and pale and has lost her axillary hair. Her cortisol is low. Which findings separate her condition from a primary adrenal insufficiency?",
+   "options": [
+    "Failure of lactation after delivery",
+    "A low serum cortisol",
+    "Fatigue",
+    "A normal serum potassium",
+    "Depigmented areolas"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "A low cortisol and fatigue are shared by both. In hypopituitarism the ACTH deficit gives a central adrenal insufficiency without hyperpigmentation or hyperkalaemia, and the triad is pallor, depilation and depigmentation, including the areolas. The prolactin deficit gives failure of postpartum lactation and the FSH and LH deficit the amenorrhoea: several axes are failing, which points above the adrenal. A normal potassium is only a pointer: it can also be normal in primary insufficiency.",
+   "notes": [
+    "",
+    "Cortisol is low in both primary and central adrenal insufficiency; it confirms the deficit, not its level.",
+    "Fatigue belongs to both and cannot separate them.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "cortisol-separates",
+    "fatigue-separates",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "hypopit-vs-addison"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which 8 a.m. ACTH result fits a central adrenal insufficiency?",
+      "options": [
+       "High",
+       "Very high with hyperpigmentation",
+       "Normal or low",
+       "ACTH cannot be measured in this setting"
+      ],
+      "answer": 2,
+      "why": "A central, pituitary insufficiency gives a low or low-normal ACTH with low cortisol; a primary one gives a high ACTH, which also drives the pigmentation.",
+      "notes": [
+       "A high ACTH means a primary, adrenal cause.",
+       "This is primary insufficiency.",
+       "Right: the pituitary cannot raise it.",
+       "The 8 a.m. ACTH is the test that locates the level."
+      ],
+      "tags": [
+       "clinical-case",
+       "hypopit-vs-addison"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -66863,6 +70179,245 @@ SINA.lectures["semio-endo-diabetes"] = {
    ],
    "level": "recall",
    "sec": "s5"
+  },
+  {
+   "q": "A 52-year-old overweight man has no symptoms. A check-up shows a fasting plasma glucose of 1.31 g/L and an HbA1c of 6.1%. What can you conclude?",
+   "options": [
+    "Diabetes is excluded, because his HbA1c stays under the 6.5% threshold",
+    "Diabetes is confirmed, since the HbA1c is above 5.7%",
+    "Diabetes is confirmed by the fasting glucose",
+    "Not proven yet: the fasting value must reach 1.26 g/L on 2 samples"
+   ],
+   "answer": 3,
+   "why": "Each criterion has its own rule. A fasting glucose of 1.26 g/L or more counts only when found on 2 samples, so a single value of 1.31 g/L must be repeated. An HbA1c under 6.5% does not rule diabetes out, since any one criterion is enough on its own.",
+   "notes": [
+    "Each criterion stands on its own; an HbA1c under 6.5% does not cancel a raised fasting glucose.",
+    "Diabetes needs an HbA1c of 6.5% or more; 5.7 to 6.4% is the prediabetes range.",
+    "One fasting value is not enough; the criterion is 1.26 g/L or more on 2 samples.",
+    ""
+   ],
+   "miss": [
+    "a1c-excludes",
+    "a1c-prediabetes-diabetes",
+    "single-fasting-enough",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "criteria-repeat"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "A patient's HbA1c is 6.2% and the 2-hour glucose on a 75 g OGTT is 2.15 g/L. What do you conclude?",
+      "options": [
+       "Nothing until two HbA1c values are available",
+       "Prediabetes, on the HbA1c",
+       "Normal glucose regulation",
+       "Diabetes, on the OGTT value"
+      ],
+      "answer": 3,
+      "why": "A 2-hour OGTT glucose of 2 g/L or more is a diagnostic criterion in its own right, whatever the HbA1c.",
+      "notes": [
+       "Any one criterion is enough.",
+       "The HbA1c is in the prediabetes range, but the OGTT already meets a criterion.",
+       "Both values are abnormal.",
+       "Right: the OGTT criterion is met."
+      ],
+      "tags": [
+       "clinical-case",
+       "criteria-repeat"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old woman with a BMI of 21 kg/m² and treated Hashimoto's thyroiditis has lost 6 kg in 3 weeks, with intense thirst and polyuria. Her urine strip shows ketones. Her father has type 2 diabetes. Which features point to type 1 diabetes?",
+   "options": [
+    "A history of autoimmune disease",
+    "Ketosis at the time of diagnosis",
+    "An acute onset with marked weight loss",
+    "Her age, over 40",
+    "A father with type 2 diabetes"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Type 1 diabetes has an acute onset with marked hyperglycaemia symptoms and weight loss, frequent ketosis at onset, a normal or thin build and autoimmunity; type 2 has no inaugural ketosis. Age over 40 and a family history lean toward type 2, but they cannot outweigh ketosis at onset and autoimmunity in a slim patient.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Age over 40 favours type 2 on the table, but it is only one line; ketosis at onset, autoimmunity and a slim build all point to type 1.",
+    "A family history favours type 2, but it is one line of the table and is outweighed here by ketosis at onset and autoimmunity."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "age-decides",
+    "family-decides"
+   ],
+   "tags": [
+    "clinical-case",
+    "type1-adult"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "In type 2 diabetes, when does ketoacidosis occur?",
+      "options": [
+       "Typically at the onset of the disease, as its first sign",
+       "Never, whatever the circumstances",
+       "Only with an additional factor, such as an infection",
+       "Whenever glucose exceeds 2 g/L"
+      ],
+      "answer": 2,
+      "why": "Type 2 diabetes has no inaugural ketoacidosis; DKA occurs only with an additional factor such as an infection or an intercurrent disease.",
+      "notes": [
+       "Ketosis at onset is a type 1 feature.",
+       "It can occur with an added factor.",
+       "Right: as the classification table states.",
+       "Hyperglycaemia alone does not cause it in type 2."
+      ],
+      "tags": [
+       "clinical-case",
+       "type1-adult"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 19-year-old is sent to the surgeons with severe abdominal pain and vomiting for 2 days; appendicitis is suspected. He has lost weight recently and drinks a lot, and he breathes deeply and fast, with a fruity smell on his breath. Capillary glucose is 4.1 g/L. Which bedside test settles the diagnosis next?",
+   "options": [
+    "A repeat fasting glucose the next morning, to confirm diabetes",
+    "A 75 g oral glucose tolerance test",
+    "Ketones on a urine strip or a blood ketone meter",
+    "An HbA1c to confirm the diabetes",
+    "An abdominal ultrasound for appendicitis"
+   ],
+   "answer": 2,
+   "why": "Weight loss, thirst, deep and fast Kussmaul breathing and fruity breath with a glucose over 2.5 g/L describe diabetic ketoacidosis, whose abdominal pain can be pseudosurgical. The bedside test that shows the ketosis is the urine strip or a blood ketone meter, before the pH completes the criteria. An ultrasound for appendicitis would chase the decoy.",
+   "notes": [
+    "A hyperglycaemic crisis with a random glucose of 2 g/L or more is already diagnostic, so waiting is wrong.",
+    "An OGTT has no place with a glucose of 4.1 g/L in a crisis.",
+    "",
+    "HbA1c is a criterion for chronic hyperglycaemia; it does not show the acute ketosis.",
+    "The abdominal pain of DKA can mimic a surgical abdomen; the breathing, breath and glucose point to ketoacidosis first."
+   ],
+   "miss": [
+    "wait-fasting",
+    "ogtt-crisis",
+    null,
+    "a1c-acute",
+    "pain-surgical"
+   ],
+   "tags": [
+    "clinical-case",
+    "dka-pseudosurgical"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which findings point to ketoacidosis rather than a surgical abdomen?",
+      "options": [
+       "Vomiting",
+       "Abdominal pain",
+       "Deep, fast Kussmaul breathing",
+       "A fruity smell on the breath"
+      ],
+      "answers": [
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "Kussmaul breathing is the sign of acidosis, and fruity breath the sign of ketosis. Vomiting and abdominal pain occur in both DKA and a surgical abdomen, so they cannot separate them.",
+      "notes": [
+       "Vomiting is shared.",
+       "Pain is shared, and in DKA it can be pseudosurgical.",
+       "Right: acidosis.",
+       "Right: ketosis."
+      ],
+      "tags": [
+       "clinical-case",
+       "dka-pseudosurgical"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 64-year-old with type 2 diabetes for 18 years has a painless ulcer under the head of the first metatarsal. The foot is warm and dry with thick calluses, and the pedal pulses are easily felt. He does not feel the 10 g monofilament on his toes. How do you read the foot, and which examination step completes it?",
+   "options": [
+    "An ischaemic foot; the ankle-brachial index comes first",
+    "A neuropathic foot; test vibration with the tuning fork and the reflexes",
+    "An ischaemic foot; CT angiography comes first",
+    "A Charcot arthropathy, which the painless ulcer under the metatarsal defines"
+   ],
+   "answer": 1,
+   "why": "Hot, dry skin with hyperkeratosis and loss of superficial sensation on the monofilament describe the neuropathic foot; deep proprioceptive loss is then checked with the reflexes and the 128 Hz tuning fork. Palpable pulses and a warm foot argue against ischaemia, which gives a cool, pale foot without pulses. Beyond the slides: any diabetic foot ulcer also needs its blood supply tested, even when pulses are felt.",
+   "notes": [
+    "An ischaemic foot is cool and pale with absent pulses; his is warm with good pulses.",
+    "",
+    "CT angiography is kept for planning an angioplasty or bypass, and nothing here points to ischaemia.",
+    "Charcot arthropathy is a gross deformity, the cubic foot, after a fracture in a severely neuropathic foot; an ulcer alone does not define it."
+   ],
+   "miss": [
+    "ulcer-means-ischaemia",
+    null,
+    "cta-first",
+    "ulcer-charcot"
+   ],
+   "tags": [
+    "clinical-case",
+    "neuropathic-foot"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which findings describe an ischaemic rather than a neuropathic foot?",
+      "options": [
+       "A monofilament that is not felt",
+       "Cool, pale skin",
+       "Absent pedal pulses",
+       "Hot, dry skin with calluses"
+      ],
+      "answers": [
+       1,
+       2
+      ],
+      "multi": true,
+      "why": "Peripheral artery disease gives loss of pulses, pallor, cool cyanotic skin, hair loss and slow-growing nails. The neuropathic foot is hot and dry with hyperkeratosis and loss of sensation.",
+      "notes": [
+       "Loss of monofilament sensation is neuropathy.",
+       "Right: ischaemia.",
+       "Right: ischaemia.",
+       "This is the neuropathic foot."
+      ],
+      "tags": [
+       "clinical-case",
+       "neuropathic-foot"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -73704,6 +77259,247 @@ SINA.lectures["semio-gi-ascites"] = {
        "ascites - diagnostic flowchart"
       ],
       "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 55-year-old with alcoholic cirrhosis has tense ascites and a fever. His serum albumin is 30 g/L. The ascitic fluid is cloudy, with albumin 8 g/L, protein 14 g/L and 480 neutrophils/mm³. How should the fluid be read?",
+   "options": [
+    "Portal hypertension ascites, now infected",
+    "Portal hypertension ascites, not infected since the protein is low",
+    "A gradient of 38 g/L, pointing to carcinomatosis",
+    "An exudate from peritoneal tuberculosis"
+   ],
+   "answer": 0,
+   "why": "The serum-ascites albumin gradient is serum albumin minus ascitic albumin: 30 − 8 = 22 g/L. At 11 g/L or more it means portal hypertension, and a protein of 14 g/L, under 25, makes the fluid a transudate, both fitting cirrhosis. Separately, cloudy fluid with neutrophils over 250/mm³ means infection, whatever the protein.",
+   "notes": [
+    "",
+    "Low protein classifies the fluid as a transudate; it says nothing against infection, which the neutrophil count of 480 shows.",
+    "The gradient is serum minus ascitic albumin, not their sum.",
+    "The protein is under 25 g/L, so this is a transudate, and the gradient points to portal hypertension."
+   ],
+   "miss": [
+    null,
+    "low-protein-no-infection",
+    "saag-sum",
+    "pmn-means-tb"
+   ],
+   "tags": [
+    "clinical-case",
+    "saag-and-pmn"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "Ascitic fluid has a protein of 12 g/L and 600 neutrophils/mm³. What do these show?",
+      "options": [
+       "A transudate that is infected",
+       "A transudate, so not infected",
+       "An exudate, so not infected",
+       "A chylous ascites"
+      ],
+      "answer": 0,
+      "why": "Protein classifies the fluid, under 25 g/L transudate, over 25 g/L exudate. Neutrophils over 250/mm³ mean infection. The two answer separate questions.",
+      "notes": [
+       "Right: both readings together.",
+       "The neutrophil count shows infection.",
+       "12 g/L is under 25, so a transudate.",
+       "Chylous ascites is milky, with triglycerides over 2 g/L."
+      ],
+      "tags": [
+       "clinical-case",
+       "saag-and-pmn"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 79-year-old man has a swollen lower abdomen. Lying flat, percussion finds a dull area in the midline above the pubis, reaching halfway to the umbilicus, with an upper border that bulges upward like a dome. Both flanks are resonant. What is the most likely cause?",
+   "options": [
+    "A pneumoperitoneum",
+    "Gaseous distension from bowel obstruction",
+    "Moderate ascites",
+    "Grade 1 ascites seen only on ultrasound",
+    "A distended bladder"
+   ],
+   "answer": 4,
+   "why": "Ascites in a supine patient sinks to the flanks while gas-filled bowel floats: dull flanks with an upward-concave border and a tympanic area around the umbilicus. Here the pattern is reversed: a central, fixed dullness whose upper border is concave downward, with resonant flanks, is the distended bladder that ascites must not be confused with.",
+   "notes": [
+    "Free gas in the peritoneum percusses tympanic.",
+    "Gas percusses tympanic, not dull.",
+    "Moderate ascites gives dull flanks with an upward-concave border and periumbilical tympany, the opposite pattern.",
+    "Grade 1 ascites gives no clinical dullness at all; it is found only by ultrasound.",
+    ""
+   ],
+   "miss": [
+    "dull-pneumoperitoneum",
+    "dull-gas",
+    "central-dull-ascites",
+    "grade1-dull",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "bladder-mimic"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "2": [
+     {
+      "q": "A patient with dull flanks turns onto his side. What would show that the dullness is ascites?",
+      "options": [
+       "The dull area stays fixed in the midline",
+       "The periumbilical area becomes dull",
+       "The dull level moves to the lower side",
+       "The dullness disappears from both flanks at once"
+      ],
+      "answer": 2,
+      "why": "Shifting dullness, a dull level that moves when the patient turns on one side, shows free fluid and usually means more than 500 mL.",
+      "notes": [
+       "A fixed central dullness suggests a bladder or a mass.",
+       "Gas-filled bowel floats, so the upper part stays tympanic.",
+       "Right: shifting dullness.",
+       "Fluid moves to the lower side; it does not vanish."
+      ],
+      "tags": [
+       "clinical-case",
+       "bladder-mimic"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 71-year-old woman with long-standing hypertension has ascites, swollen legs and distended neck veins that rise further when her liver is pressed. Which test will best confirm the cause?",
+   "options": [
+    "Echocardiography",
+    "Liver ultrasound for a dysmorphic, irregular liver",
+    "Laparoscopy with peritoneal biopsy",
+    "A 24-hour urine protein",
+    "Cytology of the fluid for tumour cells"
+   ],
+   "answer": 0,
+   "why": "The clues sort the cause: jugular distension, hepatojugular reflux and leg oedema in a patient with cardiovascular risk factors point to heart failure, confirmed by echocardiography. Cirrhosis would show signs of portal hypertension and liver failure, and a nephrotic cause heavy proteinuria. The lecture lists heart failure among the transudates; beyond the slides, cardiac ascites is often rich in protein.",
+   "notes": [
+    "",
+    "Liver ultrasound confirms cirrhosis, the first cause of transudates, but her signs point to the heart.",
+    "Laparoscopy and peritoneal biopsy confirm tuberculosis, an exudative cause.",
+    "Proteinuria over 3 g/24 h points to a nephrotic syndrome; her neck veins and hepatojugular reflux point to the heart.",
+    "Tumour cells are the gold standard for malignant ascites, an exudate."
+   ],
+   "miss": [
+    null,
+    "cirrhosis-default",
+    "tb-transudate",
+    "renal-jvd",
+    "malignant-transudate"
+   ],
+   "tags": [
+    "clinical-case",
+    "cardiac-ascites"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which clues point to cirrhosis as the cause of a transudative ascites?",
+      "options": [
+       "Proteinuria over 3 g/24 h",
+       "Hepatojugular reflux",
+       "Hepatitis B, hepatitis C or heavy alcohol use",
+       "Spider angiomas and abdominal wall collateral veins"
+      ],
+      "answers": [
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "Decompensated cirrhosis, the first cause, comes with HBV, HCV or alcohol and with signs of portal hypertension and liver failure. Hepatojugular reflux points to heart failure, and heavy proteinuria to a nephrotic syndrome.",
+      "notes": [
+       "This is a nephrotic sign.",
+       "This is a heart failure sign.",
+       "Right: its risk factors.",
+       "Right: liver failure and portal hypertension signs."
+      ],
+      "tags": [
+       "clinical-case",
+       "cardiac-ascites"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 61-year-old woman has had bloating for 2 months, has lost 5 kg and now has ascites. The fluid is blood-stained, with a protein of 38 g/L. Which steps fit her work-up?",
+   "options": [
+    "Pathology of the fluid for tumour cells",
+    "Concluding cirrhosis, the commonest cause",
+    "Abdominal CT to look for a primary tumour",
+    "Echocardiography to look for heart failure",
+    "A triglyceride assay to confirm chylous ascites"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Protein over 25 g/L makes this an exudate, and haemorrhagic fluid suggests neoplasia: peritoneal carcinomatosis, whose primaries include the stomach, colon, rectum, pancreas, ovary and liver. Tumour cells on pathology are the gold standard, and CT, though not systematic, orients the cause when malignant ascites is suspected.",
+   "notes": [
+    "",
+    "Cirrhosis is the commonest cause overall, but it gives a transudate, and blood-stained fluid points to neoplasia.",
+    "",
+    "Heart failure gives a transudate, with jugular distension and leg oedema.",
+    "Triglycerides over 2 g/L confirm chylous ascites, which is milky, not blood-stained."
+   ],
+   "miss": [
+    null,
+    "commonest-cause",
+    null,
+    "cardiac-exudate",
+    "chylous-bloody"
+   ],
+   "tags": [
+    "clinical-case",
+    "malignant-ascites"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which ascitic fluid findings point away from cirrhosis?",
+      "options": [
+       "Blood-stained fluid",
+       "A clear, citrine colour",
+       "A gradient of 11 g/L or more",
+       "A protein over 25 g/L"
+      ],
+      "answers": [
+       0,
+       3
+      ],
+      "multi": true,
+      "why": "Cirrhosis gives a transudate, protein under 25 g/L, with a gradient of 11 g/L or more from portal hypertension. Haemorrhagic fluid suggests neoplasia. A citrine colour is the usual look and does not separate the causes.",
+      "notes": [
+       "Right: suggests neoplasia.",
+       "Citrine is the usual colour, also in tuberculosis and carcinomatosis.",
+       "A gradient of 11 or more fits portal hypertension, as in cirrhosis.",
+       "Right: an exudate."
+      ],
+      "tags": [
+       "clinical-case",
+       "malignant-ascites"
+      ],
+      "level": "application"
      }
     ]
    }
