@@ -656,7 +656,8 @@ a, a:hover, .linkbtn, .linkbtn:hover, button, button:hover { text-decoration: no
 .pp-tg.on { background: var(--accent); }
 .pp-tg.on::after { left: 19px; }
 .pp-go { width: 100%; }
-.pp-stop { display: block; margin: .5rem auto 0; background: none; border: 0; color: var(--muted); font: inherit; font-size: .85rem; cursor: pointer; }
+.pp-row2 { display: flex; justify-content: center; gap: 1.2rem; }
+.pp-stop { display: block; margin: .5rem 0 0; background: none; border: 0; color: var(--muted); font: inherit; font-size: .85rem; cursor: pointer; }
 .pp-stop:hover { color: var(--accent); }
 .pp-notice { font-size: .82rem; background: var(--accent-soft); border-radius: 10px; padding: .55rem .7rem; margin: .7rem 0 0; }
 .pp-yr { margin-top: .8rem; }

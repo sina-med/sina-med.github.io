@@ -489,7 +489,7 @@
   function tabSync() {
     if (!tabbar) return;
     var h = location.hash, on = isOpen() ? (drawer.querySelector("#mv-subj.cur") ? "subj" : "more")
-      : /^#\/?$/.test(h) || !h ? "home" : /^#\/(subject|lecture|find)\//.test(h) ? "subj" : /^#\/(practice|papers|paper|mistakes|weak|review|progress|midterm|resume)\b/.test(h) ? "prac" : /^#\/(friends|leaderboard)\b/.test(h) ? "fr" : "";
+      : /^#\/?$/.test(h) || !h ? "home" : /^#\/(subject|lecture|find)\//.test(h) ? "subj" : /^#\/(practice|papers|paper|mistakes|weak|review|progress|midterm|resume)\b/.test(h) ? "prac" : /^#\/prep\b/.test(h) ? "prep" : "";
     tabbar.querySelectorAll(".tb").forEach(function (b) { if (b.dataset.t === on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
     var fd = tabbar.querySelector('[data-t="fr"] .ndot'); if (fd) fd.hidden = !(window.SinaFriends && SinaFriends.badge && SinaFriends.badge());
     var md = tabbar.querySelector('[data-t="more"] .ndot'); if (md) md.hidden = !newBadge();
@@ -4215,13 +4215,15 @@
   function pomoPaint() {
     var p = pomo(), pill = document.getElementById("pomo-pill");
     focusOn();
-    if (!p) { if (pill) pill.remove(); clearInterval(pomoTick); pomoTick = 0; paintPrepClock(); return; }
+    if (!p) { if (pill) pill.remove(); clearInterval(pomoTick); pomoTick = 0; leaveFull(); paintPrepClock(); return; }
+    if (!pomoTick) pomoTick = setInterval(pomoStep, 1000);
+    if (p.bar === false) { if (pill) pill.remove(); paintPrepClock(); return; }   /* hidden with its x: the timer keeps running */
     if (!pill) {
       pill = document.createElement("div"); pill.id = "pomo-pill"; pill.className = "pomo-pill"; pill.setAttribute("role", "timer");
-      pill.innerHTML = '<a class="pp-t" href="#/prep" aria-label="Open Exam preparation"><span class="pp-k"></span><b></b></a><button type="button" class="pp-b pp-pause"></button><button type="button" class="pp-b pp-stop" aria-label="Stop the session">×</button>';
+      pill.innerHTML = '<a class="pp-t" href="#/prep" aria-label="Open Exam preparation"><span class="pp-k"></span><b></b></a><button type="button" class="pp-b pp-pause"></button><button type="button" class="pp-b pp-x" aria-label="Hide the timer (it keeps running)" title="Hide the timer (it keeps running)">×</button>';
       document.body.appendChild(pill);
       pill.querySelector(".pp-pause").onclick = pomoToggle;
-      pill.querySelector(".pp-stop").onclick = function () { pomoSet(null); };
+      pill.querySelector(".pp-x").onclick = function () { var q = pomo(); if (q) { q.bar = false; pomoSet(q); toast("Timer hidden. It keeps running; Exam preparation shows it."); } };
     }
     var left = pomoLeft(p);
     pill.querySelector(".pp-k").textContent = p.phase === "focus" ? "Focus" : "Break";
@@ -4229,12 +4231,11 @@
     var pb = pill.querySelector(".pp-pause"); pb.textContent = p.pausedLeft != null ? "Resume" : "Pause";
     pill.classList.toggle("brk", p.phase !== "focus");
     paintPrepClock();
-    if (!pomoTick) pomoTick = setInterval(pomoStep, 1000);
   }
   function pomoStep() {
     var p = pomo(); if (!p) return pomoPaint();
     if (p.pausedLeft == null && Date.now() >= p.end) {
-      if (p.phase === "focus") { p.phase = "break"; p.end = Date.now() + BREAK_MIN * 6e4; p.done = (p.done || 0) + 1; toast("Focus session done. Take a " + BREAK_MIN + "-minute break."); }
+      if (p.phase === "focus") { p.phase = "break"; p.end = Date.now() + BREAK_MIN * 6e4; p.done = (p.done || 0) + 1; awayEnd(p); var on = Math.max(0, Math.round(FOCUS_MIN - (p.away || 0) / 6e4)); toast("Focus session done: " + on + " of " + FOCUS_MIN + " minutes on Sina. Take a " + BREAK_MIN + "-minute break.", 6000); p.away = 0; leaveFull(); }
       else { toast("Break over. Start another focus session when you’re ready."); return pomoSet(null); }
       store.set(POMO, p);
     }
@@ -4252,8 +4253,21 @@
     if (ph) ph.textContent = !p ? FOCUS_MIN + " min focus · " + BREAK_MIN + " min break" : p.phase === "focus" ? "Focus" + (p.pausedLeft != null ? " (paused)" : "") + " · " + p.title : "Break · " + BREAK_MIN + " min";
     if (go) go.textContent = !p ? "Start focus session" : p.pausedLeft != null ? "Resume" : "Pause";
     var st = document.getElementById("pomo-stop"); if (st) st.hidden = !p;
+    var sb = document.getElementById("pomo-bar"); if (sb) sb.hidden = !(p && p.bar === false);
   }
   window.addEventListener("load", function () { if (pomo()) pomoPaint(); });
+  /* focus mode: full screen while the session runs (the student can still leave it; a website cannot lock the browser),
+     and the time spent on other tabs or apps is counted and shown when they come back and at the end */
+  var wentFull = false;
+  function goFull() { var d = document.documentElement, f = d.requestFullscreen || d.webkitRequestFullscreen; if (f && !document.fullscreenElement) { try { var r = f.call(d); wentFull = true; if (r && r.catch) r.catch(function () { wentFull = false; }); } catch (e) { wentFull = false; } } }
+  function leaveFull() { if (!wentFull) return; wentFull = false; var x = document.exitFullscreen || document.webkitExitFullscreen; if (x && (document.fullscreenElement || document.webkitFullscreenElement)) { try { var r = x.call(document); if (r && r.catch) r.catch(function () {}); } catch (e) {} } }
+  function awayEnd(p) { if (p && p.awaySince) { p.away = (p.away || 0) + (Date.now() - p.awaySince); delete p.awaySince; } }
+  document.addEventListener("visibilitychange", function () {
+    var p = pomo(); if (!p || p.phase !== "focus" || p.pausedLeft != null || !p.focus) return;
+    if (document.visibilityState === "hidden") { p.awaySince = Date.now(); store.set(POMO, p); return; }
+    var gone = p.awaySince ? Date.now() - p.awaySince : 0; awayEnd(p); store.set(POMO, p);
+    if (gone >= 1e4) toast("You were away for " + (gone < 6e4 ? Math.round(gone / 1e3) + " seconds" : Math.round(gone / 6e4) + " min") + ". Your focus session is still running.", 5000);
+  });
 
   function prepView(which) {
     if (prepStop) { prepStop(); prepStop = null; }
@@ -4282,8 +4296,8 @@
     var opts = rows.map(function (r) { return '<option value="' + r.id + '">' + esc(r.title) + "</option>"; }).join("");
     var timer = '<section class="pp-card pp-pomo" aria-labelledby="pp-pomo-h"><p class="pp-k" id="pp-pomo-h">Pomodoro</p><div class="pp-clk" id="pomo-clk">25:00</div><p class="pp-ph" id="pomo-ph"></p>' +
       (opts ? '<label class="pp-lbl" for="pomo-lec">Lecture</label><select id="pomo-lec">' + opts + "</select>" : "") +
-      '<div class="pp-sw"><div><b>Focus mode</b><span>Hide the menus during the session</span></div><button type="button" class="pp-tg" id="pomo-focus" role="switch" aria-checked="false" aria-label="Focus mode"></button></div>' +
-      '<button type="button" class="btn primary pp-go" id="pomo-go">Start focus session</button><button type="button" class="pp-stop" id="pomo-stop" hidden>Stop</button></section>';
+      '<div class="pp-sw"><div><b>Focus mode</b><span>Full screen, no menus, and time away from Sina is counted</span></div><button type="button" class="pp-tg" id="pomo-focus" role="switch" aria-checked="false" aria-label="Focus mode"></button></div>' +
+      '<button type="button" class="btn primary pp-go" id="pomo-go">Start focus session</button><div class="pp-row2"><button type="button" class="pp-stop" id="pomo-bar" hidden>Show the timer bar</button><button type="button" class="pp-stop" id="pomo-stop" hidden>Stop</button></div></section>';
     var hall = window.SinaHall && SinaHall.on() ? '<section class="pp-card pp-hall" aria-labelledby="pp-hall-h"><h2 id="pp-hall-h">Studying with you</h2><div id="pp-hall"><p class="meta">Loading…</p></div>' +
       '<div class="pp-sw pp-me"><div><b>Show me in this list</b><span id="pp-me-s"></span></div><button type="button" class="pp-tg" id="pp-me" role="switch" aria-label="Show me in this list"></button></div></section>' : "";
     setView('<div class="wrap pp-page"><p class="crumbs"><a href="#/">Home</a> / Exam preparation</p>' + tabs + head +
@@ -4310,10 +4324,12 @@
       var p = pomo();
       if (p) return pomoToggle();
       var lid = sel ? sel.value : "", title = lid ? lectureTitle(lid) : "Free study";
-      pomoSet({ phase: "focus", end: Date.now() + FOCUS_MIN * 6e4, lec: lid, title: String(title).split(":")[0], focus: wantFocus });
+      pomoSet({ phase: "focus", end: Date.now() + FOCUS_MIN * 6e4, lec: lid, title: String(title).split(":")[0], focus: wantFocus, away: 0 });
+      if (wantFocus) goFull();
       if (lid) location.hash = "#/lecture/" + lid;
     };
     document.getElementById("pomo-stop").onclick = function () { pomoSet(null); };
+    document.getElementById("pomo-bar").onclick = function () { var q = pomo(); if (q) { delete q.bar; pomoSet(q); } };
     paintPrepClock();
 
     /* studying with you */
