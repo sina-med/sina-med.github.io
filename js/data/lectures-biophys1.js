@@ -3145,6 +3145,168 @@ SINA.lectures["biophys1-interactions"] = {
     "pair-as-photons"
    ],
    "followUps": {}
+  },
+  {
+   "q": "For an X-ray examination of a 12 cm thick part of the body, the half-value layer of the tissue is 3 cm. The radiographer raises the photon energy and the half-value layer becomes 4 cm. How does the fraction of photons crossing without interaction change?",
+   "options": [
+    "It stays at 1/16, since the thickness of the patient has not changed",
+    "It falls from 1/8 to 1/16, since higher energy photons are stopped more",
+    "It rises from 1/4 to 1/3, since first 4 and then 3 half-value layers are crossed",
+    "It rises from 1/16 to 1/8, since the beam now crosses three half-value layers"
+   ],
+   "answer": 3,
+   "why": "At 3 cm per half-value layer, 12 cm is four layers, so 1/16 gets through. At 4 cm it is three layers, so 1/8 gets through. Higher energy lowers the linear attenuation coefficient, ln 2 divided by the half-value layer, and doubles the transmitted fraction here.",
+   "notes": [
+    "The fraction depends on thickness and on the attenuation coefficient, which changes with energy.",
+    "Higher energy photons are less attenuated, which is why the half-value layer grew.",
+    "Attenuation is exponential: each half-value layer halves what is left, so the fraction is not 1 over the number of layers.",
+    ""
+   ],
+   "miss": [
+    "ignores-mu-energy",
+    "energy-direction-reversed",
+    "linear-attenuation",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Half-value layer - photon energy"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "A beam crosses two half-value layers. What fraction remains?",
+      "options": [
+       "One third",
+       "One quarter",
+       "None, since half plus half is removed",
+       "One half"
+      ],
+      "answer": 1,
+      "why": "After n half-value layers the fraction left is 1 over 2 to the power n.",
+      "notes": [
+       "The fraction is a power of one half.",
+       "",
+       "The second layer halves only what is left.",
+       "That is after a single layer."
+      ],
+      "tags": [
+       "Half-value layer"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A tumour lies a few centimetres in front of the spinal cord and is treated with a proton beam entering from the front. A planning check shows the Bragg peak falling beyond the tumour, in the cord. What should be changed?",
+   "options": [
+    "Raise the protons' energy, so that they cross the tumour and cord faster",
+    "Keep the energy and shorten the irradiation time to move the peak forward",
+    "Lower the protons' energy, so that they come to rest at the tumour depth",
+    "Replace the protons with X photons, which stop at a chosen depth"
+   ],
+   "answer": 2,
+   "why": "A heavy charged particle deposits most of its energy near the end of its path, then stops. The depth of that Bragg peak is set by the kinetic energy it starts with. A peak that is too deep means too much energy, so lowering it brings the peak back into the tumour and spares the cord.",
+   "notes": [
+    "More energy lengthens the range and pushes the peak even deeper.",
+    "Time changes the number of particles delivered, not how far each one travels.",
+    "",
+    "Photons have no Bragg peak: the beam is attenuated exponentially and some always continues beyond."
+   ],
+   "miss": [
+    "peak-ignored",
+    "time-moves-depth",
+    null,
+    "photons-have-range"
+   ],
+   "tags": [
+    "clinical-case",
+    "Bragg peak - treatment planning"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "Why does energy loss per unit length rise as a heavy particle approaches the end of its path?",
+      "options": [
+       "It slows down, and LET varies as the inverse square of velocity",
+       "It turns into a photon before stopping",
+       "The tissue it crosses always becomes much denser as the depth increases",
+       "Its charge grows along the way"
+      ],
+      "answer": 0,
+      "why": "LET is proportional to q squared over v squared, so a slower particle transfers more energy per unit length.",
+      "notes": [
+       "",
+       "A proton remains a proton.",
+       "The peak appears even in a uniform material.",
+       "The charge of the particle does not grow."
+      ],
+      "tags": [
+       "LET and Bragg peak"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Activity is found on a laboratory bench. It could be cobalt-57, emitting at 122 keV, or technetium-99m, emitting at 140 keV, and the team must find out which. Which instrument is the best choice?",
+   "options": [
+    "A Geiger-Müller tube, because its avalanche gives the biggest signal per photon",
+    "An ionisation chamber, because it collects every charge that is created",
+    "A photographic film, because the darkening it shows depends on the dose",
+    "A semiconductor spectrometer, because its energy resolution is about 1 percent"
+   ],
+   "answer": 3,
+   "why": "The two lines are only 18 keV apart, about 13 percent. Naming the emitter needs a detector that separates close energies, that is a good energy resolution: about 1 percent for a semiconductor. A Geiger-Müller tube would only confirm that something radioactive is there.",
+   "notes": [
+    "The avalanche gives the same large pulse whatever the energy, so it counts but cannot sort.",
+    "It is used to measure activity or dose rate; it does not display the energies of single photons.",
+    "A film gives a delayed dose reading, not the energy of the emitter.",
+    ""
+   ],
+   "miss": [
+    "big-signal-means-identification",
+    "full-collection-as-resolution",
+    "film-identifies",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Choosing a detector"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "What can a Geiger-Müller counter tell about a contaminated bench?",
+      "options": [
+       "That radiation is present, by counting events",
+       "The exact radionuclide that was spilled there",
+       "The dose already received by the staff",
+       "The energy of each photon"
+      ],
+      "answer": 0,
+      "why": "In the avalanche regime the pulse no longer depends on the energy deposited.",
+      "notes": [
+       "",
+       "That needs energy discrimination.",
+       "That is the job of personal dosimeters.",
+       "All its pulses are alike."
+      ],
+      "tags": [
+       "Geiger-Muller counter"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -4758,6 +4920,179 @@ SINA.lectures["biophys1-radiobiology"] = {
     "hereditary-as-molecular"
    ],
    "followUps": {}
+  },
+  {
+   "q": "After two laboratory incidents, worker A has absorbed 1 mGy to the lungs from an inhaled alpha emitter. Worker B has absorbed 20 mGy to the thyroid from gamma rays. Alpha WR 20, gamma WR 1, lung WT 0.12, thyroid WT 0.04. How do their effective doses compare?",
+   "options": [
+    "Worker B's is three times higher, since the thyroid concentrates radionuclides",
+    "Worker B's is twenty times higher, since more energy was absorbed per kilogram",
+    "Worker A's is twenty times higher, since alpha particles weigh twenty times more",
+    "They are equal, since each organ has received an equivalent dose of 20 mSv",
+    "Worker A's is three times higher, since the lung's tissue factor is three times larger"
+   ],
+   "answer": 4,
+   "why": "Equivalent dose is absorbed dose times WR: 1 x 20 = 20 mSv for A and 20 x 1 = 20 mSv for B. Effective dose then multiplies by the tissue factor: 20 x 0.12 = 2.4 mSv for A and 20 x 0.04 = 0.8 mSv for B. So A's is three times higher although far less energy was deposited.",
+   "notes": [
+    "Concentration changes the dose an organ absorbs, which is already given; the thyroid's weighting factor is only 0.04.",
+    "Absorbed dose ignores the kind of radiation and the organ hit; both must be weighted before comparing risk.",
+    "The factor 20 for alpha is already offset by the twentyfold lower absorbed dose; only the tissue factor is left.",
+    "The equivalent doses are indeed equal, but the lung counts three times more than the thyroid in the effective dose.",
+    ""
+   ],
+   "miss": [
+    "organ-uptake-as-weight",
+    "absorbed-dose-as-risk",
+    "radiation-weight-only",
+    "stops-at-equivalent-dose",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Effective dose - tissue and radiation weighting"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which step turns an equivalent dose into an effective dose?",
+      "options": [
+       "Weighting each tissue's equivalent dose by its tissue factor and adding",
+       "Multiplying the equivalent dose by the time of exposure",
+       "Multiplying by the radiation weighting factor of the particle",
+       "Dividing each tissue's equivalent dose by the mass of the organ that was irradiated"
+      ],
+      "answer": 0,
+      "why": "Effective dose is the sum over tissues of equivalent dose times tissue weighting factor, which reflects how sensitive each organ is.",
+      "notes": [
+       "",
+       "Time enters the dose rate, not the effective dose.",
+       "That step comes earlier: it turns absorbed dose into equivalent dose.",
+       "Mass is already in the absorbed dose, in joules per kilogram."
+      ],
+      "tags": [
+       "Effective dose - definition"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A man receives about 5 Gy to the whole body in an industrial accident. Over the next weeks his blood counts collapse and he bleeds, yet he has no neurological signs. Which statements explain his situation?",
+   "options": [
+    "His neurons absorbed much less energy per kilogram than his marrow",
+    "His dose is above the LD50, so his survival is at risk",
+    "A gastrointestinal form with severe diarrhoea should dominate the picture",
+    "His marrow cells divide often, so they are lost early",
+    "Neurons rarely divide, so they resist this dose far better"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Radiosensitivity is highest in actively dividing, poorly differentiated cells, so marrow precursors die while neurons are spared. Mature blood cells are not replaced, so counts fall over weeks. At 4 to 6 Gy this is the severe haematopoietic form, and the LD50 is 4 to 4.5 Gy.",
+   "notes": [
+    "The irradiation is whole-body: the difference lies in how the tissues respond, not in the dose they received.",
+    "",
+    "That is the 6 to 7 Gy form; at 4 to 6 Gy the picture is marrow aplasia and haemorrhage.",
+    "",
+    ""
+   ],
+   "miss": [
+    "uneven-dose-assumed",
+    null,
+    "dose-band-shifted",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Acute irradiation - radiosensitivity"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which property of a tissue best predicts early damage after irradiation?",
+      "options": [
+       "A position deep inside the body",
+       "A fast rate of cell renewal",
+       "A large mass of tissue",
+       "A high content of fully differentiated cells"
+      ],
+      "answer": 1,
+      "why": "Highly renewing tissues such as marrow, mucosae and basal epidermis show early cell death; slowly renewing ones show late effects.",
+      "notes": [
+       "Depth may change the dose reaching a tissue, but not how sensitive it is.",
+       "",
+       "Dose is energy per unit mass, so size does not set sensitivity.",
+       "Differentiated cells are the more resistant ones."
+      ],
+      "tags": [
+       "Radiosensitivity - renewal"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A large tumour is treated with X-rays. Its well-vascularised rim shrinks, but cells in the poorly oxygenated centre survive the same absorbed dose. What best explains this?",
+   "options": [
+    "Without oxygen, the central cells absorb less energy from the X-ray beam",
+    "Without oxygen, central cells are blocked in M phase, the most resistant part of the cycle",
+    "Without oxygen, water cannot be split into free radicals by the X-rays",
+    "Without oxygen, fewer strong oxidants such as superoxide and peroxyl radicals form"
+   ],
+   "answer": 3,
+   "why": "X-rays act on cells largely through radicals produced from water, which then damage DNA. Oxygen turns these radicals into further strong oxidants, O2 radical and ROO radical, and so raises radiosensitivity. A poorly oxygenated centre therefore suffers less damage for the same dose.",
+   "notes": [
+    "The absorbed dose is stated to be the same; oxygen changes what the radicals do afterwards.",
+    "M phase is the most sensitive phase, not the most resistant.",
+    "Radiolysis splits water itself and needs no oxygen to start.",
+    ""
+   ],
+   "miss": [
+    "oxygen-changes-absorbed-dose",
+    "m-phase-resistant",
+    "radiolysis-needs-o2",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Oxygen effect - hypoxic tumour"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "In which phase of the cell cycle is a cell most sensitive to radiation?",
+      "options": [
+       "S phase",
+       "G0, outside the cycle",
+       "M phase",
+       "All phases equally"
+      ],
+      "answer": 2,
+      "why": "Sensitivity is highest in M phase and lowest in S phase.",
+      "notes": [
+       "S phase is the least sensitive phase.",
+       "Non-dividing cells are among the more resistant.",
+       "",
+       "Sensitivity varies clearly across the cycle."
+      ],
+      "tags": [
+       "Radiosensitivity - cell cycle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -6407,6 +6742,175 @@ SINA.lectures["biophys1-radioprotection"] = {
     "zone-as-just"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A nuclear medicine technician prepares syringes all day. Her expected annual doses are 4 mSv to the whole body and 180 mSv to the fingers. Category A and B are separated at three tenths of the annual limits: 20 mSv whole body and 500 mSv extremities. How should she be classed?",
+   "options": [
+    "Category B, because her finger dose is still well under the 500 mSv limit",
+    "Over the legal limit, because her fingers receive more than 150 mSv",
+    "Category B, because her body dose stays under three tenths of 20 mSv",
+    "Category A, because her finger dose may pass three tenths of its limit"
+   ],
+   "answer": 3,
+   "why": "Three tenths of the extremity limit is 150 mSv, and her fingers may receive 180 mSv. A worker likely to exceed three tenths of a limit is category A, even if the whole-body dose of 4 mSv is under 6 mSv. She is still within the legal limits and needs closer medical surveillance and a ring dosimeter.",
+   "notes": [
+    "Staying under the limit is required for everyone; the category depends on three tenths of it.",
+    "150 mSv is the category B figure for extremities; for a category A worker the limit is 500 mSv.",
+    "Three tenths of 20 mSv is 6, so the body alone would give B, but every limit must be checked.",
+    ""
+   ],
+   "miss": [
+    "limit-not-three-tenths",
+    "b-limit-as-legal-limit",
+    "whole-body-only",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Worker categories - extremity dose"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "What should she wear to follow the dose to her hands?",
+      "options": [
+       "A whole-body counter",
+       "A chest badge worn under the apron",
+       "A fixed room detector with an alarm",
+       "A ring dosimeter"
+      ],
+      "answer": 3,
+      "why": "The fingers are much closer to the source than the chest, so they need their own dosimeter.",
+      "notes": [
+       "It measures radioactivity inside the body, not external dose to the fingers.",
+       "A chest badge estimates the trunk, not the fingers close to the syringe.",
+       "It monitors the environment, not one person's fingers.",
+       ""
+      ],
+      "tags": [
+       "Individual monitoring - extremities"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A technician spills an iodine-131 solution, splashes her forearm and breathes some vapour. Her chest dosimeter shows an unremarkable reading. Which actions or conclusions are correct?",
+   "options": [
+    "Moving far from the spill stops the irradiation from inhaled iodine",
+    "A lead apron worn now would protect her thyroid from inhaled iodine",
+    "Her thyroid should be monitored for iodine uptake",
+    "Her forearm should be decontaminated to prevent further intake",
+    "The normal badge reading rules out any significant exposure"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Iodine-131 that is inhaled concentrates in the thyroid and keeps irradiating it from inside, so thyroid monitoring is needed whatever the badge says. Material left on the skin is a corporeal contamination that can lead to intake, hence decontamination. Time, distance and shielding act only on external exposure.",
+   "notes": [
+    "Distance works only against a source outside the body; incorporated iodine goes with her.",
+    "Shielding stands between an outside source and the body; here the source is inside the gland.",
+    "",
+    "",
+    "A badge records external radiation reaching it; iodine taken into the body must be measured in the body or excreta."
+   ],
+   "miss": [
+    "distance-for-internal",
+    "shielding-for-internal",
+    null,
+    null,
+    "badge-measures-internal"
+   ],
+   "tags": [
+    "clinical-case",
+    "Internal contamination - iodine-131"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which method detects radioactivity that has already entered the body?",
+      "options": [
+       "An active electronic dosimeter",
+       "Whole-body counting or analysis of urine",
+       "A portable survey meter passed over the bench",
+       "A passive TLD badge"
+      ],
+      "answer": 1,
+      "why": "Internal exposure is assessed by whole-body counting, thyroid measurement and radiotoxicological analysis of urine and faeces.",
+      "notes": [
+       "It shows external dose and dose rate in real time.",
+       "",
+       "It finds contamination left on surfaces.",
+       "It records external dose where it is worn."
+      ],
+      "tags": [
+       "Monitoring internal exposure"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A patient with a typical, mild complaint asks for a CT scan to be reassured. The doctor already knows that the treatment and follow-up will be the same whether the scan is normal or abnormal. What is correct?",
+   "options": [
+    "The scan is not justified, since neither result would change the patient's management",
+    "The scan is justified if the protocol keeps the dose as low as reasonably achievable",
+    "The scan is justified if the patient's dose stays under the annual limit for the public",
+    "The scan is justified, since a normal result is always useful information for a patient"
+   ],
+   "answer": 0,
+   "why": "Justification asks for a net benefit. A medical exam is useful when its result, positive or negative, changes what is done for the patient. Here nothing changes, so there is only risk, and optimisation and limits are not even reached.",
+   "notes": [
+    "",
+    "Optimisation reduces the dose of an exam that is already justified; it cannot justify a useless one.",
+    "A dose figure never makes an exam useful; justification comes first, and the public limit is not the test.",
+    "A useful result, positive or negative, is one that changes management; this one would not."
+   ],
+   "miss": [
+    null,
+    "optimisation-replaces-justification",
+    "dose-limit-justifies",
+    "any-information-is-benefit"
+   ],
+   "tags": [
+    "clinical-case",
+    "Justification of a medical exposure"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "What does the optimisation principle apply to?",
+      "options": [
+       "Choosing who may enter a controlled area",
+       "Deciding whether an exam brings enough net benefit to the patient to be done at all",
+       "Keeping the dose of a justified exposure as low as reasonably achievable",
+       "Fixing the maximum annual dose of a worker"
+      ],
+      "answer": 2,
+      "why": "Optimisation, or ALARA, follows justification: the exam is done with the lowest reasonable dose.",
+      "notes": [
+       "That is zoning.",
+       "That is justification.",
+       "",
+       "That is limitation."
+      ],
+      "tags": [
+       "Optimisation"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -8262,6 +8766,176 @@ SINA.lectures["biophys1-optics"] = {
     "diagram-box"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 9-year-old reads the board clearly but has headaches after reading. Without accommodation, his far point is virtual, 50 cm behind each eye. Which statements are correct?",
+   "options": [
+    "A diverging spherical lens of -2 D would relieve his strain",
+    "He sees the distant board only by accommodating",
+    "Clear distance vision shows that his eyes are emmetropic",
+    "Reading at 33 cm costs him about 5 D of accommodation",
+    "A converging spherical lens of +2 D corrects his eyes"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "A far point 0.5 m behind the eye means the eye lacks 1/0.5 = 2 D. He supplies those 2 D by accommodating even for distance, and reading at 33 cm adds about 3 D more, so 5 D in all. A +2 D lens gives the missing power and relieves the constant effort.",
+   "notes": [
+    "A diverging lens corrects myopia and would force him to accommodate even more.",
+    "",
+    "A young hyperope can hide the defect by accommodating, so a clear board proves nothing.",
+    "",
+    ""
+   ],
+   "miss": [
+    "lens-sign-reversed",
+    null,
+    "clear-far-vision-equals-normal",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Hyperopia in a child"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "In an unaccommodated hyperopic eye, where does a distant point focus?",
+      "options": [
+       "Exactly on the retina",
+       "On two separate focal lines",
+       "In front of the retina",
+       "Behind the retina"
+      ],
+      "answer": 3,
+      "why": "The hyperopic eye is too weak or too short, so the image of a distant point falls behind the retina.",
+      "notes": [
+       "That is the emmetropic eye.",
+       "That describes astigmatism.",
+       "That is the myopic eye.",
+       ""
+      ],
+      "tags": [
+       "Hyperopia - image position"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 4-year-old has a deviating left eye. His vision in that eye is falling although the eye itself is healthy and glasses do not restore it. The parents prefer to wait until he is 12. What is the best advice?",
+   "options": [
+    "Prescribe stronger glasses for the left eye and review him at 12",
+    "Wait, because the brain can relearn to use a suppressed eye at any age",
+    "Treat the strabismus and patch the left eye now, so that the weak eye can rest",
+    "Treat the strabismus and patch the right eye now, while recovery is possible"
+   ],
+   "answer": 3,
+   "why": "The deviating eye sends an image to non-corresponding points, and the brain suppresses it to avoid double vision. This amblyopia can be treated before about 6 years and becomes irreversible after about 10. The cause is treated and the healthy eye is covered until the weak one recovers.",
+   "notes": [
+    "The problem is the brain suppressing the eye, which a lens cannot undo.",
+    "Recovery is possible early; after about 10 years the loss is irreversible.",
+    "Covering the weak eye deepens the suppression; the healthy eye is patched to force use of the other.",
+    ""
+   ],
+   "miss": [
+    "glasses-cure-amblyopia",
+    "plasticity-unlimited",
+    "patch-wrong-eye",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Amblyopia - timing of treatment"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "Why is the healthy eye the one that is patched?",
+      "options": [
+       "To force the brain to use the suppressed eye",
+       "To protect it from the strain of working alone",
+       "To stop light from reaching the weak eye",
+       "To increase the power of the healthy lens"
+      ],
+      "answer": 0,
+      "why": "With the dominant eye covered, the brain has to process the signal from the neglected eye.",
+      "notes": [
+       "",
+       "Patching is not for protecting the good eye.",
+       "It is the healthy eye that is covered.",
+       "A patch changes no optical power."
+      ],
+      "tags": [
+       "Amblyopia - patching"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 48-year-old woman with myopia has her far point 50 cm away and an amplitude of accommodation of 3 D. With her distance glasses she can no longer read at 25 cm, but without them she can. Why?",
+   "options": [
+    "Without glasses her amplitude of accommodation rises from 3 D to 5 D",
+    "Without glasses, reading at 25 cm needs only 2 D; with them it needs 4 D",
+    "Her glasses add power, so reading with them needs less than 3 D",
+    "Without glasses her myopic eye needs no accommodation at all to see at 25 cm"
+   ],
+   "answer": 1,
+   "why": "An object at 25 cm has a vergence of 4 D. Her uncorrected eye already has 2 D of excess power, 1/0.5, so it needs only 2 D of accommodation, within her 3 D. With the correcting lenses it behaves like a normal eye and needs 4 D, more than she has.",
+   "notes": [
+    "Amplitude belongs to the lens of the eye and does not change when glasses come off.",
+    "",
+    "Her lenses are diverging: they remove power and raise the accommodation needed.",
+    "No effort is needed only at her far point, 50 cm; closer than that she must accommodate."
+   ],
+   "miss": [
+    "glasses-change-amplitude",
+    null,
+    "diverging-adds-power",
+    "myope-never-accommodates"
+   ],
+   "tags": [
+    "clinical-case",
+    "Myopia and presbyopia - near vision"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which lens corrects her distance vision?",
+      "options": [
+       "A cylindrical lens of -2 D",
+       "A diverging lens of -2 D",
+       "A converging lens of +2 D",
+       "A diverging lens of -4 D"
+      ],
+      "answer": 1,
+      "why": "The degree of myopia is 1 over the far point, 1/0.5 = 2 D, corrected by a diverging lens of that power.",
+      "notes": [
+       "A cylinder corrects astigmatism.",
+       "",
+       "That would make her even more myopic.",
+       "4 D corresponds to a far point of 25 cm."
+      ],
+      "tags": [
+       "Myopia - correction"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -10066,6 +10740,176 @@ SINA.lectures["biophys1-hearing"] = {
     "diagram-box"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 70-year-old with fluid behind the eardrum has these thresholds in one ear: bone conduction raised to 30 dB, air conduction raised to 65 dB. Which conclusions are justified?",
+   "options": [
+    "The pattern is that of a mixed hearing loss",
+    "The loss is purely sensorineural, since bone conduction is abnormal",
+    "Clearing the fluid should bring both thresholds back to normal",
+    "Part of the loss lies in the inner ear or the nerve",
+    "Part of the loss lies before the cochlea"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Bone conduction bypasses the outer and middle ear, so its 30 dB threshold shows a cochlear or neural part. Air conduction is a further 35 dB worse, which is a conductive part added in front of the cochlea. Both together make a mixed loss, as with middle ear fluid plus presbycusis.",
+   "notes": [
+    "",
+    "A pure sensorineural loss raises air and bone thresholds equally; here air is 35 dB worse.",
+    "Clearing it can only close the air-bone gap; the raised bone threshold would remain.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "bone-abnormal-means-pure",
+    "mixed-read-as-conductive",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Mixed hearing loss - reading thresholds"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "What does bone conduction audiometry test?",
+      "options": [
+       "The outer and middle ear only",
+       "The whole system from pinna to nerve",
+       "The inner ear and the nerve",
+       "The eardrum mobility"
+      ],
+      "answer": 2,
+      "why": "The vibrator drives the cochlea through the skull.",
+      "notes": [
+       "These are exactly what it bypasses.",
+       "That is air conduction.",
+       "",
+       "The vibrator on the skull does not use the eardrum route."
+      ],
+      "tags": [
+       "Bone conduction"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "After a long aminoglycoside course, a man has a profound loss in both ears with air and bone thresholds equally raised. A powerful hearing aid gives him loud noise but almost no speech. Why might a cochlear implant help where the aid failed?",
+   "options": [
+    "It amplifies sound far more strongly than any hearing aid can do",
+    "It replaces the ossicles and restores the transfer of pressure to the cochlea",
+    "It bypasses the auditory nerve and sends the signal straight to the cortex",
+    "It bypasses the lost hair cells and stimulates the auditory nerve directly"
+   ],
+   "answer": 3,
+   "why": "Equal raising of air and bone thresholds points to a sensorineural loss, and aminoglycosides are ototoxic. A hearing aid only makes sound louder, so it needs a partly working cochlea. The implant turns sound into electrical pulses delivered to the nerve, skipping the destroyed hair cells.",
+   "notes": [
+    "More amplification still needs hair cells to turn vibration into nerve signals.",
+    "His bone thresholds show the fault is not in the middle ear.",
+    "The implant relies on a working nerve; its electrodes stimulate it.",
+    ""
+   ],
+   "miss": [
+    "implant-as-amplifier",
+    "implant-as-middle-ear",
+    "implant-skips-nerve",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Hearing aid or cochlear implant"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which finding would make a cochlear implant unlikely to work?",
+      "options": [
+       "Earwax in the canal",
+       "Destruction of the cochlear hair cells",
+       "Destruction of the auditory nerve",
+       "A fixed stapes"
+      ],
+      "answer": 2,
+      "why": "The implant stimulates the nerve, so the nerve must be able to carry the signal.",
+      "notes": [
+       "The signal does not travel through the canal.",
+       "That is the very situation it is built for.",
+       "",
+       "The implant does not depend on the ossicles."
+      ],
+      "tags": [
+       "Cochlear implant"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A stroke destroys the auditory cortex of the left hemisphere. On pure-tone testing the patient still hears in both ears, although he now has trouble telling where sounds come from. What explains the preserved hearing?",
+   "options": [
+    "The inferior colliculus can replace the cortex for conscious hearing",
+    "The right ear is wired only to the right cortex, which has been spared",
+    "Each ear sends its signals to both hemispheres through the pathway",
+    "Pure tones are analysed fully in the cochlea and need no brain pathway"
+   ],
+   "answer": 2,
+   "why": "Beyond the cochlear nucleus the auditory pathway projects to both sides, so one intact hemisphere still receives both ears. This gives redundancy. Locating a sound relies on comparing the two sides, which suffers when part of the system is lost.",
+   "notes": [
+    "It is a relay on the way up to the thalamus and cortex, not a substitute for the cortex.",
+    "Each ear reaches both hemispheres; an uncrossed wiring would not explain why both ears still hear.",
+    "",
+    "The cochlea sorts frequencies, but hearing a tone still needs the signal to reach the brain."
+   ],
+   "miss": [
+    "colliculus-as-cortex",
+    "uncrossed-pathway",
+    null,
+    "cochlea-is-enough"
+   ],
+   "tags": [
+    "clinical-case",
+    "Central auditory pathway"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which relay lies just before the auditory cortex?",
+      "options": [
+       "The inferior colliculus",
+       "The cochlear nucleus",
+       "The superior olivary complex",
+       "The medial geniculate body"
+      ],
+      "answer": 3,
+      "why": "The order is cochlear nucleus, superior olive, inferior colliculus, medial geniculate body, cortex.",
+      "notes": [
+       "It sends the signal on to the thalamus.",
+       "It is the first relay.",
+       "It comes early, after the cochlear nucleus.",
+       ""
+      ],
+      "tags": [
+       "Auditory pathway"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [

@@ -3131,6 +3131,122 @@ SINA.lectures["pubhealth1-determinants"] = {
    "level": "recall",
    "sec": "s0",
    "followUps": {}
+  },
+  {
+   "q": "A 58-year-old man has a father who had a heart attack at 50. He smokes, does no exercise, and lives in a district without safe places to walk. Which statements are correct?",
+   "options": [
+    "His family history can be ignored, since it cannot be modified",
+    "His smoking is a modifiable behavioural determinant",
+    "His inactivity depends on his will alone, whatever his district",
+    "His family history cannot be changed but raises his risk",
+    "His district can be improved through public policy"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The father's heart attack before 55 raises his coronary risk and cannot be changed. Smoking and inactivity are behaviours that can. The built environment is a social determinant that policy can modify, and it affects how easy it is for him to be active.",
+   "notes": [
+    "Non-modifiable factors help decide whom to target.",
+    "",
+    "Living conditions shape behaviour; determinants act at several levels.",
+    "",
+    ""
+   ],
+   "miss": [
+    "non-modifiable-useless",
+    null,
+    "individual-blame",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Sorting a patient's determinants"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which action works on the level of living conditions?",
+      "options": [
+       "Advising him during a clinic visit to walk much more every day",
+       "Building safe pavements and parks in his district",
+       "Giving him a leaflet on smoking",
+       "Testing his genes"
+      ],
+      "answer": 1,
+      "why": "Changing the environment helps everyone who lives there.",
+      "notes": [
+       "That acts on individual behaviour.",
+       "",
+       "That informs one person.",
+       "That concerns biology and changes no condition."
+      ],
+      "tags": [
+       "Built environment"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A clinic gives every diabetic patient the same written leaflet. Many patients cannot read, and their disease is poorly controlled. Which change gives equity rather than equality?",
+   "options": [
+    "Keeping one leaflet for all, so that no patient is treated differently",
+    "Printing more copies, so that every patient surely receives one",
+    "Giving every patient the same longer and more detailed leaflet",
+    "Adding spoken and picture-based teaching for those with low literacy"
+   ],
+   "answer": 3,
+   "why": "Equality gives everyone the same support. Equity gives each person the support needed to reach the same access, here a form of teaching that does not depend on reading. Removing the barrier itself, for instance through literacy, would go further still.",
+   "notes": [
+    "Equal treatment of unequal needs keeps the gap.",
+    "Everyone would still get the same support, which many cannot use.",
+    "Identical support, however detailed, ignores the different needs.",
+    ""
+   ],
+   "miss": [
+    "difference-as-unfair",
+    "equality-more",
+    "more-of-same",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Equality, equity and barriers"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which step goes beyond equity?",
+      "options": [
+       "Giving support to nobody",
+       "Removing the systemic barrier that causes the gap",
+       "Enrolling in the clinic only those patients who are able to read",
+       "Giving everyone the same support"
+      ],
+      "answer": 1,
+      "why": "When the cause is removed, no extra support is needed.",
+      "notes": [
+       "This leaves the barrier and the gap.",
+       "",
+       "That widens the inequity.",
+       "That is equality."
+      ],
+      "tags": [
+       "Equity - barriers"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -4899,6 +5015,122 @@ SINA.lectures["pubhealth1-approaches"] = {
     "promotion-screening"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A cheap blood test detects a frequent, deadly disease years before symptoms. No treatment given early or late changes its course. A minister wants mass screening. What is the best advice?",
+   "options": [
+    "Do not screen, since screening is only offered for rare diseases",
+    "Screen everyone, as a frequent and deadly disease justifies it whatever the treatment",
+    "Screen everyone, since a good test finds the disease at an early stage",
+    "Do not screen yet, since there is no effective treatment to offer"
+   ],
+   "answer": 3,
+   "why": "Screening needs three things together: a public health interest, an effective treatment with a real benefit, and a way to diagnose early in the mass population. The second is missing, so finding cases earlier would only label people sooner. Research on treatment and primary prevention come first.",
+   "notes": [
+    "Screening is aimed at diseases frequent enough to matter for public health.",
+    "Public health interest is only one of the conditions.",
+    "Early diagnosis helps only if something useful can then be done.",
+    ""
+   ],
+   "miss": [
+    "rare-disease-rule",
+    "frequency-enough",
+    "test-enough",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Conditions for screening"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Screening belongs to which level of prevention?",
+      "options": [
+       "Primary",
+       "Primordial",
+       "Secondary",
+       "Tertiary"
+      ],
+      "answer": 2,
+      "why": "Screening is early detection of disease that has already begun.",
+      "notes": [
+       "Primary prevention stops the disease from starting.",
+       "Primordial acts on conditions through policy.",
+       "",
+       "Tertiary acts on established disease."
+      ],
+      "tags": [
+       "Screening level"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A town wants to reduce childhood obesity. Which actions follow the health promotion approach rather than classic disease prevention?",
+   "options": [
+    "Weighing all pupils yearly to refer those who are overweight",
+    "Telling each overweight child that weight is their own responsibility",
+    "Lessons build pupils' skill in using health information",
+    "Pupils and parents help redesign the school canteen",
+    "The town adds safe cycle routes to the school"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Health promotion helps people gain control over their health and its determinants. It is participatory, changes living environments and builds personal skills. Screening and risk messages aimed at individuals belong to disease prevention.",
+   "notes": [
+    "This is early detection, a form of prevention with the child as its object.",
+    "Putting responsibility on the individual and focusing on risk is the prevention model.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "screening-as-promotion",
+    "individual-responsibility",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Health promotion in a school"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which phrase describes health promotion?",
+      "options": [
+       "Treating the population as the object of actions decided by experts",
+       "Working with a population on the settings where it lives",
+       "A vertical programme targeting one risk factor",
+       "Detecting disease before symptoms"
+      ],
+      "answer": 1,
+      "why": "Promotion is horizontal, through living environments.",
+      "notes": [
+       "Promotion treats people as partners.",
+       "",
+       "That describes prevention.",
+       "That is secondary prevention."
+      ],
+      "tags": [
+       "Health promotion model"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -6525,6 +6757,176 @@ SINA.lectures["pubhealth1-indicators"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "Two regions each have 30 existing cases of a disease per 1,000 people. In region A the disease lasts about 10 years; in region B about 1 year. The situation is stable. Where are new cases arising faster?",
+   "options": [
+    "In region B, about three times faster than in region A",
+    "Equally in both, since the two prevalences are identical",
+    "In region A, where the longer illness produces more cases",
+    "In region B, about ten times faster than in region A"
+   ],
+   "answer": 3,
+   "why": "In a stable state prevalence is about incidence times duration. A: 30 / 10 = 3 new cases per 1,000 per year. B: 30 / 1 = 30. Region B has ten times the incidence, which matters most for primary prevention, while A carries long-term care needs.",
+   "notes": [
+    "Incidence is prevalence divided by duration: 30 against 3 per 1,000 per year.",
+    "Equal stocks can come from very different inflows when durations differ.",
+    "Longer duration keeps cases in the count but creates no new ones.",
+    ""
+   ],
+   "miss": [
+    "wrong-ratio",
+    "prevalence-equals-incidence",
+    "duration-raises-incidence",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Prevalence, incidence and duration"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "A treatment cures the disease much faster, with the same incidence. What happens to prevalence?",
+      "options": [
+       "It becomes equal to mortality",
+       "It is unchanged",
+       "It rises",
+       "It falls"
+      ],
+      "answer": 3,
+      "why": "Prevalence is the level in the bathtub: faster outflow lowers it.",
+      "notes": [
+       "Cured patients do not count as deaths.",
+       "Duration enters prevalence.",
+       "Shorter illness removes cases sooner.",
+       ""
+      ],
+      "tags": [
+       "Prevalence and duration"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In one year, a region of 1,000,000 people has two diseases. X: 200 cases and 60 deaths. Y: 50,000 cases and 500 deaths. Which statements are correct?",
+   "options": [
+    "X is the more severe disease for a person who has it",
+    "Y kills more people per 100,000 of the population",
+    "X has the higher mortality rate, since a larger share of its cases die",
+    "The case fatality of Y is 50 per 100,000",
+    "The case fatality of X is 30 percent"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Case fatality divides deaths by cases: X 60/200 = 30 percent, Y 500/50,000 = 1 percent. Cause-specific mortality divides deaths by the population: X 6 and Y 50 per 100,000. One measures severity, the other the burden on the community.",
+   "notes": [
+    "",
+    "",
+    "Mortality rate divides by the whole population: 6 per 100,000 for X.",
+    "50 per 100,000 is Y's mortality rate; its case fatality is 500 of 50,000, or 1 percent.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "severity-as-burden",
+    "mortality-called-fatality",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Case fatality against mortality rate"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "2": [
+     {
+      "q": "What is the denominator of a cause-specific mortality rate?",
+      "options": [
+       "All the deaths from every cause in that period",
+       "The new cases only",
+       "The people diagnosed with the disease",
+       "The population at the middle of the period"
+      ],
+      "answer": 3,
+      "why": "Deaths from one cause are divided by the mid-period population.",
+      "notes": [
+       "That gives the share of deaths.",
+       "Mortality is related to the whole population.",
+       "That gives case fatality.",
+       ""
+      ],
+      "tags": [
+       "Mortality rate"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "An occupational doctor screens 2,000 workers and finds 200 already have diabetes. Over the next two years, 36 of the others develop it, and all are followed. What is the two-year cumulative incidence?",
+   "options": [
+    "11.8 percent, from all 236 cases among all 2,000 workers",
+    "1.8 percent, from the 36 new cases among all the 2,000 workers",
+    "1 percent, from half of the new cases among 1,800 workers",
+    "2 percent, from the 36 new cases among 1,800 workers at risk"
+   ],
+   "answer": 3,
+   "why": "Only people free of the disease at the start are at risk: 2,000 - 200 = 1,800. Cumulative incidence is 36 / 1,800 = 2 percent over two years.",
+   "notes": [
+    "Incidence counts only new cases; this mixes old and new.",
+    "Workers who already have diabetes cannot become new cases and are removed from the denominator.",
+    "The question asks for the two-year risk, so the 36 cases are not divided by two.",
+    ""
+   ],
+   "miss": [
+    "old-cases-counted",
+    "prevalent-in-denominator",
+    "annualised",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Population at risk"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "Why are existing cases left out of the incidence denominator?",
+      "options": [
+       "They can no longer become new cases",
+       "They are too ill to be followed",
+       "They are counted in mortality",
+       "The denominator must be a round number"
+      ],
+      "answer": 0,
+      "why": "The population at risk includes only those who can still develop the disease.",
+      "notes": [
+       "",
+       "The reason is not their health status for follow-up.",
+       "They may be alive for years.",
+       "Numbers are used as they are."
+      ],
+      "tags": [
+       "Incidence denominator"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -8244,6 +8646,122 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "level": "recall",
    "sec": "s3",
    "followUps": {}
+  },
+  {
+   "q": "A district usually records 100 to 130 cases of diarrhoeal disease A each month and almost none of disease B. This month there are 120 cases of A and 9 of B. Which statements are correct?",
+   "options": [
+    "Disease A is at its endemic level",
+    "Disease B is behaving as an epidemic",
+    "Disease B is too rare to be called an epidemic",
+    "The rise in B calls for an investigation",
+    "Disease A is the epidemic, since it has the most cases"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Endemic means the constant presence of a disease at its usual level, which fits A. Epidemic means occurrence in excess of what is expected, which fits B despite its small numbers. Surveillance detects such a rise so that it can be investigated.",
+   "notes": [
+    "",
+    "",
+    "Nine cases where almost none are expected is clearly above expectancy.",
+    "",
+    "An epidemic is an excess over the usual level, not a large number as such."
+   ],
+   "miss": [
+    null,
+    null,
+    "minimum-number-required",
+    null,
+    "epidemic-by-size"
+   ],
+   "tags": [
+    "clinical-case",
+    "Endemic or epidemic"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "4": [
+     {
+      "q": "What defines an epidemic?",
+      "options": [
+       "Spread of the disease across several continents",
+       "Cases in excess of the usual expectancy",
+       "At least one hundred cases",
+       "A disease present every year"
+      ],
+      "answer": 1,
+      "why": "The comparison is with the usual level in that place.",
+      "notes": [
+       "That is closer to a pandemic.",
+       "",
+       "No fixed number defines it.",
+       "That is endemic."
+      ],
+      "tags": [
+       "Epidemic definition"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Researchers take 100 patients with a bladder disease and 100 people without it, then ask about past work with a dye. Exposure is far more frequent among patients. A newspaper writes that half of dye workers develop the disease. What is correct?",
+   "options": [
+    "The figure is valid, since the patients and the controls are equal in number",
+    "The figure is valid if the exposure was recorded before the disease appeared",
+    "The study cannot give a risk, since the number of cases was chosen",
+    "The study cannot give a risk, since it assigned the exposure at random"
+   ],
+   "answer": 2,
+   "why": "A case-control study starts from the disease and looks back at exposure. The investigator decides how many cases and controls to take, so incidence cannot be calculated. To know what share of exposed workers fall ill, exposed and unexposed people must be followed forward, as in a cohort.",
+   "notes": [
+    "The half comes from how many cases the researchers chose to enrol.",
+    "Even with good records, the number of diseased people was fixed by the design.",
+    "",
+    "Nobody assigned the dye; the study observed past exposure."
+   ],
+   "miss": [
+    "design-ratio-as-risk",
+    "timing-fixes-incidence",
+    null,
+    "observational-called-experimental"
+   ],
+   "tags": [
+    "clinical-case",
+    "What a case-control study can give"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which design measures the incidence of a disease in exposed people?",
+      "options": [
+       "A cohort study",
+       "A case report",
+       "A series of cases",
+       "A case-control study"
+      ],
+      "answer": 0,
+      "why": "A cohort follows exposed and unexposed people forward in time.",
+      "notes": [
+       "",
+       "One case gives no frequency.",
+       "There is no population at risk to divide by.",
+       "Its proportion of cases is chosen."
+      ],
+      "tags": [
+       "Cohort incidence"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -10100,6 +10618,122 @@ SINA.lectures["pubhealth1-biostat"] = {
    "level": "recall",
    "sec": "s3",
    "followUps": {}
+  },
+  {
+   "q": "A ward records these lengths of stay in days: 3, 4, 4, 5, 5, 6, 43. The manager reports a typical stay of 10 days. Which statements are correct?",
+   "options": [
+    "The mean of 10 days is pulled up by one long stay",
+    "The median of 5 days better describes a typical stay",
+    "The distribution is left-skewed, since most stays are short",
+    "The value 43 should be checked for an entry error",
+    "The value 43 should be deleted, since it is far from the others"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The sum is 70, so the mean is 10, above six of the seven values. The median, the fourth value, is 5 and is not moved by the extreme stay. The tail towards high values makes it right-skewed, and the 43 must be verified, as it may be a mistake or a real long stay.",
+   "notes": [
+    "",
+    "",
+    "The long tail is on the high side, so it is right-skewed.",
+    "",
+    "An outlier may be a true rare case; it is checked first, not removed by rule."
+   ],
+   "miss": [
+    null,
+    null,
+    "skew-direction",
+    null,
+    "outlier-equals-error"
+   ],
+   "tags": [
+    "clinical-case",
+    "Skewed length of stay"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "In a right-skewed distribution, how do the measures usually order?",
+      "options": [
+       "All three equal",
+       "Mean above median above mode",
+       "Median above mean above mode",
+       "Mean below median below mode"
+      ],
+      "answer": 1,
+      "why": "The mean follows the long tail.",
+      "notes": [
+       "That is a symmetrical distribution.",
+       "",
+       "The mean is the one pulled furthest by the tail.",
+       "That is left skew."
+      ],
+      "tags": [
+       "Skewness"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In 12 patients, a new drug lowers mean blood pressure slightly more than the old one, with p = 0.30. A colleague concludes that the two drugs have been proven identical. What is the best reply?",
+   "options": [
+    "He is wrong, since H0 is only not rejected and a small sample is imprecise",
+    "He is wrong, since p = 0.30 shows that the new drug is better in 70 percent of cases",
+    "He is right, since p above 0.05 shows that the null hypothesis is true",
+    "He is right, since there is a 30 percent chance that the drugs differ"
+   ],
+   "answer": 0,
+   "why": "p = 0.30 means that a difference this large would often appear by chance if the drugs were equal. So H0 cannot be rejected, but that is not proof of equality. With only 12 patients the sampling error is large, and a larger sample would give a more precise answer.",
+   "notes": [
+    "",
+    "1 - p is not the share of patients or the probability that the drug works.",
+    "Failing to reject H0 does not prove it.",
+    "The p-value is computed assuming no difference; it is not the chance of a difference."
+   ],
+   "miss": [
+    null,
+    "one-minus-p-as-success",
+    "not-rejected-means-true",
+    "p-as-probability-of-h1"
+   ],
+   "tags": [
+    "clinical-case",
+    "A non-significant small trial"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "What does the p-value measure?",
+      "options": [
+       "The size of the difference",
+       "The share of the treated patients whose blood pressure improves",
+       "The probability of such results if H0 were true",
+       "The probability that H0 is true"
+      ],
+      "answer": 2,
+      "why": "It is a statement about the data under H0.",
+      "notes": [
+       "A small p does not mean a large effect.",
+       "It says nothing about individual patients.",
+       "",
+       "It is calculated on the assumption that H0 is true."
+      ],
+      "tags": [
+       "p-value meaning"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [

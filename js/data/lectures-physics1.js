@@ -6208,6 +6208,176 @@ SINA.lectures["physics1-gases"] = {
    "level": "recall",
    "sec": "s2",
    "followUps": {}
+  },
+  {
+   "q": "A patient is transferred with a 10 L oxygen cylinder filled to 150 atm. He receives 5 L of oxygen per minute at 1 atm. Treating oxygen as a perfect gas at constant temperature, and ignoring what stays in the cylinder, how long will it last?",
+   "options": [
+    "50 hours, since the gas occupies 15000 L at atmospheric pressure",
+    "30 minutes, from the filling pressure divided by the flow",
+    "2 minutes, from the cylinder volume divided by the flow",
+    "5 hours, since the gas occupies 1500 L at atmospheric pressure"
+   ],
+   "answer": 3,
+   "why": "At constant temperature and amount, P x V is constant: 150 atm x 10 L = 1 atm x V, so V = 1500 L. At 5 L per minute that is 300 minutes, or 5 hours.",
+   "notes": [
+    "150 x 10 is 1500 L, not 15000 L.",
+    "Atmospheres divided by litres per minute is not a time; the cylinder volume is missing.",
+    "10 L is the volume under 150 atm; at 1 atm the same gas occupies far more.",
+    ""
+   ],
+   "miss": [
+    "factor-ten-slip",
+    "pressure-over-flow",
+    "forgets-compression",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Boyle's law - oxygen cylinder"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "A gas is compressed at constant temperature to ten times its pressure. What happens to its volume?",
+      "options": [
+       "It is divided by one hundred",
+       "It stays the same",
+       "It is multiplied by ten",
+       "It is divided by ten"
+      ],
+      "answer": 3,
+      "why": "Boyle-Mariotte: PV is constant.",
+      "notes": [
+       "The relation is inverse, not inverse square.",
+       "Gases are compressible.",
+       "Pressure and volume vary in opposite directions.",
+       ""
+      ],
+      "tags": [
+       "Boyle-Mariotte law"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A healthy trekker becomes breathless at an altitude where atmospheric pressure is 380 mmHg. Her friend says the cause cannot be oxygen, since air there still contains 21 percent of it. What is the right answer to him?",
+   "options": [
+    "He is wrong: the fraction of oxygen in the air falls to about 10 percent",
+    "He is wrong: the oxygen partial pressure has fallen from about 160 to 80 mmHg",
+    "He is right: the molar fraction sets how much oxygen dissolves in the blood",
+    "He is wrong: oxygen becomes less soluble in blood at low atmospheric pressure"
+   ],
+   "answer": 1,
+   "why": "Partial pressure equals molar fraction times total pressure: 0.21 x 760 is about 160 mmHg at sea level and 0.21 x 380 about 80 mmHg up there. By Henry's law the dissolved amount follows partial pressure, so an unchanged percentage does not mean unchanged oxygen supply.",
+   "notes": [
+    "The molar fraction does not depend on pressure; what falls is the total pressure.",
+    "",
+    "Dissolution follows partial pressure, which is the fraction times the total pressure.",
+    "The solubility coefficient depends on the gas, the liquid and temperature; less dissolves because the partial pressure is lower."
+   ],
+   "miss": [
+    "fraction-changes-with-altitude",
+    null,
+    "fraction-drives-dissolution",
+    "coefficient-depends-on-pressure"
+   ],
+   "tags": [
+    "clinical-case",
+    "Partial pressure at altitude"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which quantity decides how much of a gas dissolves in a liquid at a given temperature?",
+      "options": [
+       "Its percentage in the mixture alone",
+       "The pressure of the other gases",
+       "The total volume of gas above the liquid",
+       "Its partial pressure above the liquid"
+      ],
+      "answer": 3,
+      "why": "Henry's law: concentration = solubility coefficient x partial pressure.",
+      "notes": [
+       "The same percentage at half the pressure dissolves half as much.",
+       "Each gas dissolves according to its own partial pressure.",
+       "Volume above the liquid is not in Henry's law.",
+       ""
+      ],
+      "tags": [
+       "Henry's law"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A diver surfaces too fast after a long dive and develops joint pain and weakness from gas bubbles. He is placed in a hyperbaric chamber at 3 atm, then brought back slowly to 1 atm. Which statements explain the treatment?",
+   "options": [
+    "Raising the pressure lowers the solubility coefficient of nitrogen",
+    "A slow return lets the excess gas leave through the lungs",
+    "The chamber works at once, so the return to 1 atm may be rapid",
+    "Before any redissolving, each bubble shrinks to a third",
+    "Raising the pressure makes bubble gas dissolve again"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Tripling the pressure shrinks a bubble to a third by Boyle's law and raises the gas partial pressure, so more gas goes back into solution, as Henry's law predicts. The pressure is then lowered slowly, so the excess leaves through the lungs without bubbling.",
+   "notes": [
+    "The coefficient depends on gas, liquid and temperature; more dissolves because the partial pressure rises.",
+    "",
+    "A fast fall in pressure is what made the bubbles; it would make them again.",
+    "",
+    ""
+   ],
+   "miss": [
+    "pressure-changes-coefficient",
+    null,
+    "rapid-return-allowed",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Decompression accident - hyperbaric chamber"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "What happens to a dissolved gas when its partial pressure falls very quickly?",
+      "options": [
+       "It dissolves still further",
+       "It reacts chemically with the liquid around it",
+       "It stays dissolved indefinitely",
+       "It forms numerous bubbles in the liquid"
+      ],
+      "answer": 3,
+      "why": "As when a soda bottle is opened abruptly, the oversaturated gas comes out as bubbles.",
+      "notes": [
+       "Less pressure means less can stay dissolved.",
+       "This is physical dissolution, not a reaction.",
+       "The liquid is oversaturated and cannot hold it.",
+       ""
+      ],
+      "tags": [
+       "Oversaturation"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -8584,6 +8754,122 @@ SINA.lectures["physics1-viscosity"] = {
     "viscosity-cause"
    ],
    "followUps": {}
+  },
+  {
+   "q": "Patient A has polycythaemia: haematocrit 0.60, plasma viscosity 1.2 mPa·s. Patient B has an inflammatory disease: haematocrit 0.30, plasma viscosity 2.0 mPa·s. Using blood viscosity = plasma viscosity x (1 + 2.6 Ht), whose blood is more viscous?",
+   "options": [
+    "A's, at about 3.6 against 3.1 mPa·s, since red cells outweigh plasma",
+    "B's, at about 3.6 against 3.1 mPa·s, despite having half the red cells",
+    "Neither, since plasma proteins act on plasma but not on whole blood",
+    "A's, because a haematocrit twice as high doubles the viscosity of blood"
+   ],
+   "answer": 1,
+   "why": "A: 1.2 x (1 + 2.6 x 0.60) = 1.2 x 2.56, about 3.1 mPa·s. B: 2.0 x (1 + 2.6 x 0.30) = 2.0 x 1.78, about 3.6 mPa·s. Inflammation adds long proteins such as fibrinogen, which raise plasma viscosity enough to outweigh the lower haematocrit.",
+   "notes": [
+    "The figures are the other way round: A reaches about 3.1 and B about 3.6.",
+    "",
+    "Plasma is the solvent of the suspension, so its viscosity multiplies directly into that of blood.",
+    "Viscosity follows 1 + 2.6 Ht, not Ht itself, and plasma viscosity multiplies it."
+   ],
+   "miss": [
+    "values-swapped",
+    null,
+    "plasma-ignored",
+    "viscosity-proportional-to-ht"
+   ],
+   "tags": [
+    "clinical-case",
+    "Einstein's law - haematocrit against plasma proteins"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which change raises plasma viscosity?",
+      "options": [
+       "A rise in temperature",
+       "More red cells beside the plasma",
+       "A fall in protein level",
+       "More fibrinogen in plasma"
+      ],
+      "answer": 3,
+      "why": "Plasma viscosity depends on its macromolecules, above all the linear ones.",
+      "notes": [
+       "Warming lowers viscosity.",
+       "Red cells are not part of plasma.",
+       "Fewer macromolecules lower viscosity.",
+       ""
+      ],
+      "tags": [
+       "Plasma viscosity"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "On a very cold day a man's fingers become pale and numb. Blood there is cold and moving very slowly. Which factors raise its viscosity in this situation?",
+   "options": [
+    "A higher shape coefficient of the cell aggregates",
+    "Red cells stacking into reversible rolls",
+    "The fall in temperature itself",
+    "A constant viscosity, since blood is a Newtonian fluid",
+    "Red cells becoming spheres that lower the shape coefficient"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Viscosity rises as temperature falls. At low velocity red cells agglomerate into rolls, whose asymmetry raises the coefficient k in Einstein's law. Faster flow breaks the rolls apart, which is why blood is non-Newtonian.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Blood is non-Newtonian: its viscosity depends on how fast it flows.",
+    "Rolls are more asymmetrical than single cells, which raises the shape coefficient."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "blood-newtonian",
+    "rolls-lower-k"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cold hands - slow flow"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "What makes a fluid non-Newtonian?",
+      "options": [
+       "It contains water",
+       "Its viscosity changes with temperature",
+       "Its viscosity is far higher than that of water at any speed",
+       "Its viscosity changes with the velocity of flow"
+      ],
+      "answer": 3,
+      "why": "A change of velocity alters the structure of the fluid and so its viscosity.",
+      "notes": [
+       "Water itself is Newtonian.",
+       "That is true of Newtonian fluids too.",
+       "Honey-like thickness does not define it.",
+       ""
+      ],
+      "tags": [
+       "Non-Newtonian fluid"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -11094,6 +11380,122 @@ SINA.lectures["physics1-diffusion"] = {
     "diffusion-potential"
    ],
    "followUps": {}
+  },
+  {
+   "q": "In a model cell membrane permeable only to K+, the inside holds 140 mmol/L. As in a patient with kidney failure, the outside rises from 4 to 8 mmol/L. At 37 °C, RT/F is 26.7 mV. What happens to the equilibrium potential?",
+   "options": [
+    "The inside stays negative and the potential halves, from 95 to about 47 mV",
+    "The inside stays negative and the potential grows, from 95 to about 114 mV or so",
+    "The inside turns positive, since the outside concentration has doubled",
+    "The inside stays negative and the potential shrinks, from 95 to about 76 mV"
+   ],
+   "answer": 3,
+   "why": "The size is 26.7 x ln of the inside over outside ratio. At 4 mmol/L, ln 35 gives about 95 mV; at 8 mmol/L, ln 17.5 gives about 76 mV. K+ still tends to leave, so the inside remains negative, but a smaller gradient needs a smaller potential to balance it.",
+   "notes": [
+    "The potential follows the logarithm of the ratio, so halving the ratio does not halve it.",
+    "A smaller concentration ratio can only reduce the potential.",
+    "The sign flips only if the outside concentration exceeded the inside one.",
+    ""
+   ],
+   "miss": [
+    "linear-in-concentration",
+    "direction-reversed",
+    "sign-flips-on-any-change",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Nernst potential - raised plasma potassium"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why does a net flow of the only permeant ion stop although concentrations stay unequal?",
+      "options": [
+       "The pores close once a few ions have crossed",
+       "The electric potential built up balances the concentration gradient",
+       "The anions follow and cancel the charge",
+       "ATP-driven pumps send back every single ion as soon as it has crossed"
+      ],
+      "answer": 1,
+      "why": "At equilibrium the electrochemical potential is the same on both sides.",
+      "notes": [
+       "No closing is needed to reach equilibrium.",
+       "",
+       "The anions cannot cross, which is why a potential appears.",
+       "This equilibrium is passive and uses no ATP."
+      ],
+      "tags": [
+       "Electrochemical equilibrium"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "To model plasma, a sac holding sodium proteinate and NaCl is placed in a large NaCl bath. The membrane stops only the protein. At equilibrium the bath has Na+ and Cl- at 144 mmol/L each, and Na+ inside is 180 mmol/L. Which statements are correct?",
+   "options": [
+    "The uneven spread of small ions adds to the osmotic pressure of the protein",
+    "Cl- inside the sac is 144 mmol/L, since Cl- crosses freely",
+    "Cl- inside the sac is about 115 mmol/L",
+    "Na+ will keep leaving until it reaches 144 mmol/L inside",
+    "Counted together, Na+ and Cl- are more concentrated inside than outside"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The products of the diffusible ions are equal on both sides: 180 x Cl inside = 144 x 144, so Cl inside is 115 mmol/L. The sac then holds 295 mmol/L of diffusible ions against 288 outside. That surplus is the Donnan pressure, added to the pressure of the protein itself.",
+   "notes": [
+    "",
+    "A diffusible ion need not be equal on both sides when a non-diffusible ion is held on one.",
+    "",
+    "180 inside is already the equilibrium value, kept by the Donnan potential.",
+    ""
+   ],
+   "miss": [
+    null,
+    "diffusible-means-equal",
+    null,
+    "equalisation-expected",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Donnan equilibrium - protein compartment"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which equality holds at Donnan equilibrium with Na+ and Cl-?",
+      "options": [
+       "Na+ is the same on both sides",
+       "The sum of the Na+ and Cl- concentrations is the same on both sides",
+       "The product of Na+ and Cl- is the same on both sides",
+       "Cl- is the same on both sides"
+      ],
+      "answer": 2,
+      "why": "Each ion has the same membrane potential at equilibrium, which gives equal products.",
+      "notes": [
+       "Na+ is higher on the protein side.",
+       "The sum is higher on the protein side.",
+       "",
+       "Cl- is lower on the protein side."
+      ],
+      "tags": [
+       "Donnan relation"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -12146,6 +12548,122 @@ SINA.lectures["physics1-osmosis"] = {
     "edema-vs-dehydration"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A technician rinses red cells in a solution of total osmolarity 320 mmol/L: 100 mmol/L from NaCl and 220 mmol/L from a small solute that crosses the red cell membrane freely. What will she see?",
+   "options": [
+    "Normal cells, because the total osmolarity is close to the isotonic value",
+    "Swollen but intact cells, because water enters only up to a safe cell volume",
+    "Burst cells releasing haemoglobin, because only 100 mmol/L holds water back",
+    "Shrunken cells, because the total osmolarity is above the isotonic value"
+   ],
+   "answer": 2,
+   "why": "The solute that crosses the membrane equalises on both sides and exerts no lasting osmotic pressure. The cells therefore face an effective 100 mmol/L, far below 310 and even below 160. Water rushes in and the cells haemolyse.",
+   "notes": [
+    "Only particles that cannot cross the membrane hold water; the freely crossing solute does not.",
+    "Below about 160 mmol/L the membrane cannot stand the swelling and bursts.",
+    "",
+    "A total above 310 does not make a solution hypertonic if much of it enters the cells."
+   ],
+   "miss": [
+    "total-osmolarity-counted",
+    "no-haemolysis-threshold",
+    null,
+    "hypertonic-from-total"
+   ],
+   "tags": [
+    "clinical-case",
+    "Effective osmolarity - red cells"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which particles count in the C of Van't Hoff's law?",
+      "options": [
+       "Only the particles that cannot cross the membrane",
+       "Only the particles that carry an electric charge",
+       "Only the macromolecules",
+       "All dissolved particles"
+      ],
+      "answer": 0,
+      "why": "C is the osmolarity of the non-diffusible particles.",
+      "notes": [
+       "",
+       "Neutral particles count too if they are held back.",
+       "Small ions count when the membrane stops them.",
+       "Those crossing freely exert no lasting pressure."
+      ],
+      "tags": [
+       "Van't Hoff law"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A malnourished child has swollen legs. Capillary oncotic pressure is 18 mmHg and interstitial oncotic pressure 3 mmHg. The hydrostatic differences are unchanged: 40 mmHg at the arterial end and 10 mmHg at the venous end. Which statements are correct?",
+   "options": [
+    "The inward force at the venous end is still 15 mmHg",
+    "Outflow now exceeds inflow, so water gathers between cells",
+    "The inward force at the venous end falls to 5 mmHg",
+    "The extra filtered water is drawn into the cells by their proteins",
+    "The outward force at the arterial end is 25 mmHg"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The oncotic difference is 18 - 3 = 15 mmHg instead of 25. Outward force at the arterial end is 40 - 15 = 25, and inward force at the venous end is 15 - 10 = 5. More leaves than returns, which gives oedema.",
+   "notes": [
+    "The oncotic difference fell to 15 mmHg, so the venous inward force is only 15 - 10 = 5.",
+    "",
+    "",
+    "Oedema is water accumulating in the interstitial compartment.",
+    ""
+   ],
+   "miss": [
+    "venous-end-unchanged",
+    null,
+    null,
+    "wrong-compartment",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Starling forces - hypoproteinaemia"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which plasma component mostly creates the oncotic pressure?",
+      "options": [
+       "Albumin",
+       "Glucose",
+       "Red cells",
+       "Sodium"
+      ],
+      "answer": 0,
+      "why": "About 85 percent of plasma oncotic pressure is due to albumin.",
+      "notes": [
+       "",
+       "Glucose crosses the capillary wall.",
+       "Oncotic pressure is due to macromolecules in solution.",
+       "Small ions cross the capillary wall."
+      ],
+      "tags": [
+       "Oncotic pressure - albumin"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -13173,6 +13691,183 @@ SINA.lectures["physics1-fluid-transfers"] = {
     null
    ],
    "followUps": {}
+  },
+  {
+   "q": "A stone blocks the urine outflow and the pressure in the glomerular urine rises from 10 to 40 mmHg. Capillary pressure stays 65 mmHg, plasma oncotic pressure 28 mmHg, and the filtrate has no protein. What happens to filtration?",
+   "options": [
+    "It increases, since the higher pressure drives water through faster",
+    "It stops, since the net filtration pressure falls to about -3 mmHg",
+    "It continues at 25 mmHg, from capillary pressure minus urine pressure",
+    "Filtration continues at 27 mmHg, as arterial pressure is unchanged"
+   ],
+   "answer": 1,
+   "why": "Filtration pressure is P1 - P2 - oncotic 1 + oncotic 2 = 65 - 40 - 28 + 0 = -3 mmHg. With no positive pressure there is no ultrafiltration. The kidney can stop filtering with a normal blood pressure when the back pressure is high enough.",
+   "notes": [
+    "The rise is on the receiving side, so it pushes back.",
+    "",
+    "Plasma oncotic pressure of 28 mmHg also holds water back.",
+    "The pressure on the urine side opposes filtration and must be subtracted."
+   ],
+   "miss": [
+    "pressure-side-confused",
+    null,
+    "forgets-oncotic",
+    "ignores-p2"
+   ],
+   "tags": [
+    "clinical-case",
+    "Filtration pressure - urinary obstruction"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which pressures oppose glomerular filtration?",
+      "options": [
+       "Urine-side hydrostatic pressure and plasma oncotic pressure",
+       "Filtrate oncotic pressure only",
+       "Capillary hydrostatic pressure only",
+       "Capillary hydrostatic pressure together with filtrate oncotic pressure"
+      ],
+      "answer": 0,
+      "why": "Water is pushed out by capillary pressure and held back by plasma proteins and the back pressure.",
+      "notes": [
+       "",
+       "It would favour filtration, and it is zero.",
+       "That is the driving force.",
+       "The capillary pressure favours filtration."
+      ],
+      "tags": [
+       "Glomerular filtration forces"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In a patient with liver failure, plasma oncotic pressure has fallen to 15 mmHg. In the villi, capillary pressure is 20 mmHg, lumen oncotic pressure is zero, and lumen pressure is 2 mmHg between meals and 100 mmHg during digestion. Which statements are correct?",
+   "options": [
+    "During digestion, water is still absorbed",
+    "Absorption is unaffected, since the capillary pressure is normal",
+    "Between meals, water is still absorbed under a smaller force",
+    "Between meals, water now moves out into the lumen",
+    "The low protein level can favour diarrhoea"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The flow from lumen to blood follows P1 - P2 - oncotic 1 + oncotic 2. Between meals this is 2 - 20 + 15 = -3, so water leaks into the lumen. During digestion it is 100 - 20 + 15 = 95, still absorbing.",
+   "notes": [
+    "",
+    "Plasma oncotic pressure is the force that pulls water in; its fall matters.",
+    "2 - 20 + 15 is -3, which is negative: the direction has reversed.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "ignores-oncotic",
+    "sign-not-computed",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Intestinal absorption - low albumin"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "With a normal plasma oncotic pressure, which change alone reverses intestinal water flow between meals?",
+      "options": [
+       "A fall in the villus capillary pressure to 10 mmHg",
+       "A rise in capillary pressure above 30 mmHg",
+       "A rise in plasma oncotic pressure",
+       "A rise in lumen pressure"
+      ],
+      "answer": 1,
+      "why": "With a normal oncotic pressure of 28, flow becomes negative once capillary pressure exceeds 30 mmHg.",
+      "notes": [
+       "That increases absorption.",
+       "",
+       "That increases absorption.",
+       "That favours absorption."
+      ],
+      "tags": [
+       "Intestinal flow - congestion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A dialysis bath is wrongly prepared: it contains sodium at the plasma level but no potassium, and some urea has been added at the patient's plasma level. Which consequences are expected?",
+   "options": [
+    "Urea will still leave, since the membrane is permeable to it",
+    "The patient's blood will lose potassium into the bath",
+    "Urea will not be removed on balance",
+    "Potassium will stay in the blood, since the bath holds sodium",
+    "Albumin will cross into the bath as the potassium leaves"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Small solutes cross the dialysis membrane from high to low concentration. With no potassium outside, potassium leaves the blood. With urea at the same level on both sides there is no net urea transfer, so the main purpose of the session is lost. Proteins and cells are retained.",
+   "notes": [
+    "Permeability lets urea cross both ways; removal needs a higher level in blood than in the bath.",
+    "",
+    "",
+    "Each solute follows its own gradient; sodium in the bath does not hold potassium back.",
+    "The dialysis membrane holds back macromolecules whatever the ions do."
+   ],
+   "miss": [
+    "permeable-means-removed",
+    null,
+    null,
+    "ions-interchangeable",
+    "dialysis-passes-protein"
+   ],
+   "tags": [
+    "clinical-case",
+    "Haemodialysis bath composition"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "What must the bath contain to remove urea well?",
+      "options": [
+       "Albumin to attract urea",
+       "Urea at a higher level than plasma",
+       "Urea at the plasma level",
+       "No urea at all"
+      ],
+      "answer": 3,
+      "why": "A solute is removed when the bath holds less of it than the blood.",
+      "notes": [
+       "The gradient of urea itself drives removal.",
+       "Urea would then enter the blood.",
+       "There would be no net transfer.",
+       ""
+      ],
+      "tags": [
+       "Dialysis gradient"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -14634,6 +15329,176 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "level": "recall",
    "sec": "s2"
+  },
+  {
+   "q": "A scan shows a segment of the aorta whose radius has doubled. Flow through it is the same as in the normal aorta above. Which statements are correct?",
+   "options": [
+    "Pressure in the segment is higher than just above it",
+    "Mean velocity in the segment falls to a quarter",
+    "Pressure in the segment drops, which protects the thinned wall",
+    "Mean velocity in the segment falls to a half",
+    "Wall tension is at least doubled, favouring more dilation"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Flow is section times velocity, and doubling the radius gives four times the section, so velocity is a quarter. By Bernoulli the lost kinetic energy appears as pressure, which rises slightly. By Laplace, tension is pressure times radius, so it at least doubles, and the wall tends to stretch further.",
+   "notes": [
+    "",
+    "",
+    "Pressure drops at a narrowing, where velocity rises; here the reverse happens.",
+    "The cross-section varies with the square of the radius, so it is four times larger.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "stenosis-confused",
+    "section-linear-in-radius",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Aneurysm - Bernoulli and Laplace"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "What happens to velocity and pressure at a stenosis?",
+      "options": [
+       "Velocity rises and pressure falls",
+       "Both rise",
+       "Velocity falls and pressure rises",
+       "Both fall"
+      ],
+      "answer": 0,
+      "why": "Continuity speeds the blood up, and Bernoulli then lowers the pressure.",
+      "notes": [
+       "",
+       "Energy is conserved, so one rises as the other falls.",
+       "That is an aneurysm.",
+       "The same flow through a smaller section must go faster."
+      ],
+      "tags": [
+       "Bernoulli - stenosis"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A breathless patient has a heart rate of 72 per minute. Ultrasound of the left ventricle shows an end-diastolic volume of 200 mL and an end-systolic volume of 130 mL. What is the best interpretation?",
+   "options": [
+    "Normal heart function, since the ejection fraction is about 65 percent",
+    "Damaged muscle: output is halved and the ejection fraction is only 35 percent",
+    "Normal heart function, since the cardiac output is about 5 L per minute",
+    "Damaged muscle: output is kept, but the ejection fraction is only 35 percent"
+   ],
+   "answer": 3,
+   "why": "Stroke volume is 200 - 130 = 70 mL and output 70 x 72, about 5 L per minute. The ejection fraction is 70 / 200 = 35 percent, below the normal 55 to 70. A dilated ventricle can keep the output while its muscle is failing.",
+   "notes": [
+    "65 percent is what stays in the ventricle, 130 of 200.",
+    "72 beats of 70 mL give about 5 L per minute, a normal resting output.",
+    "The output is kept by a very large filling volume; the fraction ejected is far below normal.",
+    ""
+   ],
+   "miss": [
+    "fraction-inverted",
+    "output-miscalculated",
+    "output-hides-failure",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Ejection fraction with normal output"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "2": [
+     {
+      "q": "How is the left ventricular ejection fraction calculated?",
+      "options": [
+       "Stroke volume times heart rate",
+       "End-systolic volume divided by end-diastolic volume",
+       "Stroke volume divided by end-diastolic volume",
+       "Stroke volume divided by end-systolic volume"
+      ],
+      "answer": 2,
+      "why": "LVEF = (EDV - ESV) / EDV.",
+      "notes": [
+       "That is cardiac output.",
+       "That is the fraction left behind.",
+       "",
+       "The reference is the volume at the end of filling."
+      ],
+      "tags": [
+       "Ejection fraction"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A cuff reads 160/100 mmHg on a man whose arm hangs so that the cuff is 0.4 m below his heart. Take blood density 1060 kg/m3, g = 9.8 m/s2 and 1 mmHg = 133 Pa. What should you conclude?",
+   "options": [
+    "His pressure at heart level is about 190/130, so he is hypertensive",
+    "His pressure at heart level is about 129/69, within the normal range",
+    "His pressure at heart level is about 156/96, a negligible correction",
+    "His pressure at heart level is 160/100, since arteries are one circuit"
+   ],
+   "answer": 1,
+   "why": "The extra pressure is 1060 x 9.8 x 0.4, about 4.2 kPa or 31 mmHg. Subtracting it from both figures gives about 129/69, under 140/90. The reading should be repeated with the cuff at heart level before any label of hypertension.",
+   "notes": [
+    "Below the heart the column of blood adds pressure, so it must be subtracted.",
+    "",
+    "The column adds about 4 kPa, which is about 31 mmHg, not 4.",
+    "Pressure in a standing column changes with height even within one circuit."
+   ],
+   "miss": [
+    "correction-sign-reversed",
+    null,
+    "units-slip",
+    "ignores-hydrostatics"
+   ],
+   "tags": [
+    "clinical-case",
+    "Blood pressure and arm position"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "A cuff is held above heart level. How does the reading compare with the true value?",
+      "options": [
+       "Falsely high",
+       "Falsely low",
+       "High systolic, low diastolic",
+       "Unchanged"
+      ],
+      "answer": 1,
+      "why": "Pressure falls with height above the heart.",
+      "notes": [
+       "That happens below the heart.",
+       "",
+       "Both are shifted by the same amount.",
+       "Height changes hydrostatic pressure."
+      ],
+      "tags": [
+       "Hydrostatic correction"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -16147,6 +17012,176 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "level": "recall",
    "sec": "s1"
+  },
+  {
+   "q": "A patient with a thickened alveolar-capillary membrane breathes fast. Arterial PO2 is 60 mmHg and PCO2 32 mmHg. Why is the oxygen low while the carbon dioxide is not raised?",
+   "options": [
+    "The CO2 pressure gradient is much larger than the oxygen gradient",
+    "The thickened membrane slows oxygen but has no effect on the flux of CO2",
+    "Faster breathing removes CO2 from the alveoli but lowers their oxygen just as much",
+    "CO2 is far more soluble, so it still crosses, and faster breathing washes it out"
+   ],
+   "answer": 3,
+   "why": "Flux depends on the solubility coefficient, which is about 20 times higher for CO2, so a thick membrane limits oxygen first. The low oxygen drives faster breathing, which clears more CO2 and gives hypocapnia, while the diffusion barrier keeps arterial oxygen low.",
+   "notes": [
+    "The CO2 gradient is the smaller one, about 7 against 60 mmHg.",
+    "Thickness divides the flux of both gases; CO2 simply keeps enough reserve.",
+    "Hyperventilation renews alveolar air; it does not take oxygen away from it.",
+    ""
+   ],
+   "miss": [
+    "co2-gradient-larger",
+    "membrane-spares-co2",
+    "hyperventilation-lowers-o2",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Thickened alveolar membrane - blood gases"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "2": [
+     {
+      "q": "What does pure hypoventilation do to arterial gases?",
+      "options": [
+       "Normal PO2 with low PCO2",
+       "High PO2 with high PCO2",
+       "Low PO2 with high PCO2",
+       "Low PO2 with low PCO2"
+      ],
+      "answer": 2,
+      "why": "When alveolar air is renewed poorly, oxygen falls and CO2 builds up.",
+      "notes": [
+       "That fits hyperventilation.",
+       "Less ventilation cannot raise oxygen.",
+       "",
+       "CO2 cannot be washed out when ventilation falls."
+      ],
+      "tags": [
+       "Hypoventilation"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A pale woman has 8 g of haemoglobin per 100 mL of blood. Her arterial PO2 is 100 mmHg and saturation 98 percent. Haemoglobin binds 1.39 mL of oxygen per gram. Which statements are correct?",
+   "options": [
+    "Her dissolved oxygen is about the same as in a healthy person",
+    "Her bound oxygen is about 11 mL per 100 mL of blood",
+    "Her arterial PO2 should be low, since haemoglobin is low",
+    "Her blood content is much reduced despite normal gas exchange",
+    "Her normal saturation shows a normal oxygen content"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Bound oxygen is 1.39 x 8 x 0.98, about 10.9 mL per 100 mL, against about 20 with 15 g. Dissolved oxygen follows PO2 by Henry's law and is unchanged, but it is only a tiny share. So content is much reduced although PO2 and saturation look normal.",
+   "notes": [
+    "",
+    "",
+    "PO2 reflects the gas dissolved in plasma, set by the lungs, not by the amount of haemoglobin.",
+    "",
+    "Saturation is the share of the haemoglobin present that is occupied, not how much haemoglobin there is."
+   ],
+   "miss": [
+    null,
+    null,
+    "po2-depends-on-hb",
+    null,
+    "saturation-equals-content"
+   ],
+   "tags": [
+    "clinical-case",
+    "Anaemia - oxygen content"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "4": [
+     {
+      "q": "What determines the amount of dissolved oxygen in plasma?",
+      "options": [
+       "The number of red cells",
+       "The partial pressure of the gas",
+       "The haemoglobin concentration",
+       "The percentage saturation of haemoglobin"
+      ],
+      "answer": 1,
+      "why": "Henry's law: the dissolved amount is proportional to partial pressure.",
+      "notes": [
+       "Dissolved gas does not need cells.",
+       "",
+       "It sets the bound oxygen.",
+       "Saturation concerns bound oxygen."
+      ],
+      "tags": [
+       "Dissolved oxygen"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A premature newborn on a ventilator receives 10 mL per breath for a pressure change of 20 cmH2O. After surfactant is given into the airways, the same 10 mL needs only 10 cmH2O. What has happened?",
+   "options": [
+    "Compliance has halved, because less pressure now acts on the alveoli",
+    "Compliance has doubled, because surface tension in the alveoli has fallen",
+    "Compliance is unchanged, because the delivered volume is the same",
+    "Elastance has doubled, because the alveoli have now become easier to distend"
+   ],
+   "answer": 1,
+   "why": "Compliance is dV/dP: 10/20 = 0.5 mL per cmH2O before and 10/10 = 1 after. Surfactant lowers the tension at the air-liquid surface, so alveoli open and stay open at end expiration and inspiration needs less work.",
+   "notes": [
+    "Compliance is volume per unit pressure: the same volume for less pressure means more of it.",
+    "",
+    "Compliance compares the volume with the pressure needed to obtain it.",
+    "Elastance is the opposite of ease of distension; it is pressure per unit volume."
+   ],
+   "miss": [
+    "compliance-inverted",
+    null,
+    "volume-only",
+    "elastance-as-ease"
+   ],
+   "tags": [
+    "clinical-case",
+    "Surfactant and compliance"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "How are elastance and compliance related?",
+      "options": [
+       "Elastance is the inverse of compliance",
+       "Elastance equals compliance times volume",
+       "They are unrelated",
+       "Both rise together"
+      ],
+      "answer": 0,
+      "why": "Compliance is dV/dP, the ease of distension, and elastance is dP/dV, so E = 1/C.",
+      "notes": [
+       "",
+       "They are reciprocal quantities.",
+       "Both come from the same volume and pressure changes.",
+       "A lung that is easy to distend has a low elastance."
+      ],
+      "tags": [
+       "Elastance"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -17718,6 +18753,184 @@ SINA.lectures["physics1-acid-base"] = {
    ],
    "level": "recall",
    "sec": "s2"
+  },
+  {
+   "q": "A man with long-standing respiratory disease has PCO2 60 mmHg and HCO3- 33 mmol/L. Use pKa 6.1 and a = 0.03 mmol/L per mmHg, with a normal pH of 7.38 to 7.42. Which description fits?",
+   "options": [
+    "Normal acid-base state, since the kidney has fully corrected the pH",
+    "Mixed respiratory and metabolic acidosis, at a pH near 7.10",
+    "Respiratory acidosis with partial renal compensation, at a pH near 7.36",
+    "Metabolic alkalosis with respiratory compensation, from the high bicarbonate"
+   ],
+   "answer": 2,
+   "why": "pH = 6.1 + log 33 / (0.03 x 60) = 6.1 + log 18.3, about 7.36. The pH is acid and PCO2 is high, so the primary disorder is respiratory. The kidney has kept and produced bicarbonate, which brings the pH close to, but not into, the normal range.",
+   "notes": [
+    "The pH is about 7.36, still under 7.38, and PCO2 and bicarbonate are both abnormal.",
+    "7.10 is what PCO2 80 with bicarbonate 24 would give; here bicarbonate is raised, not low.",
+    "",
+    "The pH is on the acid side, so the high bicarbonate is the answer to the problem, not the problem."
+   ],
+   "miss": [
+    "near-normal-called-normal",
+    "forgets-bicarbonate-rise",
+    null,
+    "compensation-read-as-primary"
+   ],
+   "tags": [
+    "clinical-case",
+    "Chronic hypoventilation - compensation"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which organ compensates a respiratory acidosis?",
+      "options": [
+       "The liver",
+       "The kidneys",
+       "The lungs",
+       "The red cells alone"
+      ],
+      "answer": 1,
+      "why": "The kidney excretes H+ and reabsorbs bicarbonate over hours to days.",
+      "notes": [
+       "The lecture's compensating organs are lungs and kidneys.",
+       "",
+       "They are the cause of the disorder.",
+       "They buffer but do not provide compensation."
+      ],
+      "tags": [
+       "Renal compensation"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A patient with profuse diarrhoea is then heavily sedated and breathes slowly. Results: pH 7.12, HCO3- 16 mmol/L, PCO2 51 mmHg. Which statements are correct?",
+   "options": [
+    "There is a metabolic acidosis from loss of bicarbonate",
+    "The raised PCO2 is the compensation for the low bicarbonate",
+    "The two disorders push the pH in the same direction",
+    "There is also a respiratory acidosis from retained CO2",
+    "The kidney is compensating, since bicarbonate has fallen"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Diarrhoea loses base, which lowers bicarbonate. Slow breathing retains CO2, the volatile acid. Normal compensation would make the two move so that pH is protected, with a low PCO2; instead both abnormalities acidify, which defines a mixed disorder.",
+   "notes": [
+    "",
+    "Compensation for a metabolic acidosis is a fall in PCO2, by faster breathing.",
+    "",
+    "",
+    "A fall in bicarbonate acidifies further; here it is a primary loss."
+   ],
+   "miss": [
+    null,
+    "any-change-is-compensation",
+    null,
+    null,
+    "falling-hco3-as-compensation"
+   ],
+   "tags": [
+    "clinical-case",
+    "Mixed disorder - diarrhoea and sedation"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "A pure metabolic acidosis is being compensated. What is expected?",
+      "options": [
+       "Slow breathing",
+       "Bicarbonate above 28 mmol/L",
+       "PCO2 above 43 mmHg",
+       "PCO2 below 37 mmHg"
+      ],
+      "answer": 3,
+      "why": "The lungs compensate a metabolic disorder by moving PCO2 the same way as bicarbonate: they blow off CO2.",
+      "notes": [
+       "Compensation is by hyperventilation.",
+       "Bicarbonate is the value that is low.",
+       "That would add acid.",
+       ""
+      ],
+      "tags": [
+       "Respiratory compensation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A young man in diabetic ketoacidosis breathes deeply and fast. His HCO3- is 12 mmol/L and PCO2 25 mmHg. Use pKa 6.1 and a = 0.03 mmol/L per mmHg. Which statements are correct?",
+   "options": [
+    "His breathing has fully corrected the disorder",
+    "His kidneys acted first, before his buffers and lungs",
+    "His kidneys can later remove H+ as ammonium",
+    "At a PCO2 of 40 mmHg his pH would be about 7.10",
+    "His pH is about 7.30"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "With PCO2 25, a x PCO2 is 0.75 and 12 / 0.75 = 16, giving 6.1 + 1.2 = 7.30. Without the extra ventilation the ratio would be 10 and the pH 7.10. The lungs limit the fall quickly, and the kidney finishes the job by excreting H+.",
+   "notes": [
+    "A pH of 7.30 is still below 7.38, so compensation is partial.",
+    "Buffers act at once, the lungs within minutes and the kidneys over hours to days.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "partial-called-total",
+    "defence-order",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Ketoacidosis - what the lungs achieve"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which line of defence acts first when acid is added to blood?",
+      "options": [
+       "The lungs and ventilation",
+       "The liver",
+       "The buffer systems",
+       "The kidneys"
+      ],
+      "answer": 2,
+      "why": "Buffers act immediately, the lungs follow within minutes and the kidneys over hours to days.",
+      "notes": [
+       "They need a few minutes.",
+       "It is not one of the three lines described.",
+       "",
+       "They are the slowest."
+      ],
+      "tags": [
+       "Defence order"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [

@@ -3959,6 +3959,176 @@ SINA.lectures["cellbio1-membrane"] = {
    "level": "recall",
    "sec": "s2",
    "followUps": {}
+  },
+  {
+   "q": "During a heart attack, cells cut off from blood quickly run out of ATP. Which exchanges are directly stopped by the lack of ATP?",
+   "options": [
+    "Glucose entry through its permease down its gradient",
+    "Diffusion of carbon dioxide across the lipid bilayer",
+    "Release of hormones by exocytosis",
+    "Export of drugs by MDR pumps",
+    "Na+ extrusion by the Na+/K+ pump"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Active transport and vesicular exchange use ATP: the Na+/K+ pump spends one ATP per cycle, MDR pumps are ATP-dependent, and exocytosis consumes ATP. Simple and facilitated diffusion run on the concentration gradient alone.",
+   "notes": [
+    "Facilitated diffusion uses a carrier but no ATP; it depends on the gradient.",
+    "Gases cross by simple diffusion, with no carrier and no energy.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "facilitated-needs-atp",
+    "diffusion-needs-atp",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "ATP depletion - which transports stop"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "What distinguishes facilitated diffusion from active transport?",
+      "options": [
+       "Facilitated diffusion moves against the gradient",
+       "Only facilitated diffusion uses a protein",
+       "Facilitated diffusion follows the gradient without ATP",
+       "Facilitated diffusion carries molecules inside membrane vesicles"
+      ],
+      "answer": 2,
+      "why": "Both may need a membrane protein; only active transport spends ATP to go uphill.",
+      "notes": [
+       "That is active transport.",
+       "Pumps are proteins too.",
+       "",
+       "Vesicles belong to endocytosis and exocytosis."
+      ],
+      "tags": [
+       "Facilitated vs active transport"
+      ],
+      "level": "understanding"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A tumour that first responded to several unrelated anticancer drugs now resists all of them. Its cells still take the drugs up, but the drugs do not stay inside. What best explains this?",
+   "options": [
+    "A new specific channel for each drug, letting it diffuse back outside",
+    "A strong activity of MDR pumps, which expel many different xenobiotics",
+    "A faster Na+/K+ pump, which expels each drug in exchange for potassium",
+    "A loss of clathrin, so that the drugs are no longer taken up by vesicles"
+   ],
+   "answer": 1,
+   "why": "MDR pumps of the ABC family use ATP to expel numerous drugs without being specific for one. A cell rich in them keeps the internal level of several unrelated drugs low, which gives resistance to chemotherapy. The same mechanism makes Plasmodium-infected cells resist antimalarials.",
+   "notes": [
+    "One mechanism covers unrelated drugs, and a channel could not keep levels low against a gradient.",
+    "",
+    "That pump carries sodium and potassium only.",
+    "The cells still take the drugs up; the problem is that they do not remain."
+   ],
+   "miss": [
+    "specific-channels",
+    null,
+    "na-k-pump-exports-drugs",
+    "entry-blocked"
+   ],
+   "tags": [
+    "clinical-case",
+    "MDR pump - chemotherapy resistance"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which feature of MDR pumps explains resistance to several drugs at once?",
+      "options": [
+       "They are not specific and expel many xenobiotics",
+       "Each pump recognises one drug only",
+       "They trap the drugs and destroy them inside the lysosomes",
+       "They work without energy"
+      ],
+      "answer": 0,
+      "why": "Low specificity lets one transporter remove many compounds.",
+      "notes": [
+       "",
+       "Then one pump could not cover unrelated drugs.",
+       "They pump drugs out; they do not digest them.",
+       "They are ATP-dependent."
+      ],
+      "tags": [
+       "MDR pump"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A tumour carries a Ras mutation that keeps Ras permanently active. A new drug completely blocks the growth factor receptor tyrosine kinase on its surface. What do you expect?",
+   "options": [
+    "Proliferation stops, because Ras is activated through cAMP instead",
+    "Proliferation continues, because the fault lies downstream of the receptor",
+    "Proliferation continues, because the cell switches to a spare receptor",
+    "Proliferation stops, because without its receptor no growth signal can ever start"
+   ],
+   "answer": 1,
+   "why": "The order is receptor, Ras, Raf and the following kinases, then transcription factors and proliferation. A permanently active Ras keeps the cascade on whether or not the receptor signals. A useful block would have to act below Ras.",
+   "notes": [
+    "cAMP belongs to the PKA pathway and is not part of how this drug would act.",
+    "",
+    "No spare receptor is needed to explain it: the active Ras drives the cascade by itself.",
+    "Ras no longer waits for the receptor: it signals on its own."
+   ],
+   "miss": [
+    "wrong-pathway",
+    null,
+    "spare-receptor",
+    "block-upstream-enough"
+   ],
+   "tags": [
+    "clinical-case",
+    "Mutated Ras - where to block the pathway"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "In the MAP kinase pathway, which element sits between the receptor and Raf?",
+      "options": [
+       "Ras",
+       "Adenylyl cyclase",
+       "Phospholipase C",
+       "Caspase 8"
+      ],
+      "answer": 0,
+      "why": "The activated tyrosine kinase receptor activates Ras, which activates Raf.",
+      "notes": [
+       "",
+       "It belongs to the PKA pathway.",
+       "It belongs to the PKC pathway.",
+       "It belongs to apoptosis."
+      ],
+      "tags": [
+       "MAP kinase cascade"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -5717,6 +5887,175 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
     "diagram-filament-vs-role"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A woman with breast cancer receives paclitaxel. A student says a drug that keeps microtubules from coming apart should help cells divide, not stop them. What is the correct reply?",
+   "options": [
+    "Division needs a spindle that can also disassemble, so freezing it blocks mitosis",
+    "Paclitaxel stops DNA replication, so the spindle has nothing to separate",
+    "Division needs actin filaments only, and paclitaxel poisons these filaments directly",
+    "Paclitaxel binds free tubulin, so no spindle can ever be built"
+   ],
+   "answer": 0,
+   "why": "The mitotic spindle works through both assembly and disassembly of microtubules. Paclitaxel prevents depolymerisation, so the spindle cannot remodel and division is blocked. Colchicine and vinca alkaloids reach the same end from the opposite side.",
+   "notes": [
+    "",
+    "The drug targets the spindle, not DNA synthesis.",
+    "Paclitaxel acts on microtubules, and chromosome movement depends on the spindle.",
+    "That is the action of colchicine; paclitaxel does the opposite."
+   ],
+   "miss": [
+    null,
+    "acts-on-dna",
+    "wrong-filament",
+    "taxol-as-colchicine"
+   ],
+   "tags": [
+    "clinical-case",
+    "Taxol - why stabilising stops mitosis"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "How does colchicine act on microtubules?",
+      "options": [
+       "It breaks down the intermediate filaments of the cell",
+       "It binds free tubulin and blocks polymerisation",
+       "It prevents their depolymerisation",
+       "It cuts actin filaments"
+      ],
+      "answer": 1,
+      "why": "Without new tubulin dimers the spindle cannot form.",
+      "notes": [
+       "Intermediate filaments are not its target.",
+       "",
+       "That is paclitaxel.",
+       "Severin cuts actin; colchicine targets tubulin."
+      ],
+      "tags": [
+       "Colchicine"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A man consults for infertility with immotile sperm. A defect of microtubules in cilia and flagella is found. Which statements are correct?",
+   "options": [
+    "His intestinal microvilli should keep their shape",
+    "His intestinal microvilli should collapse for lack of microtubules",
+    "His skeletal muscles should be unable to contract",
+    "Colchicine would be expected to restore his sperm movement",
+    "Poor clearance of mucus from his airways is expected"
+   ],
+   "answers": [
+    0,
+    4
+   ],
+   "multi": true,
+   "why": "Cilia and flagella are built on microtubules, so the defect that stops his sperm also impairs the airway cilia that clear mucus. Microvilli rest on actin and muscle contraction on actin and myosin II, so neither is expected to fail from this cause.",
+   "notes": [
+    "",
+    "Microvilli are supported by actin microfilaments.",
+    "Contraction depends on actin and myosin II.",
+    "Colchicine binds free tubulin and blocks polymerisation, so it cannot repair a microtubule structure.",
+    ""
+   ],
+   "miss": [
+    null,
+    "microvilli-are-microtubules",
+    "muscle-uses-microtubules",
+    "colchicine-action",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Defective ciliary microtubules"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which filament supports microvilli?",
+      "options": [
+       "Actin microfilaments",
+       "Lamins",
+       "Microtubules",
+       "Intermediate filaments"
+      ],
+      "answer": 0,
+      "why": "Microvilli of intestine and kidney are actin-based.",
+      "notes": [
+       "",
+       "Lamins line the nuclear envelope.",
+       "They support cilia and flagella.",
+       "They give resistance to tension."
+      ],
+      "tags": [
+       "Microvilli"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A scan shows a single brain mass. The biopsy cells are strongly positive for cytokeratin and negative for GFAP and neurofilaments. What is the best conclusion?",
+   "options": [
+    "A sarcoma from connective tissue, which cytokeratin identifies",
+    "A neuroblastoma, since neurons make up the tissue around it",
+    "A spread from an epithelial cancer elsewhere, so a primary must be sought",
+    "A primary glial tumour, since a single mass lying within the brain starts there"
+   ],
+   "answer": 2,
+   "why": "Tumour cells keep the intermediate filament of the tissue they come from. Cytokeratin marks epithelia, and brain neurons and glia carry neurofilaments and GFAP instead. An epithelial tumour in the brain must therefore have come from another organ.",
+   "notes": [
+    "Sarcomas are identified by vimentin; cytokeratin marks epithelium.",
+    "A neuron-derived tumour would be positive for neurofilaments.",
+    "",
+    "Glial tumours would carry GFAP; the filament shows the cell of origin better than the site."
+   ],
+   "miss": [
+    "cytokeratin-sarcoma",
+    "neighbour-tissue",
+    null,
+    "site-equals-origin"
+   ],
+   "tags": [
+    "clinical-case",
+    "Intermediate filament typing - brain mass"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which intermediate filament identifies a glioma?",
+      "options": [
+       "Cytokeratin",
+       "GFAP",
+       "Vimentin",
+       "Desmin"
+      ],
+      "answer": 1,
+      "why": "GFAP is the filament of glial cells.",
+      "notes": [
+       "Cytokeratin marks epithelium.",
+       "",
+       "Vimentin marks connective tissue.",
+       "Desmin marks muscle."
+      ],
+      "tags": [
+       "GFAP"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -7525,6 +7864,122 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
     "cycle-diagram-order"
    ],
    "followUps": {}
+  },
+  {
+   "q": "Radiation breaks the DNA of two skin cells. One has normal p53; in the other both copies are inactivated. Which outcomes are expected for the second cell compared with the first?",
+   "options": [
+    "It loses the check on chromosome alignment at metaphase only",
+    "It may enter S phase with unrepaired DNA",
+    "It may pass into mitosis with damaged DNA",
+    "It stops permanently at G1, since no signal releases it",
+    "Its damaged descendants may become cancerous"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "p53 is a tumour suppressor that controls the G1/S and G2/M checkpoints. A normal cell stops there and, if the damage persists, starts apoptosis. Without p53 the cell can carry on dividing with faulty DNA, which opens the way to cancer.",
+   "notes": [
+    "p53 is described for the G1/S and G2/M checkpoints, not the metaphase one.",
+    "",
+    "",
+    "p53 acts as a brake; without it the cell is less likely to stop.",
+    ""
+   ],
+   "miss": [
+    "p53-at-metaphase",
+    null,
+    null,
+    "suppressor-as-accelerator",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Loss of p53 after DNA damage"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "What does a normal cell do when a checkpoint finds damage it cannot correct?",
+      "options": [
+       "It undergoes apoptosis",
+       "It enters S phase again",
+       "It forms a Barr body",
+       "It divides faster"
+      ],
+      "answer": 0,
+      "why": "The cycle stops and programmed death follows.",
+      "notes": [
+       "",
+       "Replicating again does not repair.",
+       "A Barr body is an inactive X chromosome.",
+       "That would spread the damage."
+      ],
+      "tags": [
+       "Checkpoint failure"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In a patient's tumour, the pRb protein is made at a normal level and normal size, but a mutation has destroyed its nuclear localisation signal. Where is it found, and why?",
+   "options": [
+    "In the cytoplasm, because importin alpha can no longer recognise it",
+    "In the cytoplasm, because exportin-1 now binds where the signal is missing",
+    "In the nucleus, trapped there because RanGTP cannot release it",
+    "In the nucleus, because it diffuses through the pores without help"
+   ],
+   "answer": 0,
+   "why": "Import begins when importin alpha binds the nuclear localisation signal; importin beta then docks the complex on the pore. Without the signal the protein stays in the cytoplasm. It cannot then do its checkpoint work in the nucleus, so a normal amount of protein can still mean lost function.",
+   "notes": [
+    "",
+    "Exportin-1 binds a nuclear export signal, a different sequence.",
+    "It never gets in, since the first step of import fails.",
+    "Import of this protein depends on its signal being recognised by importin."
+   ],
+   "miss": [
+    null,
+    "export-confused",
+    "release-confused",
+    "free-diffusion"
+   ],
+   "tags": [
+    "clinical-case",
+    "Nuclear import signal lost"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which factor releases imported cargo inside the nucleus?",
+      "options": [
+       "Exportin-1",
+       "RanGTP",
+       "Nup358",
+       "RanGAP"
+      ],
+      "answer": 1,
+      "why": "RanGTP dissociates the importin complex in the nucleus.",
+      "notes": [
+       "It carries cargo out.",
+       "",
+       "It is the docking site on the cytoplasmic side.",
+       "RanGAP acts in the cytoplasm after export."
+      ],
+      "tags": [
+       "Nuclear import"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
