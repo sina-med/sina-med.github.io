@@ -2115,6 +2115,189 @@ SINA.lectures["anat3-orbit"] = {
     "The middle meatus takes the frontal, maxillary and anterior ethmoidal openings.",
     "The superior meatus takes the posterior ethmoidal cells."
    ]
+  },
+  {
+   "q": "A 58-year-old woman has a tumour at the back of the right orbit. Her right eye cannot move in any direction, the upper lid hangs fully closed, the pupil is dilated and fixed, the forehead is numb, and she cannot see with the right eye. Where is the lesion?",
+   "options": [
+    "Superior orbital fissure only",
+    "Orbital apex",
+    "Inferior orbital fissure",
+    "Optic canal only",
+    "Infraorbital groove"
+   ],
+   "answer": 1,
+   "why": "Paralysis of all the eye muscles, ptosis and a fixed dilated pupil mean CN III, IV and VI are hit, and forehead numbness means V1: all of these pass through the superior orbital fissure. Blindness adds the optic nerve, which runs in the optic canal. Only the apex, where the fissure and the canal meet, catches both groups at once.",
+   "notes": [
+    "This fits the eye movements and numb forehead, but the optic nerve does not pass through the fissure, so vision would be kept.",
+    "",
+    "This fissure carries the infraorbital and zygomatic nerves, not the nerves to the eye muscles.",
+    "The optic canal explains the blindness but carries no nerve to the eye muscles or the forehead.",
+    "The infraorbital nerve in the floor gives a numb cheek, not a paralysed eye."
+   ],
+   "miss": [
+    "fissure-for-apex",
+    null,
+    "wrong-fissure",
+    "canal-for-apex",
+    "floor-nerve"
+   ],
+   "tags": [
+    "clinical-case",
+    "Orbital apex syndrome"
+   ],
+   "level": "application",
+   "sec": "openings",
+   "followUps": {
+    "0": [
+     {
+      "q": "If the same tumour stayed within the superior orbital fissure and spared the optic canal, which finding would no longer be present?",
+      "options": [
+       "Numb forehead",
+       "Fixed dilated pupil",
+       "Loss of vision",
+       "Complete ptosis"
+      ],
+      "answer": 2,
+      "why": "The optic nerve reaches the orbit through the optic canal, not the fissure. A lesion limited to the superior orbital fissure still hits CN III, IV, VI and V1, so the paralysed eye, ptosis, fixed pupil and numb forehead stay, but vision is kept: that is the superior orbital fissure syndrome.",
+      "notes": [
+       "The frontal nerve of V1 passes through the fissure, so the forehead stays numb.",
+       "The pupil fibres travel with CN III through the fissure, so the pupil stays fixed.",
+       "",
+       "The levator is supplied by CN III, which passes through the fissure, so the ptosis stays."
+      ],
+      "tags": [
+       "Superior orbital fissure syndrome"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A small meningioma presses on the part of the left superior orbital fissure that lies outside the common tendinous ring. The pupil reacts normally and the lateral and medial recti work. Which structures share this compartment and are at risk? (choose all)",
+   "options": [
+    "Frontal nerve",
+    "Nasociliary nerve",
+    "Trochlear nerve",
+    "Abducens nerve",
+    "Superior ophthalmic vein"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The common tendinous ring straddles the superior orbital fissure. Outside it run the lacrimal, frontal and trochlear nerves and the superior ophthalmic vein. Inside it run the two divisions of CN III, CN VI and the nasociliary nerve, which fits the normal pupil and recti.",
+   "notes": [
+    "",
+    "The nasociliary nerve passes inside the ring with CN III and CN VI.",
+    "",
+    "CN VI passes inside the ring; the working lateral rectus also shows it is spared.",
+    ""
+   ],
+   "miss": [
+    null,
+    "nasociliary-outside-ring",
+    null,
+    "abducens-outside-ring",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Superior orbital fissure - compartments"
+   ],
+   "level": "application",
+   "sec": "openings",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which nerves pass through the superior orbital fissure inside the common tendinous ring? (choose all)",
+      "options": [
+       "Nasociliary nerve",
+       "Lacrimal nerve",
+       "Abducens nerve",
+       "Frontal nerve",
+       "Superior division of the oculomotor nerve"
+      ],
+      "answers": [
+       0,
+       2,
+       4
+      ],
+      "multi": true,
+      "why": "Inside the ring: both divisions of CN III, CN VI and the nasociliary nerve. The lacrimal, frontal and trochlear nerves, with the superior ophthalmic vein, pass outside it.",
+      "notes": [
+       "",
+       "The lacrimal nerve passes outside the ring.",
+       "",
+       "The frontal nerve passes outside the ring.",
+       ""
+      ],
+      "tags": [
+       "Superior orbital fissure - inside the ring"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 25-year-old man is punched in the right eye. He has double vision when looking up, and the skin of the right cheek and upper lip is numb. Which nerve explains the numbness, and where was it injured?",
+   "options": [
+    "Supraorbital nerve, at the superior margin",
+    "Infraorbital nerve, in the medial wall",
+    "Zygomatic nerve, in the lateral wall",
+    "Infraorbital nerve, in the orbital floor",
+    "Frontal nerve, in the superior orbital fissure"
+   ],
+   "answer": 3,
+   "why": "The orbital floor is thin and sits on the maxillary sinus, so a blow to the eye breaks it most often. The inferior rectus and fat drop into the sinus, which gives the double vision on upward gaze. The infraorbital nerve, the continuation of V2, runs forward in the infraorbital groove of that floor to the cheek, so it is bruised or torn in the same break.",
+   "notes": [
+    "The supraorbital nerve leaves at the superior margin and supplies the forehead, not the cheek.",
+    "Right nerve, wrong wall: the infraorbital groove lies in the floor, not the medial wall.",
+    "The zygomatic nerve enters through the inferior orbital fissure and is not the nerve of the cheek and upper lip.",
+    "",
+    "The frontal nerve is a V1 branch to the forehead and does not reach the cheek."
+   ],
+   "miss": [
+    "supraorbital-for-infraorbital",
+    "wrong-wall",
+    "zygomatic-nerve",
+    null,
+    "v1-for-v2"
+   ],
+   "tags": [
+    "clinical-case",
+    "Blowout fracture - infraorbital nerve"
+   ],
+   "level": "application",
+   "sec": "walls",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which orbital wall carries the infraorbital groove?",
+      "options": [
+       "Medial wall",
+       "Floor",
+       "Roof",
+       "Lateral wall"
+      ],
+      "answer": 1,
+      "why": "The infraorbital groove runs in the floor, on the orbital surface of the maxilla. The nerve continues forward in the infraorbital canal and leaves at the infraorbital foramen below the inferior margin.",
+      "notes": [
+       "The medial wall holds the lamina papyracea and the lacrimal fossa, not the groove.",
+       "",
+       "The roof carries the lacrimal gland fossa and the trochlear fossa.",
+       "The lateral wall, zygomatic and greater wing, is the strongest and has no groove for this nerve."
+      ],
+      "tags": [
+       "Infraorbital groove"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -5077,6 +5260,188 @@ SINA.lectures["anat3-face-osteology"] = {
     "The piriform aperture is the opening below the nasal bones.",
     "The parietal is on the side and roof of the skull."
    ]
+  },
+  {
+   "q": "A 19-year-old cricketer is struck on the left temple by a ball. CT shows a thin fracture at the H-shaped junction of the frontal, parietal, temporal and sphenoid bones, with an arterial bleed inside the skull just beneath it. Through which opening did the torn artery enter the skull?",
+   "options": [
+    "Foramen ovale",
+    "Carotid canal",
+    "Foramen rotundum",
+    "Foramen spinosum",
+    "Foramen lacerum"
+   ],
+   "answer": 3,
+   "why": "The H-shaped junction is the pterion, the thinnest part of the skull wall. It overlies the anterior branch of the middle meningeal artery, so a blow there tears that artery. The middle meningeal vessels enter the skull through the foramen spinosum in the greater wing of the sphenoid.",
+   "notes": [
+    "The foramen ovale, next door in the greater wing, carries V3, not the meningeal artery.",
+    "The carotid canal carries the internal carotid, which runs deep in the base, far from the pterion.",
+    "The foramen rotundum carries V2, the maxillary nerve.",
+    "",
+    "The foramen lacerum is an opening of the middle fossa floor, not the route of the artery under the pterion."
+   ],
+   "miss": [
+    "ovale-for-spinosum",
+    "internal-carotid",
+    "rotundum-for-spinosum",
+    null,
+    "lacerum"
+   ],
+   "tags": [
+    "clinical-case",
+    "Pterion - middle meningeal artery"
+   ],
+   "level": "application",
+   "sec": "temporal",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which openings in the greater wing of the sphenoid carry which structures?",
+      "options": [
+       "Rotundum V2, ovale V3, spinosum middle meningeal vessels",
+       "Rotundum V3, ovale V2, spinosum middle meningeal vessels",
+       "Rotundum V2, ovale middle meningeal vessels, spinosum V3",
+       "Rotundum V1, ovale V2, spinosum V3"
+      ],
+      "answer": 0,
+      "why": "In the greater wing, from front to back: the foramen rotundum carries V2, the foramen ovale V3 and the foramen spinosum the middle meningeal vessels.",
+      "notes": [
+       "",
+       "V2 and V3 are swapped.",
+       "The ovale carries V3, and the spinosum the meningeal vessels.",
+       "V1 leaves through the superior orbital fissure, not the rotundum."
+      ],
+      "tags": [
+       "Greater wing foramina"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A newborn's milk comes out through the nose at every feed. Examination shows a midline gap along the whole length of the bony roof of the mouth. Which bony parts have failed to unite? (choose all)",
+   "options": [
+    "Palatine processes of the maxillae",
+    "Perpendicular plates of the palatine bones",
+    "Horizontal plates of the palatine bones",
+    "Vomer",
+    "Pterygoid processes of the sphenoid"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "The hard palate is the palatine processes of the maxillae in front and the horizontal plates of the palatine bones behind. It seals the mouth from the nose, so when the two halves fail to unite, a cleft palate, milk passes into the nose, and food can reach the airway and cause aspiration pneumonia.",
+   "notes": [
+    "",
+    "The perpendicular plates form part of the lateral nasal wall, not the palate.",
+    "",
+    "The vomer is part of the nasal septum, above the palate.",
+    "The pterygoid processes hang down behind the palate and give origin to the pterygoid muscles."
+   ],
+   "miss": [
+    null,
+    "perpendicular-for-horizontal",
+    null,
+    "septum-for-palate",
+    "pterygoid"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cleft palate - bones of the hard palate"
+   ],
+   "level": "application",
+   "sec": "maxilla",
+   "followUps": {
+    "1": [
+     {
+      "q": "The palatine bone is L-shaped. What does each plate form?",
+      "options": [
+       "Horizontal plate: lateral nasal wall; perpendicular plate: back of the hard palate",
+       "Horizontal plate: back of the hard palate; perpendicular plate: lateral nasal wall",
+       "Horizontal plate: front of the hard palate; perpendicular plate: nasal septum",
+       "Horizontal plate: orbital floor; perpendicular plate: back of the hard palate"
+      ],
+      "answer": 1,
+      "why": "The horizontal plate forms the back of the hard palate and the nasal floor; the perpendicular plate forms part of the lateral nasal wall. The front of the palate is the maxilla's palatine process.",
+      "notes": [
+       "The two plates are swapped.",
+       "",
+       "The front of the palate is maxilla, and the septum is vomer and ethmoid.",
+       "Only the small orbital process reaches the orbital floor."
+      ],
+      "tags": [
+       "Palatine bone plates"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man is stabbed just behind the styloid process, below the right ear. Within minutes he cannot close his right eye, wrinkle the right forehead or lift the right corner of his mouth. Through which opening had the injured nerve just left the skull?",
+   "options": [
+    "Jugular foramen",
+    "Foramen ovale",
+    "Internal acoustic meatus",
+    "Carotid canal",
+    "Stylomastoid foramen"
+   ],
+   "answer": 4,
+   "why": "Loss of eye closure, forehead wrinkling and smiling on one side is a facial nerve palsy. The stylomastoid foramen lies just behind the styloid process and carries the facial nerve out of the skull, so a wound there cuts the nerve as it emerges.",
+   "notes": [
+    "The jugular foramen is in the posterior cranial fossa, an exit for veins and other nerves, not the facial nerve's exit.",
+    "The foramen ovale carries V3, which moves the jaw, not the face.",
+    "The internal acoustic meatus is on the inner side of the petrous bone; a wound below the ear cannot reach it.",
+    "The carotid canal carries the internal carotid artery.",
+    ""
+   ],
+   "miss": [
+    "jugular-foramen",
+    "v3-for-vii",
+    "entry-for-exit",
+    "carotid-canal",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Stylomastoid foramen - facial nerve"
+   ],
+   "level": "application",
+   "sec": "temporal",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which openings belong to the posterior cranial fossa? (choose all)",
+      "options": [
+       "Internal acoustic meatus",
+       "Foramen spinosum",
+       "Jugular foramen",
+       "Hypoglossal canal",
+       "Stylomastoid foramen"
+      ],
+      "answers": [
+       0,
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "The posterior fossa holds the internal acoustic meatus, jugular foramen, hypoglossal canal and foramen magnum. The stylomastoid foramen is on the outer base of the skull, behind the styloid process, where the facial nerve comes out.",
+      "notes": [
+       "",
+       "The foramen spinosum is in the middle fossa.",
+       "",
+       "",
+       "The stylomastoid foramen opens on the outer surface of the base, not inside a cranial fossa."
+      ],
+      "tags": [
+       "Posterior cranial fossa openings"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -7814,6 +8179,177 @@ SINA.lectures["anat3-facial-muscles"] = {
     "The ramus is the plate below the joint.",
     "The temporal fossa is the wide hollow above the arch."
    ]
+  },
+  {
+   "q": "After a lump is removed from along the lower border of the right mandible, a 45-year-old man's right lower lip does not move down or out when he grimaces. He closes both eyes tightly, wrinkles his forehead, whistles normally, and the right platysma tightens on effort. Which nerve was cut?",
+   "options": [
+    "Cervical branch of the facial nerve",
+    "Buccal branch of the facial nerve",
+    "Marginal mandibular branch of the facial nerve",
+    "Motor root of the mandibular division of the trigeminal",
+    "Zygomatic branch of the facial nerve"
+   ],
+   "answer": 2,
+   "why": "The marginal mandibular branch of CN VII supplies the lower lip group: depressor labii inferioris, depressor anguli oris and mentalis. Working platysma rules out the cervical branch, whistling rules out the buccal branch to orbicularis oris, and tight eye closure rules out the zygomatic branch. V3 moves the jaw, not the lip.",
+   "notes": [
+    "Platysma also pulls the mouth down, but here it still tightens, so the cervical branch is intact.",
+    "The buccal branch supplies orbicularis oris; he can still whistle.",
+    "",
+    "V3 supplies the muscles of mastication and the skin, not the muscles of the lip.",
+    "The zygomatic branch supplies orbicularis oculi, and he closes his eyes tightly."
+   ],
+   "miss": [
+    "cervical-for-marginal",
+    "buccal-for-marginal",
+    null,
+    "v3-for-vii",
+    "zygomatic-branch"
+   ],
+   "tags": [
+    "clinical-case",
+    "Marginal mandibular branch injury"
+   ],
+   "level": "application",
+   "sec": "cn7",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which muscle does the cervical branch of the facial nerve supply?",
+      "options": [
+       "Mentalis",
+       "Platysma",
+       "Depressor anguli oris",
+       "Buccinator"
+      ],
+      "answer": 1,
+      "why": "The cervical branch supplies platysma. Mentalis and depressor anguli oris take the marginal mandibular branch, and buccinator the buccal branch.",
+      "notes": [
+       "Mentalis takes the marginal mandibular branch.",
+       "",
+       "Depressor anguli oris takes the marginal mandibular branch.",
+       "Buccinator takes the buccal branch."
+      ],
+      "tags": [
+       "Cervical branch of VII"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A tumour destroys the right mandibular nerve. The right temporal fossa and masseter are wasted. When the patient opens his mouth wide and pushes his jaw forward, the chin moves off the midline. Which way, and why?",
+   "options": [
+    "To the left, pulled by the intact left lateral pterygoid",
+    "To the right, pushed by the intact left lateral pterygoid",
+    "To the right, pulled by the intact right temporalis",
+    "To the left, pushed by the paralysed right medial pterygoid",
+    "Straight forward, because the facial nerve opens the mouth"
+   ],
+   "answer": 1,
+   "why": "All four muscles of mastication take V3, so the right ones are paralysed. Acting on both sides the lateral pterygoids protract the jaw; acting alone one lateral pterygoid pulls its condyle forward and pushes the jaw to the opposite side. The intact left one therefore drives the chin to the right, the side of the lesion.",
+   "notes": [
+    "The left lateral pterygoid pulls the left condyle forward, which swings the chin to the right, not the left.",
+    "",
+    "The right temporalis takes V3 too and is paralysed; it also elevates, not deviates.",
+    "A paralysed muscle cannot push anything.",
+    "The facial nerve supplies the muscles of expression, not those that move the jaw."
+   ],
+   "miss": [
+    "deviation-direction",
+    null,
+    "paralysed-muscle-acts",
+    "paralysed-muscle-acts",
+    "vii-for-v3"
+   ],
+   "tags": [
+    "clinical-case",
+    "Mandibular nerve lesion - jaw deviation"
+   ],
+   "level": "application",
+   "sec": "mastication",
+   "followUps": {
+    "0": [
+     {
+      "q": "What does one lateral pterygoid do when it contracts alone?",
+      "options": [
+       "Pushes the mandible to the opposite side",
+       "Pulls the mandible to its own side",
+       "Elevates the mandible on its own side",
+       "Retracts the mandible"
+      ],
+      "answer": 0,
+      "why": "One lateral pterygoid pulls its own condyle and disc forward, which swings the chin to the opposite side. Both together protract the mandible.",
+      "notes": [
+       "",
+       "Pulling one condyle forward turns the chin away from that side.",
+       "Elevation is the work of temporalis, masseter and medial pterygoid.",
+       "Retraction is done by the posterior fibres of temporalis."
+      ],
+      "tags": [
+       "Lateral pterygoid - unilateral action"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 62-year-old woman woke with the right side of her face drooping: she cannot close her right eye or raise her right brow. Food now collects between her right cheek and teeth while she chews, yet sensation over the cheek is normal and she bites with full force. Which muscle has failed, and through which nerve?",
+   "options": [
+    "Masseter, through the mandibular nerve",
+    "Buccinator, through the buccal nerve of V3",
+    "Orbicularis oris, through the marginal mandibular branch",
+    "Buccinator, through the facial nerve",
+    "Risorius, through the zygomatic branch"
+   ],
+   "answer": 3,
+   "why": "Buccinator presses the cheek against the teeth so food stays between them in chewing. It is a muscle of facial expression, supplied by CN VII. The buccal nerve of V3 only carries sensation from the cheek, which is why the cheek still feels normal while the muscle is weak.",
+   "notes": [
+    "Masseter closes the jaw and takes V3; her chewing force is normal.",
+    "Right muscle, wrong nerve: the buccal nerve of V3 is sensory to the cheek and does not move buccinator.",
+    "Orbicularis oris closes the lips; it takes the buccal branch, and it does not hold food against the teeth.",
+    "",
+    "Risorius pulls the mouth corner sideways in a grin and takes the buccal branch."
+   ],
+   "miss": [
+    "masseter",
+    "buccal-nerve-for-vii",
+    "orbicularis-oris",
+    null,
+    "risorius"
+   ],
+   "tags": [
+    "clinical-case",
+    "Buccinator - facial nerve"
+   ],
+   "level": "application",
+   "sec": "mouth",
+   "followUps": {
+    "1": [
+     {
+      "q": "What does the buccal nerve of the mandibular division carry?",
+      "options": [
+       "Motor fibres to buccinator",
+       "Sensation from the skin and mucosa of the cheek",
+       "Motor fibres to masseter",
+       "Taste from the cheek"
+      ],
+      "answer": 1,
+      "why": "The buccal nerve of V3 is sensory to the cheek. Buccinator, despite the name, takes the facial nerve, and masseter takes the masseteric branch of V3.",
+      "notes": [
+       "Buccinator is a muscle of facial expression, supplied by CN VII.",
+       "",
+       "Masseter takes the masseteric branch of V3.",
+       "The cheek has no taste supply."
+      ],
+      "tags": [
+       "Buccal nerve of V3"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -10231,6 +10767,181 @@ SINA.lectures["anat3-blood-supply"] = {
     "The internal carotid has no branches in the neck.",
     "The external carotid is the trunk it arises from."
    ]
+  },
+  {
+   "q": "A 22-year-old squeezes an infected spot beside his nose. Two days later he has fever, headache and a swollen, painful eye, and imaging shows infection in the cavernous sinus. Which venous routes could have carried it there? (choose all)",
+   "options": [
+    "Facial vein, then the ophthalmic veins",
+    "Facial vein, common facial vein, internal jugular, then the sigmoid sinus",
+    "Deep facial vein, then the pterygoid venous plexus",
+    "Retromandibular vein, then the external jugular",
+    "Submandibular lymph nodes, then the deep cervical nodes"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "The face drains into the facial vein, but the facial vein also connects with the cavernous sinus through the ophthalmic veins. The deep facial vein links it to the pterygoid venous plexus, which also connects with the cavernous sinus. These links let infection of the face spread to the brain.",
+   "notes": [
+    "",
+    "Blood leaves the skull through the jugular foramen, sigmoid sinus to internal jugular; it does not climb back up that way.",
+    "",
+    "The external jugular runs down to the subclavian vein, away from the skull.",
+    "Lymph goes down to the deep cervical nodes and the great veins of the neck, not into the cavernous sinus."
+   ],
+   "miss": [
+    null,
+    "against-the-flow",
+    null,
+    "external-jugular",
+    "lymph-for-vein"
+   ],
+   "tags": [
+    "clinical-case",
+    "Facial vein - cavernous sinus spread"
+   ],
+   "level": "application",
+   "sec": "veins",
+   "followUps": {
+    "1": [
+     {
+      "q": "Where does the internal jugular vein begin?",
+      "options": [
+       "As the continuation of the sigmoid sinus",
+       "From the union of the facial and retromandibular veins",
+       "From the pterygoid venous plexus",
+       "From the union of the posterior auricular and retromandibular veins"
+      ],
+      "answer": 0,
+      "why": "The internal jugular continues the sigmoid sinus through the jugular foramen and runs down in the carotid sheath. Blood flows down it, out of the skull, so it is not a route into the cavernous sinus.",
+      "notes": [
+       "",
+       "That union forms the common facial vein, a tributary.",
+       "The pterygoid plexus drains into the maxillary vein.",
+       "That union forms the external jugular vein."
+      ],
+      "tags": [
+       "Internal jugular - origin"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 70-year-old farmer has a small melanoma on the skin of the lateral part of his left upper eyelid. Which lymph nodes should be examined first, and which next along the route?",
+   "options": [
+    "Submandibular, then deep cervical",
+    "Submental, then submandibular",
+    "Preauricular, then deep cervical",
+    "Preauricular, then submental",
+    "Facial nodes, then submandibular"
+   ],
+   "answer": 2,
+   "why": "The upper face, forehead, lateral eyelids and conjunctiva drain first to the preauricular, or superficial parotid, nodes in front of the ear. Preauricular and submandibular nodes then drain to the deep cervical nodes, and from there lymph reaches the great veins at the root of the neck.",
+   "notes": [
+    "The submandibular nodes take the cheeks, upper lip and lateral nose, not the lateral eyelid.",
+    "The submental nodes take the chin, central lower lip and tip of the tongue.",
+    "",
+    "Right first station, wrong next one: preauricular nodes drain to the deep cervical nodes.",
+    "The facial nodes lie along the facial vein and drain the cheek region, not the lateral eyelid."
+   ],
+   "miss": [
+    "submandibular-for-preauricular",
+    "submental",
+    null,
+    "wrong-second-station",
+    "facial-nodes"
+   ],
+   "tags": [
+    "clinical-case",
+    "Lymph drainage of the face - upper face"
+   ],
+   "level": "application",
+   "sec": "lymph",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which regions of the face drain first to the submandibular nodes?",
+      "options": [
+       "Forehead and lateral eyelids",
+       "Cheeks, upper lip and lateral nose",
+       "Chin and central lower lip",
+       "Scalp behind the ear"
+      ],
+      "answer": 1,
+      "why": "The central and lateral face, cheeks, upper lip, lateral nose and lateral lower lip, drains to the submandibular nodes with the facial nodes. The forehead and lateral eyelids go to the preauricular nodes and the chin to the submental nodes.",
+      "notes": [
+       "These drain to the preauricular nodes.",
+       "",
+       "These drain to the submental nodes.",
+       "This region is not one of the lecture's face territories for submandibular drainage."
+      ],
+      "tags": [
+       "Submandibular nodes - territory"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 74-year-old man faints twice while shaving the front of his neck. Firm pressure at the anterior border of sternocleidomastoid, level with the upper border of the thyroid cartilage, slows his pulse. Which structure is being stimulated, and which nerve carries its signal?",
+   "options": [
+    "Carotid body, glossopharyngeal nerve",
+    "Carotid sinus, vagus nerve",
+    "Carotid sinus, glossopharyngeal nerve",
+    "Carotid body, vagus nerve",
+    "Superior laryngeal nerve, vagus nerve"
+   ],
+   "answer": 2,
+   "why": "The common carotid divides at the upper border of the thyroid cartilage, C3-C4, under the anterior border of sternocleidomastoid. At the bifurcation the carotid sinus is a baroreceptor: pressing on it is read as high blood pressure, so the pulse slows and he faints. Both the sinus and the carotid body are supplied by CN IX.",
+   "notes": [
+    "The carotid body is a chemoreceptor; it senses blood gases, not pressure.",
+    "Right receptor, wrong nerve: the lecture gives the carotid sinus to CN IX.",
+    "",
+    "Wrong receptor and wrong nerve: the body is a chemoreceptor and is supplied by CN IX.",
+    "The superior laryngeal nerve supplies the larynx, not a pressure sensor."
+   ],
+   "miss": [
+    "body-for-sinus",
+    "vagus-for-ix",
+    null,
+    "body-for-sinus",
+    "laryngeal-nerve"
+   ],
+   "tags": [
+    "clinical-case",
+    "Carotid sinus - baroreceptor"
+   ],
+   "level": "application",
+   "sec": "cca",
+   "followUps": {
+    "0": [
+     {
+      "q": "What does the carotid body sense?",
+      "options": [
+       "Blood pressure",
+       "Blood gases, as a chemoreceptor",
+       "Temperature of the blood",
+       "Stretch of the internal jugular vein"
+      ],
+      "answer": 1,
+      "why": "The carotid body is a chemoreceptor; the carotid sinus at the same bifurcation is the baroreceptor. Both are supplied by CN IX.",
+      "notes": [
+       "Pressure is sensed by the carotid sinus.",
+       "",
+       "Neither carotid receptor senses temperature.",
+       "Both receptors sit on the artery, not the vein."
+      ],
+      "tags": [
+       "Carotid body"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -12600,6 +13311,177 @@ SINA.lectures["anat3-orbital-appendages"] = {
     "The cornea belongs to the eyeball.",
     "The tarsal plate is superficial to the conjunctiva."
    ]
+  },
+  {
+   "q": "A 6-year-old has a red, hot, swollen right upper eyelid two days after an insect bite. The eye moves fully and painlessly, vision is normal and the eye does not bulge forward. Which structure is keeping the infection out of the orbit?",
+   "options": [
+    "Tarsal plate",
+    "Palpebral conjunctiva",
+    "Orbital septum",
+    "Orbicularis oculi",
+    "Superior conjunctival fornix"
+   ],
+   "answer": 2,
+   "why": "Full painless eye movement, normal vision and no bulging mean the orbit is spared: the infection is in the lid only, preseptal cellulitis. The orbital septum is the fibrous membrane joining the tarsi to the orbital margins; it bounds the orbital fat in front and limits spread between face and orbit.",
+   "notes": [
+    "The tarsal plate gives the lid its shape; the septum is continuous with it but is a separate membrane that runs to the orbital margin.",
+    "The palpebral conjunctiva lines the inner surface of the lid and does not wall off the orbit.",
+    "",
+    "Orbicularis oculi closes the lids; a muscle layer is not the barrier.",
+    "The fornix is where the conjunctiva reflects onto the eyeball, not a barrier to the orbit."
+   ],
+   "miss": [
+    "tarsus-for-septum",
+    "conjunctiva-barrier",
+    null,
+    "muscle-barrier",
+    "fornix"
+   ],
+   "tags": [
+    "clinical-case",
+    "Orbital septum - preseptal cellulitis"
+   ],
+   "level": "application",
+   "sec": "eyelid",
+   "followUps": {
+    "0": [
+     {
+      "q": "How is the orbital septum related to the tarsal plates?",
+      "options": [
+       "It is the outer layer of the tarsal plate",
+       "It is a separate sheet, continuous with the tarsi, running to the bony rim of the socket",
+       "It lies deep to the palpebral conjunctiva",
+       "It is the deep fibrous layer of orbicularis oculi"
+      ],
+      "answer": 1,
+      "why": "The orbital septum is continuous with the tarsi but is not part of them: it joins them to the orbital margins and bounds the orbital fat in front.",
+      "notes": [
+       "It is continuous with the tarsi, not part of them.",
+       "",
+       "The palpebral conjunctiva is the deepest layer of the lid.",
+       "Orbicularis oculi is a muscle; the septum is fibrous."
+      ],
+      "tags": [
+       "Orbital septum"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old man has a complete left facial palsy after a skull fracture, and his left eye is dry because it makes almost no tears. A second patient has an equally complete left facial palsy after a parotid operation, but tears normally. Where is the first patient's facial nerve lesion?",
+   "options": [
+    "At the stylomastoid foramen",
+    "In the pterygopalatine ganglion, where the fibres synapse",
+    "In the lacrimal branch of V1",
+    "At or above the geniculate ganglion",
+    "Within the parotid gland"
+   ],
+   "answer": 3,
+   "why": "Secretomotor fibres for the lacrimal gland leave the facial nerve in the greater petrosal nerve, near the geniculate ganglion, then synapse in the pterygopalatine ganglion. A lesion at or above the geniculate ganglion cuts them as well as the motor fibres: palsy plus a dry eye. Lower lesions, at the stylomastoid foramen or in the parotid, leave tearing intact.",
+   "notes": [
+    "The greater petrosal nerve has already left by then, so tearing is kept, as in the second patient.",
+    "A lesion here would dry the eye but would not paralyse the face.",
+    "The lacrimal nerve only carries the last part of the route and sensation; cutting it would not paralyse the face.",
+    "",
+    "That is where the second patient's nerve was hurt; tearing is kept."
+   ],
+   "miss": [
+    "low-lesion-dry-eye",
+    "ganglion-without-palsy",
+    "v1-secretomotor",
+    null,
+    "low-lesion-dry-eye"
+   ],
+   "tags": [
+    "clinical-case",
+    "Facial palsy with dry eye - lesion level"
+   ],
+   "level": "application",
+   "sec": "nerves",
+   "followUps": {
+    "0": [
+     {
+      "q": "In which nerve do the preganglionic secretomotor fibres to the lacrimal gland leave the facial nerve?",
+      "options": [
+       "Chorda tympani",
+       "Greater petrosal nerve",
+       "Deep petrosal nerve",
+       "Zygomatic nerve"
+      ],
+      "answer": 1,
+      "why": "The fibres leave in the greater petrosal nerve, join the deep petrosal as the nerve of the pterygoid canal and synapse in the pterygopalatine ganglion. Because they branch off so high, a lesion at the stylomastoid foramen spares tearing.",
+      "notes": [
+       "The chorda tympani carries fibres to the submandibular and sublingual glands.",
+       "",
+       "The deep petrosal carries sympathetic fibres, which inhibit secretion.",
+       "The zygomatic nerve carries the postganglionic fibres, after the synapse."
+      ],
+      "tags": [
+       "Greater petrosal nerve"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 65-year-old woman's right eye waters constantly and tears run down her cheek. Saline injected into the right lower punctum fills the lacrimal sac and comes back out of the upper punctum; none reaches the nose. Where is the block?",
+   "options": [
+    "Lacrimal gland ducts",
+    "Puncta",
+    "Nasolacrimal duct",
+    "Superior conjunctival fornix",
+    "Inferior nasal concha"
+   ],
+   "answer": 2,
+   "why": "Tears flow from the gland into the superior fornix, across the cornea, into the puncta and canaliculi, then the lacrimal sac and down the nasolacrimal duct to the inferior meatus. The saline entered the puncta and filled the sac, so everything up to the sac is open. It could not get to the nose, so the block lies below the sac: the nasolacrimal duct.",
+   "notes": [
+    "The gland ducts open into the fornix; the watering here comes from failed drainage, not too much secretion.",
+    "The saline went in through one punctum and out through the other, so they are open.",
+    "",
+    "The fornix receives tears from the gland; it lies before the drainage system.",
+    "The duct opens under the inferior concha into the inferior meatus; the concha itself does not drain tears."
+   ],
+   "miss": [
+    "secretion-for-drainage",
+    "puncta",
+    null,
+    "fornix",
+    "concha"
+   ],
+   "tags": [
+    "clinical-case",
+    "Nasolacrimal duct obstruction"
+   ],
+   "level": "application",
+   "sec": "flow",
+   "followUps": {
+    "1": [
+     {
+      "q": "In which order do tears drain from the eye?",
+      "options": [
+       "Puncta, canaliculi, lacrimal sac, nasolacrimal duct",
+       "Canaliculi, puncta, nasolacrimal duct, lacrimal sac",
+       "Puncta, lacrimal sac, canaliculi, nasolacrimal duct",
+       "Lacrimal sac, puncta, canaliculi, nasolacrimal duct"
+      ],
+      "answer": 0,
+      "why": "Capillary action draws tears into the puncta, then the canaliculi; they collect in the lacrimal sac and run down the nasolacrimal duct to the inferior meatus.",
+      "notes": [
+       "",
+       "The puncta are the openings, so they come before the canaliculi, and the sac before the duct.",
+       "The canaliculi lead from the puncta to the sac.",
+       "The sac collects tears after the puncta and canaliculi."
+      ],
+      "tags": [
+       "Tear drainage order"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -15367,6 +16249,181 @@ SINA.lectures["anat3-eyeball-1"] = {
     "The choroid is the vascular coat between sclera and retina at the back.",
     "The fovea is a small pit in the retina at the back, not a filled space."
    ]
+  },
+  {
+   "q": "A 35-year-old woman has acute anterior uveitis. The trabecular meshwork is clogged with inflammatory cells and debris, yet her intraocular pressure is only mildly raised. What keeps the pressure from rising very high?",
+   "options": [
+    "Trabecular outflow rises as pressure rises",
+    "The ciliary epithelium stops secreting once pressure rises",
+    "Prostaglandins increase uveoscleral outflow, which drains whatever the pressure",
+    "Aqueous escapes backward through the lens capsule into the vitreous chamber behind",
+    "Tonometry flattens the cornea and lowers the pressure"
+   ],
+   "answer": 2,
+   "why": "Aqueous leaves by two routes. The trabecular route carries most of it and is pressure sensitive, but here it is clogged. The uveoscleral route, through the iris root and ciliary muscle, is pressure independent, and locally produced prostaglandins in inflammation increase it. That outflow protects the eye from very high pressure.",
+   "notes": [
+    "True of a working meshwork, but this one is clogged, so it cannot respond.",
+    "Active secretion by the ciliary epithelium is relatively pressure independent; it does not shut off.",
+    "",
+    "Aqueous passes forward through the pupil into the anterior chamber, not back through the lens.",
+    "Tonometry measures the pressure; it does not treat it."
+   ],
+   "miss": [
+    "clogged-meshwork",
+    "secretion-pressure-dependent",
+    null,
+    "backward-flow",
+    "measure-for-treat"
+   ],
+   "tags": [
+    "clinical-case",
+    "Uveoscleral outflow in inflammation"
+   ],
+   "level": "application",
+   "sec": "aqueous",
+   "followUps": {
+    "0": [
+     {
+      "q": "How do the two aqueous outflow routes respond to intraocular pressure?",
+      "options": [
+       "Both rise with pressure",
+       "Trabecular rises with pressure; uveoscleral stays constant",
+       "Uveoscleral rises with pressure; trabecular stays constant",
+       "Neither changes with pressure"
+      ],
+      "answer": 1,
+      "why": "The trabecular route, 50 to 75 percent of outflow, is pressure sensitive. The uveoscleral route is pressure independent and always below the pressure, so it keeps draining even when the meshwork fails.",
+      "notes": [
+       "The uveoscleral route does not follow the pressure.",
+       "",
+       "The routes are the other way round.",
+       "The trabecular route does rise with pressure."
+      ],
+      "tags": [
+       "Aqueous outflow routes"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 60-year-old man has a small scar exactly at the centre of the left macula, at the fovea; the rest of the retina is healthy. Which problems will he have in the left eye? (choose all)",
+   "options": [
+    "Loss of the sharpest detail when reading",
+    "Poor colour vision at the point he looks at",
+    "Night blindness across the whole visual field",
+    "A new blind spot where the optic nerve leaves",
+    "Loss of accommodation for near objects"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The fovea is the centre of the macula and the site of highest acuity, densely packed with cones; cones give colour and high spatial acuity. Losing it costs sharp central detail and colour where he fixes his gaze. Rods, which serve dim light, lie elsewhere and are spared, and accommodation is a job of the ciliary muscle and lens.",
+   "notes": [
+    "",
+    "",
+    "Dim-light vision depends on rods, which are outside the fovea and intact.",
+    "The blind spot is the optic disc, which has no photoreceptors in any eye; this scar does not create it.",
+    "Accommodation depends on the ciliary muscle and lens, not the retina."
+   ],
+   "miss": [
+    null,
+    null,
+    "rods-in-fovea",
+    "disc-for-fovea",
+    "retina-accommodates"
+   ],
+   "tags": [
+    "clinical-case",
+    "Fovea - cones and acuity"
+   ],
+   "level": "application",
+   "sec": "retina",
+   "followUps": {
+    "3": [
+     {
+      "q": "Where do the ganglion cell axons leave the eye, and what is special about that spot?",
+      "options": [
+       "At the fovea, which is packed with cones",
+       "At the optic disc, which has no photoreceptors",
+       "At the ora serrata, where the neural retina ends",
+       "At the limbus, where cornea meets sclera"
+      ],
+      "answer": 1,
+      "why": "The axons leave at the optic disc, which has no rods or cones, so it is the blind spot. The fovea, in the centre of the macula, is a different place: the point of sharpest vision.",
+      "notes": [
+       "The fovea is the point of sharpest sight, not the nerve's exit.",
+       "",
+       "The ora serrata is the front edge of the light-sensitive retina.",
+       "The limbus is at the front of the eye, far from the nerve."
+      ],
+      "tags": [
+       "Optic disc and fovea"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 48-year-old teacher must now hold books at arm's length to read, but sees the board clearly. Her pupils react normally, eye movements are full, and she has no glare or halos around lights. What is the cause?",
+   "options": [
+    "The lens has clouded and scatters the light",
+    "The ciliary muscle is paralysed by loss of its CN III fibres",
+    "The zonular fibres have become permanently slack and can no longer pull",
+    "The cornea has lost its curvature",
+    "The lens has hardened and no longer thickens when the zonules relax"
+   ],
+   "answer": 4,
+   "why": "For near vision, CN III parasympathetic fibres contract the ciliary muscle, the zonules relax and the elastic lens thickens. With age the lens thickens and hardens and loses its elasticity, so it cannot round up even when the zonules relax: near focus fails while distance vision, which needs a flat lens, is kept.",
+   "notes": [
+    "A cataract blurs distance vision too and gives glare and halos, which she does not have.",
+    "CN III parasympathetic fibres also constrict the pupil, and her pupils react normally.",
+    "Slack zonules would leave the lens thick and focused near, the opposite of her problem.",
+    "The cornea is the main refracting surface but does not change for near vision; only the lens does.",
+    ""
+   ],
+   "miss": [
+    "cataract",
+    "nerve-for-lens",
+    "zonule-direction",
+    "cornea-accommodates",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Presbyopia - lens hardening"
+   ],
+   "level": "application",
+   "sec": "refract",
+   "followUps": {
+    "2": [
+     {
+      "q": "During accommodation for a near object, what happens to the zonular fibres and the lens?",
+      "options": [
+       "Zonules tighten; lens flattens",
+       "Zonules relax; lens thickens",
+       "Zonules relax; lens flattens",
+       "Zonules tighten; lens thickens"
+      ],
+      "answer": 1,
+      "why": "The ciliary muscle contracts like a sphincter, its ring gets smaller, the zonules relax and the elastic lens thickens. At rest the zonules are taut and the lens is flat, set for distance.",
+      "notes": [
+       "That is the resting state, for distance.",
+       "",
+       "A lens freed from zonular tension rounds up; it does not flatten.",
+       "Taut zonules pull the lens flat."
+      ],
+      "tags": [
+       "Accommodation - zonules"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -17601,6 +18658,181 @@ SINA.lectures["anat3-ocular-muscles"] = {
     "The optic nerve runs from each eye back to the chiasm.",
     "The optic chiasm is the X where the two optic nerves meet."
    ]
+  },
+  {
+   "q": "After a fracture near the left optic canal, a 33-year-old man has lost only the nasal half of the visual field of his left eye. The right eye's field is normal. Which fibres have been damaged?",
+   "options": [
+    "Fibres from the nasal retina of the left eye, in the left optic nerve",
+    "Crossing fibres at the optic chiasm",
+    "Fibres from the temporal retina of the left eye, in the left optic nerve",
+    "Fibres in the left optic tract",
+    "Fibres from the temporal retina of the right eye, in the left optic tract"
+   ],
+   "answer": 2,
+   "why": "Only one eye is affected, so the lesion lies before the chiasm, in the left optic nerve. The nasal field falls on the temporal half of the retina, so the lost fibres come from the left temporal retina. This is the lecture's partial optic nerve lesion.",
+   "notes": [
+    "The field and the retina are mirror images: the nasal retina sees the temporal field.",
+    "Cutting the crossing fibres removes the temporal fields of both eyes.",
+    "",
+    "A tract lesion affects both eyes, the same half of each field.",
+    "That would also put a defect in the right eye's field, which is normal."
+   ],
+   "miss": [
+    "field-retina-mirror",
+    "chiasm",
+    null,
+    "tract-for-nerve",
+    "tract-for-nerve"
+   ],
+   "tags": [
+    "clinical-case",
+    "Partial optic nerve lesion - field defect"
+   ],
+   "level": "application",
+   "sec": "pathway",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which half of the retina receives light from the temporal half of the visual field?",
+      "options": [
+       "The temporal retina",
+       "The nasal retina",
+       "The macula only",
+       "Both halves equally"
+      ],
+      "answer": 1,
+      "why": "Light crosses through the pupil, so the field is reversed on the retina: the temporal field falls on the nasal retina, and the nasal field on the temporal retina. The nasal fibres are the ones that cross at the chiasm.",
+      "notes": [
+       "The temporal retina sees the nasal field.",
+       "",
+       "The macula serves central vision, not one half of the field.",
+       "Each half of the field falls on the opposite half of the retina."
+      ],
+      "tags": [
+       "Retina and visual field"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "After a head injury, a 28-year-old man's right eye cannot depress normally and cannot intort (roll its upper pole toward the nose), although it elevates fully. His eyelid, pupil and side-to-side movements are normal. Which muscle and nerve are affected?",
+   "options": [
+    "Inferior rectus, oculomotor nerve",
+    "Superior rectus, oculomotor nerve",
+    "Superior oblique, trochlear nerve",
+    "Inferior oblique, oculomotor nerve",
+    "Lateral rectus, abducens nerve"
+   ],
+   "answer": 2,
+   "why": "Two muscles depress the eye, inferior rectus and superior oblique, and two intort it, superior oblique and superior rectus. Only the superior oblique does both; it also abducts. It is the only muscle supplied by CN IV, which fits the normal lid, pupil and side-to-side movements of CN III and VI.",
+   "notes": [
+    "Inferior rectus depresses but extorts, so it cannot explain the lost intorsion.",
+    "Superior rectus intorts but elevates, and elevation is normal.",
+    "",
+    "Inferior oblique elevates and extorts, the opposite of what is lost.",
+    "Lateral rectus only abducts, and side-to-side movement is normal."
+   ],
+   "miss": [
+    "depressor-confusion",
+    "intorter-confusion",
+    null,
+    "oblique-name-trap",
+    "abducens"
+   ],
+   "tags": [
+    "clinical-case",
+    "Superior oblique - trochlear palsy"
+   ],
+   "level": "application",
+   "sec": "actions",
+   "followUps": {
+    "0": [
+     {
+      "q": "What are the actions of the inferior rectus?",
+      "options": [
+       "Depression, intorsion, abduction",
+       "Depression, extorsion, adduction",
+       "Elevation, extorsion, abduction",
+       "Depression, intorsion, adduction"
+      ],
+      "answer": 1,
+      "why": "The inferior rectus depresses, extorts and adducts. The superior oblique is the depressor that intorts.",
+      "notes": [
+       "That is the superior oblique's set.",
+       "",
+       "That is the inferior oblique's set.",
+       "The inferior muscles extort; only the superior muscles intort."
+      ],
+      "tags": [
+       "Inferior rectus actions"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A tumour in the floor of the right orbit compresses only the inferior division of the oculomotor nerve. Which statements about the right eye's movements are correct? (choose all)",
+   "options": [
+    "Extorsion is lost entirely",
+    "Elevation is lost entirely",
+    "Adduction is weakened",
+    "Intorsion is lost entirely",
+    "Abduction is lost entirely"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "The inferior division supplies the medial rectus, inferior rectus and inferior oblique. The only two extortors, inferior rectus and inferior oblique, are both on it, so extorsion is lost. Adduction loses medial and inferior recti but keeps the superior rectus, so it is weakened. Elevation keeps the superior rectus, intorsion keeps the superior oblique and superior rectus, and abduction keeps the lateral rectus and superior oblique.",
+   "notes": [
+    "",
+    "The superior rectus, on the superior division, still elevates.",
+    "",
+    "Superior oblique and superior rectus, both spared, still intort.",
+    "The lateral rectus, CN VI, and the superior oblique still abduct."
+   ],
+   "miss": [
+    null,
+    "superior-division-forgotten",
+    null,
+    "intorters-spared",
+    "abducens-spared"
+   ],
+   "tags": [
+    "clinical-case",
+    "Inferior division of CN III - actions lost"
+   ],
+   "level": "application",
+   "sec": "muscles",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which branch of the oculomotor nerve supplies the superior rectus?",
+      "options": [
+       "Inferior division",
+       "Superior division",
+       "Trochlear nerve",
+       "Abducens nerve"
+      ],
+      "answer": 1,
+      "why": "The superior rectus takes the superior division of CN III. The inferior division supplies the medial rectus, inferior rectus and inferior oblique, so a lesion of the inferior division leaves the superior rectus to elevate the eye.",
+      "notes": [
+       "The inferior division supplies the medial rectus, inferior rectus and inferior oblique.",
+       "",
+       "The trochlear nerve supplies only the superior oblique.",
+       "The abducens nerve supplies only the lateral rectus."
+      ],
+      "tags": [
+       "Superior division of CN III"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -19831,6 +21063,188 @@ SINA.lectures["anat3-eye-innervation"] = {
     "The primary visual cortex is at the back, in the occipital lobe.",
     "The optic chiasm is the X where the two optic nerves meet."
    ]
+  },
+  {
+   "q": "A 70-year-old woman has a stroke that destroys the visual cortex of both occipital lobes; her eyes, optic nerves and midbrain are intact. She cannot see. Which findings are expected? (choose all)",
+   "options": [
+    "Light shone into one eye constricts both pupils",
+    "Both pupils are fixed and dilated",
+    "Her lenses do not accommodate when a near object is brought toward her",
+    "Accommodation works, because it runs through the pretectal nuclei",
+    "Only the direct light reflex is lost"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Light reflex fibres leave the optic tract for the pretectal nuclei and never reach the geniculate body or cortex, so both direct and consensual reflexes survive a cortical lesion. The accommodation reflex is different: its afferent limb runs retina, optic nerve, chiasm, tract, lateral geniculate body and visual cortex, so it is lost when the cortex is destroyed.",
+   "notes": [
+    "",
+    "The pupil pathway bypasses the cortex, so the pupils still react.",
+    "",
+    "The pretectal nuclei serve the light reflex; the accommodation reflex needs the visual cortex.",
+    "Both pretectal nuclei and both Edinger-Westphal nuclei are intact, so direct and consensual reflexes are both kept."
+   ],
+   "miss": [
+    null,
+    "cortex-in-light-reflex",
+    null,
+    "pretectal-for-accommodation",
+    "cortex-in-light-reflex"
+   ],
+   "tags": [
+    "clinical-case",
+    "Light reflex versus accommodation reflex - cortical lesion"
+   ],
+   "level": "application",
+   "sec": "accom",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which pathway is the afferent limb of the accommodation reflex?",
+      "options": [
+       "Optic nerve, optic tract, pretectal nucleus, Edinger-Westphal nucleus",
+       "Retina, optic nerve, chiasm, tract, lateral geniculate body, visual cortex",
+       "Retina, optic nerve, ciliary ganglion, short ciliary nerves",
+       "Ophthalmic nerve, trigeminal nucleus, facial nucleus"
+      ],
+      "answer": 1,
+      "why": "The accommodation reflex needs the image to be seen: its afferent limb runs to the visual cortex through the lateral geniculate body. Its efferent limb starts in the oculomotor nucleus and relays in the ciliary ganglion.",
+      "notes": [
+       "That is the light reflex route, which bypasses the cortex.",
+       "",
+       "The ciliary ganglion and short ciliary nerves belong to the efferent limb.",
+       "That is the corneal reflex."
+      ],
+      "tags": [
+       "Accommodation reflex - afferent limb"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In an unconscious patient, touching the right cornea with a wisp of cotton produces no blink in either eye. Touching the left cornea makes both eyes blink. Where is the lesion?",
+   "options": [
+    "Right facial nerve",
+    "Left ophthalmic nerve",
+    "Right ophthalmic nerve",
+    "Left facial nerve",
+    "Right oculomotor nerve"
+   ],
+   "answer": 2,
+   "why": "Touch on the cornea travels in V1 to the spinal trigeminal nucleus, which drives the facial nuclei of both sides; each facial nerve closes its own eye through orbicularis oculi. Touching the left cornea closes both eyes, so both facial nerves work. Touching the right closes neither, so the signal never gets in: the right ophthalmic nerve is damaged.",
+   "notes": [
+    "Then touching either cornea would close the left eye but never the right; here the right eye blinks when the left is touched.",
+    "The left V1 works: touching the left cornea gives a full blink.",
+    "",
+    "The left eye blinks normally when the left cornea is touched.",
+    "CN III lifts the lid; it plays no part in blinking."
+   ],
+   "miss": [
+    "efferent-for-afferent",
+    "wrong-side-afferent",
+    null,
+    "efferent-for-afferent",
+    "levator-for-orbicularis"
+   ],
+   "tags": [
+    "clinical-case",
+    "Corneal reflex - afferent lesion"
+   ],
+   "level": "application",
+   "sec": "corneal",
+   "followUps": {
+    "0": [
+     {
+      "q": "If the right facial nerve were cut instead, what would touching the right cornea do?",
+      "options": [
+       "Close the left eye only",
+       "Close both eyes",
+       "Close the right eye only",
+       "Close neither eye"
+      ],
+      "answer": 0,
+      "why": "The right V1 would still carry the touch to the trigeminal nucleus, which drives both facial nuclei. The left facial nerve would close the left eye, but the cut right facial nerve could not close the right one.",
+      "notes": [
+       "",
+       "The right orbicularis oculi has lost its nerve.",
+       "The right eye's efferent is the nerve that has been cut.",
+       "That is the pattern of a right V1 lesion."
+      ],
+      "tags": [
+       "Corneal reflex - efferent lesion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "After surgery deep in the right orbit, a 50-year-old man's right pupil is large and does not constrict to light or to a near object, and near print is blurred with the right eye. The right upper lid and all eye movements are normal. Light shone into the right eye constricts the left pupil. Where is the lesion?",
+   "options": [
+    "Right optic nerve",
+    "Right oculomotor nerve trunk",
+    "Right pretectal nucleus",
+    "Right ciliary ganglion and short ciliary nerves",
+    "Hardening of the right lens, which no longer thickens"
+   ],
+   "answer": 3,
+   "why": "Light in the right eye still constricts the left pupil, so the right optic nerve and the central reflex work. The fault is in the final efferent path to the right eye: Edinger-Westphal fibres synapse in the ciliary ganglion, and short ciliary nerves carry them to the sphincter pupillae and ciliary muscle. Normal lid and eye movements show the CN III trunk is intact, so the lesion is at the ganglion.",
+   "notes": [
+    "Then light in the right eye would constrict neither pupil; here the left constricts.",
+    "A trunk lesion would also bring ptosis and paralysed eye muscles, which he does not have.",
+    "The pretectal nuclei serve the light reflex only and project to both sides; the near response would be kept.",
+    "",
+    "A hardened lens blurs near vision but leaves the pupil reacting normally."
+   ],
+   "miss": [
+    "afferent-for-efferent",
+    "trunk-for-ganglion",
+    "pretectal",
+    null,
+    "presbyopia"
+   ],
+   "tags": [
+    "clinical-case",
+    "Ciliary ganglion lesion"
+   ],
+   "level": "application",
+   "sec": "lacrimal",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which structures does the oculomotor nerve supply? (choose all)",
+      "options": [
+       "Levator palpebrae superioris",
+       "Constrictor pupillae, through the ciliary ganglion",
+       "Superior oblique",
+       "Ciliary muscle, through the ciliary ganglion",
+       "Lateral rectus"
+      ],
+      "answers": [
+       0,
+       1,
+       3
+      ],
+      "multi": true,
+      "why": "CN III supplies the levator and every extraocular muscle except the superior oblique and lateral rectus, and its parasympathetic fibres reach the constrictor pupillae and ciliary muscle through the ciliary ganglion. A trunk lesion therefore adds ptosis and eye-movement loss to the pupil signs.",
+      "notes": [
+       "",
+       "",
+       "The superior oblique takes CN IV.",
+       "",
+       "The lateral rectus takes CN VI."
+      ],
+      "tags": [
+       "Oculomotor nerve - territory"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -22036,6 +23450,182 @@ SINA.lectures["anat3-ocular-clinical"] = {
     "The optic tract runs from the chiasm to the lateral geniculate nucleus.",
     "The optic nerve runs from each eye back to the chiasm."
    ]
+  },
+  {
+   "q": "A 55-year-old man has a slight droop of the left upper lid, about 2 mm. He can still lift the lid well when he looks up, and all eye movements are full with no double vision. Loss of which muscle best explains this ptosis?",
+   "options": [
+    "Levator palpebrae superioris, supplied by CN III",
+    "Orbicularis oculi, supplied by the facial nerve's branches",
+    "Superior rectus, supplied by CN III",
+    "Superior tarsal muscle, supplied by sympathetic fibres",
+    "Superior oblique, supplied by CN IV"
+   ],
+   "answer": 3,
+   "why": "The lid is raised by the levator palpebrae superioris, CN III, and helped by its smooth deep part, the superior tarsal muscle, which is sympathetic. CN III damage gives a complete ptosis with eye-movement loss. A mild droop with normal voluntary lifting and full eye movements points to the sympathetic superior tarsal muscle.",
+   "notes": [
+    "Losing the levator gives a complete droop, and with CN III damage the eye movements would fail too.",
+    "Orbicularis oculi closes the lid; its palsy leaves the eye open, not drooping.",
+    "The superior rectus moves the eyeball, not the lid, and eye movements are full.",
+    "",
+    "The superior oblique moves the eyeball and has nothing to do with the lid."
+   ],
+   "miss": [
+    "levator-for-tarsal",
+    "closer-for-lifter",
+    "eyeball-muscle",
+    null,
+    "eyeball-muscle"
+   ],
+   "tags": [
+    "clinical-case",
+    "Partial ptosis - superior tarsal muscle"
+   ],
+   "level": "application",
+   "sec": "disease",
+   "followUps": {
+    "1": [
+     {
+      "q": "What happens to the upper lid in a facial nerve palsy?",
+      "options": [
+       "It droops over the eye",
+       "It cannot close the eye fully",
+       "It cannot be raised",
+       "It is pulled up permanently"
+      ],
+      "answer": 1,
+      "why": "Orbicularis oculi, supplied by CN VII, closes the lids. In facial palsy the eye cannot close, while the lid is still raised normally by the levator, CN III.",
+      "notes": [
+       "Drooping comes from loss of the lid raisers, CN III or sympathetic.",
+       "",
+       "Raising the lid is the levator's job, CN III.",
+       "The levator keeps its normal tone; nothing pulls the lid up abnormally."
+      ],
+      "tags": [
+       "Facial palsy - eyelid"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old woman has had worsening morning headaches and vomiting for three weeks. Fundoscopy shows both optic discs swollen; her vision is still fairly good and eye pressure is normal. Why does a pressure problem inside the skull show up at the optic disc?",
+   "options": [
+    "The raised pressure squeezes the central retinal artery where it runs through the bony optic canal",
+    "The pressure blocks the superior ophthalmic vein in the inferior orbital fissure",
+    "Aqueous outflow at the iridocorneal angle is blocked",
+    "The optic nerve is sheathed by meninges, so raised CSF pressure travels along its sheath",
+    "The pituitary presses the optic chiasm up against the discs"
+   ],
+   "answer": 3,
+   "why": "Unlike other cranial nerves, the optic nerve is wrapped in dura, arachnoid and pia, with CSF in a subarachnoid space around it. Raised intracranial pressure is carried along that space to the back of the eye, and the optic disc swells: papilloedema. Normal eye pressure rules out a drainage problem inside the eye.",
+   "notes": [
+    "The central retinal artery enters the nerve sheath about 13 mm behind the eyeball, inside the orbit, and the lecture explains papilloedema by the CSF space, not by arterial compression.",
+    "The superior ophthalmic vein leaves through the superior orbital fissure, not the inferior one.",
+    "That would raise the eye pressure, as in glaucoma, and her pressure is normal.",
+    "",
+    "A pituitary tumour presses the chiasm from below and causes a field defect, not disc swelling."
+   ],
+   "miss": [
+    "artery-for-csf",
+    "wrong-fissure",
+    "glaucoma-for-papilloedema",
+    null,
+    "chiasm"
+   ],
+   "tags": [
+    "clinical-case",
+    "Papilloedema - optic nerve sheath"
+   ],
+   "level": "application",
+   "sec": "disease",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which finding separates glaucoma from papilloedema?",
+      "options": [
+       "Glaucoma raises the pressure inside the eye; papilloedema comes from raised pressure inside the skull",
+       "Glaucoma swells the optic disc; papilloedema cups it",
+       "Glaucoma affects only the lens",
+       "Papilloedema is always one-sided"
+      ],
+      "answer": 0,
+      "why": "Glaucoma is optic nerve damage for which eye pressure is a major risk factor, from slowed aqueous outflow. Papilloedema is disc swelling from raised intracranial pressure carried along the nerve sheath, so the eye pressure can be normal.",
+      "notes": [
+       "",
+       "The lecture describes papilloedema as swelling of the disc; it gives no cupping for either.",
+       "Glaucoma damages the optic nerve; the lens clouds in cataract.",
+       "Raised intracranial pressure reaches both nerve sheaths, so both discs usually swell, as here."
+      ],
+      "tags": [
+       "Glaucoma versus papilloedema"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 38-year-old man has a complete left facial nerve palsy. Which eye findings are expected on the left? (choose all)",
+   "options": [
+    "The eye cannot be closed",
+    "The upper lid droops over the eye",
+    "The brow cannot be raised or wrinkled",
+    "The pupil is dilated",
+    "The eye tends to become dry"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "CN VII supplies orbicularis oculi, which closes the lids, and the frontal belly that wrinkles and raises the brow. Tears need blinking and lid closure, so the open, poorly blinking eye dries. The lid is raised by the levator, CN III, and the pupil by CN III and sympathetic fibres, so neither changes.",
+   "notes": [
+    "",
+    "The levator, CN III, still raises the lid; the problem is closing it.",
+    "",
+    "The pupil is controlled by CN III and sympathetic fibres, not CN VII.",
+    ""
+   ],
+   "miss": [
+    null,
+    "ptosis-in-vii-palsy",
+    null,
+    "pupil-in-vii-palsy",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Facial nerve palsy - eye signs"
+   ],
+   "level": "application",
+   "sec": "disease",
+   "followUps": {
+    "1": [
+     {
+      "q": "Why does an oculomotor nerve palsy not dry the eye, while a facial palsy does?",
+      "options": [
+       "The ptosis of CN III palsy covers the eye",
+       "CN III supplies the lacrimal gland",
+       "CN III palsy increases blinking",
+       "CN VII palsy blocks the nasolacrimal duct"
+      ],
+      "answer": 0,
+      "why": "In CN III palsy the lid droops and covers the eye, and orbicularis oculi, CN VII, still blinks. In facial palsy the eye stays open and blinking fails, so the tear film dries.",
+      "notes": [
+       "",
+       "The lacrimal gland's secretomotor supply comes from CN VII, not CN III.",
+       "Blinking depends on CN VII; CN III palsy does not increase it.",
+       "The duct is unaffected; the problem is that the eye cannot close."
+      ],
+      "tags": [
+       "Dry eye - CN III versus CN VII"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -25231,6 +26821,189 @@ SINA.lectures["anat3-sinuses"] = {
      }
     ]
    }
+  },
+  {
+   "q": "A 52-year-old man has a destructive tumour of the left sphenoidal sinus. CT shows that it has eroded the lateral wall only; the roof and floor of the sinus are intact. Which structures lie directly in its path? (choose all)",
+   "options": [
+    "Cavernous sinus",
+    "Optic chiasma",
+    "Internal carotid artery",
+    "Pterygoid canal",
+    "Abducens nerve"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Lateral to each sphenoidal sinus lie the cavernous sinus, the internal carotid artery and cranial nerves III, IV, V1, V2 and VI. Above lie the hypophyseal fossa, pituitary and optic chiasma; below lie the nasopharynx and the pterygoid canal. Only the lateral relations are threatened when only the lateral wall is breached.",
+   "notes": [
+    "",
+    "The chiasma lies above the sinus, and the roof is intact.",
+    "",
+    "The pterygoid canal lies below the sinus, and the floor is intact.",
+    ""
+   ],
+   "miss": [
+    null,
+    "superior-for-lateral",
+    null,
+    "inferior-for-lateral",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Sphenoidal sinus - lateral relations"
+   ],
+   "level": "application",
+   "sec": "each",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which structures lie above the sphenoidal sinus? (choose all)",
+      "options": [
+       "Pituitary gland",
+       "Optic chiasma",
+       "Nasopharynx",
+       "Hypophyseal fossa",
+       "Cavernous sinus"
+      ],
+      "answers": [
+       0,
+       1,
+       3
+      ],
+      "multi": true,
+      "why": "Above the sinus: the hypophyseal fossa with the pituitary, and the optic chiasma. Below: the nasopharynx and pterygoid canal. Lateral: the cavernous sinus with the internal carotid and nerves III, IV, V1, V2 and VI.",
+      "notes": [
+       "",
+       "",
+       "The nasopharynx lies below the sinus.",
+       "",
+       "The cavernous sinus lies lateral to the sinus."
+      ],
+      "tags": [
+       "Sphenoidal sinus - superior relations"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A day after an upper left molar is pulled, a 41-year-old woman notices that water she drinks comes out of her left nostril. Which path is the water most likely taking?",
+   "options": [
+    "Tooth socket, up through the palatine process of the hard palate, onto the floor of the nasal cavity",
+    "Tooth socket, into the nasolacrimal duct, then the inferior meatus",
+    "Tooth socket, through the maxillary sinus floor, then out of the ostium into the middle meatus",
+    "Tooth socket, into the sphenoidal sinus, then the spheno-ethmoidal recess",
+    "Tooth socket, up through the floor of the maxillary sinus, then out into the inferior meatus below"
+   ],
+   "answer": 2,
+   "why": "The floor of the maxillary sinus is the alveolus of the maxilla, the bone holding the upper teeth, so removing a molar can open the socket into the sinus. Fluid in the sinus leaves by the maxillary ostium, which opens into the middle meatus through the ethmoidal infundibulum, and so reaches the nose.",
+   "notes": [
+    "The socket lies under the sinus, not under the nasal floor, and the palate is not breached by an extraction.",
+    "The nasolacrimal duct starts at the lacrimal sac in the orbit, far from the teeth.",
+    "",
+    "The sphenoidal sinus lies in the body of the sphenoid, well behind and above the teeth.",
+    "Right sinus, wrong exit: no sinus drains into the inferior meatus, which takes only the nasolacrimal duct."
+   ],
+   "miss": [
+    "palate-route",
+    "nasolacrimal",
+    null,
+    "sphenoid",
+    "inferior-meatus"
+   ],
+   "tags": [
+    "clinical-case",
+    "Maxillary sinus - floor and ostium"
+   ],
+   "level": "application",
+   "sec": "each",
+   "followUps": {
+    "4": [
+     {
+      "q": "What opens into the inferior nasal meatus?",
+      "options": [
+       "The maxillary sinus",
+       "The nasolacrimal duct only",
+       "The posterior ethmoidal cells",
+       "The frontonasal duct"
+      ],
+      "answer": 1,
+      "why": "No sinus drains into the inferior meatus; it takes only the nasolacrimal duct. The maxillary and frontal sinuses and the anterior and middle ethmoidal cells open into the middle meatus.",
+      "notes": [
+       "The maxillary ostium opens into the middle meatus.",
+       "",
+       "The posterior ethmoidal cells open into the superior meatus.",
+       "The frontonasal duct opens into the middle meatus."
+      ],
+      "tags": [
+       "Inferior meatus"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 60-year-old man has a carcinoma confined to the posterior ethmoidal air cells. Which nodes are the first station for this tumour?",
+   "options": [
+    "Submandibular nodes",
+    "Superficial parotid nodes",
+    "Submental nodes",
+    "Retropharyngeal nodes",
+    "Jugulodigastric node"
+   ],
+   "answer": 3,
+   "why": "Lymph from the ethmoidal cells is split: the anterior and middle cells drain to the submandibular nodes, and the posterior cells to the retropharyngeal nodes. A tumour of the posterior cells therefore spreads first to nodes behind the pharynx, which cannot be felt in the submandibular region.",
+   "notes": [
+    "That is the route for the anterior and middle ethmoidal cells and the maxillary sinus.",
+    "The preauricular nodes drain the forehead and lateral eyelids, not the sinuses.",
+    "The submental nodes drain the chin and central lower lip.",
+    "",
+    "The jugulodigastric node is not the lecture's first station for any sinus."
+   ],
+   "miss": [
+    "anterior-cells-route",
+    "face-nodes",
+    "face-nodes",
+    null,
+    "jugulodigastric"
+   ],
+   "tags": [
+    "clinical-case",
+    "Ethmoidal sinus - lymph drainage"
+   ],
+   "level": "application",
+   "sec": "each",
+   "followUps": {
+    "0": [
+     {
+      "q": "Where do the anterior and middle ethmoidal cells drain their lymph?",
+      "options": [
+       "Retropharyngeal nodes",
+       "Submandibular nodes",
+       "Preauricular nodes",
+       "Submental nodes"
+      ],
+      "answer": 1,
+      "why": "The anterior and middle ethmoidal cells, like the maxillary sinus, drain to the submandibular nodes. Only the posterior cells go to the retropharyngeal nodes.",
+      "notes": [
+       "That is the route of the posterior cells.",
+       "",
+       "The preauricular nodes drain the upper face.",
+       "The submental nodes drain the chin region."
+      ],
+      "tags": [
+       "Ethmoidal cells - lymph"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -28120,6 +29893,181 @@ SINA.lectures["anat3-oral-cavity"] = {
     "The frenulum is on the underside of the tongue.",
     "The posterior third lies behind the sulcus terminalis, towards the pharynx."
    ]
+  },
+  {
+   "q": "A 47-year-old man's right hypoglossal nerve is cut during neck surgery. The right half of his tongue later wastes. When he sticks his tongue out, which way does the tip point, and why?",
+   "options": [
+    "To the left, pulled by the intact left genioglossus",
+    "To the right, pushed by the intact left genioglossus",
+    "Straight forward, because palatoglossus still works",
+    "To the right, pulled by the right styloglossus",
+    "To the left, pushed by the intact right genioglossus"
+   ],
+   "answer": 1,
+   "why": "Protrusion is the work of the genioglossus of both sides, and the hypoglossal nerve supplies every tongue muscle except palatoglossus. With the right genioglossus paralysed, the left one pushes its half forward alone, so the tongue swings toward the weak right side.",
+   "notes": [
+    "Genioglossus protrudes; the left one pushes the left half forward, which turns the tip to the right.",
+    "",
+    "Palatoglossus pulls the root up and back; it does not protrude the tongue.",
+    "Styloglossus is also supplied by the hypoglossal nerve and is paralysed; it retracts, not deviates.",
+    "The right genioglossus is the paralysed one."
+   ],
+   "miss": [
+    "pull-not-push",
+    null,
+    "palatoglossus-protrudes",
+    "paralysed-muscle-acts",
+    "wrong-side"
+   ],
+   "tags": [
+    "clinical-case",
+    "Hypoglossal nerve lesion - tongue deviation"
+   ],
+   "level": "application",
+   "sec": "tongue",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which tongue muscle is not supplied by the hypoglossal nerve, and what supplies it?",
+      "options": [
+       "Genioglossus, by the vagus",
+       "Palatoglossus, by the vagus through the pharyngeal plexus",
+       "Styloglossus, by the facial nerve",
+       "Hyoglossus, by the glossopharyngeal nerve"
+      ],
+      "answer": 1,
+      "why": "The hypoglossal nerve supplies all the tongue muscles except palatoglossus, which takes vagal fibres through the pharyngeal plexus. Palatoglossus raises the root of the tongue; it does not protrude it.",
+      "notes": [
+       "Genioglossus takes the hypoglossal nerve.",
+       "",
+       "Styloglossus takes the hypoglossal nerve.",
+       "Hyoglossus takes the hypoglossal nerve."
+      ],
+      "tags": [
+       "Palatoglossus - nerve"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "During removal of a lower third molar, a 26-year-old woman's right lingual nerve is cut in the floor of the mouth, beyond the point where the chorda tympani has joined it. Which deficits on the right are expected? (choose all)",
+   "options": [
+    "Loss of touch over the anterior two thirds of the tongue",
+    "Loss of taste over the posterior third of the tongue",
+    "Loss of taste over the anterior two thirds of the tongue",
+    "Deviation of the tongue on protrusion",
+    "Loss of parotid secretion"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "The lingual nerve, a branch of V3, carries general sensation from the anterior two thirds of the tongue. The chorda tympani, CN VII, carries taste from the same area and runs with the lingual nerve after joining it, so a cut beyond the junction loses both touch and taste there. The posterior third is IX, movement is XII and the parotid's secretomotor supply is IX.",
+   "notes": [
+    "",
+    "Both touch and taste of the posterior third come from the glossopharyngeal nerve.",
+    "",
+    "Tongue movement depends on the hypoglossal nerve.",
+    "The parotid receives IX fibres through the otic ganglion and auriculotemporal nerve, not the lingual nerve."
+   ],
+   "miss": [
+    null,
+    "posterior-third",
+    null,
+    "motor-for-sensory",
+    "parotid-route"
+   ],
+   "tags": [
+    "clinical-case",
+    "Lingual nerve injury - taste and touch"
+   ],
+   "level": "application",
+   "sec": "tongue",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which nerve carries both general sensation and taste from the posterior third of the tongue?",
+      "options": [
+       "Lingual nerve",
+       "Chorda tympani",
+       "Glossopharyngeal nerve",
+       "Internal laryngeal nerve"
+      ],
+      "answer": 2,
+      "why": "The posterior third has a single nerve for both: the glossopharyngeal. The anterior two thirds split, lingual for touch and chorda tympani for taste, and the base is the internal laryngeal.",
+      "notes": [
+       "The lingual nerve serves the anterior two thirds.",
+       "The chorda tympani carries taste from the anterior two thirds.",
+       "",
+       "The internal laryngeal serves the base of the tongue."
+      ],
+      "tags": [
+       "Tongue - posterior third nerves"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 58-year-old smoker has a small carcinoma at the tip of the tongue, just to the right of the midline. The surgeon examines the nodes on both sides of the neck. Why both sides?",
+   "options": [
+    "The tip drains to the submandibular nodes of the same side only",
+    "The tip drains to the submental nodes of both sides",
+    "The tip drains directly to the jugulodigastric node",
+    "The median septum carries lymph across the tongue",
+    "The tip drains to the preauricular nodes"
+   ],
+   "answer": 1,
+   "why": "Lymph from the tip of the tongue goes to the submental nodes of both sides, then on to the deep cervical nodes. The rest of the anterior two thirds drains to the submandibular nodes of the same side, and the posterior third directly to the deep cervical nodes, mainly the jugulodigastric.",
+   "notes": [
+    "That is the route for the rest of the anterior two thirds, not the tip.",
+    "",
+    "That is the route for the posterior third.",
+    "The median septum is a relatively avascular partition, not a lymph channel.",
+    "The preauricular nodes drain the upper face."
+   ],
+   "miss": [
+    "submandibular-for-submental",
+    null,
+    "posterior-third-route",
+    "septum",
+    "face-nodes"
+   ],
+   "tags": [
+    "clinical-case",
+    "Tongue - lymph drainage of the tip"
+   ],
+   "level": "application",
+   "sec": "tongue",
+   "followUps": {
+    "0": [
+     {
+      "q": "Where does lymph from the anterior two thirds of the tongue, away from the tip, drain first?",
+      "options": [
+       "Submental nodes of both sides",
+       "Submandibular nodes of the same side",
+       "Jugulodigastric node directly",
+       "Retropharyngeal nodes"
+      ],
+      "answer": 1,
+      "why": "The anterior two thirds drains to the submandibular nodes of the same side; only the tip crosses to both sides, through the submental nodes.",
+      "notes": [
+       "That is the route of the tip.",
+       "",
+       "That is the route of the posterior third.",
+       "These are not a tongue station in the lecture."
+      ],
+      "tags": [
+       "Tongue - lymph of the anterior two thirds"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -31102,6 +33050,179 @@ SINA.lectures["anat3-nasal-cavity"] = {
     "The superior meatus is the channel under the superior concha.",
     "The middle meatus is the channel under the middle concha."
    ]
+  },
+  {
+   "q": "A 9-year-old boy has repeated nosebleeds after picking his nose. The bleeding point is on the anteroinferior part of the septum, just above the vestibule. Which arteries feed the plexus that is bleeding? (choose all)",
+   "options": [
+    "Anterior ethmoidal artery",
+    "Sphenopalatine artery",
+    "Posterior ethmoidal artery",
+    "Superior labial artery",
+    "Ascending pharyngeal artery"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The bleeding point is Little's area, where the septal branches of the anterior ethmoidal, sphenopalatine, greater palatine and superior labial arteries anastomose as Kiesselbach's plexus. These come from both carotid systems, internal through the ophthalmic and external through the maxillary and facial, which explains the rich bleeding.",
+   "notes": [
+    "",
+    "",
+    "It sends a septal branch, but it is not one of the four that form the plexus in Little's area.",
+    "",
+    "It supplies the pharynx, not the nasal septum."
+   ],
+   "miss": [
+    null,
+    null,
+    "posterior-ethmoidal",
+    null,
+    "pharyngeal"
+   ],
+   "tags": [
+    "clinical-case",
+    "Little's area - Kiesselbach's plexus"
+   ],
+   "level": "application",
+   "sec": "clinical",
+   "followUps": {
+    "2": [
+     {
+      "q": "From which parent arteries do the septal branches of the nose come?",
+      "options": [
+       "Ethmoidal arteries from the ophthalmic; sphenopalatine and greater palatine from the maxillary; superior labial from the facial",
+       "All from the maxillary artery",
+       "Ethmoidal arteries from the maxillary; sphenopalatine from the ophthalmic",
+       "All from the facial artery"
+      ],
+      "answer": 0,
+      "why": "The anterior and posterior ethmoidal arteries come from the ophthalmic, internal carotid system. The sphenopalatine and greater palatine come from the maxillary, and the superior labial from the facial, both external carotid.",
+      "notes": [
+       "",
+       "The ethmoidal arteries come from the ophthalmic, and the superior labial from the facial.",
+       "The parents are swapped.",
+       "Only the superior labial comes from the facial artery."
+      ],
+      "tags": [
+       "Septal arteries - parents"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 34-year-old woman has a polyp blocking the semilunar hiatus, the osteomeatal unit, in her right middle meatus. Which sinus would still drain normally?",
+   "options": [
+    "Maxillary sinus",
+    "Frontal sinus",
+    "Sphenoidal sinus",
+    "Anterior ethmoidal cells"
+   ],
+   "answer": 2,
+   "why": "The semilunar hiatus, between the uncinate process and the ethmoidal bulla, is the shared drainage path of the anterior ethmoidal cells and the maxillary and frontal sinuses. Blocking it stops their ventilation and drainage, which leads to rhinosinusitis. The sphenoidal sinus opens elsewhere, into the spheno-ethmoidal recess above and behind the superior concha.",
+   "notes": [
+    "The maxillary ostium drains through the hiatus.",
+    "The frontal sinus drains through the frontonasal duct and infundibulum into the same path.",
+    "",
+    "The anterior ethmoidal cells share the hiatus."
+   ],
+   "miss": [
+    "maxillary-spared",
+    "frontal-spared",
+    null,
+    "anterior-ethmoid-spared"
+   ],
+   "tags": [
+    "clinical-case",
+    "Osteomeatal unit block"
+   ],
+   "level": "application",
+   "sec": "lateral",
+   "followUps": {
+    "1": [
+     {
+      "q": "How does the frontal sinus reach the nasal cavity?",
+      "options": [
+       "Through the frontonasal duct into the middle meatus",
+       "Directly into the superior meatus",
+       "Into the spheno-ethmoidal recess",
+       "Into the inferior meatus beside the nasolacrimal duct"
+      ],
+      "answer": 0,
+      "why": "The frontal sinus drains through the frontonasal duct and the infundibulum into the middle meatus, the same region as the maxillary and anterior ethmoidal openings, so a block there involves it too.",
+      "notes": [
+       "",
+       "The superior meatus takes the posterior ethmoidal cells.",
+       "The recess takes the sphenoidal sinus.",
+       "The inferior meatus takes only the nasolacrimal duct."
+      ],
+      "tags": [
+       "Frontal sinus drainage"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "After a car crash with a heavy blow to the forehead, a 27-year-old man has clear fluid dripping from his nose and cannot smell coffee, yet he feels a cotton bud touching the inside of both nostrils normally. Which statement explains the findings?",
+   "options": [
+    "The ethmoidal part of the roof is broken; smell crosses it in the olfactory nerves, while touch comes from the trigeminal nerve",
+    "The nasal part of the roof is broken; smell and touch both travel in the olfactory nerves",
+    "The floor is broken; smell travels through the palatine process, touch through the facial nerve",
+    "The ethmoidal part of the roof is broken; smell and touch from the nasal lining both travel in branches of the trigeminal nerve",
+    "The sphenoidal part of the roof is broken; smell travels through it in the optic nerve"
+   ],
+   "answer": 0,
+   "why": "The roof of the nasal cavity is nasal in front, ethmoidal in the middle and sphenoidal behind, and the anterior cerebral fossa lies above it. The olfactory nerves pass through the cribriform plate of the ethmoid to the olfactory bulb, so a fracture there loses smell. General sensation comes from branches of the trigeminal nerve, which reach most of the lining by other routes, so touch is kept.",
+   "notes": [
+    "",
+    "The olfactory nerves cross the ethmoidal part, and touch is carried by the trigeminal nerve.",
+    "The floor is the palatine process and palatine bone; no nerve of smell crosses it.",
+    "Right fracture site, but the trigeminal nerve carries only general sensation, not smell.",
+    "The optic nerve serves vision, and smell crosses the ethmoidal part, not the sphenoidal."
+   ],
+   "miss": [
+    null,
+    "olfactory-carries-touch",
+    "floor",
+    "trigeminal-carries-smell",
+    "wrong-nerve"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cribriform plate fracture - anosmia"
+   ],
+   "level": "application",
+   "sec": "vessels",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which nerves give the nasal cavity its general sensation?",
+      "options": [
+       "Olfactory nerves",
+       "Branches of the trigeminal nerve, such as the anterior ethmoidal and nasopalatine",
+       "Branches of the facial nerve",
+       "The Vidian nerve alone"
+      ],
+      "answer": 1,
+      "why": "General sensation comes from V: the anterior ethmoidal nerve of V1 for the anterosuperior part, and V2 branches such as the nasopalatine and posterior lateral nasal nerves. The olfactory nerves serve smell only.",
+      "notes": [
+       "The olfactory nerves carry smell only.",
+       "",
+       "The facial nerve gives no general sensation to the nasal cavity in this lecture.",
+       "The Vidian nerve carries autonomic fibres to the pterygopalatine ganglion."
+      ],
+      "tags": [
+       "Nasal cavity - general sensation"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -34298,6 +36419,177 @@ SINA.lectures["anat3-larynx"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Hours after a total thyroidectomy, a 45-year-old woman has noisy, laboured breathing and a very weak voice. Laryngoscopy shows both vocal cords lying near the midline, motionless. Why can she not breathe?",
+   "options": [
+    "Both cricothyroids are paralysed, so the slack cords fall together",
+    "Both posterior cricoarytenoids are paralysed, so nothing opens the glottis",
+    "The adductors are paralysed, so the cords flap into the airway",
+    "Both internal laryngeal nerves are cut, so the airway lining is numb to air",
+    "The vocalis muscles are in spasm"
+   ],
+   "answer": 1,
+   "why": "The recurrent laryngeal nerve, most often injured in partial or total thyroidectomy, supplies every intrinsic muscle except cricothyroid. The posterior cricoarytenoid is the only abductor, the safety muscle that opens the glottis. With both paralysed, the cords lie paramedian, the airway stays narrow and the patient may die from lack of air.",
+   "notes": [
+    "Cricothyroid is the tensor, supplied by the external laryngeal nerve; its loss weakens the voice but does not close the airway.",
+    "",
+    "The adductors are paralysed too, but cords that cannot open are the danger, not cords that cannot close.",
+    "The internal laryngeal nerve is sensory; numbness does not close the glottis.",
+    "With the recurrent nerves cut, these muscles are paralysed, not in spasm."
+   ],
+   "miss": [
+    "tensor-for-abductor",
+    null,
+    "adductor-for-abductor",
+    "sensory-for-motor",
+    "spasm"
+   ],
+   "tags": [
+    "clinical-case",
+    "Bilateral recurrent laryngeal nerve palsy"
+   ],
+   "level": "application",
+   "sec": "clinical",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which nerve supplies the cricothyroid, and what does the muscle do?",
+      "options": [
+       "Recurrent laryngeal; opens the glottis",
+       "External laryngeal; tenses the cords and raises pitch",
+       "Internal laryngeal; closes the inlet",
+       "External laryngeal; abducts the cords"
+      ],
+      "answer": 1,
+      "why": "Cricothyroid is the only intrinsic muscle on the outside of the larynx and the only one supplied by the external laryngeal nerve. It tilts the cricoid to tense the cords, the tuning fork of the larynx.",
+      "notes": [
+       "The posterior cricoarytenoid opens the glottis, and cricothyroid is not supplied by the recurrent nerve.",
+       "",
+       "The internal laryngeal nerve is sensory.",
+       "Right nerve, wrong action: cricothyroid tenses, it does not abduct."
+      ],
+      "tags": [
+       "Cricothyroid"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "After a neck operation, a 38-year-old choir singer can no longer reach her high notes and her voice tires quickly. Laryngoscopy shows both cords opening and closing normally, and she breathes without difficulty. Which muscle has lost its nerve supply?",
+   "options": [
+    "Posterior cricoarytenoid, through the recurrent laryngeal nerve",
+    "Vocalis, through the recurrent laryngeal nerve",
+    "Lateral cricoarytenoid, through the recurrent laryngeal nerve",
+    "Cricothyroid, through the external laryngeal nerve",
+    "Thyroarytenoid, through the recurrent laryngeal nerve"
+   ],
+   "answer": 3,
+   "why": "Pitch rises with cord tension. Cricothyroid, the tuning fork of the larynx, tenses the cords by tilting the cricoid, and it is the only intrinsic muscle supplied by the external laryngeal nerve. Its loss weakens phonation, most noticeably in singers. Normal cord movement shows the recurrent nerve and all its muscles are intact.",
+   "notes": [
+    "Its loss would stop the cord from opening and affect breathing.",
+    "Vocalis does fine-tune tension, but it takes the recurrent nerve, and normal cord movement shows that nerve is intact.",
+    "Its loss would stop the cord from closing.",
+    "",
+    "Thyroarytenoid relaxes the cords and lowers pitch, and its nerve is the recurrent."
+   ],
+   "miss": [
+    "abductor",
+    "vocalis-for-cricothyroid",
+    "adductor",
+    null,
+    "relaxer"
+   ],
+   "tags": [
+    "clinical-case",
+    "External laryngeal nerve injury - pitch"
+   ],
+   "level": "application",
+   "sec": "muscles",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which intrinsic laryngeal muscle is not supplied by the recurrent laryngeal nerve?",
+      "options": [
+       "Vocalis",
+       "Cricothyroid",
+       "Transverse arytenoid",
+       "Posterior cricoarytenoid"
+      ],
+      "answer": 1,
+      "why": "The recurrent laryngeal nerve supplies every intrinsic muscle except cricothyroid, which takes the external laryngeal nerve. So a recurrent lesion moves the cord, and an external laryngeal lesion changes pitch with normal cord movement.",
+      "notes": [
+       "Vocalis takes the recurrent nerve.",
+       "",
+       "The transverse arytenoid takes the recurrent nerve.",
+       "The posterior cricoarytenoid takes the recurrent nerve."
+      ],
+      "tags": [
+       "Recurrent laryngeal nerve - territory"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Two men are diagnosed with laryngeal cancer. In the first the tumour is confined to one vocal cord; in the second it lies in the vestibule above the vestibular folds. Only the second has enlarged neck nodes. Which fact best explains the difference?",
+   "options": [
+    "Lymphatics are very rich in the supraglottic region and absent at the vocal cords",
+    "Vocal cord tumours drain only to pretracheal nodes, which cannot be felt",
+    "The squamous epithelium of the cords blocks all tumour spread",
+    "The supraglottic region drains through the recurrent laryngeal nerve sheath",
+    "The vocal cords are supplied only by the inferior thyroid artery's laryngeal branch"
+   ],
+   "answer": 0,
+   "why": "Laryngeal lymphatics are very rich above the glottis, thinner below it and absent at the vocal cords. A cancer limited to a cord has no lymphatic route out, so nodes stay clear for longer; a supraglottic cancer reaches the internal jugular chain early.",
+   "notes": [
+    "",
+    "The pretracheal and paratracheal nodes take the infraglottic stage; the cords themselves have no lymphatics.",
+    "The cords do carry squamous epithelium, but that is not why nodes stay clear: there are no lymphatics to carry tumour cells.",
+    "Lymph runs in lymphatic vessels to the internal jugular chain, not along nerves.",
+    "Blood supply does not decide lymph spread, and the cords are not supplied by one artery only."
+   ],
+   "miss": [
+    null,
+    "infraglottic-for-glottic",
+    "epithelium",
+    "nerve-route",
+    "artery-for-lymph"
+   ],
+   "tags": [
+    "clinical-case",
+    "Laryngeal lymphatics - glottic versus supraglottic"
+   ],
+   "level": "application",
+   "sec": "vessels",
+   "followUps": {
+    "1": [
+     {
+      "q": "Where does lymph from the infraglottic stage of the larynx drain first?",
+      "options": [
+       "Pretracheal and paratracheal nodes",
+       "Submental nodes",
+       "Preauricular nodes",
+       "Directly into the thoracic duct"
+      ],
+      "answer": 0,
+      "why": "The infraglottic stage drains to the pretracheal and paratracheal nodes and then the internal jugular chain. The supraglottic stage drains to the internal jugular chain, and the vocal cords have no lymphatics.",
+      "notes": [
+       "",
+       "The submental nodes drain the chin and tip of the tongue.",
+       "The preauricular nodes drain the upper face.",
+       "Lymph reaches the thoracic duct only after the neck nodes."
+      ],
+      "tags": [
+       "Larynx - infraglottic lymph"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -37153,6 +39445,181 @@ SINA.lectures["anat3-pharynx"] = {
     "The soft palate is the floor of the nasopharynx.",
     "The nasopharynx is the whole upper region; the tonsil sits on its roof."
    ]
+  },
+  {
+   "q": "A 50-year-old man has a fish bone removed from the right piriform fossa. Afterwards, when sips of water slip toward his larynx, he no longer coughs, and he aspirates. His voice is normal. Which nerve was injured?",
+   "options": [
+    "Recurrent laryngeal nerve",
+    "Glossopharyngeal nerve",
+    "Internal laryngeal nerve",
+    "External laryngeal nerve",
+    "Hypoglossal nerve"
+   ],
+   "answer": 2,
+   "why": "The piriform fossa is a deep recess in the lateral wall of the laryngopharynx, where swallowed foreign bodies lodge. The internal laryngeal nerve runs just under its mucosa and carries sensation from the larynx above the vocal folds. Damage removes that sensation, so fluid entering the inlet no longer triggers a cough. A normal voice spares the motor nerves.",
+   "notes": [
+    "The recurrent nerve is motor to the cord muscles; its injury changes the voice, which is normal here.",
+    "The glossopharyngeal nerve gives sensation to the upper pharynx, not the laryngeal inlet.",
+    "",
+    "The external laryngeal is motor to cricothyroid and would weaken the voice, not the cough reflex.",
+    "The hypoglossal nerve moves the tongue."
+   ],
+   "miss": [
+    "recurrent-for-internal",
+    "ix-for-x",
+    null,
+    "external-for-internal",
+    "hypoglossal"
+   ],
+   "tags": [
+    "clinical-case",
+    "Piriform fossa - internal laryngeal nerve"
+   ],
+   "level": "application",
+   "sec": "parts",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which nerves carry sensation from the upper and lower pharynx?",
+      "options": [
+       "Upper: maxillary and glossopharyngeal; lower: vagus",
+       "Upper: vagus; lower: glossopharyngeal",
+       "Upper: facial; lower: hypoglossal",
+       "Both: glossopharyngeal only"
+      ],
+      "answer": 0,
+      "why": "The upper pharynx is supplied by V2 and IX; the lower pharynx by the vagus, including the internal laryngeal nerve, which serves the region of the piriform fossa and the laryngeal inlet.",
+      "notes": [
+       "",
+       "The nerves are the other way round.",
+       "Neither carries pharyngeal sensation in this lecture.",
+       "The lower pharynx takes the vagus."
+      ],
+      "tags": [
+       "Pharynx - sensory supply"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 63-year-old woman's drinks come back out through her nose, and her voice sounds nasal. When she says 'ah', the left side of the soft palate does not rise. She chews normally and her tongue moves normally. Which nerve and muscles are at fault?",
+   "options": [
+    "Mandibular nerve, to tensor veli palatini",
+    "Hypoglossal nerve, to palatoglossus",
+    "Glossopharyngeal nerve, to stylopharyngeus",
+    "Vagus, through the pharyngeal plexus, to the palatal elevators",
+    "Recurrent laryngeal nerve, to the cricopharyngeus part of the inferior constrictor"
+   ],
+   "answer": 3,
+   "why": "In swallowing the soft palate rises and Passavant's ridge contracts to close the nasopharyngeal isthmus, so food cannot enter the nose. The vagus, through the pharyngeal plexus, supplies all the muscles of the pharynx and soft palate except stylopharyngeus and tensor veli palatini. A palate that does not rise, with normal chewing and tongue, points to the vagus.",
+   "notes": [
+    "Tensor veli palatini tenses rather than raises the palate, and a V3 lesion would also weaken chewing, which is normal.",
+    "Palatoglossus takes vagal fibres through the pharyngeal plexus, not the hypoglossal; and the tongue moves normally.",
+    "Stylopharyngeus raises the pharynx, not the soft palate.",
+    "",
+    "Cricopharyngeus is the upper oesophageal sphincter, far below the palate."
+   ],
+   "miss": [
+    "tensor-for-levator",
+    "palatoglossus-xii",
+    "stylopharyngeus",
+    null,
+    "cricopharyngeus"
+   ],
+   "tags": [
+    "clinical-case",
+    "Soft palate palsy - nasal regurgitation"
+   ],
+   "level": "application",
+   "sec": "swallow",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which soft palate muscle is not supplied by the vagus?",
+      "options": [
+       "Levator veli palatini",
+       "Musculus uvulae",
+       "Tensor veli palatini",
+       "Palatopharyngeus"
+      ],
+      "answer": 2,
+      "why": "Tensor veli palatini is supplied by the mandibular nerve, V3. Every other muscle of the soft palate takes the vagus through the pharyngeal plexus.",
+      "notes": [
+       "It takes the pharyngeal plexus, vagus.",
+       "It takes the pharyngeal plexus, vagus.",
+       "",
+       "It takes the pharyngeal plexus, vagus."
+      ],
+      "tags": [
+       "Tensor veli palatini - nerve"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A tumour damages only the left glossopharyngeal nerve. Which deficits are expected on the left? (choose all)",
+   "options": [
+    "Paralysis of stylopharyngeus",
+    "Paralysis of the pharyngeal constrictors",
+    "Reduced sensation of the upper pharynx",
+    "Failure of the soft palate to rise",
+    "Loss of sensation above the vocal folds"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Stylopharyngeus is the only muscle supplied by the glossopharyngeal nerve. The upper pharynx takes its sensation from the maxillary and glossopharyngeal nerves. The constrictors and soft palate elevators are vagal, through the pharyngeal plexus, and the mucosa above the vocal folds belongs to the internal laryngeal branch of the vagus.",
+   "notes": [
+    "",
+    "The constrictors take the vagus through the pharyngeal plexus.",
+    "",
+    "The palatal elevators take the vagus.",
+    "That area is supplied by the internal laryngeal nerve, a vagal branch."
+   ],
+   "miss": [
+    null,
+    "plexus-is-ix",
+    null,
+    "plexus-is-ix",
+    "internal-laryngeal"
+   ],
+   "tags": [
+    "clinical-case",
+    "Glossopharyngeal lesion - pharynx"
+   ],
+   "level": "application",
+   "sec": "nerves",
+   "followUps": {
+    "1": [
+     {
+      "q": "The plexus on the pharyngeal wall holds fibres of CN IX, CN X and the sympathetic trunk. Which of them drive the constrictors?",
+      "options": [
+       "Glossopharyngeal fibres",
+       "Vagal fibres",
+       "Sympathetic fibres from the superior cervical ganglion",
+       "Hypoglossal fibres"
+      ],
+      "answer": 1,
+      "why": "The plexus is formed by IX, X and sympathetic fibres, but its motor fibres are vagal: the cranial root of XI joins the vagus, and the pharyngeal branch delivers them. The glossopharyngeal supplies only stylopharyngeus.",
+      "notes": [
+       "IX supplies only stylopharyngeus.",
+       "",
+       "The sympathetic fibres are not motor to the constrictors.",
+       "The hypoglossal is not part of the pharyngeal plexus."
+      ],
+      "tags": [
+       "Pharyngeal plexus - motor fibres"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -39782,6 +42249,181 @@ SINA.lectures["anat3-thyroid"] = {
      }
     ]
    }
+  },
+  {
+   "q": "On the second day after a total thyroidectomy, a 44-year-old woman has tingling around her mouth and painful cramps in her hands; her blood calcium is low. Which structures were most likely removed or damaged, and why does that lower calcium?",
+   "options": [
+    "The C cells, because calcitonin raises calcium",
+    "The parathyroids, lying inside the true capsule and so removed together with it",
+    "The recurrent laryngeal nerves, which control calcium release",
+    "The parathyroids on the posteromedial border, because their hormone raises calcium",
+    "The superior thyroid pedicle, because ligating it stops calcium reaching the blood stream"
+   ],
+   "answer": 3,
+   "why": "Parathyroid hormone is hypercalcaemic: it increases bone resorption, intestinal absorption and renal reabsorption of calcium. The four parathyroids lie on the posteromedial border of the lateral lobes, in the fat of the thyroid space outside the true capsule, where they can be removed or bruised during the operation. Without the hormone, calcium falls.",
+   "notes": [
+    "Calcitonin is hypocalcaemic; losing the C cells would not lower calcium.",
+    "Right glands, wrong position: they lie outside the true capsule, in the thyroid space.",
+    "The recurrent nerves are motor to the larynx; their injury affects the voice, not calcium.",
+    "",
+    "The superior pedicle supplies the gland; tying it does not regulate calcium."
+   ],
+   "miss": [
+    "calcitonin-direction",
+    "parathyroid-inside-capsule",
+    "nerve-for-gland",
+    null,
+    "pedicle"
+   ],
+   "tags": [
+    "clinical-case",
+    "Post-thyroidectomy hypocalcaemia - parathyroids"
+   ],
+   "level": "application",
+   "sec": "relations",
+   "followUps": {
+    "1": [
+     {
+      "q": "Where do the parathyroid glands lie?",
+      "options": [
+       "Inside the true capsule, within the thyroid tissue",
+       "In the fat of the thyroid space, outside the true capsule, on the posteromedial border",
+       "In front of the isthmus",
+       "Along the superior thyroid pedicle at the upper pole"
+      ],
+      "answer": 1,
+      "why": "The parathyroids, two per side, small, flat and orange-yellow, lie in the fat of the thyroid space outside the true capsule, on the posteromedial border of each lateral lobe.",
+      "notes": [
+       "They lie outside the true capsule.",
+       "",
+       "The isthmus covers tracheal rings 2 to 4; the parathyroids are behind, on the lobes.",
+       "They are on the posteromedial border, not along the upper pedicle."
+      ],
+      "tags": [
+       "Parathyroids - position"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A surgeon performs a low tracheostomy in the midline of the neck, below the cricoid cartilage. Which of these cover or cross the front of the trachea in this path? (choose all)",
+   "options": [
+    "The thyroid isthmus over tracheal rings 2 to 4",
+    "The superior thyroid pedicle",
+    "The inferior thyroid veins",
+    "The recurrent laryngeal nerves",
+    "The middle thyroid veins"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "The approach runs in the diamond between the medial edges of sternohyoid and sternothyroid. The back of the isthmus covers tracheal rings 2, 3 and 4. The inferior thyroid veins leave the lower isthmus and run down to the left brachiocephalic vein. The superior pedicle sits at the upper pole, the middle veins at the posterolateral border and the recurrent nerves in the oesotracheal angles, all off the midline.",
+   "notes": [
+    "",
+    "The superior pedicle is at the upper pole of each lateral lobe, away from the midline.",
+    "",
+    "They run in the oesotracheal angles, behind and beside the trachea.",
+    "They leave the posterolateral border of each lobe for the internal jugular."
+   ],
+   "miss": [
+    null,
+    "upper-pole",
+    null,
+    "recurrent-midline",
+    "middle-veins"
+   ],
+   "tags": [
+    "clinical-case",
+    "Tracheostomy - midline relations"
+   ],
+   "level": "application",
+   "sec": "vessels",
+   "followUps": {
+    "3": [
+     {
+      "q": "Where does the left recurrent laryngeal nerve run in the neck?",
+      "options": [
+       "In front of the isthmus",
+       "In the oesotracheal angle, in front of the left edge of the oesophagus",
+       "Along the superior thyroid artery",
+       "Within the strap muscles"
+      ],
+      "answer": 1,
+      "why": "The left nerve climbs in the oesotracheal angle, in front of the left edge of the oesophagus; the right nears the right oesotracheal angle. Both end under the inferior constrictor, behind the gland, not in the midline in front.",
+      "notes": [
+       "The isthmus is in front of the trachea; the nerves are behind and to the side.",
+       "",
+       "The nerve meets the inferior thyroid artery, not the superior.",
+       "The strap muscles are in front of the gland."
+      ],
+      "tags": [
+       "Left recurrent laryngeal nerve - course"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 72-year-old man with an aneurysm of the aortic arch becomes hoarse. Laryngoscopy shows the left vocal cord fixed; the right moves normally. Why is only the left side affected?",
+   "options": [
+    "The right recurrent nerve leaves the vagus below the aortic arch",
+    "The left recurrent nerve leaves the vagus at the left subclavian artery",
+    "The left external laryngeal nerve hooks under the aortic arch",
+    "The left recurrent nerve leaves the vagus below the aortic arch",
+    "Both recurrent nerves pass under the arch, but the left is thinner"
+   ],
+   "answer": 3,
+   "why": "The two recurrent laryngeal nerves start at different levels. The right leaves the vagus at the right subclavian artery, in the base of the neck. The left leaves below the aortic arch and has a mediastinal course between the trachea and the arch, so an arch aneurysm can stretch it while the right nerve stays out of reach.",
+   "notes": [
+    "The sides are swapped: the right nerve starts at the right subclavian artery.",
+    "That is the right nerve's origin pattern, not the left's.",
+    "The external laryngeal nerve is a branch of the superior laryngeal in the neck, motor to cricothyroid.",
+    "",
+    "Only the left nerve runs below the arch."
+   ],
+   "miss": [
+    "side-swap",
+    "side-swap",
+    "external-for-recurrent",
+    null,
+    "both-under-arch"
+   ],
+   "tags": [
+    "clinical-case",
+    "Left recurrent laryngeal nerve - aortic arch"
+   ],
+   "level": "application",
+   "sec": "relations",
+   "followUps": {
+    "0": [
+     {
+      "q": "Where does the right recurrent laryngeal nerve leave the vagus?",
+      "options": [
+       "Below the aortic arch",
+       "At the right subclavian artery",
+       "At the hyoid bone",
+       "At the cricoid cartilage"
+      ],
+      "answer": 1,
+      "why": "The right recurrent nerve leaves the vagus at the right subclavian artery, at the base of the neck. Only the left leaves below the aortic arch.",
+      "notes": [
+       "That is the left nerve.",
+       "",
+       "The superior laryngeal nerve divides near the hyoid.",
+       "The nerves end near the cricoid, under the inferior constrictor; they do not start there."
+      ],
+      "tags": [
+       "Right recurrent laryngeal nerve - origin"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -42316,6 +44958,181 @@ SINA.lectures["anat3-neck-triangles"] = {
       ],
       "tags": [
        "beclard triangle - boundaries"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 55-year-old man has his right submandibular gland removed through the anterior part of the submandibular triangle. Which structures lie deep to the gland, on mylohyoid, and are at risk as it is lifted off? (choose all)",
+   "options": [
+    "Anterior facial vein",
+    "Submental artery",
+    "External carotid artery",
+    "Mylohyoid nerve and vessels",
+    "Stylomandibular ligament"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The stylomandibular ligament divides the submandibular triangle into two parts. The anterior part holds the submandibular gland, with the anterior facial vein superficial to it and, deep to it on mylohyoid, the submental artery and the mylohyoid nerve and vessels. The external carotid lies in the posterior part, ascending into the parotid.",
+   "notes": [
+    "The anterior facial vein lies superficial to the gland, so it is met first, not deep to it.",
+    "",
+    "The external carotid belongs to the posterior part of the triangle.",
+    "",
+    "The ligament is the divider between the two parts, not a content under the gland."
+   ],
+   "miss": [
+    "superficial-for-deep",
+    null,
+    "posterior-part",
+    null,
+    "divider"
+   ],
+   "tags": [
+    "clinical-case",
+    "Submandibular triangle - gland bed"
+   ],
+   "level": "application",
+   "sec": "submandibular",
+   "followUps": {
+    "2": [
+     {
+      "q": "What divides the submandibular triangle into anterior and posterior parts, and what does the posterior part hold?",
+      "options": [
+       "The stylomandibular ligament; the external carotid artery",
+       "The hyoglossus; the submandibular gland",
+       "The intermediate tendon of digastric; the hypoglossal nerve",
+       "The stylohyoid; the lingual artery"
+      ],
+      "answer": 0,
+      "why": "The stylomandibular ligament splits the triangle. The anterior part holds the submandibular gland; the posterior part holds the external carotid, ascending deep into the parotid gland.",
+      "notes": [
+       "",
+       "The gland is the main content of the anterior part.",
+       "The tendon is a boundary of the forgotten triangles, not the divider.",
+       "Stylohyoid bounds the carotid triangle."
+      ],
+      "tags": [
+       "Submandibular triangle - parts"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 60-year-old man has uncontrollable bleeding from a tongue cancer. The surgeon decides to tie the lingual artery in the triangle bounded by the posterior belly of digastric above, the greater cornu of the hyoid below and the posterior border of hyoglossus. Which nerve shares this triangle and must be protected?",
+   "options": [
+    "Lingual nerve",
+    "Hypoglossal nerve",
+    "Glossopharyngeal nerve",
+    "Mylohyoid nerve",
+    "Marginal mandibular nerve"
+   ],
+   "answer": 1,
+   "why": "These are the boundaries of Beclard's triangle, the posterior triangle of the lingual artery. It contains the lingual artery and the hypoglossal nerve, sometimes the arcus raninus, and it helps in ligating the external carotid. The hypoglossal nerve is a constant landmark of these small triangles.",
+   "notes": [
+    "The lecture does not place the lingual nerve in Beclard's triangle.",
+    "",
+    "The lecture does not place the glossopharyngeal nerve in this triangle.",
+    "The mylohyoid nerve lies on mylohyoid, deep to the submandibular gland.",
+    "This facial nerve branch runs along the mandible, far above the hyoid."
+   ],
+   "miss": [
+    "lingual-nerve",
+    null,
+    "ix",
+    "mylohyoid-nerve",
+    "facial-branch"
+   ],
+   "tags": [
+    "clinical-case",
+    "Beclard's triangle - lingual artery ligation"
+   ],
+   "level": "application",
+   "sec": "forgotten",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which structure forms the superior boundary of both Lesser's and Pirogoff's triangles?",
+      "options": [
+       "Posterior belly of digastric",
+       "Hypoglossal nerve",
+       "Greater cornu of the hyoid",
+       "Mylohyoid"
+      ],
+      "answer": 1,
+      "why": "The hypoglossal nerve is the superior boundary of both Lesser's triangle and its posterior continuation, Pirogoff's. In Beclard's triangle the nerve is a content, with the lingual artery.",
+      "notes": [
+       "It is the superior boundary of Beclard's triangle.",
+       "",
+       "It is the inferior boundary of Beclard's triangle.",
+       "The posterior margin of mylohyoid is the posterior boundary of Lesser's triangle."
+      ],
+      "tags": [
+       "Lesser's and Pirogoff's triangles"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 35-year-old woman has an enlarged, hard jugulodigastric node, and a surgeon plans to biopsy it through the small triangle inside the carotid triangle whose base is the hypoglossal nerve and whose other two sides are large veins. Which major arterial structure lies in this triangle, and what forms the posterior side of the triangle?",
+   "options": [
+    "The carotid bifurcation, with the common facial vein behind",
+    "The subclavian artery, with the external jugular vein behind",
+    "The lingual artery, with the hypoglossal nerve behind",
+    "The carotid bifurcation, with the internal jugular vein behind",
+    "The external carotid artery, with the anterior facial vein behind"
+   ],
+   "answer": 3,
+   "why": "This is Farabeuf's triangle, inside the carotid triangle: the internal jugular vein behind, the common facial vein anteroinferiorly and the hypoglossal nerve above as its base. It contains the jugulodigastric node and the carotid bifurcation or a branch of the common carotid, which is why surgeons use it as a rallying point to find the bifurcation.",
+   "notes": [
+    "Right artery, wrong boundary: the common facial vein forms the anteroinferior side.",
+    "The subclavian artery is at the root of the neck, not in this triangle.",
+    "The hypoglossal nerve forms the upper base, and the lingual artery is found in the forgotten triangles.",
+    "",
+    "The anterior facial vein belongs to the submandibular triangle."
+   ],
+   "miss": [
+    "wrong-boundary",
+    "subclavian",
+    "lingual-artery",
+    null,
+    "submandibular-vein"
+   ],
+   "tags": [
+    "clinical-case",
+    "Farabeuf's triangle - carotid bifurcation"
+   ],
+   "level": "application",
+   "sec": "carotid",
+   "followUps": {
+    "0": [
+     {
+      "q": "What are the boundaries of Farabeuf's triangle?",
+      "options": [
+       "Internal jugular vein behind, common facial vein anteroinferiorly, hypoglossal nerve above",
+       "Omohyoid below, digastric above, sternocleidomastoid behind",
+       "Hypoglossal nerve above, digastric tendon below, mylohyoid behind",
+       "Digastric above, hyoid below, hyoglossus behind"
+      ],
+      "answer": 0,
+      "why": "Farabeuf's triangle has the internal jugular vein posteriorly, the common facial vein anteroinferiorly and the hypoglossal nerve as its superior base. The other sets are the carotid, Lesser's and Beclard's triangles.",
+      "notes": [
+       "",
+       "Those bound the carotid triangle, which contains Farabeuf's.",
+       "Those bound Lesser's triangle.",
+       "Those bound Beclard's triangle."
+      ],
+      "tags": [
+       "Farabeuf's triangle - boundaries"
       ],
       "level": "recall"
      }
@@ -45334,6 +48151,184 @@ SINA.lectures["anat3-ear-1"] = {
     "Not at the arrow; this is the air space behind the eardrum holding the ossicles.",
     "Not at the arrow; this is the outer ossicle, its handle attached to the eardrum."
    ]
+  },
+  {
+   "q": "A 9-year-old with a long-standing infection of the left middle ear develops fever, severe headache, neck stiffness and drowsiness. Through which wall of the tympanic cavity has the infection most likely spread?",
+   "options": [
+    "Posterior wall, through the aditus ad antrum",
+    "Floor, toward the jugular bulb",
+    "Anterior wall, toward the internal carotid",
+    "Roof, the tegmen tympani",
+    "Medial wall, toward the inner ear"
+   ],
+   "answer": 3,
+   "why": "Headache, neck stiffness and drowsiness point to infection inside the skull. The roof of the tympanic cavity, the tegmen tympani, is a thin plate of bone that separates it from the middle cranial fossa, so infection can cross it to the meninges and temporal lobe.",
+   "notes": [
+    "The aditus leads back to the mastoid antrum and cells, which explains mastoid infection, not signs inside the skull.",
+    "The floor is thin too, but it separates the cavity from the jugular bulb, a vein, not the brain.",
+    "The anterior wall relates to the internal carotid and the auditory tube.",
+    "",
+    "The medial wall separates the cavity from the inner ear, not the cranial cavity."
+   ],
+   "miss": [
+    "mastoid-for-tegmen",
+    "floor-for-roof",
+    "anterior-wall",
+    null,
+    "medial-wall"
+   ],
+   "tags": [
+    "clinical-case",
+    "Tegmen tympani - spread of otitis"
+   ],
+   "level": "application",
+   "sec": "middle",
+   "followUps": {
+    "0": [
+     {
+      "q": "What does the aditus ad antrum connect?",
+      "options": [
+       "The tympanic cavity with the mastoid cells behind it",
+       "The tympanic cavity with the nasopharynx",
+       "The middle ear with the middle cranial fossa",
+       "The vestibule with the cochlea"
+      ],
+      "answer": 0,
+      "why": "The aditus ad antrum, in the posterior wall, connects the tympanic cavity with the mastoid antrum, the largest mastoid cell, and so with all the communicating mastoid cells. Spread that way gives mastoid infection; spread through the roof reaches the cranial cavity.",
+      "notes": [
+       "",
+       "The Eustachian tube links the middle ear to the nasopharynx.",
+       "The tegmen tympani separates these; no opening joins them.",
+       "Those are parts of the inner ear."
+      ],
+      "tags": [
+       "Aditus ad antrum"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old woman with a heavy head cold flies home. During the descent she has sharp pain in both ears and muffled hearing, which do not clear when she swallows or yawns. What is the most likely reason?",
+   "options": [
+    "The stapes footplate has come out of the oval window",
+    "Her blocked Eustachian tubes cannot equalise the air pressure across the eardrums",
+    "The ceruminous glands of the bony canal have blocked both canals with hard plugs of wax",
+    "The stapedius reflex has been triggered by engine noise",
+    "The pars flaccida has torn at the cone of light"
+   ],
+   "answer": 1,
+   "why": "The Eustachian tube runs from the anterior wall of the tympanic cavity to the nasopharynx and opens on swallowing or yawning to equalise pressure on both sides of the drum, preventing barotrauma. A cold blocks it, so as the cabin pressure rises on descent the drums are pushed in, painful and stiff, and hearing is muffled.",
+   "notes": [
+    "Nothing here would dislodge the stapes, and that would not explain pain tied to the descent.",
+    "",
+    "Ceruminous glands lie only in the cartilaginous outer third, and wax would not cause pain tied to pressure change.",
+    "The stapedius reflex reduces loud sound energy; it does not cause pain.",
+    "The pars flaccida lies above the lateral process of the malleus, not at the cone of light."
+   ],
+   "miss": [
+    "ossicle",
+    null,
+    "wax-location",
+    "stapedius-reflex",
+    "drum-parts"
+   ],
+   "tags": [
+    "clinical-case",
+    "Eustachian tube - barotrauma"
+   ],
+   "level": "application",
+   "sec": "ossicles",
+   "followUps": {
+    "2": [
+     {
+      "q": "Where are the ceruminous glands of the external auditory canal?",
+      "options": [
+       "In the bony inner two thirds",
+       "In the cartilaginous outer third",
+       "On the tympanic membrane",
+       "Along the whole canal"
+      ],
+      "answer": 1,
+      "why": "The cartilaginous outer third has thick skin with hair and ceruminous glands. The bony inner two thirds has thin skin, continuous with the drum, with no hair or glands.",
+      "notes": [
+       "The bony part has no hair or glands.",
+       "",
+       "The drum's outer layer is thin stratified squamous epithelium without glands.",
+       "Only the cartilaginous part has them."
+      ],
+      "tags": [
+       "External auditory canal - glands"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old man has a chronic ear infection that is eroding bone inside his right tympanic cavity. He develops weakness of the right side of his face and bouts of vertigo. Which wall carries both structures that explain these new symptoms?",
+   "options": [
+    "Posterior wall",
+    "Roof",
+    "Medial wall",
+    "Floor",
+    "Lateral wall"
+   ],
+   "answer": 2,
+   "why": "The medial, labyrinthine wall is crossed by the prominence of the facial canal, which carries the facial nerve. Above it lies the prominence of the lateral semicircular canal, part of the inner ear's balance organ. Erosion of this one wall explains both the facial weakness and the vertigo.",
+   "notes": [
+    "The posterior wall holds the vertical part of the facial canal, but not the semicircular canal prominence, so it explains only the facial weakness.",
+    "The roof separates the cavity from the middle cranial fossa.",
+    "",
+    "The floor lies over the jugular bulb.",
+    "The lateral wall is mostly the tympanic membrane."
+   ],
+   "miss": [
+    "posterior-facial-only",
+    "roof",
+    null,
+    "floor",
+    "lateral-wall"
+   ],
+   "tags": [
+    "clinical-case",
+    "Medial wall of the tympanic cavity - facial canal"
+   ],
+   "level": "application",
+   "sec": "middle",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which features are on the medial wall of the tympanic cavity? (choose all)",
+      "options": [
+       "Prominence of the facial canal",
+       "Aditus ad antrum",
+       "Prominence of the lateral semicircular canal",
+       "Oval and round windows",
+       "Canal for tensor tympani"
+      ],
+      "answers": [
+       0,
+       2,
+       3
+      ],
+      "multi": true,
+      "why": "The facial canal prominence divides the medial wall into two levels: the lateral semicircular canal prominence above, and the promontory with the oval and round windows below. The aditus is in the posterior wall and the tensor tympani canal in the anterior wall.",
+      "notes": [
+       "",
+       "The aditus is in the posterior wall.",
+       "",
+       "",
+       "The tensor tympani canal is in the anterior wall."
+      ],
+      "tags": [
+       "Medial wall - features"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -48119,6 +51114,182 @@ SINA.lectures["anat3-ear-2"] = {
     "Not at the arrow; this is the duct from the vestibule ending in a sac under the dura.",
     "Not at the arrow; this is the swelling at one end of each canal, holding the crista."
    ]
+  },
+  {
+   "q": "A 42-year-old woman has sudden severe vertigo from inflammation confined to the superior vestibular nerve on the right; her hearing is normal. Which receptors have lost their nerve supply? (choose all)",
+   "options": [
+    "Macula of the utricle",
+    "Macula of the saccule",
+    "Crista of the anterior semicircular duct",
+    "Crista of the lateral semicircular duct",
+    "Spiral organ of Corti"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The superior vestibular nerve gives the utricular nerve to the utricular macula and the superior and lateral ampullary nerves to those cristae. The saccular macula takes the inferior vestibular nerve, and the posterior crista its own posterior ampullary nerve. The organ of Corti is served by the cochlear nerve, the anterior branch of CN VIII, which is why hearing is normal.",
+   "notes": [
+    "",
+    "The saccular nerve comes from the inferior vestibular nerve.",
+    "",
+    "",
+    "The organ of Corti is supplied by the cochlear nerve, and her hearing is normal."
+   ],
+   "miss": [
+    null,
+    "saccule-superior",
+    null,
+    null,
+    "cochlear"
+   ],
+   "tags": [
+    "clinical-case",
+    "Superior vestibular nerve - receptors"
+   ],
+   "level": "application",
+   "sec": "pathways",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which nerve supplies the macula of the saccule?",
+      "options": [
+       "Utricular nerve",
+       "Saccular nerve, from the inferior vestibular nerve",
+       "Superior ampullary nerve",
+       "Cochlear nerve"
+      ],
+      "answer": 1,
+      "why": "The inferior vestibular nerve forms the saccular nerve to the saccular macula. The superior vestibular nerve supplies the utricular macula and the anterior and lateral cristae.",
+      "notes": [
+       "The utricular nerve supplies the utricle.",
+       "",
+       "The superior ampullary nerve supplies the crista of the anterior duct.",
+       "The cochlear nerve supplies the organ of Corti."
+      ],
+      "tags": [
+       "Saccular nerve"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 68-year-old man has a stroke that destroys the auditory cortex in the right transverse temporal gyrus. His cochleae and both CN VIII are intact. What happens to his hearing?",
+   "options": [
+    "Deafness in the left ear",
+    "Deafness in the right ear",
+    "Deafness in both ears",
+    "Neither ear goes deaf",
+    "Loss of balance on the right"
+   ],
+   "answer": 3,
+   "why": "The auditory pathway runs cochlear nuclei, olivary nuclei, lateral lemniscus, inferior colliculi, medial geniculate body and acoustic radiation to the transverse temporal gyrus. The main pathway is contralateral, but a minor one is ipsilateral, so each ear reaches both cortices. One cortex lost leaves each ear still connected to the other side.",
+   "notes": [
+    "The main route from the left ear goes to the right cortex, but a minor ipsilateral route reaches the left cortex too.",
+    "The right ear still projects mainly to the intact left cortex.",
+    "The left cortex is intact and receives input from both ears.",
+    "",
+    "Balance depends on vestibular connections to the cerebellum, cord and eye nuclei, not the auditory cortex."
+   ],
+   "miss": [
+    "contralateral-only",
+    "ipsilateral-only",
+    "both-deaf",
+    null,
+    "vestibular-for-auditory"
+   ],
+   "tags": [
+    "clinical-case",
+    "Auditory pathway - bilateral projection"
+   ],
+   "level": "application",
+   "sec": "pathways",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which statement about the central route from the cochlea to the cortex is correct?",
+      "options": [
+       "It is entirely crossed",
+       "Mostly crossed, with a minor uncrossed part",
+       "It is entirely uncrossed",
+       "It relays in the lateral geniculate body"
+      ],
+      "answer": 1,
+      "why": "The main auditory pathway is contralateral; a minor one stays on the same side. It relays in the medial geniculate body, not the lateral one, which belongs to vision.",
+      "notes": [
+       "A minor ipsilateral pathway also exists.",
+       "",
+       "Most fibres do cross.",
+       "The auditory relay is the medial geniculate body."
+      ],
+      "tags": [
+       "Auditory pathway - crossing"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 60-year-old man suddenly becomes deaf in the right ear and at the same moment develops violent vertigo; his face moves normally and the eardrum looks normal. A single small artery is blocked. Which one is it, and where does it come from?",
+   "options": [
+    "Inferior tympanic artery, from the ascending pharyngeal",
+    "Labyrinthine artery, from the anterior inferior cerebellar or basilar artery",
+    "Stylomastoid artery, from the posterior auricular artery",
+    "Deep auricular artery, from the maxillary artery",
+    "Superficial temporal artery, a terminal branch of the external carotid artery"
+   ],
+   "answer": 1,
+   "why": "Deafness and vertigo together mean both the cochlea and the vestibular apparatus have lost blood at once. The labyrinthine artery, from the anterior inferior cerebellar artery or straight from the basilar, supplies the inner ear. The stylomastoid artery only helps supply the semicircular canals and also runs to the facial nerve, which works normally here.",
+   "notes": [
+    "This branch supplies the medial wall of the middle ear, not the labyrinth.",
+    "",
+    "It helps supply the semicircular canals only, so it cannot explain the deafness, and it also feeds the facial nerve, which is normal.",
+    "It supplies the external ear region, not the inner ear.",
+    "It supplies the scalp and temple, outside the skull."
+   ],
+   "miss": [
+    "middle-ear-artery",
+    null,
+    "stylomastoid-for-labyrinthine",
+    "external-ear-artery",
+    "scalp-artery"
+   ],
+   "tags": [
+    "clinical-case",
+    "Labyrinthine artery occlusion"
+   ],
+   "level": "application",
+   "sec": "pathways",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which receptors serve hearing, and which serve balance?",
+      "options": [
+       "Organ of Corti in the cochlear duct for hearing; maculae and cristae for balance",
+       "Maculae for hearing; organ of Corti for balance",
+       "Cristae for hearing; maculae for balance only",
+       "Organ of Corti for both"
+      ],
+      "answer": 0,
+      "why": "The spiral organ of Corti in the cochlear duct serves hearing. The maculae of the saccule and utricle serve static balance and the cristae of the ampullae kinetic balance. Losing both hearing and balance at once points to the whole labyrinth, not the semicircular canals alone.",
+      "notes": [
+       "",
+       "The roles are swapped.",
+       "The cristae serve kinetic balance, not hearing.",
+       "The organ of Corti serves hearing only."
+      ],
+      "tags": [
+       "Inner ear receptors"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
