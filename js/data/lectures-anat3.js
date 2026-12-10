@@ -104820,7 +104820,14 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "Basilar portion"
    ],
    "answer": 1,
-   "why": "His key equates the lateral masses with the condyles; strictly, the condyles are on the lower surface of the lateral masses.",
+   "why": "From Pr Rghioui's test, whose key equates the lateral masses with the occipital condyles. Slide 21: the lateral masses of the occipital bone include the condyles and the anterior and posterior condylar foramina; strictly, the condyles are on the lower surface of the lateral masses.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    }
+   ],
    "notes": [
     "Separate vault bones.",
     "",

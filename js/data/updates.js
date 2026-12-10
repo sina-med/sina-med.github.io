@@ -7,7 +7,9 @@ SINA.updates = [
     "Added: follow-up questions after a wrong answer, missed questions that come back until known, short video clips on high-yield questions, and notes where a slide has a mistake.",
     "Added: an Exam preparation page, with a checklist for the next midterm and a pomodoro timer with focus mode.",
     "Added: \"Topics you keep missing\" in Redo my mistakes.",
-    "Changed: rewritten summaries linked to their questions, new tutorials and past papers, and cleaner question pages."
+    "Changed: rewritten summaries linked to their questions, new tutorials and past papers, and cleaner question pages.",
+    "Fixed: 1 reported question, Anatomy 3, Neuroanatomy tutorial: osteology of the skull.",
+    "Fixed: 1 reported question, Anatomy 1, The skeleton of the upper limb."
   ]},
   { date: "9 December 2026", items: [
     "Added: the Year 1 Anatomy tutorial on 11 December to the upcoming exams.",
