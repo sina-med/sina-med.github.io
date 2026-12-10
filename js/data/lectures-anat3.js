@@ -1190,11 +1190,11 @@ SINA.lectures["anat3-orbit"] = {
   {
    "q": "The orbital cavity",
    "options": [
-    "Has its roof constituted by the frontal bone",
-    "Has its internal wall consisting of the lacrimal bone",
-    "Has its internal wall made of the large wing of the sphenoid",
-    "Has at its bottom the upper sphenoidal fissure defined by the greater and the smaller wings of the sphenoid",
-    "Has its roof constituted by the lamina cribriformis"
+    "Has its roof formed by the frontal bone",
+    "Has the lacrimal bone in its medial wall",
+    "Has its medial wall formed by the greater wing of the sphenoid",
+    "Has at its apex the superior orbital fissure, between the greater and lesser wings of the sphenoid",
+    "Has its roof formed by the cribriform plate"
    ],
    "answers": [
     0,
@@ -23175,7 +23175,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    }
   },
   {
-   "q": "Obstruction of a vessel leads to right-sided infarction of the pons resulting in damage to the right sixth cranial nerve nucleus. This causes paralytic strabismus with one iris medially displaced than the other iris. The most likely muscle involved is:",
+   "q": "A blocked vessel causes a right-sided infarction of the pons that damages the nucleus of the right sixth cranial nerve. This gives a paralytic squint, with one eye turned further inward than the other. Which muscle is most likely involved?",
    "options": [
     "medial rectus muscle of right eye",
     "medial rectus muscle of left eye",
@@ -40516,8 +40516,8 @@ SINA.lectures["anat3-thyroid"] = {
    "q": "Regarding the relations of the lateral lobes of the thyroid:",
    "options": [
     "The inferior laryngeal nerve on the right arises below the aortic arch",
-    "The posteromedial border of the lateral lobes responds to the parathyroid glands",
-    "The medial side responds anteriorly to the pharynx and then the esophagus",
+    "The posteromedial border of the lateral lobes is related to the parathyroid glands",
+    "The medial side is related in front to the pharynx and then the esophagus",
     "The right inferior laryngeal nerve passes anteriorly to the branches of the inferior thyroid artery"
    ],
    "answers": [
@@ -55658,7 +55658,7 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "The brainstem:",
    "options": [
-    "Is closely related to the cribriformis lamina",
+    "Is closely related to the cribriform plate",
     "Is made of four compartments",
     "Is located in the posterior cerebral fossa",
     "Derives from the prosencephalon",
@@ -55726,11 +55726,11 @@ SINA.lectures["anat3-brainstem"] = {
   {
    "q": "The brainstem: (choose all)",
    "options": [
-    "Goes through to the tentorial incisure",
-    "Gives way exclusively to the descending white matter tracts",
+    "Passes through the tentorial notch",
+    "Carries only descending white matter tracts",
     "Is related to the clivus anteriorly",
-    "Is related to the occipital scale posteriorly",
-    "Is related to the petrosal pyramid posteriorly"
+    "Is related to the occipital squama posteriorly",
+    "Is related to the petrous pyramid posteriorly"
    ],
    "answers": [
     0,
@@ -61741,7 +61741,7 @@ SINA.lectures["anat3-cerebrum"] = {
     "Lenticular nucleus",
     "Caudate nucleus",
     "Subthalamic nucleus",
-    "Locus Niger"
+    "Substantia nigra"
    ],
    "answers": [
     1,
@@ -62145,7 +62145,7 @@ SINA.lectures["anat3-cerebrum"] = {
    }
   },
   {
-   "q": "How many portions does the caudate nucleus have, and what is the name of its anterior-inferior part?",
+   "q": "How many parts does the caudate nucleus have, and which part reaches down into the temporal lobe?",
    "options": [
     "One; Anterior",
     "Two; Body",
@@ -62153,7 +62153,7 @@ SINA.lectures["anat3-cerebrum"] = {
     "Four; Head"
    ],
    "answer": 2,
-   "why": "Three parts: head, body, tail. The tail curves down and forward into the temporal lobe, in the roof of the inferior horn, and ends at the amygdala, so the test calls it the anterior-inferior part. The front of the whole nucleus is the head, but the test offers \"Head\" only with the wrong count.",
+   "why": "Three parts: head, body and tail. The tail curves down and forward into the temporal lobe, in the roof of the inferior horn, and ends at the amygdala.",
    "notes": [
     "Three parts.",
     "The caudate has three parts, and the body is the middle one.",
@@ -72522,8 +72522,8 @@ SINA.lectures["anat3-descending-tracts"] = {
     "the medial lemniscal pathway",
     "the lateral lemniscus pathway",
     "the extra-lemniscal pathway",
-    "the pyramidal way",
-    "the extrapyramidal way"
+    "the pyramidal pathway",
+    "the extrapyramidal pathway"
    ],
    "answer": 3,
    "why": "The pyramidal tracts carry voluntary motor control; the extrapyramidal system handles involuntary, automatic control.",
@@ -72952,7 +72952,7 @@ SINA.lectures["anat3-descending-tracts"] = {
    "multi": true,
    "why": "The medial reticulospinal tract, from the pons, facilitates voluntary movement and raises muscle tone; the lateral, from the medulla, inhibits it and lowers tone. The reticular formation also controls posture and reflexes. So the tract influences voluntary and reflex movement, which is Pr Rghioui's key. Acting on motor neurons is how every descending tract works, and the lecture gives the extensor role to the vestibulospinal tracts.",
    "notes": [
-    "True of every descending tract, so it is not the function that marks this one out; Pr Rghioui's key leaves it out.",
+    "Wrong: true of every descending tract, so it does not mark this one out.",
     "",
     "",
     "The lecture gives the anti-gravity extensor role to the vestibulospinal tracts, not the reticulospinal."
@@ -72969,7 +72969,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     "reticulo-vs-vestibulo"
    ],
    "whyNot": [
-    "True of every descending tract, so it is not the function that marks this one out; Pr Rghioui's key leaves it out.",
+    "True of every descending tract, so it does not mark this one out.",
     null,
     null,
     "The lecture gives the anti-gravity extensor role to the vestibulospinal tracts, not the reticulospinal."
@@ -73238,11 +73238,11 @@ SINA.lectures["anat3-descending-tracts"] = {
     "Initiates Voluntary Movement"
    ],
    "answer": 1,
-   "why": "The vestibulospinal tracts keep balance and posture by driving the anti-gravity muscles, above all the extensors of the leg. Pr Rghioui's key is the extensors.",
+   "why": "The vestibulospinal tracts keep balance and posture by driving the anti-gravity muscles, above all the extensors of the leg.",
    "notes": [
     "The slides list arm flexors among the anti-gravity muscles, but the tract is known for facilitating extensors.",
     "",
-    "Posture is what the tract achieves; it does it by driving the anti-gravity extensors, which is the line Pr Rghioui keys.",
+    "Wrong: posture is the result; the tract achieves it by driving the anti-gravity extensors.",
     "Initiating voluntary movement is the motor cortex and pyramidal tract."
    ],
    "tags": [
@@ -73259,7 +73259,7 @@ SINA.lectures["anat3-descending-tracts"] = {
    "whyNot": [
     "The slides list arm flexors among the anti-gravity muscles, but the tract is known for facilitating extensors.",
     null,
-    "Posture is what the tract achieves; it does it by driving the anti-gravity extensors, which is the line Pr Rghioui keys.",
+    "Posture is the result; the tract achieves it by driving the anti-gravity extensors.",
     "Initiating voluntary movement is the motor cortex and pyramidal tract."
    ],
    "origin": {
@@ -84182,10 +84182,10 @@ SINA.lectures["anat3-ventricles"] = {
     "Pia mater"
    ],
    "answer": 0,
-   "why": "The arachnoid is the avascular layer, covering the brain loosely without dipping into the sulci. The printed key gives dura mater, which is wrong: the dura is the vascular outer layer that holds the venous sinuses. The pia lies on the brain surface but carries the pial vessels.",
+   "why": "The arachnoid is the avascular layer, covering the brain loosely without dipping into the sulci. The dura is the vascular outer layer that holds the venous sinuses, and the pia lies on the brain surface but carries the pial vessels. Pr Rghioui's paper gave dura mater here, which is wrong.",
    "notes": [
     "",
-    "The dura is the outer layer against the skull and holds the venous sinuses; the printed key gives it, wrongly.",
+    "Wrong: the dura is the outer layer against the skull, and it is vascular: it holds the venous sinuses.",
     "A space, not a layer.",
     "The pia lies on the surface but is not avascular: it carries the pial vessels."
    ],
@@ -84202,7 +84202,7 @@ SINA.lectures["anat3-ventricles"] = {
    ],
    "whyNot": [
     null,
-    "The dura is the outer layer against the skull and holds the venous sinuses; the printed key gives it, wrongly.",
+    "The dura is the outer layer against the skull, and it is vascular: it holds the venous sinuses.",
     "A space, not a layer.",
     "The pia lies on the surface but is not avascular: it carries the pial vessels."
    ],
@@ -84601,7 +84601,7 @@ SINA.lectures["anat3-ventricles"] = {
    "notes": [
     "Removes CSF; creates no pathway.",
     "Not a treatment the lecture names.",
-    "A shunt diverts CSF out of the head to another cavity, usually the peritoneum; ETV is the one that opens a new route inside the ventricular system. The printed key also gives the shunt.",
+    "Wrong: a shunt diverts CSF out of the head to another cavity, usually the peritoneum; it does not open a new pathway inside the ventricles.",
     ""
    ],
    "tags": [
@@ -84618,7 +84618,7 @@ SINA.lectures["anat3-ventricles"] = {
    "whyNot": [
     "Removes CSF; creates no pathway.",
     "Not a treatment the lecture names.",
-    "A shunt diverts CSF out of the head to another cavity, usually the peritoneum; ETV is the one that opens a new route inside the ventricular system. The printed key also gives the shunt.",
+    "A shunt diverts CSF out of the head to another cavity, usually the peritoneum; it does not open a new pathway inside the ventricles.",
     null
    ],
    "origin": {
@@ -89415,7 +89415,7 @@ SINA.lectures["anat3-neuro-intro"] = {
    }
   },
   {
-   "q": "The central nervous system is consisted by:",
+   "q": "The central nervous system consists of:",
    "options": [
     "The spinal cord",
     "The cerebrum",
@@ -89489,13 +89489,13 @@ SINA.lectures["anat3-neuro-intro"] = {
    }
   },
   {
-   "q": "The 3 membranes protecting the brain are :",
+   "q": "The three membranes protecting the brain are:",
    "options": [
     "Arachnoid",
     "Dura mater",
     "Membrana tectoria",
     "Pia mater",
-    "Periost"
+    "Periosteum"
    ],
    "answers": [
     0,
@@ -91220,7 +91220,7 @@ SINA.lectures["anat3-neuro-intro"] = {
    }
   },
   {
-   "q": "In transversal transformation of the neural tube The ventral wall: (the neuroblasts) will give :",
+   "q": "As the neural tube develops, what do the neuroblasts of its ventral (basal) plate become?",
    "options": [
     "The sensory neurons on which the dorsal roots of the spinal nerves end.",
     "The sympathetic chain ganglia that lie alongside the vertebral column.",
@@ -103264,19 +103264,19 @@ SINA.lectures["anat3-skull-tutorial"] = {
    }
   },
   {
-   "q": "What is the bony relationship of the frontal bone at the bottom and back?",
+   "q": "Which bones meet the frontal bone behind and below?",
    "options": [
     "Parietal bones",
-    "Malar bones",
+    "Zygomatic bones",
     "Nasal bones",
-    "Sphenoid wings"
+    "Greater and lesser wings of the sphenoid"
    ],
    "answers": [
     0,
     3
    ],
    "multi": true,
-   "why": "Behind, the frontal meets the parietals at the coronal suture; below and behind, the wings of the sphenoid. Pr Rghioui's key gives both the parietal bones and the sphenoid wings, and both are right.",
+   "why": "Behind, the frontal meets the parietals at the coronal suture; below and behind, it meets the wings of the sphenoid. Both are right.",
    "notes": [
     "",
     "The malar, zygomatic, bones meet it laterally at the outer orbit, not behind.",
@@ -103444,9 +103444,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
   {
    "q": "The frontal sinus is located in the thickness of the frontal bone wall at the level of:",
    "options": [
-    "Nasal spike",
+    "Nasal spine",
     "Glabella",
-    "Frontal humps",
+    "Frontal eminences",
     "Superciliary arches"
    ],
    "answers": [
@@ -103454,7 +103454,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
     3
    ],
    "multi": true,
-   "why": "Pr Rghioui's key is the glabella. Most textbooks give the superciliary arches as the surface landmark too, so both are keyed here.",
+   "why": "The frontal sinus lies in the thickness of the frontal bone behind the glabella, Pr Rghioui's answer, and the superciliary arches, which most textbooks add; both are right.",
    "notes": [
     "The nasal spine is below, at the root of the nose.",
     "",
@@ -103943,12 +103943,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "More than 1/3"
    ],
    "answer": 3,
-   "why": "Pr Rghioui's key: more than a third; the two parietals form most of the roof and sides of the vault. No textbook figure confirms the exact share, so learn it as his key.",
+   "why": "Each parietal bone forms more than a third of the vault, which is Pr Rghioui's figure: the two parietals make most of its roof and sides.",
    "notes": [
-    "His key says more than a third.",
-    "His key says more than a third.",
-    "One bone of eight does not make half the vault.",
-    ""
+    "Wrong: too little: each parietal forms more than a third of the vault.",
+    "Wrong: too little: each parietal forms more than a third of the vault.",
+    "Wrong: one bone of eight does not make half the vault.",
+    "Correct: the two parietals make most of the roof and sides of the vault."
    ],
    "tags": [
     "parietal bone - size"
@@ -103962,8 +103962,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     null
    ],
    "whyNot": [
-    "His key says more than a third.",
-    "His key says more than a third.",
+    "Too little: each parietal forms more than a third of the vault.",
+    "Too little: each parietal forms more than a third of the vault.",
     "One bone of eight does not make half the vault.",
     null
    ],
@@ -103974,7 +103974,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
    }
   },
   {
-   "q": "What is the shape of the temporal scale (pars squamosa) of the temporal bone?",
+   "q": "What is the shape of the temporal squama (pars squamosa) of the temporal bone?",
    "options": [
     "Spherical",
     "Thin bony blade",
@@ -104063,10 +104063,10 @@ SINA.lectures["anat3-skull-tutorial"] = {
   {
    "q": "Which part of the temporal bone contains the inner ear and has an external base and internal summit?",
    "options": [
-    "Petra/petrosal bone/petrous pyramid",
-    "Fallopian aqueduct",
-    "Tympanal bone",
-    "Temporal scale"
+    "Petrous pyramid",
+    "Facial canal, or Fallopian aqueduct",
+    "Tympanic bone",
+    "Temporal squama"
    ],
    "answer": 0,
    "why": "The petrous pyramid (petra) holds the inner ear; its base faces out and its apex, the summit, points in towards the clivus.",
@@ -104192,10 +104192,10 @@ SINA.lectures["anat3-skull-tutorial"] = {
   {
    "q": "What orifice is found in the petrous pyramid of the temporal bone and transmits the internal carotid artery (ICA)?",
    "options": [
-    "Fallopian aqueduct",
+    "Facial canal, or Fallopian aqueduct",
     "External auditory canal",
     "Carotid canal",
-    "Tympanal bone"
+    "Tympanic bone"
    ],
    "answer": 2,
    "why": "The carotid canal runs through the petrous pyramid; the tutorial lists it as where the internal carotid artery enters.",
@@ -104284,10 +104284,10 @@ SINA.lectures["anat3-skull-tutorial"] = {
   {
    "q": "Which bone forms the major part of the external auditory canal?",
    "options": [
-    "Temporal scale",
-    "Tympanal bone",
+    "Temporal squama",
+    "Tympanic bone",
     "Parietal bone",
-    "Petra/petrosal bone/petrous pyramid"
+    "Petrous pyramid"
    ],
    "answer": 1,
    "why": "The tympanic bone forms most of the external auditory canal.",
@@ -104601,7 +104601,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
   {
    "q": "The foramen magnum is bounded anteriorly by:",
    "options": [
-    "Occipital scale",
+    "Occipital squama",
     "Nasal bones",
     "Parietal bones",
     "Posterior edge of the pars basilaris"
@@ -104687,7 +104687,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "q": "What is the posterior margin of the foramen magnum formed by?",
    "options": [
     "Cribriform plate",
-    "Occipital scale",
+    "Occipital squama",
     "Frontal bone",
     "Ethmoidal bone"
    ],
@@ -104752,7 +104752,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "options": [
     "Temporal bone",
     "Sphenoid bone",
-    "Glenoid cavity of Atlas, C1",
+    "Superior articular facets of the atlas, C1",
     "Parietal bone"
    ],
    "answer": 2,
@@ -104812,15 +104812,15 @@ SINA.lectures["anat3-skull-tutorial"] = {
    }
   },
   {
-   "q": "The lateral masses of the occipital bone are also known as:",
+   "q": "What sits on the under-surface of the lateral masses of the occipital bone, on each side of the foramen magnum?",
    "options": [
-    "Parietal bones",
-    "Occipital condyles",
-    "Squama occipitalis",
-    "Basilar portion"
+    "The parietal bones",
+    "The occipital condyles",
+    "The occipital squama",
+    "The basilar part"
    ],
    "answer": 1,
-   "why": "From Pr Rghioui's test, whose key equates the lateral masses with the occipital condyles. Slide 21: the lateral masses of the occipital bone include the condyles and the anterior and posterior condylar foramina; strictly, the condyles are on the lower surface of the lateral masses.",
+   "why": "The lateral masses of the occipital bone flank the foramen magnum; the occipital condyles sit on their lower surface, with the anterior and posterior condylar foramina (slide 21).",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/21.jpg",
@@ -104829,10 +104829,10 @@ SINA.lectures["anat3-skull-tutorial"] = {
     }
    ],
    "notes": [
-    "Separate vault bones.",
-    "",
-    "The squama is behind the foramen magnum.",
-    "The basilar part is in front of it."
+    "Wrong: separate bones of the vault.",
+    "Correct: the condyles are on the lower surface of the lateral masses and rest on the atlas.",
+    "Wrong: the squama is behind the foramen magnum.",
+    "Wrong: the basilar part is in front of it."
    ],
    "tags": [
     "occipital bone - condyles"
@@ -104846,7 +104846,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "magnum-bounds"
    ],
    "whyNot": [
-    "Separate vault bones.",
+    "Separate bones of the vault.",
     null,
     "The squama is behind the foramen magnum.",
     "The basilar part is in front of it."
@@ -104948,11 +104948,11 @@ SINA.lectures["anat3-skull-tutorial"] = {
    }
   },
   {
-   "q": "What is the term for the external occipital protrusion or protuberance?",
+   "q": "What is the external occipital protuberance also called?",
    "options": [
     "Glenoid cavity",
     "Pterion",
-    "Protuberance",
+    "Lambda",
     "Inion"
    ],
    "answer": 3,
@@ -104960,7 +104960,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "notes": [
     "On the temporal bone, for the mandible.",
     "H-shaped junction on the side of the vault.",
-    "Repeats the stem; not a name.",
+    "Wrong: lambda is where the sagittal and lambdoid sutures meet, higher up.",
     ""
    ],
    "tags": [
@@ -104977,7 +104977,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "whyNot": [
     "On the temporal bone, for the mandible.",
     "H-shaped junction on the side of the vault.",
-    "Repeats the stem; not a name.",
+    "Lambda is where the sagittal and lambdoid sutures meet, higher up.",
     null
    ],
    "origin": {
@@ -105035,20 +105035,20 @@ SINA.lectures["anat3-skull-tutorial"] = {
    }
   },
   {
-   "q": "What is the function of the frontal bone in the facial mass?",
+   "q": "What is the frontal bone's main role in the facial skeleton?",
    "options": [
-    "Forms the ceiling of the orbit",
-    "Articulates with the malar bones",
-    "Provides structural support to the nasal bones",
-    "Separates the frontal and sphenoidal bones"
+    "It forms the roof of the orbit",
+    "It joins the zygomatic bones",
+    "It supports the nasal bones",
+    "It forms the floor of the orbit"
    ],
    "answer": 0,
    "why": "The orbital part of the frontal bone forms the roof of the orbit, and from inside, most of the anterior fossa floor.",
    "notes": [
-    "",
-    "It does meet the malar bones, but that is a relation, not its function in his key.",
-    "It meets the nasal bones, but his key is the orbital roof.",
-    "Meaningless: the frontal cannot separate itself from another bone."
+    "Correct: its orbital part forms the roof of each orbit.",
+    "Wrong: it does meet the zygomatic bones at the outer orbit, but that is a joint, not its role in the face.",
+    "Wrong: it meets the nasal bones at the root of the nose, but its role in the face is the orbital roof.",
+    "Wrong: the orbital floor is formed mostly by the maxilla."
    ],
    "tags": [
     "frontal bone - orbit"
@@ -105063,9 +105063,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    ],
    "whyNot": [
     null,
-    "It does meet the malar bones, but that is a relation, not its function in his key.",
-    "It meets the nasal bones, but his key is the orbital roof.",
-    "Meaningless: the frontal cannot separate itself from another bone."
+    "It does meet the zygomatic bones at the outer orbit, but that is a joint, not its role in the face.",
+    "It meets the nasal bones at the root of the nose, but its role in the face is the orbital roof.",
+    "The orbital floor is formed mostly by the maxilla."
    ],
    "origin": {
     "kind": "lecturer",
@@ -105077,7 +105077,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "q": "The fusion of the two hemi-frontals is represented by which feature?",
    "options": [
     "Glabella",
-    "Frontal humps",
+    "Frontal eminences",
     "Metopic suture",
     "Superciliary arches"
    ],
@@ -105267,10 +105267,10 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "q": "The temporal bone",
    "options": [
     "Provides passage to the internal carotid artery",
-    "Straddles the middle and posterior stages",
-    "Consists of the temporal scale, the petrous pyramid and the tympanic bone",
+    "Straddles the middle and posterior cranial fossae",
+    "Consists of the temporal squama, the petrous pyramid and the tympanic bone",
     "Includes the mastoid process among its constituents",
-    "Passes exclusively through the facial nerve"
+    "Transmits only the facial nerve"
    ],
    "answers": [
     0,
@@ -105317,7 +105317,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "options": [
     "Has on its internal surface the grooves of the middle meningeal artery",
     "Is bordered by the lambdoid suture behind, the sagittal suture medially and the coronal suture in front",
-    "Exposes the superior temporal line on its external surface",
+    "Shows the superior temporal line on its external surface",
     "Is bordered by the lambdoid suture anteriorly, the sagittal suture medially and the coronal suture posteriorly",
     "Is related to the crista galli process"
    ],
@@ -105390,7 +105390,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "options": [
     "Coronal arch",
     "Lambdoid arch",
-    "Parieto squamal arch",
+    "Parieto-squamal arch",
     "Sagittal arch"
    ],
    "answer": 0,
@@ -105496,20 +105496,20 @@ SINA.lectures["anat3-skull-tutorial"] = {
    }
   },
   {
-   "q": "What clinical application is associated with the sagittal arch of the neurocranium?",
+   "q": "What is the sagittal arch of the vault used to evaluate?",
    "options": [
-    "Perfor morphometric study",
-    "Metric suture evaluation",
-    "Defects in the corpus callosum identification",
-    "Chiari malformation assessment"
+    "The skull's overall shape and measurements",
+    "The metopic and sagittal sutures",
+    "Defects of the corpus callosum",
+    "A Chiari malformation"
    ],
    "answer": 1,
-   "why": "His key: suture evaluation. The sagittal arch runs in the midline over the metopic and sagittal sutures, so it is where they are assessed ('metric' is probably 'metopic').",
+   "why": "The sagittal arch runs in the midline over the metopic and sagittal sutures; the tutorial says it is used to evaluate these sutures.",
    "notes": [
-    "Garbled stock option from the imaging question.",
-    "",
-    "Brain MRI finding, not a vault arch.",
-    "A posterior fossa malformation, not a vault arch finding."
+    "Wrong: skull measurements are made on high-resolution CT, not tied to one arch.",
+    "Correct: the sagittal arch runs in the midline over the metopic and sagittal sutures, and is used to evaluate them.",
+    "Wrong: corpus callosum defects are seen on brain MRI.",
+    "Wrong: a Chiari malformation concerns the posterior fossa and foramen magnum, not a vault arch."
    ],
    "tags": [
     "vault - arches"
@@ -105523,10 +105523,10 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "stock-filler"
    ],
    "whyNot": [
-    "Garbled stock option from the imaging question.",
+    "Skull measurements are made on high-resolution CT, not tied to one arch.",
     null,
-    "Brain MRI finding, not a vault arch.",
-    "A posterior fossa malformation, not a vault arch finding."
+    "Corpus callosum defects are seen on brain MRI.",
+    "A Chiari malformation concerns the posterior fossa and foramen magnum, not a vault arch."
    ],
    "origin": {
     "kind": "lecturer",
@@ -105563,7 +105563,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "q": "Which sutures are part of the coronal arch's anterior branches?",
    "options": [
     "Sagittal and lambdoid sutures",
-    "Lambdoid and parieto squamous sutures",
+    "Lambdoid and squamous sutures",
     "Occipitomastoid and sphenoid-occipital sutures",
     "Fronto-sphenoidal and ethmoido-sphenoidal sutures"
    ],
@@ -105670,20 +105670,20 @@ SINA.lectures["anat3-skull-tutorial"] = {
    }
   },
   {
-   "q": "What structure joins the coronal and lambdoid sutures, forming the parieto squamal arch?",
+   "q": "The parieto-squamal arch follows the squamous suture from the coronal suture to the lambdoid suture. At which landmark does it reach the lambdoid suture?",
    "options": [
     "Bregma",
     "Asterion",
-    "Sella turcica",
+    "Pterion",
     "Lambda"
    ],
    "answer": 1,
-   "why": "The squamous suture does the joining: the parieto-squamal arch runs along it from the pterion, at the coronal end, to the asterion, where the lambdoid, parietomastoid and occipitomastoid sutures meet. The asterion is the only option on that arch, so it is keyed here. The printed key, sella turcica, is wrong: the sella is a fossa of the sphenoid, not a junction of sutures.",
+   "why": "The parieto-squamal arch runs along the squamous suture, joining the coronal suture at the pterion to the lambdoid suture at the asterion. Pr Rghioui's test asked which structure joins the two sutures: that is the squamous suture itself, with the pterion and the asterion at its two ends.",
    "notes": [
-    "Joins coronal and sagittal sutures, at the top.",
-    "",
-    "The printed key, but wrong: a pituitary fossa of the sphenoid inside the skull.",
-    "Joins sagittal and lambdoid sutures, in the midline."
+    "Wrong: bregma is where the coronal and sagittal sutures meet, on top of the vault.",
+    "Correct: the asterion is where the lambdoid suture meets the parietomastoid and occipitomastoid sutures, at the back end of the squamous suture.",
+    "Wrong: the pterion is the front end of the arch, where it meets the coronal suture.",
+    "Wrong: lambda is where the sagittal and lambdoid sutures meet, in the midline."
    ],
    "tags": [
     "vault - arches",
@@ -105694,14 +105694,14 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "miss": [
     "bregma",
     null,
-    "sella",
+    "pterion",
     "lambda"
    ],
    "whyNot": [
-    "Joins coronal and sagittal sutures, at the top.",
+    "Bregma is where the coronal and sagittal sutures meet, on top of the vault.",
     null,
-    "The printed key, but wrong: a pituitary fossa of the sphenoid inside the skull.",
-    "Joins sagittal and lambdoid sutures, in the midline."
+    "The pterion is the front end of the arch, where it meets the coronal suture.",
+    "Lambda is where the sagittal and lambdoid sutures meet, in the midline."
    ],
    "origin": {
     "kind": "lecturer",
@@ -105732,29 +105732,6 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ],
-    "2": [
-     {
-      "q": "What does the sella turcica house?",
-      "options": [
-       "Pituitary gland",
-       "Pineal gland",
-       "Brainstem",
-       "Olfactory bulb and tract"
-      ],
-      "answer": 0,
-      "why": "The sella turcica of the sphenoid, in the middle fossa, houses the pituitary gland.",
-      "notes": [
-       "",
-       "Not in bone: part of the epithalamus.",
-       "Lies on the clivus, in the posterior fossa.",
-       "On the cribriform plate."
-      ],
-      "tags": [
-       "middle fossa - sella turcica"
-      ],
-      "level": "recall"
-     }
-    ],
     "3": [
      {
       "q": "Lambda is the meeting point of which sutures?",
@@ -105781,20 +105758,20 @@ SINA.lectures["anat3-skull-tutorial"] = {
    }
   },
   {
-   "q": "Which part of the cranial vault is centered on the core depression called the temporal fossa?",
+   "q": "Which surface of the cranial vault is centred on the temporal fossa?",
    "options": [
     "Lateral surface",
     "Anterior surface",
-    "Occipital part",
-    "Jugular part"
+    "Posterior surface",
+    "Superior surface"
    ],
    "answer": 0,
    "why": "The lateral surface of the vault is centred on the temporal fossa, with the pterion and asterion.",
    "notes": [
-    "",
-    "Centred on the frontal squama.",
-    "Centred on the occipital squama.",
-    "His name for the middle part of the outer base."
+    "Correct: the lateral surface is centred on the temporal fossa, with the pterion and asterion.",
+    "Wrong: the anterior surface is centred on the frontal squama and glabella.",
+    "Wrong: the posterior surface is centred on the occipital squama.",
+    "Wrong: the superior surface is the roof, along the sagittal suture."
    ],
    "tags": [
     "vault - surfaces"
@@ -105809,9 +105786,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    ],
    "whyNot": [
     null,
-    "Centred on the frontal squama.",
-    "Centred on the occipital squama.",
-    "His name for the middle part of the outer base."
+    "The anterior surface is centred on the frontal squama and glabella.",
+    "The posterior surface is centred on the occipital squama.",
+    "The superior surface is the roof, along the sagittal suture."
    ],
    "origin": {
     "kind": "lecturer",
@@ -105868,20 +105845,20 @@ SINA.lectures["anat3-skull-tutorial"] = {
    }
   },
   {
-   "q": "What is the term for the external surface of the parietal bone in the lateral surface of the cranial vault?",
+   "q": "What is the part of the parietal bone's outer surface inside the temporal fossa called?",
    "options": [
-    "Upper temporal line",
-    "Lower temporal line",
-    "Lateral portion of the occipital scale",
-    "Temporale surface"
+    "Superior temporal line",
+    "Inferior temporal line",
+    "Lateral part of the occipital squama",
+    "Temporal surface"
    ],
    "answer": 3,
-   "why": "His term: the part of the parietal's outer surface inside the temporal fossa, between the temporal lines, is the temporal surface.",
+   "why": "The part of the parietal bone's outer surface that lies inside the temporal fossa, below the superior temporal line, is its temporal surface.",
    "notes": [
-    "A line bounding that surface, not the surface.",
-    "A line crossing that surface, not the surface.",
-    "Occipital bone, not parietal.",
-    ""
+    "Wrong: a line bounding that surface, not the surface.",
+    "Wrong: a line crossing that surface, not the surface.",
+    "Wrong: occipital bone, not parietal.",
+    "Correct: the part of the parietal inside the temporal fossa, below the temporal lines."
    ],
    "tags": [
     "vault - surfaces",
@@ -105933,11 +105910,11 @@ SINA.lectures["anat3-skull-tutorial"] = {
    }
   },
   {
-   "q": "Which line defines the jugular, facial, and occipital parts on the lateral surface of the cranial vault?",
+   "q": "Which lines divide the outer surface of the skull base into its facial, middle (jugular) and occipital parts?",
    "options": [
-    "Temporale line",
+    "Temporal line",
     "Bizygomatic line",
-    "Bimastoidal line",
+    "Bimastoid line",
     "Pterion"
    ],
    "answers": [
@@ -105945,7 +105922,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
     2
    ],
    "multi": true,
-   "why": "The bizygomatic line in front and the bimastoid line behind divide the outer base into facial, middle (his 'jugular') and posterior (occipital) parts. The key prints both lines, which matches the tutorial.",
+   "why": "The bizygomatic line in front and the bimastoid line behind divide the outer base into facial, middle (Pr Rghioui's \"jugular\") and occipital parts.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/17.jpg",
@@ -105954,10 +105931,10 @@ SINA.lectures["anat3-skull-tutorial"] = {
     }
    ],
    "notes": [
-    "Bounds the temporal fossa, on the vault.",
-    "",
-    "",
-    "A point, not a line."
+    "Wrong: the temporal lines bound the temporal fossa, on the side of the vault.",
+    "Correct: the bizygomatic line separates the facial part from the middle part.",
+    "Correct: the bimastoid line separates the middle part from the occipital part.",
+    "Wrong: the pterion is a point on the side of the vault, not a line."
    ],
    "tags": [
     "outer base - dividing lines"
@@ -105971,10 +105948,10 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "pterion"
    ],
    "whyNot": [
-    "Bounds the temporal fossa, on the vault.",
+    "The temporal lines bound the temporal fossa, on the side of the vault.",
     null,
     null,
-    "A point, not a line."
+    "The pterion is a point on the side of the vault, not a line."
    ],
    "origin": {
     "kind": "lecturer",
@@ -106008,15 +105985,15 @@ SINA.lectures["anat3-skull-tutorial"] = {
    }
   },
   {
-   "q": "What is the term for the external auditory canal, glenoid cavity, foramen spinosum, and foramen ovale collectively in the jugular part?",
+   "q": "In the middle part of the outer skull base, which triangle holds the external auditory canal, the glenoid cavity and the foramina spinosum and ovale?",
    "options": [
     "Inferior orifice of the carotid canal",
-    "Anterior foramen lacerum",
-    "External antero-triangle",
-    "Posterointernal triangle"
+    "Foramen lacerum",
+    "Anterolateral triangle",
+    "Posteromedial triangle"
    ],
    "answer": 2,
-   "why": "These belong to the tutorial's anterolateral (temporal) triangle of the middle part, which his test calls the external antero-triangle.",
+   "why": "Each side of the middle part of the outer base is split into two triangles. The anterolateral (temporal) triangle, Pr Rghioui's \"external antero-triangle\", holds the external auditory canal, glenoid cavity and foramina ovale and spinosum; the posteromedial (occipital) triangle holds the condyles and condylar foramina.",
    "slides": [
     {
      "src": "files/slides/anat3-skull-tutorial/21.jpg",
@@ -106025,10 +106002,10 @@ SINA.lectures["anat3-skull-tutorial"] = {
     }
    ],
    "notes": [
-    "A single opening inside the same triangle.",
-    "A single opening, not a group.",
-    "",
-    "The posteromedial, occipital triangle: condyles and condylar foramina."
+    "Wrong: a single opening inside that triangle, not the region itself.",
+    "Wrong: a single opening, between the petrous apex and the sphenoid.",
+    "Correct: the anterolateral triangle, which Pr Rghioui calls the external antero-triangle.",
+    "Wrong: the posteromedial triangle holds the occipital condyles and condylar foramina."
    ],
    "tags": [
     "outer base - anterolateral triangle"
@@ -106042,10 +106019,10 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "occipital-triangle"
    ],
    "whyNot": [
-    "A single opening inside the same triangle.",
-    "A single opening, not a group.",
+    "A single opening inside that triangle, not the region itself.",
+    "A single opening, between the petrous apex and the sphenoid.",
     null,
-    "The posteromedial, occipital triangle: condyles and condylar foramina."
+    "The posteromedial triangle holds the occipital condyles and condylar foramina."
    ],
    "origin": {
     "kind": "lecturer",
@@ -106079,20 +106056,20 @@ SINA.lectures["anat3-skull-tutorial"] = {
    }
   },
   {
-   "q": "What structure is found in the infratemporal or zygomatic fossa?",
+   "q": "Which slender process points down and forward from the under-surface of the temporal bone, at the back of the infratemporal (zygomatic) fossa?",
    "options": [
     "Styloid process",
-    "Temporale surface",
+    "Pterygoid process",
     "Mastoid process",
-    "Pterion"
+    "Zygomatic process of the temporal bone"
    ],
    "answer": 0,
-   "why": "His key is the styloid process. Of the four, it is the only one below the zygomatic arch near the fossa: it projects at the back of the infratemporal region; the others lie on the outer vault or behind the ear.",
+   "why": "The styloid process is a slender spike pointing down and forward from the under-surface of the temporal bone; the tutorial lists it in the anterolateral triangle of the outer base. It lies at the back of the infratemporal fossa, the space below the zygomatic arch, while the pterygoid process of the sphenoid lies at its front.",
    "notes": [
-    "",
-    "Above the zygomatic arch, in the temporal fossa.",
-    "Behind the external auditory canal, outside the fossa.",
-    "Above the zygomatic arch, in the temporal fossa."
+    "Correct: the styloid process is a thin spike pointing down and forward, in front of the mastoid; Pr Rghioui places it at the infratemporal fossa.",
+    "Wrong: the pterygoid process hangs from the sphenoid, at the front and inner side of the fossa.",
+    "Wrong: the mastoid process is thick and blunt, behind the external auditory canal.",
+    "Wrong: it runs forward above the fossa to help form the zygomatic arch."
    ],
    "tags": [
     "outer base - infratemporal fossa"
@@ -106101,15 +106078,15 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "sec": "s10",
    "miss": [
     null,
-    "vault-surfaces",
-    "stock-filler",
-    "pterion"
+    "pterygoid",
+    "mastoid",
+    "zygomatic arch"
    ],
    "whyNot": [
     null,
-    "Above the zygomatic arch, in the temporal fossa.",
-    "Behind the external auditory canal, outside the fossa.",
-    "Above the zygomatic arch, in the temporal fossa."
+    "The pterygoid process hangs from the sphenoid, at the front and inner side of the fossa.",
+    "The mastoid process is thick and blunt, behind the external auditory canal.",
+    "It runs forward above the fossa to help form the zygomatic arch."
    ],
    "origin": {
     "kind": "lecturer",
@@ -106168,11 +106145,11 @@ SINA.lectures["anat3-skull-tutorial"] = {
   {
    "q": "The lateral surface of the calvaria",
    "options": [
-    "Exposes among its anatomical reliefs the pterion and asterion",
-    "Exposes among its anatomical reliefs the pterion and the inion",
-    "Shows among its anatomical reliefs the pterygoid apophysis",
+    "Shows among its landmarks the pterion and asterion",
+    "Shows among its landmarks the pterion and the inion",
+    "Shows among its landmarks the pterygoid process",
     "Is centered on the temporal fossa",
-    "Exposes the pterion which corresponds to the meeting point between the sphenoidal, frontal, parietal and temporal bones"
+    "Shows the pterion, the meeting point of the sphenoidal, frontal, parietal and temporal bones"
    ],
    "answers": [
     0,
@@ -106241,10 +106218,10 @@ SINA.lectures["anat3-skull-tutorial"] = {
   {
    "q": "The posterior surface of the skull vault",
    "options": [
-    "Exposes among its anatomical landmarks the external occipital protuberance",
-    "Shows among its anatomical landmarks the inion",
-    "Exposes among its anatomical landmarks the nasion",
-    "Is centered on the occipital scale",
+    "Shows among its landmarks the external occipital protuberance",
+    "Shows among its landmarks the inion",
+    "Shows among its landmarks the nasion",
+    "Is centered on the occipital squama",
     "Consists of the occipital bone and the two parietals"
    ],
    "answers": [
@@ -106315,11 +106292,11 @@ SINA.lectures["anat3-skull-tutorial"] = {
   {
    "q": "The upper surface of the calvaria",
    "options": [
-    "Shows among its anatomical reliefs the pterion",
-    "Consists of the frontal scale, the two parietal bones and the occipital bone",
-    "Is concave towards the top",
+    "Shows among its landmarks the pterion",
+    "Consists of the frontal squama, the two parietal bones and the occipital bone",
+    "Is concave upward",
     "Is centered on the asterion",
-    "Exposes among its anatomical reliefs the lambdoid suture"
+    "Shows among its landmarks the lambdoid suture"
    ],
    "answers": [
     1,
@@ -106410,11 +106387,11 @@ SINA.lectures["anat3-skull-tutorial"] = {
   {
    "q": "The anterior surface of the vault",
    "options": [
-    "Shows among its anatomical reliefs the nasion",
+    "Shows among its landmarks the nasion",
     "Has a rough and concave surface",
-    "Exposes among its anatomical reliefs the frontal bumps",
-    "Is centered by the glabella",
-    "Is formed by the temporal scale"
+    "Shows among its landmarks the frontal eminences",
+    "Is centred on the glabella",
+    "Is formed by the temporal squama"
    ],
    "answers": [
     0,
@@ -106422,7 +106399,7 @@ SINA.lectures["anat3-skull-tutorial"] = {
     3
    ],
    "multi": true,
-   "why": "The anterior surface is the frontal squama, smooth and convex, centred by the glabella, its midline relief, and showing the nasion and the frontal bumps (eminences).",
+   "why": "The anterior surface is the frontal squama, smooth and convex, centred by the glabella, its midline relief, and showing the nasion and the frontal eminences (eminences).",
    "notes": [
     "",
     "The outer vault is smooth and convex.",
@@ -108322,9 +108299,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    }
   },
   {
-   "q": "The pain tract goes in:",
+   "q": "Pain travels in:",
    "options": [
-    "The pyramidal way",
+    "The pyramidal pathway",
     "The lateral lemniscus pathway",
     "The medial lemniscal pathway",
     "The extrapyramidal pathway",
