@@ -1386,6 +1386,177 @@ SINA.lectures["genetics1-intro"] = {
     "diagram-label"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A boy with albinism has no melanin in his skin, hair and eyes. His DNA carries a change in a gene needed to make melanin. Which chain best links his DNA change to what is seen?",
+   "options": [
+    "DNA change, then altered protein by transcription, then altered mRNA by translation, no melanin",
+    "DNA change, then altered mRNA by transcription, then a non-functional protein by translation",
+    "DNA change, then altered mRNA by replication, which itself fails to make the melanin pigment",
+    "DNA change in his mitochondria only, since the main genome lies in the mitochondria",
+    "DNA change, which itself should have acted as the catalyst making melanin, so none is made"
+   ],
+   "answer": 1,
+   "why": "The base sequence of DNA codes for proteins, and proteins determine the phenotype. The central dogma runs DNA → RNA by transcription, then RNA → protein by translation in the cytoplasm. A change in the gene gives an altered mRNA and then a non-functional protein, here one needed for melanin; that is how albinism arises.",
+   "notes": [
+    "The order is swapped: transcription makes RNA from DNA, and translation makes protein from RNA.",
+    "",
+    "Replication copies DNA into DNA; RNA is made by transcription, and it is a protein, not the mRNA, that does the work.",
+    "The main genome is in the nucleus; mitochondria hold a small extra genome.",
+    "DNA holds the information; proteins, made from it, do the work in the cell."
+   ],
+   "miss": [
+    "transcription-translation-swapped",
+    null,
+    "replication-makes-rna",
+    "main-genome-mitochondria",
+    "dna-as-catalyst"
+   ],
+   "tags": [
+    "clinical-case",
+    "Central dogma - genotype to phenotype"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which process makes RNA from DNA, and which makes protein from RNA?",
+      "options": [
+       "Translation, then transcription",
+       "Replication, then translation",
+       "Transcription, then replication",
+       "Transcription, then translation"
+      ],
+      "answer": 3,
+      "why": "Transcription copies DNA into RNA; translation reads the RNA to make protein, in the cytoplasm. Replication copies DNA into DNA.",
+      "notes": [
+       "This is the reverse order.",
+       "Replication makes DNA from DNA, not RNA.",
+       "Replication makes DNA, not protein.",
+       ""
+      ],
+      "tags": [
+       "Transcription and translation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A laboratory reads one strand of a patient's gene as 5′-ATGCCGAA-3′. The report must give the paired strand, also written from 5′ to 3′. Which is it?",
+   "options": [
+    "5′-TACGGCTT-3′",
+    "5′-AAGCCGTA-3′",
+    "5′-TTCGGCAT-3′",
+    "5′-UACGGCUU-3′",
+    "5′-ATGCCGAA-3′"
+   ],
+   "answer": 2,
+   "why": "The two strands are complementary, A with T and G with C, and antiparallel: the partner of 5′-ATGCCGAA-3′ runs 3′-TACGGCTT-5′. Written from its own 5′ end, that is 5′-TTCGGCAT-3′. Writing the complement without reversing it gives the wrong direction.",
+   "notes": [
+    "These are the right bases, but read 3′ to 5′; written 5′ to 3′ the order must be reversed.",
+    "This only reverses the strand without pairing the bases.",
+    "",
+    "Uracil belongs to RNA; a DNA strand pairs A with T.",
+    "This is the original strand itself, not its partner."
+   ],
+   "miss": [
+    "complement-not-reversed",
+    "reversed-not-complemented",
+    null,
+    "uracil-in-dna",
+    "same-strand"
+   ],
+   "tags": [
+    "clinical-case",
+    "Antiparallel strands - complement written 5′ to 3′"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "In double-stranded DNA, how do the two strands run?",
+      "options": [
+       "Antiparallel, one 5′→3′ facing the other 3′→5′",
+       "Parallel, both from 5′ to 3′ in the same direction",
+       "Antiparallel, with A paired to G and C paired to T",
+       "Parallel, with each strand made of identical bases"
+      ],
+      "answer": 0,
+      "why": "DNA is a double helix of two antiparallel strands: 5′→3′ paired with 3′→5′, with A opposite T and G opposite C. To write the partner strand 5′ to 3′, take the complement and reverse it.",
+      "notes": [
+       "",
+       "The strands run in opposite directions, not the same one.",
+       "The strands are antiparallel, but A pairs with T and G with C.",
+       "The strands are complementary, not identical."
+      ],
+      "tags": [
+       "DNA - antiparallel strands"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A genetic test uses a 10-nucleotide DNA probe, 5′-GCATGCCTAG-3′, that pairs fully with a patient's DNA. How many hydrogen bonds hold the probe on its target, and would a probe of the same length but richer in A and T hold by more or fewer?",
+   "options": [
+    "24; fewer",
+    "26; more",
+    "20; the same",
+    "26; fewer",
+    "30; fewer"
+   ],
+   "answer": 3,
+   "why": "The probe has 6 G or C and 4 A or T. From their hydrogen bond donors and acceptors, a G-C pair holds by 3 hydrogen bonds and an A-T pair by 2: 6 × 3 + 4 × 2 = 18 + 8 = 26. A probe richer in A and T swaps 3-bond pairs for 2-bond pairs, so it holds by fewer.",
+   "notes": [
+    "24 comes from swapping the counts, 2 bonds per G-C and 3 per A-T; it is the other way round.",
+    "26 is right, but A-T pairs hold by 2 bonds, fewer than G-C pairs, so more A and T means fewer bonds.",
+    "Pairs do not all hold by 2 bonds: G-C pairs hold by 3.",
+    "",
+    "30 counts 3 bonds for every pair; A-T pairs hold by only 2."
+   ],
+   "miss": [
+    "at3-gc2",
+    "at-more-bonds",
+    "all-pairs-two",
+    null,
+    "all-pairs-three"
+   ],
+   "tags": [
+    "clinical-case",
+    "Hydrogen bonds - A-T versus G-C"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Guanine offers 2 hydrogen bond donors and 1 acceptor; cytosine offers 1 donor and 2 acceptors. How many hydrogen bonds join them?",
+      "options": [
+       "2",
+       "4",
+       "3",
+       "1"
+      ],
+      "answer": 2,
+      "why": "Each donor on one base faces an acceptor on the other: guanine's 2 donors meet 2 of cytosine's acceptors, and cytosine's 1 donor meets guanine's 1 acceptor, giving 3 hydrogen bonds. Adenine, with 1 donor and 1 acceptor, forms 2 with thymine.",
+      "notes": [
+       "2 is the A-T pair, whose bases have 1 donor and 1 acceptor each.",
+       "There are only 3 donor-acceptor matches between the two bases.",
+       "",
+       "Each base offers more than one match."
+      ],
+      "tags": [
+       "G-C pairing - hydrogen bonds"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -3294,6 +3465,175 @@ SINA.lectures["genetics1-genome"] = {
     "diagram-label"
    ],
    "followUps": {}
+  },
+  {
+   "q": "In a paternity test, one STR locus gives the child 5 and 7 repeats, the mother 5 and 9 repeats, and the alleged father 6 and 8 repeats. What does this locus show?",
+   "options": [
+    "Either of the child's alleles could be the paternal one, so he cannot be excluded at this locus",
+    "He fits, since his 6 and 8 repeats differ from the child's 7 by only one repeat",
+    "The child's 7-repeat allele must be paternal, and he has none, so this locus excludes him",
+    "STRs vary too much between people to be used for paternity"
+   ],
+   "answer": 2,
+   "why": "At an STR locus each repeat number is an allele, one inherited from each parent. The mother has 5 and 9, so she gave the child the 5; the 7 must have come from the father. The alleged father carries 6 and 8 and no 7, so at this locus he cannot be the father. The high variability of STRs is exactly what makes them useful in paternity tests. In practice a laboratory tests many loci and excludes a man only on more than one mismatch, since an STR can occasionally mutate.",
+   "notes": [
+    "The mother carries 5 but no 7, so the 7 cannot be maternal and must be the father's.",
+    "Each repeat number is a separate allele; 6 and 8 are different alleles from 7, not near matches.",
+    "",
+    "Their wide variation in repeat number is what makes STRs markers for paternity tests and forensics."
+   ],
+   "miss": [
+    "paternal-allele-not-deduced",
+    "near-repeat-matches",
+    null,
+    "str-not-for-paternity"
+   ],
+   "tags": [
+    "clinical-case",
+    "STR - paternity testing"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "At an STR locus, a child has 4 and 11 repeats and the mother has 4 and 6. Which allele must the father have given?",
+      "options": [
+       "The 11-repeat allele",
+       "The 4-repeat allele",
+       "The 6-repeat allele",
+       "Either the 4 or the 11"
+      ],
+      "answer": 0,
+      "why": "Each parent gives one allele. The mother has no 11, so the child's 11 must be paternal and the 4 maternal.",
+      "notes": [
+       "",
+       "The mother has a 4 and gave it; the 11 is the allele she cannot have given.",
+       "The child does not carry a 6 at all.",
+       "Only the 4 can be maternal, so the 11 must come from the father."
+      ],
+      "tags": [
+       "STR - deducing the paternal allele"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "The DNA of a virus from a patient contains deoxyribose and thymine. Its base composition is A 29%, T 21%, G 21% and C 29%. What does this composition show?",
+   "options": [
+    "It is double-stranded DNA, as purines equal pyrimidines at 50% each",
+    "It is RNA, as A and T are unequal",
+    "It is double-stranded DNA with a G+C content of 50%",
+    "It is not a paired double helix, as A differs from T and G from C"
+   ],
+   "answer": 3,
+   "why": "In double-stranded DNA every A faces a T and every G a C, so A = T and G = C; purines equal pyrimidines follows from that. Here A is 29% against T 21%, and G 21% against C 29%, so the bases are not paired in a double helix: the DNA is single-stranded. Purines happen to equal pyrimidines, 50% each, but that alone does not prove pairing. Deoxyribose and thymine mark it as DNA, not RNA.",
+   "notes": [
+    "Purines do equal pyrimidines here, but pairing requires A = T and G = C, which fail.",
+    "Deoxyribose and thymine are features of DNA; RNA has ribose and uracil.",
+    "G + C is 50%, but A ≠ T and G ≠ C, so the strands are not paired.",
+    ""
+   ],
+   "miss": [
+    "purine-pyrimidine-proves-ds",
+    "unequal-means-rna",
+    "gc-content-proves-ds",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Chargaff's rules - single-stranded DNA"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which equalities must hold for the bases of any double-stranded DNA?",
+      "options": [
+       "A = G and T = C",
+       "A + T = G + C",
+       "A = T and G = C",
+       "A = C and G = T"
+      ],
+      "answer": 2,
+      "why": "Pairing puts every A against a T and every G against a C, so A = T and G = C, and (A+G)/(T+C) = 1. The ratio (C+G)/(A+T) is not 1; it varies and is characteristic of a species.",
+      "notes": [
+       "A and G are both purines; they do not pair with each other.",
+       "(A+T) and (G+C) differ between species; their ratio is not 1.",
+       "",
+       "A pairs with T and G with C, not A with C."
+      ],
+      "tags": [
+       "Chargaff's rules"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old woman has MELAS, caused by a mutation in her mitochondrial DNA; her husband is unaffected. She asks about their future children. Which statements are right?",
+   "options": [
+    "Only her daughters can inherit the mutation, as it follows the X",
+    "Both her sons and her daughters can inherit the mutation",
+    "Each child receives half of its mitochondrial DNA from each parent",
+    "Her sons who inherit it will not pass it to their own children",
+    "Her mutation lies in a linear DNA packed on histones"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Mitochondrial DNA is inherited from the mother only: an affected mother can pass it to children of both sexes, while an affected father transmits it to no child. Her sons can therefore inherit it, but cannot hand it on. Mitochondrial DNA is a naked, circular, double-stranded molecule without histones.",
+   "notes": [
+    "Mitochondrial DNA is not on the X; it passes from the mother to sons and daughters alike.",
+    "",
+    "Inheritance of mitochondrial DNA is maternal, not biparental like the nuclear genome.",
+    "",
+    "Mitochondrial DNA is circular and naked, with no histones."
+   ],
+   "miss": [
+    "mtdna-x-linked",
+    null,
+    "mtdna-biparental",
+    null,
+    "mtdna-linear-histones"
+   ],
+   "tags": [
+    "clinical-case",
+    "Mitochondrial DNA - maternal inheritance"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "From whom does a child receive its mitochondrial DNA?",
+      "options": [
+       "From both parents, half each",
+       "From the father only",
+       "From the mother only",
+       "From the parent of the same sex"
+      ],
+      "answer": 2,
+      "why": "Nuclear DNA is biparental, but mitochondrial DNA is maternal: an affected father transmits a mitochondrial mutation to no child.",
+      "notes": [
+       "Half from each parent describes the nuclear genome.",
+       "Fathers do not transmit mitochondrial DNA.",
+       "",
+       "Sex plays no part: sons and daughters both get their mother's mitochondrial DNA."
+      ],
+      "tags": [
+       "Mitochondrial inheritance"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -5022,6 +5362,182 @@ SINA.lectures["genetics1-replication"] = {
     "diagram-label"
    ],
    "followUps": {}
+  },
+  {
+   "q": "Normal fibroblasts from a 50-year-old woman lose telomere length at each division, while her tumour cells keep their telomeres the same length however often they divide. Which activity in the tumour cells best explains this?",
+   "options": [
+    "Pol δ filling the gap left at the chromosome end by the last primer",
+    "DNA ligase I sealing the final Okazaki fragment onto the telomere",
+    "A reverse transcriptase adding TTAGGG repeats to the 3′ end from its own RNA",
+    "Primase laying down extra RNA primers at the very end of the chromosome",
+    "A DNA polymerase extending the shortened 5′ end directly, building in the 3′→5′ direction"
+   ],
+   "answer": 2,
+   "why": "The lagging strand cannot copy a chromosome end fully: removing the last RNA primer leaves a gap, so telomeres shorten with each division. Telomerase, a reverse transcriptase or RNA-dependent DNA polymerase, extends the 3′ end with TTAGGG repeats, which lets the lagging strand be completed. Tumour cells that keep their telomere length, as most cancers do, are therefore using telomerase.",
+   "notes": [
+    "The gap at the very end has no upstream DNA for Pol δ to extend from; that is the end-replication problem itself.",
+    "Ligase seals nicks between fragments; it cannot add the missing sequence at the end.",
+    "",
+    "A primer at the very end still has to be removed, leaving the same gap.",
+    "No DNA polymerase builds 3′→5′; synthesis always runs 5′→3′."
+   ],
+   "miss": [
+    "pol-delta-fills-end",
+    "ligase-fills-end",
+    null,
+    "extra-primer",
+    "synthesis-3-to-5"
+   ],
+   "tags": [
+    "clinical-case",
+    "Telomerase - end-replication problem"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why does the lagging strand leave the end of a linear chromosome incomplete?",
+      "options": [
+       "Removing the last RNA primer leaves a gap that cannot be filled",
+       "Pol ε cannot copy the last few thousand nucleotides of the chromosome",
+       "Helicase cannot unwind the TTAGGG repeats at the end",
+       "Ligase I seals the final fragment before it is finished"
+      ],
+      "answer": 0,
+      "why": "Each Okazaki fragment starts from an RNA primer that is later removed and filled from the fragment behind it. At the very end there is no fragment behind, so the gap left by the last primer stays, and telomeres shorten with each division.",
+      "notes": [
+       "",
+       "Pol ε makes the leading strand, which is not the problem at the ends.",
+       "Helicase opens the whole molecule; the problem is the lagging strand's last primer.",
+       "Ligase seals nicks between finished fragments; the issue is the gap left by the primer."
+      ],
+      "tags": [
+       "End-replication problem"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old man on a long-term antiviral drug develops muscle weakness. The drug turns out to inhibit DNA polymerase γ. Which statements are right?",
+   "options": [
+    "Copying of his mitochondrial DNA is impaired",
+    "Replication of his nuclear chromosomes stops, as Pol γ makes the leading strand",
+    "No other polymerase copies DNA inside his mitochondria to replace it",
+    "Pol β takes over, as it also copies mitochondrial DNA",
+    "His nuclear DNA is still copied by Pol α, δ and ε"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Pol γ copies both strands of mitochondrial DNA and is the only polymerase in mitochondria, so blocking it impairs mitochondrial DNA copying with nothing to stand in. Nuclear replication uses other enzymes: Pol α with primase starts synthesis, Pol ε makes the leading strand and Pol δ the lagging strand. Pol β works only in base excision repair, not in replication.",
+   "notes": [
+    "",
+    "In the nucleus Pol ε makes the leading strand and Pol δ the lagging strand; Pol γ works only in mitochondria.",
+    "",
+    "Pol β serves base excision repair; Pol γ is the only polymerase in mitochondria.",
+    ""
+   ],
+   "miss": [
+    null,
+    "pol-gamma-nuclear",
+    null,
+    "pol-beta-mito",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Pol γ - mitochondrial DNA"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "In the nucleus, which polymerase makes each strand at the fork?",
+      "options": [
+       "Pol δ the leading strand, Pol ε the lagging strand",
+       "Pol γ the leading strand, Pol α the lagging strand",
+       "Pol ε the leading strand, Pol δ the lagging strand",
+       "Pol β both strands, with Pol α"
+      ],
+      "answer": 2,
+      "why": "Pol ε extends the leading strand continuously and Pol δ the Okazaki fragments of the lagging strand, both held on by PCNA; Pol α with primase lays the primers.",
+      "notes": [
+       "The two are swapped: Pol ε leads and Pol δ lags.",
+       "Pol γ copies mitochondrial DNA, and Pol α only starts synthesis with primase.",
+       "",
+       "Pol β is a repair enzyme, not a replicative one."
+      ],
+      "tags": [
+       "Nuclear replicative polymerases"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Tumour cells from a 57-year-old man carry a mutation that abolishes the 3′→5′ exonuclease of DNA polymerase ε, while its polymerase activity is intact. What is the main consequence for replication?",
+   "options": [
+    "The leading strand can no longer be made continuously toward the fork",
+    "RNA primers on the lagging strand are no longer removed",
+    "The leading strand is still made, but wrong nucleotides stay in it",
+    "Pol ε falls off the DNA, as PCNA no longer holds it",
+    "Okazaki fragments are no longer sealed by ligase"
+   ],
+   "answer": 2,
+   "why": "The 3′→5′ exonuclease is the eraser: it removes a wrong nucleotide just added before synthesis goes on, which is proofreading and gives Pol δ and Pol ε their high fidelity. Pol ε makes the leading strand. With its polymerase intact but its proofreading lost, the strand is still made, but mispaired nucleotides are left in it.",
+   "notes": [
+    "Synthesis itself is intact; continuous copying of the leading strand needs the polymerase, not the exonuclease.",
+    "Primers are removed by RNase H and FEN1, not by the exonuclease of Pol ε.",
+    "",
+    "PCNA, the sliding clamp, holds the polymerase; the exonuclease plays no part in that.",
+    "Ligase I seals the fragments, and Pol ε does not work on the lagging strand."
+   ],
+   "miss": [
+    "exonuclease-for-continuity",
+    "exonuclease-removes-primers",
+    null,
+    "exonuclease-clamp",
+    "exonuclease-ligation"
+   ],
+   "tags": [
+    "clinical-case",
+    "Proofreading - 3′→5′ exonuclease"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "In eukaryotes, which enzymes remove the RNA primers of Okazaki fragments?",
+      "options": [
+       "RNase H and FEN1",
+       "Pol ε and its 3′→5′ exonuclease",
+       "DNA ligase I",
+       "DNase and Pol I"
+      ],
+      "answer": 0,
+      "why": "In eukaryotes RNase H removes the RNA primer and FEN1 clears the remaining nucleotides; Pol δ then fills the gap and ligase I seals the nick. Pol I does this job in E. coli.",
+      "notes": [
+       "",
+       "The 3′→5′ exonuclease proofreads newly added nucleotides; it does not remove primers.",
+       "Ligase seals the nick after the primer has been removed and the gap filled.",
+       "RNA primers are removed by RNase H, not DNase; Pol I removes primers in bacteria, not in eukaryotes."
+      ],
+      "tags": [
+       "Primer removal - eukaryotes"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -6816,6 +7332,182 @@ SINA.lectures["genetics1-transcription"] = {
     "diagram-label"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A child's gene has a single-base substitution inside its TATA box, about 28 bp upstream of the start site; the coding sequence is normal. What is the main expected consequence?",
+   "options": [
+    "Normal amounts of mRNA are made, but they now code a protein with one wrong amino acid",
+    "TFIIH binds the promoter first in place of TFIID, so transcription starts elsewhere",
+    "Transcription starts normally but cannot terminate, giving overlong RNAs",
+    "TBP binds poorly, so fewer pre-initiation complexes form and less normal mRNA is made",
+    "RNA polymerase III takes the gene over, as it needs no TATA box"
+   ],
+   "answer": 3,
+   "why": "The TATA box, about 25-30 bp upstream of +1, is bound by TBP, the subunit of TFIID that binds first and starts assembly of the pre-initiation complex: TFIIB, TFIIF with Pol II, TFIIE, then TFIIH. Pol II cannot recognise promoters on its own. If TBP binds poorly, fewer complexes form and the gene is transcribed less; the coding sequence is normal, so the mRNA that is made codes a normal protein.",
+   "notes": [
+    "A promoter lies outside the coding sequence; changing it alters how much mRNA is made, not which amino acids it codes.",
+    "TFIIH joins last, through the binding site made by TFIIE; TFIID binds first.",
+    "Pol II termination depends on the AAUAAA signal and CPSF, CstF and XRN2, not on the TATA box.",
+    "",
+    "Pol III transcribes tRNAs, 5S rRNA and other small RNAs; it does not take over a Pol II gene."
+   ],
+   "miss": [
+    "promoter-changes-protein",
+    "tfiih-binds-first",
+    "tata-termination",
+    null,
+    "pol3-takes-over"
+   ],
+   "tags": [
+    "clinical-case",
+    "TATA box - TBP and initiation"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "A mutation lies in the promoter of a gene, not in its coding sequence. What does it usually change?",
+      "options": [
+       "The amino acid sequence of the protein",
+       "How much of the mRNA is made",
+       "The reading frame of the mRNA",
+       "The genetic code used for translation"
+      ],
+      "answer": 1,
+      "why": "The promoter is where the general transcription factors and Pol II assemble, so a change there alters how much, or when, the gene is transcribed. The amino acid sequence is set by the coding sequence, which is untouched.",
+      "notes": [
+       "The amino acids are coded in the exons; the promoter is not translated.",
+       "",
+       "The reading frame belongs to the coding sequence of the mRNA, not to the promoter.",
+       "The genetic code is the same for every gene; a promoter does not change it."
+      ],
+      "tags": [
+       "Promoter - expression level"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A genetic report gives the sense strand of a patient's gene as 5′-ATGGCTTAC-3′. Which mRNA is transcribed from this stretch?",
+   "options": [
+    "5′-UACCGAAUG-3′",
+    "5′-GUAAGCCAU-3′",
+    "5′-ATGGCTTAC-3′",
+    "3′-AUGGCUUAC-5′",
+    "5′-AUGGCUUAC-3′"
+   ],
+   "answer": 4,
+   "why": "The sense, or coding, strand is not copied; RNA polymerase reads the antisense template strand 3′→5′ and builds the RNA 5′→3′, complementary to the template. The mRNA therefore has the same sequence as the sense strand, with U in place of T: 5′-AUGGCUUAC-3′.",
+   "notes": [
+    "This pairs each base of the sense strand, as if the sense strand were the template, and keeps the wrong direction.",
+    "This is what the sense strand would give if it were the template; it is the antisense strand that is read.",
+    "This is the sense strand itself, still with T; RNA uses U.",
+    "These are the right bases, but RNA is made 5′→3′, so the sequence starting AUG runs from the 5′ end.",
+    ""
+   ],
+   "miss": [
+    "sense-complement",
+    "sense-as-template",
+    "t-in-rna",
+    "rna-direction",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Sense strand - same sequence as mRNA"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which strand of a gene does RNA polymerase read, and in which direction?",
+      "options": [
+       "The sense strand, read 5′→3′",
+       "The antisense strand, read 3′→5′",
+       "The sense strand, read 3′→5′",
+       "Both strands at once, each read 5′→3′"
+      ],
+      "answer": 1,
+      "why": "RNA polymerase reads the antisense, template strand 3′→5′ and builds the RNA 5′→3′. Only one strand is the template; the sense strand has the same sequence as the RNA, with T for U.",
+      "notes": [
+       "The sense strand is not copied; it matches the RNA instead.",
+       "",
+       "The sense strand is never the template.",
+       "Only one strand of a gene serves as template."
+      ],
+      "tags": [
+       "Template strand"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "An experimental drug blocks RNA polymerase III in cultured human cells. Which RNAs will soon be made in smaller amounts?",
+   "options": [
+    "tRNAs",
+    "The 18S, 5.8S and 28S rRNAs",
+    "5S rRNA",
+    "The mRNAs of protein-coding genes",
+    "U6 snRNA"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Pol III, in the nucleoplasm, makes tRNAs, 5S rRNA, U6 snRNA, 7SL and 7SK RNA. Pol I, in the nucleolus, makes the 47S pre-rRNA that is cut into 18S, 5.8S and 28S rRNA, so these are spared. Pol II makes the mRNAs and most snRNAs.",
+   "notes": [
+    "",
+    "These three come from the 47S pre-rRNA made by Pol I in the nucleolus; only 5S rRNA comes from Pol III.",
+    "",
+    "mRNAs are made by Pol II.",
+    ""
+   ],
+   "miss": [
+    null,
+    "all-rrna-pol3",
+    null,
+    "mrna-pol3",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "RNA polymerase III - products"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which polymerase makes the 47S pre-rRNA, and where?",
+      "options": [
+       "Pol II, in the nucleoplasm",
+       "Pol III, in the nucleoplasm",
+       "Pol III, in the nucleolus",
+       "Pol I, in the nucleolus"
+      ],
+      "answer": 3,
+      "why": "Pol I works in the nucleolus on tandem rRNA genes of the acrocentric chromosomes and makes the 47S pre-rRNA, cut into 18S, 5.8S and 28S rRNA. 5S rRNA is the one rRNA made by Pol III.",
+      "notes": [
+       "Pol II makes mRNAs and regulatory RNAs, not the large rRNAs.",
+       "Pol III makes 5S rRNA, not the 47S precursor.",
+       "Pol III works in the nucleoplasm; the nucleolus is the site of Pol I.",
+       ""
+      ],
+      "tags": [
+       "RNA polymerase I"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -8098,6 +8790,179 @@ SINA.lectures["genetics1-rna-processing"] = {
     "diagram-label"
    ],
    "followUps": {}
+  },
+  {
+   "q": "In a patient's gene, the polyadenylation signal AAUAAA of the pre-mRNA is changed to AAGAAA, and no other signal lies nearby. Which consequences are expected?",
+   "options": [
+    "CPSF binds the altered signal poorly, so the pre-mRNA is not cut there",
+    "The 5′ cap is lost as well, since capping depends on the poly-A tail",
+    "Little poly-A tail is added, leaving the mRNA open to 3′→5′ exonucleases",
+    "Poly-A polymerase copies the missing tail from the DNA template instead",
+    "Less of the mRNA is exported and translated, so less protein is made"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "CPSF binds the AAUAAA signal and, with CstF on the GU-rich sequence downstream, the pre-mRNA is cut there; poly-A polymerase then adds about 200 adenines without a template. The tail protects against 3′→5′ exonucleases, helps nuclear export and enhances translation, and only fully processed mRNA leaves the nucleus. A damaged signal means poor cleavage and little tail, so less stable mRNA reaches the ribosomes.",
+   "notes": [
+    "",
+    "The cap is added very early, at about 20-30 nt, long before the 3′ end is processed; it does not depend on the tail.",
+    "",
+    "Poly-A polymerase adds adenines without any template; the tail is not coded in the DNA.",
+    ""
+   ],
+   "miss": [
+    null,
+    "cap-needs-tail",
+    null,
+    "polya-templated",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Polyadenylation signal - mutation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "Where does poly-A polymerase take the sequence of the tail it adds?",
+      "options": [
+       "From the DNA of the gene's last exon",
+       "From the AAUAAA signal, copied repeatedly",
+       "From a short RNA template carried by CPSF",
+       "From no template: it adds adenines alone"
+      ],
+      "answer": 3,
+      "why": "Poly-A polymerase adds adenines to the new 3′ end without a template; the about 200 adenines are not coded in the gene.",
+      "notes": [
+       "The tail is not in the DNA; it is added after cleavage.",
+       "AAUAAA is only the signal that CPSF binds; it is not copied.",
+       "CPSF binds the signal; it does not carry a template.",
+       ""
+      ],
+      "tags": [
+       "Poly-A polymerase - no template"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In a patient's pre-mRNA, the branch-point adenine of one intron is replaced, while the 5′ and 3′ splice sites of that intron are normal. Which step of its splicing fails first?",
+   "options": [
+    "The second transesterification, in which the exon's 3′-OH attacks the 3′ splice site",
+    "Recognition by U2 and the first transesterification, which forms the lariat",
+    "Addition of the 5′ cap, which needs the branch point",
+    "Cleavage of the pre-mRNA after the AAUAAA signal"
+   ],
+   "answer": 1,
+   "why": "Splicing starts when the U2 snRNP recognises the branch-point adenine inside the intron. In the first transesterification, the 2′-OH of that adenine attacks the 5′ splice site and forms the lariat; only then, in the second, does the 3′-OH of the upstream exon attack the 3′ splice site and join the exons. Without the adenine, the very first step cannot happen.",
+   "notes": [
+    "The second step does fail too, but only because the first, which needs the branch-point adenine, never happens.",
+    "",
+    "Capping happens at the 5′ end very early and does not involve the intron's branch point.",
+    "Cleavage after AAUAAA is 3′-end processing by CPSF and CstF, not splicing."
+   ],
+   "miss": [
+    "second-step-first",
+    null,
+    "cap-needs-branch-point",
+    "polya-is-splicing"
+   ],
+   "tags": [
+    "clinical-case",
+    "Branch point - lariat formation"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "In the first transesterification of splicing, which group attacks the 5′ splice site?",
+      "options": [
+       "The 3′-OH of the upstream exon",
+       "The 2′-OH of the branch-point adenine",
+       "The 5′ cap at the start of the pre-mRNA",
+       "The 3′-OH of the poly-A tail"
+      ],
+      "answer": 1,
+      "why": "The 2′-OH of the branch-point adenine, recognised by U2, attacks the 5′ splice site and forms the lariat. The 3′-OH of the upstream exon acts in the second step, at the 3′ splice site.",
+      "notes": [
+       "The exon's 3′-OH attacks in the second step, at the 3′ splice site.",
+       "",
+       "The cap protects the 5′ end and helps splice the first intron, but it is not the attacking group.",
+       "The tail plays no chemical part in splicing."
+      ],
+      "tags": [
+       "Splicing - first transesterification"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "Tumour cells from a 60-year-old man resist apoptosis. Their BCL2L1 gene carries no mutation, but its pre-mRNA is spliced differently from that of his normal cells. Which change best explains the tumour cells' survival?",
+   "options": [
+    "More Bcl-xS, the pro-apoptotic isoform, and less Bcl-xL",
+    "More Bcl-xL, the anti-apoptotic isoform, and less Bcl-xS",
+    "Editing of adenosine to inosine in the Bcl-x messenger RNA",
+    "A frameshift in BCL2L1 that truncates its protein",
+    "A longer poly-A tail on the same Bcl-x mRNA"
+   ],
+   "answer": 1,
+   "why": "Alternative splicing of one pre-mRNA can give several isoforms. From Bcl-x it gives Bcl-xL, which is anti-apoptotic, and Bcl-xS, which is pro-apoptotic. A shift toward Bcl-xL helps cells survive and resist apoptosis. The gene is normal and the change is in splicing, which rules out a mutation and points away from editing or tail length.",
+   "notes": [
+    "Bcl-xS promotes apoptosis; more of it would kill cells, not protect them.",
+    "",
+    "RNA editing changes single nucleotides; the finding here is a different splicing pattern.",
+    "The gene carries no mutation, so a frameshift is ruled out.",
+    "Tail length affects stability and translation, but it would not turn a pro-apoptotic protein into an anti-apoptotic one."
+   ],
+   "miss": [
+    "bclxs-protective",
+    null,
+    "editing-vs-splicing",
+    "frameshift-without-mutation",
+    "tail-changes-isoform"
+   ],
+   "tags": [
+    "clinical-case",
+    "Alternative splicing - Bcl-x isoforms"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which Bcl-x isoform protects a cell from apoptosis?",
+      "options": [
+       "Bcl-xS",
+       "Neither: both isoforms promote apoptosis",
+       "Bcl-xL",
+       "Both isoforms equally"
+      ],
+      "answer": 2,
+      "why": "Alternative splicing of BCL2L1 gives Bcl-xL, anti-apoptotic, and Bcl-xS, pro-apoptotic; the balance between them helps decide cell survival.",
+      "notes": [
+       "Bcl-xS is the pro-apoptotic isoform.",
+       "Only Bcl-xS promotes apoptosis; Bcl-xL opposes it.",
+       "",
+       "The two isoforms have opposite effects."
+      ],
+      "tags": [
+       "Bcl-x isoforms"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -9778,6 +10643,171 @@ SINA.lectures["genetics1-translation"] = {
     "diagram-element"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A child makes a secreted protein whose signal peptide carries a mutation that stops it from being recognised; the rest of the protein is normal. Where does most of the protein end up?",
+   "options": [
+    "Secreted as usual, since the signal peptide is only a tag cut off later",
+    "In the nucleus, since free ribosomes make the nuclear proteins",
+    "In the cytosol, since SRP never brings its ribosome to the rough ER",
+    "In the ER lumen, since all ribosomes are bound to the rough ER"
+   ],
+   "answer": 2,
+   "why": "Secreted and membrane proteins are made by ribosomes bound to the rough ER. The signal peptide is recognised by the signal recognition particle, SRP, which guides the ribosome to the RER for co-translational translocation into the lumen. If SRP cannot recognise the signal, translation finishes on a free ribosome and the protein stays in the cytosol.",
+   "notes": [
+    "The signal peptide is what sends the protein into the secretory route; without recognition it never enters the ER.",
+    "Free ribosomes do make nuclear proteins, but this protein is built for secretion; when its signal peptide is not recognised, it simply stays in the cytosol.",
+    "",
+    "Ribosomes are free in the cytosol or bound to the RER; they reach the ER only when SRP brings them."
+   ],
+   "miss": [
+    "signal-peptide-dispensable",
+    "free-ribosome-nucleus",
+    null,
+    "all-ribosomes-rer"
+   ],
+   "tags": [
+    "clinical-case",
+    "Signal peptide - SRP and the rough ER"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "What does SRP do during translation?",
+      "options": [
+       "It recognises the stop codon in the A site and releases the finished peptide",
+       "It binds the 5′ cap and recruits the small subunit",
+       "It recognises the signal peptide and guides the ribosome to the rough ER",
+       "It folds the finished protein in the cytosol"
+      ],
+      "answer": 2,
+      "why": "SRP recognises the signal peptide of a protein being made and brings the ribosome to the rough ER, where the protein enters the lumen or membrane as it is translated.",
+      "notes": [
+       "Stop codons are recognised by eRF1.",
+       "The cap is bound by eIF4E.",
+       "",
+       "Folding is the work of chaperones, a post-translational control."
+      ],
+      "tags": [
+       "Signal recognition particle"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In an experiment, a mutant aminoacyl-tRNA synthetase attaches alanine to a tRNA whose anticodon pairs with cysteine codons. When this charged tRNA reaches the ribosome, what happens at the cysteine codons?",
+   "options": [
+    "Cysteine is built in, since the ribosome checks the amino acid as well as the anticodon",
+    "The tRNA is turned away, since eEF1A checks the amino acid it carries",
+    "Translation stops there, since eRF1 detects the wrong amino acid",
+    "Alanine is built in, since the ribosome checks only codon-anticodon pairing",
+    "Alanine is built in, then removed by the peptidyl transferase"
+   ],
+   "answer": 3,
+   "why": "Each aminoacyl-tRNA synthetase is specific for one amino acid and its tRNA, and that is what ensures the correct amino acid is incorporated. At the ribosome, decoding is codon-anticodon pairing: the small subunit rRNA checks the pairing at the A site, and correct pairing triggers GTP hydrolysis by eEF1A. Neither checks which amino acid the tRNA carries, so alanine is built in wherever a cysteine codon is read.",
+   "notes": [
+    "The ribosome reads the anticodon, not the amino acid; the synthetase is the step that matches amino acid to tRNA.",
+    "eEF1A's checkpoint is correct codon pairing, which this tRNA passes.",
+    "eRF1 recognises the three stop codons, not wrong amino acids.",
+    "",
+    "The peptidyl transferase forms peptide bonds; it does not remove wrong amino acids."
+   ],
+   "miss": [
+    "ribosome-reads-amino-acid",
+    "eef1a-checks-amino-acid",
+    "erf1-checks-amino-acid",
+    null,
+    "ptc-proofreads"
+   ],
+   "tags": [
+    "clinical-case",
+    "Aminoacyl-tRNA synthetase - fidelity"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "During elongation, what makes eEF1A hydrolyse its GTP and leave the A site?",
+      "options": [
+       "Correct pairing of the codon with the tRNA's anticodon",
+       "The arrival of a stop codon in the A site",
+       "Recognition of the amino acid carried on the tRNA's 3′ end",
+       "Formation of the peptide bond by the large subunit"
+      ],
+      "answer": 0,
+      "why": "eEF1A-GTP brings the aminoacyl-tRNA to the A site; correct codon pairing triggers GTP hydrolysis and eEF1A-GDP leaves. This is a major fidelity checkpoint, but it checks pairing, not the amino acid.",
+      "notes": [
+       "",
+       "A stop codon is met by eRF1 and eRF3, not by eEF1A.",
+       "The amino acid is matched to the tRNA earlier, by the synthetase.",
+       "The peptide bond forms after eEF1A has left."
+      ],
+      "tags": [
+       "eEF1A - codon pairing checkpoint"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A laboratory copies a gene from human mitochondrial DNA and has bacteria, which use the universal code, translate it. The protein comes out much shorter than the one made in human mitochondria. What best explains this?",
+   "options": [
+    "AUA codons mean isoleucine in bacteria but methionine in mitochondria, which shifts the frame",
+    "UGA codons inside the gene mean tryptophan in mitochondria but stop in the bacteria",
+    "UAA and UAG mean glutamine in the bacteria, so translation runs past them",
+    "Bacteria read mRNA in overlapping triplets, so they reach a stop sooner"
+   ],
+   "answer": 1,
+   "why": "The code is universal with exceptions. In human mitochondria UGA codes tryptophan instead of stop, and AUA codes methionine instead of isoleucine. Read with the universal code, each in-frame UGA becomes a stop codon, so the bacterial protein ends early. A different amino acid at AUA would change one residue, not the length.",
+   "notes": [
+    "AUA does differ, but a changed amino acid leaves the frame and the length as they are.",
+    "",
+    "UAA and UAG mean glutamine in ciliates; in the universal code they are stops, and running past them would lengthen, not shorten.",
+    "The code is non-overlapping in all organisms."
+   ],
+   "miss": [
+    "aua-shortens",
+    null,
+    "ciliate-code-bacteria",
+    "overlapping-code"
+   ],
+   "tags": [
+    "clinical-case",
+    "Mitochondrial code - UGA"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "What does the codon AUA mean in human mitochondria?",
+      "options": [
+       "Stop",
+       "Isoleucine, exactly as in the universal code",
+       "Tryptophan",
+       "Methionine, and it can start translation"
+      ],
+      "answer": 3,
+      "why": "In human mitochondria AUA codes methionine, not isoleucine, and can serve as a start codon; UGA codes tryptophan instead of stop.",
+      "notes": [
+       "AUA is a sense codon in both codes.",
+       "Isoleucine is its meaning in the universal code.",
+       "Tryptophan is the mitochondrial meaning of UGA.",
+       ""
+      ],
+      "tags": [
+       "Mitochondrial code - AUA"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -11499,6 +12529,177 @@ SINA.lectures["genetics1-mutation"] = {
     "diagram-box"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A child with Tay-Sachs disease carries an insertion of 4 nucleotides in an exon of his HEXA gene. What does this do to the protein the gene encodes?",
+   "options": [
+    "One extra amino acid is added, plus a single spare base, and the reading frame is kept intact",
+    "Every codon after the insertion changes, and a premature stop codon usually follows",
+    "Only the codon at the insertion changes, as in a missense mutation",
+    "The chain runs past its normal end and is extended at its C-terminal end",
+    "Nothing changes, since an insertion inside an exon is synonymous"
+   ],
+   "answer": 1,
+   "why": "An insertion or deletion that is not a multiple of 3 shifts the reading frame: every codon after it is read differently, and a premature stop codon usually appears, giving a truncated, unstable or degraded protein. 4 = 3 + 1, so the frame shifts; Tay-Sachs disease from HEXA frameshifts is the lecture's example. Only multiples of 3 add or remove whole amino acids and keep the frame.",
+   "notes": [
+    "Only a multiple of 3 keeps the frame; the extra base shifts every codon downstream.",
+    "",
+    "A missense change alters one codon; a frameshift alters all codons after it.",
+    "A C-terminal extension comes from a stop codon turned into a sense codon, readthrough; a frameshift usually brings a stop early.",
+    "Synonymous changes are single substitutions that keep the amino acid; an insertion of 4 nucleotides shifts the frame."
+   ],
+   "miss": [
+    "frame-kept",
+    null,
+    "frameshift-as-missense",
+    "frameshift-as-readthrough",
+    "insertion-synonymous"
+   ],
+   "tags": [
+    "clinical-case",
+    "Frameshift - Tay-Sachs"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which insertion into an exon keeps the reading frame?",
+      "options": [
+       "One of 4 nucleotides",
+       "One of 6 nucleotides",
+       "One of 2 nucleotides",
+       "One of 1 nucleotide"
+      ],
+      "answer": 1,
+      "why": "Codons are read in threes, so an insertion or deletion keeps the frame only when it is a multiple of 3; 6 nucleotides add exactly two amino acids. Any other size shifts the frame.",
+      "notes": [
+       "4 is one more than 3, so the frame shifts by one base.",
+       "",
+       "2 is not a multiple of 3, so the frame shifts.",
+       "A single base shifts every codon after it."
+      ],
+      "tags": [
+       "Reading frame - multiples of 3"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 6-year-old boy burns after a few minutes in the sun and already has several skin tumours. His skin cells cannot remove the thymine dimers that UV light forms. Which repair pathway is most likely defective?",
+   "options": [
+    "Base excision repair, which starts with a DNA glycosylase",
+    "Mismatch repair, with MutS and MutL",
+    "Non-homologous end joining, with Ku70/80",
+    "Nucleotide excision repair, with XP proteins and TFIIH",
+    "Homologous recombination, with BRCA1/2 and Rad51"
+   ],
+   "answer": 3,
+   "why": "UV light at 260 nm joins adjacent thymines on one strand into dimers that distort the DNA, block replication and raise the risk of skin cancer and melanoma. Such bulky lesions are removed by nucleotide excision repair: XPC, TFIIH with the XPB and XPD helicases, XPA and RPA cut out the stretch, Pol δ or ε fills it and ligase seals it. A child who cannot remove the dimers has a defect in this pathway.",
+   "notes": [
+    "Base excision repair removes a single damaged base; a thymine dimer is a bulky lesion spanning two bases.",
+    "Mismatch repair corrects mispaired bases and small insertions or deletions after replication.",
+    "Non-homologous end joining ligates double-strand breaks, the lesion of gamma rays, not UV dimers.",
+    "",
+    "Homologous recombination repairs double-strand breaks using the sister chromatid."
+   ],
+   "miss": [
+    "ber-for-dimers",
+    "mmr-for-dimers",
+    "nhej-for-dimers",
+    null,
+    "hr-for-dimers"
+   ],
+   "tags": [
+    "clinical-case",
+    "Nucleotide excision repair - thymine dimers"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which lesion is base excision repair suited to?",
+      "options": [
+       "A single damaged base, removed by a glycosylase",
+       "A thymine dimer distorting the helix",
+       "A double-strand break from gamma rays",
+       "A whole chromosome lost at cell division, as in monosomy"
+      ],
+      "answer": 0,
+      "why": "In base excision repair a DNA glycosylase removes a single damaged base, AP endonuclease cuts, Pol β fills the gap and ligase seals it. Bulky lesions such as thymine dimers go to nucleotide excision repair.",
+      "notes": [
+       "",
+       "Thymine dimers are bulky lesions, removed by nucleotide excision repair.",
+       "Double-strand breaks go to homologous recombination or non-homologous end joining.",
+       "A lost chromosome is a numerical anomaly, not a lesion that DNA repair fixes."
+      ],
+      "tags": [
+       "Base excision repair"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old woman is treated with a nitrosourea, an alkylating drug. In one of her healthy cells a guanine becomes O6-methylguanine and is not repaired before replication. Which base-pair change results, and which kind of repair could have reversed the lesion without removing the base?",
+   "options": [
+    "G-C becomes A-T; direct repair by MGMT",
+    "G-C becomes T-A; base excision by a glycosylase",
+    "G-C becomes C-G; direct repair by MGMT",
+    "A-T becomes G-C; direct repair by MGMT",
+    "G-C becomes A-T; non-homologous end joining"
+   ],
+   "answer": 0,
+   "why": "Alkylating agents, such as nitrogen mustards, nitrosoureas and platinum salts, make O6-methylguanine, which pairs with T instead of C. After replication the T pairs with A, so G-C becomes A-T, a transition. Direct repair, by MGMT, reverses specific lesions without removing bases, unlike base excision, which takes the damaged base out.",
+   "notes": [
+    "",
+    "O6-methylguanine pairs with T, and that T then pairs with A, giving A-T; base excision also removes the base rather than reversing the lesion.",
+    "O6-methylguanine pairs with T, not G; the result is A-T.",
+    "The lesion starts on a G-C pair, which becomes A-T, not the reverse.",
+    "End joining repairs double-strand breaks; this lesion is a single altered base."
+   ],
+   "miss": [
+    null,
+    "wrong-partner-for-o6meg",
+    "o6meg-pairs-g",
+    "direction-reversed",
+    "nhej-for-base-lesion"
+   ],
+   "tags": [
+    "clinical-case",
+    "Alkylating agents - O6-methylguanine"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "1": [
+     {
+      "q": "A G-C pair becomes A-T. How is this substitution classed?",
+      "options": [
+       "A transversion, purine for pyrimidine",
+       "A transition, purine for purine and pyrimidine for pyrimidine",
+       "A frameshift, as one base is replaced by another",
+       "A transversion, pyrimidine for purine"
+      ],
+      "answer": 1,
+      "why": "G and A are both purines, and C and T both pyrimidines, so G-C to A-T swaps like for like: a transition. A transversion swaps a purine for a pyrimidine or the reverse. Transitions are about twice as common.",
+      "notes": [
+       "G is replaced by A, a purine by a purine, not by a pyrimidine.",
+       "",
+       "A substitution replaces one base without shifting the frame.",
+       "C is replaced by T, a pyrimidine by a pyrimidine, not by a purine."
+      ],
+      "tags": [
+       "Transition versus transversion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -13250,6 +14451,186 @@ SINA.lectures["genetics1-chromosomal"] = {
     "diagram-box"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A newborn girl has the features of Down syndrome, yet her chromosome count is 46: an extra chromosome 21 is fused at the centromere with a chromosome 14. Her parents ask about the risk for their next child. Which test should come first, and why?",
+   "options": [
+    "A chromosomal microarray of both parents, as it is the first-line genome-wide test",
+    "No test, since Down syndrome comes from a fresh nondisjunction that rarely recurs",
+    "A karyotype of both parents, to look for a balanced carrier with 45 chromosomes",
+    "FISH on the baby with a chromosome 21 probe, to count her copies of 21",
+    "NGS of both parents, since it reads the genome at the finest resolution"
+   ],
+   "answer": 2,
+   "why": "Two acrocentric chromosomes fused at their centromeres make a Robertsonian translocation. A parent may carry it balanced, with 45 chromosomes and a normal phenotype, and still make unbalanced gametes; with t(14;21), the lecture's theoretical figure is that 1 in 3 liveborn children has Down syndrome (the risk actually observed is lower, about 10 to 15% if the mother is the carrier and about 1% if the father is). The karyotype is the whole-genome test that detects balanced translocations. A microarray cannot see a balanced rearrangement, NGS is limited for balanced translocations, and FISH answers a question already answered.",
+   "notes": [
+    "A microarray measures copy number, and a balanced carrier has nothing gained or lost, so it would look normal.",
+    "With 46 chromosomes and a fused 21, this is a translocation, which a parent may carry and pass on again.",
+    "",
+    "Her extra 21 is already seen on the karyotype; the question is whether a parent carries the translocation.",
+    "NGS reads sequence well but is limited for balanced translocations."
+   ],
+   "miss": [
+    "cma-detects-balanced",
+    "translocation-as-free-trisomy",
+    null,
+    "fish-already-answered",
+    "ngs-detects-balanced"
+   ],
+   "tags": [
+    "clinical-case",
+    "Robertsonian translocation - parental karyotype"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why does a chromosomal microarray miss a balanced translocation?",
+      "options": [
+       "Its resolution of 5 to 10 Mb is far too coarse to see the break points",
+       "No material is gained or lost, so every copy number reads 2 against 2",
+       "It needs dividing cells in metaphase, which the sample lacks",
+       "It only tests the region chosen by the probe"
+      ],
+      "answer": 1,
+      "why": "A microarray compares copy number with a reference spot by spot: 3 against 2 is a gain, 1 against 2 a loss. A balanced rearrangement moves material without gaining or losing any, so every spot reads 2 against 2.",
+      "notes": [
+       "5 to 10 Mb is the karyotype's resolution; a microarray reaches 10 to 50 kb, and the problem is not size.",
+       "",
+       "Needing metaphase cells is a limit of the karyotype, not of the microarray.",
+       "Testing only the probed region is the limit of FISH; a microarray covers the whole genome."
+      ],
+      "tags": [
+       "Microarray - balanced rearrangements"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 4-year-old boy has developmental delay and intellectual disability. A chromosomal microarray is done, and one region of his chromosome 7 gives 1 copy in his DNA against 2 in the reference. Which statements are right?",
+   "options": [
+    "The region is deleted on one of his two chromosomes 7",
+    "A result of 1 against 2 means a duplication of the region",
+    "A standard karyotype could have missed it if it is smaller than about 5 Mb",
+    "A balanced translocation, had he carried one, would have shown on the array the same way",
+    "FISH would have been the better first test, as it screens the whole genome"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "A microarray compares the patient's DNA with a reference: 2 against 2 is normal, 3 against 2 a gain, 1 against 2 a loss, here a deletion on one chromosome 7. It is the first-line test for developmental delay, autism spectrum disorder and intellectual disability, with a resolution of 10-50 kb, while the karyotype misses changes under 5-10 Mb. It cannot detect balanced rearrangements, and FISH looks only at the region its probe targets.",
+   "notes": [
+    "",
+    "A duplication gives 3 against 2; 1 against 2 is a loss.",
+    "",
+    "A microarray reads copy number, and a balanced translocation changes none, so it would be missed.",
+    "FISH needs a prior hypothesis and sees only the probed region; the microarray is the genome-wide first-line test here."
+   ],
+   "miss": [
+    null,
+    "loss-as-gain",
+    null,
+    "cma-detects-balanced",
+    "fish-genome-wide"
+   ],
+   "tags": [
+    "clinical-case",
+    "Chromosomal microarray - reading a loss"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "4": [
+     {
+      "q": "What does FISH need before it can be used?",
+      "options": [
+       "Dividing cells in metaphase",
+       "A sequencing library",
+       "A prior hypothesis, to choose the probe",
+       "A reference DNA labelled in another colour"
+      ],
+      "answer": 2,
+      "why": "FISH uses a targeted probe, so the clinician must suspect a region in advance; it sees only what it probes. In return it works on interphase cells and gives a fast answer.",
+      "notes": [
+       "FISH works on interphase cells; metaphase cells are what the karyotype needs.",
+       "Library preparation is a step of NGS.",
+       "",
+       "Patient and reference DNA labelled in two colours is how a microarray works."
+      ],
+      "tags": [
+       "FISH - targeted test"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A newborn boy has hypotonia and a face suggesting Down syndrome, and his parents need an answer within two days. FISH with a chromosome 21 probe on his interphase blood cells shows three signals in each nucleus. Which statements are right?",
+   "options": [
+    "His cells carry an extra copy of the region the chromosome 21 probe targets",
+    "The test worked without dividing cells, which is why the answer came fast",
+    "The result also shows whether the extra 21 is free or translocated",
+    "The same test has also screened his other chromosomes for anomalies",
+    "A karyotype is still useful, to see how the extra 21 is carried"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "FISH detects aneuploidy rapidly in interphase cells, with no need for dividing cells, but only in the region its probe targets: three signals mean three copies of that chromosome 21 region. It does not show the arrangement of the chromosomes, so it cannot tell a free trisomy 21 from a Robertsonian translocation, and it says nothing about other chromosomes. The karyotype, which sees whole chromosomes, including translocations, answers that.",
+   "notes": [
+    "",
+    "",
+    "FISH counts the probed region; a free trisomy and a translocated extra 21 both give three signals.",
+    "FISH sees only the probed regions; it is not a genome-wide test.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "fish-shows-arrangement",
+    "fish-genome-wide",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "FISH - rapid aneuploidy test"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which test shows whether an extra chromosome 21 is free or fused to another chromosome?",
+      "options": [
+       "Interphase FISH with a chromosome 21 probe",
+       "A karyotype",
+       "A chromosomal microarray",
+       "MLPA"
+      ],
+      "answer": 1,
+      "why": "The karyotype shows each chromosome whole, so it shows whether the extra 21 stands alone or is fused at the centromere with another acrocentric chromosome. Interphase FISH, microarray and MLPA count copies but do not show this arrangement.",
+      "notes": [
+       "On interphase nuclei FISH counts copies of the probed region; it does not show where the extra copy sits.",
+       "",
+       "A microarray measures copy number only, so both forms read as a gain of 21.",
+       "MLPA tests exons of single genes."
+      ],
+      "tags": [
+       "Karyotype - free versus translocated trisomy"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -14919,6 +16300,182 @@ SINA.lectures["genetics1-heredity"] = {
     "diagram-box"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A healthy 25-year-old man has a sister with cystic fibrosis, an autosomal recessive disease; their parents are healthy. His wife is a known carrier of the same disease. What is the risk that their first child has cystic fibrosis?",
+   "options": [
+    "1/4",
+    "1/8",
+    "1/6",
+    "1/12",
+    "2/3"
+   ],
+   "answer": 2,
+   "why": "His affected sister shows that both parents are carriers, Aa × Aa. Among their children, 1/4 are AA, 1/2 Aa and 1/4 aa; he is healthy, so he is one of the three unaffected quarters, and 2 of those 3 are carriers: his carrier risk is 2/3. A carrier with a carrier has a 1/4 risk of an affected child. 2/3 × 1/4 = 1/6.",
+   "notes": [
+    "1/4 assumes he is certainly a carrier; being healthy, he is a carrier with probability 2/3, not 1.",
+    "1/8 takes his carrier risk as 1/2; once he is known to be healthy, it is 2/3.",
+    "",
+    "1/12 halves the right answer, as if the child's risk from two carriers were 1/8 instead of 1/4.",
+    "2/3 is his own chance of being a carrier, not the child's risk of being affected."
+   ],
+   "miss": [
+    "healthy-sibling-certain-carrier",
+    "healthy-sibling-half-carrier",
+    null,
+    "carrier-cross-one-eighth",
+    "carrier-risk-as-child-risk"
+   ],
+   "tags": [
+    "clinical-case",
+    "Autosomal recessive - risk for a healthy sibling's child"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Two healthy carriers of an autosomal recessive disease have a son who is healthy. What is the chance that he is a carrier?",
+      "options": [
+       "1/2",
+       "1/4",
+       "1",
+       "2/3"
+      ],
+      "answer": 3,
+      "why": "Aa × Aa gives 1/4 AA, 1/2 Aa and 1/4 aa. Being healthy removes the aa quarter, so of the remaining three quarters, two are Aa: 2/3.",
+      "notes": [
+       "1/2 is the share of carriers among all children, before the affected ones are set aside.",
+       "1/4 is the chance of being affected, or of being a non-carrier, among all children.",
+       "He could be AA, so it is not certain.",
+       ""
+      ],
+      "tags": [
+       "Healthy sibling - carrier probability"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 4-year-old boy has retinoblastoma, as did his paternal grandfather. His father has never had a tumour, yet testing shows he carries the same pathogenic allele. What best explains the father's healthy state?",
+   "options": [
+    "Variable expressivity, since each carrier shows a different set of signs",
+    "Autosomal recessive inheritance, since a generation has been skipped",
+    "X-linked recessive inheritance, passed through an unaffected man",
+    "Incomplete penetrance, since about 10% of carriers never develop tumours",
+    "Germline mosaicism in the grandfather, limited to his gonads"
+   ],
+   "answer": 3,
+   "why": "Penetrance is the share of carriers who are affected. Below 100%, some carriers stay healthy and a generation seems skipped; retinoblastoma has a penetrance of about 90%, so 10% of carriers never develop tumours. The father carries the allele with no sign at all, which is penetrance, not expressivity. The grandfather-to-father-to-son line rules out X-linked inheritance, which never passes from father to son.",
+   "notes": [
+    "Expressivity describes how severe or varied the disease is in people who show it; the father shows nothing.",
+    "The skip comes from a dominant allele that the father carries, not from two recessive alleles.",
+    "A man passes his Y, not his X, to his sons, so an X-linked allele cannot go from grandfather to father to grandson in the male line.",
+    "",
+    "Gonadal mosaicism explains affected children of a healthy, non-carrier parent; this father carries the allele in his own cells."
+   ],
+   "miss": [
+    "expressivity-vs-penetrance",
+    "skip-means-recessive",
+    "x-linked-father-to-son",
+    null,
+    "mosaicism-vs-penetrance"
+   ],
+   "tags": [
+    "clinical-case",
+    "Incomplete penetrance - retinoblastoma"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Twenty carriers of a dominant allele are examined: 16 have the disease, with signs ranging from mild to severe, and 4 have no sign at all. Which statement is right?",
+      "options": [
+       "Penetrance is 80%, and the range of signs is variable expressivity",
+       "Expressivity is 80%, and the 4 healthy carriers show variable penetrance",
+       "Penetrance is 20%, as 4 of the 20 carriers stay healthy",
+       "Penetrance is 100%, as all 20 carry the allele"
+      ],
+      "answer": 0,
+      "why": "Penetrance = affected carriers / all carriers × 100% = 16/20 = 80%. The difference in severity among the 16 who are affected is variable expressivity.",
+      "notes": [
+       "",
+       "The two terms are swapped: penetrance counts who is affected, expressivity describes how.",
+       "Penetrance counts the affected carriers, 16 of 20, not the healthy ones.",
+       "Penetrance counts carriers who are affected, not carriers in all."
+      ],
+      "tags": [
+       "Penetrance versus expressivity"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A healthy woman's father has haemophilia A, and her mother is not a carrier. She plans children with a healthy man. Which statements about her and her children are right?",
+   "options": [
+    "She is certainly a carrier, as she received her father's only X",
+    "Each of her sons has a 1/2 risk of haemophilia A",
+    "Each of her daughters has a 1/2 risk of haemophilia A",
+    "Each of her daughters has a 1/2 chance of being a carrier",
+    "Her sons cannot be affected, since there is no father-to-son transmission"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Haemophilia A is X-linked recessive. A man passes his only X to every daughter, so all daughters of an affected father and a non-carrier mother are carriers: she is an obligate carrier, X^A X^a. With a healthy man, X^A Y, each son receives either of her X chromosomes, a 1/2 risk of being affected; each daughter receives her father's normal X, so she is not affected, but has a 1/2 chance of being a carrier.",
+   "notes": [
+    "",
+    "",
+    "Each daughter gets a normal X from her healthy father, so she can be a carrier but not affected.",
+    "",
+    "That rule concerns a father passing his Y to his sons; her sons get their X from her, and she is a carrier."
+   ],
+   "miss": [
+    null,
+    null,
+    "daughters-affected-xlr",
+    null,
+    "no-father-son-misapplied"
+   ],
+   "tags": [
+    "clinical-case",
+    "X-linked recessive - obligate carrier"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "4": [
+     {
+      "q": "Why is there no father-to-son transmission in X-linked inheritance?",
+      "options": [
+       "A father gives his sons his Y and his X only to his daughters",
+       "Sons are protected by their mother's second X",
+       "The father's X is silenced by imprinting in every son who receives it",
+       "A father carries no X-linked genes"
+      ],
+      "answer": 0,
+      "why": "A father passes his Y to every son and his single X to every daughter, so an X-linked allele from the father reaches only his daughters. Sons receive their X from the mother.",
+      "notes": [
+       "",
+       "Sons have a single X, from their mother; they have no second X.",
+       "Imprinting depends on the sex of the transmitting parent and concerns some autosomal genes such as those at 15q11-q13; it is not why sons escape their father's X.",
+       "A father has one X, which he gives to all his daughters."
+      ],
+      "tags": [
+       "X-linked - no father-to-son transmission"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [

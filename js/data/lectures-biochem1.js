@@ -1613,6 +1613,181 @@ SINA.lectures["biochem1-amino-acids"] = {
     "paper": "y1-biochem-correction",
     "label": "Biochemistry exam, first session"
    }
+  },
+  {
+   "q": "A 45-year-old man with chronic myeloid leukaemia takes a drug that blocks a tyrosine kinase that is overactive in his leukaemic cells. Which chemical change in the proteins of these cells does the drug cut down?",
+   "options": [
+    "Decarboxylation of free tyrosine into an amine and CO₂",
+    "Transfer of a phosphate from ATP to the side-chain −OH of tyrosine residues",
+    "Transfer of a phosphate from ATP to the benzene ring of phenylalanine residues",
+    "Addition of a sugar onto the side-chain −OH of tyrosine residues",
+    "Removal of the α-amino group of tyrosine, released as ammonia"
+   ],
+   "answer": 1,
+   "why": "A kinase moves a phosphate from ATP onto the −OH of a side chain; a tyrosine kinase makes phosphotyrosine. This is a post-translational modification of residues already in a protein, and only Tyr, Ser and Thr carry the −OH it needs. Phenylalanine has the same ring without the −OH, so it cannot take the phosphate. Blocking the kinase therefore cuts phosphotyrosine formation; decarboxylation, glycosylation and deamination are other reactions done by other enzymes.",
+   "notes": [
+    "Decarboxylation turns a free amino acid into an amine, as histidine into histamine; a kinase adds a phosphate instead.",
+    "",
+    "Phenylalanine has the benzene ring but no −OH on it, so a kinase has nothing to put the phosphate on.",
+    "Adding a sugar to an −OH is O-glycosylation, a different post-translational modification; a kinase transfers phosphate, not sugar.",
+    "Freeing the amino group as ammonia is oxidative deamination; a kinase leaves the amino group alone."
+   ],
+   "miss": [
+    "decarboxylation-vs-phosphorylation",
+    null,
+    "phe-phosphorylated",
+    "glycosylation-vs-phosphorylation",
+    "deamination-vs-phosphorylation"
+   ],
+   "tags": [
+    "clinical-case",
+    "Tyrosine kinase - phosphorylation of side-chain OH"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "Phenylalanine and tyrosine have the same ring in their side chains. What sets tyrosine apart, and what does that allow?",
+      "options": [
+       "An −OH on its ring, which a kinase can phosphorylate",
+       "An extra −NH₂ on its ring, which a kinase can phosphorylate",
+       "A sulphur atom on its ring, which a kinase can phosphorylate",
+       "An −OH on its ring, which lets it absorb UV light"
+      ],
+      "answer": 0,
+      "why": "Tyrosine is phenylalanine with an −OH on the ring, a phenol. That −OH is what a tyrosine kinase phosphorylates. Both are aromatic, so both absorb UV light; the −OH is not what gives that property.",
+      "notes": [
+       "",
+       "Tyrosine carries no extra amino group; its ring carries an −OH.",
+       "The sulphur amino acids are cysteine and methionine; tyrosine has none.",
+       "All three aromatic amino acids absorb UV light, phenylalanine included, so the −OH is not the reason."
+      ],
+      "tags": [
+       "Tyrosine versus phenylalanine"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 7-year-old boy is recovering from severe burns. He is fed a formula whose amino acids are exactly the nine essential ones, with no arginine. Which statements are right?",
+   "options": [
+    "His need for dietary arginine is raised now, by both growth and recovery from trauma",
+    "The formula is complete, since it holds every amino acid that human cells cannot make",
+    "Tyrosine should be added as well, since it is an aromatic essential amino acid",
+    "The formula rightly includes histidine and lysine, which his cells cannot make",
+    "Glycine should be added as well, since it is essential in growing children"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Essential amino acids cannot be made by human cells and must come from the diet: Phe, Val, Trp, Thr, Ile, Met, His, Leu and Lys. Arginine is conditionally essential: the diet must supply it during growth in children, pregnancy and recovery from trauma. This boy is both growing and recovering from burns, so a formula of the nine essential amino acids alone leaves out arginine.",
+   "notes": [
+    "",
+    "It covers the nine essential amino acids, but arginine becomes conditionally essential during growth and recovery from trauma, and this boy has both.",
+    "Tyrosine is aromatic but not essential; of the aromatic amino acids only phenylalanine and tryptophan are essential.",
+    "",
+    "Glycine is not an essential amino acid, since human cells make it; the conditionally essential one taught for growing children is arginine."
+   ],
+   "miss": [
+    null,
+    "conditionally-essential-ignored",
+    "tyr-essential",
+    null,
+    "gly-essential"
+   ],
+   "tags": [
+    "clinical-case",
+    "Arginine - conditionally essential"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "A healthy adult makes enough of an amino acid, but a child, a pregnant woman or a patient recovering from trauma must get it from food. How is it classed?",
+      "options": [
+       "Essential",
+       "Conditionally essential",
+       "Non-proteinogenic",
+       "Non-standard proteinogenic"
+      ],
+      "answer": 1,
+      "why": "An essential amino acid can never be made by human cells. A conditionally essential one, such as arginine, is made in normal conditions but not in amounts that cover growth, pregnancy or recovery from trauma.",
+      "notes": [
+       "Essential means it can never be made by human cells, whatever the situation.",
+       "",
+       "Non-proteinogenic amino acids are not built into proteins; arginine is one of the 22 proteinogenic ones.",
+       "Non-standard refers to the 2 extra proteinogenic amino acids beyond the 20 standard ones, not to dietary need."
+      ],
+      "tags": [
+       "Conditionally essential amino acids"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "In a patient's enzyme, one lysine on the protein surface is replaced by glutamic acid. At a blood pH of 7.4, how does the charge of the side chain at that position change?",
+   "options": [
+    "From +1 to −1: a basic −NH₃⁺ gives way to an acidic −COO⁻",
+    "From +1 to 0, as glutamic acid's side chain is an uncharged amide",
+    "From −1 to +1, as lysine's side chain carries the acid group",
+    "No change, as both side chains are ionised at pH 7.4",
+    "From 0 to −1, as lysine's second amino group stays un-ionised"
+   ],
+   "answer": 0,
+   "why": "Lysine is a basic amino acid: its second amino group, on the ε carbon, is ionised as −NH₃⁺ at physiological pH, so its side chain carries +1. Glutamic acid has an acid group in its side chain, ionised as −COO⁻, so its side chain carries −1. Both are ionised, but with opposite signs, so the swap turns +1 into −1. The uncharged amide belongs to glutamine, made from glutamic acid by amidation.",
+   "notes": [
+    "",
+    "An amide side chain is glutamine's; glutamic acid keeps its acid group, ionised as −COO⁻.",
+    "Lysine is the basic one, with −NH₃⁺ on its side chain; glutamic acid carries the acid group.",
+    "Both are ionised, but lysine's side chain is positive and glutamic acid's negative, so the charge flips.",
+    "At pH 7.3-7.4 lysine has two −NH₃⁺ groups and one −COO⁻, which is why its net charge is +1."
+   ],
+   "miss": [
+    null,
+    "glu-gln-confusion",
+    "lys-acidic",
+    "ionised-means-same-charge",
+    "lys-side-chain-neutral"
+   ],
+   "tags": [
+    "clinical-case",
+    "Side-chain charge - Lys versus Glu"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which pair of amino acids differs only in carrying an acid group or an amide group at the end of the same side chain?",
+      "options": [
+       "Glutamic acid and GABA",
+       "Aspartic acid and glutamic acid",
+       "Glutamic acid and glutamine",
+       "Lysine and arginine"
+      ],
+      "answer": 2,
+      "why": "Amidation turns the side-chain acid of glutamic acid into an amide, giving glutamine; aspartic acid and asparagine are the other such pair. Glutamic acid is ionised and negative at physiological pH, while glutamine's amide is uncharged.",
+      "notes": [
+       "GABA comes from glutamic acid by decarboxylation, which removes the α-carboxyl and makes an amine.",
+       "Both carry an acid group; they differ in chain length, not in acid against amide.",
+       "",
+       "Both are basic amino acids; neither carries an amide."
+      ],
+      "tags": [
+       "Amidation - Glu to Gln"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -3022,6 +3197,186 @@ SINA.lectures["biochem1-proteins"] = {
     null
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 3-year-old girl with a severe infection has a temperature of 41.8 °C, and her doctor cools her at once. Which statements explain the danger at the level of her proteins?",
+   "options": [
+    "Her proteins keep their primary structure, so their function is not at risk",
+    "Heat hydrolyses the peptide bonds, so her proteins fall apart into amino acids",
+    "Above about 41 °C, the bonds that hold protein folds begin to break",
+    "Heat breaks the disulfide bridges first, as they are the weakest bonds in a protein",
+    "Her enzymes lose activity as their secondary, tertiary and quaternary structures unfold"
+   ],
+   "answers": [
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Body temperature is about 37 °C; above about 41 °C proteins start to denature, which is why a high fever is dangerous. Denaturation breaks the bonds that hold the folds, so the protein unfolds and loses its secondary, tertiary and quaternary structures and its biological activity. The peptide bonds are not broken, so the primary structure remains; but function depends on the 3D structure, so keeping the sequence does not keep the activity.",
+   "notes": [
+    "The primary structure does survive, but function comes from the 3D structure, which is lost.",
+    "Denaturation leaves the peptide bonds intact; breaking them is hydrolysis, which uses water, and it is not what a fever does.",
+    "",
+    "Disulfide bridges are covalent and need a reducing agent to break; heat first breaks the weak bonds of the folds.",
+    ""
+   ],
+   "miss": [
+    "primary-kept-means-active",
+    "denaturation-breaks-peptide-bonds",
+    null,
+    "heat-breaks-disulfide",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Denaturation - fever above 41 °C"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "After a protein is denatured, which level of its structure is left, and what becomes of its biological activity?",
+      "options": [
+       "The primary structure is left; its activity is kept",
+       "The secondary structure is left; its activity is lost",
+       "The primary structure is left; its activity is lost",
+       "No level is left; its activity is lost"
+      ],
+      "answer": 2,
+      "why": "Denaturation unfolds the protein: the secondary, tertiary and quaternary structures go, and with them the biological activity. The peptide bonds stay, so the amino acid sequence, the primary structure, remains.",
+      "notes": [
+       "The sequence remains, but activity depends on the 3D fold, which is gone.",
+       "α-helices and β-sheets, the secondary structure, are lost too.",
+       "",
+       "The peptide bonds are not broken, so the sequence remains."
+      ],
+      "tags": [
+       "Denaturation - what remains"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man's red cells lack working glutathione reductase. He takes a drug that produces hydrogen peroxide inside his red cells. What happens to his glutathione?",
+   "options": [
+    "GSH builds up, as it can no longer be converted into GSSG",
+    "Nothing changes, as glutathione peroxidase still clears the H₂O₂",
+    "NADPH runs out, as the H₂O₂ consumes it directly",
+    "GSSG builds up and GSH runs short, so less H₂O₂ is cleared",
+    "GSSG is split back into GSH by hydrolysis of its peptide bonds"
+   ],
+   "answer": 3,
+   "why": "Glutathione peroxidase uses 2 GSH to turn H₂O₂ into 2 H₂O, giving GSSG, two glutathiones joined by an S−S bridge. Glutathione reductase regenerates GSH from GSSG, using NADPH. Without the reductase, each peroxide cleared turns GSH into GSSG that cannot return, so GSSG accumulates and GSH falls; once GSH runs short the peroxidase has nothing to work with and H₂O₂ is cleared less.",
+   "notes": [
+    "The peroxidase still makes GSSG; it is the way back, the reductase, that is missing, so GSH falls rather than rises.",
+    "The peroxidase is intact but uses up GSH; without the reductase the GSH is not replaced.",
+    "NADPH is used by the reductase; with the reductase missing it is not consumed, and H₂O₂ is cleared through GSH, not NADPH.",
+    "",
+    "The two glutathiones of GSSG are held by an S−S bridge, not a peptide bond; the reductase reopens it with NADPH."
+   ],
+   "miss": [
+    "gsh-accumulates",
+    "peroxidase-independent",
+    "nadph-consumed-by-h2o2",
+    null,
+    "gssg-peptide-bond"
+   ],
+   "tags": [
+    "clinical-case",
+    "Glutathione - peroxidase and reductase cycle"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Glutathione peroxidase turns H₂O₂ into water. What must keep coming for it to go on working?",
+      "options": [
+       "Oxidised glutathione, GSSG",
+       "Reduced glutathione, GSH",
+       "NADPH, used by the peroxidase itself",
+       "Free glutamate, cysteine and glycine"
+      ],
+      "answer": 1,
+      "why": "The peroxidase uses 2 GSH for each H₂O₂ and gives off GSSG. Its supply of GSH is kept up by glutathione reductase, which uses NADPH to turn GSSG back into GSH.",
+      "notes": [
+       "GSSG is what the peroxidase produces, not what it uses.",
+       "",
+       "NADPH serves the reductase, which regenerates GSH; the peroxidase itself uses GSH.",
+       "These are the building blocks of glutathione; the peroxidase uses the finished tripeptide, GSH."
+      ],
+      "tags": [
+       "Glutathione peroxidase - substrate"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A laboratory checks a batch of insulin for injection. Treated with a reducing agent, it separates into two chains of 21 and 30 amino acids; treated with the detergent SDS alone, the two chains stay joined. Which statements are right?",
+   "options": [
+    "The chains were held by covalent disulfide bridges, which the reducing agent broke",
+    "The reducing agent hydrolysed the peptide bond that joined the two chains",
+    "The two chains hold 49 peptide bonds in all",
+    "SDS failed because it breaks weak bonds, not covalent bridges",
+    "Insulin holds 51 peptide bonds, one for each amino acid"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Insulin has 51 amino acids, an A chain of 21 and a B chain of 30, joined by S−S disulfide bridges between cysteines. These bridges are covalent: a detergent such as SDS breaks only weak bonds, while a reducing agent breaks the bridges and frees the chains. A chain of n amino acids has n − 1 peptide bonds, so 20 + 29 = 49, and none links the two chains.",
+   "notes": [
+    "",
+    "The chains are joined by disulfide bridges, not by a peptide bond; a reducing agent does not hydrolyse peptide bonds.",
+    "",
+    "",
+    "A chain of n amino acids has n − 1 peptide bonds; with two chains, 20 + 29 = 49."
+   ],
+   "miss": [
+    null,
+    "chains-joined-by-peptide-bond",
+    null,
+    null,
+    "n-peptide-bonds"
+   ],
+   "tags": [
+    "clinical-case",
+    "Insulin - disulfide bridges and peptide bonds"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which bonds in a protein does a reducing agent break, leaving the others intact?",
+      "options": [
+       "Peptide bonds between amino acids",
+       "Glycosidic bonds between sugars",
+       "Disulfide bridges between cysteines",
+       "Phosphodiester bonds between residues"
+      ],
+      "answer": 2,
+      "why": "Disulfide bridges, S−S bonds between cysteine side chains, are covalent and are opened by reducing agents. Peptide bonds are broken by hydrolysis, not by reduction.",
+      "notes": [
+       "Peptide bonds are amide bonds, broken by hydrolysis with water, not by a reducing agent.",
+       "Glycosidic bonds join sugars, not amino acids.",
+       "",
+       "Phosphodiester bonds join nucleotides in nucleic acids, not amino acids in proteins."
+      ],
+      "tags": [
+       "Reducing agents - disulfide bridges"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -4508,6 +4863,178 @@ SINA.lectures["biochem1-enzymes"] = {
     "kind": "past",
     "paper": "y1-biochem-correction",
     "label": "Biochemistry exam, first session"
+   }
+  },
+  {
+   "q": "A new drug slows an enzyme taken from a patient's liver. The drug binds the free enzyme at a site away from the active site, and raising the substrate concentration tenfold does not bring the rate back. Which kind of inhibition is this?",
+   "options": [
+    "Competitive, since it binds the free enzyme and keeps the substrate out",
+    "Uncompetitive, since extra substrate fails to restore the rate",
+    "Non-competitive: it acts from its own site, whatever the substrate",
+    "Competitive, since it changes the shape of the active site"
+   ],
+   "answer": 2,
+   "why": "Three clues have to be read together. A competitive inhibitor binds the active site of the free enzyme, and more substrate restores the rate. An uncompetitive inhibitor binds only the enzyme-substrate complex, never the free enzyme. A non-competitive inhibitor binds its own site, alters the active site, and the reaction stays hindered whatever the substrate level. Free enzyme, separate site and no rescue by substrate fit non-competitive inhibition only.",
+   "notes": [
+    "A competitive inhibitor sits in the active site itself, and extra substrate would push it out and restore the rate.",
+    "Extra substrate fails here too, but an uncompetitive inhibitor binds only the enzyme-substrate complex, never the free enzyme.",
+    "",
+    "Changing the shape of the active site from another site describes non-competitive inhibition; a competitive inhibitor simply occupies the active site."
+   ],
+   "miss": [
+    "free-enzyme-means-competitive",
+    "no-rescue-means-uncompetitive",
+    null,
+    "shape-change-competitive"
+   ],
+   "tags": [
+    "clinical-case",
+    "Enzyme inhibition - telling the three types apart"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which observation would point to an uncompetitive inhibitor rather than a non-competitive one?",
+      "options": [
+       "It binds the free enzyme at a separate site",
+       "It binds only once the substrate is in place",
+       "Its effect is overcome by adding substrate",
+       "It binds the active site of the free enzyme only"
+      ],
+      "answer": 1,
+      "why": "An uncompetitive inhibitor binds only the enzyme-substrate complex, never the free enzyme, so adding substrate only makes more of its target. A non-competitive inhibitor binds a separate site whether or not the substrate is there.",
+      "notes": [
+       "Binding the free enzyme at a separate site is the mark of a non-competitive inhibitor.",
+       "",
+       "Rescue by extra substrate marks a competitive inhibitor; it helps against neither of the other two.",
+       "Binding the active site of the free enzyme is competitive inhibition."
+      ],
+      "tags": [
+       "Uncompetitive inhibition"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 62-year-old man takes a drug that keeps the contents of his stomach at about pH 6. What happens to the digestion of protein by pepsin in his stomach, and why?",
+   "options": [
+    "It rises, since pH 6 is closer to the neutral pH that all enzymes prefer",
+    "It is unchanged, since pH changes only the equilibrium of the reaction",
+    "It falls, since pH 6 is far above pepsin's optimum of about 2",
+    "It falls, since pH 6 turns pepsin into an enzyme of another class",
+    "It falls, since at pH 6 pepsin's own peptide bonds are hydrolysed"
+   ],
+   "answer": 2,
+   "why": "Each enzyme works best at its optimal pH: about 2 for pepsin in the stomach and about 8 for trypsin in the intestine. Away from it, the charges and shape of the substrate and of the active site change, so the substrate no longer fits, so activity falls. pH does not change the enzyme's class or the equilibrium. At pH 6 pepsin is far from its optimum, so protein digestion in his stomach falls.",
+   "notes": [
+    "There is no single neutral optimum: pepsin works best near pH 2, trypsin near 8.",
+    "Enzymes never shift the equilibrium; pH acts on how fast the enzyme works.",
+    "",
+    "An enzyme's class is set by the reaction it catalyses; pH does not change it.",
+    "A pH away from the optimum changes charges and shape; it does not hydrolyse the enzyme's peptide bonds."
+   ],
+   "miss": [
+    "neutral-optimum",
+    "ph-changes-equilibrium",
+    null,
+    "ph-changes-class",
+    "ph-hydrolyses-enzyme"
+   ],
+   "tags": [
+    "clinical-case",
+    "Optimal pH - pepsin"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which digestive enzyme works best near pH 8?",
+      "options": [
+       "Pepsin, in the acid stomach",
+       "Trypsin, in the intestine",
+       "Pepsin, in the intestine",
+       "Trypsin, in the stomach"
+      ],
+      "answer": 1,
+      "why": "Trypsin works in the intestine with an optimum near pH 8; pepsin works in the acid stomach with an optimum near pH 2. This is why pepsin loses activity when it reaches the intestine.",
+      "notes": [
+       "Pepsin's optimum is about 2, the acidity of the stomach.",
+       "",
+       "Pepsin does reach the intestine with the food, but loses activity there, far from its optimum of about 2.",
+       "Trypsin works in the intestine; the stomach's pH of about 2 is far from its optimum."
+      ],
+      "tags": [
+       "Optimal pH - trypsin"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 52-year-old man with a very poor diet is found to have a low vitamin B1. Which statements about his B1-dependent enzymes are right?",
+   "options": [
+    "Their carboxylation reactions, which add CO₂, slow down",
+    "Without their coenzyme, many are left as inactive apoenzymes",
+    "Their transaminations slow down, as B1 carries amino groups",
+    "Their protein part is lost, since the apoenzyme is made from the vitamin",
+    "Their decarboxylation reactions, which remove CO₂, slow down"
+   ],
+   "answers": [
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Vitamin B1 gives thiamine pyrophosphate, TPP, the coenzyme of decarboxylation reactions. An enzyme's protein part, the apoenzyme, is inactive on its own; with its cofactor it becomes the active holoenzyme. With too little B1, many of these enzymes stay as apoenzymes and their decarboxylations slow. Carboxylations use biotin and transaminations pyridoxal phosphate, B6.",
+   "notes": [
+    "Adding CO₂ is carboxylation, served by biotin; TPP serves the opposite reaction, decarboxylation.",
+    "",
+    "Amino groups are moved by pyridoxal phosphate, from vitamin B6, not by TPP.",
+    "The apoenzyme is the protein part; it is still made, but stays inactive without its coenzyme.",
+    ""
+   ],
+   "miss": [
+    "tpp-carboxylation",
+    null,
+    "b1-transamination",
+    "apoenzyme-from-vitamin",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Thiamine pyrophosphate - decarboxylation"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which coenzyme serves the reactions that add CO₂ to a molecule?",
+      "options": [
+       "Thiamine pyrophosphate",
+       "Pyridoxal phosphate",
+       "Coenzyme A",
+       "Biotin"
+      ],
+      "answer": 3,
+      "why": "Biotin is the coenzyme of carboxylation, which adds CO₂. Thiamine pyrophosphate does the reverse, decarboxylation; pyridoxal phosphate moves amino groups; coenzyme A carries acyl groups.",
+      "notes": [
+       "TPP, from vitamin B1, serves decarboxylation, removing CO₂.",
+       "Pyridoxal phosphate, from B6, serves transamination.",
+       "Coenzyme A carries acyl groups.",
+       ""
+      ],
+      "tags": [
+       "Biotin - carboxylation"
+      ],
+      "level": "application"
+     }
+    ]
    }
   }
  ],
@@ -6189,6 +6716,186 @@ SINA.lectures["biochem1-carbohydrates"] = {
     "kind": "past",
     "paper": "y1-biochem-correction",
     "label": "Biochemistry exam, first session"
+   }
+  },
+  {
+   "q": "A 58-year-old man with poorly controlled diabetes has his urine heated with Fehling's reagent, and the blue mixture forms a brick-red precipitate. Which statements are right?",
+   "options": [
+    "Lactose could not explain it, as a disaccharide has no free anomeric carbon",
+    "A sugar with a free anomeric OH or a free carbonyl reduced the copper",
+    "Sucrose alone in his urine could have given the same result",
+    "The precipitate is copper oxide, formed as Cu²⁺ is reduced to Cu⁺",
+    "The sugar oxidised Cu⁺ to Cu²⁺, which forms the red precipitate"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "A reducing sugar has a free anomeric OH in its ring form or a free carbonyl in its open chain. Heated with Fehling's reagent, it reduces blue Cu²⁺ to Cu⁺, which forms a brick-red precipitate of insoluble copper oxide. Glucose, the likely sugar here, is reducing. Sucrose is not, because both its anomeric carbons are tied up in the α1-2β bond; lactose and maltose keep one free and are reducing.",
+   "notes": [
+    "Lactose's β1-4 bond uses only the anomeric carbon of galactose; the glucose half keeps a free anomeric OH, so lactose is reducing.",
+    "",
+    "Both anomeric carbons of sucrose are in its glycosidic bond, so it cannot reduce Fehling's reagent.",
+    "",
+    "The reaction runs the other way: the sugar reduces blue Cu²⁺ to Cu⁺, which precipitates."
+   ],
+   "miss": [
+    "all-disaccharides-non-reducing",
+    null,
+    "sucrose-reducing",
+    null,
+    "copper-oxidised"
+   ],
+   "tags": [
+    "clinical-case",
+    "Fehling's test - reducing sugars"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Lactose reduces Fehling's reagent but sucrose does not. Why?",
+      "options": [
+       "Lactose's β1-4 bond leaves one anomeric OH free; sucrose's α1-2β bond uses both",
+       "Lactose contains galactose, which is a ketose, while sucrose is built from aldoses only",
+       "Sucrose is a polysaccharide, while lactose is a disaccharide",
+       "Lactose's α1-4 bond is broken by the heat of the test, and sucrose's is not"
+      ],
+      "answer": 0,
+      "why": "In lactose the bond runs from C1 of galactose to C4 of glucose, so the glucose keeps its anomeric OH free and can reduce copper. In sucrose the bond joins C1 of glucose to C2 of fructose, the anomeric carbons of both, so none is left free.",
+      "notes": [
+       "",
+       "Galactose is an aldose, and sucrose contains fructose, a ketose; the difference lies in the bond.",
+       "Sucrose is a disaccharide of glucose and fructose, like lactose a disaccharide.",
+       "Lactose's bond is β1-4, and the test needs no bond to break: a free anomeric carbon is enough."
+      ],
+      "tags": [
+       "Reducing disaccharides"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old woman with constipation is told to eat more vegetables. The starch in her bread is digested and absorbed as glucose, yet the cellulose in vegetables passes through her gut and adds bulk. Both are glucose polymers. What explains the difference?",
+   "options": [
+    "Its units are linked by β1-4 bonds, which her enzymes cannot split",
+    "Its α1-4 chains are packed into fibres too tight for her enzymes",
+    "It is heavily branched through α1-6 bonds, which keep her enzymes out",
+    "It is a glycosaminoglycan linked to protein, which shields its bonds",
+    "Its chains are much shorter than those of starch, too short to be cut"
+   ],
+   "answer": 0,
+   "why": "Starch, amylose and amylopectin, links glucose by α1-4 bonds with α1-6 branches, which her digestive enzymes split. Cellulose is an unbranched chain of about 10,000 glucose units joined β1-4; splitting it takes cellulase, a β-glycosidase, so cellulose stays undigested, adds bulk and aids intestinal transit.",
+   "notes": [
+    "",
+    "Cellulose chains are packed into microfibrils, but its bonds are β1-4, not α1-4; the bond type is what matters.",
+    "Cellulose is unbranched; α1-6 branches belong to glycogen and amylopectin, which are digested.",
+    "Cellulose is a homopolysaccharide of glucose only; glycosaminoglycans hold two or more kinds of sugar.",
+    "Cellulose chains, about 10,000 glucose units, are longer than amylose at about 1,000 or amylopectin at about 2,500."
+   ],
+   "miss": [
+    null,
+    "cellulose-alpha",
+    "cellulose-branched",
+    "cellulose-gag",
+    "cellulose-short"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cellulose versus starch - β1-4 bonds"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which bond joins the glucose units of cellulose?",
+      "options": [
+       "α1-4",
+       "α1-6",
+       "α1-2β",
+       "β1-4"
+      ],
+      "answer": 3,
+      "why": "Cellulose is an unbranched chain of glucose joined β1-4, which is why the enzyme that splits it, cellulase, is a β-glycosidase. Starch and glycogen use α1-4 bonds with α1-6 branches.",
+      "notes": [
+       "α1-4 bonds make the chains of starch and glycogen.",
+       "α1-6 bonds make the branch points of glycogen and amylopectin.",
+       "α1-2β is the bond of sucrose, between glucose and fructose.",
+       ""
+      ],
+      "tags": [
+       "Cellulose - bond"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A child with a bacterial infection is given an antibiotic that stops the bacteria from building their murein wall. Which statements about the drug's target are right?",
+   "options": [
+    "Murein is a homopolysaccharide of glucose, like cellulose",
+    "Its glucidic part is made of N-acetylglucosamine and N-acetylmuramic acid",
+    "Its two sugars are joined β1-4 and the chains carry a peptidic part",
+    "The drug also strips the same wall from the child's own cells",
+    "Without this wall the bacterium loses its shape and its protection"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Peptidoglycan, or murein, forms the cell wall of many bacteria, keeping the cell's shape and protecting it. Its glucidic part is N-acetylglucosamine and N-acetylmuramic acid joined β1-4, and it also has a peptidic part. Two different sugars mean it is a heteropolysaccharide. Human cells build no murein wall, so a drug aimed at it spares them.",
+   "notes": [
+    "Murein holds two different sugars, N-acetylglucosamine and N-acetylmuramic acid, plus peptides; cellulose is glucose only.",
+    "",
+    "",
+    "Murein is the wall of bacteria; human cells have none to lose.",
+    ""
+   ],
+   "miss": [
+    "murein-homopolysaccharide",
+    null,
+    null,
+    "human-murein",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Peptidoglycan - bacterial wall"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Murein and cellulose both contain β1-4 bonds. What sets murein apart?",
+      "options": [
+       "Glucose units only, in unbranched chains",
+       "Branch points made of α1-6 bonds",
+       "Two different sugars together with a peptidic part",
+       "Fructose units joined to glucose units in long chains"
+      ],
+      "answer": 2,
+      "why": "Murein's glucidic part is N-acetylglucosamine and N-acetylmuramic acid joined β1-4, and it carries a peptidic part. Cellulose is unbranched glucose only, joined β1-4.",
+      "notes": [
+       "Glucose only, unbranched, describes cellulose.",
+       "α1-6 branches belong to glycogen and amylopectin.",
+       "",
+       "Glucose with fructose makes sucrose, a disaccharide."
+      ],
+      "tags": [
+       "Peptidoglycan - composition"
+      ],
+      "level": "application"
+     }
+    ]
    }
   }
  ],
@@ -8101,6 +8808,183 @@ SINA.lectures["biochem1-lipids"] = {
     "paper": "y1-biochem-correction",
     "label": "Biochemistry exam, first session"
    }
+  },
+  {
+   "q": "A 35-year-old woman takes aspirin for a painful, swollen knee. Which changes does the drug bring about in the tissues of her knee?",
+   "options": [
+    "Less PGH₂ is made from arachidonic acid",
+    "Less arachidonic acid is released from membrane phospholipids",
+    "Less prostaglandin E₂ and thromboxane A₂ are formed",
+    "Less of the pain and vasodilatation that prostaglandins cause",
+    "Phospholipase A₂ is blocked, at the first step of the pathway"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Prostaglandins are made in three steps: phospholipase A₂ releases arachidonic acid from membrane phospholipids; cyclooxygenase-1 or -2 turns it into PGG₂ and then PGH₂; synthases and isomerases turn PGH₂ into prostacyclin, prostaglandins D₂, E₂ and F₂α, and thromboxane A₂. Aspirin, an NSAID, inhibits the cyclooxygenases, so less PGH₂ and fewer of its products are made, and with them less pain, inflammation and vasodilatation. The step before, the release of arachidonic acid, goes on.",
+   "notes": [
+    "",
+    "Arachidonic acid is released by phospholipase A₂, the step before the one aspirin blocks, so its release goes on.",
+    "",
+    "",
+    "Aspirin acts on cyclooxygenase-1 and -2, the second step; phospholipase A₂ still works."
+   ],
+   "miss": [
+    null,
+    "aspirin-blocks-release",
+    null,
+    null,
+    "aspirin-blocks-pla2"
+   ],
+   "tags": [
+    "clinical-case",
+    "Aspirin - cyclooxygenase step"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "In which order do the enzymes of prostaglandin synthesis act?",
+      "options": [
+       "Cyclooxygenase, then phospholipase A₂, then synthases and isomerases",
+       "Phospholipase A₂, then synthases and isomerases, then cyclooxygenase",
+       "Synthases and isomerases, then cyclooxygenase, then phospholipase A₂",
+       "Phospholipase A₂, then cyclooxygenase, then synthases and isomerases"
+      ],
+      "answer": 3,
+      "why": "Phospholipase A₂ first frees arachidonic acid from membrane phospholipids; cyclooxygenase-1 or -2 then makes PGG₂ and PGH₂; synthases and isomerases finally turn PGH₂ into prostacyclin, the prostaglandins and thromboxane A₂.",
+      "notes": [
+       "Cyclooxygenase needs arachidonic acid, which phospholipase A₂ must free first.",
+       "Synthases and isomerases work on PGH₂, which cyclooxygenase must make first.",
+       "This is the pathway backwards; it starts from membrane phospholipids.",
+       ""
+      ],
+      "tags": [
+       "Prostaglandin synthesis - order"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 28-year-old woman has a disease that strips the myelin sheath from some of her axons. Along those axons, how is the nerve impulse expected to travel?",
+   "options": [
+    "Faster, since it now jumps across the bare segments of the axon",
+    "Unchanged, since myelin serves only as thermal insulation",
+    "Continuously and more slowly, as along unmyelinated fibres",
+    "From one node of Ranvier to the next, at the same speed as before"
+   ],
+   "answer": 2,
+   "why": "Myelin is a lipid sheath that insulates the axon electrically. On a myelinated axon the impulse jumps from one node of Ranvier to the next, which is rapid saltatory conduction. Unmyelinated fibres conduct continuously and more slowly. Where the sheath is lost, the axon behaves like an unmyelinated fibre, so the impulse slows.",
+   "notes": [
+    "Jumping from node to node is what myelin makes possible; without it the impulse cannot jump.",
+    "Lipids give thermal insulation elsewhere, but myelin's role here is electric insulation.",
+    "",
+    "Node-to-node jumping needs the insulating sheath between the nodes, which is what she has lost."
+   ],
+   "miss": [
+    "bare-axon-faster",
+    "myelin-thermal-only",
+    null,
+    "saltatory-without-myelin"
+   ],
+   "tags": [
+    "clinical-case",
+    "Myelin - saltatory conduction"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {
+    "3": [
+     {
+      "q": "What makes the impulse jump from one node of Ranvier to the next on a myelinated axon?",
+      "options": [
+       "Water that fills the gaps between the nodes",
+       "Electric insulation of the axon by its lipid sheath",
+       "Triglycerides stored between the nodes as a reserve of fuel",
+       "Waxes that make the axon surface repel water"
+      ],
+      "answer": 1,
+      "why": "Myelin is a lipid sheath that insulates the axon electrically between the nodes, so the impulse jumps from node to node: rapid saltatory conduction.",
+      "notes": [
+       "Water does not insulate; it is the lipid sheath that does.",
+       "",
+       "Triglycerides are storage fat in adipose tissue, not the sheath of axons.",
+       "Waxes give water insulation, as on feathers and leaves, not electric insulation of axons."
+      ],
+      "tags": [
+       "Myelin - electric insulation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 32-year-old man has inherited LDL receptors that cannot take up LDL from his blood. Which statements about him are right?",
+   "options": [
+    "His HDL-cholesterol is what a test will show raised, as HDL also carries cholesterol",
+    "His risk falls, since cholesterol kept in the blood cannot reach his arteries",
+    "His LDL particles grow larger than VLDL as they stay longer in the blood",
+    "His risk of atherosclerosis and heart disease is raised",
+    "LDL stays in his blood, so his LDL-cholesterol is high"
+   ],
+   "answers": [
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The LDL receptor, with its 5 domains, takes LDL up from the blood. If it cannot, LDL stays in the blood and LDL-cholesterol rises. LDL is the bad cholesterol, linked to atherosclerosis, hypertension and heart diseases, so his risk rises; a lipid profile measuring LDL-C shows it. HDL is the good cholesterol, and the size order of lipoproteins, chylomicron, VLDL, IDL, LDL, HDL, does not change.",
+   "notes": [
+    "The receptor takes up LDL, not HDL; it is LDL-cholesterol that rises.",
+    "LDL left in the blood is what drives atherosclerosis; the risk rises, not falls.",
+    "LDL stays smaller than VLDL and IDL; only chylomicrons, VLDL and IDL are larger.",
+    "",
+    ""
+   ],
+   "miss": [
+    "hdl-raised",
+    "blood-ldl-harmless",
+    "ldl-grows",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "LDL receptor - high LDL-cholesterol"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which pairing of lipoprotein and reputation is right?",
+      "options": [
+       "LDL good, HDL bad",
+       "HDL good, LDL bad",
+       "VLDL good, LDL bad",
+       "HDL bad, VLDL good"
+      ],
+      "answer": 1,
+      "why": "HDL is called the good cholesterol; LDL is the bad cholesterol, linked to atherosclerosis, hypertension and heart diseases.",
+      "notes": [
+       "This is the reverse: LDL is the bad one.",
+       "",
+       "The lecture names HDL, not VLDL, as the good cholesterol.",
+       "HDL is the good cholesterol."
+      ],
+      "tags": [
+       "HDL and LDL"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -9482,6 +10366,182 @@ SINA.lectures["biochem1-nucleotides"] = {
     "nucleic-acid-diagram"
    ],
    "followUps": {}
+  },
+  {
+   "q": "A laboratory extracts DNA from a patient's blood for a genetic test. The extract absorbs strongly at 260 nm, but its absorbance at 280 nm is higher than expected for pure DNA. What is the most likely contaminant, and why?",
+   "options": [
+    "RNA, whose uracil absorbs at 280 nm rather than 260 nm",
+    "Free nucleotides such as ATP, which absorb only at 280 nm",
+    "Lipids from the cell membranes, which absorb at 280 nm",
+    "Protein, whose aromatic amino acids absorb at 280 nm",
+    "Denatured DNA, whose single strands absorb at 280 nm"
+   ],
+   "answer": 3,
+   "why": "Nucleic acids absorb UV light with a maximum at 260 nm, through their bases. Proteins absorb at 280 nm, through their aromatic amino acids. A DNA extract that absorbs more at 280 nm than pure DNA should therefore most likely still holds protein from the blood cells.",
+   "notes": [
+    "RNA is a nucleic acid built from the same kind of bases, absorbing like DNA near 260 nm; uracil does not move it to 280 nm.",
+    "Free nucleotides carry the same bases as DNA and absorb with them near 260 nm, not only at 280 nm.",
+    "The UV absorbers in a cell extract are the bases of nucleic acids and the aromatic amino acids of proteins, not lipids.",
+    "",
+    "Heat or other denaturation separates the strands without changing the bases, so the DNA still absorbs at 260 nm."
+   ],
+   "miss": [
+    "rna-280",
+    "nucleotides-280",
+    "lipids-280",
+    null,
+    "denatured-dna-280"
+   ],
+   "tags": [
+    "clinical-case",
+    "UV absorbance - 260 versus 280 nm"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which part of a protein gives its absorbance at 280 nm?",
+      "options": [
+       "Its peptide bonds",
+       "Its sulphur amino acids",
+       "Its aromatic amino acids",
+       "Its disulfide bridges between cysteines"
+      ],
+      "answer": 2,
+      "why": "Proteins absorb UV at 280 nm through their aromatic amino acids, phenylalanine, tyrosine and tryptophan. DNA absorbs at 260 nm through its bases.",
+      "notes": [
+       "Peptide bonds join every protein, but the 280 nm reading comes from the aromatic rings.",
+       "Cysteine and methionine carry sulphur, not the aromatic rings that absorb at 280 nm.",
+       "",
+       "Disulfide bridges hold folds together; the 280 nm reading comes from aromatic side chains."
+      ],
+      "tags": [
+       "Protein absorbance - aromatic amino acids"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A virus is isolated from a patient. It has a lipid envelope, and its core holds two copies of an RNA genome with an enzyme that copies RNA into DNA. A new drug blocks that enzyme. What is the virus, and which of its genes codes the drug's target?",
+   "options": [
+    "A retrovirus; the target is coded by gag",
+    "An adenovirus; the target is coded by pol",
+    "A retrovirus; the target is coded by env",
+    "An adenovirus; the target is a hexon protein",
+    "A retrovirus; the target is coded by pol"
+   ],
+   "answer": 4,
+   "why": "An enveloped virus with a diploid RNA genome and reverse transcriptase in its core is a retrovirus; an adenovirus has double-stranded DNA inside a capsid of hexons, penton bases and fibres. The retroviral genome reads 5′ gag-pol-env 3′: gag codes the core proteins, pol the reverse transcriptase and env the envelope protein. The enzyme that copies RNA into DNA is reverse transcriptase, so the drug's target comes from pol.",
+   "notes": [
+    "gag codes the proteins of the core, not the enzyme it holds.",
+    "An adenovirus carries double-stranded DNA and no reverse transcriptase; the RNA genome points to a retrovirus.",
+    "env codes the envelope protein.",
+    "Hexons build the adenovirus capsid; this virus has an RNA genome and an envelope.",
+    ""
+   ],
+   "miss": [
+    "gag-rt",
+    "adenovirus-rna",
+    "env-rt",
+    "adenovirus-hexon",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Retrovirus - pol and reverse transcriptase"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {
+    "0": [
+     {
+      "q": "In the retroviral genome, 5′ gag-pol-env 3′, what does gag code?",
+      "options": [
+       "The envelope protein",
+       "The reverse transcriptase",
+       "The proteins of the core",
+       "The lipids of the envelope"
+      ],
+      "answer": 2,
+      "why": "gag codes the core proteins, pol the reverse transcriptase and env the envelope protein. Genes code proteins, so the envelope's lipids do not come from any of them.",
+      "notes": [
+       "The envelope protein is coded by env.",
+       "Reverse transcriptase is coded by pol.",
+       "",
+       "Genes code proteins or RNAs, not lipids."
+      ],
+      "tags": [
+       "Retroviral genes"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "For a patient's genetic test, a DNA segment is copied by PCR. At the start of each cycle the tube is heated to about 95 °C. Which statements about this heating step are right?",
+   "options": [
+    "It breaks the hydrogen bonds between the paired bases",
+    "It cuts the strands into free nucleotides, which are then reused",
+    "A segment rich in G and C needs more heat than one rich in A and T",
+    "It leaves the phosphodiester backbone of each strand intact",
+    "It aims at the Tm, the temperature at which every double strand has separated"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Heat denatures DNA by breaking the hydrogen bonds that hold the two strands together; the phosphodiester bonds inside each strand stay intact, so each strand can serve as a template. G-C pairs hold by 3 hydrogen bonds and A-T pairs by 2, so DNA rich in G and C has a higher Tm. The Tm is the temperature at which half the double strands have separated, so heating well above it separates them all.",
+   "notes": [
+    "",
+    "Heat separates the strands without breaking the backbone; cutting strands into nucleotides takes nucleases.",
+    "",
+    "",
+    "At the Tm only half the double strands have separated; full separation needs a temperature above it."
+   ],
+   "miss": [
+    null,
+    "heat-cuts-backbone",
+    null,
+    null,
+    "tm-all-separated"
+   ],
+   "tags": [
+    "clinical-case",
+    "DNA denaturation - PCR heating"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "4": [
+     {
+      "q": "At its Tm, what share of a DNA sample's double strands has separated into single strands?",
+      "options": [
+       "All of them",
+       "A quarter",
+       "None yet",
+       "Half"
+      ],
+      "answer": 3,
+      "why": "The Tm, melting temperature, is the temperature at which half the double strands dissociate into single strands. It is higher for DNA rich in G and C.",
+      "notes": [
+       "Complete separation needs a temperature above the Tm.",
+       "The Tm is defined at half, not a quarter.",
+       "At the Tm strands are already separating; it is the half-way point.",
+       ""
+      ],
+      "tags": [
+       "Tm - definition"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -11440,6 +12500,186 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "level": "vignette",
    "sec": "s3",
    "followUps": {}
+  },
+  {
+   "q": "A 24-year-old woman with type 1 diabetes injects her insulin but skips lunch. In the afternoon she is sweaty and shaky, and her capillary glucose is 0.55 g/L. Which statements are right?",
+   "options": [
+    "Her muscle glycogen can release free glucose into her blood",
+    "Her glucose is below the normal range of 0.7 to 1.1 g/L",
+    "More insulin would correct it, since insulin drives glycogen breakdown",
+    "Glucagon would raise her glucose by driving glycogenolysis in her liver",
+    "Adrenaline would lower her glucose further, since it is a hypoglycemic hormone"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Normal glycemia is 0.7 to 1.1 g/L, so 0.55 g/L is hypoglycemia. Insulin lowers blood glucose and favours glycogenesis; glucagon and adrenaline are hyperglycemic and activate glycogenolysis. Only the liver has glucose-6-phosphatase, so only liver glycogen can return free glucose to the blood; muscle burns its glucose-6-P for its own contraction.",
+   "notes": [
+    "Muscle lacks glucose-6-phosphatase, so its glycogen fuels the muscle itself and cannot release free glucose into the blood.",
+    "",
+    "Insulin is the hypoglycemic hormone: it lowers glucose further and favours glycogenesis, not glycogenolysis.",
+    "",
+    "Adrenaline is hyperglycemic, like glucagon: it raises blood glucose."
+   ],
+   "miss": [
+    "muscle-glycogen-to-blood",
+    null,
+    "insulin-glycogenolysis",
+    null,
+    "adrenaline-hypoglycemic"
+   ],
+   "tags": [
+    "clinical-case",
+    "Hypoglycemia - hormones and liver glycogen"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why can liver glycogen, but not muscle glycogen, raise blood glucose?",
+      "options": [
+       "Muscle cannot turn its glycogen into glucose-6-P",
+       "Only the liver has glucose-6-phosphatase",
+       "Muscle stores far less glycogen than the liver",
+       "Muscle glycogen has no α1-6 branch points"
+      ],
+      "answer": 1,
+      "why": "Glycogenolysis gives glucose-6-P in both tissues. Only the liver has glucose-6-phosphatase, which frees glucose to leave the cell; muscle keeps its glucose-6-P and burns it for contraction.",
+      "notes": [
+       "Muscle does break glycogen down to glucose-6-P; it lacks the last step that frees glucose.",
+       "",
+       "Muscle holds more glycogen in all, about 250 g against about 75 g in the liver.",
+       "Glycogen has α1-6 branches in both tissues."
+      ],
+      "tags": [
+       "Glucose-6-phosphatase - liver only"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 6-year-old boy has had haemolytic anaemia since birth. His episodes do not follow fava beans, drugs or infections, and his red cells are short of ATP. Which enzyme deficiency fits best?",
+   "options": [
+    "Glucose-6-P dehydrogenase, as his red cells cannot make NADPH",
+    "Phosphofructokinase, as in Tarui disease with cramps on exercise",
+    "Pyruvate kinase, as his red cells rely on glycolysis for their ATP",
+    "Pyruvate dehydrogenase, as his red cells oxidise pyruvate in mitochondria",
+    "Glucose-6-phosphatase, as his red cells cannot release free glucose"
+   ],
+   "answer": 2,
+   "why": "Red cells have no mitochondria, so their ATP comes from glycolysis alone. Pyruvate kinase deficiency is the commonest glycolytic cause of haemolytic anaemia: the red cells run short of ATP all the time. G6PD deficiency instead removes NADPH, so red cells haemolyse when an oxidative stress strikes, after fava beans, drugs or an infection, which this boy's episodes do not follow.",
+   "notes": [
+    "G6PD deficiency gives haemolysis after oxidative triggers such as fava beans, primaquine, sulfonamides or infection, and its problem is NADPH, not ATP.",
+    "Tarui disease, phosphofructokinase deficiency, shows as exercise cramps.",
+    "",
+    "Red cells have no mitochondria, so they cannot run pyruvate dehydrogenase and depend on glycolysis.",
+    "Glucose-6-phosphatase works in the liver to release glucose; red cells use glucose rather than release it."
+   ],
+   "miss": [
+    "g6pd-vs-pk",
+    "tarui-haemolysis",
+    null,
+    "rbc-mitochondria",
+    "g6pase-rbc"
+   ],
+   "tags": [
+    "clinical-case",
+    "Pyruvate kinase deficiency - red cell ATP"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "If a boy's haemolytic anaemia were due to G6PD deficiency, what pattern would you expect?",
+      "options": [
+       "Haemolysis that flares after fava beans, some drugs or an infection",
+       "Steady haemolysis from birth, with red cells short of ATP at all times",
+       "Muscle cramps on exercise, with no haemolysis",
+       "Low blood glucose a few hours after each meal"
+      ],
+      "answer": 0,
+      "why": "G6PD deficiency leaves red cells without NADPH, so they cannot keep glutathione reduced; they haemolyse when an oxidative stress strikes: fava beans, drugs such as primaquine and sulfonamides, or infection.",
+      "notes": [
+       "",
+       "A constant ATP shortage points to a glycolytic enzyme such as pyruvate kinase.",
+       "Exercise cramps are the picture of phosphofructokinase deficiency, Tarui disease.",
+       "Fasting hypoglycaemia points to the liver's glucose output, not to red-cell NADPH."
+      ],
+      "tags": [
+       "G6PD deficiency - triggers"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man has eaten nothing for three days and his liver glycogen is spent, yet his blood glucose holds near normal. From which of these can his liver make new glucose?",
+   "options": [
+    "Lactate released by his red cells and working muscles",
+    "Fatty acids from his fat stores, through their acetyl-CoA",
+    "Glycerol from the breakdown of his stored triglycerides",
+    "His muscle glycogen, freed as glucose by muscle glucose-6-phosphatase",
+    "Alanine and other glucogenic amino acids from muscle protein"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Gluconeogenesis in the liver and kidney makes glucose from non-carbohydrate substrates for the brain and red cells: lactate, pyruvate, glycerol from triglycerides and the glucogenic amino acids, which are all except leucine and lysine. Fatty acids give acetyl-CoA, which makes no net glucose. Muscle has no glucose-6-phosphatase, so its glycogen cannot reach the blood as glucose.",
+   "notes": [
+    "",
+    "Fatty acids are broken down to acetyl-CoA, which yields no net glucose.",
+    "",
+    "Only the liver has glucose-6-phosphatase; muscle burns its glucose-6-P itself.",
+    ""
+   ],
+   "miss": [
+    null,
+    "fatty-acids-glucogenic",
+    null,
+    "muscle-g6pase",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Gluconeogenesis - substrates in fasting"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "Why can fatty acids not supply net glucose through gluconeogenesis?",
+      "options": [
+       "They are broken down to acetyl-CoA, which makes no net glucose",
+       "They cannot enter the liver cells at all while the body is fasting",
+       "They are used only by red blood cells",
+       "They give glycerol, which cannot become glucose"
+      ],
+      "answer": 0,
+      "why": "β-oxidation cuts fatty acids into acetyl-CoA, and acetyl-CoA yields no net glucose. Glycerol, the backbone of triglycerides, is a gluconeogenic substrate; the fatty acids themselves are not.",
+      "notes": [
+       "",
+       "The fasting liver takes up fatty acids and oxidises them; the problem is what they turn into.",
+       "Red cells have no mitochondria and cannot oxidise fatty acids at all.",
+       "Fatty acids do not give glycerol; glycerol comes from the triglyceride backbone and is itself a substrate for glucose."
+      ],
+      "tags": [
+       "Acetyl-CoA - no net glucose"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -13324,6 +14564,186 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 2-year-old girl has an inherited lack of carnitine acyltransferase I. After a night and a day of illness without food, her blood ketone bodies stay low. Which statements explain this?",
+   "options": [
+    "Her fatty acids cannot be activated to acyl-CoA in the cytosol",
+    "Her long-chain acyl-CoA cannot be swapped onto carnitine at the outer mitochondrial membrane",
+    "Her liver makes plenty of ketone bodies, but her red cells use them up",
+    "Acyl-CoA itself cannot cross the inner mitochondrial membrane",
+    "Little acetyl-CoA comes from β-oxidation, so her liver makes few ketone bodies"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Fatty acids are activated to acyl-CoA in the cytosol, at a cost of 2 ATP. Acyl-CoA cannot cross the inner mitochondrial membrane: carnitine acyltransferase I, on the outer membrane, swaps its CoA for carnitine, acyl-carnitine crosses on a transporter, and carnitine acyltransferase II rebuilds acyl-CoA in the matrix. Without the first enzyme, long fatty acids never reach β-oxidation in the matrix, so the fasting liver gets little acetyl-CoA for ketogenesis.",
+   "notes": [
+    "Activation happens in the cytosol before the shuttle, so it still works; the block is the next step, transport.",
+    "",
+    "Red cells have no mitochondria and cannot use ketone bodies; the problem is that few are made.",
+    "",
+    ""
+   ],
+   "miss": [
+    "activation-blocked",
+    null,
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Carnitine shuttle - fasting ketogenesis"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Where are fatty acids activated to acyl-CoA, and at what cost?",
+      "options": [
+       "In the mitochondrial matrix, at a cost of 2 ATP",
+       "In the cytosol, at no cost in ATP",
+       "In the cytosol, at a cost of 2 ATP",
+       "At the inner membrane, by carnitine acyltransferase II"
+      ],
+      "answer": 2,
+      "why": "Activation, fatty acid + CoA → acyl-CoA, takes place in the cytosol and costs 2 ATP. Only then does the carnitine shuttle carry the acyl group into the matrix for β-oxidation.",
+      "notes": [
+       "The matrix is where β-oxidation runs; activation comes earlier, in the cytosol.",
+       "Activation costs 2 ATP, which is why 2 is subtracted from each fatty acid's yield.",
+       "",
+       "Carnitine acyltransferase II rebuilds acyl-CoA in the matrix after transport; it is not the activation step."
+      ],
+      "tags": [
+       "Fatty acid activation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 58-year-old man takes a statin for high blood cholesterol. During a long fast, his liver still makes ketone bodies normally. Which statements are right?",
+   "options": [
+    "The statin blocks HMG-CoA synthase, the first step shared with ketogenesis",
+    "Glucagon, high during his fast, raises the activity of the statin's target",
+    "Ketogenesis goes on, as HMG-CoA gives acetoacetate without the reductase",
+    "The statin blocks HMG-CoA reductase, so less mevalonate is made",
+    "His cholesterol falls because the statin blocks squalene synthase"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Cholesterol synthesis runs acetyl-CoA → HMG-CoA → mevalonate → ... → squalene → cholesterol. HMG-CoA reductase, which makes mevalonate, is the key enzyme and the one statins block. HMG-CoA is also the branch point of ketogenesis: in liver mitochondria it gives acetoacetate, a step that needs no reductase (strictly, this is a separate mitochondrial pool with its own HMG-CoA synthase), so the statin leaves ketone body production alone. Glucagon lowers HMG-CoA reductase activity; insulin and thyroxine raise it.",
+   "notes": [
+    "HMG-CoA synthase makes HMG-CoA for both pathways; statins act after it, on HMG-CoA reductase.",
+    "Glucagon inhibits the phosphatase that activates HMG-CoA reductase, so it lowers its activity; insulin raises it.",
+    "",
+    "",
+    "Squalene synthase acts far downstream; statins block HMG-CoA reductase, the key enzyme."
+   ],
+   "miss": [
+    "statin-synthase",
+    "glucagon-raises-reductase",
+    null,
+    null,
+    "statin-squalene"
+   ],
+   "tags": [
+    "clinical-case",
+    "Statins - HMG-CoA branch point"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "In liver mitochondria during a fast, HMG-CoA is turned into which product?",
+      "options": [
+       "Mevalonate",
+       "Malonyl-CoA",
+       "Farnesyl pyrophosphate",
+       "Acetoacetate"
+      ],
+      "answer": 3,
+      "why": "Ketogenesis in liver mitochondria runs acetyl-CoA → acetoacetyl-CoA → HMG-CoA → acetoacetate. The other fate of HMG-CoA, mevalonate made by HMG-CoA reductase, leads to cholesterol.",
+      "notes": [
+       "Mevalonate comes from HMG-CoA by HMG-CoA reductase, on the way to cholesterol, not to ketone bodies.",
+       "Malonyl-CoA is the first product of fatty acid synthesis, made from acetyl-CoA by acetyl-CoA carboxylase.",
+       "Farnesyl pyrophosphate is a late intermediate of cholesterol synthesis.",
+       ""
+      ],
+      "tags": [
+       "Ketogenesis - HMG-CoA to acetoacetate"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "During a long fast, a patient's heart muscle oxidises one molecule of oleic acid, C18:1 cis-Δ9, completely. Count 10 ATP per acetyl-CoA, 2.5 per NADH and 1.5 per FADH₂, and subtract 2 ATP for activation. What is the net yield?",
+   "options": [
+    "120 ATP",
+    "118.5 ATP",
+    "117.5 ATP",
+    "122 ATP",
+    "106 ATP"
+   ],
+   "answer": 1,
+   "why": "For 18 carbons, n = 9: 8 turns of β-oxidation give 9 acetyl-CoA, 8 NADH and, for a saturated chain, 8 FADH₂. In a monounsaturated chain the cis double bond is moved by an isomerase and one FAD dehydrogenation is skipped, so only 7 FADH₂ form. 9 × 10 + 8 × 2.5 + 7 × 1.5 = 90 + 20 + 10.5 = 120.5, minus 2 for activation = 118.5 ATP.",
+   "notes": [
+    "120 is the net yield of stearic acid, C18:0; the double bond of oleic acid costs one FADH₂, 1.5 ATP.",
+    "",
+    "This removes an NADH, 2.5 ATP, instead of the FADH₂, 1.5 ATP, that the isomerase step skips.",
+    "122 is stearic acid before the 2 ATP of activation are subtracted.",
+    "106 is the net yield of palmitate, C16:0, two carbons shorter."
+   ],
+   "miss": [
+    "ignores-double-bond",
+    null,
+    "skips-nadh",
+    "no-activation-cost",
+    "palmitate-value"
+   ],
+   "tags": [
+    "clinical-case",
+    "β-oxidation yield - monounsaturated fatty acid"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why does a monounsaturated fatty acid yield less ATP than the saturated one of the same length?",
+      "options": [
+       "A reductase spends one NADH to remove its double bond",
+       "An isomerase moves its double bond, so one FAD-linked step is skipped",
+       "Its double bond blocks one thiolysis step, so one whole acetyl-CoA is lost",
+       "It must cross the carnitine shuttle twice, costing extra ATP"
+      ],
+      "answer": 1,
+      "why": "The natural cis double bond sits in the wrong place for β-oxidation. An enoyl-CoA isomerase moves it to trans-Δ2, the position the first dehydrogenation would have made, so that FAD step is skipped and one FADH₂, 1.5 ATP, is lost.",
+      "notes": [
+       "A reductase is needed in addition for polyunsaturated chains, not for a single double bond.",
+       "",
+       "All the acetyl-CoA is still released; the chain is cut into the same number of 2-carbon units.",
+       "The shuttle carries each fatty acid into the matrix once; the double bond plays no part in it."
+      ],
+      "tags": [
+       "Unsaturated fatty acids - isomerase"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -14564,6 +15984,187 @@ SINA.lectures["biochem1-aa-metabolism"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "A 35-year-old man has acute viral hepatitis. His blood ALT is 1,600 IU/L and his AST 1,100 IU/L, both far above normal. Which statements about these two enzymes are right?",
+   "options": [
+    "They reach his blood because damaged liver cells release them",
+    "They free ammonia from amino acids, which raises his risk of high blood ammonia",
+    "ALT moves the amino group of glutamate onto pyruvate, giving alanine",
+    "AST makes alanine from oxaloacetate",
+    "They work with pyridoxal phosphate as their coenzyme"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "ALT and AST are transaminases, liver biomarkers released into the blood by damaged liver cells. Transamination moves an amino group onto an α-keto acid with pyridoxal phosphate as coenzyme, and frees no ammonia. ALT, or GPT: glutamate + pyruvate ⇌ α-ketoglutarate + alanine. AST, or GOT: glutamate + oxaloacetate ⇌ α-ketoglutarate + aspartate.",
+   "notes": [
+    "",
+    "Transamination hands the amino group from one molecule to another; it is oxidative deamination that frees ammonia.",
+    "",
+    "AST turns oxaloacetate into aspartate; alanine is made by ALT, from pyruvate.",
+    ""
+   ],
+   "miss": [
+    null,
+    "transamination-frees-ammonia",
+    null,
+    "ast-alanine",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Transaminases - ALT and AST"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Two reactions can take the amino group off an amino acid. Which one releases it as free ammonia?",
+      "options": [
+       "Transamination, by the transaminases ALT and AST",
+       "Oxidative deamination, by glutamate dehydrogenase",
+       "Both of them equally",
+       "Neither: ammonia comes only from the urea cycle itself"
+      ],
+      "answer": 1,
+      "why": "Oxidative deamination, by glutamate dehydrogenase and amino acid oxidases, frees the amino group as ammonia and leaves an α-keto acid; the ammonia then goes to the urea cycle. Transamination passes the amino group on to an α-keto acid without freeing it.",
+      "notes": [
+       "Transamination hands the amino group to an α-keto acid; no free ammonia is formed.",
+       "",
+       "Only oxidative deamination frees ammonia.",
+       "The urea cycle consumes ammonia and turns it into urea; it does not produce it."
+      ],
+      "tags": [
+       "Oxidative deamination - ammonia"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "An 80-year-old man has been bedridden for six weeks, and his thigh muscles are wasting. Calcium entry into his muscle fibres has increased. Which statements describe the proteolysis at work?",
+   "options": [
+    "Calcium activates calpain, which degrades cytoskeletal and membrane proteins",
+    "Calcium tags his muscle proteins with ubiquitin for the lysosome",
+    "Calpastatin, the natural inhibitor of calpain, would restrain it",
+    "The enzymes at work are pepsin and trypsin, the proteases of digestion",
+    "The same calcium-activated system can also lead cells into apoptosis"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Endogenous proteolysis has three systems: the lysosome, the calpain/calpastatin system and the proteasome. Calcium entry activates calpain, a protease that degrades cytoskeletal and membrane proteins; in muscle this gives atrophy and wasting, and it can also lead to apoptosis. Calpastatin is its inhibitor. Ubiquitin tags proteins for the proteasome, and pepsin and trypsin digest dietary protein in the gut.",
+   "notes": [
+    "",
+    "Ubiquitin chains mark proteins for the proteasome, not the lysosome, and calcium does not attach them.",
+    "",
+    "Pepsin, trypsin and the other digestive proteases break down dietary protein; muscle wasting is endogenous proteolysis.",
+    ""
+   ],
+   "miss": [
+    null,
+    "ubiquitin-lysosome",
+    null,
+    "digestive-proteases-muscle",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Calpain - muscle wasting"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Proteins tagged with a ubiquitin chain are broken down by which system?",
+      "options": [
+       "The lysosome",
+       "The proteasome",
+       "The calpain system",
+       "Pepsin"
+      ],
+      "answer": 1,
+      "why": "The proteasome, a multisubunit protease complex, selectively breaks down proteins tagged with a ubiquitin chain: it recognises the tag, releases the ubiquitin for reuse, unfolds the protein using ATP and cleaves it in its core.",
+      "notes": [
+       "The lysosome breaks down all kinds of biopolymers with its hydrolases, without needing a ubiquitin tag.",
+       "",
+       "Calpain is switched on by calcium, not by ubiquitin.",
+       "Pepsin digests dietary protein in the acid stomach."
+      ],
+      "tags": [
+       "Proteasome - ubiquitin"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 68-year-old man with Parkinson disease has too little dopamine in parts of his brain. He is given DOPA, which his neurons convert into dopamine. Which reaction is this, and what does it take off the DOPA?",
+   "options": [
+    "Transamination, which moves its amino group onto an α-keto acid",
+    "Oxidative deamination, which frees its amino group as ammonia",
+    "Decarboxylation, which removes its amino group and leaves an amine",
+    "Amidation, which turns its acid group into an amide group",
+    "Decarboxylation, which removes CO₂ and keeps the amino group"
+   ],
+   "answer": 4,
+   "why": "Decarboxylation removes CO₂ from an amino acid and keeps the amino group, giving a biogenic amine. DOPA gives dopamine, the precursor of adrenaline and noradrenaline, just as histidine gives histamine and glutamate gives GABA. Transamination and oxidative deamination both remove the amino group, which dopamine still carries.",
+   "notes": [
+    "Transamination moves the amino group away; dopamine is an amine, so the amino group stays.",
+    "Oxidative deamination removes the amino group and leaves an α-keto acid, not an amine.",
+    "Decarboxylation does leave an amine, and it does so by keeping the amino group and removing CO₂.",
+    "Amidation turns a side-chain acid into an amide, as glutamic acid into glutamine; it makes no amine.",
+    ""
+   ],
+   "miss": [
+    "transamination-makes-amine",
+    "deamination-makes-amine",
+    "decarboxylation-removes-amine",
+    "amidation-makes-amine",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Decarboxylation - DOPA to dopamine"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "What does oxidative deamination leave behind from an amino acid?",
+      "options": [
+       "An amine and CO₂",
+       "An α-keto acid and ammonia",
+       "A new amino acid and α-ketoglutarate",
+       "An amide and water"
+      ],
+      "answer": 1,
+      "why": "Oxidative deamination, by glutamate dehydrogenase or amino acid oxidases, frees the amino group as ammonia and leaves the carbon skeleton as an α-keto acid. The ammonia goes to the urea cycle.",
+      "notes": [
+       "An amine and CO₂ come from decarboxylation.",
+       "",
+       "Handing the amino group to an α-keto acid, making a new amino acid, is transamination.",
+       "Amides come from amidation, as glutamine from glutamic acid."
+      ],
+      "tags": [
+       "Oxidative deamination - products"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
