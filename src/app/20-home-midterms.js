@@ -203,6 +203,8 @@
     if (parts[0] === "usmle") return usmleView();
     if (parts[0] === "anking") return ankingView(parts[1]);
     if (parts[0] === "year" && progValid(parts[1])) { setProgram(parts[1], true); location.replace("#/"); return; }
+    if (prepStop && parts[0] !== "prep") { prepStop(); prepStop = null; }
+    if (parts[0] === "prep") return prepView(parts[1]);
     if (parts[0] === "midterm") return midtermView(parts[1]);
     if (parts[0] === "labs" && window.SinaLabs && SinaLabs.view(setView, esc)) return;   /* only the moderator; anyone else gets "not found" */
     if (parts[0] === "planner" && window.SinaPlanner && window.SinaLabs && SinaLabs.on("planner")) return SinaPlanner.route(parts.slice(1));

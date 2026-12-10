@@ -109,7 +109,7 @@
   }
   function startPresence() {
     ready().then(function () {
-      db.ref(".info/connected").on("value", function (s) { if (s.val() === true) { joinPresence(); onlLast = ""; onlRef = null; setTimeout(onlWrite, 600); } });
+      db.ref(".info/connected").on("value", function (s) { if (s.val() === true) { joinPresence(); onlLast = ""; onlRef = null; setTimeout(onlWrite, 600); setTimeout(hallWrite, 1200); } });
       document.addEventListener("sina:program", function () { if (me) me.update({ y: year() || "other", t: fb.database.ServerValue.TIMESTAMP }); });
       db.ref("presence").on("value", function (s) {
         var c = { all: 0 }; s.forEach(function (ch) { var y = (ch.val() || {}).y || "other"; c.all++; c[y] = (c[y] || 0) + 1; });
@@ -121,7 +121,7 @@
   function badge() {
     var b = document.getElementById("online-btn");
     if (!b) {
-      var anchor = document.getElementById("fr-btn") || document.getElementById("news-btn"); if (!anchor) return;
+      var anchor = document.getElementById("prep-btn") || document.getElementById("fr-btn") || document.getElementById("news-btn"); if (!anchor) return;
       anchor.insertAdjacentHTML("afterend", '<a class="news-btn online-btn" id="online-btn" href="#/chat" aria-live="polite"><i class="on-dot" aria-hidden="true"></i><span class="on-n"></span><span class="on-l"> online</span></a>');
       b = document.getElementById("online-btn");
     }
@@ -175,6 +175,45 @@
   window.addEventListener("hashchange", function () { setTimeout(onlWrite, 300); });
   document.addEventListener("visibilitychange", function () { onlWrite(); });
   document.addEventListener("sina:mod", function () { setTimeout(onlWrite, 800); });
+
+  /* ---------- Exam preparation: everyone with a chat name, grouped by year (hall/<uid>), unless they hide ----------
+     One entry per device, refreshed at most twice a day; the page joins entries with the same name and year.
+     Hiding is synced with the account (sina:hallHide) and removes this device's entry. */
+  var HALL = "sina:hallHide", HALLW = "sinaui:hallW";
+  function hallHidden() { return !!get(HALL, false); }
+  function hallWrite(force) {
+    if (!db || !uid) return;
+    var r = db.ref("hall/" + uid), y = year(), last = get(HALLW, {}) || {};
+    if (hallHidden() || !myName() || !y) {
+      if (force || last.k !== "-") r.remove().then(function () { try { localStorage.setItem(HALLW, JSON.stringify({ k: "-" })); } catch (e) {} }).catch(function () {});
+      return;
+    }
+    var k = uid + "|" + myName() + "|" + y + "|" + hasAcct();
+    if (!force && last.k === k && Date.now() - (last.t || 0) < 432e5) return;
+    r.set({ n: myName(), y: y, a: hasAcct(), t: fb.database.ServerValue.TIMESTAMP })
+      .then(function () { try { localStorage.setItem(HALLW, JSON.stringify({ k: k, t: Date.now() })); } catch (e) {} }).catch(function () {});
+  }
+  document.addEventListener("sina:program", function () { setTimeout(function () { hallWrite(true); }, 500); });
+  window.SinaHall = {
+    on: function () { return !!FIREBASE; },
+    hidden: hallHidden,
+    name: myName,
+    setHidden: function (v) { put(HALL, !!v); return ready().then(function () { hallWrite(true); }); },
+    refresh: function () { return ready().then(function () { hallWrite(true); }); },
+    /* cb(entries, onlineUids) on every change, or cb(null) when the list cannot be read; returns a function that stops listening */
+    watch: function (cb) {
+      var hr = null, pr = null, H = null, P = {}, stop = false;
+      function out() { if (!stop && H) cb(H, P, uid); }
+      ready().then(function () {
+        if (stop) return;
+        hallWrite();
+        hr = db.ref("hall"); pr = db.ref("presence");
+        hr.on("value", function (x) { H = x.val() || {}; out(); }, function () { if (!stop) cb(null); });
+        pr.on("value", function (x) { P = x.val() || {}; out(); }, function () {});
+      }).catch(function () { if (!stop) cb(null); });
+      return function () { stop = true; if (hr) hr.off(); if (pr) pr.off(); };
+    }
+  };
 
   /* ---------- page listeners, detached when leaving the page or changing room ---------- */
   var offs = [];
@@ -702,7 +741,7 @@
         e.preventDefault();
         var c = checkName(ni.value);
         if (c.err) { document.getElementById("ch-perr").textContent = c.err; return; }
-        put(NICK, c.name); view(setView, want, rest);
+        put(NICK, c.name); setTimeout(hallWrite, 300); view(setView, want, rest);
       };
       return;
     }
@@ -825,7 +864,7 @@
   }
 
   /* shared with js/friends.js: the same Firebase connection and anonymous sign-in */
-  window.SinaFB = { on: function () { return !!FIREBASE; }, why: why, ready: function () { return ready().then(function () { return { db: db, fb: fb, uid: uid }; }); }, name: myName, setName: function (n) { var c = checkName(n); if (!c.err) put(NICK, c.name); return c; } };
+  window.SinaFB = { on: function () { return !!FIREBASE; }, why: why, ready: function () { return ready().then(function () { return { db: db, fb: fb, uid: uid }; }); }, name: myName, setName: function (n) { var c = checkName(n); if (!c.err) put(NICK, c.name); setTimeout(hallWrite, 300); return c; } };
   window.SinaChat = { view: view, midCard: midCard, body: bodyHTML, configured: function () { return !!FIREBASE; }, counts: function () { return counts; }, isMod: isMod, ready: ready };
   /* start the counter once the page has settled, so it never slows the first load */
   if (FIREBASE) window.addEventListener("load", function () { setTimeout(startPresence, 1200); });

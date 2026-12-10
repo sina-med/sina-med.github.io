@@ -4202,6 +4202,156 @@
     load(false);
   }
 
+  /* ---------- #/prep, #/prep/<n>: Exam preparation ----------
+     Left: the lecture checklist of an upcoming midterm (revised and questions right fill in by themselves; "can explain" is ticked by hand).
+     Right: a pomodoro with an optional focus mode, and the students studying on Sina, by year (js/community.js, SinaHall). */
+  var POMO = "sinaui:pomo", FOCUS_MIN = 25, BREAK_MIN = 5, pomoTick = 0, prepStop = null;
+  function pomo() { return store.get(POMO, null); }
+  function pomoSet(p) { if (p) store.set(POMO, p); else { try { localStorage.removeItem(POMO); } catch (e) {} } pomoPaint(); }
+  function pomoLeft(p) { return p ? Math.max(0, Math.round(((p.pausedLeft != null ? p.pausedLeft : p.end - Date.now())) / 1000)) : FOCUS_MIN * 60; }
+  function mmss(s) { return ("0" + Math.floor(s / 60)).slice(-2) + ":" + ("0" + s % 60).slice(-2); }
+  function focusOn() { var p = pomo(); document.documentElement.classList.toggle("focus-mode", !!(p && p.focus && p.phase === "focus" && p.pausedLeft == null)); }
+  /* the small timer that follows the student to the lecture, with pause and stop */
+  function pomoPaint() {
+    var p = pomo(), pill = document.getElementById("pomo-pill");
+    focusOn();
+    if (!p) { if (pill) pill.remove(); clearInterval(pomoTick); pomoTick = 0; paintPrepClock(); return; }
+    if (!pill) {
+      pill = document.createElement("div"); pill.id = "pomo-pill"; pill.className = "pomo-pill"; pill.setAttribute("role", "timer");
+      pill.innerHTML = '<a class="pp-t" href="#/prep" aria-label="Open Exam preparation"><span class="pp-k"></span><b></b></a><button type="button" class="pp-b pp-pause"></button><button type="button" class="pp-b pp-stop" aria-label="Stop the session">×</button>';
+      document.body.appendChild(pill);
+      pill.querySelector(".pp-pause").onclick = pomoToggle;
+      pill.querySelector(".pp-stop").onclick = function () { pomoSet(null); };
+    }
+    var left = pomoLeft(p);
+    pill.querySelector(".pp-k").textContent = p.phase === "focus" ? "Focus" : "Break";
+    pill.querySelector("b").textContent = mmss(left);
+    var pb = pill.querySelector(".pp-pause"); pb.textContent = p.pausedLeft != null ? "Resume" : "Pause";
+    pill.classList.toggle("brk", p.phase !== "focus");
+    paintPrepClock();
+    if (!pomoTick) pomoTick = setInterval(pomoStep, 1000);
+  }
+  function pomoStep() {
+    var p = pomo(); if (!p) return pomoPaint();
+    if (p.pausedLeft == null && Date.now() >= p.end) {
+      if (p.phase === "focus") { p.phase = "break"; p.end = Date.now() + BREAK_MIN * 6e4; p.done = (p.done || 0) + 1; toast("Focus session done. Take a " + BREAK_MIN + "-minute break."); }
+      else { toast("Break over. Start another focus session when you’re ready."); return pomoSet(null); }
+      store.set(POMO, p);
+    }
+    pomoPaint();
+  }
+  function pomoToggle() {
+    var p = pomo(); if (!p) return;
+    if (p.pausedLeft != null) { p.end = Date.now() + p.pausedLeft; delete p.pausedLeft; } else p.pausedLeft = Math.max(0, p.end - Date.now());
+    pomoSet(p);
+  }
+  function paintPrepClock() {
+    var c = document.getElementById("pomo-clk"); if (!c) return;
+    var p = pomo(), go = document.getElementById("pomo-go"), ph = document.getElementById("pomo-ph");
+    c.textContent = mmss(pomoLeft(p));
+    if (ph) ph.textContent = !p ? FOCUS_MIN + " min focus · " + BREAK_MIN + " min break" : p.phase === "focus" ? "Focus" + (p.pausedLeft != null ? " (paused)" : "") + " · " + p.title : "Break · " + BREAK_MIN + " min";
+    if (go) go.textContent = !p ? "Start focus session" : p.pausedLeft != null ? "Resume" : "Pause";
+    var st = document.getElementById("pomo-stop"); if (st) st.hidden = !p;
+  }
+  window.addEventListener("load", function () { if (pomo()) pomoPaint(); });
+
+  function prepView(which) {
+    if (prepStop) { prepStop(); prepStop = null; }
+    var ms = progMidterms(), m = null, at = 0;
+    if (ms.length) {
+      at = which != null && which !== "" && !isNaN(+which) ? +which : (function () { try { return +localStorage.getItem("sinaui:mid") || 0; } catch (e) { return 0; } })();
+      at = Math.max(0, Math.min(ms.length - 1, at)); m = ms[at];
+    }
+    var tabs = ms.length > 1 ? '<div class="mt-tabs" role="tablist" aria-label="Upcoming midterms">' + ms.map(function (x, i) {
+      return '<a role="tab" class="mt-tab" href="#/prep/' + i + '" aria-selected="' + (i === at) + '">' + esc(x.title) + "</a>"; }).join("") + "</div>" : "";
+    var rows = m ? midRows(m) : [], rev = store.get("sina:revised", {}), ex = store.get("sina:explain", {});
+    var dl = m ? midDaysLeft(m) : null, st = m ? midStats(m) : null;
+    var head = '<div class="pp-head"><div><h1>Exam preparation</h1><p class="pp-sub">' + (m ? esc(m.title) : "No midterm is listed for this year yet") + "</p></div>" +
+      (m && dl !== null && dl >= 0 ? '<div class="pp-when"><b>' + (dl === 0 ? "Today" : dl === 1 ? "Tomorrow" : dl + " days") + "</b><span>" + st.pct + "% of midterm questions right</span></div>" : "") + "</div>";
+    var nEx = rows.filter(function (r) { return ex[r.id]; }).length;
+    var list = !m ? '<p class="meta">When a midterm is announced, its lectures show here.</p>' :
+      '<table class="pp-tbl"><thead><tr><th scope="col">Lecture</th><th scope="col">Revised</th><th scope="col">Questions right</th><th scope="col">Can explain</th></tr></thead><tbody>' +
+      rows.map(function (r) {
+        var pct = r.total ? Math.round(r.right / r.total * 100) : 0, sub = (S.lectures[r.id] && S.lectures[r.id].subject) || m.subject;
+        return '<tr><th scope="row"><a href="#/lecture/' + r.id + '">' + esc(r.title) + '</a></th>' +
+          '<td><button type="button" class="pp-box' + (rev[r.id] ? " on" : "") + '" data-k="revised" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!rev[r.id] + '" aria-label="Revised: ' + esc(r.title) + '"></button></td>' +
+          '<td><a class="pp-bar" href="#/subject/' + sub + "/questions/" + r.id + '" title="' + r.right + " of " + r.total + ' right"><span><i style="width:' + pct + '%"></i></span><em>' + pct + "%</em></a></td>" +
+          '<td><button type="button" class="pp-box' + (ex[r.id] ? " on" : "") + '" data-k="explain" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!ex[r.id] + '" aria-label="Can explain: ' + esc(r.title) + '"></button></td></tr>';
+      }).join("") + "</tbody></table>" +
+      '<p class="pp-note">Revised and questions right fill in by themselves. Tick <b>Can explain</b> when you can teach the main idea without your notes.</p>';
+    var opts = rows.map(function (r) { return '<option value="' + r.id + '">' + esc(r.title) + "</option>"; }).join("");
+    var timer = '<section class="pp-card pp-pomo" aria-labelledby="pp-pomo-h"><p class="pp-k" id="pp-pomo-h">Pomodoro</p><div class="pp-clk" id="pomo-clk">25:00</div><p class="pp-ph" id="pomo-ph"></p>' +
+      (opts ? '<label class="pp-lbl" for="pomo-lec">Lecture</label><select id="pomo-lec">' + opts + "</select>" : "") +
+      '<div class="pp-sw"><div><b>Focus mode</b><span>Hide the menus during the session</span></div><button type="button" class="pp-tg" id="pomo-focus" role="switch" aria-checked="false" aria-label="Focus mode"></button></div>' +
+      '<button type="button" class="btn primary pp-go" id="pomo-go">Start focus session</button><button type="button" class="pp-stop" id="pomo-stop" hidden>Stop</button></section>';
+    var hall = window.SinaHall && SinaHall.on() ? '<section class="pp-card pp-hall" aria-labelledby="pp-hall-h"><h2 id="pp-hall-h">Studying with you</h2><div id="pp-hall"><p class="meta">Loading…</p></div>' +
+      '<div class="pp-sw pp-me"><div><b>Show me in this list</b><span id="pp-me-s"></span></div><button type="button" class="pp-tg" id="pp-me" role="switch" aria-label="Show me in this list"></button></div></section>' : "";
+    setView('<div class="wrap pp-page"><p class="crumbs"><a href="#/">Home</a> / Exam preparation</p>' + tabs + head +
+      '<div class="pp-grid"><section class="pp-card pp-list" aria-labelledby="pp-list-h"><div class="pp-lh"><h2 id="pp-list-h">Lecture checklist</h2>' + (m ? '<span>' + nEx + " of " + rows.length + " explained</span>" : "") + "</div>" + list + "</section>" +
+      '<div class="pp-side">' + timer + hall + "</div></div></div>", "Exam preparation");
+    try { if (m) localStorage.setItem("sinaui:mid", String(at)); } catch (e) {}
+
+    /* checklist ticks */
+    app.querySelectorAll(".pp-box").forEach(function (b) {
+      b.onclick = function () {
+        var key = "sina:" + b.getAttribute("data-k"), id = b.getAttribute("data-id"), mm = store.get(key, {}), on = !mm[id];
+        if (on) mm[id] = today(); else delete mm[id];
+        store.set(key, mm); b.classList.toggle("on", on); b.setAttribute("aria-checked", String(on));
+        var c = app.querySelector(".pp-lh span"); if (c) c.textContent = rows.filter(function (r) { return store.get("sina:explain", {})[r.id]; }).length + " of " + rows.length + " explained";
+      };
+    });
+    /* pomodoro */
+    var fo = document.getElementById("pomo-focus"), sel = document.getElementById("pomo-lec"), p0 = pomo();
+    var wantFocus = store.get("sinaui:focusPref", false);
+    fo.classList.toggle("on", wantFocus); fo.setAttribute("aria-checked", String(wantFocus));
+    fo.onclick = function () { wantFocus = !wantFocus; store.set("sinaui:focusPref", wantFocus); fo.classList.toggle("on", wantFocus); fo.setAttribute("aria-checked", String(wantFocus)); var p = pomo(); if (p) { p.focus = wantFocus; pomoSet(p); } };
+    if (sel) { var weak = rows.slice().sort(function (a, b) { return a.cov - b.cov; })[0]; sel.value = p0 && p0.lec ? p0.lec : weak ? weak.id : sel.value; }
+    document.getElementById("pomo-go").onclick = function () {
+      var p = pomo();
+      if (p) return pomoToggle();
+      var lid = sel ? sel.value : "", title = lid ? lectureTitle(lid) : "Free study";
+      pomoSet({ phase: "focus", end: Date.now() + FOCUS_MIN * 6e4, lec: lid, title: String(title).split(":")[0], focus: wantFocus });
+      if (lid) location.hash = "#/lecture/" + lid;
+    };
+    document.getElementById("pomo-stop").onclick = function () { pomoSet(null); };
+    paintPrepClock();
+
+    /* studying with you */
+    var box = document.getElementById("pp-hall"); if (!box) return;
+    var me = document.getElementById("pp-me"), meS = document.getElementById("pp-me-s");
+    function paintMe() {
+      var hid = SinaHall.hidden(), nm = SinaHall.name();
+      me.classList.toggle("on", !hid && !!nm); me.setAttribute("aria-checked", String(!hid && !!nm));
+      meS.innerHTML = !nm ? 'Choose a chat name to appear: <a href="#/chat">open the chat</a>' : hid ? "Hidden from this list" : "Shown as " + esc(nm);
+    }
+    paintMe();
+    me.onclick = function () { if (!SinaHall.name()) { location.hash = "#/chat"; return; } SinaHall.setHidden(!SinaHall.hidden()); paintMe(); };
+    if (!store.get("sina:hallSeen", false)) {
+      store.set("sina:hallSeen", true);
+      box.insertAdjacentHTML("beforebegin", '<p class="pp-notice">New: students with a chat name are listed here so you can see who else is studying. Don’t want to be listed? Turn off <b>Show me in this list</b> below.</p>');
+    }
+    var DAY = 864e5;
+    prepStop = SinaHall.watch(function (H, P, myUid) {
+      if (!document.body.contains(box)) { if (prepStop) { prepStop(); prepStop = null; } return; }
+      if (!H) { box.innerHTML = '<p class="meta">The list isn’t available right now.</p>'; return; }
+      var by = { y1: {}, y2: {} }, now = Date.now();
+      Object.keys(H).forEach(function (u) {
+        var e = H[u] || {}; if (!by[e.y] || !e.n || now - (e.t || 0) > 60 * DAY) return;
+        if (u === myUid && SinaHall.hidden()) return;
+        var k = String(e.n).toLowerCase(), cur = by[e.y][k];
+        var on = !!P[u], mine = u === myUid;
+        if (!cur) by[e.y][k] = { n: e.n, on: on, me: mine, t: e.t || 0 };
+        else { cur.on = cur.on || on; cur.me = cur.me || mine; cur.t = Math.max(cur.t, e.t || 0); }
+      });
+      var yr = String(PROG || "").split("-")[0], order = yr === "y1" ? ["y1", "y2"] : ["y2", "y1"];
+      box.innerHTML = order.map(function (y) {
+        var L = Object.keys(by[y]).map(function (k) { return by[y][k]; }).sort(function (a, b) { return b.me - a.me || b.on - a.on || b.t - a.t; });
+        var nOn = L.filter(function (x) { return x.on; }).length;
+        return '<div class="pp-yr"><p class="pp-yh">' + (y === "y1" ? "1st year" : "2nd year") + " · " + L.length + (nOn ? ' \u00b7 <span class="pp-on">' + nOn + " online</span>" : "") + "</p>" +
+          (L.length ? '<ul class="pp-names">' + L.map(function (x) { return '<li' + (x.on ? ' class="on"' : "") + ">" + (x.on ? '<i aria-label="online"></i>' : "") + esc(x.n) + (x.me ? " <small>(you)</small>" : "") + "</li>"; }).join("") + "</ul>" : '<p class="meta">No one yet.</p>') + "</div>";
+      }).join("");
+    });
+  }
   /* ---------- home: caduceus (two snakes winding around a winged rod) ---------- */
   function caduceusHTML() {
     var f = function (side) {
@@ -4407,6 +4557,8 @@
     if (parts[0] === "usmle") return usmleView();
     if (parts[0] === "anking") return ankingView(parts[1]);
     if (parts[0] === "year" && progValid(parts[1])) { setProgram(parts[1], true); location.replace("#/"); return; }
+    if (prepStop && parts[0] !== "prep") { prepStop(); prepStop = null; }
+    if (parts[0] === "prep") return prepView(parts[1]);
     if (parts[0] === "midterm") return midtermView(parts[1]);
     if (parts[0] === "labs" && window.SinaLabs && SinaLabs.view(setView, esc)) return;   /* only the moderator; anyone else gets "not found" */
     if (parts[0] === "planner" && window.SinaPlanner && window.SinaLabs && SinaLabs.on("planner")) return SinaPlanner.route(parts.slice(1));

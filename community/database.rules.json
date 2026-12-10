@@ -119,6 +119,28 @@
         }
       }
     },
+    "hall": {
+      ".read": "auth != null",
+      "$uid": {
+        ".write": "auth != null && (auth.uid === $uid || (!newData.exists() && auth.uid === 'qrz7YcpRVqQ4izBxCn5upDCg4mg1'))",
+        ".validate": "newData.hasChildren(['n', 'y', 't']) && newData.child('n').isString() && newData.child('n').val().length >= 2 && newData.child('n').val().length <= 24 && (newData.child('y').val() === 'y1' || newData.child('y').val() === 'y2') && newData.child('t').val() === now",
+        "a": {
+          ".validate": "newData.isBoolean()"
+        },
+        "n": {
+          ".validate": true
+        },
+        "y": {
+          ".validate": true
+        },
+        "t": {
+          ".validate": true
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    },
     "lastRep": {
       "$uid": {
         ".write": "auth != null && auth.uid === $uid",

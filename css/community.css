@@ -604,3 +604,70 @@ a.mt-lec:hover b { text-decoration: underline; }
 .q-acts .q-rep { margin-left: auto; }
 /* no underlines anywhere: links and link buttons change colour instead */
 a, a:hover, .linkbtn, .linkbtn:hover, button, button:hover { text-decoration: none !important; }
+
+/* ---------- Exam preparation page (#/prep) ---------- */
+.pp-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin: .2rem 0 1.2rem; }
+.pp-head h1 { margin: 0; }
+.pp-sub { margin: .2rem 0 0; color: var(--muted); }
+.pp-when { text-align: right; }
+.pp-when b { display: block; font-family: var(--serif, Georgia, serif); font-size: 1.7rem; line-height: 1; color: var(--accent); }
+.pp-when span { font-size: .82rem; color: var(--muted); }
+.pp-grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+@media (max-width: 860px) { .pp-grid { grid-template-columns: minmax(0, 1fr); } }
+.pp-side { display: flex; flex-direction: column; gap: 1rem; }
+.pp-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.15rem; }
+.pp-card h2 { font-size: 1.15rem; margin: 0; }
+.pp-lh { display: flex; justify-content: space-between; align-items: baseline; gap: .6rem; margin-bottom: .5rem; }
+.pp-lh span { font-size: .82rem; color: var(--muted); }
+.pp-tbl { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .92rem; }
+.pp-tbl th, .pp-tbl td { padding: .55rem .3rem; border-bottom: 1px solid var(--line); text-align: center; vertical-align: middle; }
+.pp-tbl thead th { font-size: .78rem; font-weight: 600; color: var(--muted); }
+.pp-tbl thead th:first-child { width: 44%; }
+.pp-tbl th[scope=row], .pp-tbl thead th:first-child { text-align: left; }
+.pp-tbl th[scope=row] { font-weight: 500; }
+.pp-tbl th[scope=row] a { color: var(--ink); }
+.pp-tbl th[scope=row] a:hover { color: var(--accent); }
+.pp-box { width: 22px; height: 22px; border-radius: 6px; border: 1.5px solid var(--line-strong); background: none; cursor: pointer; padding: 0; position: relative; vertical-align: middle; }
+.pp-box.on { background: var(--accent); border-color: var(--accent); }
+.pp-box.on::after { content: ""; position: absolute; left: 6px; top: 2px; width: 6px; height: 11px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.pp-bar { display: flex; align-items: center; gap: .4rem; color: var(--muted); }
+.pp-bar > span { flex: 1; height: 6px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+.pp-bar i { display: block; height: 100%; background: var(--accent); }
+.pp-bar em { font-style: normal; font-size: .78rem; width: 2.4rem; text-align: right; }
+.pp-note { font-size: .8rem; color: var(--muted); margin: .7rem 0 0; }
+.pp-k { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 0; font-weight: 700; }
+.pp-clk { font-family: var(--serif, Georgia, serif); font-size: 3rem; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.pp-ph { font-size: .82rem; color: var(--muted); margin: .1rem 0 .8rem; }
+.pp-lbl { display: block; font-size: .8rem; color: var(--muted); margin-bottom: .25rem; }
+.pp-pomo select { width: 100%; height: 36px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink); padding: 0 .5rem; font: inherit; font-size: .9rem; margin-bottom: .8rem; }
+.pp-sw { display: flex; justify-content: space-between; align-items: center; gap: .8rem; margin-bottom: .8rem; }
+.pp-sw b { display: block; font-size: .9rem; font-weight: 600; }
+.pp-sw span { font-size: .76rem; color: var(--muted); }
+.pp-tg { flex: none; width: 38px; height: 22px; border-radius: 99px; border: 0; background: var(--line-strong); position: relative; cursor: pointer; padding: 0; }
+.pp-tg::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: left .15s; }
+.pp-tg.on { background: var(--accent); }
+.pp-tg.on::after { left: 19px; }
+.pp-go { width: 100%; }
+.pp-stop { display: block; margin: .5rem auto 0; background: none; border: 0; color: var(--muted); font: inherit; font-size: .85rem; cursor: pointer; }
+.pp-stop:hover { color: var(--accent); }
+.pp-notice { font-size: .82rem; background: var(--accent-soft); border-radius: 10px; padding: .55rem .7rem; margin: .7rem 0 0; }
+.pp-yr { margin-top: .8rem; }
+.pp-yh { font-size: .8rem; color: var(--muted); margin: 0 0 .4rem; }
+.pp-on { color: var(--good); }
+.pp-names { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+.pp-names li { display: inline-flex; align-items: center; gap: .35rem; font-size: .82rem; padding: .2rem .6rem; border: 1px solid var(--line-strong); border-radius: 99px; }
+.pp-names li i { width: 7px; height: 7px; border-radius: 50%; background: #2fb344; }
+.pp-names small { color: var(--muted); }
+.pp-me { border-top: 1px solid var(--line); padding-top: .7rem; margin: .9rem 0 0; }
+/* the running timer, on every page */
+.pomo-pill { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(76px + env(safe-area-inset-bottom, 0px)); z-index: 60; display: flex; align-items: center; gap: .2rem; padding: .3rem .35rem .3rem .8rem; border-radius: 99px; background: var(--surface); border: 1px solid var(--accent); box-shadow: 0 6px 20px rgba(0,0,0,.25); font-size: .85rem; }
+@media (min-width: 761px) { .pomo-pill { bottom: 20px; } }
+.pomo-pill.brk { border-color: var(--good); }
+.pomo-pill .pp-t { display: flex; align-items: baseline; gap: .4rem; color: var(--ink); }
+.pomo-pill .pp-k { font-size: .7rem; }
+.pomo-pill b { font-variant-numeric: tabular-nums; font-size: 1rem; }
+.pomo-pill .pp-b { background: none; border: 0; color: var(--muted); font: inherit; font-size: .8rem; padding: .25rem .5rem; border-radius: 99px; cursor: pointer; }
+.pomo-pill .pp-b:hover { color: var(--accent); background: var(--surface-2); }
+/* focus mode: only the page and the timer */
+.focus-mode .site-header, .focus-mode #tabbar, .focus-mode .tabbar { display: none !important; }
+.focus-mode body { padding-top: 0; }
