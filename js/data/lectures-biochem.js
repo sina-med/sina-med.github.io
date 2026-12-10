@@ -27201,6 +27201,1562 @@ SINA.lectures["biochem-spe"] = {
    ],
    "level": "recall",
    "sec": "s4"
+  },
+  {
+   "q": "A 45-year-old woman has a protein electrophoresis as part of a check-up. Total protein is 72 g/L and albumin 42 g/L; her trace is shown. What is her albumin/globulin ratio, and what does it tell you?",
+   "img": "files/spe/trace-07L.svg",
+   "options": [
+    "0.58, below the normal range, so globulins are in excess",
+    "0.71, globulins outweigh albumin, an inflammatory pattern",
+    "1.4, within the normal range, with no fraction disrupted",
+    "1.4, above the normal range, pointing to a loss of globulins"
+   ],
+   "answer": 2,
+   "why": "Globulins are total protein minus albumin: 72 - 42 = 30 g/L, so A/G = 42 / 30 = 1.4, inside the normal 1.2 to 1.8. The trace has five peaks of normal proportions, albumin the tallest and nearest the anode. Nothing here calls for a further protein analysis.",
+   "notes": [
+    "42 / 72 = 0.58 is the albumin share of total protein, about 58 % as expected; the ratio divides albumin by the globulins, not by total protein.",
+    "30 / 42 = 0.71 is globulins over albumin, the ratio upside down; albumin is the numerator.",
+    "",
+    "1.4 lies inside the 1.2 to 1.8 range; only a ratio above 1.8 would suggest low globulins, as in a hypogammaglobulinaemia."
+   ],
+   "miss": [
+    "ag-divided-by-total",
+    "ag-inverted",
+    null,
+    "ag-range-misread"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "A/G ratio - calculation"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which division gives the albumin/globulin ratio on a protein electrophoresis report?",
+      "options": [
+       "Albumin divided by total protein",
+       "Albumin divided by the sum of all globulins",
+       "Sum of globulins divided by albumin",
+       "Albumin divided by the gamma globulins"
+      ],
+      "answer": 1,
+      "why": "The A/G ratio sets albumin against the four globulin fractions together, alpha-1, alpha-2, beta and gamma; their sum is total protein minus albumin. Normal is 1.2 to 1.8.",
+      "notes": [
+       "That gives the albumin percentage, normally about 58 %, not the A/G ratio.",
+       "",
+       "That is the inverse ratio; read against 1.2 to 1.8 it would mislead.",
+       "Gamma is only one of the four globulin fractions."
+      ],
+      "tags": [
+       "clinical-case",
+       "A/G ratio - definition"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 28-year-old man has had swelling of both legs and of the eyelids for two weeks. He has no fever. His serum protein electrophoresis is shown. Which reading of the trace, and which next analysis, fit best?",
+   "img": "files/spe/trace-01.svg",
+   "options": [
+    "Very low albumin, tall alpha-2; look for proteins in the urine",
+    "Raised alpha-1 and alpha-2 of inflammation; measure the CRP",
+    "Low liver-made fractions with a raised gamma; explore the liver",
+    "Narrow peak of one alpha-2 protein; request an immunofixation",
+    "Low alpha-2 from consumed haptoglobin; assay haptoglobin"
+   ],
+   "answer": 0,
+   "why": "The first peak, albumin, has collapsed, the alpha-2 peak is the tallest after it, and gamma is low. Proteins lost through a damaged glomerulus empty the albumin, while alpha-2 macroglobulin, too large to pass into the urine, stays and rises. Oedema with this trace points to a nephrotic syndrome, so the next step is to show the protein loss in the urine.",
+   "notes": [
+    "",
+    "Inflammation raises alpha-1 together with alpha-2 and comes with fever and a high CRP; here alpha-1 is not raised, he has no fever, and albumin is far lower than inflammation usually leaves it.",
+    "Hepatic insufficiency lowers alpha-2 as well and raises gamma; this trace has a tall alpha-2 and a low gamma, the opposite.",
+    "The whole alpha-2 fraction is raised, not a narrow-based spike; immunofixation types a monoclonal immunoglobulin, not alpha-2 macroglobulin.",
+    "Consumed haptoglobin lowers alpha-2; this alpha-2 is high."
+   ],
+   "miss": [
+    null,
+    "nephrotic-vs-inflammation",
+    "nephrotic-vs-hepatic",
+    "broad-rise-as-monoclonal",
+    "alpha2-direction"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Nephrotic syndrome - trace and next step"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "A patient's trace shows a tall alpha-2. Which other finding would point to an inflammatory syndrome rather than a renal protein leak?",
+      "options": [
+       "Albumin far below its reference range",
+       "A low gamma fraction",
+       "A raised alpha-1 with a high CRP",
+       "Swelling of the legs and eyelids"
+      ],
+      "answer": 2,
+      "why": "Alpha-1 and alpha-2 both hold inflammatory reaction proteins and rise together in inflammation, with a high CRP. A renal leak raises alpha-2 alone, through alpha-2 macroglobulin, beside a collapsed albumin and a low gamma.",
+      "notes": [
+       "A collapsed albumin is the hallmark of the renal leak, not of inflammation.",
+       "Gamma falls in the nephrotic syndrome; it says nothing for inflammation.",
+       "",
+       "Oedema comes from the albumin loss, the nephrotic side of the question."
+      ],
+      "tags": [
+       "clinical-case",
+       "Inflammation vs nephrotic syndrome"
+      ],
+      "level": "application"
+     }
+    ],
+    "2": [
+     {
+      "q": "Which trace would point to hepatic insufficiency rather than a nephrotic syndrome?",
+      "options": [
+       "Low albumin, low alpha-2, raised gamma",
+       "Low albumin, tall alpha-2, low gamma",
+       "Normal albumin with a flat alpha-1",
+       "Normal albumin with a split alpha-2"
+      ],
+      "answer": 0,
+      "why": "The liver makes every serum protein except the gamma globulins, so hepatic insufficiency lowers albumin, alpha-1, alpha-2 and beta while gamma rises. The nephrotic syndrome gives the reverse in alpha-2 and gamma.",
+      "notes": [
+       "",
+       "That is the nephrotic picture: alpha-2 macroglobulin stays while the rest leaks.",
+       "A flat alpha-1 alone is the congenital alpha-1 antitrypsin deficiency.",
+       "A split alpha-2 is haemoglobin from a haemolysed sample."
+      ],
+      "tags": [
+       "clinical-case",
+       "Hepatic insufficiency - trace"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old woman with leg oedema has a total protein of 50.5 g/L and an albumin of 17 g/L; her trace is shown. Choose all the statements that are right.",
+   "img": "files/spe/trace-01L.svg",
+   "options": [
+    "Her total protein is below the 60 to 80 g/L reference range",
+    "The tall alpha-2 shows an inflammatory syndrome on top",
+    "Her A/G ratio is about 0.5, far below 1.2",
+    "Alpha-2 rises as alpha-2 macroglobulin is too large to be lost",
+    "Her ratio falls mainly because her globulins have risen"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Globulins = 50.5 - 17 = 33.5 g/L, so A/G = 17 / 33.5, about 0.51, below the 1.2 to 1.8 range, and total protein is below 60 g/L. The globulin sum is near a normal value: the ratio falls because albumin, lost through the glomerulus, collapses. Alpha-2 macroglobulin is too big to pass into the urine, so it stays and the alpha-2 fraction rises.",
+   "notes": [
+    "",
+    "A tall alpha-2 alone is expected in the nephrotic syndrome; inflammation would also raise alpha-1 and give a high CRP, which nothing here shows.",
+    "",
+    "",
+    "33.5 g/L of globulins is close to a normal sum of about 30 g/L; the fall comes from the numerator, an albumin of 17 g/L against 32 to 50."
+   ],
+   "miss": [
+    null,
+    "nephrotic-alpha2-as-inflammation",
+    null,
+    null,
+    "ag-fall-from-globulins"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Nephrotic syndrome - A/G ratio"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which result would show that an inflammatory syndrome is present as well as the renal leak?",
+      "options": [
+       "A raised alpha-1 with a high CRP",
+       "An alpha-2 above 15 g/L",
+       "An albumin below 20 g/L",
+       "A gamma fraction lower than normal"
+      ],
+      "answer": 0,
+      "why": "Inflammation raises alpha-1 with alpha-2, both inflammatory reaction proteins, and the CRP is high. A very tall alpha-2, a very low albumin and a low gamma are all explained by the leak alone.",
+      "notes": [
+       "",
+       "The leak alone can push alpha-2 this high through alpha-2 macroglobulin.",
+       "The leak alone empties the albumin.",
+       "Gamma falls in the nephrotic syndrome without any inflammation."
+      ],
+      "tags": [
+       "clinical-case",
+       "Inflammation markers on the trace"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 52-year-old man has had a cough and a fever of 39 °C for four days; the chest signs point to pneumonia. CRP is 85 mg/L, total protein 72.5 g/L and albumin 34 g/L. His trace is shown. Choose all the statements that are right.",
+   "img": "files/spe/trace-03.svg",
+   "options": [
+    "The alpha-2 rise calls for an immunofixation to name the protein",
+    "Alpha-1 and alpha-2 are raised together, an acute inflammatory pattern",
+    "His A/G ratio is about 0.9, below the normal range",
+    "The alpha-2 rise reflects haptoglobin falling in a haemolysis",
+    "A trace repeated after effective treatment should drift back to normal"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Alpha-1 and alpha-2 hold the inflammatory reaction proteins; both rising with fever and a high CRP is an acute inflammatory syndrome. Globulins = 72.5 - 34 = 38.5 g/L, so A/G is about 0.88, below 1.2. Electrophoresis also follows treatment: when it works, the profile normalises gradually. At 85 mg/L the CRP is under the 100 to 150 mg/L at which it shows as a gamma peak, and there is none.",
+   "notes": [
+    "Immunofixation types a monoclonal immunoglobulin seen as a narrow-based peak; a broad rise of alpha-1 and alpha-2 is a group of inflammatory proteins.",
+    "",
+    "",
+    "Haemolysis consumes haptoglobin and lowers alpha-2; here alpha-2 is raised.",
+    ""
+   ],
+   "miss": [
+    "broad-rise-as-monoclonal",
+    null,
+    null,
+    "alpha2-direction",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Acute inflammation - trace"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which shape on an electrophoresis trace should lead to an immunofixation?",
+      "options": [
+       "A broad rise of alpha-1 and alpha-2",
+       "A narrow-based peak of one protein",
+       "A dome-shaped rise of all of gamma",
+       "A fusion of beta and gamma with no trough"
+      ],
+      "answer": 1,
+      "why": "Immunofixation identifies a monoclonal immunoglobulin, which shows on the trace as a narrow-based peak, one protein in excess. Broad rises are groups of proteins: inflammatory proteins in alpha, several immunoglobulins in a polyclonal gamma or in the beta-gamma block.",
+      "notes": [
+       "That is the inflammatory syndrome; it is followed with the CRP, not typed.",
+       "",
+       "A dome is polyclonal, several immunoglobulins rising together.",
+       "That is the polyclonal IgA block of alcoholic cirrhosis."
+      ],
+      "tags": [
+       "clinical-case",
+       "Immunofixation - when"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 31-year-old woman at 33 weeks of her first pregnancy feels well: temperature 36.8 °C, CRP 4 mg/L, no oedema. A protein electrophoresis requested by another team gives this trace, with total protein 72.5 g/L and albumin 34 g/L. What is the most reasonable reading?",
+   "img": "files/spe/trace-03.svg",
+   "options": [
+    "An acute inflammatory syndrome; search for a hidden infection",
+    "A nephrotic syndrome starting; look for proteins in the urine",
+    "A hepatic insufficiency; the liver-made fractions are disrupted",
+    "Expected physiological changes; no work-up of these fractions"
+   ],
+   "answer": 3,
+   "why": "In pregnancy albumin falls while alpha-1, alpha-2 and beta rise; this trace shows a lower albumin with raised alpha-1 and alpha-2. What separates it from an inflammatory syndrome is the context: no fever and a normal CRP. A trace is always read against the patient's age, physiological state and clinical data.",
+   "notes": [
+    "The same alpha rises in a febrile patient with a high CRP would mean inflammation; here CRP is 4 mg/L and she is well, and pregnancy itself raises alpha-1 and alpha-2.",
+    "A renal leak collapses albumin far below range with a towering alpha-2 and a low gamma; her albumin, 34 g/L, is inside 32 to 50.",
+    "Liver failure lowers alpha-1 and alpha-2 and raises gamma; here the alphas are raised and gamma is normal.",
+    ""
+   ],
+   "miss": [
+    "pregnancy-as-inflammation",
+    "pregnancy-as-nephrotic",
+    "pregnancy-as-hepatic",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Pregnancy - physiological variation"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "A pregnant woman's trace shows a lower albumin with raised alpha-1 and alpha-2. Which finding would make you look for an inflammatory syndrome?",
+      "options": [
+       "A CRP of 160 mg/L with fever",
+       "An albumin of 34 g/L",
+       "A moderately raised beta fraction",
+       "A total protein of 72 g/L"
+      ],
+      "answer": 0,
+      "why": "Lower albumin and higher alpha and beta globulins are expected in pregnancy. A high CRP with fever adds what pregnancy does not explain: an inflammatory process.",
+      "notes": [
+       "",
+       "A mildly low albumin is expected in pregnancy.",
+       "Beta rises physiologically in pregnancy.",
+       "That total protein is inside 60 to 80 g/L."
+      ],
+      "tags": [
+       "clinical-case",
+       "Pregnancy vs inflammation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 36-year-old man is well nourished, his weight is stable and his CRP is 2 mg/L. Two electrophoreses taken a year apart give the same trace, shown here. Which fraction is disrupted, and which cause fits best?",
+   "img": "files/spe/trace-04.svg",
+   "options": [
+    "Alpha-1 nearly flat; low protein intake from malnutrition",
+    "Alpha-1 nearly flat; congenital alpha-1 antitrypsin deficiency",
+    "Alpha-2 lowered; haptoglobin consumed in a haemolysis",
+    "Alpha-1 nearly flat; failing synthesis in hepatic insufficiency"
+   ],
+   "answer": 1,
+   "why": "The small peak just after albumin, alpha-1, is almost absent while every other fraction is normal. A cause of low serum protein, malnutrition, liver failure or renal leak, would also lower albumin, alpha-2 and beta, and here albumin is normal. An isolated flat alpha-1, identical a year apart, is the congenital alpha-1 antitrypsin deficiency.",
+   "notes": [
+    "Low intake lowers albumin, alpha-2 and beta as well; he is well nourished and albumin is normal.",
+    "",
+    "The fraction that is flat is alpha-1, the small peak just after albumin; the broad alpha-2 peak after it is normal.",
+    "Liver failure lowers albumin and the other liver-made fractions and raises gamma; only alpha-1 is low here."
+   ],
+   "miss": [
+    "isolated-a1-as-malnutrition",
+    null,
+    "a1-a2-misread",
+    "isolated-a1-as-hepatic"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Alpha-1 antitrypsin deficiency - trace"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "If low protein intake were lowering a patient's alpha-1, what else would the trace show?",
+      "options": [
+       "Albumin, alpha-2 and beta lowered too",
+       "A gamma fraction raised as a dome",
+       "A narrow peak in the gamma zone",
+       "An alpha-2 split by an extra band"
+      ],
+      "answer": 0,
+      "why": "The causes of low serum protein, malnutrition, hepatocellular insufficiency and renal protein leak, lower albumin, alpha-1, alpha-2 and beta together. An alpha-1 that falls alone points to the congenital deficiency.",
+      "notes": [
+       "",
+       "A polyclonal dome is an immune response, not low intake.",
+       "A narrow gamma peak is a monoclonal immunoglobulin.",
+       "A split alpha-2 is haemoglobin from a haemolysed sample."
+      ],
+      "tags": [
+       "clinical-case",
+       "Low serum protein - fractions"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 67-year-old man has had back and rib pain for two months, and his calcium is raised. Total protein is 96 g/L and albumin 34 g/L. His trace is shown. Choose all the statements that are right.",
+   "img": "files/spe/trace-05.svg",
+   "options": [
+    "The gamma zone holds a narrow-based peak, a monoclonal pattern",
+    "The peak is dome-shaped, as when several immunoglobulins rise",
+    "His A/G ratio is about 0.55, low because globulins are in excess",
+    "This trace alone confirms a multiple myeloma",
+    "Around the peak, gamma is thin, as the normal immunoglobulins fall"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Bone pain and hypercalcaemia are indications for electrophoresis because they raise the suspicion of myeloma. Globulins = 96 - 34 = 62 g/L, so A/G = 34 / 62, about 0.55. The gamma peak is tall and narrow-based, one immunoglobulin made in excess, and the gamma background around it is thin, the fall of the polyclonal immunoglobulins. Electrophoresis orients; it neither confirms the disease nor names the immunoglobulin.",
+   "notes": [
+    "",
+    "A dome is broad-based; this peak is narrow and tall, one immunoglobulin, not several.",
+    "",
+    "Electrophoresis gives a diagnostic orientation, not a confirmation; the immunoglobulin still has to be typed and the disease proven.",
+    ""
+   ],
+   "miss": [
+    null,
+    "monoclonal-as-polyclonal",
+    null,
+    "spe-confirms",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Monoclonal gamma peak - reading"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "A man's trace orients towards a monoclonal gammopathy. Which analysis comes next, and why?",
+      "options": [
+       "A CRP assay, to rule out an inflammatory peak",
+       "An immunofixation, to name the heavy and light chains",
+       "A capillary electrophoresis, to confirm the peak",
+       "A haptoglobin assay, to check the alpha-2 zone"
+      ],
+      "answer": 1,
+      "why": "Electrophoresis cannot identify the immunoglobulin. Immunofixation runs the serum on six tracks, one for the proteins and one each with antisera against IgG, IgA, IgM, kappa and lambda; the monoclonal immunoglobulin shows as a narrow intense band in its tracks. Typing matters because the disease, and the treatment, differ.",
+      "notes": [
+       "With bone pain, high calcium and a thin gamma background, the peak is not inflammatory; a CRP would not type it.",
+       "",
+       "A second electrophoresis shows the same peak but still cannot name it.",
+       "Haptoglobin explores a low alpha-2, which this trace does not have."
+      ],
+      "tags": [
+       "clinical-case",
+       "Immunofixation - next step"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 67-year-old man with back and rib pain and a raised calcium has this trace; total protein is 96 g/L and CRP 3 mg/L. Which analyses should be requested first? Choose all that apply.",
+   "img": "files/spe/trace-05L.svg",
+   "options": [
+    "Ferritin and transferrin",
+    "Immunofixation of the serum",
+    "Haptoglobin",
+    "Assay of serum IgG, IgA and IgM",
+    "Complement C3 and C4"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "A narrow-based gamma peak with bone pain and high calcium points to a monoclonal immunoglobulin. Immunofixation types it; that matters because IgG, IgA or light chains alone point to a myeloma, while an IgM points to Waldenström's disease or a lymphoma. The immunoglobulin assay measures the excess and the fall of the normal immunoglobulins. The other fractions are normal, so their proteins need no assay.",
+   "notes": [
+    "Ferritin and transferrin explore a raised beta-1, where transferrin migrates; beta-1 is normal here.",
+    "",
+    "Haptoglobin explains a low alpha-2; alpha-2 is normal here.",
+    "",
+    "C3 and C4 explain a low beta-2; beta-2 is normal here."
+   ],
+   "miss": [
+    "first-test-iron",
+    null,
+    "first-test-haptoglobin",
+    null,
+    "first-test-complement"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Monoclonal gamma peak - first analyses"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "q": "A 76-year-old woman with no complaints has a check-up electrophoresis. Calcium is normal, CRP is 3 mg/L, the blood went into a dry tube, and the same picture comes back when the serum is run a second time. Total protein is 77 g/L. What is the best next step?",
+   "img": "files/spe/trace-02L.svg",
+   "options": [
+    "No further test, since such peaks are often benign at her age",
+    "Repeat the trace once an inflammation has had time to settle",
+    "A haptoglobin assay, to look for an intravascular haemolysis",
+    "Run the serum again on a capillary system to confirm the peak",
+    "An immunofixation, to identify the protein of the narrow peak"
+   ],
+   "answer": 4,
+   "why": "The trace shows a small narrow-based peak in the gamma zone with the rest of gamma preserved. A second run excludes a dye bubble, a dry tube excludes fibrinogen, and a CRP of 3 mg/L excludes a CRP peak. A narrow peak is one immunoglobulin in excess; a monoclonal gammopathy may be benign in the elderly, but it can also be malignant or accompany a lymphoma, and electrophoresis cannot tell which, so the immunoglobulin is typed by immunofixation.",
+   "notes": [
+    "Benign monoclonal gammopathies do occur in the elderly, but the peak looks the same when it is malignant; it must be typed before anyone calls it benign.",
+    "Waiting fits a CRP peak during inflammation; her CRP is 3 mg/L, so there is nothing to settle.",
+    "Haptoglobin explores a low alpha-2; her alpha-2 is normal.",
+    "The peak has already come back on a second run; another electrophoresis would show it again without naming it.",
+    ""
+   ],
+   "miss": [
+    "elderly-peak-benign",
+    "no-inflammation-wait",
+    "first-test-haptoglobin",
+    "repeat-instead-of-typing",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Small monoclonal peak - elderly"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "Why can electrophoresis alone not label an elderly patient's narrow gamma peak as benign?",
+      "options": [
+       "A benign monoclonal peak always sits in the beta zone",
+       "A benign monoclonal peak is always dome-shaped",
+       "The peak looks alike whether benign or malignant",
+       "Benign monoclonal peaks do not occur after 70 years"
+      ],
+      "answer": 2,
+      "why": "A monoclonal gammopathy can be malignant, as in multiple myeloma, accompanying, as in a lymphoma, or benign, as in some elderly subjects. The trace shows the same narrow-based peak in each; only typing and the clinical work-up separate them.",
+      "notes": [
+       "Position does not separate benign from malignant peaks.",
+       "A dome is polyclonal; every monoclonal peak is narrow.",
+       "",
+       "Benign monoclonal gammopathy is described precisely in the elderly."
+      ],
+      "tags": [
+       "clinical-case",
+       "Monoclonal gammopathy - benign or not"
+      ],
+      "level": "application"
+     }
+    ],
+    "1": [
+     {
+      "q": "When is 'repeat once the inflammation has settled' the right plan for a narrow gamma peak?",
+      "options": [
+       "With a CRP above 100 to 150 mg/L and a raised alpha-2",
+       "In a patient over 70 who has no symptoms",
+       "When the peak comes back on a second run of the same serum",
+       "Whenever the serum was taken in a dry tube"
+      ],
+      "answer": 0,
+      "why": "CRP shows as a peak in the gamma zone from about 100 to 150 mg/L, with a raised alpha-2 from the inflammatory proteins. That peak should disappear with the inflammation, so it is watched; a narrow peak that stays must be explored.",
+      "notes": [
+       "",
+       "Age without inflammation gives no reason to wait.",
+       "A peak that returns on a second run is in the serum and needs typing.",
+       "A dry tube only excludes fibrinogen."
+      ],
+      "tags": [
+       "clinical-case",
+       "CRP peak - when to wait"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 48-year-old man was treated for pneumonia two months ago. During the pneumonia his CRP was 190 mg/L and his electrophoresis showed raised alpha-1 and alpha-2 with a small narrow gamma peak. He is now well, CRP 3 mg/L, and today's trace is shown. What does it show, and what comes next?",
+   "img": "files/spe/trace-02.svg",
+   "options": [
+    "Inflammation has resolved and the trace is normal; stop here",
+    "The peak is still CRP, clearing slowly; repeat in six months",
+    "The narrow gamma peak persists; request an immunofixation",
+    "The peak is fibrinogen; take a new sample in a dry tube"
+   ],
+   "answer": 2,
+   "why": "The alpha fractions are back to normal, as expected once the inflammation is over, but the small narrow peak in the gamma zone is still there. CRP shows as a peak only from about 100 to 150 mg/L and should vanish with the inflammation; at 3 mg/L it cannot make a visible peak. A narrow peak that outlasts the inflammation may be a malignant haemopathy, so it is typed by immunofixation.",
+   "notes": [
+    "The alpha fractions are normal now, but the gamma zone still carries a small narrow spike; read the whole trace, not only the inflammatory fractions.",
+    "CRP is visible only from about 100 to 150 mg/L; at 3 mg/L it is invisible, so the peak is something else.",
+    "",
+    "Fibrinogen sits between beta and gamma, and the same gamma peak was seen months ago; nothing suggests a plasma sample."
+   ],
+   "miss": [
+    "persisting-peak-missed",
+    "crp-peak-at-low-crp",
+    null,
+    "gamma-peak-as-fibrinogen"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "CRP peak - persistence after inflammation"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "From about which CRP concentration can CRP appear as a peak in the gamma zone?",
+      "options": [
+       "From about 10 mg/L",
+       "From about 30 to 50 mg/L",
+       "From about 100 to 150 mg/L",
+       "Only above about 500 mg/L"
+      ],
+      "answer": 2,
+      "why": "CRP rises in inflammatory and infectious processes and becomes visible on the proteinogram and the profile, as a peak in the gamma fraction, from about 100 to 150 mg/L.",
+      "notes": [
+       "At 10 mg/L CRP is far too low to show on the trace.",
+       "Below 100 mg/L CRP does not show as a peak.",
+       "",
+       "The peak appears well before such values."
+      ],
+      "tags": [
+       "clinical-case",
+       "CRP peak - threshold"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 58-year-old woman has a urinary infection with a temperature of 38.2 °C and a CRP of 45 mg/L. A protein electrophoresis is done; her trace is shown. Can the narrow peak be put down to the infection?",
+   "img": "files/spe/trace-02.svg",
+   "options": [
+    "No: CRP this low cannot show; type the peak by immunofixation",
+    "Yes: CRP shows in the gamma zone; repeat once the infection is over",
+    "Yes: infection raises several immunoglobulins; no further test",
+    "No: the peak is haemoglobin; take a new sample without haemolysis"
+   ],
+   "answer": 0,
+   "why": "The peak is narrow-based and sits in the gamma zone, with normal alpha-1 and alpha-2. CRP becomes visible only from about 100 to 150 mg/L, and its peak comes with a raised alpha-2; at 45 mg/L neither condition is met. A narrow peak is one immunoglobulin in excess and is typed by immunofixation.",
+   "notes": [
+    "",
+    "Waiting is right when CRP is above about 100 to 150 mg/L with a raised alpha-2; here CRP is 45 mg/L and alpha-2 is normal.",
+    "Several immunoglobulins rising together give a broad dome over the whole gamma, not a narrow spike.",
+    "Haemoglobin splits the alpha-2 fraction; this peak is in gamma."
+   ],
+   "miss": [
+    null,
+    "crp-peak-at-low-crp",
+    "monoclonal-as-polyclonal",
+    "gamma-peak-as-haemoglobin"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "CRP peak - threshold in practice"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "If a narrow gamma peak really were CRP, what else would you expect on the trace and the report?",
+      "options": [
+       "A CRP above about 100 mg/L with a raised alpha-2",
+       "A normal CRP with an alpha-2 split in two by an extra band",
+       "A thin gamma background with a flat alpha-1",
+       "Beta and gamma fused, with a low albumin"
+      ],
+      "answer": 0,
+      "why": "CRP shows in the gamma zone only at high concentration, from about 100 to 150 mg/L, and the inflammation that raises it also raises the alpha-2 fraction. Without both, the peak is not CRP.",
+      "notes": [
+       "",
+       "A split alpha-2 is haemoglobin from a haemolysed sample.",
+       "A thin gamma background goes with a monoclonal component; a flat alpha-1 is the antitrypsin deficiency.",
+       "That is the beta-gamma block of cirrhosis."
+      ],
+      "tags": [
+       "clinical-case",
+       "CRP peak - companions"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 63-year-old man is admitted with a severe pneumonia and a temperature of 39.6 °C. Total protein is 74.5 g/L and albumin 31 g/L. His trace is shown. Which analyses should be requested first? Choose all that apply.",
+   "img": "files/spe/trace-19.svg",
+   "options": [
+    "CRP, then followed until the infection is controlled",
+    "Assay of serum IgG, IgA and IgM",
+    "Immunofixation at once, since the peak proves a haemopathy",
+    "Haptoglobin, to explain the alpha-2",
+    "Ferritin and transferrin"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The trace shows raised alpha-1 and alpha-2, the inflammatory proteins, and a small narrow peak in the gamma zone. In a severe infection that peak may be CRP itself, visible from about 100 to 150 mg/L, so CRP is measured and followed: the peak should vanish with the inflammation. The immunoglobulins are still assayed, so that a true monoclonal component is not missed.",
+   "notes": [
+    "",
+    "",
+    "A narrow gamma peak during a severe infection with a raised alpha-2 is first checked against the CRP; immunofixation is for a peak that persists once the inflammation has gone.",
+    "Haptoglobin explains a low alpha-2; this alpha-2 is raised by inflammatory proteins.",
+    "Ferritin and transferrin follow a raised beta-1; beta-1 is normal here."
+   ],
+   "miss": [
+    null,
+    null,
+    "crp-peak-as-haemopathy",
+    "first-test-haptoglobin",
+    "first-test-iron"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "CRP peak - first analyses"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "2": [
+     {
+      "q": "Six weeks later the same man is well, his CRP is 4 mg/L, and the narrow gamma peak is still present. Which analysis now?",
+      "options": [
+       "Immunofixation of the serum",
+       "A new CRP assay",
+       "A haptoglobin assay",
+       "None, as the peak was CRP"
+      ],
+      "answer": 0,
+      "why": "The CRP peak should vanish with the inflammation. A narrow gamma peak that persists once CRP is normal is one immunoglobulin in excess, which may be a malignant haemopathy, so it is now typed by immunofixation.",
+      "notes": [
+       "",
+       "CRP is already normal; it cannot explain the peak.",
+       "Haptoglobin concerns a low alpha-2, not a gamma peak.",
+       "At 4 mg/L CRP cannot show on the trace, so the peak is something else."
+      ],
+      "tags": [
+       "clinical-case",
+       "CRP peak - persistence"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 60-year-old man has a protein electrophoresis before surgery. He has no bone pain, his calcium is normal and his CRP is 5 mg/L. The laboratory reports a small extra peak; the trace is shown. Before requesting an immunofixation, what should be checked first?",
+   "img": "files/spe/trace-06.svg",
+   "options": [
+    "Whether the CRP has risen above 100 mg/L since",
+    "Whether the blood went into a tube with anticoagulant",
+    "Whether the serum arrived red from a haemolysed sample",
+    "Whether he takes a beta-lactam with renal failure"
+   ],
+   "answer": 1,
+   "why": "The extra narrow peak sits at the junction of beta and gamma. Plasma from an anticoagulant tube keeps fibrinogen, which serum loses in the clot, and fibrinogen then shows as an extra band and peak there. Serum from a dry tube or a clot-activator tube is required; if a fresh serum sample gives a normal trace, there is nothing to type.",
+   "notes": [
+    "A CRP peak needs a CRP above about 100 to 150 mg/L with a raised alpha-2; his CRP is 5 mg/L and alpha-2 is normal.",
+    "",
+    "Haemoglobin from haemolysis splits the alpha-2 fraction; this peak lies between beta and gamma.",
+    "A beta-lactam in renal insufficiency splits the albumin peak, not the beta-gamma region."
+   ],
+   "miss": [
+    "fibrinogen-as-crp",
+    null,
+    "fibrinogen-as-haemoglobin",
+    "fibrinogen-as-bisalbumin"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Fibrinogen artefact - plasma sample"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "Where does haemoglobin from a haemolysed sample appear on a protein electrophoresis trace?",
+      "options": [
+       "As an extra band splitting alpha-2",
+       "As a narrow peak between beta and gamma",
+       "As a split of the albumin peak",
+       "As a broad dome over gamma"
+      ],
+      "answer": 0,
+      "why": "Haemoglobin is absent from normal serum; in a haemolysed sample it migrates with the serum proteins and is read as an extra band that splits the alpha-2 fraction.",
+      "notes": [
+       "",
+       "That is fibrinogen from a plasma sample.",
+       "That is bisalbuminaemia.",
+       "That is a polyclonal rise of immunoglobulins."
+      ],
+      "tags": [
+       "clinical-case",
+       "Haemoglobin artefact - position"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 29-year-old man has had recurring fevers for three months. Total protein is 88 g/L and albumin 38 g/L; his trace is shown. Which reading and next step are right?",
+   "img": "files/spe/trace-08.svg",
+   "options": [
+    "A narrow-based gamma peak; type it by immunofixation",
+    "Beta and gamma merged; look for an alcoholic cirrhosis",
+    "A broad gamma dome of many Ig; look for the infection",
+    "A flat alpha-1; assay the alpha-1 antitrypsin"
+   ],
+   "answer": 2,
+   "why": "Gamma, the last fraction nearest the cathode, is raised over its whole width as a dome, and a trough still separates it from beta. A diffuse dome-shaped rise is polyclonal: several immunoglobulins, such as IgM and IgG, rise together, as in an infectious process. Globulins = 88 - 38 = 50 g/L, A/G 0.76. The cause of the fevers is sought; a polyclonal rise needs no typing.",
+   "notes": [
+    "The gamma rise is as wide as the whole fraction; a monoclonal peak is narrow at its base.",
+    "A trough still separates beta from gamma, so there is no block; and nothing in the history points to the liver.",
+    "",
+    "Alpha-1 is normal on this trace."
+   ],
+   "miss": [
+    "polyclonal-as-monoclonal",
+    "polyclonal-as-block",
+    null,
+    "a1-misread"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Polyclonal hypergammaglobulinaemia - trace"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which feature separates a monoclonal from a polyclonal rise of gamma on the trace?",
+      "options": [
+       "The height of the gamma peak",
+       "A narrow base instead of a broad dome",
+       "Its position nearest the cathode",
+       "A total protein above 80 g/L on the report"
+      ],
+      "answer": 1,
+      "why": "A polyclonal increase is diffuse, dome-shaped, several immunoglobulins rising together; a monoclonal increase is a narrow-based peak, one immunoglobulin. Height and total protein can be high in both.",
+      "notes": [
+       "Both can be tall.",
+       "",
+       "Both sit in the gamma zone.",
+       "Both can raise total protein."
+      ],
+      "tags": [
+       "clinical-case",
+       "Polyclonal vs monoclonal - shape"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 58-year-old man who drinks heavily has ascites and spider angiomas. Total protein is 75.6 g/L and albumin 27 g/L; his trace is shown. Choose all the statements that are right.",
+   "img": "files/spe/trace-09.svg",
+   "options": [
+    "Albumin is low because the liver makes too little",
+    "Gamma is raised because the liver makes more immunoglobulins",
+    "Beta and gamma run together with no trough between them",
+    "The merging comes from a monoclonal IgA, to be typed by immunofixation",
+    "His A/G ratio is about 0.56"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Albumin, made by the liver, is low, while gamma is high. Beta and gamma are fused into one block with no trough: the beta-gamma block of alcoholic cirrhosis, from polyclonal IgA made by several plasma-cell clones against the abnormal fibrous liver tissue. Globulins = 75.6 - 27 = 48.6 g/L, so A/G is about 0.56.",
+   "notes": [
+    "",
+    "The liver makes every serum protein except the gamma globulins, which lymphoid tissue makes.",
+    "",
+    "The IgA of the block is polyclonal, from several clones; the block is broad, not a narrow peak.",
+    ""
+   ],
+   "miss": [
+    null,
+    "liver-makes-gamma",
+    null,
+    "block-as-monoclonal",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Cirrhosis - beta-gamma block"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which shape on a trace would suggest a monoclonal immunoglobulin instead of a beta-gamma block?",
+      "options": [
+       "A broad fusion of beta and gamma",
+       "A narrow-based, tall single peak",
+       "A dome-shaped rise of the whole gamma",
+       "A raised alpha-1 with alpha-2"
+      ],
+      "answer": 1,
+      "why": "A monoclonal immunoglobulin is one protein in excess and gives a narrow-based peak. The beta-gamma block is a broad fusion from polyclonal IgA, and a dome over gamma is a polyclonal rise.",
+      "notes": [
+       "That is the block itself, polyclonal IgA.",
+       "",
+       "A dome is polyclonal.",
+       "That is an inflammatory syndrome."
+      ],
+      "tags": [
+       "clinical-case",
+       "Monoclonal vs block - shape"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 44-year-old woman has heavy periods, has felt tired for months and looks pale. Total protein is 77.5 g/L. Her trace is shown. Which analyses should be requested first? Choose all that apply.",
+   "img": "files/spe/trace-10.svg",
+   "options": [
+    "Serum ferritin",
+    "Complement C3 and C4",
+    "Serum transferrin",
+    "Immunofixation of the serum",
+    "Haptoglobin"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "The first beta peak, beta-1, is clearly raised, keeping the shape of a normal beta-1 peak, at about 10.5 g/L against 5 on a normal trace, with every other fraction normal. Beta-1 is mainly transferrin, the iron carrier, which rises when iron is lacking, as heavy periods can cause. The first analyses for a raised beta-1 are ferritin and transferrin, to confirm a disorder of iron metabolism.",
+   "notes": [
+    "",
+    "C3 and C4 are in beta-2 and are measured when beta-2 is low; here beta-2 is normal and beta-1 is raised.",
+    "",
+    "Immunofixation types a narrow-based monoclonal peak; this is the usual beta-1 peak, only taller.",
+    "Haptoglobin is in alpha-2 and is measured when alpha-2 is low; alpha-2 is normal."
+   ],
+   "miss": [
+    null,
+    "beta1-beta2-confused",
+    null,
+    "broad-rise-as-monoclonal",
+    "first-test-haptoglobin"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Raised beta-1 - iron studies"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which picture in the beta zone would call for immunofixation rather than iron studies?",
+      "options": [
+       "A moderate rise of beta-1 that keeps its usual shape",
+       "A tall narrow peak in the beta-2 region",
+       "A beta-2 fraction lower than normal",
+       "A beta-gamma block with a low albumin"
+      ],
+      "answer": 1,
+      "why": "A narrow-based peak is one protein in excess, and a monoclonal immunoglobulin can migrate in the beta region as well as in gamma; it is typed by immunofixation. A moderate rise of the usual beta-1 peak is transferrin, a low beta-2 is consumed complement, and the block is polyclonal IgA.",
+      "notes": [
+       "That is transferrin; ferritin and transferrin come first.",
+       "",
+       "A low beta-2 calls for C3 and C4.",
+       "That is the polyclonal IgA of cirrhosis."
+      ],
+      "tags": [
+       "clinical-case",
+       "Beta region - when to type"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 64-year-old woman has bone pain and a raised calcium. Total protein is 82.5 g/L; her trace is shown. Which reading and next analysis are right?",
+   "img": "files/spe/trace-13.svg",
+   "options": [
+    "Beta raised, as often between 40 and 70 years; no further test",
+    "A beta-gamma block of polyclonal IgA; explore the liver",
+    "A narrow gamma peak from CRP; repeat once the CRP has fallen",
+    "A narrow beta-2 peak, thin gamma; request an immunofixation"
+   ],
+   "answer": 3,
+   "why": "The tall, narrow-based peak sits in the beta-2 region, not in gamma, and the gamma zone behind it is thin. A narrow peak is one protein in excess; with bone pain and hypercalcaemia it points to a monoclonal immunoglobulin, which need not migrate in the gamma zone. The thin gamma fits the fall of the normal polyclonal immunoglobulins. Immunofixation types it.",
+   "notes": [
+    "Age raises beta moderately and broadly; this is a narrow peak, and the beta zone holds about 32 g/L, far beyond a physiological rise.",
+    "A beta-gamma block is a broad fusion with no trough, in a cirrhotic patient with low albumin; here a narrow peak stands alone and gamma is thin.",
+    "The peak is in beta-2, not gamma, and a CRP peak needs a CRP of 100 to 150 mg/L with a raised alpha-2, which nothing here suggests.",
+    ""
+   ],
+   "miss": [
+    "narrow-beta-as-age",
+    "narrow-beta-as-block",
+    "beta-peak-as-crp",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Monoclonal peak in beta-2"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "0": [
+     {
+      "q": "Between 40 and 70 years the beta fraction can rise physiologically. What does that rise look like?",
+      "options": [
+       "A moderate, broad rise",
+       "A narrow peak of one protein",
+       "A fusion with gamma",
+       "A split into two equal peaks"
+      ],
+      "answer": 0,
+      "why": "Beta rises physiologically in pregnancy and between 40 and 70 years, and beta increases are generally moderate. A narrow peak is one protein in excess and is never put down to age.",
+      "notes": [
+       "",
+       "A narrow peak is one protein in excess, to be typed.",
+       "Fusion with gamma is the block of alcoholic cirrhosis.",
+       "Splitting into two peaks is described for albumin, not for an age-related beta rise."
+      ],
+      "tags": [
+       "clinical-case",
+       "Beta - physiological rise"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old man has had a cough, night sweats and weight loss for three months; his sedimentation rate is high. Total protein is 76.6 g/L and albumin 31 g/L; his trace is shown. Choose all the statements that are right.",
+   "img": "files/spe/trace-11.svg",
+   "options": [
+    "The A/G ratio of about 0.68 points to a nephrotic syndrome",
+    "Alpha-1 and alpha-2 are raised, proteins of the inflammatory reaction",
+    "The gamma rise needs an immunofixation before anything else",
+    "The gamma rise is broad and dome-shaped, so it is polyclonal",
+    "Albumin is lowered, as exaggerated catabolism in a severe inflammation does"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "An unexplained high sedimentation rate is an indication for electrophoresis. Alpha-1 and alpha-2 are raised together, an inflammatory syndrome; gamma is raised as a broad dome, several immunoglobulins in a long infectious process; albumin is lowered, as in a severe inflammatory syndrome where catabolism is exaggerated. Globulins = 76.6 - 31 = 45.6 g/L, so A/G is about 0.68.",
+   "notes": [
+    "A low A/G ratio only says albumin is low relative to globulins. A nephrotic syndrome gives a towering alpha-2 over a collapsed albumin with a low gamma; here gamma is raised and alpha-1 rises with alpha-2.",
+    "",
+    "A broad dome is polyclonal; immunofixation is for a narrow-based peak.",
+    "",
+    ""
+   ],
+   "miss": [
+    "low-ag-as-nephrotic",
+    null,
+    "polyclonal-as-monoclonal",
+    null,
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Chronic inflammation - trace"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which trace fits a nephrotic syndrome rather than a chronic inflammation?",
+      "options": [
+       "Collapsed albumin, very tall alpha-2, low gamma",
+       "Low albumin, raised alpha-1 and alpha-2, broad raised gamma",
+       "Normal albumin with a flat alpha-1",
+       "Low albumin with beta and gamma fused"
+      ],
+      "answer": 0,
+      "why": "In the nephrotic syndrome albumin leaks into the urine and collapses, alpha-2 macroglobulin, too large to leak, rises, and gamma falls. Chronic inflammation raises alpha-1, alpha-2 and a polyclonal gamma.",
+      "notes": [
+       "",
+       "That is the chronic inflammatory picture of the case.",
+       "That is the congenital alpha-1 antitrypsin deficiency.",
+       "That is alcoholic cirrhosis."
+      ],
+      "tags": [
+       "clinical-case",
+       "Nephrotic vs inflammation"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 34-year-old woman receiving chemotherapy for a breast cancer has had three bacterial infections in four months. Total protein is 64 g/L; her trace is shown. Which explanation fits best?",
+   "img": "files/spe/trace-12.svg",
+   "options": [
+    "A primary immune deficiency",
+    "A secondary immune deficiency",
+    "A physiological low gamma, as seen at some ages",
+    "A monoclonal gammopathy crowding out normal Ig",
+    "Low serum protein from malnutrition"
+   ],
+   "answer": 1,
+   "why": "Only the last fraction, gamma, is almost flat; albumin and the other globulins are normal, so A/G rises to about 1.9. Low gamma globulins with recurrent bacterial infections mean an immune deficiency; chemotherapy, like corticotherapy, is immunosuppressive, so the deficiency is secondary.",
+   "notes": [
+    "A primary deficiency is retained when no drug or disease explains it; here the chemotherapy does.",
+    "",
+    "Gamma is physiologically low in infants and the elderly, not at 34 years, and not with repeated infections.",
+    "A monoclonal gammopathy adds a narrow peak; there is none here.",
+    "Low intake lowers albumin, alpha-2 and beta too; these are normal."
+   ],
+   "miss": [
+    "secondary-as-primary",
+    null,
+    "hypogamma-physiological-adult",
+    "hypogamma-as-monoclonal",
+    "hypogamma-as-malnutrition"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Hypogammaglobulinaemia - secondary"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which detail of the history would make a primary immune deficiency the more likely cause of a low gamma fraction?",
+      "options": [
+       "No chemotherapy or corticotherapy to explain it",
+       "Long treatment with corticosteroids for her asthma",
+       "Chemotherapy finished one month ago",
+       "An age over 80 years"
+      ],
+      "answer": 0,
+      "why": "Immune deficiency is primary or secondary; the secondary forms follow immunosuppressive treatment such as chemotherapy or corticotherapy. Without such a cause, and outside the ages when gamma is physiologically low, a primary deficiency is considered.",
+      "notes": [
+       "",
+       "Corticotherapy causes a secondary deficiency.",
+       "Recent chemotherapy still explains a secondary deficiency.",
+       "Gamma is physiologically low in the elderly."
+      ],
+      "tags": [
+       "clinical-case",
+       "Immune deficiency - primary or secondary"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 4-month-old boy is thriving and has had a single ear infection, cured with an antibiotic. A protein electrophoresis was done during a work-up; his trace is shown. How should the low gamma fraction be read first?",
+   "img": "files/spe/trace-12L.svg",
+   "options": [
+    "As a primary immune deficiency to work up now",
+    "As a secondary deficiency from his antibiotic",
+    "As expected at his age, given the history",
+    "As a protein loss through the kidney"
+   ],
+   "answer": 2,
+   "why": "Gamma globulins are physiologically low in infants, whose immunity is still low; hence the value of colostrum and breastfeeding in the first days. The gamma fraction is always read against age and clinical data. A thriving infant with one infection does not have the recurrent bacterial infections that point to an immune deficiency.",
+   "notes": [
+    "An immune deficiency is suspected on recurrent, especially bacterial, infections; one cured ear infection in a thriving infant is not that.",
+    "Secondary deficiencies follow immunosuppressive treatment, chemotherapy or corticotherapy; an antibiotic is neither.",
+    "",
+    "A renal leak collapses albumin and raises alpha-2; both are normal here."
+   ],
+   "miss": [
+    "infant-hypogamma-pathological",
+    "antibiotic-immunosuppressive",
+    null,
+    "hypogamma-as-renal-leak"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Hypogammaglobulinaemia - infant"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which history in an infant would make a low gamma fraction worrying?",
+      "options": [
+       "Recurrent bacterial infections",
+       "A single cured ear infection",
+       "Normal weight gain",
+       "Breastfeeding since the first day of life"
+      ],
+      "answer": 0,
+      "why": "Low gamma is expected in infants. Recurrent infections, especially bacterial, raise the suspicion of an immune deficiency, which electrophoresis shows as a hypogammaglobulinaemia.",
+      "notes": [
+       "",
+       "One infection is common and not a sign of deficiency.",
+       "Normal growth argues against a significant deficiency.",
+       "Colostrum and breastfeeding bring antibodies; they are not a warning sign."
+      ],
+      "tags": [
+       "clinical-case",
+       "Immune deficiency - when to suspect"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A healthy 26-year-old woman takes no medicine. Two earlier electrophoreses, years apart, showed the same picture, and so does her mother's. Today's trace is shown. What is the most likely explanation, and what follows?",
+   "img": "files/spe/trace-14.svg",
+   "options": [
+    "Two inherited albumins of different structure; no action",
+    "Albumin partly bound by a beta-lactam; stop the drug and repeat",
+    "Haemoglobin from a haemolysed sample; take a new sample",
+    "A bubble of dye on the gel; run the same serum again"
+   ],
+   "answer": 0,
+   "why": "The albumin peak, the first and tallest, is split in two. Bisalbuminaemia, from two albumins of different structure, is hereditary when it is permanent on every electrophoresis, as here over years and in her mother, and it has no clinical consequence. The acquired form is temporary, for example in renal insufficiency treated with a beta-lactam that binds albumin.",
+   "notes": [
+    "",
+    "The acquired split comes and goes with a beta-lactam in a renal-failure patient; she takes no medicine and the split is lifelong.",
+    "Haemoglobin splits alpha-2, not albumin.",
+    "A dye bubble appears on one run only; this picture has been the same for years."
+   ],
+   "miss": [
+    null,
+    "hereditary-as-acquired-bisalbumin",
+    "bisalbumin-as-haemoglobin",
+    "bisalbumin-as-bubble"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Bisalbuminaemia - hereditary"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "Who would be expected to show an acquired split albumin peak, and how does it behave?",
+      "options": [
+       "A renal-failure patient on a beta-lactam; it is temporary",
+       "A healthy adult with an affected parent; it is lifelong",
+       "A pregnant woman at term; it lasts until delivery and then fades",
+       "An infant; it fades as immunity matures"
+      ],
+      "answer": 0,
+      "why": "Acquired bisalbuminaemia appears only temporarily, for example when a patient with renal insufficiency takes a beta-lactam, a drug that partly binds albumin. The hereditary form is permanent on every electrophoresis and harmless.",
+      "notes": [
+       "",
+       "That is the hereditary form.",
+       "Pregnancy lowers albumin but does not split it.",
+       "Infants have a low gamma, not a split albumin."
+      ],
+      "tags": [
+       "clinical-case",
+       "Bisalbuminaemia - acquired"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old man's blood was drawn with difficulty after several attempts and reached the laboratory two hours later. He is not anaemic and has no jaundice. His trace is shown. Which fraction is disturbed, and what should be done?",
+   "img": "files/spe/trace-15.svg",
+   "options": [
+    "Alpha-2, lowered by haptoglobin loss; investigate a haemolysis in the body",
+    "Alpha-2, raised by alpha-2 macroglobulin; look for proteins in urine",
+    "Beta-gamma junction, fibrinogen; take a new sample in a dry tube",
+    "Alpha-2, split by haemoglobin; take a new sample without haemolysis"
+   ],
+   "answer": 3,
+   "why": "The alpha-2 fraction is split by an extra narrow band, with every other fraction normal. Haemoglobin is not normally in serum; a difficult sampling haemolyses the blood in the tube, and the haemoglobin migrates as an extra band in alpha-2. Haemolysed serum must not be used: the fix is a new, careful sample, not a work-up that would delay the patient's care.",
+   "notes": [
+    "Haemolysis inside the body consumes haptoglobin and lowers alpha-2 without an extra band; here alpha-2 is split, not low, and he is not anaemic.",
+    "Nephrotic alpha-2 macroglobulin gives one tall broad alpha-2 beside a collapsed albumin; albumin is normal here.",
+    "Fibrinogen adds a peak between beta and gamma; the extra band here is in alpha-2.",
+    ""
+   ],
+   "miss": [
+    "in-vitro-vs-in-vivo-haemolysis",
+    "split-alpha2-nephrotic",
+    "split-alpha2-fibrinogen",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Haemoglobin artefact - haemolysed sample"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "What would intravascular haemolysis look like on the trace, and which assay would show it?",
+      "options": [
+       "A low alpha-2; assay haptoglobin",
+       "A split alpha-2; assay haptoglobin",
+       "A high alpha-2; assay the CRP",
+       "A low beta-2; assay C3 and C4"
+      ],
+      "answer": 0,
+      "why": "In intravascular haemolysis haptoglobin, an alpha-2 protein, is consumed, so the alpha-2 fraction falls; haptoglobin below 0.1 g/L, against 0.3 to 2.0 g/L, confirms it. A split alpha-2 is haemoglobin added in the tube.",
+      "notes": [
+       "",
+       "A split is the in-tube artefact; the haemolysis in the body lowers alpha-2.",
+       "A high alpha-2 is inflammation or a nephrotic syndrome.",
+       "A low beta-2 is consumed complement."
+      ],
+      "tags": [
+       "clinical-case",
+       "Intravascular haemolysis - trace"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old woman has tiredness and an enlarged spleen. Total protein is 67.5 g/L; her trace is shown. The sample came from a dry tube and is not haemolysed. Which analysis should be requested first?",
+   "img": "files/spe/trace-17.svg",
+   "options": [
+    "Haptoglobin",
+    "Complement C3 and C4",
+    "Ferritin and transferrin",
+    "Immunofixation of the serum",
+    "Alpha-1 antitrypsin"
+   ],
+   "answer": 0,
+   "why": "The alpha-2 fraction, the broad peak after alpha-1, is clearly low, about 3.5 g/L against 6 to 10, while the rest is normal. Alpha-2 holds haptoglobin and alpha-2 macroglobulin, and haptoglobin is consumed in intravascular haemolysis, which fits the tiredness and the spleen. Haptoglobin is measured first: below 0.1 g/L, against 0.3 to 2.0 g/L, it confirms an intravascular haemolysis.",
+   "notes": [
+    "",
+    "C3 and C4 are the proteins of beta-2 and are measured when beta-2 is low; here beta-2 is normal.",
+    "Ferritin and transferrin follow a raised beta-1; beta-1 is normal.",
+    "Immunofixation types a narrow-based monoclonal peak; there is none, only a missing alpha-2.",
+    "Alpha-1 antitrypsin explains a flat alpha-1; alpha-1 is normal here."
+   ],
+   "miss": [
+    null,
+    "first-test-complement",
+    "first-test-iron",
+    "low-fraction-immunofixation",
+    "a1-a2-misread"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Low alpha-2 - haptoglobin"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "When are C3 and C4 the first assays to request after a protein electrophoresis?",
+      "options": [
+       "When beta-2 is low",
+       "When alpha-2 is low",
+       "When beta-1 is raised",
+       "When gamma shows a narrow peak"
+      ],
+      "answer": 0,
+      "why": "Beta-2 holds the complement fractions C3 and C4, which are consumed, for example, in an infectious process; a low beta-2 calls for C3 and C4. A low alpha-2 calls for haptoglobin, a raised beta-1 for ferritin and transferrin, a narrow peak for immunofixation.",
+      "notes": [
+       "",
+       "A low alpha-2 calls for haptoglobin.",
+       "A raised beta-1 calls for ferritin and transferrin.",
+       "A narrow peak calls for immunofixation."
+      ],
+      "tags": [
+       "clinical-case",
+       "Fraction to first assay"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 23-year-old woman has had fever and joint pains for two weeks. Total protein is 69.7 g/L; her trace is shown. Which fraction is disturbed, and which assays come first?",
+   "img": "files/spe/trace-18.svg",
+   "options": [
+    "Beta-1 is raised; assay ferritin and transferrin",
+    "Alpha-2 is low; assay haptoglobin",
+    "Beta-2 is low; assay complement C3 and C4",
+    "Gamma is low; assay the immunoglobulins",
+    "Alpha-1 is flat; assay alpha-1 antitrypsin"
+   ],
+   "answer": 2,
+   "why": "The second beta peak, beta-2, is small, about 1.2 g/L against 3.5 on a normal trace, while beta-1 and the rest are normal. Beta-2 holds the complement fractions C3 and C4, which are consumed in an infectious or inflammatory process. The first assays for a low beta-2 are C3 and C4.",
+   "notes": [
+    "Beta-1, the first beta peak, is normal; it is the second one that has shrunk.",
+    "The broad alpha-2 peak is normal.",
+    "",
+    "Gamma is normal, a broad peak of usual size nearest the cathode.",
+    "Alpha-1 is normal."
+   ],
+   "miss": [
+    "beta1-beta2-confused",
+    "a2-misread",
+    null,
+    "gamma-misread",
+    "a1-misread"
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Low beta-2 - complement"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "On a trace that splits beta in two, which proteins does each peak mainly hold?",
+      "options": [
+       "Beta-1 transferrin; beta-2 complement C3 and C4",
+       "Beta-1 complement C3 and C4; beta-2 transferrin",
+       "Beta-1 haptoglobin; beta-2 immunoglobulins",
+       "Beta-1 fibrinogen; beta-2 CRP"
+      ],
+      "answer": 0,
+      "why": "Beta-1 is mainly transferrin, the iron carrier, so a raised beta-1 calls for ferritin and transferrin. Beta-2 holds complement C3 and C4, so a low beta-2 calls for C3 and C4.",
+      "notes": [
+       "",
+       "The order is reversed.",
+       "Haptoglobin is in alpha-2; immunoglobulins are mainly in gamma.",
+       "Fibrinogen is absent from serum, and CRP shows in gamma only at high levels."
+      ],
+      "tags": [
+       "clinical-case",
+       "Beta-1 and beta-2 - content"
+      ],
+      "level": "application"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 74-year-old man who lives alone has lost 9 kg over six months. He has no oedema and no fever, his CRP is 3 mg/L and there is no protein in his urine. Total protein is 42 g/L and albumin 24 g/L; his trace is shown. Choose all the statements that are right.",
+   "img": "files/spe/trace-16.svg",
+   "options": [
+    "The normal-looking shape hides low concentrations that the g/L values reveal",
+    "His A/G ratio is within the normal range",
+    "Since the shape is normal, his protein status is normal",
+    "Hepatic insufficiency is likeliest, as every liver-made fraction is low",
+    "Low intake fits better than inflammation, renal leak or liver failure"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The peaks keep their usual proportions, so A/G = 24 / (42 - 24) = 24 / 18, about 1.33, inside 1.2 to 1.8. But total protein is 42 g/L against 60 to 80, and albumin, alpha-2, beta and gamma are each below range in g/L. No alpha rise and a normal CRP exclude inflammation; no proteinuria and no tall alpha-2 exclude a nephrotic leak; gamma is not raised, as hepatic insufficiency would make it. Weight loss with every fraction low fits malnutrition.",
+   "notes": [
+    "",
+    "",
+    "The shape compares the fractions with each other; a uniform fall keeps both the shape and the ratio. Only the g/L values show the depletion.",
+    "Hepatic insufficiency lowers the liver-made fractions but raises gamma; here gamma is low too.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "shape-means-normal",
+    "all-low-as-hepatic",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "SPE trace",
+    "Low serum protein - normal shape"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "On a report whose trace has a normal shape, which value shows that every fraction has fallen?",
+      "options": [
+       "Total protein in g/L",
+       "The A/G ratio",
+       "The percentage of albumin",
+       "The height of the albumin peak"
+      ],
+      "answer": 0,
+      "why": "Percentages, the A/G ratio and the shape of the trace are relative: they compare the fractions with each other. Only the concentrations in g/L, total protein first, show that every fraction has fallen together.",
+      "notes": [
+       "",
+       "The ratio stays normal when all fractions fall together.",
+       "Percentages stay normal when all fractions fall together.",
+       "Peak height shows a fraction against the others, not its concentration in g/L."
+      ],
+      "tags": [
+       "clinical-case",
+       "Report - absolute vs relative values"
+      ],
+      "level": "application"
+     }
+    ],
+    "3": [
+     {
+      "q": "What would hepatic insufficiency add to an otherwise low trace?",
+      "options": [
+       "A raised gamma fraction",
+       "A tall alpha-2 fraction",
+       "A split albumin peak",
+       "A flat alpha-1 alone"
+      ],
+      "answer": 0,
+      "why": "The liver makes every serum protein except the gamma globulins. In hepatic insufficiency albumin, alpha-1, alpha-2 and beta fall while gamma rises.",
+      "notes": [
+       "",
+       "A tall alpha-2 is inflammation or a nephrotic syndrome.",
+       "A split albumin is bisalbuminaemia.",
+       "A flat alpha-1 alone is the antitrypsin deficiency."
+      ],
+      "tags": [
+       "clinical-case",
+       "Hepatic insufficiency - gamma"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
