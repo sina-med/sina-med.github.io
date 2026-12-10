@@ -10,7 +10,7 @@ SINA.lectures["anat3-facial-muscles"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Two different muscle groups live in this region and it is worth keeping them apart from the first minute.</p><ul><li><strong>Muscles of facial expression:</strong> thin, subcutaneous, inserting into skin, supplied by the <strong>facial nerve (CN VII)</strong>. They move the face and guard the openings of the face.</li><li><strong>Muscles of mastication:</strong> thick, attached to bone, supplied by the <strong>mandibular nerve (V3)</strong>. They move the mandible at the temporomandibular joint.</li></ul><p>Get the two nerves right and half the lecture falls into place.</p>"
   },
   {

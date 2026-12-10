@@ -10,7 +10,7 @@ SINA.lectures["anat3-orbit"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The orbit is a bony, pyramid-shaped socket that protects the eyeball and holds the muscles, nerves and vessels that serve it. Its base opens onto the face. Its apex points back and inward, toward the middle of the skull.</p><p>This lecture answers three questions: which bones build the orbit, which openings let things in and out, and where the eye muscles attach and who supplies them.</p>"
   },
   {

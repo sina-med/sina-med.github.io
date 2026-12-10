@@ -10,7 +10,7 @@ SINA.lectures["anat3-oral-cavity"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The mouth is a box with a bony roof, a muscular floor and a muscular organ in the middle. Learn its two compartments first, the <strong>vestibule</strong> outside the teeth and the <strong>oral cavity proper</strong> inside, then hang everything else on that.</p><p>The tongue carries the heaviest nerve load in the body for its size: four different cranial nerves for sensation and taste, plus CN XII for movement. That list is the single most tested thing here.</p>"
   },
   {

@@ -10,7 +10,7 @@ SINA.lectures["anat3-eye-innervation"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>This lecture is about wiring. Which nerves reach the eye, and what circuits they form.</p><p>Four reflexes carry most of it: the <strong>pupillary light reflex</strong>, the <strong>accommodation reflex</strong>, the <strong>corneal reflex</strong> and the <strong>autonomic control of the lacrimal gland</strong>. For each one, ask the same two questions: what is the afferent limb, and what is the efferent limb? Get those and the rest is detail.</p>"
   },
   {

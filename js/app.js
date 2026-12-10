@@ -427,6 +427,7 @@
     h += mrow("#/", T("nav.home"), "", i++);
     gi = i++; g = '<button class="mrow" style="--i:' + (i) + '" type="button" data-go="mv-subj" aria-haspopup="true"><span class="ml">Subjects</span></button>'; i++;
     if (window.SinaPlanner && window.SinaLabs && SinaLabs.on("planner")) g += mrow("#/planner", "Exam planner", "", i++);
+    g += mrow("#/prep", "Exam preparation", "", i++);
     if (progMidterms().length) g += mrow("#/midterm", "Upcoming midterms", "", i++);
     var practiceSubs = progSubjects().filter(function (sb) { return practiceCount(sb).lec || practiceCount(sb).papers; });
     if (practiceSubs.length) g += mrow("#/practice", "Practice questions", "", i++);
@@ -489,7 +490,7 @@
   function tabSync() {
     if (!tabbar) return;
     var h = location.hash, on = isOpen() ? (drawer.querySelector("#mv-subj.cur") ? "subj" : "more")
-      : /^#\/?$/.test(h) || !h ? "home" : /^#\/(subject|lecture|find)\//.test(h) ? "subj" : /^#\/(practice|papers|paper|mistakes|weak|review|progress|midterm|resume)\b/.test(h) ? "prac" : /^#\/(friends|leaderboard)\b/.test(h) ? "fr" : "";
+      : /^#\/?$/.test(h) || !h ? "home" : /^#\/(subject|lecture|find)\//.test(h) ? "subj" : /^#\/(practice|papers|paper|mistakes|weak|review|progress|midterm|resume)\b/.test(h) ? "prac" : /^#\/prep\b/.test(h) ? "prep" : "";
     tabbar.querySelectorAll(".tb").forEach(function (b) { if (b.dataset.t === on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
     var fd = tabbar.querySelector('[data-t="fr"] .ndot'); if (fd) fd.hidden = !(window.SinaFriends && SinaFriends.badge && SinaFriends.badge());
     var md = tabbar.querySelector('[data-t="more"] .ndot'); if (md) md.hidden = !newBadge();
@@ -1490,7 +1491,7 @@
         }).join("") + "</div>";
       });
       h += '<div class="start-bar"><label class="pick"><span>Questions</span><select id="qcount"></select></label><input id="qcustom" class="qcustom" type="number" inputmode="numeric" min="1" step="1" aria-label="Number of questions" hidden>' +
-        '<button class="btn primary" id="qstart" type="button">Start</button><button class="btn" id="qexam" type="button">Exam mode</button>' + (spotTasks(lecs.map(function (l) { return l.id || l; })).length ? '<button class="btn" id="qspot" type="button">Spotter: tap the structure</button>' : "") + (casesOf(lecs.map(function (l) { return l.id || l; })).length ? '<button class="btn" id="qcase" type="button">Clinical cases</button>' : "") + '<span class="qsel" id="qsel" hidden></span></div>';
+        '<button class="btn primary" id="qstart" type="button">Start</button><button class="btn" id="qexam" type="button">Exam mode</button><button class="btn" id="qmiss" type="button" hidden></button>' + (spotTasks(lecs.map(function (l) { return l.id || l; })).length ? '<button class="btn" id="qspot" type="button">Spotter: tap the structure</button>' : "") + (casesOf(lecs.map(function (l) { return l.id || l; })).length ? '<button class="btn" id="qcase" type="button">Clinical cases</button>' : "") + '<span class="qsel" id="qsel" hidden></span></div>';
       p.innerHTML = h;
       var boxes = p.querySelectorAll(".lchk");
       function sync() {
@@ -1510,6 +1511,7 @@
         p.querySelector("#qstart").disabled = !picked.length; p.querySelector("#qexam").disabled = !picked.length;
         var qs2 = p.querySelector("#qspot"); if (qs2) qs2.disabled = !spotTasks(picked).length;
         var qc2 = p.querySelector("#qcase"); if (qc2) qc2.disabled = !casesOf(picked).length;
+        var nm = missedDue(picked, lecQs).length, qm = p.querySelector("#qmiss"); qm.hidden = !nm; qm.textContent = "Review missed (" + nm + ")";
       }
       boxes.forEach(function (b) { b.addEventListener("change", sync); });
       var m3c = p.querySelector("#m3dq"); if (m3c) m3c.addEventListener("change", function () { with3d = m3c.checked; store.set("sina:m3dq", with3d); sync(); });
@@ -1538,6 +1540,7 @@
       });
       p.querySelector("#qstart").addEventListener("click", function () { start(false); });
       p.querySelector("#qexam").addEventListener("click", function () { start(true); });
+      p.querySelector("#qmiss").addEventListener("click", startMissed);
       var qsp = p.querySelector("#qspot"); if (qsp) qsp.addEventListener("click", function () {
         store.set(key, picked);
         p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">&larr; Change lectures</button><span class="meta">Spotter · ' + esc(picked.length === 1 ? lectureTitle(picked[0]) : picked.length + " lectures") + '</span></div><div id="quiz"></div>';
@@ -1557,6 +1560,14 @@
       p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">&larr; Change lectures</button><span class="meta">Clinical cases</span></div><div id="quiz"></div>';
       p.querySelector("#qback").addEventListener("click", picker);
       questionsPanel(p.querySelector("#quiz"), { id: "cases:" + picked.slice().sort().join("+"), mcqs: pool }); window.scrollTo(0, 0);
+    }
+    /* questions answered wrong that are due again (sina:missq, spaced like the flashcards) */
+    function startMissed() {
+      store.set(key, picked);
+      var pool = missedDue(picked, lecQs); if (!pool.length) { picker(); return; }
+      p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">&larr; Change lectures</button><span class="meta">Review missed questions</span></div><div id="quiz"></div>';
+      p.querySelector("#qback").addEventListener("click", picker);
+      questionsPanel(p.querySelector("#quiz"), { id: "missed:" + picked.slice().sort().join("+"), _title: "Review missed questions", mcqs: pool }); window.scrollTo(0, 0);
     }
     function start(exam) {
       store.set(key, picked);
@@ -1599,6 +1610,8 @@
         tb.addEventListener("click", function () { with3d = !with3d; store.set("sina:m3dq", with3d); start(exam); });
         qt3.insertBefore(tb, qt3.querySelector(".meta"));
       }
+      var nMiss = missedDue(picked, lecQs).length;
+      if (nMiss && !exam) { var qtm = p.querySelector(".quiz-top"), mb2 = document.createElement("button"); mb2.className = "btn small-btn"; mb2.type = "button"; mb2.textContent = "Review missed (" + nMiss + ")"; mb2.addEventListener("click", startMissed); qtm.insertBefore(mb2, qtm.querySelector(".meta")); }
       var set = { id: "mix:" + picked.slice().sort().join("+") + ":" + count + (with3d ? "" : ":no3d"), mcqs: pool };
       if (exam) examIntro(p.querySelector("#quiz"), set, picker); else questionsPanel(p.querySelector("#quiz"), set);
       window.scrollTo(0, 0);
@@ -1796,11 +1809,20 @@
     });
   }
 
+  /* mistakes found in the lecture's own slides (js/data/slidenotes.js): what the slide says, what is right, and where to check it */
+  function slideNotesHTML(lid) {
+    var list = (S.slideNotes || {})[lid];
+    if (!list || !list.length) return "";
+    return '<details class="slide-err slide-notes"><summary>' + (list.length === 1 ? "1 mistake" : list.length + " mistakes") + " in this lecture's slides</summary><ul>" + list.map(function (x) {
+      return "<li>" + (x.slide ? "<b>" + esc(x.slide) + ":</b> " : "") + esc(x.text) + (x.refs && x.refs.length ? ' <span class="sn-refs">' + x.refs.map(function (r) { return '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.name) + "</a>"; }).join(" · ") + "</span>" : "") + "</li>";
+    }).join("") + "</ul></details>";
+  }
+
   function summaryPanel(p, lec) {
     var h = '<div class="lang-row"><div class="lang-tog" role="group" aria-label="Summary language"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="fr" aria-pressed="false">Français</button></div><span class="lang-msg" aria-live="polite"></span></div>' +
-      '<div id="sum-body"><p class="buildnote">' + ICON.info + "Built from the lecture slides. If your professor says otherwise, trust your professor.</p>";
+      '<div id="sum-body"><p class="buildnote">' + ICON.info + "Built from the lecture slides. If your professor says otherwise, trust your professor.</p>" + slideNotesHTML(lec.id);
     if (lec.summary.length > 3) h += '<details class="toc"><summary>On this page</summary><ol>' + lec.summary.map(function (s, i) { return '<li><button type="button" data-to="sec-' + i + '">' + esc(s.title) + "</button></li>"; }).join("") + '<li><button type="button" data-to="sec-key">Key points</button></li></ol></details>';
-    lec.summary.forEach(function (s, i) { h += '<h2 id="sec-' + i + '">' + esc(s.title) + "</h2>" + s.html; });
+    lec.summary.forEach(function (s, i) { h += '<h2 id="sec-' + i + '">' + esc(s.title) + "</h2>" + s.html + sumClipsHTML(s); });
     h += "<h2 id='sec-key'>Key points</h2><ul class='exam-list'>" + lec.exam.map(function (e) { return "<li>" + esc(e) + "</li>"; }).join("") + "</ul>";
     h += (lec.sources && lec.sources.length)
       ? '<div class="foot"><p>Facts on this page were checked against these references (last check ' + esc(lec.verified) + "). Student flashcard sets were used only as a secondary consistency check.</p><ul class='sources'>" + lec.sources.map(function (s) { return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + "</a></li>"; }).join("") + "</ul></div>"
@@ -2077,6 +2099,8 @@
     var ans = q.answers || [q.answer];
     c.options = perm.map(function (j) { return q.options[j]; });
     if (q.notes) c.notes = perm.map(function (j) { return q.notes[j]; });
+    if (q.miss) c.miss = perm.map(function (j) { return q.miss[j]; });
+    var df = drillFollow(q); if (df) { var nf = {}; Object.keys(df).forEach(function (j) { nf[perm.indexOf(+j)] = df[j]; }); if (q.followUps) c.followUps = nf; else c.follow = nf; }
     var na = ans.map(function (a) { return perm.indexOf(a); }).sort(function (a, b) { return a - b; });
     if (q.answers) c.answers = na; else c.answer = na[0];
     c._k = q._k || qKey(q);
@@ -2183,7 +2207,7 @@
     lids.forEach(function (lid) {
       var ix = secIndex(lid); if (!ix.n) return;
       ix.docs.forEach(function (d) {
-        if (/^(key points|the big picture|summary|in short|introduction)$/i.test(d.title)) return;
+        if (/^(key points|the big picture|overview|summary|in short|introduction)$/i.test(d.title)) return;
         var sc = 0; words.forEach(function (w) { if (d.b[w]) sc += (1 + (d.ti[w] ? 1.5 : 0)) * Math.log(1 + ix.n / ix.df[w]); });
         if (!best || sc > best.sc) best = { lid: lid, k: d.k, title: d.title, sc: sc };
       });
@@ -2243,7 +2267,7 @@
       return ans.map(function (n) { return LET[n] + ". " + q.options[n]; }).join(" and ");
     }
     function feedback(q, ok, skipped, pts) {
-      return whyHTML(q) + slidesHTML(q) + refsHTML(q) + '<p class="rep-line"><button type="button" class="linkbtn" id="rep">Report a mistake in this question</button></p>';
+      return whyHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
     }
     function render() {
       if (i >= qs.length) {
@@ -2278,7 +2302,7 @@
             this.textContent = "Hide my wrong answers";
             box.innerHTML = '<h2 class="rev-h">Your wrong answers</h2>' + missed.map(function (w) {
               var q = w.q, ans = q.answers || [q.answer];
-              return '<div class="rev-item"><p class="qhead">Question ' + w.n + '</p>' + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, q._fig || (lec.visual && lec.visual.figure))) + "</p>" + (q.flow ? flowHTML(q, true) : q.occ ? occHTML(q, true) : "") +
+              return '<div class="rev-item"><p class="qhead">Question ' + w.n + originHTML(q) + '</p>' + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, q._fig || (lec.visual && lec.visual.figure))) + "</p>" + (q.flow ? flowHTML(q, true) : q.occ ? occHTML(q, true) : "") +
                 q.options.map(function (o, n) {
                   var om = optMark(ans, w.chosen || [], n), cls = om.cls, tag = om.tag;
                   return '<div class="opt static' + cls + '"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span>" + tag + (optNote(q, n) ? '<span class="onote">' + esc(optNote(q, n)) + "</span>" : "") + "</div>";
@@ -2295,7 +2319,7 @@
       var pic = qph ? qph : (q.target && qfig)
         ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "q" + i }) + "</div>"
         : "";
-      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + '<p class="qhead">' + (q.src ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
+      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + '<div id="fb"></div>' + (multi ? '<div class="qdock"><button class="btn primary" id="chk" type="button" disabled>Check</button></div>' : "");
       centerTarget(p); m3dMount(p, q);
       var opts = p.querySelectorAll(".opt");
@@ -2305,6 +2329,7 @@
         var fresh = !done[i];
         if (fresh) {
           done[i] = { chosen: chosen, ok: ok, pts: pts, skipped: !!skipped }; trackAnswer(q, lec.id, ok);
+          if (!skipped && !smartBeta) missRecord(q, chosen, ok, q._lid || lec.id);
           /* Smart MCQ beta hook (js/smart-beta.js listens only when the beta is switched on) */
           try { document.dispatchEvent(new CustomEvent("sina:answer", { detail: { q: q, lec: lec.id, chosen: chosen.slice(), ok: ok, skipped: !!skipped } })); } catch (e) {}
           var was = streak; streak = ok ? streak + 1 : 0;
@@ -2318,11 +2343,13 @@
         });
         var c = p.querySelector("#chk");
         if (c) { var nx = document.createElement("button"); nx.className = "btn primary"; nx.id = "qnext"; nx.type = "button"; nx.innerHTML = (i + 1 < qs.length ? "Next question" : "See score") + " &rarr;"; nx.onclick = function () { p.querySelector("#fwd").click(); }; c.replaceWith(nx); }
+        if (q.origin && !p.querySelector(".qhead .qorigin")) p.querySelector(".qhead").insertAdjacentHTML("beforeend", originHTML(q));
         if (fresh && !skipped) answerFx(opts, ans, chosen, ok);
         var ot = p.querySelector(".otile.q"); if (ot) { ot.classList.add("show"); ot.textContent = ""; }
         if (q.flow) { var fq = p.querySelector(".flowq"); if (fq) fq.outerHTML = flowHTML(q, true); }
         document.getElementById("fb").innerHTML = feedback(q, ok, skipped, (done[i] || {}).pts);
         if (!skipped) followMount(document.getElementById("fb"), q);
+        if (!skipped && !ok) drillMount(document.getElementById("fb"), q, chosen, q._lid || lec.id, function () { p.querySelector("#fwd").click(); });
         p.querySelector("#rep").onclick = function () { reportMistake(q, lec.id); };
         /* optional written reasoning (js/reason.js): adds its box to the feedback, never touches score or progress */
         try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, quiz: lec.id, ok: ok, skipped: !!skipped, fresh: fresh, el: document.getElementById("fb") } })); } catch (e) {}
@@ -2572,7 +2599,7 @@
     var hasQ = x.questions && x.questions.length;
     if (links.length && hasQ) html += '<p class="pdf-links">' + links.map(function (l) { return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.short || l.label) + "</a>"; }).join(" &middot; ") + "</p>";
     else if (links.length) html += '<div class="row" style="margin:0 0 1.4rem">' + links.map(function (l, n) { return '<a class="btn' + (n === 0 ? " primary" : "") + '" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + "</a>"; }).join("") + "</div>";
-    if (x.note) html += '<p class="src">' + esc(x.note) + "</p>";
+    if (x.note && !x.repeats) html += '<p class="src">' + esc(x.note) + "</p>";   /* repeated-question sets: no long explainer */
     if (hasQ && x.keyBy === "sina") html += '<p class="src key-note">This paper came without an answer key. The answers here were written by Sina from the lectures; if one looks wrong, use Report a mistake under the question.</p>';
     else if (hasQ && x.keyBy === "part") html += '<p class="src key-note">Part of this paper came without an answer key. Sina wrote those answers from the lectures; if one looks wrong, use Report a mistake under the question.</p>';
     var po = hasQ && paperOff(x), onlyMid = false;
@@ -2619,7 +2646,7 @@
       go: '<path d="M8 5l11 7-11 7z" fill="currentColor"/>',
       redo: '<path d="M4 12a8 8 0 1 0 2.4-5.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M4 3v5h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
       prog: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.2" opacity=".3"/><path d="M12 3.5a8.5 8.5 0 0 1 8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M7 12.5h2.5l1.5-3 2 6 1.5-3H17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
-      weak: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/>',
+      weak: '<path d="M6.5 7.5v9M17.5 7.5v9M3.5 10v4M20.5 10v4M6.5 12h11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',
       wl: '<path d="M6 3v6a5 5 0 0 0 10 0V3" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><path d="M11 14v2a4 4 0 0 0 8 0v-3" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="19" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="2.1"/>',
       lb: '<path d="M7 4h10v4a5 5 0 0 1-10 0z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
       cards: '<rect x="3.5" y="7.5" width="12.5" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M8 4.5h10.5a2 2 0 0 1 2 2V17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
@@ -3032,6 +3059,19 @@
     var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/progress">My progress</a> / Redo my mistakes</p><h1>Redo my mistakes</h1>' +
       '<p class="meta">Every question you got wrong, from any quiz. Answer it right and it leaves the list.</p>';
     if (!list.length) { setView(html + '<p class="empty-note">No mistakes to redo. Do some quizzes and the ones you miss will show up here.</p></div>', "Redo my mistakes"); return; }
+    /* topics you keep missing: wrong questions grouped by the summary section that teaches them (2 or more) */
+    var topics = {};
+    list.forEach(function (m) {
+      var L = S.lectures[m.e.lid], k = L && L.summary ? secSection(m.e.q, m.e.lid) : -1; if (k < 0) return;
+      var id = m.e.lid + "#" + k; (topics[id] = topics[id] || { lid: m.e.lid, k: k, items: [] }).items.push(m);
+    });
+    var tops = Object.keys(topics).map(function (id) { return topics[id]; }).filter(function (t) { return t.items.length >= 2; })
+      .sort(function (a, b) { return b.items.length - a.items.length; }).slice(0, 8);
+    if (tops.length) html += '<section class="mk-topics" aria-labelledby="mk-top-h"><h2 id="mk-top-h">Topics you keep missing</h2><p class="meta">The same idea, missed in several questions.</p><ul>' +
+      tops.map(function (t, i) {
+        var L = S.lectures[t.lid];
+        return '<li><div class="mt-t"><b>' + esc(L.summary[t.k].title) + "</b><span>" + esc(srcTitle(t.lid)) + " \u00b7 " + t.items.length + ' questions wrong</span></div><div class="mt-b"><a class="btn small" href="#/lecture/' + esc(t.lid) + "/summary/" + t.k + '">Read it</a><button class="btn small primary" type="button" data-top="' + i + '">Drill these</button></div></li>';
+      }).join("") + "</ul></section>";
     html += '<div class="row" style="margin:0.4rem 0 1rem"><button class="btn primary" id="mk-all">Redo all ' + list.length + '</button><button class="btn" id="mk-clear">Clear the list</button></div><ul class="mk-list">' +
       Object.keys(by).sort(function (a, b) { return by[b].length - by[a].length; }).map(function (lid) {
         return '<li><button class="mk-row" data-l="' + esc(lid) + '"><span>' + esc(srcTitle(lid)) + '</span><span class="qn">' + by[lid].length + "</span></button></li>";
@@ -3039,12 +3079,13 @@
     setView(html, "Redo my mistakes");
     function start(items) {
       var pool = shuffle(items).map(function (m) { var c = shuffleQ(m.e.q); var d = {}; for (var k in c) d[k] = c[k]; d._k = m.k; d._lid = m.e.lid; d._fig = m.e.fig; d._from = srcTitle(m.e.lid); return d; });
-      var box = document.getElementById("mkq"); app.querySelectorAll(".mk-list, .row").forEach(function (el) { el.hidden = true; });
+      var box = document.getElementById("mkq"); app.querySelectorAll(".mk-list, .row, .mk-topics").forEach(function (el) { el.hidden = true; });
       questionsPanel(box, { id: "mistakes", mcqs: pool }); box.scrollIntoView({ block: "start" });
     }
     document.getElementById("mk-all").onclick = function () { start(list); };
     document.getElementById("mk-clear").onclick = function () { if (confirm("Clear all saved mistakes?")) { store.set("sina:mistakes", {}); mistakesView(); } };
     app.querySelectorAll(".mk-row").forEach(function (b) { b.onclick = function () { start(by[b.dataset.l]); }; });
+    app.querySelectorAll("[data-top]").forEach(function (b) { b.onclick = function () { start(tops[+b.dataset.top].items); }; });
   }
 
   /* ---------- weak spots: the lectures you get wrong most, then a quiz built from them ---------- */
@@ -3224,7 +3265,7 @@
   }
   /* a short follow-up on the same patient, shown once the main question is answered (not scored) */
   function followMount(box, q) {
-    var f = q.follow; if (!f || !box) return;
+    var f = q.follow; if (!f || !f.options || !box) return;   /* the per-option drill-down shape is handled by drillMount */
     var ord = f.options.map(function (o, n) { return n; }); for (var k = ord.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)), t = ord[k]; ord[k] = ord[j]; ord[j] = t; }
     var L2 = "ABCDEFGH", w = document.createElement("div"); w.className = "follow";
     w.innerHTML = '<p class="fu-h">Follow-up <span>same patient, not scored</span></p><p class="fu-q">' + esc(f.q) + "</p>" +
@@ -3275,7 +3316,7 @@
       var pic = qph || (q.target && qfig ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "x" + i }) + "</div>" : "");
       p.innerHTML = '<div class="exam-bar"><span class="exam-time" id="xt">' + fmt((end - Date.now()) / 1000) + '</span><span class="meta"></span><button class="btn small primary" id="xsub">Submit</button></div>' +
         '<div class="exam-grid">' + qs.map(function (_, k) { return '<button class="xg' + (k === i ? " cur" : "") + (sel[k].length ? " done" : "") + '" data-k="' + k + '">' + (k + 1) + "</button>"; }).join("") + "</div>" +
-        (q._off || q.src || repeatHTML(q) ? '<p class="qhead">' + (q.src ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q.seen ? '<span class="qfrom">' + esc(q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + repeatHTML(q) + "</p>" : "") + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
+        (q._off || (q.src && srcSection(q, set.id) < 0) || repeatHTML(q) ? '<p class="qhead">' + (q.src && srcSection(q, set.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q.seen ? '<span class="qfrom">' + esc(q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + repeatHTML(q) + "</p>" : "") + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         q.options.map(function (o, k) { var on = sel[i].indexOf(k) > -1; return '<button class="opt' + (on ? " picked" : "") + '" data-n="' + k + '" aria-pressed="' + on + '"><span class="letter">' + LET[k].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") +
         '<div class="qnav"><button class="btn" id="xp"' + (i ? "" : " disabled") + '>&larr; Previous</button><button class="btn" id="xn">' + (i + 1 < n ? "Next &rarr;" : "Review and submit") + "</button></div>";
       centerTarget(p); m3dMount(p, q);
@@ -3662,6 +3703,144 @@
     }
     render();
   }
+  /* a short clip for a question that comes up often: shown under the explanation, loads only when tapped */
+  function qClipHTML(q) { return q && q.clip && q.clip.url && ytId(q.clip.url) ? sumClipsHTML({ clips: [q.clip] }) : ""; }
+
+  /* ---------- Exam Prep fields on lecture questions (tools/exam-prep/SCHEMA.md); every one is optional ---------- */
+  /* followUps: { "<option index>": [mcq, ...] }. q.follow is the older single same-patient question { q, options, answer } (followMount);
+     a follow in the per-option shape is still read as a fallback */
+  function drillFollow(q) { var f = q && (q.followUps || q.follow); return f && typeof f === "object" && !f.options ? f : null; }
+  /* the summary section that teaches a question: sec (an id from the lecture's summary), else src if it names a section.
+     src is otherwise the visible source label (paper name), shown before answering as before. */
+  function secOf(q, lid, id) {
+    var L = id && S.lectures[q._lid || lid], secs = (L && L.summary) || [];
+    for (var k = 0; k < secs.length; k++) if (secs[k].id && secs[k].id === id) return k;
+    return -1;
+  }
+  function srcSection(q, lid) { return q && q.src ? secOf(q, lid, q.src) : -1; }
+  function secSection(q, lid) { var k = q && q.sec ? secOf(q, lid, q.sec) : -1; return k > -1 ? k : srcSection(q, lid); }
+  /* where a question came from (past exam, lecturer's test, mock): shown only once it is answered, in the look of "Came up N times" */
+  function originHTML(q) {
+    var o = q && q.origin; if (!o || !o.label) return "";
+    return '<span class="qrep qorigin"><span class="qrep-t">' + esc(o.label) + "</span></span>";
+  }
+  function ytId(url) {
+    var m = /(?:youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([\w-]{11})/.exec(String(url || ""));
+    return m ? m[1] : "";
+  }
+  function clipT(s) { s = Math.max(0, Math.round(+s || 0)); return Math.floor(s / 60) + ":" + ("0" + s % 60).slice(-2); }
+  function clipRange(c) { return clipT(c.start) + (c.end ? "-" + clipT(c.end) : ""); }
+  function clipWatchURL(c) {
+    var id = ytId(c.url);
+    return id ? "https://www.youtube.com/watch?v=" + id + (c.start ? "&t=" + Math.round(+c.start) + "s" : "") : c.url;
+  }
+  /* after answering: the summary section that teaches it, and a short video for concepts flagged difficult */
+  function prepLinksHTML(q, lid) {
+    var out = [], k = secSection(q, lid), L = S.lectures[q._lid || lid];
+    if (k > -1) out.push('<li><a href="#/lecture/' + esc(L.id) + "/summary/" + k + '">Read this in the summary: ' + esc(L.summary[k].title) + "</a></li>");
+    if (q.clip && q.clip.url && !ytId(q.clip.url)) out.push('<li><a href="' + esc(clipWatchURL(q.clip)) + '" target="_blank" rel="noopener">Watch the explanation (' + clipRange(q.clip) + ")</a></li>");
+    return out.length ? '<div class="q-refs q-prep"><ul>' + out.join("") + "</ul></div>" : "";
+  }
+  /* summary sections with clips: a trimmed YouTube embed that loads only when tapped (privacy-enhanced youtube-nocookie.com, allowed by the CSP) */
+  function sumClipsHTML(sec) {
+    return (sec.clips || []).map(function (c) {
+      var id = ytId(c.url); if (!id) return c.url ? '<p class="yclip-l"><a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.caption || "Watch the video") + "</a></p>" : "";
+      return '<figure class="yclip"><div class="yclip-f" data-yt="' + id + '" data-s="' + Math.round(+c.start || 0) + '" data-e="' + Math.round(+c.end || 0) + '" data-title="' + esc(c.caption || "Video") + '"><button class="btn primary yclip-play" type="button">Play the clip (' + clipRange(c) + ")</button></div>" +
+        "<figcaption>" + (c.caption ? esc(c.caption) + " " : "") + '<a href="' + esc(clipWatchURL(c)) + '" target="_blank" rel="noopener">Open on YouTube</a></figcaption></figure>';
+    }).join("");
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".yclip-play"); if (!b) return;
+    var f = b.parentNode, d = f.dataset;
+    f.innerHTML = '<iframe title="' + esc(d.title) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/' + esc(d.yt) + "?autoplay=1&rel=0&start=" + (+d.s || 0) + (+d.e ? "&end=" + d.e : "") + '"></iframe>';
+  });
+
+  /* ---------- weak concepts: questions answered wrong, with their misconception tags (sina:missq, synced with the account)
+     entry = { l: lecture id, m: [misconception tags], t: [concept tags], s: srsNext entry }. Only questions that carry tags or miss are kept. */
+  var MISSQ = "sina:missq";
+  function missRecord(q, chosen, ok, lid) {
+    if (!q || !(q.miss || q.tags) || !lid || /^mix:[^:+]+:smart$/.test(lid)) return;
+    var Q = store.get(MISSQ, {}), k = q._k || qKey(q), e = Q[k], ans = q.answers || [q.answer];
+    if (ok) {
+      if (!e) return;
+      e.s = srsNext(e.s, 3);
+      if (e.s[1] >= 30) delete Q[k];   /* known for a month: off the list */
+    } else {
+      e = Q[k] || (Q[k] = { l: lid, m: [], t: q.tags || [] });
+      chosen.forEach(function (n) { var m = (q.miss || [])[n]; if (ans.indexOf(n) < 0 && m && e.m.indexOf(m) < 0) e.m.push(m); });
+      e.s = srsNext(e.s, 1);
+    }
+    store.set(MISSQ, Q);
+  }
+  /* a wrong follow-up adds its misconception to the main question's entry */
+  function missTag(k, tag) {
+    if (!tag) return;
+    var Q = store.get(MISSQ, {}), e = Q[k]; if (!e || e.m.indexOf(tag) > -1) return;
+    e.m.push(tag); store.set(MISSQ, Q);
+  }
+  /* missed questions of these lectures that are due today, ready to quiz (copies, options mixed) */
+  function missedDue(ids, lecQs) {
+    var Q = store.get(MISSQ, {}), d = dayNo(), out = [], seen = {};
+    ids.forEach(function (id) {
+      var L = S.lectures[id]; if (!L) return;
+      var fig = L.visual && L.visual.figure;
+      lecQs(id).forEach(function (q) {
+        var k = qKey(q), e = Q[k];
+        if (!e || seen[k] || !e.s || e.s[0] > d || (q.target && !fig)) return;
+        seen[k] = 1;
+        var c = {}; for (var x in q) c[x] = q[x];
+        c._fig = fig; c._lid = id; c._from = ids.length > 1 ? lectureTitle(id) : ""; out.push(shuffleQ(c));
+      });
+    });
+    return out;
+  }
+
+  /* ---------- drill-down: a wrong pick with follow-ups gets up to 3 short questions on that misconception (not scored) ---------- */
+  function drillMount(box, q, chosen, lid, next) {
+    var f = drillFollow(q); if (!f || !box) return;
+    var ans = q.answers || [q.answer], wi = -1;
+    chosen.some(function (n) { if (ans.indexOf(n) < 0 && f[n] && f[n].length) { wi = n; return true; } });
+    if (wi < 0) return;
+    var chain = f[wi].slice(0, 3), mis = (q.miss || [])[wi] || "", key = q._k || qKey(q), step = 0, LET = "abcdefgh";
+    var w = document.createElement("div"); w.className = "follow drill";
+    w.innerHTML = '<p class="fu-h">' + "Practise this point" + " <span>up to " + chain.length + " short question" + (chain.length > 1 ? "s" : "") + ", not scored</span></p>" +
+      '<button class="btn primary" type="button" data-dr="go">Drill this</button>';
+    box.appendChild(w);
+    w.querySelector("[data-dr=go]").onclick = show;
+    function show() {
+      var fq = shuffleQ(chain[step]), fa = fq.answers || [fq.answer], one = fa.length === 1;
+      w.innerHTML = '<p class="fu-h">Follow-up ' + (step + 1) + " of up to " + chain.length + " <span>not scored</span></p>" +
+        '<p class="qtext fu-q">' + esc(fq.q) + "</p>" + (one ? "" : '<p class="src">Select all that apply</p>') +
+        fq.options.map(function (o, n) { return '<button class="opt" type="button" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") +
+        '<button class="btn primary" type="button" data-dr="chk">Check my answer</button><div class="fu-fb"></div>';
+      var opts = w.querySelectorAll(".opt");
+      opts.forEach(function (b) { b.addEventListener("click", function () {
+        var on = b.getAttribute("aria-pressed") !== "true";
+        if (on && one) opts.forEach(function (x) { x.setAttribute("aria-pressed", "false"); x.classList.remove("picked"); });
+        b.setAttribute("aria-pressed", String(on)); b.classList.toggle("picked", on);
+      }); });
+      w.querySelector("[data-dr=chk]").onclick = function () {
+        var picked = []; opts.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") picked.push(+b.dataset.n); });
+        if (!picked.length) return;
+        var ok = picked.length === fa.length && picked.every(function (n) { return fa.indexOf(n) > -1; });
+        opts.forEach(function (x) {
+          var n = +x.dataset.n; x.disabled = true; x.classList.remove("picked");
+          if (fa.indexOf(n) > -1) x.classList.add("correct"); else if (picked.indexOf(n) > -1) x.classList.add("wrong");
+          var on = optNote(fq, n); if (on) x.insertAdjacentHTML("beforeend", '<span class="onote">' + (/^(correct|wrong)\b/i.test(on) ? "" : fa.indexOf(n) > -1 ? "Correct. " : "Wrong. ") + esc(on) + "</span>");
+        });
+        this.remove();
+        if (!ok) picked.forEach(function (n) { if (fa.indexOf(n) < 0) missTag(key, (fq.miss || [])[n] || mis); });
+        var more = !ok && step + 1 < chain.length;
+        w.querySelector(".fu-fb").innerHTML = whyHTML(fq) + slidesHTML(fq) +
+          '<p class="fu-end">' + (ok ? "Right. Back to the main questions." : more ? "Not yet. One more on the same idea." : "That was the last follow-up. It is on your missed list and will come back.") + "</p>" +
+          '<div class="row">' + (more ? '<button class="btn primary" type="button" data-dr="more">Next follow-up</button>' : "") + '<button class="btn' + (more ? "" : " primary") + '" type="button" data-dr="next">Next question &rarr;</button></div>';
+        var m = w.querySelector("[data-dr=more]"); if (m) m.onclick = function () { step++; show(); };
+        w.querySelector("[data-dr=next]").onclick = next;
+        (m || w.querySelector("[data-dr=next]")).focus({ preventScroll: true });
+      };
+      w.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+  }
   /* ---------- animation helpers ---------- */
   var REDUCE = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   function snakeLoader() {
@@ -4043,6 +4222,173 @@
     load(false);
   }
 
+  /* ---------- #/prep, #/prep/<n>: Exam preparation ----------
+     Left: the lecture checklist of an upcoming midterm (revised and questions right fill in by themselves; "can explain" is ticked by hand).
+     Right: a pomodoro with an optional focus mode, and the students studying on Sina, by year (js/community.js, SinaHall). */
+  var POMO = "sinaui:pomo", FOCUS_MIN = 25, BREAK_MIN = 5, pomoTick = 0, prepStop = null;
+  function pomo() { return store.get(POMO, null); }
+  function pomoSet(p) { if (p) store.set(POMO, p); else { try { localStorage.removeItem(POMO); } catch (e) {} } pomoPaint(); }
+  function pomoLeft(p) { return p ? Math.max(0, Math.round(((p.pausedLeft != null ? p.pausedLeft : p.end - Date.now())) / 1000)) : FOCUS_MIN * 60; }
+  function mmss(s) { return ("0" + Math.floor(s / 60)).slice(-2) + ":" + ("0" + s % 60).slice(-2); }
+  function focusOn() { var p = pomo(); document.documentElement.classList.toggle("focus-mode", !!(p && p.focus && p.phase === "focus" && p.pausedLeft == null)); }
+  /* the small timer that follows the student to the lecture, with pause and stop */
+  function pomoPaint() {
+    var p = pomo(), pill = document.getElementById("pomo-pill");
+    focusOn();
+    if (!p) { if (pill) pill.remove(); clearInterval(pomoTick); pomoTick = 0; leaveFull(); paintPrepClock(); return; }
+    if (!pomoTick) pomoTick = setInterval(pomoStep, 1000);
+    if (p.bar === false) { if (pill) pill.remove(); paintPrepClock(); return; }   /* hidden with its x: the timer keeps running */
+    if (!pill) {
+      pill = document.createElement("div"); pill.id = "pomo-pill"; pill.className = "pomo-pill"; pill.setAttribute("role", "timer");
+      pill.innerHTML = '<a class="pp-t" href="#/prep" aria-label="Open Exam preparation"><span class="pp-k"></span><b></b></a><button type="button" class="pp-b pp-pause"></button><button type="button" class="pp-b pp-x" aria-label="Hide the timer (it keeps running)" title="Hide the timer (it keeps running)">×</button>';
+      document.body.appendChild(pill);
+      pill.querySelector(".pp-pause").onclick = pomoToggle;
+      pill.querySelector(".pp-x").onclick = function () { var q = pomo(); if (q) { q.bar = false; pomoSet(q); toast("Timer hidden. It keeps running; Exam preparation shows it."); } };
+    }
+    var left = pomoLeft(p);
+    pill.querySelector(".pp-k").textContent = p.phase === "focus" ? "Focus" : "Break";
+    pill.querySelector("b").textContent = mmss(left);
+    var pb = pill.querySelector(".pp-pause"); pb.textContent = p.pausedLeft != null ? "Resume" : "Pause";
+    pill.classList.toggle("brk", p.phase !== "focus");
+    paintPrepClock();
+  }
+  function pomoStep() {
+    var p = pomo(); if (!p) return pomoPaint();
+    if (p.pausedLeft == null && Date.now() >= p.end) {
+      if (p.phase === "focus") { p.phase = "break"; p.end = Date.now() + BREAK_MIN * 6e4; p.done = (p.done || 0) + 1; awayEnd(p);
+        if (p.lec) { var pn = store.get("sina:pomoN", {}); pn[p.lec] = (pn[p.lec] || 0) + 1; store.set("sina:pomoN", pn); }   /* focus sessions per lecture, shown on the checklist */ var on = Math.max(0, Math.round(FOCUS_MIN - (p.away || 0) / 6e4)); toast("Focus session done: " + on + " of " + FOCUS_MIN + " minutes on Sina. Take a " + BREAK_MIN + "-minute break.", 6000); p.away = 0; leaveFull(); }
+      else { toast("Break over. Start another focus session when you’re ready."); return pomoSet(null); }
+      store.set(POMO, p);
+    }
+    pomoPaint();
+  }
+  function pomoToggle() {
+    var p = pomo(); if (!p) return;
+    if (p.pausedLeft != null) { p.end = Date.now() + p.pausedLeft; delete p.pausedLeft; } else p.pausedLeft = Math.max(0, p.end - Date.now());
+    pomoSet(p);
+  }
+  function paintPrepClock() {
+    var c = document.getElementById("pomo-clk"); if (!c) return;
+    var p = pomo(), go = document.getElementById("pomo-go"), ph = document.getElementById("pomo-ph");
+    c.textContent = mmss(pomoLeft(p));
+    if (ph) ph.textContent = !p ? FOCUS_MIN + " min focus · " + BREAK_MIN + " min break" : p.phase === "focus" ? "Focus" + (p.pausedLeft != null ? " (paused)" : "") + " · " + p.title : "Break · " + BREAK_MIN + " min";
+    if (go) go.textContent = !p ? "Start focus session" : p.pausedLeft != null ? "Resume" : "Pause";
+    var st = document.getElementById("pomo-stop"); if (st) st.hidden = !p;
+    var sb = document.getElementById("pomo-bar"); if (sb) sb.hidden = !(p && p.bar === false);
+  }
+  window.addEventListener("load", function () { if (pomo()) pomoPaint(); });
+  /* focus mode: full screen while the session runs (the student can still leave it; a website cannot lock the browser),
+     and the time spent on other tabs or apps is counted and shown when they come back and at the end */
+  var wentFull = false;
+  function goFull() { var d = document.documentElement, f = d.requestFullscreen || d.webkitRequestFullscreen; if (f && !document.fullscreenElement) { try { var r = f.call(d); wentFull = true; if (r && r.catch) r.catch(function () { wentFull = false; }); } catch (e) { wentFull = false; } } }
+  function leaveFull() { if (!wentFull) return; wentFull = false; var x = document.exitFullscreen || document.webkitExitFullscreen; if (x && (document.fullscreenElement || document.webkitFullscreenElement)) { try { var r = x.call(document); if (r && r.catch) r.catch(function () {}); } catch (e) {} } }
+  function awayEnd(p) { if (p && p.awaySince) { p.away = (p.away || 0) + (Date.now() - p.awaySince); delete p.awaySince; } }
+  document.addEventListener("visibilitychange", function () {
+    var p = pomo(); if (!p || p.phase !== "focus" || p.pausedLeft != null || !p.focus) return;
+    if (document.visibilityState === "hidden") { p.awaySince = Date.now(); store.set(POMO, p); return; }
+    var gone = p.awaySince ? Date.now() - p.awaySince : 0; awayEnd(p); store.set(POMO, p);
+    if (gone >= 1e4) toast("You were away for " + (gone < 6e4 ? Math.round(gone / 1e3) + " seconds" : Math.round(gone / 6e4) + " min") + ". Your focus session is still running.", 5000);
+  });
+
+  function prepView(which) {
+    if (prepStop) { prepStop(); prepStop = null; }
+    var ms = progMidterms(), m = null, at = 0;
+    if (ms.length) {
+      at = which != null && which !== "" && !isNaN(+which) ? +which : (function () { try { return +localStorage.getItem("sinaui:mid") || 0; } catch (e) { return 0; } })();
+      at = Math.max(0, Math.min(ms.length - 1, at)); m = ms[at];
+    }
+    var tabs = ms.length > 1 ? '<div class="mt-tabs" role="tablist" aria-label="Upcoming midterms">' + ms.map(function (x, i) {
+      return '<a role="tab" class="mt-tab" href="#/prep/' + i + '" aria-selected="' + (i === at) + '">' + esc(x.title) + "</a>"; }).join("") + "</div>" : "";
+    var rows = m ? midRows(m) : [], rev = store.get("sina:revised", {}), ex = store.get("sina:explain", {}), pn = store.get("sina:pomoN", {});
+    var dl = m ? midDaysLeft(m) : null, st = m ? midStats(m) : null;
+    var head = '<div class="pp-head"><div><h1>Exam preparation</h1><p class="pp-sub">' + (m ? esc(m.title) : "No midterm is listed for this year yet") + "</p></div>" +
+      (m && dl !== null && dl >= 0 ? '<div class="pp-when"><b>' + (dl === 0 ? "Today" : dl === 1 ? "Tomorrow" : dl + " days") + "</b><span>" + st.pct + "% of midterm questions right</span></div>" : "") + "</div>";
+    var nEx = rows.filter(function (r) { return ex[r.id]; }).length;
+    var list = !m ? '<p class="meta">When a midterm is announced, its lectures show here.</p>' :
+      '<table class="pp-tbl"><thead><tr><th scope="col">Lecture</th><th scope="col">Revised</th><th scope="col">Questions right</th><th scope="col">Can explain</th></tr></thead><tbody>' +
+      rows.map(function (r) {
+        var pct = r.total ? Math.round(r.right / r.total * 100) : 0, sub = (S.lectures[r.id] && S.lectures[r.id].subject) || m.subject;
+        return '<tr><th scope="row"><a href="#/lecture/' + r.id + '">' + esc(r.title) + '</a>' + (pn[r.id] ? '<span class="pp-pn">' + pn[r.id] + " focus session" + (pn[r.id] > 1 ? "s" : "") + "</span>" : "") + '</th>' +
+          '<td><button type="button" class="pp-box' + (rev[r.id] ? " on" : "") + '" data-k="revised" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!rev[r.id] + '" aria-label="Revised: ' + esc(r.title) + '"></button></td>' +
+          '<td><a class="pp-bar" href="#/subject/' + sub + "/questions/" + r.id + '" title="' + r.right + " of " + r.total + ' right"><span><i style="width:' + pct + '%"></i></span><em>' + pct + "%</em></a></td>" +
+          '<td><button type="button" class="pp-box' + (ex[r.id] ? " on" : "") + '" data-k="explain" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!ex[r.id] + '" aria-label="Can explain: ' + esc(r.title) + '"></button></td></tr>';
+      }).join("") + "</tbody></table>" +
+      '<p class="pp-note">Revised and questions right fill in by themselves. Tick <b>Can explain</b> when you can teach the main idea without your notes.</p>';
+    var opts = rows.map(function (r) { return '<option value="' + r.id + '">' + esc(r.title) + "</option>"; }).join("");
+    var timer = '<section class="pp-card pp-pomo" aria-labelledby="pp-pomo-h"><p class="pp-k" id="pp-pomo-h">Pomodoro</p><div class="pp-clk" id="pomo-clk">25:00</div><p class="pp-ph" id="pomo-ph"></p>' +
+      (opts ? '<label class="pp-lbl" for="pomo-lec">Lecture</label><select id="pomo-lec">' + opts + "</select>" : "") +
+      '<div class="pp-sw"><div><b>Focus mode</b><span>Full screen, no menus, and time away from Sina is counted</span></div><button type="button" class="pp-tg" id="pomo-focus" role="switch" aria-checked="false" aria-label="Focus mode"></button></div>' +
+      '<button type="button" class="btn primary pp-go" id="pomo-go">Start focus session</button><div class="pp-row2"><button type="button" class="pp-stop" id="pomo-bar" hidden>Show the timer bar</button><button type="button" class="pp-stop" id="pomo-stop" hidden>Stop</button></div></section>';
+    var hall = window.SinaHall && SinaHall.on() ? '<section class="pp-card pp-hall" aria-labelledby="pp-hall-h"><h2 id="pp-hall-h">Studying with you</h2><div id="pp-hall"><p class="meta">Loading…</p></div>' +
+      '<div class="pp-sw pp-me"><div><b>Show me in this list</b><span id="pp-me-s"></span></div><button type="button" class="pp-tg" id="pp-me" role="switch" aria-label="Show me in this list"></button></div></section>' : "";
+    setView('<div class="wrap pp-page"><p class="crumbs"><a href="#/">Home</a> / Exam preparation</p>' + tabs + head +
+      '<div class="pp-grid"><section class="pp-card pp-list" aria-labelledby="pp-list-h"><div class="pp-lh"><h2 id="pp-list-h">Lecture checklist</h2>' + (m ? '<span>' + nEx + " of " + rows.length + " explained</span>" : "") + "</div>" + list + "</section>" +
+      '<div class="pp-side">' + timer + hall + "</div></div></div>", "Exam preparation");
+    try { if (m) localStorage.setItem("sinaui:mid", String(at)); } catch (e) {}
+
+    /* checklist ticks */
+    app.querySelectorAll(".pp-box").forEach(function (b) {
+      b.onclick = function () {
+        var key = "sina:" + b.getAttribute("data-k"), id = b.getAttribute("data-id"), mm = store.get(key, {}), on = !mm[id];
+        if (on) mm[id] = today(); else delete mm[id];
+        store.set(key, mm); b.classList.toggle("on", on); b.setAttribute("aria-checked", String(on));
+        var c = app.querySelector(".pp-lh span"); if (c) c.textContent = rows.filter(function (r) { return store.get("sina:explain", {})[r.id]; }).length + " of " + rows.length + " explained";
+      };
+    });
+    /* pomodoro */
+    var fo = document.getElementById("pomo-focus"), sel = document.getElementById("pomo-lec"), p0 = pomo();
+    var wantFocus = store.get("sinaui:focusPref", false);
+    fo.classList.toggle("on", wantFocus); fo.setAttribute("aria-checked", String(wantFocus));
+    fo.onclick = function () { wantFocus = !wantFocus; store.set("sinaui:focusPref", wantFocus); fo.classList.toggle("on", wantFocus); fo.setAttribute("aria-checked", String(wantFocus)); var p = pomo(); if (p) { p.focus = wantFocus; pomoSet(p); } };
+    if (sel) { var weak = rows.slice().sort(function (a, b) { return a.cov - b.cov; })[0]; sel.value = p0 && p0.lec ? p0.lec : weak ? weak.id : sel.value; }
+    document.getElementById("pomo-go").onclick = function () {
+      var p = pomo();
+      if (p) return pomoToggle();
+      var lid = sel ? sel.value : "", title = lid ? lectureTitle(lid) : "Free study";
+      pomoSet({ phase: "focus", end: Date.now() + FOCUS_MIN * 6e4, lec: lid, title: String(title).split(":")[0], focus: wantFocus, away: 0 });
+      if (wantFocus) goFull();
+      if (lid) location.hash = "#/lecture/" + lid;
+    };
+    document.getElementById("pomo-stop").onclick = function () { pomoSet(null); };
+    document.getElementById("pomo-bar").onclick = function () { var q = pomo(); if (q) { delete q.bar; pomoSet(q); } };
+    paintPrepClock();
+
+    /* studying with you */
+    var box = document.getElementById("pp-hall"); if (!box) return;
+    var me = document.getElementById("pp-me"), meS = document.getElementById("pp-me-s");
+    function paintMe() {
+      var hid = SinaHall.hidden(), nm = SinaHall.name();
+      me.classList.toggle("on", !hid && !!nm); me.setAttribute("aria-checked", String(!hid && !!nm));
+      meS.innerHTML = !nm ? 'Choose a chat name to appear: <a href="#/chat">open the chat</a>' : hid ? "Hidden from this list" : "Shown as " + esc(nm);
+    }
+    paintMe();
+    me.onclick = function () { if (!SinaHall.name()) { location.hash = "#/chat"; return; } SinaHall.setHidden(!SinaHall.hidden()); paintMe(); };
+    if (!store.get("sina:hallSeen", false)) {
+      store.set("sina:hallSeen", true);
+      box.insertAdjacentHTML("beforebegin", '<p class="pp-notice">New: students with a chat name are listed here so you can see who else is studying. Don’t want to be listed? Turn off <b>Show me in this list</b> below.</p>');
+    }
+    var DAY = 864e5;
+    prepStop = SinaHall.watch(function (H, P, myUid) {
+      if (!document.body.contains(box)) { if (prepStop) { prepStop(); prepStop = null; } return; }
+      if (!H) { box.innerHTML = '<p class="meta">The list isn’t available right now.</p>'; return; }
+      var by = { y1: {}, y2: {} }, now = Date.now();
+      Object.keys(H).forEach(function (u) {
+        var e = H[u] || {}; if (!by[e.y] || !e.n || now - (e.t || 0) > 60 * DAY) return;
+        if (u === myUid && SinaHall.hidden()) return;
+        var k = String(e.n).toLowerCase(), cur = by[e.y][k];
+        var on = !!P[u], mine = u === myUid;
+        if (!cur) by[e.y][k] = { n: e.n, on: on, me: mine, t: e.t || 0 };
+        else { cur.on = cur.on || on; cur.me = cur.me || mine; cur.t = Math.max(cur.t, e.t || 0); }
+      });
+      var yr = String(PROG || "").split("-")[0], order = yr === "y1" ? ["y1", "y2"] : ["y2", "y1"];
+      box.innerHTML = order.map(function (y) {
+        var L = Object.keys(by[y]).map(function (k) { return by[y][k]; }).sort(function (a, b) { return b.me - a.me || b.on - a.on || b.t - a.t; });
+        var nOn = L.filter(function (x) { return x.on; }).length;
+        return '<div class="pp-yr"><p class="pp-yh">' + (y === "y1" ? "1st year" : "2nd year") + " · " + L.length + (nOn ? ' \u00b7 <span class="pp-on">' + nOn + " online</span>" : "") + "</p>" +
+          (L.length ? '<ul class="pp-names">' + L.map(function (x) { return '<li' + (x.on ? ' class="on"' : "") + ">" + (x.on ? '<i aria-label="online"></i>' : "") + esc(x.n) + (x.me ? " <small>(you)</small>" : "") + "</li>"; }).join("") + "</ul>" : '<p class="meta">No one yet.</p>') + "</div>";
+      }).join("");
+    });
+  }
   /* ---------- home: caduceus (two snakes winding around a winged rod) ---------- */
   function caduceusHTML() {
     var f = function (side) {
@@ -4248,6 +4594,8 @@
     if (parts[0] === "usmle") return usmleView();
     if (parts[0] === "anking") return ankingView(parts[1]);
     if (parts[0] === "year" && progValid(parts[1])) { setProgram(parts[1], true); location.replace("#/"); return; }
+    if (prepStop && parts[0] !== "prep") { prepStop(); prepStop = null; }
+    if (parts[0] === "prep") return prepView(parts[1]);
     if (parts[0] === "midterm") return midtermView(parts[1]);
     if (parts[0] === "labs" && window.SinaLabs && SinaLabs.view(setView, esc)) return;   /* only the moderator; anyone else gets "not found" */
     if (parts[0] === "planner" && window.SinaPlanner && window.SinaLabs && SinaLabs.on("planner")) return SinaPlanner.route(parts.slice(1));

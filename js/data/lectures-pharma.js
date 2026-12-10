@@ -11,7 +11,7 @@ SINA.lectures["pharma-dynamics"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Pharmacology</strong> studies substances that interact with living systems through chemical processes, usually by binding regulatory molecules to activate or inhibit body processes. <strong>Toxicology</strong> is the branch dealing with undesirable effects; herbal products are chemicals too and should meet the same standards of efficacy and safety. Two divisions: <strong>pharmacodynamics</strong> (what the drug does to the body: potency, efficacy, dose-response, mechanism) and <strong>pharmacokinetics</strong> (what the body does to the drug).</p>"
   },
   {
@@ -897,7 +897,7 @@ SINA.lectures["pharma-biotransformation"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Renal excretion ends drug action, but lipophilic drugs would stay in the body for a very long time (thiopental, pentobarbital) without being made more polar. Metabolism has five possible outcomes: <strong>deactivation</strong> (most drugs), <strong>activation of a prodrug</strong>, <strong>detoxification</strong>, <strong>toxification</strong> (rare: paracetamol) and a <strong>change of solubility</strong> (lipophilic → hydrophilic). The <strong>liver</strong> is the main site; drugs given orally (and partly rectally) undergo <strong>first-pass metabolism</strong> in the gut wall and liver, reducing bioavailability.</p>"
   },
   {
@@ -1767,7 +1767,7 @@ SINA.lectures["pharma-trials"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>A new molecule must be characterised for its target interactions, metabolism, pharmacokinetics and above all safety, first in vitro and in animals, before regulators allow human trials, usually in <strong>three phases</strong>, followed by <strong>phase 4</strong> monitoring after marketing. Development costs <strong>$150 million to several billion</strong>; thousands of compounds are tested and optimised; only <strong>10-15%</strong> of approved drugs are real advances; a patent gives about 10 years of exclusivity before generics (the lecture cites Lipitor sales over $12 billion in 2007).</p>"
   },
   {
@@ -2545,7 +2545,7 @@ SINA.lectures["pharma-vigilance"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>WHO definition: <strong>pharmacovigilance (PV)</strong> is the science and activities relating to the <strong>detection, assessment, understanding and prevention of adverse drug effects</strong> or any other drug-related problem. Goals: prevent serious safety problems, encourage proper use, and minimise harm. PV receives information from patients, health professionals and the literature, then manages risk: data collection, analysis, hypothesis, crisis management, planning and implementing safety measures, and checking their effect.</p>"
   },
   {
@@ -3101,7 +3101,7 @@ SINA.lectures["pharma-interactions"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Drug-drug interactions (DDI) are common: in a US Medicaid review about <strong>17% of patients</strong> had more than one clinically significant DDI, rising with age, comorbidity and number of drugs. In vitro, 77% of compounds inhibited or induced more than one metabolising enzyme, and 45% had a metabolism-based DDI changing clinical exposure. Interactions can also be <strong>drug-food</strong> (alcohol with sedatives) or <strong>drug-condition</strong> (a decongestant in hypertension). Two families: <strong>pharmacodynamic</strong> (effect at the target) and <strong>pharmacokinetic</strong> (ADME, most often via CYP450).</p>"
   },
   {
@@ -3893,7 +3893,7 @@ SINA.lectures["pharma-asthma"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Asthma and COPD are obstructive chronic airway diseases. <strong>Asthma</strong> is the commonest chronic disease, affecting <strong>over 300 million people</strong>; most deaths occur in low- and lower-middle-income countries, where under-diagnosis and under-treatment are common. Triggers are largely environmental with a genetic predisposition. Treatment rests on <strong>bronchodilators</strong> for relief, <strong>anti-inflammatories</strong> for control, combination and <strong>SMART</strong> strategies, <strong>biologics</strong> for severe disease, and correct <strong>inhaler technique</strong>.</p>"
   },
   {

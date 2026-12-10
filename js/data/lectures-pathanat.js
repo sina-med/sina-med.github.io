@@ -2199,7 +2199,7 @@ SINA.lectures["pathanat-adaptation"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Cells constantly adjust to stay in <strong>homeostasis</strong>. Under stress they can <strong>adapt</strong> (reversible change in size, number, phenotype or metabolism); if the stress is mild/transient this is reversible <strong>cell injury</strong>, but if severe/progressive it becomes irreversible injury and <strong>cell death</strong> (necrosis or apoptosis). Adaptations can be physiological (normal hormonal stimuli, e.g. breast enlargement) or pathological (the cell's way of escaping injury). Five patterns: <strong>hyperplasia, hypertrophy, atrophy, metaplasia, dysplasia.</strong></p>"
   },
   {
@@ -3242,7 +3242,7 @@ SINA.lectures["pathanat-cell-injury"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Cells live in a steady state (<strong>homeostasis</strong>). Excess stress forces a new steady state (<strong>adaptation</strong>); if the cell cannot adapt it is <strong>injured</strong>. Mild injury is <strong>reversible</strong> (the cell repairs and heals); severe injury is <strong>irreversible</strong> and ends in <strong>cell death</strong> (necrosis or apoptosis).</p>"
   },
   {
@@ -4424,7 +4424,7 @@ SINA.lectures["pathanat-cell-death"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Two types of cell death: <strong>necrosis</strong> and <strong>apoptosis</strong>. They differ in mechanism, morphology and role in disease. Neither is <strong>autolysis</strong>, the post-mortem digestion of a cell by its own enzymes. Cell death precedes the visible morphological changes (ultrastructural, then microscopic, then gross).</p>"
   },
   {
@@ -5611,7 +5611,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Inflammation</strong> is the response of living, vascularised tissue to injury, taking place in the vascular connective tissue. It aims to eliminate or isolate the aggressor and repair the tissue. <strong>Acute inflammation</strong> is the immediate, intense vasculo-exudative response to a short, often brutal aggression, dominated by neutrophils, lasting days to weeks and usually resolving. Celsus's four signs: <em>rubor, tumor, calor, dolor</em> (redness, swelling, heat, pain), plus loss of function (Virchow). Biology: leukocytosis, raised ESR and CRP. Causes: exogenous (infection, physical/chemical agents, foreign bodies) or endogenous (ischaemic necrosis, dysregulated immunity, autoimmunity).</p>"
   },
   {
@@ -9458,7 +9458,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Carcinogenesis</strong> (oncogenesis, tumorigenesis) is non-lethal genetic damage acquired from environmental agents (chemicals, radiation, viruses) or inherited in the germ line. A tumour is the <strong>clonal expansion of a single damaged progenitor cell</strong> (tumours are monoclonal) whose alterations give growth and survival advantages. It is a <strong>multistep</strong> process: initiation → promotion → progression, with sub-clones acquiring more aggressive behaviour over time (e.g. colorectal cancer: APC loss (5q) → DNA hypomethylation → RAS mutation (12p) → loss of 18q suppressor → p53 loss (17p)).</p>"
   },
   {

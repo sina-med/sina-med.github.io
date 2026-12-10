@@ -10,7 +10,7 @@ SINA.lectures["anat3-diencephalon"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The diencephalon sits at the centre of the brain, wrapped around the third ventricle. It has four parts, and each has one job worth remembering:</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Part</th><th scope='col'>Key job</th></tr></thead><tbody><tr><th scope='row'>Thalamus</th><td>Relays nearly every sensation to the cortex: the gateway to the cortex</td></tr><tr><th scope='row'>Hypothalamus</th><td>Homeostasis and control of the pituitary</td></tr><tr><th scope='row'>Epithalamus</th><td>The pineal gland and melatonin</td></tr><tr><th scope='row'>Subthalamus</th><td>Motor control with the basal ganglia</td></tr></tbody></table></div>"
   },
   {

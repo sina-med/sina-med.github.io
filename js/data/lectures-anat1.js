@@ -1710,6 +1710,187 @@ SINA.lectures["anat1-upper-skeleton"] = {
     1
    ],
    "multi": true
+  },
+  {
+   "q": "A 22-year-old rugby player falls onto the point of his shoulder. The X-ray shows the coracoid process broken off near its base and pulled downward. Which muscle attachments have been torn away with the fragment? (choose all)",
+   "options": [
+    "Pectoralis minor",
+    "Long head of biceps brachii",
+    "Coracobrachialis",
+    "Short head of biceps brachii",
+    "Long head of triceps brachii"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The coracoid process projects from the superior border of the scapula and gives attachment to three muscles: pectoralis minor, coracobrachialis and the short head of biceps. The two long heads arise elsewhere, from the tubercles above and below the glenoid cavity on the superolateral angle. A coracoid fragment therefore carries only the first three, and their pull explains why it is displaced downward.",
+   "notes": [
+    "",
+    "Only the short head of biceps arises from the coracoid. The long head arises from the supraglenoid tubercle, just above the glenoid cavity, so it stays attached.",
+    "",
+    "",
+    "The long head of triceps arises from the infraglenoid tubercle, below the glenoid cavity, well away from the coracoid."
+   ],
+   "miss": [
+    null,
+    "biceps-long-head-on-coracoid",
+    null,
+    null,
+    "triceps-long-head-on-coracoid"
+   ],
+   "tags": [
+    "clinical-case",
+    "Coracoid process attachments"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Another patient has a small fracture of the supraglenoid tubercle. Which tendon is pulled off with the fragment?",
+      "options": [
+       "Short head of biceps brachii",
+       "Long head of triceps brachii",
+       "Long head of biceps brachii",
+       "Coracobrachialis"
+      ],
+      "answer": 2,
+      "why": "The supraglenoid tubercle sits just above the glenoid cavity and gives origin to the long head of biceps. The short head of biceps and coracobrachialis arise from the coracoid process, and the long head of triceps from the infraglenoid tubercle below the cavity.",
+      "notes": [
+       "The short head arises from the coracoid process, not from the glenoid region.",
+       "The long head of triceps arises from the infraglenoid tubercle, below the cavity.",
+       "",
+       "Coracobrachialis arises from the coracoid process."
+      ],
+      "tags": [
+       "Supraglenoid tubercle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 63-year-old woman slips and lands on her outstretched hand. The X-ray shows a fracture line that runs into the inferior articular surface of the radius. Which carpal bones articulate directly with that surface, so their joint may be damaged?",
+   "options": [
+    "Scaphoid and lunate",
+    "Lunate and triquetrum",
+    "Scaphoid, lunate and triquetrum",
+    "Triquetrum and pisiform",
+    "Trapezium and scaphoid"
+   ],
+   "answer": 0,
+   "why": "The inferior surface of the radius articulates with the scaphoid and the lunate, the two lateral bones of the proximal carpal row. The triquetrum reaches the wrist joint only through the articular disc under the ulnar head, and the pisiform takes no part. The trapezium lies in the distal row, away from the radius.",
+   "notes": [
+    "",
+    "The lunate is right, but the triquetrum does not touch the radius: it meets only the articular disc.",
+    "The triquetrum belongs to the wrist joint, but through the articular disc below the ulna, not the radial surface. A fracture of the radius does not involve its joint.",
+    "The pisiform takes no part in the wrist joint, and the triquetrum meets only the disc.",
+    "The trapezium is in the distal row and does not reach the radius."
+   ],
+   "miss": [
+    null,
+    "triquetrum-on-radius",
+    "triquetrum-and-scaphoid-lunate",
+    "pisiform-in-wrist-joint",
+    "distal-row-on-radius"
+   ],
+   "tags": [
+    "clinical-case",
+    "Distal radius and the carpus"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "2": [
+     {
+      "q": "At the wrist joint, what does the triquetrum articulate with?",
+      "options": [
+       "The inferior surface of the radius",
+       "The articular disc below the ulnar head",
+       "The ulnar notch of the radius",
+       "The pisiform only"
+      ],
+      "answer": 1,
+      "why": "The radius meets the scaphoid and the lunate. The triquetrum, the next bone medially, touches only the articular disc that lies under the ulnar head. The pisiform sits in front of the triquetrum and is not part of the wrist joint.",
+      "notes": [
+       "Only the scaphoid and the lunate meet the inferior surface of the radius.",
+       "",
+       "The ulnar notch of the radius receives the head of the ulna, not a carpal bone.",
+       "The pisiform takes no part in the wrist joint, so it cannot be the triquetrum's only partner there."
+      ],
+      "tags": [
+       "Wrist joint surfaces"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 19-year-old cyclist falls and breaks his right clavicle at the junction of its middle and lateral thirds. Which attachments stay on the lateral fragment? (choose all)",
+   "options": [
+    "Deltoid",
+    "Trapezius",
+    "Sternocleidomastoid",
+    "Conoid and trapezoid ligaments",
+    "Costoclavicular ligament"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Sort each attachment by its third of the clavicle. Anterior border: pectoralis major on the medial two-thirds, deltoid on the lateral third. Posterior border: sternocleidomastoid medially, trapezius laterally. Inferior surface: costoclavicular ligament medially, subclavius groove in the middle, conoid and trapezoid ligaments laterally. A break between the middle and lateral thirds leaves the deltoid, trapezius and the conoid and trapezoid ligaments on the lateral piece.",
+   "notes": [
+    "",
+    "",
+    "Sternocleidomastoid attaches to the medial part of the posterior border, so it stays with the medial fragment.",
+    "",
+    "The costoclavicular ligament holds the medial end of the clavicle to the first rib, so it stays with the medial fragment."
+   ],
+   "miss": [
+    null,
+    null,
+    "scm-lateral-clavicle",
+    null,
+    "costoclavicular-lateral"
+   ],
+   "tags": [
+    "clinical-case",
+    "Clavicle attachments"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which muscles attach to the posterior border of the clavicle, from medial to lateral?",
+      "options": [
+       "Sternocleidomastoid, then trapezius",
+       "Trapezius, then sternocleidomastoid",
+       "Pectoralis major, then deltoid",
+       "Subclavius, then trapezius"
+      ],
+      "answer": 0,
+      "why": "The posterior border carries sternocleidomastoid medially and trapezius laterally. The anterior border carries pectoralis major medially and deltoid laterally, and subclavius sits in a groove on the inferior surface.",
+      "notes": [
+       "",
+       "The order is reversed: trapezius reaches the lateral third, sternocleidomastoid the medial part.",
+       "These two attach to the anterior border.",
+       "Subclavius lies in the groove on the inferior surface, not on the posterior border."
+      ],
+      "tags": [
+       "Clavicle - posterior border"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -3063,6 +3244,182 @@ SINA.lectures["anat1-shoulder"] = {
    "level": "recall",
    "sec": "s1",
    "answer": 1
+  },
+  {
+   "q": "A 48-year-old woman has her axillary lymph nodes removed for breast cancer. The surgeon worked along the medial wall of the axilla. Afterwards she cannot push her arm forward against a wall as strongly as before, because her scapula no longer moves forward on the chest. Which nerve was cut, and which muscle lost its supply?",
+   "options": [
+    "Pectoral nerves, pectoralis major",
+    "Subscapular nerve, subscapularis",
+    "Pectoral nerves, pectoralis minor",
+    "Long thoracic nerve, serratus anterior",
+    "Musculocutaneous nerve, coracobrachialis"
+   ],
+   "answer": 3,
+   "why": "Moving the scapula forward on the chest is protraction. The muscle that does it is serratus anterior, which runs from the vertebral border of the scapula to the first eight ribs and forms the medial wall of the axilla. It is supplied by the long thoracic nerve, which lies on that wall and is at risk when the axilla is cleared.",
+   "notes": [
+    "Pectoralis major forms the anterior wall and moves the humerus, adducting and medially rotating it; it does not move the scapula forward.",
+    "Subscapularis forms the posterior wall and rotates the arm medially.",
+    "Pectoralis minor also acts on the scapula, but serratus anterior is the main protractor, and pectoralis minor lies in the anterior wall, not along the medial one.",
+    "",
+    "Coracobrachialis forms the lateral wall and flexes the arm at the shoulder; it does not protract the scapula."
+   ],
+   "miss": [
+    "pec-major-protracts",
+    "subscapularis-protracts",
+    "pec-minor-protracts",
+    null,
+    "lateral-wall-for-medial"
+   ],
+   "tags": [
+    "clinical-case",
+    "Long thoracic nerve and serratus anterior"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "In the description of the axillary walls, what are the actions of pectoralis minor?",
+      "options": [
+       "It raises the scapula and lowers the ribs",
+       "It lowers the scapula and raises the ribs",
+       "It adducts and medially rotates the arm",
+       "It lowers the clavicle and protects the subclavian vessels"
+      ],
+      "answer": 1,
+      "why": "Pectoralis minor runs from ribs 3 to 5 to the coracoid process. Pulling on the coracoid it lowers the scapula; pulling the other way it raises the ribs. It lies in the anterior wall and can help protraction, but the main protractor is serratus anterior on the medial wall; adduction and medial rotation of the arm to pectoralis major, and lowering the clavicle to subclavius.",
+      "notes": [
+       "The directions are reversed: it pulls the scapula down and the ribs up.",
+       "",
+       "These are actions of pectoralis major on the humerus.",
+       "These are the actions of subclavius."
+      ],
+      "tags": [
+       "Pectoralis minor"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 55-year-old man has a tumour at the apex of the axilla. Nerve studies show that it compresses only the anteromedial cord of the brachial plexus. Which statements are correct? (choose all)",
+   "options": [
+    "The ulnar nerve loses its fibres",
+    "The median nerve loses all of its fibres",
+    "The skin supplied by the medial brachial and antebrachial cutaneous nerves is affected",
+    "The musculocutaneous nerve is spared",
+    "The axillary nerve loses its fibres"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The anteromedial cord gives the ulnar nerve, the medial brachial and antebrachial cutaneous nerves and the medial branch of the median nerve. The median nerve also receives a lateral branch from the anterolateral cord, so it is only partly affected. The musculocutaneous nerve comes from the anterolateral cord and the axillary and radial nerves from the posterior cord, so all three are spared.",
+   "notes": [
+    "",
+    "Only its medial branch comes from this cord. The lateral branch comes from the anterolateral cord, so the median nerve keeps part of its fibres.",
+    "",
+    "",
+    "The axillary nerve comes from the posterior cord, with the radial nerve."
+   ],
+   "miss": [
+    null,
+    "median-from-one-cord",
+    null,
+    null,
+    "axillary-from-anteromedial"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cords of the brachial plexus"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which cord gives the lateral branch of the median nerve?",
+      "options": [
+       "Anteromedial cord",
+       "Posterior cord",
+       "Anterolateral cord",
+       "None: it branches from the ulnar nerve"
+      ],
+      "answer": 2,
+      "why": "The median nerve forms from two branches: a lateral branch from the anterolateral cord, which also gives the musculocutaneous nerve, and a medial branch from the anteromedial cord. A lesion of one cord therefore spares part of the median nerve.",
+      "notes": [
+       "The anteromedial cord gives the medial branch, not the lateral one.",
+       "The posterior cord gives the axillary and radial nerves only.",
+       "",
+       "The ulnar nerve is a separate branch of the anteromedial cord and does not form the median nerve."
+      ],
+      "tags": [
+       "Median nerve roots"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man needs a long catheter passed toward his heart from the cephalic vein on the anterolateral side of his right arm. The catheter moves easily up the arm and then catches near the top of the deltopectoral groove. Which route must it follow from there?",
+   "options": [
+    "Straight into the subclavian vein, passing above the clavicle",
+    "Through the clavipectoroaxillary aponeurosis into the axillary vein, then the subclavian vein",
+    "Into the axillary vein below pectoralis major, then down into the brachial veins",
+    "Into the subclavian vein first, which then continues as the axillary vein",
+    "Behind pectoralis minor into the axillary artery, then the subclavian vein"
+   ],
+   "answer": 1,
+   "why": "The cephalic vein climbs the anterolateral arm into the deltopectoral groove. At the top of the groove it pierces the clavipectoroaxillary aponeurosis, the deep fascia closing the anterior wall of the axilla, which is why a catheter can catch there. It then ends in the axillary vein, which runs upward into the subclavian vein.",
+   "notes": [
+    "The cephalic vein does not cross the clavicle: it turns deep through the fascia at the top of the groove to reach the axillary vein.",
+    "",
+    "The brachial veins lie below, in the arm; blood in the axillary vein runs upward to the subclavian, not down.",
+    "The order is reversed: the axillary vein runs upward and becomes the subclavian vein.",
+    "A vein cannot drain into an artery; it is the thoracoacromial artery that passes through the same fascia."
+   ],
+   "miss": [
+    "cephalic-over-clavicle",
+    null,
+    "axillary-drains-down",
+    "axillary-subclavian-order",
+    "vein-into-artery"
+   ],
+   "tags": [
+    "clinical-case",
+    "Cephalic vein route"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "In the axilla, how does the axillary vein lie and where does it drain?",
+      "options": [
+       "Lateral to the artery; it drains down into the brachial veins",
+       "Medial to the artery; it runs upward into the subclavian vein",
+       "Behind the artery; it drains into the cephalic vein",
+       "Medial to the artery; it starts from the subclavian vein"
+      ],
+      "answer": 1,
+      "why": "The axillary vein lies medial to the axillary artery and runs upward into the subclavian vein. It receives veins named like the arteries and the cephalic vein, so the cephalic vein drains into it, not the reverse.",
+      "notes": [
+       "It lies medial to the artery, and its blood runs upward, away from the arm.",
+       "",
+       "The cephalic vein drains into the axillary vein, not the other way.",
+       "The direction is reversed: the axillary vein ends in the subclavian vein."
+      ],
+      "tags": [
+       "Axillary vein"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -4395,6 +4752,181 @@ SINA.lectures["anat1-scapular"] = {
    "level": "recall",
    "sec": "s2",
    "answer": 0
+  },
+  {
+   "q": "A 35-year-old volleyball player has a cyst that compresses the suprascapular nerve above the scapula. Which findings are expected? (choose all)",
+   "options": [
+    "Weaker abduction of the shoulder",
+    "Weaker lateral rotation of the arm",
+    "Complete loss of lateral rotation of the arm",
+    "Weaker medial rotation of the arm",
+    "Loss of the rounded contour of the shoulder"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The suprascapular nerve supplies supraspinatus, an abductor, and infraspinatus, a lateral rotator. Both movements weaken but neither disappears: the deltoid still abducts, and teres minor, supplied by the axillary nerve, still rotates the arm laterally. Medial rotators and the deltoid keep their own nerves.",
+   "notes": [
+    "",
+    "",
+    "Teres minor also rotates the arm laterally and is supplied by the axillary nerve, so lateral rotation is weakened, not lost.",
+    "Teres major and latissimus dorsi rotate the arm medially; their nerves are the lower subscapular and thoracodorsal, not the suprascapular.",
+    "The rounded contour is the deltoid, supplied by the axillary nerve, which is intact."
+   ],
+   "miss": [
+    null,
+    null,
+    "teres-minor-forgotten",
+    "medial-rotators-suprascapular",
+    "deltoid-suprascapular"
+   ],
+   "tags": [
+    "clinical-case",
+    "Suprascapular nerve lesion"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "After a suprascapular nerve lesion, which muscle can still rotate the arm laterally, and what is its nerve?",
+      "options": [
+       "Teres major, lower subscapular nerve",
+       "Teres minor, axillary nerve",
+       "Infraspinatus, axillary nerve",
+       "Latissimus dorsi, thoracodorsal nerve"
+      ],
+      "answer": 1,
+      "why": "Teres minor arises near the axillary border of the scapula, inserts on the greater tubercle and rotates the arm laterally. It is supplied by the axillary nerve, so it keeps working when the suprascapular nerve fails.",
+      "notes": [
+       "Teres major rotates the arm medially, not laterally.",
+       "",
+       "Infraspinatus is a lateral rotator, but its nerve is the suprascapular, the injured one.",
+       "Latissimus dorsi adducts and rotates the arm medially."
+      ],
+      "tags": [
+       "Teres minor"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "During surgery on the back of the chest, a 50-year-old man's thoracodorsal nerve is cut. He can still pull his arm to his side and turn it inward, though less strongly than before. Which muscle of the scapular region still does this, and through which nerve?",
+   "options": [
+    "Teres minor, axillary nerve",
+    "Rhomboids, dorsal scapular nerve",
+    "Teres major, lower subscapular nerve",
+    "Infraspinatus, suprascapular nerve",
+    "Supraspinatus, suprascapular nerve"
+   ],
+   "answer": 2,
+   "why": "The thoracodorsal nerve supplies latissimus dorsi, which adducts and medially rotates the arm. Teres major has the same two actions, inserts on the humerus just medial to latissimus, and is supplied by a different nerve, the lower subscapular. So these movements are weakened but kept.",
+   "notes": [
+    "Teres minor rotates the arm laterally, the opposite of what he still does.",
+    "The rhomboids adduct the scapula toward the spine, not the arm toward the trunk.",
+    "",
+    "Infraspinatus rotates the arm laterally.",
+    "Supraspinatus abducts the shoulder."
+   ],
+   "miss": [
+    "teres-minor-medial-rotation",
+    "scapular-adduction-for-arm",
+    null,
+    "infraspinatus-medial-rotation",
+    "supraspinatus-adducts"
+   ],
+   "tags": [
+    "clinical-case",
+    "Thoracodorsal nerve lesion"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "The rhomboids are said to adduct the scapula. What does this movement do?",
+      "options": [
+       "Brings the arm against the side of the trunk",
+       "Pulls the scapula toward the vertebral column",
+       "Raises the scapula toward the neck",
+       "Turns the arm inward"
+      ],
+      "answer": 1,
+      "why": "The rhomboids run from the spinous processes to the medial border of the scapula. Adduction of the scapula means retraction: pulling it toward the vertebral column. Adduction of the arm is a different movement, done at the shoulder by latissimus dorsi and teres major.",
+      "notes": [
+       "That is adduction of the arm, by latissimus dorsi and teres major.",
+       "",
+       "Raising the scapula is the action of levator scapulae.",
+       "Medial rotation of the arm is done by latissimus dorsi and teres major."
+      ],
+      "tags": [
+       "Rhomboids"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 28-year-old man is stabbed in the back of the shoulder. The blade enters just below the lower border of teres major, between the long head of triceps and the humerus. Which structure passes through this gap and is most at risk?",
+   "options": [
+    "Axillary nerve",
+    "Posterior circumflex humeral artery",
+    "Suprascapular nerve",
+    "Radial nerve",
+    "Thoracodorsal nerve"
+   ],
+   "answer": 3,
+   "why": "The long head of triceps divides the gap between teres minor and teres major into the quadrangular space, with the axillary nerve and posterior circumflex humeral artery, and the triangular space. Below teres major lies a third gap, the humerotricipital fissure or triangular interval, and the radial nerve passes through it. A wound below teres major therefore reaches the radial nerve.",
+   "notes": [
+    "The axillary nerve passes through the quadrangular space, which lies above teres major, not below it.",
+    "This artery runs with the axillary nerve through the quadrangular space, above teres major.",
+    "The suprascapular nerve supplies supraspinatus and infraspinatus, far above this gap.",
+    "",
+    "The thoracodorsal nerve supplies latissimus dorsi and does not pass through these spaces in this lecture."
+   ],
+   "miss": [
+    "quadrangular-for-triangular-interval",
+    "quadrangular-for-triangular-interval",
+    "suprascapular-low",
+    null,
+    "thoracodorsal-in-space"
+   ],
+   "tags": [
+    "clinical-case",
+    "Triangular interval"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which space contains the axillary nerve, and where is it?",
+      "options": [
+       "Quadrangular space, between teres minor above and teres major below, lateral to the long head of triceps",
+       "Triangular interval, below teres major",
+       "Triangular space, medial to the long head of triceps",
+       "Radial groove, on the back of the humerus"
+      ],
+      "answer": 0,
+      "why": "The axillary nerve and posterior circumflex humeral artery pass through the quadrangular, humerotricipital space. It lies between teres minor and teres major, on the humerus side of the long head of triceps. The radial nerve passes below, in the triangular interval.",
+      "notes": [
+       "",
+       "The triangular interval below teres major carries the radial nerve.",
+       "The triangular, omotricipital space is the other half of the gap; the axillary nerve is not in it.",
+       "The radial groove carries the radial nerve and the deep brachial artery."
+      ],
+      "tags": [
+       "Quadrangular space"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -5480,6 +6012,182 @@ SINA.lectures["anat1-arm"] = {
    "level": "application",
    "sec": "s1",
    "answer": 2
+  },
+  {
+   "q": "A 26-year-old man is stabbed on the medial side of his arm, in its upper third. The blade passes in front of the medial intermuscular septum without reaching the bone. Which structures lie in this space and are at risk? (choose all)",
+   "options": [
+    "Brachial artery",
+    "Median nerve",
+    "Radial nerve",
+    "Ulnar nerve",
+    "Musculocutaneous nerve"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The space on the medial side of the arm in front of the medial septum is the brachial canal. It holds the brachial artery with its two veins, the median nerve and the ulnar nerve. The ulnar nerve leaves the canal only in the distal third, where it passes behind the septum, so in the upper third it is still at risk.",
+   "notes": [
+    "",
+    "",
+    "The radial nerve lies in the posterior compartment, in the radial groove on the back of the humerus.",
+    "",
+    "The musculocutaneous nerve lies in the anterior compartment with the flexors, not in the brachial canal."
+   ],
+   "miss": [
+    null,
+    null,
+    "radial-in-brachial-canal",
+    null,
+    "musculocutaneous-in-canal"
+   ],
+   "tags": [
+    "clinical-case",
+    "Brachial canal"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "Where does the radial nerve run in the arm?",
+      "options": [
+       "In the brachial canal, medial to the brachial artery",
+       "In a groove on the back of the humerus, with the deep brachial artery",
+       "Behind the medial intermuscular septum in the distal third",
+       "In the anterior compartment, with the flexors"
+      ],
+      "answer": 1,
+      "why": "The radial nerve belongs to the posterior compartment. It runs in the radial groove on the back of the humerus, between the lateral head of triceps above and the medial head below, with the deep brachial artery.",
+      "notes": [
+       "The brachial canal holds the median and ulnar nerves, not the radial.",
+       "",
+       "That is the course of the ulnar nerve.",
+       "The anterior compartment is supplied by the musculocutaneous nerve."
+      ],
+      "tags": [
+       "Radial nerve in the arm"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 32-year-old man has a deep cut that divides the musculocutaneous nerve in his upper arm. Biceps and brachialis are paralysed. Weeks later he can still bend his elbow, though weakly. Which muscle allows this, and which nerve supplies it?",
+   "options": [
+    "Brachialis, radial nerve",
+    "Coracobrachialis, musculocutaneous nerve",
+    "Brachioradialis, radial nerve",
+    "Triceps brachii, radial nerve",
+    "Biceps brachii, median nerve"
+   ],
+   "answer": 2,
+   "why": "The musculocutaneous nerve supplies all three anterior compartment muscles: biceps, brachialis and coracobrachialis. Elbow flexion survives through brachioradialis, which flexes the elbow and is supplied by the radial nerve, a nerve the cut does not reach.",
+   "notes": [
+    "Brachialis is supplied by the musculocutaneous nerve, so it is paralysed too.",
+    "Coracobrachialis flexes the arm at the shoulder, not the elbow, and its nerve is the one that was cut.",
+    "",
+    "Triceps is supplied by the radial nerve, but it extends the elbow.",
+    "Biceps is supplied by the musculocutaneous nerve in this course, so it is paralysed."
+   ],
+   "miss": [
+    "brachialis-radial",
+    "coracobrachialis-flexes-elbow",
+    null,
+    "triceps-flexes",
+    "biceps-median"
+   ],
+   "tags": [
+    "clinical-case",
+    "Musculocutaneous nerve lesion"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which nerve supplies brachialis in this course?",
+      "options": [
+       "Radial nerve",
+       "Median nerve",
+       "Musculocutaneous nerve",
+       "Ulnar nerve"
+      ],
+      "answer": 2,
+      "why": "All three muscles of the anterior compartment of the arm, brachialis, biceps and coracobrachialis, are supplied by the musculocutaneous nerve. The radial nerve supplies the posterior compartment, triceps.",
+      "notes": [
+       "The radial nerve supplies triceps in the arm and brachioradialis.",
+       "The median nerve gives no branch to the arm muscles in this lecture.",
+       "",
+       "The ulnar nerve gives no branch to the arm muscles in this lecture."
+      ],
+      "tags": [
+       "Brachialis innervation"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old man feels a sudden pop at the front of the elbow while lifting a heavy box. Examination shows the biceps tendon torn from the radial tuberosity; brachialis is intact. Which pair of movements is weakened?",
+   "options": [
+    "Elbow flexion and pronation",
+    "Elbow extension and supination",
+    "Elbow flexion and supination",
+    "Flexion of the arm at the shoulder and elbow flexion",
+    "Elbow flexion only; supination is unaffected"
+   ],
+   "answer": 2,
+   "why": "Biceps inserts on the radial tuberosity, so it acts on the radius: it flexes the elbow and supinates the forearm. When its tendon tears, both actions weaken. Elbow flexion is weakened rather than lost, because brachialis, inserting on the coronoid process of the ulna, still flexes.",
+   "notes": [
+    "Biceps supinates, the opposite of pronation.",
+    "Elbow extension is the action of triceps, which is intact.",
+    "",
+    "Flexion of the arm at the shoulder, antepulsion, belongs to coracobrachialis, which is intact.",
+    "Biceps is a supinator as well as a flexor, so supination is weakened too."
+   ],
+   "miss": [
+    "biceps-pronates",
+    "biceps-extends",
+    null,
+    "biceps-antepulsion",
+    "biceps-flexor-only"
+   ],
+   "tags": [
+    "clinical-case",
+    "Distal biceps rupture"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Where does biceps brachii insert, and what does its pull do to the forearm?",
+      "options": [
+       "Coronoid process of the ulna; it flexes the elbow only",
+       "Radial tuberosity; it pronates the forearm",
+       "Olecranon; it extends the elbow",
+       "Radial tuberosity; it supinates the forearm and flexes the elbow"
+      ],
+      "answer": 3,
+      "why": "Biceps arises by a short head from the coracoid and a long head from the supraglenoid tubercle and inserts on the radial tuberosity. It flexes the elbow and supinates the forearm. Brachialis is the one that inserts on the coronoid process.",
+      "notes": [
+       "The coronoid process receives brachialis, not biceps.",
+       "Biceps supinates; it does not pronate.",
+       "The olecranon receives triceps, the elbow extensor.",
+       ""
+      ],
+      "tags": [
+       "Biceps brachii"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -6674,6 +7382,157 @@ SINA.lectures["anat1-cubital-fold"] = {
     4
    ],
    "multi": true
+  },
+  {
+   "q": "A 25-year-old student gives blood. The needle, aimed at a vein on the medial side of the elbow crease, goes too deep and pierces the aponeurotic expansion of biceps. Bright red blood spurts into the syringe and he feels an electric pain running down the forearm. Which structures lie just beneath that expansion? (choose all)",
+   "options": [
+    "Brachial artery",
+    "Median nerve",
+    "Radial nerve",
+    "Ulnar nerve",
+    "The two veins accompanying the brachial artery"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The aponeurotic expansion of biceps closes the medial bicipital groove in front. Under it run the brachial artery with its two accompanying veins and the median nerve. Bright red, spurting blood means the artery; the electric pain means the median nerve. The superficial M-shaped venous network used for sampling lies above the aponeurosis.",
+   "notes": [
+    "",
+    "",
+    "The radial nerve runs in the lateral bicipital groove, on the other side of the biceps tendon.",
+    "The ulnar nerve passes behind the elbow, in the epicondylar-olecranon groove, not in front.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "radial-in-medial-groove",
+    "ulnar-in-front",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Medial bicipital groove"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "3": [
+     {
+      "q": "Where does the ulnar nerve pass at the elbow?",
+      "options": [
+       "In the medial bicipital groove, with the brachial artery",
+       "In the lateral bicipital groove",
+       "Behind, in the epicondylar-olecranon groove",
+       "Through the supinator muscle"
+      ],
+      "answer": 2,
+      "why": "The ulnar nerve is the only one of the four structures checked after elbow trauma that passes behind the joint, in the groove between the medial epicondyle and the olecranon. The median nerve and brachial artery are in the medial bicipital groove, the radial nerve in the lateral one.",
+      "notes": [
+       "The medial bicipital groove holds the brachial artery and the median nerve.",
+       "The lateral bicipital groove holds the radial nerve.",
+       "",
+       "The posterior motor branch of the radial nerve pierces supinator."
+      ],
+      "tags": [
+       "Ulnar nerve at the elbow"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man is cut by glass on the front of the elbow, 3 cm below the joint line, in line with the medial bicipital groove. The surgeon finds not one but two pulsating arteries bleeding side by side. Why two?",
+   "options": [
+    "The cut lies below the point where the brachial artery divides into the radial and ulnar arteries",
+    "Each bicipital groove carries its own artery, and both were cut",
+    "The cephalic and basilic veins pulsate at the elbow",
+    "The brachial artery divides about 4 cm above the joint line, at the upper limit of the fold",
+    "The brachial artery is doubled along its whole course in the groove"
+   ],
+   "answer": 0,
+   "why": "The brachial artery runs with two veins in the medial bicipital groove and divides about 2 cm below the elbow joint line into the radial and ulnar arteries. A cut 3 cm below the joint line is beyond that division, so it opens both branches.",
+   "notes": [
+    "",
+    "The lateral bicipital groove carries the radial nerve, not an artery.",
+    "These are superficial veins of the M network; veins do not spurt or pulsate.",
+    "Four centimetres above the joint line is the upper limit of the cubital fold, not where the artery divides.",
+    "The brachial artery is a single vessel accompanied by two veins; it divides only below the joint line."
+   ],
+   "miss": [
+    null,
+    "artery-in-lateral-groove",
+    "veins-pulsate",
+    "division-level",
+    "doubled-brachial"
+   ],
+   "tags": [
+    "clinical-case",
+    "Division of the brachial artery"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "What passes through the lateral bicipital groove?",
+      "options": [
+       "The brachial artery and two veins",
+       "The median nerve",
+       "The radial nerve, which divides into an anterior and a posterior branch",
+       "The ulnar nerve"
+      ],
+      "answer": 2,
+      "why": "The lateral bicipital groove lies between the lateral epicondylar muscles and the median tendons. The radial nerve runs in it and divides into an anterior sensory branch and a posterior motor branch. The brachial artery and median nerve are in the medial groove.",
+      "notes": [
+       "The brachial artery and its veins are in the medial groove.",
+       "The median nerve is in the medial groove.",
+       "",
+       "The ulnar nerve passes behind the elbow."
+      ],
+      "tags": [
+       "Lateral bicipital groove"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 10-year-old boy falls onto his bent elbow. The front of the elbow is normal, but there is a deep wound with bruising over the groove between the olecranon and the medial epicondyle. Of the structures that must be checked after any elbow trauma, which is most at risk here?",
+   "options": [
+    "Median nerve",
+    "Brachial artery",
+    "Radial nerve",
+    "Ulnar nerve",
+    "Basilic vein"
+   ],
+   "answer": 3,
+   "why": "After elbow trauma four structures must be checked: the brachial artery and the median, radial and ulnar nerves. Three of them lie in front, in the bicipital grooves. Only the ulnar nerve passes behind the joint, in the epicondylar-olecranon groove, right under this wound.",
+   "notes": [
+    "The median nerve lies in front, in the medial bicipital groove, which is uninjured.",
+    "The brachial artery lies in front, in the medial bicipital groove.",
+    "The radial nerve lies in front, in the lateral bicipital groove.",
+    "",
+    "The basilic vein is a superficial vein on the front of the medial elbow, part of the M network, and not one of the four structures to check."
+   ],
+   "miss": [
+    "median-behind",
+    "artery-behind",
+    "radial-behind",
+    null,
+    "superficial-vein"
+   ],
+   "tags": [
+    "clinical-case",
+    "Elbow trauma check"
+   ],
+   "level": "application",
+   "sec": "s2"
   }
  ],
  "cards": [
@@ -8259,6 +9118,178 @@ SINA.lectures["anat1-forearm"] = {
    "level": "recall",
    "sec": "s2",
    "answer": 2
+  },
+  {
+   "q": "A 34-year-old man is stabbed at the front of the elbow and his median nerve is divided. He cannot bend the tips of his index and middle fingers, but he can still bend the tips of his ring and little fingers. What explains the difference?",
+   "options": [
+    "Flexor digitorum superficialis bends the fingertips and is supplied by the ulnar nerve",
+    "The parts of flexor digitorum profundus for the ring and little fingers are supplied by the ulnar nerve",
+    "Flexor carpi ulnaris inserts on the distal phalanges of the ring and little fingers",
+    "The median nerve was cut below its branches to the ring and little finger tendons"
+   ],
+   "answer": 1,
+   "why": "Bending a fingertip, the distal phalanx over the middle one, is the work of flexor digitorum profundus. This muscle has a double supply: the median nerve for the index and middle fingers, the ulnar nerve for the ring and little fingers. A median lesion therefore leaves the ring and little fingertips working.",
+   "notes": [
+    "Superficialis flexes the middle phalanx, not the fingertip, and it is supplied by the median nerve.",
+    "",
+    "Flexor carpi ulnaris inserts on the pisiform and flexes the wrist; it does not reach the fingers.",
+    "The median nerve gives no branch to the ring and little finger parts of profundus; the ulnar nerve does."
+   ],
+   "miss": [
+    "fds-tips-ulnar",
+    null,
+    "fcu-to-fingers",
+    "median-supplies-fdp-4-5"
+   ],
+   "tags": [
+    "clinical-case",
+    "Double supply of flexor digitorum profundus"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which muscle flexes the middle phalanx on the proximal one, and which flexes the distal phalanx on the middle one?",
+      "options": [
+       "Profundus the middle phalanx, superficialis the distal phalanx",
+       "Superficialis the middle phalanx, profundus the distal phalanx",
+       "Superficialis both phalanges",
+       "Flexor pollicis longus the distal phalanges of all fingers"
+      ],
+      "answer": 1,
+      "why": "Flexor digitorum superficialis inserts on the sides of the middle phalanges 2 to 5 and flexes them on the proximal phalanges. Flexor digitorum profundus inserts on the distal phalanges 2 to 5 and flexes them on the middle phalanges.",
+      "notes": [
+       "The roles are reversed: the deeper muscle reaches farther, to the distal phalanx.",
+       "",
+       "Superficialis stops at the middle phalanx.",
+       "Flexor pollicis longus acts on the thumb only."
+      ],
+      "tags": [
+       "Finger flexors"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old woman has a lesion of the posterior branch of the radial nerve at the point where it pierces supinator. She cannot extend her fingers, but she can still extend her wrist, which drifts toward the thumb side as she does so. Which muscles still extend her wrist? (choose all)",
+   "options": [
+    "Extensor carpi radialis longus",
+    "Extensor carpi radialis brevis",
+    "Extensor carpi ulnaris",
+    "Extensor digitorum",
+    "Brachioradialis"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The two radial wrist extensors belong to the lateral compartment and are supplied by the radial nerve itself, not its posterior branch, so they survive. Extensor carpi ulnaris and extensor digitorum are posterior compartment muscles supplied by the posterior branch, so they are paralysed. With only the radial extensors pulling on the 2nd and 3rd metacarpals, the wrist extends and drifts toward the thumb.",
+   "notes": [
+    "",
+    "",
+    "Extensor carpi ulnaris lies in the posterior compartment and is supplied by the posterior branch, so it is paralysed. Its loss is why the wrist drifts toward the thumb.",
+    "Extensor digitorum is a posterior compartment muscle supplied by the posterior branch; it is the reason she cannot extend her fingers.",
+    "Brachioradialis keeps its radial nerve supply, but it flexes the elbow; it does not extend the wrist."
+   ],
+   "miss": [
+    null,
+    null,
+    "ecu-lateral-compartment",
+    "extensor-digitorum-spared",
+    "brachioradialis-extends-wrist"
+   ],
+   "tags": [
+    "clinical-case",
+    "Posterior branch of the radial nerve"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which nerve supplies extensor carpi ulnaris?",
+      "options": [
+       "The ulnar nerve, as its name suggests",
+       "The posterior branch of the radial nerve",
+       "The radial nerve itself, like the lateral compartment",
+       "The median nerve"
+      ],
+      "answer": 1,
+      "why": "Extensor carpi ulnaris lies in the superficial layer of the posterior compartment. All posterior compartment muscles are supplied by the posterior motor branch of the radial nerve. Its name refers to its position on the ulnar side, not to its nerve.",
+      "notes": [
+       "The name gives its position; the ulnar nerve supplies only flexor carpi ulnaris and part of profundus in the forearm.",
+       "",
+       "The radial nerve itself supplies the lateral compartment: brachioradialis and the two radial wrist extensors.",
+       "The median nerve supplies most of the anterior compartment, not extensors."
+      ],
+      "tags": [
+       "Extensor carpi ulnaris"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 45-year-old woman wore tight handcuffs for several hours. She now has numbness over the lateral part of the back of her hand and the back of the first web space. Grip, wrist extension, finger extension and thumb movements are all normal. Which nerve was compressed?",
+   "options": [
+    "Posterior motor branch of the radial nerve",
+    "Median nerve at the wrist",
+    "Anterior sensory branch of the radial nerve",
+    "Ulnar nerve at the wrist",
+    "Radial nerve in the radial groove of the humerus"
+   ],
+   "answer": 2,
+   "why": "The skin of the lateral dorsum of the hand and the dorsal first web space is supplied by the anterior sensory branch of the radial nerve. A purely sensory deficit with normal muscles points to this branch alone, since it carries no motor fibres to the forearm muscles.",
+   "notes": [
+    "The posterior branch is motor: its lesion would stop finger extension and would leave this skin normal.",
+    "The median nerve supplies the palmar side of the lateral fingers, not the back of the hand.",
+    "",
+    "The ulnar nerve supplies the medial side of the hand.",
+    "A lesion this high would also weaken the wrist and finger extensors, and her strength is normal."
+   ],
+   "miss": [
+    "motor-branch-sensory",
+    "median-dorsum",
+    null,
+    "ulnar-lateral-hand",
+    "high-radial-pure-sensory"
+   ],
+   "tags": [
+    "clinical-case",
+    "Anterior sensory branch of the radial nerve"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "4": [
+     {
+      "q": "If the radial nerve were compressed higher, in the radial groove of the humerus, what would you expect beyond the numb skin?",
+      "options": [
+       "Loss of thumb flexion",
+       "Weak wrist and finger extension",
+       "Weak finger spreading",
+       "Loss of pronation"
+      ],
+      "answer": 1,
+      "why": "In the radial groove the radial nerve still carries the fibres for its lateral compartment muscles and its posterior branch. A lesion there weakens the wrist and finger extensors as well as numbing the skin. Thumb flexion and pronation depend on the median nerve.",
+      "notes": [
+       "Thumb flexion is done by flexor pollicis longus, supplied by the median nerve.",
+       "",
+       "Finger spreading is done by small muscles inside the hand, not by forearm muscles supplied by the radial nerve.",
+       "Pronation is done by pronator teres and pronator quadratus, supplied by the median nerve."
+      ],
+      "tags": [
+       "Radial nerve - level of lesion"
+      ],
+      "level": "application"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -9301,6 +10332,183 @@ SINA.lectures["anat1-hand-muscles"] = {
    "level": "recall",
    "sec": "s1",
    "answer": 3
+  },
+  {
+   "q": "A 29-year-old carpenter cuts deeply into the thenar eminence. Weeks later the eminence is flattened and he cannot bring the pulp of his thumb across the palm to meet the little finger. Yet he still presses his thumb firmly against the side of his index. Which nerve was cut?",
+   "options": [
+    "Ulnar nerve at the wrist",
+    "Thenar branch of the median nerve",
+    "Both the thenar branch of the median nerve and the ulnar nerve",
+    "Radial nerve"
+   ],
+   "answer": 1,
+   "why": "Bringing the thumb across to the little finger is opposition, and the flattened eminence means the median-supplied thenar muscles are paralysed. Pressing the thumb against the index is adduction, by adductor pollicis, which is supplied by the ulnar nerve. A working adductor shows the ulnar nerve is intact, so the cut is in the thenar branch of the median nerve alone.",
+   "notes": [
+    "The ulnar nerve supplies adductor pollicis, which still works, and it does not supply the opponens.",
+    "",
+    "If the ulnar nerve were cut too, adductor pollicis would be paralysed and he could not press the thumb against the index.",
+    "The radial nerve supplies no muscle of the thenar compartment."
+   ],
+   "miss": [
+    "ulnar-for-thenar-branch",
+    null,
+    "adductor-forgotten",
+    "radial-thenar"
+   ],
+   "tags": [
+    "clinical-case",
+    "Thenar branch of the median nerve"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which thumb muscles are supplied by the ulnar nerve? (choose all)",
+      "options": [
+       "Adductor pollicis",
+       "Deep head of flexor pollicis brevis",
+       "Opponens pollicis",
+       "Abductor pollicis brevis"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "multi": true,
+      "why": "All four thenar muscles take the thenar branch of the median nerve, except adductor pollicis and the deep head of flexor pollicis brevis, which take the ulnar nerve.",
+      "notes": [
+       "",
+       "",
+       "Opponens pollicis is supplied by the thenar branch of the median nerve.",
+       "Abductor pollicis brevis is supplied by the thenar branch of the median nerve."
+      ],
+      "tags": [
+       "Thenar innervation"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 19-year-old crushes his right hand in a machine. On testing, a card held between his straightened index and middle fingers is pulled out with almost no resistance, yet he spreads his fingers apart strongly. Which muscles are weak?",
+   "options": [
+    "Dorsal interossei",
+    "Adductor pollicis",
+    "Abductor digiti minimi",
+    "Palmar interossei",
+    "Opponens digiti minimi"
+   ],
+   "answer": 3,
+   "why": "Gripping a card between two straight fingers means pressing them together, which is adduction of the fingers. Adduction is the work of the palmar interossei; the dorsal interossei abduct, spreading the fingers apart. Strong spreading with weak gripping points to the palmar interossei.",
+   "notes": [
+    "The dorsal interossei spread the fingers, and spreading is strong.",
+    "Adductor pollicis adducts the thumb, not the index and middle fingers.",
+    "Abductor digiti minimi moves only the little finger, away from the others.",
+    "",
+    "Opponens digiti minimi acts on the little finger and plays no part in holding a card between the index and middle fingers."
+   ],
+   "miss": [
+    "dorsal-adduct",
+    "thumb-adductor-for-fingers",
+    "hypothenar-for-interossei",
+    null,
+    "hypothenar-for-interossei"
+   ],
+   "tags": [
+    "clinical-case",
+    "Palmar interossei"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "What do the dorsal and palmar interossei do?",
+      "options": [
+       "Dorsal adduct, palmar abduct the fingers",
+       "Dorsal abduct, palmar adduct the fingers",
+       "Both flex the fingers",
+       "Dorsal extend, palmar flex the fingers"
+      ],
+      "answer": 1,
+      "why": "The interossei lie in the middle palmar compartment and move the fingers sideways: the dorsal interossei abduct, spreading the fingers, and the palmar interossei adduct, bringing them together. A memory aid: DAB and PAD.",
+      "notes": [
+       "The roles are reversed.",
+       "",
+       "The lecture gives them sideways movements, abduction and adduction.",
+       "The lecture gives them sideways movements, not extension and flexion."
+      ],
+      "tags": [
+       "Interossei actions"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 33-year-old woman cuts the front of her wrist on broken glass. Only the ulnar nerve is divided; the median nerve is intact. Which thumb muscles keep their full nerve supply? (choose all)",
+   "options": [
+    "Abductor pollicis brevis",
+    "Opponens pollicis",
+    "Adductor pollicis",
+    "Superficial head of flexor pollicis brevis",
+    "Deep head of flexor pollicis brevis"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The thenar muscles take the thenar branch of the median nerve, with two exceptions supplied by the ulnar nerve: adductor pollicis and the deep head of flexor pollicis brevis. After an ulnar cut, abductor pollicis brevis, opponens pollicis and the superficial head of flexor pollicis brevis keep their supply.",
+   "notes": [
+    "",
+    "",
+    "Adductor pollicis is the deepest thenar muscle and is supplied by the ulnar nerve, so it is paralysed.",
+    "",
+    "The deep head of flexor pollicis brevis is supplied by the ulnar nerve, so it is paralysed; only the superficial head keeps working."
+   ],
+   "miss": [
+    null,
+    null,
+    "adductor-median",
+    null,
+    "fpb-all-median"
+   ],
+   "tags": [
+    "clinical-case",
+    "Ulnar nerve and the thumb"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "Adductor pollicis lies in the thenar compartment. Why is it paralysed after an ulnar nerve cut?",
+      "options": [
+       "It is a hypothenar muscle",
+       "It is one of the two thumb muscles that take the ulnar nerve",
+       "It lies in the middle palmar compartment with the interossei",
+       "It is supplied by the radial nerve, which runs with the ulnar"
+      ],
+      "answer": 1,
+      "why": "The thenar compartment holds four thumb muscles, superficial to deep: abductor pollicis brevis, opponens pollicis, flexor pollicis brevis and adductor pollicis. The thenar branch of the median nerve supplies them except adductor pollicis and the deep head of flexor pollicis brevis, which take the ulnar nerve.",
+      "notes": [
+       "It is the deepest thenar muscle, not a hypothenar one.",
+       "",
+       "The lecture places it in the thenar compartment.",
+       "The radial nerve supplies no thenar muscle."
+      ],
+      "tags": [
+       "Adductor pollicis"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -10492,6 +11700,177 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "level": "recall",
    "sec": "s1"
+  },
+  {
+   "q": "A 52-year-old woman wakes at night with tingling in her right hand. Compression of the median nerve in the carpal tunnel is suspected. Which finding would argue against that site?",
+   "options": [
+    "Numb pulp of the index finger",
+    "Weak opposition of the thumb",
+    "Numb palmar skin of the little finger",
+    "Numb lateral half of the ring finger",
+    "Tingling of the thumb pulp"
+   ],
+   "answer": 2,
+   "why": "The median nerve in the carpal tunnel supplies the palmar skin of the thumb, index, middle finger and lateral half of the ring finger, and it gives the thenar branch inside the tunnel. The little finger belongs to the ulnar nerve, which passes through Guyon's canal, outside the tunnel. A numb little finger therefore does not fit.",
+   "notes": [
+    "The index pulp is median territory, so this fits.",
+    "The thenar branch arises inside the tunnel and supplies opponens pollicis, so weak opposition fits.",
+    "",
+    "The lateral half of the ring finger is median territory; it is the medial half that is ulnar.",
+    "The thumb pulp is median territory, so this fits."
+   ],
+   "miss": [
+    "index-not-median",
+    "thenar-branch-outside-tunnel",
+    null,
+    "ring-finger-all-ulnar",
+    "thumb-not-median"
+   ],
+   "tags": [
+    "clinical-case",
+    "Carpal tunnel - which finding does not fit"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Where does the median nerve give off its thenar branch?",
+      "options": [
+       "In the forearm, well above the wrist",
+       "Inside the carpal tunnel",
+       "In Guyon's canal",
+       "At the first web space"
+      ],
+      "answer": 1,
+      "why": "The median nerve passes through the carpal tunnel and gives the thenar branch inside it, to abductor pollicis brevis, opponens pollicis and the superficial head of flexor pollicis brevis. Compression in the tunnel can therefore weaken opposition.",
+      "notes": [
+       "The lecture places its origin inside the tunnel.",
+       "",
+       "Guyon's canal carries the ulnar nerve and artery.",
+       "At its distal end the median nerve gives the interdigital nerves, not the thenar branch."
+      ],
+      "tags": [
+       "Thenar branch origin"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 24-year-old man slashes the medial side of his wrist and the ulnar artery is tied off. His fingers stay pink and warm. Which explains the preserved supply to the palm?",
+   "options": [
+    "The radial artery enters the carpal tunnel and takes over the superficial arch",
+    "The radial artery forms the deep arch, and its radiopalmar branch joins the superficial arch",
+    "The deep arch is formed by the ulnar artery and the radiopalmar artery",
+    "The interdigital arteries arise directly from the radial artery in the snuffbox",
+    "The ulnopalmar artery is a branch of the radial artery"
+   ],
+   "answer": 1,
+   "why": "Each arch joins one main artery to a branch of the other. The superficial arch is the ulnar artery plus the radiopalmar branch of the radial; the deep arch is the radial artery plus the ulnopalmar branch of the ulnar. With the ulnar artery tied, the radial artery still fills the deep arch directly and the superficial arch through its radiopalmar branch.",
+   "notes": [
+    "The radial artery never enters the carpal tunnel: it passes through the snuffbox to the back of the hand.",
+    "",
+    "This describes the superficial arch, not the deep one.",
+    "The interdigital arteries come from the arches, not straight from the radial artery.",
+    "The ulnopalmar artery is a branch of the ulnar artery, which goes deep."
+   ],
+   "miss": [
+    "radial-in-tunnel",
+    null,
+    "arches-swapped",
+    "interdigital-from-radial",
+    "ulnopalmar-from-radial"
+   ],
+   "tags": [
+    "clinical-case",
+    "Palmar arches"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which vessels form the superficial palmar arch?",
+      "options": [
+       "Radial artery and ulnopalmar artery",
+       "Ulnar artery and radiopalmar artery",
+       "Radial and ulnar arteries directly",
+       "Interdigital arteries of the 1st to 3rd spaces"
+      ],
+      "answer": 1,
+      "why": "The superficial arch, in front of the flexor tendons, is the ulnar artery joined by the radiopalmar branch of the radial. The deep arch, behind the tendons, is the radial artery joined by the ulnopalmar branch of the ulnar.",
+      "notes": [
+       "This pair forms the deep arch.",
+       "",
+       "Each arch joins one main artery with a branch of the other, not two main arteries.",
+       "The interdigital arteries arise from the arches; they do not form them."
+      ],
+      "tags": [
+       "Superficial palmar arch"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 31-year-old cuts his palm just above the web between the ring and little fingers, dividing the interdigital nerve of the 4th space before it splits. Which skin goes numb, and which nerve gives this branch?",
+   "options": [
+    "Facing sides of the ring and little fingers; median nerve",
+    "The whole little finger; deep branch of the ulnar nerve",
+    "Facing sides of the ring and little fingers; superficial branch of the ulnar nerve",
+    "Facing sides of the middle and ring fingers; median nerve",
+    "Facing sides of the ring and little fingers; deep branch of the ulnar nerve"
+   ],
+   "answer": 2,
+   "why": "Each interdigital nerve divides slightly above its web space into digital collateral nerves for the two facing sides of the fingers bounding that space. The median nerve gives the nerves of the 1st, 2nd and 3rd spaces. The 4th space nerve comes from the superficial branch of the ulnar nerve, which also gives the medial collateral nerve of the little finger.",
+   "notes": [
+    "The median nerve gives the interdigital nerves of the 1st to 3rd spaces only.",
+    "The medial side of the little finger has its own collateral nerve, which this cut spares; and the deep branch is motor.",
+    "",
+    "That is the 3rd space, a median nerve territory.",
+    "The deep branch of the ulnar nerve is motor; it passes behind the flexor tendons to the interossei, adductor pollicis and hypothenar muscles."
+   ],
+   "miss": [
+    "4th-space-median",
+    "whole-little-finger",
+    null,
+    "space-numbering",
+    "deep-branch-sensory"
+   ],
+   "tags": [
+    "clinical-case",
+    "Interdigital nerves"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "4": [
+     {
+      "q": "What does the deep branch of the ulnar nerve supply?",
+      "options": [
+       "The skin of the 4th space and the medial side of the little finger",
+       "The thenar muscles except adductor pollicis",
+       "The interossei, adductor pollicis and the hypothenar muscles",
+       "Flexor carpi ulnaris"
+      ],
+      "answer": 2,
+      "why": "The deep branch of the ulnar nerve is motor. It passes behind the flexor tendons and supplies the palmar and dorsal interossei, adductor pollicis and the hypothenar muscles. The skin is the job of the superficial branch.",
+      "notes": [
+       "This skin is supplied by the superficial branch.",
+       "Most thenar muscles take the thenar branch of the median nerve; the deep ulnar branch supplies only adductor pollicis among them.",
+       "",
+       "Flexor carpi ulnaris is supplied in the forearm, long before the hand."
+      ],
+      "tags": [
+       "Deep branch of the ulnar nerve"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -10649,23 +12028,28 @@ SINA.lectures["anat1-thorax-overview"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>The thorax is an irregular cylinder with a narrow <strong>superior thoracic aperture</strong> (open, continuous with the neck) and a wide <strong>inferior thoracic aperture</strong> closed by the <strong>diaphragm</strong>. Its cavity has three compartments: <strong>right and left pleural cavities</strong> (each around a lung) and the central <strong>mediastinum</strong>, which completely separates them and contains the heart, oesophagus, trachea, major nerves and great vessels. The pleural cavities extend <strong>above rib 1</strong> into the neck.</p>"
+   "title": "Shape, compartments and neighbouring regions",
+   "html": "<p>The thorax is an irregular <strong>cylinder</strong>: a narrow <strong>superior thoracic aperture</strong>, <strong>open</strong> into the root of the neck, and a large <strong>inferior thoracic aperture</strong>, <strong>closed by the diaphragm</strong>. Its musculoskeletal wall (vertebrae, ribs, muscles, sternum) is flexible and segmental.</p><p>The cavity, enclosed by the wall and the diaphragm, has <strong>three compartments</strong>: a <strong>right</strong> and a <strong>left pleural cavity</strong>, each around a lung, and the <strong>mediastinum</strong>, which separates them <strong>completely</strong>. The mediastinum is a thick, flexible midline partition holding the <strong>heart, oesophagus, trachea, major nerves</strong> and <strong>major systemic vessels</strong>; the lungs are not in it.</p><table><tr><th>Region</th><th>Relation to the thorax</th></tr><tr><td><strong>Neck</strong></td><td>Superior aperture opens into the root of the neck; each pleural cavity rises <strong>2-3 cm above rib 1</strong>. In the midline the <strong>trachea</strong> lies <strong>immediately anterior to the oesophagus</strong>; major vessels and nerves pass anteriorly and laterally.</td></tr><tr><td><strong>Upper limb</strong></td><td>An <strong>axillary inlet</strong> on each side of the superior aperture (see apertures section).</td></tr><tr><td><strong>Abdomen</strong></td><td>IVC through the central tendon at <strong>T8</strong>; oesophagus through the muscular part, just left of the midline, at <strong>T10</strong>; aorta <strong>behind</strong> the diaphragm in the midline at <strong>T12</strong>.</td></tr><tr><td><strong>Breast</strong></td><td>In the pectoral region; supplied by perforating branches of the <strong>internal thoracic</strong> vessels; medial part drains to <strong>parasternal</strong> nodes, lateral part to the <strong>axilla</strong>.</td></tr></table><p><strong>Conduit</strong>: the <strong>oesophagus, vagus nerves</strong> and <strong>thoracic duct</strong> pass right through the mediastinum between neck and abdomen; the <strong>phrenic nerves</strong> come from the neck to supply the diaphragm; the <strong>trachea, thoracic aorta</strong> and <strong>superior vena cava</strong> course within it to and from the thoracic organs.</p>"
   },
   {
    "id": "s1",
-   "title": "Surface anatomy and wall",
-   "html": "<p>Landmarks: <strong>clavicles</strong> (manubrium to acromion), <strong>jugular notch</strong> between their medial ends, <strong>sternal angle (of Louis)</strong> between manubrium and body, where <strong>rib 2</strong> articulates, at the <strong>T4-T5</strong> level. Vertical lines: <strong>midsternal</strong>, <strong>midclavicular</strong> (just medial to the nipple), <strong>anterior axillary</strong> (pectoralis major fold), <strong>midaxillary</strong>, <strong>posterior axillary</strong> (latissimus dorsi fold). The wall: 12 thoracic vertebrae and discs behind, 12 pairs of ribs with three layers of intercostal muscles laterally, the sternum and <strong>costal cartilages</strong> (mobility, elasticity) in front.</p>"
+   "title": "Surface anatomy, wall and breathing",
+   "html": "<p>Landmarks: the <strong>clavicles</strong> run from the manubrium to the acromion; the <strong>jugular notch</strong> lies between their medial ends; the <strong>sternal angle (of Louis)</strong> is the joint between <strong>manubrium</strong> and <strong>sternal body</strong>, where <strong>rib 2</strong> articulates, at the <strong>T4-T5</strong> level (count ribs from here).</p><table><tr><th>Vertical line</th><th>Dropped through</th></tr><tr><td>Midsternal</td><td>Centre of the sternum</td></tr><tr><td>Midclavicular</td><td>Middle of the clavicle, <strong>just medial to the nipple</strong></td></tr><tr><td>Anterior axillary</td><td>Anterior axillary fold (<strong>pectoralis major</strong>)</td></tr><tr><td>Midaxillary</td><td>Middle of the axilla, along the lateral thoracic wall, between the two folds</td></tr><tr><td>Posterior axillary</td><td>Posterior axillary fold (<strong>latissimus dorsi</strong>)</td></tr></table><p><strong>Wall</strong>: behind, <strong>12 thoracic vertebrae</strong> and their discs; at the sides, <strong>12 pairs of ribs</strong> with <strong>three layers</strong> of flat intercostal muscles; in front, the <strong>sternum</strong> and <strong>costal cartilages</strong> (mobility and elasticity). The skeleton anchors muscles of the neck, abdomen, back and upper limbs; arteries come from the <strong>subclavian artery</strong> and <strong>thoracic aorta</strong>.</p><p><strong>Breathing</strong>: a rib's posterior attachment is <strong>higher</strong> than its anterior one, so elevating it swings the <strong>anterior wall forward</strong> against the fixed posterior wall. Ribs change the <strong>anterior and lateral</strong> dimensions; the diaphragm changes the <strong>vertical</strong> one.</p>"
   },
   {
    "id": "s2",
-   "title": "Apertures and diaphragm",
-   "html": "<p><strong>Superior aperture</strong>: body of <strong>T1</strong>, medial margins of the first ribs, and the <strong>manubrium</strong> (upper margin at the T2-T3 disc level); tilted forward; head and neck structures pass through it vertically, upper limb structures pass over rib 1. <strong>Inferior aperture</strong>: body of <strong>T12</strong>, rib 12 and the end of rib 11, cartilages of ribs 7-10 (costal margin), and the <strong>xiphoid process</strong>; the xiphisternal joint lies at the T9-T10 disc level; the posterior margin is lower than the anterior. The <strong>diaphragm</strong> arises radially from the margins and converges on a <strong>central tendon</strong>; it forms two domes, the <strong>right higher</strong> (up to rib 5, above the liver). The <strong>oesophagus</strong> and <strong>inferior vena cava</strong> pierce it; the <strong>aorta</strong> passes behind it. Contraction flattens the domes and enlarges the thorax.</p>"
+   "title": "Apertures, axillary inlet and diaphragm",
+   "html": "<table><tr><th></th><th>Superior aperture</th><th>Inferior aperture</th></tr><tr><td>Behind</td><td>Body of <strong>T1</strong></td><td>Body of <strong>T12</strong></td></tr><tr><td>Sides</td><td><strong>Medial</strong> margin of rib 1</td><td>Rib 12 and distal end of rib 11; cartilages of <strong>ribs 7-10</strong> (costal margin)</td></tr><tr><td>Front</td><td><strong>Manubrium</strong> (its upper margin at the T2-T3 disc)</td><td><strong>Xiphoid process</strong>; costal margin meets the sternum at the <strong>T9-T10 disc</strong></td></tr><tr><td>Margin</td><td>Bone only</td><td>Bone, cartilage and ligaments; large and expandable</td></tr><tr><td>Plane</td><td>Oblique, <strong>facing anteriorly</strong> (rib 1 slopes down from T1 to the manubrium)</td><td>Posterior margin <strong>lower</strong> than the anterior</td></tr><tr><td>State</td><td><strong>Open</strong> to the neck</td><td><strong>Closed</strong> by the diaphragm</td></tr></table><p>Slide 17 writes \"superior margin = disc TII-TIII\" without naming the bone: it is the upper margin of the <strong>manubrium</strong> (jugular notch, T2) at that level; the aperture's posterior margin is T1.</p><p>Head and neck structures pass <strong>vertically</strong> through the superior aperture; upper limb vessels and the proximal <strong>brachial plexus</strong> pass <strong>over rib 1</strong> and the top of the pleural cavity. Each <strong>axillary inlet</strong> is triangular: <strong>clavicle</strong> in front, <strong>superior margin of the scapula</strong> behind, <strong>lateral margin of rib 1</strong> as its medial base, and the medial margin of the <strong>coracoid process</strong> at its lateral apex.</p><p><strong>Diaphragm</strong>: fibres arise <strong>radially</strong> from the aperture margins and converge on a <strong>central tendon</strong>; the posterior attachment is <strong>lower</strong> than the anterior. It balloons into two domes; the <strong>right is higher</strong>, reaching <strong>rib 5</strong>. Contraction lowers the domes and enlarges the thorax vertically.</p><table><tr><th>Structure</th><th>Route</th><th>Level</th></tr><tr><td>Inferior vena cava</td><td>Pierces the <strong>central tendon</strong>, into the right side of the mediastinum</td><td><strong>T8</strong></td></tr><tr><td>Oesophagus</td><td>Penetrates the <strong>muscular part</strong>, just left of the midline</td><td><strong>T10</strong></td></tr><tr><td>Aorta</td><td>Passes <strong>behind</strong> the diaphragm, in the midline</td><td><strong>T12</strong></td></tr></table><p><strong>Protection</strong>: besides heart, lungs and great vessels, the cage covers the <strong>liver</strong> (under the right dome), <strong>stomach and spleen</strong> (under the left) and the <strong>superior poles of the kidneys</strong>, which rest on the diaphragm in front of <strong>rib 12</strong> on the right and <strong>ribs 11-12</strong> on the left.</p>"
   },
   {
    "id": "s3",
    "title": "Mediastinum and pleural cavities",
-   "html": "<p>The <strong>mediastinum</strong> runs from sternum to vertebrae and from the superior to the inferior aperture. A plane through the <strong>sternal angle</strong> and the <strong>T4-T5 disc</strong> divides it into <strong>superior</strong> and <strong>inferior</strong> parts; the inferior is split by the pericardium into <strong>anterior</strong> (sternum to pericardium), <strong>middle</strong> (pericardium and heart) and <strong>posterior</strong> (pericardium to vertebrae). Each <strong>pleural cavity</strong> is lined by pleura: <strong>parietal pleura</strong> on the walls, reflecting at the lung <strong>root</strong> (airway, pulmonary vessels, lymphatics, nerves) into <strong>visceral pleura</strong> on the lung, with only a potential space between them. The lungs do not fill the cavity completely, leaving <strong>recesses</strong> for expansion; the largest and clinically most important is the <strong>costodiaphragmatic recess</strong>, where fluid collects (pleural effusion).</p>"
+   "html": "<p>The <strong>mediastinum</strong> runs from <strong>sternum to thoracic vertebrae</strong> and from the <strong>superior to the inferior aperture</strong>. A plane through the <strong>sternal angle</strong> and the <strong>T4-T5 disc</strong> divides it into superior and inferior parts; the <strong>pericardium</strong> splits the inferior part.</p><table><tr><th>Division</th><th>Limits</th><th>Contents from the slides</th></tr><tr><td>Superior</td><td>Above the T4-T5 plane</td><td>Trachea; start of the oesophagus; thymus</td></tr><tr><td>Anterior</td><td>Sternum to pericardium</td><td>Thymus (with the superior)</td></tr><tr><td>Middle</td><td>The pericardium itself</td><td><strong>Heart</strong> and pericardium</td></tr><tr><td>Posterior</td><td>Pericardium to thoracic vertebrae</td><td>Oesophagus continuing down</td></tr></table><p>The <strong>T4-T5 plane</strong> also marks the start and end of the <strong>aortic arch</strong>, the <strong>tracheal bifurcation</strong> and the superior limit of the <strong>pulmonary trunk</strong>; the brachiocephalic veins join to form the SVC one level higher, at T3. The thymus educates T lymphocytes against self antigens.</p><p>Each <strong>pleural cavity</strong>, beside the mediastinum, is completely lined by <strong>pleura</strong>, a mesothelial membrane. <strong>Parietal pleura</strong> lines the walls; at the lung <strong>root</strong> (airway, pulmonary vessels, lymphatics, nerves) it reflects onto the lung as <strong>visceral pleura</strong>, leaving only a <strong>potential space</strong>. The lung does not fill the cavity: <strong>recesses</strong> hold no lung and allow for volume changes in breathing. The <strong>costodiaphragmatic recess</strong>, inferiorly between the wall and diaphragm, is the largest and clinically most important; effusions collect there.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Vertebral levels and dermatomes",
+   "html": "<table><tr><th>Level</th><th>Landmark</th></tr><tr><td>T2</td><td>Jugular notch</td></tr><tr><td>T3</td><td>Base of the spine of the scapula; brachiocephalic veins form the SVC</td></tr><tr><td>T4-T5</td><td>Sternal angle, rib 2, tracheal bifurcation, aortic arch begins and ends</td></tr><tr><td>T7</td><td>Inferior angle of the scapula</td></tr><tr><td>T8</td><td>Caval hiatus</td></tr><tr><td>T9</td><td>Xiphoid process</td></tr><tr><td>T10</td><td>Oesophageal hiatus</td></tr><tr><td>T12</td><td>Aortic hiatus</td></tr></table><p><strong>Dermatomes</strong>: <strong>T1</strong> lies mostly in the upper limb, so <strong>T2</strong> is the highest thoracic dermatome on the anterior chest wall. The anterosuperior trunk (\"T-shirt neckline\") is <strong>C4</strong>, via supraclavicular branches of the cervical plexus. <strong>T4</strong> is the nipple line, <strong>T6</strong> the xiphoid process; T7-T12 follow the ribs onto the abdominal wall.</p>"
   }
  ],
  "exam": [
@@ -10678,7 +12062,9 @@ SINA.lectures["anat1-thorax-overview"] = {
   "Inferior aperture: T12, ribs 11-12, costal cartilages 7-10, xiphoid.",
   "Right dome of diaphragm higher (rib 5); oesophagus and IVC pierce it, aorta passes behind.",
   "Mediastinum: superior / inferior (anterior, middle, posterior) at the sternal angle plane.",
-  "Parietal and visceral pleura; costodiaphragmatic recess is the largest."
+  "Parietal and visceral pleura; costodiaphragmatic recess is the largest.",
+  "Kidney superior poles: rib 12 on the right, ribs 11-12 on the left.",
+  "Dermatomes: T2 highest on the chest, C4 neckline, T4 nipple, T6 xiphoid."
  ],
  "visual": {
   "kind": "model",
@@ -10695,8 +12081,8 @@ SINA.lectures["anat1-thorax-overview"] = {
       "Superior mediastinum",
       "(above sternal angle)"
      ],
-     "lx": 380.0,
-     "ly": 48.0
+     "lx": 380,
+     "ly": 48
     },
     "ant": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"40\" y=\"150\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -10704,8 +12090,8 @@ SINA.lectures["anat1-thorax-overview"] = {
       "Anterior: sternum",
       "↔ pericardium"
      ],
-     "lx": 140.0,
-     "ly": 178.0
+     "lx": 140,
+     "ly": 178
     },
     "mid": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"280\" y=\"150\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -10713,8 +12099,8 @@ SINA.lectures["anat1-thorax-overview"] = {
       "Middle: pericardium",
       "+ heart"
      ],
-     "lx": 380.0,
-     "ly": 178.0
+     "lx": 380,
+     "ly": 178
     },
     "post": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"520\" y=\"150\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -10722,8 +12108,8 @@ SINA.lectures["anat1-thorax-overview"] = {
       "Posterior: pericardium",
       "↔ vertebrae"
      ],
-     "lx": 620.0,
-     "ly": 178.0
+     "lx": 620,
+     "ly": 178
     },
     "plane": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"280\" y=\"270\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -10731,16 +12117,16 @@ SINA.lectures["anat1-thorax-overview"] = {
       "Plane: sternal angle ↔",
       "T4-T5 disc"
      ],
-     "lx": 380.0,
-     "ly": 298.0
+     "lx": 380,
+     "ly": 298
     }
    },
    "arrows": {
     "sup": [
      {
       "t": [
-       280.0,
-       28.0
+       280,
+       28
       ],
       "d": [
        -70,
@@ -10752,8 +12138,8 @@ SINA.lectures["anat1-thorax-overview"] = {
     "ant": [
      {
       "t": [
-       40.0,
-       158.0
+       40,
+       158
       ],
       "d": [
        -70,
@@ -10765,8 +12151,8 @@ SINA.lectures["anat1-thorax-overview"] = {
     "mid": [
      {
       "t": [
-       280.0,
-       158.0
+       280,
+       158
       ],
       "d": [
        -70,
@@ -10778,8 +12164,8 @@ SINA.lectures["anat1-thorax-overview"] = {
     "post": [
      {
       "t": [
-       520.0,
-       158.0
+       520,
+       158
       ],
       "d": [
        -70,
@@ -10791,8 +12177,8 @@ SINA.lectures["anat1-thorax-overview"] = {
     "plane": [
      {
       "t": [
-       280.0,
-       278.0
+       280,
+       278
       ],
       "d": [
        -70,
@@ -10806,15 +12192,69 @@ SINA.lectures["anat1-thorax-overview"] = {
  },
  "mcqs": [
   {
-   "q": "The sternal angle marks the articulation of which rib?",
+   "q": "The sternal angle of Louis is the articulation between:",
    "options": [
-    "Rib 1",
-    "Rib 2",
-    "Rib 4",
-    "Rib 7"
+    "The sternal body and the xiphoid process",
+    "The manubrium and the sternal body",
+    "The manubrium and the medial ends of the clavicles",
+    "The manubrium and the first costal cartilages"
    ],
    "answer": 1,
-   "why": "At the T4-T5 level.",
+   "why": "The sternal angle is the joint between the manubrium and the body of the sternum; rib 2 articulates with the sternum there, at the T4-T5 vertebral level.",
+   "notes": [
+    "The sternal body meets the xiphoid process lower down, at the xiphoid end of the sternum, level with T9.",
+    "",
+    "The medial ends of the clavicles flank the jugular notch at the top of the manubrium.",
+    "Rib 1 joins the manubrium itself; the sternal angle is where rib 2 articulates."
+   ],
+   "tags": [
+    "sternal angle - manubriosternal joint"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "sternal-angle-vs-xiphisternal",
+    null,
+    "sternal-angle-vs-jugular-notch",
+    "sternal-angle-rib-1"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/06.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 6
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which rib articulates with the sternum at the sternal angle?",
+   "options": [
+    "Rib 2",
+    "Rib 1",
+    "Rib 4",
+    "Rib 3"
+   ],
+   "answer": 0,
+   "why": "The costal cartilage of rib 2 articulates at the sternal angle, which makes the angle the reference point for counting ribs on the chest wall.",
+   "notes": [
+    "",
+    "Rib 1 attaches to the manubrium above the angle, hidden behind the clavicle.",
+    "Rib 4 joins the sternal body lower still; T4 is the vertebral level of the angle, not its rib.",
+    "Rib 3 joins the sternal body below the angle."
+   ],
+   "tags": [
+    "sternal angle - rib 2",
+    "counting ribs"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "sternal-angle-rib-1",
+    "rib-vs-vertebral-level",
+    "sternal-angle-rib-3"
+   ],
    "slides": [
     {
      "src": "files/slides/anat1-thorax-overview/06.jpg",
@@ -10827,52 +12267,125 @@ SINA.lectures["anat1-thorax-overview"] = {
      "n": 41
     }
    ],
-   "notes": [
-    "Rib 1 joins the manubrium above, near the clavicle.",
-    "Rib 2's cartilage joins at the angle: the counting landmark.",
-    "Lower, on the sternal body.",
-    "Joins near the xiphisternal junction."
-   ]
+   "followUps": {}
   },
   {
-   "q": "The sternal angle lies at the vertebral level of:",
+   "q": "The sternal angle lies in the same horizontal plane as:",
    "options": [
-    "T9-T10",
-    "T1",
-    "T4-T5",
-    "T2-T3"
+    "The disc between T9 and T10",
+    "The body of T1",
+    "The disc between T4 and T5",
+    "The disc between T2 and T3"
    ],
    "answer": 2,
-   "why": "Also the plane dividing the mediastinum.",
+   "why": "A horizontal plane through the sternal angle passes through the intervertebral disc between T4 and T5.",
+   "notes": [
+    "The T9-T10 disc is level with the joint between the costal margin and the sternum.",
+    "The body of T1 is the posterior boundary of the superior thoracic aperture.",
+    "",
+    "Too high: that is near the jugular notch, at T2, at the top of the manubrium."
+   ],
+   "tags": [
+    "sternal angle - T4-T5 level"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "sternal-angle-vs-xiphisternal",
+    "sternal-angle-vs-superior-aperture",
+    null,
+    "sternal-angle-level-too-high"
+   ],
    "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/06.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 6
+    },
     {
      "src": "files/slides/anat1-thorax-overview/25.jpg",
      "lec": "Thorax part 1: overview",
      "n": 25
-    },
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The horizontal plane through the disc between T4 and T5:",
+   "options": [
+    "Marks where the brachiocephalic veins join to form the superior vena cava",
+    "Separates the superior from the inferior mediastinum",
+    "Is the level at which the trachea bifurcates",
+    "Passes through the caval opening of the diaphragm",
+    "Marks where the arch of the aorta begins and ends"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The T4-T5 plane passes through the sternal angle and rib 2. It separates the superior and inferior mediastinum, marks the start and end of the aortic arch and the superior limit of the pulmonary trunk, and is where the trachea divides into the main bronchi.",
+   "notes": [
+    "The landmark table puts the union of the brachiocephalic veins into the superior vena cava at T3, one level higher.",
+    "",
+    "",
+    "The caval opening is much lower, at T8.",
+    ""
+   ],
+   "tags": [
+    "transverse thoracic plane - T4-T5"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "t4-plane-vs-svc-formation",
+    null,
+    null,
+    "t4-plane-vs-caval-opening",
+    null
+   ],
+   "slides": [
     {
      "src": "files/slides/anat1-thorax-overview/41.jpg",
      "lec": "Thorax part 1: overview",
      "n": 41
+    },
+    {
+     "src": "files/slides/anat1-thorax-overview/58.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 58
     }
    ],
-   "notes": [
-    "That is near the xiphoid.",
-    "That is the superior aperture.",
-    "Disc between T4 and T5.",
-    "Too high: that is the jugular notch."
-   ]
+   "followUps": {}
   },
   {
-   "q": "The midclavicular line passes:",
+   "q": "Which vertical line of the anterior chest wall passes just medial to the nipple?",
    "options": [
-    "Through the scapula",
-    "Just medial to the nipple",
-    "Along the sternum",
-    "Through the axilla"
+    "Midaxillary line",
+    "Anterior axillary line",
+    "Midsternal line",
+    "Midclavicular line"
    ],
-   "answer": 1,
-   "why": "Dropped from the middle of the clavicle.",
+   "answer": 3,
+   "why": "The midclavicular line is dropped through the middle of the clavicle and passes just medial to the nipple.",
+   "notes": [
+    "The midaxillary line runs through the middle of the axilla, on the lateral wall.",
+    "The anterior axillary line is dropped through the anterior axillary fold of pectoralis major, lateral to the nipple.",
+    "The midsternal line runs down the centre of the sternum.",
+    ""
+   ],
+   "tags": [
+    "surface lines - midclavicular"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "midaxillary-vs-midclavicular",
+    "anterior-axillary-vs-midclavicular",
+    "midsternal-vs-midclavicular",
+    null
+   ],
    "slides": [
     {
      "src": "files/slides/anat1-thorax-overview/07.jpg",
@@ -10880,105 +12393,79 @@ SINA.lectures["anat1-thorax-overview"] = {
      "n": 7
     }
    ],
-   "notes": [
-    "That is the scapular line, on the back.",
-    "Dropped from mid-clavicle, just medial to the nipple.",
-    "That is the midsternal line.",
-    "That is the axillary lines."
-   ]
+   "followUps": {}
   },
   {
-   "q": "The inferior thoracic aperture is closed by the:",
+   "q": "The midaxillary line:",
    "options": [
-    "Sternum",
-    "Pericardium",
-    "Diaphragm",
-    "Pleura"
+    "Is dropped through the posterior axillary fold",
+    "Runs along the lateral border of the thoracic wall",
+    "Lies between the folds of pectoralis major and latissimus dorsi",
+    "Is dropped through the middle of the axilla",
+    "Passes just medial to the nipple"
    ],
-   "answer": 2,
-   "why": "The superior aperture is open.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-overview/10.jpg",
-     "lec": "Thorax part 1: overview",
-     "n": 10
-    }
+   "answers": [
+    1,
+    2,
+    3
    ],
+   "multi": true,
+   "why": "The midaxillary line drops through the middle of the axilla along the lateral thoracic wall, between the anterior axillary fold of pectoralis major and the posterior axillary fold of latissimus dorsi.",
    "notes": [
-    "The sternum is part of the cage wall.",
-    "Surrounds the heart.",
-    "Diaphragm closes it.",
-    "Lines the cavity, doesn't close it."
-   ]
+    "That is the posterior axillary line, through the fold of latissimus dorsi.",
+    "",
+    "",
+    "",
+    "That is the midclavicular line, dropped from the middle of the clavicle."
+   ],
+   "tags": [
+    "surface lines - axillary lines"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "midaxillary-vs-posterior-axillary",
+    null,
+    null,
+    null,
+    "midaxillary-vs-midclavicular"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which forms the superior thoracic aperture?",
+   "q": "Which pairs of vertebral level and landmark are correct?",
    "options": [
-    "Clavicles only",
-    "T4, rib 2, sternal angle",
-    "T12, rib 12, xiphoid",
-    "T1, first ribs, manubrium"
+    "T6: base of the spine of the scapula",
+    "T7: inferior angle of the scapula",
+    "T2: jugular notch",
+    "T9: oesophageal hiatus of the diaphragm",
+    "T12: caval hiatus of the diaphragm"
    ],
-   "answer": 3,
-   "why": "Continuity with the neck.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-overview/10.jpg",
-     "lec": "Thorax part 1: overview",
-     "n": 10
-    },
-    {
-     "src": "files/slides/anat1-thorax-overview/17.jpg",
-     "lec": "Thorax part 1: overview",
-     "n": 17
-    }
+   "answers": [
+    1,
+    2
    ],
+   "multi": true,
+   "why": "Vertebral landmarks of the thorax: T2 jugular notch, T3 base of the scapular spine, T4 sternal angle, T7 inferior angle of the scapula, T8 caval hiatus, T9 xiphoid process, T10 oesophageal hiatus, T12 aortic hiatus.",
    "notes": [
-    "The clavicles lie above it.",
-    "That is the sternal angle plane.",
-    "That is the inferior aperture.",
-    "T1, first ribs and manubrium."
-   ]
-  },
-  {
-   "q": "Which dome of the diaphragm is higher?",
-   "options": [
-    "Neither",
-    "Both equal",
-    "Left",
-    "Right"
+    "The base of the spine of the scapula is at T3.",
+    "",
+    "",
+    "T9 is the xiphoid process; the oesophageal hiatus is at T10.",
+    "The caval hiatus is at T8; T12 is the aortic hiatus."
    ],
-   "answer": 3,
-   "why": "Reaches rib 5.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-overview/22.jpg",
-     "lec": "Thorax part 1: overview",
-     "n": 22
-    },
-    {
-     "src": "files/slides/anat1-thorax-overview/41.jpg",
-     "lec": "Thorax part 1: overview",
-     "n": 41
-    }
+   "tags": [
+    "vertebral landmarks of the thorax"
    ],
-   "notes": [
-    "One is higher.",
-    "They are not level.",
-    "The left sits over the stomach, lower.",
-    "Right dome, over the liver."
-   ]
-  },
-  {
-   "q": "Which structure passes behind the diaphragm rather than through it?",
-   "options": [
-    "Inferior vena cava",
-    "Aorta",
-    "Oesophagus",
-    "Phrenic nerve"
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "scapular-spine-level",
+    null,
+    null,
+    "oesophageal-hiatus-level",
+    "caval-vs-aortic-hiatus-level"
    ],
-   "answer": 1,
-   "why": "Through the aortic hiatus behind.",
    "slides": [
     {
      "src": "files/slides/anat1-thorax-overview/58.jpg",
@@ -10986,124 +12473,496 @@ SINA.lectures["anat1-thorax-overview"] = {
      "n": 58
     }
    ],
-   "notes": [
-    "Goes through the central tendon (T8).",
-    "Behind it, through the aortic hiatus.",
-    "Goes through the muscle (T10).",
-    "Runs on the diaphragm and supplies it."
-   ]
+   "followUps": {}
   },
   {
-   "q": "The mediastinum is divided into superior and inferior parts by a plane through the:",
+   "q": "The inferior vena cava pierces the central tendon of the diaphragm near vertebral level:",
    "options": [
-    "Sternal angle plane",
-    "Xiphoid",
-    "Jugular notch",
-    "Clavicles"
-   ],
-   "answer": 0,
-   "why": "Transverse thoracic plane.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-overview/25.jpg",
-     "lec": "Thorax part 1: overview",
-     "n": 25
-    },
-    {
-     "src": "files/slides/anat1-thorax-overview/59.jpg",
-     "lec": "Thorax part 1: overview",
-     "n": 59
-    }
-   ],
-   "notes": [
-    "Sternal angle (T4-T5).",
-    "Much lower (T9).",
-    "Top of the manubrium.",
-    "Not a mediastinal plane."
-   ]
-  },
-  {
-   "q": "The middle mediastinum contains the:",
-   "options": [
-    "Heart and pericardium",
-    "Thymus",
-    "Oesophagus",
-    "Sympathetic chain"
-   ],
-   "answer": 0,
-   "why": "Anterior: between sternum and pericardium.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-overview/26.jpg",
-     "lec": "Thorax part 1: overview",
-     "n": 26
-    }
-   ],
-   "notes": [
-    "Heart and pericardium.",
-    "Superior/anterior mediastinum.",
-    "Posterior mediastinum.",
-    "Posterior, paravertebral."
-   ]
-  },
-  {
-   "q": "The pleura lining the thoracic wall is the:",
-   "options": [
-    "Pericardium",
-    "Parietal pleura",
-    "Visceral pleura",
-    "Endothoracic fascia"
+    "T4",
+    "T8",
+    "T10",
+    "T12"
    ],
    "answer": 1,
-   "why": "Visceral pleura covers the lung.",
+   "why": "The inferior vena cava passes through the central tendon at T8 to enter the right side of the mediastinum; the oesophagus passes at T10 and the aorta at T12.",
+   "notes": [
+    "T4 is the sternal angle plane, far above the diaphragm.",
+    "",
+    "T10 is the oesophageal hiatus, in the muscular part of the diaphragm.",
+    "T12 is the aortic hiatus, behind the diaphragm."
+   ],
+   "tags": [
+    "diaphragm openings - inferior vena cava T8"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "caval-level-sternal-angle",
+    null,
+    "caval-vs-oesophageal-level",
+    "caval-vs-aortic-level"
+   ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/28.jpg",
+     "src": "files/slides/anat1-thorax-overview/22.jpg",
      "lec": "Thorax part 1: overview",
-     "n": 28
+     "n": 22
+    },
+    {
+     "src": "files/slides/anat1-thorax-overview/58.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 58
     }
    ],
-   "notes": [
-    "Surrounds the heart.",
-    "Lines the wall.",
-    "Covers the lung itself.",
-    "Lies outside the parietal pleura."
-   ]
+   "followUps": {}
   },
   {
-   "q": "The largest pleural recess is the:",
+   "q": "The oesophagus, as it passes from the mediastinum into the abdomen:",
    "options": [
-    "Costodiaphragmatic",
-    "Costomediastinal",
-    "Retrosternal",
-    "Apical"
+    "Penetrates the muscular part of the diaphragm",
+    "Enters the abdomen just to the right of the midline",
+    "Lies just to the left of the midline",
+    "Passes at about vertebral level T10",
+    "Pierces the central tendon with the inferior vena cava"
    ],
-   "answer": 0,
-   "why": "Clinically most important.",
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The oesophagus penetrates the muscular part of the diaphragm and enters the abdomen just to the left of the midline at T10. Only the inferior vena cava goes through the central tendon, at T8.",
+   "notes": [
+    "",
+    "It enters the abdomen just to the left of the midline.",
+    "",
+    "",
+    "Only the inferior vena cava goes through the central tendon, at T8."
+   ],
+   "tags": [
+    "diaphragm openings - oesophagus T10"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "oesophagus-side-of-midline",
+    null,
+    null,
+    "oesophagus-vs-ivc-opening"
+   ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/29.jpg",
+     "src": "files/slides/anat1-thorax-overview/22.jpg",
      "lec": "Thorax part 1: overview",
-     "n": 29
+     "n": 22
     }
    ],
-   "notes": [
-    "The largest and lowest.",
-    "Smaller, in front.",
-    "Not a pleural recess.",
-    "The cupula, not a recess."
-   ]
+   "followUps": {}
   },
   {
-   "q": "The pleural cavities extend:",
+   "q": "Which structure leaves the thorax by passing posterior to the diaphragm rather than through it?",
    "options": [
-    "Above the level of rib 1",
-    "Only below rib 2",
-    "Only to the diaphragm",
-    "Into the abdomen"
+    "Aorta",
+    "Inferior vena cava",
+    "Oesophagus",
+    "Phrenic nerve"
    ],
    "answer": 0,
-   "why": "Into the root of the neck.",
+   "why": "The aorta passes posterior to the diaphragm in the midline at T12; the oesophagus and the inferior vena cava penetrate it.",
+   "notes": [
+    "",
+    "The inferior vena cava pierces the central tendon at T8.",
+    "The oesophagus penetrates the muscular part at T10.",
+    "The phrenic nerves come down from the neck to penetrate and supply the diaphragm."
+   ],
+   "tags": [
+    "diaphragm openings - aorta T12"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "aorta-vs-ivc",
+    "aorta-vs-oesophagus",
+    "phrenic-behind-diaphragm"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/22.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The domes of the diaphragm:",
+   "options": [
+    "The stomach and spleen lie under the right dome",
+    "The left dome rises higher, to rib 4",
+    "Much of the liver lies under the right dome",
+    "The right dome is higher than the left",
+    "The right dome reaches as far as rib 5"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The diaphragm balloons up into two domes; the right is higher, reaching rib 5, with much of the liver beneath it. The stomach and spleen lie under the left dome.",
+   "notes": [
+    "The stomach and spleen lie under the left dome; the liver is under the right.",
+    "The left dome is the lower one; the right dome is higher, reaching rib 5.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "diaphragm - domes"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "dome-contents-swapped",
+    "left-dome-higher",
+    null,
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/22.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Muscle fibres of the diaphragm:",
+   "options": [
+    "Converge into a large central tendon",
+    "Change thoracic volume mainly from front to back",
+    "Arise radially from the margins of the inferior thoracic aperture",
+    "Have a posterior attachment superior to the anterior one"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Diaphragm fibres arise radially from the margins of the inferior aperture and converge on a central tendon. The posterior attachment is inferior to the anterior one, and the diaphragm changes thoracic volume in the vertical direction.",
+   "notes": [
+    "",
+    "The diaphragm acts vertically; the front-to-back change comes from the ribs.",
+    "",
+    "The posterior attachment is inferior to the anterior attachment, like the posterior margin of the aperture."
+   ],
+   "tags": [
+    "diaphragm - attachments and central tendon"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "diaphragm-direction",
+    null,
+    "diaphragm-attachment-levels"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Skeletal elements of the inferior thoracic aperture include:",
+   "options": [
+    "The xiphoid process",
+    "The distal cartilaginous ends of ribs 7 to 10",
+    "The body of T12",
+    "Rib 12 and the distal end of rib 11",
+    "The body of T10"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The inferior aperture is bounded by the body of T12 behind, rib 12 and the end of rib 11 posterolaterally, the cartilages of ribs 7 to 10, and the xiphoid process in front.",
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    "The posterior element is the body of T12; T10 is the level of the oesophageal hiatus."
+   ],
+   "tags": [
+    "inferior thoracic aperture - boundaries"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    null,
+    null,
+    null,
+    "inferior-aperture-vertebra"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The superior thoracic aperture is formed by:",
+   "options": [
+    "The body of T1 posteriorly",
+    "The medial margin of rib 1 on each side",
+    "The clavicles anteriorly",
+    "The lateral margin of rib 1 on each side",
+    "The manubrium anteriorly"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The superior aperture is ringed by bone: the body of T1 behind, the medial margins of the first ribs at the sides and the manubrium in front.",
+   "notes": [
+    "",
+    "",
+    "The clavicles lie in front of the axillary inlets, not around the superior aperture.",
+    "The lateral margin of rib 1 is the medial boundary of each axillary inlet.",
+    ""
+   ],
+   "tags": [
+    "superior thoracic aperture - boundaries"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    null,
+    "clavicle-in-superior-aperture",
+    "rib1-lateral-vs-medial-margin",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Because the first ribs slope down from T1 to the manubrium, the plane of the superior thoracic aperture:",
+   "options": [
+    "Is horizontal, level with the body of T1",
+    "Is oblique, facing somewhat posteriorly",
+    "Is vertical, facing the root of the neck",
+    "Is oblique, facing somewhat anteriorly"
+   ],
+   "answer": 3,
+   "why": "The first ribs slope inferiorly from T1 behind to the manubrium in front, so the aperture's plane is oblique and faces somewhat anteriorly.",
+   "notes": [
+    "The manubrium lies lower than T1, so the plane is tilted, not horizontal.",
+    "The front of the ring is lower than the back, so the plane faces forward, not backward.",
+    "The aperture is a ring set at an oblique angle, not a vertical opening.",
+    ""
+   ],
+   "tags": [
+    "superior thoracic aperture - obliquity"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    "aperture-horizontal",
+    "aperture-faces-posteriorly",
+    "aperture-vertical",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/17.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The inferior thoracic aperture:",
+   "options": [
+    "Has a costal margin-sternum joint level with the T9-T10 disc",
+    "Is surrounded by bone alone, with no cartilage or ligament",
+    "Is open, allowing continuity with the abdomen",
+    "Has its posterior margin inferior to its anterior margin",
+    "Is narrower than the superior thoracic aperture"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "The inferior aperture is large and expandable, its margin made of bone, cartilage and ligaments, and it is closed by the diaphragm. Its posterior margin is lower than the anterior, and the costal margin meets the sternum level with the T9-T10 disc.",
+   "notes": [
+    "",
+    "Bone, cartilage and ligaments together form its margin.",
+    "The diaphragm closes it; it is the superior aperture that is open, into the neck.",
+    "",
+    "It is the large opening; the superior aperture is the narrow one."
+   ],
+   "tags": [
+    "inferior thoracic aperture - features"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "inferior-aperture-bone-only",
+    "inferior-aperture-open",
+    null,
+    "inferior-aperture-size"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/10.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 10
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Vessels and nerves passing between the thorax and the upper limb:",
+   "options": [
+    "Pass through the inferior thoracic aperture",
+    "Pass vertically through the middle of the superior aperture",
+    "Pass over rib 1 and the top of the pleural cavity",
+    "Pass between rib 1 and rib 2 behind the clavicle"
+   ],
+   "answer": 2,
+   "why": "Upper limb structures, the large blood vessels and proximal brachial plexus, pass over rib 1 and the superior part of the pleural cavity; structures of the head and neck pass more vertically through the superior aperture.",
+   "notes": [
+    "The inferior aperture is closed by the diaphragm and leads to the abdomen.",
+    "That is the route of structures passing between the head and neck and the thorax.",
+    "",
+    "They cross over rib 1, not through the first intercostal space."
+   ],
+   "tags": [
+    "superior thoracic aperture - upper limb route"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    "upper-limb-inferior-aperture",
+    "upper-limb-vs-neck-route",
+    null,
+    "upper-limb-intercostal-route"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/30.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 30
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The axillary inlet is bounded by:",
+   "options": [
+    "The medial margin of rib 1 medially",
+    "The clavicle anteriorly",
+    "The coracoid process at its lateral apex",
+    "The manubrium anteriorly",
+    "The superior margin of the scapula posteriorly"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Each axillary inlet is triangular: the superior margin of the scapula behind, the clavicle in front, the lateral margin of rib 1 as its medial base, and the medial margin of the coracoid process at its lateral apex.",
+   "notes": [
+    "Its medial boundary is the lateral margin of rib 1; the medial margin belongs to the superior aperture.",
+    "",
+    "",
+    "The manubrium is the anterior boundary of the superior thoracic aperture.",
+    ""
+   ],
+   "tags": [
+    "axillary inlet - boundaries"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "rib1-lateral-vs-medial-margin",
+    null,
+    null,
+    "manubrium-in-axillary-inlet",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "At the root of the neck, in the midline, the trachea lies:",
+   "options": [
+    "Immediately anterior to the oesophagus",
+    "Directly to the left of the oesophagus",
+    "Immediately posterior to the oesophagus",
+    "Directly to the right of the oesophagus"
+   ],
+   "answer": 0,
+   "why": "Between the neck and the superior mediastinum the trachea lies in the midline immediately in front of the oesophagus; major vessels and nerves pass anteriorly and laterally.",
+   "notes": [
+    "",
+    "They lie one in front of the other in the midline, not side by side.",
+    "The oesophagus is the posterior one of the pair, behind the trachea.",
+    "They lie one in front of the other in the midline, not side by side."
+   ],
+   "tags": [
+    "root of the neck - trachea and oesophagus"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    null,
+    "trachea-oesophagus-side-by-side",
+    "trachea-oesophagus-order",
+    "trachea-oesophagus-side-by-side"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/30.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 30
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "How far does the superior aspect of each pleural cavity extend above rib 1 into the neck?",
+   "options": [
+    "About 15 to 20 cm",
+    "About 2 to 3 cm",
+    "About 8 to 10 cm",
+    "Not at all, it stops below rib 1"
+   ],
+   "answer": 1,
+   "why": "Each pleural cavity rises 2 to 3 cm above rib 1 into the root of the neck, through the superior thoracic aperture.",
+   "notes": [
+    "Far too high: the pleural cavity rises only 2 to 3 cm above rib 1.",
+    "",
+    "Far too high: the pleural cavity rises only 2 to 3 cm above rib 1.",
+    "The pleural cavities do extend above the level of rib 1, into the neck."
+   ],
+   "tags": [
+    "pleural cavity - extension above rib 1"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    "pleural-apex-height",
+    null,
+    "pleural-apex-height",
+    "pleura-below-rib1"
+   ],
    "slides": [
     {
      "src": "files/slides/anat1-thorax-overview/13.jpg",
@@ -11116,15 +12975,566 @@ SINA.lectures["anat1-thorax-overview"] = {
      "n": 30
     }
    ],
-   "notes": [
-    "The cupula rises into the neck.",
-    "They go above rib 1.",
-    "They reach lower than the lungs but not past the diaphragm.",
-    "The diaphragm separates them."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The thoracic cavity:",
+   "options": [
+    "Has a superior aperture closed by the diaphragm",
+    "Holds the lungs within the mediastinum",
+    "Has two pleural cavities completely separated by the mediastinum",
+    "Has pleural cavities that communicate in front of the heart",
+    "Has three major compartments"
+   ],
+   "answers": [
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The cavity, enclosed by the thoracic wall and the diaphragm, has three major compartments: a right and a left pleural cavity, each around a lung, and the mediastinum, which separates them completely.",
+   "notes": [
+    "The superior aperture is open into the neck; the diaphragm closes the inferior aperture.",
+    "Each lung lies in its own pleural cavity, on either side of the mediastinum.",
+    "",
+    "The mediastinum separates the two pleural cavities completely.",
+    ""
+   ],
+   "tags": [
+    "thoracic cavity - compartments"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    "superior-aperture-closed",
+    "lungs-in-mediastinum",
+    null,
+    "pleural-cavities-communicate",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/10.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 10
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The thoracic wall is expandable because:",
+   "options": [
+    "Most of its ribs articulate with the rest of the wall by true, mobile joints",
+    "Its ribs are fused to the bodies of the thoracic vertebrae",
+    "Its ribs have a shape and orientation that let them swing upward",
+    "Its skeleton is a single rigid bony ring with no joints"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "The wall expands because most ribs articulate with the other parts of the wall by true joints that allow movement, and because of the shape and orientation of the ribs: each slopes down from its posterior to its anterior attachment, so raising it moves the front of the wall forward.",
+   "notes": [
+    "",
+    "The ribs articulate with the vertebrae by true, mobile joints; they are not fused.",
+    "",
+    "The wall is jointed at the ribs, and costal cartilages add mobility and elasticity."
+   ],
+   "tags": [
+    "thoracic wall - why it is expandable"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    null,
+    "ribs-fused-to-vertebrae",
+    null,
+    "rigid-thoracic-cage"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The mediastinum extends:",
+   "options": [
+    "From the pericardium to the vertebrae, below the sternal angle only",
+    "From the sternum to the thoracic vertebrae, above the sternal angle only",
+    "From the sternum to the pericardium, between the two apertures",
+    "From the sternum to the thoracic vertebrae, between the two apertures"
+   ],
+   "answer": 3,
+   "why": "The mediastinum runs from the sternum in front to the thoracic vertebrae behind, and from the superior to the inferior thoracic aperture.",
+   "notes": [
+    "Pericardium to vertebrae, below the sternal angle, is only the posterior mediastinum.",
+    "The part above the sternal angle is only the superior mediastinum.",
+    "Sternum to pericardium is only the anterior mediastinum.",
+    ""
+   ],
+   "tags": [
+    "mediastinum - extent"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "mediastinum-vs-posterior",
+    "mediastinum-vs-superior",
+    "mediastinum-vs-anterior",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "On a CT scan, a mass lies below the sternal angle, between the back of the pericardium and the thoracic vertebrae. It is in the:",
+   "options": [
+    "Anterior mediastinum",
+    "Superior mediastinum",
+    "Posterior mediastinum",
+    "Middle mediastinum"
+   ],
+   "answer": 2,
+   "why": "Below the T4-T5 plane the pericardium splits the inferior mediastinum: anterior between sternum and pericardium, middle the pericardium and heart, posterior between pericardium and thoracic vertebrae.",
+   "notes": [
+    "The anterior mediastinum lies in front of the pericardium, behind the sternum.",
+    "The superior mediastinum lies above the plane of the sternal angle.",
+    "",
+    "The middle mediastinum is the pericardium and the heart themselves."
+   ],
+   "tags": [
+    "mediastinum - posterior division"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    "posterior-vs-anterior-mediastinum",
+    "inferior-vs-superior-mediastinum",
+    null,
+    "posterior-vs-middle-mediastinum"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/26.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 26
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which statements on mediastinal contents are correct?",
+   "options": [
+    "The thymus lies in the posterior mediastinum",
+    "The thymus lies in the superior and anterior mediastina",
+    "The trachea lies in the middle mediastinum, beside the heart",
+    "The trachea lies in the superior mediastinum",
+    "The oesophagus runs from the superior into the posterior mediastinum"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The trachea lies in the superior mediastinum; the oesophagus starts there and continues into the posterior mediastinum; the thymus, which educates T lymphocytes against self antigens, lies in the superior and anterior mediastina.",
+   "notes": [
+    "The thymus is in front, in the superior and anterior mediastina.",
+    "",
+    "The middle mediastinum is defined by its occupant, the heart and pericardium; the trachea is superior.",
+    "",
+    ""
+   ],
+   "tags": [
+    "mediastinum - trachea, oesophagus, thymus"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "thymus-posterior",
+    null,
+    "trachea-middle-mediastinum",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/59.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 59
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which pleura lines the walls of the pleural cavity, and which covers the lung?",
+   "options": [
+    "Parietal on the walls, visceral on the lung",
+    "Visceral on both the walls and the lung",
+    "Visceral on the walls, parietal on the lung",
+    "Parietal on both the walls and the lung"
+   ],
+   "answer": 0,
+   "why": "Parietal pleura lines the walls of the cavity; at the lung root it reflects from the mediastinum onto the surface of the lung as visceral pleura.",
+   "notes": [
+    "",
+    "The walls are lined by parietal pleura; only the lung surface is visceral.",
+    "The layers are the other way round: parietal lines the walls, visceral covers the lung.",
+    "The lung surface is covered by visceral pleura, reflected from the parietal layer at the root."
+   ],
+   "tags": [
+    "pleura - parietal and visceral"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "visceral-on-walls",
+    "parietal-vs-visceral",
+    "parietal-on-lung"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/28.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Each pleural cavity:",
+   "options": [
+    "Is filled completely by its lung",
+    "Lies within the mediastinum",
+    "Communicates with the abdomen through the diaphragm",
+    "Is completely lined by a mesothelial membrane, the pleura",
+    "Normally holds only a potential space between its two layers"
+   ],
+   "answers": [
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Each pleural cavity is completely lined by pleura, a mesothelial membrane, with only a potential space between its two layers. The lung does not fill the cavity completely, and the diaphragm closes it off from the abdomen.",
+   "notes": [
+    "The lung leaves recesses that hold no lung, used when lung volume changes.",
+    "The pleural cavities lie on either side of the mediastinum.",
+    "The diaphragm closes the inferior aperture and seals the cavity from the abdomen.",
+    "",
+    ""
+   ],
+   "tags": [
+    "pleural cavity - lining and potential space"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "lung-fills-cavity",
+    "pleura-in-mediastinum",
+    "pleural-cavity-communicates-abdomen",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/28.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The root attaching each lung to the mediastinum is formed by:",
+   "options": [
+    "The pulmonary blood vessels",
+    "The oesophagus",
+    "The thoracic duct",
+    "Lymphatic tissue and nerves",
+    "The airway"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Each lung stays attached to the mediastinum by a root made of the airway, the pulmonary blood vessels, lymphatic tissue and nerves.",
+   "notes": [
+    "",
+    "The oesophagus runs through the mediastinum from neck to abdomen, not into the lung.",
+    "The thoracic duct runs through the mediastinum from abdomen to neck, not into the lung.",
+    "",
+    ""
+   ],
+   "tags": [
+    "lung root - components"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "oesophagus-in-lung-root",
+    "thoracic-duct-in-lung-root",
+    null,
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Pleural recesses:",
+   "options": [
+    "Include the costodiaphragmatic recess, the largest one",
+    "Accommodate changes in lung volume during breathing",
+    "Are parts of the pleural cavity that hold no lung",
+    "Are largest at the apex, above rib 1"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The lung does not fill its pleural cavity, leaving recesses that accommodate changes in lung volume. The costodiaphragmatic recess, inferiorly between the thoracic wall and the diaphragm, is the largest and clinically most important.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The apex is the part of the cavity that rises into the neck; the largest recess is the costodiaphragmatic one, at the bottom."
+   ],
+   "tags": [
+    "pleural recesses - costodiaphragmatic"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    null,
+    null,
+    "largest-recess-apex"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/29.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 29
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The thoracic wall:",
+   "options": [
+    "Has three layers of flat muscles spanning the intercostal spaces",
+    "Has costal cartilages that add mobility and elasticity",
+    "Has two layers of flat muscles in each intercostal space",
+    "Is formed posteriorly by twelve thoracic vertebrae and their discs",
+    "Gives attachment to muscles of the neck, abdomen, back and upper limb"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The wall is twelve thoracic vertebrae and discs behind, twelve pairs of ribs with three layers of flat intercostal muscles at the sides, and the sternum and costal cartilages in front; its skeleton anchors muscles of the neck, abdomen, back and upper limbs.",
+   "notes": [
+    "",
+    "",
+    "There are three layers of flat muscles in each intercostal space.",
+    "",
+    ""
+   ],
+   "tags": [
+    "thoracic wall - components"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    "intercostal-layers",
+    null,
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A rib's posterior attachment is superior to its anterior attachment. When the rib is elevated, it:",
+   "options": [
+    "Moves the anterior wall backward, narrowing the cavity",
+    "Changes the volume of the thorax only in the vertical direction",
+    "Moves the posterior wall backward relative to the fixed anterior wall",
+    "Moves the anterior wall forward relative to the fixed posterior wall"
+   ],
+   "answer": 3,
+   "why": "Ribs slope down from back to front, so raising a rib swings the anterior thoracic wall forward against the fixed posterior wall, enlarging the cavity from front to back.",
+   "notes": [
+    "Elevation moves the front of the rib forward and widens the cavity.",
+    "Vertical change is the diaphragm's job; the ribs change the anterior and lateral dimensions.",
+    "The posterior wall, on the vertebral column, is the fixed part.",
+    ""
+   ],
+   "tags": [
+    "breathing - rib elevation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    "rib-elevation-narrows",
+    "ribs-vertical-only",
+    "fixed-wall-swapped",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Contraction of the diaphragm enlarges the thorax mainly by:",
+   "options": [
+    "Pushing the sternum forward, increasing the anterior dimension",
+    "Lowering the domes, increasing the vertical dimension",
+    "Elevating the ribs, increasing the lateral dimension",
+    "Raising the domes, increasing the vertical dimension"
+   ],
+   "answer": 1,
+   "why": "When the diaphragm contracts the domes lose height and the thoracic volume increases in the vertical direction; rib movements change the lateral and anterior dimensions.",
+   "notes": [
+    "Forward movement of the anterior wall comes from rib elevation.",
+    "",
+    "Lateral enlargement comes from rib movements, not from the diaphragm.",
+    "Raised domes would shrink the thorax; contraction lowers them."
+   ],
+   "tags": [
+    "breathing - diaphragm"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    "diaphragm-vs-rib-movement",
+    null,
+    "diaphragm-vs-rib-movement",
+    "diaphragm-rises-on-contraction"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which structures pass completely through the mediastinum between the neck and the abdomen?",
+   "options": [
+    "The vagus nerves",
+    "The trachea",
+    "The thoracic duct",
+    "The superior vena cava",
+    "The oesophagus"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The mediastinum is a conduit: the oesophagus, the vagus nerves and the thoracic duct cross it between the abdomen and the neck. The trachea, thoracic aorta and superior vena cava course within it to and from the thoracic organs.",
+   "notes": [
+    "",
+    "The trachea runs within the mediastinum to the lungs; it does not reach the abdomen.",
+    "",
+    "The superior vena cava runs within the mediastinum to the heart.",
+    ""
+   ],
+   "tags": [
+    "mediastinum - conduit"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "miss": [
+    null,
+    "trachea-through-thorax",
+    null,
+    "svc-through-thorax",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The superior poles of the kidneys:",
+   "options": [
+    "Lie below the diaphragm, outside the cage",
+    "Lie in front of rib 12 on the right",
+    "Rest on the diaphragm within the thoracic cage",
+    "Lie in front of ribs 11 and 12 on the left",
+    "Lie in front of ribs 11 and 12 on the right"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The thorax protects upper abdominal viscera as well as the heart and lungs: the superior poles of the kidneys rest on the diaphragm, in front of rib 12 on the right and in front of ribs 11 and 12 on the left.",
+   "notes": [
+    "They rest on the diaphragm, under the cover of the lower ribs.",
+    "",
+    "",
+    "",
+    "On the right only rib 12 lies behind the pole; ribs 11 and 12 cover the left pole."
+   ],
+   "tags": [
+    "protection - kidney poles"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "kidney-poles-outside-cage",
+    null,
+    null,
+    null,
+    "kidney-rib-sides-swapped"
+   ],
+   "followUps": {},
+   "slides": []
+  },
+  {
+   "q": "Dermatomes of the thorax:",
+   "options": [
+    "T2 is the highest thoracic dermatome on the anterior chest wall",
+    "T10 supplies the skin over the xiphoid process",
+    "T1 lies mostly on the trunk rather than the upper limb",
+    "C4 supplies no skin on the trunk",
+    "T4 corresponds to the nipple line"
+   ],
+   "answers": [
+    0,
+    4
+   ],
+   "multi": true,
+   "why": "T1 lies mostly in the upper limb, so T2 is the highest thoracic dermatome on the anterior chest wall. C4, via supraclavicular branches of the cervical plexus, supplies the anterosuperior trunk. T4 is the nipple line and T6 the xiphoid process.",
+   "notes": [
+    "",
+    "Skin over the xiphoid process is supplied by T6.",
+    "T1 lies mostly in the upper limb, not on the trunk.",
+    "C4 reaches the anterosuperior trunk through supraclavicular branches of the cervical plexus.",
+    ""
+   ],
+   "tags": [
+    "dermatomes - thorax"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "xiphoid-dermatome",
+    "t1-on-trunk",
+    "c4-trunk",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/58.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 58
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which division of the mediastinum does the arrow mark?",
    "target": "sup",
    "options": [
     "Middle mediastinum",
@@ -11133,10 +13543,27 @@ SINA.lectures["anat1-thorax-overview"] = {
     "Superior mediastinum"
    ],
    "answer": 3,
-   "why": "The arrow points to: Superior mediastinum. Above the plane through the sternal angle and the T4-T5 disc."
+   "why": "The arrow points to: Superior mediastinum. Above the plane through the sternal angle and the T4-T5 disc.",
+   "notes": [
+    "The middle mediastinum, the pericardium and heart, lies below the sternal angle plane.",
+    "The posterior mediastinum lies below the plane, between pericardium and vertebrae.",
+    "The anterior mediastinum lies below the plane, between sternum and pericardium.",
+    ""
+   ],
+   "tags": [
+    "mediastinum - superior division"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "superior-vs-middle",
+    "superior-vs-posterior",
+    "superior-vs-anterior",
+    null
+   ]
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Name the compartment at the arrow.",
    "target": "ant",
    "options": [
     "Posterior mediastinum",
@@ -11145,10 +13572,27 @@ SINA.lectures["anat1-thorax-overview"] = {
     "Transverse thoracic plane"
    ],
    "answer": 1,
-   "why": "The arrow points to: Anterior mediastinum. Between the sternum and the pericardium."
+   "why": "The arrow points to: Anterior mediastinum. Between the sternum and the pericardium.",
+   "notes": [
+    "The posterior mediastinum lies behind the pericardium, in front of the vertebrae.",
+    "",
+    "The superior mediastinum lies above the sternal angle plane.",
+    "The transverse thoracic plane is a level, not a compartment."
+   ],
+   "tags": [
+    "mediastinum - anterior division"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "anterior-vs-posterior",
+    null,
+    "anterior-vs-superior",
+    "compartment-vs-plane"
+   ]
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The arrow points to which part of the mediastinum?",
    "target": "mid",
    "options": [
     "Transverse thoracic plane",
@@ -11157,10 +13601,27 @@ SINA.lectures["anat1-thorax-overview"] = {
     "Middle mediastinum"
    ],
    "answer": 3,
-   "why": "The arrow points to: Middle mediastinum. The pericardium and the heart."
+   "why": "The arrow points to: Middle mediastinum. The pericardium and the heart.",
+   "notes": [
+    "The transverse thoracic plane is a level, not a compartment.",
+    "The superior mediastinum lies above the sternal angle plane.",
+    "The anterior mediastinum lies between the sternum and the pericardium.",
+    ""
+   ],
+   "tags": [
+    "mediastinum - middle division"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "compartment-vs-plane",
+    "middle-vs-superior",
+    "middle-vs-anterior",
+    null
+   ]
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Identify the division of the inferior mediastinum indicated by the arrow.",
    "target": "post",
    "options": [
     "Superior mediastinum",
@@ -11169,10 +13630,27 @@ SINA.lectures["anat1-thorax-overview"] = {
     "Middle mediastinum"
    ],
    "answer": 2,
-   "why": "The arrow points to: Posterior mediastinum. Between the pericardium and the thoracic vertebrae."
+   "why": "The arrow points to: Posterior mediastinum. Between the pericardium and the thoracic vertebrae.",
+   "notes": [
+    "The superior mediastinum lies above the sternal angle plane.",
+    "The anterior mediastinum lies between the sternum and the pericardium.",
+    "",
+    "The middle mediastinum is the pericardium and the heart."
+   ],
+   "tags": [
+    "mediastinum - posterior division"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "posterior-vs-superior",
+    "posterior-vs-anterior",
+    null,
+    "posterior-vs-middle"
+   ]
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "What does the arrow indicate on this schematic?",
    "target": "plane",
    "options": [
     "Posterior mediastinum",
@@ -11181,7 +13659,195 @@ SINA.lectures["anat1-thorax-overview"] = {
     "Anterior mediastinum"
    ],
    "answer": 2,
-   "why": "The arrow points to: Transverse thoracic plane. Sternal angle (rib 2) to the T4-T5 intervertebral disc."
+   "why": "The arrow points to: Transverse thoracic plane. Sternal angle (rib 2) to the T4-T5 intervertebral disc.",
+   "notes": [
+    "The posterior mediastinum is a compartment below the plane.",
+    "The middle mediastinum is a compartment below the plane.",
+    "",
+    "The anterior mediastinum is a compartment below the plane."
+   ],
+   "tags": [
+    "transverse thoracic plane"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "plane-vs-compartment",
+    "plane-vs-compartment",
+    null,
+    "plane-vs-compartment"
+   ]
+  },
+  {
+   "q": "A 20-year-old man is stabbed just above the medial third of his right clavicle. The wound looks shallow and lies in the neck, yet within minutes he is short of breath and breath sounds are reduced over the right chest. How can a neck wound reach the pleural cavity?",
+   "options": [
+    "The costodiaphragmatic recess extends up behind the clavicle",
+    "The pleural cavities lie inside the mediastinum, which opens into the neck",
+    "Each pleural cavity rises 2 to 3 cm above rib 1 into the root of the neck",
+    "The superior thoracic aperture lies horizontally, level with the clavicles",
+    "The axillary inlet opens straight into the pleural cavity"
+   ],
+   "answer": 2,
+   "why": "The superior thoracic aperture opens into the root of the neck, and the top of each pleural cavity rises 2 to 3 cm above rib 1 into it. A wound just above the medial clavicle can therefore open the pleural cavity, letting air in and the lung collapse.",
+   "notes": [
+    "The costodiaphragmatic recess is the lowest part of the cavity, between the wall and the diaphragm.",
+    "The mediastinum lies between the two pleural cavities; the lungs and pleural cavities are outside it.",
+    "",
+    "The aperture is oblique, facing forward, because rib 1 slopes down from T1 to the manubrium; this is not why the pleura reaches the neck.",
+    "The axillary inlet passes over rib 1 and the top of the pleural cavity; it carries limb vessels and nerves and does not open into the cavity."
+   ],
+   "miss": [
+    "recess-up-high",
+    "pleura-in-mediastinum",
+    null,
+    "aperture-horizontal",
+    "axillary-inlet-opens-pleura"
+   ],
+   "tags": [
+    "clinical-case",
+    "Pleural cavity in the root of the neck"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {
+    "1": [
+     {
+      "q": "What are the compartments of the thoracic cavity, and where are the lungs?",
+      "options": [
+       "Three: two pleural cavities and the mediastinum; each lung lies in a pleural cavity",
+       "Two: the mediastinum, which holds both lungs, and the pericardium",
+       "Three: the mediastinum holds the lungs, and the two pleural cavities hold only fluid",
+       "One cavity shared by the heart and lungs"
+      ],
+      "answer": 0,
+      "why": "The cavity enclosed by the wall and the diaphragm has three compartments: a right and a left pleural cavity, each around a lung, and the mediastinum between them, which holds the heart, oesophagus, trachea, major nerves and vessels but not the lungs.",
+      "notes": [
+       "",
+       "The lungs are not in the mediastinum.",
+       "The lungs lie in the pleural cavities, not the mediastinum.",
+       "The mediastinum separates the two pleural cavities completely."
+      ],
+      "tags": [
+       "Compartments of the thorax"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 25-year-old footballer is kicked in the left flank from behind and fractures his left 11th and 12th ribs. Blood then appears in his urine. Which organ, resting on the diaphragm just in front of these ribs, was most likely bruised?",
+   "options": [
+    "Liver",
+    "Superior pole of the left kidney",
+    "Superior pole of the right kidney",
+    "Spleen",
+    "Left lung"
+   ],
+   "answer": 1,
+   "why": "The thoracic cage protects some abdominal organs. The superior poles of the kidneys rest on the diaphragm in front of rib 12 on the right and ribs 11 and 12 on the left. A left-sided fracture of ribs 11 and 12, with blood in the urine, points to the left kidney.",
+   "notes": [
+    "The liver lies under the right dome, on the other side.",
+    "",
+    "The right kidney lies in front of the right rib 12, on the other side of the body.",
+    "The spleen also lies on the left under the diaphragm, but injuring it would not put blood in the urine.",
+    "The lung lies above the diaphragm, and a bruised lung would not cause blood in the urine."
+   ],
+   "miss": [
+    "liver-left",
+    null,
+    "wrong-side-kidney",
+    "spleen-haematuria",
+    "lung-haematuria"
+   ],
+   "tags": [
+    "clinical-case",
+    "Kidneys behind the lower ribs"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "2": [
+     {
+      "q": "Which ribs lie behind the superior pole of each kidney?",
+      "options": [
+       "Right: rib 12; left: ribs 11 and 12",
+       "Right: ribs 11 and 12; left: rib 12",
+       "Both: ribs 10 to 12",
+       "Both: rib 12 only"
+      ],
+      "answer": 0,
+      "why": "The superior poles of the kidneys rest on the diaphragm in front of rib 12 on the right and ribs 11 and 12 on the left. The left kidney sits a little higher, so it is covered by one more rib.",
+      "notes": [
+       "",
+       "The sides are reversed: the left kidney reaches rib 11.",
+       "Rib 10 is not listed in front of the kidneys.",
+       "On the left, rib 11 also covers the kidney."
+      ],
+      "tags": [
+       "Kidney levels"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man has air under tension in his right pleural cavity. The doctor must insert a needle in the 2nd intercostal space on the midclavicular line, and she cannot see the ribs under his chest muscles. How should she find this point?",
+   "options": [
+    "Find the jugular notch, take the first rib felt beside it as rib 2, and use the space below it",
+    "Count up from the costal margin to the second rib above it",
+    "Find the sternal angle, follow rib 2 laterally to the space below it, on a line through the middle of the clavicle",
+    "Find the xiphoid process at T9 and count up eight spaces",
+    "Find the sternal angle, follow rib 2 laterally to the space below it, on the anterior axillary line"
+   ],
+   "answer": 2,
+   "why": "The sternal angle, the palpable ridge at the junction of manubrium and body, is where rib 2 joins the sternum, so it is the reference for counting ribs. The space just below rib 2 is the 2nd intercostal space. The midclavicular line drops from the middle of the clavicle, just medial to the nipple. Within the space the needle passes just above rib 3, away from the vessels and nerve under rib 2.",
+   "notes": [
+    "The jugular notch lies between the clavicles; ribs are counted from the sternal angle, where rib 2 joins.",
+    "The costal margin is made of cartilages 7 to 10, so counting from it is unreliable and does not reach rib 2.",
+    "",
+    "The xiphoid process is a landmark for T9, not a starting point for counting ribs.",
+    "The space is right, but the anterior axillary line drops from the anterior axillary fold, far lateral to the midclavicular line."
+   ],
+   "miss": [
+    "count-from-jugular-notch",
+    "count-from-costal-margin",
+    null,
+    "count-from-xiphoid",
+    "wrong-vertical-line"
+   ],
+   "tags": [
+    "clinical-case",
+    "Counting ribs from the sternal angle"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "4": [
+     {
+      "q": "Where do the vertical lines of the chest wall run?",
+      "options": [
+       "Midclavicular: from the middle of the clavicle, just medial to the nipple",
+       "Midclavicular: through the anterior axillary fold",
+       "Anterior axillary: through the centre of the sternum",
+       "Posterior axillary: through the anterior axillary fold"
+      ],
+      "answer": 0,
+      "why": "The midclavicular line drops from the middle of the clavicle, just medial to the nipple. Within the space the needle passes just above rib 3, away from the vessels and nerve under rib 2. The anterior axillary line follows the anterior axillary fold, made by pectoralis major, and the posterior axillary line the posterior fold, made by latissimus dorsi. The midsternal line runs through the centre of the sternum.",
+      "notes": [
+       "",
+       "The anterior axillary fold gives the anterior axillary line.",
+       "The centre of the sternum gives the midsternal line.",
+       "The posterior axillary line follows the posterior fold, made by latissimus dorsi."
+      ],
+      "tags": [
+       "Vertical lines of the chest"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -11322,7 +13988,12 @@ SINA.lectures["anat1-thorax-overview"] = {
    "t": "note",
    "html": "The <strong>right dome</strong> of the diaphragm is <strong>higher</strong> (liver), reaching about rib 5. The <strong>inferior aperture</strong> is closed by the diaphragm; the superior aperture is open to the neck."
   }
- ]
+ ],
+ "examProfile": {
+  "weight": 0,
+  "target": 40,
+  "styleNote": "No past-paper questions are linked to this lecture; style follows the Year 1 Anatomy partial exam: a topic stem ending in a colon ('The thoracic cavity:'), four or five statements, choose all with two to four right. Wrong lines swap a vertebral level (T8/T10/T12 openings, T2/T4 landmarks), a side (liver under the left dome), a mediastinal division (thymus posterior) or a boundary (medial versus lateral margin of rib 1)."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["anat1-thorax-osteology"] = {
@@ -11336,23 +14007,28 @@ SINA.lectures["anat1-thorax-osteology"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>The thoracic skeleton is the <strong>12 thoracic vertebrae</strong> behind, the <strong>12 pairs of ribs</strong> at the sides and the <strong>sternum</strong> with the <strong>costal cartilages</strong> in front. It protects the heart, lungs and great vessels and anchors the muscles that support the shoulder girdle and move the upper limbs. Landmarks: jugular notch, <strong>sternal angle</strong> (rib 2, T4-T5), <strong>xiphoid process</strong> (T9), <strong>costal margins</strong> (cartilages 7-10).</p>"
+   "title": "Thoracic skeleton: parts, roles and landmarks",
+   "html": "<p>The thoracic skeleton has three parts: the <strong>12 thoracic vertebrae posteriorly</strong>, the <strong>12 pairs of ribs laterally</strong>, and the <strong>sternum and costal cartilages anteriorly</strong>. The costal cartilages secure the ribs to the sternum. The 12 thoracic vertebrae articulate with the 12 pairs of ribs.</p>\n<p>Roles: a protective cage around the <strong>heart, lungs and great vessels</strong>; attachment for the back and chest muscles that support the shoulder girdle (scapula, clavicle) and move the upper limbs; and, through its joints, the <strong>elasticity</strong> that allows breathing movements. The bones are identified on a chest X-ray and on CT.</p>\n<table><tr><th>Palpable landmark</th><th>What it is</th><th>Level</th></tr>\n<tr><td>Jugular notch</td><td>Superior border of the manubrium, between the medial ends of the clavicles</td><td></td></tr>\n<tr><td>Sternal angle (of Louis)</td><td>Manubriosternal joint; rib 2 articulates here</td><td>T4-T5</td></tr>\n<tr><td>Xiphoid process</td><td>Inferior pointed projection of the sternum</td><td>T9 body</td></tr>\n<tr><td>Costal margin</td><td><strong>Costal cartilages 7 to 10</strong>; ribs 11 and 12 end freely in the flank</td><td></td></tr></table>"
   },
   {
    "id": "s1",
    "title": "Sternum",
-   "html": "<p>Three parts. <strong>Manubrium</strong>: jugular notch flanked by the <strong>sternoclavicular joints</strong> (the only bony link between upper limb and axial skeleton); receives rib 1. <strong>Sternal angle (of Louis)</strong>: manubriosternal junction, a palpable ridge marking <strong>rib 2</strong> (so all ribs can be counted), the <strong>T4-T5</strong> level, the <strong>start and end of the aortic arch</strong> and the <strong>tracheal bifurcation</strong>. <strong>Body</strong>: articulates with costal cartilages 2-7 (demifacet for 2, facets for 3-6, demifacet for 7). <strong>Xiphoid process</strong>: smallest part, at <strong>T9</strong>, variable in shape, cartilaginous then ossified.</p>"
+   "html": "<p>A flat bone with three elements, top to bottom: the broad <strong>manubrium</strong>, the narrow longitudinal <strong>body</strong> and the small <strong>xiphoid process</strong>. It lies in front of the vertebral column and has <strong>no joint with it</strong>: it reaches the vertebrae only through the ribs and cartilages.</p>\n<table><tr><th>Part</th><th>Features</th></tr>\n<tr><td>Manubrium</td><td><strong>Jugular notch</strong> on its superior border, flanked on each side by a synovial <strong>sternoclavicular joint</strong>, the <strong>only bony attachment between the upper limb and the axial skeleton</strong>. Receives the <strong>first sternocostal joint (rib 1)</strong> and the upper demifacet for the 2nd costal cartilage. Its posterior surface faces the superior mediastinum, with the thymus directly behind it (overview and great-vessels lectures).</td></tr>\n<tr><td>Sternal angle</td><td>Junction of manubrium and body, a palpable transverse ridge. Rib 2 articulates here on both sides, so rib 2 and all the ribs below can be counted. Also marks the T4-T5 plane, the start and end of the aortic arch and the tracheal bifurcation.</td></tr>\n<tr><td>Body</td><td>Anterior surface marked by transverse ridges. Articulates with the manubrium, the xiphoid process and <strong>costal cartilages 2 to 7</strong>. Each lateral margin: a <strong>demifacet for cartilage 2</strong>, <strong>four facets for cartilages 3 to 6</strong>, and a <strong>demifacet for cartilage 7</strong>.</td></tr>\n<tr><td>Xiphoid process</td><td><strong>Smallest part</strong>, at <strong>T9</strong>. Shape variable: wide, thin, pointed, bifid, curved or perforated. <strong>Cartilaginous at first, ossified in the adult</strong>. A demifacet on each upper lateral margin receives the <strong>inferior end of cartilage 7</strong>.</td></tr></table>\n<p>Slide error: slide 15 says the upper half of rib 2 attaches to the body of the sternum. In fact the 2nd costal cartilage meets two demifacets, one on the manubrium and one on the body, at the sternal angle.</p>\n<p><strong>Sternal marrow biopsy</strong>: the sternum is subcutaneous, so a needle passes through its hard outer cortex into the medullary cavity; aspirated marrow examined under the microscope helps diagnose blood diseases such as leukaemia.</p>"
   },
   {
    "id": "s2",
-   "title": "Ribs",
-   "html": "<p><strong>True ribs 1-7</strong> attach directly to the sternum through their own cartilages; <strong>false ribs 8-10</strong> join the cartilage above; <strong>floating ribs 11-12</strong> have no anterior attachment. Ribs run obliquely downward from back to front (rib 2 meets T2 behind but the sternal angle at T4 in front), so an axial CT slice cuts several ribs. <strong>Typical ribs (2-10)</strong>: <strong>head and neck</strong> (costovertebral joint with demifacets of adjacent vertebrae), <strong>tubercle</strong> (transverse process), <strong>shaft</strong> with a sharp lower border and the <strong>costal groove</strong>; the anterior end joins the costal cartilage. Fractures occur just anterior to the <strong>angle</strong>, the weakest point, and can tear the pleura (<strong>pneumothorax</strong>). <strong>Atypical ribs 1, 11, 12</strong>: rib 1 lies under the clavicle (not palpable) and bears the <strong>scalene tubercle</strong> (anterior scalene) with the groove for the <strong>subclavian vein in front</strong> and the <strong>subclavian artery behind</strong>.</p><p><strong>Intercostal spaces</strong> hold three muscle layers. In the costal groove, between the inner two layers: <strong>vein (highest), artery, nerve (lowest)</strong>: 'VAN'. The nerve is least protected; smaller collateral branches run along the upper border of the rib below.</p>"
+   "title": "Ribs and intercostal spaces",
+   "html": "<p>Twelve pairs form the flared sides of the cage, from the thoracic vertebrae to the sternum.</p>\n<table><tr><th>Class</th><th>Ribs</th><th>Anterior attachment</th></tr>\n<tr><td>True</td><td>1 to 7</td><td>Directly to the sternum by their own costal cartilages</td></tr>\n<tr><td>False (vertebrochondral)</td><td>8 to 10</td><td>Indirectly: each cartilage joins the cartilage immediately above</td></tr>\n<tr><td>Floating</td><td>11 and 12</td><td>None</td></tr></table>\n<p>The slide text calls all five lower pairs (8 to 12) false ribs, since none reaches the sternum directly; its figure labels only 8 to 10 as false and 11 to 12 as floating. Both are used: floating ribs are a subgroup of false ribs.</p>\n<p><strong>Oblique course</strong>: ribs run downward from back to front. Rib 2 meets T2 behind but the sternal angle at the T4 level in front, so one axial CT section cuts several ribs.</p>\n<p><strong>Typical ribs (2 to 10)</strong>:</p>\n<table><tr><th>Part</th><th>Feature</th></tr>\n<tr><td>Head and neck</td><td>Costovertebral joint with the costal demifacets of adjacent vertebral bodies and the disc</td></tr>\n<tr><td>Tubercle</td><td>Articulates with the costal facet of the transverse process</td></tr>\n<tr><td>Angle</td><td>Weakest point: fractures occur <strong>just anterior to the angle</strong> and may puncture the <strong>parietal pleura</strong>, causing a <strong>pneumothorax</strong></td></tr>\n<tr><td>Shaft</td><td><strong>Smooth superior border</strong>, <strong>sharp thin inferior border</strong> with the <strong>costal (subcostal) groove</strong> for the intercostal vein, artery and nerve; external and internal surfaces. Its distal end meets the costal cartilage at a <strong>costochondral joint</strong>.</td></tr></table>\n<p><strong>Atypical ribs: 1, 11, 12.</strong> <strong>Rib 1</strong> lies deep to the clavicle, so it is not palpable; its cartilage joins the manubrium. Its upper surface carries the <strong>scalene tubercle</strong> (inferior attachment of the anterior scalene), with the groove for the <strong>subclavian vein in front</strong> of it and the groove for the <strong>subclavian artery behind</strong>. <strong>Ribs 11 and 12</strong> do not articulate with the sternum.</p>\n<p><strong>Intercostal spaces</strong> lie between adjacent ribs and are filled by three layers of intercostal muscle: external, internal and innermost. The main intercostal <strong>vein, artery and nerve</strong> lie in the costal groove along the <strong>inferior margin of the rib above</strong>, in the plane <strong>between the inner two layers</strong> (internal and innermost).</p>\n<table><tr><th>Top to bottom</th><th>Note</th></tr>\n<tr><td>Vein</td><td>Most superior</td></tr><tr><td>Artery</td><td>Below the vein</td></tr>\n<tr><td>Nerve</td><td>Lowest, often not protected by the groove: the structure most at risk when an object perforates the upper part of a space</td></tr></table>\n<p>Small <strong>collateral branches</strong> run just above the rib below. Needles and drains therefore go just above the upper border of the rib below.</p>"
   },
   {
    "id": "s3",
-   "title": "Vertebral column",
-   "html": "<p>7 cervical, <strong>12 thoracic</strong>, 5 lumbar vertebrae, the sacrum (5 fused) and the coccyx (3-4 fused). Thoracic vertebrae carry costal facets on their bodies and transverse processes for the ribs.</p>"
+   "title": "Vertebral column and thoracic vertebrae",
+   "html": "<table><tr><th>Region</th><th>Vertebrae</th></tr>\n<tr><td>Cervical</td><td>7 (C1-C7)</td></tr><tr><td>Thoracic</td><td>12 (T1-T12)</td></tr><tr><td>Lumbar</td><td>5 (L1-L5)</td></tr>\n<tr><td>Sacrum</td><td>5 fused</td></tr><tr><td>Coccyx</td><td>3 to 4 fused</td></tr></table>\n<p>A typical vertebra = a <strong>vertebral body</strong> and a <strong>vertebral arch</strong>.</p>\n<table><tr><th>Part</th><th>Features</th></tr>\n<tr><td>Body</td><td><strong>Anterior</strong>, the <strong>major weightbearing component</strong>, increasing in size down the column to L5 (so from T1 to T12); <strong>fibrocartilaginous intervertebral discs</strong> separate the bodies</td></tr>\n<tr><td>Pedicles</td><td>Two; anchor the arch to the <strong>posterior surface of the body</strong> and form its lateral pillars</td></tr>\n<tr><td>Laminae</td><td>Right and left, <strong>fuse in the midline</strong> to form the roof of the arch</td></tr>\n<tr><td>Spinous process</td><td>Projects <strong>posteriorly and inferiorly</strong> from the roof</td></tr>\n<tr><td>Transverse processes</td><td>Extend laterally from where a <strong>lamina meets a pedicle</strong></td></tr>\n<tr><td>Superior and inferior articular processes</td><td>From the same lamina-pedicle region; articulate with adjacent vertebrae</td></tr></table>\n<p>Slide error: slide 28 says bodies grow from C1 to L5, but the atlas, C1, has no body.</p>\n<p>The aligned arches form the <strong>lateral and posterior walls of the vertebral canal</strong> (the bodies lie in front), which runs from <strong>C1 to S5</strong> and contains the spinal cord with its membranes, vessels, connective tissue, fat and the proximal parts of the spinal nerves. The arch projections serve as attachments for muscles and ligaments, levers for muscle action and sites of articulation with adjacent vertebrae.</p>\n<p><strong>Thoracic vertebrae</strong>: typically <strong>two costal facets on each side of the body</strong>, at its superior and inferior edges, for the <strong>heads</strong> of ribs; <strong>T10 to T12</strong> have a <strong>single</strong> facet for their own rib. The <strong>transverse processes of T1 to T10</strong> carry costal facets for the rib <strong>tubercles</strong>.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Joints of the thoracic skeleton",
+   "html": "<table><tr><th>Joint</th><th>Between</th></tr>\n<tr><td>Joint with the head of the rib</td><td>The two facets on the head meet the <strong>superior facet on the body of its own vertebra</strong> and the <strong>inferior facet on the body of the vertebra above</strong>, across the disc (rib 6: T6 and T5)</td></tr>\n<tr><td>Costotransverse joint</td><td>Tubercle of the rib and the transverse process of <strong>its own vertebra</strong> (rib 6: T6)</td></tr>\n<tr><td>Costochondral joints</td><td>Distal end of the rib shaft and its costal cartilage</td></tr>\n<tr><td>Sternocostal joints</td><td><strong>Upper seven costal cartilages</strong> and the sternum</td></tr>\n<tr><td>Manubriosternal joint</td><td>Manubrium and body: the sternal angle</td></tr>\n<tr><td>Sternoclavicular joints</td><td>Manubrium and clavicles (synovial)</td></tr></table>\n<p>The head joint and the costotransverse joint together are the <strong>costovertebral joints</strong>; the combined movements of all the ribs on the column change the volume of the thoracic cavity in breathing.</p>\n<table><tr><th>Costotransverse ligament</th><th>Position and attachments</th></tr>\n<tr><td>Costotransverse</td><td><strong>Medial</strong> to the joint: neck of the rib to the transverse process</td></tr>\n<tr><td>Lateral costotransverse</td><td><strong>Lateral</strong> to the joint: tip of the transverse process to the nonarticular part of the tubercle</td></tr>\n<tr><td>Superior costotransverse</td><td>Superior surface of the neck to the transverse process of the <strong>vertebra above</strong></td></tr></table>\n<p>The <strong>second sternocostal joint</strong> is divided into <strong>two compartments</strong> by an intra-articular ligament that attaches the 2nd costal cartilage to the junction of the manubrium and the body, at the level of the sternal angle.</p>"
   }
  ],
  "exam": [
@@ -11364,7 +14040,11 @@ SINA.lectures["anat1-thorax-osteology"] = {
   "Typical rib: head, neck, tubercle, shaft with costal groove.",
   "Fractures just anterior to the angle → pneumothorax risk.",
   "Rib 1: scalene tubercle; subclavian vein in front, artery behind.",
-  "Costal groove: vein, artery, nerve (VAN) from top to bottom."
+  "Costal groove: vein, artery, nerve (VAN) from top to bottom.",
+  "Sternal body: demifacet 2, facets 3-6, demifacet 7; xiphoid takes the lower end of cartilage 7.",
+  "Rib head: own vertebra plus the one above; tubercle: own transverse process (T1-T10 only).",
+  "Vertebral body anterior and weightbearing; arch posterior, pedicles plus laminae.",
+  "Vertebral canal C1 to S5, walls formed by the arches."
  ],
  "visual": {
   "kind": "model",
@@ -11381,7 +14061,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
       "Rib above:",
       "costal groove"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 45.5
     },
     "v": {
@@ -11390,7 +14070,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
       "Vein",
       "(highest)"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 115.5
     },
     "a": {
@@ -11398,7 +14078,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
      "label": [
       "Artery"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 183.5
     },
     "n": {
@@ -11407,7 +14087,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
       "Nerve (lowest,",
       "least protected)"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 240.5
     },
     "safe": {
@@ -11416,7 +14096,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
       "Needle: insert just above",
       "the rib below"
      ],
-     "lx": 140.0,
+     "lx": 140,
      "ly": 240.5
     },
     "true": {
@@ -11425,16 +14105,16 @@ SINA.lectures["anat1-thorax-osteology"] = {
       "True ribs 1-7; false 8-10;",
       "floating 11-12"
      ],
-     "lx": 620.0,
-     "ly": 123.0
+     "lx": 620,
+     "ly": 123
     }
    },
    "arrows": {
     "rib": [
      {
       "t": [
-       280.0,
-       28.0
+       280,
+       28
       ],
       "d": [
        -70,
@@ -11446,8 +14126,8 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "v": [
      {
       "t": [
-       280.0,
-       103.0
+       280,
+       103
       ],
       "d": [
        -70,
@@ -11459,8 +14139,8 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "a": [
      {
       "t": [
-       280.0,
-       163.0
+       280,
+       163
       ],
       "d": [
        -70,
@@ -11472,8 +14152,8 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "n": [
      {
       "t": [
-       280.0,
-       223.0
+       280,
+       223
       ],
       "d": [
        -70,
@@ -11485,8 +14165,8 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "safe": [
      {
       "t": [
-       40.0,
-       223.0
+       40,
+       223
       ],
       "d": [
        -70,
@@ -11498,8 +14178,8 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "true": [
      {
       "t": [
-       520.0,
-       103.0
+       520,
+       103
       ],
       "d": [
        -70,
@@ -11513,68 +14193,42 @@ SINA.lectures["anat1-thorax-osteology"] = {
  },
  "mcqs": [
   {
-   "q": "The xiphoid process lies at the level of:",
+   "q": "The manubrium:",
    "options": [
-    "T4",
-    "T12",
-    "T9",
-    "T7"
+    "contains a posterior surface close to the mediastinum",
+    "Receives the first sternochondral joint with rib 1",
+    "permits bilateral identification of rib 2 at the level of the sternal angle",
+    "is one of the three major elements of the sternum",
+    "articulates with the 5th thoracic vertebra"
    ],
-   "answer": 2,
-   "why": "Sternal angle at T4-T5.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-osteology/06.jpg",
-     "lec": "Thorax part 2: osteology",
-     "n": 6
-    }
+   "answers": [
+    0,
+    1,
+    2,
+    3
    ],
+   "multi": true,
+   "why": "The sternum has three elements: manubrium, body and xiphoid process. The manubrium receives rib 1 and forms the sternal angle with the body, where rib 2 is found on both sides. Its posterior surface faces the superior mediastinum: the mediastinum runs from the sternum back to the thoracic vertebrae, and its superior part, with the thymus in front, lies just behind the manubrium. The sternum has no joint with the vertebral column.",
    "notes": [
-    "That is the sternal angle.",
-    "Far lower.",
-    "Xiphisternal level, T9.",
-    "Too high."
-   ]
-  },
-  {
-   "q": "The costal margin is formed by costal cartilages:",
-   "options": [
-    "4-6",
-    "7-10",
-    "11-12",
-    "1-3"
+    "",
+    "",
+    "",
+    "",
+    "The manubrium has no joint with any vertebra: the sternum lies at the front of the cage, and the sternal angle is only level with the T4-T5 disc."
    ],
-   "answer": 1,
-   "why": "Palpable lower border of the cage.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-osteology/06.jpg",
-     "lec": "Thorax part 2: osteology",
-     "n": 6
-    },
-    {
-     "src": "files/slides/anat1-thorax-osteology/19.jpg",
-     "lec": "Thorax part 2: osteology",
-     "n": 19
-    }
+   "tags": [
+    "manubrium - joints",
+    "sternal angle - rib 2"
    ],
-   "notes": [
-    "These join the sternum directly.",
-    "Cartilages 7-10.",
-    "Floating ribs: no cartilage to the margin.",
-    "True ribs at the top."
-   ]
-  },
-  {
-   "q": "The only bony joint between upper limb and axial skeleton is the:",
-   "options": [
-    "Sternoclavicular",
-    "Glenohumeral",
-    "Acromioclavicular",
-    "Costovertebral"
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    null,
+    null,
+    "sternum-articulates-with-vertebra"
    ],
-   "answer": 0,
-   "why": "At the manubrium.",
    "slides": [
     {
      "src": "files/slides/anat1-thorax-osteology/15.jpg",
@@ -11582,23 +14236,133 @@ SINA.lectures["anat1-thorax-osteology"] = {
      "n": 15
     }
    ],
-   "notes": [
-    "The only bony link.",
-    "Shoulder joint (upper limb only).",
-    "Between clavicle and scapula.",
-    "Rib and vertebra (axial only)."
-   ]
+   "followUps": {},
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   }
   },
   {
-   "q": "Which does NOT occur at the sternal angle level?",
+   "q": "The sternum:",
    "options": [
-    "Tracheal bifurcation",
-    "Oesophageal hiatus",
-    "Start and end of aortic arch",
-    "Rib 2 articulation"
+    "contains the jugular notch on the right lateral border",
+    "Articulates with the vertebral column",
+    "Receives the anterior sternochondral joints with ribs 1 to 7",
+    "articulates with the right and left clavicles",
+    "is posterior to the T4, thoracic vertebra 4"
    ],
-   "answer": 1,
-   "why": "The oesophageal hiatus is at T10.",
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The sternum forms the front of the thoracic cage. Its manubrium bears the jugular notch on the superior border, flanked by the two sternoclavicular joints, and the upper seven costal cartilages join it at the sternocostal joints.",
+   "notes": [
+    "The jugular notch lies on the superior border of the manubrium, between the medial ends of the clavicles.",
+    "The sternum reaches the vertebrae only through the ribs and costal cartilages; it has no direct joint with the column.",
+    "",
+    "",
+    "The sternum is anterior: the vertebrae form the back of the thoracic skeleton."
+   ],
+   "tags": [
+    "sternum - articulations",
+    "sternocostal joints"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "jugular-notch-lateral",
+    "sternum-articulates-with-vertebra",
+    null,
+    null,
+    "sternum-posterior"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/15.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   }
+  },
+  {
+   "q": "Which joint provides the only bony attachment between the upper limb and the axial skeleton?",
+   "options": [
+    "Sternoclavicular joint",
+    "Glenohumeral joint",
+    "Acromioclavicular joint",
+    "Manubriosternal joint"
+   ],
+   "answer": 0,
+   "why": "The synovial sternoclavicular joints flank the jugular notch of the manubrium; they are the only bony link between the upper limb and the axial skeleton.",
+   "notes": [
+    "",
+    "The glenohumeral joint joins the humerus to the scapula: both are bones of the upper limb.",
+    "The acromioclavicular joint joins the clavicle to the scapula, two bones of the shoulder girdle.",
+    "The manubriosternal joint joins two parts of the sternum, both axial."
+   ],
+   "tags": [
+    "sternoclavicular joint - upper limb attachment"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "upper-limb-joint-as-axial-link",
+    "upper-limb-joint-as-axial-link",
+    "axial-joint-as-limb-link"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/15.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 15
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The xiphoid process:",
+   "options": [
+    "Bears a demifacet for the upper end of the sixth costal cartilage",
+    "Is the smallest part of the sternum",
+    "Begins as cartilage and becomes ossified in the adult",
+    "Lies at the T9 vertebral level",
+    "Has a constant pointed shape"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The xiphoid process is the smallest part of the sternum, at T9. Its shape varies: wide, thin, pointed, bifid, curved or perforated. It starts as cartilage and ossifies in the adult. A demifacet on each upper lateral margin receives the inferior end of the seventh costal cartilage.",
+   "notes": [
+    "Its demifacet receives the inferior end of the seventh costal cartilage; cartilages 3 to 6 meet full facets on the sternal body.",
+    "",
+    "",
+    "",
+    "Its shape is variable: it may be wide, thin, pointed, bifid, curved or perforated."
+   ],
+   "tags": [
+    "xiphoid process - features"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "xiphoid-facet-wrong-cartilage",
+    null,
+    null,
+    null,
+    "xiphoid-shape-constant"
+   ],
    "slides": [
     {
      "src": "files/slides/anat1-thorax-osteology/06.jpg",
@@ -11606,62 +14370,550 @@ SINA.lectures["anat1-thorax-osteology"] = {
      "n": 6
     },
     {
-     "src": "files/slides/anat1-thorax-osteology/33.jpg",
+     "src": "files/slides/anat1-thorax-osteology/15.jpg",
      "lec": "Thorax part 2: osteology",
-     "n": 33
+     "n": 15
     }
    ],
-   "notes": [
-    "Happens at T4-T5.",
-    "T10: not at the sternal angle.",
-    "Happens at the sternal angle plane.",
-    "Rib 2 joins here."
-   ]
+   "followUps": {}
   },
   {
-   "q": "True ribs are:",
+   "q": "Along each lateral margin, the body of the sternum carries:",
    "options": [
-    "1-12",
-    "11-12",
-    "8-10",
-    "1-7"
+    "A facet for the eighth costal cartilage",
+    "A full facet for the first costal cartilage",
+    "A demifacet for the seventh costal cartilage",
+    "Four facets for costal cartilages 3 to 6",
+    "A demifacet for the second costal cartilage"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The sternal body articulates with costal cartilages 2 to 7: a demifacet for the second at the sternal angle, four facets for the third to sixth, and a demifacet shared with the xiphoid process for the seventh.",
+   "notes": [
+    "Cartilage 8 joins the cartilage immediately above it; it never reaches the sternum.",
+    "Rib 1 joins the manubrium, not the body of the sternum.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "sternal body - costal facets"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "rib-8-on-sternum",
+    "rib-1-on-sternal-body",
+    null,
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/15.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 15
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The joint between the second costal cartilage and the sternum:",
+   "options": [
+    "Is formed between the cartilage and the xiphoid process",
+    "Lies at the level of the sternal angle",
+    "Has a ligament attaching the cartilage to the manubriosternal junction",
+    "Has its intra-articular ligament attached to the xiphisternal junction",
+    "Is divided into two compartments by an intra-articular ligament"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Of the sternocostal joints, the second is divided into two compartments by an intra-articular ligament that attaches the second costal cartilage to the junction of the manubrium and the body, the sternal angle.",
+   "notes": [
+    "The xiphoid process meets only the lower end of the seventh costal cartilage.",
+    "",
+    "",
+    "The ligament attaches to the junction of the manubrium and the body, not to the xiphoid process.",
+    ""
+   ],
+   "tags": [
+    "sternocostal joints - second costal cartilage"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "rib-2-with-xiphoid",
+    null,
+    null,
+    "rib-2-ligament-xiphisternal",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The costal margin is formed by:",
+   "options": [
+    "Costal cartilages 1 to 7",
+    "Costal cartilages 7 to 10",
+    "Costal cartilages 8 to 12",
+    "The shafts of ribs 11 and 12"
+   ],
+   "answer": 1,
+   "why": "The costal margins, the palpable lower border of the front of the cage, are formed by costal cartilages 7 to 10.",
+   "notes": [
+    "Cartilages 1 to 7 join the sternum directly, above the margin.",
+    "",
+    "Cartilages 8 to 10 are in the margin, but 7 belongs too, and ribs 11 and 12 end freely in the flank.",
+    "The floating ribs end freely in the flank and do not form the margin."
+   ],
+   "tags": [
+    "costal margin - cartilages 7-10"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    "costal-margin-true-ribs",
+    null,
+    "costal-margin-floating-ribs",
+    "costal-margin-floating-ribs"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/06.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 6
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A haematologist suspecting leukaemia wants a bone marrow sample from the thoracic skeleton. Which bone is used, and why?",
+   "options": [
+    "The xiphoid process, because it stays cartilaginous",
+    "The body of T9, because it bears weight",
+    "Rib 1, because it lies just under the skin",
+    "The sternum, because it lies just under the skin"
    ],
    "answer": 3,
-   "why": "They join the sternum directly.",
+   "why": "The sternum is subcutaneous, so a needle can pass through its hard outer cortex into the medullary cavity and the marrow can be aspirated for microscopy, which helps diagnose blood diseases such as leukaemia.",
+   "notes": [
+    "The xiphoid process begins as cartilage but ossifies in the adult; marrow is aspirated through the subcutaneous sternum.",
+    "A vertebral body lies deep in the back; the subcutaneous sternum is the one reached by the needle.",
+    "Rib 1 lies deep to the clavicle and is not even palpable.",
+    ""
+   ],
+   "tags": [
+    "sternal bone marrow aspiration"
+   ],
+   "level": "vignette",
+   "sec": "s1",
+   "miss": [
+    "xiphoid-stays-cartilage",
+    "marrow-from-vertebra",
+    "rib-1-subcutaneous",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Pick up the right answer(s) about ribs:",
+   "options": [
+    "They articulate with the thoracic vertebrae",
+    "They have a superior border and an inferior border",
+    "They contain the subcostal groove, a shaft and an angle",
+    "They have a posterior surface and an anterior surface",
+    "They articulate with the clavicle"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "A typical rib has a head, neck, tubercle, angle and shaft. The shaft has a smooth superior border and a sharp inferior border with the costal, or subcostal, groove. The head and tubercle articulate with the thoracic vertebrae.",
+   "notes": [
+    "",
+    "",
+    "",
+    "A rib's surfaces are external and internal, not anterior and posterior.",
+    "No rib articulates with the clavicle: the clavicle meets the manubrium at the sternoclavicular joint."
+   ],
+   "tags": [
+    "typical rib - landmarks"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    null,
+    null,
+    "rib-surfaces-anterior-posterior",
+    "rib-clavicle-joint"
+   ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/07.jpg",
+     "src": "files/slides/anat1-thorax-osteology/21.jpg",
      "lec": "Thorax part 2: osteology",
-     "n": 7
-    },
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   }
+  },
+  {
+   "q": "Which statements about the classes of ribs are correct?",
+   "options": [
+    "Rib pairs 11 and 12 have no anterior attachment",
+    "Rib pairs 1 to 10 attach directly to the sternum by their own cartilages",
+    "Rib pairs 8 to 10 join the costal cartilage immediately above",
+    "Rib pairs 11 and 12 join the cartilage of rib 10",
+    "Rib pairs 1 to 7 attach directly to the sternum by their own costal cartilages"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "True ribs 1 to 7 reach the sternum by their own costal cartilages. Ribs 8 to 10 reach it indirectly, each joining the cartilage above. Ribs 11 and 12, the floating ribs, have no anterior attachment.",
+   "notes": [
+    "",
+    "Only ribs 1 to 7 attach directly; ribs 8 to 10 reach the sternum through the cartilage above.",
+    "",
+    "The floating ribs have no anterior attachment at all.",
+    ""
+   ],
+   "tags": [
+    "ribs - true, false and floating"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "false-ribs-as-true",
+    null,
+    "floating-ribs-attached",
+    null
+   ],
+   "slides": [
     {
      "src": "files/slides/anat1-thorax-osteology/19.jpg",
      "lec": "Thorax part 2: osteology",
      "n": 19
     }
    ],
-   "notes": [
-    "Includes false and floating.",
-    "Floating ribs.",
-    "False ribs.",
-    "Ribs 1-7."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Floating ribs are:",
+   "q": "At its distal end, the bony shaft of a typical rib forms which joint?",
    "options": [
-    "1-2",
-    "6-7",
-    "11-12",
-    "8-10"
+    "Sternocostal joint",
+    "Costotransverse joint",
+    "Costochondral joint",
+    "Costovertebral joint"
    ],
    "answer": 2,
-   "why": "No anterior attachment.",
+   "why": "The distal end of the rib shaft meets the costal cartilage at a costochondral joint; the cartilage, not the bone, then reaches the sternum.",
+   "notes": [
+    "Sternocostal joints join the upper seven costal cartilages, not the bony shafts, to the sternum.",
+    "The costotransverse joint is at the back, between the tubercle and the transverse process.",
+    "",
+    "The joint with the head of the rib is at the back, with the bodies of adjacent vertebrae."
+   ],
+   "tags": [
+    "rib shaft - costochondral joint"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "costal-cartilage-vs-shaft",
+    "tubercle-joint-at-front",
+    null,
+    "head-joint-at-front"
+   ],
    "slides": [
     {
      "src": "files/slides/anat1-thorax-osteology/19.jpg",
      "lec": "Thorax part 2: osteology",
      "n": 19
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Rib 2 articulates posteriorly with T2 but meets the sternum at the T4 level. A consequence is that:",
+   "options": [
+    "An axial CT section intersects several ribs",
+    "Rib 2 cannot be palpated at the sternal angle",
+    "The sternal angle lies at the T2 level",
+    "Rib 2 counts as an atypical rib"
+   ],
+   "answer": 0,
+   "why": "Ribs run obliquely downward from the vertebral column to the sternum, so a single axial section, such as a CT slice, cuts several ribs at different points of their course.",
+   "notes": [
+    "",
+    "Rib 2 is the rib identified at the sternal angle, on both sides.",
+    "The sternal angle lies at T4-T5; T2 is where rib 2 meets the vertebral column behind.",
+    "Ribs 2 to 10 are typical; only ribs 1, 11 and 12 are atypical."
+   ],
+   "tags": [
+    "ribs - oblique course"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    null,
+    "rib-2-not-palpable",
+    "sternal-angle-at-T2",
+    "rib-2-atypical"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The shaft of a typical rib:",
+   "options": [
+    "Articulates at its distal end directly with the sternum",
+    "Carries the costal groove along its superior border",
+    "Has a sharp, thin inferior border",
+    "Has a smooth superior border",
+    "Carries a groove housing the intercostal veins, arteries and nerves"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The shaft is the long part of the rib: a smooth superior border, a sharp thin inferior border with the costal groove for the intercostal vessels and nerve, and a distal end that joins the costal cartilage at a costochondral joint.",
+   "notes": [
+    "The distal end of the shaft joins the costal cartilage at a costochondral joint; the cartilage, not the bone, meets the sternum.",
+    "The costal groove runs along the inferior border.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "typical rib - shaft and costal groove"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "rib-shaft-on-sternum",
+    "costal-groove-superior",
+    null,
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 21
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A rib most commonly fractures:",
+   "options": [
+    "Just posterior to the tubercle",
+    "Just anterior to the angle",
+    "At the costochondral joint",
+    "At the neck, beside the transverse process"
+   ],
+   "answer": 1,
+   "why": "The rib breaks most often just anterior to its angle, the weakest point of the rib.",
+   "notes": [
+    "Behind the tubercle the rib is the short head and neck, held at the vertebra, not the weak point.",
+    "",
+    "The costochondral joint lies at the front, far from the angle.",
+    "The neck is short and braced by the costotransverse ligament."
+   ],
+   "tags": [
+    "rib fracture - site"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "fracture-site-posterior",
+    null,
+    "fracture-site-anterior-end",
+    "fracture-site-neck"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 21
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "After a fall, a patient has a fractured rib and a pneumothorax. Which serous layer did a bone fragment puncture?",
+   "options": [
+    "Fibrous pericardium",
+    "Parietal peritoneum",
+    "Serous pericardium",
+    "Parietal pleura"
+   ],
+   "answer": 3,
+   "why": "The parietal pleura lines the inner surface of the chest wall, deep to the ribs; a sharp fragment of a fractured rib can tear it and let air into the pleural cavity, a pneumothorax.",
+   "notes": [
+    "The fibrous pericardium is the tough outer sac of the heart in the mediastinum, and it is not a serous layer.",
+    "The parietal peritoneum lines the abdominal cavity, below the diaphragm.",
+    "The serous pericardium lines the sac around the heart; a tear there lets fluid or air around the heart, not around the lung.",
+    ""
+   ],
+   "tags": [
+    "rib fracture - pneumothorax"
+   ],
+   "level": "vignette",
+   "sec": "s2",
+   "miss": [
+    "pericardium-vs-pleura",
+    "peritoneum-vs-pleura",
+    "pericardium-vs-pleura",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 21
+    },
+    {
+     "src": "files/slides/anat1-thorax-osteology/25.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Rib 1:",
+   "options": [
+    "Joins the body of the sternum at its anterior end",
+    "Gives inferior attachment to the anterior scalene muscle",
+    "Is one of the typical ribs",
+    "Lies deep to the clavicle and is not palpable",
+    "Bears the scalene tubercle on its upper surface"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Rib 1 is atypical. It lies deep to the clavicle, so it cannot be palpated. Its upper surface bears the scalene tubercle for the inferior attachment of the anterior scalene, and its costal cartilage makes the first sternocostal joint with the manubrium.",
+   "notes": [
+    "Rib 1 joins the manubrium through its costal cartilage; the body of the sternum begins at rib 2.",
+    "",
+    "Ribs 2 to 10 are typical; ribs 1, 11 and 12 are atypical.",
+    "",
+    ""
+   ],
+   "tags": [
+    "rib 1 - features"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "rib1-joins-sternal-body",
+    null,
+    "rib-1-typical",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/22.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "On the upper surface of rib 1, the groove for the subclavian vein lies:",
+   "options": [
+    "In front of the scalene tubercle",
+    "Along the inferior border of the shaft",
+    "On the head, beside the vertebral facet",
+    "Behind the scalene tubercle"
+   ],
+   "answer": 0,
+   "why": "The scalene tubercle separates two grooves on rib 1: the subclavian vein passes in front of it and the subclavian artery behind it.",
+   "notes": [
+    "",
+    "Both subclavian grooves lie on the upper surface, crossed by the vessels on their way to the upper limb.",
+    "The head articulates with the vertebra; the grooves lie on the upper surface of the shaft.",
+    "The groove behind the tubercle carries the subclavian artery."
+   ],
+   "tags": [
+    "rib 1 - subclavian grooves"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "subclavian-groove-inferior",
+    "subclavian-groove-at-head",
+    "subclavian-grooves-swapped"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/22.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which set lists only atypical ribs?",
+   "options": [
+    "Ribs 1, 7 and 10",
+    "Ribs 1, 2 and 12",
+    "Ribs 1, 11 and 12",
+    "Ribs 2, 11 and 12"
+   ],
+   "answer": 2,
+   "why": "Ribs 2 to 10 are typical; ribs 1, 11 and 12 are atypical. Rib 1 lies under the clavicle and bears the scalene tubercle; ribs 11 and 12 float, with no sternal attachment.",
+   "notes": [
+    "Ribs 7 and 10 are typical ribs.",
+    "Rib 2 is a typical rib.",
+    "",
+    "Rib 2 is typical; rib 1 belongs in the set."
+   ],
+   "tags": [
+    "ribs - typical and atypical"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "true-or-false-as-atypical",
+    "rib-2-atypical",
+    null,
+    "rib-2-atypical"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 21
     },
     {
      "src": "files/slides/anat1-thorax-osteology/22.jpg",
@@ -11669,28 +14921,460 @@ SINA.lectures["anat1-thorax-osteology"] = {
      "n": 22
     }
    ],
-   "notes": [
-    "True ribs.",
-    "True ribs.",
-    "11-12: no anterior attachment.",
-    "False ribs."
-   ]
+   "followUps": {}
   },
   {
-   "q": "The tubercle of a rib articulates with the:",
+   "q": "In the costal groove, the order of the neurovascular bundle from superior to inferior is:",
    "options": [
-    "Transverse process",
-    "Clavicle",
-    "Vertebral body",
-    "Sternum"
+    "Artery, nerve, vein",
+    "Vein, artery, nerve",
+    "Nerve, artery, vein",
+    "Artery, vein, nerve"
    ],
-   "answer": 0,
-   "why": "The head articulates with vertebral bodies.",
+   "answer": 1,
+   "why": "The intercostal vein is the most superior structure, the artery lies below it and the nerve lowest, often not protected by the groove: VAN from top to bottom.",
+   "notes": [
+    "The vein is highest and the nerve lowest.",
+    "",
+    "This reverses the order: the nerve is the lowest, not the highest.",
+    "The vein, not the artery, lies highest in the groove."
+   ],
+   "tags": [
+    "intercostal space - VAN order"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "artery-highest",
+    null,
+    "VAN-reversed",
+    "artery-highest"
+   ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "src": "files/slides/anat1-thorax-osteology/25.jpg",
      "lec": "Thorax part 2: osteology",
-     "n": 21
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A knife enters the upper part of an intercostal space, just below the rib above. Which structure is most at risk?",
+   "options": [
+    "Intercostal vein",
+    "Collateral branches",
+    "Intercostal artery",
+    "Intercostal nerve"
+   ],
+   "answer": 3,
+   "why": "The nerve is the lowest member of the bundle and often lies below the shelter of the costal groove, so it is the structure most at risk when an object perforates the upper part of an intercostal space.",
+   "notes": [
+    "The vein lies highest, tucked deepest in the groove.",
+    "Collateral branches run just above the rib below, at the lower part of the space.",
+    "The artery lies within the groove, below the vein.",
+    ""
+   ],
+   "tags": [
+    "intercostal nerve - at risk"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    "vein-most-exposed",
+    "collateral-branches-upper-space",
+    "artery-most-exposed",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/25.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Within an intercostal space:",
+   "options": [
+    "The bundle passes between the inner two layers of muscles",
+    "Small collateral branches run just above the rib below",
+    "The bundle passes between the external and internal intercostal muscles",
+    "The main nerve and vessels run in the costal groove of the rib above",
+    "The main bundle runs along the upper border of the rib below"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Intercostal muscles fill the spaces. The intercostal nerve, artery and vein lie in the costal groove along the inferior margin of the rib above, in the plane between the inner two muscle layers; smaller collateral branches lie just above the rib below.",
+   "notes": [
+    "",
+    "",
+    "The bundle runs between the inner two layers, the internal and innermost intercostals.",
+    "",
+    "Only the small collateral branches lie above the rib below; the main bundle is under the rib above."
+   ],
+   "tags": [
+    "intercostal space - neurovascular plane"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    null,
+    "bundle-outer-layers",
+    null,
+    "main-bundle-on-rib-below"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/25.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The vertebral column consists of:",
+   "options": [
+    "7 cervical vertebrae",
+    "12 thoracic vertebrae",
+    "A sacrum of 5 fused vertebrae",
+    "A coccyx of 5 to 6 fused vertebrae",
+    "7 lumbar vertebrae"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "7 cervical, 12 thoracic and 5 lumbar vertebrae, the sacrum of 5 fused sacral vertebrae and the coccyx of 3 to 4 fused coccygeal vertebrae.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The coccyx has 3 to 4 fused vertebrae; 5 is the sacral count.",
+    "There are 5 lumbar vertebrae; 7 is the cervical count."
+   ],
+   "tags": [
+    "vertebral column - regions"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    null,
+    null,
+    "coccyx-count",
+    "lumbar-count"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/13.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The vertebral arch of a typical thoracic vertebra:",
+   "options": [
+    "contains a spinous process projecting posteriorly and inferiorly",
+    "is formed by right and left laminae, which fuse at the midline",
+    "is anterior",
+    "is the major weightbearing component of a thoracic vertebra",
+    "is posterior"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The vertebral arch lies behind the body, anchored to it by two pedicles. Its roof is the two laminae fused in the midline, and the spinous process projects posteriorly and inferiorly from that roof.",
+   "notes": [
+    "",
+    "",
+    "The body is anterior; the arch lies behind it.",
+    "The body, not the arch, is the major weightbearing component.",
+    ""
+   ],
+   "tags": [
+    "vertebral arch - parts"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    null,
+    "arch-anterior",
+    "arch-weightbearing",
+    null
+   ],
+   "followUps": {},
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   }
+  },
+  {
+   "q": "The vertebral body of a typical thoracic vertebra:",
+   "options": [
+    "articulates with fibrocartilaginous intervertebral discs",
+    "is the major weightbearing component",
+    "is anterior",
+    "is posterior",
+    "increasing in size from vertebra T1 to T12"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The vertebral body is the anterior, weightbearing part of a vertebra. Bodies increase in size down the column to L5, so from T1 to T12 too; fibrocartilaginous intervertebral discs separate them. The slide says from C1, but the atlas, C1, has no body.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The arch is posterior; the body lies in front of it.",
+    ""
+   ],
+   "tags": [
+    "vertebral body - features"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    null,
+    null,
+    "body-posterior",
+    null
+   ],
+   "followUps": {},
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   }
+  },
+  {
+   "q": "The vertebral arch is anchored to the posterior surface of the vertebral body by the:",
+   "options": [
+    "Pedicles",
+    "Transverse processes",
+    "Articular processes",
+    "Laminae"
+   ],
+   "answer": 0,
+   "why": "Two pedicles fix the arch to the back of the body and form its lateral pillars; the laminae form its roof.",
+   "notes": [
+    "",
+    "Transverse processes project laterally from where a lamina meets a pedicle.",
+    "Articular processes arise at the lamina-pedicle junction and meet the adjacent vertebrae.",
+    "The laminae form the roof of the arch and fuse in the midline, away from the body."
+   ],
+   "tags": [
+    "vertebral arch - pedicles"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "transverse-as-pillars",
+    "articular-as-pillars",
+    "laminae-as-pillars"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "On each side of a thoracic vertebra, the transverse process extends laterally from:",
+   "options": [
+    "The posterior surface of the vertebral body",
+    "The junction of a lamina and a pedicle",
+    "The root of the spinous process",
+    "The midline fusion of the two laminae"
+   ],
+   "answer": 1,
+   "why": "The transverse process, and the superior and inferior articular processes, arise from the region where a lamina meets a pedicle.",
+   "notes": [
+    "The pedicles, not the transverse processes, attach to the back of the body.",
+    "",
+    "The spinous process projects posteriorly and inferiorly in the midline, not laterally.",
+    "The spinous process, not the transverse process, rises from the midline roof."
+   ],
+   "tags": [
+    "vertebra - transverse process"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "transverse-from-body",
+    null,
+    "transverse-from-spine",
+    "transverse-from-midline"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The vertebral canal:",
+   "options": [
+    "Has its posterior wall formed by the vertebral bodies",
+    "Ends at L5, above the sacrum",
+    "Contains the spinal cord, its membranes and the proximal parts of spinal nerves",
+    "Has lateral and posterior walls formed by the aligned vertebral arches",
+    "Extends from C1 to S5"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The aligned vertebral arches form the lateral and posterior walls of the vertebral canal, which runs from C1 to S5 and holds the spinal cord with its membranes, vessels, connective tissue, fat and the proximal parts of the spinal nerves.",
+   "notes": [
+    "The vertebral bodies lie in front of the canal; the arches form its posterior wall.",
+    "The canal continues through the sacrum to S5.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "vertebral canal - walls and contents"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "canal-bodies-posterior",
+    "canal-ends-L5",
+    null,
+    null,
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Thoracic vertebrae:",
+   "options": [
+    "Have costal facets on the transverse processes of T11 and T12",
+    "Have costal facets on the transverse processes from T1 to T10",
+    "Typically bear two costal facets on each side of the body",
+    "Have a single facet on the body for their rib from T10 to T12",
+    "Receive the tubercles of the ribs on their bodies"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "A typical thoracic vertebra has two costal facets on each side of the body, at its superior and inferior edges, for the heads of ribs. T10 to T12 have a single body facet. The transverse processes of T1 to T10 carry costal facets for the rib tubercles.",
+   "notes": [
+    "Transverse costal facets stop at T10; the floating ribs have no costotransverse joint.",
+    "",
+    "",
+    "",
+    "Rib heads meet the bodies; tubercles meet the transverse processes."
+   ],
+   "tags": [
+    "thoracic vertebrae - costal facets"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "transverse-facets-T11-T12",
+    null,
+    null,
+    null,
+    "tubercle-on-body"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/33.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 33
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The head of rib 6 articulates with:",
+   "options": [
+    "The transverse processes of T5 and T6",
+    "The bodies of T6 and T7 and the disc between them",
+    "The body of T6 alone",
+    "The bodies of T5 and T6 and the disc between them"
+   ],
+   "answer": 3,
+   "why": "The two facets on the head of a typical rib meet the superior facet on the body of its own vertebra and the inferior facet on the body of the vertebra above, across the intervertebral disc: for rib 6, T6 and T5.",
+   "notes": [
+    "The transverse process meets the tubercle, not the head.",
+    "The second vertebra is the one above, T5, not the one below.",
+    "A single body facet is found only at T10 to T12; rib 6 meets two vertebrae.",
+    ""
+   ],
+   "tags": [
+    "joint of head of rib"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "miss": [
+    "head-on-transverse",
+    "head-vertebra-below",
+    "head-single-vertebra",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/37.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 37
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The tubercle of rib 6 articulates with the transverse process of:",
+   "options": [
+    "T7",
+    "T5",
+    "T6",
+    "T5 and T6"
+   ],
+   "answer": 2,
+   "why": "At the costotransverse joint, a typical rib's tubercle meets the costal facet on the transverse process of its own, related vertebra: rib 6 with T6.",
+   "notes": [
+    "T7 is the vertebra below; it carries rib 7.",
+    "T5 receives the head of rib 6 on its body, not the tubercle.",
+    "",
+    "Two vertebrae share the head of the rib; the tubercle meets one transverse process."
+   ],
+   "tags": [
+    "costotransverse joint"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "miss": [
+    "tubercle-vertebra-below",
+    "tubercle-vertebra-above",
+    null,
+    "tubercle-two-vertebrae"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/33.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 33
     },
     {
      "src": "files/slides/anat1-thorax-osteology/37.jpg",
@@ -11698,140 +15382,54 @@ SINA.lectures["anat1-thorax-osteology"] = {
      "n": 37
     }
    ],
-   "notes": [
-    "Transverse process.",
-    "No rib-clavicle joint.",
-    "The head does.",
-    "The costal cartilage does."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Rib fractures commonly occur:",
+   "q": "The costotransverse ligaments:",
    "options": [
-    "At the tubercle",
-    "At the head",
-    "Just anterior to the angle",
-    "At the costal cartilage"
+    "The costotransverse ligament attaches the neck of the rib to the transverse process",
+    "The lateral costotransverse ligament lies medial to the joint",
+    "The superior costotransverse ligament attaches the neck to the vertebra above",
+    "The superior costotransverse ligament attaches the neck to the vertebra below",
+    "The lateral costotransverse ligament attaches the transverse process tip to the tubercle"
    ],
-   "answer": 2,
-   "why": "The weakest point.",
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Three ligaments steady the costotransverse joint: the costotransverse ligament, medial, from the neck to the transverse process; the lateral costotransverse ligament from the tip of the transverse process to the nonarticular part of the tubercle; and the superior costotransverse ligament from the upper surface of the neck to the transverse process of the vertebra above.",
+   "notes": [
+    "",
+    "The lateral costotransverse ligament is lateral to the joint; the costotransverse ligament is the medial one.",
+    "",
+    "The superior costotransverse ligament runs up to the transverse process of the vertebra above.",
+    ""
+   ],
+   "tags": [
+    "costotransverse ligaments"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    "lateral-ligament-medial",
+    null,
+    "superior-ligament-below",
+    null
+   ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "src": "files/slides/anat1-thorax-osteology/37.jpg",
      "lec": "Thorax part 2: osteology",
-     "n": 21
+     "n": 37
     }
    ],
-   "notes": [
-    "Thick and strong.",
-    "Protected near the spine.",
-    "Weakest point, just in front of the angle.",
-    "Cartilage bends rather than breaks."
-   ]
+   "followUps": {}
   },
   {
-   "q": "On rib 1, the subclavian vein groove lies:",
-   "options": [
-    "On rib 2",
-    "Behind the scalene tubercle",
-    "On the lower surface",
-    "In front of the scalene tubercle"
-   ],
-   "answer": 3,
-   "why": "The artery groove is behind.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-osteology/22.jpg",
-     "lec": "Thorax part 2: osteology",
-     "n": 22
-    }
-   ],
-   "notes": [
-    "It is on rib 1.",
-    "That is the artery.",
-    "The grooves are on the upper surface.",
-    "Vein in front of the scalene tubercle."
-   ]
-  },
-  {
-   "q": "In the costal groove, the order from top to bottom is:",
-   "options": [
-    "Nerve, artery, vein",
-    "Vein, artery, nerve",
-    "Artery, vein, nerve",
-    "Artery, nerve, vein"
-   ],
-   "answer": 1,
-   "why": "VAN.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-osteology/25.jpg",
-     "lec": "Thorax part 2: osteology",
-     "n": 25
-    }
-   ],
-   "notes": [
-    "Reversed.",
-    "VAN, top to bottom.",
-    "Vein comes first.",
-    "Vein comes first."
-   ]
-  },
-  {
-   "q": "Which structure is most at risk when the upper part of an intercostal space is perforated?",
-   "options": [
-    "Nerve",
-    "Rib",
-    "Vein",
-    "Artery"
-   ],
-   "answer": 0,
-   "why": "It lies lowest, often below the groove.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-osteology/25.jpg",
-     "lec": "Thorax part 2: osteology",
-     "n": 25
-    }
-   ],
-   "notes": [
-    "Lowest, may lie below the groove.",
-    "Not the structure in the space.",
-    "Protected high in the groove.",
-    "Protected in the groove."
-   ]
-  },
-  {
-   "q": "How many thoracic vertebrae are there?",
-   "options": [
-    "5",
-    "7",
-    "10",
-    "12"
-   ],
-   "answer": 3,
-   "why": "Each articulates with a pair of ribs.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-osteology/12.jpg",
-     "lec": "Thorax part 2: osteology",
-     "n": 12
-    },
-    {
-     "src": "files/slides/anat1-thorax-osteology/13.jpg",
-     "lec": "Thorax part 2: osteology",
-     "n": 13
-    }
-   ],
-   "notes": [
-    "Lumbar spine.",
-    "Cervical spine.",
-    "Too few.",
-    "Twelve."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "What does the arrow mark on the rib above the space?",
    "target": "rib",
    "options": [
     "Intercostal artery",
@@ -11840,10 +15438,27 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "Intercostal nerve"
    ],
    "answer": 1,
-   "why": "The arrow points to: Costal groove. Along the lower border of each rib, between the inner two intercostal muscle layers."
+   "why": "The arrow points to: Costal groove. Along the lower border of each rib, between the inner two intercostal muscle layers.",
+   "notes": [
+    "The artery lies in the groove, below the vein.",
+    "",
+    "The vein is the highest structure in the groove, not the groove itself.",
+    "The nerve lies lowest, often below the groove."
+   ],
+   "tags": [
+    "costal groove"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "groove-vs-artery",
+    null,
+    "groove-vs-vein",
+    "groove-vs-nerve"
+   ]
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Name the structure at the arrow.",
    "target": "v",
    "options": [
     "Intercostal nerve",
@@ -11852,10 +15467,27 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "Intercostal vein"
    ],
    "answer": 3,
-   "why": "The arrow points to: Intercostal vein. Most superior structure in the groove."
+   "why": "The arrow points to: Intercostal vein. Most superior structure in the groove.",
+   "notes": [
+    "The nerve is the lowest structure of the bundle.",
+    "The clinical rule box describes needle placement, not a structure.",
+    "The costal groove is on the rib above the bundle.",
+    ""
+   ],
+   "tags": [
+    "intercostal vein"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "vein-vs-nerve",
+    "structure-vs-rule",
+    "vein-vs-groove",
+    null
+   ]
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The arrow points to which member of the neurovascular bundle?",
    "target": "a",
    "options": [
     "Intercostal artery",
@@ -11864,10 +15496,27 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "Clinical rule"
    ],
    "answer": 0,
-   "why": "The arrow points to: Intercostal artery. Between vein and nerve."
+   "why": "The arrow points to: Intercostal artery. Between vein and nerve.",
+   "notes": [
+    "",
+    "The vein lies above the artery, highest in the groove.",
+    "The nerve lies below the artery, lowest of the three.",
+    "The clinical rule box describes needle placement, not a structure."
+   ],
+   "tags": [
+    "intercostal artery"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "artery-vs-vein",
+    "artery-vs-nerve",
+    "structure-vs-rule"
+   ]
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Identify the structure indicated by the arrow.",
    "target": "n",
    "options": [
     "Intercostal vein",
@@ -11876,10 +15525,27 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "Intercostal artery"
    ],
    "answer": 1,
-   "why": "The arrow points to: Intercostal nerve. Lowest, often below the groove, so most at risk when the upper part of a space is perforated."
+   "why": "The arrow points to: Intercostal nerve. Lowest, often below the groove, so most at risk when the upper part of a space is perforated.",
+   "notes": [
+    "The vein is the highest structure of the bundle.",
+    "",
+    "The clinical rule box describes needle placement, not a structure.",
+    "The artery lies in the middle of the bundle."
+   ],
+   "tags": [
+    "intercostal nerve"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "nerve-vs-vein",
+    null,
+    "structure-vs-rule",
+    "nerve-vs-artery"
+   ]
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "What does the box at the arrow describe?",
    "target": "safe",
    "options": [
     "Clinical rule",
@@ -11888,10 +15554,27 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "Rib classes"
    ],
    "answer": 0,
-   "why": "The arrow points to: Clinical rule. Chest drains and needles pass just above the upper border of the rib below to avoid the bundle."
+   "why": "The arrow points to: Clinical rule. Chest drains and needles pass just above the upper border of the rib below to avoid the bundle.",
+   "notes": [
+    "",
+    "The artery lies within the groove under the rib above.",
+    "The nerve lies lowest in the bundle, under the rib above.",
+    "The rib classes box lists true, false and floating ribs."
+   ],
+   "tags": [
+    "intercostal space - needle placement"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "rule-vs-artery",
+    "rule-vs-nerve",
+    "rule-vs-rib-classes"
+   ]
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which topic does the box at the arrow summarise?",
    "target": "true",
    "options": [
     "Intercostal artery",
@@ -11900,7 +15583,195 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "Intercostal nerve"
    ],
    "answer": 2,
-   "why": "The arrow points to: Rib classes. True ribs join the sternum directly; false ribs indirectly or not at all; floating ribs have no anterior attachment."
+   "why": "The arrow points to: Rib classes. True ribs join the sternum directly; false ribs indirectly or not at all; floating ribs have no anterior attachment.",
+   "notes": [
+    "The artery is part of the bundle in the costal groove.",
+    "The costal groove lies on the inferior border of the rib above.",
+    "",
+    "The nerve is part of the bundle in the costal groove."
+   ],
+   "tags": [
+    "ribs - true, false and floating"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "classes-vs-artery",
+    "classes-vs-groove",
+    null,
+    "classes-vs-nerve"
+   ]
+  },
+  {
+   "q": "A 50-year-old man needs a chest drain through his right 5th intercostal space. Where in the space should the drain pass, and why?",
+   "options": [
+    "Just below the lower border of rib 5, because the costal groove shields the bundle",
+    "In the middle of the space, because the bundle runs between the two ribs",
+    "Just above the upper border of rib 6, away from the main intercostal bundle",
+    "Just below rib 5, because only the intercostal vein runs there",
+    "Just above rib 6, because the intercostal nerve runs along that border"
+   ],
+   "answer": 2,
+   "why": "The main intercostal vein, artery and nerve run along the inferior margin of the rib above, in the costal groove, with the nerve lowest and often outside the groove. Only small collateral branches run just above the rib below. A drain passed just above the upper border of rib 6 therefore avoids the main bundle of the 5th space.",
+   "notes": [
+    "This is where the main bundle runs, and the nerve, lowest, is often not protected by the groove.",
+    "The bundle hugs the rib above; the middle of the space is safer than the top, but not the safest place.",
+    "",
+    "The vein, artery and nerve all lie under rib 5, vein highest and nerve lowest.",
+    "The main intercostal nerve runs under the rib above; only small collateral branches run above the rib below."
+   ],
+   "miss": [
+    "groove-protects",
+    "bundle-mid-space",
+    null,
+    "only-vein-under-rib",
+    "nerve-above-lower-rib"
+   ],
+   "tags": [
+    "clinical-case",
+    "Safe site for a chest drain"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Which member of the intercostal bundle lies lowest and is least protected by the costal groove?",
+      "options": [
+       "The intercostal vein",
+       "The intercostal artery",
+       "The intercostal nerve",
+       "The collateral artery"
+      ],
+      "answer": 2,
+      "why": "In the costal groove the order from top to bottom is vein, artery, nerve. The nerve is lowest and often lies below the groove, so it is the structure most at risk when an object enters the upper part of a space.",
+      "notes": [
+       "The vein is the highest, deepest in the groove.",
+       "The artery lies between the vein and the nerve.",
+       "",
+       "Collateral branches run just above the rib below, not in the costal groove."
+      ],
+      "tags": [
+       "Intercostal bundle order"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 40-year-old motorcyclist fractures his left first rib just behind the scalene tubercle. A large vessel lying in the groove at the fracture site is torn and he bleeds heavily. Which vessel is it?",
+   "options": [
+    "Subclavian vein",
+    "Internal thoracic artery",
+    "Brachiocephalic vein",
+    "Subclavian artery",
+    "Axillary vein"
+   ],
+   "answer": 3,
+   "why": "The upper surface of rib 1 carries the scalene tubercle, where the anterior scalene attaches. In front of the tubercle is the groove for the subclavian vein; behind it is the groove for the subclavian artery. A fracture just behind the tubercle therefore threatens the artery.",
+   "notes": [
+    "The groove for the subclavian vein lies in front of the scalene tubercle, not behind it.",
+    "The internal thoracic artery runs on the inner surface of the cage beside the sternum.",
+    "The brachiocephalic vein forms behind the clavicle's medial end, not in a groove on rib 1.",
+    "",
+    "The axillary vein lies beyond rib 1, in the axilla."
+   ],
+   "miss": [
+    "vein-behind-tubercle",
+    "internal-thoracic-on-rib-1",
+    "brachiocephalic-on-rib-1",
+    null,
+    "axillary-on-rib-1"
+   ],
+   "tags": [
+    "clinical-case",
+    "Grooves of the first rib"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "On the upper surface of rib 1, what lies in front of and behind the scalene tubercle?",
+      "options": [
+       "Front: subclavian vein; behind: subclavian artery",
+       "Front: subclavian artery; behind: subclavian vein",
+       "Front and behind: subclavian artery",
+       "Front: anterior scalene; behind: subclavian vein"
+      ],
+      "answer": 0,
+      "why": "The scalene tubercle receives the anterior scalene. The groove in front of it carries the subclavian vein and the groove behind it the subclavian artery, so the muscle separates the two vessels.",
+      "notes": [
+       "",
+       "The vessels are reversed: the vein is in front.",
+       "There are two grooves, one for each vessel.",
+       "The anterior scalene attaches to the tubercle itself, between the grooves."
+      ],
+      "tags": [
+       "Scalene tubercle"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 35-year-old woman is struck on the lower chest. Imaging shows that the costal cartilage of her right 9th rib has torn away from the cartilage of the 8th rib above it. What has the 9th rib lost?",
+   "options": [
+    "Nothing in front, since rib 9 is a floating rib",
+    "Its direct joint with the body of the sternum",
+    "Its joint with the xiphoid process",
+    "Its costotransverse joint with T9",
+    "Its only anterior link to the sternum"
+   ],
+   "answer": 4,
+   "why": "Ribs 8 to 10 are false, vertebrochondral ribs: each costal cartilage joins the cartilage immediately above instead of reaching the sternum. Rib 9 is linked to the sternum only through the cartilages above it, so tearing that junction leaves it with no anterior connection. Its joints with the vertebrae behind are untouched.",
+   "notes": [
+    "The floating ribs are 11 and 12; rib 9 is a false rib with an anterior link.",
+    "Only the upper seven cartilages join the sternum directly.",
+    "The xiphoid process receives the lower end of cartilage 7, not cartilage 9.",
+    "The costotransverse joint is at the back, at the tubercle of the rib; a tear in front does not affect it.",
+    ""
+   ],
+   "miss": [
+    "rib-9-floating",
+    "false-rib-direct",
+    "xiphoid-takes-9",
+    "front-tear-hits-back",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "False ribs"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which costal cartilages articulate directly with the sternum?",
+      "options": [
+       "The upper seven",
+       "The upper ten",
+       "All twelve",
+       "Only the first and second"
+      ],
+      "answer": 0,
+      "why": "Ribs 1 to 7 are true ribs, joined directly to the sternum by their own cartilages at the sternocostal joints. Cartilages 8 to 10 join the cartilage above, and ribs 11 and 12 float.",
+      "notes": [
+       "",
+       "Cartilages 8 to 10 join the cartilage above, not the sternum.",
+       "Ribs 11 and 12 have no anterior attachment at all.",
+       "Cartilages 3 to 7 also reach the sternum directly."
+      ],
+      "tags": [
+       "True ribs"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -11945,6 +15816,30 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "type": "text",
    "front": "Intercostal neurovascular bundle?",
    "back": "In the costal groove of the rib above: vein, artery, nerve (VAN), nerve least protected."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Facets on the lateral margin of the sternal body?",
+   "back": "Demifacet for cartilage 2, four facets for cartilages 3-6, demifacet for cartilage 7 (shared with the xiphoid)."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Which vertebrae does the head of rib 6 meet, and its tubercle?",
+   "back": "Head: bodies of T6 and T5 and the disc between. Tubercle: transverse process of T6."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Body versus arch of a vertebra?",
+   "back": "Body: anterior, weightbearing, discs between. Arch: pedicles to the back of the body, laminae fused in the midline as the roof, spinous process down and back."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "Costal facets of thoracic vertebrae?",
+   "back": "Two per side on the body (single at T10-T12); facets on transverse processes T1-T10 for the tubercles."
   },
   {
    "id": "img-rib",
@@ -12048,7 +15943,12 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "t": "note",
    "html": "Ribs slope <strong>down and forward</strong>: rib 2 meets T2 posteriorly but the sternal angle is level with T4/T5, so one axial CT slice cuts several ribs."
   }
- ]
+ ],
+ "examProfile": {
+  "weight": 0.8,
+  "target": 37,
+  "styleNote": "Anatomy 1 exam style: a short topic stem ending in a colon ('The manubrium:', 'The vertebral arch of a typical thoracic vertebra:'), five statements, choose all with two to four right. Wrong lines swap a position (anterior for posterior, superior for inferior border), add a joint that does not exist (sternum with the vertebral column, rib with the clavicle), or move a part's role to its neighbour (arch as the weightbearing part). Five real-exam questions: manubrium, sternum, ribs, vertebral arch and body."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["anat1-thorax-myology"] = {
@@ -12062,35 +15962,37 @@ SINA.lectures["anat1-thorax-myology"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>The thoracic muscles move the upper limb and scapula, fill the intercostal spaces, and power breathing through the <strong>diaphragm</strong>, the principal muscle of respiration.</p>"
+   "title": "Muscles of the thoracic region at a glance",
+   "html": "<p>The lecture covers four groups: muscles of the <strong>anterior wall</strong>, the <strong>lateral wall</strong> (serratus anterior and the intercostals), the <strong>back</strong>, and the <strong>diaphragm</strong>. The superficial anterior muscles act mainly on the scapula and humerus; the intercostals and the diaphragm are muscles of respiration.</p>\n<table><tr><th>Muscle</th><th>Proximal attachment</th><th>Distal attachment</th><th>Action</th><th>Innervation</th></tr>\n<tr><td>Pectoralis major</td><td>Clavicle, sternum, ribs (costal margin)</td><td>Lateral lip of the intertubercular groove of the humerus</td><td>Flexion, adduction, medial rotation of the humerus</td><td>Medial (C8-T1) and lateral (C5-C7) pectoral nerves</td></tr>\n<tr><td>Pectoralis minor</td><td>Ribs 3-5</td><td>Coracoid process of the scapula</td><td>Protraction and stabilisation of the scapula</td><td>Medial pectoral nerve (C8-T1)</td></tr>\n<tr><td>Subclavius</td><td>Rib 1</td><td>Clavicle</td><td>Moves the clavicle inferiorly, stabilises it</td><td>Nerve to subclavius (C5-C6)</td></tr>\n<tr><td>Serratus anterior</td><td>Ribs 1-8, along the midaxillary line</td><td>Medial margin of the scapula</td><td>Protraction and stabilisation of the scapula</td><td>Not given in the lecture</td></tr></table>"
   },
   {
    "id": "s1",
    "title": "Anterior, lateral and back muscles",
-   "html": "<p><strong>Anterior wall</strong>: <strong>pectoralis major</strong> (sternum, clavicle, costal margin → bicipital groove; flexes, adducts and medially rotates the humerus), <strong>pectoralis minor</strong> (ribs 3-5 → coracoid; stabilises the scapula), <strong>subclavius</strong> (clavicle ↔ rib 1; depresses the clavicle); all serve as <strong>accessory muscles of deep inspiration</strong>. <strong>Lateral wall</strong>: <strong>serratus anterior</strong> (ribs 1-8 → medial border of scapula; protracts and stabilises the scapula). <strong>Back</strong>: superficial (trapezius, levator scapulae, rhomboids, latissimus dorsi), intermediate (<strong>serratus posterior superior and inferior</strong>) and deep muscles.</p>"
+   "html": "<p>The anterior-wall muscles (table above) act on the upper limb girdle: <strong>pectoralis major</strong> moves the humerus and is the only one supplied by <strong>both</strong> pectoral nerves; <strong>pectoralis minor</strong> (ribs 3-5 → coracoid) holds the scapula against the thoracic wall; <strong>subclavius</strong> (rib 1 ↔ clavicle) moves the clavicle inferiorly. All three also act as <strong>accessory respiratory muscles</strong>: they help expand the thoracic cavity when inspiration is <strong>deep and forceful</strong>.</p>\n<p><strong>Serratus anterior</strong> (lateral wall): from <strong>ribs 1 to 8 along the midaxillary line</strong>, it runs back to the <strong>medial margin of the scapula</strong>. It is the primary <strong>protractor</strong> of the scapula and holds it against the thoracic wall, so its paralysis weakens protraction.</p>\n<table><tr><th>Back layer</th><th>Muscles</th></tr>\n<tr><td>Superficial</td><td>Trapezius, levator scapulae, rhomboid major, rhomboid minor, latissimus dorsi</td></tr>\n<tr><td>Intermediate</td><td>Serratus posterior superior and serratus posterior inferior</td></tr>\n<tr><td>Deep</td><td>The deep back muscles (shown as a figure only)</td></tr></table>\n<p>The scapular region lecture uses two layers of its own: trapezius and latissimus dorsi superficial; the rhomboids and levator scapulae deep, under trapezius.</p>"
   },
   {
    "id": "s2",
    "title": "Intercostal muscles",
-   "html": "<p>Eleven intercostal spaces, each with three layers; the intercostal nerves and vessels run between the <strong>second and third</strong> layers. <strong>External intercostals</strong> (superficial; fibres downward and forward, from the rib tubercles to the costochondral joints, then the external intercostal membrane): <strong>raise the ribs → inspiration</strong>. <strong>Internal intercostals</strong> (middle; fibres at right angles, from the sternum to the rib angles, then the internal intercostal membrane): <strong>lower the ribs → expiration</strong>. <strong>Innermost intercostals</strong> (deepest, thin): probably help depress the ribs.</p>"
+   "html": "<p>The <strong>eleven</strong> intercostal spaces each hold three overlapping layers of muscle and membrane, named by their position. The <strong>intercostal nerves and vessels</strong> run between the <strong>second and third layers</strong> (internal and innermost) and supply the muscles. All three are muscles of respiration.</p>\n<table><tr><th>Layer</th><th>Muscle extent</th><th>Membrane</th><th>Action</th></tr>\n<tr><td>1. External intercostal (most superficial; fibres oblique, superior to inferior)</td><td>Rib tubercles behind → costochondral joint in front</td><td>External intercostal membrane: costochondral joint → <strong>sternum</strong></td><td>Moves the ribs superiorly: <strong>inspiration</strong></td></tr>\n<tr><td>2. Internal intercostal (middle; fibres at right angles to the external)</td><td>Sternum in front → angle of the rib behind</td><td>Internal intercostal membrane: rib angle → <strong>vertebral column</strong></td><td>Moves the ribs inferiorly: <strong>expiration</strong></td></tr>\n<tr><td>3. Innermost intercostal (deepest; small, thin)</td><td>Not detailed</td><td>None</td><td>Most likely helps depress the ribs: expiration</td></tr></table>\n<p>So near the sternum the superficial layer is membrane (external), and near the spine the middle layer is membrane (internal).</p>"
   },
   {
    "id": "s3",
    "title": "Diaphragm",
-   "html": "<p>Separates thorax and abdomen; peripheral muscle converging on a <strong>central tendon</strong>; dome-shaped, <strong>descends (flattens) on contraction</strong>; the right dome (on the liver) is higher than the left (on the gastric fundus). <strong>Origins</strong>: <strong>lumbar</strong> (right crus from L1-L3, left crus from L1-L2), <strong>costal</strong> (inner surfaces of the lower six ribs), <strong>sternal</strong> (back of the xiphoid). <strong>Innervation</strong>: the <strong>phrenic nerves (C3, C4, C5)</strong>, motor, and sensory to the central diaphragm, pericardium, mediastinal and diaphragmatic pleura; they run on the anterior scalene, enter between subclavian vein and artery, and descend in front of the lung roots between the mediastinal pleura and pericardium with the pericardiacophrenic vessels. <strong>Openings</strong>: <strong>caval (T8)</strong>, in the central tendon right of midline: inferior vena cava; <strong>oesophageal (T10)</strong>: oesophagus and vagal trunks; <strong>aortic (T12)</strong>: aorta, thoracic duct (azygos vein).</p>"
+   "html": "<p>The diaphragm divides the thoracic and abdominal cavities. It has a <strong>peripheral muscular portion</strong> converging on a <strong>central tendon</strong>, is <strong>dome-shaped</strong>, and <strong>descends (flattens)</strong> when its muscle contracts. The <strong>right dome</strong>, on the liver, is usually higher than the left, on the fundus of the stomach.</p>\n<p><strong>Slide error</strong>: quiet <strong>expiration is passive</strong> (elastic recoil as the diaphragm relaxes); the diaphragm is the principal muscle of <strong>inspiration</strong>, as slide 28 says. Slide 22 calls it the principal muscle \"for inspiration and expiration\".</p>\n<table><tr><th>Origin</th><th>Fibres arise from</th></tr>\n<tr><td>Lumbar</td><td>Two crura: <strong>right crus L1-L3</strong>, <strong>left crus L1-L2</strong> (vertebral bodies)</td></tr>\n<tr><td>Costal</td><td><strong>Inner</strong> surfaces of the <strong>lower six ribs</strong></td></tr>\n<tr><td>Sternal</td><td>Inner surface of the <strong>xiphoid process</strong>, the lowest part of the sternum</td></tr></table>\n<p>All the muscle fibres run centrally to insert into the central tendon.</p>\n<p><strong>Innervation</strong>: the right and left <strong>phrenic nerves, C3, C4 and C5</strong>. <strong>Motor</strong> to the diaphragm. <strong>Sensory</strong> to the <strong>pericardium</strong>, the <strong>mediastinal and diaphragmatic pleurae</strong> and the <strong>diaphragmatic peritoneum</strong>; the costal pleura is not on this list (it is supplied by the intercostal nerves). Course: on the <strong>anterior surface of the anterior scalene</strong>, into the thorax <strong>between the subclavian vein and artery</strong>, then with the <strong>pericardiacophrenic vessels</strong> anterior to the root of each lung, between the mediastinal pleura and the pericardium, to the diaphragm.</p>\n<table><tr><th>Aperture</th><th>Level and position</th><th>Transmits</th></tr>\n<tr><td>Caval opening</td><td><strong>T8</strong>, within the central tendon, just right of the midline</td><td>Inferior vena cava; branches of the <strong>right</strong> phrenic nerve</td></tr>\n<tr><td>Oesophageal opening</td><td><strong>T10</strong>, left of the midline, usually splitting the fibres of the <strong>right crus</strong></td><td>Oesophagus; left and right vagus nerves; oesophageal branches of the left gastric artery and tributaries of the left gastric vein</td></tr>\n<tr><td>Aortic opening</td><td><strong>T12</strong>, behind the two crura, which form its left and right borders; strictly a gap between the crura, not an opening through the muscle</td><td>Aorta, azygos vein, thoracic duct</td></tr>\n<tr><td>Deep to both crura</td><td>Right and left</td><td>Greater and lesser splanchnic nerves</td></tr>\n<tr><td>Left crus</td><td>Left</td><td>Hemiazygos vein</td></tr>\n<tr><td>Central tendon, left side</td><td>Pierced directly</td><td>Branches of the <strong>left</strong> phrenic nerve</td></tr></table>\n<p><strong>Functions</strong>: (1) <strong>respiration</strong>: principal muscle of inspiration; flattening increases the vertical dimension of the thoracic cavity. (2) <strong>Venous return</strong>: alternating contraction and relaxation change the pressures in the thoracic and abdominopelvic cavities and help venous blood return to the heart. (3) <strong>Valsalva maneuver</strong>: on a deep held breath the diaphragm is forced down on the abdominal viscera, <strong>raising intra-abdominal pressure</strong> to help expel vomit, feces and urine; its pressure on the oesophagus at the oesophageal hiatus helps <strong>prevent gastric reflux</strong>.</p>"
   }
  ],
  "exam": [
-  "Pectoralis major: flexion, adduction, medial rotation of humerus.",
-  "Pectoralis minor (ribs 3-5 → coracoid), subclavius: accessory inspiratory muscles.",
-  "Serratus anterior (ribs 1-8): protracts scapula.",
-  "Intercostal nerves/vessels between 2nd and 3rd layers.",
-  "External intercostals raise ribs (inspiration); internal lower them (expiration).",
-  "Diaphragm: principal respiratory muscle; flattens on contraction.",
-  "Origins: crura (R L1-L3, L L1-L2), lower 6 ribs, xiphoid.",
-  "Phrenic nerve C3-C5: motor and sensory.",
-  "Openings: IVC T8, oesophagus T10, aorta T12."
+  "Pectoralis major: clavicle, sternum, ribs → intertubercular groove; flexes, adducts, medially rotates humerus; medial (C8-T1) + lateral (C5-C7) pectoral nn.",
+  "Pectoralis minor: ribs 3-5 → coracoid; medial pectoral n. (C8-T1). Subclavius: rib 1 ↔ clavicle, depresses clavicle; nerve to subclavius (C5-C6).",
+  "Pectorals and subclavius: accessory muscles of deep, forceful inspiration.",
+  "Serratus anterior: ribs 1-8 (midaxillary line) → medial margin of scapula; protracts scapula.",
+  "Back: superficial (trapezius, levator scapulae, rhomboids, latissimus dorsi), intermediate (serratus posterior superior and inferior), deep.",
+  "External intercostal: tubercles → costochondral joint, then membrane to sternum; raises ribs (inspiration).",
+  "Internal intercostal: sternum → rib angle, then membrane to vertebral column; lowers ribs (expiration). Nerves/vessels between 2nd and 3rd layers.",
+  "Diaphragm: principal muscle of inspiration, flattens on contraction; quiet expiration is passive.",
+  "Origins: crura (R L1-L3, L L1-L2), inner lower 6 ribs, xiphoid.",
+  "Phrenic nerve C3-C5: motor; sensory to pericardium, mediastinal and diaphragmatic pleurae, diaphragmatic peritoneum.",
+  "Openings: IVC + right phrenic T8; oesophagus + vagi T10; aorta, azygos, thoracic duct T12. Splanchnics deep to crura; hemiazygos through left crus."
  ],
  "visual": {
   "kind": "model",
@@ -12107,8 +16009,8 @@ SINA.lectures["anat1-thorax-myology"] = {
       "Caval opening T8:",
       "IVC (central tendon)"
      ],
-     "lx": 130.0,
-     "ly": 68.0
+     "lx": 130,
+     "ly": 68
     },
     "oes": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"270\" y=\"40\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -12116,8 +16018,8 @@ SINA.lectures["anat1-thorax-myology"] = {
       "Oesophageal hiatus T10:",
       "oesophagus + vagal trunks"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "ao": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"40\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -12125,8 +16027,8 @@ SINA.lectures["anat1-thorax-myology"] = {
       "Aortic hiatus T12:",
       "aorta, thoracic duct"
      ],
-     "lx": 630.0,
-     "ly": 68.0
+     "lx": 630,
+     "ly": 68
     },
     "orig": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"130\" y=\"170\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -12134,8 +16036,8 @@ SINA.lectures["anat1-thorax-myology"] = {
       "Origins: lumbar (crura),",
       "costal (ribs 7-12), sternal"
      ],
-     "lx": 240.0,
-     "ly": 198.0
+     "lx": 240,
+     "ly": 198
     },
     "phr": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"420\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -12143,16 +16045,16 @@ SINA.lectures["anat1-thorax-myology"] = {
       "Phrenic nerve",
       "C3, C4, C5"
      ],
-     "lx": 520.0,
-     "ly": 198.0
+     "lx": 520,
+     "ly": 198
     }
    },
    "arrows": {
     "ivc": [
      {
       "t": [
-       20.0,
-       48.0
+       20,
+       48
       ],
       "d": [
        -70,
@@ -12164,8 +16066,8 @@ SINA.lectures["anat1-thorax-myology"] = {
     "oes": [
      {
       "t": [
-       270.0,
-       48.0
+       270,
+       48
       ],
       "d": [
        -70,
@@ -12177,8 +16079,8 @@ SINA.lectures["anat1-thorax-myology"] = {
     "ao": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -12190,8 +16092,8 @@ SINA.lectures["anat1-thorax-myology"] = {
     "orig": [
      {
       "t": [
-       130.0,
-       178.0
+       130,
+       178
       ],
       "d": [
        -70,
@@ -12203,8 +16105,8 @@ SINA.lectures["anat1-thorax-myology"] = {
     "phr": [
      {
       "t": [
-       420.0,
-       178.0
+       420,
+       178
       ],
       "d": [
        -70,
@@ -12218,222 +16120,345 @@ SINA.lectures["anat1-thorax-myology"] = {
  },
  "mcqs": [
   {
-   "q": "Serratus anterior mainly:",
+   "q": "Relative to the external intercostal muscle, the fibres of the internal intercostal muscle run:",
    "options": [
-    "Flexes the arm",
-    "Retracts the scapula",
-    "Protracts the scapula",
-    "Elevates the clavicle"
+    "Vertically, straight down from one rib to the next",
+    "Horizontally, along the length of the rib above",
+    "At a right angle to the external intercostal fibres",
+    "Parallel to the external intercostal fibres"
    ],
    "answer": 2,
-   "why": "From ribs 1-8.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-myology/08.jpg",
-     "lec": "Thorax part 3: myology",
-     "n": 8
-    },
-    {
-     "src": "files/slides/anat1-thorax-myology/09.jpg",
-     "lec": "Thorax part 3: myology",
-     "n": 9
-    }
-   ],
+   "why": "The external intercostal, the first layer, runs obliquely from superior to inferior. The internal intercostal, the second and middle layer, runs at a right angle to it, so the two layers cross each other.",
    "notes": [
-    "Pectoralis major, deltoid.",
-    "Rhomboids and trapezius.",
-    "Pulls scapula forward.",
-    "Subclavius depresses it."
-   ]
-  },
-  {
-   "q": "Intercostal nerves and vessels run between the:",
-   "options": [
-    "Skin and external intercostal",
-    "2nd and 3rd layers",
-    "1st and 2nd layers",
-    "Pleura and lung"
+    "Neither layer runs straight down; the external is oblique and the internal crosses it at a right angle.",
+    "The fibres span the space from one rib to the next; they do not run along a single rib.",
+    "",
+    "The two layers do not run the same way: the internal intercostal crosses the external one at a right angle."
    ],
-   "answer": 1,
-   "why": "Internal and innermost.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-myology/10.jpg",
-     "lec": "Thorax part 3: myology",
-     "n": 10
-    }
+   "tags": [
+    "intercostal muscles - fibre direction"
    ],
-   "notes": [
-    "Too superficial.",
-    "Internal and innermost.",
-    "Between external and internal: no bundle.",
-    "Pleural space."
-   ]
-  },
-  {
-   "q": "External intercostal muscles are most active during:",
-   "options": [
-    "Coughing only",
-    "Swallowing",
-    "Inspiration",
-    "Expiration"
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "intercostal-fibres-vertical",
+    "intercostal-fibres-along-rib",
+    null,
+    "intercostal-layers-parallel"
    ],
-   "answer": 2,
-   "why": "They raise the ribs.",
    "slides": [
     {
      "src": "files/slides/anat1-thorax-myology/11.jpg",
      "lec": "Thorax part 3: myology",
      "n": 11
-    }
-   ],
-   "notes": [
-    "Forced expiration uses internal and abdominal.",
-    "Not respiratory.",
-    "Raise the ribs.",
-    "That is the internal."
-   ]
-  },
-  {
-   "q": "Internal intercostal muscles:",
-   "options": [
-    "Protract the scapula",
-    "Raise the ribs",
-    "Flex the spine",
-    "Lower the ribs"
-   ],
-   "answer": 3,
-   "why": "Fibres at right angles to the external ones.",
-   "slides": [
+    },
     {
      "src": "files/slides/anat1-thorax-myology/12.jpg",
      "lec": "Thorax part 3: myology",
      "n": 12
     }
    ],
+   "followUps": {}
+  },
+  {
+   "q": "Pectoralis major acts on the humerus to produce:",
+   "options": [
+    "Abduction",
+    "Flexion",
+    "Medial rotation",
+    "Lateral rotation",
+    "Adduction"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Pectoralis major is a prime flexor, adductor and medial rotator of the humerus: it crosses in front of the shoulder to the intertubercular groove.",
    "notes": [
-    "That is serratus anterior.",
-    "That is the external.",
-    "Back muscles.",
-    "Lower the ribs."
+    "Pectoralis major adducts the humerus, the opposite of abduction.",
+    "",
+    "",
+    "Pectoralis major rotates the humerus medially, not laterally.",
+    ""
+   ],
+   "tags": [
+    "pectoralis major - actions"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "pec-major-abduction",
+    null,
+    null,
+    "pec-major-lateral-rotation",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/05.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat1-thorax-myology/07.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Pectoralis major is innervated by:",
+   "options": [
+    "Lateral pectoral nerve on its own",
+    "Medial and lateral pectoral nerves",
+    "Medial pectoral nerve on its own",
+    "Nerve to subclavius and phrenic nerve"
+   ],
+   "answer": 1,
+   "why": "Pectoralis major receives both pectoral nerves: the medial pectoral nerve, C8-T1, and the lateral pectoral nerve, C5-C7.",
+   "notes": [
+    "The lateral pectoral nerve is only half of the supply: pectoralis major also receives the medial pectoral nerve.",
+    "",
+    "The medial pectoral nerve alone supplies pectoralis minor; pectoralis major also receives the lateral pectoral nerve.",
+    "The nerve to subclavius supplies subclavius, and the phrenic nerve the diaphragm."
+   ],
+   "tags": [
+    "pectoralis major - innervation"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "pec-major-single-nerve",
+    null,
+    "pec-major-single-nerve",
+    "pec-major-wrong-nerve"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/07.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Pectoralis minor:",
+   "options": [
+    "Attaches anteriorly to ribs 3 to 5",
+    "Attaches superiorly to the coracoid process",
+    "Is supplied by the medial pectoral nerve, C8-T1",
+    "Attaches to ribs 1 to 8 along the midaxillary line",
+    "Retracts the scapula"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Pectoralis minor runs from ribs 3 to 5 to the coracoid process of the scapula; it protracts the scapula and stabilises it against the thoracic wall, and is supplied by the medial pectoral nerve, C8-T1.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Ribs 1 to 8 along the midaxillary line are the attachment of serratus anterior.",
+    "Pectoralis minor protracts the scapula and holds it against the thoracic wall."
+   ],
+   "tags": [
+    "pectoralis minor - attachments, action, nerve"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    null,
+    "pec-minor-vs-serratus-ribs",
+    "pec-minor-retraction"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/05.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat1-thorax-myology/07.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Subclavius:",
+   "options": [
+    "Stabilises the clavicle",
+    "Attaches to ribs 3 to 5",
+    "Attaches to rib 1 and the clavicle",
+    "Moves the clavicle inferiorly",
+    "Protracts the scapula"
+   ],
+   "why": "Subclavius runs between rib 1 and the clavicle; it moves the clavicle inferiorly and stabilises it, and is supplied by the nerve to subclavius, C5-C6.",
+   "notes": [
+    "",
+    "Ribs 3 to 5 are the attachment of pectoralis minor, which runs to the coracoid process.",
+    "",
+    "",
+    "Protraction of the scapula is done by serratus anterior and pectoralis minor, which act on the scapula, not the clavicle."
+   ],
+   "tags": [
+    "subclavius - attachments and action"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "subclavius-vs-pec-minor",
+    null,
+    null,
+    "subclavius-vs-serratus"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/05.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat1-thorax-myology/07.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "multi": true,
+   "answers": [
+    0,
+    2,
+    3
    ]
   },
   {
-   "q": "When the diaphragm contracts it:",
+   "q": "Which pairs of nerve and spinal segments are correct?",
    "options": [
-    "Does not move",
-    "Pushes the lungs up",
-    "Rises",
-    "Descends and flattens"
+    "Lateral pectoral nerve: C5-C7",
+    "Nerve to subclavius: C8-T1",
+    "Medial pectoral nerve: C5-C7",
+    "Medial pectoral nerve: C8-T1",
+    "Nerve to subclavius: C5-C6"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "In the table of thoracic muscles: nerve to subclavius C5-C6, medial pectoral nerve C8-T1, lateral pectoral nerve C5-C7.",
+   "notes": [
+    "",
+    "C8-T1 belongs to the medial pectoral nerve; the nerve to subclavius is C5-C6.",
+    "C5-C7 belongs to the lateral pectoral nerve; the medial pectoral nerve is C8-T1.",
+    "",
+    ""
+   ],
+   "tags": [
+    "pectoral nerves - segments",
+    "nerve to subclavius - segments"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    "subclavius-nerve-segments",
+    "medial-lateral-pectoral-segments-swapped",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/07.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In deep, forceful inspiration, which muscles act as accessory respiratory muscles by helping to expand the thoracic cavity?",
+   "options": [
+    "Pectoralis minor",
+    "Pectoralis major",
+    "Internal intercostal",
+    "Innermost intercostal",
+    "Subclavius"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The superficial muscles of the anterior wall, pectoralis major, pectoralis minor and subclavius, also act as accessory respiratory muscles, helping to expand the thoracic cavity when inspiration is deep and forceful.",
+   "notes": [
+    "",
+    "",
+    "The internal intercostals move the ribs inferiorly and are most active in expiration.",
+    "The innermost intercostals most likely depress the ribs, aiding expiration.",
+    ""
+   ],
+   "tags": [
+    "accessory muscles of inspiration"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    "internal-intercostal-inspiratory",
+    "innermost-intercostal-inspiratory",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/05.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 5
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Although it lies to the left of the midline, the oesophageal opening of the diaphragm usually splits the muscle fibres of the:",
+   "options": [
+    "Sternal fibres from the xiphoid process",
+    "Left crus",
+    "Costal fibres from the lower six ribs",
+    "Right crus"
    ],
    "answer": 3,
-   "why": "Thoracic volume increases.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-myology/23.jpg",
-     "lec": "Thorax part 3: myology",
-     "n": 23
-    },
-    {
-     "src": "files/slides/anat1-thorax-myology/28.jpg",
-     "lec": "Thorax part 3: myology",
-     "n": 28
-    }
-   ],
+   "why": "The oesophageal opening lies at T10, to the left of the midline, yet it usually splits the muscle fibres of the right crus. The left crus gives passage only to the hemiazygos vein.",
    "notes": [
-    "It moves.",
-    "It pulls down.",
-    "Contraction lowers it.",
-    "Descends and flattens."
-   ]
-  },
-  {
-   "q": "The right crus of the diaphragm arises from:",
-   "options": [
-    "T12 only",
-    "L1-L3",
-    "L1-L2",
-    "L4-L5"
+    "The sternal fibres arise from the xiphoid process, at the front; the oesophagus passes far behind them, through the right crus.",
+    "The left crus lets the hemiazygos vein through; the oesophagus usually passes through fibres of the right crus, despite lying left of the midline.",
+    "The costal fibres arise from the lower six ribs, at the periphery; the oesophageal opening lies posteriorly, in the crural fibres.",
+    ""
    ],
-   "answer": 1,
-   "why": "The left from L1-L2.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-myology/23.jpg",
-     "lec": "Thorax part 3: myology",
-     "n": 23
-    },
-    {
-     "src": "files/slides/anat1-thorax-myology/24.jpg",
-     "lec": "Thorax part 3: myology",
-     "n": 24
-    }
+   "tags": [
+    "oesophageal opening - right crus"
    ],
-   "notes": [
-    "Lumbar, not thoracic.",
-    "L1-L3 (three lumbar).",
-    "Left crus.",
-    "Too low."
-   ]
-  },
-  {
-   "q": "The phrenic nerve arises from:",
-   "options": [
-    "C3-C5",
-    "T1-T2",
-    "C1-C2",
-    "C6-C8"
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "oesophagus-sternal-fibres",
+    "oesophagus-left-crus",
+    "oesophagus-costal-fibres",
+    null
    ],
-   "answer": 0,
-   "why": "'C3, 4, 5 keep the diaphragm alive'.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-myology/24.jpg",
-     "lec": "Thorax part 3: myology",
-     "n": 24
-    }
-   ],
-   "notes": [
-    "C3-C5.",
-    "Thoracic: intercostals.",
-    "Too high.",
-    "Brachial plexus."
-   ]
-  },
-  {
-   "q": "The inferior vena cava passes through the diaphragm at:",
-   "options": [
-    "T8",
-    "T12",
-    "T10",
-    "L1"
-   ],
-   "answer": 0,
-   "why": "In the central tendon.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-myology/25.jpg",
-     "lec": "Thorax part 3: myology",
-     "n": 25
-    }
-   ],
-   "notes": [
-    "T8, central tendon.",
-    "That is the aorta.",
-    "That is the oesophagus.",
-    "Too low."
-   ]
-  },
-  {
-   "q": "The oesophagus passes through the diaphragm at:",
-   "options": [
-    "T6",
-    "T10",
-    "T8",
-    "T12"
-   ],
-   "answer": 1,
-   "why": "With the vagal trunks.",
    "slides": [
     {
      "src": "files/slides/anat1-thorax-myology/26.jpg",
@@ -12441,47 +16466,431 @@ SINA.lectures["anat1-thorax-myology"] = {
      "n": 26
     }
    ],
-   "notes": [
-    "Too high.",
-    "T10.",
-    "That is the IVC.",
-    "That is the aorta."
-   ]
+   "followUps": {}
   },
   {
-   "q": "The aorta passes the diaphragm at:",
+   "q": "The sternal origin of the diaphragm consists of muscle fibres arising from the:",
    "options": [
-    "T12",
-    "T10",
-    "T8",
-    "L3"
+    "Inner surface of the xiphoid process",
+    "Inner surface of the manubrium",
+    "Anterior surface of the xiphoid process",
+    "Inner surfaces of costal cartilages 2 to 4"
    ],
    "answer": 0,
-   "why": "Behind it, with the thoracic duct.",
+   "why": "The muscular portion of the diaphragm has three origins: lumbar, from the two crura; costal, from the inner surfaces of the lower six ribs; and sternal, from fibres arising from the inner surface of the xiphoid process. All its fibres run centrally to the central tendon.",
+   "notes": [
+    "",
+    "The manubrium is the top of the sternum; the diaphragm takes its sternal fibres from the lowest part, the xiphoid process.",
+    "The fibres arise from the inner surface of the xiphoid process, the surface that faces the cavities, not the front.",
+    "The upper costal cartilages are far above the diaphragm; its costal fibres come from the lower six ribs."
+   ],
+   "tags": [
+    "diaphragm - sternal origin"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "sternal-origin-manubrium",
+    "sternal-origin-anterior-surface",
+    "sternal-origin-upper-cartilages"
+   ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/27.jpg",
+     "src": "files/slides/anat1-thorax-myology/23.jpg",
      "lec": "Thorax part 3: myology",
-     "n": 27
+     "n": 23
     }
    ],
+   "followUps": {}
+  },
+  {
+   "q": "The intercostal spaces:",
+   "options": [
+    "Each hold only two muscle layers, external and internal",
+    "Each hold three overlapping layers of muscle and membrane",
+    "Number twelve on each side",
+    "Number eleven on each side",
+    "Hold muscles that act in respiration"
+   ],
+   "why": "The eleven intercostal spaces each contain three overlapping layers of muscle and membrane, the external, internal and innermost intercostals, named by their positions to one another. They are muscles of respiration.",
    "notes": [
-    "T12, behind.",
-    "That is the oesophagus.",
-    "That is the IVC.",
-    "Too low."
+    "A third, deepest layer, the innermost intercostal, lies under the internal intercostal.",
+    "",
+    "There are twelve ribs but eleven spaces between them.",
+    "",
+    ""
+   ],
+   "tags": [
+    "intercostal spaces - number and layers"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "two-layers-only",
+    null,
+    "twelve-spaces",
+    null,
+    null
+   ],
+   "followUps": {},
+   "multi": true,
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/10.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 10
+    }
    ]
   },
   {
-   "q": "The phrenic nerve descends:",
+   "q": "The intermediate layer of back muscles consists of:",
    "options": [
-    "Anterior to lung root",
-    "Behind the lung root",
-    "Inside the oesophagus",
-    "In the posterior mediastinum"
+    "Rhomboid major and rhomboid minor",
+    "Trapezius and latissimus dorsi",
+    "Serratus posterior superior and inferior",
+    "Levator scapulae and rhomboid minor"
+   ],
+   "answer": 2,
+   "why": "The back muscles come in layers: superficial (trapezius, levator scapulae, the rhomboids, latissimus dorsi), intermediate (serratus posterior superior and inferior), then the deep muscles. The thorax myology lecture uses another scheme, three groups of back muscles, in which the rhomboids and levator scapulae count as superficial.",
+   "notes": [
+    "Both rhomboids are in the superficial group of this lecture's three groups of back muscles. The scapular region lecture, which has two layers, puts them in its deep layer, under trapezius.",
+    "Trapezius and latissimus dorsi are superficial back muscles.",
+    "",
+    "Levator scapulae and rhomboid minor are in the superficial group here. The scapular region lecture puts both in its deep layer."
+   ],
+   "tags": [
+    "back muscles - intermediate layer"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "rhomboids-intermediate",
+    "trapezius-ld-intermediate",
+    null,
+    "levator-intermediate"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The external intercostal muscle:",
+   "options": [
+    "Continues to the vertebral column as the external intercostal membrane",
+    "Continues to the sternum as the external intercostal membrane",
+    "Fills the space from the rib tubercles to the costochondral joint",
+    "Is the first, most superficial layer of the space",
+    "Fills the space from the sternum to the angle of the rib"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The external intercostal is the most superficial layer: muscle from the rib tubercles behind to the costochondral joint in front, then the external intercostal membrane to the sternum.",
+   "notes": [
+    "The membrane that reaches the vertebral column is the internal intercostal membrane; the external one runs to the sternum.",
+    "",
+    "",
+    "",
+    "Sternum to rib angle is the extent of the internal intercostal muscle."
+   ],
+   "tags": [
+    "external intercostal - extent and membrane"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "external-internal-membrane-swap",
+    null,
+    null,
+    null,
+    "external-internal-extent-swap"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/11.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The internal intercostal muscle fills each intercostal space:",
+   "options": [
+    "From the costochondral joint to the sternum",
+    "From the sternum to the angle of the rib",
+    "From the rib tubercle to the costochondral joint",
+    "From the angle of the rib to the vertebral column"
+   ],
+   "answer": 1,
+   "why": "The internal intercostal, the middle layer, fills each space from the sternum anteriorly to the angle of the rib; from the angle to the vertebral column it continues as the internal intercostal membrane.",
+   "notes": [
+    "Costochondral joint to sternum is covered by the external intercostal membrane.",
+    "",
+    "Tubercle to costochondral joint is the extent of the external intercostal muscle.",
+    "Angle to vertebral column is covered by the internal intercostal membrane."
+   ],
+   "tags": [
+    "internal intercostal - extent"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "external-membrane-region",
+    null,
+    "internal-vs-external-extent",
+    "internal-membrane-region"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/12.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Between the angle of the rib and the vertebral column, the internal intercostal layer is represented by the:",
+   "options": [
+    "Innermost intercostal muscle",
+    "External intercostal membrane",
+    "Internal intercostal muscle",
+    "Internal intercostal membrane"
+   ],
+   "answer": 3,
+   "why": "The internal intercostal muscle fills the space from the sternum to the angle of the rib; from the angle back to the vertebral column it continues only as the internal intercostal membrane.",
+   "notes": [
+    "The innermost intercostal is a separate, deepest layer, not a continuation of the internal intercostal.",
+    "The external intercostal membrane lies anteriorly, from the costochondral joint to the sternum.",
+    "The internal intercostal muscle ends posteriorly at the angle of the rib.",
+    ""
+   ],
+   "tags": [
+    "internal intercostal membrane - position"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "innermost-as-internal",
+    "external-membrane-posterior",
+    "internal-muscle-to-vertebrae",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/12.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which muscles depress the ribs, aiding expiration?",
+   "options": [
+    "Serratus anterior",
+    "Innermost intercostal",
+    "External intercostal",
+    "Pectoralis minor",
+    "Internal intercostal"
+   ],
+   "answers": [
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The internal intercostals move the ribs inferiorly and are most active in expiration; the innermost intercostals most likely help depress the ribs too. The external intercostals raise the ribs for inspiration.",
+   "notes": [
+    "Serratus anterior protracts and stabilises the scapula.",
+    "",
+    "The external intercostals move the ribs superiorly and are most active during inspiration.",
+    "Pectoralis minor stabilises the scapula and helps in deep inspiration.",
+    ""
+   ],
+   "tags": [
+    "intercostal muscles - actions"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    "serratus-respiratory-role",
+    null,
+    "external-intercostal-expiratory",
+    "pec-minor-expiratory",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/11.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 11
+    },
+    {
+     "src": "files/slides/anat1-thorax-myology/12.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The diaphragm:",
+   "options": [
+    "attaches to the sternum",
+    "is composed of a peripheral muscular portion and a central tendon",
+    "Attaches to the manubrium",
+    "attaches to the lumbar vertebrae",
+    "is dome shaped"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The dome-shaped diaphragm has a peripheral muscular part converging on a central tendon. Its muscle arises from three regions: lumbar, the crura from the upper lumbar vertebral bodies; costal, the inner surfaces of the lower six ribs; and sternal, the inner surface of the xiphoid process, the lowest part of the sternum.",
+   "notes": [
+    "",
+    "",
+    "Its sternal fibres arise from the xiphoid process at the lower end of the sternum, not from the manubrium at the top.",
+    "",
+    ""
+   ],
+   "tags": [
+    "diaphragm - attachments",
+    "diaphragm - central tendon"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    null,
+    "diaphragm-manubrium",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/23.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   }
+  },
+  {
+   "q": "The right crus of the diaphragm arises from the bodies of:",
+   "options": [
+    "L2 to L4",
+    "L1 and L2",
+    "L1 to L3",
+    "T11 and T12"
+   ],
+   "answer": 2,
+   "why": "The two crura form the lumbar origin: the right crus from the bodies of the upper three lumbar vertebrae, the left crus from the upper two.",
+   "notes": [
+    "The crura begin at L1, the uppermost lumbar vertebra.",
+    "L1 and L2 give rise to the left crus; the right crus is longer, reaching L3.",
+    "",
+    "The crura arise from lumbar, not thoracic, vertebral bodies."
+   ],
+   "tags": [
+    "diaphragm - crura"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "crura-too-low",
+    "right-left-crus-swap",
+    null,
+    "crura-thoracic"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/23.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The costal fibres of the diaphragm arise from:",
+   "options": [
+    "The inner surfaces of the lower six ribs",
+    "The inner surfaces of ribs 1 to 8",
+    "The inner surfaces of ribs 3 to 5",
+    "The outer surfaces of the lower six ribs"
    ],
    "answer": 0,
-   "why": "With the pericardiacophrenic vessels.",
+   "why": "The costal origin of the diaphragm is from the inner surfaces of the lower six ribs; all the muscle fibres run centrally into the central tendon.",
+   "notes": [
+    "",
+    "Ribs 1 to 8 give attachment to serratus anterior on the outside of the cage.",
+    "Ribs 3 to 5 give the anterior attachment of pectoralis minor.",
+    "The diaphragm lies inside the thoracic cage: its fibres come from the inner surfaces."
+   ],
+   "tags": [
+    "diaphragm - costal origin"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "diaphragm-vs-serratus-ribs",
+    "diaphragm-vs-pec-minor-ribs",
+    "diaphragm-outer-surface"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/23.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The phrenic nerve arises from:",
+   "options": [
+    "C8 and T1",
+    "C3, C4 and C5",
+    "C5 and C6",
+    "C5, C6 and C7"
+   ],
+   "answer": 1,
+   "why": "Each phrenic nerve arises from C3, C4 and C5 and gives the diaphragm its motor supply, with sensory fibres as well.",
+   "notes": [
+    "C8-T1 is the medial pectoral nerve.",
+    "",
+    "C5-C6 is the nerve to subclavius.",
+    "C5-C7 is the lateral pectoral nerve."
+   ],
+   "tags": [
+    "phrenic nerve - segments"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "phrenic-vs-medial-pectoral-segments",
+    null,
+    "phrenic-vs-subclavius-segments",
+    "phrenic-vs-lateral-pectoral-segments"
+   ],
    "slides": [
     {
      "src": "files/slides/anat1-thorax-myology/24.jpg",
@@ -12489,15 +16898,375 @@ SINA.lectures["anat1-thorax-myology"] = {
      "n": 24
     }
    ],
-   "notes": [
-    "Anterior to the root.",
-    "That is the vagus.",
-    "Not in the oesophagus.",
-    "Middle mediastinum, with the pericardium."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The phrenic nerves carry sensory fibres from:",
+   "options": [
+    "The diaphragmatic peritoneum",
+    "The pericardium",
+    "The costal pleura",
+    "The mediastinal pleura"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Besides its motor supply to the diaphragm, each phrenic nerve is sensory to the pericardium, the mediastinal and diaphragmatic pleura and the diaphragmatic peritoneum.",
+   "notes": [
+    "",
+    "",
+    "The costal pleura is not on the phrenic nerve's sensory list; it is supplied by the intercostal nerves.",
+    ""
+   ],
+   "tags": [
+    "phrenic nerve - sensory territory"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    null,
+    "phrenic-costal-pleura",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/24.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 24
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "On its way to the diaphragm, the phrenic nerve:",
+   "options": [
+    "Enters the thorax posterior to the subclavian artery",
+    "Is accompanied by the pericardiacophrenic vessels",
+    "Enters the thorax between the subclavian vein and artery",
+    "Runs on the posterior surface of the anterior scalene",
+    "Runs on the anterior surface of the anterior scalene"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The phrenic nerve crosses the anterior surface of the anterior scalene, descends into the thorax between the subclavian vein and artery, then with the pericardiacophrenic vessels passes in front of the lung root, between mediastinal pleura and pericardium.",
+   "notes": [
+    "It passes between the subclavian vein in front and the artery behind, so it stays anterior to the artery.",
+    "",
+    "",
+    "The nerve lies on the front of the anterior scalene, not behind it.",
+    ""
+   ],
+   "tags": [
+    "phrenic nerve - course"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "phrenic-behind-subclavian-artery",
+    null,
+    null,
+    "phrenic-behind-scalene",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/24.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 24
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Structures passing through the caval opening of the diaphragm:",
+   "options": [
+    "Azygos vein",
+    "Inferior vena cava",
+    "Thoracic duct",
+    "Branches of the left phrenic nerve",
+    "Branches of the right phrenic nerve"
+   ],
+   "answers": [
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The caval opening, at T8 in the central tendon just right of the midline, carries the inferior vena cava and branches of the right phrenic nerve.",
+   "notes": [
+    "The azygos vein passes through the aortic opening.",
+    "",
+    "The thoracic duct passes through the aortic opening.",
+    "Branches of the left phrenic nerve pierce the central tendon on the left side.",
+    ""
+   ],
+   "tags": [
+    "caval opening - contents"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "azygos-caval",
+    null,
+    "thoracic-duct-caval",
+    "left-phrenic-caval",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/25.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Besides the oesophagus, the oesophageal opening of the diaphragm transmits:",
+   "options": [
+    "The left and right vagus nerves",
+    "The thoracic duct",
+    "Oesophageal branches of the left gastric artery",
+    "The greater splanchnic nerves",
+    "The hemiazygos vein"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "The oesophageal opening, at T10 left of the midline and usually splitting the right crus, carries the oesophagus, both vagus nerves, and the oesophageal branches of the left gastric artery and tributaries of the left gastric vein.",
+   "notes": [
+    "",
+    "The thoracic duct passes through the aortic opening.",
+    "",
+    "The splanchnic nerves pass deep to the crura.",
+    "The hemiazygos vein passes through the left crus."
+   ],
+   "tags": [
+    "oesophageal opening - contents"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "thoracic-duct-oesophageal",
+    null,
+    "splanchnic-oesophageal",
+    "hemiazygos-oesophageal"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/26.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 26
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The aortic opening of the diaphragm:",
+   "options": [
+    "Lies anterior to the two crura",
+    "Lies within the central tendon",
+    "Lies at the T12 vertebral level",
+    "Has the left and right crura as its borders",
+    "Transmits the azygos vein and thoracic duct"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The aortic opening lies at T12 behind the two crura, which form its left and right borders; the azygos vein and thoracic duct pass with the aorta.",
+   "notes": [
+    "The aortic opening lies behind the two crura.",
+    "The opening in the central tendon is the caval opening, at T8.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "aortic opening - level, borders and contents"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "aortic-anterior-crura",
+    "aortic-central-tendon",
+    null,
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/27.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 27
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The greater and lesser splanchnic nerves leave the thorax:",
+   "options": [
+    "Through the oesophageal opening",
+    "Through the central tendon",
+    "Through the caval opening",
+    "Deep to the crura"
+   ],
+   "answer": 3,
+   "why": "The right and left greater and lesser splanchnic nerves pass from the thoracic cavity deep to the right and left crura, not through the named openings.",
+   "notes": [
+    "The oesophageal opening carries the oesophagus, vagus nerves and left gastric branches.",
+    "Only branches of the left phrenic nerve pierce the central tendon on their own.",
+    "The caval opening carries the inferior vena cava and right phrenic branches.",
+    ""
+   ],
+   "tags": [
+    "crura - splanchnic nerves"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "splanchnic-oesophageal",
+    "splanchnic-central-tendon",
+    "splanchnic-caval",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/27.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 27
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The hemiazygos vein passes from the thorax to the abdomen through the:",
+   "options": [
+    "Right crus",
+    "Caval opening",
+    "Left crus",
+    "Oesophageal opening"
+   ],
+   "answer": 2,
+   "why": "Besides the splanchnic nerves that pass deep to both crura, the left crus also lets the hemiazygos vein through.",
+   "notes": [
+    "The right crus is split by the oesophageal opening; the hemiazygos, a left-sided vein, uses the left crus.",
+    "The caval opening carries the inferior vena cava and right phrenic branches.",
+    "",
+    "The oesophageal opening carries the oesophagus, vagus nerves and left gastric branches."
+   ],
+   "tags": [
+    "crura - hemiazygos vein"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "hemiazygos-right-crus",
+    "hemiazygos-caval",
+    null,
+    "hemiazygos-oesophageal"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/27.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 27
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Functions of the diaphragm:",
+   "options": [
+    "Acts as the principal muscle of inspiration",
+    "Lowers intra-abdominal pressure in the Valsalva maneuver",
+    "Raises intra-abdominal pressure when contracted on a held breath",
+    "Aids venous return through pressure changes in the cavities"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The diaphragm is the principal muscle of inspiration; its alternating contraction and relaxation change thoracic and abdominopelvic pressures and aid venous return; in the Valsalva maneuver, forced contraction on a held breath raises intra-abdominal pressure.",
+   "notes": [
+    "",
+    "In the Valsalva maneuver the diaphragm is forced down on the viscera, so intra-abdominal pressure rises.",
+    "",
+    ""
+   ],
+   "tags": [
+    "diaphragm - functions",
+    "Valsalva maneuver"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    null,
+    "valsalva-lowers-pressure",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/28.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "During a Valsalva maneuver, the contracted diaphragm helps prevent gastric reflux by:",
+   "options": [
+    "Pressing on the oesophagus at its hiatus",
+    "Widening the oesophageal hiatus",
+    "Closing the caval opening",
+    "Lifting the stomach into the thorax"
+   ],
+   "answer": 0,
+   "why": "Forced contraction of the diaphragm on a held breath raises intra-abdominal pressure to help expel vomit, feces and urine, and its pressure on the oesophagus in the oesophageal hiatus helps prevent gastric reflux.",
+   "notes": [
+    "",
+    "The contracted diaphragm presses on the oesophagus in the hiatus rather than opening it.",
+    "The caval opening carries the inferior vena cava; it plays no part in reflux.",
+    "Contraction pushes the diaphragm down on the abdominal viscera, not the stomach up."
+   ],
+   "tags": [
+    "Valsalva maneuver - reflux"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "valsalva-hiatus-widens",
+    "valsalva-caval",
+    "valsalva-stomach-up"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/28.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which diaphragmatic opening does the arrow mark?",
    "target": "ivc",
    "options": [
     "Aortic hiatus",
@@ -12506,10 +17275,28 @@ SINA.lectures["anat1-thorax-myology"] = {
     "Caval opening"
    ],
    "answer": 3,
-   "why": "The arrow points to: Caval opening. T8, in the central tendon, right of midline: inferior vena cava (and right phrenic branches)."
+   "why": "The arrow points to: Caval opening. T8, in the central tendon, right of midline: inferior vena cava (and right phrenic branches).",
+   "notes": [
+    "The aortic hiatus is at T12, behind the crura.",
+    "The origins box shows where the muscle fibres arise, not an opening.",
+    "The oesophageal hiatus is at T10, left of the midline.",
+    ""
+   ],
+   "tags": [
+    "caval opening - T8"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "caval-vs-aortic",
+    "caval-vs-origins",
+    "caval-vs-oesophageal",
+    null
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The arrow indicates which aperture, at T10?",
    "target": "oes",
    "options": [
     "Caval opening",
@@ -12518,10 +17305,28 @@ SINA.lectures["anat1-thorax-myology"] = {
     "Origins"
    ],
    "answer": 1,
-   "why": "The arrow points to: Oesophageal hiatus. T10, in the right crus: oesophagus with the vagal trunks."
+   "why": "The arrow points to: Oesophageal hiatus. T10, in the right crus: oesophagus with the vagal trunks.",
+   "notes": [
+    "The caval opening is at T8, in the central tendon.",
+    "",
+    "The phrenic nerve supplies the diaphragm; it is not an aperture.",
+    "The origins box shows where the muscle fibres arise."
+   ],
+   "tags": [
+    "oesophageal opening - T10"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "oesophageal-vs-caval",
+    null,
+    "oesophageal-vs-phrenic",
+    "oesophageal-vs-origins"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Name the passage at the arrow on this schematic.",
    "target": "ao",
    "options": [
     "Caval opening",
@@ -12530,10 +17335,28 @@ SINA.lectures["anat1-thorax-myology"] = {
     "Aortic hiatus"
    ],
    "answer": 3,
-   "why": "The arrow points to: Aortic hiatus. T12, behind the median arcuate ligament: aorta, thoracic duct, azygos vein."
+   "why": "The arrow points to: Aortic hiatus. T12, behind the median arcuate ligament: aorta, thoracic duct, azygos vein.",
+   "notes": [
+    "The caval opening is at T8, in the central tendon.",
+    "The phrenic nerve supplies the diaphragm; it is not a passage.",
+    "The oesophageal hiatus is at T10, in the right crus.",
+    ""
+   ],
+   "tags": [
+    "aortic opening - T12"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "aortic-vs-caval",
+    "aortic-vs-phrenic",
+    "aortic-vs-oesophageal",
+    null
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "What does the highlighted box describe?",
    "target": "orig",
    "options": [
     "Caval opening",
@@ -12542,10 +17365,28 @@ SINA.lectures["anat1-thorax-myology"] = {
     "Oesophageal hiatus"
    ],
    "answer": 2,
-   "why": "The arrow points to: Origins. Lumbar crura (right L1-L3, left L1-L2), inner surfaces of the lower six ribs, back of the xiphoid; all fibres converge on the central tendon."
+   "why": "The arrow points to: Origins. Lumbar crura (right L1-L3, left L1-L2), inner surfaces of the lower six ribs, back of the xiphoid; all fibres converge on the central tendon.",
+   "notes": [
+    "The caval opening is an aperture at T8, not an origin.",
+    "The aortic hiatus is the gap at T12 behind the crura.",
+    "",
+    "The oesophageal hiatus is an aperture at T10."
+   ],
+   "tags": [
+    "diaphragm - origins"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "origins-vs-caval",
+    "origins-vs-aortic",
+    null,
+    "origins-vs-oesophageal"
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which element of the diaphragm schematic is shown at the arrow?",
    "target": "phr",
    "options": [
     "Aortic hiatus",
@@ -12554,7 +17395,208 @@ SINA.lectures["anat1-thorax-myology"] = {
     "Origins"
    ],
    "answer": 2,
-   "why": "The arrow points to: Phrenic nerve. Motor to the diaphragm; sensory to its central part, pericardium and pleura. 'C3, 4, 5 keep the diaphragm alive'."
+   "why": "The arrow points to: Phrenic nerve. Motor to the diaphragm; sensory to its central part, pericardium and pleura. 'C3, 4, 5 keep the diaphragm alive'.",
+   "notes": [
+    "The aortic hiatus is the gap at T12 behind the crura.",
+    "The oesophageal hiatus is the aperture at T10.",
+    "",
+    "The origins box shows where the muscle fibres arise."
+   ],
+   "tags": [
+    "phrenic nerve - C3-C5"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "phrenic-vs-aortic",
+    "phrenic-vs-oesophageal",
+    null,
+    "phrenic-vs-origins"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A 19-year-old dives into shallow water and injures his cervical spinal cord. The team must decide whether he will be able to breathe with his diaphragm. A complete cord injury at which level would paralyse both halves of the diaphragm?",
+   "options": [
+    "At C7, because the diaphragm is supplied by the lower cervical nerves",
+    "At C2, above the segments that form the phrenic nerves",
+    "At T8, where the caval opening lies",
+    "At C8 to T1, the segments of the medial pectoral nerve",
+    "At any thoracic level, because the intercostal nerves move the diaphragm"
+   ],
+   "answer": 1,
+   "why": "The diaphragm is supplied by the right and left phrenic nerves, which arise from C3, C4 and C5. A complete injury above these segments, at C2, cuts them off from the brain and paralyses the diaphragm. An injury below C5 leaves the phrenic nerves working.",
+   "notes": [
+    "C7 lies below the phrenic segments, so the diaphragm keeps its nerve supply.",
+    "",
+    "T8 is a vertebral level for the caval opening, not the origin of the diaphragm's nerve.",
+    "C8 to T1 supply pectoralis major and minor, not the diaphragm.",
+    "The intercostal nerves supply the intercostal muscles and the costal pleura; the diaphragm takes the phrenic nerves."
+   ],
+   "miss": [
+    "phrenic-lower-cervical",
+    null,
+    "opening-level-for-nerve",
+    "pectoral-for-phrenic",
+    "intercostal-to-diaphragm"
+   ],
+   "tags": [
+    "clinical-case",
+    "Phrenic nerve segments"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "From which spinal segments do the phrenic nerves arise?",
+      "options": [
+       "C1 to C2",
+       "C3, C4 and C5",
+       "C5 to C7",
+       "T1 to T6"
+      ],
+      "answer": 1,
+      "why": "Each phrenic nerve arises from C3, C4 and C5, descends on the anterior scalene, enters the thorax between the subclavian vein and artery and passes in front of the lung root to the diaphragm.",
+      "notes": [
+       "These segments lie above the phrenic nerve's origin.",
+       "",
+       "C5 to C7 is the lateral pectoral nerve, not the phrenic.",
+       "Thoracic segments give the intercostal nerves."
+      ],
+      "tags": [
+       "Phrenic nerve"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 62-year-old man has a tumour growing around his oesophagus exactly where it passes through the diaphragm, at the level of T10. Which other structures share this opening and may be caught by the tumour? (choose all)",
+   "options": [
+    "Right and left vagus nerves",
+    "Oesophageal branches of the left gastric artery",
+    "Inferior vena cava",
+    "Thoracic duct",
+    "Tributaries of the left gastric vein"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The oesophageal opening, at T10 left of the midline in the fibres of the right crus, transmits the oesophagus, the left and right vagus nerves, the oesophageal branches of the left gastric artery and tributaries of the left gastric vein. The inferior vena cava uses the caval opening at T8, and the thoracic duct passes with the aorta behind the crura at T12.",
+   "notes": [
+    "",
+    "",
+    "The inferior vena cava passes through the central tendon at T8, two levels higher.",
+    "The thoracic duct passes through the aortic opening at T12, with the aorta and azygos vein.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "ivc-oesophageal-opening",
+    "thoracic-duct-oesophageal-opening",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Oesophageal opening of the diaphragm"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which structures pass through the aortic opening of the diaphragm at T12? (choose all)",
+      "options": [
+       "Aorta",
+       "Azygos vein",
+       "Thoracic duct",
+       "Hemiazygos vein",
+       "Greater splanchnic nerve"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "multi": true,
+      "why": "The aortic opening is a gap behind the two crura at T12. It transmits the aorta, the azygos vein and the thoracic duct. The hemiazygos vein passes through the left crus, and the splanchnic nerves pass deep to the crura.",
+      "notes": [
+       "",
+       "",
+       "",
+       "The hemiazygos vein passes through the left crus.",
+       "The greater and lesser splanchnic nerves pass deep to both crura, not through the aortic opening."
+      ],
+      "tags": [
+       "Aortic opening"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "During surgery, a 55-year-old woman's 4th intercostal space is opened right beside the sternum. Under pectoralis major, the most superficial intercostal layer turns out to be a thin membrane with no muscle fibres. What is this layer, and which muscle lies just deep to it?",
+   "options": [
+    "Internal intercostal membrane; the external intercostal muscle lies deep to it",
+    "External intercostal membrane; the internal intercostal muscle lies deep to it",
+    "External intercostal membrane; the innermost intercostal muscle lies deep to it",
+    "The external intercostal is missing; the innermost intercostal lies deep to it",
+    "Parietal pleura; the lung lies deep to it"
+   ],
+   "answer": 1,
+   "why": "The external intercostal muscle runs from the rib tubercles behind only as far as the costochondral joints; from there to the sternum it is replaced by the external intercostal membrane. The internal intercostal muscle runs from the sternum back to the rib angle, so beside the sternum it is the first muscle met under the membrane. The innermost layer lies deeper still.",
+   "notes": [
+    "The internal intercostal is replaced by membrane at the back, between the rib angle and the vertebral column, not beside the sternum.",
+    "",
+    "The internal intercostal lies between the external membrane and the innermost layer, so it comes first.",
+    "The membrane is the normal anterior part of the external layer, not an absent muscle.",
+    "The pleura lies deep to all three intercostal layers, not just under pectoralis major."
+   ],
+   "miss": [
+    "internal-membrane-front",
+    null,
+    "skips-middle-layer",
+    "membrane-is-absence",
+    "pleura-superficial"
+   ],
+   "tags": [
+    "clinical-case",
+    "Intercostal layers near the sternum"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "Where is the internal intercostal layer only a membrane?",
+      "options": [
+       "Between the costochondral joint and the sternum",
+       "Between the rib angle and the vertebral column",
+       "Along the whole space",
+       "Nowhere; it is muscle throughout"
+      ],
+      "answer": 1,
+      "why": "The internal intercostal muscle runs from the sternum to the angle of the rib; behind the angle, as far as the vertebral column, it is replaced by the internal intercostal membrane. In front the opposite happens: the external layer becomes membrane between the costochondral joint and the sternum.",
+      "notes": [
+       "This is where the external layer becomes membrane.",
+       "",
+       "The internal intercostal is muscle from the sternum to the rib angle.",
+       "Behind the rib angle the internal layer is only a membrane."
+      ],
+      "tags": [
+       "Internal intercostal membrane"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -12580,7 +17622,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    "id": "x3",
    "type": "text",
    "front": "Innervation of the diaphragm?",
-   "back": "Phrenic nerves C3-C5: motor, and sensory to central diaphragm, pericardium, pleura."
+   "back": "Phrenic nerves C3-C5: motor to the diaphragm; sensory to the pericardium, mediastinal and diaphragmatic pleurae and the diaphragmatic peritoneum."
   },
   {
    "id": "x4",
@@ -12667,7 +17709,7 @@ SINA.lectures["anat1-thorax-myology"] = {
  "highYield": [
   {
    "t": "note",
-   "html": "<strong>Diaphragm</strong> = main inspiratory muscle; contraction <strong>flattens</strong> it. <strong>Phrenic nerve C3-C5</strong> ('C3, 4, 5 keeps the diaphragm alive'): motor + sensory to the central part."
+   "html": "<strong>Diaphragm</strong> = principal muscle of <strong>inspiration</strong>; contraction <strong>flattens</strong> it, and quiet expiration is passive. <strong>Phrenic nerve C3-C5</strong> ('C3, 4, 5 keeps the diaphragm alive'): motor, and sensory to the pericardium, mediastinal and diaphragmatic pleurae and diaphragmatic peritoneum."
   },
   {
    "t": "clinic",
@@ -12689,7 +17731,12 @@ SINA.lectures["anat1-thorax-myology"] = {
    "t": "note",
    "html": "The <strong>right crus</strong> is longer (L1-L3) than the left (L1-L2), and its fibres encircle the oesophageal hiatus. Accessory inspiratory muscles: SCM, scalenes, pectorals."
   }
- ]
+ ],
+ "examProfile": {
+  "weight": 0.2,
+  "target": 32,
+  "styleNote": "One Anatomy 1 exam question maps here ('The diaphragm:'): a topic stem ending in a colon, five statements, choose all with up to four right. Wrong lines move an attachment (manubrium for xiphoid, ribs 3-5 for ribs 1-8), swap a crus or a vertebral level, move a structure to the wrong diaphragmatic opening, or swap the segments of the pectoral and phrenic nerves."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["anat1-thorax-walls"] = {
@@ -12703,34 +17750,36 @@ SINA.lectures["anat1-thorax-walls"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>The thoracic wall (vertebrae, ribs, sternum, intercostal muscles) is supplied by neurovascular bundles running in each intercostal space, anastomosing arteries from the subclavian artery and aorta, veins to the brachiocephalic and azygos systems, and lymph nodes that also drain the breast.</p>"
+   "title": "The wall and how it moves in breathing",
+   "html": "<p><strong>Posteriorly</strong>: twelve thoracic vertebrae and their discs. <strong>Laterally</strong>: twelve ribs on each side and <strong>three layers of flat muscles</strong> (external, internal, innermost intercostals) that span the spaces, move the ribs and support the spaces. <strong>Anteriorly</strong>: the sternum and the <strong>costal cartilages</strong>, which give the wall mobility and elasticity. The skeleton gives attachment to muscles of the neck, abdomen, back and upper limbs.</p><p>The <strong>inferior thoracic aperture</strong> is large and expandable, rimmed by bone, cartilage and ligament (body of T12, rib 12 and the end of rib 11, cartilages of ribs 7-10, xiphoid) and closed by the <strong>diaphragm</strong>. Its domes balloon upward, the <strong>right higher</strong> (to rib 5); liver under the right dome, stomach and spleen under the left.</p><table><tr><th>Dimension</th><th>What changes it</th><th>Why</th></tr><tr><td>Anterior</td><td>Rib elevation</td><td>Posterior end of the rib is higher than its anterior end, so the anterior wall moves forward against the fixed posterior wall</td></tr><tr><td>Lateral</td><td>Rib elevation</td><td>The <strong>middle of the rib lies below its two ends</strong>, so raising it widens the chest (bucket handle)</td></tr><tr><td>Vertical</td><td>Diaphragm</td><td>Contraction lowers the domes and increases volume</td></tr></table><p>The wall can expand because most ribs meet the rest of the wall at true, movable joints.</p>"
   },
   {
    "id": "s1",
-   "title": "Intercostal nerves and arteries",
-   "html": "<p>In each space the bundle runs in the <strong>costal groove</strong> of the upper rib, between the <strong>internal and innermost</strong> intercostals: <strong>vein, artery, nerve</strong> from top to bottom. <strong>Intercostal nerves</strong> are the <strong>ventral rami of T1-T11</strong> (T12 = subcostal nerve), named by their space, giving lateral and anterior cutaneous (sensory) and muscular (motor) branches. <strong>Arteries</strong>: the <strong>internal thoracic artery</strong> (from the subclavian; inside the cage just lateral to the sternum) gives the <strong>anterior intercostal arteries</strong> and the <strong>anterior perforating arteries</strong> (pectoralis major, skin; the 2nd-4th give medial mammary branches) and ends as the <strong>musculophrenic</strong> (anterior intercostals of spaces 7-9, pierces the diaphragm) and <strong>superior epigastric</strong> arteries. <strong>Posterior intercostal arteries</strong>: the first two from the <strong>supreme intercostal artery</strong> (costocervical trunk), the rest from the <strong>thoracic aorta</strong>; they anastomose with the anterior ones. The <strong>subcostal artery</strong> runs below rib 12.</p>"
+   "title": "Intercostal bundle, nerves and arteries",
+   "html": "<p>Each space carries an intercostal <strong>vein, artery and nerve</strong> along the <strong>costal groove of the upper rib</strong>, between the <strong>internal and innermost</strong> intercostals. Top to bottom: <strong>V-A-N</strong>; the nerve is lowest, often outside the groove, and most at risk when an object enters the upper part of a space. Small collateral branches run just above the rib below.</p><p><strong>Intercostal nerves</strong> = <strong>ventral rami of T1-T11</strong>, named by their spinal nerve: the right 5th comes from T5, runs in the right 5th space under the groove of the right 5th rib. T12's ventral ramus runs below rib 12 as the subcostal nerve. Branches: <strong>anterior and lateral cutaneous (sensory)</strong>, <strong>muscular (motor)</strong>.</p><table><tr><th>Artery</th><th>Origin</th><th>Course and territory</th></tr><tr><td>Supreme (superior) intercostal</td><td>Costocervical trunk of the subclavian</td><td>Gives posterior intercostal arteries 1 and 2</td></tr><tr><td>Internal thoracic</td><td>Subclavian</td><td>Inner surface of the cage just lateral to the sternum; gives anterior intercostals of the upper spaces and anterior perforating arteries; ends as musculophrenic (lateral) and superior epigastric (medial)</td></tr><tr><td>Anterior perforating</td><td>Internal thoracic</td><td>Pierce the internal intercostals of the upper spaces with the anterior cutaneous nerves; part of pectoralis major and skin; 2nd-4th give the <strong>medial mammary</strong> branches</td></tr><tr><td>Musculophrenic</td><td>Internal thoracic, lateral branch</td><td>Follows the costal arch on the inner costal cartilages; two anterior intercostals in each of spaces 7-9; pierces the diaphragm, ends near space 10 meeting the <strong>deep circumflex iliac</strong>; supplies <strong>pericardium, diaphragm, abdominal wall muscles</strong></td></tr><tr><td>Superior epigastric</td><td>Internal thoracic, medial branch</td><td>Deep surface of rectus abdominis in the rectus sheath; anastomoses with the <strong>inferior epigastric</strong></td></tr><tr><td>Anterior intercostals</td><td>Internal thoracic (upper), musculophrenic (7-9)</td><td>Run back between the ribs to meet the posterior intercostals</td></tr><tr><td>Posterior intercostals 3-11</td><td>Thoracic aorta</td><td>Run forward between internal and innermost intercostals; anastomose with the anterior ones</td></tr><tr><td>Subcostal</td><td>Thoracic aorta</td><td>Runs forward below rib 12</td></tr></table>"
   },
   {
    "id": "s2",
-   "title": "Veins and lymphatics",
-   "html": "<p><strong>Internal thoracic vein</strong> → brachiocephalic vein. <strong>Anterior intercostal veins</strong> → musculophrenic and internal thoracic veins. <strong>Posterior intercostal veins</strong>: the upper two → brachiocephalic veins; the <strong>lower nine → azygos system</strong> → superior vena cava. Lymph nodes: <strong>parasternal</strong> (along the internal thoracic artery; medial breast, intercostal spaces, diaphragm, upper abdominal wall → junction of internal jugular and subclavian veins), <strong>intercostal</strong> (near rib heads; → cisterna chyli or thoracic duct), <strong>phrenic</strong> (on the diaphragm; pericardium, diaphragm, liver → mediastinal nodes).</p>"
+   "title": "Veins and lymphatics of the wall",
+   "html": "<p>Veins are tributaries of the subclavian (via brachiocephalic) and azygos systems.</p><table><tr><th>Vein</th><th>Course</th><th>Drains into</th></tr><tr><td>Internal thoracic</td><td>With its artery, lateral to the sternum</td><td><strong>Brachiocephalic vein</strong></td></tr><tr><td>Anterior intercostal</td><td>With the arteries, between internal and innermost intercostals</td><td>Musculophrenic and internal thoracic veins</td></tr><tr><td>Posterior intercostal, upper two</td><td>Between internal and innermost intercostals</td><td>Brachiocephalic veins</td></tr><tr><td>Posterior intercostal, nine lowest</td><td>Same plane</td><td><strong>Azygos system</strong> → superior vena cava</td></tr></table><table><tr><th>Nodes</th><th>Site</th><th>Receive from</th><th>Drain to</th></tr><tr><td>Parasternal (internal thoracic)</td><td>Along the internal thoracic artery</td><td>Medial breast, intercostal spaces, diaphragm, supraumbilical abdominal wall</td><td>Junction of internal jugular and subclavian veins</td></tr><tr><td>Intercostal</td><td>Near the heads of the ribs</td><td>Intercostal spaces, parietal pleura</td><td>Cisterna chyli or thoracic duct</td></tr><tr><td>Phrenic</td><td>On the diaphragm</td><td>Pericardium, diaphragm, liver</td><td>Mediastinal nodes</td></tr></table><p>Slide errors: the headings of slides 19 and 22 are swapped (19 is venous, 22 lymphatic); slide 22 writes \"cisternal chili\" for cisterna chyli. Slides 19 and 21 send the upper two posterior intercostal veins straight to the brachiocephalic veins, a simplification (in most texts the 1st drains to the brachiocephalic or vertebral vein and the 2nd-3rd form the superior intercostal vein).</p>"
   },
   {
    "id": "s3",
    "title": "The breast",
-   "html": "<p>Secretory glandular tissue, superficial fascia and skin in the pectoral region; the <strong>mammary gland</strong> overlies <strong>ribs 2 to 6</strong>, between the sternum and the <strong>midaxillary line</strong>, within the superficial fascia, surrounded by fat that determines size and shape; it enlarges during the menstrual cycle and pregnancy. It lies on the deep fascia of <strong>pectoralis major</strong> and <strong>serratus anterior</strong>, separated by the loose <strong>retromammary space</strong>, which gives it mobility. Lymph drains mainly to the <strong>axillary</strong> nodes laterally and the <strong>parasternal</strong> nodes medially.</p>"
+   "html": "<p>Secretory glands, superficial fascia and skin in the pectoral region. The <strong>mammary gland</strong> is a subcutaneous gland, enlarging in the menstrual cycle and pregnancy; it overlies <strong>ribs 2-6</strong>, from the <strong>sternum to the midaxillary line</strong>, <strong>within the superficial fascia</strong>, wrapped in fat that sets size and shape. It lies on the <strong>deep fascia of pectoralis major and serratus anterior</strong>, separated by the loose <strong>retromammary space</strong> (mobility). The <strong>axillary tail</strong> runs superolaterally along the inferior border of pectoralis major into the axilla. Beyond the slides: roughly hemispherical, nipple over the 4th intercostal space; the gland is an exocrine, modified apocrine sweat gland and a secondary sex characteristic; its functional unit is the <strong>terminal duct lobular unit</strong> (cuboidal epithelium, outer myoepithelial layer, vascular stroma).</p><p><strong>Structure</strong>: <strong>15-20 radial lobes</strong>, each drained by a <strong>lactiferous duct</strong>; the ducts converge on the <strong>nipple</strong>, ringed by the hyperpigmented <strong>areola</strong>, whose sebaceous glands <strong>enlarge into tubercles in pregnancy</strong> as it darkens. <strong>Smooth muscle at the base of the nipple</strong> erects it in breastfeeding or arousal. Fibrous and fatty tissue fills the gaps between lobes; <strong>suspensory (Cooper's) ligaments</strong> separate the lobes and attach the <strong>dermis to the deep layer of the superficial fascia</strong>.</p><table><tr><th>Region</th><th>Arteries</th><th>Veins</th><th>Lymph</th></tr><tr><td>Medial</td><td>Perforating branches of the internal thoracic (medial mammary, spaces 2-4)</td><td>Internal thoracic veins</td><td><strong>Parasternal</strong> nodes, along the perforating vessels</td></tr><tr><td>Lateral</td><td>Lateral thoracic (axillary artery) and mammary branches of posterior intercostals 2-5 (aorta)</td><td><strong>Lateral thoracic and intercostal veins</strong></td><td><strong>Pectoral group of axillary nodes</strong>: most of the breast's lymph</td></tr></table><p>So the breast's three arterial sources are the internal thoracic (internal mammary), axillary and intercostal arteries. Right breast lymph → right lymphatic duct; left → thoracic duct, at the brachiocephalic vein junctions. Some reaches the <strong>infraclavicular axillary</strong> and <strong>supraclavicular deep cervical</strong> nodes. Standard axillary groups: anterior (pectoral), posterior (subscapular), lateral, central, apical (also called subclavicular or infraclavicular).</p><p><strong>Nerves and hormones</strong>: skin sensation is segmental, from the lateral and anterior cutaneous branches of the intercostal nerves. Changes in the gland are hormonal, not neural: <strong>prolactin</strong> → milk production, <strong>oxytocin</strong> → letdown reflex. Slide error: slide 28 gives the 4th-6th intercostal nerves and slide 30 the 2nd-7th; standard texts give the 4th-6th.</p><p><strong>Clinical</strong>: most adenocarcinomas are <strong>lactiferous duct carcinomas</strong>, painless masses, most often in the <strong>upper lateral quadrant</strong>. Augmentation implants hold saline or silicone. Slide 26 writes \"fibrous bards\" for bands.</p>"
   }
  ],
  "exam": [
-  "Bundle: costal groove, between internal and innermost intercostals; VAN.",
-  "Intercostal nerves = ventral rami T1-T11; cutaneous and muscular branches.",
-  "Internal thoracic a. (subclavian) → anterior intercostals, perforators; ends as musculophrenic + superior epigastric.",
-  "Posterior intercostals: first two from supreme intercostal a., rest from aorta.",
-  "Anterior and posterior intercostal arteries anastomose.",
-  "Posterior intercostal veins: upper two → brachiocephalic; lower nine → azygos → SVC.",
-  "Nodes: parasternal, intercostal, phrenic.",
-  "Breast: ribs 2-6, sternum to midaxillary line, on pectoralis major and serratus anterior; retromammary space."
+  "Bundle: costal groove of the upper rib, between internal and innermost intercostals; V-A-N, nerve lowest and most exposed.",
+  "Intercostal nerves = ventral rami T1-T11; cutaneous (sensory) and muscular (motor) branches.",
+  "Internal thoracic a. (subclavian) → anterior intercostals, perforators (2nd-4th = medial mammary); ends as musculophrenic + superior epigastric.",
+  "Musculophrenic: spaces 7-9, pierces diaphragm, meets deep circumflex iliac; supplies pericardium, diaphragm, abdominal wall muscles.",
+  "Posterior intercostals: first two from supreme intercostal a., rest and subcostal from aorta.",
+  "Internal thoracic v. → brachiocephalic; posterior intercostal veins: upper two → brachiocephalic, nine lowest → azygos → SVC.",
+  "Nodes: parasternal → jugulo-subclavian junction; intercostal → cisterna chyli/thoracic duct; phrenic → mediastinal.",
+  "Breast: ribs 2-6, sternum to midaxillary line, superficial fascia, retromammary space, axillary tail; 15-20 lobes.",
+  "Breast lateral: lateral thoracic a., intercostal a.; lateral thoracic + intercostal veins; pectoral axillary nodes (most lymph).",
+  "Rib elevation: anterior forward (posterior end higher), lateral widening (middle lower); diaphragm vertical."
  ],
  "visual": {
   "kind": "model",
@@ -12746,8 +17795,8 @@ SINA.lectures["anat1-thorax-walls"] = {
      "label": [
       "Subclavian artery"
      ],
-     "lx": 140.0,
-     "ly": 51.0
+     "lx": 140,
+     "ly": 51
     },
     "ita": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"40\" y=\"110\" width=\"200\" height=\"55\" rx=\"10\"/>",
@@ -12755,7 +17804,7 @@ SINA.lectures["anat1-thorax-walls"] = {
       "Internal thoracic a.",
       "(beside sternum)"
      ],
-     "lx": 140.0,
+     "lx": 140,
      "ly": 135.5
     },
     "ant": {
@@ -12764,7 +17813,7 @@ SINA.lectures["anat1-thorax-walls"] = {
       "Anterior intercostal aa.",
       "(spaces 1-9)"
      ],
-     "lx": 140.0,
+     "lx": 140,
      "ly": 235.5
     },
     "ao": {
@@ -12772,8 +17821,8 @@ SINA.lectures["anat1-thorax-walls"] = {
      "label": [
       "Thoracic aorta"
      ],
-     "lx": 620.0,
-     "ly": 51.0
+     "lx": 620,
+     "ly": 51
     },
     "post": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"520\" y=\"110\" width=\"200\" height=\"55\" rx=\"10\"/>",
@@ -12781,7 +17830,7 @@ SINA.lectures["anat1-thorax-walls"] = {
       "Posterior intercostal aa.",
       "(spaces 3-11)"
      ],
-     "lx": 620.0,
+     "lx": 620,
      "ly": 135.5
     },
     "sup": {
@@ -12790,7 +17839,7 @@ SINA.lectures["anat1-thorax-walls"] = {
       "Supreme intercostal a.",
       "→ spaces 1-2"
      ],
-     "lx": 620.0,
+     "lx": 620,
      "ly": 235.5
     },
     "anast": {
@@ -12799,16 +17848,16 @@ SINA.lectures["anat1-thorax-walls"] = {
       "Anastomosis in",
       "each space"
      ],
-     "lx": 380.0,
-     "ly": 188.0
+     "lx": 380,
+     "ly": 188
     }
    },
    "arrows": {
     "sub": [
      {
       "t": [
-       40.0,
-       28.0
+       40,
+       28
       ],
       "d": [
        -70,
@@ -12820,8 +17869,8 @@ SINA.lectures["anat1-thorax-walls"] = {
     "ita": [
      {
       "t": [
-       40.0,
-       118.0
+       40,
+       118
       ],
       "d": [
        -70,
@@ -12833,8 +17882,8 @@ SINA.lectures["anat1-thorax-walls"] = {
     "ant": [
      {
       "t": [
-       40.0,
-       218.0
+       40,
+       218
       ],
       "d": [
        -70,
@@ -12846,8 +17895,8 @@ SINA.lectures["anat1-thorax-walls"] = {
     "ao": [
      {
       "t": [
-       520.0,
-       28.0
+       520,
+       28
       ],
       "d": [
        -70,
@@ -12859,8 +17908,8 @@ SINA.lectures["anat1-thorax-walls"] = {
     "post": [
      {
       "t": [
-       520.0,
-       118.0
+       520,
+       118
       ],
       "d": [
        -70,
@@ -12872,8 +17921,8 @@ SINA.lectures["anat1-thorax-walls"] = {
     "sup": [
      {
       "t": [
-       520.0,
-       218.0
+       520,
+       218
       ],
       "d": [
        -70,
@@ -12885,8 +17934,8 @@ SINA.lectures["anat1-thorax-walls"] = {
     "anast": [
      {
       "t": [
-       280.0,
-       168.0
+       280,
+       168
       ],
       "d": [
        -70,
@@ -12900,68 +17949,114 @@ SINA.lectures["anat1-thorax-walls"] = {
  },
  "mcqs": [
   {
-   "q": "Intercostal nerves are the ventral rami of:",
+   "followUps": {},
+   "q": "Erection of the nipple when breastfeeding or sexually aroused is caused by:",
    "options": [
-    "C5-T1",
-    "T1-T11",
-    "T1-T12 all as intercostals",
-    "L1-L5"
-   ],
-   "answer": 1,
-   "why": "T12 is the subcostal nerve.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-walls/13.jpg",
-     "lec": "Thorax part 4: thoracic walls and breast",
-     "n": 13
-    }
-   ],
-   "notes": [
-    "Brachial plexus.",
-    "T1-T11 run in the intercostal spaces.",
-    "T12 is the subcostal nerve, below rib 12.",
-    "Lumbar plexus."
-   ]
-  },
-  {
-   "q": "The internal thoracic artery arises from the:",
-   "options": [
-    "Axillary artery",
-    "Aorta",
-    "Brachiocephalic trunk",
-    "Subclavian artery"
-   ],
-   "answer": 3,
-   "why": "Runs beside the sternum.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-thorax-walls/15.jpg",
-     "lec": "Thorax part 4: thoracic walls and breast",
-     "n": 15
-    },
-    {
-     "src": "files/slides/anat1-thorax-walls/19.jpg",
-     "lec": "Thorax part 4: thoracic walls and breast",
-     "n": 19
-    }
-   ],
-   "notes": [
-    "It starts lower, after the first rib.",
-    "Not a direct aortic branch.",
-    "Gives the right subclavian and carotid.",
-    "First part of the subclavian artery."
-   ]
-  },
-  {
-   "q": "The internal thoracic artery ends as the:",
-   "options": [
-    "Musculophrenic, sup. epigastric",
-    "Bronchial arteries",
-    "Posterior intercostal arteries",
-    "Subcostal artery"
+    "Smooth muscle fibres at its base",
+    "Fibres of pectoralis major beneath the breast",
+    "Suspensory ligaments pulling on the dermis",
+    "Sebaceous glands enlarging within the areola"
    ],
    "answer": 0,
-   "why": "Terminal branches.",
+   "why": "Small collections of smooth muscle at the base of the nipple can erect it during breastfeeding or sexual arousal. The nipple sits on the anterior surface of the breast, ringed by the hyperpigmented areola.",
+   "slides": [],
+   "notes": [
+    "",
+    "Pectoralis major lies deep to the retromammary space and does not act on the nipple.",
+    "Suspensory ligaments support the weight of the breast between the dermis and the deep layer of the superficial fascia.",
+    "The areolar sebaceous glands enlarge into tubercles in pregnancy; they do not move the nipple."
+   ],
+   "miss": [
+    null,
+    "nipple-erection-pectoralis",
+    "nipple-erection-cooper",
+    "nipple-erection-sebaceous"
+   ],
+   "tags": [
+    "nipple - smooth muscle, areola"
+   ],
+   "level": "recall",
+   "sec": "s3"
+  },
+  {
+   "followUps": {},
+   "q": "When a rib is elevated, the chest widens laterally because:",
+   "options": [
+    "The posterior end of the rib lies higher than its anterior end",
+    "The costal cartilage shortens as the rib rises",
+    "The diaphragm pushes the rib outward as it contracts",
+    "The middle of the rib lies lower than its two ends"
+   ],
+   "answer": 3,
+   "why": "The middle part of each rib sags below its two ends, so raising that part swings it outward and widens the thorax laterally, like a bucket handle.",
+   "slides": [],
+   "notes": [
+    "This tilt makes the anterior wall move forward against the fixed posterior wall, not the lateral widening.",
+    "Costal cartilages add mobility and elasticity; they do not shorten to widen the chest.",
+    "The diaphragm changes the vertical dimension as its domes flatten.",
+    ""
+   ],
+   "miss": [
+    "lateral-widening-posterior-tilt",
+    "lateral-widening-cartilage",
+    "lateral-widening-diaphragm",
+    null
+   ],
+   "tags": [
+    "mechanism of respiration - lateral widening"
+   ],
+   "level": "understanding",
+   "sec": "s0"
+  },
+  {
+   "followUps": {},
+   "q": "Most breast adenocarcinomas:",
+   "options": [
+    "Arise from the suspensory ligaments",
+    "Begin as painless masses",
+    "Occur most often in the upper lateral quadrant",
+    "Occur most often in the lower medial quadrant",
+    "Arise from the lactiferous ducts"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Most breast adenocarcinomas are lactiferous duct carcinomas that begin as painless masses, most commonly in the upper lateral quadrant, the part that drains to the axillary nodes.",
+   "slides": [],
+   "notes": [
+    "The suspensory ligaments are fibrous supports; cancer that invades them dimples the skin but does not start there.",
+    "",
+    "",
+    "The upper lateral quadrant, not the lower medial, is the commonest site.",
+    ""
+   ],
+   "miss": [
+    "breast-cancer-from-cooper",
+    null,
+    null,
+    "breast-cancer-lower-medial",
+    null
+   ],
+   "tags": [
+    "breast carcinoma - origin and site"
+   ],
+   "level": "recall",
+   "sec": "s3"
+  },
+  {
+   "followUps": {},
+   "q": "The musculophrenic artery supplies the:",
+   "options": [
+    "Medial part of the breast",
+    "Rectus abdominis within the rectus sheath",
+    "Pericardium, diaphragm and abdominal wall muscles",
+    "Pectoralis major and its overlying skin"
+   ],
+   "answer": 2,
+   "why": "The musculophrenic artery, the lateral terminal branch of the internal thoracic artery, supplies the pericardium, the diaphragm and the muscles of the abdominal wall, besides the anterior intercostal arteries of spaces 7 to 9.",
    "slides": [
     {
      "src": "files/slides/anat1-thorax-walls/16.jpg",
@@ -12970,22 +18065,234 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "Its two terminal branches.",
-    "Come from the thoracic aorta.",
-    "Mostly from the aorta.",
-    "A branch of the aorta."
-   ]
+    "The medial breast gets the medial mammary branches of the 2nd to 4th perforating arteries.",
+    "The superior epigastric artery descends on rectus abdominis in the rectus sheath.",
+    "",
+    "The anterior perforating arteries partly supply pectoralis major and the overlying skin."
+   ],
+   "miss": [
+    "musculophrenic-supplies-breast",
+    "musculophrenic-in-rectus-sheath",
+    null,
+    "musculophrenic-supplies-pectoralis"
+   ],
+   "tags": [
+    "musculophrenic artery - territory"
+   ],
+   "level": "recall",
+   "sec": "s1"
   },
   {
-   "q": "The first two posterior intercostal arteries arise from the:",
+   "followUps": {},
+   "q": "The internal thoracic vein drains into the:",
    "options": [
-    "Supreme intercostal a.",
-    "Axillary artery",
-    "Thoracic aorta",
-    "Internal thoracic artery"
+    "Brachiocephalic vein",
+    "Superior vena cava directly",
+    "Azygos vein",
+    "Superior epigastric vein"
    ],
    "answer": 0,
-   "why": "The rest come from the aorta.",
+   "why": "The internal thoracic vein accompanies its artery on the inner surface of the rib cage just lateral to the sternum and empties into the brachiocephalic vein.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/19.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 19
+    }
+   ],
+   "notes": [
+    "",
+    "It reaches the superior vena cava only through the brachiocephalic vein.",
+    "The azygos system receives the posterior intercostal veins of the nine lowest spaces.",
+    "The superior epigastric vein is a tributary that joins the internal thoracic vein from below."
+   ],
+   "miss": [
+    null,
+    "internal-thoracic-vein-svc",
+    "internal-thoracic-vein-azygos",
+    "internal-thoracic-vein-epigastric"
+   ],
+   "tags": [
+    "internal thoracic vein - brachiocephalic"
+   ],
+   "level": "recall",
+   "sec": "s2"
+  },
+  {
+   "q": "The intercostal nerves come from which thoracic spinal nerves?",
+   "options": [
+    "T2 to T11",
+    "T1 to T11",
+    "T1 to T12",
+    "T2 to T12"
+   ],
+   "answer": 1,
+   "why": "The intercostal nerves come from the ventral rami of the first 11 thoracic spinal nerves, one per intercostal space; T12 has no space below it and runs under rib 12 as the subcostal nerve.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/13.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "The first intercostal nerve comes from T1.",
+    "",
+    "Only eleven intercostal spaces exist; the T12 ventral ramus runs below rib 12 as the subcostal nerve.",
+    "T1 also supplies the first space, and T12 has no intercostal space."
+   ],
+   "miss": [
+    "intercostal-starts-t2",
+    null,
+    "t12-is-intercostal",
+    "intercostal-starts-t2"
+   ],
+   "tags": [
+    "intercostal nerves - ventral rami T1-T11"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The right fifth intercostal nerve:",
+   "options": [
+    "Is the dorsal ramus of the fifth thoracic spinal nerve",
+    "Lies partly covered by the costal groove of the right fifth rib",
+    "Runs in the right fifth intercostal space",
+    "Is the ventral ramus of the fifth thoracic spinal nerve",
+    "Lies partly covered by the costal groove of the right sixth rib"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Intercostal nerves are named by their spinal nerve: the right fifth comes from the ventral ramus of T5 and runs through the right fifth intercostal space, below rib 5, partly covered by that rib's costal groove.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/13.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "Intercostal nerves are ventral rami; dorsal rami supply the back.",
+    "",
+    "",
+    "",
+    "The fifth space lies below rib 5, so the nerve shelters under the groove of rib 5, not rib 6."
+   ],
+   "miss": [
+    "intercostal-dorsal-ramus",
+    null,
+    null,
+    null,
+    "costal-groove-rib-below"
+   ],
+   "tags": [
+    "intercostal nerves - naming and course"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "Which pairing of an intercostal nerve branch with its function is correct?",
+   "options": [
+    "Lateral cutaneous branch, motor",
+    "Anterior cutaneous branch, motor",
+    "Muscular branch, sensory",
+    "Lateral cutaneous branch, sensory"
+   ],
+   "answer": 3,
+   "why": "Each intercostal nerve gives anterior and lateral cutaneous branches, which are sensory, and muscular branches, which are motor.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/13.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "Cutaneous branches carry sensation from the skin, not motor fibres.",
+    "The anterior cutaneous branch is sensory, like the lateral one.",
+    "Muscular branches are the motor branches.",
+    ""
+   ],
+   "miss": [
+    "cutaneous-branch-motor",
+    "cutaneous-branch-motor",
+    "muscular-branch-sensory",
+    null
+   ],
+   "tags": [
+    "intercostal nerves - cutaneous and muscular branches"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The internal thoracic artery:",
+   "options": [
+    "Gives the anterior intercostal arteries of the upper spaces",
+    "Gives the first two posterior intercostal arteries",
+    "Arises from the subclavian artery",
+    "Runs on the internal surface of the rib cage just lateral to the sternum",
+    "Arises from the arch of the aorta"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The internal thoracic artery branches from the subclavian artery and descends on the inner surface of the cage just lateral to the sternum, giving the anterior intercostal arteries of the upper spaces.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/15.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat1-thorax-walls/16.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "",
+    "The first two posterior intercostal arteries come from the supreme intercostal artery of the costocervical trunk.",
+    "",
+    "",
+    "The aortic arch gives the brachiocephalic trunk, left common carotid and left subclavian; the internal thoracic comes off the subclavian."
+   ],
+   "miss": [
+    null,
+    "internal-thoracic-gives-posterior",
+    null,
+    null,
+    "internal-thoracic-from-aorta"
+   ],
+   "tags": [
+    "internal thoracic artery - origin, course, anterior intercostals"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The posterior intercostal arteries of the third to eleventh spaces arise from the:",
+   "options": [
+    "Superior intercostal artery",
+    "Internal thoracic artery",
+    "Thoracic aorta",
+    "Musculophrenic artery"
+   ],
+   "answer": 2,
+   "why": "Only the first two posterior intercostal arteries come from the superior, or supreme, intercostal artery of the costocervical trunk; all the remaining ones arise from the thoracic aorta.",
    "slides": [
     {
      "src": "files/slides/anat1-thorax-walls/15.jpg",
@@ -12999,22 +18306,81 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "From the costocervical trunk.",
-    "Supplies the upper limb and lateral chest.",
-    "The aorta gives the lower nine.",
-    "It gives the anterior intercostals."
-   ]
+    "The superior intercostal artery gives only the first and second posterior intercostal arteries.",
+    "The internal thoracic artery gives the anterior intercostal arteries of the upper spaces.",
+    "",
+    "The musculophrenic artery gives anterior intercostal arteries in spaces 7 to 9."
+   ],
+   "miss": [
+    "supreme-gives-all-posterior",
+    "internal-thoracic-gives-posterior",
+    null,
+    "musculophrenic-gives-posterior"
+   ],
+   "tags": [
+    "posterior intercostal arteries - origin"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Medial mammary branches come from the:",
+   "q": "The anterior intercostal arteries of the seventh to ninth spaces come from the:",
    "options": [
+    "Musculophrenic artery",
+    "Thoracic aorta",
     "Subcostal artery",
-    "Lateral thoracic artery",
-    "Internal thoracic perforators",
-    "Aorta"
+    "Superior epigastric artery"
    ],
-   "answer": 2,
-   "why": "Spaces 2-4.",
+   "answer": 0,
+   "why": "The internal thoracic artery gives the anterior intercostal arteries of the upper wall; its lateral terminal branch, the musculophrenic artery, follows the costal arch and gives two anterior intercostal arteries in each of spaces 7 to 9.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/15.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat1-thorax-walls/16.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "",
+    "The aorta gives posterior, not anterior, intercostal arteries.",
+    "The subcostal artery runs below rib 12 and gives no anterior intercostals.",
+    "The superior epigastric descends into the rectus sheath and gives no intercostal branches."
+   ],
+   "miss": [
+    null,
+    "aorta-gives-anterior-intercostals",
+    "subcostal-gives-anterior-intercostals",
+    "superior-epigastric-gives-intercostals"
+   ],
+   "tags": [
+    "anterior intercostal arteries - musculophrenic origin, spaces 7-9"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The terminal branches of the internal thoracic artery:",
+   "options": [
+    "The musculophrenic artery descends in the rectus sheath to meet the inferior epigastric artery",
+    "The superior epigastric artery is the lateral terminal branch",
+    "The superior epigastric artery descends deep to rectus abdominis and anastomoses with the inferior epigastric artery",
+    "The musculophrenic artery is the lateral terminal branch",
+    "The musculophrenic artery perforates the diaphragm and anastomoses with the deep circumflex iliac artery"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The musculophrenic artery is the lateral terminal branch: it follows the costal arch on the inner surface of the costal cartilages, perforates the diaphragm and ends near the 10th space, meeting the deep circumflex iliac artery. The superior epigastric artery is the medial branch: it descends on the deep surface of rectus abdominis in the rectus sheath to meet the inferior epigastric artery.",
    "slides": [
     {
      "src": "files/slides/anat1-thorax-walls/16.jpg",
@@ -13023,22 +18389,124 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "Runs below rib 12.",
-    "Gives the lateral mammary branches.",
-    "Perforating branches of the internal thoracic.",
-    "Gives posterior intercostals."
-   ]
+    "That is the superior epigastric; the musculophrenic follows the costal arch.",
+    "The superior epigastric is the medial terminal branch.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "musculophrenic-in-rectus-sheath",
+    "superior-epigastric-lateral",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "musculophrenic artery",
+    "superior epigastric artery - rectus sheath anastomosis"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "The lower nine posterior intercostal veins drain into the:",
+   "q": "The anterior perforating arteries:",
    "options": [
-    "Brachiocephalic veins",
-    "Azygos system",
-    "Subclavian vein",
-    "Internal thoracic vein"
+    "Give the medial mammary branches through their second to fourth branches",
+    "Partly supply pectoralis major and the overlying skin",
+    "Perforate the internal intercostal muscles of the upper spaces with the anterior cutaneous nerves",
+    "Arise from the posterior intercostal arteries of the upper spaces"
    ],
-   "answer": 1,
-   "why": "Then the SVC.",
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The anterior perforating branches of the internal thoracic artery pierce the internal intercostal muscles of the upper spaces with the anterior cutaneous nerves, supply part of pectoralis major and the skin, and the second to fourth give the medial mammary branches.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/16.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "They are branches of the internal thoracic artery near the sternum."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "perforators-from-posterior-intercostals"
+   ],
+   "tags": [
+    "anterior perforating arteries - medial mammary branches"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The subcostal artery:",
+   "options": [
+    "Arises from the musculophrenic artery",
+    "Arises from the thoracic aorta",
+    "Runs forward below the 12th rib",
+    "Runs forward below the 11th rib"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The subcostal artery is the last segmental branch of the thoracic aorta in series with the posterior intercostals; it travels anteriorly below the 12th rib.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/17.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 17
+    }
+   ],
+   "notes": [
+    "The musculophrenic artery is an anterior branch of the internal thoracic artery; the subcostal comes from the aorta.",
+    "",
+    "",
+    "The 11th space, below rib 11, carries the 11th posterior intercostal artery."
+   ],
+   "miss": [
+    "subcostal-from-musculophrenic",
+    null,
+    null,
+    "subcostal-below-rib-11"
+   ],
+   "tags": [
+    "subcostal artery"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The posterior intercostal veins:",
+   "options": [
+    "Of the upper two spaces drain into the azygos system",
+    "Accompany the posterior intercostal arteries between the internal and innermost intercostal muscles",
+    "Of the upper two spaces drain into the brachiocephalic veins",
+    "Of the nine lowest spaces drain into the brachiocephalic veins",
+    "Of the nine lowest spaces drain into the azygos system"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Posterior intercostal veins run with their arteries between the internal and innermost intercostals; the upper two drain into the brachiocephalic veins and the nine lowest into the azygos system, which ends in the superior vena cava.",
    "slides": [
     {
      "src": "files/slides/anat1-thorax-walls/19.jpg",
@@ -13052,22 +18520,79 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "The upper ones may drain there.",
-    "Azygos system, then SVC.",
-    "Drains the upper limb.",
-    "Drains the anterior intercostals."
-   ]
+    "The upper two drain into the brachiocephalic veins.",
+    "",
+    "",
+    "The nine lowest go to the azygos system; only the upper two reach the brachiocephalic veins.",
+    ""
+   ],
+   "miss": [
+    "upper-posterior-intercostal-to-azygos",
+    null,
+    null,
+    "lower-posterior-intercostal-to-brachiocephalic",
+    null
+   ],
+   "tags": [
+    "posterior intercostal veins - brachiocephalic and azygos"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Parasternal lymph nodes drain the:",
+   "q": "The anterior intercostal veins drain into the:",
    "options": [
-    "Liver only",
-    "Medial breast",
-    "Upper limb",
-    "Lateral breast"
+    "Azygos and accessory hemiazygos veins",
+    "Lateral thoracic and axillary veins",
+    "Superior epigastric and subcostal veins",
+    "Internal thoracic and musculophrenic veins"
    ],
-   "answer": 1,
-   "why": "Along the internal thoracic artery.",
+   "answer": 3,
+   "why": "Anterior intercostal veins accompany the anterior intercostal arteries between the internal and innermost intercostal muscles and are tributaries of the musculophrenic and internal thoracic veins.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/19.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 19
+    }
+   ],
+   "notes": [
+    "The azygos system receives the posterior intercostal veins of the nine lowest spaces.",
+    "The lateral thoracic vein drains the lateral breast toward the axilla.",
+    "Neither collects the anterior intercostal veins.",
+    ""
+   ],
+   "miss": [
+    "anterior-intercostal-to-azygos",
+    "anterior-intercostal-to-axillary",
+    "anterior-intercostal-to-epigastric",
+    null
+   ],
+   "tags": [
+    "anterior intercostal veins",
+    "internal thoracic vein - brachiocephalic"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "The parasternal lymph nodes:",
+   "options": [
+    "Receive lymph from the medial breast and the supraumbilical abdominal wall",
+    "Drain into the mediastinal nodes",
+    "Drain into the junction of the internal jugular and subclavian veins",
+    "Lie along the internal thoracic artery",
+    "Lie near the heads of the ribs"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Parasternal, or internal thoracic, nodes lie along the internal thoracic artery; they receive lymph from the medial breast, intercostal spaces, diaphragm and supraumbilical abdominal wall and drain into the junction of the internal jugular and subclavian veins.",
    "slides": [
     {
      "src": "files/slides/anat1-thorax-walls/22.jpg",
@@ -13076,46 +18601,163 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "Not their territory.",
-    "Medial breast, along the internal thoracic artery.",
-    "Drained by axillary nodes.",
-    "Drained by axillary nodes."
-   ]
+    "",
+    "The phrenic nodes drain into the mediastinal nodes.",
+    "",
+    "",
+    "The intercostal nodes lie near the heads of the ribs."
+   ],
+   "miss": [
+    null,
+    "parasternal-vs-phrenic-nodes",
+    null,
+    null,
+    "parasternal-vs-intercostal-nodes"
+   ],
+   "tags": [
+    "parasternal lymph nodes - territory and drainage"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "The mammary gland overlies ribs:",
+   "q": "Lymph nodes near the heads of the ribs, draining the intercostal spaces and parietal pleura, empty into the:",
    "options": [
-    "1-3",
-    "5-9",
-    "7-10",
-    "2-6"
+    "Mediastinal nodes",
+    "Cisterna chyli or thoracic duct",
+    "Internal jugular-subclavian junction",
+    "Pectoral axillary nodes"
    ],
-   "answer": 3,
-   "why": "From sternum to midaxillary line.",
+   "answer": 1,
+   "why": "The intercostal nodes lie near the heads of the ribs, receive lymph from the intercostal spaces and parietal pleura, and drain into the cisterna chyli or the thoracic duct.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/22.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 22
+    }
+   ],
+   "notes": [
+    "Mediastinal nodes receive the phrenic nodes, on the diaphragm.",
+    "",
+    "The parasternal nodes drain to the junction of the internal jugular and subclavian veins.",
+    "The pectoral axillary nodes drain the lateral breast."
+   ],
+   "miss": [
+    "intercostal-nodes-to-mediastinal",
+    null,
+    "intercostal-nodes-to-venous-angle",
+    "intercostal-nodes-to-axilla"
+   ],
+   "tags": [
+    "intercostal lymph nodes - cisterna chyli, thoracic duct"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Phrenic lymph nodes on the diaphragm receive lymph from the pericardium, the diaphragm and the:",
+   "options": [
+    "Medial breast",
+    "Parietal pleura",
+    "Liver",
+    "Supraumbilical abdominal wall"
+   ],
+   "answer": 2,
+   "why": "Phrenic nodes lie on the surface of the diaphragm, receive lymph from the pericardium, diaphragm and liver, and drain into the mediastinal nodes.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/22.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 22
+    }
+   ],
+   "notes": [
+    "The medial breast drains to the parasternal nodes.",
+    "The parietal pleura drains to the intercostal nodes.",
+    "",
+    "The supraumbilical abdominal wall drains to the parasternal nodes."
+   ],
+   "miss": [
+    "phrenic-nodes-medial-breast",
+    "phrenic-nodes-pleura",
+    null,
+    "phrenic-nodes-abdominal-wall"
+   ],
+   "tags": [
+    "phrenic lymph nodes - territory"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "The breast and its relations:",
+   "options": [
+    "It lies on the deep fascia of pectoralis major and serratus anterior",
+    "The retromammary space is loose connective tissue that lets it move",
+    "The mammary gland lies within the deep pectoral fascia",
+    "The axillary tail extends superolaterally along the lower border of pectoralis major",
+    "It extends from the sternum to the anterior axillary line"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The mammary gland lies within the superficial fascia, wrapped in fat that sets the breast's size and shape. The breast rests on the deep fascia of pectoralis major and serratus anterior, separated from it by the loose retromammary space; an axillary tail runs superolaterally along the inferior border of pectoralis major into the axilla. It spans from the sternum to the midaxillary line.",
    "slides": [
     {
      "src": "files/slides/anat1-thorax-walls/23.jpg",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 23
+    },
+    {
+     "src": "files/slides/anat1-thorax-walls/25.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 25
     }
    ],
    "notes": [
-    "Too high.",
-    "Too low.",
-    "Too low.",
-    "Ribs 2-6."
-   ]
+    "",
+    "",
+    "The gland lies within the superficial fascia, superficial to the deep fascia and the retromammary space.",
+    "",
+    "It reaches laterally to the midaxillary line."
+   ],
+   "miss": [
+    null,
+    null,
+    "breast-in-deep-fascia",
+    null,
+    "breast-anterior-axillary-line"
+   ],
+   "tags": [
+    "breast - position, fascia, retromammary space, axillary tail"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "The retromammary space:",
+   "q": "Structure of the mammary gland:",
    "options": [
-    "Contains milk ducts",
-    "Contains the nipple",
-    "Is part of the pleura",
-    "Allows breast mobility"
+    "The lactiferous ducts converge to open onto the nipple",
+    "The suspensory ligaments run between the dermis and the deep layer of the superficial fascia",
+    "The sebaceous glands of the areola shrink during pregnancy",
+    "The suspensory ligaments attach the gland to the periosteum of the ribs",
+    "It has 15 to 20 radially arranged lobes, each drained by a lactiferous duct"
    ],
-   "answer": 3,
-   "why": "Loose connective tissue.",
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Each gland has 15 to 20 radial lobes, each drained by a lactiferous duct opening onto the nipple. Suspensory, or Cooper's, ligaments separate the lobes and attach between the dermis and the deep layer of the superficial fascia to support the breast. In pregnancy the areolar sebaceous glands enlarge into tubercles as the areola darkens.",
    "slides": [
     {
      "src": "files/slides/anat1-thorax-walls/25.jpg",
@@ -13124,43 +18766,407 @@ SINA.lectures["anat1-thorax-walls"] = {
     }
    ],
    "notes": [
-    "Ducts are in the gland.",
-    "The nipple is on the surface.",
-    "It is in front of the pectoral fascia, not the pleura.",
-    "Loose tissue lets the breast move."
-   ]
+    "",
+    "",
+    "They enlarge into swollen tubercles in pregnancy.",
+    "They anchor to the deep layer of the superficial fascia; the breast itself moves over the deep fascia.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "areolar-glands-shrink",
+    "cooper-ligament-to-rib",
+    null
+   ],
+   "tags": [
+    "mammary gland - lobes, ducts, Cooper's ligaments"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "The subcostal artery runs:",
+   "q": "A woman has a carcinoma in the lateral part of her left breast. Lymph from this region drains mainly to the:",
    "options": [
-    "Below rib 12",
-    "Along the sternum",
-    "In the diaphragm",
-    "Above rib 1"
+    "Pectoral group of axillary nodes",
+    "Parasternal nodes beside the sternum",
+    "Phrenic nodes on the diaphragm",
+    "Intercostal nodes near the rib heads"
    ],
    "answer": 0,
-   "why": "A branch of the aorta.",
+   "why": "Lymph from the lateral breast drains mainly into the pectoral group of axillary nodes, which receive most of the breast's lymph; this is why the axilla is examined first in breast cancer.",
+   "notes": [
+    "",
+    "The parasternal nodes receive lymph from the medial breast.",
+    "Phrenic nodes drain the pericardium, diaphragm and liver.",
+    "Intercostal nodes drain the intercostal spaces and parietal pleura."
+   ],
+   "miss": [
+    null,
+    "lateral-breast-to-parasternal",
+    "lateral-breast-to-phrenic",
+    "lateral-breast-to-intercostal"
+   ],
+   "tags": [
+    "breast lymph - lateral to axillary pectoral nodes",
+    "breast carcinoma - upper lateral quadrant"
+   ],
+   "level": "vignette",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "Lymphatic drainage of the breast:",
+   "options": [
+    "Medial lymphatics drain mainly to the pectoral axillary nodes",
+    "Lymph of the left breast reaches the thoracic duct",
+    "Lymph of the left breast reaches the right lymphatic duct",
+    "Medial lymphatics follow the perforating arteries to the parasternal nodes",
+    "Some lymph reaches the infraclavicular axillary and supraclavicular nodes"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Medial breast lymph follows the perforating arteries to the parasternal nodes; lateral lymph goes mainly to the pectoral axillary nodes. The right breast drains into the right lymphatic duct and the left into the thoracic duct, near the brachiocephalic veins; some lymph reaches the infraclavicular axillary and supraclavicular deep cervical nodes.",
+   "notes": [
+    "The pectoral axillary nodes receive the lateral breast.",
+    "",
+    "The right lymphatic duct receives the right breast; the left breast drains into the thoracic duct.",
+    "",
+    ""
+   ],
+   "miss": [
+    "medial-breast-to-axilla",
+    null,
+    "left-breast-right-duct",
+    null,
+    null
+   ],
+   "tags": [
+    "breast lymph - parasternal, axillary, lymphatic ducts"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "followUps": {},
+   "q": "The lateral region of the breast is drained by the:",
+   "options": [
+    "Musculophrenic and superior epigastric veins",
+    "Subcostal and lumbar veins",
+    "Internal thoracic and perforating veins",
+    "Lateral thoracic and intercostal veins"
+   ],
+   "answer": 3,
+   "why": "The lateral breast is drained by the lateral thoracic and intercostal veins, matching its arteries, the lateral thoracic and the posterior intercostal mammary branches; the medial breast drains to the internal thoracic veins.",
+   "slides": [],
+   "notes": [
+    "These drain the lower anterior wall and upper abdominal wall, far below the breast.",
+    "These drain the lowest part of the trunk wall, not the breast.",
+    "These drain the medial region of the breast.",
+    ""
+   ],
+   "miss": [
+    "lateral-breast-musculophrenic-vein",
+    "lateral-breast-subcostal-vein",
+    "lateral-breast-internal-thoracic-vein",
+    null
+   ],
+   "tags": [
+    "breast veins - lateral region"
+   ],
+   "level": "recall",
+   "sec": "s3"
+  },
+  {
+   "q": "Innervation and control of the breast:",
+   "options": [
+    "High prolactin levels cause milk production",
+    "Oxytocin causes the milk letdown reflex",
+    "Skin sensation comes from cutaneous branches of the intercostal nerves",
+    "Milk secretion is driven directly by the intercostal nerves",
+    "Skin sensation comes from branches of the brachial plexus"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The skin over the breast has a segmental sensory supply from the lateral and anterior cutaneous branches of the intercostal nerves. Its physiological changes are hormonal, not neural: prolactin drives milk production and oxytocin the letdown reflex.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Physiological changes in the breast are mediated by circulating hormones, not nerves.",
+    "The skin of the breast is supplied segmentally by intercostal nerves."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "milk-secretion-neural",
+    "breast-skin-brachial-plexus"
+   ],
+   "tags": [
+    "breast - innervation, prolactin, oxytocin"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "The female breast:",
+   "options": [
+    "Is exocrine glands",
+    "Is modified sweat glands",
+    "Represents significant gender-identifying structures",
+    "Functions as modified apocrine glands",
+    "Does not consist of glands and fatty tissue"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The slides do not classify the gland; standard anatomy: the mammary gland is an exocrine gland of the skin, a modified apocrine sweat gland, and the breast is a secondary sex characteristic. On the slides the breast is secretory glandular tissue in the superficial fascia, surrounded by adipose tissue that sets its size and shape.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/12.jpg",
+     "src": "files/slides/anat1-thorax-walls/23.jpg",
      "lec": "Thorax part 4: thoracic walls and breast",
-     "n": 12
+     "n": 23
     },
     {
-     "src": "files/slides/anat1-thorax-walls/17.jpg",
+     "src": "files/slides/anat1-thorax-walls/25.jpg",
      "lec": "Thorax part 4: thoracic walls and breast",
-     "n": 17
+     "n": 25
     }
    ],
    "notes": [
-    "Below rib 12, from the aorta.",
-    "That is the internal thoracic.",
-    "Phrenic arteries supply it.",
-    "Above rib 1 is the neck."
-   ]
+    "",
+    "",
+    "",
+    "",
+    "The breast is glandular tissue surrounded by a variable amount of fat, with fibrous supporting ligaments."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    null,
+    "breast-no-gland-fat"
+   ],
+   "tags": [
+    "breast - nature of the gland"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat2-june23",
+    "label": "Anatomy 2 final 2023"
+   },
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The female breast:",
+   "options": [
+    "Is hemispherical in shape",
+    "Lies from the 3rd to the 6th rib",
+    "Lies from the 2nd to 6th rib",
+    "The nipple is located on the projection of the 4th intercostal space",
+    "Occupies the lateral chest wall"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The slides place the mammary gland over ribs 2 to 6, from the sternum to the midaxillary line, in the pectoral region of the anterior thoracic wall. Its roughly hemispherical shape and the nipple over the 4th intercostal space are standard anatomy beyond the slides.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/23.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 23
+    }
+   ],
+   "notes": [
+    "",
+    "Its upper limit is rib 2, not rib 3.",
+    "",
+    "",
+    "It lies in the pectoral region of the anterior thoracic wall, reaching laterally only to the midaxillary line."
+   ],
+   "miss": [
+    null,
+    "breast-upper-limit-rib-3",
+    null,
+    null,
+    "breast-lateral-wall"
+   ],
+   "tags": [
+    "breast - extent ribs 2-6",
+    "nipple - 4th intercostal space"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat2-june23",
+    "label": "Anatomy 2 final 2023"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The functional unit of the breast:",
+   "options": [
+    "Is the nipple areolar complex",
+    "Is the lymphatic unit",
+    "Is the lobular unit",
+    "Is the vascular unit",
+    "Consists of small glands lined by cuboidal and myoepithelial cells surrounded by a vascular stroma"
+   ],
+   "answers": [
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The slides stop at lobes and ducts; the histology is standard: the functional unit is the terminal duct lobular unit, small glands lined by cuboidal epithelial cells with an outer myoepithelial layer in a vascular stroma. Lobules group into the 15 to 20 lobes, each drained by a lactiferous duct to the nipple.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/25.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 25
+    }
+   ],
+   "notes": [
+    "The nipple and areola are the outlet where the lactiferous ducts open, not the secretory unit.",
+    "Lymphatics drain the breast but do not secrete milk.",
+    "",
+    "Vessels supply the gland but do not form its secretory unit.",
+    ""
+   ],
+   "miss": [
+    "functional-unit-nipple",
+    "functional-unit-lymphatic",
+    null,
+    "functional-unit-vascular",
+    null
+   ],
+   "tags": [
+    "breast - terminal duct lobular unit"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat2-june23",
+    "label": "Anatomy 2 final 2023"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The breast is vascularized by several arteries coming from 3 major arteries:",
+   "options": [
+    "Brachial artery",
+    "Intercostal artery",
+    "Axillary artery",
+    "Pulmonary artery",
+    "Internal mammary artery"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The medial breast gets perforating branches of the internal thoracic, or internal mammary, artery; the lateral breast gets the lateral thoracic artery, a branch of the axillary artery, and mammary branches of the 2nd to 5th posterior intercostal arteries.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/16.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "The brachial artery continues the axillary artery into the arm, beyond the breast.",
+    "",
+    "",
+    "The pulmonary artery carries deoxygenated blood to the lungs and supplies no part of the chest wall.",
+    ""
+   ],
+   "miss": [
+    "breast-brachial-artery",
+    null,
+    null,
+    "breast-pulmonary-artery",
+    null
+   ],
+   "tags": [
+    "breast arteries - internal thoracic, axillary, intercostal"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat2-june23",
+    "label": "Anatomy 2 final 2023"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The lymph nodes of the axilla are:",
+   "options": [
+    "Anterior Axillary lymph nodes",
+    "Internal mammary nodes",
+    "Apical axillary lymph nodes",
+    "Posterior axillary lymph nodes",
+    "Subclavicular nodes"
+   ],
+   "answers": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The axillary nodes form anterior or pectoral, posterior or subscapular, lateral, central and apical groups. The apical group lies at the top of the axilla just below the clavicle; classical texts call it the subclavicular group, and the lecture names an infraclavicular group of axillary nodes that receives breast lymph. Internal mammary nodes are the parasternal nodes along the internal thoracic vessels, inside the anterior chest wall, not in the axilla. This paper came without an answer key; the key first given here left out Subclavicular nodes, and that was wrong.",
+   "notes": [
+    "",
+    "Internal mammary nodes are the parasternal nodes beside the sternum, which drain the medial breast.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "axillary-vs-parasternal",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "axillary lymph nodes - groups"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat2-june23",
+    "label": "Anatomy 2 final 2023"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "Which vessel does the arrowed box stand for?",
    "target": "sub",
    "options": [
     "Internal thoracic artery",
@@ -13169,10 +19175,28 @@ SINA.lectures["anat1-thorax-walls"] = {
     "Subclavian artery"
    ],
    "answer": 3,
-   "why": "The arrow points to: Subclavian artery. Gives the internal thoracic artery and, via the costocervical trunk, the supreme intercostal artery."
+   "why": "The arrow points to: Subclavian artery. Gives the internal thoracic artery and, via the costocervical trunk, the supreme intercostal artery.",
+   "notes": [
+    "The internal thoracic artery is the box beside the sternum, under the subclavian.",
+    "The anterior intercostal arteries close the left column, spaces 1-9.",
+    "The thoracic aorta heads the right column and feeds the posterior intercostals.",
+    ""
+   ],
+   "miss": [
+    "arterial-scheme-box",
+    "arterial-scheme-box",
+    "arterial-scheme-box",
+    null
+   ],
+   "tags": [
+    "thoracic wall arteries - supply scheme"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Name the vessel at the arrow in this supply scheme.",
    "target": "ita",
    "options": [
     "Subclavian artery",
@@ -13181,10 +19205,28 @@ SINA.lectures["anat1-thorax-walls"] = {
     "Thoracic aorta"
    ],
    "answer": 2,
-   "why": "The arrow points to: Internal thoracic artery. Runs inside the cage just lateral to the sternum; ends as musculophrenic and superior epigastric arteries."
+   "why": "The arrow points to: Internal thoracic artery. Runs inside the cage just lateral to the sternum; ends as musculophrenic and superior epigastric arteries.",
+   "notes": [
+    "The subclavian artery heads the left column and gives the internal thoracic artery.",
+    "The posterior intercostal arteries sit under the aorta, spaces 3-11.",
+    "",
+    "The thoracic aorta heads the right column and feeds the posterior intercostals."
+   ],
+   "miss": [
+    "arterial-scheme-box",
+    "arterial-scheme-box",
+    null,
+    "arterial-scheme-box"
+   ],
+   "tags": [
+    "thoracic wall arteries - supply scheme"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which element of the arterial scheme is arrowed?",
    "target": "ant",
    "options": [
     "Thoracic aorta",
@@ -13193,10 +19235,28 @@ SINA.lectures["anat1-thorax-walls"] = {
     "Internal thoracic artery"
    ],
    "answer": 2,
-   "why": "The arrow points to: Anterior intercostal arteries. From the internal thoracic (upper spaces) and musculophrenic (7th-9th spaces) arteries."
+   "why": "The arrow points to: Anterior intercostal arteries. From the internal thoracic (upper spaces) and musculophrenic (7th-9th spaces) arteries.",
+   "notes": [
+    "The thoracic aorta heads the right column and feeds the posterior intercostals.",
+    "The anastomosis is the central box where anterior and posterior arteries meet.",
+    "",
+    "The internal thoracic artery is the box beside the sternum, under the subclavian."
+   ],
+   "miss": [
+    "arterial-scheme-box",
+    "arterial-scheme-box",
+    null,
+    "arterial-scheme-box"
+   ],
+   "tags": [
+    "thoracic wall arteries - supply scheme"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The arrow marks which box of the scheme?",
    "target": "ao",
    "options": [
     "Anterior intercostal arteries",
@@ -13205,10 +19265,28 @@ SINA.lectures["anat1-thorax-walls"] = {
     "Supreme intercostal artery"
    ],
    "answer": 1,
-   "why": "The arrow points to: Thoracic aorta. Gives posterior intercostal arteries 3-11 and the subcostal artery."
+   "why": "The arrow points to: Thoracic aorta. Gives posterior intercostal arteries 3-11 and the subcostal artery.",
+   "notes": [
+    "The anterior intercostal arteries close the left column, spaces 1-9.",
+    "",
+    "The posterior intercostal arteries sit under the aorta, spaces 3-11.",
+    "The supreme intercostal artery is the box serving spaces 1-2."
+   ],
+   "miss": [
+    "arterial-scheme-box",
+    null,
+    "arterial-scheme-box",
+    "arterial-scheme-box"
+   ],
+   "tags": [
+    "thoracic wall arteries - supply scheme"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Identify the box the arrow points to.",
    "target": "post",
    "options": [
     "Posterior intercostal arteries",
@@ -13217,10 +19295,28 @@ SINA.lectures["anat1-thorax-walls"] = {
     "Anterior intercostal arteries"
    ],
    "answer": 0,
-   "why": "The arrow points to: Posterior intercostal arteries. Run forward between internal and innermost muscles."
+   "why": "The arrow points to: Posterior intercostal arteries. Run forward between internal and innermost muscles.",
+   "notes": [
+    "",
+    "The subclavian artery heads the left column and gives the internal thoracic artery.",
+    "The thoracic aorta heads the right column and feeds the posterior intercostals.",
+    "The anterior intercostal arteries close the left column, spaces 1-9."
+   ],
+   "miss": [
+    null,
+    "arterial-scheme-box",
+    "arterial-scheme-box",
+    "arterial-scheme-box"
+   ],
+   "tags": [
+    "thoracic wall arteries - supply scheme"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which artery is shown in the box under the arrow?",
    "target": "sup",
    "options": [
     "Posterior intercostal arteries",
@@ -13229,10 +19325,28 @@ SINA.lectures["anat1-thorax-walls"] = {
     "Subclavian artery"
    ],
    "answer": 2,
-   "why": "The arrow points to: Supreme intercostal artery. From the costocervical trunk; gives the first two posterior intercostal arteries."
+   "why": "The arrow points to: Supreme intercostal artery. From the costocervical trunk; gives the first two posterior intercostal arteries.",
+   "notes": [
+    "The posterior intercostal arteries sit under the aorta, spaces 3-11.",
+    "The internal thoracic artery is the box beside the sternum, under the subclavian.",
+    "",
+    "The subclavian artery heads the left column and gives the internal thoracic artery."
+   ],
+   "miss": [
+    "arterial-scheme-box",
+    "arterial-scheme-box",
+    null,
+    "arterial-scheme-box"
+   ],
+   "tags": [
+    "thoracic wall arteries - supply scheme"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "What does the arrowed element of the scheme represent?",
    "target": "anast",
    "options": [
     "Anastomoses",
@@ -13241,7 +19355,201 @@ SINA.lectures["anat1-thorax-walls"] = {
     "Supreme intercostal artery"
    ],
    "answer": 0,
-   "why": "The arrow points to: Anastomoses. Anterior and posterior intercostal arteries join in each space, a collateral route."
+   "why": "The arrow points to: Anastomoses. Anterior and posterior intercostal arteries join in each space, a collateral route.",
+   "notes": [
+    "",
+    "The thoracic aorta heads the right column and feeds the posterior intercostals.",
+    "The internal thoracic artery is the box beside the sternum, under the subclavian.",
+    "The supreme intercostal artery is the box serving spaces 1-2."
+   ],
+   "miss": [
+    null,
+    "arterial-scheme-box",
+    "arterial-scheme-box",
+    "arterial-scheme-box"
+   ],
+   "tags": [
+    "thoracic wall arteries - supply scheme"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "A 45-year-old woman has a carcinoma in the medial part of her right breast, beside the sternum. Through which nodes and channels is lymph from this tumour most likely to pass? (choose all)",
+   "options": [
+    "Parasternal nodes along the internal thoracic artery",
+    "Intercostal nodes near the heads of the ribs",
+    "Right lymphatic duct",
+    "Thoracic duct",
+    "The junction of the internal jugular and subclavian veins"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Lymph from the medial breast follows the perforating vessels to the parasternal nodes along the internal thoracic artery, which drain to the junction of the internal jugular and subclavian veins. On the right this lymph joins the right lymphatic duct; the thoracic duct takes the left breast.",
+   "notes": [
+    "",
+    "Intercostal nodes drain the intercostal spaces and parietal pleura, toward the cisterna chyli or thoracic duct, not the breast.",
+    "",
+    "The thoracic duct receives lymph from the left breast; this tumour is on the right.",
+    ""
+   ],
+   "miss": [
+    null,
+    "intercostal-nodes-breast",
+    null,
+    "thoracic-duct-right",
+    null
+   ],
+   "tags": [
+    "clinical-case",
+    "Lymph drainage of the medial breast"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "3": [
+     {
+      "q": "A tumour lies in the lateral part of the left breast. Where does most of its lymph go first, and which large channel does it reach?",
+      "options": [
+       "Parasternal nodes, then the right lymphatic duct",
+       "Pectoral group of axillary nodes, then the thoracic duct",
+       "Intercostal nodes, then the azygos vein",
+       "Phrenic nodes, then the mediastinal nodes"
+      ],
+      "answer": 1,
+      "why": "The lateral breast drains mainly to the pectoral group of axillary nodes, which receive most of the breast's lymph. On the left the lymph ends in the thoracic duct; on the right in the right lymphatic duct.",
+      "notes": [
+       "The parasternal nodes drain the medial breast, and the left side does not use the right lymphatic duct.",
+       "",
+       "Intercostal nodes drain the spaces and pleura, and lymph does not empty into the azygos vein.",
+       "Phrenic nodes drain the pericardium, diaphragm and liver."
+      ],
+      "tags": [
+       "Lymph drainage of the lateral breast"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 58-year-old woman has a hard lump in her breast. With her arms relaxed the lump slides over the chest wall, but when she presses her hands on her hips to tighten pectoralis major, it no longer moves. What does this suggest?",
+   "options": [
+    "The tumour is confined to a lactiferous duct near the nipple",
+    "The suspensory ligaments are pulling on the skin above the lump",
+    "The tumour has spread through the retromammary space to the fascia of pectoralis major",
+    "The tumour has spread to the parasternal nodes",
+    "This is normal, because the breast is fused to the fascia of pectoralis major"
+   ],
+   "answer": 2,
+   "why": "The breast lies on the deep fascia of pectoralis major and serratus anterior, separated from it by the loose retromammary space, which is what lets it move over the chest wall. A lump that becomes fixed when the muscle tightens has crossed that space and reached the muscle's fascia.",
+   "notes": [
+    "A tumour confined to a duct would still move freely with the breast.",
+    "The suspensory ligaments run from the dermis to the superficial fascia; pulling on them affects the skin, not the attachment to the muscle.",
+    "",
+    "Spread to nodes does not fix the breast to the muscle beneath it.",
+    "The normal breast is separated from the fascia by the loose retromammary space, so it moves."
+   ],
+   "miss": [
+    "duct-fixed",
+    "cooper-fixes-to-muscle",
+    null,
+    "nodes-fix-breast",
+    "breast-normally-fixed"
+   ],
+   "tags": [
+    "clinical-case",
+    "Retromammary space"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "4": [
+     {
+      "q": "What allows the normal breast to move over the chest wall?",
+      "options": [
+       "The suspensory ligaments",
+       "The loose retromammary space between the gland and the deep fascia",
+       "The axillary tail",
+       "The smooth muscle at the base of the nipple"
+      ],
+      "answer": 1,
+      "why": "The breast lies within the superficial fascia, on the deep fascia of pectoralis major and serratus anterior. Between them is the loose retromammary space, which gives the breast its mobility.",
+      "notes": [
+       "The suspensory ligaments separate the lobes and tie the dermis to the superficial fascia; they do not make the breast mobile.",
+       "",
+       "The axillary tail is an extension of the gland into the axilla.",
+       "This smooth muscle erects the nipple."
+      ],
+      "tags": [
+       "Breast mobility"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man is stabbed in the front of the left 8th intercostal space. The surgeon ties the cut anterior intercostal artery on the sternal side, but the other cut end keeps bleeding briskly. Why, and from which artery did that anterior intercostal artery arise?",
+   "options": [
+    "It anastomoses with the superior epigastric artery; it arose from the subclavian artery",
+    "It anastomoses with a posterior intercostal artery from the thoracic aorta; it arose from the internal thoracic artery directly",
+    "The bleeding comes from the intercostal vein; it arose from the musculophrenic artery",
+    "It anastomoses with a posterior intercostal artery from the thoracic aorta; it arose from the musculophrenic artery",
+    "It anastomoses with the supreme intercostal artery; it arose from the costocervical trunk"
+   ],
+   "answer": 3,
+   "why": "Anterior intercostal arteries run back between the ribs to meet the posterior intercostal arteries, which arise from the thoracic aorta in spaces 3 to 11. So a cut vessel fills from both ends. In spaces 7 to 9 the anterior intercostal arteries come from the musculophrenic artery, the lateral terminal branch of the internal thoracic artery.",
+   "notes": [
+    "The superior epigastric runs in the rectus sheath, not along the 8th space, and nothing here arises straight from the subclavian.",
+    "The anastomosis is right, but in spaces 7 to 9 the parent is the musculophrenic artery; the internal thoracic gives the anterior intercostals of the upper spaces.",
+    "Brisk bleeding from a cut end that keeps pumping comes from the artery's anastomosis, not from a vein.",
+    "",
+    "The supreme intercostal artery gives only the posterior intercostals of spaces 1 and 2."
+   ],
+   "miss": [
+    "epigastric-for-intercostal",
+    "upper-space-parent",
+    "venous-bleed",
+    null,
+    "supreme-low-spaces"
+   ],
+   "tags": [
+    "clinical-case",
+    "Intercostal artery anastomosis"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which artery gives the anterior intercostal arteries of spaces 7 to 9?",
+      "options": [
+       "Internal thoracic artery, directly",
+       "Musculophrenic artery",
+       "Superior epigastric artery",
+       "Thoracic aorta"
+      ],
+      "answer": 1,
+      "why": "The internal thoracic artery gives the anterior intercostals of the upper spaces, then ends as the musculophrenic and superior epigastric arteries. The musculophrenic follows the costal arch and gives two anterior intercostal arteries in each of spaces 7 to 9.",
+      "notes": [
+       "It supplies the upper spaces directly; by the 7th space it has already divided.",
+       "",
+       "The superior epigastric runs down in the rectus sheath to meet the inferior epigastric.",
+       "The thoracic aorta gives the posterior intercostals, not the anterior ones."
+      ],
+      "tags": [
+       "Musculophrenic artery"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -13280,6 +19588,18 @@ SINA.lectures["anat1-thorax-walls"] = {
    "type": "text",
    "front": "Anatomy of the breast?",
    "back": "Mammary gland over ribs 2-6, sternum to midaxillary line, in superficial fascia on pectoralis major and serratus anterior; retromammary space; lymph to axillary and parasternal nodes."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Breast: medial vs lateral supply?",
+   "back": "Medial: internal thoracic perforators (spaces 2-4), internal thoracic veins, parasternal nodes. Lateral: lateral thoracic + intercostal arteries and veins, pectoral axillary nodes."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Why does rib elevation widen the chest?",
+   "back": "The middle of each rib lies below its ends, so raising it swings it outward (lateral); the posterior end is higher, so the anterior wall moves forward."
   },
   {
    "id": "img-sub",
@@ -13390,7 +19710,12 @@ SINA.lectures["anat1-thorax-walls"] = {
    "t": "note",
    "html": "<strong>Intercostal nerves</strong> = ventral rami T1-T11 (T12 = subcostal). Dermatomes: <strong>T4 nipple</strong>, <strong>T10 umbilicus</strong>."
   }
- ]
+ ],
+ "examProfile": {
+  "weight": 0.1,
+  "target": 37,
+  "styleNote": "Anatomy exam style: a short topic stem ending in a colon ('The female breast:'), five statements, choose all with two to four right. Wrong lines swap a rib level (3rd to 6th for 2nd to 6th), an artery source (pulmonary or brachial for intercostal), a node group (internal mammary for axillary), a drainage target (azygos for brachiocephalic) or a plane (external-internal for internal-innermost). Five real-exam questions, all on the breast."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["anat1-heart"] = {
@@ -13404,23 +19729,38 @@ SINA.lectures["anat1-heart"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>The heart lies in the <strong>middle mediastinum</strong>, inside the pericardium, between T4 and T8. It is a four-chambered muscular pump: thin-walled <strong>atria</strong> receive blood at low pressure; thick-walled <strong>ventricles</strong> pump it through the pulmonary and systemic circuits.</p>"
+   "title": "Where the heart sits and what it does",
+   "html": "<p>The <strong>mediastinum</strong> is the thick, flexible soft-tissue partition in the median sagittal plane of the thorax. It contains the heart, oesophagus, trachea, major nerves and major systemic vessels. The heart and its pericardium lie in the middle of the thorax, between the <strong>T4 and T8</strong> vertebrae.</p><p>The heart is a four-chambered pump of cardiac muscle. The two <strong>atria</strong> are thin-walled: they receive blood from outside the heart and pump it at low pressure into the ventricle on the same side. The two <strong>ventricles</strong> have thick walls because they push blood through capillary networks, which resist flow. The right heart sends deoxygenated blood to the lungs; the left heart sends oxygenated blood to the body.</p>"
   },
   {
    "id": "s1",
    "title": "Layers, surfaces, borders and sulci",
-   "html": "<p>Layers: <strong>epicardium</strong> (visceral pericardium), <strong>myocardium</strong> (contractile muscle), <strong>endocardium</strong> (endothelium lining the chambers). Cone shape: the <strong>base</strong> faces posteriorly (mainly the left atrium with the pulmonary veins, toward T6-T9, separated by the pericardium, oesophagus and aorta); <strong>sternocostal</strong> and <strong>diaphragmatic</strong> surfaces; <strong>apex</strong>. Borders: <strong>superior</strong> (auricles, ascending aorta, pulmonary trunk, SVC entry), <strong>inferior</strong> (right ventricle), <strong>left</strong> (left ventricle and left auricle), <strong>right</strong> (SVC, right atrium, IVC). Sulci: <strong>sulcus terminalis</strong> (outside the right atrium; crista terminalis inside), <strong>coronary (AV) sulcus</strong> (right and left coronary, circumflex arteries, coronary sinus), <strong>anterior interventricular groove</strong> (LAD and great cardiac vein), <strong>posterior interventricular groove</strong> (posterior interventricular artery and middle cardiac vein).</p>"
+   "html": "<p><strong>Layers</strong> of the heart wall, outside in:</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Layer</th><th scope='col'>What it is</th></tr></thead><tbody><tr><th scope='row'>Epicardium</th><td>Outer layer; the same thing as the visceral pericardium</td></tr><tr><th scope='row'>Myocardium</th><td>Middle layer of cardiac muscle that contracts</td></tr><tr><th scope='row'>Endocardium</th><td>Inner layer of endothelial cells lining the four chambers</td></tr></tbody></table></div><p>The heart is a cone with a flat <strong>base</strong> and a pointed <strong>apex</strong>.</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Surface</th><th scope='col'>Facts</th></tr></thead><tbody><tr><th scope='row'>Base</th><td>Flat, faces posteriorly toward the T6-T9 vertebral bodies; formed mainly by the <strong>left atrium</strong>, where the four pulmonary veins enter. The pericardium, oesophagus and aorta lie between it and the vertebrae.</td></tr><tr><th scope='row'>Sternocostal</th><td>Deep to the sternum and the costal cartilages of the upper five ribs; mostly right ventricle</td></tr><tr><th scope='row'>Diaphragmatic</th><td>Rests directly on the central tendon of the diaphragm</td></tr></tbody></table></div><p>Slide 9 says the base is formed by \"the pulmonary veins of the left atrium\"; the base is the left atrium itself, with the pulmonary veins opening into it.</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Border</th><th scope='col'>Formed by</th></tr></thead><tbody><tr><th scope='row'>Superior</th><td>Right and left auricles; the ascending aorta and pulmonary trunk emerge here and the SVC enters the right atrium</td></tr><tr><th scope='row'>Inferior</th><td>Right ventricle</td></tr><tr><th scope='row'>Left</th><td>Left ventricle and the left auricle</td></tr><tr><th scope='row'>Right</th><td>SVC, right atrium, IVC</td></tr></tbody></table></div><p><strong>Sulci</strong> mark where one chamber meets another on the outer surface.</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Sulcus</th><th scope='col'>Position</th><th scope='col'>Contents</th></tr></thead><tbody><tr><th scope='row'>Sulcus terminalis</th><td>Outer surface of the right atrium; marks where the embryonic sinus venosus joined the atrium</td><td>Matches the internal ridge, the <strong>crista terminalis</strong></td></tr><tr><th scope='row'>Coronary (AV) sulcus</th><td>Separates the atria from the ventricles</td><td>Right coronary, left coronary and circumflex arteries; coronary sinus</td></tr><tr><th scope='row'>Anterior interventricular groove</th><td>Between the ventricles, front</td><td>LAD (anterior interventricular artery) and <strong>great cardiac vein</strong></td></tr><tr><th scope='row'>Posterior interventricular groove</th><td>Between the ventricles, back</td><td>Posterior interventricular artery and <strong>middle cardiac vein</strong></td></tr></tbody></table></div>"
   },
   {
    "id": "s2",
    "title": "Pericardium",
-   "html": "<p>Parietal pericardium = outer <strong>fibrous</strong> layer + inner <strong>serous</strong> layer; the <strong>visceral pericardium (epicardium)</strong> covers the heart; the <strong>pericardial space</strong> lies between the serous layers. Sinuses: <strong>transverse</strong> (behind the ascending aorta and pulmonary trunk, in front of the left atrium and pulmonary veins) and <strong>oblique</strong> (behind the heart, bounded by the reflections around the pulmonary veins and IVC).</p>"
+   "html": "<p>The pericardium is the sac around the heart, close to the pleura around the lungs. It has a parietal and a visceral part.</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Layer</th><th scope='col'>Description</th></tr></thead><tbody><tr><th scope='row'>Fibrous pericardium</th><td>Outer layer of strong, dense collagenous tissue; part of the parietal pericardium</td></tr><tr><th scope='row'>Serous parietal layer</th><td>Lines the inside of the fibrous pericardium</td></tr><tr><th scope='row'>Pericardial space</th><td>Between the serous parietal layer and the visceral pericardium</td></tr><tr><th scope='row'>Visceral pericardium (epicardium)</th><td>Serous layer that follows the contours of the heart surface</td></tr></tbody></table></div><p>The <strong>pericardial sinuses</strong> are subdivisions of the pericardial sac.</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Sinus</th><th scope='col'>Position</th></tr></thead><tbody><tr><th scope='row'>Transverse</th><td>Posterior to the ascending aorta and pulmonary trunk; anterosuperior to the left atrium and pulmonary veins</td></tr><tr><th scope='row'>Oblique</th><td>Posterior to the heart; bounded by the serous reflection around the right and left pulmonary veins and the IVC</td></tr></tbody></table></div>"
   },
   {
    "id": "s3",
-   "title": "Chambers, valves and coronary circulation",
-   "html": "<p><strong>Right atrium</strong>: receives SVC, IVC and the <strong>coronary sinus</strong>; auricle with <strong>pectinate muscles</strong>; smooth sinus venarum; outflow via the <strong>tricuspid valve</strong>. <strong>Right ventricle</strong>: most of the anterior surface; <strong>trabeculae carneae</strong>, <strong>papillary muscles</strong> with <strong>chordae tendineae</strong> preventing cusp prolapse, and the <strong>moderator band</strong> (septomarginal trabecula); outflow through the <strong>pulmonary valve</strong>. <strong>Left atrium</strong>: most of the base, touches the <strong>oesophagus</strong>, receives <strong>four pulmonary veins</strong>; outflow through the <strong>mitral (bicuspid)</strong> valve. <strong>Left ventricle</strong>: long, conical, <strong>much thicker wall</strong>; outflow through the <strong>aortic valve</strong>. <strong>Left coronary artery</strong> (above the left aortic cusp; short but supplies more myocardium: most of the LV, LA, bundle of His, anterior septum) → <strong>LAD</strong> (anterior LV, apex, anterior septum) and <strong>circumflex</strong> (posterolateral LV, marginal branches). <strong>Right coronary artery</strong> (above the right cusp, in the right AV groove): right atrium and ventricle, <strong>SA and AV nodes</strong>; gives the <strong>posterior descending artery</strong> (inferior wall, posterior septum) in most people. Conduction: SA node → AV node → bundle of His → bundle branches → Purkinje fibres.</p>"
+   "title": "Chambers and valves",
+   "html": "<div class='table-wrap'><table class=''><thead><tr><th scope='col'>Chamber</th><th scope='col'>Receives</th><th scope='col'>Key features</th><th scope='col'>Outflow</th></tr></thead><tbody><tr><th scope='row'>Right atrium</th><td>Deoxygenated blood from the SVC and IVC, and from the heart wall via the <strong>coronary sinus</strong></td><td>Auricle on its superior aspect, rough with <strong>pectinate muscles</strong>; the rest is the smooth <strong>sinus venarum</strong>; the vertical internal ridge between them is the <strong>crista terminalis</strong></td><td>Tricuspid (right AV) valve to the right ventricle</td></tr><tr><th scope='row'>Right ventricle</th><td>Right atrium, through the tricuspid valve</td><td>Forms most of the <strong>anterior surface</strong>; <strong>trabeculae carneae</strong>; papillary muscles tied by <strong>chordae tendineae</strong> to the tricuspid cusps, preventing prolapse; <strong>moderator band</strong> (septomarginal trabecula)</td><td>Pulmonary semilunar valve to the pulmonary trunk, in systole</td></tr><tr><th scope='row'>Left atrium</th><td>Oxygenated blood from four pulmonary veins, two left and two right</td><td>Forms most of the <strong>base</strong>; in contact with the <strong>oesophagus</strong>; lies posterior to the left ventricle</td><td>Mitral (bicuspid, left AV) valve to the left ventricle, in diastole</td></tr><tr><th scope='row'>Left ventricle</th><td>Left atrium, through the mitral valve</td><td>Longer and more conical than the right ventricle; lies anterior to the left atrium; <strong>much thicker wall</strong> to generate the higher systemic pressure</td><td>Aortic semilunar valve to the ascending aorta, in systole</td></tr></tbody></table></div><p>Each valve keeps flow one way: the tricuspid and mitral valves stop backflow into the atria during systole; the pulmonary and aortic valves stop backflow into the ventricles during diastole.</p><p>Slide 21 also says \"most of the left ventricle is located on the posterior side of the heart\"; the base, the posterior surface proper, is mainly the left atrium. Slide 21 says the aortic valve opens into the \"aortic arch\"; it opens into the <strong>ascending aorta</strong>. Slide 19 garbles the moderator band: it runs from the <strong>interventricular septum to the base of the anterior papillary muscle</strong>, and it carries the <strong>right bundle branch</strong>.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Coronary arteries and cardiac veins",
+   "html": "<p>The coronary arteries are the <strong>right and left coronary arteries</strong>. Both arise from the aorta, just above the aortic valve cusps, and they and their branches run on the epicardium in the cardiac sulci and interventricular grooves.</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Artery</th><th scope='col'>Origin and course</th><th scope='col'>Supplies</th></tr></thead><tbody><tr><th scope='row'>Left coronary</th><td>Aorta, above the left aortic cusp; shorter than the right but supplies more myocardium</td><td>Most of the left ventricle, the left atrium, the bundle of His, the anterior interventricular septum</td></tr><tr><th scope='row'>LAD (anterior interventricular)</th><td>Branch of the left coronary, in the anterior interventricular groove</td><td>Anterior left ventricle: anterolateral myocardium, <strong>apex</strong>, <strong>anterior septum</strong>, <strong>anterolateral papillary muscle</strong></td></tr><tr><th scope='row'>Circumflex</th><td>Branch of the left coronary; wraps round the left side to the back</td><td><strong>Posterolateral</strong> left ventricle; left marginal branches to the left ventricle</td></tr><tr><th scope='row'>Right coronary</th><td>Aorta, above the right aortic cusp; runs in the right AV groove between the pulmonary trunk root and the right auricle</td><td>Right atrium, right ventricle, <strong>SA node</strong>, <strong>AV node</strong></td></tr><tr><th scope='row'>Posterior descending (posterior interventricular)</th><td>Usually from the right coronary; posterior interventricular groove</td><td><strong>Inferior wall</strong>, <strong>posterior septum</strong>, <strong>posteromedial papillary muscle</strong></td></tr><tr><th scope='row'>Right marginal</th><td>Right coronary, along the acute margin</td><td>Right ventricular wall</td></tr><tr><th scope='row'>SA nodal</th><td>Usually right coronary; passes between the right atrium and the SVC opening</td><td>SA node</td></tr></tbody></table></div><p><strong>Coronary dominance</strong> is set by which artery gives the posterior interventricular artery; it is usually the <strong>right</strong>. The slides say the circumflex gives the posterior descending artery and the SA nodal artery \"in a few cases\": for the SA nodal artery this is about 40% of hearts. So a proximal right coronary occlusion in a right-dominant heart threatens the SA node, the AV node, the inferior wall and the posterior septum; an LAD occlusion threatens the apex, the anterior septum and the anterolateral papillary muscle.</p><p><strong>Veins</strong> run parallel to the arteries and drain the heart wall.</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Vein</th><th scope='col'>Course</th><th scope='col'>Ends in</th></tr></thead><tbody><tr><th scope='row'>Coronary sinus</th><td>Largest cardiac vein, in the coronary sulcus; collects the great, middle and small cardiac veins</td><td>Right atrium</td></tr><tr><th scope='row'>Great cardiac</th><td>From the apex up the anterior interventricular groove beside the LAD</td><td>Coronary sinus</td></tr><tr><th scope='row'>Middle cardiac</th><td>From the apex up the posterior interventricular groove beside the posterior interventricular artery</td><td>Coronary sinus</td></tr><tr><th scope='row'>Small cardiac</th><td>Along the acute margin with the marginal artery, then backward</td><td>Coronary sinus</td></tr><tr><th scope='row'>Anterior cardiac</th><td>Drain the anterior right ventricle and cross the coronary groove</td><td><strong>Right atrium directly</strong>, not the coronary sinus</td></tr></tbody></table></div>"
+  },
+  {
+   "id": "s5",
+   "title": "Innervation and conducting system",
+   "html": "<p>Heart contraction is controlled by autonomic nerves through the <strong>cardiac plexus</strong> and by the heart's own conduction pathway. The plexus has a <strong>superficial part</strong> between the aortic arch and the pulmonary artery and a <strong>deep part</strong> between the aortic arch and the tracheal bifurcation; both receive <strong>sympathetic and parasympathetic</strong> fibres, which act on the SA and AV nodes to change rate and force.</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Step</th><th scope='col'>Structure</th><th scope='col'>Facts</th></tr></thead><tbody><tr><th scope='row'>1</th><td>SA node</td><td>\"Pacemaker\": self-depolarising cells at the <strong>superior end of the crista terminalis</strong>, where the right atrium meets the SVC. Sympathetic stimulation speeds it, vagal stimulation slows it. The wave spreads over the atria, which contract.</td></tr><tr><th scope='row'>2</th><td>AV node</td><td>In the <strong>interatrial septum</strong>, just above the opening of the coronary sinus; passes the impulse to the bundle of His</td></tr><tr><th scope='row'>3</th><td>AV bundle of His</td><td>Begins at the AV node, descends through the <strong>fibrous skeleton</strong>, divides into right and left bundle branches</td></tr><tr><th scope='row'>4</th><td>Bundle branches</td><td>Reach the papillary muscles of each ventricle; the right branch runs in the <strong>moderator band</strong>. Contraction starts at the <strong>apex</strong> and conduction ends near the aortic and pulmonary valves, so blood is pushed toward the outflow.</td></tr></tbody></table></div>"
+  },
+  {
+   "id": "s6",
+   "title": "Blood flow and the heart sounds",
+   "html": "<p>Path: SVC, IVC and coronary sinus → <strong>right atrium</strong> → tricuspid valve → <strong>right ventricle</strong> → pulmonary valve → <strong>pulmonary trunk</strong> → lungs → pulmonary veins → <strong>left atrium</strong> → mitral valve → <strong>left ventricle</strong> → aortic valve → <strong>aorta</strong>.</p><div class='table-wrap'><table class=''><thead><tr><th scope='col'>Step</th><th scope='col'>What happens</th></tr></thead><tbody><tr><th scope='row'>A</th><td>Blood returns to the atria: systemic and coronary blood to the right atrium, pulmonary blood to the left atrium</td></tr><tr><th scope='row'>B</th><td>Atrial pressure rises; both atria contract together and the AV valves open (ventricular diastole)</td></tr><tr><th scope='row'>C</th><td>The ventricles fill</td></tr><tr><th scope='row'>D</th><td>Ventricles contract (systole): blood closes the AV valve cusps, giving the first sound, <strong>\"lub\"</strong>; chordae tendineae and papillary muscles stop the cusps prolapsing into the atria</td></tr><tr><th scope='row'>E</th><td>Ventricular pressure keeps rising and opens the pulmonary and aortic semilunar valves; blood enters the pulmonary trunk and aorta</td></tr><tr><th scope='row'>F</th><td>Ventricles relax (diastole): pressure falls, blood falls back from the pulmonary trunk and aorta into the valve cusps and closes them, giving the second sound, <strong>\"dub\"</strong></td></tr><tr><th scope='row'>G</th><td>The cycle repeats</td></tr></tbody></table></div><p>Slide 37 says blood \"flows back into\" the pulmonary trunk and aorta at step F; it flows back from them toward the ventricles, which fills the cusps and shuts the valves.</p>"
   }
  ],
  "exam": [
@@ -13450,8 +19790,8 @@ SINA.lectures["anat1-heart"] = {
       "Right atrium (SVC, IVC,",
       "coronary sinus)"
      ],
-     "lx": 105.0,
-     "ly": 68.0
+     "lx": 105,
+     "ly": 68
     },
     "rv": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"200\" y=\"40\" width=\"170\" height=\"60\" rx=\"10\"/>",
@@ -13459,8 +19799,8 @@ SINA.lectures["anat1-heart"] = {
       "Right ventricle",
       "(moderator band)"
      ],
-     "lx": 285.0,
-     "ly": 68.0
+     "lx": 285,
+     "ly": 68
     },
     "pt": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"380\" y=\"40\" width=\"170\" height=\"60\" rx=\"10\"/>",
@@ -13468,8 +19808,8 @@ SINA.lectures["anat1-heart"] = {
       "Pulmonary trunk",
       "→ lungs"
      ],
-     "lx": 465.0,
-     "ly": 68.0
+     "lx": 465,
+     "ly": 68
     },
     "la": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"560\" y=\"40\" width=\"170\" height=\"60\" rx=\"10\"/>",
@@ -13477,8 +19817,8 @@ SINA.lectures["anat1-heart"] = {
       "Left atrium",
       "(4 pulmonary veins)"
      ],
-     "lx": 645.0,
-     "ly": 68.0
+     "lx": 645,
+     "ly": 68
     },
     "lv": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"380\" y=\"170\" width=\"170\" height=\"60\" rx=\"10\"/>",
@@ -13486,8 +19826,8 @@ SINA.lectures["anat1-heart"] = {
       "Left ventricle",
       "(thickest wall)"
      ],
-     "lx": 465.0,
-     "ly": 198.0
+     "lx": 465,
+     "ly": 198
     },
     "ao": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"560\" y=\"170\" width=\"170\" height=\"60\" rx=\"10\"/>",
@@ -13495,8 +19835,8 @@ SINA.lectures["anat1-heart"] = {
       "Aorta",
       "→ body"
      ],
-     "lx": 645.0,
-     "ly": 198.0
+     "lx": 645,
+     "ly": 198
     },
     "tv": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d9ecec\" x=\"120\" y=\"170\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -13504,16 +19844,16 @@ SINA.lectures["anat1-heart"] = {
       "Tricuspid | pulmonary",
       "| mitral | aortic valves"
      ],
-     "lx": 230.0,
-     "ly": 198.0
+     "lx": 230,
+     "ly": 198
     }
    },
    "arrows": {
     "ra": [
      {
       "t": [
-       20.0,
-       48.0
+       20,
+       48
       ],
       "d": [
        -70,
@@ -13525,8 +19865,8 @@ SINA.lectures["anat1-heart"] = {
     "rv": [
      {
       "t": [
-       200.0,
-       48.0
+       200,
+       48
       ],
       "d": [
        -70,
@@ -13538,8 +19878,8 @@ SINA.lectures["anat1-heart"] = {
     "pt": [
      {
       "t": [
-       380.0,
-       48.0
+       380,
+       48
       ],
       "d": [
        -70,
@@ -13551,8 +19891,8 @@ SINA.lectures["anat1-heart"] = {
     "la": [
      {
       "t": [
-       560.0,
-       48.0
+       560,
+       48
       ],
       "d": [
        -70,
@@ -13564,8 +19904,8 @@ SINA.lectures["anat1-heart"] = {
     "lv": [
      {
       "t": [
-       380.0,
-       178.0
+       380,
+       178
       ],
       "d": [
        -70,
@@ -13577,8 +19917,8 @@ SINA.lectures["anat1-heart"] = {
     "ao": [
      {
       "t": [
-       560.0,
-       178.0
+       560,
+       178
       ],
       "d": [
        -70,
@@ -13590,8 +19930,8 @@ SINA.lectures["anat1-heart"] = {
     "tv": [
      {
       "t": [
-       120.0,
-       178.0
+       120,
+       178
       ],
       "d": [
        -70,
@@ -13651,39 +19991,93 @@ SINA.lectures["anat1-heart"] = {
  },
  "mcqs": [
   {
-   "q": "The base of the heart is formed mainly by the:",
+   "q": "Which layer of the heart wall is the same as the visceral pericardium?",
    "options": [
-    "Right atrium",
-    "Right ventricle",
-    "Left ventricle",
-    "Left atrium"
+    "Epicardium",
+    "Myocardium",
+    "Endocardium",
+    "Fibrous pericardium"
    ],
-   "answer": 3,
-   "why": "Faces posteriorly.",
+   "answer": 0,
+   "why": "The heart wall has three layers: the outer epicardium, which is the visceral pericardium; the middle myocardium of contracting cardiac muscle; and the inner endocardium of endothelial cells lining the four chambers.",
+   "notes": [
+    "",
+    "The myocardium is the middle layer, the cardiac muscle that contracts.",
+    "The endocardium is the inner endothelial lining of the four chambers.",
+    "The fibrous pericardium is the tough outer layer of the sac, not part of the heart wall."
+   ],
+   "miss": [
+    null,
+    "layer-myocardium",
+    "layer-endocardium",
+    "visceral-vs-fibrous"
+   ],
+   "tags": [
+    "heart wall - layers"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The base of the heart:",
+   "options": [
+    "Lies deep to the sternum and the upper five costal cartilages",
+    "Faces posteriorly toward the T6-T9 vertebral bodies",
+    "Is formed mainly by the left atrium",
+    "Is formed mainly by the right ventricle",
+    "Is separated from the vertebrae by the oesophagus and aorta"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The base is the flat posterior surface of the cone, formed mainly by the left atrium, which receives the pulmonary veins. It faces the T6-T9 vertebral bodies, with the pericardium, oesophagus and aorta in between.",
    "slides": [
     {
      "src": "files/slides/anat1-heart/09.jpg",
      "lec": "Thorax part 5: the heart",
      "n": 9
+    },
+    {
+     "src": "files/slides/anat1-heart/20.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 20
     }
    ],
    "notes": [
-    "Forms the right border.",
-    "Forms the front (sternocostal).",
-    "Forms the apex and left border.",
-    "Mainly the left atrium, facing back."
-   ]
+    "That is the sternocostal surface, named for its place deep to the sternum and the costal cartilages of the five uppermost ribs.",
+    "",
+    "",
+    "The right ventricle forms most of the anterior surface and the inferior border, not the base.",
+    ""
+   ],
+   "miss": [
+    "base-vs-sternocostal",
+    null,
+    null,
+    "base-right-ventricle",
+    null
+   ],
+   "tags": [
+    "heart - base"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
    "q": "Which chamber forms the inferior border of the heart?",
    "options": [
+    "Right atrium",
     "Right ventricle",
     "Left atrium",
-    "Right atrium",
     "Left ventricle"
    ],
-   "answer": 0,
-   "why": "The left border is the LV.",
+   "answer": 1,
+   "why": "Seen from the front, the inferior border is the right ventricle. The left border is the left ventricle with the left auricle, and the right border is the SVC, right atrium and IVC.",
    "slides": [
     {
      "src": "files/slides/anat1-heart/10.jpg",
@@ -13692,22 +20086,34 @@ SINA.lectures["anat1-heart"] = {
     }
    ],
    "notes": [
-    "Right ventricle.",
-    "Forms the base.",
-    "Forms the right border.",
-    "Forms the left border and apex."
-   ]
+    "The right atrium forms the right border, between the two venae cavae.",
+    "",
+    "The left atrium forms most of the base, on the back of the heart.",
+    "The left ventricle forms the left border, with the auricle of the left atrium."
+   ],
+   "miss": [
+    "inferior-border-ra",
+    null,
+    "inferior-border-la",
+    "inferior-border-lv"
+   ],
+   "tags": [
+    "heart - inferior border"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "The right border of the heart is formed by:",
+   "q": "The right border of the heart is formed by the:",
    "options": [
-    "Pulmonary trunk",
-    "SVC, right atrium and IVC",
-    "LV and left auricle",
-    "Aorta"
+    "Right auricle, right atrium and coronary sinus",
+    "Right atrium, right ventricle and IVC",
+    "Ascending aorta, right auricle and SVC",
+    "SVC, right atrium and IVC"
    ],
-   "answer": 1,
-   "why": "On a chest X-ray.",
+   "answer": 3,
+   "why": "The right border is a vertical line of venous inflow: the superior vena cava above, the right atrium, and the inferior vena cava below. The right ventricle forms the inferior border.",
    "slides": [
     {
      "src": "files/slides/anat1-heart/10.jpg",
@@ -13716,70 +20122,40 @@ SINA.lectures["anat1-heart"] = {
     }
    ],
    "notes": [
-    "Upper left border.",
-    "SVC, RA and IVC.",
-    "Left border.",
-    "Not the right border."
-   ]
+    "The coronary sinus lies in the coronary sulcus on the back of the heart and opens into the right atrium.",
+    "The right ventricle forms the inferior border, not the right border.",
+    "The ascending aorta emerges from the superior border, where the auricles lie.",
+    ""
+   ],
+   "miss": [
+    "right-border-coronary-sinus",
+    "right-border-rv",
+    "right-border-superior",
+    null
+   ],
+   "tags": [
+    "heart - right border"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "The anterior interventricular groove contains the:",
+   "q": "The crista terminalis:",
    "options": [
-    "LAD and great cardiac vein",
-    "Right coronary artery",
-    "Coronary sinus",
-    "Posterior descending artery"
+    "Separates the pectinate muscles from the smooth sinus venarum",
+    "Is an internal ridge of the right atrium",
+    "Corresponds to the coronary sulcus on the outer surface",
+    "Corresponds to the sulcus terminalis on the outer surface",
+    "Lies in the wall of the left atrium"
    ],
-   "answer": 0,
-   "why": "Middle cardiac vein is posterior.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-heart/12.jpg",
-     "lec": "Thorax part 5: the heart",
-     "n": 12
-    }
+   "answers": [
+    0,
+    1,
+    3
    ],
-   "notes": [
-    "LAD and great cardiac vein.",
-    "In the coronary sulcus.",
-    "Posterior coronary sulcus.",
-    "In the posterior groove."
-   ]
-  },
-  {
-   "q": "The transverse pericardial sinus lies:",
-   "options": [
-    "Behind the left atrium",
-    "Below the heart",
-    "Behind aorta and PT",
-    "Around the IVC"
-   ],
-   "answer": 2,
-   "why": "The oblique sinus is behind the heart.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-heart/15.jpg",
-     "lec": "Thorax part 5: the heart",
-     "n": 15
-    }
-   ],
-   "notes": [
-    "That is the oblique sinus.",
-    "Not a sinus.",
-    "Behind the aorta and pulmonary trunk.",
-    "Not that sinus."
-   ]
-  },
-  {
-   "q": "The coronary sinus drains into the:",
-   "options": [
-    "Right ventricle",
-    "Right atrium",
-    "Left atrium",
-    "SVC"
-   ],
-   "answer": 1,
-   "why": "With both venae cavae.",
+   "multi": true,
+   "why": "The crista terminalis is the vertical internal ridge of the right atrium. Outside, it matches the sulcus terminalis, which marks where the embryonic sinus venosus joined the atrium. It divides the rough part with pectinate muscles from the smooth sinus venarum.",
    "slides": [
     {
      "src": "files/slides/anat1-heart/17.jpg",
@@ -13788,22 +20164,332 @@ SINA.lectures["anat1-heart"] = {
     }
    ],
    "notes": [
-    "Not into a ventricle.",
-    "Right atrium.",
-    "Venous blood goes to the right side.",
-    "Opens directly into the atrium."
-   ]
+    "",
+    "",
+    "Its external counterpart is the sulcus terminalis; the coronary sulcus separates the atria from the ventricles.",
+    "",
+    "It belongs to the right atrium."
+   ],
+   "miss": [
+    null,
+    null,
+    "crista-coronary-sulcus",
+    null,
+    "crista-left-atrium"
+   ],
+   "tags": [
+    "right atrium - crista terminalis"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "The moderator band is found in the:",
+   "q": "The atrioventricular groove contains the:",
    "options": [
-    "Left ventricle",
-    "Right ventricle",
-    "Right atrium",
-    "Left atrium"
+    "Circumflex artery",
+    "Right coronary artery",
+    "Coronary sinus",
+    "Posterior interventricular artery",
+    "Left anterior descending artery"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The coronary, or AV, sulcus rings the heart between atria and ventricles and holds the right coronary artery, the left coronary with its circumflex branch, and the coronary sinus. The interventricular grooves hold the LAD in front and the posterior interventricular artery behind.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/12.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 12
+    }
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "The posterior interventricular artery runs in the posterior interventricular groove with the middle cardiac vein.",
+    "The LAD runs in the anterior interventricular groove with the great cardiac vein."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "av-groove-pia",
+    "av-groove-lad"
+   ],
+   "tags": [
+    "coronary sulcus - contents"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The anterior interventricular groove contains the:",
+   "options": [
+    "LAD and anterior cardiac veins",
+    "LAD and small cardiac vein",
+    "LAD and great cardiac vein",
+    "LAD and middle cardiac vein"
+   ],
+   "answer": 2,
+   "why": "Each interventricular groove carries an artery with the vein that runs beside it: in front, the LAD with the great cardiac vein, which rises from the apex to the coronary sinus; behind, the posterior interventricular artery with the middle cardiac vein.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/12.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 12
+    },
+    {
+     "src": "files/slides/anat1-heart/28.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 28
+    }
+   ],
+   "notes": [
+    "The anterior cardiac veins drain the anterior right ventricle, cross the coronary groove and open straight into the right atrium.",
+    "The small cardiac vein runs along the acute margin with the right marginal artery.",
+    "",
+    "The middle cardiac vein runs in the posterior interventricular groove with the posterior interventricular artery."
+   ],
+   "miss": [
+    "great-vs-anterior-cardiac-veins",
+    "great-vs-small-cardiac-vein",
+    null,
+    "great-vs-middle-cardiac-vein"
+   ],
+   "tags": [
+    "anterior interventricular groove - contents",
+    "cardiac veins - courses"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The pericardial space lies between the:",
+   "options": [
+    "Serous parietal layer and the visceral pericardium",
+    "Visceral pericardium and the myocardium",
+    "Fibrous pericardium and the serous parietal pericardium",
+    "Fibrous pericardium and the mediastinal pleura"
+   ],
+   "answer": 0,
+   "why": "The parietal pericardium is an outer fibrous layer lined inside by a serous layer; the visceral pericardium, or epicardium, covers the heart. The pericardial space is the gap between the serous parietal layer and the visceral layer.",
+   "notes": [
+    "",
+    "The visceral pericardium is the epicardium, applied to the heart surface with no space beneath it.",
+    "These two are bonded together as the parietal pericardium, with no space between them.",
+    "The pleura lies outside the pericardial sac, so this gap is not the pericardial space."
+   ],
+   "miss": [
+    null,
+    "space-under-epicardium",
+    "space-fibrous-serous",
+    "space-pleura"
+   ],
+   "tags": [
+    "pericardium - pericardial space"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "The transverse pericardial sinus lies:",
+   "options": [
+    "Posterior to the left atrium, among the pulmonary veins",
+    "Posterior to the ascending aorta and pulmonary trunk",
+    "Anterior to the ascending aorta and pulmonary trunk",
+    "Around the inferior vena cava, below the heart"
    ],
    "answer": 1,
-   "why": "Septomarginal trabecula.",
+   "why": "The transverse sinus passes behind the ascending aorta and pulmonary trunk and in front of the left atrium and pulmonary veins. The oblique sinus lies behind the heart, bounded by the serous reflection around the pulmonary veins and IVC.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/15.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 15
+    }
+   ],
+   "notes": [
+    "That is the oblique sinus, behind the heart.",
+    "",
+    "It is behind these two arteries, not in front of them.",
+    "The reflection around the IVC bounds the oblique sinus, not the transverse one."
+   ],
+   "miss": [
+    "transverse-vs-oblique",
+    null,
+    "transverse-anterior",
+    "transverse-ivc"
+   ],
+   "tags": [
+    "pericardium - transverse sinus"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "The oblique pericardial sinus:",
+   "options": [
+    "Is bounded by the serous reflection around the pulmonary veins and IVC",
+    "Lies between the fibrous and serous parietal layers",
+    "Lies posterior to the ascending aorta and pulmonary trunk",
+    "Is a subdivision of the pericardial sac",
+    "Lies posterior to the heart"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Both pericardial sinuses are subdivisions of the pericardial sac. The oblique sinus is the recess behind the heart enclosed by the serous reflection around the right and left pulmonary veins and the IVC; the transverse sinus is the passage behind the aorta and pulmonary trunk.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/15.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 15
+    }
+   ],
+   "notes": [
+    "",
+    "Those two layers together form the parietal pericardium; the sinuses are parts of the space inside the sac.",
+    "That describes the transverse sinus.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "sinus-between-parietal-layers",
+    "oblique-vs-transverse",
+    null,
+    null
+   ],
+   "tags": [
+    "pericardium - oblique sinus"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "The right atrium (of the heart):",
+   "options": [
+    "pumps blood into the right ventricle through the tricuspid valve",
+    "receives blood from the four pulmonary veins",
+    "receives blood from the inferior vena cava",
+    "receives deoxygenated venous blood from the pulmonary circulation",
+    "forms the greater part of the anterior surface of the heart"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "The right atrium receives deoxygenated blood from the systemic circulation through the SVC and IVC and from the heart wall through the coronary sinus, and pumps it through the tricuspid valve into the right ventricle.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/17.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 17
+    },
+    {
+     "src": "files/slides/anat1-heart/09.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 9
+    }
+   ],
+   "notes": [
+    "",
+    "The four pulmonary veins enter the left atrium.",
+    "",
+    "Its venous blood comes from the systemic circulation through the venae cavae; the pulmonary circulation returns oxygenated blood to the left atrium.",
+    "The right ventricle forms the greater part of the anterior surface."
+   ],
+   "miss": [
+    null,
+    "ra-pulmonary-veins",
+    null,
+    "ra-pulmonary-circulation",
+    "ra-anterior-surface"
+   ],
+   "tags": [
+    "right atrium - inflow and outflow"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The right ventricle (of the heart):",
+   "options": [
+    "receives blood from the right atrium via the mitral valve",
+    "receives blood from the right atrium via the tricuspid valve",
+    "Outflow is to the pulmonary trunk via the pulmonary semilunar valve",
+    "forms the greater part of the anterior surface of the heart",
+    "receives blood from the left atrium via the mitral valve"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The right ventricle forms the greater part of the anterior surface, fills from the right atrium through the tricuspid valve, and in systole empties into the pulmonary trunk through the pulmonary semilunar valve, which stops blood returning from the trunk.",
+   "notes": [
+    "The right AV valve is the tricuspid; the mitral is the left AV valve.",
+    "",
+    "",
+    "",
+    "The mitral valve lies between the left atrium and the left ventricle."
+   ],
+   "miss": [
+    "rv-mitral",
+    null,
+    null,
+    null,
+    "rv-from-la"
+   ],
+   "tags": [
+    "right ventricle - inflow and outflow"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The moderator band:",
+   "options": [
+    "Is also called the septomarginal trabecula",
+    "Carries the right bundle branch",
+    "Lies in the left ventricle",
+    "Lies in the right ventricle",
+    "Attaches the papillary muscles to the valve cusps"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The moderator band, or septomarginal trabecula, is a large muscular ridge in the right ventricle, and it carries the right bundle branch. Chordae tendineae, not the band, tie the papillary muscles to the cusps of the tricuspid valve.",
    "slides": [
     {
      "src": "files/slides/anat1-heart/19.jpg",
@@ -13817,22 +20503,36 @@ SINA.lectures["anat1-heart"] = {
     }
    ],
    "notes": [
-    "None in the LV.",
-    "Septomarginal trabecula.",
-    "Has pectinate muscles.",
-    "Smooth-walled."
-   ]
+    "",
+    "",
+    "It belongs to the right ventricle, where it carries the right bundle branch.",
+    "",
+    "Chordae tendineae join the papillary muscles to the cusps of the tricuspid valve."
+   ],
+   "miss": [
+    null,
+    null,
+    "moderator-band-lv",
+    null,
+    "moderator-vs-chordae"
+   ],
+   "tags": [
+    "right ventricle - moderator band"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Chordae tendineae connect papillary muscles to:",
+   "q": "Chordae tendineae connect the papillary muscles to the:",
    "options": [
-    "The septum",
-    "Pectinate muscles",
-    "Atrioventricular valve cusps",
-    "The aorta"
+    "Pectinate muscles of the right auricle",
+    "Cusps of the semilunar valves",
+    "Interventricular septum",
+    "Cusps of the atrioventricular valves"
    ],
-   "answer": 2,
-   "why": "Prevent prolapse.",
+   "answer": 3,
+   "why": "Fibrous chordae tendineae run from the papillary muscles to the cusps of the AV valves. When the ventricles contract they hold the cusps so the leaflets do not prolapse into the atria.",
    "slides": [
     {
      "src": "files/slides/anat1-heart/19.jpg",
@@ -13846,28 +20546,40 @@ SINA.lectures["anat1-heart"] = {
     }
    ],
    "notes": [
-    "The moderator band does that.",
-    "In the atria.",
-    "AV valve cusps.",
-    "No AV valve there."
-   ]
+    "Pectinate muscles are ridges inside the auricle, in the atrium, away from the ventricular papillary muscles.",
+    "The semilunar valves have no chordae: they close when blood falls back and fills their cusps.",
+    "The septum is where the moderator band attaches, not the chordae.",
+    ""
+   ],
+   "miss": [
+    "chordae-pectinate",
+    "chordae-semilunar",
+    "chordae-septum",
+    null
+   ],
+   "tags": [
+    "AV valves - chordae tendineae"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "The left atrium is in direct contact with the:",
+   "q": "The left atrium:",
    "options": [
-    "Thymus",
-    "Oesophagus",
-    "Sternum",
-    "Liver"
+    "Receives two right and two left pulmonary veins",
+    "Receives the coronary sinus",
+    "Is in contact with the oesophagus",
+    "Empties into the left ventricle through the tricuspid valve",
+    "Lies posterior to the left ventricle"
    ],
-   "answer": 1,
-   "why": "Basis of transoesophageal echocardiography.",
-   "notes": [
-    "Anterior mediastinum.",
-    "Directly behind the left atrium.",
-    "In front of the heart, over the right ventricle.",
-    "Below the diaphragm."
+   "answers": [
+    0,
+    2,
+    4
    ],
+   "multi": true,
+   "why": "The left ventricle lies anterior to the left atrium, so the left atrium sits at the back of the heart against the oesophagus. It receives oxygenated blood from four pulmonary veins, two left and two right, and empties into the left ventricle through the mitral, or bicuspid, valve.",
    "slides": [
     {
      "src": "files/slides/anat1-heart/20.jpg",
@@ -13879,42 +20591,146 @@ SINA.lectures["anat1-heart"] = {
      "lec": "Thorax part 5: the heart",
      "n": 9
     }
-   ]
+   ],
+   "notes": [
+    "",
+    "The coronary sinus opens into the right atrium.",
+    "",
+    "The left AV valve is the mitral, or bicuspid, valve; the tricuspid is on the right.",
+    ""
+   ],
+   "miss": [
+    null,
+    "coronary-sinus-left",
+    null,
+    "mitral-vs-tricuspid",
+    null
+   ],
+   "tags": [
+    "left atrium - relations and inflow"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "The mitral valve lies between:",
+   "q": "The left ventricle (of the heart):",
    "options": [
-    "LV and aorta",
-    "RV and pulmonary trunk",
-    "LA and LV",
-    "RA and RV"
+    "forms the greater part of the posterior surface of the heart",
+    "forms the greater part of the anterior surface of the heart",
+    "receives blood from the right atrium via the tricuspid valve",
+    "receives blood from the right atrium via the mitral valve",
+    "Outflow during systole is to the aorta via the aortic semilunar valve"
    ],
-   "answer": 2,
-   "why": "Bicuspid.",
+   "answers": [
+    4
+   ],
+   "multi": true,
+   "why": "The left ventricle receives oxygenated blood from the left atrium through the mitral valve and in systole pumps it into the aorta through the aortic valve. The right ventricle forms most of the anterior surface. The posterior surface is the base of the heart, formed mainly by the left atrium, with the left ventricle in front of it.",
    "slides": [
+    {
+     "src": "files/slides/anat1-heart/09.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 9
+    },
     {
      "src": "files/slides/anat1-heart/20.jpg",
      "lec": "Thorax part 5: the heart",
      "n": 20
+    },
+    {
+     "src": "files/slides/anat1-heart/21.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 21
     }
    ],
    "notes": [
-    "Aortic valve.",
-    "Pulmonary valve.",
-    "LA and LV (bicuspid).",
-    "Tricuspid valve."
-   ]
+    "The posterior surface of the heart is its base, formed mainly by the left atrium; the left ventricle lies in front of the left atrium. The lecture also says most of the left ventricle is on the posterior side of the heart: that says where the ventricle sits, since little of it shows from the front, not what forms the posterior surface.",
+    "The right ventricle forms the greater part of the anterior surface.",
+    "The right atrium empties into the right ventricle; the left ventricle fills from the left atrium.",
+    "The left ventricle fills from the left atrium, through the mitral valve.",
+    ""
+   ],
+   "miss": [
+    "lv-posterior-surface",
+    "lv-anterior-surface",
+    "lv-from-ra",
+    "lv-from-ra-mitral",
+    null
+   ],
+   "tags": [
+    "left ventricle - inflow and outflow"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
+   "followUps": {}
   },
   {
-   "q": "The SA and AV nodes are usually supplied by the:",
+   "q": "Compared with the right ventricle, the left ventricle:",
    "options": [
-    "Great cardiac vein",
-    "Circumflex",
-    "LAD",
-    "Right coronary artery"
+    "Is longer",
+    "Is more conically shaped",
+    "Has a much thicker myocardial wall",
+    "Forms more of the anterior surface",
+    "Pumps at a lower pressure"
    ],
-   "answer": 3,
-   "why": "RCA.",
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The left ventricle is longer and more conical than the right, and its wall is much thicker because it must generate higher pressure to drive blood to the organs, muscles and skin. The right ventricle forms the greater part of the anterior surface.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/21.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 21
+    }
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "The right ventricle forms the greater part of the anterior surface.",
+    "The thicker left wall is there to make the higher pressure of the systemic circuit."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "anterior-surface-lv",
+    "lv-low-pressure"
+   ],
+   "tags": [
+    "left ventricle - compared with right"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "The coronary arteries:",
+   "options": [
+    "consist of right and left coronary arteries",
+    "Arise from the aorta",
+    "Arise from the pulmonary trunk",
+    "course along the epicardium in the cardiac sulci and interventricular grooves",
+    "The left coronary artery supplies most of the left ventricle, left atrium, bundle of His, and the anterior aspect of the interventricular septum"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "There are two coronary arteries, right and left. Both arise from the aorta just above the cusps of the aortic valve and run on the epicardium in the cardiac sulci and interventricular grooves. The left supplies most of the left ventricle, the left atrium, the bundle of His and the anterior part of the interventricular septum. The printed key of the exam left out the right and left statement; it was wrong there, since the lecture describes exactly these two arteries and gives the circumflex as a branch of the left.",
    "slides": [
     {
      "src": "files/slides/anat1-heart/25.jpg",
@@ -13928,28 +20744,294 @@ SINA.lectures["anat1-heart"] = {
     }
    ],
    "notes": [
-    "A vein.",
-    "Supplies them less often.",
-    "Anterior LV and septum.",
-    "Usually the RCA."
-   ]
+    "",
+    "",
+    "The pulmonary trunk carries deoxygenated blood to the lungs; the coronary arteries arise from the aorta, above the right and left aortic cusps.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "coronary-from-pulmonary-trunk",
+    null,
+    null
+   ],
+   "tags": [
+    "coronary arteries - origin and course"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
+   "followUps": {}
   },
   {
-   "q": "The LAD supplies the:",
+   "q": "The left coronary artery:",
    "options": [
-    "SA node",
-    "Posterior septum",
-    "Right atrium",
-    "Anterior LV and apex"
+    "Supplies the SA node in most hearts",
+    "Arises from the aorta above the left cusp of the aortic valve",
+    "Is shorter than the right coronary artery",
+    "Divides into the LAD and the circumflex artery",
+    "Runs in the right AV groove beside the right auricle"
    ],
-   "answer": 3,
-   "why": "Anterior interventricular artery.",
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The left coronary artery arises above the left aortic cusp and is shorter than the right, yet its two branches, the LAD and the circumflex, supply the larger area of myocardium. The right coronary runs in the right AV groove and usually supplies the SA and AV nodes.",
    "slides": [
     {
      "src": "files/slides/anat1-heart/25.jpg",
      "lec": "Thorax part 5: the heart",
      "n": 25
-    },
+    }
+   ],
+   "notes": [
+    "The SA node is usually supplied by the right coronary artery through the SA nodal artery; the circumflex supplies it only in some hearts.",
+    "",
+    "",
+    "",
+    "That is the course of the right coronary artery, between the root of the pulmonary trunk and the right auricle."
+   ],
+   "miss": [
+    "sa-node-lca",
+    null,
+    null,
+    null,
+    "lca-rca-course"
+   ],
+   "tags": [
+    "left coronary artery - origin and branches"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "q": "The right coronary artery:",
+   "options": [
+    "Arises from the right pulmonary artery",
+    "Arises from the left pulmonary artery",
+    "supplies most of the left ventricle",
+    "course along the epicardium following the right atrioventricular sulcus",
+    "gives off branches to the left atrium"
+   ],
+   "answers": [
+    3
+   ],
+   "multi": true,
+   "why": "The right coronary artery arises from the aorta above the right aortic cusp and runs in the right AV groove between the root of the pulmonary trunk and the right auricle. It supplies the right atrium, right ventricle, SA node and AV node; the left atrium and most of the left ventricle belong to the left coronary.",
+   "notes": [
+    "Both coronary arteries arise from the aorta, not from the pulmonary arteries.",
+    "The pulmonary arteries carry deoxygenated blood to the lungs; the right coronary arises from the aorta above the right aortic cusp.",
+    "Most of the left ventricle is supplied by the left coronary artery.",
+    "",
+    "The left atrium is supplied by the left coronary artery."
+   ],
+   "miss": [
+    "rca-from-pulmonary",
+    "rca-from-pulmonary",
+    "rca-left-ventricle",
+    null,
+    "rca-left-atrium"
+   ],
+   "tags": [
+    "right coronary artery - origin and course"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The posterior descending artery supplies the:",
+   "options": [
+    "Inferior wall",
+    "Posterior interventricular septum",
+    "Posteromedial papillary muscle",
+    "Right ventricular wall",
+    "Posterolateral wall of the left ventricle"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The posterior descending, or posterior interventricular, artery runs in the posterior interventricular groove and supplies the inferior wall, the posterior interventricular septum and the posteromedial papillary muscle. The right marginal artery supplies the right ventricular wall and the circumflex the posterolateral left ventricle.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/27.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 27
+    }
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "The right ventricular wall is supplied by the right marginal artery.",
+    "The posterolateral wall of the left ventricle is supplied by the circumflex artery."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "pda-vs-right-marginal",
+    "pda-vs-circumflex"
+   ],
+   "tags": [
+    "posterior descending artery - territory"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "q": "Coronary dominance is defined by the coronary artery that:",
+   "options": [
+    "Gives rise to the posterior interventricular artery",
+    "Supplies the largest total mass of ventricular myocardium",
+    "Gives rise to the SA nodal artery",
+    "Supplies the anterior interventricular septum"
+   ],
+   "answer": 0,
+   "why": "Dominance depends only on which coronary artery gives the posterior interventricular artery, which supplies the posterior septum and part of the left ventricle. The right coronary is usually dominant, even though the left supplies the larger area.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/27.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 27
+    }
+   ],
+   "notes": [
+    "",
+    "The left coronary supplies the larger area, yet the right is usually the dominant artery.",
+    "The SA nodal artery usually comes from the right coronary and sometimes from the circumflex; it does not define dominance.",
+    "The anterior septum is supplied by the LAD, so it cannot tell the two patterns apart."
+   ],
+   "miss": [
+    null,
+    "dominance-largest-area",
+    "dominance-sa-node",
+    "dominance-anterior-septum"
+   ],
+   "tags": [
+    "coronary dominance"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "q": "A proximal occlusion of the right coronary artery in a right-dominant heart is most likely to deprive the:",
+   "options": [
+    "Anterior interventricular septum",
+    "Posterior interventricular septum",
+    "Anterolateral papillary muscle",
+    "SA node",
+    "AV node"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The right coronary supplies the right atrium and ventricle, the SA node through the SA nodal artery, and the AV node; in a right-dominant heart it also gives the posterior descending artery to the posterior septum and posteromedial papillary muscle. The anterior septum and anterolateral papillary muscle are LAD territory.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/27.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 27
+    }
+   ],
+   "notes": [
+    "The anterior septum is supplied by the LAD, a branch of the left coronary.",
+    "",
+    "The anterolateral papillary muscle is supplied by the LAD.",
+    "",
+    ""
+   ],
+   "miss": [
+    "rca-anterior-septum",
+    null,
+    "rca-anterolateral-papillary",
+    null,
+    null
+   ],
+   "tags": [
+    "right coronary artery - occlusion"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "q": "Occlusion of the anterior interventricular artery deprives the:",
+   "options": [
+    "Anterior wall of the right ventricle",
+    "Anterolateral papillary muscle",
+    "Apex",
+    "Anterior interventricular septum",
+    "Posterolateral wall of the left ventricle"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The LAD, or anterior interventricular artery, supplies the anterior left ventricle: the anterolateral myocardium, the apex, the anterior interventricular septum and the anterolateral papillary muscle. The circumflex supplies the posterolateral left ventricle, and the right coronary artery the right ventricle.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/25.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 25
+    }
+   ],
+   "notes": [
+    "The right ventricle, its anterior wall included, is right coronary territory, mainly through the right marginal artery.",
+    "",
+    "",
+    "",
+    "The posterolateral wall of the left ventricle is the territory of the circumflex."
+   ],
+   "miss": [
+    "lad-right-ventricle",
+    null,
+    null,
+    null,
+    "lad-vs-circumflex"
+   ],
+   "tags": [
+    "LAD - occlusion"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "q": "Which veins cross the coronary groove and empty directly into the right atrium rather than the coronary sinus?",
+   "options": [
+    "Middle cardiac vein",
+    "Great cardiac vein",
+    "Anterior cardiac veins",
+    "Small cardiac vein"
+   ],
+   "answer": 2,
+   "why": "The coronary sinus collects the great, middle and small cardiac veins and returns their blood to the right atrium. The anterior cardiac veins drain the front of the right ventricle, cross the coronary groove and open straight into the right atrium.",
+   "slides": [
     {
      "src": "files/slides/anat1-heart/28.jpg",
      "lec": "Thorax part 5: the heart",
@@ -13957,38 +21039,179 @@ SINA.lectures["anat1-heart"] = {
     }
    ],
    "notes": [
-    "RCA usually.",
-    "Posterior descending artery.",
-    "RCA.",
-    "Anterior LV and apex."
-   ]
+    "The middle cardiac vein ascends the posterior interventricular sulcus beside the posterior interventricular artery and drains into the coronary sinus.",
+    "The great cardiac vein ascends the anterior interventricular groove beside the LAD and drains into the coronary sinus.",
+    "",
+    "The small cardiac vein runs along the acute margin with the marginal artery, then into the coronary sinus."
+   ],
+   "miss": [
+    "middle-vein-direct",
+    "great-vein-direct",
+    null,
+    "small-vein-direct"
+   ],
+   "tags": [
+    "cardiac veins - anterior cardiac veins"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "followUps": {}
   },
   {
-   "q": "Which chamber has the thickest wall?",
+   "q": "The cardiac plexus:",
    "options": [
-    "Left ventricle",
-    "Right ventricle",
-    "Left atrium",
-    "Right atrium"
+    "Receives both sympathetic and parasympathetic fibres",
+    "Has a deep part between the aortic arch and the tracheal bifurcation",
+    "Carries only parasympathetic fibres from the vagus",
+    "Has a deep part between the left atrium and the oesophagus",
+    "Has a superficial part between the aortic arch and the pulmonary artery"
    ],
-   "answer": 0,
-   "why": "Pumps against systemic pressure.",
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The cardiac plexus has a superficial part between the aortic arch and the pulmonary artery and a deep part between the aortic arch and the tracheal bifurcation. Both parts mix sympathetic and parasympathetic fibres, which act on the SA and AV nodes: sympathetic input speeds the heart, vagal input slows it.",
+   "notes": [
+    "",
+    "",
+    "It carries sympathetic fibres as well, and these speed up the SA node.",
+    "The deep part lies between the aortic arch and the tracheal bifurcation.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "plexus-parasympathetic-only",
+    "deep-plexus-position",
+    null
+   ],
+   "tags": [
+    "cardiac plexus"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "q": "The pacemaker of the heart lies:",
+   "options": [
+    "In the interatrial septum, just above the coronary sinus opening",
+    "At the upper end of the crista terminalis, near the SVC opening",
+    "In the interventricular septum, inside the moderator band",
+    "At the lower end of the crista terminalis, near the IVC opening"
+   ],
+   "answer": 1,
+   "why": "The SA node, the pacemaker, is a group of self-depolarising cardiac muscle cells at the superior end of the crista terminalis, where the right atrium meets the SVC. The AV node lies in the interatrial septum just above the opening of the coronary sinus.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/21.jpg",
+     "src": "files/slides/anat1-heart/34.jpg",
      "lec": "Thorax part 5: the heart",
-     "n": 21
+     "n": 34
     }
    ],
    "notes": [
-    "Systemic pressure.",
-    "Thinner, low pressure.",
-    "Thin-walled.",
-    "Thin-walled."
-   ]
+    "That is the AV node, which receives the impulse from the SA node.",
+    "",
+    "The moderator band carries the right bundle branch, not the pacemaker.",
+    "The SA node is at the superior end of the crista, where the SVC enters."
+   ],
+   "miss": [
+    "sa-vs-av-node",
+    null,
+    "sa-node-moderator",
+    "sa-node-ivc-end"
+   ],
+   "tags": [
+    "conduction - SA node position"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The AV bundle of His:",
+   "options": [
+    "Begins at the AV node",
+    "Begins at the SA node and runs along the crista terminalis",
+    "Divides into right and left bundle branches",
+    "Spreads the impulse so ventricular contraction starts near the valves",
+    "Descends through the fibrous skeleton of the heart"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The impulse passes from the SA node over the atria to the AV node, then into the AV bundle, which descends through the fibrous skeleton and splits into right and left bundle branches for the two ventricles. This divergent path makes ventricular contraction begin at the apex; conduction ends near the aortic and pulmonary valves.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/34.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 34
+    }
+   ],
+   "notes": [
+    "",
+    "The SA node sends its wave over the atrial walls to the AV node; the bundle starts at the AV node.",
+    "",
+    "Contraction begins at the apex; the valves are where conduction ends.",
+    ""
+   ],
+   "miss": [
+    null,
+    "bundle-from-sa",
+    null,
+    "contraction-starts-at-valves",
+    null
+   ],
+   "tags": [
+    "conduction - AV bundle"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "q": "The first heart sound, 'lub', is produced when:",
+   "options": [
+    "The semilunar valves close as the ventricles relax",
+    "The AV valves open as the atria contract",
+    "The semilunar valves open as ventricular pressure rises",
+    "The AV valves close as the ventricles contract"
+   ],
+   "answer": 3,
+   "why": "When the ventricles contract, blood is forced against the AV valve cusps and closes them, giving 'lub'; the chordae tendineae and papillary muscles stop the cusps prolapsing. 'Dub' comes later, when the ventricles relax and the semilunar valves close.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/36.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 36
+    }
+   ],
+   "notes": [
+    "That closure gives the second sound, 'dub'.",
+    "Atrial contraction pushes the AV valves open in diastole; 'lub' comes from their closing.",
+    "Rising ventricular pressure opens the semilunar valves after the AV valves have closed; 'lub' comes from AV closure.",
+    ""
+   ],
+   "miss": [
+    "lub-semilunar",
+    "lub-av-opening",
+    "lub-semilunar-opening",
+    null
+   ],
+   "tags": [
+    "cardiac cycle - first heart sound"
+   ],
+   "level": "understanding",
+   "sec": "s6",
+   "followUps": {}
+  },
+  {
+   "q": "What does the arrow mark in this flow diagram?",
    "target": "ra",
    "options": [
     "Right atrium",
@@ -13997,10 +21220,28 @@ SINA.lectures["anat1-heart"] = {
     "Pulmonary trunk"
    ],
    "answer": 0,
-   "why": "The arrow points to: Right atrium. Receives deoxygenated blood from both venae cavae and the coronary sinus; auricle with pectinate muscles."
+   "why": "The arrow points to: Right atrium. Receives deoxygenated blood from both venae cavae and the coronary sinus; auricle with pectinate muscles.",
+   "notes": [
+    "",
+    "The left atrium is the box receiving the four pulmonary veins.",
+    "The right ventricle is the box after the tricuspid valve, with the moderator band.",
+    "The pulmonary trunk is the box carrying blood to the lungs."
+   ],
+   "miss": [
+    null,
+    "diagram-box",
+    "diagram-box",
+    "diagram-box"
+   ],
+   "tags": [
+    "heart - flow diagram"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Name the element at the arrow.",
    "target": "rv",
    "options": [
     "Left atrium",
@@ -14009,10 +21250,28 @@ SINA.lectures["anat1-heart"] = {
     "Right ventricle"
    ],
    "answer": 3,
-   "why": "The arrow points to: Right ventricle. Most of the anterior surface; trabeculae carneae, papillary muscles, chordae tendineae, moderator band."
+   "why": "The arrow points to: Right ventricle. Most of the anterior surface; trabeculae carneae, papillary muscles, chordae tendineae, moderator band.",
+   "notes": [
+    "The left atrium is the box receiving the four pulmonary veins.",
+    "The left ventricle is the thick-walled box that empties into the aorta.",
+    "The right atrium is the box receiving the SVC, IVC and coronary sinus.",
+    ""
+   ],
+   "miss": [
+    "diagram-box",
+    "diagram-box",
+    "diagram-box",
+    null
+   ],
+   "tags": [
+    "heart - flow diagram"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which element of the circuit is arrowed here?",
    "target": "pt",
    "options": [
     "Right ventricle",
@@ -14021,10 +21280,28 @@ SINA.lectures["anat1-heart"] = {
     "Valves"
    ],
    "answer": 2,
-   "why": "The arrow points to: Pulmonary trunk. Guarded by the pulmonary semilunar valve."
+   "why": "The arrow points to: Pulmonary trunk. Guarded by the pulmonary semilunar valve.",
+   "notes": [
+    "The right ventricle is the box before it, with the moderator band.",
+    "The left atrium is the box receiving the four pulmonary veins.",
+    "",
+    "The valves box lists the four valves of the heart."
+   ],
+   "miss": [
+    "diagram-box",
+    "diagram-box",
+    null,
+    "diagram-box"
+   ],
+   "tags": [
+    "heart - flow diagram"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Identify the box the arrow points to.",
    "target": "la",
    "options": [
     "Pulmonary trunk",
@@ -14033,10 +21310,28 @@ SINA.lectures["anat1-heart"] = {
     "Aorta"
    ],
    "answer": 1,
-   "why": "The arrow points to: Left atrium. Most of the base; receives four pulmonary veins; in contact with the oesophagus."
+   "why": "The arrow points to: Left atrium. Most of the base; receives four pulmonary veins; in contact with the oesophagus.",
+   "notes": [
+    "The pulmonary trunk is the box leading from the right ventricle to the lungs.",
+    "",
+    "The left ventricle is the thick-walled box that empties into the aorta.",
+    "The aorta is the box carrying blood to the body."
+   ],
+   "miss": [
+    "diagram-box",
+    null,
+    "diagram-box",
+    "diagram-box"
+   ],
+   "tags": [
+    "heart - flow diagram"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which box is indicated by the arrow?",
    "target": "lv",
    "options": [
     "Left ventricle",
@@ -14045,10 +21340,28 @@ SINA.lectures["anat1-heart"] = {
     "Pulmonary trunk"
    ],
    "answer": 0,
-   "why": "The arrow points to: Left ventricle. Conical, thick-walled to generate systemic pressure; outflow through the aortic valve."
+   "why": "The arrow points to: Left ventricle. Conical, thick-walled to generate systemic pressure; outflow through the aortic valve.",
+   "notes": [
+    "",
+    "The right atrium is the box receiving the SVC, IVC and coronary sinus.",
+    "The left atrium is the box receiving the four pulmonary veins.",
+    "The pulmonary trunk is the box leading to the lungs."
+   ],
+   "miss": [
+    null,
+    "diagram-box",
+    "diagram-box",
+    "diagram-box"
+   ],
+   "tags": [
+    "heart - flow diagram"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The arrow marks which part of the circuit?",
    "target": "ao",
    "options": [
     "Right atrium",
@@ -14057,10 +21370,28 @@ SINA.lectures["anat1-heart"] = {
     "Left ventricle"
    ],
    "answer": 2,
-   "why": "The arrow points to: Aorta. Receives oxygenated blood; the coronary arteries arise just above the aortic valve cusps."
+   "why": "The arrow points to: Aorta. Receives oxygenated blood; the coronary arteries arise just above the aortic valve cusps.",
+   "notes": [
+    "The right atrium is the first box, receiving systemic venous blood.",
+    "The right ventricle is the box that fills the pulmonary trunk.",
+    "",
+    "The left ventricle is the box just before it, which pumps into it."
+   ],
+   "miss": [
+    "diagram-box",
+    "diagram-box",
+    null,
+    "diagram-box"
+   ],
+   "tags": [
+    "heart - flow diagram"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which label of the diagram is arrowed?",
    "target": "tv",
    "options": [
     "Valves",
@@ -14069,7 +21400,201 @@ SINA.lectures["anat1-heart"] = {
     "Left atrium"
    ],
    "answer": 0,
-   "why": "The arrow points to: Valves. Tricuspid (RA→RV), pulmonary (RV→trunk), mitral (LA→LV), aortic (LV→aorta)."
+   "why": "The arrow points to: Valves. Tricuspid (RA→RV), pulmonary (RV→trunk), mitral (LA→LV), aortic (LV→aorta).",
+   "notes": [
+    "",
+    "The aorta is the box carrying blood to the body.",
+    "The right ventricle is the box after the right atrium.",
+    "The left atrium is the box receiving the four pulmonary veins."
+   ],
+   "miss": [
+    null,
+    "diagram-box",
+    "diagram-box",
+    "diagram-box"
+   ],
+   "tags": [
+    "heart - flow diagram"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "followUps": {}
+  },
+  {
+   "q": "A 60-year-old man is known to have a left-dominant heart: his circumflex artery gives the posterior interventricular artery. A clot blocks the circumflex near its origin. Which regions lose their arterial supply? (choose all)",
+   "options": [
+    "Posterolateral wall of the left ventricle",
+    "Posterior part of the interventricular septum",
+    "Posteromedial papillary muscle",
+    "Anterior part of the interventricular septum",
+    "Right ventricular wall along the acute margin"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Dominance is set by the artery that gives the posterior interventricular artery. The circumflex always supplies the posterolateral left ventricle. In a left-dominant heart it also gives the posterior interventricular artery, which supplies the inferior wall, the posterior septum and the posteromedial papillary muscle, so these are lost too. The anterior septum belongs to the LAD and the acute margin to the right marginal branch of the right coronary.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The anterior septum is supplied by the anterior interventricular artery, the LAD, which arises before the circumflex block.",
+    "The acute margin is supplied by the right marginal artery, a branch of the right coronary."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "lad-territory-to-circumflex",
+    "right-marginal-to-circumflex"
+   ],
+   "tags": [
+    "clinical-case",
+    "Coronary dominance - circumflex occlusion"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which artery supplies the anterior part of the interventricular septum and the apex?",
+      "options": [
+       "Circumflex artery",
+       "Right coronary artery",
+       "Anterior interventricular artery, the LAD",
+       "Posterior interventricular artery"
+      ],
+      "answer": 2,
+      "why": "The LAD runs in the anterior interventricular groove and supplies the anterior left ventricle: the anterolateral myocardium, the apex, the anterior septum and the anterolateral papillary muscle.",
+      "notes": [
+       "The circumflex wraps round to the back and supplies the posterolateral left ventricle.",
+       "The right coronary supplies the right heart and the nodes.",
+       "",
+       "The posterior interventricular artery supplies the posterior septum, not the anterior one."
+      ],
+      "tags": [
+       "LAD territory"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 50-year-old woman has a large collection of fluid around her heart that is compressing it. A doctor drains it with a needle passed from outside the heart sac inward. In which order does the needle cross the layers before it reaches the fluid?",
+   "options": [
+    "Serous parietal layer, fibrous pericardium, pericardial space",
+    "Fibrous pericardium, visceral pericardium, pericardial space",
+    "Fibrous pericardium, serous parietal layer, pericardial space",
+    "Fibrous pericardium, serous parietal layer, epicardium, pericardial space",
+    "Epicardium, myocardium, pericardial space"
+   ],
+   "answer": 2,
+   "why": "The outermost layer is the strong fibrous pericardium. Its inner surface is lined by the serous parietal layer. The pericardial space, where fluid collects, lies between that serous parietal layer and the visceral pericardium, which is the epicardium on the heart surface. So the needle meets the fibrous layer, then the serous parietal layer, then the fluid.",
+   "notes": [
+    "The order is reversed: the fibrous pericardium is the outer layer and the serous parietal layer lines its inside.",
+    "The visceral pericardium lies on the heart, on the far side of the space; the needle should never reach it.",
+    "",
+    "The epicardium is the visceral layer on the heart surface, deep to the space, so crossing it would put the needle in the heart wall.",
+    "These are layers of the heart wall itself; the fluid lies outside them."
+   ],
+   "miss": [
+    "serous-outside-fibrous",
+    "visceral-before-space",
+    null,
+    "epicardium-before-space",
+    "through-heart-wall"
+   ],
+   "tags": [
+    "clinical-case",
+    "Layers of the pericardium"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "A pericardial effusion is fluid in the pericardial space. Between which two layers does it collect?",
+      "options": [
+       "Between the fibrous pericardium and the serous parietal layer",
+       "Between the serous parietal layer and the visceral pericardium",
+       "Between the epicardium and the myocardium",
+       "Between the myocardium and the endocardium"
+      ],
+      "answer": 1,
+      "why": "The fibrous pericardium is lined on its inner surface by the serous parietal layer. The serous layer reflects onto the heart as the visceral pericardium, or epicardium. The pericardial space between these two serous layers is where fluid collects.",
+      "notes": [
+       "The serous parietal layer lines the fibrous pericardium directly; there is no space between them.",
+       "",
+       "These are two layers of the heart wall itself, the epicardium being its outer layer.",
+       "These are the inner layers of the heart wall; the endocardium lines the chambers."
+      ],
+      "tags": [
+       "Pericardial space"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 65-year-old man has a blocked posterior descending artery, which arises from the right coronary in his heart. Three days later a papillary muscle in the damaged area ruptures, and blood leaks back into an atrium with each systole. Which papillary muscle ruptured, and which valve now leaks?",
+   "options": [
+    "Anterolateral papillary muscle; mitral valve",
+    "Posteromedial papillary muscle; aortic valve",
+    "Anterior papillary muscle of the right ventricle; tricuspid valve",
+    "Posteromedial papillary muscle; mitral valve",
+    "Posteromedial papillary muscle; pulmonary valve"
+   ],
+   "answer": 3,
+   "why": "The posterior descending artery supplies the inferior wall, the posterior septum and the posteromedial papillary muscle of the left ventricle. Papillary muscles and chordae tendineae hold the cusps of the atrioventricular valves so they do not prolapse into the atria in systole. A left ventricular papillary muscle holds the mitral valve, so the mitral valve leaks back into the left atrium.",
+   "notes": [
+    "The anterolateral papillary muscle is supplied by the LAD, not the posterior descending artery.",
+    "The semilunar valves have no papillary muscles; they are closed by blood falling back in diastole.",
+    "The papillary muscles of the right ventricle hold the tricuspid valve, but the posterior descending artery supplies the posteromedial papillary muscle of the left ventricle.",
+    "",
+    "The pulmonary valve is a semilunar valve with no papillary muscles."
+   ],
+   "miss": [
+    "anterolateral-from-pda",
+    "semilunar-papillary",
+    "right-ventricle-papillary",
+    null,
+    "semilunar-papillary"
+   ],
+   "tags": [
+    "clinical-case",
+    "Papillary muscle and the posterior descending artery"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "Which valves are held by chordae tendineae and papillary muscles?",
+      "options": [
+       "The aortic and pulmonary valves",
+       "The tricuspid and mitral valves",
+       "All four valves",
+       "The mitral valve only"
+      ],
+      "answer": 1,
+      "why": "Chordae tendineae tie the cusps of the atrioventricular valves, tricuspid and mitral, to papillary muscles, so the cusps do not prolapse into the atria when the ventricles contract. The aortic and pulmonary semilunar valves close when blood falls back into their cusps in diastole.",
+      "notes": [
+       "The semilunar valves have no chordae; blood filling their cusps closes them.",
+       "",
+       "Only the two atrioventricular valves have chordae and papillary muscles.",
+       "The tricuspid valve is also held by papillary muscles, in the right ventricle."
+      ],
+      "tags": [
+       "Chordae tendineae"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -14228,7 +21753,12 @@ SINA.lectures["anat1-heart"] = {
    "t": "clinic",
    "html": "<strong>Cardiac tamponade</strong>: fluid in the pericardial space compresses the heart (low BP, raised JVP, muffled sounds); drained by <strong>pericardiocentesis</strong> below the xiphoid."
   }
- ]
+ ],
+ "examProfile": {
+  "weight": 0.1,
+  "target": 36,
+  "styleNote": "Anatomy 1 exam style: a short topic stem ending in a colon ('The right ventricle (of the heart):'), five statements, choose all with one to four right. Wrong lines swap a valve (mitral for tricuspid), a source chamber (right atrium for left), a surface (anterior for posterior), an origin (pulmonary trunk for aorta) or an artery's territory (left atrium for the right coronary). Five real-exam questions: the inflow and outflow of three chambers and the coronary arteries."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["anat1-aorta"] = {
@@ -14242,30 +21772,42 @@ SINA.lectures["anat1-aorta"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>The great vessels leave and enter the heart in the <strong>middle mediastinum</strong> and pass through the <strong>superior mediastinum</strong> (behind the manubrium, in front of T1-T4; above the plane through the sternal angle and the T4-T5 disc). From front to back it contains the <strong>thymus</strong>, the <strong>brachiocephalic veins</strong> and <strong>superior vena cava</strong>, the <strong>aortic arch</strong> and its branches, the <strong>trachea</strong>, the <strong>oesophagus</strong> and <strong>thoracic duct</strong>, plus the <strong>phrenic</strong> and <strong>vagus</strong> nerves and the <strong>left recurrent laryngeal nerve</strong>.</p>"
+   "title": "Mediastinum: divisions and contents",
+   "html": "<p>The mediastinum is the midline partition between the two pleural cavities; the <strong>lungs lie outside it</strong>, in the pleural cavities, attached only by their roots. A transverse plane from the <strong>sternal angle</strong> to the <strong>TIV/TV disc</strong> divides it into superior and inferior parts; the pericardial sac is the <strong>middle mediastinum</strong>.</p><table><tr><th>Part</th><th>Limits</th><th>Main contents</th></tr><tr><td><strong>Superior</strong></td><td>Behind the manubrium, in front of the bodies of TI-TIV; above: oblique plane from the jugular notch to the top of TI; below: sternal angle to TIV/TV disc; sides: mediastinal parietal pleura</td><td>Thymus; right and left brachiocephalic veins; left superior intercostal vein; <strong>superior vena cava</strong> (upper half); arch of the aorta and its three branches; <strong>trachea</strong>; <strong>oesophagus</strong>; phrenic and vagus nerves; left recurrent laryngeal nerve; thoracic duct</td></tr><tr><td><strong>Middle</strong></td><td>The pericardial sac</td><td>Heart; ascending aorta and pulmonary trunk; <strong>lower half of the SVC</strong>; a short segment of the IVC; a short segment of each of the <strong>four pulmonary veins</strong></td></tr><tr><td><strong>Posterior</strong></td><td>Behind the pericardium, in front of the lower thoracic vertebrae</td><td>Thoracic aorta, azygos system, thoracic duct, oesophagus, sympathetic trunks</td></tr></table>"
   },
   {
    "id": "s1",
-   "title": "Vessels at the heart",
-   "html": "<p><strong>Pulmonary trunk</strong>: from the conus arteriosus of the right ventricle, in a common pericardial sheath with the ascending aorta; divides at the <strong>T5-T6</strong> level (behind the 3rd left costal cartilage) into the <strong>right pulmonary artery</strong> (behind the ascending aorta and SVC) and <strong>left pulmonary artery</strong> (below the arch, in front of the descending aorta). <strong>Ascending aorta</strong>: from the left ventricle (aortic orifice at the lower edge of the 3rd left costal cartilage) up to the 2nd right costal cartilage, where it becomes the arch; just above the valve are three <strong>aortic sinuses</strong>; the <strong>right and left coronary arteries</strong> arise from the right and left sinuses. The lower half of the <strong>SVC</strong>, a short segment of the <strong>IVC</strong> (after crossing the diaphragm at T8) and the pulmonary veins (usually two from each lung, into the left atrium) lie inside the pericardial sac.</p>"
+   "title": "Vessels inside the pericardial sac",
+   "html": "<table><tr><th>Vessel</th><th>Course and levels</th></tr><tr><td><strong>Pulmonary trunk</strong></td><td>From the conus arteriosus of the right ventricle, slightly anterior to the aortic orifice; ascends backward and to the left, first in front of then left of the ascending aorta, in a <strong>common sheath of visceral serous pericardium</strong> with it. Divides at the <strong>TV/TVI disc</strong>, behind the <strong>3rd left costal cartilage</strong>.</td></tr><tr><td>Right pulmonary artery</td><td>To the right, <strong>posterior to the ascending aorta and the SVC</strong>, into the right lung</td></tr><tr><td>Left pulmonary artery</td><td><strong>Inferior to the arch</strong> of the aorta and <strong>anterior to the descending aorta</strong>, into the left lung</td></tr><tr><td><strong>Ascending aorta</strong></td><td>From the aortic orifice of the left ventricle, level with the <strong>lower edge of the 3rd left costal cartilage</strong> behind the left half of the sternum; runs up, forward and to the right to the <strong>2nd right costal cartilage</strong>, where it enters the superior mediastinum as the arch. Just above the valve: posterior, right and left <strong>aortic sinuses</strong>; the right and left <strong>coronary arteries</strong> arise from the right and left sinuses.</td></tr><tr><td><strong>SVC</strong> (lower half)</td><td>Pierces the fibrous pericardium at about the 2nd costal cartilage; enters the right atrium at the lower level of the 3rd costal cartilage</td></tr><tr><td><strong>IVC</strong></td><td>Crosses the diaphragm at about <strong>TVIII</strong>, then a short segment lies in the sac before the right atrium</td></tr><tr><td><strong>Pulmonary veins</strong></td><td>Usually <strong>two from each lung</strong>; a very short segment in the sac; enter the posterior upper left atrium. The oblique pericardial sinus lies between the right and left veins.</td></tr></table>"
   },
   {
    "id": "s2",
-   "title": "Superior mediastinum",
-   "html": "<p><strong>Thymus</strong>: most anterior, behind the manubrium; large in children, atrophies after puberty to fat; supplied by internal thoracic artery branches; common site of <strong>ectopic parathyroid glands</strong> (same third pharyngeal pouch origin). <strong>Brachiocephalic veins</strong>: each formed by the <strong>internal jugular + subclavian</strong> veins behind the clavicle's medial end; the <strong>left</strong> crosses to the right behind the manubrium (above it in children, less protected) to join the right and form the <strong>SVC</strong> behind the <strong>1st right costal cartilage</strong>. The <strong>SVC</strong> ends in the right atrium at the <strong>3rd right costal cartilage</strong>, receives the <strong>azygos vein</strong>, and forms the right superolateral mediastinal border on X-ray. The <strong>left superior intercostal vein</strong> drains spaces 2-4 over the arch into the left brachiocephalic vein. <strong>Aortic arch</strong>: begins and ends at the <strong>sternal angle</strong> level; branches: <strong>brachiocephalic trunk</strong> (→ right subclavian and right common carotid), <strong>left common carotid</strong>, <strong>left subclavian</strong>. The <strong>descending thoracic aorta</strong> continues in the posterior mediastinum to the aortic hiatus (T12). Clinical: SVC and IVC lie on one vertical axis, so catheters can pass from the neck to the IVC (transjugular liver biopsy, TIPS, IVC filters for deep vein thrombosis).</p>"
+   "title": "Superior mediastinum: thymus, veins, arch of the aorta",
+   "html": "<p><strong>Thymus</strong>: the <strong>most anterior</strong> structure, immediately behind the manubrium; bilobed, may reach the thyroid above and the anterior mediastinum below. Large in the child, <strong>atrophies after puberty</strong>, mostly fat in the elderly. Arteries: small branches of the <strong>internal thoracic arteries</strong>; veins to the left brachiocephalic vein. The parathyroid glands and the thymus both come from the <strong>third pharyngeal pouch</strong>, so the thymus is a common site of <strong>ectopic parathyroid glands</strong>.</p><table><tr><th>Vein</th><th>Course</th></tr><tr><td><strong>Brachiocephalic veins</strong></td><td>Behind the thymus; each = <strong>internal jugular + subclavian</strong>. Right: behind the right clavicle's medial end, straight down. Left: behind the left clavicle's medial end, crosses to the right <strong>behind the manubrium</strong>; in infants and children it <strong>rises above the manubrium</strong> and is less protected.</td></tr><tr><td><strong>Left superior intercostal vein</strong></td><td>Drains the 2nd-3rd (sometimes 4th) left posterior intercostal veins; passes over the left side of the arch, between the left vagus (medial) and left phrenic (lateral) nerves, into the <strong>left brachiocephalic vein</strong></td></tr><tr><td><strong>Superior vena cava</strong></td><td>Formed behind the lower edge of the <strong>right 1st costal cartilage</strong> by the two brachiocephalic veins; receives the <strong>azygos vein</strong> just before entering the pericardial sac; ends in the right atrium at the lower edge of the <strong>right 3rd costal cartilage</strong>. Forms the right superolateral mediastinal border on a chest X-ray.</td></tr></table><p><strong>Arch of the aorta</strong>: begins and ends at the level of the sternal angle (TIV/TV plane).</p><table><tr><th>Branch</th><th>Course</th></tr><tr><td>1. <strong>Brachiocephalic trunk</strong></td><td>Behind the manubrium, slightly <strong>anterior</strong> to the other two; ascends to the right; divides at the upper edge of the <strong>right sternoclavicular joint</strong> into the right common carotid and right subclavian arteries; occasionally gives a <strong>thyroid ima artery</strong></td></tr><tr><td>2. <strong>Left common carotid</strong></td><td>Just left of and slightly posterior to the trunk; along the left side of the trachea</td></tr><tr><td>3. <strong>Left subclavian</strong></td><td>Just left of and slightly posterior to the left common carotid; along the left side of the trachea; main supply of the left upper limb</td></tr></table><p>The pulmonary arteries are branches of the pulmonary trunk, not of the aorta. The <strong>ligamentum arteriosum</strong>, remnant of the ductus arteriosus, joins the pulmonary trunk to the arch. The page with the start of the arch is illegible; the first branch is given from standard anatomy.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "The aorta in the clinic",
+   "html": "<table><tr><th>Condition</th><th>Key facts</th></tr><tr><td><strong>Coarctation</strong></td><td>Congenital narrowing <strong>just distal to the origin of the left subclavian artery</strong>: less blood to the abdomen and lower limbs, <strong>collateral vessels around the chest wall and abdomen</strong>, the heart pumps at higher pressure and may fail. The arch branches are spared.</td></tr><tr><td><strong>Deceleration trauma</strong></td><td>Three fixed points: the <strong>aortic valve</strong>, the <strong>ligamentum arteriosum</strong> and the <strong>entry behind the crura of the diaphragm</strong>. The rest is relatively free, so tears occur at these points.</td></tr><tr><td><strong>Dissection</strong></td><td>The wall splits between intima and media, making a false channel. In the ascending aorta or arch: myocardial infarction or stroke; in the abdomen: gut or kidney ischaemia.</td></tr></table>"
+  },
+  {
+   "id": "s4",
+   "title": "Posterior mediastinum: thoracic aorta, azygos system, thoracic duct",
+   "html": "<p><strong>Thoracic aorta</strong>: continues the arch at the <strong>lower edge of TIV</strong>; lies <strong>left of the vertebral column</strong> above and approaches the midline below, in front of the lower thoracic bodies; ends in front of the <strong>lower edge of TXII</strong>, through the <strong>aortic hiatus</strong> behind the diaphragm. Branches include the <strong>posterior intercostal arteries</strong>, bronchial, oesophageal and mediastinal branches.</p><table><tr><th>Vein</th><th>Course</th></tr><tr><td><strong>Azygos</strong> (right)</td><td>Arises opposite <strong>LI or LII</strong> from the right ascending lumbar and right subcostal veins; enters through the aortic hiatus or the right crus; ascends right of the thoracic duct; at about <strong>TIV arches over the root of the right lung</strong> into the SVC. Tributaries: right superior intercostal vein (spaces 2-4), right posterior intercostals 5-11, hemiazygos, accessory hemiazygos, oesophageal, mediastinal, pericardial, right bronchial veins.</td></tr><tr><td><strong>Hemiazygos</strong> (left, lower)</td><td>From the left ascending lumbar and left subcostal veins; through the left crus; crosses behind the aorta, oesophagus and thoracic duct at about <strong>TIX</strong> into the azygos; drains the lowest 4-5 left posterior intercostals.</td></tr><tr><td><strong>Accessory hemiazygos</strong> (left, upper)</td><td>Descends to about <strong>TVIII</strong> and crosses to the azygos; drains left posterior intercostals 4-8; links above with the left superior intercostal vein.</td></tr></table><p>The azygos system is a bypass to the heart if the IVC is blocked.</p><p><strong>Thoracic duct</strong>: main lymph channel; from <strong>LII</strong> (cisterna chyli) to the root of the neck. Enters through the <strong>aortic hiatus, behind the aorta</strong>; ascends <strong>right of the midline between the thoracic aorta (left) and the azygos vein (right)</strong>, <strong>behind the oesophagus</strong> and in front of the vertebral bodies; crosses to the left at <strong>TV</strong>; ends at the junction of the <strong>left subclavian and left internal jugular veins</strong>, after receiving the left jugular and left subclavian trunks.</p>"
   }
  ],
  "exam": [
-  "Superior mediastinum: behind manubrium, in front of T1-T4, above the sternal angle plane.",
-  "Front to back: thymus, brachiocephalic veins/SVC, aortic arch, trachea, oesophagus + thoracic duct.",
-  "Pulmonary trunk divides at T5-T6 into R and L pulmonary arteries.",
-  "Coronary arteries arise from the right and left aortic sinuses.",
-  "Ascending aorta → arch at the 2nd right costal cartilage; arch at sternal angle level.",
+  "Superior mediastinum: behind manubrium, in front of TI-TIV, above the sternal angle-TIV/TV plane.",
+  "Middle mediastinum (pericardial sac): lower half of SVC, short IVC, the four pulmonary veins; lungs are outside the mediastinum.",
+  "Pulmonary trunk divides at TV/TVI: right a. behind ascending aorta and SVC; left a. below the arch.",
+  "Ascending aorta: 3rd left costal cartilage → 2nd right costal cartilage; coronaries from right and left sinuses.",
   "Arch branches: brachiocephalic trunk, left common carotid, left subclavian.",
-  "Brachiocephalic vein = internal jugular + subclavian; left crosses behind manubrium.",
-  "SVC: 1st → 3rd right costal cartilage; receives azygos.",
-  "Thymus atrophies after puberty; ectopic parathyroids."
+  "Left brachiocephalic vein crosses behind the manubrium (above it in children).",
+  "SVC: right 1st → 3rd costal cartilage; receives azygos.",
+  "Thymus: most anterior; atrophies after puberty; ectopic parathyroids (3rd pouch).",
+  "Coarctation: just distal to the left subclavian. Fixed points: valve, ligamentum arteriosum, diaphragmatic crura.",
+  "Thoracic aorta TIV → TXII aortic hiatus. Azygos LI/LII → over right lung root at TIV; hemiazygos crosses at TIX.",
+  "Thoracic duct: aortic hiatus, between aorta and azygos, crosses left at TV, ends at left subclavian-internal jugular junction."
  ],
  "visual": {
   "kind": "model",
@@ -14282,8 +21824,8 @@ SINA.lectures["anat1-aorta"] = {
       "Thymus",
       "(most anterior)"
      ],
-     "lx": 380.0,
-     "ly": 43.0
+     "lx": 380,
+     "ly": 43
     },
     "bcv": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"85\" width=\"200\" height=\"55\" rx=\"10\"/>",
@@ -14291,7 +21833,7 @@ SINA.lectures["anat1-aorta"] = {
       "R + L brachiocephalic veins",
       "→ SVC"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 110.5
     },
     "arch": {
@@ -14300,7 +21842,7 @@ SINA.lectures["anat1-aorta"] = {
       "Aortic arch: brachiocephalic",
       "trunk, L CCA, L subclavian"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 180.5
     },
     "tr": {
@@ -14308,7 +21850,7 @@ SINA.lectures["anat1-aorta"] = {
      "label": [
       "Trachea"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 253.5
     },
     "oes": {
@@ -14317,7 +21859,7 @@ SINA.lectures["anat1-aorta"] = {
       "Oesophagus, thoracic duct",
       "(most posterior)"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 310.5
     },
     "pt": {
@@ -14326,7 +21868,7 @@ SINA.lectures["anat1-aorta"] = {
       "Pulmonary trunk → R/L",
       "pulmonary arteries (T5-T6)"
      ],
-     "lx": 620.0,
+     "lx": 620,
      "ly": 180.5
     },
     "svc": {
@@ -14335,7 +21877,7 @@ SINA.lectures["anat1-aorta"] = {
       "SVC: 1st → 3rd right",
       "costal cartilage; + azygos"
      ],
-     "lx": 140.0,
+     "lx": 140,
      "ly": 180.5
     }
    },
@@ -14343,8 +21885,8 @@ SINA.lectures["anat1-aorta"] = {
     "thy": [
      {
       "t": [
-       280.0,
-       28.0
+       280,
+       28
       ],
       "d": [
        -70,
@@ -14356,8 +21898,8 @@ SINA.lectures["anat1-aorta"] = {
     "bcv": [
      {
       "t": [
-       280.0,
-       93.0
+       280,
+       93
       ],
       "d": [
        -70,
@@ -14369,8 +21911,8 @@ SINA.lectures["anat1-aorta"] = {
     "arch": [
      {
       "t": [
-       280.0,
-       163.0
+       280,
+       163
       ],
       "d": [
        -70,
@@ -14382,8 +21924,8 @@ SINA.lectures["anat1-aorta"] = {
     "tr": [
      {
       "t": [
-       280.0,
-       233.0
+       280,
+       233
       ],
       "d": [
        -70,
@@ -14395,8 +21937,8 @@ SINA.lectures["anat1-aorta"] = {
     "oes": [
      {
       "t": [
-       280.0,
-       293.0
+       280,
+       293
       ],
       "d": [
        -70,
@@ -14408,8 +21950,8 @@ SINA.lectures["anat1-aorta"] = {
     "pt": [
      {
       "t": [
-       520.0,
-       163.0
+       520,
+       163
       ],
       "d": [
        -70,
@@ -14421,8 +21963,8 @@ SINA.lectures["anat1-aorta"] = {
     "svc": [
      {
       "t": [
-       40.0,
-       163.0
+       40,
+       163
       ],
       "d": [
        -70,
@@ -14436,257 +21978,652 @@ SINA.lectures["anat1-aorta"] = {
  },
  "mcqs": [
   {
-   "q": "The most anterior structure of the superior mediastinum is the:",
+   "q": "The arch of the aorta:",
    "options": [
-    "Trachea",
-    "Thymus",
-    "Aortic arch",
-    "Oesophagus"
+    "Second branch is the right common carotid artery",
+    "Gives off the left pulmonary artery",
+    "First branch is the brachiocephalic trunk",
+    "Third branch is the left subclavian artery",
+    "Gives off the right pulmonary artery"
    ],
-   "answer": 1,
-   "why": "Just behind the manubrium.",
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The arch of the aorta has three branches, from right to left: the brachiocephalic trunk, the left common carotid artery and the left subclavian artery. The legible pages give the second and third branches; the brachiocephalic trunk as the first is standard anatomy. The right and left pulmonary arteries come from the pulmonary trunk, which divides at the level of the TV/TVI disc.",
+   "notes": [
+    "The second branch is the left common carotid artery; the right common carotid comes from the brachiocephalic trunk.",
+    "The left pulmonary artery is a branch of the pulmonary trunk; it passes below the arch.",
+    "",
+    "",
+    "The right pulmonary artery is a branch of the pulmonary trunk; it passes behind the ascending aorta."
+   ],
+   "tags": [
+    "arch of aorta - branches"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "right-carotid-from-arch",
+    "pulmonary-from-aorta",
+    null,
+    null,
+    "pulmonary-from-aorta"
+   ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/04.jpg",
-     "lec": "Thorax parts 6-7: great vessels and",
-     "n": 4
+     "src": "files/slides/anat1-aorta/02.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 2
     },
     {
      "src": "files/slides/anat1-aorta/07.jpg",
-     "lec": "Thorax parts 6-7: great vessels and",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 7
     }
    ],
-   "notes": [
-    "Behind the vessels.",
-    "Just behind the manubrium.",
-    "Behind the thymus.",
-    "Most posterior."
-   ]
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
+   "followUps": {}
   },
   {
-   "q": "The pulmonary trunk divides at the level of:",
+   "q": "The aorta gives off:",
    "options": [
-    "T10",
-    "T2",
-    "T8",
-    "T5-T6"
+    "The superior vena cava",
+    "The brachiocephalic trunk",
+    "The left pulmonary artery",
+    "the intercostal arteries",
+    "the left common carotid artery"
    ],
-   "answer": 3,
-   "why": "Behind the 3rd left costal cartilage.",
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The arch of the aorta gives the brachiocephalic trunk, the left common carotid and the left subclavian arteries; the thoracic aorta, in the posterior mediastinum, gives the posterior intercostal arteries among its branches.",
+   "notes": [
+    "The superior vena cava is a vein, formed by the union of the two brachiocephalic veins.",
+    "",
+    "The left pulmonary artery is a branch of the pulmonary trunk, from the right ventricle.",
+    "",
+    ""
+   ],
+   "tags": [
+    "aorta - branches"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "svc-from-aorta",
+    null,
+    "pulmonary-from-aorta",
+    null,
+    null
+   ],
    "slides": [
     {
      "src": "files/slides/anat1-aorta/07.jpg",
-     "lec": "Thorax parts 6-7: great vessels and",
-     "n": 7
-    }
-   ],
-   "notes": [
-    "Too low.",
-    "Too high.",
-    "Too low.",
-    "T5-T6, behind left 3rd cartilage."
-   ]
-  },
-  {
-   "q": "The coronary arteries arise from the:",
-   "options": [
-    "Aortic sinuses",
-    "Brachiocephalic trunk",
-    "Pulmonary trunk",
-    "Aortic arch"
-   ],
-   "answer": 0,
-   "why": "Right and left sinuses.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-aorta/07.jpg",
-     "lec": "Thorax parts 6-7: great vessels and",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 7
     },
     {
      "src": "files/slides/anat1-aorta/09.jpg",
-     "lec": "Thorax parts 6-7: great vessels and",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 9
     }
    ],
-   "notes": [
-    "Right and left aortic sinuses.",
-    "Gives the right subclavian and carotid.",
-    "Carries venous blood.",
-    "They arise just above the valve."
-   ]
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
+   "followUps": {}
   },
   {
-   "q": "Which is NOT a direct branch of the aortic arch?",
+   "q": "The superior vena cava drains blood from:",
    "options": [
-    "Right subclavian",
-    "Brachiocephalic trunk",
-    "Left common carotid",
-    "Left subclavian"
+    "the pulmonary trunk",
+    "the right brachiocephalic vein",
+    "the left brachiocephalic vein",
+    "the azygos vein",
+    "the right superior pulmonary vein"
    ],
-   "answer": 0,
-   "why": "From the brachiocephalic trunk.",
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The superior vena cava begins behind the lower edge of the right 1st costal cartilage where the right and left brachiocephalic veins join, and receives the azygos vein just before it enters the pericardial sac. It ends in the right atrium at the 3rd right costal cartilage.",
+   "notes": [
+    "The pulmonary trunk is an artery that leaves the right ventricle and carries blood to the lungs.",
+    "",
+    "",
+    "",
+    "The pulmonary veins enter the left atrium on its posterior surface."
+   ],
+   "tags": [
+    "superior vena cava - tributaries"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "pulmonary-trunk-into-svc",
+    null,
+    null,
+    null,
+    "pulmonary-vein-into-svc"
+   ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/07.jpg",
-     "lec": "Thorax parts 6-7: great vessels and",
-     "n": 7
-    }
-   ],
-   "notes": [
-    "From the brachiocephalic trunk.",
-    "First arch branch.",
-    "Second arch branch.",
-    "Third arch branch."
-   ]
-  },
-  {
-   "q": "Each brachiocephalic vein is formed by:",
-   "options": [
-    "Azygos + hemiazygos",
-    "External jugular + axillary",
-    "Internal jugular + subclavian",
-    "SVC + IVC"
-   ],
-   "answer": 2,
-   "why": "Behind the medial clavicle.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-aorta/12.jpg",
-     "lec": "Thorax parts 6-7: great vessels and",
-     "n": 12
-    }
-   ],
-   "notes": [
-    "Drain the thoracic wall.",
-    "The external jugular drains into the subclavian.",
-    "IJV + subclavian.",
-    "The venae cavae."
-   ]
-  },
-  {
-   "q": "The SVC receives which vein just before entering the pericardium?",
-   "options": [
-    "Hemiazygos",
-    "Azygos",
-    "Left superior intercostal",
-    "Internal thoracic"
-   ],
-   "answer": 1,
-   "why": "Arching over the right lung root.",
-   "slides": [
+     "src": "files/slides/anat1-aorta/05.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 5
+    },
     {
      "src": "files/slides/anat1-aorta/11.jpg",
-     "lec": "Thorax parts 6-7: great vessels and",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 11
     }
    ],
-   "notes": [
-    "Drains into the azygos.",
-    "Arches over the right lung root.",
-    "Drains into the left brachiocephalic.",
-    "Drains into the brachiocephalic."
-   ]
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
+   "followUps": {}
   },
   {
-   "q": "The SVC enters the right atrium at the level of the:",
+   "q": "The mediastinum contains:",
    "options": [
-    "1st right costal cartilage",
-    "3rd right costal cartilage",
-    "5th rib",
-    "Sternal angle"
+    "the esophagus",
+    "The four pulmonary veins",
+    "the lungs",
+    "the trachea",
+    "The superior vena cava"
    ],
-   "answer": 1,
-   "why": "It begins behind the 1st.",
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The superior mediastinum holds the superior vena cava, the trachea and the esophagus among its contents, and the pericardial sac of the middle mediastinum holds the lower half of the superior vena cava and a short segment of each pulmonary vein, usually two from each lung.",
+   "notes": [
+    "",
+    "",
+    "The lungs lie in the pleural cavities on either side of the mediastinum, attached to it only by their roots.",
+    "",
+    ""
+   ],
+   "tags": [
+    "mediastinum - contents"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    null,
+    null,
+    "lungs-in-mediastinum",
+    null,
+    null
+   ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/05.jpg",
-     "lec": "Thorax parts 6-7: great vessels and",
-     "n": 5
+     "src": "files/slides/anat1-aorta/02.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 2
     }
    ],
-   "notes": [
-    "Where it begins.",
-    "3rd right costal cartilage.",
-    "Too low.",
-    "Too high."
-   ]
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
+   "followUps": {}
   },
   {
-   "q": "After puberty the thymus:",
+   "q": "The pulmonary arteries:",
    "options": [
-    "Moves to the neck",
-    "Grows",
-    "Becomes the thyroid",
-    "Atrophies and becomes fatty"
+    "Right: passes posterior to the ascending aorta and the superior vena cava",
+    "Left: passes inferior to the arch of the aorta",
+    "Left: passes anterior to the descending aorta",
+    "Right: passes anterior to the ascending aorta and the superior vena cava",
+    "Left: passes superior to the arch of the aorta"
    ],
-   "answer": 3,
-   "why": "Large in children.",
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The pulmonary trunk divides at the level of the TV/TVI disc, behind the 3rd left costal cartilage. The right pulmonary artery passes to the right behind the ascending aorta and the superior vena cava; the left passes below the arch of the aorta and in front of the descending aorta.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The right pulmonary artery passes behind the ascending aorta and the superior vena cava, not in front.",
+    "The left pulmonary artery passes below the arch of the aorta."
+   ],
+   "tags": [
+    "pulmonary arteries - relations"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    null,
+    "rpa-anterior",
+    "lpa-above-arch"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-aorta/02.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 2
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The ascending aorta:",
+   "options": [
+    "Begins level with the lower edge of the 3rd left costal cartilage",
+    "Lies within the pericardial sac",
+    "Becomes the arch at the level of the 4th right costal cartilage",
+    "Becomes the arch at the level of the 2nd right costal cartilage",
+    "Shares a common sheath of serous pericardium with the SVC"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The ascending aorta starts at the aortic orifice of the left ventricle, level with the lower edge of the 3rd left costal cartilage behind the left half of the sternum. It lies in the pericardial sac, in a common sheath with the pulmonary trunk, and runs up, forward and to the right to the 2nd right costal cartilage, where it enters the superior mediastinum as the arch.",
+   "notes": [
+    "",
+    "",
+    "It becomes the arch at the 2nd right costal cartilage, two levels higher.",
+    "",
+    "Its common sheath of visceral serous pericardium is shared with the pulmonary trunk."
+   ],
+   "tags": [
+    "ascending aorta - origin, course and end"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    "arch-level-too-low",
+    null,
+    "sheath-with-svc"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-aorta/02.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 2
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The thymus:",
+   "options": [
+    "Develops from the fourth pharyngeal pouch",
+    "Grows larger after puberty",
+    "Is the most anterior component of the superior mediastinum",
+    "Is a common site of ectopic parathyroid glands",
+    "Is supplied by small branches of the internal thoracic arteries"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The thymus lies immediately behind the manubrium, the most anterior structure of the superior mediastinum. Its arteries are small branches of the internal thoracic arteries. The parathyroid glands develop from the third pharyngeal pouch, which also forms the thymus, so ectopic parathyroid tissue is often found in it.",
+   "notes": [
+    "The thymus, like the parathyroid glands, develops from the third pharyngeal pouch.",
+    "The thymus is large in the child and atrophies after puberty, becoming mostly fat in the elderly.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "thymus - position, supply and development"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "thymus-pouch",
+    "thymus-grows-after-puberty",
+    null,
+    null,
+    null
+   ],
    "slides": [
     {
      "src": "files/slides/anat1-aorta/04.jpg",
-     "lec": "Thorax parts 6-7: great vessels and",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 4
     }
    ],
-   "notes": [
-    "It stays in the mediastinum.",
-    "Large in children.",
-    "Separate glands.",
-    "Atrophies, fatty."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Why can parathyroid glands be found in the thymus?",
+   "q": "In infants and young children, which vein rises above the superior border of the manubrium and is therefore less protected?",
    "options": [
-    "Lymphatic spread",
-    "Random",
-    "Blood supply",
-    "Shared pouch origin"
-   ],
-   "answer": 3,
-   "why": "Ectopic parathyroid.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-aorta/04.jpg",
-     "lec": "Thorax parts 6-7: great vessels and",
-     "n": 4
-    }
-   ],
-   "notes": [
-    "Not lymphatic.",
-    "Not random.",
-    "Not the reason.",
-    "Same pharyngeal pouch origin."
-   ]
-  },
-  {
-   "q": "The left brachiocephalic vein in children is less protected because:",
-   "options": [
-    "It rises above the manubrium",
-    "It is absent",
-    "It is inside the heart",
-    "It is behind the aorta"
+    "Left brachiocephalic vein",
+    "Right brachiocephalic vein",
+    "Superior vena cava",
+    "Left superior intercostal vein"
    ],
    "answer": 0,
-   "why": "Risk in neck surgery.",
+   "why": "The left brachiocephalic vein begins behind the medial end of the left clavicle and crosses the midline behind the manubrium in the adult. In infants and children it rises above the manubrium, where it is less protected.",
+   "notes": [
+    "",
+    "The right brachiocephalic vein runs vertically down behind the medial end of the right clavicle; it does not cross the midline.",
+    "The superior vena cava begins lower, behind the right 1st costal cartilage.",
+    "The left superior intercostal vein runs over the left side of the aortic arch, below the manubrium."
+   ],
+   "tags": [
+    "left brachiocephalic vein - children"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "miss": [
+    null,
+    "right-vs-left-bcv",
+    "svc-above-manubrium",
+    "lsiv-above-manubrium"
+   ],
    "slides": [
     {
      "src": "files/slides/anat1-aorta/05.jpg",
-     "lec": "Thorax parts 6-7: great vessels and",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 5
     }
    ],
-   "notes": [
-    "Rises above the manubrium.",
-    "Present.",
-    "Outside the heart.",
-    "In front of the arch."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The brachiocephalic trunk:",
+   "options": [
+    "Divides at the upper edge of the right sternoclavicular joint",
+    "Arises slightly posterior to the left common carotid artery",
+    "Ascends along the left side of the trachea",
+    "Divides into the right common carotid and right subclavian arteries",
+    "May give a small thyroid ima artery"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The brachiocephalic trunk, the first branch of the arch, arises behind the manubrium slightly anterior to the other two branches and ascends to the right. At the upper edge of the right sternoclavicular joint it divides into the right common carotid and right subclavian arteries; it occasionally gives a thyroid ima artery to the thyroid gland.",
+   "notes": [
+    "",
+    "The brachiocephalic trunk is slightly anterior to the other two branches; the left common carotid is slightly posterior to it.",
+    "It ascends to the right; the left common carotid and left subclavian ascend along the left side of the trachea.",
+    "",
+    ""
+   ],
+   "tags": [
+    "brachiocephalic trunk - course and division"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "bct-posterior",
+    "bct-left-of-trachea",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-aorta/07.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A young adult has a constricted aortic lumen, with reduced blood supply to the lower limbs and collateral vessels around the chest wall. The narrowing most likely lies:",
+   "options": [
+    "At the aortic hiatus, level with vertebra TXII",
+    "Between the left common carotid and left subclavian arteries",
+    "Just distal to the origin of the left subclavian artery",
+    "Just proximal to the origin of the brachiocephalic trunk"
+   ],
+   "answer": 2,
+   "why": "This is coarctation of the aorta, a congenital constriction of the lumen just distal to the origin of the left subclavian artery. Supply to the abdomen and lower limbs falls, collateral vessels develop around the chest wall and abdomen, and the heart must pump at higher pressure, which may lead to cardiac failure.",
+   "notes": [
+    "Coarctation lies in the thorax, just past the left subclavian origin, not at the diaphragm.",
+    "Coarctation lies distal to the left subclavian origin, so all three arch branches are spared.",
+    "",
+    "A narrowing before the brachiocephalic trunk would reduce flow to the head and upper limbs too."
+   ],
+   "tags": [
+    "coarctation of the aorta - site"
+   ],
+   "level": "vignette",
+   "sec": "s3",
+   "miss": [
+    "coarctation-at-hiatus",
+    "coarctation-between-branches",
+    null,
+    "coarctation-proximal"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-aorta/07.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In a severe deceleration injury, the aorta tears most often at its fixed points of attachment, which are:",
+   "options": [
+    "The aortic valve",
+    "The origin of the brachiocephalic trunk",
+    "The ligamentum arteriosum",
+    "The point of entry behind the crura of the diaphragm",
+    "The division of the pulmonary trunk"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The aorta has three fixed points: the aortic valve, the ligamentum arteriosum, the remnant of the ductus arteriosus joining the pulmonary trunk to the arch, and its entry behind the crura of the diaphragm. The rest is relatively free, so a deceleration injury such as a road traffic accident tears it at these points.",
+   "notes": [
+    "",
+    "The origin of the brachiocephalic trunk is not one of the three fixed points.",
+    "",
+    "",
+    "The pulmonary trunk divides outside the aorta and is not a fixed point of the aorta."
+   ],
+   "tags": [
+    "aortic trauma - fixed points"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "miss": [
+    null,
+    "bct-fixed-point",
+    null,
+    null,
+    "pulmonary-division-fixed-point"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-aorta/07.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The thoracic aorta:",
+   "options": [
+    "Lies to the right of the vertebral column inferiorly",
+    "Begins at the lower edge of vertebra TIV",
+    "Passes through the aortic hiatus at the lower edge of vertebra TXII",
+    "Lies to the left of the vertebral column superiorly",
+    "Begins at the level of the 2nd right costal cartilage"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The thoracic aorta continues the arch at the lower edge of vertebra TIV and ends in front of the lower edge of TXII, where it passes through the aortic hiatus behind the diaphragm. It lies to the left of the vertebral column above and approaches the midline below, directly in front of the lower thoracic vertebral bodies.",
+   "notes": [
+    "Inferiorly it approaches the midline, in front of the lower thoracic vertebral bodies; it does not cross to the right.",
+    "",
+    "",
+    "",
+    "The 2nd right costal cartilage is where the ascending aorta becomes the arch."
+   ],
+   "tags": [
+    "thoracic aorta - levels and position"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "thoracic-aorta-crosses-right",
+    null,
+    null,
+    null,
+    "ascending-vs-thoracic-start"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-aorta/09.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The azygos vein:",
+   "options": [
+    "Arches over the root of the left lung at about vertebral level TIV",
+    "Arises opposite vertebra LI or LII",
+    "Receives the left superior intercostal vein",
+    "Arches over the root of the right lung at about vertebral level TIV",
+    "Receives the hemiazygos vein, which crosses the midline at about TIX"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The azygos vein arises opposite LI or LII from the right ascending lumbar and right subcostal veins, ascends in the posterior mediastinum and at about TIV arches over the root of the right lung to join the superior vena cava. The hemiazygos vein crosses to it at about TIX, the accessory hemiazygos at about TVIII.",
+   "notes": [
+    "The azygos vein is a right-sided vein and arches over the root of the right lung.",
+    "",
+    "The left superior intercostal vein drains into the left brachiocephalic vein.",
+    "",
+    ""
+   ],
+   "tags": [
+    "azygos vein - origin, arch and tributaries"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "azygos-left-lung",
+    null,
+    "lsiv-into-azygos",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-aorta/09.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 9
+    },
+    {
+     "src": "files/slides/anat1-aorta/11.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The thoracic duct:",
+   "options": [
+    "Enters the thorax through the aortic hiatus, posterior to the aorta",
+    "Ascends between the thoracic aorta on the left and the azygos vein on the right",
+    "Crosses to the left of the midline at vertebral level TV",
+    "Empties into the junction of the right subclavian and right internal jugular veins",
+    "Lies anterior to the esophagus in the posterior mediastinum"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The thoracic duct extends from LII to the root of the neck. It enters the thorax through the aortic hiatus behind the aorta, ascends right of the midline between the thoracic aorta and the azygos vein, behind the esophagus, crosses to the left at TV and empties into the junction of the left subclavian and left internal jugular veins.",
+   "notes": [
+    "",
+    "",
+    "",
+    "It ends on the left side, at the junction of the left subclavian and left internal jugular veins.",
+    "It lies posterior to the esophagus and anterior to the vertebral bodies."
+   ],
+   "tags": [
+    "thoracic duct - course and termination"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    null,
+    null,
+    null,
+    "thoracic-duct-right-termination",
+    "thoracic-duct-anterior-esophagus"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-aorta/11.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 11
+    },
+    {
+     "src": "files/slides/anat1-aorta/12.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which structure of the superior mediastinum does the arrow mark?",
    "target": "thy",
    "options": [
     "Brachiocephalic veins",
@@ -14695,10 +22632,28 @@ SINA.lectures["anat1-aorta"] = {
     "Thymus"
    ],
    "answer": 3,
-   "why": "The arrow points to: Thymus. Behind the manubrium; large in children, atrophies after puberty; may contain ectopic parathyroids."
+   "why": "The arrow points to: Thymus. Behind the manubrium; large in children, atrophies after puberty; may contain ectopic parathyroids.",
+   "notes": [
+    "The brachiocephalic veins box shows the right and left veins joining to form the SVC.",
+    "The aortic arch box lists its three branches.",
+    "The trachea box lies behind the great vessels.",
+    ""
+   ],
+   "tags": [
+    "great vessels schematic - thymus"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "diagram-brachiocephalic-veins",
+    "diagram-aortic-arch",
+    "diagram-trachea",
+    null
+   ],
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Name the vessels at the arrow on this schematic.",
    "target": "bcv",
    "options": [
     "Thymus",
@@ -14707,58 +22662,28 @@ SINA.lectures["anat1-aorta"] = {
     "Posterior structures"
    ],
    "answer": 2,
-   "why": "The arrow points to: Brachiocephalic veins. Formed by internal jugular + subclavian veins; the left crosses behind the manubrium to join the right and form the SVC."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "arch",
-   "options": [
-    "Brachiocephalic veins",
-    "Superior vena cava",
-    "Aortic arch",
-    "Trachea"
+   "why": "The arrow points to: Brachiocephalic veins. Formed by internal jugular + subclavian veins; the left crosses behind the manubrium to join the right and form the SVC.",
+   "notes": [
+    "The thymus box is the most anterior one, behind the manubrium.",
+    "The trachea box lies behind the great vessels.",
+    "",
+    "The most posterior box holds the oesophagus and thoracic duct."
    ],
-   "answer": 2,
-   "why": "The arrow points to: Aortic arch. Begins and ends at the sternal angle level; gives the brachiocephalic trunk, left common carotid and left subclavian arteries."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "tr",
-   "options": [
-    "Aortic arch",
-    "Trachea",
-    "Posterior structures",
-    "Pulmonary trunk"
+   "tags": [
+    "great vessels schematic - brachiocephalic veins"
    ],
-   "answer": 1,
-   "why": "The arrow points to: Trachea. Bifurcates at the sternal angle level."
-  },
-  {
-   "q": "Which element is at the arrow?",
-   "target": "oes",
-   "options": [
-    "Posterior structures",
-    "Thymus",
-    "Trachea",
-    "Aortic arch"
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "diagram-thymus",
+    "diagram-trachea",
+    null,
+    "diagram-posterior-structures"
    ],
-   "answer": 0,
-   "why": "The arrow points to: Posterior structures. Oesophagus and thoracic duct, with the vagus nerves and left recurrent laryngeal nerve."
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
-   "target": "pt",
-   "options": [
-    "Posterior structures",
-    "Brachiocephalic veins",
-    "Pulmonary trunk",
-    "Thymus"
-   ],
-   "answer": 2,
-   "why": "The arrow points to: Pulmonary trunk. From the conus arteriosus; divides at T5-T6 behind the 3rd left costal cartilage."
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "What is shown at the arrow?",
    "target": "svc",
    "options": [
     "Superior vena cava",
@@ -14767,7 +22692,260 @@ SINA.lectures["anat1-aorta"] = {
     "Pulmonary trunk"
    ],
    "answer": 0,
-   "why": "The arrow points to: Superior vena cava. Formed behind the 1st right costal cartilage, enters the RA at the 3rd; receives the azygos vein."
+   "why": "The arrow points to: Superior vena cava. Formed behind the 1st right costal cartilage, enters the RA at the 3rd; receives the azygos vein.",
+   "notes": [
+    "",
+    "The trachea box lies behind the great vessels.",
+    "The brachiocephalic veins box shows the right and left veins joining to form the SVC.",
+    "The pulmonary trunk box shows its division into the right and left pulmonary arteries."
+   ],
+   "tags": [
+    "great vessels schematic - superior vena cava"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "diagram-trachea",
+    "diagram-brachiocephalic-veins",
+    "diagram-pulmonary-trunk"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The arrow points to which great vessel?",
+   "target": "arch",
+   "options": [
+    "Brachiocephalic veins",
+    "Superior vena cava",
+    "Aortic arch",
+    "Trachea"
+   ],
+   "answer": 2,
+   "why": "The arrow points to: Aortic arch. Begins and ends at the sternal angle level; gives the brachiocephalic trunk, left common carotid and left subclavian arteries.",
+   "notes": [
+    "The brachiocephalic veins box shows the right and left veins joining to form the SVC.",
+    "The SVC box runs from the 1st to the 3rd right costal cartilage and receives the azygos vein.",
+    "",
+    "The trachea box lies behind the great vessels."
+   ],
+   "tags": [
+    "great vessels schematic - aortic arch"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "diagram-brachiocephalic-veins",
+    "diagram-superior-vena-cava",
+    null,
+    "diagram-trachea"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Identify the vessel indicated by the arrow.",
+   "target": "pt",
+   "options": [
+    "Posterior structures",
+    "Brachiocephalic veins",
+    "Pulmonary trunk",
+    "Thymus"
+   ],
+   "answer": 2,
+   "why": "The arrow points to: Pulmonary trunk. From the conus arteriosus; divides at T5-T6 behind the 3rd left costal cartilage.",
+   "notes": [
+    "The most posterior box holds the oesophagus and thoracic duct.",
+    "The brachiocephalic veins box shows the right and left veins joining to form the SVC.",
+    "",
+    "The thymus box is the most anterior one, behind the manubrium."
+   ],
+   "tags": [
+    "great vessels schematic - pulmonary trunk"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "diagram-posterior-structures",
+    "diagram-brachiocephalic-veins",
+    null,
+    "diagram-thymus"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A 45-year-old woman has a clot that blocks her inferior vena cava below the heart. Over the following months she stays well, and veins on her trunk enlarge. Through which route does most blood from the lower body now reach the heart?",
+   "options": [
+    "Ascending lumbar veins, thoracic duct, left subclavian vein",
+    "Hemiazygos vein, straight into the right atrium",
+    "Ascending lumbar veins, azygos system, superior vena cava",
+    "Pulmonary veins, then the left atrium",
+    "Internal thoracic veins, then the coronary sinus"
+   ],
+   "answer": 2,
+   "why": "The azygos vein arises from the right ascending lumbar and right subcostal veins, and the hemiazygos from the same veins on the left; the hemiazygos crosses into the azygos. The azygos ascends on the right and arches over the root of the right lung into the superior vena cava. This makes the azygos system a bypass that can return blood from the lower body if the inferior vena cava is blocked.",
+   "notes": [
+    "The thoracic duct carries lymph, not venous blood, from the cisterna chyli to the left venous angle.",
+    "The hemiazygos does not reach the heart: it crosses behind the aorta into the azygos vein.",
+    "",
+    "The pulmonary veins bring blood from the lungs, not from the lower body.",
+    "The coronary sinus drains the heart wall, not the chest wall veins."
+   ],
+   "miss": [
+    "thoracic-duct-veins",
+    "hemiazygos-to-heart",
+    null,
+    "pulmonary-veins-systemic",
+    "coronary-sinus-systemic"
+   ],
+   "tags": [
+    "clinical-case",
+    "Azygos system as a bypass"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "0": [
+     {
+      "q": "What does the thoracic duct carry, and where does it end?",
+      "options": [
+       "Venous blood from the lower body, into the azygos vein",
+       "Lymph, into the junction of the left subclavian and left internal jugular veins",
+       "Lymph, into the superior vena cava at TIV",
+       "Venous blood from the intercostal spaces, into the left brachiocephalic vein"
+      ],
+      "answer": 1,
+      "why": "The thoracic duct is the main lymph channel. It starts at the cisterna chyli at LII, enters the thorax through the aortic hiatus, ascends behind the oesophagus, crosses to the left at TV and ends at the junction of the left subclavian and left internal jugular veins.",
+      "notes": [
+       "It carries lymph, and it does not drain into the azygos vein.",
+       "",
+       "The azygos vein, not the thoracic duct, joins the superior vena cava at about TIV.",
+       "This describes intercostal veins, not the duct."
+      ],
+      "tags": [
+       "Thoracic duct"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man is stabbed just behind the upper edge of his right sternoclavicular joint, where the brachiocephalic trunk divides. Which arteries arise from the trunk there and are at risk? (choose all)",
+   "options": [
+    "Right common carotid artery",
+    "Right subclavian artery",
+    "Left common carotid artery",
+    "Left subclavian artery",
+    "Right coronary artery"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The brachiocephalic trunk is the branch of the arch that ascends to the right, behind the manubrium. It divides at the upper edge of the right sternoclavicular joint into the right common carotid and right subclavian arteries. The left common carotid and left subclavian arise separately from the arch, and the coronary arteries arise from the ascending aorta.",
+   "notes": [
+    "",
+    "",
+    "The left common carotid arises directly from the arch and runs up the left side of the trachea.",
+    "The left subclavian arises directly from the arch and supplies the left upper limb.",
+    "The right coronary arises from the right aortic sinus of the ascending aorta, inside the pericardial sac."
+   ],
+   "miss": [
+    null,
+    null,
+    "left-carotid-from-trunk",
+    "left-subclavian-from-trunk",
+    "coronary-from-arch"
+   ],
+   "tags": [
+    "clinical-case",
+    "Brachiocephalic trunk"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "3": [
+     {
+      "q": "Which arch branch is the main supply of the left upper limb, and where does it arise?",
+      "options": [
+       "Left subclavian artery, directly from the arch",
+       "Left subclavian artery, from the brachiocephalic trunk",
+       "Left common carotid artery, from the brachiocephalic trunk",
+       "Brachiocephalic trunk, which divides behind the left sternoclavicular joint"
+      ],
+      "answer": 0,
+      "why": "The left subclavian artery arises from the arch just left of and slightly behind the left common carotid, runs along the left side of the trachea and is the main supply of the left upper limb. The brachiocephalic trunk serves only the right side.",
+      "notes": [
+       "",
+       "The brachiocephalic trunk divides on the right; the left subclavian has its own origin.",
+       "The left common carotid also arises directly from the arch, and it does not supply the limb.",
+       "The trunk divides behind the right sternoclavicular joint, not the left."
+      ],
+      "tags": [
+       "Left subclavian artery"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 58-year-old man with long-standing vascular disease develops a sudden tearing chest pain. Imaging shows a dissection, a split between the intima and media, starting in the ascending aorta just above the aortic valve. Minutes later his ECG shows a myocardial infarction. Why can a dissection at this site cause an infarction?",
+   "options": [
+    "The coronary arteries arise from the arch, beside the brachiocephalic trunk",
+    "The coronary sinus opens into the ascending aorta and is torn",
+    "The pulmonary trunk shares a sheath with the ascending aorta and supplies the heart muscle",
+    "The coronary arteries arise from sinuses just above the valve, so the false channel can cut off their flow",
+    "The ligamentum arteriosum is torn and pulls on the heart"
+   ],
+   "answer": 3,
+   "why": "Just above the aortic valve the ascending aorta has three sinuses, and the right and left coronary arteries arise from the right and left ones. A dissection in this segment creates a false channel that can block the coronary origins and stop blood flow to the heart muscle. A dissection in the arch can instead cut off the arteries to the brain and cause a stroke.",
+   "notes": [
+    "The coronary arteries arise from the ascending aorta, inside the pericardial sac; the arch gives the vessels to the head and upper limbs.",
+    "The coronary sinus is a vein that drains the heart wall into the right atrium.",
+    "The pulmonary trunk shares a sheath with the ascending aorta but carries deoxygenated blood to the lungs.",
+    "",
+    "The ligamentum arteriosum is a fixed point where deceleration tears occur; it does not supply the heart."
+   ],
+   "miss": [
+    "coronary-from-arch",
+    "coronary-sinus-in-aorta",
+    "pulmonary-trunk-supplies-heart",
+    null,
+    "ligamentum-infarct"
+   ],
+   "tags": [
+    "clinical-case",
+    "Aortic dissection and the coronary arteries"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {
+    "0": [
+     {
+      "q": "From which part of the aorta do the coronary arteries arise?",
+      "options": [
+       "The right and left aortic sinuses of the ascending aorta",
+       "The arch of the aorta",
+       "The posterior aortic sinus only",
+       "The thoracic aorta at TIV"
+      ],
+      "answer": 0,
+      "why": "The ascending aorta bulges just above the valve cusps into posterior, right and left aortic sinuses. The right coronary artery arises from the right sinus and the left coronary artery from the left sinus.",
+      "notes": [
+       "",
+       "The arch gives the brachiocephalic trunk, left common carotid and left subclavian arteries.",
+       "No coronary artery arises from the posterior sinus.",
+       "The thoracic aorta gives posterior intercostal, bronchial and oesophageal branches."
+      ],
+      "tags": [
+       "Aortic sinuses"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -14916,7 +23094,12 @@ SINA.lectures["anat1-aorta"] = {
    "t": "clinic",
    "html": "<strong>Thymus</strong> is large in children and atrophies after puberty; ectopic <strong>parathyroids</strong> can hide there (same 3rd pharyngeal pouch origin)."
   }
- ]
+ ],
+ "examProfile": {
+  "weight": 0.08,
+  "target": 19,
+  "styleNote": "Four Anatomy 1 exam questions: a short topic stem ending in a colon ('The arch of the aorta:', 'The superior vena cava drains blood from:'), five options, choose all with two to four right. Wrong lines move a branch to the wrong vessel (pulmonary arteries from the aorta, right common carotid from the arch), give a vein to an artery, or put the lungs in the mediastinum. New questions keep that style for the great vessels, thymus, azygos system and thoracic duct, with wrong lines that swap right and left, anterior and posterior, or a costal or vertebral level."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["anat1-respiratory"] = {
@@ -14930,18 +23113,33 @@ SINA.lectures["anat1-respiratory"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p>The <strong>lungs</strong>, organs of gas exchange, lie on each side of the mediastinum in the pleural cavities, attached to the trachea and heart by their roots. The <strong>pulmonary circulation</strong> brings deoxygenated blood to the respiratory tissue (pulmonary arteries from the right ventricle; oxygenated blood returns in the pulmonary veins to the left atrium), while <strong>bronchial vessels</strong> nourish the non-respiratory tissue with oxygenated blood. <strong>Parasympathetic</strong> innervation causes <strong>bronchoconstriction</strong>.</p>"
+   "title": "Lungs in the thorax: regions, circulation and innervation",
+   "html": "<p>The two <strong>lungs</strong> are the organs of gas exchange. They lie on either side of the <strong>mediastinum</strong> (the median partition holding the heart, esophagus, trachea, major nerves and major systemic vessels), each inside its own <strong>pleural cavity</strong>, and are attached to the trachea and heart by their <strong>roots</strong>.</p>\n<table><tr><th>Region of the lung</th><th>What it faces</th></tr>\n<tr><td>Costal surface</td><td>Large convex area against the inner surface of the ribs</td></tr>\n<tr><td>Mediastinal surface</td><td>Medial, concave; holds the root and hilum (main bronchus, pulmonary artery and veins, nerves, lymphatics); related to the heart</td></tr>\n<tr><td>Diaphragmatic surface (base)</td><td>Convex upward, resting on the domed diaphragm</td></tr>\n<tr><td>Apex</td><td>Projects into the root of the neck; crossed anteriorly by the subclavian artery and vein</td></tr></table>\n<table><tr><th>Two circulations</th><th>Blood</th><th>Route and role</th></tr>\n<tr><td>Pulmonary</td><td>Deoxygenated in the arteries, oxygenated in the veins</td><td>Right ventricle → pulmonary trunk → pulmonary arteries → respiratory tissue; pulmonary veins → left atrium</td></tr>\n<tr><td>Bronchial</td><td>Oxygenated</td><td>Branches of the thoracic aorta nourish the non-respiratory tissue: bronchial walls and glands, walls of large vessels, visceral pleura</td></tr></table>\n<p><strong>Innervation:</strong> parasympathetic fibres to the lung cause <strong>bronchoconstriction</strong>, narrowing the airways; dilation of the airways is the opposite, sympathetic effect.</p>"
   },
   {
    "id": "s1",
-   "title": "Trachea and bronchi",
-   "html": "<p>The trachea runs from the larynx into the thorax and bifurcates into the <strong>right and left main bronchi at T4-T5</strong>. The <strong>right main bronchus</strong> gives <strong>three</strong> lobar (secondary) bronchi (superior, middle, inferior); the <strong>left</strong> gives <strong>two</strong>. Each lobar bronchus divides into <strong>segmental (tertiary)</strong> bronchi, then bronchioles ending in <strong>alveolar sacs</strong>.</p>"
+   "title": "Trachea, bronchi and bronchopulmonary segments",
+   "html": "<p>The <strong>trachea</strong> is a flexible tube that continues the larynx from vertebral level <strong>CVI</strong> in the lower neck to <strong>TIV/V</strong> in the mediastinum, where it bifurcates into the right and left main (primary, principal) bronchi. It lies in front of the esophagus and the vertebral column, medial to both lungs.</p>\n<ul><li><strong>C-shaped cartilage rings</strong>, open posteriorly, hold it open; the <strong>posterior wall</strong> is mainly <strong>smooth muscle</strong>.</li>\n<li>The <strong>lowest tracheal ring</strong> carries the <strong>carina</strong>, a hook projecting backwards in the midline between the origins of the two main bronchi.</li>\n<li>Each main bronchus enters the root and passes through the hilum. The <strong>right main bronchus is wider and more vertical</strong>, so inhaled foreign bodies lodge more often on the right.</li></ul>\n<table><tr><th>Order</th><th>Name</th><th>Supplies</th></tr>\n<tr><td>Primary</td><td>Main bronchus</td><td>One lung</td></tr>\n<tr><td>Secondary</td><td>Lobar bronchus: right 3 (superior, middle, inferior), left 2 (superior, inferior)</td><td>One lobe; the right superior lobar bronchus arises within the root</td></tr>\n<tr><td>Tertiary</td><td>Segmental bronchus</td><td>One bronchopulmonary segment</td></tr>\n<tr><td>Then</td><td>Bronchioles → alveolar sacs</td><td>Respiratory surfaces, where gases are exchanged</td></tr></table>\n<p>Bronchi are held open by <strong>discontinuous cartilage plates</strong>; <strong>bronchioles have none</strong>.</p>\n<p>A <strong>bronchopulmonary segment</strong> is the area supplied by one <strong>segmental bronchus</strong> and its accompanying <strong>pulmonary artery branch</strong>. It is an irregular cone, <strong>apex</strong> at the origin of the segmental bronchus and <strong>base</strong> projected onto the lung surface; <strong>pulmonary vein tributaries run between segments</strong>, around their margins. It is the smallest functionally independent region and the smallest area that can be <strong>surgically removed</strong> without affecting its neighbours. The lecture counts <strong>ten segments in each lung</strong>.</p>"
   },
   {
    "id": "s2",
-   "title": "Lungs: shape, surfaces and lobes",
-   "html": "<p>Each lung is a half-cone with a <strong>base</strong> on the diaphragm, an <strong>apex</strong> rising above rib 1 into the neck (crossed in front by the subclavian artery and vein), a <strong>costal</strong> surface against the ribs, a <strong>mediastinal</strong> surface with the <strong>hilum</strong>, and three borders (sharp inferior and anterior, rounded posterior). Neighbouring structures (heart, great vessels, ribs) indent the lung surfaces. The <strong>root</strong> (main bronchus, pulmonary artery and veins, nerves, lymphatics) is sleeved by mediastinal pleura reflecting into visceral pleura; the outlined area is the <strong>hilum</strong>. <strong>Right lung</strong>: <strong>three lobes</strong> (superior, middle, inferior) separated by the <strong>oblique</strong> and <strong>horizontal</strong> fissures; shorter and wider because the right dome is higher, but slightly larger overall. <strong>Left lung</strong>: <strong>two lobes</strong> (superior, inferior) separated by the <strong>oblique fissure</strong> (along rib 6); instead of a middle lobe it has the <strong>cardiac notch</strong> and the <strong>lingula</strong>, an extension of the superior lobe.</p>"
+   "title": "Lungs: shape, surfaces, borders and lobes",
+   "html": "<p>Each lung is a <strong>half-cone</strong>: a base, an apex, two surfaces and three borders. The <strong>base</strong> sits on the diaphragm; the <strong>apex</strong> rises above rib I into the root of the neck, where the <strong>subclavian artery and vein</strong> arch over the superior lobe and the dome of cervical pleura on their way to the axilla. The <strong>costal surface</strong> lies against the ribs and intercostal spaces; the <strong>mediastinal (medial) surface</strong> lies against the mediastinum in front and the vertebral column behind, and holds the hilum.</p>\n<table><tr><th>Border</th><th>Shape</th><th>Separates</th></tr>\n<tr><td>Inferior</td><td>Sharp</td><td>Base from costal surface</td></tr>\n<tr><td>Anterior</td><td>Sharp</td><td>Costal from medial surface</td></tr>\n<tr><td>Posterior</td><td>Smooth, rounded</td><td>Costal from medial surface</td></tr></table>\n<p>Neighbouring structures <strong>indent</strong> the lung: the heart and great vessels the medial surface, the ribs the costal surface; disease of one structure can affect the other. Each lobe has its own covering of <strong>visceral pleura</strong>, which dips in almost to the hilum to form the <strong>fissures</strong>, so the lobes move freely against each other.</p>\n<table><tr><th></th><th>Right lung</th><th>Left lung</th></tr>\n<tr><td>Size and shape</td><td>Shorter (higher right dome) and wider (heart bulges left); slightly larger overall</td><td>Smaller, longer and narrower</td></tr>\n<tr><td>Lobes</td><td>3: superior, middle, inferior</td><td>2: superior, inferior</td></tr>\n<tr><td>Fissures</td><td>Oblique: inferior lobe from superior and middle; horizontal: superior from middle</td><td>Oblique only, along rib VI, slightly more oblique than the right</td></tr>\n<tr><td>Instead of a middle lobe</td><td>-</td><td>Cardiac notch and the <strong>lingula</strong>, a tongue from the lower anterior border of the superior lobe, over the heart bulge into the left costomediastinal recess</td></tr>\n<tr><td>Lobes and walls</td><td>Superior: upper anterolateral wall, apex into the neck; middle: lower anterior and lateral wall; inferior: posterior and inferior walls</td><td>Superior: upper anterolateral wall, apex into the neck; inferior: posterior and inferior walls</td></tr>\n<tr><td>Medial surface touches</td><td>Heart, IVC, SVC, azygos vein, esophagus</td><td>Heart, aortic arch, thoracic aorta, esophagus</td></tr></table>\n<p>Both lungs are surrounded by pleura; the pericardium surrounds the heart, not the lung.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Root and hilum: contents, vessels and nerves",
+   "html": "<p>The <strong>root</strong> is a short tubular bundle of structures attaching the lung to the mediastinum, sleeved by <strong>mediastinal pleura</strong> that reflects onto the lung as visceral pleura. The area this reflection outlines on the medial surface is the <strong>hilum</strong>, where structures enter and leave. Below the root, a thin blade-like fold of pleura, the <strong>pulmonary ligament</strong>, runs from the hilum to the mediastinum; it may stabilise the inferior lobe and allows the root to move down and up in breathing.</p>\n<p><strong>Each root and hilum contain:</strong> one pulmonary artery, <strong>two pulmonary veins</strong>, a main bronchus, bronchial vessels, nerves and lymphatics, all of its own side. Arrangement: <strong>artery superior, veins inferior, bronchus somewhat posterior</strong>. The venae cavae and azygos vein touch the medial surface of the right lung but are not hilar structures.</p>\n<p><strong>Nerves at the root:</strong> the <strong>phrenic nerves</strong> pass immediately <strong>anterior</strong> to the roots (then on to supply the diaphragm), the <strong>vagus nerves</strong> immediately <strong>posterior</strong>.</p>\n<table><tr><th>Vessel</th><th>Origin and course</th><th>Relations and branches</th></tr>\n<tr><td>Pulmonary arteries</td><td>From the pulmonary trunk; carry deoxygenated blood from the right ventricle</td><td></td></tr>\n<tr><td>Right pulmonary artery</td><td>Longer; crosses the mediastinum horizontally</td><td>Anterior and slightly inferior to the tracheal bifurcation, anterior to the right main bronchus; posterior to the ascending aorta, SVC and upper right pulmonary vein. In the root: large branch to the superior lobe; in the hilum: second (recurrent) branch to the superior lobe, then divides for the middle and inferior lobes</td></tr>\n<tr><td>Left pulmonary artery</td><td>Shorter</td><td>Anterior to the descending aorta, posterior to the superior pulmonary vein; branches within the lung</td></tr>\n<tr><td>Pulmonary veins</td><td>A superior and an inferior on each side; begin at the hilum, pass through the root</td><td>Carry oxygenated blood and drain at once into the <strong>left atrium</strong></td></tr>\n<tr><td>Bronchial arteries</td><td>From the thoracic aorta or a branch: <strong>one right</strong>, usually from the <strong>third posterior intercostal artery</strong>; <strong>two left</strong>, from the anterior surface of the thoracic aorta (superior at TV, inferior below the left bronchus)</td><td>Run on the <strong>posterior surfaces of the bronchi</strong>; with the bronchial veins form the nutritive system (bronchial walls and glands, walls of large vessels, visceral pleura); interconnect with pulmonary vessels in the lung</td></tr></table>"
+  },
+  {
+   "id": "s4",
+   "title": "Pleural cavities, pleura and recesses",
+   "html": "<p>One <strong>pleural cavity</strong> lies on each side of the mediastinum, which forms its <strong>medial wall</strong>. Superiorly it extends <strong>above rib I</strong>; inferiorly to just <strong>above the costal margin</strong>. It is lined by <strong>pleura</strong>: mesothelium (a single layer of flat cells) plus supporting connective tissue.</p>\n<ul><li><strong>Parietal pleura</strong> lines the walls of the cavity; <strong>visceral pleura</strong> reflects from the mediastinum along the root and adheres to and covers the lung.</li>\n<li>The cavity is only a <strong>potential space</strong> between the two layers with a <strong>very thin layer of serous fluid</strong>, so the lung slides freely over the wall.</li></ul>\n<table><tr><th>Part of parietal pleura</th><th>Lines</th></tr>\n<tr><td>Costal</td><td>Ribs and intercostal spaces</td></tr>\n<tr><td>Diaphragmatic</td><td>Diaphragm</td></tr>\n<tr><td>Mediastinal</td><td>Mediastinum (it sleeves the root, then becomes visceral pleura)</td></tr>\n<tr><td>Cervical pleura (dome, cupola)</td><td>Cervical extension of the cavity, in the root of the neck</td></tr></table>\n<p>The <strong>suprapleural membrane</strong> covers the cupola: attached laterally to the <strong>medial margin of rib I</strong> and behind to the <strong>transverse process of CVII</strong>; fibres of the scalene muscles keep it taut (the slide spells it \"taught\"). It gives apical support to the pleural cavity in the root of the neck.</p>\n<p><strong>Recesses</strong> are parts of the cavity the lung does not fill, where two layers of parietal pleura meet. The lung expands into them usually only in <strong>forced inspiration</strong>; fluid collects in them and can be aspirated from them.</p>\n<table><tr><th>Recess</th><th>Between</th><th>Notes</th></tr>\n<tr><td>Costomediastinal</td><td>Costal and mediastinal pleura, anteriorly, each side</td><td>Larger on the left, over the heart; the lingula projects into it</td></tr>\n<tr><td>Costodiaphragmatic</td><td>Costal and diaphragmatic pleura, inferiorly</td><td><strong>Largest and clinically most important</strong>; the gap between the lung margin and the pleural margin; <strong>deepest after forced expiration</strong>, <strong>shallowest after forced inspiration</strong></td></tr></table>\n<table><tr><th>Line (quiet respiration)</th><th>Inferior margin of lung</th><th>Inferior margin of pleura</th></tr>\n<tr><td>Midclavicular</td><td>Rib VI</td><td>Rib VIII</td></tr>\n<tr><td>Midaxillary</td><td>Rib VIII</td><td>Rib X</td></tr>\n<tr><td>Vertebral column</td><td>TX</td><td>TXII</td></tr></table>\n<p>In expiration the lower margin of the lung rises and the costodiaphragmatic recess becomes larger.</p>"
+  },
+  {
+   "id": "s5",
+   "title": "Respiration: inspiration and expiration",
+   "html": "<p>Breathing is mechanical: the volume of the thoracic cavity changes, pressure changes inversely, and gas flows down its pressure gradient through the trachea, the single opening of a closed box. The thoracic skeleton, wall muscles, bronchial tree and pulmonary circulation all take part.</p>\n<table><tr><th>Phase</th><th>Muscles</th><th>What happens</th></tr>\n<tr><td>Inspiration</td><td>Diaphragm and intercostals (active)</td><td>The domed diaphragm contracts and <strong>flattens</strong>, raising the vertical dimension; the <strong>external intercostals</strong> lift the rib cage and pull the sternum forward, widening it laterally and front to back. Pressure in the lungs falls below atmospheric and air rushes in.</td></tr>\n<tr><td>Quiet expiration</td><td>None needed: <strong>largely passive</strong></td><td>Inspiratory muscles relax, the diaphragm rises, the rib cage descends and the stretched lungs <strong>recoil</strong> by the elasticity of lungs and wall; thoracic and lung volumes fall, alveolar pressure rises above atmospheric and air flows out.</td></tr>\n<tr><td>Forced expiration</td><td><strong>Active</strong>: external and internal obliques, transversus and rectus abdominis</td><td>Raised intra-abdominal pressure pushes the abdominal organs and diaphragm up, and the same muscles depress the rib cage; thoracic volume falls and pressure in the lungs rises, forcing air out.</td></tr></table>\n<p>Slide 47 says forced expiration works by \"increasing pleural volume\"; in fact thoracic and pleural volume decrease, which is what raises the pressure in the lungs.</p>"
   }
  ],
  "exam": [
@@ -14953,7 +23151,12 @@ SINA.lectures["anat1-respiratory"] = {
   "Lung: base, apex above rib 1, costal and mediastinal surfaces, hilum.",
   "Root: bronchus, pulmonary artery and veins, nerves, lymphatics.",
   "Right lung: 3 lobes, oblique + horizontal fissures.",
-  "Left lung: 2 lobes, oblique fissure, cardiac notch, lingula."
+  "Left lung: 2 lobes, oblique fissure, cardiac notch, lingula.",
+  "Hilum: artery superior, veins inferior, bronchus posterior; phrenic anterior, vagus posterior to the root.",
+  "Parietal pleura: costal, diaphragmatic, mediastinal, cervical (cupola).",
+  "Lung margin rib VI / VIII / TX; pleural margin rib VIII / X / TXII.",
+  "Costodiaphragmatic recess: largest; deepest after forced expiration.",
+  "Quiet expiration passive; forced expiration active (abdominal muscles)."
  ],
  "visual": {
   "kind": "model",
@@ -14970,7 +23173,7 @@ SINA.lectures["anat1-respiratory"] = {
       "Trachea → bifurcation",
       "at T4-T5"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 45.5
     },
     "rb": {
@@ -14979,7 +23182,7 @@ SINA.lectures["anat1-respiratory"] = {
       "Right main bronchus →",
       "3 lobar bronchi"
      ],
-     "lx": 140.0,
+     "lx": 140,
      "ly": 135.5
     },
     "lb": {
@@ -14988,7 +23191,7 @@ SINA.lectures["anat1-respiratory"] = {
       "Left main bronchus →",
       "2 lobar bronchi"
      ],
-     "lx": 620.0,
+     "lx": 620,
      "ly": 135.5
     },
     "rl": {
@@ -14997,8 +23200,8 @@ SINA.lectures["anat1-respiratory"] = {
       "Right lung: superior, middle,",
       "inferior; oblique + horizontal"
      ],
-     "lx": 140.0,
-     "ly": 238.0
+     "lx": 140,
+     "ly": 238
     },
     "ll": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"520\" y=\"210\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -15006,8 +23209,8 @@ SINA.lectures["anat1-respiratory"] = {
       "Left lung: superior (lingula),",
       "inferior; oblique fissure"
      ],
-     "lx": 620.0,
-     "ly": 238.0
+     "lx": 620,
+     "ly": 238
     },
     "seg": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"280\" y=\"210\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -15015,16 +23218,16 @@ SINA.lectures["anat1-respiratory"] = {
       "Segmental bronchi →",
       "bronchioles → alveoli"
      ],
-     "lx": 380.0,
-     "ly": 238.0
+     "lx": 380,
+     "ly": 238
     }
    },
    "arrows": {
     "tr": [
      {
       "t": [
-       280.0,
-       28.0
+       280,
+       28
       ],
       "d": [
        -70,
@@ -15036,8 +23239,8 @@ SINA.lectures["anat1-respiratory"] = {
     "rb": [
      {
       "t": [
-       40.0,
-       118.0
+       40,
+       118
       ],
       "d": [
        -70,
@@ -15049,8 +23252,8 @@ SINA.lectures["anat1-respiratory"] = {
     "lb": [
      {
       "t": [
-       520.0,
-       118.0
+       520,
+       118
       ],
       "d": [
        -70,
@@ -15062,8 +23265,8 @@ SINA.lectures["anat1-respiratory"] = {
     "rl": [
      {
       "t": [
-       40.0,
-       218.0
+       40,
+       218
       ],
       "d": [
        -70,
@@ -15075,8 +23278,8 @@ SINA.lectures["anat1-respiratory"] = {
     "ll": [
      {
       "t": [
-       520.0,
-       218.0
+       520,
+       218
       ],
       "d": [
        -70,
@@ -15088,8 +23291,8 @@ SINA.lectures["anat1-respiratory"] = {
     "seg": [
      {
       "t": [
-       280.0,
-       218.0
+       280,
+       218
       ],
       "d": [
        -70,
@@ -15103,68 +23306,47 @@ SINA.lectures["anat1-respiratory"] = {
  },
  "mcqs": [
   {
-   "q": "Which vessels nourish the non-respiratory tissue of the lung?",
+   "q": "The trachea:",
    "options": [
-    "Intercostal arteries",
-    "Pulmonary arteries",
-    "Pulmonary veins",
-    "Bronchial arteries"
+    "is held open by C-shaped transverse cartilage rings embedded in its wall",
+    "bifurcates into the right and left primary bronchi at the T4–T5 vertebral level",
+    "is posterior to the esophagus",
+    "The posterior wall of the trachea is composed mainly of smooth muscle",
+    "courses from the larynx into the thorax"
    ],
-   "answer": 3,
-   "why": "Oxygenated blood.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-respiratory/07.jpg",
-     "lec": "Thorax part 8: lungs and respiratory",
-     "n": 7
-    },
-    {
-     "src": "files/slides/anat1-respiratory/10.jpg",
-     "lec": "Thorax part 8: lungs and respiratory",
-     "n": 10
-    }
+   "answers": [
+    0,
+    1,
+    3,
+    4
    ],
+   "multi": true,
+   "why": "The trachea runs from the larynx, at vertebral level CVI, into the thorax and divides into the right and left main bronchi at TIV/V. C-shaped cartilage rings, open posteriorly, hold it open, and its posterior wall is mainly smooth muscle. The esophagus lies behind the trachea, not in front of it.",
    "notes": [
-    "Supply the wall.",
-    "Carry blood for gas exchange.",
-    "Carry blood back to the heart.",
-    "Bronchial arteries."
-   ]
-  },
-  {
-   "q": "Parasympathetic stimulation of the lung causes:",
-   "options": [
-    "No effect",
-    "Bronchodilation",
-    "Vasodilation only",
-    "Bronchoconstriction"
+    "",
+    "",
+    "The esophagus lies posterior to the trachea, against its muscular back wall.",
+    "",
+    ""
    ],
-   "answer": 3,
-   "why": "Via the vagus nerve.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-respiratory/10.jpg",
-     "lec": "Thorax part 8: lungs and respiratory",
-     "n": 10
-    }
+   "tags": [
+    "trachea - course and level",
+    "trachea - cartilage rings"
    ],
-   "notes": [
-    "Vagus has effects.",
-    "Sympathetic.",
-    "Not the main effect.",
-    "Vagus: constriction."
-   ]
-  },
-  {
-   "q": "The trachea bifurcates at the level of:",
-   "options": [
-    "T4-T5",
-    "T8",
-    "T2",
-    "C6"
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    "trachea-esophagus-order",
+    null,
+    null
    ],
-   "answer": 0,
-   "why": "Sternal angle.",
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
    "slides": [
     {
      "src": "files/slides/anat1-respiratory/08.jpg",
@@ -15172,81 +23354,104 @@ SINA.lectures["anat1-respiratory"] = {
      "n": 8
     }
    ],
-   "notes": [
-    "T4-T5, sternal angle.",
-    "Too low.",
-    "Too high.",
-    "Where the trachea begins."
-   ]
+   "followUps": {}
   },
   {
-   "q": "How many lobar bronchi arise from the right main bronchus?",
+   "q": "The trachea:",
    "options": [
-    "3",
-    "4",
-    "2",
-    "10"
+    "courses posterior to the ascending aorta",
+    "courses medial to the left lung",
+    "courses medial to the right lung",
+    "is posterior to the vertebral body of the 4th thoracic vertebra, T4",
+    "bifurcates in the mediastinum"
    ],
-   "answer": 0,
-   "why": "Superior, middle, inferior.",
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The trachea descends in the mediastinum, between the two lungs, so it is medial to both, and divides there at TIV/V. The right pulmonary artery passes in front of the bifurcation and behind the ascending aorta, so the trachea lies posterior to the ascending aorta. It lies in front of the vertebral column, never behind a vertebral body.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The trachea lies anterior to the vertebral bodies, with the esophagus between them.",
+    ""
+   ],
+   "tags": [
+    "trachea - relations"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    null,
+    "trachea-vertebra-relation",
+    null
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
    "slides": [
-    {
-     "src": "files/slides/anat1-respiratory/08.jpg",
-     "lec": "Thorax part 8: lungs and respiratory",
-     "n": 8
-    },
     {
      "src": "files/slides/anat1-respiratory/25.jpg",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 25
     }
    ],
-   "notes": [
-    "Three: superior, middle, inferior.",
-    "Too many.",
-    "Left lung.",
-    "Segmental bronchi."
-   ]
+   "followUps": {}
   },
   {
-   "q": "Gas exchange takes place in the:",
+   "q": "The left lung:",
    "options": [
-    "Trachea",
-    "Alveolar sacs",
-    "Main bronchi",
-    "Segmental bronchi"
+    "Is surrounded by the pleura",
+    "has three lobes and two fissures",
+    "contains the oblique fissure",
+    "has a half-cone shape with a base, apex, two surfaces, and three borders",
+    "lateral or costal surface lies adjacent to the heart"
    ],
-   "answer": 1,
-   "why": "At the end of the bronchioles.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-respiratory/08.jpg",
-     "lec": "Thorax part 8: lungs and respiratory",
-     "n": 8
-    }
+   "answers": [
+    0,
+    2,
+    3
    ],
+   "multi": true,
+   "why": "The left lung lies in the left pleural cavity, has two lobes split by a single oblique fissure, and, like the right, is a half-cone with a base, an apex, two surfaces and three borders. The heart lies against its mediastinal surface; the costal surface faces the ribs and intercostal spaces.",
    "notes": [
-    "Conducting airway.",
-    "Alveolar sacs.",
-    "Conducting airway.",
-    "Conducting airway."
-   ]
-  },
-  {
-   "q": "The apex of the lung:",
-   "options": [
-    "Lies below rib 2",
-    "Touches the diaphragm",
-    "Projects above rib 1 into the neck",
-    "Is on the mediastinal surface"
+    "",
+    "Three lobes and two fissures belong to the right lung; the left has two lobes and only the oblique fissure.",
+    "",
+    "",
+    "The costal surface faces the ribs and intercostal spaces; the heart indents the mediastinal surface."
    ],
-   "answer": 2,
-   "why": "Crossed by subclavian vessels.",
+   "tags": [
+    "left lung - lobes and fissures",
+    "lung - shape and surfaces"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "left-lung-lobes",
+    null,
+    null,
+    "costal-vs-mediastinal-surface"
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/05.jpg",
+     "src": "files/slides/anat1-respiratory/09.jpg",
      "lec": "Thorax part 8: lungs and respiratory",
-     "n": 5
+     "n": 9
     },
     {
      "src": "files/slides/anat1-respiratory/11.jpg",
@@ -15254,121 +23459,66 @@ SINA.lectures["anat1-respiratory"] = {
      "n": 11
     }
    ],
-   "notes": [
-    "Higher.",
-    "That is the base.",
-    "Above rib 1, in the neck.",
-    "That holds the hilum."
-   ]
+   "followUps": {}
   },
   {
-   "q": "The hilum of the lung is found on the:",
+   "q": "The right lung:",
    "options": [
-    "Diaphragmatic surface",
-    "Mediastinal surface",
-    "Apex",
-    "Costal surface"
+    "Is larger than the left lung",
+    "horizontal fissure separates the inferior lobe from the superior lobe",
+    "is surrounded by the pleura",
+    "has three lobes and two fissures",
+    "mediastinal surface lies adjacent to the heart, the inferior vena cava, superior vena cava, azygos vein, and esophagus"
    ],
-   "answer": 1,
-   "why": "Where the root enters.",
+   "answers": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The right lung is slightly larger than the left because the heart bulges more to the left. It has three lobes and two fissures, lies in the right pleural cavity, and its medial surface touches the heart, both venae cavae, the azygos vein and the esophagus. The horizontal fissure separates the superior lobe from the middle lobe; the oblique fissure is the one that bounds the inferior lobe.",
+   "notes": [
+    "",
+    "The horizontal fissure separates the superior lobe from the middle lobe; the oblique fissure separates the inferior lobe from the other two.",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "right lung - lobes and fissures",
+    "right lung - medial relations"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    "horizontal-vs-oblique-fissure",
+    null,
+    null,
+    null
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/05.jpg",
+     "src": "files/slides/anat1-respiratory/10.jpg",
      "lec": "Thorax part 8: lungs and respiratory",
-     "n": 5
+     "n": 10
     },
-    {
-     "src": "files/slides/anat1-respiratory/11.jpg",
-     "lec": "Thorax part 8: lungs and respiratory",
-     "n": 11
-    }
-   ],
-   "notes": [
-    "The base.",
-    "Mediastinal surface.",
-    "Not there.",
-    "Faces the ribs."
-   ]
-  },
-  {
-   "q": "Which fissure is found only in the right lung?",
-   "options": [
-    "Oblique",
-    "Both",
-    "Neither",
-    "Horizontal"
-   ],
-   "answer": 3,
-   "why": "Separates superior and middle lobes.",
-   "slides": [
     {
      "src": "files/slides/anat1-respiratory/14.jpg",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 14
     }
    ],
-   "notes": [
-    "Both lungs.",
-    "Only the right.",
-    "One exists.",
-    "Right only."
-   ]
+   "followUps": {}
   },
   {
-   "q": "The lingula belongs to the:",
-   "options": [
-    "Right superior lobe",
-    "Left superior lobe",
-    "Left inferior lobe",
-    "Right middle lobe"
-   ],
-   "answer": 1,
-   "why": "Equivalent of the middle lobe.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-respiratory/09.jpg",
-     "lec": "Thorax part 8: lungs and respiratory",
-     "n": 9
-    },
-    {
-     "src": "files/slides/anat1-respiratory/25.jpg",
-     "lec": "Thorax part 8: lungs and respiratory",
-     "n": 25
-    }
-   ],
-   "notes": [
-    "Not that one.",
-    "Left superior lobe.",
-    "Not that lobe.",
-    "Right lung."
-   ]
-  },
-  {
-   "q": "Why is the right lung shorter?",
-   "options": [
-    "The liver is absent",
-    "Higher right dome",
-    "It has fewer lobes",
-    "The heart is on the right"
-   ],
-   "answer": 1,
-   "why": "It is also wider.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-respiratory/09.jpg",
-     "lec": "Thorax part 8: lungs and respiratory",
-     "n": 9
-    }
-   ],
-   "notes": [
-    "The liver is there.",
-    "Higher right dome (liver).",
-    "It has more lobes.",
-    "Heart is on the left."
-   ]
-  },
-  {
-   "q": "Which element is at the arrow?",
+   "q": "Which part of the airway is highlighted in the scheme?",
    "target": "tr",
    "options": [
     "Right lung",
@@ -15377,10 +23527,234 @@ SINA.lectures["anat1-respiratory"] = {
     "Left main bronchus"
    ],
    "answer": 2,
-   "why": "The arrow points to: Trachea. From the larynx to the bifurcation at the T4-T5 level (sternal angle)."
+   "why": "The arrow points to: Trachea. From the larynx to the bifurcation at the T4-T5 level (sternal angle).",
+   "notes": [
+    "The lungs are the bottom row of the scheme, after the bronchi.",
+    "The main bronchi start below the bifurcation, one on each side.",
+    "",
+    "The main bronchi start below the bifurcation, one on each side."
+   ],
+   "tags": [
+    "trachea - bifurcation"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The right lung:",
+   "options": [
+    "is surrounded by the pericardium",
+    "base sits on the diaphragm",
+    "medial surface lies adjacent to the mediastinum",
+    "superior lobe is in contact with the upper part of the anterolateral wall",
+    "middle lobe lies mainly adjacent to the lower anterior and lateral wall"
+   ],
+   "answers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Right lung relations: the superior lobe faces the upper anterolateral wall and its apex rises into the root of the neck, the middle lobe faces the lower anterior and lateral wall, and the inferior lobe faces the posterior and inferior walls. The medial surface faces the mediastinum and the base sits on the diaphragm. The lung is wrapped in pleura; the pericardium surrounds the heart.",
+   "notes": [
+    "The pericardium surrounds the heart; the lung is covered by visceral pleura inside a cavity lined by parietal pleura.",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tags": [
+    "right lung - lobe relations"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "pleura-vs-pericardium",
+    null,
+    null,
+    null,
+    null
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/11.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The elements (or structures) located in the right hilum are:",
+   "options": [
+    "the inferior vena cava",
+    "the main right bronchus",
+    "The superior vena cava",
+    "The two left pulmonary veins",
+    "the right pulmonary artery"
+   ],
+   "answers": [
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Each hilum holds one pulmonary artery, two pulmonary veins, a main bronchus, bronchial vessels, nerves and lymphatics, all of its own side. The right hilum therefore contains the right main bronchus, the right pulmonary artery and the two right pulmonary veins. The venae cavae only lie against the medial surface of the right lung.",
+   "notes": [
+    "The inferior vena cava touches the medial surface of the right lung but does not pass through the hilum.",
+    "",
+    "The superior vena cava lies against the medial surface of the right lung but does not enter the hilum.",
+    "The left pulmonary veins leave the left hilum; the right hilum holds the two right pulmonary veins.",
+    ""
+   ],
+   "tags": [
+    "hilum - contents"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "cava-in-hilum",
+    null,
+    "cava-in-hilum",
+    "wrong-side-veins",
+    null
+   ],
+   "origin": {
+    "kind": "past",
+    "paper": "y1-anat1-s1-exam",
+    "label": "Anatomy 1 exam"
+   },
+   "followUps": {}
+  },
+  {
+   "q": "The bronchial arteries:",
+   "options": [
+    "Run on the anterior surfaces of the bronchi",
+    "Arise on the right from the third posterior intercostal artery",
+    "Arise on the left from the pulmonary trunk",
+    "Carry oxygenated blood to the bronchial walls and visceral pleura"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The bronchial arteries are the nutritive system of the lung: they bring oxygenated blood to the bronchial walls and glands, the walls of large vessels and the visceral pleura. One right bronchial artery usually comes from the third posterior intercostal artery; two left ones come straight off the anterior surface of the thoracic aorta. They run on the posterior surfaces of the bronchi.",
+   "notes": [
+    "They run on the posterior surfaces of the bronchi.",
+    "",
+    "The two left bronchial arteries come off the anterior surface of the thoracic aorta; the pulmonary trunk gives the pulmonary arteries, which carry deoxygenated blood.",
+    ""
+   ],
+   "tags": [
+    "bronchial arteries - origin and course"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "bronchial-artery-surface",
+    null,
+    "bronchial-vs-pulmonary-origin",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/25.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 25
+    },
+    {
+     "src": "files/slides/anat1-respiratory/07.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The pulmonary veins:",
+   "options": [
+    "Are two on each side, a superior and an inferior",
+    "Begin in the mediastinum and end at the hilum",
+    "Drain into the right atrium",
+    "Carry oxygenated blood from the lungs to the heart"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "On each side a superior and an inferior pulmonary vein carry oxygenated blood away from the lung: they begin at the hilum, pass through the root and drain at once into the left atrium. The pulmonary arteries do the opposite, bringing deoxygenated blood from the right ventricle.",
+   "notes": [
+    "",
+    "They run the other way: they begin at the hilum, pass through the root and end in the left atrium.",
+    "They drain into the left atrium; the right side of the heart sends blood out to the lungs through the pulmonary arteries.",
+    ""
+   ],
+   "tags": [
+    "pulmonary veins"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "pulmonary-vein-direction",
+    "pulmonary-vein-atrium",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/10.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 10
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Parasympathetic stimulation of the lung produces:",
+   "options": [
+    "Bronchoconstriction",
+    "Dilation of the main bronchi",
+    "Relaxation of the tracheal smooth muscle",
+    "Widening of the bronchioles"
+   ],
+   "answer": 0,
+   "why": "Parasympathetic fibres to the lung narrow the airways: bronchoconstriction. Dilating the bronchi, relaxing airway smooth muscle or widening the bronchioles are the opposite effect, which comes from the sympathetic supply.",
+   "notes": [
+    "",
+    "Opposite effect: the parasympathetic supply narrows the bronchi rather than dilating them.",
+    "Opposite effect: parasympathetic fibres make airway smooth muscle contract, not relax.",
+    "Opposite effect: the parasympathetic supply narrows the airways down to the bronchioles."
+   ],
+   "tags": [
+    "lung - parasympathetic innervation"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "miss": [
+    null,
+    "parasympathetic-dilates",
+    "parasympathetic-dilates",
+    "parasympathetic-dilates"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/07.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Name the highlighted box in the airway scheme.",
    "target": "rb",
    "options": [
     "Right main bronchus",
@@ -15389,10 +23763,193 @@ SINA.lectures["anat1-respiratory"] = {
     "Trachea"
    ],
    "answer": 0,
-   "why": "The arrow points to: Right main bronchus. Divides into superior, middle and inferior lobar bronchi."
+   "why": "The arrow points to: Right main bronchus. Divides into superior, middle and inferior lobar bronchi.",
+   "notes": [
+    "",
+    "The lung is the box below, served by this bronchus.",
+    "The left lung is on the other side and has only two lobes.",
+    "The trachea is the single tube above the bifurcation."
+   ],
+   "tags": [
+    "right main bronchus - lobar branches"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "At which vertebral level does the trachea begin in the lower neck?",
+   "options": [
+    "CVII",
+    "CVI",
+    "CIV",
+    "TI"
+   ],
+   "answer": 1,
+   "why": "The trachea is a flexible tube that begins in the lower neck at vertebral level CVI, continuing from the larynx, and runs down into the mediastinum.",
+   "notes": [
+    "One level too low: the trachea begins at CVI.",
+    "",
+    "Too high: the trachea begins below the larynx, at CVI.",
+    "TI is already at the root of the neck, below where the trachea begins at CVI."
+   ],
+   "tags": [
+    "trachea - upper vertebral level"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "trachea-levels",
+    null,
+    "trachea-levels",
+    "trachea-levels"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/08.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The carina is a hook-shaped projection of the:",
+   "options": [
+    "Right main bronchus",
+    "Left main bronchus",
+    "Uppermost tracheal ring",
+    "Lowest tracheal ring"
+   ],
+   "answer": 3,
+   "why": "The lowest tracheal ring carries the carina, a hook that projects backwards in the midline between the origins of the two main bronchi.",
+   "notes": [
+    "It lies in the midline between the two main bronchi, not on one of them.",
+    "It lies in the midline between the two main bronchi, not on one of them.",
+    "The carina is at the lower end of the trachea, at the bifurcation, not at its top.",
+    ""
+   ],
+   "tags": [
+    "trachea - carina"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "carina-on-bronchus",
+    "carina-on-bronchus",
+    "carina-level",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A child inhales a peanut, which lodges in a main bronchus. Which feature explains why this happens more often on the right side?",
+   "options": [
+    "The right main bronchus is narrower and more vertical",
+    "The right main bronchus is wider and more horizontal",
+    "The right main bronchus is wider and more vertical",
+    "The left main bronchus is wider and more vertical"
+   ],
+   "answer": 2,
+   "why": "The right main bronchus is wider and runs more vertically through the root and hilum than the left, so inhaled foreign bodies fall into it more often.",
+   "notes": [
+    "The right main bronchus is the wider of the two.",
+    "Its more vertical course, closer to the line of the trachea, is what sends objects to the right.",
+    "",
+    "These are features of the right main bronchus; the left is the narrower and more horizontal one."
+   ],
+   "tags": [
+    "right main bronchus - foreign bodies"
+   ],
+   "level": "vignette",
+   "sec": "s1",
+   "miss": [
+    "bronchus-width",
+    "bronchus-angle",
+    null,
+    "bronchus-side-swap"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In the bronchial tree:",
+   "options": [
+    "Plates of cartilage hold the walls of the bronchioles open",
+    "Lobar bronchi are also called secondary bronchi",
+    "Bronchioles end in alveolar sacs, where gases are exchanged",
+    "Main bronchi are also called tertiary bronchi"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Main, or primary, bronchi divide into lobar, or secondary, bronchi, one per lobe; these divide into segmental, or tertiary, bronchi, then into bronchioles that end in alveolar sacs where gas exchange happens. Discontinuous cartilage plates hold the bronchi open, but bronchioles have none.",
+   "notes": [
+    "Cartilage plates stop at the bronchi; bronchioles have no cartilage.",
+    "",
+    "",
+    "Main bronchi are the primary bronchi; the tertiary bronchi are the segmental ones."
+   ],
+   "tags": [
+    "bronchial tree - generations"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "miss": [
+    "bronchiole-cartilage",
+    null,
+    null,
+    "bronchus-generation-names"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/08.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A bronchopulmonary segment:",
+   "options": [
+    "Is supplied by a segmental bronchus and a branch of the pulmonary artery",
+    "Is one of ten such segments in each lung",
+    "Is cone-shaped, with its apex at the origin of its segmental bronchus",
+    "Has its base at the hilum of the lung",
+    "Is drained by pulmonary vein tributaries running through its centre"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "A bronchopulmonary segment is the area of lung supplied by one segmental bronchus and its accompanying pulmonary artery branch. It is an irregular cone: apex at the origin of the segmental bronchus, base projected onto the lung surface. Pulmonary vein tributaries run between segments, around their margins. The lecture counts ten segments in each lung.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The base lies peripherally, on the surface of the lung; the apex is at the origin of the segmental bronchus.",
+    "Pulmonary vein tributaries run intersegmentally, between and around the margins of segments."
+   ],
+   "tags": [
+    "bronchopulmonary segment - definition"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "miss": [
+    null,
+    null,
+    null,
+    "segment-cone-orientation",
+    "segment-vein-central"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "What does the marked box stand for?",
    "target": "lb",
    "options": [
     "Left lung",
@@ -15401,10 +23958,193 @@ SINA.lectures["anat1-respiratory"] = {
     "Right lung"
    ],
    "answer": 2,
-   "why": "The arrow points to: Left main bronchus. Divides into superior and inferior lobar bronchi."
+   "why": "The arrow points to: Left main bronchus. Divides into superior and inferior lobar bronchi.",
+   "notes": [
+    "The lung is the box below, served by this bronchus.",
+    "The right main bronchus gives three lobar bronchi, not two.",
+    "",
+    "The right lung is on the other side and has three lobes."
+   ],
+   "tags": [
+    "left main bronchus - lobar branches"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "A surgeon plans to remove the smallest region of a lung that can be taken out without affecting the neighbouring regions. Which unit is it?",
+   "options": [
+    "A bronchopulmonary segment",
+    "A whole pulmonary lobe",
+    "A terminal alveolar sac",
+    "The lingula of the left lung"
+   ],
+   "answer": 0,
+   "why": "The bronchopulmonary segment is the smallest functionally independent region of a lung and the smallest area that can be isolated and removed without affecting adjacent regions, because it has its own segmental bronchus and pulmonary artery branch.",
+   "notes": [
+    "",
+    "A lobe can be removed, but it is larger than a segment and is made of several segments.",
+    "An alveolar sac has no bronchus and artery branch of its own, so it cannot be isolated surgically.",
+    "The lingula is a tongue of the left superior lobe, not the smallest independent unit."
+   ],
+   "tags": [
+    "bronchopulmonary segment - surgical removal"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "miss": [
+    null,
+    "lobe-smallest-unit",
+    "alveolus-unit",
+    "lingula-unit"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which vessels cross the apex of the lung anteriorly?",
+   "options": [
+    "Bronchial artery and veins",
+    "Subclavian artery and vein",
+    "Pulmonary artery and veins",
+    "Azygos vein and thoracic duct"
+   ],
+   "answer": 1,
+   "why": "The apex of the lung rises above rib I into the root of the neck, where the subclavian artery and vein cross it anteriorly and arch over the superior lobe on their way over the cervical pleura to the axilla.",
+   "notes": [
+    "The bronchial vessels run on the posterior surfaces of the bronchi, inside the lung.",
+    "",
+    "The pulmonary vessels enter the lung at the hilum, on the mediastinal surface.",
+    "The azygos vein lies against the mediastinal surface of the right lung, and the thoracic duct runs in the mediastinum; neither crosses the apex."
+   ],
+   "tags": [
+    "lung - apex relations"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "bronchial-vessel-course",
+    null,
+    "apex-vs-hilum-vessels",
+    "apex-relations"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/05.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 5
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The borders of the lung:",
+   "options": [
+    "The anterior and posterior borders separate the base from the medial surface",
+    "The posterior border is smooth and rounded",
+    "The anterior border is smooth and rounded",
+    "The inferior border is sharp and separates the base from the costal surface"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Each lung has three borders. The sharp inferior border separates the base from the costal surface. The anterior and posterior borders separate the costal surface from the medial surface; the anterior border is sharp, while the posterior border is smooth and rounded.",
+   "notes": [
+    "They separate the costal surface from the medial surface; the base is bounded by the inferior border.",
+    "",
+    "The anterior border is sharp, like the inferior border; only the posterior border is rounded.",
+    ""
+   ],
+   "tags": [
+    "lung - borders"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "border-surfaces",
+    null,
+    "anterior-border-shape",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The medial surface of the left lung lies adjacent to the:",
+   "options": [
+    "Aortic arch",
+    "Thoracic aorta",
+    "Azygos vein",
+    "Superior vena cava",
+    "Esophagus"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The medial surface of the left lung touches the heart, the aortic arch, the thoracic aorta and the esophagus. The azygos vein and the superior vena cava are relations of the right lung, together with the inferior vena cava.",
+   "notes": [
+    "",
+    "",
+    "The azygos vein is a relation of the medial surface of the right lung.",
+    "The superior vena cava is a relation of the medial surface of the right lung.",
+    ""
+   ],
+   "tags": [
+    "left lung - medial relations"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    null,
+    null,
+    "left-right-medial-relations",
+    "left-right-medial-relations",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In the left lung, the oblique fissure runs along which rib?",
+   "options": [
+    "Rib VIII",
+    "Rib IV",
+    "Rib X",
+    "Rib VI"
+   ],
+   "answer": 3,
+   "why": "The two lobes of the left lung are divided by the oblique fissure, which runs along the sixth rib; it is slightly more oblique than the oblique fissure of the right lung.",
+   "notes": [
+    "Rib VIII is where the lower margin of the lung crosses the midaxillary line in quiet breathing.",
+    "Too high: the left oblique fissure runs along rib VI.",
+    "Rib X is where the lower margin of the pleural cavity crosses the midaxillary line.",
+    ""
+   ],
+   "tags": [
+    "left lung - oblique fissure"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "fissure-vs-lung-margin",
+    "fissure-rib-level",
+    "fissure-vs-pleural-margin",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/09.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Identify the highlighted element of the schematic.",
    "target": "rl",
    "options": [
     "Right lung",
@@ -15413,10 +24153,224 @@ SINA.lectures["anat1-respiratory"] = {
     "Right main bronchus"
    ],
    "answer": 0,
-   "why": "The arrow points to: Right lung. Three lobes separated by oblique and horizontal fissures; shorter and wider (higher right dome)."
+   "why": "The arrow points to: Right lung. Three lobes separated by oblique and horizontal fissures; shorter and wider (higher right dome).",
+   "notes": [
+    "",
+    "The left lung has two lobes and only the oblique fissure.",
+    "This box is a lung with its lobes, not an airway.",
+    "This box is a lung with its lobes, not an airway."
+   ],
+   "tags": [
+    "right lung - lobes and fissures"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The right lung is shorter and wider than the left because:",
+   "options": [
+    "The heart bulges more into the left side of the thorax",
+    "The left dome of the diaphragm is higher",
+    "The right lung has three lobes instead of two",
+    "The right dome of the diaphragm is higher"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "The right dome of the diaphragm sits higher, so the right lung is shorter; the heart bulges more into the left side, so the right lung is wider and, overall, slightly larger. The number of lobes follows the bronchial branching and does not set the shape.",
+   "notes": [
+    "",
+    "The right dome is the higher one, and that is what shortens the right lung.",
+    "The three lobes follow the three lobar bronchi; they do not make the lung shorter or wider.",
+    ""
+   ],
+   "tags": [
+    "right lung - shape"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    null,
+    "diaphragm-dome-side",
+    "lobes-explain-shape",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/09.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 9
+    },
+    {
+     "src": "files/slides/anat1-respiratory/10.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 10
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The lingula:",
+   "options": [
+    "Is a part of the left inferior lobe",
+    "Is separated from the superior lobe by the horizontal fissure",
+    "Is a tongue-like extension of the left superior lobe",
+    "Projects over the heart bulge into the left costomediastinal recess"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The left lung has no middle lobe: the heart takes that space and leaves a cardiac notch. Below the notch, the anterior border of the superior lobe sends a tongue, the lingula, over the heart bulge into the left costomediastinal recess. The left lung has only the oblique fissure.",
+   "notes": [
+    "It comes from the lower part of the superior lobe, above the oblique fissure.",
+    "The left lung has no horizontal fissure; the lingula is part of the superior lobe itself.",
+    "",
+    ""
+   ],
+   "tags": [
+    "left lung - lingula and cardiac notch"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "miss": [
+    "lingula-lobe",
+    "lingula-fissure",
+    null,
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/09.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The fissures that separate the lobes of a lung are formed by invaginations of the:",
+   "options": [
+    "Visceral pleura",
+    "Diaphragmatic pleura",
+    "Costal pleura",
+    "Mediastinal pleura"
+   ],
+   "answer": 0,
+   "why": "Each lobe has its own covering of visceral pleura. The visceral pleura dips in almost to the hilum between the lobes, forming the fissures and letting the lobes move freely against each other.",
+   "notes": [
+    "",
+    "Diaphragmatic pleura is parietal pleura covering the diaphragm.",
+    "Costal pleura is parietal pleura lining the ribs and intercostal spaces; it never enters the lung.",
+    "Mediastinal pleura is parietal pleura on the mediastinum; it sleeves the root and only then becomes visceral pleura."
+   ],
+   "tags": [
+    "lung fissures - visceral pleura"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "miss": [
+    null,
+    "parietal-vs-visceral",
+    "parietal-vs-visceral",
+    "parietal-vs-visceral"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/14.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 14
+    },
+    {
+     "src": "files/slides/anat1-respiratory/09.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "On the medial surface of the lung, the hilum is:",
+   "options": [
+    "The dome of pleura rising above the first rib",
+    "The fold of pleura projecting downward below the root",
+    "The area outlined by the reflection of mediastinal pleura",
+    "The short tube of structures joining the lung to the mediastinum"
+   ],
+   "answer": 2,
+   "why": "The root is the short tubular bundle of structures attaching the lung to the mediastinum, sleeved by mediastinal pleura. Where that sleeve reflects onto the lung as visceral pleura it outlines an area on the medial surface: the hilum, where structures enter and leave.",
+   "notes": [
+    "That is the cervical pleura, or pleural cupola, at the apex.",
+    "That is the pulmonary ligament, which hangs below the root.",
+    "",
+    "That is the root of the lung; the hilum is the area on the lung where the root's structures enter."
+   ],
+   "tags": [
+    "lung - root and hilum"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "miss": [
+    "hilum-vs-cupola",
+    "hilum-vs-pulmonary-ligament",
+    null,
+    "root-vs-hilum"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/14.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 14
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "At the hilum of each lung:",
+   "options": [
+    "The bronchial vessels lie outside the root",
+    "The pulmonary veins are inferior",
+    "The main bronchus is anterior",
+    "The pulmonary artery is superior"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Each root, at the hilum, holds one pulmonary artery, two pulmonary veins, a main bronchus, bronchial vessels, nerves and lymphatics. The pulmonary artery is superior, the pulmonary veins are inferior and the bronchus is somewhat posterior.",
+   "notes": [
+    "The bronchial vessels lie within the root and hilum, running on the posterior surfaces of the bronchi.",
+    "",
+    "The bronchus is somewhat posterior at the hilum.",
+    ""
+   ],
+   "tags": [
+    "hilum - arrangement"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "bronchial-vessels-outside-root",
+    null,
+    "bronchus-position",
+    null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/14.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 14
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which element does the arrow point to?",
    "target": "ll",
    "options": [
     "Left main bronchus",
@@ -15425,10 +24379,193 @@ SINA.lectures["anat1-respiratory"] = {
     "Further branching"
    ],
    "answer": 2,
-   "why": "The arrow points to: Left lung. Two lobes separated by the oblique fissure; cardiac notch and lingula."
+   "why": "The arrow points to: Left lung. Two lobes separated by the oblique fissure; cardiac notch and lingula.",
+   "notes": [
+    "This box is a lung with its lobes, not an airway.",
+    "The right lung has three lobes and two fissures.",
+    "",
+    "The further branching box shows segmental bronchi and bronchioles, not a lung."
+   ],
+   "tags": [
+    "left lung - lobes and fissures"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which thin fold of pleura hangs below the root of the lung and may stabilize the inferior lobe?",
+   "options": [
+    "Costomediastinal recess",
+    "Pulmonary ligament",
+    "Cervical pleura",
+    "Suprapleural membrane"
+   ],
+   "answer": 1,
+   "why": "The pulmonary ligament is a thin, blade-like fold of pleura running down from the root, from the hilum to the mediastinum. It may stabilize the inferior lobe and lets the structures of the root move down and up during breathing.",
+   "notes": [
+    "A costomediastinal recess is a space in front where costal and mediastinal pleura meet, not a fold below the root.",
+    "",
+    "The cervical pleura is the dome of parietal pleura in the root of the neck.",
+    "The suprapleural membrane is a connective tissue sheet over the cervical pleura, at the apex."
+   ],
+   "tags": [
+    "pulmonary ligament"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    "ligament-vs-recess",
+    null,
+    "ligament-vs-cupola",
+    "ligament-vs-suprapleural"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/14.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 14
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A tumour presses on the front of the root of the right lung and damages the nerve running immediately anterior to it. Which nerve is it?",
+   "options": [
+    "Intercostal nerve",
+    "Vagus nerve",
+    "Sympathetic trunk",
+    "Phrenic nerve"
+   ],
+   "answer": 3,
+   "why": "In the mediastinum the phrenic nerves pass immediately anterior to the roots of the lungs and the vagus nerves immediately posterior. The phrenic nerve goes on to supply the diaphragm, so injury here can paralyse that half of the diaphragm.",
+   "notes": [
+    "Intercostal nerves run in the intercostal spaces of the wall, not across the root.",
+    "The vagus nerve passes immediately posterior to the root, not in front of it.",
+    "The sympathetic trunk lies far back, beside the vertebral column.",
+    ""
+   ],
+   "tags": [
+    "lung root - phrenic and vagus nerves"
+   ],
+   "level": "vignette",
+   "sec": "s3",
+   "miss": [
+    "root-nerve-wall",
+    "phrenic-vagus-swap",
+    "root-nerve-posterior",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The right pulmonary artery:",
+   "options": [
+    "Passes anterior to the right main bronchus",
+    "Gives its first large branch to the inferior lobe",
+    "Is longer than the left pulmonary artery",
+    "Passes anterior to the ascending aorta and superior vena cava"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "The right pulmonary artery, the longer of the two, crosses the mediastinum horizontally: in front of and slightly below the tracheal bifurcation and in front of the right main bronchus, but behind the ascending aorta, the superior vena cava and the upper right pulmonary vein. In the root it gives a large branch to the superior lobe, then a second, recurrent branch to the same lobe, and divides for the middle and inferior lobes.",
+   "notes": [
+    "",
+    "Its first large branch goes to the superior lobe, given off in the root.",
+    "",
+    "It passes posterior to the ascending aorta and the superior vena cava."
+   ],
+   "tags": [
+    "right pulmonary artery - course and relations"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "rpa-first-branch",
+    null,
+    "rpa-aorta-relation"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/25.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which pair of relations describes the left pulmonary artery?",
+   "options": [
+    "Anterior to the descending aorta, posterior to the superior pulmonary vein",
+    "Posterior to the descending aorta, anterior to the superior pulmonary vein",
+    "Anterior to the descending aorta, anterior to the superior pulmonary vein",
+    "Posterior to the descending aorta, posterior to the superior pulmonary vein"
+   ],
+   "answer": 0,
+   "why": "The left pulmonary artery is shorter than the right. It lies in front of the descending aorta and behind the superior pulmonary vein, then passes through the root and hilum and branches within the lung.",
+   "notes": [
+    "",
+    "Both relations are reversed: the descending aorta is behind the artery and the superior pulmonary vein in front.",
+    "The superior pulmonary vein lies in front of the artery, so the artery is posterior to it.",
+    "The descending aorta lies behind the artery, so the artery is anterior to it."
+   ],
+   "tags": [
+    "left pulmonary artery - relations"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "miss": [
+    null,
+    "lpa-relations-reversed",
+    "lpa-vein-relation",
+    "lpa-aorta-relation"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The parietal pleura:",
+   "options": [
+    "Adheres to and covers the costal surface of the lung",
+    "Is named diaphragmatic where it covers the diaphragm",
+    "Is named visceral where it covers the mediastinum",
+    "Forms the cervical pleura, or cupola, over the cervical extension",
+    "Is named costal where it lines the ribs and intercostal spaces"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The parts of the parietal pleura are named after the wall they line: costal on the ribs and intercostal spaces, diaphragmatic on the diaphragm, mediastinal on the mediastinum, and cervical pleura, the dome or cupola, in the cervical extension of the cavity. The pleura that adheres to the lung surface is visceral pleura.",
+   "notes": [
+    "The pleura that adheres to the lung is visceral pleura; the costal part lines the ribs and slides over it.",
+    "",
+    "Pleura on the mediastinum is the mediastinal part of the parietal pleura; it becomes visceral only after reflecting along the root onto the lung.",
+    "",
+    ""
+   ],
+   "tags": [
+    "parietal pleura - named parts"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "parietal-vs-visceral",
+    null,
+    "parietal-vs-visceral",
+    null,
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The arrow marks which step of the airway tree?",
    "target": "seg",
    "options": [
     "Trachea",
@@ -15437,7 +24574,310 @@ SINA.lectures["anat1-respiratory"] = {
     "Left main bronchus"
    ],
    "answer": 2,
-   "why": "The arrow points to: Further branching. Tertiary (segmental) bronchi, then bronchioles ending in alveolar sacs where gas exchange occurs."
+   "why": "The arrow points to: Further branching. Tertiary (segmental) bronchi, then bronchioles ending in alveolar sacs where gas exchange occurs.",
+   "notes": [
+    "The trachea is the first tube, above the bifurcation.",
+    "The right lung box shows lobes and fissures, not branching airways.",
+    "",
+    "The left main bronchus gives only the two lobar bronchi."
+   ],
+   "tags": [
+    "bronchial tree - segmental bronchi to alveoli"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The suprapleural membrane is attached:",
+   "options": [
+    "To the lateral margin of rib I and the body of vertebra TI",
+    "To the medial margin of rib I and the transverse process of CVII",
+    "To the medial margin of rib II and the transverse process of CVI",
+    "To the medial margin of rib I and the spinous process of CVII"
+   ],
+   "answer": 1,
+   "why": "The suprapleural membrane is attached laterally to the medial margin of the first rib and behind to the transverse process of CVII. Fibres from the scalene muscles keep it taut, and it gives apical support to the pleural cavity in the root of the neck.",
+   "notes": [
+    "It attaches to the medial margin of rib I and to the transverse process of CVII.",
+    "",
+    "Its attachments are rib I and CVII, not rib II and CVI.",
+    "Behind, it attaches to the transverse process of CVII, not to its spinous process."
+   ],
+   "tags": [
+    "suprapleural membrane - attachments"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "suprapleural-attachments",
+    null,
+    "suprapleural-levels",
+    "suprapleural-process"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "During quiet respiration, the inferior margin of the lung crosses the midaxillary line at:",
+   "options": [
+    "Rib VI",
+    "Rib XII",
+    "Rib X",
+    "Rib VIII"
+   ],
+   "answer": 3,
+   "why": "In quiet breathing the lower margin of the lung runs from rib VI in the midclavicular line to rib VIII in the midaxillary line and reaches the vertebral column at TX. The pleural margin lies two ribs lower, at rib VIII, rib X and TXII; the gap between them is the costodiaphragmatic recess.",
+   "notes": [
+    "Rib VI is where the lung margin crosses the midclavicular line.",
+    "Far too low: even the pleural margin only reaches rib X in the midaxillary line.",
+    "Rib X is where the pleural margin, not the lung margin, crosses the midaxillary line.",
+    ""
+   ],
+   "tags": [
+    "lung - inferior margin surface markings"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "miss": [
+    "midclavicular-vs-midaxillary",
+    "lung-margin-level",
+    "lung-vs-pleural-margin",
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The costodiaphragmatic recess is deepest:",
+   "options": [
+    "At the end of quiet expiration",
+    "At the end of quiet inspiration",
+    "After forced expiration",
+    "After forced inspiration"
+   ],
+   "answer": 2,
+   "why": "The costodiaphragmatic recess is the gap between the inferior margin of the lung and the inferior margin of the pleural cavity. In expiration the lower margin of the lung rises and the gap grows, so the recess is deepest after forced expiration and shallowest after forced inspiration, when the lung expands into it.",
+   "notes": [
+    "Quiet expiration enlarges the recess, but less than forced expiration, which raises the lung margin furthest.",
+    "During inspiration the lung descends into the recess and makes it shallower.",
+    "",
+    "Forced inspiration is when the lung expands into the recess, so it is shallowest then."
+   ],
+   "tags": [
+    "costodiaphragmatic recess - depth in breathing"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "miss": [
+    "recess-depth-breathing",
+    "recess-depth-breathing",
+    null,
+    "recess-depth-breathing"
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Quiet expiration:",
+   "options": [
+    "Begins as the diaphragm contracts and flattens",
+    "Requires contraction of the rectus abdominis and the obliques",
+    "Is largely a passive process",
+    "Relies on the elastic recoil of the lungs and thoracic wall"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Quiet expiration is mostly passive: the inspiratory muscles relax, the diaphragm rises, the rib cage descends and the stretched lungs recoil, so thoracic and lung volumes fall and alveolar pressure rises above atmospheric. Forced expiration is active and uses the abdominal wall muscles.",
+   "notes": [
+    "A contracting diaphragm flattens and enlarges the thorax, which is inspiration; in expiration it relaxes and rises.",
+    "The abdominal muscles work only in forced expiration, raising intra-abdominal pressure to push the diaphragm up.",
+    "",
+    ""
+   ],
+   "tags": [
+    "respiration - quiet expiration"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "miss": [
+    "diaphragm-phase",
+    "quiet-vs-forced-expiration",
+    null,
+    null
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A 70-year-old man has fluid in his right pleural cavity. The doctor wants to insert a needle in the midaxillary line into the costodiaphragmatic recess, below the lower margin of the lung but above the lower margin of the pleura, during quiet breathing. At which rib level should the needle go?",
+   "options": [
+    "Rib VI",
+    "Rib VIII",
+    "Rib IX",
+    "Rib XI",
+    "Rib XII"
+   ],
+   "answer": 2,
+   "why": "In quiet breathing, along the midaxillary line, the lower margin of the lung crosses rib VIII and the lower margin of the pleura crosses rib X. The costodiaphragmatic recess is the gap between them, where fluid collects. Rib IX lies in this gap, so a needle there enters fluid without hitting lung or going below the pleura.",
+   "notes": [
+    "Rib VI is where the lung margin crosses the midclavicular line; in the midaxillary line the needle would enter lung.",
+    "Rib VIII is the lower margin of the lung itself in the midaxillary line, so the needle may still hit lung.",
+    "",
+    "Rib XI lies below the pleural margin at rib X, so the needle would miss the cavity.",
+    "Rib XII is the pleural margin at the vertebral column, not in the midaxillary line, and here it is below the cavity."
+   ],
+   "miss": [
+    "midclavicular-line-for-midaxillary",
+    "lung-margin-as-target",
+    null,
+    "below-pleura",
+    "vertebral-line-level"
+   ],
+   "tags": [
+    "clinical-case",
+    "Costodiaphragmatic recess"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {
+    "1": [
+     {
+      "q": "In quiet breathing, where do the lower margins of the lung and pleura cross the midaxillary line?",
+      "options": [
+       "Lung rib VI, pleura rib VIII",
+       "Lung rib VIII, pleura rib X",
+       "Lung rib X, pleura rib XII",
+       "Both at rib VIII"
+      ],
+      "answer": 1,
+      "why": "The pleura reaches two ribs lower than the lung on every line: rib VI and VIII on the midclavicular line, rib VIII and X on the midaxillary line, TX and TXII at the vertebral column. The gap between them is the costodiaphragmatic recess.",
+      "notes": [
+       "These are the levels on the midclavicular line.",
+       "",
+       "These are the vertebral levels at the column, TX and TXII.",
+       "The pleura always reaches lower than the lung, leaving the recess."
+      ],
+      "tags": [
+       "Lung and pleural margins"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A surgeon removes a single bronchopulmonary segment that holds a small tumour in a 55-year-old woman's lung. Which structures does she tie at the apex of the segment, and which does she find running along its margins?",
+   "options": [
+    "Segmental bronchus and pulmonary vein at the apex; pulmonary artery branches at the margins",
+    "Segmental bronchus and pulmonary artery branch at the apex; pulmonary vein tributaries at the margins",
+    "Lobar bronchus and bronchial artery at the apex; pulmonary veins at the margins",
+    "Segmental bronchus alone at the apex; arteries and veins both at the margins",
+    "Pulmonary artery and vein at the apex; segmental bronchi at the margins"
+   ],
+   "answer": 1,
+   "why": "A bronchopulmonary segment is the area supplied by one segmental bronchus and its accompanying branch of the pulmonary artery, which enter at the apex of the cone-shaped segment. The pulmonary vein tributaries run between segments, around their margins. Because it has its own airway and artery, a segment can be removed without harming its neighbours.",
+   "notes": [
+    "The artery, not the vein, travels with the segmental bronchus; the veins drain between segments.",
+    "",
+    "One lobar bronchus serves a whole lobe, and the bronchial arteries nourish the bronchial walls; neither defines a segment.",
+    "The pulmonary artery branch runs with the bronchus into the segment, not along its margin.",
+    "The segmental bronchus enters at the apex; it is the veins that run at the margins."
+   ],
+   "miss": [
+    "vein-with-bronchus",
+    null,
+    "lobar-for-segmental",
+    "artery-intersegmental",
+    "bronchi-at-margins"
+   ],
+   "tags": [
+    "clinical-case",
+    "Bronchopulmonary segment"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "0": [
+     {
+      "q": "Where do the pulmonary vein tributaries run in relation to the bronchopulmonary segments?",
+      "options": [
+       "With the segmental bronchus at the apex of each segment",
+       "Along the edges of each segment, between it and its neighbours",
+       "Inside the bronchial walls",
+       "Only at the hilum, not in the lung"
+      ],
+      "answer": 1,
+      "why": "Each segment is entered at its apex by a segmental bronchus and a branch of the pulmonary artery. The pulmonary vein tributaries run between the segments, around their margins, and join to form the two pulmonary veins of each lung.",
+      "notes": [
+       "The pulmonary artery branch, not the vein, travels with the bronchus.",
+       "",
+       "The bronchial walls are nourished by the bronchial vessels.",
+       "The tributaries run through the lung before the veins form at the hilum."
+      ],
+      "tags": [
+       "Intersegmental veins"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man has paralysed abdominal wall muscles after a nerve disease, but his diaphragm and intercostal muscles work. He breathes in and out quietly without difficulty, yet he cannot blow out forcefully. Why is only forced expiration lost?",
+   "options": [
+    "Quiet expiration needs the diaphragm to contract, and his diaphragm works",
+    "Forced expiration is done by the external intercostals, which are paralysed",
+    "Quiet expiration is passive recoil, while forced expiration needs the abdominal muscles to push the diaphragm up",
+    "Forced expiration works by increasing thoracic volume, which needs the abdominal muscles",
+    "His lungs have lost their elasticity, so air cannot leave them"
+   ],
+   "answer": 2,
+   "why": "In quiet expiration no muscle is needed: the inspiratory muscles relax and the elastic lungs and wall recoil, so volume falls and air flows out. Forced expiration is active: the obliques, transversus and rectus abdominis raise abdominal pressure, push the diaphragm up and pull the rib cage down, so thoracic volume falls sharply. Without these muscles only the passive phase remains.",
+   "notes": [
+    "In expiration the diaphragm relaxes and rises; its contraction is inspiration.",
+    "The external intercostals lift the ribs in inspiration, and his intercostals work.",
+    "",
+    "Forced expiration decreases thoracic volume, which raises the pressure in the lungs and pushes air out.",
+    "If elastic recoil were lost, quiet expiration would fail too, and his quiet breathing is normal."
+   ],
+   "miss": [
+    "diaphragm-expires",
+    "external-intercostals-expire",
+    null,
+    "forced-expiration-increases-volume",
+    "elasticity-lost"
+   ],
+   "tags": [
+    "clinical-case",
+    "Quiet and forced expiration"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "followUps": {
+    "3": [
+     {
+      "q": "In forced expiration, what happens to the volume of the thoracic cavity and the pressure in the lungs?",
+      "options": [
+       "Volume increases, pressure falls",
+       "Volume decreases, pressure rises",
+       "Volume decreases, pressure falls",
+       "Volume stays the same, pressure rises"
+      ],
+      "answer": 1,
+      "why": "Pressure changes inversely with volume. The abdominal muscles push the diaphragm up and pull the ribs down, so thoracic volume falls, pressure in the lungs rises above atmospheric, and air is forced out.",
+      "notes": [
+       "Increasing volume and falling pressure is what happens in inspiration.",
+       "",
+       "Pressure changes inversely with volume, so a smaller volume raises the pressure.",
+       "The pressure rises because the volume falls."
+      ],
+      "tags": [
+       "Volume and pressure in breathing"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -15470,6 +24910,36 @@ SINA.lectures["anat1-respiratory"] = {
    "type": "text",
    "front": "Right vs left lung?",
    "back": "Right: 3 lobes, oblique and horizontal fissures, shorter and wider. Left: 2 lobes, oblique fissure, cardiac notch, lingula."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Hilum: what lies where?",
+   "back": "Pulmonary artery superior, two pulmonary veins inferior, bronchus somewhat posterior; phrenic nerve in front of the root, vagus behind."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Bronchial arteries: origin and course?",
+   "back": "Right: one, from the 3rd posterior intercostal artery. Left: two, from the anterior thoracic aorta. Run on the posterior surfaces of the bronchi."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Parts of the parietal pleura?",
+   "back": "Costal, diaphragmatic, mediastinal, and cervical pleura (cupola), covered by the suprapleural membrane (rib I to CVII)."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Lung vs pleural lower margins (midclavicular, midaxillary, back)?",
+   "back": "Lung: rib VI, rib VIII, TX. Pleura: rib VIII, rib X, TXII. The gap is the costodiaphragmatic recess, deepest after forced expiration."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Quiet vs forced expiration?",
+   "back": "Quiet: largely passive, elastic recoil. Forced: active, abdominal muscles raise intra-abdominal pressure and push the diaphragm up."
   },
   {
    "id": "img-tr",
@@ -15572,8 +25042,25 @@ SINA.lectures["anat1-respiratory"] = {
   {
    "t": "note",
    "html": "<strong>Parasympathetic (vagus) → bronchoconstriction</strong>; sympathetic → bronchodilation (the basis of β₂-agonist inhalers in asthma)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Pleural margins</strong>: lung at rib VI, VIII and TX; pleura two ribs lower at rib VIII, X and TXII. The <strong>costodiaphragmatic recess</strong> lies between and is deepest after forced expiration."
+  },
+  {
+   "t": "clinic",
+   "html": "The <strong>phrenic nerve</strong> runs just in front of the lung root and the <strong>vagus</strong> just behind it: a hilar mass in front can paralyse the hemidiaphragm."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Quiet expiration is passive</strong> (elastic recoil); forced expiration is active, using the abdominal wall muscles."
   }
- ]
+ ],
+ "examProfile": {
+  "weight": 1,
+  "target": 38,
+  "styleNote": "Anatomy 1 exam style: a topic stem ending in a colon (\"The trachea:\", \"The right lung:\", \"The elements located in the right hilum are:\"), five statements, choose all, usually two to four right. Wrong lines swap a side or a relation (posterior for anterior), move a fissure to the wrong lobes, put the pericardium for the pleura, or add a vena cava to the hilum. Six real-exam questions map here: trachea, both lungs, right hilum."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["anat1-intro"] = {
@@ -15587,37 +25074,38 @@ SINA.lectures["anat1-intro"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
-   "html": "<p><strong>Anatomy</strong> (Greek <em>anatome</em>, 'cutting up'; Latin equivalent: <em>dissection</em>), also called <strong>morphology</strong>, is the study of the structure of the human body from the macroscopic to the microscopic level. It is the basis of physiology, clinical practice, surgery and medical imaging. Levels of organisation: <strong>chemical</strong> (atoms, macromolecules) → <strong>cellular</strong> → <strong>tissue</strong> (epithelial, connective, muscle, nervous) → <strong>organ</strong> (lung, liver, brain) → <strong>organ system</strong> → <strong>organism</strong>.</p>"
+   "title": "Definition, purpose and levels of organisation",
+   "html": "<p><strong>Anatomy</strong> is the study of the structure of the human body, from the <strong>macroscopic to the microscopic</strong> level. It is also called <strong>morphology</strong>, the science of form. The word comes from the Greek <em>anatome</em>, <strong>'cutting up'</strong>; the Latin equivalent is <em>dissection</em>.</p><p>Anatomy is a fundamental science: it studies the form and topography, the structure and the function of the organs. It is the basic science behind <strong>physiology, clinical practice, surgical techniques and medical imaging</strong>. It is not limited to what the naked eye can see.</p><table><tr><th>Level</th><th>What it is</th></tr><tr><td>Chemical</td><td>Atoms combine into macromolecules: carbohydrates, lipids, proteins, DNA/RNA</td></tr><tr><td>Cellular</td><td>Cells, the smallest living things in the body</td></tr><tr><td>Tissue</td><td>Cells working together for a common function: <strong>epithelial, connective, muscle, nervous</strong></td></tr><tr><td>Organ</td><td>A structure made of <strong>more than one tissue</strong> (lung, liver, brain)</td></tr><tr><td>Organ system</td><td>Organs working together (cardiovascular, respiratory)</td></tr><tr><td>Organism</td><td>The human organism</td></tr></table>"
   },
   {
    "id": "s1",
-   "title": "Subdisciplines",
-   "html": "<p><strong>Gross anatomy</strong>: structures visible to the naked eye, studied by <strong>dissection</strong>; includes <strong>surface anatomy</strong> (landmarks, abdominal quadrants), <strong>regional anatomy</strong> (the basis of surgery) and <strong>systemic anatomy</strong> (organs grouped by system). <strong>Microscopic anatomy (histology)</strong>: cells, tissues, fine structure of organs. <strong>Developmental anatomy (embryology)</strong>: how structures form, from fertilisation to adulthood. <strong>Pathological anatomy</strong>: structural changes caused by disease (cancer, inflammation). <strong>Radiographic anatomy</strong>: structure seen by imaging: <strong>X-rays</strong> pass easily through air and fat (<strong>radiotransparent</strong>) but are absorbed by bone, calcium stones and metals (<strong>radiopaque</strong>); <strong>CT</strong> rotates a narrow beam around the patient and a computer builds cross-sections; <strong>MRI</strong> uses electromagnetic energy for multiplanar sections. The official vocabulary is the <strong>Terminologia Anatomica</strong> (which replaced the Nomina Anatomica); names come from objects (lunate, pisiform, scaphoid, mitral valve, coronary), geometric shapes (trapezius, pyramidalis, quadratus), colours (grey and white matter, yellow ligament).</p>"
+   "title": "Subdisciplines, imaging and terminology",
+   "html": "<table><tr><th>Subdiscipline</th><th>Studies</th><th>Example</th></tr><tr><td><strong>Gross anatomy</strong></td><td>Structures seen with the <strong>naked eye</strong>, organ by organ: shape, dimensions, weight, colour, consistency, internal structure. Studied by <strong>dissection</strong></td><td>Lungs, liver</td></tr><tr><td>Surface anatomy (gross)</td><td>Shapes and landmarks on the body surface that reveal the organs beneath</td><td><strong>Quadrants of the abdomen</strong></td></tr><tr><td>Regional anatomy (gross)</td><td>The surface divided into regions, each examined as a group: <strong>the basic study of surgery</strong></td><td>Abdominal, gluteal regions</td></tr><tr><td>Systemic anatomy (gross)</td><td>All organs with related functions studied together</td><td>Circulatory, respiratory, nervous systems</td></tr><tr><td><strong>Microscopic anatomy (histology)</strong></td><td>Cells, tissues and the microscopic details of organs, by microscope</td><td>Brain, stomach, kidney</td></tr><tr><td><strong>Developmental anatomy (embryology)</strong></td><td>How structures form before birth; the morphological changes of the organism <strong>from fertilization to adulthood</strong></td><td></td></tr><tr><td><strong>Pathological anatomy</strong></td><td>Structural changes in <strong>cells, tissues and organs</strong> caused by disease. <strong>Pathology is the study of diseases</strong></td><td>Cancer, inflammation</td></tr><tr><td><strong>Radiographic anatomy</strong></td><td>Morphology by imaging: X-ray, CT, MRI</td><td></td></tr></table><p>The slides letter both pathological and radiographic anatomy 'D'; radiographic anatomy is the fifth subdiscipline (E).</p><table><tr><th>Technique</th><th>How it works</th></tr><tr><td><strong>Plain X-ray</strong></td><td>High-energy electromagnetic waves pass through the body onto film: one projection. Air and fat let X-rays through: <strong>radiotransparent</strong> (air in the lungs looks <strong>black</strong>). Bone, calcium stones and heavy metals absorb most X-rays: <strong>radiopaque</strong></td></tr><tr><td><strong>CT</strong> (computerized axial tomography, CAT)</td><td>A <strong>narrow X-ray beam rotates in a full arc</strong> around the patient; a computer builds cross-sectional images</td></tr><tr><td><strong>MRI</strong></td><td>Uses <strong>electromagnetic energy</strong> (no X-ray beam) to give <strong>multiplanar</strong> cross-sectional images</td></tr></table><p><strong>Terminology</strong>: by international consensus the <strong>Nomina Anatomica</strong> was replaced by the <strong>Terminologia Anatomica</strong>, the official vocabulary, which uses <strong>Latin and Greek</strong> terms. Names come from:</p><table><tr><th>Origin</th><th>Examples</th></tr><tr><td>Natural object</td><td>Lunate bone, pisiform bone</td></tr><tr><td>Geometric shape</td><td>Trapezius, triangular ligament of the liver, pyramidalis, pronator <strong>quadratus</strong></td></tr><tr><td>Colour</td><td>Grey and white matter, <strong>yellow ligament</strong></td></tr><tr><td>Object</td><td>Scaphoid bone, <strong>mitral valve, coronary arteries</strong>, annular ligament</td></tr></table>"
   },
   {
    "id": "s2",
-   "title": "Positions and directional terms",
-   "html": "<p><strong>Anatomical position</strong>: standing erect, feet flat and toes forward, eyes forward, <strong>palms facing anteriorly with thumbs pointing away from the body</strong>. Clinical positions: <strong>supine</strong> (face up), <strong>prone</strong> (face down), <strong>right lateral recumbent</strong> (lying on the right side: access to the left side) and <strong>left lateral recumbent</strong>. Regions: <strong>axial</strong> (head, neck, trunk: thorax, abdomen, pelvis, perineum) and <strong>appendicular</strong> (upper and lower limbs). Terms: <strong>superior (cranial)</strong> vs <strong>inferior (caudal)</strong>; <strong>supra</strong> vs <strong>infra</strong> (supraspinatus above, infraspinatus below the scapular spine); <strong>medial (internal)</strong> vs <strong>lateral (external)</strong>; <strong>anterior (ventral)</strong> vs <strong>posterior (dorsal)</strong> ('dorsal' also names the back of the hand and top of the foot); <strong>superficial</strong> vs <strong>deep</strong>; <strong>proximal</strong> vs <strong>distal</strong>, reserved for the limbs (near or far from the limb root). The hand's axis passes through the <strong>3rd finger</strong>, the foot's through the <strong>2nd toe</strong>.</p>"
+   "title": "Positions, regions and directional terms",
+   "html": "<p><strong>Anatomical position</strong>: standing erect, feet flat on the ground, toes and eyes pointing forward, <strong>palms facing anteriorly</strong> with the <strong>thumbs pointing away from the body</strong>. All directional terms refer to it.</p><table><tr><th>Clinical position</th><th>Description</th></tr><tr><td><strong>Supine</strong></td><td>Horizontal, face and upper body <strong>up</strong> (dorsal surface on the table)</td></tr><tr><td><strong>Prone</strong></td><td>Horizontal, face and upper body <strong>down</strong> (dorsal surface up)</td></tr><tr><td>Right lateral recumbent</td><td>Lying on the right side: easier access to the <strong>left</strong> side</td></tr><tr><td>Left lateral recumbent</td><td>Lying on the left side: easier access to the right side</td></tr></table><p>Regions: <strong>axial</strong> = head, neck, trunk (thorax, abdomen, pelvis, <strong>perineum</strong>); <strong>appendicular</strong> = upper and lower limbs.</p><table><tr><th>Term pair</th><th>Meaning and example</th></tr><tr><td>Superior (cranial) / inferior (caudal)</td><td>Toward / away from the head; the intestines are inferior to the liver</td></tr><tr><td>Supra / infra</td><td>Above / below a reference: supraspinatus above, infraspinatus below the spine of the scapula</td></tr><tr><td>Medial (internal) / lateral (external)</td><td>Close to / away from the median plane, oriented inward / outward; the heart is medial to the lungs</td></tr><tr><td>Anterior (ventral) / posterior (dorsal)</td><td>In front / behind. <strong>Dorsal</strong> also names the <strong>back of the hand and the top of the foot</strong></td></tr><tr><td>Superficial / deep</td><td>Close to / away from the body surface; the hypodermis is deep to the epidermis</td></tr><tr><td>Proximal / distal</td><td><strong>Limbs only</strong>: near / far from the limb roots, the <strong>shoulder and hip</strong></td></tr></table><p>The lecture uses internal as a synonym of medial; many textbooks use internal for the inside of an organ or cavity, closer to deep.</p>"
   },
   {
    "id": "s3",
    "title": "Planes, axes and basic movements",
-   "html": "<p>Planes: <strong>sagittal</strong> (median = equal halves; parasagittal = unequal), <strong>frontal (coronal)</strong>: anterior/posterior, <strong>transverse (horizontal)</strong>: superior/inferior (axial CT/MRI slices). Axes: <strong>left-right</strong> (flexion/extension, e.g. hip, knee), <strong>anteroposterior</strong> (abduction/adduction, e.g. shoulder), <strong>vertical</strong> (rotation, e.g. neck). Shoulder (multiaxial ball-and-socket): flexion/extension, abduction/adduction, medial/lateral rotation. <strong>Elbow</strong>: uniaxial hinge (flexion/extension only). Forearm: <strong>pronation</strong> (palm turns backward) and <strong>supination</strong> (palm forward) at the radio-ulnar joints. Wrist: flexion/extension, <strong>radial and ulnar deviation</strong>. Fingers: abduction/adduction relative to the <strong>middle finger</strong>. Hip: flexion/extension in the sagittal plane (walking), abduction/adduction in the frontal plane.</p>"
+   "html": "<table><tr><th>Plane</th><th>Divides the body into</th></tr><tr><td><strong>Sagittal</strong>: median (midsagittal) or parasagittal</td><td>Right and left: <strong>median = equal</strong>, symmetrical halves; parasagittal = unequal parts</td></tr><tr><td><strong>Frontal (coronal)</strong>: vertical, side to side</td><td>Anterior and posterior</td></tr><tr><td><strong>Transverse (horizontal)</strong></td><td>Superior and inferior; the axial cross-sections of CT and MRI</td></tr></table><p><strong>Reference axes</strong>: the <strong>median axis</strong> runs vertically from the top of the skull through the body's centre of gravity, at the level of the <strong>pelvis</strong>. The hand's axis passes through the <strong>3rd finger</strong>, the foot's through the <strong>2nd toe</strong>.</p><p><strong>Axes of movement</strong>: each axis runs perpendicular to one plane, and the movement happens in that plane.</p><table><tr><th>Axis</th><th>Runs</th><th>Perpendicular to</th><th>Movement</th></tr><tr><td>Left-right (horizontal)</td><td>Side to side</td><td>Sagittal plane</td><td>Flexion/extension: hip, knee</td></tr><tr><td>Anteroposterior</td><td>Front to back</td><td>Frontal plane</td><td>Abduction/adduction: shoulder</td></tr><tr><td>Vertical</td><td>Head to toes</td><td>Transverse plane</td><td>Rotation: neck</td></tr></table><p>Slide 65 says the left-right axis 'bisects' the sagittal plane; it runs perpendicular to it.</p><table><tr><th>Region</th><th>Movements</th></tr><tr><td>Shoulder</td><td><strong>Multiaxial ball-and-socket</strong>, moves in three planes: flexion/extension; abduction (away from the midline) / adduction (toward it); medial (internal) rotation toward the midline, lateral (external) rotation away</td></tr><tr><td>Elbow</td><td><strong>Uniaxial hinge</strong>: flexion and extension only</td></tr><tr><td>Forearm</td><td>At the <strong>radio-ulnar joint</strong>, below the elbow. <strong>Pronation</strong> turns the palm <strong>downward</strong> (faces posteriorly from the anatomical position); <strong>supination</strong> turns it upward (faces anteriorly, as in the anatomical position)</td></tr><tr><td>Wrist</td><td>Flexion/extension; <strong>radial deviation</strong> (toward the thumb side) and ulnar deviation</td></tr><tr><td>Fingers</td><td>Flexion/extension; abduction and adduction at the metacarpophalangeal joints, away from / toward the <strong>middle finger</strong></td></tr><tr><td>Hip</td><td>Walking is bipedal and mainly in the <strong>sagittal plane</strong>: the lead hip flexes while the trail hip extends. Abduction (away from the midline) and adduction occur in the <strong>frontal plane</strong></td></tr></table><p>Slide 68 says shoulder flexion decreases the joint angle; at the shoulder, flexion is simply raising the arm forward in the sagittal plane, and extension takes it back.</p>"
   }
  ],
  "exam": [
   "Anatomy = morphology; anatome = cutting up = dissection.",
+  "Anatomy underlies physiology, clinical practice, surgery and imaging; regional anatomy is the basis of surgery.",
   "Levels: chemical, cellular, tissue, organ, system, organism.",
   "Gross (surface, regional, systemic), microscopic, developmental, pathological, radiographic anatomy.",
   "X-rays: air/fat radiotransparent; bone, stones, metals radiopaque; CT and MRI give sections.",
-  "Terminologia Anatomica replaced Nomina Anatomica.",
+  "Terminologia Anatomica (Latin and Greek) replaced Nomina Anatomica.",
   "Anatomical position: erect, palms forward, thumbs out.",
   "Supine face up; prone face down; lateral recumbent on one side.",
   "Proximal/distal only for limbs; hand axis 3rd finger, foot axis 2nd toe.",
   "Planes: sagittal, frontal, transverse.",
   "Axes: left-right (flexion), anteroposterior (abduction), vertical (rotation).",
-  "Elbow = hinge; pronation/supination at radio-ulnar joints."
+  "Elbow = hinge; pronation (palm down, posterior) and supination (palm up, anterior) at the radio-ulnar joint."
  ],
  "visual": {
   "kind": "model",
@@ -15634,8 +25122,8 @@ SINA.lectures["anat1-intro"] = {
       "Sagittal (median, parasagittal):",
       "right / left"
      ],
-     "lx": 130.0,
-     "ly": 68.0
+     "lx": 130,
+     "ly": 68
     },
     "fro": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"270\" y=\"40\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -15643,8 +25131,8 @@ SINA.lectures["anat1-intro"] = {
       "Frontal (coronal):",
       "anterior / posterior"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "tra": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"40\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -15652,8 +25140,8 @@ SINA.lectures["anat1-intro"] = {
       "Transverse (horizontal):",
       "superior / inferior"
      ],
-     "lx": 630.0,
-     "ly": 68.0
+     "lx": 630,
+     "ly": 68
     },
     "h": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"20\" y=\"170\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -15661,8 +25149,8 @@ SINA.lectures["anat1-intro"] = {
       "Left-right axis: flexion/",
       "extension (hip, knee)"
      ],
-     "lx": 130.0,
-     "ly": 198.0
+     "lx": 130,
+     "ly": 198
     },
     "ap": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"270\" y=\"170\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -15670,8 +25158,8 @@ SINA.lectures["anat1-intro"] = {
       "Anteroposterior axis:",
       "abduction/adduction"
      ],
-     "lx": 380.0,
-     "ly": 198.0
+     "lx": 380,
+     "ly": 198
     },
     "v": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"520\" y=\"170\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -15679,16 +25167,16 @@ SINA.lectures["anat1-intro"] = {
       "Vertical axis:",
       "rotation (neck)"
      ],
-     "lx": 630.0,
-     "ly": 198.0
+     "lx": 630,
+     "ly": 198
     }
    },
    "arrows": {
     "sag": [
      {
       "t": [
-       20.0,
-       48.0
+       20,
+       48
       ],
       "d": [
        -70,
@@ -15700,8 +25188,8 @@ SINA.lectures["anat1-intro"] = {
     "fro": [
      {
       "t": [
-       270.0,
-       48.0
+       270,
+       48
       ],
       "d": [
        -70,
@@ -15713,8 +25201,8 @@ SINA.lectures["anat1-intro"] = {
     "tra": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -15726,8 +25214,8 @@ SINA.lectures["anat1-intro"] = {
     "h": [
      {
       "t": [
-       20.0,
-       178.0
+       20,
+       178
       ],
       "d": [
        -70,
@@ -15739,8 +25227,8 @@ SINA.lectures["anat1-intro"] = {
     "ap": [
      {
       "t": [
-       270.0,
-       178.0
+       270,
+       178
       ],
       "d": [
        -70,
@@ -15752,8 +25240,8 @@ SINA.lectures["anat1-intro"] = {
     "v": [
      {
       "t": [
-       520.0,
-       178.0
+       520,
+       178
       ],
       "d": [
        -70,
@@ -15767,15 +25255,15 @@ SINA.lectures["anat1-intro"] = {
  },
  "mcqs": [
   {
-   "q": "The word 'anatomy' comes from a Greek word meaning:",
+   "q": "The Greek word from which 'anatomy' is derived means:",
    "options": [
-    "To look",
-    "Structure",
-    "Body",
-    "Cutting up"
+    "Looking within",
+    "Cutting up",
+    "Study of structure",
+    "Form of the body"
    ],
-   "answer": 3,
-   "why": "Latin equivalent: dissection.",
+   "answer": 1,
+   "why": "Anatomy comes from the Greek anatome, 'cutting up'; its Latin equivalent is dissection. The subject itself is the study of the body's structure and is also called morphology, the science of form.",
    "slides": [
     {
      "src": "files/slides/anat1-intro/04.jpg",
@@ -15784,22 +25272,84 @@ SINA.lectures["anat1-intro"] = {
     }
    ],
    "notes": [
-    "Not the meaning of the Greek root.",
-    "Anatomy is the study of structure, but the word itself means something else.",
-    "Soma is the Greek for body.",
-    "Ana (up) + tomē (cutting): dissection."
-   ]
+    "Anatome means cutting up, the same idea as the Latin dissection.",
+    "",
+    "This is what anatomy studies, not what the Greek word anatome means.",
+    "'Science of form' defines morphology, the other name of anatomy, not the Greek root."
+   ],
+   "miss": [
+    "anatome-meaning",
+    null,
+    "anatome-definition-vs-etymology",
+    "anatome-vs-morphology"
+   ],
+   "tags": [
+    "anatomy - etymology"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
   },
   {
-   "q": "Which level comes directly after the cellular level?",
+   "q": "Anatomy, as defined in the lecture:",
    "options": [
-    "Chemical",
-    "System",
-    "Tissue",
-    "Organ"
+    "Is also called morphology, the science of form",
+    "Studies the body's structure from the macroscopic to the microscopic level",
+    "Is the basic science behind physiology, surgical techniques and medical imaging",
+    "Is limited to structures that can be seen with the naked eye",
+    "Is another name for physiology, the science of function"
    ],
-   "answer": 2,
-   "why": "Four basic tissues.",
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Anatomy, or morphology, studies the structure of the body from the macroscopic to the microscopic level, including form, topography and the function of organs. It is the basic science of physiology, clinical practice, surgery and medical imaging.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-intro/04.jpg",
+     "lec": "Introduction to anatomy",
+     "n": 4
+    }
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "Naked-eye structures are the field of gross anatomy; anatomy as a whole reaches the microscopic level.",
+    "Morphology, not physiology, is the other name of anatomy; physiology builds on it."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "anatomy-only-gross",
+    "anatomy-vs-physiology"
+   ],
+   "tags": [
+    "anatomy - definition and importance"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "q": "The levels of structural organization of the body:",
+   "options": [
+    "List epithelial, connective, muscle and nervous tissue as the tissue types",
+    "Place the organ system level between the tissue and the organ levels",
+    "Define an organ as a structure made up of more than one tissue",
+    "Make the macromolecule the smallest living thing in the body",
+    "Begin at the chemical level, where atoms combine into macromolecules such as proteins and DNA"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The hierarchy runs chemical, cellular, tissue, organ, organ system, organism. Atoms form macromolecules; the cell is the smallest living thing; a tissue is a group of cells sharing a function, of four types; an organ such as the lung, liver or brain is made of more than one tissue; organs form systems.",
    "slides": [
     {
      "src": "files/slides/anat1-intro/07.jpg",
@@ -15808,22 +25358,73 @@ SINA.lectures["anat1-intro"] = {
     }
    ],
    "notes": [
-    "Chemical is the level below the cell.",
-    "System comes after the organ level.",
-    "Cells group into tissues (epithelial, connective, muscle, nervous).",
-    "Organs are built from several tissues."
-   ]
+    "",
+    "Organs come before systems: the organ system groups several organs, such as the cardiovascular system.",
+    "",
+    "The cell is the smallest living thing; macromolecules belong to the non-living chemical level.",
+    ""
+   ],
+   "miss": [
+    null,
+    "organization-order-system-organ",
+    null,
+    "smallest-living-unit",
+    null
+   ],
+   "tags": [
+    "levels of structural organization"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
   },
   {
-   "q": "Regional anatomy is described as the basis of:",
+   "q": "Gross anatomy:",
    "options": [
-    "Histology",
-    "Embryology",
-    "Pathology",
-    "Surgery"
+    "Studies structures that can be examined with the naked eye, such as the lungs and liver",
+    "Uses dissection as a technique of study",
+    "Studies cells and tissues under the microscope",
+    "Studies how body structures form before birth",
+    "Describes an organ's shape, dimensions, weight, colour and consistency"
    ],
-   "answer": 3,
-   "why": "Regions examined as a group.",
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Gross means large: gross anatomy studies naked-eye structures, organ by organ, describing shape, dimensions, weight, colour, consistency and internal structure, and dissection is its technique. It includes surface, regional and systemic anatomy.",
+   "notes": [
+    "",
+    "",
+    "Cells and tissues under the microscope belong to microscopic anatomy, histology.",
+    "How structures form before birth is developmental anatomy, embryology.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "gross-vs-histology",
+    "gross-vs-embryology",
+    null
+   ],
+   "tags": [
+    "gross anatomy - definition"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "Dividing the body surface into regions such as the abdominal and gluteal regions, each examined as a group, is described as the basic study of:",
+   "options": [
+    "Surgery",
+    "Physiology",
+    "Clinical practice",
+    "Medical imaging"
+   ],
+   "answer": 0,
+   "why": "Regional anatomy divides the body surface into regions for description and orientation, and studies each region as a group; the lecture calls it the basic study of surgery, since operations are done region by region.",
    "slides": [
     {
      "src": "files/slides/anat1-intro/10.jpg",
@@ -15832,22 +25433,164 @@ SINA.lectures["anat1-intro"] = {
     }
    ],
    "notes": [
-    "Histology is the microscopic study of tissues.",
-    "Embryology studies development.",
-    "Pathology studies disease.",
-    "Surgeons work region by region."
-   ]
+    "",
+    "Anatomy as a whole underlies physiology; the lecture ties the division into regions to surgery.",
+    "Anatomy as a whole underlies clinical practice; the division into regions is tied to surgery.",
+    "Anatomy as a whole underlies medical imaging; the division into regions is tied to surgery."
+   ],
+   "miss": [
+    null,
+    "regional-basis-physiology",
+    "regional-basis-clinical",
+    "regional-basis-imaging"
+   ],
+   "tags": [
+    "regional anatomy - basis of surgery"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "Structures that absorb most X-rays are called:",
+   "q": "The quadrants of the abdomen are the lecture's example of:",
    "options": [
-    "Isodense",
-    "Hypoechoic",
-    "Radiopaque",
-    "Radiotransparent"
+    "Systemic anatomy",
+    "Developmental anatomy",
+    "Surface anatomy",
+    "Microscopic anatomy"
    ],
    "answer": 2,
-   "why": "Bone, calcium stones, metals.",
+   "why": "Surface anatomy studies the shapes and landmarks on the body surface that reveal the underlying organs; the abdominal quadrants are its example.",
+   "notes": [
+    "Systemic anatomy groups organs with related functions, such as the respiratory system.",
+    "Developmental anatomy studies the formation of structures from fertilization to adulthood.",
+    "",
+    "Microscopic anatomy studies cells and tissues, not surface landmarks."
+   ],
+   "miss": [
+    "surface-vs-systemic",
+    "surface-vs-developmental",
+    null,
+    "surface-vs-microscopic"
+   ],
+   "tags": [
+    "surface anatomy - abdominal quadrants"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "Studying the heart, vessels and blood together because they share a function is the approach of:",
+   "options": [
+    "Regional anatomy",
+    "Surface anatomy",
+    "Pathological anatomy",
+    "Systemic anatomy"
+   ],
+   "answer": 3,
+   "why": "Systemic anatomy studies together all the organs with related functions: the circulatory, respiratory and nervous systems, for example.",
+   "notes": [
+    "Regional anatomy studies everything in one body region, such as the gluteal region, whatever its system.",
+    "Surface anatomy studies landmarks on the body surface.",
+    "Pathological anatomy studies the structural changes caused by disease.",
+    ""
+   ],
+   "miss": [
+    "systemic-vs-regional",
+    "systemic-vs-surface",
+    "systemic-vs-pathological",
+    null
+   ],
+   "tags": [
+    "systemic anatomy - definition"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "Microscopic anatomy, or histology, studies:",
+   "options": [
+    "The morphology of organs shown by X-ray, CT and MRI",
+    "Cells, tissues and the fine details of organs such as the kidney",
+    "Landmarks on the body surface that reveal the underlying organs",
+    "Structural changes in tissues caused by cancer or inflammation"
+   ],
+   "answer": 1,
+   "why": "Histology, tissue study, covers what is seen with the microscope: cells, tissues and the fine detail of organs such as the brain, stomach and kidney.",
+   "notes": [
+    "Imaging morphology is radiographic anatomy.",
+    "",
+    "Surface landmarks are surface anatomy, part of gross anatomy.",
+    "Disease-related structural change is pathological anatomy."
+   ],
+   "miss": [
+    "histology-vs-radiographic",
+    null,
+    "histology-vs-surface",
+    "histology-vs-pathology"
+   ],
+   "tags": [
+    "microscopic anatomy - histology"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "Developmental and pathological anatomy:",
+   "options": [
+    "Developmental anatomy studies the structural changes that diseases cause in organs",
+    "Embryology studies the morphological transformations of the organism from fertilization to adulthood",
+    "Pathological anatomy looks at disease changes in whole organs as well as in cells and tissues",
+    "Pathological anatomy studies the normal differences in form between healthy people",
+    "Pathology is the study of diseases"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Developmental anatomy (embryology) follows how the organism's form changes from fertilization to adulthood. Pathology is the study of diseases, and pathological anatomy studies the structural changes they cause in cells, tissues and organs.",
+   "notes": [
+    "Changes caused by disease belong to pathological anatomy; developmental anatomy follows normal formation.",
+    "",
+    "",
+    "Pathological anatomy studies changes caused by disease, not normal variation.",
+    ""
+   ],
+   "miss": [
+    "developmental-vs-pathological",
+    null,
+    null,
+    "pathological-normal-variation",
+    null
+   ],
+   "tags": [
+    "developmental and pathological anatomy"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "On a plain X-ray:",
+   "options": [
+    "Heavy metals let the X-rays pass easily",
+    "Calcium stones are radiotransparent",
+    "Fatty tissue is radiotransparent",
+    "Bone absorbs most of the X-rays and is radiopaque",
+    "Air in the lungs lets the X-rays through and appears black"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "X-rays pass easily through air and fatty tissue, which are radiotransparent and look dark; bone, calcium stones and heavy metals absorb most of the X-rays and are radiopaque.",
    "slides": [
     {
      "src": "files/slides/anat1-intro/17.jpg",
@@ -15856,22 +25599,73 @@ SINA.lectures["anat1-intro"] = {
     }
    ],
    "notes": [
-    "Isodense describes CT tissue with the same density as its surroundings.",
-    "Hypoechoic is an ultrasound term.",
-    "Bone, calcium stones and metal absorb X-rays: they look white.",
-    "Radiotransparent (radiolucent) structures let X-rays through and look dark."
-   ]
+    "Heavy metals absorb most of the X-rays: they are radiopaque.",
+    "Calcium stones absorb X-rays like bone: they are radiopaque.",
+    "",
+    "",
+    ""
+   ],
+   "miss": [
+    "metal-radiopaque",
+    "calcium-stones-radiopaque",
+    null,
+    null,
+    null
+   ],
+   "tags": [
+    "X-ray - radiopaque and radiotransparent"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "followUps": {}
   },
   {
-   "q": "The official anatomical vocabulary today is the:",
+   "q": "Computed tomography and magnetic resonance imaging:",
    "options": [
-    "Terminologia Anatomica",
-    "ICD",
-    "Nomina Anatomica",
-    "Gray's list"
+    "CT is also called computerized axial tomography, or CAT scanning",
+    "CT gives a single projection on photographic film, as a plain radiograph does",
+    "MRI builds its images from a rotating X-ray beam",
+    "CT rotates a narrow X-ray beam in a full arc around the patient",
+    "MRI uses electromagnetic energy to give multiplanar cross-sectional images"
    ],
-   "answer": 0,
-   "why": "Latin and Greek terms.",
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "In CT a narrow X-ray beam rotates around the patient and a computer turns the many views into cross-sectional images; MRI uses electromagnetic energy, not X-rays, to produce sections in several planes.",
+   "notes": [
+    "",
+    "A single projection on film is plain radiography; CT acquires multiple views and a computer builds cross-sections.",
+    "MRI uses electromagnetic energy; the rotating X-ray beam is CT.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "ct-vs-plain-film",
+    "mri-uses-xrays",
+    null,
+    null
+   ],
+   "tags": [
+    "CT and MRI - principles"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "The Terminologia Anatomica:",
+   "options": [
+    "Was replaced by the Nomina Anatomica",
+    "Replaced the Nomina Anatomica by international consensus",
+    "Is one textbook's own naming system rather than an international standard",
+    "Uses Latin terms only",
+    "Uses Latin and Greek terms"
+   ],
+   "why": "By international consensus the Nomina Anatomica was replaced by the Terminologia Anatomica, today's official anatomical vocabulary, which uses both Latin and Greek terms.",
    "slides": [
     {
      "src": "files/slides/anat1-intro/20.jpg",
@@ -15880,22 +25674,84 @@ SINA.lectures["anat1-intro"] = {
     }
    ],
    "notes": [
-    "The international standard (1998).",
-    "ICD is the International Classification of Diseases.",
-    "Nomina Anatomica was the older version it replaced.",
-    "Gray's is a textbook, not the official vocabulary."
-   ]
+    "The order is the other way round: the Nomina Anatomica is the older list.",
+    "",
+    "It is the official vocabulary agreed by international consensus, not one book's system.",
+    "It uses Greek terms as well as Latin ones.",
+    ""
+   ],
+   "miss": [
+    "terminologia-vs-nomina",
+    null,
+    "terminologia-vs-textbook",
+    "terminologia-latin-only",
+    null
+   ],
+   "tags": [
+    "anatomical terminology - Terminologia Anatomica"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "followUps": {},
+   "answers": [
+    1,
+    4
+   ],
+   "multi": true
   },
   {
-   "q": "In the anatomical position the palms face:",
+   "q": "Anatomical names and the origin the lecture gives for them:",
    "options": [
-    "Posteriorly",
-    "Anteriorly",
-    "Medially",
-    "Downward"
+    "Mitral valve: an object",
+    "Yellow ligament: a colour",
+    "Pronator quadratus: a colour",
+    "Lunate bone: a natural object",
+    "Coronary arteries: a geometric shape"
    ],
-   "answer": 1,
-   "why": "Thumbs pointing away from the body.",
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Names come from natural objects (lunate, pisiform), geometric shapes (trapezius, triangular ligament, pyramidalis, pronator quadratus), colours (grey and white matter, yellow ligament) and objects (scaphoid, mitral valve, coronary arteries, annular ligament).",
+   "notes": [
+    "",
+    "",
+    "Quadratus, square, is a geometric shape.",
+    "",
+    "Coronary, crown, is named after an object."
+   ],
+   "miss": [
+    null,
+    null,
+    "quadratus-shape",
+    null,
+    "coronary-object"
+   ],
+   "tags": [
+    "anatomical terminology - origin of names"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "q": "In the anatomical position:",
+   "options": [
+    "The toes point forward and the eyes face forward",
+    "The palms face medially, against the thighs",
+    "The person stands erect with the feet flat on the ground",
+    "The palms face anteriorly",
+    "The thumbs point toward the body"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The anatomical position is the reference for every directional term: standing erect, feet flat, toes and eyes forward, palms facing anteriorly with the thumbs pointing away from the body.",
    "slides": [
     {
      "src": "files/slides/anat1-intro/21.jpg",
@@ -15904,22 +25760,42 @@ SINA.lectures["anat1-intro"] = {
     }
    ],
    "notes": [
-    "Palms face backward only in pronation.",
-    "In the anatomical position the palms face forward (supination).",
-    "Palms facing the thighs is the 'natural' standing position, not the anatomical one.",
-    "Palms face forward, not down."
-   ]
+    "",
+    "The palms face anteriorly, not toward the thighs.",
+    "",
+    "",
+    "The thumbs point away from the body, because the palms face forward."
+   ],
+   "miss": [
+    null,
+    "palms-medial",
+    null,
+    null,
+    "thumbs-direction"
+   ],
+   "tags": [
+    "anatomical position"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "A patient lying face up is:",
+   "q": "Supine and prone positions:",
    "options": [
-    "Erect",
-    "Supine",
-    "Prone",
-    "Lateral recumbent"
+    "Prone is the reference position for anatomical description",
+    "In the prone position the dorsal surface faces up",
+    "Supine is horizontal with the face and upper body facing up",
+    "Prone is horizontal with the face and upper body facing down",
+    "In the supine position the ventral surface rests on the table"
    ],
-   "answer": 1,
-   "why": "Prone is face down.",
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Supine is lying horizontal face up, the dorsal surface on the table; prone is lying face down, the dorsal surface up. Both are clinical positions; the reference for description remains the standing anatomical position.",
    "slides": [
     {
      "src": "files/slides/anat1-intro/24.jpg",
@@ -15928,22 +25804,139 @@ SINA.lectures["anat1-intro"] = {
     }
    ],
    "notes": [
-    "Erect is standing.",
-    "Supine: lying on the back, face up.",
-    "Prone: lying face down.",
-    "Lateral recumbent: lying on one side."
-   ]
+    "The reference position is the erect anatomical position; prone is a clinical position.",
+    "",
+    "",
+    "",
+    "Supine lies on the back: the ventral surface faces up and the dorsal surface is on the table."
+   ],
+   "miss": [
+    "prone-as-reference",
+    null,
+    null,
+    null,
+    "supine-surface"
+   ],
+   "tags": [
+    "clinical positions - supine and prone"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "Proximal and distal are used mainly for:",
+   "q": "To reach a patient's left side more easily, the patient is placed in the:",
    "options": [
-    "Organs",
+    "Right lateral recumbent position",
+    "Left lateral recumbent position",
+    "Prone position",
+    "Supine position"
+   ],
+   "answer": 0,
+   "why": "Lateral means to the side and recumbent means lying down. Lying on the right side, the right lateral recumbent position, leaves the left side up and accessible; the left lateral recumbent position gives access to the right side.",
+   "notes": [
+    "",
+    "Lying on the left side gives access to the right side.",
+    "Prone lies face down, exposing the back.",
+    "Supine lies face up, exposing the front."
+   ],
+   "miss": [
+    null,
+    "lateral-recumbent-side-swap",
+    "prone-for-side",
+    "supine-for-side"
+   ],
+   "tags": [
+    "clinical positions - lateral recumbent"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "The axial region of the body includes:",
+   "options": [
+    "The perineum",
+    "The upper limb",
+    "The lower limb",
+    "The thorax",
+    "The neck"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The axial region is the head, the neck and the trunk, which comprises the thorax, abdomen, pelvis and perineum; the appendicular region is the upper and lower limbs, the appendages or extremities.",
+   "notes": [
+    "",
+    "The upper limb is appendicular.",
+    "The lower limb is appendicular.",
+    "",
+    ""
+   ],
+   "miss": [
+    null,
+    "upper-limb-axial",
+    "lower-limb-axial",
+    null,
+    null
+   ],
+   "tags": [
+    "regional terms - axial and appendicular"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Directional terms:",
+   "options": [
+    "The intestines are superior to the liver",
+    "The hypodermis is deep to the epidermis",
+    "The heart is medial to the lungs",
+    "The supraspinatus muscle lies below the spine of the scapula",
+    "Caudal means away from the head end, toward the lower part"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Medial is toward the midline; deep is away from the body surface; cranial is toward the head and caudal away from it. Supra means above the reference and infra below, so supraspinatus lies above the scapular spine; the intestines are inferior to the liver.",
+   "notes": [
+    "The intestines are inferior to the liver.",
+    "",
+    "",
+    "Supra means above: supraspinatus lies above the spine, infraspinatus below it.",
+    ""
+   ],
+   "miss": [
+    "superior-inferior-swap",
+    null,
+    null,
+    "supra-infra-swap",
+    null
+   ],
+   "tags": [
+    "directional terms"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "The terms proximal and distal are reserved for:",
+   "options": [
     "The trunk",
-    "The head",
+    "The head and neck",
+    "The internal organs",
     "The limbs"
    ],
    "answer": 3,
-   "why": "Relative to the limb root.",
+   "why": "Proximal and distal are used only for the limbs: proximal is near the root of the limb, at the shoulder or hip, and distal is away from it. Elsewhere superior and inferior are used.",
    "slides": [
     {
      "src": "files/slides/anat1-intro/33.jpg",
@@ -15952,22 +25945,128 @@ SINA.lectures["anat1-intro"] = {
     }
    ],
    "notes": [
-    "Organs use other terms (e.g. superior/inferior).",
-    "The trunk uses superior/inferior.",
-    "The head uses superior/inferior, anterior/posterior.",
-    "Reserved for limbs: near to or far from the root."
-   ]
+    "The trunk uses superior and inferior, or cranial and caudal.",
+    "The head and neck use superior and inferior, anterior and posterior.",
+    "Organs are located with superior, inferior, medial and lateral.",
+    ""
+   ],
+   "miss": [
+    "proximal-trunk",
+    "proximal-head",
+    "proximal-organs",
+    null
+   ],
+   "tags": [
+    "proximal and distal - limbs only"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "The axis of the hand passes through the:",
+   "q": "The roots of the limbs, the reference for proximal and distal, are the:",
    "options": [
-    "5th finger",
-    "3rd finger",
-    "Index",
-    "Thumb"
+    "Hand and foot",
+    "Elbow and knee",
+    "Shoulder and hip",
+    "Wrist and ankle"
+   ],
+   "answer": 2,
+   "why": "An element near the root of the limb, the shoulder for the upper limb and the hip for the lower limb, is proximal; one farther away is distal.",
+   "slides": [
+    {
+     "src": "files/slides/anat1-intro/33.jpg",
+     "lec": "Introduction to anatomy",
+     "n": 33
+    }
+   ],
+   "notes": [
+    "Hand and foot are the most distal parts of the limbs.",
+    "Elbow and knee are midway along the limbs, distal to the roots.",
+    "",
+    "Wrist and ankle lie toward the distal ends of the limbs."
+   ],
+   "miss": [
+    "limb-root-hand",
+    "limb-root-elbow",
+    null,
+    "limb-root-wrist"
+   ],
+   "tags": [
+    "proximal and distal - limb root"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "Besides meaning posterior, the term 'dorsal' names:",
+   "options": [
+    "The back of the hand and the top of the foot",
+    "The palm of the hand and the top of the foot",
+    "The palm of the hand and the sole of the foot",
+    "The back of the hand and the sole of the foot"
+   ],
+   "answer": 0,
+   "why": "Anterior is ventral and posterior is dorsal; dorsal also names the posterior face of the hand and the upper face of the foot, the dorsum of each.",
+   "notes": [
+    "",
+    "The palm is the anterior face of the hand; its dorsum is the back.",
+    "The palm and sole are the opposite faces of the dorsum.",
+    "The sole is the lower face of the foot; the dorsum of the foot is its upper face."
+   ],
+   "miss": [
+    null,
+    "dorsal-hand-palm",
+    "dorsal-palm-sole",
+    "dorsal-foot-sole"
+   ],
+   "tags": [
+    "dorsal - hand and foot"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "In this lecture's terms, 'internal' is a synonym of:",
+   "options": [
+    "Anterior",
+    "Medial",
+    "Proximal",
+    "Inferior"
    ],
    "answer": 1,
-   "why": "Foot: 2nd toe.",
+   "why": "An element close to the median plane is medial or internal, oriented inward; one moving away from it is lateral or external, oriented outward. Many textbooks use internal for the inside of an organ or cavity instead.",
+   "notes": [
+    "Anterior, or ventral, means in front.",
+    "",
+    "Proximal means near the root of a limb.",
+    "Inferior, or caudal, means below."
+   ],
+   "miss": [
+    "internal-vs-anterior",
+    null,
+    "internal-vs-proximal",
+    "internal-vs-inferior"
+   ],
+   "tags": [
+    "medial and lateral - internal and external"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "q": "The axis of the hand and the axis of the foot pass, respectively, through the:",
+   "options": [
+    "2nd finger and 3rd toe",
+    "3rd finger and 1st toe",
+    "2nd finger and 2nd toe",
+    "3rd finger and 2nd toe"
+   ],
+   "answer": 3,
+   "why": "The longitudinal axis of the hand passes through the 3rd, middle finger and the axis of the foot through the 2nd toe; medial and lateral in the fingers and toes are judged from these axes.",
    "slides": [
     {
      "src": "files/slides/anat1-intro/63.jpg",
@@ -15976,22 +26075,71 @@ SINA.lectures["anat1-intro"] = {
     }
    ],
    "notes": [
-    "The 5th finger is not the axis.",
-    "The hand's axis runs through the 3rd (middle) finger.",
-    "The index (2nd) finger isn't the axis of the hand; the 2nd toe is the axis of the foot.",
-    "The thumb isn't the axis."
-   ]
+    "Both are reversed: 3rd finger for the hand, 2nd toe for the foot.",
+    "The foot's axis runs through the 2nd toe, not the big toe.",
+    "The hand's axis runs through the 3rd finger, not the 2nd.",
+    ""
+   ],
+   "miss": [
+    "hand-foot-axis-swap",
+    "foot-axis-1st",
+    "hand-axis-2nd",
+    null
+   ],
+   "tags": [
+    "axis of the hand and foot"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
   },
   {
-   "q": "A plane dividing the body into equal right and left halves is the:",
+   "q": "The three reference planes:",
    "options": [
-    "Median",
-    "Frontal",
-    "Parasagittal",
-    "Transverse"
+    "The frontal, or coronal, plane separates anterior from posterior",
+    "A sagittal plane separates right from left",
+    "The coronal plane separates superior from inferior",
+    "The transverse plane separates superior from inferior",
+    "The transverse plane is a vertical plane running side to side"
    ],
-   "answer": 0,
-   "why": "Parasagittal: unequal.",
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Sagittal planes divide right from left; the frontal or coronal plane is vertical, running side to side, and divides front from back; the transverse or horizontal plane divides upper from lower and gives the axial CT and MRI slices.",
+   "notes": [
+    "",
+    "",
+    "The coronal plane separates anterior from posterior; superior from inferior is the transverse plane.",
+    "",
+    "The vertical side-to-side plane is the frontal plane; the transverse plane is horizontal."
+   ],
+   "miss": [
+    null,
+    null,
+    "coronal-vs-transverse",
+    null,
+    "transverse-vertical"
+   ],
+   "tags": [
+    "body planes"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "The sagittal plane that divides the body into two equal, symmetrical right and left regions is the:",
+   "options": [
+    "Parasagittal plane",
+    "Frontal plane",
+    "Median plane",
+    "Transverse plane"
+   ],
+   "answer": 2,
+   "why": "The median or midsagittal plane cuts the body into two symmetrical right and left halves; a parasagittal plane, parallel to it, gives unequal right and left parts.",
    "slides": [
     {
      "src": "files/slides/anat1-intro/45.jpg",
@@ -16005,46 +26153,69 @@ SINA.lectures["anat1-intro"] = {
     }
    ],
    "notes": [
-    "Median (midsagittal): equal right and left halves.",
-    "The frontal plane divides front from back.",
-    "Parasagittal planes give unequal halves.",
-    "The transverse plane divides top from bottom."
-   ]
+    "A parasagittal plane divides the body into unequal right and left parts.",
+    "The frontal plane separates anterior from posterior.",
+    "",
+    "The transverse plane separates superior from inferior."
+   ],
+   "miss": [
+    "median-vs-parasagittal",
+    "median-vs-frontal",
+    null,
+    "median-vs-transverse"
+   ],
+   "tags": [
+    "sagittal planes - median and parasagittal"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "The frontal (coronal) plane divides the body into:",
+   "q": "The median axis of the body is the vertical line from the top of the skull through the body's centre of gravity, which lies at the level of the:",
    "options": [
-    "Anterior and posterior",
-    "Proximal and distal",
-    "Right and left",
-    "Superior and inferior"
+    "Pelvis",
+    "Thorax",
+    "Neck",
+    "Umbilicus"
    ],
    "answer": 0,
-   "why": "Vertical, side to side.",
-   "slides": [
-    {
-     "src": "files/slides/anat1-intro/49.jpg",
-     "lec": "Introduction to anatomy",
-     "n": 49
-    }
-   ],
+   "why": "The median axis joins the top of the skull to the body's centre of gravity, located at the level of the pelvis.",
    "notes": [
-    "Frontal (coronal): front and back.",
-    "Proximal/distal describes limbs, not a plane.",
-    "Right/left is the sagittal plane.",
-    "Superior/inferior is the transverse plane."
-   ]
+    "",
+    "The centre of gravity is lower, at the pelvis.",
+    "The neck lies far above the centre of gravity.",
+    "The lecture places the centre of gravity at the pelvis, below the umbilicus."
+   ],
+   "miss": [
+    null,
+    "center-gravity-thorax",
+    "center-gravity-neck",
+    "center-gravity-umbilicus"
+   ],
+   "tags": [
+    "median axis of the body"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Shoulder abduction occurs about which axis?",
+   "q": "Axes of movement:",
    "options": [
-    "Vertical",
-    "Left-right",
-    "Longitudinal of the hand",
-    "Anteroposterior"
+    "Hip flexion occurs about the anteroposterior axis",
+    "Neck rotation occurs about the vertical axis",
+    "The vertical axis runs through the body from front to back",
+    "Knee flexion and extension occur about the left-right axis",
+    "The anteroposterior axis runs perpendicular to the frontal plane"
    ],
-   "answer": 3,
-   "why": "In the frontal plane.",
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Each axis runs perpendicular to one plane: the left-right axis carries flexion and extension in the sagittal plane, as at the hip and knee; the anteroposterior axis, front to back, carries abduction and adduction in the frontal plane; the vertical axis, head to toes, carries rotation in the transverse plane.",
    "slides": [
     {
      "src": "files/slides/anat1-intro/66.jpg",
@@ -16053,46 +26224,115 @@ SINA.lectures["anat1-intro"] = {
     }
    ],
    "notes": [
-    "The vertical axis is for rotation.",
-    "The left-right (transverse) axis is for flexion and extension.",
-    "Not a movement axis of the shoulder.",
-    "Abduction happens in the frontal plane, around an anteroposterior axis."
-   ]
+    "Hip flexion, like knee flexion, occurs about the left-right axis.",
+    "",
+    "The vertical axis runs from head to toes; the front-to-back line is the anteroposterior axis.",
+    "",
+    ""
+   ],
+   "miss": [
+    "flexion-axis-ap",
+    null,
+    "vertical-axis-direction",
+    null,
+    null
+   ],
+   "tags": [
+    "axes of movement"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "The elbow is a:",
+   "q": "A patient raises the arm sideways, away from the trunk. About which axis and in which plane does this occur?",
    "options": [
-    "Ball-and-socket joint",
-    "Saddle joint",
-    "Pivot joint only",
-    "Uniaxial hinge joint"
+    "Anteroposterior axis, sagittal plane",
+    "Left-right axis, sagittal plane",
+    "Vertical axis, transverse plane",
+    "Anteroposterior axis, frontal plane"
    ],
    "answer": 3,
-   "why": "Flexion and extension only.",
+   "why": "Moving the arm away from the midline is shoulder abduction, which occurs about an anteroposterior axis, the axis perpendicular to the frontal plane in which the arm moves.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/73.jpg",
+     "src": "files/slides/anat1-intro/66.jpg",
      "lec": "Introduction to anatomy",
-     "n": 73
+     "n": 66
     }
    ],
    "notes": [
-    "Ball-and-socket joints (shoulder, hip) move in many planes.",
-    "Saddle joint: the thumb's carpometacarpal joint.",
-    "The elbow region includes a pivot (proximal radio-ulnar joint) but the elbow itself is a hinge.",
-    "Flexion and extension only, around one axis."
-   ]
+    "An anteroposterior axis is perpendicular to the frontal plane, not to the sagittal plane.",
+    "The left-right axis and sagittal plane carry flexion and extension, raising the arm forward.",
+    "The vertical axis and transverse plane carry rotation.",
+    ""
+   ],
+   "miss": [
+    "axis-plane-mismatch",
+    "abduction-vs-flexion-axis",
+    "abduction-vs-rotation-axis",
+    null
+   ],
+   "tags": [
+    "shoulder abduction - axis and plane"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Supination turns the palm:",
+   "q": "The shoulder:",
    "options": [
-    "Forward",
-    "Downward always",
-    "Backward",
-    "Toward the thigh"
+    "Rotates medially when the arm turns toward the midline",
+    "Adducts when the arm moves away from the midline",
+    "Moves about three planes",
+    "Is a multiaxial ball-and-socket joint",
+    "Is a uniaxial joint limited to flexion and extension"
    ],
-   "answer": 0,
-   "why": "Pronation turns it backward.",
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The shoulder is a multiaxial ball-and-socket joint moving about three planes: flexion and extension, abduction away from and adduction toward the midline, and internal or medial rotation toward the midline versus external or lateral rotation away from it.",
+   "notes": [
+    "",
+    "Moving away from the midline is abduction; adduction moves toward it.",
+    "",
+    "",
+    "The uniaxial joint limited to flexion and extension is the elbow, a hinge."
+   ],
+   "miss": [
+    null,
+    "abduction-adduction-swap",
+    null,
+    null,
+    "shoulder-vs-elbow-joint"
+   ],
+   "tags": [
+    "shoulder - movements"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "Pronation and supination of the forearm:",
+   "options": [
+    "Pronation turns the palm to face anteriorly in the anatomical position",
+    "From the anatomical position, pronation turns the palm to face posteriorly",
+    "Pronation turns the palm downward",
+    "Supination turns the palm downward",
+    "Supination brings the palm to face anteriorly, as in the anatomical position"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Pronation turns the palm downward, so from the anatomical position it comes to face posteriorly; supination turns the palm upward, bringing it to face anteriorly as in the anatomical position.",
    "slides": [
     {
      "src": "files/slides/anat1-intro/73.jpg",
@@ -16101,14 +26341,123 @@ SINA.lectures["anat1-intro"] = {
     }
    ],
    "notes": [
-    "Supination turns the palm forward (anteriorly).",
-    "Not always downward.",
-    "Backward is pronation.",
-    "Toward the thigh is the 'neutral' position."
-   ]
+    "In the anatomical position the palm already faces anteriorly; pronation turns it to face posteriorly.",
+    "",
+    "",
+    "Supination turns the palm upward; pronation turns it downward.",
+    ""
+   ],
+   "miss": [
+    "pronation-palm-anterior",
+    null,
+    null,
+    "pronation-supination-swap",
+    null
+   ],
+   "tags": [
+    "forearm - pronation and supination"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "At the wrist, moving the hand toward the thumb side of the forearm is called:",
+   "options": [
+    "Ulnar deviation",
+    "Radial deviation",
+    "Supination",
+    "Flexion"
+   ],
+   "answer": 1,
+   "why": "Besides flexion and extension, the wrist performs radial deviation, the hand moving toward the radial, thumb side of the forearm, and ulnar deviation, toward the ulnar side.",
+   "notes": [
+    "Ulnar deviation moves the hand toward the ulnar side, away from the thumb.",
+    "",
+    "Supination rotates the forearm at the radio-ulnar joint; it does not tilt the hand sideways.",
+    "Flexion bends the wrist forward, not toward the side."
+   ],
+   "miss": [
+    "radial-ulnar-deviation-swap",
+    null,
+    "deviation-vs-supination",
+    "deviation-vs-flexion"
+   ],
+   "tags": [
+    "wrist - radial and ulnar deviation"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "Abduction and adduction of the fingers, at the metacarpophalangeal joints, are described relative to the:",
+   "options": [
+    "Index finger",
+    "Median axis of the body",
+    "Middle finger",
+    "Thumb"
+   ],
+   "answer": 2,
+   "why": "Finger abduction is movement away from the middle finger and adduction movement toward it, at the knuckles, the metacarpophalangeal joints; the middle finger carries the axis of the hand.",
+   "notes": [
+    "The index is not the axis of the hand.",
+    "The body's median axis is the reference for limb abduction, not for the fingers.",
+    "",
+    "The thumb is not the reference: the hand's axis runs through the middle finger."
+   ],
+   "miss": [
+    "finger-abduction-index",
+    "finger-abduction-body-axis",
+    null,
+    "finger-abduction-thumb"
+   ],
+   "tags": [
+    "fingers - abduction and adduction"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "Hip movements:",
+   "options": [
+    "Bipedal walking takes place mainly in the sagittal plane",
+    "During a stride the lead hip flexes while the trail hip extends",
+    "Hip abduction and adduction occur in the frontal plane",
+    "Hip abduction moves the lower limb toward the midline",
+    "Hip flexion and extension occur in the transverse plane"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Human locomotion is bipedal and occurs mainly in the sagittal plane, the lead hip flexing while the trail hip extends; abduction, away from the midline, and adduction, toward it, occur in the frontal plane.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Abduction moves the limb away from the midline; adduction brings it back.",
+    "Flexion and extension occur in the sagittal plane, about the left-right axis."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "hip-abduction-direction",
+    "hip-flexion-plane"
+   ],
+   "tags": [
+    "hip - movements"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "Which plane does the arrowed box stand for?",
    "target": "sag",
    "options": [
     "Left-right axis",
@@ -16117,10 +26466,28 @@ SINA.lectures["anat1-intro"] = {
     "Frontal plane"
    ],
    "answer": 1,
-   "why": "The arrow points to: Sagittal planes. Median (midsagittal) divides into equal right and left halves; parasagittal into unequal parts."
+   "why": "The arrow points to: Sagittal planes. Median (midsagittal) divides into equal right and left halves; parasagittal into unequal parts.",
+   "notes": [
+    "The left-right axis box, bottom left, carries flexion and extension.",
+    "",
+    "The transverse box, top right, separates superior from inferior.",
+    "The frontal box, top middle, separates anterior from posterior."
+   ],
+   "miss": [
+    "planes-axes-scheme-box",
+    null,
+    "planes-axes-scheme-box",
+    "planes-axes-scheme-box"
+   ],
+   "tags": [
+    "planes and axes - scheme"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Name the plane marked by the arrow in this scheme.",
    "target": "fro",
    "options": [
     "Left-right axis",
@@ -16129,10 +26496,28 @@ SINA.lectures["anat1-intro"] = {
     "Anteroposterior axis"
    ],
    "answer": 2,
-   "why": "The arrow points to: Frontal plane. Vertical, side to side: divides the body into front (anterior) and back (posterior)."
+   "why": "The arrow points to: Frontal plane. Vertical, side to side: divides the body into front (anterior) and back (posterior).",
+   "notes": [
+    "The left-right axis box, bottom left, carries flexion and extension.",
+    "The sagittal box, top left, separates right from left.",
+    "",
+    "The anteroposterior axis box, bottom middle, carries abduction and adduction."
+   ],
+   "miss": [
+    "planes-axes-scheme-box",
+    "planes-axes-scheme-box",
+    null,
+    "planes-axes-scheme-box"
+   ],
+   "tags": [
+    "planes and axes - scheme"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "The arrow marks which element of the planes-and-axes scheme?",
    "target": "tra",
    "options": [
     "Left-right axis",
@@ -16141,10 +26526,28 @@ SINA.lectures["anat1-intro"] = {
     "Frontal plane"
    ],
    "answer": 2,
-   "why": "The arrow points to: Transverse plane. Horizontal: divides into upper (superior) and lower (inferior) parts; CT and MRI axial slices."
+   "why": "The arrow points to: Transverse plane. Horizontal: divides into upper (superior) and lower (inferior) parts; CT and MRI axial slices.",
+   "notes": [
+    "The left-right axis box, bottom left, carries flexion and extension.",
+    "The anteroposterior axis box, bottom middle, carries abduction and adduction.",
+    "",
+    "The frontal box, top middle, separates anterior from posterior."
+   ],
+   "miss": [
+    "planes-axes-scheme-box",
+    "planes-axes-scheme-box",
+    null,
+    "planes-axes-scheme-box"
+   ],
+   "tags": [
+    "planes and axes - scheme"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Which axis of movement is shown in the arrowed box?",
    "target": "h",
    "options": [
     "Frontal plane",
@@ -16153,10 +26556,28 @@ SINA.lectures["anat1-intro"] = {
     "Transverse plane"
    ],
    "answer": 1,
-   "why": "The arrow points to: Left-right axis. Movements in the sagittal plane: flexion and extension."
+   "why": "The arrow points to: Left-right axis. Movements in the sagittal plane: flexion and extension.",
+   "notes": [
+    "The frontal box, top middle, separates anterior from posterior.",
+    "",
+    "The anteroposterior axis box, bottom middle, carries abduction and adduction.",
+    "The transverse box, top right, separates superior from inferior."
+   ],
+   "miss": [
+    "planes-axes-scheme-box",
+    null,
+    "planes-axes-scheme-box",
+    "planes-axes-scheme-box"
+   ],
+   "tags": [
+    "planes and axes - scheme"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "Identify the axis the arrow points to.",
    "target": "ap",
    "options": [
     "Anteroposterior axis",
@@ -16165,10 +26586,28 @@ SINA.lectures["anat1-intro"] = {
     "Left-right axis"
    ],
    "answer": 0,
-   "why": "The arrow points to: Anteroposterior axis. Movements in the frontal plane: abduction and adduction, e.g. at the shoulder."
+   "why": "The arrow points to: Anteroposterior axis. Movements in the frontal plane: abduction and adduction, e.g. at the shoulder.",
+   "notes": [
+    "",
+    "The vertical axis box, bottom right, carries rotation.",
+    "The transverse box, top right, separates superior from inferior.",
+    "The left-right axis box, bottom left, carries flexion and extension."
+   ],
+   "miss": [
+    null,
+    "planes-axes-scheme-box",
+    "planes-axes-scheme-box",
+    "planes-axes-scheme-box"
+   ],
+   "tags": [
+    "planes and axes - scheme"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
   },
   {
-   "q": "Which element is at the arrow?",
+   "q": "What does the arrowed box of the scheme represent?",
    "target": "v",
    "options": [
     "Sagittal planes",
@@ -16177,7 +26616,144 @@ SINA.lectures["anat1-intro"] = {
     "Transverse plane"
    ],
    "answer": 2,
-   "why": "The arrow points to: Vertical axis. Movements in the transverse plane: rotation, e.g. turning the neck."
+   "why": "The arrow points to: Vertical axis. Movements in the transverse plane: rotation, e.g. turning the neck.",
+   "notes": [
+    "The sagittal box, top left, separates right from left.",
+    "The left-right axis box, bottom left, carries flexion and extension.",
+    "",
+    "The transverse box, top right, separates superior from inferior."
+   ],
+   "miss": [
+    "planes-axes-scheme-box",
+    "planes-axes-scheme-box",
+    null,
+    "planes-axes-scheme-box"
+   ],
+   "tags": [
+    "planes and axes - scheme"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "q": "A 45-year-old man has severe flank pain. A plain X-ray shows a small dense spot in the line of the kidney, and doctors suspect a calcium stone. A CT scan is then planned. Which statements are correct? (choose all)",
+   "options": [
+    "The stone looks white because calcium absorbs most X-rays",
+    "Air in the lungs on the same film looks black because it lets X-rays through",
+    "The plain X-ray gives several cross-sections through the kidney",
+    "The CT scan builds cross-sections from a narrow X-ray beam rotating around the patient",
+    "MRI would show the stone by passing an X-ray beam in several planes"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "On a plain X-ray, bone, calcium stones and heavy metals absorb most X-rays and are radiopaque, so they look white; air and fat let X-rays through and look dark. A plain film is a single projection. CT rotates a narrow X-ray beam in a full arc and a computer builds cross-sections. MRI uses electromagnetic energy, with no X-ray beam.",
+   "notes": [
+    "",
+    "",
+    "A plain X-ray is one projection onto film; cross-sections come from CT or MRI.",
+    "",
+    "MRI gives multiplanar images, but with electromagnetic energy, not an X-ray beam."
+   ],
+   "miss": [
+    null,
+    null,
+    "plain-film-sections",
+    null,
+    "mri-uses-x-rays"
+   ],
+   "tags": [
+    "clinical-case",
+    "Radiopaque and radiotransparent"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "4": [
+     {
+      "q": "How does MRI differ from CT?",
+      "options": [
+       "MRI uses electromagnetic energy with no X-ray beam; CT uses a rotating X-ray beam",
+       "MRI uses a rotating X-ray beam; CT uses electromagnetic energy",
+       "Both use X-rays, but MRI uses a wider beam",
+       "MRI gives one projection, like a plain X-ray"
+      ],
+      "answer": 0,
+      "why": "CT, computerized axial tomography, rotates a narrow X-ray beam in a full arc around the patient and a computer builds cross-sections. MRI gives multiplanar cross-sectional images using electromagnetic energy, without an X-ray beam.",
+      "notes": [
+       "",
+       "The techniques are swapped.",
+       "MRI uses no X-rays at all.",
+       "MRI gives multiplanar cross-sections, not a single projection."
+      ],
+      "tags": [
+       "CT and MRI"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 30-year-old man is examined lying prone, his hands resting palm down on the table. The doctor notes a cut on the lateral border of the dorsal surface of the right hand, distal to the wrist. Where exactly is the cut?",
+   "options": [
+    "On the back of the hand, along the little finger side",
+    "On the palm, along the thumb side",
+    "On the back of the hand, along the thumb side",
+    "On the palm, along the little finger side",
+    "On the back of the forearm, near the elbow"
+   ],
+   "answer": 2,
+   "why": "Directional terms always refer to the anatomical position, whatever the patient's real posture. In that position the palms face forward with the thumbs pointing away from the body, so lateral is the thumb side. Dorsal names the back of the hand, and distal means farther from the limb root, beyond the wrist.",
+   "notes": [
+    "This reads lateral from the patient's current posture; terms refer to the anatomical position, where the thumb is lateral.",
+    "Dorsal names the back of the hand, not the palm.",
+    "",
+    "The palm is the anterior surface and the little finger side is medial.",
+    "Distal to the wrist means in the hand, farther from the shoulder, not toward the elbow."
+   ],
+   "miss": [
+    "lateral-from-posture",
+    "dorsal-is-palm",
+    null,
+    "dorsal-and-lateral-both-wrong",
+    "distal-toward-root"
+   ],
+   "tags": [
+    "clinical-case",
+    "Directional terms and the anatomical position"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "In the anatomical position, which way do the palms and thumbs point?",
+      "options": [
+       "Palms facing anteriorly, thumbs pointing away from the body",
+       "Palms facing the thighs, thumbs pointing forward",
+       "Palms facing posteriorly, thumbs pointing toward the body",
+       "Palms facing anteriorly, thumbs pointing toward the body"
+      ],
+      "answer": 0,
+      "why": "In the anatomical position the body stands erect, feet flat, toes and eyes forward, with the palms facing anteriorly and the thumbs pointing away from the body. All directional terms refer to it, so the thumb side of the hand is lateral.",
+      "notes": [
+       "",
+       "Palms facing the thighs is a common resting posture, not the anatomical position.",
+       "Palms facing posteriorly is the pronated position.",
+       "With the palms forward, the thumbs point away from the body, not toward it."
+      ],
+      "tags": [
+       "Anatomical position"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -16327,7 +26903,7 @@ SINA.lectures["anat1-intro"] = {
   },
   {
    "t": "note",
-   "html": "<strong>Supine</strong> = face up; <strong>prone</strong> = face down. <strong>Pronation</strong> turns the palm backward; <strong>supination</strong> forward ('holding soup')."
+   "html": "<strong>Supine</strong> = face up; <strong>prone</strong> = face down. <strong>Pronation</strong> turns the palm down (posterior); <strong>supination</strong> turns it up (anterior)."
   },
   {
    "t": "note",
@@ -16337,7 +26913,12 @@ SINA.lectures["anat1-intro"] = {
    "t": "note",
    "html": "<strong>Elbow = hinge</strong> (1 axis); <strong>shoulder = ball-and-socket</strong> (3 axes); pronation/supination happen at the <strong>radio-ulnar joints</strong>, not the elbow proper."
   }
- ]
+ ],
+ "examProfile": {
+  "weight": 0,
+  "target": 39,
+  "styleNote": "No past-paper questions are linked to this lecture; style follows the Year 1 Anatomy exam: a short topic stem ending in a colon ('The shoulder:', 'In the anatomical position:'), five statements, choose all with two to four right. Wrong lines swap a pair of terms (supra for infra, abduction for adduction, pronation for supination), a plane for its axis (coronal for transverse), a side (right for left lateral recumbent) or a subdiscipline (histology for gross anatomy)."
+ }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["anat1-surface-joints"] = {
@@ -17941,6 +28522,182 @@ SINA.lectures["anat1-surface-joints"] = {
    "level": "recall",
    "sec": "s2",
    "answer": 0
+  },
+  {
+   "q": "A 9-year-old girl falls on her hand and her right elbow is swollen and painful. The doctor feels the olecranon and the two epicondyles on both sides, first with the elbow bent to 90° and then straight. Which finding points to an elbow dislocation?",
+   "options": [
+    "With the elbow bent to 90°, the three points form an isosceles triangle",
+    "With the elbow straight, the three points lie on one horizontal line",
+    "With the elbow bent to 90°, the three points no longer form an isosceles triangle",
+    "The deltopectoral groove has disappeared",
+    "The radial pulse is felt between flexor carpi radialis and brachioradialis"
+   ],
+   "answer": 2,
+   "why": "Behind the elbow, the olecranon and the medial and lateral epicondyles form an isosceles triangle when the elbow is bent to 90° and a horizontal line when it is straight. A dislocation displaces the olecranon relative to the epicondyles, so the triangle is lost. The other findings are normal or belong to another joint.",
+   "notes": [
+    "This is the normal relationship in flexion; finding it argues against a dislocation.",
+    "This is the normal relationship in extension.",
+    "",
+    "Loss of the deltopectoral groove is a sign of shoulder dislocation.",
+    "This is the normal site of the radial pulse at the wrist and says nothing about the elbow."
+   ],
+   "miss": [
+    "normal-triangle-as-sign",
+    "normal-line-as-sign",
+    null,
+    "shoulder-sign-at-elbow",
+    "pulse-for-dislocation"
+   ],
+   "tags": [
+    "clinical-case",
+    "Elbow landmarks in dislocation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {
+    "1": [
+     {
+      "q": "What do the olecranon and the two epicondyles normally form?",
+      "options": [
+       "A horizontal line at 90° flexion and an isosceles triangle in extension",
+       "An isosceles triangle at 90° flexion and a horizontal line in extension",
+       "An isosceles triangle in both positions",
+       "A vertical line in extension"
+      ],
+      "answer": 1,
+      "why": "Behind the elbow the olecranon lies between the two epicondyles. With the elbow bent to 90° the three points form an isosceles triangle; with the elbow straight they line up horizontally. A change in this relationship suggests a dislocation.",
+      "notes": [
+       "The positions are reversed.",
+       "",
+       "In extension the olecranon rises to the level of the epicondyles, so they form a line.",
+       "The line in extension is horizontal."
+      ],
+      "tags": [
+       "Posterior elbow landmarks"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "A 22-year-old handball player feels her shoulder give way while throwing. Front and side X-rays of the shoulder are normal, but the doctor still suspects a tear of the glenoid labrum or the capsule. Why can normal X-rays not rule this out?",
+   "options": [
+    "The labrum is a bony rim hidden behind the acromion on both views",
+    "The shoulder can be judged only on a side view, not a front view",
+    "X-rays show the bones and the joint space, not the soft tissues around them",
+    "The labrum is part of the humeral head and moves out of view",
+    "Cartilage absorbs most X-rays and hides the structures around it"
+   ],
+   "answer": 2,
+   "why": "The glenoid labrum is a ring of fibrocartilage that enlarges the glenoid cavity, and the capsule and ligaments are soft tissue. X-rays show the bone ends, their relationships and the joint space, but not the capsule, ligaments or cartilage. A labral or capsular tear can therefore hide behind normal films.",
+   "notes": [
+    "The labrum is fibrocartilage, not bone.",
+    "Front and side views are both used; neither shows soft tissue.",
+    "",
+    "The labrum is attached to the glenoid cavity of the scapula, not to the humeral head.",
+    "Cartilage does not show on X-ray; it is not radiopaque."
+   ],
+   "miss": [
+    "labrum-is-bone",
+    "view-choice",
+    null,
+    "labrum-on-humerus",
+    "cartilage-radiopaque"
+   ],
+   "tags": [
+    "clinical-case",
+    "What X-rays show at a joint"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "0": [
+     {
+      "q": "What is the glenoid labrum?",
+      "options": [
+       "A fibrocartilaginous ring that enlarges the socket of the scapula",
+       "A bony rim of the humeral head",
+       "A ligament running from the coracoid to the humerus",
+       "The synovium lining the shoulder capsule"
+      ],
+      "answer": 0,
+      "why": "The glenoid labrum, or glenoid bulge, is a ring of fibrocartilage on the edge of the glenoid cavity. It deepens and enlarges the socket for the humeral head, yet the shoulder still has little interlocking and dislocates easily.",
+      "notes": [
+       "",
+       "It belongs to the glenoid cavity of the scapula and is fibrocartilage, not bone.",
+       "That is the coracohumeral ligament.",
+       "The synovium lines the inside of the capsule and secretes synovial fluid."
+      ],
+      "tags": [
+       "Glenoid labrum"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
+  },
+  {
+   "q": "After an infection, a 40-year-old carpenter's humeroulnar joint has fused solid. His radial head and both radioulnar joints are healthy. Which movement can he still perform?",
+   "options": [
+    "Elbow flexion",
+    "Elbow extension",
+    "Flexion only, through the humeroradial joint",
+    "Pronation and supination of the forearm",
+    "No movement at the elbow or forearm"
+   ],
+   "answer": 3,
+   "why": "The elbow joint itself is a hinge with one degree of freedom, flexion and extension, which a fused humeroulnar joint blocks. Pronation and supination happen at the superior and inferior radioulnar joints, with the radial head turning on the humeral condyle. These are healthy, so he can still turn his palm up and down.",
+   "notes": [
+    "Flexion needs the trochlea to move in the large sigmoid cavity of the ulna, which is fused.",
+    "Extension also happens at the fused humeroulnar joint.",
+    "The humeroradial joint shares one capsule with the humeroulnar joint and cannot hinge on its own once the ulna is fixed.",
+    "",
+    "The radioulnar joints are healthy, so prono-supination is kept."
+   ],
+   "miss": [
+    "flexion-after-fusion",
+    "extension-after-fusion",
+    "humeroradial-hinges-alone",
+    null,
+    "prono-supination-at-elbow"
+   ],
+   "tags": [
+    "clinical-case",
+    "Elbow and prono-supination"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "followUps": {
+    "4": [
+     {
+      "q": "Which joints take part in pronation and supination? (choose all)",
+      "options": [
+       "Superior radioulnar joint",
+       "Inferior radioulnar joint",
+       "Humeroradial joint",
+       "Humeroulnar joint"
+      ],
+      "answers": [
+       0,
+       1,
+       2
+      ],
+      "multi": true,
+      "why": "Pronation and supination, about 180°, involve the superior and inferior radioulnar joints and the humeroradial joint, where the radial head turns; the handout also lists the radiocarpal joint. The humeroulnar joint is the hinge for flexion and extension.",
+      "notes": [
+       "",
+       "",
+       "",
+       "The humeroulnar joint only flexes and extends."
+      ],
+      "tags": [
+       "Prono-supination joints"
+      ],
+      "level": "recall"
+     }
+    ]
+   }
   }
  ],
  "cards": [

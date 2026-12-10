@@ -10,7 +10,7 @@ SINA.lectures["anat3-neck-triangles"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The neck is mapped in triangles because a surgeon needs constant landmarks in a small space crowded with vital structures. Learn the two big triangles first, then their subdivisions, then the four small ones this paper is really about.</p><p>The key: <strong>sternocleidomastoid splits the neck in two</strong>. Everything in front of it is the anterior triangle, everything behind it the posterior triangle.</p>"
   },
   {

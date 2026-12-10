@@ -11,7 +11,7 @@ SINA.lectures["hemato1-intro"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Haematology</strong> (Greek <em>haima</em>, blood; <em>logos</em>, discourse) is the branch of medicine that studies <strong>blood cells</strong>, <strong>coagulation</strong>, the <strong>blood-forming organs</strong> and <strong>blood diseases</strong>. The 40-hour module (Pr. Khoubila, Pr. Madani) covers <strong>cellular haematology</strong> (haematopoietic organs, bone marrow, erythropoiesis and anaemias, granulocytes, mononuclear phagocytes, lymphopoiesis, megakaryopoiesis, the blood count), <strong>haemostasis</strong> (primary haemostasis, coagulation, fibrinolysis, bleeding and thrombosis), <strong>immuno-haematology</strong> (ABO and Rh, transfusion) and <strong>haematological semiology</strong>. It builds on molecular biology, genetics, histology, embryology and biochemistry.</p>"
   },
   {
@@ -441,7 +441,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Haematopoiesis</strong> is the process that produces all blood cells from the <strong>haematopoietic stem cell (HSC)</strong>. It is vital because mature cells live briefly (<strong>red cells 120 days</strong>, <strong>platelets 7-10 days</strong>, <strong>white cells</strong> a few days in blood), cannot divide (except monocytes and lymphocytes), and their numbers must stay constant. It is <strong>continuous</strong> from embryo to death, <strong>regulated and adaptive</strong> (more red cells at altitude, more white cells in infection, via cytokines and growth factors), and the <strong>most regenerative tissue</strong>: <strong>10¹¹-10¹² cells per day</strong> (red cells about 200 × 10⁹ a day, 2 million per second).</p>"
   },
   {
@@ -1052,7 +1052,7 @@ SINA.lectures["hemato1-rbc"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Red blood cells are the most abundant blood cells (<strong>4.5-5.5 million/mm³</strong>, about 25,000 billion in total). They have <strong>no nucleus or organelles</strong>, so they cannot divide or synthesise proteins; they live about <strong>120 days</strong> (half-life 28 days). Their one job: <strong>transport O₂</strong> (and some CO₂).</p>"
   },
   {
@@ -1695,7 +1695,7 @@ SINA.lectures["hemato1-iron"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Iron is the most important metal in human physiology: <strong>O₂ transport</strong>, energy production, enzymatic reactions, cell growth and immunity. Total body iron is stable at <strong>4-5 g</strong> (about 50 mg/kg in men, 40 in women). The body <strong>cannot produce or actively excrete iron</strong>, so it is a <strong>nearly closed system</strong> regulated at the level of <strong>absorption</strong>: deficiency causes <strong>anaemia</strong>; excess causes <strong>iron overload (haemochromatosis)</strong>.</p>"
   },
   {
@@ -2378,7 +2378,7 @@ SINA.lectures["hemato1-b9-b12"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Folic acid (vitamin B9)</strong> and <strong>cobalamin (vitamin B12)</strong> are essential for <strong>DNA synthesis</strong> (not RNA), so their deficiency hits rapidly dividing tissues first, especially the bone marrow. Nuclear maturation is delayed while cytoplasmic maturation continues: <strong>nucleo-cytoplasmic asynchrony</strong>, producing large <strong>megaloblasts</strong> in the marrow and <strong>macrocytic (megaloblastic) anaemia</strong>, often with giant metamyelocytes and hypersegmented neutrophils. Folate also takes part in methionine and glycine synthesis and supports haematopoiesis, nervous and immune function.</p>"
   },
   {
@@ -3003,7 +3003,7 @@ SINA.lectures["hemato1-cbc"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The <strong>complete blood count (CBC)</strong> quantifies red cells, white cells and platelets, with the haematocrit, red cell indices and white cell differential. It is the <strong>most prescribed laboratory test</strong>: simple, cheap, automated and standardised; its main goal is to assess <strong>haematopoiesis</strong>, and it is always interpreted in the clinical context against normal values. <strong>Indications</strong>: infectious, anaemic, haemorrhagic and tumoral syndromes, thrombosis, pregnancy, check-ups, before surgery, follow-up. <strong>Pre-analytical phase</strong>: venous blood in a <strong>lavender (EDTA) tube</strong>, well mixed, 3-10 mL; clotted samples or those older than 48 hours are rejected. Analysers count thousands of cells by electrical impedance or laser light scatter and raise alarms. A <strong>blood smear</strong> stained with <strong>May-Grünwald-Giemsa</strong> is mandatory when an abnormality is flagged (blasts, abnormal cells, platelet clumps).</p>"
   },
   {
@@ -3587,7 +3587,7 @@ SINA.lectures["hemato1-anaemias"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Anaemia</strong> is a significant reduction of haemoglobin for age and sex, reducing oxygen delivery. <strong>WHO criteria</strong>: Hb &lt; <strong>13 g/dL in men</strong> and &lt; <strong>12 g/dL in women</strong>. It affects about <strong>one third</strong> of the world's population. At-risk groups: newborns, infants starting solid food (less absorbable iron than breast milk), growing children (delayed motor and learning development), <strong>pregnant women</strong> (prematurity, low birth weight), menstruating women or those with fibroids, the elderly, and people with chronic diseases (anaemia of chronic disease).</p>"
   },
   {
@@ -4181,7 +4181,7 @@ SINA.lectures["hemato1-wbc-1"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>White blood cells (<strong>leucocytes</strong>) are the nucleated blood cells that provide <strong>immunity and defence against infection</strong>. <strong>Granulocytes</strong> (polynuclear: neutrophils, eosinophils, basophils) and <strong>monocytes</strong> come from the myeloid lineage; <strong>lymphocytes</strong> (B, T, NK) from the lymphoid lineage. Adult normal count: <strong>4-10 G/L</strong> (4,000-10,000/mm³); higher in children (9-30 G/L at birth, 6-18 at 6 months). <strong>Leukocytosis</strong> &gt; 10,000/mm³; <strong>leukopenia</strong> &lt; 4,000/mm³. Exploration: the CBC (count and differential) and a well-made <strong>May-Grünwald-Giemsa</strong> blood film. The differential must be read in <strong>absolute values</strong>: 90% lymphocytes with 3,500 WBC is a normal 3,150 lymphocytes/mm³.</p>"
   },
   {
@@ -5418,7 +5418,7 @@ SINA.lectures["hemato1-haemostasis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Haemostasis</strong> is the body's normal response to vessel injury: it forms a <strong>haemostatic plug</strong> at the site of damage and then keeps the blood <strong>fluid and clot-free</strong> elsewhere, dissolving the clot once healing starts. Four overlapping steps: <strong>1. vasoconstriction</strong>; <strong>2. platelet plug</strong> formation (<strong>primary haemostasis</strong>); <strong>3. fibrin clot</strong> formation by the coagulation cascade converting fibrinogen to fibrin (<strong>secondary haemostasis</strong>); <strong>4. fibrinolysis</strong>. Failure in one direction causes <strong>bleeding</strong> (haemophilia, von Willebrand disease, thrombocytopenia, leukaemia); in the other, <strong>thrombosis</strong> (inherited: factor V Leiden, prothrombin gene mutation, protein C deficiency; acquired: cancer, inflammatory bowel disease, sepsis), with stroke, DVT, pulmonary embolism or MI. This page is based on revision notes found in the Hematology folder; the detailed lectures follow.</p>"
   },
   {
@@ -6024,7 +6024,7 @@ SINA.lectures["hemato1-primary"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Haemostasis ('blood standing still') has two functions: a <strong>rapid, localised plug</strong> at a vascular injury, and keeping blood <strong>fluid</strong> elsewhere and after healing. Its steps (vasoconstriction, platelet plug, fibrin clot, fibrinolysis) overlap in time. <strong>Primary haemostasis</strong> builds a <strong>temporary platelet plug</strong>, 'like a bottle stopper', which coagulation (secondary haemostasis) then reinforces: platelets are the bricks, fibrin the mortar. Too much clotting causes <strong>thrombosis/thrombophilia</strong> (stroke, DVT and pulmonary embolism, MI; inherited protein C deficiency, prothrombin mutation, factor V Leiden; acquired IBD, sepsis, cancer); too little causes <strong>bleeding</strong> (haemophilia, von Willebrand disease, thrombocytopenia).</p>"
   },
   {
@@ -6645,7 +6645,7 @@ SINA.lectures["hemato1-coagulation"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Normal haemostasis balances clot formation and dissolution; imbalance causes <strong>bleeding</strong> or <strong>vaso-occlusion</strong>. <strong>Coagulation (secondary haemostasis)</strong> is a <strong>cascade</strong> in which inactive enzymes are activated and in turn activate others: plasma proteins, <strong>tissue factor</strong> and <strong>calcium</strong> interact on the <strong>platelet surface</strong> to convert soluble <strong>fibrinogen</strong> into insoluble <strong>fibrin</strong>, the 'glue' that stabilises the platelet plug.</p>"
   },
   {
@@ -7939,7 +7939,7 @@ SINA.lectures["hemato1-bleeding"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Bleeding disorders are the <strong>second most common reason for haematology consultation</strong> after anaemia and are often underdiagnosed, because bleeding histories are subjective and symptoms may be taken as normal. A systematic approach, rooted in physiology and semiology, combines <strong>history</strong>, <strong>examination</strong> and <strong>laboratory screening</strong>.</p>"
   },
   {

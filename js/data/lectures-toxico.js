@@ -11,7 +11,7 @@ SINA.lectures["toxico-intro"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>\"All things are poison and nothing is without poison; only the dose makes a thing not a poison\" (<strong>Paracelsus</strong>, 1493-1541, often called the father of toxicology). <strong>Toxicology</strong> studies toxicants, toxins and poisons: their properties, harmful effects, mode of action, analysis in different matrices and treatment. The lecture's two closing rules: <strong>always consider a toxic origin</strong>, and <strong>treat the patient before the toxicant</strong>.</p>"
   },
   {
@@ -912,7 +912,7 @@ SINA.lectures["toxico-kinetics"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Toxicokinetics</strong> is what the body does to a toxicant: its <strong>absorption, distribution, metabolism and excretion (ADME)</strong>, the effect of patient and disease factors, and their mathematical description. In forensic work it also covers <strong>post-mortem redistribution</strong>.</p>"
   },
   {
@@ -1710,7 +1710,7 @@ SINA.lectures["toxico-experimental"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Preclinical (non-clinical) toxicology tests a substance <strong>before human exposure</strong> to define its safety, <strong>maximum tolerated dose</strong>, target organs, altered functions, genotoxic and carcinogenic risks and risk of malformations. The <strong>thalidomide</strong> disaster shows why: marketed in the 1950s (Contergan, Chemie Grünenthal) as a sedative and used for morning sickness without teratogenicity testing, it caused congenital malformations and was withdrawn on <strong>26 November 1961</strong>. Its antiangiogenic action (VEGF inhibition) is now used in myeloma, leprosy, severe aphthous stomatitis and cutaneous lupus.</p><p>Data sources: <strong>epidemiological, in vivo (animals), in vitro (cells, molecular), in silico (computer)</strong>. Study families: systemic (single and repeated dose), genotoxicity, carcinogenicity, reproductive toxicity.</p>"
   },
   {
@@ -2413,7 +2413,7 @@ SINA.lectures["toxico-systemic"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Toxic effects depend on the substance, the target organ and the mechanism; they may be acute or chronic. Common targets: <strong>blood-forming system, liver, kidneys, CNS, immune and cardiovascular systems</strong>. This lecture focuses on blood (haemoglobin, cells, coagulation), <strong>toxic acidosis</strong> and <strong>toxic rhabdomyolysis</strong>. The marrow is especially vulnerable because of its high cell turnover.</p>"
   },
   {

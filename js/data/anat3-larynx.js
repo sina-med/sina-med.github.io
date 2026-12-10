@@ -10,7 +10,7 @@ SINA.lectures["anat3-larynx"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The larynx is a box of nine cartilages held together by joints and ligaments, with muscles that swing the arytenoids to open and close the vocal cords. Everything in this lecture hangs on two questions: <strong>which muscle moves the cords which way</strong>, and <strong>which nerve supplies it</strong>.</p><p>The two rules that carry most of the exam: the <strong>posterior cricoarytenoid</strong> is the only abductor, and the <strong>cricothyroid</strong> is the only muscle not supplied by the recurrent laryngeal nerve.</p>"
   },
   {

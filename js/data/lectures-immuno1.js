@@ -11,7 +11,7 @@ SINA.lectures["immuno1-lymphoid"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The immune system is an integrated network of molecules, cells, tissues and organs, protecting against invaders from viruses to parasites and interacting with the endocrine, nervous and metabolic systems. Lymphoid organs are <strong>primary (central)</strong>, where lymphocytes mature (<strong>bone marrow</strong> for B cells, <strong>thymus</strong> for T cells), and <strong>secondary (peripheral)</strong>, where mature lymphocytes meet antigens and responses develop (<strong>lymph nodes, spleen, MALT</strong>). Blood and lymphatic vessels link them into one circulating system.</p>"
   },
   {
@@ -663,7 +663,7 @@ SINA.lectures["immuno1-cells"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Hematopoiesis</strong> produces all blood cells, 10¹¹ to 10¹² a day. A pluripotent <strong>hematopoietic stem cell</strong> (self-renewing) gives a <strong>myeloid</strong> and a <strong>lymphoid</strong> progenitor. Stages: pluripotent stem cells → progenitors (identified by colony formation, not morphology) → maturation compartment (acquire morphological features).</p>"
   },
   {
@@ -1348,7 +1348,7 @@ SINA.lectures["immuno1-antigens"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Immunity</strong> is the set of mechanisms by which an organism <strong>recognises and tolerates self</strong> and <strong>recognises and rejects non-self</strong> (foreign substances, infectious agents, modified self); it can be innate or adaptive, active or passive. An <strong>antigen</strong> ('antibody generator') is any natural, artificial or synthetic molecule able to induce an immune response and to <strong>react specifically</strong> with its products (antibodies, BCR, TCR).</p>"
   },
   {
@@ -1977,7 +1977,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Immunoglobulins (Ig)</strong> are glycoproteins made by B cells, soluble or membrane-bound (the BCR); 'immunoglobulin' refers to the structure and 'antibody' to the function. They are <strong>bifunctional</strong>: variable regions recognise an almost infinite range of epitopes, while a common Fc region interacts with a limited set of molecules (Fc receptors, complement, signalling molecules).</p>"
   },
   {
@@ -2622,7 +2622,7 @@ SINA.lectures["immuno1-complement"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Complement was discovered by <strong>Buchner</strong> and <strong>Bordet</strong> as a heat-labile serum factor that, with antibodies, lyses red cells or bacteria. It is a set of about <strong>35 proteins</strong> (soluble or membrane-bound), <strong>12</strong> directly involved in eliminating pathogens and the rest regulating them; many are proteases activated in <strong>cascade</strong>. Consequences: <strong>lysis</strong> of pathogens, <strong>inflammation</strong>, <strong>phagocytosis</strong> (opsonisation), <strong>virus neutralisation</strong> and <strong>clearance of immune complexes</strong>. It belongs to innate immunity but amplifies humoral immunity.</p>"
   },
   {
@@ -3322,7 +3322,7 @@ SINA.lectures["immuno1-dynamics"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The <strong>adaptive</strong> immune response adapts to the aggressor: each lymphocyte carries a single receptor of unique specificity; high-affinity binding to its antigen triggers <strong>clonal expansion</strong>, then differentiation into <strong>effector</strong> and <strong>memory</strong> cells. It unfolds in secondary lymphoid organs through <strong>cellular cooperation</strong> in three phases: <strong>initiation</strong> (APC-T cooperation), <strong>clonal expansion</strong> (Th-B and Th-T cooperation) and <strong>effector phase</strong> (Th1, Th2, cytotoxic T lymphocytes).</p>"
   },
   {
@@ -3902,7 +3902,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Microbes enter by <strong>ingestion, injection, inhalation or sexual contact</strong>. Anti-infectious immunity works on three levels: <strong>preventing entry</strong>, <strong>eliminating</strong> the agent quickly and <strong>controlling its multiplication</strong>, through <strong>innate</strong> (immediate: barriers, PAMP-PRR recognition, phagocytes, inflammation, NK cells, granulocytes, mast cells) and <strong>adaptive</strong> immunity (late: CD4 and CD8 T cells, antibodies, memory). The first line is the <strong>epithelial barriers</strong>. Dendritic cells polarise naive CD4 T cells: <strong>Th1</strong> (IL-12, T-bet, STAT-4 → IFN-γ: intracellular pathogens), <strong>Th2</strong> (IL-4, GATA-3, STAT-6: extracellular pathogens, humoral), <strong>Th17</strong> (TGF-β + IL-6, RORγt, STAT-3 → IL-17: extracellular pathogens, fungi, inflammation) and <strong>Treg</strong> (TGF-β, FoxP3: immunosuppression).</p>"
   },
   {
@@ -4618,7 +4618,7 @@ SINA.lectures["immuno1-innate"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Innate immunity appeared about <strong>800 million years ago</strong> and is found throughout living organisms. It is a species-specific state of natural resistance: <strong>rapid (hours)</strong>, <strong>non-specific</strong>, with <strong>constant recognition</strong> that does not improve on re-exposure, unlike adaptive immunity (slow, days to weeks; specific repertoire; improves). It uses three mechanisms: <strong>barriers</strong>, <strong>non-specific chemical agents</strong> (complement, cytokines) and <strong>non-specific effector cells</strong> (neutrophils, macrophages, NK cells).</p>"
   },
   {
@@ -5229,7 +5229,7 @@ SINA.lectures["immuno1-inflammation"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Inflammation</strong> is the response of living, vascularised tissue to aggression: a non-specific defence that contains the damage, heals the tissue and restores <strong>homeostasis</strong>. It concerns 25-30% of consulting or hospitalised patients, is a marker of disease progression and treatment effect, and can become severe (shock with <strong>multiple organ failure</strong> when generalised). <strong>Causes</strong>: physical (heat, cold, radiation), chemical (acids, alkalis, toxins), <strong>infection</strong>, <strong>immune reactions</strong> (allergy) and <strong>tissue necrosis</strong> (e.g. arterial occlusion).</p>"
   },
   {
@@ -5822,7 +5822,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p><strong>Phagocytosis</strong> is an innate defence in which phagocytes ingest and degrade particles <strong>larger than 0.5 µm</strong> (pathogens, debris, tumour and apoptotic cells). It is <strong>active</strong> (energy-consuming), can occur with or without <strong>opsonisation</strong>, and is much more efficient with it: an <strong>opsonin</strong> (IgG1 and IgG3, C3b) coats the target so that receptor-bearing phagocytes bind it. Phagocytes come from myeloid progenitors in the marrow, with no selection or education step.</p>"
   },
   {
@@ -6457,7 +6457,7 @@ SINA.lectures["immuno1-mhc"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The <strong>major histocompatibility complex (MHC)</strong>, called <strong>HLA</strong> (human leukocyte antigen) in humans, was found through graft rejection: <strong>Snell and Gorer</strong> (1930s, mouse H2) and <strong>Jean Dausset</strong> (1958, HLA; Nobel Prize 1980). 'Complex': a region of <strong>more than 200 genes</strong>; 'major': highly <strong>polymorphic</strong>, creating differences between individuals; 'histocompatibility': responsible for <strong>graft rejection</strong>. Its molecules present antigen to T cells, and <strong>antigen-presenting cells (APCs)</strong> link innate and adaptive immunity.</p>"
   },
   {
@@ -7097,7 +7097,7 @@ SINA.lectures["immuno1-testing"] = {
  "summary": [
   {
    "id": "s0",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Diagnostic immunology relies on the <strong>antigen-antibody reaction</strong>: a bimolecular association, like enzyme and substrate, between <strong>epitope and paratope</strong>, requiring perfect steric complementarity and held by <strong>non-covalent</strong> forces (ionic, hydrogen, hydrophobic, Van der Waals), forming an <strong>immune complex</strong>. Techniques are <strong>directly visible</strong> (precipitation, agglutination) or need <strong>labelling</strong> (fluorescence, enzymes, isotopes), which is far more sensitive (ng/mL to pg/mL).</p>"
   },
   {

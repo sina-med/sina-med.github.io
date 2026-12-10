@@ -146,7 +146,9 @@ SINA.subjects = [
       { name: "Tutorials", items: [
         { id: "biochem-tutorial-1", title: "Tutorial 1: preanalytical phase" },
         { id: "biochem-tutorial-2", title: "Tutorial 2: thyroid hormones" },
-        { id: "biochem-tutorial-3", title: "Tutorial 3: steroid hormones" }
+        { id: "biochem-tutorial-3", title: "Tutorial 3: steroid hormones" },
+        { id: "biochem-tutorial-4", title: "Tutorial 4: serum proteins" },
+        { id: "biochem-tutorial-6", title: "Tutorial 6: liver and kidney exploration" }
       ]}
     ] },
   { id: "firstaid", name: "Vital Functions & First Aid", aliases: ["First Aid", "First Aid and Vital Functions", "Vital Functions and First Aid"], semester: "S3", status: "live",
@@ -314,7 +316,9 @@ SINA.subjects.push(
       { name: "Public health", items: [
         { id: "pubhealth1-intro", title: "Introduction to public health" },
         { id: "pubhealth1-determinants", title: "Determinants of health" },
-        { id: "pubhealth1-approaches", title: "Public health approaches: prevention and health promotion" }
+        { id: "pubhealth1-approaches", title: "Public health approaches: prevention and health promotion" },
+        { id: "pubhealth1-health-system", title: "The Moroccan health system and the WHO building blocks" },
+        { id: "pubhealth1-health-system-performance", title: "Health system performance and typologies" }
       ]},
       { name: "Epidemiology and biostatistics", items: [
         { id: "pubhealth1-indicators", title: "Health indicators and measures of disease frequency" },
@@ -387,7 +391,7 @@ SINA.subjects.push(
       ]}
     ]},
   { id: "chem1", name: "Chemistry", semester: "S1", program: "y1-anglo", status: "live",
-    blurb: "General chemistry: atoms, periodic table, bonds, solutions.",
+    blurb: "General chemistry: atoms, periodic table, bonds, solutions. Organic chemistry: nomenclature, isomerism and stereochemistry, electronic effects and reactions.",
     groups: [
       { name: "General chemistry", items: [
         { id: "chem1-matter", title: "Structure of matter: the atom and its nucleus" },
@@ -397,6 +401,20 @@ SINA.subjects.push(
         { id: "chem1-periodic", title: "The periodic table" },
         { id: "chem1-bonds", title: "Chemical bonds" },
         { id: "chem1-solutions", title: "Chemistry in solutions" }
+      ]},
+      { name: "Organic chemistry", items: [
+        { id: "chem1-org-intro", title: "Introduction: carbon, hybridization and formulas" },
+        { id: "chem1-org-nomenclature", title: "IUPAC nomenclature" },
+        { id: "chem1-org-isomerism", title: "Isomerism, projections and conformations" },
+        { id: "chem1-org-stereochemistry", title: "Stereochemistry: E/Z, chirality and R/S" },
+        { id: "chem1-org-effects-reactions", title: "Electronic effects and reaction mechanisms" }
+      ]},
+      { name: "Tutorials", items: [
+        { id: "chem1-org-tutorial-1", title: "Tutorial 1: hybridization, functional groups, names and isomers" },
+        { id: "chem1-org-tutorial-2", title: "Tutorial 2: stereochemistry" },
+        { id: "chem1-org-tutorial-3", title: "Tutorial 3: electronic effects, acidity and basicity" },
+        { id: "chem1-org-tutorial-4", title: "Tutorial 4: reactions of alkenes and alkynes" },
+        { id: "chem1-org-tutorial-5", title: "Tutorial 5: aromatic compounds and electrophilic substitution" }
       ]}
     ]},
   { id: "anat1", name: "Anatomy 1", semester: "S1", program: "y1-anglo", status: "live",
@@ -839,7 +857,7 @@ SINA.midterms = [
   "part": false,
   "auto": false
  },
- {"id":"anat3-midterm","program":"y2-anglo","subject":"anat3","subjects":["anat3"],"title":"Neuroanatomy tutorial","date":"2026-12-09","groups":[{"name":"Neuroanatomy","items":["anat3-skull-tutorial"],"tbc":false}],"notes":{},"tbc":false,"part":false,"auto":false},
+ {"id":"anat3-midterm","program":"y2-anglo","subject":"anat3","subjects":["anat3"],"title":"Neuroanatomy tutorial","date":"2026-12-11","groups":[{"name":"Neuroanatomy","items":["anat3-skull-tutorial"],"tbc":false}],"notes":{},"tbc":false,"part":false,"auto":false},
  {"id":"firstaid-midterm","program":"y2-anglo","subject":"firstaid","subjects":["firstaid"],"title":"First Aid: protection, alert and bleeding","date":"2026-12-09","groups":[{"name":"First aid","items":["fa-protection","fa-bleeding"],"tbc":false}],"notes":{},"tbc":false,"part":false,"auto":false},
  {
   "id": "biochem1-midterm",

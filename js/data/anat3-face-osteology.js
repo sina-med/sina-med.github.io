@@ -10,7 +10,7 @@ SINA.lectures["anat3-face-osteology"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The skull has 22 bones. Eight of them wrap the brain (the neurocranium) and fourteen shape the face, jaws, nose and eye sockets (the viscerocranium). This lecture walks through them one by one, then looks at the underside of the skull and the air-filled sinuses.</p>"
   },
   {

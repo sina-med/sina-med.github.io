@@ -10,7 +10,7 @@ SINA.lectures["anat3-cerebrum"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The cerebrum is the largest part of the brain and the highest level of control. Hold three layers in mind: the <strong>cortex</strong> on the surface (grey matter), the <strong>white matter</strong> under it, and the <strong>basal ganglia</strong> buried deep inside.</p><p>Two sulci map the surface: the <strong>central sulcus</strong> separates frontal from parietal, and the <strong>lateral sulcus</strong> puts the temporal lobe below.</p>"
   },
   {

@@ -10,7 +10,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Two halves. First the vessels: one artery, the <strong>ophthalmic</strong>, supplies almost everything in the orbit, and the ophthalmic veins carry it all back to the cavernous sinus. Second the clinic: what goes wrong, and why the anatomy explains it.</p><p>The clinical half is the payoff for the whole module. A drooping lid, a squint, a blown pupil, a lost corneal reflex: each one points back to a specific nerve or muscle you have already learned.</p>"
   },
   {

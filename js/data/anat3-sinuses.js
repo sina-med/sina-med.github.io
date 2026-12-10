@@ -10,7 +10,7 @@ SINA.lectures["anat3-sinuses"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>Four air-filled sinuses sit in the bones around the nose, and every one of them drains back into the nasal cavity. If you learn nothing else, learn <strong>where each one opens</strong>, because that single fact explains sinusitis, why infection spreads, and half the exam questions.</p><p>The shortcut: the <strong>middle meatus</strong> is the busy one. Maxillary, frontal and the anterior and middle ethmoidal cells all drain there.</p>"
   },
   {

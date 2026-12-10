@@ -10,7 +10,7 @@ SINA.lectures["anat3-spinal-cord"] = {
  "summary": [
   {
    "id": "big",
-   "title": "The big picture",
+   "title": "Overview",
    "html": "<p>The spinal cord is a cable and a computer at once: it carries messages between brain and body, and it runs reflexes on its own. In cross-section the rule is simple: <strong>grey matter inside</strong>, shaped like a butterfly, <strong>white matter outside</strong>, and <strong>sensory at the back, motor at the front</strong>.</p><p>The single most tested fact: in adults the cord ends at <strong>L1/L2</strong>, which is why lumbar puncture is done lower down.</p>"
   },
   {
