@@ -7,24 +7,15 @@ SINA.updates = [
     "Added: follow-up questions after a wrong answer, missed questions that come back until known, short video clips on high-yield questions, and notes where a slide has a mistake.",
     "Added: an Exam preparation page, with a checklist for the next midterm and a pomodoro timer with focus mode.",
     "Added: \"Topics you keep missing\" in Redo my mistakes.",
-    "Changed: rewritten summaries linked to their questions, new tutorials and past papers, and cleaner question pages.",
-    "Fixed: 1 reported question, Anatomy 3, Neuroanatomy tutorial: osteology of the skull.",
-    "Fixed: 1 reported question, Anatomy 1, The skeleton of the upper limb."
+    "Changed: rewritten summaries linked to their questions, new tutorials and past papers, and cleaner question pages."
   ]},
   { date: "9 December 2026", items: [
     "Added: the Year 1 Anatomy tutorial on 11 December to the upcoming exams.",
-    "Added: more Year 1 Anatomy questions for the nine upper limb lectures, with the tutorial practical handouts linked.",
-    "Fixed: 1 reported question, Medical Terminology, Medical terminology exam."
-  ]},
-  { date: "8 December 2026", items: [
-    "Fixed: 1 reported question, Vital Functions & First Aid, Protection and alert."
+    "Added: more Year 1 Anatomy questions for the nine upper limb lectures, with the tutorial practical handouts linked."
   ]},
   { date: "7 December 2026", items: [
     "Changed: the neuroanatomy tutorial and First Aid midterms moved to Wednesday 9 December.",
     "Changed: the skull tutorial rewritten and expanded to 160 questions covering the vault, the base and the limits of each fossa, fontanelles and what passes through each foramen, with Pr Rghioui's test questions; First Aid protection, alert and bleeding now cover every slide, with repeated questions removed.",
-    "Fixed: 1 reported question, Medical Terminology, Introduction to medical terminology.",
-    "Fixed: 1 reported question, Vital Functions & First Aid, Protection and alert.",
-    "Fixed: 1 reported question, Clinical Biochemistry, Hepatic biochemical exploration."
   ] },
   { date: "5 December 2026", items: [
     "Added: the missing lectures from the Drive: the neuroanatomy skull tutorial and ascending tracts, parathyroid, dyslipidaemia and gonad semiology, ascites, the renal on-site revision, the muscle workshop and the three clinical biochemistry tutorials, each with a summary, questions and a PDF to download.",
@@ -56,7 +47,6 @@ SINA.updates = [
     "Added: a pop-up when someone sends you a friend request.",
     "Changed: the intro only plays on the first visit.",
     "Fixed: \u201cI\u2019m confused\u201d now attaches the question from any quiz.",
-    "Fixed: 1 reported question, Physiology, Renal physiology 3: glomerular filtration.",
     "Added: an offer to get a daily study reminder after finishing a quiz or keeping a streak. Reminders now mention the next midterm.",
     "Changed: the past paper leaderboard is now a tab in Friends.",
     "Fixed: going back to an answered question no longer adds league points again."
@@ -65,13 +55,11 @@ SINA.updates = [
     "Added: Friends, live duels and weekly leagues. Add classmates, see how their week is going, challenge them to a quick quiz and climb from Bronze to Diamond.",
     "Added: \u201cI\u2019m confused, ask the chat\u201d under every answered question, to bring the question into the chat.",
     "Changed: Sina opens faster on phones and works offline.",
-    "Fixed: 1 reported question in Physiology."
   ] },
   { date: "28 November 2026", items: [
     "Added: chat, with a room for everyone and one for each year.",
     "Added: a dictionary, an optional \u201cExplain the reasoning\u201d box under answers, and a short tour for new visitors.",
     "Added: anonymous answer statistics to find and fix weak questions. Turn them off in Settings.",
-    "Fixed: 1 reported question in Physiology."
   ] },
   { date: "25 November 2026", items: [
     "Added: 46 new questions for the Nephro/Bioenergetics midterm (Renal physiology 1 to 3, Bioenergetics 1 to 3), including ↑/↓ arrow questions on ADH, EPO, GFR, glucose storage and lipoproteins.",
@@ -79,16 +67,13 @@ SINA.updates = [
   ] },
   { date: "23 November 2026", items: [
     "Added: follow-up questions on some clinical cases in Vital Functions. After answering, a second question on the same patient asks about the mechanism or the treatment, to build the pathophysiology step by step.",
-    "Fixed: 2 reported questions, Vital Functions & First Aid, Cardiovascular function."
   ] },
   { date: "21 November 2026", items: [
     "Added: Smart practice (beta), open to everyone until 28 November. Pick it from the menu or the year selector.",
     "Changed: Clinidle cases now include a pathology slide stage; the first appears on 3 December.",
     "Changed: Smart practice lists subjects by year and adapts as you answer: harder questions after 3 right in a row, easier after 2 wrong.",
     "Added: 14 past papers for First Aid and Pathological Anatomy.",
-    "Fixed: 1 reported question, Anatomy 1, Muscular compartments of the hand.",
     "Added: more physiology questions on respiratory, neural and cardiovascular vital functions, with the lecture slide for each question.",
-    "Fixed: 3 reported questions, Vital Functions & First Aid, Neural function."
   ] },
   { date: "16 November 2026", items: [
     "Added: Clinidle, a daily clinical case for the 1st and 2nd year: guess the diagnosis stage by stage, with clues, a debrief and a weekly leaderboard.",
@@ -97,16 +82,10 @@ SINA.updates = [
   ] },
   { date: "15 November 2026", items: [
     "Added: clinical cases for Anatomy 3 (ENT and neuroanatomy); 3D questions can be turned on or off inside a quiz.",
-    "Fixed: 2 reported questions, Anatomy 3, Anatomy of the cerebrum.",
     "Changed: answer options evened out in 36 Anatomy 3 neuroanatomy questions and 20 Sina neuro mock questions, so the correct answer no longer stands out by length or brackets."
   ] },
   { date: "14 November 2026", items: [
     "Added: 1st year Public health and biostatistics mock in Past papers, playable with explanations.",
-    "Fixed: 4 reported questions, Anatomy 3, Anatomy of the cerebellum.",
-    "Fixed: 2 reported questions, Anatomy 3, Anatomy of the brainstem."
-  ] },
-  { date: "13 November 2026", items: [
-    "Fixed: 1 reported question, Anatomy 3, Anatomy of the spinal cord."
   ] },
   { date: "12 November 2026", items: [
     "Changed: questions on where ENT muscles arise or insert are left out of Midterm topics only and the ENT mocks (not on the midterm).",
@@ -139,11 +118,6 @@ SINA.updates = [
     "Added: 66 medium-level Semiology midterm questions (digestive exam, jaundice, constipation, GERD, GI bleeding, thyroid, and the midterm topics of pituitary, adrenal and diabetes), with option notes and slide highlights.",
     "Removed: 45 repeated questions in the Semiology midterm lectures (mostly GERD and GI bleeding).",
     "Fixed: 55 questions across 2nd-year subjects where a wrong option could also be defended (clearer stems or replaced options).",
-    "Fixed: 1 reported question, Semiology, Jaundice.",
-  ] },
-  { date: "9 November 2026", items: [
-    "Fixed: 1 reported question, Semiology, Gastro-oesophageal reflux disease.",
-    "Fixed: 2 reported questions, Semiology, Digestive physical examination.",
   ] },
   { date: "8 November 2026", items: [
     "Changed: Midterm topics only now starts the midterm quiz straight away (ticked midterm lectures, or all of them).",
@@ -151,12 +125,9 @@ SINA.updates = [
     "Changed: Semiology midterm lectures: removed brackets in answer options that hinted at the correct answer, and the \"(choose all)\" hint in question stems.",
     "Added: Weak spots: tick which of the weak lectures go into the weak-spot quiz.",
     "Added: Midterm topics only / Whole lecture choice before Semiology questions. Pituitary, adrenal and diabetes keep only the announced midterm topics; questions outside them are tagged Not on the midterm in whole-lecture mode.",
-    "Fixed: 1 reported question, Semiology, Digestive physical examination.",
   ] },
   { date: "7 November 2026", items: [
     "Added: note on the Midterm page and the question picker: questions cover whole lectures, not only the announced midterm scope.",
-    "Fixed: 1 reported question, Semiology, Adrenal semiology.",
-    "Fixed: 1 reported question, Semiology, Nausea and vomiting.",
     "Added: 5 Semiology past papers (128 MCQs): gastro-endocrine 2nd session 2023, final 2025, mock test with correction, GI and endocrine past paper, endocrine MCQs (Pr Hristov).",
   ] },
   { date: "6 November 2026", items: [
@@ -230,7 +201,7 @@ SINA.updates = [
     "Added: more question counts (25, 50, 70, 100) and a custom number.",
     "Changed: quizzes now pick questions not asked before first, spread over every chosen lecture; once all are seen, the oldest come back first.",
     "Added: past papers flag questions on lectures outside the next midterm, with an Only midterm questions button.",
-    "Fixed: wording of the alkaline phosphatase and Graves' disease questions in Clinical Biochemistry.",
+    "Fixed: wording of the alkaline phosphatase and Graves' disease questions in Clinical Biochemistry."
   ]},
   { date: "1 November 2026", items: [
     "Added: Add to home screen guide for iPhone, iPad and Android (Settings menu).",
