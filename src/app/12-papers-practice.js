@@ -24,7 +24,7 @@
     var c = practiceCount(s), papers = (S.papers || []).filter(function (x) { return x.subject === s.id; });
     var secs = [["lectures", "By lecture"]]; if (papers.length) secs.push(["papers", "Past papers"]);
     if (!secs.some(function (x) { return x[0] === sec; })) sec = "lectures";
-    var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/practice">Practice questions</a> / ' + esc(s.name) + "</p><h1>" + esc(s.name) + '</h1><p class="meta"><a href="#/subject/' + s.id + '">Open the ' + esc(s.name) + " page</a></p>" +
+    var html = '<div class="wrap' + (sec === "lectures" ? " pq-page" : "") + '"><p class="crumbs"><a href="#/">Home</a> / <a href="#/practice">Practice questions</a> / ' + esc(s.name) + "</p><h1>" + esc(s.name) + '</h1><p class="meta"><a href="#/subject/' + s.id + '">Open the ' + esc(s.name) + " page</a></p>" +
       '<nav class="tabs sticky" aria-label="Practice sections">' + secs.map(function (t) {
         return '<a class="tab" href="#/practice/' + s.id + "/" + t[0] + '" aria-selected="' + (t[0] === sec) + '"' + (t[0] === sec ? ' aria-current="page"' : "") + ">" + t[1] + "</a>";
       }).join("") + '</nav><div id="panel"></div></div>';

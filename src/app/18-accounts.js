@@ -24,7 +24,7 @@
       if (typeof a === "number" && typeof b === "number") return Math.max(a, b);
       return bNewer ? b : a;
     }
-    var LWW = /^sina:(mistakes|resume|program|theme|qcount|midOnly|m3dq|nick|akmode|akmix|akcount|mmView|cramOpen|last|pos|weakMid|yearAsked)$/;
+    var LWW = /^sina:(mistakes|resume|program|theme|qcount|pwhich|pmode|midOnly|m3dq|nick|akmode|akmix|akcount|mmView|cramOpen|last|pos|weakMid|yearAsked)$/;
     function merge(remote) {
       var a = acc(), since = (a && a.syncedAt) || 0, mt = store.get("sina:mt", {}), changed = 0;
       Object.keys(remote.v || {}).forEach(function (k) {
