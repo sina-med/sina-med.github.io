@@ -321,7 +321,7 @@
   function ansFigHTML(q) {
     var f = q.ansFig; if (!f || !f.src) return "";
     return '<figure class="ansfig"><a class="slide-open" href="' + esc(f.src) + '" data-cap="' + esc(f.cap) + '" title="Open full size"><img src="' + esc(f.src) + '" alt="' + esc("The arrow points to the " + f.cap.replace(/^The /, "").toLowerCase()) + '" loading="lazy" decoding="async"></a>' +
-      '<figcaption><b>The arrow shows ' + esc("the " + f.cap.replace(/^the /i, "").charAt(0).toLowerCase() + f.cap.replace(/^the /i, "").slice(1)) + '.</b> Tap to enlarge.<span class="ansfig-cr">Image: <a href="' + esc(f.link) + '" target="_blank" rel="noopener">' + esc(f.credit) + '</a>, arrow added.</span></figcaption></figure>';
+      '<figcaption><b>The arrow shows ' + esc("the " + f.cap.replace(/^the /i, "").charAt(0).toLowerCase() + f.cap.replace(/^the /i, "").slice(1)) + '.</b> Tap to enlarge.<span class="ansfig-cr">Image: <a href="' + esc(f.link) + '" target="_blank" rel="noopener">' + esc(f.credit) + '</a>, cropped, arrow added.</span></figcaption></figure>';
   }
   function whyHTML(q) {
     if (!q.why || !(q.notes && q.notes.some(function (x) { return x; })) || q.notes.indexOf(q.why) > -1) return linksHTML(q);

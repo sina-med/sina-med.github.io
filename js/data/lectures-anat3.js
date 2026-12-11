@@ -92699,6 +92699,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-magnum-q6.jpg",
+    "cap": "Foramen magnum",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -93033,6 +93039,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/lambdoid-suture-q9.jpg",
+    "cap": "Lambdoid suture",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -93155,6 +93167,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/anterior-fontanelle-q10.jpg",
+    "cap": "Anterior fontanelle",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-5-embryonic-development-of-the-axial-skeleton"
    }
   },
   {
@@ -93226,6 +93244,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/occipital-or-posterior-fontanelle-q11.jpg",
+    "cap": "Occipital, or posterior, fontanelle",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 197, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray197.png"
    }
   },
   {
@@ -93421,6 +93445,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/diamond-shaped-anterior-fontanelle-q13.jpg",
+    "cap": "Diamond-shaped anterior fontanelle",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-5-embryonic-development-of-the-axial-skeleton"
    }
   },
   {
@@ -93467,7 +93497,13 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "Not the usual description.",
     "That is the anterior fontanelle.",
     "Not the usual description."
-   ]
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/triangular-posterior-fontanelle-q14.jpg",
+    "cap": "Triangular posterior fontanelle",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-5-embryonic-development-of-the-axial-skeleton"
+   }
   },
   {
    "q": "Around what age does the anterior fontanelle usually close?",
@@ -93753,6 +93789,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/mastoid-fontanelle-at-the-future-asterio-q18.jpg",
+    "cap": "Mastoid fontanelle, at the future asterion",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-5-embryonic-development-of-the-axial-skeleton"
    }
   },
   {
@@ -93931,6 +93973,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/falx-cerebri-dipping-between-the-two-hem-q20.jpg",
+    "cap": "Falx cerebri, dipping between the two hemispheres",
+    "credit": "Servier Medical Art, CC BY 4.0",
+    "link": "https://smart.servier.com/smart_image/meninges/"
    }
   },
   {
@@ -94020,6 +94068,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/dura-mater-forming-the-walls-of-the-supe-q21.jpg",
+    "cap": "Dura mater forming the walls of the superior sagittal sinus",
+    "credit": "Servier Medical Art, CC BY 4.0",
+    "link": "https://smart.servier.com/smart_image/meninges/"
    }
   },
   {
@@ -94061,7 +94115,13 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "The arachnoid lies between dura and pia.",
     "The reverse order.",
     "The dura is the outermost."
-   ]
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/arachnoid-mater-between-the-dura-outside-q22.jpg",
+    "cap": "Arachnoid mater, between the dura outside and the pia inside",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+   }
   },
   {
    "q": "Which bones form the calvaria laterally?",
@@ -94244,6 +94304,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/occipital-squama-q24.jpg",
+    "cap": "Occipital squama",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -94356,6 +94422,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/diploe-the-spongy-bone-between-the-two-c-q25.jpg",
+    "cap": "Diploe, the spongy bone between the two compact plates",
+    "credit": "Servier Medical Art, CC BY 4.0",
+    "link": "https://smart.servier.com/smart_image/meninges/"
    }
   },
   {
@@ -94560,6 +94632,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/arachnoid-or-pacchioni-granulation-q27.jpg",
+    "cap": "Arachnoid, or Pacchioni, granulation",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
    }
   },
   {
@@ -94626,6 +94704,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/groove-for-the-superior-sagittal-sinus-q28.jpg",
+    "cap": "Groove for the superior sagittal sinus",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 135, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray135.png"
    }
   },
   {
@@ -94847,6 +94931,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/lesser-wing-of-the-sphenoid-q31.jpg",
+    "cap": "Lesser wing of the sphenoid",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -94936,6 +95026,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/orbital-plate-of-the-frontal-bone-q32.jpg",
+    "cap": "Orbital plate of the frontal bone",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 135, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray135.png"
    }
   },
   {
@@ -95048,6 +95144,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/crista-galli-where-the-falx-cerebri-atta-q33.jpg",
+    "cap": "Crista galli, where the falx cerebri attaches in front",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -95141,6 +95243,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/crista-galli-with-the-foramen-caecum-jus-q34.jpg",
+    "cap": "Crista galli, with the foramen caecum just in front of it",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 193, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray193.png"
    }
   },
   {
@@ -95316,6 +95424,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/cribriform-plate-q35.jpg",
+    "cap": "Cribriform plate",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -95405,6 +95519,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/optic-canal-q36.jpg",
+    "cap": "Optic canal",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -95543,6 +95663,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/optic-canal-q37.jpg",
+    "cap": "Optic canal",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -95632,6 +95758,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/petrous-crest-q38.jpg",
+    "cap": "Petrous crest",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -95897,7 +96029,13 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "In the neck.",
     "In the orbit.",
     null
-   ]
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/sella-turcica-which-holds-the-pituitary-q42.jpg",
+    "cap": "Sella turcica, which holds the pituitary gland",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   }
   },
   {
    "q": "Which nerves pass through the superior orbital fissure?",
@@ -95997,6 +96135,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/superior-orbital-fissure-q43.jpg",
+    "cap": "Superior orbital fissure",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -96130,6 +96274,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/superior-orbital-fissure-q44.jpg",
+    "cap": "Superior orbital fissure",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -96219,6 +96369,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/superior-orbital-fissure-q45.jpg",
+    "cap": "Superior orbital fissure",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -96331,6 +96487,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/superior-orbital-fissure-q46.jpg",
+    "cap": "Superior orbital fissure",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -96464,6 +96626,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-rotundum-q47.jpg",
+    "cap": "Foramen rotundum",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -96720,6 +96888,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-ovale-q49.jpg",
+    "cap": "Foramen ovale",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -96874,6 +97048,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-spinosum-q50.jpg",
+    "cap": "Foramen spinosum",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -96915,7 +97095,13 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "They form a front-to-back row.",
     null,
     "In the middle of the three."
-   ]
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/foramen-spinosum-behind-the-foramen-oval-q51.jpg",
+    "cap": "Foramen spinosum, behind the foramen ovale",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 187, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray187.png"
+   }
   },
   {
    "q": "A skull base fracture runs through the foramen rotundum. Which nerve is at risk?",
@@ -97069,6 +97255,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-rotundum-q52.jpg",
+    "cap": "Foramen rotundum",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 193, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray193.png"
    }
   },
   {
@@ -97115,7 +97307,13 @@ SINA.lectures["anat3-skull-tutorial"] = {
     null,
     "Vault bones, above the fossa.",
     "Bounds it in front."
-   ]
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/occipital-squama-q53.jpg",
+    "cap": "Occipital squama",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 193, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray193.png"
+   }
   },
   {
    "q": "Which groove does the occipital squama bear in the posterior fossa?",
@@ -97232,6 +97430,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/groove-for-the-transverse-sinus-q54.jpg",
+    "cap": "Groove for the transverse sinus",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 193, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray193.png"
    }
   },
   {
@@ -97344,6 +97548,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/clivus-the-basilar-part-of-the-occipital-q55.jpg",
+    "cap": "Clivus, the basilar part of the occipital bone",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 193, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray193.png"
    }
   },
   {
@@ -97446,6 +97656,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-magnum-q56.jpg",
+    "cap": "Foramen magnum",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -97512,6 +97728,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/internal-occipital-crest-q57.jpg",
+    "cap": "Internal occipital crest",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -97601,6 +97823,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/hypoglossal-or-anterior-condylar-canal-q58.jpg",
+    "cap": "Hypoglossal, or anterior condylar, canal",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -97670,6 +97898,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/internal-acoustic-meatus-q59.jpg",
+    "cap": "Internal acoustic meatus",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -97736,6 +97970,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/mastoid-foramen-q60.jpg",
+    "cap": "Mastoid foramen",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 138, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray138.png"
    }
   },
   {
@@ -97867,6 +98107,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/cribriform-plate-q61.jpg",
+    "cap": "Cribriform plate",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -98000,6 +98246,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/optic-canal-q62.jpg",
+    "cap": "Optic canal",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -98112,6 +98364,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-ovale-q63.jpg",
+    "cap": "Foramen ovale",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -98224,6 +98482,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-spinosum-q64.jpg",
+    "cap": "Foramen spinosum",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -98336,6 +98600,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-lacerum-q65.jpg",
+    "cap": "Foramen lacerum",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -98448,6 +98718,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/carotid-canal-q66.jpg",
+    "cap": "Carotid canal",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -98537,6 +98813,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/internal-acoustic-meatus-q67.jpg",
+    "cap": "Internal acoustic meatus",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -98649,6 +98931,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/internal-acoustic-meatus-q68.jpg",
+    "cap": "Internal acoustic meatus",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 138, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray138.png"
    }
   },
   {
@@ -98720,6 +99008,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/jugular-foramen-q69.jpg",
+    "cap": "Jugular foramen",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -98832,6 +99126,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/jugular-foramen-q70.jpg",
+    "cap": "Jugular foramen",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -98944,6 +99244,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/hypoglossal-or-anterior-condylar-canal-q71.jpg",
+    "cap": "Hypoglossal, or anterior condylar, canal",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -99033,6 +99339,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/hypoglossal-or-anterior-condylar-canal-q72.jpg",
+    "cap": "Hypoglossal, or anterior condylar, canal",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -99145,6 +99457,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/posterior-condylar-foramen-q73.jpg",
+    "cap": "Posterior condylar foramen",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 187, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray187.png"
    }
   },
   {
@@ -99257,6 +99575,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-magnum-q74.jpg",
+    "cap": "Foramen magnum",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -99351,6 +99675,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/petrous-part-of-the-temporal-bone-q75.jpg",
+    "cap": "Petrous part of the temporal bone",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -99468,6 +99798,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/lambda-q76.jpg",
+    "cap": "Lambda",
+    "credit": "Servier Medical Art, CC BY 4.0",
+    "link": "https://smart.servier.com/smart_image/smart-skull/"
    }
   },
   {
@@ -99730,6 +100066,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/temporal-fossa-q79.jpg",
+    "cap": "Temporal fossa",
+    "credit": "Servier Medical Art, CC BY 4.0",
+    "link": "https://smart.servier.com/smart_image/skull/"
    }
   },
   {
@@ -99939,7 +100281,13 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "Not the lecture's description.",
     null,
     "Not the lecture's description."
-   ]
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/pterion-q82.jpg",
+    "cap": "Pterion",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   }
   },
   {
    "q": "Which bones meet at the asterion?",
@@ -100056,6 +100404,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/asterion-q83.jpg",
+    "cap": "Asterion",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -100173,6 +100527,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/superior-temporal-line-q84.jpg",
+    "cap": "Superior temporal line",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 188, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray188.png"
    }
   },
   {
@@ -100267,6 +100627,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/posterior-border-of-the-zygomatic-bone-q85.jpg",
+    "cap": "Posterior border of the zygomatic bone",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -100361,6 +100727,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/inferior-temporal-line-q86.jpg",
+    "cap": "Inferior temporal line",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 188, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray188.png"
    }
   },
   {
@@ -100860,6 +101232,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/hard-palate-q92.jpg",
+    "cap": "Hard palate",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -101043,6 +101421,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/pharyngeal-tubercle-q94.jpg",
+    "cap": "Pharyngeal tubercle",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 187, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray187.png"
    }
   },
   {
@@ -101249,6 +101633,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/occipital-condyle-q96.jpg",
+    "cap": "Occipital condyle",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -101532,6 +101922,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/posterior-condylar-foramen-q99.jpg",
+    "cap": "Posterior condylar foramen",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 187, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray187.png"
    }
   },
   {
@@ -101642,6 +102038,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/external-occipital-protuberance-q100.jpg",
+    "cap": "External occipital protuberance",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -101754,6 +102156,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/stylomastoid-foramen-q101.jpg",
+    "cap": "Stylomastoid foramen",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -101866,6 +102274,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/stylomastoid-foramen-q102.jpg",
+    "cap": "Stylomastoid foramen",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 187, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray187.png"
    }
   },
   {
@@ -101963,6 +102377,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/pterion-q103.jpg",
+    "cap": "Pterion",
+    "credit": "OpenStax College, Anatomy and Physiology, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:901_Skull_Sutures.jpg"
    }
   },
   {
@@ -102052,6 +102472,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/pterion-q104.jpg",
+    "cap": "Pterion",
+    "credit": "Servier Medical Art, CC BY 4.0",
+    "link": "https://smart.servier.com/smart_image/skull/"
    }
   },
   {
@@ -102126,6 +102552,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/anterior-cranial-fossa-q105.jpg",
+    "cap": "Anterior cranial fossa",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -102215,6 +102647,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/petrous-part-of-the-temporal-bone-q106.jpg",
+    "cap": "Petrous part of the temporal bone",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 193, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray193.png"
    }
   },
   {
@@ -102350,6 +102788,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/frontal-or-anterior-fontanelle-q108.jpg",
+    "cap": "Frontal, or anterior, fontanelle",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 198, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray198.png"
    }
   },
   {
@@ -102637,6 +103081,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/anterior-fontanelle-q112.jpg",
+    "cap": "Anterior fontanelle",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-5-embryonic-development-of-the-axial-skeleton"
    }
   },
   {
@@ -102749,6 +103199,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/frontal-or-anterior-fontanelle-q113.jpg",
+    "cap": "Frontal, or anterior, fontanelle",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 197, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray197.png"
    }
   },
   {
@@ -103475,6 +103931,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/perpendicular-plate-of-the-ethmoid-q122.jpg",
+    "cap": "Perpendicular plate of the ethmoid",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -103574,6 +104036,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/frontal-sinus-q123.jpg",
+    "cap": "Frontal sinus",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 192, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray192.png"
    }
   },
   {
@@ -103645,6 +104113,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/olfactory-bulb-on-the-cribriform-plate-q124.jpg",
+    "cap": "Olfactory bulb, on the cribriform plate",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
    }
   },
   {
@@ -103684,6 +104158,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
     "label": "Pr Rghioui test"
+   },
+   "ansFig": {
+    "src": "files/figs/skull/body-of-the-sphenoid-q125.jpg",
+    "cap": "Body of the sphenoid",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -103771,6 +104251,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/pterygoid-processes-q126.jpg",
+    "cap": "Pterygoid processes",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -103881,6 +104367,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/body-of-the-sphenoid-which-joins-the-occ-q128.jpg",
+    "cap": "Body of the sphenoid, which joins the occipital at the clivus",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -104094,6 +104586,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/squamous-part-of-the-temporal-bone-q131.jpg",
+    "cap": "Squamous part of the temporal bone",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -104223,6 +104721,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/petrous-pyramid-of-the-temporal-bone-q132.jpg",
+    "cap": "Petrous pyramid of the temporal bone",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 193, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray193.png"
    }
   },
   {
@@ -104315,6 +104819,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/carotid-canal-q133.jpg",
+    "cap": "Carotid canal",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 187, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray187.png"
    }
   },
   {
@@ -104444,6 +104954,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/external-acoustic-meatus-mostly-formed-b-q134.jpg",
+    "cap": "External acoustic meatus, mostly formed by the tympanic bone",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -104538,6 +105054,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-spinosum-q135.jpg",
+    "cap": "Foramen spinosum",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 193, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray193.png"
    }
   },
   {
@@ -104632,6 +105154,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-magnum-q136.jpg",
+    "cap": "Foramen magnum",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -104717,6 +105245,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/basilar-part-of-the-occipital-bone-q137.jpg",
+    "cap": "Basilar part of the occipital bone",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 187, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray187.png"
    }
   },
   {
@@ -104781,6 +105315,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/occipital-squama-behind-the-foramen-magn-q138.jpg",
+    "cap": "Occipital squama, behind the foramen magnum",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -104845,6 +105385,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/superior-articular-facet-of-the-atlas-q139.jpg",
+    "cap": "Superior articular facet of the atlas",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
    }
   },
   {
@@ -104981,6 +105527,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/occipital-condyle-q140.jpg",
+    "cap": "Occipital condyle",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -105068,6 +105620,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/external-occipital-protuberance-or-inion-q141.jpg",
+    "cap": "External occipital protuberance, or inion",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -105107,6 +105665,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
     "label": "Pr Rghioui test"
+   },
+   "ansFig": {
+    "src": "files/figs/skull/roof-of-the-orbit-formed-by-the-frontal-q142.jpg",
+    "cap": "Roof of the orbit, formed by the frontal bone",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
    }
   },
   {
@@ -105175,6 +105739,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/frontal-or-metopic-suture-q143.jpg",
+    "cap": "Frontal, or metopic, suture",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-5-embryonic-development-of-the-axial-skeleton"
    }
   },
   {
@@ -105297,6 +105867,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/sagittal-suture-q144.jpg",
+    "cap": "Sagittal suture",
+    "credit": "Servier Medical Art, CC BY 4.0",
+    "link": "https://smart.servier.com/smart_image/smart-skull/"
    }
   },
   {
