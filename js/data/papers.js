@@ -14623,6 +14623,270 @@ SINA.papers = [
   ]
  },
  {
+  "id": "anat3-tutorial-midterm-2026",
+  "subject": "anat3",
+  "title": "Neuroanatomy tutorial midterm (osteology of the skull)",
+  "year": "December 11, 2026",
+  "note": "The real tutorial midterm (TP exam): sutures and fontanelles, the pterion, the foramina of the skull base and what passes through them, the cranial fossae, the cribriform plate, clivus and hard palate. One or more answers per question, as on the paper. Every answer was checked against Pr Fliyou's tutorial document; questions 1 and 10 ask the same thing.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk"
+   }
+  ],
+  "part": "Neuroanatomy",
+  "questions": [
+   {
+    "q": "Which suture lies between the frontal bone and the parietal bone?",
+    "options": [
+     "Coronal",
+     "Sagittal",
+     "Lambdoid",
+     "Metopic"
+    ],
+    "answer": 0,
+    "why": "The coronal suture joins the frontal bone to the two parietal bones."
+   },
+   {
+    "q": "The posterior fontanelle is also called:",
+    "options": [
+     "Pterion",
+     "Bregma",
+     "Asterion",
+     "Lambda"
+    ],
+    "answer": 3,
+    "why": "The posterior fontanelle lies at the lambda, where the sagittal and lambdoid sutures meet; it closes into that point."
+   },
+   {
+    "q": "Which cranial nerves pass through the superior orbital fissure?",
+    "options": [
+     "V2",
+     "CN III",
+     "CN IV",
+     "CN VI"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "why": "CN III, IV and VI, with V1 and the ophthalmic veins, pass through the superior orbital fissure. V2 leaves through the foramen rotundum."
+   },
+   {
+    "q": "Which of the following bones contribute to the formation of the pterion?",
+    "options": [
+     "Greater wing of the sphenoid bone",
+     "Ethmoid bone",
+     "Occipital bone",
+     "Squamous part of the temporal bone"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "why": "The pterion is formed by the frontal, parietal, greater wing of the sphenoid and squamous part of the temporal bone."
+   },
+   {
+    "q": "Which structure passes through the foramen spinosum?",
+    "options": [
+     "Middle meningeal artery",
+     "Mandibular nerve",
+     "Maxillary nerve",
+     "Jugular vein"
+    ],
+    "answer": 0,
+    "why": "The middle meningeal artery, with a meningeal branch of V3, passes through the foramen spinosum."
+   },
+   {
+    "q": "The endocranial base is divided into:",
+    "options": [
+     "2 fossae",
+     "6 fossae",
+     "3 fossae",
+     "4 fossae"
+    ],
+    "answer": 2,
+    "why": "The inner base has three fossae: anterior, middle and posterior, set like steps from front to back."
+   },
+   {
+    "q": "The foramen rotundum allows the passage of:",
+    "options": [
+     "V1",
+     "V3",
+     "V2",
+     "CN III"
+    ],
+    "answer": 2,
+    "why": "The maxillary nerve V2 passes through the foramen rotundum."
+   },
+   {
+    "q": "Which structure passes through the foramen ovale?",
+    "options": [
+     "V3",
+     "Optic nerve",
+     "V2",
+     "Internal carotid artery"
+    ],
+    "answer": 0,
+    "why": "The mandibular nerve V3 passes through the foramen ovale, with the accessory meningeal artery."
+   },
+   {
+    "q": "Which bone contains the cribriform plate?",
+    "options": [
+     "Ethmoid",
+     "Temporal",
+     "Frontal",
+     "Sphenoid"
+    ],
+    "answer": 0,
+    "why": "The cribriform plate is part of the ethmoid bone, in the midline of the anterior cranial fossa."
+   },
+   {
+    "q": "The coronal suture connects:",
+    "options": [
+     "The 2 temporal bones",
+     "The frontal bone and the parietal bones",
+     "The 2 parietal bones",
+     "The occipital bone and the parietal bones"
+    ],
+    "answer": 1,
+    "why": "The coronal suture connects the frontal bone with the parietal bones. The paper asks this twice, with question 1."
+   },
+   {
+    "q": "Which bones contribute to the formation of the hard palate?",
+    "options": [
+     "Palatine bones",
+     "Maxillary bones",
+     "Parietal bones",
+     "Temporal bones"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "why": "The palatine processes of the maxillae, in front, and the horizontal plates of the palatine bones, behind, form the hard palate."
+   },
+   {
+    "q": "Which arterial structure leaves grooves on the cranial vault?",
+    "options": [
+     "Middle meningeal artery",
+     "Superior cerebellar artery",
+     "Vertebral artery",
+     "Middle cerebral artery"
+    ],
+    "answer": 0,
+    "why": "The branches of the middle meningeal artery run between the dura and the bone and groove the inner surface of the calvaria."
+   },
+   {
+    "q": "Regarding the cribriform plate, which statements are correct?",
+    "options": [
+     "The olfactory bulb rests on it",
+     "It belongs to the ethmoid bone",
+     "It allows passage of the optic nerve",
+     "It belongs to the temporal bone"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "why": "It carries the olfactory nerve filaments under the olfactory bulb and is part of the ethmoid. The optic nerve uses the optic canal."
+   },
+   {
+    "q": "The clivus is formed by which bones?",
+    "options": [
+     "Ethmoid + sphenoid",
+     "Frontal + sphenoid",
+     "Temporal + sphenoid",
+     "Sphenoid + occipital"
+    ],
+    "answer": 3,
+    "why": "The clivus is formed by the body of the sphenoid and the basilar part of the occipital bone."
+   },
+   {
+    "q": "Which of the following structures can be observed on the endocranial surface of the calvaria?",
+    "options": [
+     "The external occipital protuberance",
+     "Grooves for the branches of the middle meningeal artery",
+     "Mastoid process",
+     "The groove of the superior sagittal sinus"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "why": "Inside the vault you see the midline groove of the superior sagittal sinus and the grooves of the middle meningeal artery. The external occipital protuberance and mastoid process are external features."
+   },
+   {
+    "q": "The temporal bone is composed of:",
+    "options": [
+     "Pterygoid process",
+     "Mastoid part",
+     "Cribriform plate",
+     "Petrous part"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "why": "The temporal bone has squamous, petrous, mastoid and tympanic parts. The pterygoid process belongs to the sphenoid and the cribriform plate to the ethmoid."
+   },
+   {
+    "q": "Which are paired bones of the neurocranium?",
+    "options": [
+     "Parietal bone",
+     "Frontal bone",
+     "Sphenoid bone",
+     "Temporal bone"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "why": "The parietal and temporal bones are paired. Frontal, sphenoid, ethmoid and occipital are single bones."
+   },
+   {
+    "q": "Which structure passes through the optic canal?",
+    "options": [
+     "V1",
+     "CN III",
+     "V3",
+     "CN II, the optic nerve"
+    ],
+    "answer": 3,
+    "why": "The optic nerve, CN II, and the ophthalmic artery pass through the optic canal."
+   },
+   {
+    "q": "Which structures pass through the jugular foramen?",
+    "options": [
+     "Glossopharyngeal nerve",
+     "Vagus nerve",
+     "Hypoglossal nerve",
+     "Trigeminal nerve"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "why": "CN IX, X and XI pass through the jugular foramen, with the internal jugular vein. CN XII uses the hypoglossal canal."
+   },
+   {
+    "q": "The anterior fontanelle is located at the junction of the:",
+    "options": [
+     "Coronal suture",
+     "Squamous suture",
+     "Lambdoid suture",
+     "Sagittal suture"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "why": "It lies at the future bregma, where the coronal and sagittal sutures meet, with the frontal, or metopic, suture in the infant."
+   }
+  ]
+ },
+ {
   "id": "anat3-midterm-2324",
   "subject": "anat3",
   "title": "Anatomy midterm",

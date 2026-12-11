@@ -429,6 +429,7 @@
         (n === 1 ? '<a class="btn primary" href="#/lecture/' + m.groups[0].items[0] + '">Revise the lecture</a>' : '<a class="btn primary" href="#/midterm/' + mi + '">Revise the lectures</a>') + midSubs(m).map(function (sid) { var sb = subjectById(sid); return '<a class="btn" href="#/practice/' + sid + '/lectures/midterm">' + (midSubs(m).length > 1 && sb ? esc(sb.name) + " questions" : "Practice questions") + "</a>"; }).join("") + '<a class="btn" href="#/weak/midterm">Weak-spot quiz</a>' +
         (midSubs(m).length === 1 && (S.papers || []).some(function (x) { return x.subject === m.subject; }) ? '<a class="btn" href="#/practice/' + m.subject + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" + midWidgets(m) + (cram ? cramPlan(m, dl) : "") + "</div>";
     });
+    if (!mids.length) midHTML = revCardHTML();
     var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><p class="hero-brand">Sina<span>.</span></p><h1>Study each lecture, then <em>test yourself</em> on it.</h1>' +
       '<div class="home-search"><input id="home-search" type="search" placeholder="Search a lecture, subject or past paper" aria-label="Search lectures, subjects and past papers" autocomplete="off"><div class="home-results" id="home-results" hidden></div></div></div>' + caduceusHTML() + "</div>" +
       quickTiles() + midHTML + "</section>" +
@@ -449,7 +450,8 @@
         var nb = next.querySelector(".mid-next"); if (nb) nb.focus({ preventScroll: true });
       };
     });
-    app.querySelectorAll(".cram-bar").forEach(function (b) { b.onclick = function () { var pl = b.closest(".cram-plan"), o = !pl.classList.contains("open"); pl.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); store.set("sina:cramOpen", o); }; });
+    wireRevCard();
+    app.querySelectorAll(".cram-bar:not(.rev-bar)").forEach(function (b) { b.onclick = function () { var pl = b.closest(".cram-plan"), o = !pl.classList.contains("open"); pl.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); store.set("sina:cramOpen", o); }; });
     var art = app.querySelector(".hero-art"), cvh = document.getElementById("cad");
     if (art && cvh) { var excite = function () { art.classList.add("excited"); cvh.dataset.fast = "1"; clearTimeout(art._t); art._t = setTimeout(function () { art.classList.remove("excited"); delete cvh.dataset.fast; }, 2500); }; art.addEventListener("mouseenter", excite); art.addEventListener("click", excite); }
     var hi = document.getElementById("home-search"), hr = document.getElementById("home-results");
@@ -461,6 +463,48 @@
     hi.addEventListener("input", hs);
   }
 
+
+  /* no midterm coming up for this year: the card lets you pick a subject and shows all its lectures, with how many
+     of each lecture's questions you have right (the same counts as the midterm card) */
+  function revSubjects() { return progSubjects().filter(function (s) { return s.groups && s.groups.some(function (g) { return g.items.some(function (it) { return S.lectures[it.id]; }); }); }); }
+  function revCardHTML(sid) {
+    var subs = revSubjects(); if (!subs.length) return "";
+    if (!sid) { try { sid = localStorage.getItem("sinaui:revsub") || ""; } catch (e) {} }
+    var s = subs.filter(function (x) { return x.id === sid; })[0] || subs[0];
+    var m = { subject: s.id, subjects: [s.id], groups: s.groups.map(function (g) { return { name: g.name, items: g.items.filter(function (it) { return S.lectures[it.id]; }).map(function (it) { return it.id; }) }; }) };
+    var rows = midRows(m), byId = {}, total = 0, done = 0; rows.forEach(function (r) { byId[r.id] = r; total += r.total; done += r.right; });
+    var pct = !total ? 0 : done && done < total ? Math.min(99, Math.max(1, Math.round(done / total * 100))) : Math.round(done / total * 100);
+    var weak = rows.slice().sort(function (a, b) { return a.cov - b.cov; }).filter(function (r) { return r.cov < 1; })[0];
+    var openList = store.get("sina:revOpen", true), multi = m.groups.filter(function (g) { return g.items.length; }).length > 1;
+    var list = m.groups.map(function (g) {
+      if (!g.items.length) return "";
+      return (multi ? '<h3 class="rev-g">' + esc(g.name) + "</h3>" : "") + '<ol class="cram-list">' + g.items.map(function (id) {
+        var r = byId[id]; if (!r) return "";
+        return '<li><a href="#/subject/' + s.id + "/questions/" + id + '"><span class="cl-t">' + esc(r.title) + '</span><span class="cl-bar"><i style="width:' + Math.round(r.cov * 100) + '%"></i></span><span class="cl-m">' + r.right + "/" + r.total + "</span></a></li>";
+      }).join("") + "</ol>";
+    }).join("");
+    var hasPapers = (S.papers || []).some(function (x) { return x.subject === s.id; });
+    return '<div class="mid-card rev-card" id="rev-card"><div class="mid-main"><p class="mid-eyebrow">Midterms done</p><h2>Revise by subject</h2>' +
+      '<div class="rev-subs" role="group" aria-label="Subject">' + subs.map(function (x) { return '<button type="button" data-sub="' + x.id + '" aria-pressed="' + (x.id === s.id) + '">' + esc(x.name) + "</button>"; }).join("") + "</div>" +
+      '<p class="meta">' + rows.length + " lecture" + (rows.length === 1 ? "" : "s") + " in " + esc(s.name) + '</p><div class="row"><a class="btn primary" href="#/subject/' + s.id + '">Open ' + esc(s.name) + '</a><a class="btn" href="#/practice/' + s.id + '">Practice questions</a>' + (hasPapers ? '<a class="btn" href="#/practice/' + s.id + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" +
+      '<div class="mid-side"><div class="mid-ring">' + heartRing(pct, done) + "<span>" + done + " of " + total + " questions right</span></div></div>" +
+      '<div class="cram-plan rev-list' + (openList ? " open" : "") + '"><button type="button" class="cram-bar rev-bar" aria-expanded="' + openList + '"><span class="cb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3M4 12h3M4 18h3M10 6h10M10 12h7M10 18h9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>' +
+      '<span class="cb-txt"><span class="cb-t">All ' + rows.length + " lectures</span><span class=\"cb-s\">" + (weak ? "Start with " + esc(weak.title) : "Every question answered right") + '</span></span><svg class="cb-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+      '<div class="cram-body"><div class="cram-inner">' + list + "</div></div></div></div>";
+  }
+  function wireRevCard() {
+    var card = document.getElementById("rev-card"); if (!card) return;
+    card.querySelectorAll(".rev-subs button").forEach(function (b) {
+      b.onclick = function () {
+        try { localStorage.setItem("sinaui:revsub", b.dataset.sub); } catch (e) {}
+        var sc = card.querySelector(".rev-subs").scrollLeft, tmp = document.createElement("div"); tmp.innerHTML = revCardHTML(b.dataset.sub);
+        var nc = tmp.firstChild; card.replaceWith(nc); nc.querySelector(".rev-subs").scrollLeft = sc; wireRevCard(); animateRings();
+        var on = nc.querySelector('.rev-subs [aria-pressed="true"]'); if (on) on.focus({ preventScroll: true });
+      };
+    });
+    var bar = card.querySelector(".rev-bar");
+    if (bar) bar.onclick = function () { var pl = bar.closest(".cram-plan"), o = !pl.classList.contains("open"); pl.classList.toggle("open", o); bar.setAttribute("aria-expanded", String(o)); store.set("sina:revOpen", o); };
+  }
 
   /* Midterms */
   function examNote(m) { var t = (S.examNotes || {})[m.title]; return t ? '<p class="meta">' + esc(t) + "</p>" : ""; }

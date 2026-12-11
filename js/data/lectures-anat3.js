@@ -107330,6 +107330,894 @@ SINA.lectures["anat3-skull-tutorial"] = {
     ]
    },
    "extra": "Mock exam: not in the tutorial, but good practice"
+  },
+  {
+   "q": "Which suture lies between the frontal bone and the parietal bone?",
+   "options": [
+    "Coronal",
+    "Sagittal",
+    "Lambdoid",
+    "Metopic"
+   ],
+   "answer": 0,
+   "why": "The coronal suture joins the frontal bone to the two parietal bones.",
+   "notes": [
+    "It runs across the vault between the frontal bone in front and both parietals behind.",
+    "It joins the two parietal bones in the midline.",
+    "It joins the parietal bones to the occipital bone.",
+    "It joins the two halves of the frontal bone in the infant."
+   ],
+   "tags": [
+    "sutures - coronal"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/coronal-suture.jpg",
+    "cap": "Coronal suture",
+    "credit": "OpenStax College, Anatomy and Physiology, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:901_Skull_Sutures.jpg"
+   }
+  },
+  {
+   "q": "The posterior fontanelle is also called:",
+   "options": [
+    "Pterion",
+    "Bregma",
+    "Asterion",
+    "Lambda"
+   ],
+   "answer": 3,
+   "why": "The posterior fontanelle lies at the lambda, where the sagittal and lambdoid sutures meet; it closes into that point.",
+   "notes": [
+    "The pterion is the H-shaped junction on the side of the skull, site of the sphenoidal fontanelle.",
+    "The bregma is where the anterior fontanelle closes.",
+    "The asterion is where the mastoid fontanelle closes.",
+    "It sits where the sagittal and lambdoid sutures meet, the future lambda."
+   ],
+   "tags": [
+    "fontanelles - posterior"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/occipital-or-posterior-fontanelle-q11.jpg",
+    "cap": "Occipital, or posterior, fontanelle",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 197, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray197.png"
+   }
+  },
+  {
+   "q": "Which cranial nerves pass through the superior orbital fissure?",
+   "options": [
+    "V2",
+    "CN III",
+    "CN IV",
+    "CN VI"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "CN III, IV and VI, with V1 and the ophthalmic veins, pass through the superior orbital fissure. V2 leaves through the foramen rotundum.",
+   "notes": [
+    "V2 leaves through the foramen rotundum, below the fissure.",
+    "The oculomotor nerve enters the orbit through it.",
+    "The trochlear nerve enters the orbit through it.",
+    "The abducens nerve enters the orbit through it."
+   ],
+   "tags": [
+    "foramina - superior orbital fissure"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/superior-orbital-fissure-q43.jpg",
+    "cap": "Superior orbital fissure",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   }
+  },
+  {
+   "q": "Which of the following bones contribute to the formation of the pterion?",
+   "options": [
+    "Greater wing of the sphenoid bone",
+    "Ethmoid bone",
+    "Occipital bone",
+    "Squamous part of the temporal bone"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "The pterion is formed by the frontal, parietal, greater wing of the sphenoid and squamous part of the temporal bone.",
+   "notes": [
+    "One of the four bones of the H-shaped pterion.",
+    "The ethmoid lies deep in the anterior fossa and orbit, not on the side of the vault.",
+    "The occipital takes part in the asterion, further back.",
+    "One of the four bones of the H-shaped pterion."
+   ],
+   "tags": [
+    "pterion - bones"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/16.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 16
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/pterion.jpg",
+    "cap": "Pterion",
+    "credit": "OpenStax College, Anatomy and Physiology, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:705_Lateral_View_of_Skull-01.jpg"
+   }
+  },
+  {
+   "q": "Which structure passes through the foramen spinosum?",
+   "options": [
+    "Middle meningeal artery",
+    "Mandibular nerve",
+    "Maxillary nerve",
+    "Jugular vein"
+   ],
+   "answer": 0,
+   "why": "The middle meningeal artery, with a meningeal branch of V3, passes through the foramen spinosum.",
+   "notes": [
+    "It enters the skull here with the meningeal branch of V3.",
+    "V3 leaves through the foramen ovale.",
+    "V2 leaves through the foramen rotundum.",
+    "The internal jugular vein forms at the jugular foramen."
+   ],
+   "tags": [
+    "foramina - spinosum"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/foramen-spinosum-q64.jpg",
+    "cap": "Foramen spinosum",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   }
+  },
+  {
+   "q": "The endocranial base is divided into:",
+   "options": [
+    "2 fossae",
+    "6 fossae",
+    "3 fossae",
+    "4 fossae"
+   ],
+   "answer": 2,
+   "why": "The inner base has three fossae: anterior, middle and posterior, set like steps from front to back.",
+   "notes": [
+    "Too few: there is also a posterior fossa.",
+    "Too many: there are three steps, not six.",
+    "Anterior, middle and posterior cranial fossae.",
+    "Too many: anterior, middle and posterior only."
+   ],
+   "tags": [
+    "cranial fossae - number"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/11.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 11
+    }
+   ]
+  },
+  {
+   "q": "The foramen rotundum allows the passage of:",
+   "options": [
+    "V1",
+    "V3",
+    "V2",
+    "CN III"
+   ],
+   "answer": 2,
+   "why": "The maxillary nerve V2 passes through the foramen rotundum.",
+   "notes": [
+    "V1 enters the orbit through the superior orbital fissure.",
+    "V3 leaves through the foramen ovale.",
+    "The maxillary nerve leaves the middle fossa here.",
+    "The oculomotor nerve uses the superior orbital fissure."
+   ],
+   "tags": [
+    "foramina - rotundum"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/foramen-rotundum-q47.jpg",
+    "cap": "Foramen rotundum",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   }
+  },
+  {
+   "q": "Which structure passes through the foramen ovale?",
+   "options": [
+    "V3",
+    "Optic nerve",
+    "V2",
+    "Internal carotid artery"
+   ],
+   "answer": 0,
+   "why": "The mandibular nerve V3 passes through the foramen ovale, with the accessory meningeal artery.",
+   "notes": [
+    "The mandibular nerve leaves the middle fossa here.",
+    "The optic nerve uses the optic canal.",
+    "V2 uses the foramen rotundum.",
+    "The internal carotid artery uses the carotid canal."
+   ],
+   "tags": [
+    "foramina - ovale"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/foramen-ovale-q63.jpg",
+    "cap": "Foramen ovale",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   }
+  },
+  {
+   "q": "Which bone contains the cribriform plate?",
+   "options": [
+    "Ethmoid",
+    "Temporal",
+    "Frontal",
+    "Sphenoid"
+   ],
+   "answer": 0,
+   "why": "The cribriform plate is part of the ethmoid bone, in the midline of the anterior cranial fossa.",
+   "notes": [
+    "The cribriform plate is the horizontal plate of the ethmoid.",
+    "The temporal bone has the petrous and squamous parts, not the cribriform plate.",
+    "The frontal bone surrounds it but does not contain it.",
+    "The sphenoid lies behind it, with the jugum and lesser wings."
+   ],
+   "tags": [
+    "ethmoid - cribriform plate"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/cribriform-plate-q35.jpg",
+    "cap": "Cribriform plate",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   }
+  },
+  {
+   "q": "The coronal suture connects:",
+   "options": [
+    "The 2 temporal bones",
+    "The frontal bone and the parietal bones",
+    "The 2 parietal bones",
+    "The occipital bone and the parietal bones"
+   ],
+   "answer": 1,
+   "why": "The coronal suture connects the frontal bone with the parietal bones. The paper asks this twice, with question 1.",
+   "notes": [
+    "The temporal bones are far apart, on each side of the skull.",
+    "It crosses the vault between the frontal and both parietals.",
+    "That is the sagittal suture.",
+    "That is the lambdoid suture."
+   ],
+   "tags": [
+    "sutures - coronal"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/coronal-suture.jpg",
+    "cap": "Coronal suture",
+    "credit": "OpenStax College, Anatomy and Physiology, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:901_Skull_Sutures.jpg"
+   }
+  },
+  {
+   "q": "Which bones contribute to the formation of the hard palate?",
+   "options": [
+    "Palatine bones",
+    "Maxillary bones",
+    "Parietal bones",
+    "Temporal bones"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The palatine processes of the maxillae, in front, and the horizontal plates of the palatine bones, behind, form the hard palate.",
+   "notes": [
+    "Their horizontal plates form its back part.",
+    "Their palatine processes form its front part.",
+    "The parietals are vault bones.",
+    "The temporal bones are lateral, at the outer base."
+   ],
+   "tags": [
+    "outer base - hard palate"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/18.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 18
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/hard-palate-q92.jpg",
+    "cap": "Hard palate",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   }
+  },
+  {
+   "q": "Which arterial structure leaves grooves on the cranial vault?",
+   "options": [
+    "Middle meningeal artery",
+    "Superior cerebellar artery",
+    "Vertebral artery",
+    "Middle cerebral artery"
+   ],
+   "answer": 0,
+   "why": "The branches of the middle meningeal artery run between the dura and the bone and groove the inner surface of the calvaria.",
+   "notes": [
+    "Its branches groove the inner surface of the vault.",
+    "It supplies the cerebellum inside the dura and leaves no groove on bone.",
+    "It enters through the foramen magnum and does not touch the vault.",
+    "It runs on the brain surface, under the dura and arachnoid."
+   ],
+   "tags": [
+    "vault inside - meningeal grooves"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "q": "Regarding the cribriform plate, which statements are correct?",
+   "options": [
+    "The olfactory bulb rests on it",
+    "It belongs to the ethmoid bone",
+    "It allows passage of the optic nerve",
+    "It belongs to the temporal bone"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "It carries the olfactory nerve filaments under the olfactory bulb and is part of the ethmoid. The optic nerve uses the optic canal.",
+   "notes": [
+    "The olfactory bulb lies on it, and its filaments pass through.",
+    "It is the horizontal plate of the ethmoid.",
+    "The optic nerve uses the optic canal of the sphenoid.",
+    "It belongs to the ethmoid, not the temporal bone."
+   ],
+   "tags": [
+    "ethmoid - cribriform plate"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/olfactory-bulb-on-the-cribriform-plate-q124.jpg",
+    "cap": "Olfactory bulb, on the cribriform plate",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+   }
+  },
+  {
+   "q": "The clivus is formed by which bones?",
+   "options": [
+    "Ethmoid + sphenoid",
+    "Frontal + sphenoid",
+    "Temporal + sphenoid",
+    "Sphenoid + occipital"
+   ],
+   "answer": 3,
+   "why": "The clivus is formed by the body of the sphenoid and the basilar part of the occipital bone.",
+   "notes": [
+    "The ethmoid is in the anterior fossa, far from the clivus.",
+    "The frontal bone is in the anterior fossa.",
+    "The temporal bone lies on each side, not in the midline slope.",
+    "Body of the sphenoid and basilar occipital."
+   ],
+   "tags": [
+    "posterior fossa - clivus"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/body-of-the-sphenoid-which-joins-the-occ-q128.jpg",
+    "cap": "Body of the sphenoid, which joins the occipital at the clivus",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   }
+  },
+  {
+   "q": "Which of the following structures can be observed on the endocranial surface of the calvaria?",
+   "options": [
+    "The external occipital protuberance",
+    "Grooves for the branches of the middle meningeal artery",
+    "Mastoid process",
+    "The groove of the superior sagittal sinus"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Inside the vault you see the midline groove of the superior sagittal sinus and the grooves of the middle meningeal artery. The external occipital protuberance and mastoid process are external features.",
+   "notes": [
+    "It is on the outer surface, at the back of the occipital bone.",
+    "They branch over the inner surface of the vault.",
+    "It is on the outer base, behind the ear.",
+    "It runs in the midline of the inner surface."
+   ],
+   "tags": [
+    "vault inside - grooves"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/groove-for-the-superior-sagittal-sinus-q28.jpg",
+    "cap": "Groove for the superior sagittal sinus",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 135, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray135.png"
+   }
+  },
+  {
+   "q": "The temporal bone is composed of:",
+   "options": [
+    "Pterygoid process",
+    "Mastoid part",
+    "Cribriform plate",
+    "Petrous part"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The temporal bone has squamous, petrous, mastoid and tympanic parts. The pterygoid process belongs to the sphenoid and the cribriform plate to the ethmoid.",
+   "notes": [
+    "It hangs from the sphenoid.",
+    "The mastoid part lies behind the ear.",
+    "It is part of the ethmoid.",
+    "The petrous pyramid holds the inner ear."
+   ],
+   "tags": [
+    "temporal bone - parts"
+   ],
+   "level": "recall",
+   "sec": "s9",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    }
+   ]
+  },
+  {
+   "q": "Which are paired bones of the neurocranium?",
+   "options": [
+    "Parietal bone",
+    "Frontal bone",
+    "Sphenoid bone",
+    "Temporal bone"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "The parietal and temporal bones are paired. Frontal, sphenoid, ethmoid and occipital are single bones.",
+   "notes": [
+    "There is one on each side of the vault.",
+    "The frontal bone is single in the adult.",
+    "The sphenoid is a single midline bone.",
+    "There is one on each side of the skull."
+   ],
+   "tags": [
+    "neurocranium - paired bones"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/07.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 7
+    }
+   ]
+  },
+  {
+   "q": "Which structure passes through the optic canal?",
+   "options": [
+    "V1",
+    "CN III",
+    "V3",
+    "CN II, the optic nerve"
+   ],
+   "answer": 3,
+   "why": "The optic nerve, CN II, and the ophthalmic artery pass through the optic canal.",
+   "notes": [
+    "V1 uses the superior orbital fissure.",
+    "The oculomotor nerve uses the superior orbital fissure.",
+    "V3 uses the foramen ovale.",
+    "The optic nerve and ophthalmic artery pass through it."
+   ],
+   "tags": [
+    "foramina - optic canal"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/optic-canal-q36.jpg",
+    "cap": "Optic canal",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   }
+  },
+  {
+   "q": "Which structures pass through the jugular foramen?",
+   "options": [
+    "Glossopharyngeal nerve",
+    "Vagus nerve",
+    "Hypoglossal nerve",
+    "Trigeminal nerve"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "CN IX, X and XI pass through the jugular foramen, with the internal jugular vein. CN XII uses the hypoglossal canal.",
+   "notes": [
+    "CN IX passes through it.",
+    "CN X passes through it.",
+    "CN XII uses the hypoglossal canal.",
+    "Its branches use the superior orbital fissure, foramen rotundum and foramen ovale."
+   ],
+   "tags": [
+    "foramina - jugular"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/jugular-foramen-q69.jpg",
+    "cap": "Jugular foramen",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   }
+  },
+  {
+   "q": "The anterior fontanelle is located at the junction of the:",
+   "options": [
+    "Coronal suture",
+    "Squamous suture",
+    "Lambdoid suture",
+    "Sagittal suture"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "It lies at the future bregma, where the coronal and sagittal sutures meet, with the frontal, or metopic, suture in the infant.",
+   "notes": [
+    "It meets the sagittal suture there.",
+    "The squamous suture is on the side, near the sphenoidal fontanelle.",
+    "The lambdoid suture meets the sagittal at the posterior fontanelle.",
+    "It meets the coronal suture there."
+   ],
+   "tags": [
+    "fontanelles - anterior"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "origin": {
+    "kind": "exam",
+    "paper": "anat3-tutorial-midterm-2026",
+    "label": "Midterm 2026",
+    "url": "https://drive.google.com/file/d/1vqCOJDlK5kXNKW3Fwnna5G8Gvhgug5vt/view?usp=drivesdk",
+    "linkText": "the December 2026 midterm"
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/05.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/06.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 6
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    }
+   ],
+   "ansFig": {
+    "src": "files/figs/skull/anterior-fontanelle-q10.jpg",
+    "cap": "Anterior fontanelle",
+    "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
+    "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-5-embryonic-development-of-the-axial-skeleton"
+   }
   }
  ],
  "cards": [
