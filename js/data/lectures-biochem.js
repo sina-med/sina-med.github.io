@@ -29669,6 +29669,13 @@ SINA.lectures["biochem-spe"] = {
    ],
    "level": "application",
    "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-spe/14.jpg",
+     "lec": "Protein electrophoresis",
+     "n": 14
+    }
+   ],
    "followUps": {
     "0": [
      {

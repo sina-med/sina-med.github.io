@@ -5,7 +5,8 @@ SINA.stepQ = {"biochem1-amino-acids|nh":"Which group of an α-amino acid carries
 SINA.stepSlides = {
  "fa-neural|brain": ["fa-neural-26", 5, 28], "fa-neural|csf": ["fa-neural-26", 35, 46, 47], "fa-neural|blood": ["fa-neural-26", 41, 40],
  "fa-cardiovascular|cardio": ["fa-cardiovascular-26", 34], "fa-cardiovascular|distrib": ["fa-cardiovascular-26", 36],
- "fa-respiratory|airways": ["fa-respiratory", 3], "fa-respiratory|alveoli": ["fa-respiratory", 3], "fa-respiratory|aa": ["fa-respiratory", 56]
+ "fa-respiratory|airways": ["fa-respiratory", 3], "fa-respiratory|alveoli": ["fa-respiratory", 3], "fa-respiratory|aa": ["fa-respiratory", 56],
+ "biochem-spe|mono": ["biochem-spe", 27, 28]
 };
 
 /* midterm (Nephro/Bioenergetics) diagram questions: backing slides */
