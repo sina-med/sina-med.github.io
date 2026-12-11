@@ -103451,7 +103451,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "Which part of the cartilaginous neurocranium gives rise to the dorsum sellae?",
@@ -103563,7 +103564,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "At birth, what regions of the calvaria have non-ossified membranous areas called presutures?",
@@ -103728,7 +103730,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "label": "Pr Rghioui test",
     "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
     "linkText": "Pr Rghioui's test 1"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "What is the primary growth process that exceeds the ossification process in the neurocranium?",
@@ -103769,7 +103772,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "label": "Pr Rghioui test",
     "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
     "linkText": "Pr Rghioui's test 2"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "Which radiological assessment is suitable for identifying main and minor skull structures and conducting morphometric studies?",
@@ -103835,7 +103839,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "What radiological assessment is suitable for identifying parenchymal abnormalities and defects in the corpus callosum?",
@@ -103901,7 +103906,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "Which bones meet the frontal bone behind and below?",
@@ -103971,7 +103977,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "Which part of the ethmoidal bone forms the stem of the balance and includes the median septum of the nasal fossae?",
@@ -104089,7 +104096,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Perpendicular plate of the ethmoid",
     "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
     "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "The frontal sinus is located in the thickness of the frontal bone wall at the level of:",
@@ -104196,7 +104204,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Frontal sinus",
     "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 192, public domain",
     "link": "https://commons.wikimedia.org/wiki/File:Gray192.png"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "What structure lies upon the cribriform plate of the ethmoidal bone?",
@@ -104322,7 +104331,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Body of the sphenoid",
     "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
     "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "The pterygoid processes of the sphenoidal bone are compared to:",
@@ -104417,7 +104427,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Pterygoid processes",
     "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
     "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "What is the central location of the sphenoidal bone within the skull?",
@@ -104458,7 +104469,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "label": "Pr Rghioui test",
     "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
     "linkText": "Pr Rghioui's test 2"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "Which bone is fused anteriorly with the occipital bone, forming the clivus?",
@@ -104626,7 +104638,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "How much of the cranial vault does a single parietal bone contribute to?",
@@ -104667,7 +104680,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "label": "Pr Rghioui test",
     "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
     "linkText": "Pr Rghioui's test 1"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "What is the shape of the temporal squama (pars squamosa) of the temporal bone?",
@@ -104762,7 +104776,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Squamous part of the temporal bone",
     "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
     "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "Which part of the temporal bone contains the inner ear and has an external base and internal summit?",
@@ -104899,7 +104914,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Petrous pyramid of the temporal bone",
     "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 193, public domain",
     "link": "https://commons.wikimedia.org/wiki/File:Gray193.png"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "What orifice is found in the petrous pyramid of the temporal bone and transmits the internal carotid artery (ICA)?",
@@ -105136,7 +105152,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "External acoustic meatus, mostly formed by the tympanic bone",
     "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
     "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "The foramen spinosum allows the passage of which anatomical structure?",
@@ -105433,7 +105450,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Basilar part of the occipital bone",
     "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 187, public domain",
     "link": "https://commons.wikimedia.org/wiki/File:Gray187.png"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "What is the posterior margin of the foramen magnum formed by?",
@@ -105505,7 +105523,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Occipital squama, behind the foramen magnum",
     "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
     "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "What structure articulates with the occipital condyles?",
@@ -105577,7 +105596,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Superior articular facet of the atlas",
     "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
     "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "What sits on the under-surface of the lateral masses of the occipital bone, on each side of the foramen magnum?",
@@ -105816,7 +105836,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "External occipital protuberance, or inion",
     "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
     "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "What is the frontal bone's main role in the facial skeleton?",
@@ -105863,7 +105884,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Roof of the orbit, formed by the frontal bone",
     "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
     "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "The fusion of the two hemi-frontals is represented by which feature?",
@@ -105939,7 +105961,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Frontal, or metopic, suture",
     "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
     "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-5-embryonic-development-of-the-axial-skeleton"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "Which suture fuses the two parietal bones from bregma to lambda?",
@@ -106118,7 +106141,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "kind": "mock",
     "paper": "anat3-mock-50",
     "label": "Mock exam"
-   }
+   },
+   "extra": "Mock exam: not in the tutorial, but good practice"
   },
   {
    "q": "The parietal bone :",
@@ -106191,7 +106215,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Mock exam: not in the tutorial, but good practice"
   },
   {
    "q": "Which arch begins at the bregma and is associated with the coronal suture?",
@@ -106303,7 +106328,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "What is the sagittal arch of the vault used to evaluate?",
@@ -106369,7 +106395,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "Which sutures are part of the coronal arch's anterior branches?",
@@ -106481,7 +106508,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "The parieto-squamal arch follows the squamous suture from the coronal suture to the lambdoid suture. At which landmark does it reach the lambdoid suture?",
@@ -106577,7 +106605,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Asterion",
     "credit": "OpenStax College, Anatomy and Physiology, CC BY 3.0",
     "link": "https://commons.wikimedia.org/wiki/File:901_Skull_Sutures.jpg"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "Which surface of the cranial vault is centred on the temporal fossa?",
@@ -106666,7 +106695,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "What is the part of the parietal bone's outer surface inside the temporal fossa called?",
@@ -106733,7 +106763,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "Which lines divide the outer surface of the skull base into its facial, middle (jugular) and occipital parts?",
@@ -106978,7 +107009,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Styloid process",
     "credit": "OpenStax College, Anatomy and Physiology, CC BY 3.0",
     "link": "https://commons.wikimedia.org/wiki/File:705_Lateral_View_of_Skull-01.jpg"
-   }
+   },
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
   },
   {
    "q": "The lateral surface of the calvaria",
@@ -107051,7 +107083,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Mock exam: not in the tutorial, but good practice"
   },
   {
    "q": "The posterior surface of the skull vault",
@@ -107125,7 +107158,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Mock exam: not in the tutorial, but good practice"
   },
   {
    "q": "The upper surface of the calvaria",
@@ -107220,7 +107254,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Mock exam: not in the tutorial, but good practice"
   },
   {
    "q": "The anterior surface of the vault",
@@ -107293,7 +107328,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "extra": "Mock exam: not in the tutorial, but good practice"
   }
  ],
  "cards": [
