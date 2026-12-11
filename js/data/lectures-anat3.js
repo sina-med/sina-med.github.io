@@ -61982,7 +61982,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "3": [
@@ -62116,7 +62118,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "0": [
@@ -62180,7 +62184,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -62244,7 +62250,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "2": [
@@ -62372,7 +62380,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "3": [
@@ -62436,7 +62446,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "1": [
@@ -62500,7 +62512,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "1": [
@@ -62694,7 +62708,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "0": [
@@ -62758,7 +62774,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "3": [
@@ -63134,7 +63152,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "1": [
@@ -68278,7 +68298,9 @@ SINA.lectures["anat3-diencephalon"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "2": [
@@ -68342,7 +68364,9 @@ SINA.lectures["anat3-diencephalon"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -72620,7 +72644,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "1": [
@@ -72757,7 +72783,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "0": [
@@ -72888,7 +72916,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "1": [
@@ -72977,7 +73007,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "3": [
@@ -73041,7 +73073,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "0": [
@@ -73149,7 +73183,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -73265,7 +73301,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "3": [
@@ -73337,7 +73375,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "2": [
@@ -73401,7 +73441,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "1": [
@@ -73465,7 +73507,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "2": [
@@ -73529,7 +73573,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -73637,7 +73683,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -73747,7 +73795,9 @@ SINA.lectures["anat3-descending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -77216,7 +77266,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "1": [
@@ -77402,7 +77454,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "2": [
@@ -77466,7 +77520,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "0": [
@@ -77624,7 +77680,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "0": [
@@ -77789,7 +77847,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -77882,7 +77942,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "0": [
@@ -78041,7 +78103,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "0": [
@@ -78204,7 +78268,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -78297,7 +78363,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "2": [
@@ -78384,7 +78452,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "2": [
@@ -78448,7 +78518,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "1": [
@@ -78556,7 +78628,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -78715,7 +78789,9 @@ SINA.lectures["anat3-pns"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "1": [
@@ -83472,7 +83548,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "2": [
@@ -83536,7 +83614,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "0": [
@@ -83633,7 +83713,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "2": [
@@ -83703,7 +83785,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "clip": {
     "url": "https://www.youtube.com/watch?v=kaOphkMv2pM",
@@ -83748,7 +83832,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "1": [
@@ -83856,7 +83942,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "2": [
@@ -83920,7 +84008,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "1": [
@@ -83988,7 +84078,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -84081,7 +84173,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -84145,7 +84239,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "2": [
@@ -84209,7 +84305,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -84296,7 +84394,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    }
   },
   {
@@ -84335,7 +84435,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "0": [
@@ -84422,7 +84524,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -84486,7 +84590,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "3": [
@@ -84554,7 +84660,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -84624,7 +84732,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "2": [
@@ -84688,7 +84798,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -84796,7 +84908,9 @@ SINA.lectures["anat3-ventricles"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "1": [
@@ -92219,6 +92333,11 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "why": "The human skull consists of 22 distinct bones, grouped into the neurocranium (8) and the facial skeleton.",
    "slides": [
     {
+     "src": "files/slides/anat3-skull-tutorial/03.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 3
+    },
+    {
      "src": "files/slides/anat3-skull-tutorial/07.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 7
@@ -92284,6 +92403,11 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "answer": 0,
    "why": "The skull is the braincase (neurocranium) plus the facial skeleton (viscerocranium). Calvaria and base are the two parts of the braincase only.",
    "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/03.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 3
+    },
     {
      "src": "files/slides/anat3-skull-tutorial/07.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
@@ -92445,6 +92569,11 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "answer": 3,
    "why": "The calvaria is the resistant, protective upper part; the base below is perforated by the openings for brain vessels, the spinal cord and the cranial nerves.",
    "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/04.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 4
+    },
     {
      "src": "files/slides/anat3-skull-tutorial/07.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
@@ -101257,6 +101386,11 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "why": "After removal of the facial mass, the region is the ethmoid, the orbital-nasal part of the frontal and the sphenoid.",
    "slides": [
     {
+     "src": "files/slides/anat3-skull-tutorial/19.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 19
+    },
+    {
      "src": "files/slides/anat3-skull-tutorial/18.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 18
@@ -103243,7 +103377,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "0": [
@@ -103353,7 +103489,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "0": [
@@ -103475,7 +103613,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "1": [
@@ -103585,7 +103725,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    }
   },
   {
@@ -103624,7 +103766,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    }
   },
   {
@@ -103663,7 +103807,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -103727,7 +103873,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "2": [
@@ -103795,7 +103943,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "2": [
@@ -103859,7 +104009,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "0": [
@@ -103979,7 +104131,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "0": [
@@ -104087,7 +104241,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "0": [
@@ -104157,7 +104313,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "ansFig": {
     "src": "files/figs/skull/body-of-the-sphenoid-q125.jpg",
@@ -104202,7 +104360,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "0": [
@@ -104295,7 +104455,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    }
   },
   {
@@ -104341,7 +104503,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -104411,7 +104575,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "1": [
@@ -104498,7 +104664,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    }
   },
   {
@@ -104537,7 +104705,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "2": [
@@ -104630,7 +104800,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "2": [
@@ -104772,7 +104944,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "3": [
@@ -104863,7 +105037,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -105005,7 +105181,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "1": [
@@ -105105,7 +105283,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "1": [
@@ -105198,7 +105378,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "0": [
@@ -105289,7 +105471,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -105359,7 +105543,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "0": [
@@ -105436,7 +105622,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "2": [
@@ -105571,7 +105759,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -105664,7 +105854,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "ansFig": {
     "src": "files/figs/skull/roof-of-the-orbit-formed-by-the-frontal-q142.jpg",
@@ -105709,7 +105901,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -105795,7 +105989,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -106033,7 +106229,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -106143,7 +106341,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "2": [
@@ -106207,7 +106407,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -106318,7 +106520,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -106411,7 +106615,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -106499,7 +106705,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "1": [
@@ -106574,7 +106782,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "3": [
@@ -106645,7 +106855,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "3": [
@@ -106709,7 +106921,9 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -107652,7 +107866,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "3": [
@@ -107716,7 +107932,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "0": [
@@ -107780,7 +107998,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -107844,7 +108064,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "2": [
@@ -107908,7 +108130,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "1": [
@@ -108330,7 +108554,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "1": [
@@ -108516,7 +108742,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    },
    "followUps": {
     "2": [
@@ -108580,7 +108808,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "0": [
@@ -108650,7 +108880,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    },
    "followUps": {
     "1": [
@@ -108714,7 +108946,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "2": [
@@ -109187,7 +109421,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "1": [
@@ -109251,7 +109487,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    }
   },
   {
@@ -109372,7 +109610,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    }
   },
   {
@@ -109879,7 +110119,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    },
    "followUps": {
     "3": [
@@ -109943,7 +110185,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t2",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 2"
    }
   },
   {
@@ -109982,7 +110226,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    }
   },
   {
@@ -110062,7 +110308,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t1",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 1"
    }
   },
   {
@@ -110105,7 +110353,9 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "origin": {
     "kind": "lecturer",
     "paper": "anat3-rghioui-t3",
-    "label": "Pr Rghioui test"
+    "label": "Pr Rghioui test",
+    "url": "https://drive.google.com/file/d/10EcDROtQI44lb9_AlSNhVCdpqNNLMqYT/view?usp=drivesdk",
+    "linkText": "Pr Rghioui's test 3"
    }
   },
   {

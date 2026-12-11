@@ -33,6 +33,7 @@
   function prepLinksHTML(q, lid) {
     var out = [], k = secSection(q, lid), L = S.lectures[q._lid || lid];
     if (k > -1) out.push('<li><a href="#/lecture/' + esc(L.id) + "/summary/" + k + '">Read this in the summary: ' + esc(L.summary[k].title) + "</a></li>");
+    if (q.origin && q.origin.url) out.push('<li><a href="' + esc(q.origin.url) + '" target="_blank" rel="noopener">See the original question in ' + esc(q.origin.linkText || q.origin.label) + " (PDF)</a></li>");
     if (q.clip && q.clip.url && !ytId(q.clip.url)) out.push('<li><a href="' + esc(clipWatchURL(q.clip)) + '" target="_blank" rel="noopener">Watch the explanation (' + clipRange(q.clip) + ")</a></li>");
     return out.length ? '<div class="q-refs q-prep"><ul>' + out.join("") + "</ul></div>" : "";
   }
