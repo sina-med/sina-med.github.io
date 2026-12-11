@@ -2189,12 +2189,11 @@ body:has(.qdock) .to-top { bottom: calc(1.2rem + 4.3rem); }
 @media (max-width: 760px) { body:has(.qdock) .to-top { bottom: calc(1rem + 4.3rem + var(--tabh)); } body.no-tabbar:has(.qdock) .to-top, body.kb-open:has(.qdock) .to-top { bottom: calc(1rem + 4.3rem); } }
 
 /* ---------- home: revise by subject (no midterm coming up) ---------- */
-.rev-subs { display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none; margin: .45rem 0 .55rem; padding-bottom: 2px; -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
-.rev-subs::-webkit-scrollbar { display: none; }
-.rev-subs button { flex: 0 0 auto; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); border-radius: 999px; padding: .35rem .85rem; font: inherit; font-size: .88rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
-.rev-subs button:hover { border-color: var(--accent); }
-.rev-subs button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
-.rev-subs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.rev-pick { position: relative; display: inline-block; max-width: 100%; margin: .45rem 0 .55rem; }
+.rev-pick select { appearance: none; -webkit-appearance: none; max-width: 100%; font: inherit; font-size: 1rem; font-weight: 700; color: var(--ink); background: var(--surface); border: 1px solid var(--line-strong); border-radius: 10px; padding: .5rem 2.3rem .5rem .8rem; cursor: pointer; }
+.rev-pick select:hover { border-color: var(--accent); }
+.rev-pick select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.rev-pick svg { position: absolute; right: .8rem; top: 50%; width: 12px; height: 12px; transform: translateY(-50%); pointer-events: none; color: var(--muted); }
 .rev-card .meta { margin-bottom: .6rem; }
 .rev-g { margin: .7rem 0 .35rem; font-size: .8rem; font-weight: 700; color: var(--muted); }
 .rev-g:first-child { margin-top: .2rem; }

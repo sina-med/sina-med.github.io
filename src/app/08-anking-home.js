@@ -484,8 +484,8 @@
       }).join("") + "</ol>";
     }).join("");
     var hasPapers = (S.papers || []).some(function (x) { return x.subject === s.id; });
-    return '<div class="mid-card rev-card" id="rev-card"><div class="mid-main"><p class="mid-eyebrow">Midterms done</p><h2>Revise by subject</h2>' +
-      '<div class="rev-subs" role="group" aria-label="Subject">' + subs.map(function (x) { return '<button type="button" data-sub="' + x.id + '" aria-pressed="' + (x.id === s.id) + '">' + esc(x.name) + "</button>"; }).join("") + "</div>" +
+    return '<div class="mid-card rev-card" id="rev-card"><div class="mid-main"><p class="mid-eyebrow">Exam week</p><h2>Revise by subject</h2>' +
+      '<div class="rev-pick"><select id="rev-sub" aria-label="Subject">' + subs.map(function (x) { return '<option value="' + x.id + '"' + (x.id === s.id ? " selected" : "") + ">" + esc(x.name) + "</option>"; }).join("") + '</select><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>' +
       '<p class="meta">' + rows.length + " lecture" + (rows.length === 1 ? "" : "s") + " in " + esc(s.name) + '</p><div class="row"><a class="btn primary" href="#/subject/' + s.id + '">Open ' + esc(s.name) + '</a><a class="btn" href="#/practice/' + s.id + '">Practice questions</a>' + (hasPapers ? '<a class="btn" href="#/practice/' + s.id + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" +
       '<div class="mid-side"><div class="mid-ring">' + heartRing(pct, done) + "<span>" + done + " of " + total + " questions right</span></div></div>" +
       '<div class="cram-plan rev-list' + (openList ? " open" : "") + '"><button type="button" class="cram-bar rev-bar" aria-expanded="' + openList + '"><span class="cb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3M4 12h3M4 18h3M10 6h10M10 12h7M10 18h9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>' +
@@ -494,14 +494,13 @@
   }
   function wireRevCard() {
     var card = document.getElementById("rev-card"); if (!card) return;
-    card.querySelectorAll(".rev-subs button").forEach(function (b) {
-      b.onclick = function () {
-        try { localStorage.setItem("sinaui:revsub", b.dataset.sub); } catch (e) {}
-        var sc = card.querySelector(".rev-subs").scrollLeft, tmp = document.createElement("div"); tmp.innerHTML = revCardHTML(b.dataset.sub);
-        var nc = tmp.firstChild; card.replaceWith(nc); nc.querySelector(".rev-subs").scrollLeft = sc; wireRevCard(); animateRings();
-        var on = nc.querySelector('.rev-subs [aria-pressed="true"]'); if (on) on.focus({ preventScroll: true });
-      };
-    });
+    var sel = card.querySelector("#rev-sub");
+    if (sel) sel.onchange = function () {
+      try { localStorage.setItem("sinaui:revsub", sel.value); } catch (e) {}
+      var tmp = document.createElement("div"); tmp.innerHTML = revCardHTML(sel.value);
+      var nc = tmp.firstChild; card.replaceWith(nc); wireRevCard(); animateRings();
+      var ns = nc.querySelector("#rev-sub"); if (ns) ns.focus({ preventScroll: true });
+    };
     var bar = card.querySelector(".rev-bar");
     if (bar) bar.onclick = function () { var pl = bar.closest(".cram-plan"), o = !pl.classList.contains("open"); pl.classList.toggle("open", o); bar.setAttribute("aria-expanded", String(o)); store.set("sina:revOpen", o); };
   }
