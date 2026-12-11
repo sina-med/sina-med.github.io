@@ -92910,6 +92910,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/coronal-suture.jpg",
+    "cap": "Coronal suture",
+    "credit": "OpenStax College, Anatomy and Physiology, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:901_Skull_Sutures.jpg"
    }
   },
   {
@@ -93338,6 +93344,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/anterior-fontanelle.jpg",
+    "cap": "Frontal fontanelle, where bregma forms",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 197, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray197.png"
    }
   },
   {
@@ -93641,6 +93653,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/sphenoidal-fontanelle.jpg",
+    "cap": "Sphenoidal fontanelle, at the future pterion",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 198, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray198.png"
    }
   },
   {
@@ -96563,6 +96581,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/foramen-ovale.jpg",
+    "cap": "Foramen ovale",
+    "credit": "Henry Vandyke Carter, Gray's Anatomy 1918, fig. 193, public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:Gray193.png"
    }
   },
   {
@@ -99863,6 +99887,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/pterion.jpg",
+    "cap": "Pterion",
+    "credit": "OpenStax College, Anatomy and Physiology, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:705_Lateral_View_of_Skull-01.jpg"
    }
   },
   {
@@ -101313,6 +101343,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/mandibular-fossa.jpg",
+    "cap": "Glenoid cavity, or mandibular fossa",
+    "credit": "OpenStax College, Anatomy and Physiology, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:705_Lateral_View_of_Skull-01.jpg"
    }
   },
   {
@@ -105755,6 +105791,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/asterion.jpg",
+    "cap": "Asterion",
+    "credit": "OpenStax College, Anatomy and Physiology, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:901_Skull_Sutures.jpg"
    }
   },
   {
@@ -106140,6 +106182,12 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "level": "recall"
      }
     ]
+   },
+   "ansFig": {
+    "src": "files/figs/skull/styloid.jpg",
+    "cap": "Styloid process",
+    "credit": "OpenStax College, Anatomy and Physiology, CC BY 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:705_Lateral_View_of_Skull-01.jpg"
    }
   },
   {

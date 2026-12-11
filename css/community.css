@@ -714,3 +714,12 @@ a, a:hover, .linkbtn, .linkbtn:hover, button, button:hover { text-decoration: no
 .pp-q { width: 17px; height: 17px; border-radius: 50%; border: 1px solid var(--line-strong); background: none; color: var(--muted); font-size: .68rem; line-height: 1; padding: 0; cursor: pointer; vertical-align: 1px; }
 .pp-q:hover { color: var(--ink); border-color: var(--ink); }
 .pp-tbl tr.pp-grp th { text-align: left; font-size: .72rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); padding: .9rem .3rem .35rem; border-bottom: 1px solid var(--line); background: none; }
+
+/* answer figure: openly licensed picture with an arrow, shown after answering */
+.ansfig { margin: .9rem 0 .2rem; border: 1px solid var(--line); border-radius: var(--r-card, 16px); overflow: hidden; background: var(--surface); }
+.ansfig a.slide-open { display: block; background: #fff; }
+.ansfig img { display: block; width: 100%; height: auto; }
+.ansfig figcaption { padding: .6rem 1rem .7rem; font-size: .88rem; color: var(--muted); line-height: 1.45; }
+.ansfig figcaption b { color: var(--ink); font-weight: 600; }
+.ansfig .ansfig-cr { display: block; margin-top: .2rem; font-size: .78rem; }
+.ansfig .ansfig-cr a { color: inherit; }
