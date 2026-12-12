@@ -3798,8 +3798,8 @@ SINA.lectures["biochem-adrenal-medulla"] = {
  "subject": "biochem",
  "group": "Basics and hormones",
  "title": "Adrenal medulla hormones",
- "sourceFile": "3 Adrenal medulla hormone.pdf (Clinical Biochemistry, Prof. Nabiha Kamal, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1ISz4eTy1ih05zWgEzD7fQe0EvdT9pLaV/view?usp=drivesdk",
+ "sourceFile": "4 Adrenal medulla hormones.pdf (Clinical Biochemistry, Prof. Nabiha Kamal, 2025-2026)",
+ "sourceUrl": "https://drive.google.com/file/d/1WvsHJEUF8y7BPFfwSv3S7KmCLZKqSzlc/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -10038,8 +10038,8 @@ SINA.lectures["biochem-hepatic"] = {
  "subject": "biochem",
  "group": "Organ exploration",
  "title": "Hepatic biochemical exploration",
- "sourceFile": "6 Hepatic biochemical exploration.pdf (Clinical Biochemistry, Prof. Nabiha Kamal, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1nONPEOS4SiAA3rwx6-SdksYm7d_R0KmT/view?usp=drivesdk",
+ "sourceFile": "7 Hepatic biochemical exploration.pdf (Clinical Biochemistry, Prof. Nabiha Kamal, 2025-2026)",
+ "sourceUrl": "https://drive.google.com/file/d/1BYLe0kj9u_Hmi45TcsXMOH79uxbF-HC8/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -13840,8 +13840,8 @@ SINA.lectures["biochem-steroids"] = {
  "subject": "biochem",
  "group": "Basics and hormones",
  "title": "Steroid hormones",
- "sourceFile": "5 Steroid hormones.pdf (Clinical Biochemistry, Prof. Nabiha Kamal, 2026-2027)",
- "sourceUrl": "https://drive.google.com/file/d/1001QEVfr8pRKBrL43SzDg1SJ-uSZf0Wg/view?usp=drivesdk",
+ "sourceFile": "3 Steroid hormones.pdf (Clinical Biochemistry, Lecture 03, Prof. Nabiha Kamal, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1g0lRePdhYuhK1lD1TuGPuaQpZ8130GLz/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> Pathway diagrams are summarised in words. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -19817,8 +19817,8 @@ SINA.lectures["biochem-cardiac"] = {
  "subject": "biochem",
  "group": "Organ exploration",
  "title": "Cardiac biochemical exploration",
- "sourceFile": "7 Cardiac biochemical exploration.pdf (Clinical Biochemistry, Prof. Nabiha Kamal)",
- "sourceUrl": "https://drive.google.com/file/d/13taA5XP43nsiLkk-ML-vlBXOtxqeLm4r/view?usp=drivesdk",
+ "sourceFile": "10 Cardiac biochemical exploration.pdf (Clinical Biochemistry, Prof. Nabiha Kamal)",
+ "sourceUrl": "https://drive.google.com/file/d/1Gg74ZrICbk0opwY9dRxmVFLTGg7efa7N/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -22095,7 +22095,7 @@ SINA.lectures["biochem-renal"] = {
  "group": "Organ exploration",
  "title": "Renal biochemical exploration",
  "sourceFile": "8 Renal biochemical exploration.pdf (Clinical Biochemistry, Prof. Nabiha Kamal)",
- "sourceUrl": "https://drive.google.com/file/d/1K_ERi53uS-8BS6d5lWxhApG8DhbGg9li/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1F4nOQ96hfurBX6VtH2tDgoJTuALgpC10/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -25839,7 +25839,7 @@ SINA.lectures["biochem-spe"] = {
  "group": "Organ exploration",
  "title": "Serum protein electrophoresis",
  "sourceFile": "9 Serum protein electrophoresis.pdf (Clinical Biochemistry, Prof. Nabiha Kamal)",
- "sourceUrl": "https://drive.google.com/file/d/165ujDfRKXV5QP2Qj4f0pxrPHx2cPkYi0/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1BnDuUatOVcSTmoHpGTbhVCWV4Bu2Jcit/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -31407,8 +31407,8 @@ SINA.lectures["biochem-lipids"] = {
  "subject": "biochem",
  "group": "Organ exploration",
  "title": "Exploration of a lipid anomaly",
- "sourceFile": "10 Exploration of a lipid anomaly.pdf (Clinical Biochemistry, Prof. Nabiha Kamal)",
- "sourceUrl": "https://drive.google.com/file/d/1e3luKvTuXCSFwbRVp1u1e4zUzILcBabO/view?usp=drivesdk",
+ "sourceFile": "6 Exploration of a lipid anomaly.pdf (Clinical Biochemistry, Prof. Nabiha Kamal)",
+ "sourceUrl": "https://drive.google.com/file/d/1XqjzPSeuEug4PEtBYsWTEjgRILRTyD9c/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -35898,7 +35898,7 @@ SINA.lectures["biochem-calcium"] = {
  "group": "Balances",
  "title": "Calcium-phosphate balance",
  "sourceFile": "11 Calcium phosphate balance.pdf (Clinical Biochemistry, Prof. Nabiha Kamal)",
- "sourceUrl": "https://drive.google.com/file/d/1DLjREp0DQI-EYwR4A9H0zhAWC8OUjEd4/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1N3l5MjY7dIgryFkhS8qcsEy5uSq_kPIN/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -39200,7 +39200,7 @@ SINA.lectures["biochem-iron"] = {
  "group": "Balances",
  "title": "Iron balance",
  "sourceFile": "12 Iron balance.pdf (Clinical Biochemistry, Prof. Nabiha Kamal)",
- "sourceUrl": "https://drive.google.com/file/d/1WP92lLxsVCG8zh1TwbveHqH-vCuDABz2/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1LqHeOm_09n8zNML6xsIWb2xob2lWaSsn/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -42812,7 +42812,7 @@ SINA.lectures["biochem-water"] = {
  "group": "Balances",
  "title": "Hydro-electrolytic balance",
  "sourceFile": "13 Hydro-electrolytic balance.pdf (Clinical Biochemistry, Prof. Nabiha Kamal)",
- "sourceUrl": "https://drive.google.com/file/d/16SJIbEhx3gw_7Wj0QQMU74Ktxlz3kFbN/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1Ny-nZL0enn7NFbEllWfkF7H6c5fSdNCJ/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
  "summary": [
   {
