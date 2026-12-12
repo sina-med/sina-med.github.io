@@ -235,7 +235,7 @@
       .then(function () { return fb.auth().signInAnonymously(); }).then(function (c) { uid = c.user.uid; joinPresence(); told(); });
   }
   /* replies, pictures, threads and reports: the moderator's preview until they are released (js/labs.js, "chat") */
-  var RELEASED = false;
+  var RELEASED = true;
   function plus() { return RELEASED || !!(window.SinaLabs && SinaLabs.on("chat")); }
 
   function fmtTime(t) { var d = new Date(t), now = new Date(); var hm = ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2); return d.toDateString() === now.toDateString() ? hm : d.getDate() + "/" + (d.getMonth() + 1) + " " + hm; }

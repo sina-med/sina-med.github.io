@@ -197,7 +197,7 @@
     if (parts[0] !== "year") setTimeout(trackView, 0);
     if (isOpen()) closeDrawer();
     closePhoneSearch();
-    if (!parts.length) return homeView();
+    if (!parts.length) { homeView(); setTimeout(homeNote, 600); return; }
     if (parts[0] === "updates") return updatesView();
     if (parts[0] === "apps") return appsView();
     if (parts[0] === "usmle") return usmleView();
@@ -215,6 +215,7 @@
     if (parts[0] === "review") return reviewView();
     if (parts[0] === "reminders") return remindersView();
     if (parts[0] === "leaderboard") return leaderboardView(parts[1]);
+    if (parts[0] === "clinidle" && parts[1] === "shift") return shiftView(parts[2]);
     if (parts[0] === "clinidle" || parts[0] === "curdle" || parts[0] === "cura" || parts[0] === "wardle" || parts[0] === "rounds") return wardleView(parts[1]);
     if (parts[0] === "resume") return resumeView();
     if (parts[0] === "install") return installView();

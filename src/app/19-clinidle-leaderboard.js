@@ -25,7 +25,7 @@
     }
     var c = wlCase(n), all = wlAll(), st = all[n] || { live: n === today, t0: Date.now() }, streak = wlStreak();
     function save() { var a = wlAll(); a[n] = st; store.set(wlTrack().key, a); }
-    setView('<div class="wrap narrow wl-host"><p class="crumbs"><a href="#/">Home</a> / Clinidle · ' + (n === today ? "today's patient" : "past patient, not counted") + (streak ? " · " + streak + "-day streak" : "") + ' · <a href="#/clinidle/archive">Past patients</a></p><div id="wl-box"></div></div>', "Clinidle");
+    setView('<div class="wrap narrow wl-host"><p class="crumbs"><a href="#/">Home</a> / Clinidle · ' + (n === today ? "today's patient" : "past patient, not counted") + (streak ? " · " + streak + "-day streak" : "") + ' · <a href="#/clinidle/archive">Past patients</a>' + (shiftFor() ? ' · <a href="#/clinidle/shift">On-call shift</a>' : "") + '</p><div id="wl-box"></div></div>', "Clinidle");
     function post(nick, then) {
       nick = nick.replace(/[^\p{L}\p{N} ._-]/gu, "").trim().slice(0, 20); if (!nick || !S.api) return;
       store.set("sina:nick", nick);
