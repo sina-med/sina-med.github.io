@@ -70,7 +70,7 @@
               ".validate": "newData.isBoolean()"
             },
             "x": {
-              ".validate": "auth.uid === 'qrz7YcpRVqQ4izBxCn5upDCg4mg1' || !(newData.val().matches(/(https?:|www\\.)/i) || newData.val().matches(/[a-z0-9-]+\\.(com|net|org|io|ru|xyz|ly|gl|me|co|info|app|link|site|top|click|biz|tk|live|shop|online|gg|to|cc|us|uk|fr|de|ma|gd|sh|dev|page|club|vip|win|icu|cn|in)[\\/ ]/i) || newData.val().matches(/[a-z0-9-]+\\.(com|net|org|io|ru|xyz|ly|gl|me|co|info|app|link|site|top|click|biz|tk|live|shop|online|gg|to|cc|us|uk|fr|de|ma|gd|sh|dev|page|club|vip|win|icu|cn|in)$/i))"
+              ".validate": "newData.isString()"
             }
           }
         }

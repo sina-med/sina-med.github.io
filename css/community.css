@@ -723,3 +723,8 @@ a, a:hover, .linkbtn, .linkbtn:hover, button, button:hover { text-decoration: no
 .ansfig figcaption b { color: var(--ink); font-weight: 600; }
 .ansfig .ansfig-cr { display: block; margin-top: .2rem; font-size: .78rem; }
 .ansfig .ansfig-cr a { color: inherit; }
+/* pictures: drop zone and the new-thread picture row */
+.ch-form.drop-on, .th-form.drop-on { outline: 2px dashed var(--accent); outline-offset: 4px; border-radius: 12px; }
+.th-pic { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .6rem 0 .2rem; }
+.th-pic .ch-att { flex: 1 1 100%; }
+.th-pic .th-hint { margin: 0; }

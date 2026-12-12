@@ -268,7 +268,7 @@
   /* links: students cannot post web addresses (spam, phishing and harmful links); the database rules refuse them too
      (community/chat-rules.json, same pattern as LINKY). Only the moderator may post links, and only addresses on TRUSTED become clickable. */
   var LINKY = /(https?:|www\.|[a-z0-9-]+\.(com|net|org|io|ru|xyz|ly|gl|me|co|info|app|link|site|top|click|biz|tk|live|shop|online|gg|to|cc|us|uk|fr|de|ma|gd|sh|dev|page|club|vip|win|icu|cn|in)(\/|\s|$))/i;
-  var TRUSTED = /^https:\/\/((www\.)?sina-med\.github\.io|[a-z]{2,3}\.wikipedia\.org|(www\.)?ncbi\.nlm\.nih\.gov|(www\.)?msdmanuals\.com|(www\.)?youtube\.com|youtu\.be|docs\.google\.com|drive\.google\.com|forms\.gle)(\/|$)/i;
+  var TRUSTED = /^https:\/\/((www\.)?sina-med\.github\.io|[a-z]{2,3}\.wikipedia\.org|(www\.)?ncbi\.nlm\.nih\.gov|(www\.)?msdmanuals\.com|(www\.)?youtube\.com|youtu\.be|docs\.google\.com|drive\.google\.com|forms\.gle|(www\.)?osmosis\.org|(www\.)?kenhub\.com|teachmeanatomy\.info|radiopaedia\.org|pubmed\.ncbi\.nlm\.nih\.gov|(www\.)?medscape\.com|(www\.)?khanacademy\.org|(www\.)?nejm\.org|(www\.)?thelancet\.com|(www\.)?bmj\.com)(\/|$)/i;
   function hasLink(t) { return LINKY.test(String(t || "")); }
   /* web addresses on TRUSTED become links (https only), opened in a new tab; any other address stays plain text; a full stop or bracket after them stays text */
   function linkify(escaped) {
@@ -329,6 +329,14 @@
       img.onerror = function () { URL.revokeObjectURL(url); no(new Error("This picture could not be opened.")); };
       img.src = url;
     });
+  }
+  /* paste or drop a picture: calls take(file) with the first image found */
+  function imgOf(list) { for (var i = 0; list && i < list.length; i++) { var it = list[i], f = it.getAsFile ? (it.kind === "file" && /^image\//.test(it.type) ? it.getAsFile() : null) : (/^image\//.test(it.type || "") ? it : null); if (f) return f; } return null; }
+  function picIn(zone, ta, take) {
+    ta.addEventListener("paste", function (e) { var f = imgOf(e.clipboardData && e.clipboardData.items); if (f) { e.preventDefault(); take(f); } });
+    zone.addEventListener("dragover", function (e) { if (e.dataTransfer && [].some.call(e.dataTransfer.items || [], function (i) { return i.kind === "file"; })) { e.preventDefault(); zone.classList.add("drop-on"); } });
+    zone.addEventListener("dragleave", function (e) { if (!zone.contains(e.relatedTarget)) zone.classList.remove("drop-on"); });
+    zone.addEventListener("drop", function (e) { zone.classList.remove("drop-on"); var f = e.dataTransfer && (imgOf(e.dataTransfer.files)); if (f) { e.preventDefault(); take(f); } });
   }
   function fillPic(btn) {
     var id = btn.dataset.p; if (btn.dataset.done) return; btn.dataset.done = "1";
@@ -471,18 +479,22 @@
       if (!hasAcct()) { err.textContent = "Pictures are for students logged in to a Sina account."; return; }
       pf.click();
     };
-    if (pf) pf.onchange = function () {
-      var f = pf.files && pf.files[0]; pf.value = ""; if (!f) return;
-      err.textContent = ""; pb.disabled = true;
-      shrink(f).then(function (p) { pic = p; show(); ta.focus(); }, function (e2) { err.textContent = e2.message; }).then(function () { pb.disabled = false; });
-    };
+    function take(f) {
+      if (!f) return;
+      if (!hasAcct()) { err.textContent = "Pictures are for students logged in to a Sina account."; return; }
+      err.textContent = ""; if (pb) pb.disabled = true;
+      shrink(f).then(function (p) { pic = p; show(); ta.focus(); }, function (e2) { err.textContent = e2.message; }).then(function () { if (pb) pb.disabled = false; });
+    }
+    if (pf) pf.onchange = function () { var f = pf.files && pf.files[0]; pf.value = ""; take(f); };
+    /* a picture can also be pasted into the box or dropped on it */
+    if (pb) picIn(form, ta, take);
     form.onsubmit = function (e) {
       e.preventDefault(); err.textContent = "";
       var text = ta.value.trim(), pq = o.askQ ? pending() : null;
       if (pq && !findQ(pq.l, pq.k)) pq = null;
       if (!text && !pq && !pic) return;
       if (Date.now() - lastSend < 3000) { err.textContent = "Wait a few seconds between messages."; return; }
-      if (hasLink(text) && !isMod()) { err.textContent = "Links can’t be posted in the chat. Name the lecture, page or resource instead."; return; }
+      if (hasLink(text) && !isMod() && !/^tposts\//.test(o.base)) { err.textContent = "Links can’t be posted in the chat. Name the lecture, page or resource instead."; return; }
       if (o.room && myRooms().indexOf(o.room) < 0) { err.textContent = "Log in to your Sina account to write here."; return; }
       if (pic && !hasAcct()) { err.textContent = "Pictures are for students logged in to a Sina account."; return; }
       btn.disabled = true;
@@ -502,7 +514,7 @@
         if (o.sent) o.sent();
       }, function () {
         /* nothing was written: the text, reply and picture stay, so Send again retries the same message */
-        err.textContent = sending ? "Not sent. Pictures may need a few seconds between them; try again shortly." : "Not sent. Wait a few seconds and try again.";
+        err.textContent = sending ? "Not sent. Pictures need about 15 seconds between them, so try again shortly." : "Not sent. Wait a few seconds and try again.";
       }).then(function () { btn.disabled = false; });
     };
     return { reply: function (k, m) { reply = { k: k, n: m.n, x: m.x }; show(); ta.focus(); } };
@@ -513,7 +525,7 @@
       '<div class="ch-att" hidden></div>' +
       '<div class="ch-row">' + (pics ? '<button type="button" class="ch-pic-btn" aria-label="Add a picture" title="' + (hasAcct() ? "Add a picture" : "Pictures: Sina accounts only") + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l1.6-2.2h6.8L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button><input type="file" class="ch-file" accept="image/*" hidden>' : "") +
       '<textarea rows="1" maxlength="' + MAX + '" placeholder="Message ' + esc(label) + '" aria-label="Message"></textarea><button class="btn primary" type="submit" id="ch-send">Send</button></div>' +
-      '<p class="ch-rules">Please keep it respectful and kind!' + (pics ? " Pictures: Sina accounts only; the moderator can remove any of them." : "") + '</p><p class="ch-err" role="alert"></p></form>';
+      '<p class="ch-rules">Please keep it respectful and kind!' + (pics ? " Pictures are for Sina accounts only, and the moderator can remove any of them." : "") + '</p><p class="ch-err" role="alert"></p></form>';
   }
 
   /* ---------- threads: one topic per thread, for example what a teacher said about the midterm ---------- */
@@ -531,7 +543,7 @@
   }
   /* "Left heart failure · Pr. Anh Tuan Dinh Xuan" from the lecture's source file */
   /* what a thread is: a teacher's words, a question, or notes (older threads have none) */
-  var KINDS = { t: "Teacher mention", q: "Question", n: "Notes" };
+  var KINDS = { t: "Teacher’s words", q: "Question", n: "Notes" };
   function kindTag(k) { return KINDS[k] ? '<span class="th-kind k-' + k + '">' + KINDS[k] + "</span>" : ""; }
   function lecTag(lid, link) {
     var S = window.SINA || {}, L = S.lectures && S.lectures[lid]; if (!lid) return "";
@@ -541,7 +553,7 @@
     return link && L ? '<a class="th-lec" href="#/lecture/' + esc(lid) + '">' + t + "</a>" : '<span class="th-lec">' + t + "</span>";
   }
   function threadsView(setView, room, head, tabs, opt) {
-    setView(head + tabs + '<div class="th-top"><p class="meta">Notes and questions by topic. Pin-worthy ones get pinned by the moderator. These are students talking, not official answers. <button type="button" class="linkbtn" id="th-help">How threads work</button></p><button type="button" class="btn primary sm" id="th-new">New thread</button></div>' +
+    setView(head + tabs + '<div class="th-top"><p class="meta">Notes and questions by topic. Important ones can be pinned. You need a Sina account to send pictures. Note: these are students’ words, not an official statement. <button type="button" class="linkbtn" id="th-help">How threads work</button></p><button type="button" class="btn primary sm" id="th-new">New thread</button></div>' +
       '<div id="th-form-box"></div><div class="th-filter" id="th-filter"></div><ul class="th-list" id="th-list"><li class="ch-empty">Loading threads…</li></ul></div>', "Threads");
     var list = document.getElementById("th-list"), filt = document.getElementById("th-filter"), box = document.getElementById("th-form-box"), all = {}, pick = "";
     function draw() {
@@ -558,17 +570,33 @@
       if (box.firstChild) { box.innerHTML = ""; return; }
       box.innerHTML = '<form class="ch-pick th-form" id="th-form"><h2>New thread</h2>' +
         '<label for="th-ti">Title</label><input id="th-ti" maxlength="90" required placeholder="e.g. Pr. Dinh Xuan: what to know for the midterm">' +
-        '<label for="th-k">Type</label><select id="th-k"><option value="q">Question</option><option value="t">Teacher mention: what a teacher said</option><option value="n">Notes</option></select>' +
+        '<label for="th-k">Type</label><select id="th-k"><option value="q">Question</option><option value="t">Teacher’s words</option><option value="n">Notes</option></select>' +
         '<label for="th-l">Lecture</label><select id="th-l" required>' + lecOptions() + "</select><p class=\"th-hint\">Threads tagged with a lecture also show on that midterm's page.</p>" +
         '<label for="th-x">First note</label><textarea id="th-x" rows="4" maxlength="480" required placeholder="What did the teacher say? Be precise, and say when (lecture, revision session…)."></textarea>' +
+        '<div class="th-pic"><div class="ch-att" id="th-att" hidden></div><button type="button" class="btn sm" id="th-pb">Add a picture</button><input type="file" id="th-pf" accept="image/*" hidden><span class="th-hint">Or paste or drop one into the note.</span></div>' +
         '<div class="row"><button class="btn primary" type="submit">Start thread</button><button type="button" class="btn" id="th-cancel">Cancel</button></div><p class="ch-err" id="th-err" role="alert"></p></form>';
       document.getElementById("th-ti").focus();
       document.getElementById("th-cancel").onclick = function () { box.innerHTML = ""; };
+      var tpic = null, tatt = document.getElementById("th-att"), tpb = document.getElementById("th-pb"), tpf = document.getElementById("th-pf"), terr = document.getElementById("th-err");
+      function tshow() {
+        tatt.innerHTML = tpic ? '<div class="ch-chip pic"><img alt="Picture to add" src="' + tpic.d + '"><span class="cp-x">Picture, ' + Math.round(tpic.d.length * 0.75 / 1024) + ' KB</span><button type="button" class="ch-att-x" aria-label="Remove the picture">&times;</button></div>' : "";
+        tatt.hidden = !tpic; tpb.textContent = tpic ? "Change the picture" : "Add a picture";
+      }
+      tatt.onclick = function (e) { if (e.target.closest && e.target.closest(".ch-att-x")) { tpic = null; tshow(); } };
+      function ttake(f) {
+        if (!f) return;
+        if (!hasAcct()) { terr.textContent = "Pictures are for students logged in to a Sina account."; return; }
+        terr.textContent = ""; tpb.disabled = true;
+        shrink(f).then(function (p) { tpic = p; tshow(); }, function (e2) { terr.textContent = e2.message; }).then(function () { tpb.disabled = false; });
+      }
+      tpb.onclick = function () { if (!hasAcct()) { terr.textContent = "Pictures are for students logged in to a Sina account."; return; } tpf.click(); };
+      tpf.onchange = function () { var f = tpf.files && tpf.files[0]; tpf.value = ""; ttake(f); };
+      picIn(document.getElementById("th-form"), document.getElementById("th-x"), ttake);
       document.getElementById("th-form").onsubmit = function (e) {
         e.preventDefault();
         var ti = document.getElementById("th-ti").value.replace(/\s+/g, " ").trim(), x = document.getElementById("th-x").value.trim(), l = document.getElementById("th-l").value, er = document.getElementById("th-err"), b = e.target.querySelector("[type=submit]");
         if (ti.length < 3) { er.textContent = "Give the thread a title (3 characters at least)."; return; }
-        if ((hasLink(ti) || hasLink(x)) && !isMod()) { er.textContent = "Links can’t be posted. Name the lecture, page or resource instead."; return; }
+        if (hasLink(ti) && !isMod()) { er.textContent = "Links can’t go in the title. Put them in the note."; return; }
         if (!l) { er.textContent = "Choose a lecture, or \u201cNot about one lecture\u201d."; return; }
         if (l === "-") l = "";
         if (!x) { er.textContent = "Write the first note."; return; }
@@ -577,11 +605,13 @@
         ready().then(function () {
           var now = fb.database.ServerValue.TIMESTAMP, tid = db.ref("threads/" + room).push().key, pk = db.ref("tposts/" + room + "/" + tid).push().key, up = {};
           var t = { u: uid, n: myName(), ti: ti, t: now, lt: now, c: 1, k: document.getElementById("th-k").value }; if (l) t.l = l;
+          var picId = tpic ? db.ref("pics").push().key : "", tag = picId ? "\u27e6p:" + picId + "\u27e7 " : "";
           up["threads/" + room + "/" + tid] = t;
-          up["tposts/" + room + "/" + tid + "/" + pk] = { u: uid, n: myName(), x: x.slice(0, MAX), t: now, a: hasAcct() };
+          up["tposts/" + room + "/" + tid + "/" + pk] = { u: uid, n: myName(), x: tag + x.slice(0, MAX - tag.length), t: now, a: hasAcct() };
+          if (picId) { up["pics/" + picId] = { u: uid, d: tpic.d, w: tpic.w, h: tpic.h, t: now }; up["lastPic/" + uid] = now; }
           up["lastPost/" + uid] = now;
           return db.ref().update(up).then(function () { return tid; });
-        }).then(function (tid) { location.hash = "#/chat/" + room + "/t/" + tid; }, function () { er.textContent = "Could not start the thread. Wait a few seconds and try again."; b.disabled = false; });
+        }).then(function (tid) { location.hash = "#/chat/" + room + "/t/" + tid; }, function () { er.textContent = tpic ? "Could not start the thread. Pictures need about 15 seconds between them, so try again shortly." : "Could not start the thread. Wait a few seconds and try again."; b.disabled = false; });
       };
     };
     document.getElementById("th-help").onclick = function () { threadsTour(true); };
@@ -615,7 +645,7 @@
       SinaTour.run([
         { el: "#th-new", t: "Threads", b: "<p>One topic per thread: what a teacher said about the midterm, a slide you didn't get, a past-paper question.</p><p>Tap <b>New thread</b>, give it a clear title and tag the lecture, so classmates can find it.</p>" },
         { el: "#th-list", t: "Find what matters", b: "<p><b>Pinned</b> threads are chosen by the moderator and stay on top; the rest are sorted by latest activity. Once threads have lecture tags, you can filter by lecture.</p><p>The <b>midterm page</b> also shows the threads on that exam's lectures.</p>" },
-        { el: ".ch-sub", t: "Inside a thread", b: "<ul><li><b>Reply</b> under a note answers that note, with a quote of it.</li><li>The <b>camera</b> button adds a picture of a slide or your notes (Sina accounts).</li><li><b>Report</b> anything wrong or unkind.</li></ul><p>Threads are students' notes, not official answers: check them against the lecture.</p>" }
+        { el: ".ch-sub", t: "Inside a thread", b: "<ul><li><b>Reply</b> under a note answers that note, with a quote of it.</li><li>The <b>camera</b> button adds a picture of a slide or your notes. You can also paste or drop one in (Sina accounts).</li><li><b>Report</b> anything wrong or unkind.</li></ul><p>Threads are students' notes, not official answers: check them against the lecture.</p>" }
       ], TT);
     }, force ? 50 : 700);
   }
@@ -818,7 +848,7 @@
     var y = year(); if (!y || !ROOMS[y]) { el.remove(); return; }
     var acc = hasAcct(), all = {}, ids = [], kind = "", lec = "";
     el.innerHTML = '<section class="mt-card mt-talk" aria-labelledby="mt-talk-h"><h2 id="mt-talk-h">Student discussions <span class="mt-n"></span></h2><p class="meta">Peer notes. Check the exam scope with your course announcement.</p>' +
-      (acc ? '<div class="mt-fil" role="group" aria-label="Show">' + [["", "All"], ["t", "Teacher mentions"], ["q", "Questions"], ["n", "Notes"]].map(function (f) { return '<button type="button" data-k="' + f[0] + '" aria-pressed="' + (f[0] === "") + '">' + f[1] + "</button>"; }).join("") + "</div>" +
+      (acc ? '<div class="mt-fil" role="group" aria-label="Show">' + [["", "All"], ["t", "Teacher’s words"], ["q", "Questions"], ["n", "Notes"]].map(function (f) { return '<button type="button" data-k="' + f[0] + '" aria-pressed="' + (f[0] === "") + '">' + f[1] + "</button>"; }).join("") + "</div>" +
         '<p class="mt-lecf" hidden>Lecture: <b></b> · <button type="button" class="linkbtn">all lectures</button></p>' : "") +
       '<div class="mt-list"><p class="meta">Loading…</p></div>' +
       '<div class="row">' + (acc ? '<a class="btn primary" href="#/chat/' + y + "/threads/new/" + (lids.length === 1 ? esc(lids[0]) : "") + '">+ Ask about a lecture</a><a class="btn mt-all" href="#/chat/' + y + '/threads">All threads</a>' : '<a class="btn primary" href="#/account">Log in to read and join</a>') + "</div>" +
