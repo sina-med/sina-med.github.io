@@ -137,6 +137,16 @@
     var sorted = rows.slice().sort(function (a, b) { return a.cov - b.cov; });
     return { rows: rows, left: left, perDay: Math.ceil(left / Math.max(dl || 1, 1)), weak: sorted.filter(function (r) { return r.cov < 1; }).slice(0, 2) };
   }
+  /* the On-call shift strip on a midterm card. It appears only when the shift mode has registered itself:
+     window.SinaShift = { strip: function (midterm) { return { href: "#/...", sub: "Tonight's ward: 0 of 6 patients discharged", cta: "Start shift", badge: "New" } or null } }
+     A midterm with no shift returns null, so the strip never links to a page that is not there. */
+  function shiftStrip(m) {
+    var info = null;
+    try { info = window.SinaShift && typeof SinaShift.strip === "function" ? SinaShift.strip(m) : null; } catch (e) { info = null; }
+    if (!info || !info.href) return "";
+    return '<a class="shift-strip" href="' + esc(info.href) + '"><span class="ss-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12h5l2-5 3 10 2.5-7 1.5 2h6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' +
+      '<span class="ss-txt"><span class="ss-t">On-call shift' + (info.badge ? " <em>" + esc(info.badge) + "</em>" : "") + '</span><span class="ss-s">' + esc(info.sub || "") + '</span></span><span class="ss-go">' + esc(info.cta || "Start shift") + "</span></a>";
+  }
   function cramPlan(m, dl) {
     var st = store.get("sina:stats", {}), rows = midRows(m), left = 0;
     rows.forEach(function (r) { var s2 = st[r.id] || [0, 0]; r.acc = s2[0] ? Math.round(s2[1] / s2[0] * 100) : null; left += r.total - r.right; });
@@ -156,7 +166,7 @@
       '<span class="cb-txt"><span class="cb-t">Cram plan <em>' + lead + '</em></span><span class="cb-s">' + esc(startWith) + '</span></span><svg class="cb-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
       '<div class="cram-body"><div class="cram-inner"><p class="cram-tip">' + tip + '</p><ol class="cram-list">' + rows.map(function (r) {
         var isWeak = weak.indexOf(r) > -1;
-        return '<li' + (isWeak ? ' class="weak"' : "") + '><a href="#/subject/' + (S.lectures[r.id].subject || m.subject) + "/questions/" + r.id + '" title="' + (r.acc !== null ? r.acc + "% accuracy" : "Not started") + '"><span class="cl-t">' + esc(r.title) + '</span><span class="cl-bar"><i style="width:' + Math.round(r.cov * 100) + '%"></i></span><span class="cl-m">' + r.right + "/" + r.total + "</span></a></li>";
+        return '<li' + (isWeak ? ' class="weak"' : "") + '><a href="#/subject/' + (S.lectures[r.id].subject || m.subject) + "/questions/" + r.id + '" title="' + (r.acc !== null ? r.acc + "% accuracy" : "Not started") + '"><span class="cl-t">' + (isWeak ? '<span class="cl-dot" title="Suggested" role="img" aria-label="Suggested"></span>' : "") + esc(r.title) + '</span><span class="cl-bar"><i style="width:' + Math.round(r.cov * 100) + '%"></i></span><span class="cl-m">' + r.right + "/" + r.total + "</span></a></li>";
       }).join("") + "</ol>" + (mk ? '<a class="cram-redo" href="#/mistakes">Redo my mistakes (' + mk + ") &rarr;</a>" : "") + "</div></div></div>";
   }
   /* ---------- home: midterm countdown (flip) and progress ring ---------- */

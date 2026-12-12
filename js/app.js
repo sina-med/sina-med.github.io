@@ -1285,7 +1285,7 @@
       var swap = mids.length > 1 ? '<button type="button" class="mid-next" data-go="' + ((mi + 1) % mids.length) + '" aria-label="Show the next midterm: ' + esc(nx.title) + " (" + (mi + 1) + " of " + mids.length + ')"><span class="mn-n">' + (mi + 1) + "/" + mids.length + '</span><span class="mn-t">Next: ' + esc(nx.title) + '</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' : "";
       midHTML += '<div class="mid-card' + (cram ? " cram" + (dl <= 1 ? " cram-red" : "") : "") + (mids.length > 1 ? " mid-swap" : "") + '" data-mid="' + mi + '"' + (mids.length > 1 && mi !== midAt ? " hidden" : "") + ">" + '<div class="mid-main"><div class="mid-top"><p class="mid-eyebrow">' + (cram ? (dl === 0 ? "Midterm today" : dl === 1 ? "Midterm tomorrow" : "Midterm week") : "Upcoming") + '</p>' + swap + '</div><h2>' + esc(m.title) + '</h2>' + examNote(m) + midCountdown(m) + '<p class="meta">' + esc(midLine(m)) + '</p><div class="row">' +
         (n === 1 ? '<a class="btn primary" href="#/lecture/' + m.groups[0].items[0] + '">Revise the lecture</a>' : '<a class="btn primary" href="#/midterm/' + mi + '">Revise the lectures</a>') + midSubs(m).map(function (sid) { var sb = subjectById(sid); return '<a class="btn" href="#/practice/' + sid + '/lectures/midterm">' + (midSubs(m).length > 1 && sb ? esc(sb.name) + " questions" : "Practice questions") + "</a>"; }).join("") + '<a class="btn" href="#/weak/midterm">Weak-spot quiz</a>' +
-        (midSubs(m).length === 1 && (S.papers || []).some(function (x) { return x.subject === m.subject; }) ? '<a class="btn" href="#/practice/' + m.subject + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" + midWidgets(m) + (cram ? cramPlan(m, dl) : "") + "</div>";
+        (midSubs(m).length === 1 && (S.papers || []).some(function (x) { return x.subject === m.subject; }) ? '<a class="btn" href="#/practice/' + m.subject + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" + midWidgets(m) + shiftStrip(m) + (cram ? cramPlan(m, dl) : "") + "</div>";
     });
     if (!mids.length) midHTML = revCardHTML();
     var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><p class="hero-brand">Sina<span>.</span></p><h1>Study each lecture, then <em>test yourself</em> on it.</h1>' +
@@ -4678,7 +4678,7 @@
       '<h2 id="note-h" tabindex="-1">A quick note</h2>' +
       "<p>Hey everyone, hope you're all doing well.</p>" +
       "<p><b>Threads</b> are now open to everyone! They were meant to come out last week but I forgot lol. They're a place for older students to pass on what helped them, so the year ahead feels a bit easier. You can also share notes, video links, articles or anything else you think could help others.</p>" +
-      (X ? "<p><b>On-call shift</b> is a new Clinidle mode built on your next midterm. You work through patients step by step and catch the small details that matter. Anyone you miss comes back next shift.</p>" : "") +
+      (X ? "<p><b>On-call shift</b> is a new Clinidle mode built on your next midterm. It's there to check your general understanding of the lectures: you work through patients step by step and figure out the causes. Anyone you miss comes back next shift.</p>" : "") +
       "<p>" + (y === "y2" ? "Good luck with next week's midterm and the exams after it!" : "Good luck with the upcoming exams!") + "</p>" +
       '<p class="note-sign">- sd</p>' +
       '<div class="row"><a class="btn primary" href="#/chat/' + y + '/threads" data-go>Open Threads</a>' + (X ? '<a class="btn" href="#/clinidle/shift" data-go>Try On-call shift</a>' : "") + "</div></div></div>";
@@ -4830,6 +4830,16 @@
     var sorted = rows.slice().sort(function (a, b) { return a.cov - b.cov; });
     return { rows: rows, left: left, perDay: Math.ceil(left / Math.max(dl || 1, 1)), weak: sorted.filter(function (r) { return r.cov < 1; }).slice(0, 2) };
   }
+  /* the On-call shift strip on a midterm card. It appears only when the shift mode has registered itself:
+     window.SinaShift = { strip: function (midterm) { return { href: "#/...", sub: "Tonight's ward: 0 of 6 patients discharged", cta: "Start shift", badge: "New" } or null } }
+     A midterm with no shift returns null, so the strip never links to a page that is not there. */
+  function shiftStrip(m) {
+    var info = null;
+    try { info = window.SinaShift && typeof SinaShift.strip === "function" ? SinaShift.strip(m) : null; } catch (e) { info = null; }
+    if (!info || !info.href) return "";
+    return '<a class="shift-strip" href="' + esc(info.href) + '"><span class="ss-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12h5l2-5 3 10 2.5-7 1.5 2h6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' +
+      '<span class="ss-txt"><span class="ss-t">On-call shift' + (info.badge ? " <em>" + esc(info.badge) + "</em>" : "") + '</span><span class="ss-s">' + esc(info.sub || "") + '</span></span><span class="ss-go">' + esc(info.cta || "Start shift") + "</span></a>";
+  }
   function cramPlan(m, dl) {
     var st = store.get("sina:stats", {}), rows = midRows(m), left = 0;
     rows.forEach(function (r) { var s2 = st[r.id] || [0, 0]; r.acc = s2[0] ? Math.round(s2[1] / s2[0] * 100) : null; left += r.total - r.right; });
@@ -4849,7 +4859,7 @@
       '<span class="cb-txt"><span class="cb-t">Cram plan <em>' + lead + '</em></span><span class="cb-s">' + esc(startWith) + '</span></span><svg class="cb-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
       '<div class="cram-body"><div class="cram-inner"><p class="cram-tip">' + tip + '</p><ol class="cram-list">' + rows.map(function (r) {
         var isWeak = weak.indexOf(r) > -1;
-        return '<li' + (isWeak ? ' class="weak"' : "") + '><a href="#/subject/' + (S.lectures[r.id].subject || m.subject) + "/questions/" + r.id + '" title="' + (r.acc !== null ? r.acc + "% accuracy" : "Not started") + '"><span class="cl-t">' + esc(r.title) + '</span><span class="cl-bar"><i style="width:' + Math.round(r.cov * 100) + '%"></i></span><span class="cl-m">' + r.right + "/" + r.total + "</span></a></li>";
+        return '<li' + (isWeak ? ' class="weak"' : "") + '><a href="#/subject/' + (S.lectures[r.id].subject || m.subject) + "/questions/" + r.id + '" title="' + (r.acc !== null ? r.acc + "% accuracy" : "Not started") + '"><span class="cl-t">' + (isWeak ? '<span class="cl-dot" title="Suggested" role="img" aria-label="Suggested"></span>' : "") + esc(r.title) + '</span><span class="cl-bar"><i style="width:' + Math.round(r.cov * 100) + '%"></i></span><span class="cl-m">' + r.right + "/" + r.total + "</span></a></li>";
       }).join("") + "</ol>" + (mk ? '<a class="cram-redo" href="#/mistakes">Redo my mistakes (' + mk + ") &rarr;</a>" : "") + "</div></div></div>";
   }
   /* ---------- home: midterm countdown (flip) and progress ring ---------- */
