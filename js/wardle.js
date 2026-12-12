@@ -196,11 +196,11 @@
       var seen = {}, srcs = [];
       C.stages.forEach(function (s) { s.src.forEach(function (x) { if (!seen[x[0]]) { seen[x[0]] = 1; srcs.push(x); } }); });
       srcs.sort(function (a, b) { return a[2] - b[2]; });
-      h += '<div class="wl-sec"><h2>Where it\'s taught</h2><p class="wl-src">' + srcHTML(srcs) + "</p></div>";
-      h += '<div class="wl-sec"><h2>Go further</h2><p class="wl-src" style="margin:0 0 8px">Free resources for anything above, including topics your course hasn\'t covered yet.</p><ul class="wl-go">' +
+      h += '<details class="wl-sec wl-more"><summary><h2>Where it\'s taught</h2></summary><p class="wl-src">' + srcHTML(srcs) + "</p></details>";
+      h += '<details class="wl-sec wl-more"><summary><h2>Go further</h2></summary><p class="wl-src" style="margin:0 0 8px">Free resources for anything above, including topics your course hasn\'t covered yet.</p><ul class="wl-go">' +
         [["Osmosis", "https://www.youtube.com/@osmosis", "Short animated videos, one per disease."], ["Ninja Nerd", "https://www.youtube.com/@NinjaNerdOfficial", "Long whiteboard lectures, physiology to treatment."], ["Kenhub", "https://www.youtube.com/@kenhub", "Anatomy videos."],
          ["StatPearls", "https://www.ncbi.nlm.nih.gov/books/NBK430685/", "Free, peer-reviewed reference articles."], ["MSD Manual Professional", "https://www.msdmanuals.com/professional", "Concise clinical reference."], ["TeachMeAnatomy", "https://teachmeanatomy.info/", "Illustrated anatomy, with clinical notes."], ["Radiopaedia", "https://radiopaedia.org/", "Imaging cases for every condition."]]
-          .map(function (x) { return '<li><a href="' + x[1] + '" target="_blank" rel="noopener">' + x[0] + "</a><span>" + x[2] + "</span></li>"; }).join("") + "</ul></div>";
+          .map(function (x) { return '<li><a href="' + x[1] + '" target="_blank" rel="noopener">' + x[0] + "</a><span>" + x[2] + "</span></li>"; }).join("") + "</ul></details>";
       return h + '<p class="wl-back"><button type="button" data-a="back">Back to the result</button></p>';
     }
 

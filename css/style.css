@@ -2328,3 +2328,21 @@ body:has(.qdock) .to-top { bottom: calc(1.2rem + 4.3rem); }
 .shift-strip .ss-s { font-size: .82rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .shift-strip .ss-go { flex: 0 0 auto; font-weight: 800; font-size: .85rem; color: var(--accent-ink, #fff); background: var(--accent); border-radius: 8px; padding: .4rem .8rem; }
 @media (max-width: 480px) { .shift-strip { flex-wrap: wrap; } .shift-strip .ss-go { flex: 1 1 100%; text-align: center; } }
+.sh-card { display: grid; gap: .45rem; margin-top: 1.4rem; padding: 1rem; border: 1px solid var(--line-strong); border-radius: 14px; background: var(--surface); color: var(--ink); text-decoration: none; }
+.sh-card:hover { border-color: var(--accent); }
+.sh-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sh-card-t { display: flex; align-items: center; gap: .5rem; font-size: 1.1rem; }
+.sh-new { font-size: .75rem; font-weight: 700; padding: .1rem .5rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.sh-card-s { color: var(--muted); font-size: .92rem; line-height: 1.45; }
+.sh-card .btn { justify-self: start; }
+/* Clinidle debrief: "Where it's taught" and "Go further" fold away */
+.wl-sec.wl-more { margin-top: 0; padding: 2px 0; border-bottom: 1px solid var(--line); }
+.wl-sec:not(.wl-more) + .wl-more { margin-top: 18px; border-top: 1px solid var(--line); }
+.wl-more[open] { padding-bottom: 10px; }
+.wl-more > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; min-height: 44px; }
+.wl-more > summary::-webkit-details-marker { display: none; }
+.wl-more > summary h2 { margin: 0; }
+.wl-more > summary::after { content: ""; width: 9px; height: 9px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); margin-right: 6px; transition: transform .15s; }
+.wl-more[open] > summary::after { transform: rotate(-135deg); }
+.wl-more > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { .wl-more > summary::after { transition: none; } }
