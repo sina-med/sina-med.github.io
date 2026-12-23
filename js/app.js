@@ -3479,6 +3479,8 @@
         u.items.map(function (x) {
           if (typeof x === "string") return "<li>" + esc(x) + "</li>";
           var t = esc(x.t), w = x.confetti ? esc(x.confetti) : "";
+          /* { t, link: { text, href } }: the words in text become a link inside the line, in the accent colour */
+          if (x.link && x.link.text && /^#\//.test(x.link.href || "") && t.indexOf(esc(x.link.text)) >= 0) return "<li>" + t.replace(esc(x.link.text), '<a class="upd-link" href="' + esc(x.link.href) + '">' + esc(x.link.text) + "</a>") + "</li>";
           if (w && t.indexOf(w) >= 0) t = t.replace(w, '<button type="button" class="upd-pop">' + w + "</button>");
           return '<li class="upd-cheer">' + t + "</li>";
         }).join("") + "</ul></div>";

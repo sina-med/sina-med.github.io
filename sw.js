@@ -1,4 +1,4 @@
-const CACHE = "sina-9ac41aa5d6";
+const CACHE = "sina-61f7eb4a24";
 const CORE = ["./", "index.html", "js/boot.js", "js/min/fsrs.js", "css/style.css", "css/remodel.css", "css/community.css", "fonts/instrument-sans.woff2", "fonts/fraunces.woff2", "js/min/stats.js", "js/min/smart-beta.js", "js/min/reason.js", "js/min/tour.js", "js/min/community.js", "js/min/vbank.js", "js/min/friends.js", "js/min/labs.js", "js/min/app.js", "js/min/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/min/motion.js", "js/min/wardle.js", "js/i18n.js", "manifest.webmanifest", "icons/apple-touch-icon.png", "icons/favicon.svg", "icons/icon-192.png", "icons/icon-512.png"];
 const CORE_SET = new Set(CORE.filter((u) => u !== "./"));
 self.addEventListener("install", (e) => {

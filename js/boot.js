@@ -2,7 +2,7 @@
 "use strict";
 (() => {
   // <define:__APP__>
-  var define_APP_default = ["js/min/fsrs.js?v=334178b6", "js/min/wardle.js?v=8a5c76cf", "js/min/stats.js?v=dd279725", "js/min/smart-beta.js?v=863d895c", "js/min/reason.js?v=83eff3c9", "js/min/tour.js?v=e19e6eaf", "js/min/community.js?v=5dcce0e5", "js/min/vbank.js?v=599295d8", "js/min/friends.js?v=da581dc9", "js/min/labs.js?v=9128e241", "js/min/app.js?v=dc1f99d8", "js/min/define.js?v=69ab2570", "js/vendor/gsap.min.js?v=3d1bea37", "js/vendor/lenis.min.js?v=cf441c9c", "js/min/motion.js?v=8f29d686"];
+  var define_APP_default = ["js/min/fsrs.js?v=334178b6", "js/min/wardle.js?v=8a5c76cf", "js/min/stats.js?v=dd279725", "js/min/smart-beta.js?v=863d895c", "js/min/reason.js?v=83eff3c9", "js/min/tour.js?v=e19e6eaf", "js/min/community.js?v=5dcce0e5", "js/min/vbank.js?v=599295d8", "js/min/friends.js?v=da581dc9", "js/min/labs.js?v=9128e241", "js/min/app.js?v=ca0f64a7", "js/min/define.js?v=69ab2570", "js/vendor/gsap.min.js?v=3d1bea37", "js/vendor/lenis.min.js?v=cf441c9c", "js/min/motion.js?v=8f29d686"];
 
   // src/boot.ts
   var S = window.SINA = window.SINA || {};

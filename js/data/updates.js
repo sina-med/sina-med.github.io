@@ -2,6 +2,10 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "23 December 2026", items: [
+    { t: "Added a suggested feature: a Save button on practice questions. Saved questions stay on their own page, grouped by lecture, in the menu under My work, just below Redo my mistakes.", link: { text: "Saved questions", href: "#/saved" } },
+    "Added: 10 translated Clinical Biochemistry past papers as quizzes, 5 of them with their PDF."
+  ] },
   { date: "21 December 2026", items: [
     "Added: Clinical case bank, with 590 short cases of one question each across Anatomy 3, Semiology, Physiology, Clinical Biochemistry and First Aid. Of these, 484 are real-life cases published in medical journals."
   ] },
