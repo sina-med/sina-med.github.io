@@ -30800,6 +30800,13845 @@ SINA.papers = SINA.papers.concat([
   ]
  },
  {
+  "id": "biochem-dakhla-mock-2526",
+  "subject": "biochem",
+  "title": "Clinical biochemistry mock exam, FM2 Dakhla",
+  "year": "2025-2026",
+  "note": "Pr. Kamal's mock for FM2 Dakhla, with its printed answers. 25 questions across the whole course.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1ARJW6E_ljfXmk_qwuqPPA3AQj_Ih1EIH/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "The factors related to the transport of blood samples that can influence analysis results are:",
+    "options": [
+     "Transport time",
+     "The ambient temperature of the samples",
+     "The patient's fasting time before the sample",
+     "The order of tubes used when sampling the patient"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "Fasting is a patient precaution before sampling, not a transport factor.",
+     "Tube order belongs to the sampling procedure, before transport."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Beyond 2 hours between sampling and analysis, glucose falls and potassium and transaminases rise, and ambient temperature changes how fast this happens.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 54
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/55.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 55
+     }
+    ]
+   },
+   {
+    "q": "For a blood sample that needs the following four tubes with different contents, the order to follow is:",
+    "options": [
+     "The citrate tube is the first to use among the anticoagulant tubes",
+     "Leave the heparin tube for last",
+     "Leave the EDTA tube for last",
+     "Leave the dry tube without clot activator for last"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Heparin comes before EDTA in the order of tubes.",
+     "",
+     "The plain dry tube comes first, before the citrate tube."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The order is dry tube, citrate, clot activator or gel, heparin, then EDTA. Of these four tubes, citrate is the first anticoagulant tube and EDTA comes last.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 43
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/44.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 44
+     }
+    ]
+   },
+   {
+    "q": "The concentration of one of the following parameters is the most influenced by muscular exercise done by the patient in the 12 hours before the sample:",
+    "options": [
+     "Creatine kinase",
+     "Calcium",
+     "Albumin",
+     "Creatinine"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Exercise changes calcium only slightly.",
+     "Albumin varies only slightly after exercise.",
+     "Creatinine reflects muscle mass, not recent exercise."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Creatine kinase, a muscle enzyme, was multiplied by 4 after a jog. The patient should rest 12 hours after physical activity before sampling.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/32.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 32
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/33.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 33
+     }
+    ]
+   },
+   {
+    "q": "Regarding the thyroid hormone triiodothyronine, T3:",
+    "options": [
+     "It is the main circulating thyroid hormone in the blood",
+     "It is transformed into T4 in target tissues",
+     "Its free fraction is the biologically active one",
+     "Its half-life in the blood is longer than that of T4"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "T4 is the main hormone secreted and circulating (90%).",
+     "It is the reverse: T4 is converted to T3 by deiodinase.",
+     "",
+     "T3 lasts 1 day, T4 one week."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Only a very small fraction circulates free, and this free hormone is the active one. T4 is the main hormone in the blood and is converted to T3 in peripheral cells.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/12.jpg",
+      "lec": "Thyroid hormones",
+      "n": 12
+     },
+     {
+      "src": "files/slides/biochem-thyroid/13.jpg",
+      "lec": "Thyroid hormones",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-thyroid/37.jpg",
+      "lec": "Thyroid hormones",
+      "n": 37
+     }
+    ]
+   },
+   {
+    "q": "The enzyme needed for the iodination of thyroglobulin in the thyroid cell is of the following type:",
+    "options": [
+     "Peroxidase",
+     "Hydroxylase",
+     "Dehydrogenase",
+     "Isomerase"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Hydroxylases act in steroid and catecholamine synthesis.",
+     "Dehydrogenases act in steroid synthesis.",
+     "Isomerase flips a double bond in steroid synthesis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroid peroxidase oxidises iodide to active iodine and binds it to the tyrosines of thyroglobulin.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/06.jpg",
+      "lec": "Thyroid hormones",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "The hypothyroidism of Hashimoto's disease is caused by autoantibodies of the following types:",
+    "options": [
+     "Anti-TSH receptor",
+     "Anti-thyroperoxidase",
+     "Anti-thyroglobulin",
+     "Anti-beta islets of Langerhans"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "These stimulate the receptor and cause Graves' hyperthyroidism.",
+     "",
+     "",
+     "These are seen in type 1 diabetes."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Hashimoto's thyroiditis is autoimmune: antibodies target thyroglobulin, microsomes and peroxidase.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/34.jpg",
+      "lec": "Thyroid hormones",
+      "n": 34
+     }
+    ]
+   },
+   {
+    "q": "The following hormones are steroids:",
+    "options": [
+     "Cholesterol",
+     "Mineralocorticoids",
+     "Catecholamines",
+     "Androgens"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Cholesterol is the precursor, not a hormone.",
+     "",
+     "Catecholamines derive from phenylalanine.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The 4 types of steroid hormones are glucocorticoids, mineralocorticoids, androgens and female hormones, all derived from cholesterol.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/03.jpg",
+      "lec": "Steroid hormones",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "q": "Oestrogen biosynthesis is carried out:",
+    "options": [
+     "From androgens",
+     "Only during the second part of the menstrual cycle, the luteal phase",
+     "Mainly by adipose tissue between puberty and menopause",
+     "Mainly by the ovary during menopause"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Oestrogen is secreted alone in the first half of the cycle and continues after ovulation.",
+     "Adipose tissue takes over from the ovaries only at menopause.",
+     "At menopause the ovaries stop and adipose tissue produces oestrone."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Oestrogen can only be made from androgens: oestradiol from testosterone, oestrone from androstenedione. The ovary is the main source before menopause.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     },
+     {
+      "src": "files/slides/biochem-steroids/37.jpg",
+      "lec": "Steroid hormones",
+      "n": 37
+     },
+     {
+      "src": "files/slides/biochem-steroids/09.jpg",
+      "lec": "Steroid hormones",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "Peripheral hypogonadism in men is characterised by abnormally low concentrations of the following molecules:",
+    "options": [
+     "FSH",
+     "LH",
+     "Testosterone",
+     "17-ketosteroids"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "In primary hypogonadism FSH rises, since testosterone no longer brakes the pituitary.",
+     "LH rises in primary hypogonadism.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The testis is the failing organ, so testosterone and its urinary metabolites, the 17-ketosteroids, fall while FSH and LH rise.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/66.jpg",
+      "lec": "Steroid hormones",
+      "n": 66
+     }
+    ]
+   },
+   {
+    "q": "Catecholamines are synthesised by the following tissue:",
+    "options": [
+     "The liver",
+     "The adrenal cortex",
+     "The adrenal medulla",
+     "The gonads"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "The liver degrades catecholamines, it does not make them.",
+     "The cortex secretes steroids.",
+     "",
+     "The gonads secrete sex steroids."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The adrenal medulla, in the centre of the adrenal gland, secretes adrenaline, noradrenaline and dopamine.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "q": "The actions of catecholamines on tissues are:",
+    "options": [
+     "Relaxation of bronchial muscle through beta2 receptors",
+     "Contraction of uterine muscle through beta2 receptors",
+     "Increased ocular tone through beta2 receptors",
+     "Contraction of the bladder wall muscle"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Beta2 relaxes the uterus. Contraction goes through alpha receptors.",
+     "Beta2 in the eye causes mydriasis.",
+     "Catecholamines relax the bladder wall."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Beta2 stimulation relaxes smooth muscle: bronchodilation, uterine relaxation and bladder wall relaxation.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/08.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "The entry of glucose into the pancreatic beta cell has the following effects:",
+    "options": [
+     "Production of energy as ATP",
+     "Opening of voltage-gated calcium channels",
+     "Inhibition of insulin secretion",
+     "Inhibition of insulin gene transcription"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "Glucose entry triggers insulin secretion.",
+     "Secreted insulin activates transcription of its own gene."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Glucose metabolism raises ATP, which blocks potassium exit and depolarises the membrane. This opens voltage-gated calcium channels and calcium triggers insulin exocytosis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/08.jpg",
+      "lec": "Insulin",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-insulin/09.jpg",
+      "lec": "Insulin",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "Regarding insulin:",
+    "options": [
+     "It belongs to the group of hypoglycaemic hormones of the body",
+     "It is made of three peptides",
+     "It is secreted by the pancreas together with C-peptide",
+     "It is a vital hormone"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "Insulin is the only hypoglycaemic hormone, there is no group.",
+     "Insulin has two chains, A and B. The C-peptide is cut off.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Proinsulin is cleaved, so insulin and C-peptide are secreted together. Its absence is fatal within a few months.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-insulin/05.jpg",
+      "lec": "Insulin",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "Metabolism in uncontrolled diabetes is characterised by an increase in the following pathways:",
+    "options": [
+     "Glycogenesis",
+     "Proteolysis",
+     "Lipogenesis",
+     "Ketogenesis"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Without insulin, glycogen synthesis falls.",
+     "",
+     "Without insulin, lipogenesis falls.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Without insulin action, the effects it normally blocks take over: protein catabolism, lipolysis and ketone body production.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/11.jpg",
+      "lec": "Insulin",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-insulin/12.jpg",
+      "lec": "Insulin",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Regarding troponins:",
+    "options": [
+     "Measuring their T or I subunits can be specific to heart muscle",
+     "Their rise in the blood can be detected within the first hour of myocardial infarction",
+     "Their rise in the blood can be seen outside myocardial infarction",
+     "It is recommended to monitor them in different laboratories for the same patient"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "The hypersensitive test turns positive from the 2nd hour.",
+     "",
+     "Assays are not standardised: monitor in the same laboratory."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cardiac troponin T and I have heart-specific isoforms. They also rise in myocarditis, drug toxicity or pericarditis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/06.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-cardiac/07.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-cardiac/08.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "Regarding B-type natriuretic peptides:",
+    "options": [
+     "They are cleavage products of their precursor, NT-proBNP",
+     "They are of two types, proBNP and BNP",
+     "They are mainly secreted by cardiomyocytes",
+     "They are secreted in fluid overload, hypervolaemia"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "The precursor is proBNP. NT-proBNP is one of the products.",
+     "The two measured peptides are BNP and NT-proBNP.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ProBNP is cleaved into BNP and NT-proBNP, mainly by cardiomyocytes. They rise in heart failure with fluid overload.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "Regarding ammonium, NH4+, circulating in the blood:",
+    "options": [
+     "It is produced by most cells of the body",
+     "It comes from carbohydrate metabolism",
+     "It is metabolised by the liver into urea",
+     "Its blood concentration falls in hepatocellular insufficiency syndrome"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "It comes from protein catabolism.",
+     "",
+     "It rises: the failing liver can no longer turn it into urea."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Ammonium comes from protein breakdown in most cells and is cleared only by the liver as urea, through the urea cycle.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/40.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 40
+     }
+    ]
+   },
+   {
+    "q": "The characteristics of bile are:",
+    "options": [
+     "Its pH is acidic",
+     "It is made of bilirubin and bile salts",
+     "It is made of glycoproteins",
+     "It is made of water and electrolytes"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Bile pH is basic, 7.6 to 8.6.",
+     "",
+     "Glycoproteins are not listed among bile components.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bile contains bile acids, bilirubin, cholesterol and phospholipids, and water and electrolytes.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/15.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "q": "The biological parameters whose serum rise points to cholestasis syndrome are:",
+    "options": [
+     "Lactate dehydrogenase, LDH",
+     "Alkaline phosphatases, ALP",
+     "Free bilirubin",
+     "Gamma-glutamyl transferase, GGT"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "LDH explores cytolysis.",
+     "",
+     "Cholestasis raises conjugated bilirubin.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In cholestasis, the membrane enzymes ALP and GGT rise together, along with conjugated bilirubin.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/28.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 28
+     },
+     {
+      "src": "files/slides/biochem-hepatic/34.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 34
+     }
+    ]
+   },
+   {
+    "q": "Among the roles of the nephron in the body:",
+    "options": [
+     "Elimination of metabolic waste",
+     "Taking part in iron balance",
+     "Taking part in water and electrolyte balance",
+     "It plays no part in calcium-phosphate balance"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Iron balance is not listed among nephron roles.",
+     "",
+     "It does, by activating vitamin D."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The nephron regulates water, electrolyte and acid-base balance, eliminates toxins and makes renin, erythropoietin and active vitamin D.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/04.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "Regarding urea:",
+    "options": [
+     "It is synthesised by the juxtaglomerular apparatus of the kidney",
+     "It is synthesised by the liver",
+     "Its blood concentration depends on the body's hydration status",
+     "Fasting is not needed for its blood measurement"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Urea is made by the liver.",
+     "",
+     "",
+     "Fasting is needed, since urea rises after meals."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Urea is made by the liver from ammonia and rises with low fluid intake and with protein intake. The sample is taken fasting.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/06.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "q": "Regarding calcitonin:",
+    "options": [
+     "It is a hormone secreted by the thyroid",
+     "It increases renal calcium reabsorption",
+     "It is a hypercalcaemic hormone",
+     "It is a hypophosphataemic hormone"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "It decreases it.",
+     "It is hypocalcaemic.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcitonin comes from the parafollicular cells of the thyroid. It fixes calcium and phosphorus on bone and lowers their renal reabsorption.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/17.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 17
+     }
+    ]
+   },
+   {
+    "q": "Regarding blood calcium measurement:",
+    "options": [
+     "It does not require the patient to be fasting",
+     "It can be disturbed by stasis from a tourniquet left on too long",
+     "Its interpretation together with serum phosphate is clinically useful",
+     "It must be corrected in hyperglycaemia"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "It is done in the morning on an empty stomach.",
+     "",
+     "",
+     "The correction is for low proteins or albumin."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Venous stasis raises proteins and so calcium at the sampling site. Calcium is often measured with phosphorus to explore calcium-phosphate balance.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/20.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 20
+     },
+     {
+      "src": "files/slides/biochem-calcium/21.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "Regarding electrolytes in the body:",
+    "options": [
+     "They play a vital role in maintaining its homeostasis",
+     "Interpreting their blood concentration has nothing to do with water balance",
+     "The sum of their electrical charges is neutral in the different fluid compartments",
+     "They have the same concentrations in the different fluid compartments"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Their study is inseparable from that of water.",
+     "",
+     "Plasma is rich in sodium, cells in potassium."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Water moves between compartments with electrolytes, and every compartment stays electrically neutral.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/03.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-water/09.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-water/10.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "Regarding potassium in the body:",
+    "options": [
+     "It is the most abundant intracellular cation",
+     "It is the most abundant intracellular anion",
+     "It plays an extracellular osmotic role",
+     "Hyperkalaemia can endanger the patient's life"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "Potassium is a cation.",
+     "It maintains intracellular osmotic pressure.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Potassium is the main intracellular cation. Above 6.5 mmol/l, cardiac conduction disorders make it life-threatening.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/22.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 22
+     },
+     {
+      "src": "files/slides/biochem-water/24.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 24
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biochem-fmpc-2425",
+  "subject": "biochem",
+  "title": "Clinical biochemistry exam, FMPC Casablanca",
+  "year": "2024-2025",
+  "note": "Session 1 at FMPC, Hassan II University. 50 questions across the whole course.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1148lw_Da4RToCoz9ikBjO_LpSp8nmFKq/view?usp=drivesdk"
+   }
+  ],
+  "keyBy": "sina",
+  "questions": [
+   {
+    "q": "The pre-analytical phase:",
+    "options": [
+     "Is influenced only by the quality of the sampling equipment",
+     "Can account for about 70% of the causes of errors in analysis results",
+     "Requires the patient to follow certain precautions",
+     "Is simple to manage",
+     "Recommends writing clinical information on the analysis prescription"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "Many steps cause errors: prescription, patient, procedure, transport.",
+     "",
+     "",
+     "It is complex, with several stakeholders.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The pre-analytical phase is complex and causes about 68% of result errors. The clinician writes clinical information on the prescription and the patient follows precautions before sampling.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/16.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 16
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/21.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 21
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/60.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 60
+     }
+    ]
+   },
+   {
+    "q": "The factors that can cause haemolysis of a venous blood sample during its collection are:",
+    "options": [
+     "An agitated patient during sampling",
+     "A blood sample taken with a syringe",
+     "A blood sample taken from small veins",
+     "Equipment using a vacuum collection system",
+     "A very tight tourniquet"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "The vacuum system is the recommended way to avoid haemolysis.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Haemolysis comes from a tourniquet too close, too tight or left too long, from the turbulence of a syringe, and from the patient's state: agitation, small or difficult veins.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 58
+     }
+    ]
+   },
+   {
+    "q": "Among the stakeholders in the pre-analytical phase:",
+    "options": [
+     "The patient",
+     "The doctor",
+     "The reagents for biological analysis",
+     "The sampling equipment",
+     "The sample collector"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "Reagents belong to the analytical phase in the laboratory.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The stakeholders are the doctor's prescription, the patient's precautions, the equipment used by the nurse, the sampling procedure, and the transport and storage of the sample.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/18.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 18
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/19.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 19
+     }
+    ]
+   },
+   {
+    "q": "When transporting blood samples to the laboratory, it is recommended to:",
+    "options": [
+     "Keep the tubes lying down",
+     "Not exceed two hours between sampling and analysis",
+     "Keep the tubes at room temperature as long as possible",
+     "Avoid exposing the sample to daylight",
+     "Shake the sample hard during transport"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Tubes travel upright so the clot does not spread along the wall.",
+     "",
+     "If analysis is delayed, store at 4 to 8 degrees.",
+     "",
+     "Shaking lyses red cells."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Beyond 2 hours, glucose falls and potassium and transaminases rise. Bilirubin breaks down in daylight, so the tube is protected from light.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 54
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/55.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 55
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 56
+     }
+    ]
+   },
+   {
+    "q": "Physiological changes can be seen during pregnancy:",
+    "options": [
+     "Acceleration of metabolic processes",
+     "A deficit in certain minerals",
+     "Enzyme induction, raising the activity of certain enzymes",
+     "Blood haemodilution",
+     "Intravascular haemolysis"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Haemolysis is not a physiological change of pregnancy."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In pregnancy, hepatic metabolism speeds up and alkaline phosphatase rises. Proteins fall by haemodilution, and iron and ferritin fall to meet the fetus's needs.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/26.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 26
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 27
+     }
+    ]
+   },
+   {
+    "q": "The hormones secreted into the blood by the thyroid are:",
+    "options": [
+     "Monoiodotyrosine, MIT",
+     "Diiodotyrosine, DIT",
+     "Free triiodothyronine, FT3",
+     "Thyroxine, FT4",
+     "Thyroxine-binding globulin, TBG"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "MIT stays in the thyrocyte, where deiodinase recycles its iodine.",
+     "DIT stays in the thyrocyte, where deiodinase recycles its iodine.",
+     "",
+     "",
+     "TBG is a transport protein made by the liver."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Only T3, T4 and inactive reverse T3 are secreted into the blood, and only T3 and T4 have a hormonal action.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/11.jpg",
+      "lec": "Thyroid hormones",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-thyroid/12.jpg",
+      "lec": "Thyroid hormones",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "The amino acid precursor for thyroid hormone synthesis is:",
+    "options": [
+     "Thyronine",
+     "Thyroxine",
+     "Tyrosine",
+     "Thyroglobulin",
+     "Thyroperoxidase"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Thyronine is formed by condensing two tyrosines.",
+     "Thyroxine is T4, the hormone itself.",
+     "",
+     "Thyroglobulin is the protein that carries the tyrosines.",
+     "TPO is the enzyme, not a precursor."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Tyrosine comes from the blood, is built into thyroglobulin and is iodinated into MIT and DIT, which couple into T3 and T4.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/07.jpg",
+      "lec": "Thyroid hormones",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "Among the peripheral biological actions of thyroid hormones:",
+    "options": [
+     "Increased heat production",
+     "Acceleration of basal metabolism",
+     "Decreased lipolysis",
+     "Increased synthesis of various RNAs",
+     "Antagonist action to growth hormone"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Thyroid hormones increase lipolysis.",
+     "",
+     "They act in synergy with GH."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "At the cellular level they raise heat production and speed up basal metabolism. T3 binds nuclear receptors and activates gene transcription.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/16.jpg",
+      "lec": "Thyroid hormones",
+      "n": 16
+     },
+     {
+      "src": "files/slides/biochem-thyroid/23.jpg",
+      "lec": "Thyroid hormones",
+      "n": 23
+     },
+     {
+      "src": "files/slides/biochem-thyroid/24.jpg",
+      "lec": "Thyroid hormones",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "q": "The presence of anti-TSH receptor antibodies in the body causes:",
+    "options": [
+     "Hashimoto's thyroiditis",
+     "Hyperthyroidism of pregnancy",
+     "Idiopathic myxoedema",
+     "Euthyroidism",
+     "Graves' disease"
+    ],
+    "answers": [
+     4
+    ],
+    "notes": [
+     "Hashimoto involves anti-thyroglobulin, anti-microsomal and anti-peroxidase antibodies.",
+     "It is due to a mutated TSH receptor that binds hCG.",
+     "Myxoedema is hypothyroidism.",
+     "These antibodies stimulate the thyroid.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In Graves' disease, antibodies bind and continuously stimulate the TSH receptor, causing hyperthyroidism.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/30.jpg",
+      "lec": "Thyroid hormones",
+      "n": 30
+     }
+    ]
+   },
+   {
+    "q": "The structure of insulin includes:",
+    "options": [
+     "The A peptide",
+     "The B peptide",
+     "The C peptide",
+     "A single strong interchain disulfide bridge",
+     "An enzyme"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "C-peptide is cut off from proinsulin before secretion.",
+     "There are 2 interchain bridges and a third inside chain A.",
+     "Insulin is a small protein hormone, not an enzyme."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin has a short A chain of 21 amino acids and a long B chain of 30, joined by 2 disulfide bridges, with a third bridge inside chain A.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/05.jpg",
+      "lec": "Insulin",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "Insulin:",
+    "options": [
+     "Is a vital hormone",
+     "Is the only hypoglycaemic hormone of the body",
+     "Is secreted by the alpha cells of the islets of Langerhans",
+     "Is made of two long chains",
+     "Is secreted by the pancreas together with C-peptide"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "It comes from the beta cells.",
+     "Chain A is short, chain B is long.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin is secreted by beta cells with C-peptide. It is the only hypoglycaemic hormone and its absence is fatal within a few months.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-insulin/05.jpg",
+      "lec": "Insulin",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "Metabolism in diabetes is characterised by an increase in:",
+    "options": [
+     "Cellular entry of glucose",
+     "Glycogenolysis",
+     "Proteolysis",
+     "Lipogenesis",
+     "Ketogenesis"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "Without insulin, glucose stays in the blood.",
+     "",
+     "",
+     "Lipogenesis needs insulin.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Without insulin action, glycogenolysis, protein catabolism and lipolysis are no longer braked, and the fatty acids feed ketone body production.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-insulin/11.jpg",
+      "lec": "Insulin",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-insulin/12.jpg",
+      "lec": "Insulin",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Type 1 diabetes is most often due to the presence of autoantibodies:",
+    "options": [
+     "Anti-beta islets of Langerhans",
+     "Anti-alpha islets of Langerhans",
+     "Anti-glucose",
+     "Anti-C-peptide",
+     "Anti-tyrosine kinase"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Alpha cells make glucagon and are spared.",
+     "Glucose is not the target.",
+     "C-peptide is not the target.",
+     "The insulin receptor kinase is not the target."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Type 1 diabetes is an autoimmune destruction of the insulin-making beta cells, marked by antibodies against islet cells, insulin, GAD65 or IA-2 (ADA classification).",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Regarding steroid hormones:",
+    "options": [
+     "They derive from the metabolism of triglycerides",
+     "The ovary is the main oestrogen-producing organ during the first trimester of pregnancy",
+     "The main action of aldosterone is in the kidney",
+     "They are synthesised by the cells of three different layers of the adrenal cortex",
+     "Oestrogen synthesis comes from androgens"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "They all derive from cholesterol.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In the 1st trimester the ovary's corpus luteum makes oestrogen under hCG. Aldosterone acts on the distal tubule. The three cortical zones make mineralocorticoids, glucocorticoids and androgens.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/07.jpg",
+      "lec": "Steroid hormones",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     },
+     {
+      "src": "files/slides/biochem-steroids/39.jpg",
+      "lec": "Steroid hormones",
+      "n": 39
+     },
+     {
+      "src": "files/slides/biochem-steroids/44.jpg",
+      "lec": "Steroid hormones",
+      "n": 44
+     }
+    ]
+   },
+   {
+    "q": "The organs that synthesise steroid hormones are:",
+    "options": [
+     "The liver",
+     "The adrenal medulla",
+     "The placenta",
+     "The gonads",
+     "The adrenal cortex"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "The liver degrades steroid hormones, as cortisol into cortisone.",
+     "The medulla secretes catecholamines.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The steroidogenic organs are the adrenal cortex, the gonads and the placenta.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/06.jpg",
+      "lec": "Steroid hormones",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-steroids/08.jpg",
+      "lec": "Steroid hormones",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-steroids/14.jpg",
+      "lec": "Steroid hormones",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "q": "The following hormones are steroid hormones:",
+    "options": [
+     "Pregnenolone",
+     "Cortisol",
+     "Aldosterone",
+     "Testosterone",
+     "Oestradiol"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "Pregnenolone is the precursor, not a hormone.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The main steroid hormones are cortisol, aldosterone, testosterone, oestradiol and progesterone. Pregnenolone is their first common precursor.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/03.jpg",
+      "lec": "Steroid hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-steroids/04.jpg",
+      "lec": "Steroid hormones",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "21-hydroxylase deficiency is responsible for:",
+    "options": [
+     "A tumour in the adrenal glands",
+     "Hypersecretion of ACTH",
+     "Hypersecretion of adrenal androgens",
+     "Hypersecretion of cortisol",
+     "Hypersecretion of aldosterone"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Cortisol is low or absent.",
+     "Aldosterone is low or absent."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "With no cortisol there is no negative feedback, so ACTH rises, overstimulates the adrenal cortex and the blocked precursors turn into androgens: the virilising adrenal tumour.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/26.jpg",
+      "lec": "Steroid hormones",
+      "n": 26
+     },
+     {
+      "src": "files/slides/biochem-steroids/27.jpg",
+      "lec": "Steroid hormones",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-steroids/28.jpg",
+      "lec": "Steroid hormones",
+      "n": 28
+     }
+    ]
+   },
+   {
+    "q": "Pituitary luteinising hormone, LH, stimulates in the ovary the secretion of:",
+    "options": [
+     "Cortisol",
+     "Androgens",
+     "Progesterone",
+     "Oestrogens",
+     "Aldosterone"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Cortisol comes from the adrenal cortex under ACTH.",
+     "In the lecture LH acts on the gonads to give progesterone.",
+     "",
+     "FSH drives oestrogen secretion.",
+     "Aldosterone depends on the renin-angiotensin system."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "LH binds the gonads and allows progesterone secretion, FSH allows oestrogen secretion. The LH surge at ovulation starts progesterone secretion.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/53.jpg",
+      "lec": "Steroid hormones",
+      "n": 53
+     },
+     {
+      "src": "files/slides/biochem-steroids/55.jpg",
+      "lec": "Steroid hormones",
+      "n": 55
+     }
+    ]
+   },
+   {
+    "q": "The factors stimulating catecholamine secretion are:",
+    "options": [
+     "Arterial hypotension",
+     "Hypoxia",
+     "Hyperglycaemia",
+     "Hypothermia",
+     "Pain"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "Hypoglycaemia stimulates secretion.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Secretion is triggered by reflex stimuli such as low blood pressure, hypoxia or hypercapnia, central ones such as hypoglycaemia and hypothermia, and pain, emotion, stress or exercise.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/06.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "q": "Catecholamines are represented by the following hormones:",
+    "options": [
+     "Adrenaline",
+     "Dopamine",
+     "Phenylalanine",
+     "Noradrenaline",
+     "Insulin"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Phenylalanine is their precursor amino acid.",
+     "",
+     "Insulin is a pancreatic peptide."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The adrenal medulla secretes three catecholamines: adrenaline, noradrenaline and dopamine.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "q": "The actions of catecholamines on the cardiovascular system are:",
+    "options": [
+     "Positive chronotropic effect",
+     "Negative inotropic effect",
+     "Vasodilation in active territories",
+     "Vasoconstriction in inactive territories",
+     "Decreased blood pressure"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "The inotropic effect is positive.",
+     "",
+     "",
+     "Cardiac output and blood pressure rise."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines raise heart rate and force, dilate vessels in active muscle and coronaries and constrict splanchnic, renal and skin vessels.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/10.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "Among the functions of the liver:",
+    "options": [
+     "Basal metabolism of energy molecules",
+     "Detoxification of the body",
+     "Excretion of bile",
+     "Synthesis of albumin",
+     "Main site of fat storage"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Fat is stored as triglycerides in adipocytes."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The liver handles intermediate metabolism, synthesises proteins such as albumin, purifies the body of drugs, alcohol and bilirubin, and makes and excretes bile.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/09.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-hepatic/11.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-hepatic/41.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 41
+     }
+    ]
+   },
+   {
+    "q": "Ammonium, NH4+, circulating in the blood:",
+    "options": [
+     "Is produced by most cells",
+     "Comes from carbohydrate metabolism",
+     "Can be toxic to the body",
+     "Is metabolised exclusively by the liver",
+     "Its concentration falls in hepatic insufficiency"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "It comes from protein catabolism.",
+     "",
+     "",
+     "It rises: the failing liver no longer converts it."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Ammonium comes from protein breakdown by most cells and from gut bacteria. It is toxic to the brain and is eliminated only by the liver, as urea.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/40.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 40
+     }
+    ]
+   },
+   {
+    "q": "A blood sample for bilirubin must be protected mainly from one factor, which is:",
+    "options": [
+     "The cold",
+     "Temperature",
+     "Light",
+     "Shaking",
+     "Contact with air"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Cold slows glucose consumption, it does not harm bilirubin.",
+     "Temperature is not the main risk for bilirubin.",
+     "",
+     "Shaking causes haemolysis, not bilirubin loss.",
+     "Air is not the main risk for bilirubin."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bilirubin is photosensitive: in daylight it is photo-oxidised and its level can wrongly fall to normal, so the tube is wrapped in foil.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 56
+     },
+     {
+      "src": "files/slides/biochem-hepatic/36.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 36
+     }
+    ]
+   },
+   {
+    "q": "The biological parameters whose serum rise points to cholestasis syndrome are:",
+    "options": [
+     "Aminotransferases, AST and ALT",
+     "Lactate dehydrogenase, LDH",
+     "Alkaline phosphatases, ALP",
+     "Gamma-glutamyl transferase, GGT",
+     "Bilirubin"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "They explore cytolysis and rise only moderately in cholestasis.",
+     "LDH explores cytolysis.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cholestasis is explored by ALP, GGT and bilirubin: bile flows back into the blood, carrying conjugated bilirubin, and the membrane enzymes are released.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/29.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 29
+     },
+     {
+      "src": "files/slides/biochem-hepatic/34.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 34
+     }
+    ]
+   },
+   {
+    "q": "The catabolism of ammonium by the liver gives a non-toxic waste product eliminated from the body, which is:",
+    "options": [
+     "Urea",
+     "Titratable acidity",
+     "Bilirubin",
+     "Creatinine",
+     "Uric acid"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "It is the kidney's acid excretion, not an ammonium product.",
+     "Bilirubin comes from haem breakdown.",
+     "Creatinine comes from muscle creatine.",
+     "Uric acid comes from purine bases."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The urea cycle turns toxic ammonia into urea, a non-toxic waste eliminated by the kidney.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/10.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-hepatic/40.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 40
+     }
+    ]
+   },
+   {
+    "q": "Lactate dehydrogenase, LDH:",
+    "options": [
+     "Is an enzyme located in the cell cytoplasm",
+     "Is present in many tissues of the body",
+     "Has several isoenzymes",
+     "Its rise in the blood shows increased membrane permeability or cell necrosis",
+     "Is highly specific to liver tissue"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "LDH is not specific to the liver."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "LDH is cytoplasmic and found in the myocardium, red cells, kidneys, muscle and liver, with 5 isoenzymes. It rises when membranes leak or cells die.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/23.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 23
+     },
+     {
+      "src": "files/slides/biochem-hepatic/24.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "q": "Troponins:",
+    "options": [
+     "Are proteins of the contractile system of muscle cells",
+     "Are made of three subunits",
+     "Their concentration can rise before the first hour after a myocardial infarction",
+     "Their blood concentration can rise outside acute coronary syndrome",
+     "It is recommended to follow their kinetics in the same patient with different techniques in different laboratories"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "The hypersensitive test turns positive at 2 hours.",
+     "",
+     "Assays are not standardised: use the same laboratory."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Troponins T, C and I regulate muscle contraction. They also rise in myocarditis, drug toxicity or pericarditis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/06.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-cardiac/07.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-cardiac/08.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "Among the following markers, which one assesses cardiovascular risk:",
+    "options": [
+     "Creatine kinase MB, CK-MB",
+     "Ultrasensitive CRP",
+     "Troponin",
+     "BNP",
+     "Lactate dehydrogenase, LDH"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "CK-MB is an old infarction marker.",
+     "",
+     "Troponin diagnoses acute coronary syndrome.",
+     "BNP diagnoses chronic heart failure.",
+     "LDH is an old, non-specific infarction marker."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A persistent low CRP after inflammation settles means cardiovascular risk, and only the ultrasensitive assay measures it.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/04.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-cardiac/12.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "The biological parameters disturbed during myocardial infarction are:",
+    "options": [
+     "Brain natriuretic peptide, BNP",
+     "Creatine kinase MB, CK-MB",
+     "Lactate dehydrogenase, LDH",
+     "Gamma-glutamyl transferase, GGT",
+     "Troponin"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "BNP explores chronic heart failure.",
+     "",
+     "",
+     "GGT explores the liver and bile ducts.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Troponin is the marker of choice for infarction. The old markers, myoglobin, CPK, CK-MB, AST and LDH, also rise but are not specific.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/04.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-cardiac/05.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "The markers secreted by the cardiac cell in hypervolaemia are:",
+    "options": [
+     "B-type natriuretic peptide, BNP",
+     "The N-terminal fraction of B-type natriuretic peptide, NT-proBNP",
+     "Aspartate aminotransferase, AST",
+     "Ultrasensitive C-reactive protein",
+     "Ultrasensitive troponin"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "AST is released by damaged cells, not in fluid overload.",
+     "CRP is made by the liver.",
+     "Troponin is released by damaged myocytes."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cardiomyocytes cleave proBNP into BNP and NT-proBNP in heart failure with fluid overload.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "Among the roles of the nephron, the regulation of:",
+    "options": [
+     "Water and electrolyte balance",
+     "Acid-base balance",
+     "Calcium-phosphate balance",
+     "The synthesis of red blood cells",
+     "Lipaemia"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Blood lipids are not regulated by the nephron."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The nephron regulates water, electrolytes and pH, and makes renin, erythropoietin, which regulates red cell synthesis, and active vitamin D.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/04.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "Creatinine:",
+    "options": [
+     "Is a metabolic waste eliminated by the kidney",
+     "Varies with the subject's muscle mass",
+     "Reflects the glomerular filtration rate",
+     "Does not vary with age",
+     "Does not vary with sex"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Reference values depend on age, sex, height and weight.",
+     "Men 9 to 12, women 6 to 11 mg/l."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Creatinine comes from muscle creatine, so it follows muscle mass, and it reflects glomerular filtration.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/05.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "Measuring creatinine clearance:",
+    "options": [
+     "Is useful for assessing the degree of chronic renal failure",
+     "Is useful for assessing the degree of hepatic insufficiency",
+     "Corresponds to the volume of blood completely cleared of creatinine by the kidney per unit of time",
+     "Estimates glomerular filtration",
+     "Can be calculated with different formulas"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "It explores the kidney.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Clearance is the volume purified of a substance by the kidney per unit of time. Creatinine clearance measures glomerular filtration, grades chronic renal failure and is calculated by formulas such as MDRD.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/17.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-renal/20.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 20
+     },
+     {
+      "src": "files/slides/biochem-renal/21.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "In chronic renal failure, the disorders that can appear in the blood are:",
+    "options": [
+     "No effect on the concentration of biological parameters",
+     "Drug toxicity",
+     "Acid-base disorder",
+     "Calcium-phosphate disorder",
+     "Water and electrolyte disorder"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "Most biological disorders appear as failure worsens.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The failing kidney no longer eliminates exogenous products such as drugs, loses bicarbonate, lowers calcium and raises phosphate and PTH, and retains potassium.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/04.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-renal/10.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-renal/11.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Proteins in the urine, proteinuria:",
+    "options": [
+     "Their disturbance is very rare among urinary anomalies",
+     "Their disturbance may be a sign of kidney damage",
+     "Screening can be done with reagent strips",
+     "Their rise is physiological when permanent",
+     "They are pathological below 150 mg per 24 hours"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "It is the most common urinary anomaly.",
+     "",
+     "",
+     "A permanent rise is pathological.",
+     "Below 150 mg per 24 hours is physiological."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Proteinuria is the most common urinary anomaly and may be the only sign of kidney damage. Strips screen for it. Above 150 mg/24 h and permanent, it is pathological.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/13.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 13
+     }
+    ]
+   },
+   {
+    "q": "Microalbuminuria:",
+    "options": [
+     "Corresponds to measuring albumin at low concentration in the urine",
+     "Corresponds to 24-hour proteinuria",
+     "Its rise shows glomerular kidney damage",
+     "Its rise in diabetics is a marker of early kidney damage",
+     "Can be screened with reagent strips"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Proteinuria measures all proteins, microalbuminuria only albumin.",
+     "",
+     "",
+     "Ordinary strips miss albumin at these low concentrations."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Microalbuminuria is albumin excretion between 30 and 300 mg/24 h. It is a sign of glomerular damage and predicts nephropathy in diabetes.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/14.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "q": "Cholesterol in the body is:",
+    "options": [
+     "Mostly of dietary origin",
+     "Mostly of hepatic origin",
+     "A structural element of cell membranes",
+     "At the origin of the synthesis of thyroid hormones",
+     "At the origin of the synthesis of vitamin D"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "Only 1/3 comes from food.",
+     "",
+     "",
+     "Thyroid hormones come from tyrosine.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Two thirds of cholesterol is made by the liver. It builds cell membranes and gives steroid hormones and bile acids. Vitamin D3 is formed in the skin from 7-dehydrocholesterol, a sterol of the same pathway.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/07.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "Lipoproteins circulating in the blood are made of:",
+    "options": [
+     "Triglycerides",
+     "Free cholesterol",
+     "Esterified cholesterol",
+     "Phospholipids",
+     "Albumin"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Albumin is a separate transport protein, not part of lipoproteins."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The apolar core holds triglycerides and cholesterol esters. The outer layer holds phospholipids, free cholesterol and apoproteins.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/04.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-lipids/05.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "LDL cholesterol:",
+    "options": [
+     "Is the good cholesterol",
+     "Its concentration can be calculated with formulas",
+     "Passes from the blood to peripheral tissues for its metabolism",
+     "Its excess is taken up by HDL in the blood",
+     "Its target value depends on the patient's cardiovascular risk factors"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "LDL is the bad cholesterol, HDL the good one.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "LDL is usually calculated by Friedewald's formula. It delivers cholesterol to peripheral tissues and the excess is captured by HDL. Its target is below 4 mmol/l without risk factors and below 2.6 with them.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/19.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 19
+     },
+     {
+      "src": "files/slides/biochem-lipids/26.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 26
+     },
+     {
+      "src": "files/slides/biochem-lipids/27.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 27
+     }
+    ]
+   },
+   {
+    "q": "The parameters requested in the exploration of a lipid anomaly, ELA, are:",
+    "options": [
+     "Total cholesterol",
+     "Triglycerides",
+     "High-density lipoproteins, HDL",
+     "Low-density lipoproteins, LDL",
+     "Very low-density lipoproteins, VLDL"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "VLDL is not measured in the lipid profile."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lipid profile includes serum appearance, triglycerides, total cholesterol, HDL cholesterol and LDL cholesterol.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/23.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 23
+     }
+    ]
+   },
+   {
+    "q": "The structure of lipoproteins circulating in the blood is made of:",
+    "options": [
+     "Apoproteins",
+     "Albumin",
+     "Triglycerides",
+     "Free cholesterol",
+     "Esterified cholesterol"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Albumin is a separate transport protein.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Lipoproteins have an apolar core of triglycerides and cholesterol esters, surrounded by phospholipids, free cholesterol and apoproteins.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/04.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-lipids/05.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "Regarding intestinal iron absorption:",
+    "options": [
+     "It takes place mainly in the duodenum",
+     "It concerns 50% of iron intake",
+     "It is favoured by vitamin C",
+     "It is favoured by an acid medium",
+     "Plant iron is better absorbed than animal iron"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "It is about 10% of dietary intake.",
+     "",
+     "",
+     "Animal iron is better absorbed."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Iron is absorbed in the duodenum and upper jejunum, about 10% of intake, helped by vitamin C in an acid medium.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-iron/09.jpg",
+      "lec": "Iron balance",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-iron/10.jpg",
+      "lec": "Iron balance",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "Iron:",
+    "options": [
+     "The daily need of a man is about 1 mg per day",
+     "A man's daily need is higher than a woman's",
+     "It comes from food mainly through meat",
+     "Its absorption is mainly in the duodenum",
+     "Its need increases in pregnant women"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Women need 2 mg/d, men 1 mg/d.",
+     "Meat, fish, pulses, fruit and vegetables all provide it, offal being richest.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Needs are 1 mg/d in men, 2 in women and 3 to 10 in pregnancy. Absorption is duodenal.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-iron/08.jpg",
+      "lec": "Iron balance",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-iron/09.jpg",
+      "lec": "Iron balance",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "Ferritin:",
+    "options": [
+     "Is a reserve form of iron",
+     "Is the storage form that is hard to mobilise",
+     "Its tissue form is found especially in macrophages and hepatocytes",
+     "Its plasma form is quantitatively very large compared with the body's ferritin",
+     "Its plasma form reflects iron reserves well"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "That is haemosiderin. Ferritin is the readily available store.",
+     "",
+     "Plasma ferritin is a very small amount.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Ferritin is the readily available iron store, mainly in macrophages and hepatocytes. Plasma ferritin is minor in amount but reflects reserves well.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-iron/14.jpg",
+      "lec": "Iron balance",
+      "n": 14
+     },
+     {
+      "src": "files/slides/biochem-iron/15.jpg",
+      "lec": "Iron balance",
+      "n": 15
+     },
+     {
+      "src": "files/slides/biochem-iron/16.jpg",
+      "lec": "Iron balance",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "Transferrin:",
+    "options": [
+     "Is the protein that transports iron in plasma",
+     "Can bind three iron atoms",
+     "Is saturated overall to about one third of its capacity",
+     "Is synthesised mainly by the bone marrow",
+     "Is a protein synthesised by the liver"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "It binds two ferric iron atoms.",
+     "",
+     "It is made mainly by hepatocytes.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Transferrin is a glycoprotein made mainly by hepatocytes. It binds two ferric iron atoms and is about one third saturated.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-iron/11.jpg",
+      "lec": "Iron balance",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Among the roles of calcium:",
+    "options": [
+     "The mineral load of the skeleton",
+     "Enzyme function",
+     "Membrane transport of molecules",
+     "Blood clotting",
+     "Energy storage as ATP"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Energy storage as ATP is a role of phosphorus."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcium builds the skeleton and is vital for neuromuscular excitability, enzymes, membrane transport, hormone action and clotting.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/03.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "q": "The organs where vitamin D3 is hydroxylated are:",
+    "options": [
+     "The liver",
+     "The stomach",
+     "The kidney",
+     "The small intestine",
+     "The skin"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "The stomach does not hydroxylate vitamin D.",
+     "",
+     "The intestine is a target of calcitriol, not a site of hydroxylation.",
+     "The skin makes vitamin D3, it does not hydroxylate it."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Vitamin D3 is hydroxylated first in the liver into 25-hydroxycholecalciferol, then in the kidney into 1,25-dihydroxycholecalciferol, the most active form.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/18.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 18
+     }
+    ]
+   },
+   {
+    "q": "Regarding calcium:",
+    "options": [
+     "An adult's daily need is about 1000 mg per day",
+     "The daily need increases during pregnancy",
+     "It is concentrated in certain mineral waters",
+     "It is absorbed mainly in the jejunum",
+     "It is found in the body mainly in bone"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "It is absorbed mainly in the duodenum.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Adults need 800 to 1000 mg/d, rising to 1.2 g/d in pregnancy. It comes from milk, cheese and some mineral waters, is absorbed in the duodenum, and 99% sits in bone.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/05.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-calcium/07.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "Vitamin D:",
+    "options": [
+     "Is a hypercalcaemic hormone",
+     "Is a hypophosphataemic hormone",
+     "1,25-dihydroxycholecalciferol is the most active metabolite",
+     "Takes part in bone mineralisation",
+     "Increases intestinal phosphorus absorption"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Calcitriol raises phosphate too.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcitriol, 1,25-dihydroxy-vitamin D3, increases intestinal and renal uptake of calcium and phosphorus and mineralises new bone: hypercalcaemic and hyperphosphataemic.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/18.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 18
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biochem-mock-2425",
+  "subject": "biochem",
+  "title": "Clinical biochemistry mock exam",
+  "year": "2024-2025",
+  "note": "25 questions across the whole course.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1xDO-d6ceH7clDrkbO2A64f2ejwc7TXkB/view?usp=drivesdk"
+   }
+  ],
+  "keyBy": "sina",
+  "questions": [
+   {
+    "q": "The actions of adrenaline on organs are:",
+    "options": [
+     "Contraction of the smooth muscle of the bladder wall",
+     "Relaxation of bronchial muscle through beta2 receptors",
+     "Contraction of uterine muscle through beta2 receptors",
+     "Increased ocular tone through beta2 receptors"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Catecholamines relax the bladder wall.",
+     "",
+     "Beta2 relaxes the uterus. Contraction goes through alpha receptors.",
+     "Beta2 in the eye causes mydriasis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Beta2 stimulation relaxes smooth muscle: bronchodilation, which is used in asthma, uterine relaxation and bladder wall relaxation.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/08.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Microalbuminuria:",
+    "options": [
+     "Its rise is a marker of chronic kidney damage",
+     "Its rise shows glomerular kidney damage",
+     "Corresponds to measuring low concentrations of albumin in the urine",
+     "Corresponds to 24-hour proteinuria"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Proteinuria measures all urinary proteins."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Microalbuminuria is albumin excretion between 30 and 300 mg/24 h. It signals glomerular damage and predicts nephropathies, as in diabetes.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/14.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "q": "Alanine aminotransferase, ALT:",
+    "options": [
+     "Is a parameter for exploring kidney function",
+     "Is an enzyme more concentrated in extracellular fluid",
+     "Is less liver-specific than aspartate aminotransferase, AST",
+     "Its blood concentration assesses the degree of cell lysis"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "It explores the liver.",
+     "Transaminases are intracellular, intrahepatic enzymes.",
+     "ALT is the more liver-specific one.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Transaminases are intracellular. Their blood level measures hepatocyte lysis and its degree, and ALT is the more liver-specific of the two.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/20.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 20
+     }
+    ]
+   },
+   {
+    "q": "Sampling equipment:",
+    "options": [
+     "Must carry a CE marking",
+     "Is represented by multiple-use containers",
+     "Has no normative requirement for its use",
+     "Its use requires respecting the conditions and limits of use"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "The norm covers single-use equipment.",
+     "It must meet the EN/MN 14820 norm.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Sampling equipment must carry a conformity marking such as CE, meet the single-use equipment norm and be used within the conditions and limits on its leaflet.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/38.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 38
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/39.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 39
+     }
+    ]
+   },
+   {
+    "q": "Among the roles of calcium:",
+    "options": [
+     "Demineralisation of the skeleton",
+     "Enzyme function in chemical reactions",
+     "Membrane transport of molecules",
+     "Energy storage as ATP"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Calcium gives the skeleton its mineral load.",
+     "",
+     "",
+     "Energy storage as ATP is a role of phosphorus."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcium builds the skeleton and is vital for neuromuscular excitability, enzymes, membrane transport, hormone action and clotting.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/03.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "q": "Catecholamines:",
+    "options": [
+     "Play an important role in the immediate response to aggression such as stress",
+     "Are hormones secreted by the adrenal cortex",
+     "Their precursor is cholesterol",
+     "Noradrenaline is the most abundant circulating hormone in the blood"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "They come from the adrenal medulla.",
+     "Their precursor is phenylalanine.",
+     "Adrenaline is, at 80% of secretion."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines from the adrenal medulla protect vital functions in the immediate response to stress of any kind.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "Steroid hormones:",
+    "options": [
+     "The key enzyme of their synthesis is cholesterol 20-22 desmolase",
+     "All go through a common step of synthesis",
+     "Have phenylalanine as precursor",
+     "Are all secreted by the adrenal cortex"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "Their precursor is cholesterol, then pregnenolone.",
+     "The gonads and placenta also secrete them."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "All steroids start from cholesterol, which mitochondrial 20-22 desmolase, the key enzyme, turns into pregnenolone, the first common precursor.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/03.jpg",
+      "lec": "Steroid hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-steroids/19.jpg",
+      "lec": "Steroid hormones",
+      "n": 19
+     }
+    ]
+   },
+   {
+    "q": "The pre-analytical phase:",
+    "options": [
+     "Is influenced only by the quality of the sampling equipment",
+     "Is simple to manage",
+     "Requires the patient to respect certain precautions",
+     "Does not concern the analysis prescription form"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Prescription, patient, procedure and transport also cause errors.",
+     "It is complex, with several stakeholders.",
+     "",
+     "The prescription is its first step."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The patient must follow precautions on position, physical activity, fasting and stress, and the clinician writes clinical information on the prescription.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/17.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/29.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 29
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/60.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 60
+     }
+    ]
+   },
+   {
+    "q": "21-hydroxylase deficiency is responsible for hypersecretion of:",
+    "options": [
+     "Gonadal androgens",
+     "Cortisol",
+     "ACTH",
+     "Aldosterone"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "The excess androgens are adrenal.",
+     "Cortisol is low or absent.",
+     "",
+     "Aldosterone is low or absent."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "With no cortisol there is no negative feedback on the pituitary, so ACTH is hypersecreted.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/27.jpg",
+      "lec": "Steroid hormones",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-steroids/63.jpg",
+      "lec": "Steroid hormones",
+      "n": 63
+     }
+    ]
+   },
+   {
+    "q": "Creatinine clearance:",
+    "options": [
+     "Is defined as the volume of plasma totally cleared of this substance per unit of time",
+     "Estimates tubular secretion",
+     "Is independent of the individual's weight",
+     "Is independent of the individual's height"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "It measures glomerular filtration.",
+     "It is related to body surface, which takes height and weight into account.",
+     "It is related to body surface, which takes height and weight into account."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Clearance is the volume purified of a substance by the kidney per unit of time. Creatinine clearance measures glomerular filtration and is related to 1.73 m2 of body surface.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/17.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-renal/19.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 19
+     }
+    ]
+   },
+   {
+    "q": "B-type natriuretic peptides:",
+    "options": [
+     "Are mainly secreted by cardiomyocytes",
+     "Are secreted in fluid overload",
+     "Are of two types, proBNP and BNP",
+     "Are cleavage products of a precursor, NT-proBNP"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "The two measured peptides are BNP and NT-proBNP.",
+     "The precursor is proBNP."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ProBNP is cleaved into BNP and NT-proBNP, mainly by cardiomyocytes. They rise in heart failure with fluid overload.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "Troponins:",
+    "options": [
+     "Can be detected by a hypersensitive assay in the blood within two hours of infarction pain",
+     "Do not rise in the blood outside acute coronary syndrome",
+     "Are structural proteins of the contractile system of myocytes",
+     "Are markers of chronic heart failure"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "They also rise in myocarditis, drug toxicity or pericarditis.",
+     "",
+     "BNP and NT-proBNP explore heart failure."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Troponins regulate the contraction of myocytes. The hypersensitive test detects them 2 hours after chest pain.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/06.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-cardiac/07.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-cardiac/08.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "Insulin:",
+    "options": [
+     "Activates amino acid breakdown by muscle",
+     "Activates lipolysis",
+     "Activates the conversion of amino acids into glucose, gluconeogenesis",
+     "Activates the conversion of glucose into fatty acids"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "It stimulates amino acid uptake and protein anabolism.",
+     "It inhibits lipolysis.",
+     "It inhibits gluconeogenesis.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin brings glucose into the adipocyte and turns it into acetyl-CoA for fatty acid synthesis. It inhibits lipolysis, protein catabolism and gluconeogenesis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/11.jpg",
+      "lec": "Insulin",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-insulin/12.jpg",
+      "lec": "Insulin",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Among the roles of the nephron:",
+    "options": [
+     "Regulation of water and electrolyte balance",
+     "Concentration of toxins in the blood",
+     "Regulation of acid-base balance",
+     "Regulation of calcium-phosphate balance"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "The nephron eliminates toxins.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The nephron regulates water, electrolytes and pH, eliminates toxins and activates vitamin D for calcium-phosphate balance.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/04.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "Among the causes of haemolysis of the blood sample:",
+    "options": [
+     "Transporting the tubes upright",
+     "Sampling with the vacuum system, a holder and needle",
+     "Placing the tourniquet closest to the puncture point",
+     "Sampling with a syringe"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "Upright transport is the recommended position.",
+     "The vacuum system is the recommended way to avoid haemolysis.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A tourniquet close to the puncture point, too tight or left too long, and the turbulence of a syringe lyse red cells.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 58
+     }
+    ]
+   },
+   {
+    "q": "Blood calcium measurement:",
+    "options": [
+     "Is not affected by prolonged tourniquet placement",
+     "Must be done in the morning while fasting",
+     "Must be corrected in hyperglycaemia",
+     "Must be corrected in hypoalbuminaemia"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Venous stasis raises proteins and so calcium.",
+     "",
+     "Glucose does not change calcium.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Half of serum calcium is bound to proteins, mainly albumin, so low albumin calls for corrected calcium. Sampling is in the morning, fasting.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/20.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 20
+     },
+     {
+      "src": "files/slides/biochem-calcium/21.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "The enzymes released into the blood in hepatic cytolysis syndrome are:",
+    "options": [
+     "Alkaline phosphatases, ALP",
+     "Aspartate aminotransferase, AST",
+     "Gamma-glutamyl transferase, GGT",
+     "Alanine aminotransferase, ALT"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "ALP explores cholestasis.",
+     "",
+     "GGT explores cholestasis.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cytolysis is explored by the transaminases AST and ALT, and by LDH.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/19.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 19
+     },
+     {
+      "src": "files/slides/biochem-hepatic/20.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 20
+     }
+    ]
+   },
+   {
+    "q": "Regarding carbohydrate metabolism in the liver, insulin:",
+    "options": [
+     "Activates glycogenolysis",
+     "Activates glycogenesis",
+     "Activates glycolysis",
+     "Activates the release of free glucose"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "It inhibits glycogenolysis.",
+     "",
+     "",
+     "It inhibits the release of free glucose from the liver."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In the liver insulin activates glycogenesis, glycolysis and the pentose phosphate pathway, and inhibits gluconeogenesis, glycogenolysis and glucose release.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "The steps of thyroid hormone biosynthesis by the thyroid include:",
+    "options": [
+     "Formation and storage of thyroglobulin",
+     "Oxidation of iodides by deiodinase",
+     "Secretion into the blood of MIT, DIT, T3 and T4",
+     "Uptake of iodides by passive transport"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Iodides are oxidised by thyroid peroxidase.",
+     "Only T3, T4 and reverse T3 are secreted.",
+     "Uptake is by active transport."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Iodide is taken up actively and oxidised by TPO. Thyroglobulin is made and stored in the colloid, its tyrosines are iodinated, MIT and DIT are coupled, and only T3 and T4 are released.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/06.jpg",
+      "lec": "Thyroid hormones",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-thyroid/08.jpg",
+      "lec": "Thyroid hormones",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-thyroid/11.jpg",
+      "lec": "Thyroid hormones",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Among the classes of lipoproteins are:",
+    "options": [
+     "Very low-density lipoproteins, VLDL",
+     "High-density lipoproteins, HDL",
+     "Chylomicrons",
+     "Apoproteins"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Apoproteins are proteins inside lipoproteins, not a class."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "There are 4 classes of lipoproteins: chylomicrons, VLDL, LDL and HDL.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/10.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "Regarding thyroid hormones:",
+    "options": [
+     "FT4 has less affinity for peripheral cell receptors than FT3",
+     "They are active when bound to proteins",
+     "Measuring their free fractions, FT4 and FT3, is of great diagnostic value",
+     "FT3 has no intranuclear action"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Bound hormones are inactive.",
+     "",
+     "T3 binds nuclear receptors and drives gene transcription."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Only the free fraction is active and its measurement is diagnostic. T3 binds peripheral receptors with very high affinity, including nuclear ones.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/13.jpg",
+      "lec": "Thyroid hormones",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-thyroid/14.jpg",
+      "lec": "Thyroid hormones",
+      "n": 14
+     },
+     {
+      "src": "files/slides/biochem-thyroid/16.jpg",
+      "lec": "Thyroid hormones",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "Among the liver's functions:",
+    "options": [
+     "Bile secretion",
+     "Purification of molecules that are toxic to the body",
+     "Insulin synthesis",
+     "Protein synthesis"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Insulin comes from the pancreatic beta cells.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The liver synthesises proteins, purifies the body of drugs, alcohol and free bilirubin, and makes and excretes bile.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/09.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-hepatic/11.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-hepatic/12.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Cortisol:",
+    "options": [
+     "Is produced in the reticular zone of the adrenal cortex",
+     "Has an anti-inflammatory action",
+     "Is dangerous for fetal development",
+     "Its deficit can be responsible for an adrenal tumour"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "It comes from the fascicular zone. The reticular zone makes androgens.",
+     "",
+     "Cortisol is needed for fetal liver and lung development.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cortisol is anti-inflammatory and supports fetal development. When 21-hydroxylase deficiency blocks it, ACTH rises unchecked and causes the virilising adrenal tumour.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/06.jpg",
+      "lec": "Steroid hormones",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-steroids/27.jpg",
+      "lec": "Steroid hormones",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-steroids/42.jpg",
+      "lec": "Steroid hormones",
+      "n": 42
+     }
+    ]
+   },
+   {
+    "q": "Among the peripheral biological actions of thyroid hormones:",
+    "options": [
+     "Decreased lipolysis",
+     "Decreased synthesis of various RNAs",
+     "Increased heat production",
+     "Antagonist action to growth hormone"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "They increase lipolysis.",
+     "T3 drives gene transcription.",
+     "",
+     "They act in synergy with GH."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "At the cellular level thyroid hormones raise heat production and oxygen use and speed up basal metabolism, including lipolysis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/23.jpg",
+      "lec": "Thyroid hormones",
+      "n": 23
+     },
+     {
+      "src": "files/slides/biochem-thyroid/24.jpg",
+      "lec": "Thyroid hormones",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "q": "LDL cholesterol:",
+    "options": [
+     "Its target value depends on the patient's cardiovascular risk factors",
+     "Its excess is taken up by HDL in the blood",
+     "Passes from the blood to peripheral tissues for its metabolism",
+     "Is the good cholesterol"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "LDL is the bad cholesterol."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "LDL delivers cholesterol to peripheral tissues and HDL captures the excess. The LDL target is below 4 mmol/l without risk factors and below 2.6 with them.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/19.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 19
+     },
+     {
+      "src": "files/slides/biochem-lipids/27.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 27
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biochem-mock-online",
+  "subject": "biochem",
+  "title": "Clinical biochemistry online mock exam",
+  "year": "Practice",
+  "note": "25 questions across the whole course.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1hEQS5EJLJ6AbQ_4DoTPWve98Aqljmk_C/view?usp=drivesdk"
+   }
+  ],
+  "keyBy": "sina",
+  "questions": [
+   {
+    "q": "Regarding steroid hormones:",
+    "options": [
+     "They are synthesised by the cells of three different layers of the adrenal medulla",
+     "The placenta is the main oestrogen-producing organ during the second and third trimesters of pregnancy",
+     "Oestrogen synthesis comes from androgens",
+     "They derive from the metabolism of triglycerides"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "The three layers belong to the adrenal cortex.",
+     "",
+     "",
+     "They all derive from cholesterol."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "From the 2nd trimester the feto-placental unit takes over oestrogen and progesterone secretion from the ovary. Oestrogens are made only from androgens.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     },
+     {
+      "src": "files/slides/biochem-steroids/39.jpg",
+      "lec": "Steroid hormones",
+      "n": 39
+     }
+    ]
+   },
+   {
+    "q": "Regarding thyroid hormones:",
+    "options": [
+     "They bind to plasma transport proteins as soon as they are secreted",
+     "Tetraiodothyronine, known as thyroxine or T4, has an intranuclear receptor",
+     "Triiodothyronine, T3, has greater affinity for peripheral cell receptors than thyroxine, T4",
+     "They are active when bound to plasma proteins"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "In the lecture, T3 is the one that binds nuclear receptors.",
+     "",
+     "Bound hormones are inactive."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroid hormones bind TBG, TBPA and albumin straight after secretion, and only the free fraction is active. T3 is 10 times more active than T4 and binds peripheral receptors, including nuclear ones.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/14.jpg",
+      "lec": "Thyroid hormones",
+      "n": 14
+     },
+     {
+      "src": "files/slides/biochem-thyroid/16.jpg",
+      "lec": "Thyroid hormones",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "In the pancreatic beta cells, hyperglycaemia is responsible for the following actions:",
+    "options": [
+     "Proportional secretion of insulin",
+     "Inhibition of insulin gene transcription",
+     "Autocrine binding of insulin to its receptor",
+     "Entry of glucose through saturable transporters"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Secreted insulin activates transcription of its own gene.",
+     "",
+     "The beta cell's GLUT2 transporter is not saturated at blood glucose levels, so entry follows glycaemia."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The more glucose enters, the more ATP is made and the more insulin is secreted. The released insulin binds its own receptor on the beta cell and restores insulin reserves.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/08.jpg",
+      "lec": "Insulin",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-insulin/09.jpg",
+      "lec": "Insulin",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "Regarding iodine in the body:",
+    "options": [
+     "It is recycled in the parafollicular cells",
+     "It binds to tyrosines to form thyroid hormones",
+     "It is activated in the follicular cells by deiodinase",
+     "It circulates in the blood as iodides, which are inactive"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Iodine from MIT and DIT is recycled in the follicular cells.",
+     "",
+     "Thyroid peroxidase activates iodide.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Iodide from food circulates in the blood, is taken up actively and oxidised by TPO into active iodine, which binds the tyrosines of thyroglobulin. Deiodinase recycles iodine from MIT and DIT.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/06.jpg",
+      "lec": "Thyroid hormones",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-thyroid/11.jpg",
+      "lec": "Thyroid hormones",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Among the actions of catecholamines on organs:",
+    "options": [
+     "Contraction of uterine muscle through beta2 receptors",
+     "Increased ocular tone through beta2 receptors",
+     "Relaxation of the bladder wall",
+     "Relaxation of bronchial muscle through beta2 receptors"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "Beta2 relaxes the uterus.",
+     "Beta2 in the eye causes mydriasis.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Beta2 stimulation relaxes smooth muscle: bronchodilation, uterine relaxation and bladder wall relaxation.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/08.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Cholestasis syndrome is characterised by a rise in the blood of the following parameters:",
+    "options": [
+     "Alkaline phosphatases, ALP",
+     "Calcium",
+     "Lactate dehydrogenase, LDH",
+     "Gamma-glutamyl transferase, GGT"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "Calcium does not explore cholestasis.",
+     "LDH explores cytolysis.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In cholestasis the membrane enzymes ALP and GGT are released into the blood, along with conjugated bilirubin.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/28.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 28
+     },
+     {
+      "src": "files/slides/biochem-hepatic/34.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 34
+     }
+    ]
+   },
+   {
+    "q": "Regarding alanine aminotransferase, ALT:",
+    "options": [
+     "Its blood concentration is proportional to the degree of hepatocyte lysis",
+     "Its blood concentration can rise after taking medicines",
+     "It is an indicator of kidney damage in everyday practice",
+     "Its blood concentration rises more in chronic hepatitis than in acute hepatitis"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "It explores the liver.",
+     "The rise is large in acute hepatitis and moderate in chronic hepatitis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The degree of transaminase rise follows the extent of cell damage. Alcohol and some drugs, such as contraceptives or antiepileptics, raise both transaminases.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/21.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 21
+     },
+     {
+      "src": "files/slides/biochem-hepatic/22.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "q": "Regarding water in the body:",
+    "options": [
+     "It represents about 60% of body weight in a 70 kg adult",
+     "Its percentage of body weight is higher in older people",
+     "Its percentage varies between body tissues",
+     "A change in the body's hydration does not change its weight"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "It decreases with age and is highest in infants.",
+     "",
+     "A rapid change in weight suggests water retention or loss."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Water is 60% of body weight, 42 litres at 70 kg. It is 75% in muscle, 22% in bone and 10% in fat, and any rapid weight change suggests a water change.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/04.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-water/05.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "In peripheral cells, the effects of insulin are:",
+    "options": [
+     "It stimulates the breakdown of lipids in adipocytes",
+     "It stores energy substrates",
+     "It stimulates protein breakdown, muscle wasting",
+     "It inhibits the release of free glucose from the liver into the blood"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "It inhibits lipolysis.",
+     "",
+     "It stimulates protein anabolism.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin stores glucose as glycogen, fatty acids as triglycerides and amino acids as proteins, and it stops the liver releasing glucose.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-insulin/11.jpg",
+      "lec": "Insulin",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-insulin/12.jpg",
+      "lec": "Insulin",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Regarding uric acid:",
+    "options": [
+     "Its blood concentration is proportional to that of creatinine",
+     "It comes from lipid metabolism",
+     "Its blood concentration falls in renal failure",
+     "Its blood concentration varies with diet"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "It is often not proportional to urea and creatinine.",
+     "It is the final breakdown product of purine bases.",
+     "It rises in renal failure.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Uric acid is the final catabolite of purines and varies with diet, age and the day-night cycle. A purine-free diet is needed for 3 days before the test.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/08.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "The most abundant catecholamine metabolite in urine, where it is measured, is:",
+    "options": [
+     "Vanillylmandelic acid, VMA",
+     "Metanephrine",
+     "3-methoxy-4-hydroxyphenylglycol, MHPG",
+     "Dopamine"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Methoxylated derivatives make up 10 to 15%.",
+     "There is very little MHPG in urine.",
+     "Dopamine is a catecholamine, not a metabolite."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "VMA makes up 80% of the 24-hour urinary catecholamine products, about 2 to 4 mg.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/15.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "q": "The breakdown of ammonium by the liver gives a waste product eliminated by the kidney, which is:",
+    "options": [
+     "Uric acid",
+     "Urea",
+     "Bilirubin",
+     "Creatinine"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Uric acid comes from purine bases.",
+     "",
+     "Bilirubin comes from haem breakdown.",
+     "Creatinine comes from muscle creatine."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The urea cycle in the liver turns toxic ammonia into urea, a non-toxic waste eliminated by the kidney.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/10.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "Regarding sodium:",
+    "options": [
+     "Its blood concentration is regulated by the kidney",
+     "It plays a role in water balance",
+     "It plays a role in maintaining intracellular osmotic pressure",
+     "It is the main intracellular cation"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "It maintains extracellular osmotic pressure.",
+     "Sodium is the main extracellular cation."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Sodium, 90% extracellular, maintains extracellular osmotic pressure and water balance, and the kidney regulates its exit.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/20.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 20
+     }
+    ]
+   },
+   {
+    "q": "The biological parameters whose concentration can become abnormal in chronic renal failure are:",
+    "options": [
+     "Calcium",
+     "Thyroid hormones",
+     "Phosphorus",
+     "Glucose"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "They are not listed among the disorders of renal failure.",
+     "",
+     "Glucose is not a renal failure marker."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In chronic renal failure the kidney no longer activates vitamin D: calcium falls, phosphate rises and PTH rises.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/11.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Regarding calcitriol, 1,25-dihydroxycholecalciferol:",
+    "options": [
+     "It is a hypophosphataemic hormone",
+     "It is metabolised by the liver and the kidney",
+     "It is a hypocalcaemic hormone",
+     "It is the most active metabolite of vitamin D"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "It raises phosphate.",
+     "",
+     "It raises calcium.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Vitamin D3 is hydroxylated first in the liver, then in the kidney into calcitriol, the most active form. It raises calcium and phosphate.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/18.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 18
+     }
+    ]
+   },
+   {
+    "q": "The catecholamine most abundantly secreted in neuroblastoma is:",
+    "options": [
+     "3-methoxy-4-hydroxyphenylglycol, MHPG",
+     "Meta-epinephrine",
+     "Dopamine",
+     "Adrenaline"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "MHPG is a urinary breakdown product.",
+     "Methoxylated derivatives point to pheochromocytoma.",
+     "",
+     "The tumour lacks the enzyme that makes adrenaline."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Neuroblastoma lacks PNMT, the enzyme that makes adrenaline, so dopamine accumulates and is measured in 24-hour urine.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 19
+     }
+    ]
+   },
+   {
+    "q": "Regarding hypogonadism of peripheral origin:",
+    "options": [
+     "It comes with high blood testosterone",
+     "It comes with high blood luteinising hormone, LH",
+     "It can be caused by a pituitary tumour",
+     "It can be caused by testicular ectopia"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Testosterone is low.",
+     "",
+     "A pituitary cause gives central hypogonadism.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In primary hypogonadism the testis fails, as in testicular ectopia, Klinefelter syndrome or castration: testosterone falls and FSH and LH rise.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/66.jpg",
+      "lec": "Steroid hormones",
+      "n": 66
+     }
+    ]
+   },
+   {
+    "q": "The parameters whose concentration can be influenced by haemolysis of a blood sample are:",
+    "options": [
+     "Sodium",
+     "Potassium",
+     "Transaminases",
+     "Glucose"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Sodium is mainly extracellular.",
+     "",
+     "",
+     "Haemolysis does not release glucose."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Haemolysis releases intracellular contents: potassium and intracellular enzymes such as AST, whose red cell concentration is 20 times that of plasma.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 59
+     },
+     {
+      "src": "files/slides/biochem-hepatic/21.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "Regarding pre-analytical non-conformities:",
+    "options": [
+     "They cause extra cost for society",
+     "They have no effect on analysis results",
+     "They carry no risk for the patient",
+     "Their management is the biologist's responsibility"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "They can lead to wrong results or rejected samples.",
+     "They can delay care and add unnecessary tests.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Non-conformities waste about 25% of the sampling equipment budget. The laboratory sets acceptance criteria, and managing them is required by the Moroccan GBEA and ISO 15189.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/51.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 51
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/52.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 52
+     }
+    ]
+   },
+   {
+    "q": "The presence of anti-TSH receptor antibodies in the body causes the following condition:",
+    "options": [
+     "Euthyroidism",
+     "Idiopathic myxoedema",
+     "Graves' disease",
+     "Hashimoto's thyroiditis"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "These antibodies stimulate the thyroid.",
+     "Myxoedema is hypothyroidism.",
+     "",
+     "Hashimoto involves anti-thyroglobulin, anti-microsomal and anti-peroxidase antibodies."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In Graves' disease, antibodies bind and continuously stimulate the TSH receptor, causing hyperthyroidism.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/30.jpg",
+      "lec": "Thyroid hormones",
+      "n": 30
+     }
+    ]
+   },
+   {
+    "q": "Regarding B-type natriuretic peptides:",
+    "options": [
+     "They are of two types, proBNP and BNP",
+     "They are mainly secreted by cardiomyocytes",
+     "They are secreted in fluid overload, hypervolaemia",
+     "They are cleavage products of a precursor, NT-proBNP"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "The two measured peptides are BNP and NT-proBNP.",
+     "",
+     "",
+     "The precursor is proBNP."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ProBNP is cleaved into BNP and NT-proBNP, mainly by cardiomyocytes, which rise in heart failure with fluid overload.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "Regarding blood calcium measurement:",
+    "options": [
+     "It must be done after a meal",
+     "It can be disturbed by prolonged tourniquet placement during sampling",
+     "The result must be corrected in hyperalbuminaemia",
+     "It is often done together with phosphorus measurement"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "It is done in the morning on an empty stomach.",
+     "",
+     "The correction is used only for low proteins or albumin.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Venous stasis raises proteins and so calcium at the sampling site. Calcium is often measured with phosphorus to explore calcium-phosphate balance.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/20.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 20
+     },
+     {
+      "src": "files/slides/biochem-calcium/21.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "Regarding C-reactive protein, CRP:",
+    "options": [
+     "It is mainly secreted by myocardial cells",
+     "A very slightly raised level that persists after an inflammatory reaction settles means no cardiovascular risk",
+     "It is an inflammation protein",
+     "Measuring very low CRP in the blood, ultrasensitive CRP, is a prognostic marker of coronary disease"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "It is produced mainly by the liver.",
+     "It means cardiovascular risk.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "CRP is an acute phase protein made by the liver under IL-6. A low level that persists, below 10 mg/l, signals cardiovascular risk, and its exact value from the ultrasensitive assay grades that risk.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/11.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-cardiac/12.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Regarding insulin:",
+    "options": [
+     "It plays a major role in regulating energy substrates",
+     "It circulates in the blood as proinsulin",
+     "It forms proinsulin when linked to C-peptide",
+     "It is the most abundant of the hypoglycaemic hormones"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Proinsulin is cleaved before secretion.",
+     "",
+     "It is the only hypoglycaemic hormone."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Proinsulin is the A-B-C molecule stored in granules. A proteinase releases C-peptide, and insulin regulates glucose, fatty acids and ketone bodies.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-insulin/06.jpg",
+      "lec": "Insulin",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "Among good blood sampling practices:",
+    "options": [
+     "Tighten the tourniquet well",
+     "Do not mark the patient's identity on the collection tube",
+     "Use the different collection tubes in a precise order",
+     "Transfer the collected blood from one tube to another"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "The tourniquet should not be too tight.",
+     "Tubes are labelled with the patient's identity straight after sampling.",
+     "",
+     "Never transfer blood between tubes."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The order of tubes avoids carry-over of additives. Tubes are labelled immediately after sampling, and blood is never transferred between tubes.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/41.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 41
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 43
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/50.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 50
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biochem-revision-session",
+  "subject": "biochem",
+  "title": "Clinical biochemistry revision session MCQs",
+  "year": "Practice",
+  "note": "The MCQs from a revision session, covering the whole course.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1HLR3q_q8SdzfgfYVkftlXg2-2wCpwBJd/view?usp=drivesdk"
+   }
+  ],
+  "keyBy": "sina",
+  "questions": [
+   {
+    "q": "The pre-analytical phase:",
+    "options": [
+     "Is not influenced by the quality of the sampling equipment",
+     "Requires the patient to respect certain precautions",
+     "Is simple to manage",
+     "It is recommended, in this phase, to write the clinical information on the analysis prescription"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Equipment is one of its stakeholders and can cause errors.",
+     "",
+     "It is complex, with several stakeholders.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The clinician writes the information needed to interpret results on the prescription, and the patient follows precautions before sampling.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/18.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 18
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/21.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 21
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/60.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 60
+     }
+    ]
+   },
+   {
+    "q": "Among the causes of haemolysis of the biological sample:",
+    "options": [
+     "A very short tourniquet time",
+     "Taking a venous blood sample with a syringe",
+     "Taking blood from a small-calibre vein",
+     "Delivering the blood sample to the laboratory one hour after sampling"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "A tourniquet left too long causes haemolysis, not a short one.",
+     "",
+     "",
+     "Delays beyond 2 hours are the problem."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The turbulence of a syringe and small, distal or difficult veins lyse red cells.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 58
+     }
+    ]
+   },
+   {
+    "q": "The possible consequences of haemolysis of the patient's blood sample are:",
+    "options": [
+     "Errors in potassium results",
+     "Having to repeat the analysis on the same blood sample",
+     "Delay in patient care",
+     "Requests for unnecessary additional tests for the patient"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "A new sample has to be taken.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Haemolysis distorts potassium and intracellular enzymes. Rejected results mean a new sample and delayed care, and accepted ones can lead to unnecessary tests.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 59
+     }
+    ]
+   },
+   {
+    "q": "It is recommended to protect from light the blood collection tube intended for measuring:",
+    "options": [
+     "Glucose",
+     "Creatinine",
+     "Potassium",
+     "Bilirubin"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "Glucose is consumed by blood cells, not destroyed by light.",
+     "Creatinine is not photosensitive.",
+     "Potassium leaks from cells over time, not with light.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bilirubin is degraded by daylight and can wrongly return to normal, so its tube is protected from light.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 56
+     }
+    ]
+   },
+   {
+    "q": "The concentration of the following parameters falls physiologically during pregnancy:",
+    "options": [
+     "Alkaline phosphatase",
+     "Glucose",
+     "Iron",
+     "Proteins"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "ALP rises in pregnancy.",
+     "Glucose is not listed among pregnancy variations.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Proteins fall by haemodilution, and iron and ferritin fall to meet the needs of the fetus. Alkaline phosphatase rises.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/26.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 26
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 27
+     }
+    ]
+   },
+   {
+    "q": "Sampling equipment:",
+    "options": [
+     "Must carry no marking",
+     "Must meet the requirements of the ISO 14820 norm",
+     "Is represented by multiple-use containers",
+     "Its use requires respecting the conditions and limits of use"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "It must carry a conformity marking such as CE.",
+     "The norm is EN/MN 14820.",
+     "The norm covers single-use equipment.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Equipment must carry a CE or FDA conformity marking, meet the European or Moroccan norm EN/MN 14820 for single-use equipment and be used within its conditions and limits.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/38.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 38
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/39.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 39
+     }
+    ]
+   },
+   {
+    "q": "Among good blood sampling practices:",
+    "options": [
+     "Tighten the tourniquet well",
+     "Transfer blood from one tube to another if the amount collected is not enough",
+     "Respect the filling volume of the tubes",
+     "Use the collection tubes in a precise order"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "The tourniquet should not be too tight.",
+     "Never transfer blood between tubes.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The order of tubes avoids carry-over of additives, and the filling volume keeps the additive-to-blood ratio right, as 1 volume of citrate to 4 of blood.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 43
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/49.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 49
+     }
+    ]
+   },
+   {
+    "q": "The steps of thyroid hormone biosynthesis by the thyroid include:",
+    "options": [
+     "Uptake of iodides by passive transport",
+     "Formation and storage of thyroglobulin",
+     "Iodination of thyroglobulin by thyroid peroxidase",
+     "Oxidation of iodides by deiodinase"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Uptake is by active transport.",
+     "",
+     "",
+     "Iodides are oxidised by thyroid peroxidase."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Iodide is taken up actively and oxidised by TPO. Thyroglobulin is made and stored in the colloid and TPO iodinates its tyrosines.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/06.jpg",
+      "lec": "Thyroid hormones",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-thyroid/08.jpg",
+      "lec": "Thyroid hormones",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "The enzyme responsible for transforming the thyroid hormone T4 into T3 in peripheral tissues is:",
+    "options": [
+     "Thyroid peroxidase",
+     "Iodine synthetase",
+     "Deiodinase",
+     "Hydroxylase"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "TPO oxidises iodide and iodinates thyroglobulin.",
+     "This enzyme does not exist in the lecture.",
+     "",
+     "Hydroxylases act in steroid and catecholamine synthesis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Deiodinase removes one iodine from T4 in peripheral cells, which is where most T3 is made.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/16.jpg",
+      "lec": "Thyroid hormones",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "Regarding iodides circulating in the blood:",
+    "options": [
+     "They are not provided from outside the body by food",
+     "They are taken into the follicular cells by passive transport",
+     "They are oxidised in the thyrocyte by the enzyme thyroid peroxidase",
+     "They are transformed in the thyrocyte into active organic iodine"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "Iodine comes from food.",
+     "Uptake is active, against a gradient of 30 to 1.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Iodide from food is taken up actively and oxidised by TPO into active organic iodine at the top of the cell.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/06.jpg",
+      "lec": "Thyroid hormones",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "q": "Thyroglobulin:",
+    "options": [
+     "Is a protein synthesised by the liver",
+     "Is internalised in the colloid of the thyroid follicle",
+     "Binds thyroid hormones through lysosomal enzymes",
+     "Is iodinated by deiodinase"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "It is made by the thyrocyte.",
+     "",
+     "Lysosomal enzymes separate the hormones from thyroglobulin.",
+     "It is iodinated by thyroid peroxidase."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroglobulin is made in the thyrocyte and discharged into the colloid, where TPO iodinates its tyrosines.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/08.jpg",
+      "lec": "Thyroid hormones",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-thyroid/11.jpg",
+      "lec": "Thyroid hormones",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Regarding thyroid hormones:",
+    "options": [
+     "They circulate in the blood mainly in free form",
+     "Their free forms are inactive in target tissues",
+     "Measuring their free forms allows the diagnosis of dysthyroidism",
+     "They are stored by the thyroid in the parafollicular cells"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Only a very small fraction is free.",
+     "The free form is the active one.",
+     "",
+     "They are stored on thyroglobulin in the colloid."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Almost all circulating hormone is bound to proteins and inactive. The small free fraction is active, and FT4 and FT3 are of great diagnostic value.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/13.jpg",
+      "lec": "Thyroid hormones",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-thyroid/14.jpg",
+      "lec": "Thyroid hormones",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "q": "The thyroid hormone triiodothyronine, T3:",
+    "options": [
+     "Can bind to cytoplasmic receptors",
+     "Can bind to receptors in the nucleus",
+     "Is the thyroid hormone mainly secreted by the thyroid",
+     "Is converted into thyroxine in peripheral cells"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Trap question. Pr. Kamal counts only the nuclear receptor, where T3 drives gene transcription. Leave this unticked.",
+     "",
+     "T4 is the main hormone secreted, about 90%.",
+     "Deiodinase turns T4 into T3, not the reverse."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Trap question. T3 acts by binding receptors in the nucleus, where it drives transcription of genes for enzymes the cell needs, and Pr. Kamal counts only that answer, as in the 2023-2024 official key.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/16.jpg",
+      "lec": "Thyroid hormones",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "The amino acid at the base of thyroid hormone synthesis is:",
+    "options": [
+     "Tyrosine",
+     "Thyronine",
+     "Thyroxine",
+     "Triiodothyronine"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Thyronine is formed from two tyrosines.",
+     "Thyroxine is T4, the hormone itself.",
+     "Triiodothyronine is T3, the hormone itself."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Tyrosine from the blood is built into thyroglobulin, iodinated into MIT and DIT, then coupled into T3 and T4.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/07.jpg",
+      "lec": "Thyroid hormones",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "The autoantibodies present in Graves' disease are:",
+    "options": [
+     "Anti-TSH receptor antibodies",
+     "Anti-thyroperoxidase antibodies",
+     "Anti-thyroglobulin antibodies",
+     "Anti-thyroid microsome antibodies"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "These mark Hashimoto's thyroiditis.",
+     "These mark Hashimoto's thyroiditis.",
+     "These mark Hashimoto's thyroiditis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In Graves' disease, antibodies bind and continuously stimulate the TSH receptor.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/30.jpg",
+      "lec": "Thyroid hormones",
+      "n": 30
+     }
+    ]
+   },
+   {
+    "q": "Among the causes of cretinism:",
+    "options": [
+     "Adrenocortical insufficiency",
+     "Congenital agenesis of the thyroid",
+     "Ectopic thyroid",
+     "Neck radiotherapy"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Cretinism comes from lack of thyroid hormone.",
+     "",
+     "",
+     "Radiotherapy causes hypothyroidism in adults, not cretinism."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Congenital agenesis or ectopia of the thyroid during fetal life causes cretinism, mental retardation, and dwarfism.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/35.jpg",
+      "lec": "Thyroid hormones",
+      "n": 35
+     }
+    ]
+   },
+   {
+    "q": "Catecholamines:",
+    "options": [
+     "Are hormones secreted by the adrenal medulla",
+     "Their precursor is cholesterol",
+     "Noradrenaline is the most abundant hormone circulating in the blood",
+     "Have an important role in the immediate response to aggression, such as stress"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "Their precursor is phenylalanine.",
+     "Adrenaline is, at 80% of secretion.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The adrenal medulla secretes adrenaline, noradrenaline and dopamine, which protect vital functions in the immediate response to stress.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "q": "Negative feedback limiting catecholamine synthesis takes place at the step of:",
+    "options": [
+     "Hydroxylation of phenylalanine to give tyrosine",
+     "Hydroxylation of tyrosine to give dopa",
+     "Hydroxylation of dopamine to give noradrenaline",
+     "Methylation of noradrenaline to give adrenaline"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Feedback does not act on this step.",
+     "",
+     "Feedback does not act on this step.",
+     "Feedback does not act on this step."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Feedback acts on tyrosine hydroxylase, which turns tyrosine into dopa.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/07.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "Noradrenaline:",
+    "options": [
+     "Is a hormone secreted only by the adrenal medulla",
+     "Can be metabolised into adrenaline",
+     "Has phenylalanine as its precursor",
+     "Comes from the metabolism of dopamine"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "It is also a neurotransmitter of noradrenergic neurons.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Phenylalanine gives tyrosine, dopa and dopamine. Dopamine beta-hydroxylase makes noradrenaline, which is methylated into adrenaline.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/04.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "Stimulation of the beta2 receptors of catecholamines causes in organs and tissues:",
+    "options": [
+     "Relaxation of the smooth muscle of the uterus",
+     "Bronchodilation",
+     "Relaxation of the bladder wall",
+     "Relaxation of the urethral sphincter"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "The sphincter contracts."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Beta2 stimulation relaxes smooth muscle of the bronchi, uterus and bladder wall, while sphincters contract.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/08.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Among the metabolic actions of catecholamines:",
+    "options": [
+     "Muscle glycogenolysis",
+     "Lipogenesis",
+     "Heat production",
+     "Disturbance of blood potassium"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Catecholamines cause lipolysis.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Through beta receptors catecholamines cause muscle glycogenolysis, lipolysis, hyperkalaemia and thermogenesis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 13
+     }
+    ]
+   },
+   {
+    "q": "The two tumours responsible for overproduction of catecholamines are:",
+    "options": [
+     "Pheochromocytoma",
+     "Nephroblastoma",
+     "Neuroblastoma",
+     "Congenital adrenal hyperplasia syndrome"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Nephroblastoma is a kidney tumour.",
+     "",
+     "It affects the adrenal cortex and steroids."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Adrenal medulla pathology is about two tumours that overproduce catecholamines or their metabolites: pheochromocytoma and neuroblastoma.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/16.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "Catecholamines are represented by the following hormones:",
+    "options": [
+     "Adrenaline",
+     "Dopamine",
+     "Phenylalanine",
+     "Noradrenaline",
+     "Insulin"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Phenylalanine is their precursor amino acid.",
+     "",
+     "Insulin is a pancreatic peptide."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The three catecholamines are adrenaline, noradrenaline and dopamine.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "q": "Catecholamines:",
+    "options": [
+     "Are hormones secreted by the adrenal medulla",
+     "Derive from one another through a chain of enzymatic reactions",
+     "Their precursor is cholesterol",
+     "Noradrenaline is the most abundant circulating hormone in the blood",
+     "Have an important role in the immediate response to aggression such as stress"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "Their precursor is phenylalanine.",
+     "Adrenaline is, at 80% of secretion.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Dopamine, noradrenaline and adrenaline follow each other in one enzymatic chain, adrenaline being the last step.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "The actions of catecholamines on the cardiovascular system are:",
+    "options": [
+     "Positive chronotropic effect",
+     "Negative inotropic effect",
+     "Vasodilation in active territories",
+     "Vasoconstriction in inactive territories",
+     "Decreased blood pressure"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "The inotropic effect is positive.",
+     "",
+     "",
+     "Cardiac output and blood pressure rise."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines raise heart rate and force, dilate vessels in muscle and coronaries and constrict splanchnic, renal and skin vessels.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/10.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "The actions of adrenaline on organs are:",
+    "options": [
+     "Decreased intestinal motility",
+     "Contraction of uterine muscle through beta2 receptors",
+     "Relaxation of bronchial muscle through beta2 receptors",
+     "Increased ocular tone through beta2 receptors",
+     "Relaxation of the bladder wall"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Beta2 relaxes the uterus.",
+     "",
+     "Beta2 in the eye causes mydriasis.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines decrease intestinal motility and, through beta2, cause bronchodilation, uterine relaxation and bladder wall relaxation.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Regarding steroid hormones:",
+    "options": [
+     "They derive from the metabolism of pregnancy triglycerides",
+     "The placenta is the main oestrogen-producing organ in the first trimester",
+     "They are synthesised by the cells of three different layers of the adrenal medulla",
+     "Oestrogen synthesis derives from androgens"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "They all derive from cholesterol.",
+     "The ovary is, under hCG.",
+     "The three layers belong to the adrenal cortex.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Oestrogens are made only from androgens: oestradiol from testosterone, oestrone from androstenedione.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     },
+     {
+      "src": "files/slides/biochem-steroids/39.jpg",
+      "lec": "Steroid hormones",
+      "n": 39
+     }
+    ]
+   },
+   {
+    "q": "In women of reproductive age, with menstrual cycles:",
+    "options": [
+     "Oestrogen is predominant in the second part of the cycle",
+     "The rise in LH secretion is responsible for oestrogen secretion",
+     "Oestrogens are mainly of the oestrone type",
+     "Oestrogens are synthesised mainly by the ovary"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "Oestrogen is secreted alone in the first half.",
+     "The LH surge triggers progesterone secretion.",
+     "Oestradiol is the predominant oestrogen before menopause.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Before menopause the ovary makes most oestrogen, mainly oestradiol. Progesterone appears at ovulation, after the LH surge.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/09.jpg",
+      "lec": "Steroid hormones",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     },
+     {
+      "src": "files/slides/biochem-steroids/55.jpg",
+      "lec": "Steroid hormones",
+      "n": 55
+     }
+    ]
+   },
+   {
+    "q": "The following types of hormones are steroids:",
+    "options": [
+     "Glucocorticoids",
+     "Mineralocorticoids",
+     "Catecholamines",
+     "Androgens"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Catecholamines derive from phenylalanine.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The 4 types of steroid hormones are glucocorticoids, mineralocorticoids, androgens and female hormones.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/03.jpg",
+      "lec": "Steroid hormones",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "q": "Which molecule among the following is the precursor of steroid hormones:",
+    "options": [
+     "Pregnenolone",
+     "Progesterone",
+     "Tyrosine",
+     "Dehydroepiandrosterone"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Progesterone is a product of the common pathway.",
+     "Tyrosine gives thyroid hormones and catecholamines.",
+     "DHEA is an androgen precursor."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cholesterol 20-22 desmolase turns cholesterol into pregnenolone, the first common precursor of all steroids.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/03.jpg",
+      "lec": "Steroid hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-steroids/19.jpg",
+      "lec": "Steroid hormones",
+      "n": 19
+     }
+    ]
+   },
+   {
+    "q": "Oestradiol, E2:",
+    "options": [
+     "Is produced from testosterone",
+     "Protects bone against osteoporosis",
+     "Is the predominant oestrogen during menopause",
+     "Is the oestrogen secreted by the placenta"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "Oestrone predominates at 99% after menopause.",
+     "The feto-placental unit secretes oestriol."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Oestradiol comes from testosterone, predominates in women before menopause and protects bone.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/15.jpg",
+      "lec": "Steroid hormones",
+      "n": 15
+     },
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     },
+     {
+      "src": "files/slides/biochem-steroids/37.jpg",
+      "lec": "Steroid hormones",
+      "n": 37
+     }
+    ]
+   },
+   {
+    "q": "During pregnancy, there is a physiological increase in the synthesis of the following steroid hormones:",
+    "options": [
+     "Aldosterone",
+     "Testosterone",
+     "Progesterone"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Aldosterone is not listed among the hormones that rise.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pregnancy raises oestrogen and progesterone to maintain it, cortisol for mother and fetus, and testosterone as the precursor of oestrogen.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/38.jpg",
+      "lec": "Steroid hormones",
+      "n": 38
+     }
+    ]
+   },
+   {
+    "q": "The rise in cortisol during pregnancy meets the developmental needs of the following fetal organs:",
+    "options": [
+     "Liver",
+     "Heart",
+     "Kidney",
+     "Lung"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "The heart is not listed.",
+     "The kidney is not listed.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cortisol develops the glycogen function of the fetal liver and helps make pulmonary surfactant.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/43.jpg",
+      "lec": "Steroid hormones",
+      "n": 43
+     }
+    ]
+   },
+   {
+    "q": "The following hormones are steroid hormones:",
+    "options": [
+     "Cortisol",
+     "Cholesterol",
+     "Oestradiol",
+     "Testosterone"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Cholesterol is the precursor, not a hormone.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cortisol, aldosterone, testosterone, oestradiol and progesterone are the main steroid hormones, all derived from cholesterol.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/03.jpg",
+      "lec": "Steroid hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-steroids/04.jpg",
+      "lec": "Steroid hormones",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "The hormones secreted by the pituitary are:",
+    "options": [
+     "Corticotrophin, ACTH",
+     "Thyrotrophin-releasing hormone, TRH",
+     "Gonadotrophin-releasing hormone, GnRH",
+     "Luteinising hormone, LH",
+     "Follicle-stimulating hormone, FSH"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "TRH comes from the hypothalamus.",
+     "GnRH comes from the hypothalamus.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The hypothalamus releases CRF, TRH and GnRH, and the anterior pituitary answers with ACTH, TSH, FSH and LH.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/49.jpg",
+      "lec": "Steroid hormones",
+      "n": 49
+     },
+     {
+      "src": "files/slides/biochem-steroids/51.jpg",
+      "lec": "Steroid hormones",
+      "n": 51
+     },
+     {
+      "src": "files/slides/biochem-thyroid/17.jpg",
+      "lec": "Thyroid hormones",
+      "n": 17
+     }
+    ]
+   },
+   {
+    "q": "Pituitary luteinising hormone, LH, stimulates in the ovary the secretion of:",
+    "options": [
+     "Androgens",
+     "Progesterone",
+     "Oestrogens",
+     "Aldosterone"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "In the lecture LH acts on the gonads to give progesterone.",
+     "",
+     "FSH drives oestrogen secretion.",
+     "Aldosterone depends on the renin-angiotensin system."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "LH binds the gonads and allows progesterone secretion, while FSH allows oestrogen secretion.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/53.jpg",
+      "lec": "Steroid hormones",
+      "n": 53
+     },
+     {
+      "src": "files/slides/biochem-steroids/55.jpg",
+      "lec": "Steroid hormones",
+      "n": 55
+     }
+    ]
+   },
+   {
+    "q": "Cortisol:",
+    "options": [
+     "Is produced by the medullary cells of the adrenal",
+     "Allows the development of the glycogen function of the fetal liver",
+     "Is required for the formation of pulmonary surfactant in the fetus",
+     "Is broken down in the liver into cortisone once in the blood"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "It comes from the fascicular zone of the cortex.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cortisol is made in the fascicular zone, develops the fetal liver and lung, and is metabolised in the liver by 11 beta-dehydrogenase into cortisone.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/24.jpg",
+      "lec": "Steroid hormones",
+      "n": 24
+     },
+     {
+      "src": "files/slides/biochem-steroids/43.jpg",
+      "lec": "Steroid hormones",
+      "n": 43
+     }
+    ]
+   },
+   {
+    "q": "21-hydroxylase deficiency is responsible for:",
+    "options": [
+     "A tumour of the adrenal glands",
+     "Hypersecretion of ACTH",
+     "Hypersecretion of cortisol",
+     "Hypersecretion of aldosterone"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "Cortisol is low or absent.",
+     "Aldosterone is low or absent."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Without cortisol there is no feedback, ACTH rises, the cortex grows and makes androgens: the virilising adrenal tumour.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/27.jpg",
+      "lec": "Steroid hormones",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-steroids/28.jpg",
+      "lec": "Steroid hormones",
+      "n": 28
+     }
+    ]
+   },
+   {
+    "q": "Insulin:",
+    "options": [
+     "Activates triglyceride biosynthesis",
+     "Activates amino acid uptake by muscle",
+     "Activates the conversion of amino acids into glucose",
+     "Activates the conversion of glucose into fatty acids"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "It inhibits gluconeogenesis.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin stores energy: it activates triglyceride and fatty acid synthesis and amino acid uptake, and inhibits gluconeogenesis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/11.jpg",
+      "lec": "Insulin",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-insulin/12.jpg",
+      "lec": "Insulin",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Insulin secreted by the pancreas into the blood:",
+    "options": [
+     "Stays bound to C-peptide",
+     "Binds to the insulin receptor of pancreatic cells",
+     "Stimulates activation of the transcription of its own gene",
+     "Allows rapid restoration of its reserve in the pancreas"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "C-peptide is cleaved off and secreted alongside it.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "By an autocrine effect, released insulin binds its own receptor on the beta cell, activates its gene and quickly restores insulin reserves.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-insulin/09.jpg",
+      "lec": "Insulin",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "During its metabolism, insulin activates:",
+    "options": [
+     "Glycogenolysis",
+     "Glycolysis",
+     "Lipolysis",
+     "Protein anabolism"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "It inhibits glycogenolysis.",
+     "",
+     "It inhibits lipolysis.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin activates glycolysis, glycogenesis, lipogenesis and protein anabolism, and inhibits glycogenolysis, lipolysis and gluconeogenesis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-insulin/11.jpg",
+      "lec": "Insulin",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-insulin/12.jpg",
+      "lec": "Insulin",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "The structure of insulin includes:",
+    "options": [
+     "The A peptide",
+     "The B peptide",
+     "The G peptide",
+     "Three disulfide bridges"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "There is no G peptide.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin has a short A chain and a long B chain joined by 2 disulfide bridges, with a third inside chain A.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/05.jpg",
+      "lec": "Insulin",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "The most recent cardiac markers are:",
+    "options": [
+     "Troponins",
+     "Natriuretic peptides, BNP and NT-proBNP",
+     "Creatine kinase MB, CK-MB",
+     "Ultrasensitive C-reactive protein, CRPus"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "CK-MB is one of the old markers.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The new markers are troponins for acute coronary syndrome, BNP and NT-proBNP for heart failure, and ultrasensitive CRP for cardiovascular risk.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/02.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 2
+     },
+     {
+      "src": "files/slides/biochem-cardiac/05.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "Troponins:",
+    "options": [
+     "Are structural proteins of the contractile system of myocytes",
+     "Are made of three subunits",
+     "Can be detected by a hypersensitive assay in the blood within two hours of infarction pain",
+     "Can rise in the blood outside acute coronary syndrome",
+     "Are markers of chronic heart failure"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "BNP and NT-proBNP explore heart failure."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Troponins T, C and I regulate muscle contraction. The hypersensitive test turns positive 2 hours after chest pain, and troponin also rises in myocarditis or pericarditis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/06.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-cardiac/07.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-cardiac/08.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "B-type natriuretic peptides:",
+    "options": [
+     "Are cleavage products of a precursor, NT-proBNP",
+     "Are of two types, proBNP and BNP",
+     "Are mainly secreted by cardiomyocytes",
+     "Are secreted in fluid overload and rise in heart failure"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "The precursor is proBNP.",
+     "The two measured peptides are BNP and NT-proBNP.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cardiomyocytes cleave proBNP into BNP and NT-proBNP, which rise in heart failure with fluid overload.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "The following parameter is a marker of cardiovascular risk:",
+    "options": [
+     "Troponins",
+     "Natriuretic peptides, BNP and NT-proBNP",
+     "Creatine kinase MB, CK-MB",
+     "Ultrasensitive C-reactive protein, CRPus"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "Troponins diagnose acute coronary syndrome.",
+     "They diagnose heart failure.",
+     "CK-MB is an old infarction marker.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A low CRP that persists after inflammation settles signals cardiovascular risk, and only the ultrasensitive assay measures it.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/04.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-cardiac/12.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "The hypersensitive troponin test becomes positive after chest pain from myocardial infarction:",
+    "options": [
+     "From the second hour",
+     "From the fourth hour",
+     "From 24 hours",
+     "There is no link between myocardial infarction and the positivity of this test"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "That is the classic, non-hypersensitive test.",
+     "It is positive far earlier.",
+     "It is the test for early diagnosis of infarction."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The hypersensitive test detects troponin at very low levels 2 hours after the pain, the classic test only after 4 hours.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/06.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-cardiac/08.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "Natriuretic peptides, BNP and NT-proBNP, have the following effect:",
+    "options": [
+     "Diuretic",
+     "Vasoconstrictor",
+     "Aldosterone agonist",
+     "Anabolic on proteins"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "They are vasodilators.",
+     "They oppose the renin-angiotensin-aldosterone system.",
+     "They have no protein effect."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Natriuretic peptides are diuretic, natriuretic and vasodilator, opposing the renin-angiotensin-aldosterone-vasopressin system.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "Troponins:",
+    "options": [
+     "Are structural proteins of the contractile system of myocytes",
+     "Can be detected in the blood within two hours of infarction pain by a hypersensitive assay",
+     "Can rise in the blood outside acute coronary syndrome",
+     "Are markers of chronic heart failure"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "BNP and NT-proBNP explore heart failure."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Troponins regulate muscle contraction, turn positive 2 hours after the pain with the hypersensitive test, and also rise in myocarditis or pericarditis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/06.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-cardiac/07.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-cardiac/08.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "The urea cycle:",
+    "options": [
+     "Takes place in the kidney",
+     "Is a set of chemical reactions",
+     "Turns ammonia into urea",
+     "Is part of carbohydrate metabolism"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "It takes place in the liver.",
+     "",
+     "",
+     "It is part of protein metabolism."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The urea cycle is a set of reactions in the liver that turns toxic ammonia from protein breakdown into urea.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/10.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "A blood sample for bilirubin must be protected mainly from one factor, which is:",
+    "options": [
+     "The cold",
+     "Temperature",
+     "Light",
+     "Shaking",
+     "Contact with air"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Cold is not the main risk for bilirubin.",
+     "Temperature is not the main risk for bilirubin.",
+     "",
+     "Shaking causes haemolysis.",
+     "Air is not the main risk for bilirubin."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bilirubin is photo-oxidised in light, so the tube is protected, for example with aluminium foil, as soon as it is collected.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/36.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 36
+     }
+    ]
+   },
+   {
+    "q": "The aminotransferases, AST and ALT:",
+    "options": [
+     "Are two liver-specific enzymes",
+     "Are mainly intracellular",
+     "Assess the degree of cytolysis of liver tissue when it is damaged",
+     "Allow hepatocellular lesions to be followed",
+     "Their concentration rises more than in adults during the growth period in children"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "AST is not specific to the liver.",
+     "",
+     "",
+     "",
+     "That is true of alkaline phosphatase."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Transaminases are intracellular enzymes that rise with hepatocyte lysis, show its degree and let it be followed. AST is mainly in heart and muscle.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/20.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 20
+     },
+     {
+      "src": "files/slides/biochem-hepatic/22.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "q": "The enzymes that indicate hepatocellular necrosis are:",
+    "options": [
+     "Aspartate aminotransferase, AST",
+     "Alanine aminotransferase, ALT",
+     "Lactate dehydrogenase, LDH",
+     "Alkaline phosphatases, ALP",
+     "Gamma-glutamyl transferase, GGT"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "ALP explores cholestasis.",
+     "GGT explores cholestasis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cytolysis is explored by AST, ALT and LDH, which leak from damaged or dying cells.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/19.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 19
+     },
+     {
+      "src": "files/slides/biochem-hepatic/23.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 23
+     }
+    ]
+   },
+   {
+    "q": "Ammonium, NH4+, circulating in the blood:",
+    "options": [
+     "Is produced by most cells",
+     "Comes from carbohydrate metabolism",
+     "Can be toxic to the body",
+     "Is metabolised by the liver",
+     "Falls in hepatic insufficiency"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "It comes from protein catabolism.",
+     "",
+     "",
+     "It rises: the failing liver no longer converts it."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Ammonium comes from protein breakdown, is toxic to the brain and is eliminated only by the liver as urea.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/40.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 40
+     }
+    ]
+   },
+   {
+    "q": "Among the characteristics of bile:",
+    "options": [
+     "Its pH is acidic",
+     "It contains a pigment",
+     "It is made of cholesterol and phospholipids",
+     "It forms micelles with fat molecules",
+     "It neutralises gastric chyme"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "Bile pH is basic, 7.6 to 8.6.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bile contains bile acids, bilirubin, cholesterol, phospholipids, water and electrolytes. Its bicarbonates neutralise chyme and it forms micelles to digest fats.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/15.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "q": "The following proteins are synthesised by the liver:",
+    "options": [
+     "Albumin",
+     "Transferrin",
+     "Immunoglobulins",
+     "Clotting factors"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Immunoglobulins come from plasma cells.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The liver makes albumin, transport proteins such as transferrin, and clotting factors such as fibrinogen and prothrombin.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/11.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Among the roles of the liver, purifying the body of certain toxic molecules, such as:",
+    "options": [
+     "Conjugated bilirubin",
+     "Cholesterol",
+     "Medicines",
+     "Alcohol"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "The liver makes conjugated bilirubin from toxic free bilirubin.",
+     "Cholesterol is not a toxic molecule here.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The liver eliminates drugs and alcohol, and conjugates toxic free bilirubin.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/12.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Among the components of bile are:",
+    "options": [
+     "Bicarbonates",
+     "Uric acid",
+     "Bile acids",
+     "Cholesterol"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Uric acid is eliminated by the kidney.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bile contains bile acids, bilirubin, cholesterol, phospholipids, water and electrolytes, including bicarbonates.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/15.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "q": "A blood sample for bilirubin must be protected mainly from one factor, which is:",
+    "options": [
+     "The cold",
+     "Temperature",
+     "Light",
+     "Contact with air"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Cold is not the main risk for bilirubin.",
+     "Temperature is not the main risk for bilirubin.",
+     "",
+     "Air is not the main risk for bilirubin."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bilirubin is photo-oxidised in light, so the tube is protected as soon as it is collected.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/36.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 36
+     }
+    ]
+   },
+   {
+    "q": "The aminotransferases, AST and ALT:",
+    "options": [
+     "Are two liver-specific enzymes",
+     "Are mainly intracellular",
+     "Assess the degree of cytolysis of liver tissue when it is damaged",
+     "Allow the course of hepatocellular lesions to be followed"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "AST is not specific to the liver.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Transaminases are intracellular, rise with hepatocyte lysis, show its degree and let it be monitored.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/20.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 20
+     },
+     {
+      "src": "files/slides/biochem-hepatic/22.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "q": "Among the roles of bile in digestion:",
+    "options": [
+     "Promoting lipid absorption",
+     "Promoting carbohydrate absorption",
+     "Promoting protein absorption",
+     "Neutralising gastric chyme"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "Bile acts on fats.",
+     "Bile acts on fats.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bile neutralises acid chyme with bicarbonates and forms micelles needed to digest and absorb fats.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/15.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 15
+     },
+     {
+      "src": "files/slides/biochem-hepatic/16.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "The concentration of alkaline phosphatases, ALP, is physiologically higher in the blood in the following circumstances:",
+    "options": [
+     "In adults more than in children",
+     "In men more than in women",
+     "During growth",
+     "During pregnancy"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "Children have higher ALP.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ALP is higher in growing children, where the bone fraction predominates, rises from week 20 of pregnancy, and is higher in men than women.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/31.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 31
+     }
+    ]
+   },
+   {
+    "q": "The biological parameters whose serum rise points to cholestasis syndrome are:",
+    "options": [
+     "Lactate dehydrogenase, LDH",
+     "Alkaline phosphatases, ALP",
+     "Conjugated bilirubin",
+     "Gamma-glutamyl transferase, GGT"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "LDH explores cytolysis.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In cholestasis bile flows back into the blood: conjugated bilirubin rises and the membrane enzymes ALP and GGT are released.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/27.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-hepatic/28.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 28
+     }
+    ]
+   },
+   {
+    "q": "Transaminases rise significantly, especially in one of the following situations:",
+    "options": [
+     "Cholestasis",
+     "Acute hepatitis",
+     "Chronic hepatitis",
+     "Hepatocellular insufficiency"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "The rise is moderate in cholestasis.",
+     "",
+     "The rise is moderate in chronic hepatitis.",
+     "Insufficiency is explored by ammonium, albumin and clotting."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Large rises are seen in acute hepatitis, viral, toxic, drug-induced or ischaemic, and moderate ones in most other liver disorders.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/22.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "q": "Creatinine:",
+    "options": [
+     "Is a metabolic waste eliminated by the kidney",
+     "Reflects the glomerular filtration rate",
+     "Comes from the transformation of ammonium in the liver",
+     "Varies with the subject's muscle mass"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "That is urea. Creatinine comes from muscle creatine.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Creatinine is the catabolite of muscle creatine, reflects muscle mass and reflects glomerular filtration.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/05.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "The biological parameters that can be disturbed in chronic renal failure are:",
+    "options": [
+     "Thyroid hormones",
+     "Creatinine",
+     "Calcium",
+     "Phosphorus",
+     "Uric acid"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "They are not listed among renal failure disorders.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In chronic renal failure creatinine and uric acid rise, calcium falls and phosphate rises.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/05.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-renal/08.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-renal/11.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "The concentration of proteins in the urine, proteinuria:",
+    "options": [
+     "Its disturbance is the most common urinary anomaly",
+     "Its disturbance may be the only sign of kidney damage",
+     "Screening for its disturbance can be done with reagent strips",
+     "Its rise is physiological when permanent",
+     "It is pathological when below 150 mg per 24 hours"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "A permanent rise above 150 mg/24 h is pathological.",
+     "Below 150 mg per 24 hours is physiological."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Proteinuria is the most common urinary anomaly and may be the only sign of kidney damage. Strips screen it, and a 24-hour assay confirms it.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/13.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 13
+     }
+    ]
+   },
+   {
+    "q": "Urea:",
+    "options": [
+     "Is synthesised by the kidney",
+     "Is synthesised from ammonium",
+     "Its blood measurement is most often paired with that of creatinine",
+     "Its blood concentration varies with water intake",
+     "Its blood concentration varies with protein intake"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "Urea is made by the liver.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The liver makes urea from ammonia. Its level depends on filtration, but also on fluid intake and protein intake, and it is usually measured with creatinine.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/06.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "q": "Creatinine:",
+    "options": [
+     "Is a metabolic waste eliminated by the kidney",
+     "Varies with the subject's muscle mass",
+     "Reflects the glomerular filtration rate",
+     "Does not vary with age",
+     "Does not vary with sex"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Reference values differ for children and adults.",
+     "Men 9 to 12, women 6 to 11 mg/l."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Creatinine follows muscle mass and reflects glomerular filtration, and its reference values depend on age, sex, height and weight.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/05.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "Creatinine clearance:",
+    "options": [
+     "Is the volume of plasma half cleared of creatinine per unit of time",
+     "Estimates glomerular filtration",
+     "Depends on the individual's height",
+     "Depends on the individual's weight",
+     "Allows the degree of chronic renal failure to be assessed"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "The volume is totally cleared.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Clearance is the volume purified of a substance per unit of time. It is related to body surface, which takes size and weight into account, and grades chronic renal failure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/17.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-renal/19.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 19
+     },
+     {
+      "src": "files/slides/biochem-renal/21.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "The 24-hour urine volume, diuresis:",
+    "options": [
+     "Varies between 0.75 and 2 litres in a normal adult",
+     "Defines oliguria if below 0.1 litre per 24 hours",
+     "Falls physiologically when fluid intake is reduced",
+     "Can be very low in acute renal failure"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Below 0.1 l is anuria. Oliguria is below 0.6 l.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Normal diuresis is 0.75 to 2 litres. Oliguria, below 0.6 l, can be physiological after water restriction. Anuria, below 0.1 l, occurs in acute renal failure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/12.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Renal osteodystrophy in kidney disease:",
+    "options": [
+     "Occurs in chronic renal failure",
+     "Is linked to the inability to activate vitamin D",
+     "Shows as a disorder of calcium-phosphate balance",
+     "Shows as secondary hypoparathyroidism"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "It is secondary hyperparathyroidism."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The failing kidney no longer activates vitamin D. Calcium falls, phosphate and PTH rise, causing osteomalacia and secondary hyperparathyroidism.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/11.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Microalbuminuria:",
+    "options": [
+     "Refers to urinary albumin excretion at very low concentration, between physiological values and frank proteinuria",
+     "Is a sign of tubular kidney damage",
+     "Can correspond to a complication of diabetes",
+     "Always corresponds to intermittent proteinuria without associated kidney damage"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "It is a sign of glomerular damage.",
+     "",
+     "That describes functional proteinuria."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Microalbuminuria, 30 to 300 mg/24 h, signals glomerular damage and predicts nephropathies, as in diabetes.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/14.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "q": "Creatinine clearance:",
+    "options": [
+     "Allows renal failure to be assessed",
+     "Directly measures glomerular filtration",
+     "Is the volume of blood cleared of creatinine by the kidney per kilogram of weight",
+     "Depends on diuresis"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "It is per unit of time, related to body surface.",
+     "It is independent of diuresis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Creatinine clearance is independent of diuresis and directly measures glomerular filtration, so it grades renal failure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/18.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 18
+     },
+     {
+      "src": "files/slides/biochem-renal/19.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 19
+     }
+    ]
+   },
+   {
+    "q": "Uric acid:",
+    "options": [
+     "Its blood concentration does not vary with diet",
+     "Is a final catabolite of purine bases",
+     "Its blood concentration rises in renal failure",
+     "Is synthesised by the kidney"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "It varies with diet, age and the day-night cycle.",
+     "",
+     "",
+     "It is a purine catabolite, eliminated by the kidney."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Uric acid is the final catabolite of purines. It rises in renal failure and a purine-free diet is needed before the test.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/08.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "The parameters requested in the exploration of a lipid anomaly, ELA, are:",
+    "options": [
+     "Total cholesterol",
+     "Triglycerides",
+     "Low-density lipoproteins, LDL",
+     "Very low-density lipoproteins, VLDL"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "VLDL is not part of the lipid profile."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lipid profile includes serum appearance, triglycerides, total cholesterol, HDL cholesterol and LDL cholesterol.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/23.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 23
+     }
+    ]
+   },
+   {
+    "q": "Lipoproteins circulating in the blood are made of:",
+    "options": [
+     "Triglycerides",
+     "Free cholesterol",
+     "Esterified cholesterol",
+     "Phospholipids",
+     "Albumin"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Albumin is a separate transport protein."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The core holds triglycerides and cholesterol esters. The outer layer holds phospholipids, free cholesterol and apoproteins.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/05.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "Triglycerides in the body:",
+    "options": [
+     "Can come from food",
+     "Can come from glucose metabolism",
+     "Are the energy storage form in adipose tissue",
+     "Are abundant in chylomicrons",
+     "Can be synthesised from cholesterol"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "They come from glycerol and fatty acids."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Triglycerides come from food or from sugars and alcohol through acetyl-CoA. They store energy in adipocytes, and chylomicrons are the richest in them.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/06.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-lipids/11.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Cholesterol in the body is:",
+    "options": [
+     "Mostly of hepatic origin",
+     "Mostly of dietary origin",
+     "A structural element of cell membranes",
+     "At the origin of steroid hormone synthesis",
+     "A component of bile"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Only 1/3 comes from food.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Two thirds of cholesterol is made by the liver. It builds cell membranes, gives steroid hormones and bile acids, and is eliminated in bile.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/07.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "The classes of lipoproteins are:",
+    "options": [
+     "Apoproteins",
+     "Chylomicrons",
+     "Very low density lipoproteins, VLDL",
+     "Low density lipoproteins, LDL",
+     "High density lipoproteins, HDL"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "Apoproteins are proteins inside lipoproteins.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "There are 4 classes of lipoproteins: chylomicrons, VLDL, LDL and HDL.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/10.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "A clear serum appearance can correspond to:",
+    "options": [
+     "Normal lipid concentrations",
+     "Hypercholesterolaemia",
+     "Excess chylomicrons",
+     "Excess VLDL"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "Chylomicrons give a milky serum or a creamy layer.",
+     "VLDL gives a cloudy, opalescent serum."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A clear serum is normal but does not exclude hypercholesterolaemia. Chylomicrons make it milky and VLDL cloudy.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/25.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 25
+     }
+    ]
+   },
+   {
+    "q": "Among the roles of calcium:",
+    "options": [
+     "The mineral load of the skeleton",
+     "Enzyme function",
+     "Membrane transport of molecules",
+     "Blood clotting",
+     "Energy storage as ATP"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Energy storage as ATP is a role of phosphorus."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcium builds the skeleton and is vital for neuromuscular excitability, enzymes, membrane transport, hormone action and clotting.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/03.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "q": "The concentration of calcium in the blood, calcaemia:",
+    "options": [
+     "Can be disturbed in chronic renal failure",
+     "Can be clinically meaningful when interpreted with phosphorus, phosphataemia",
+     "Helps assess the state of the bones",
+     "Helps assess the activity of the parathyroid glands",
+     "Can be disturbed by hyperglycaemia"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Glucose does not change calcium."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In chronic renal failure calcium and phosphate are measured routinely to assess the bones and the parathyroid glands.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/20.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 20
+     },
+     {
+      "src": "files/slides/biochem-renal/11.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Measuring calcium and phosphorus in chronic renal failure:",
+    "options": [
+     "May show disturbance",
+     "Is useful to assess the state of the bones",
+     "Is done to assess the activity of the thyroid gland",
+     "Usually finds high calcium",
+     "Usually finds low phosphate"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "It assesses the parathyroid glands.",
+     "Calcium usually falls.",
+     "Phosphate usually rises."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The failing kidney no longer activates vitamin D: calcium falls, phosphate and PTH rise, and bone osteodystrophy follows.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/11.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "The three main hormones regulating calcium-phosphate balance are:",
+    "options": [
+     "Parathyroid hormone",
+     "Alkaline phosphatases",
+     "Creatine kinase",
+     "Calcitonin",
+     "Calcitriol"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "ALP is an enzyme, not a hormone.",
+     "CK is a muscle enzyme.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcium-phosphate balance is regulated by PTH, calcitriol and calcitonin acting on intestine, bone and kidney.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/13.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 13
+     }
+    ]
+   },
+   {
+    "q": "Calcitriol, 1,25-dihydroxycholecalciferol:",
+    "options": [
+     "Is the most active metabolite of vitamin D",
+     "Is the form of vitamin D that has been processed by the liver and the kidney",
+     "Increases intestinal absorption of calcium and phosphorus",
+     "Is a hypercalcaemic hormone",
+     "Is a hypophosphataemic hormone"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "It is hyperphosphataemic."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Vitamin D3 is hydroxylated in the liver then the kidney into calcitriol, which raises intestinal and renal uptake of calcium and phosphorus.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/18.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 18
+     }
+    ]
+   },
+   {
+    "q": "The organs where vitamin D3 hydroxylation takes place:",
+    "options": [
+     "The skin",
+     "The liver",
+     "The kidney",
+     "The small intestine"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "The skin makes vitamin D3 but does not hydroxylate it.",
+     "",
+     "",
+     "The intestine is a target, not a site of hydroxylation."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The first hydroxylation is in the liver, the second in the kidney.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/18.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 18
+     }
+    ]
+   },
+   {
+    "q": "Parathyroid hormone:",
+    "options": [
+     "Is synthesised by the parafollicular thyroid cells",
+     "Its N-terminal fragment carries the biological activity",
+     "Is a hypercalcaemic hormone",
+     "Is a hyperphosphataemic hormone"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Those make calcitonin. PTH comes from the parathyroid cells.",
+     "",
+     "",
+     "It is hypophosphataemic."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "PTH, 84 amino acids, is cleaved in the liver and kidney, and its N-terminal fragment carries all the activity. It raises calcium and lowers phosphate.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/15.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 15
+     },
+     {
+      "src": "files/slides/biochem-calcium/16.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "The sites regulating calcium-phosphate balance are:",
+    "options": [
+     "The skeleton",
+     "The intestine",
+     "The kidney",
+     "The thyroid"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "The thyroid makes calcitonin but is not a site of action."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The three hormones act on three organs: intestine, bone and kidney.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/04.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-calcium/13.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 13
+     }
+    ]
+   },
+   {
+    "q": "A change in one of the following parameters causes a change in blood calcium:",
+    "options": [
+     "Albumin",
+     "Glucose",
+     "Cholesterol",
+     "Iron"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Glucose does not change calcium.",
+     "Cholesterol does not change calcium.",
+     "Iron does not change calcium."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Half of serum calcium is bound to proteins, 80% of it to albumin, so any change in protein level changes calcium.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/06.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-calcium/21.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 21
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biochem-latifa-1",
+  "subject": "biochem",
+  "title": "Latifa copy: Pre-analytical phase",
+  "year": "2015-2023",
+  "note": "From the Latifa copy of past exams. The session is shown on each question. June 2021 and June 2023 came with official answers.",
+  "keyBy": "part",
+  "questions": [
+   {
+    "q": "While blood samples are being taken to the laboratory, the following are recommended:",
+    "options": [
+     "Keep the tubes lying down",
+     "Make sure the time between sampling and analysis does not exceed two hours",
+     "Keep the tubes at room temperature as long as possible",
+     "Reduce or avoid exposing the sample to daylight",
+     "Shake the blood sample hard after collection"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Tubes travel upright so the clot does not spread along the wall.",
+     "",
+     "If analysis is delayed, store at 4 to 8 degrees.",
+     "",
+     "Mix gently 5 to 10 times. Shaking lyses red cells."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Beyond 2 hours, glucose falls and potassium and transaminases rise. Bilirubin breaks down in daylight.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 54
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 56
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "The following sampling practices should be avoided to prevent haemolysis:",
+    "options": [
+     "Sampling with a vacuum system",
+     "Sampling from the smallest veins",
+     "Sampling with a syringe",
+     "Transporting the tubes upright",
+     "Placing the tourniquet as close as possible to the puncture point"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "The vacuum system is the recommended way.",
+     "",
+     "",
+     "Upright transport is the recommended position.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A tourniquet close to the puncture point, the turbulence of a syringe and small, distal veins all lyse red cells.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 58
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "These parameters can be abnormally high when the sample is haemolysed:",
+    "options": [
+     "Sodium",
+     "Chloride",
+     "Intracellular enzymes",
+     "Potassium",
+     "Glucose"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "Sodium is mainly extracellular.",
+     "Chloride is mainly extracellular.",
+     "",
+     "",
+     "Haemolysis does not release glucose."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Lysed red cells release their contents: potassium and intracellular enzymes.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 59
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Which parameter is most influenced by muscular exercise in the 12 hours before sampling?",
+    "options": [
+     "Creatinine",
+     "Albumin",
+     "Calcium",
+     "Creatine kinase",
+     "Bilirubin"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "Creatinine reflects muscle mass, not recent exercise.",
+     "Albumin varies only slightly after exercise.",
+     "Calcium varies only slightly after exercise.",
+     "",
+     "Bilirubin varies only slightly after exercise."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Creatine kinase, a muscle enzyme, was multiplied by 4 after a jog, which is why 12 hours of rest are advised before sampling.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/33.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 33
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Physiological changes can be seen during pregnancy:",
+    "options": [
+     "Acceleration of metabolic processes",
+     "A deficit in certain minerals",
+     "Enzyme induction",
+     "Blood haemodilution",
+     "Intravascular haemolysis"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Haemolysis is not a physiological change of pregnancy."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Hepatic metabolism speeds up and alkaline phosphatase rises. Proteins fall by haemodilution, and iron and ferritin fall to meet the fetus's needs.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/26.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 26
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 27
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "Regarding a sample that needs several different tubes:",
+    "options": [
+     "No recommendation is required about the order of tubes",
+     "Leave the samples that must be sterile for last",
+     "The citrate tube is the first to use among the anticoagulant tubes",
+     "Leave the heparin tube for last",
+     "Leave the EDTA tube for last"
+    ],
+    "answers": [
+     2,
+     4
+    ],
+    "notes": [
+     "The order must be respected to avoid carry-over of additives.",
+     "Blood cultures, the sterile samples, are taken first.",
+     "",
+     "Heparin comes before EDTA.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The order is dry tube, citrate, clot activator or gel, heparin, then EDTA, to avoid carry-over of additives between tubes.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 43
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/44.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 44
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "Pre-analytical non-conformities:",
+    "options": [
+     "Cause extra cost for society",
+     "Can lead to wrong analysis results",
+     "Carry no risk for the patient",
+     "Their management is the biologist's responsibility",
+     "Their management is a Moroccan legal requirement"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "They can delay care and add unnecessary tests.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Non-conformities waste about 25% of the sampling equipment budget. Managing them is required by the Moroccan GBEA, which is a law, and by ISO 15189.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/15.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 15
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/51.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 51
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/52.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 52
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "The parameters whose concentration can be influenced by haemolysis of a sample are:",
+    "options": [
+     "Lactate dehydrogenase, LDH",
+     "Sodium",
+     "Transaminases",
+     "Potassium",
+     "Glucose"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Sodium is mainly extracellular.",
+     "",
+     "",
+     "Haemolysis does not release glucose."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Haemolysis releases potassium and intracellular enzymes such as LDH and AST, which is 20 times more concentrated in red cells than in plasma.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 59
+     },
+     {
+      "src": "files/slides/biochem-hepatic/21.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 21
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "The concentration of certain biochemical parameters can vary in the collection tube in the following circumstances:",
+    "options": [
+     "The patient's fasting state",
+     "Quick transport to the laboratory",
+     "Pregnancy",
+     "Sampling with a syringe",
+     "Respecting the order of the collection tubes"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Delays beyond 2 hours are the problem.",
+     "",
+     "",
+     "Respecting the order prevents errors."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Not fasting makes the serum opalescent and raises lipids, pregnancy changes proteins, iron and ALP, and a syringe can lyse red cells.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/35.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 35
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 58
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "The pre-analytical phase:",
+    "options": [
+     "Is influenced only by the quality of the sampling equipment",
+     "Can account for about 70% of laboratory errors",
+     "Requires the patient to follow certain precautions before sampling",
+     "Is simple to manage",
+     "Good practice recommends writing certain clinical information on the prescription"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "Prescription, patient, procedure and transport also cause errors.",
+     "",
+     "",
+     "It is complex.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The pre-analytical phase is complex and causes about 68% of result errors. The clinician writes clinical information and the patient follows precautions.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/16.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 16
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/21.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 21
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/60.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 60
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Among the recommendations for good sampling practice:",
+    "options": [
+     "Tighten the tourniquet well",
+     "Place the tourniquet one centimetre from the sampling site",
+     "Release the tourniquet as early as possible after sampling",
+     "Do not transfer blood from one tube to another",
+     "Label the collection tubes immediately"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "It should not be too tight.",
+     "It goes 7 to 10 cm above the site.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The tourniquet goes 7 to 10 cm above the site, not too tight, released within 1 minute. Blood is never transferred and tubes are labelled straight after sampling.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/41.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 41
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 43
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/50.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 50
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "The factors that can cause haemolysis of a venous blood sample during collection:",
+    "options": [
+     "An agitated patient during sampling",
+     "Sampling with a syringe",
+     "Sampling from small veins",
+     "Equipment using a vacuum system, holder and needle",
+     "A very tight tourniquet"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "The vacuum system is recommended.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A tourniquet too tight, the turbulence of a syringe, and the patient's state, agitation or small veins, lyse red cells.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 58
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Among good blood sampling practices:",
+    "options": [
+     "Identify the tubes before sampling",
+     "Transfer blood from one tube to another if the amount collected is not enough",
+     "Respect the filling volume of the tubes",
+     "Use the collection tubes in a precise order",
+     "Take blood from the vein where the infusion is running"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "The lecture says not to label tubes before sampling, but straight after.",
+     "Never transfer blood between tubes.",
+     "",
+     "",
+     "Use the opposite arm."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The order of tubes and their filling volume must be respected, blood is never transferred, and tubes are labelled straight after sampling.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 43
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/47.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 47
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/49.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 49
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Among the stakeholders in the pre-analytical phase:",
+    "options": [
+     "The doctor",
+     "The patient",
+     "The sampling equipment",
+     "The brand of analysis instruments",
+     "The sample taken"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Instruments belong to the analytical phase.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The stakeholders are the doctor's prescription, the patient, the equipment, the sampling procedure, and the conservation and transport of the sample.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/18.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 18
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/19.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 19
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "The pre-analytical phase:",
+    "options": [
+     "Is simple",
+     "Has several steps before the biological sample is analysed",
+     "Can influence the quality of a sample before its analysis",
+     "Can be responsible for 68% of laboratory errors",
+     "Can create a risk for the patient"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "It is complex.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The pre-analytical phase covers every step before analysis, causes 68% of result errors, and leads to extra cost and above all risks for the patient.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/16.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 16
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/19.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 19
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "The factors that can distort the measurement of some biochemical parameters are:",
+    "options": [
+     "The patient's fasting time",
+     "Pregnancy",
+     "The in vitro diagnostic medical devices used",
+     "The order in which collection tubes are used",
+     "The delay in getting the sample to the laboratory"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Every pre-analytical step can cause an error: the patient's fasting, pregnancy, equipment that does not meet the norms, the order of tubes and the transport delay.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/19.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 19
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/37.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 37
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/38.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 38
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "The precautions for blood sampling in a patient with an infusion are:",
+    "options": [
+     "Stop the infusion and wait two minutes before sampling",
+     "Preferably sample from the infused arm",
+     "Preferably sample from the vein where the infusion runs",
+     "Restart the infusion as soon as possible after sampling",
+     "State the type of infusion on the analysis request"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Use the opposite arm.",
+     "That vein is contaminated by the infusion.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Sampling uses the opposite arm. If impossible, stop the infusion 2 minutes before, and it is restarted once the sample is taken. The prescription states the infusion and its type.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/28.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 28
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/48.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 48
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "Among good blood sampling practices:",
+    "options": [
+     "Always identify the tubes before sampling",
+     "Transfer blood from one tube to another if needed",
+     "Respect the filling volume",
+     "Place the tourniquet closest to the sampling point",
+     "Sample from the infusion site"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Tubes are labelled straight after sampling.",
+     "Never transfer blood between tubes.",
+     "",
+     "It goes 7 to 10 cm above the site.",
+     "Use the opposite arm."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The filling volume keeps the additive-to-blood ratio right, as 1 volume of citrate to 4 of blood.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/41.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 41
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/47.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 47
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/49.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 49
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "The pre-analytical phase:",
+    "options": [
+     "Starts from the prescription of the analysis",
+     "Ends when the result is given to the patient",
+     "Is complex",
+     "Concerns only the steps done at the patient's bedside",
+     "Does not influence the quality of the analysis result"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "It ends when the analysis starts.",
+     "",
+     "It includes the prescription and transport.",
+     "It causes 68% of errors."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The pre-analytical phase includes every step before the analysis, from the prescription to transport. It is complex.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/12.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 12
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/16.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 16
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/17.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 17
+     }
+    ],
+    "seen": "May-June 2019"
+   },
+   {
+    "q": "Among the causes of haemolysis:",
+    "options": [
+     "An agitated patient",
+     "Sampling with a syringe",
+     "Sampling from a small vein",
+     "Using the vacuum sampling system, holder and needle",
+     "A long transport time"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "The vacuum system is recommended.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Haemolysis comes from the tourniquet, the syringe, the patient's state and long transport or storage times.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 58
+     }
+    ],
+    "seen": "May-June 2019"
+   },
+   {
+    "q": "The pre-analytical factors that must be controlled are:",
+    "options": [
+     "The information given to the patient before sampling",
+     "The assay technique",
+     "The position in which the sample is kept during transport",
+     "The storage temperature of the samples",
+     "Exposure of the tube to bright light or sun"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "The technique belongs to the analytical phase.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The patient is informed of precautions, tubes travel upright, are kept cool if analysis is delayed and protected from light for bilirubin.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 54
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/55.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 55
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 56
+     }
+    ],
+    "seen": "May-June 2019"
+   },
+   {
+    "q": "The patient-related factors that can influence the result of a biological analysis are:",
+    "options": [
+     "The time of sampling",
+     "The way the tourniquet is placed",
+     "Pregnancy",
+     "Lying or sitting position during sampling",
+     "Stress"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "The tourniquet belongs to the sampling procedure.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cortisol and other hormones follow a day-night rhythm, pregnancy changes several parameters, posture changes proteins and calcium, and stress releases prolactin, adrenaline and cortisol.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/23.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 23
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/30.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 30
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/36.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 36
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Managing pre-analytical non-conformities:",
+    "options": [
+     "Is the biologist's responsibility",
+     "Is the prescribing doctor's responsibility",
+     "Is a requirement of the ISO 15189 norm",
+     "Is not a legal obligation",
+     "Aims to avoid wrong analysis results"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "It is the laboratory's job.",
+     "",
+     "The Moroccan GBEA is a law.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Managing non-conformities is required by the Moroccan GBEA and by ISO 15189. The laboratory sets acceptance and rejection criteria.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/52.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 52
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Among the recommendations for good sampling practice:",
+    "options": [
+     "Place the tourniquet as close as possible to the sampling site",
+     "Tighten the tourniquet well",
+     "Release the tourniquet as early as possible after sampling",
+     "Respect the order in which collection tubes are used",
+     "Label the collection tubes immediately"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "It goes 7 to 10 cm above the site.",
+     "It should not be too tight.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The tourniquet is released within 1 minute, tubes follow a precise order and are labelled straight after sampling.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/41.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 41
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 43
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/50.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 50
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "The recommendations for sampling a patient with an infusion are:",
+    "options": [
+     "Sample from the arm without the infusion",
+     "Sample from the vein where the infusion runs",
+     "Restart the infusion as soon as possible after sampling",
+     "State that the sample comes from an infusion site",
+     "State the type of infusion"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "That vein is contaminated.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Sampling uses the opposite arm. The infusion is stopped only for the sample, and the request states that the patient is infused and with what.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/28.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 28
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/48.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 48
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "Among the causes of haemolysis:",
+    "options": [
+     "An agitated patient",
+     "Sampling with a syringe",
+     "Sampling from a small vein",
+     "Using the vacuum sampling device, holder and needle",
+     "A short transport time"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "The vacuum system is recommended.",
+     "Long delays are the problem."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The syringe, small veins and an agitated patient lyse red cells.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 58
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "Among the recommendations for good sampling practice:",
+    "options": [
+     "Place the tourniquet as close as possible to the sampling site",
+     "Tighten the tourniquet well",
+     "Release the tourniquet as late as possible after sampling",
+     "Respect the order in which collection tubes are used",
+     "Label the collection tubes immediately"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "notes": [
+     "It goes 7 to 10 cm above the site.",
+     "It should not be too tight.",
+     "Release it within 1 minute.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Tubes follow a precise order and are labelled straight after sampling.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/41.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 41
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 43
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/50.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 50
+     }
+    ],
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "The recommendations for sampling a patient with an infusion are:",
+    "options": [
+     "Sample from the infused arm",
+     "Sample from the vein where the infusion runs",
+     "Restart the infusion as soon as possible after sampling",
+     "State that the sample comes from an infusion site",
+     "State the type of infusion"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "Use the opposite arm.",
+     "That vein is contaminated.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The infusion is stopped only for the sample, and the request states that the patient is infused and with what.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/28.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 28
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/48.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 48
+     }
+    ],
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "Among the causes of haemolysis:",
+    "options": [
+     "An agitated patient",
+     "Sampling with a syringe",
+     "Sampling from a small vein",
+     "Sampling with a holder and a needle",
+     "A long transport time"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "That is the recommended vacuum system.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The syringe, small veins, an agitated patient and long transport all lead to haemolysis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 58
+     }
+    ],
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "Regarding good sampling practice:",
+    "options": [
+     "Respect the conditions and limits of use of in vitro diagnostic medical devices",
+     "Check that the collected tubes conform",
+     "Identify the tubes before sampling",
+     "Do not transfer blood from one tube to another",
+     "Respect the filling volume of a tube"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "Tubes are labelled straight after sampling.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Equipment is used within its conditions and limits, blood is never transferred, the filling volume is respected and the sample is checked against the prescription.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/39.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 39
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/49.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 49
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/50.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 50
+     }
+    ],
+    "seen": "May 2016"
+   },
+   {
+    "q": "The order in which collection tubes are used must meet requirements:",
+    "options": [
+     "Start with the dry tube",
+     "Respect a set order for the anticoagulant tubes",
+     "The citrate tube is the first anticoagulant tube to use",
+     "The heparin tube is the last anticoagulant tube to use",
+     "Leave sterile samples, blood cultures, for last"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "EDTA comes after heparin.",
+     "Blood cultures are taken first."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The order is dry tube, citrate, clot activator or gel, heparin, then EDTA, to avoid carry-over of additives.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 43
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/44.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 44
+     }
+    ],
+    "seen": "May 2016"
+   },
+   {
+    "q": "The quality of an analysis result depends on:",
+    "options": [
+     "The equipment used",
+     "The delay in getting the sample to the laboratory",
+     "The position in which the sample is kept",
+     "The ambient temperature",
+     "The photosensitivity of the parameter measured"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Equipment, transport delay, tube position, temperature and light all act on the sample before analysis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/38.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 38
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 54
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/55.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 55
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "lec": "Pre-analytical phase",
+      "n": 56
+     }
+    ],
+    "seen": "May 2016"
+   }
+  ]
+ },
+ {
+  "id": "biochem-latifa-2",
+  "subject": "biochem",
+  "title": "Latifa copy: Thyroid hormones",
+  "year": "2015-2023",
+  "note": "From the Latifa copy of past exams. The session is shown on each question. June 2021 and June 2023 came with official answers.",
+  "keyBy": "part",
+  "questions": [
+   {
+    "q": "A 55-year-old woman, recently menopausal and on insulin for diabetes since childhood, has general fatigue, worsening insomnia, palpitations and a finger tremor that has grown over 4 months. Tendon reflexes are brisk and she has a mild exophthalmos. Free T4 = 66 pg/mL, normal 6.5 to 20. TSH = 0.03 mU/L, normal 0.4 to 4. This result points to:",
+    "options": [
+     "Hyperthyroidism of central origin",
+     "Hyperthyroidism of peripheral origin",
+     "Hypothyroidism of central origin",
+     "Hypothyroidism of peripheral origin",
+     "Euthyroidism"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "A central cause would raise TSH.",
+     "",
+     "FT4 is high, not low.",
+     "FT4 is high, not low.",
+     "FT4 is three times the upper limit."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "FT4 is high, so this is hyperthyroidism. TSH is collapsed by the feedback of the excess hormone, so the problem is in the thyroid itself.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/17.jpg",
+      "lec": "Thyroid hormones",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-thyroid/36.jpg",
+      "lec": "Thyroid hormones",
+      "n": 36
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Same patient. Which disease do you think of first?",
+    "options": [
+     "Graves' disease",
+     "Hyperthyroidism of pregnancy",
+     "Hashimoto's thyroiditis",
+     "Thyroid cancer",
+     "Secreting pituitary adenoma"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "She is menopausal.",
+     "Hashimoto causes hypothyroidism.",
+     "Exophthalmos and the profile point to Graves' disease.",
+     "TSH would be high."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Graves' disease is the most common hyperthyroidism, mainly in postmenopausal women, autoimmune, with proptosis and tremor.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/26.jpg",
+      "lec": "Thyroid hormones",
+      "n": 26
+     },
+     {
+      "src": "files/slides/biochem-thyroid/30.jpg",
+      "lec": "Thyroid hormones",
+      "n": 30
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Same patient. Which test would you request to confirm it?",
+    "options": [
+     "Reverse T3",
+     "Anti-thyroperoxidase antibodies",
+     "Thyroglobulin",
+     "Anti-TSH receptor antibodies",
+     "Thyrocalcitonin"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "Reverse T3 is inactive and not diagnostic.",
+     "These point to Hashimoto.",
+     "Thyroglobulin does not confirm Graves'.",
+     "",
+     "Calcitonin explores calcium balance."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Graves' disease is caused by antibodies that stimulate the TSH receptor, so measuring them confirms the diagnosis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/30.jpg",
+      "lec": "Thyroid hormones",
+      "n": 30
+     },
+     {
+      "src": "files/slides/biochem-thyroid/36.jpg",
+      "lec": "Thyroid hormones",
+      "n": 36
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Same patient. The TSH value is explained by:",
+    "options": [
+     "The positive feedback of thyroid hormones",
+     "The thyroid cancer",
+     "The diabetes",
+     "A secreting pituitary adenoma",
+     "The negative feedback of thyroid hormones"
+    ],
+    "answers": [
+     4
+    ],
+    "notes": [
+     "The feedback is negative.",
+     "There is no cancer here.",
+     "Diabetes does not lower TSH.",
+     "That would raise TSH.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "High thyroid hormone levels exert negative feedback on the hypothalamus and pituitary, so TSH collapses.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/17.jpg",
+      "lec": "Thyroid hormones",
+      "n": 17
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Tetraiodothyronine or thyroxine, T4:",
+    "options": [
+     "Is the main thyroid hormone secreted by the thyroid follicles",
+     "Is the main thyroid hormone circulating in the blood",
+     "Circulates mainly in free form in the blood",
+     "Its free fraction is the biologically active one",
+     "Is the thyroid hormone to which target tissues are most sensitive"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Only a very small fraction is free.",
+     "",
+     "T3 is 10 times more active."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "T4 makes up 90% of secretion. It circulates bound to proteins, and its small free fraction is the active one.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/12.jpg",
+      "lec": "Thyroid hormones",
+      "n": 12
+     },
+     {
+      "src": "files/slides/biochem-thyroid/13.jpg",
+      "lec": "Thyroid hormones",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-thyroid/16.jpg",
+      "lec": "Thyroid hormones",
+      "n": 16
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "TSH:",
+    "options": [
+     "Is stimulated in hypothyroidism",
+     "Is secreted by the hypothalamus",
+     "Its structure has a beta subunit specific to other pituitary hormones",
+     "Binds to membrane receptors of adrenal cells",
+     "Activates all steps of thyroid hormone synthesis"
+    ],
+    "answers": [
+     0,
+     4
+    ],
+    "notes": [
+     "",
+     "TSH comes from the anterior pituitary.",
+     "The beta chain is specific to TSH and the alpha chain is shared.",
+     "It binds thyrocyte receptors.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A fall in T4 raises TRH and TSH. TSH, from the anterior pituitary, activates every step from iodine uptake to secretion.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/17.jpg",
+      "lec": "Thyroid hormones",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-thyroid/18.jpg",
+      "lec": "Thyroid hormones",
+      "n": 18
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "Among the causes of cretinism:",
+    "options": [
+     "Hypothyroidism at birth",
+     "Cortisol deficiency",
+     "Congenital agenesis of the thyroid",
+     "Ectopic thyroid",
+     "Neck radiotherapy"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Cretinism comes from lack of thyroid hormone.",
+     "",
+     "",
+     "Radiotherapy causes hypothyroidism in adults."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Congenital agenesis or ectopia of the thyroid in fetal life deprives the developing nervous system of thyroid hormone, causing cretinism and dwarfism.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/35.jpg",
+      "lec": "Thyroid hormones",
+      "n": 35
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "The causes of cretinism are:",
+    "options": [
+     "Congenital agenesis of the thyroid",
+     "Adrenocortical insufficiency",
+     "Ectopic thyroid",
+     "Removal of the thyroid to treat a cancer",
+     "Neck radiotherapy"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Cretinism comes from lack of thyroid hormone.",
+     "",
+     "That gives post-surgical hypothyroidism in adults.",
+     "That gives post-radiotherapy hypothyroidism."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cretinism is congenital: agenesis or ectopia of the thyroid during fetal life.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/35.jpg",
+      "lec": "Thyroid hormones",
+      "n": 35
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "The causes of cretinism are:",
+    "options": [
+     "Congenital agenesis of the thyroid",
+     "Ectopic thyroid",
+     "Radiotherapy of the thyroid",
+     "Chemotherapy",
+     "Thyroid surgery"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "That gives post-radiotherapy hypothyroidism.",
+     "Chemotherapy is not a cause.",
+     "That gives post-surgical hypothyroidism."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cretinism is congenital: agenesis or ectopia of the thyroid during fetal life.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/35.jpg",
+      "lec": "Thyroid hormones",
+      "n": 35
+     }
+    ],
+    "seen": "Resit 2017-2018, Resit June 2017"
+   },
+   {
+    "q": "The antibodies present in Hashimoto's disease are:",
+    "options": [
+     "Anti-TSH receptor antibodies",
+     "Anti-thyroperoxidase antibodies",
+     "Anti-thyroid microsome antibodies",
+     "Anti-thyroglobulin antibodies",
+     "Antibodies causing hyperthyroidism"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "These cause Graves' disease.",
+     "",
+     "",
+     "",
+     "Hashimoto causes hypothyroidism."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Hashimoto's thyroiditis is autoimmune, with antibodies against thyroglobulin, microsomes and peroxidase.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/34.jpg",
+      "lec": "Thyroid hormones",
+      "n": 34
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "The antibodies present in Hashimoto's disease are:",
+    "options": [
+     "Anti-TSH receptor antibodies",
+     "Anti-thyroid hormone antibodies",
+     "Anti-thyroglobulin antibodies",
+     "Anti-thyroid microsome antibodies",
+     "Anti-thyroperoxidase antibodies"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "These cause Graves' disease.",
+     "These are not the markers of Hashimoto.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Hashimoto's thyroiditis is autoimmune, with antibodies against thyroglobulin, microsomes and peroxidase.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/34.jpg",
+      "lec": "Thyroid hormones",
+      "n": 34
+     }
+    ],
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "The autoantibodies that confirm an autoimmune thyroid disease are:",
+    "options": [
+     "Anti-thyroglobulin antibodies",
+     "Anti-iodide antibodies",
+     "Anti-iodothyronine antibodies",
+     "Anti-microsome antibodies",
+     "Anti-thyroperoxidase antibodies"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Iodide is not an autoantibody target.",
+     "They are not used for diagnosis.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Autoimmune thyroiditis is confirmed by anti-thyroglobulin, anti-microsomal and anti-peroxidase antibodies.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/34.jpg",
+      "lec": "Thyroid hormones",
+      "n": 34
+     },
+     {
+      "src": "files/slides/biochem-thyroid/36.jpg",
+      "lec": "Thyroid hormones",
+      "n": 36
+     }
+    ],
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "Among the mechanisms behind each disease, which statements are right?",
+    "options": [
+     "Anti-TSH receptor antibodies in Hashimoto's thyroiditis",
+     "A mutated TSH receptor in hyperthyroidism of pregnancy",
+     "Anti-thyroglobulin antibodies in Graves' disease",
+     "Anti-TPO antibodies in Hashimoto's disease",
+     "Anti-thyroid microsome antibodies in Graves' disease"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "These cause Graves' disease.",
+     "",
+     "These mark Hashimoto.",
+     "",
+     "These mark Hashimoto."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Graves' disease comes from anti-TSH receptor antibodies, Hashimoto from anti-thyroglobulin, anti-microsomal and anti-TPO antibodies, and pregnancy hyperthyroidism from a TSH receptor that binds hCG.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/30.jpg",
+      "lec": "Thyroid hormones",
+      "n": 30
+     },
+     {
+      "src": "files/slides/biochem-thyroid/31.jpg",
+      "lec": "Thyroid hormones",
+      "n": 31
+     },
+     {
+      "src": "files/slides/biochem-thyroid/34.jpg",
+      "lec": "Thyroid hormones",
+      "n": 34
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Graves' disease is due to:",
+    "options": [
+     "Anti-TSH receptor antibodies",
+     "Anti-thyroglobulin antibodies",
+     "Anti-microsome antibodies",
+     "Anti-peroxidase antibodies",
+     "A mutation of the TSH receptor"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "These mark Hashimoto.",
+     "These mark Hashimoto.",
+     "These mark Hashimoto.",
+     "That causes pregnancy hyperthyroidism."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Antibodies shaped like TSH bind and continuously stimulate the TSH receptor.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/30.jpg",
+      "lec": "Thyroid hormones",
+      "n": 30
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "Hyperthyroidism of pregnancy is due to:",
+    "options": [
+     "A mutation of the TSH receptor",
+     "Anti-TSH receptor antibodies",
+     "TSH receptor antagonists",
+     "Absence of the TSH receptor",
+     "A TSH receptor that responds to hCG"
+    ],
+    "answers": [
+     0,
+     4
+    ],
+    "notes": [
+     "",
+     "These cause Graves' disease.",
+     "Antagonists would lower thyroid function.",
+     "Absence would cause hypothyroidism.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A mutated TSH receptor also binds hCG, which rises in pregnancy. When hCG falls at the end of pregnancy, the hyperthyroidism disappears.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/31.jpg",
+      "lec": "Thyroid hormones",
+      "n": 31
+     }
+    ],
+    "seen": "May 2017, Resit 2015-2016"
+   },
+   {
+    "q": "Thyroid hormones:",
+    "options": [
+     "Bind to plasma proteins as soon as they are released",
+     "FT3 has an intranuclear receptor",
+     "Measuring their free fractions, FT4 and FT3, is of great diagnostic value",
+     "Are active when bound to proteins",
+     "FT3 has greater affinity for peripheral cell receptors than FT4"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Bound hormones are inactive.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroid hormones bind transport proteins straight after secretion, and only the small free fraction is active and diagnostic. T3 binds peripheral and nuclear receptors with very high affinity.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/13.jpg",
+      "lec": "Thyroid hormones",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-thyroid/14.jpg",
+      "lec": "Thyroid hormones",
+      "n": 14
+     },
+     {
+      "src": "files/slides/biochem-thyroid/16.jpg",
+      "lec": "Thyroid hormones",
+      "n": 16
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Thyroid hormones:",
+    "options": [
+     "Bind to plasma proteins as soon as they are released",
+     "Are active when bound to proteins",
+     "Measuring the concentration of the free fractions is of great diagnostic value",
+     "T4 has greater affinity for peripheral cell receptors than T3",
+     "T3 has an intranuclear receptor, or T3 can activate DNA transcription"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Bound hormones are inactive.",
+     "",
+     "T3 has the very high affinity.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Hormones bind proteins at secretion and only the free fraction acts. T3 binds nuclear receptors and drives gene transcription.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/13.jpg",
+      "lec": "Thyroid hormones",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-thyroid/14.jpg",
+      "lec": "Thyroid hormones",
+      "n": 14
+     },
+     {
+      "src": "files/slides/biochem-thyroid/16.jpg",
+      "lec": "Thyroid hormones",
+      "n": 16
+     }
+    ],
+    "seen": "May 2017, Resit 2015-2016"
+   },
+   {
+    "q": "The steps of thyroid hormone biosynthesis include:",
+    "options": [
+     "Uptake of iodine by passive transport",
+     "Formation and storage of thyroglobulin",
+     "Iodination of the tyrosine groups of thyroglobulin",
+     "Recycling of iodine from mono- and diiodotyrosines, MIT and DIT",
+     "Release of the hormones MIT and DIT into the blood"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "Uptake is active.",
+     "",
+     "",
+     "",
+     "Only T3, T4 and reverse T3 are released."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroglobulin is stored in the colloid, its tyrosines are iodinated by TPO, and deiodinase recycles the iodine of MIT and DIT.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/08.jpg",
+      "lec": "Thyroid hormones",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-thyroid/11.jpg",
+      "lec": "Thyroid hormones",
+      "n": 11
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "The steps of thyroid hormone biosynthesis include:",
+    "options": [
+     "Uptake of iodine by passive transport",
+     "Formation and storage of thyroglobulin",
+     "Iodination of the tyrosine groups of thyroglobulin",
+     "Recycling of iodine in the thyrocytes",
+     "Secretion of the hormones MIT, DIT, T3 and T4"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "Uptake is active.",
+     "",
+     "",
+     "",
+     "MIT and DIT are not secreted."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroglobulin is stored in the colloid, its tyrosines are iodinated, and deiodinase recycles iodine from MIT and DIT inside the thyrocyte.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/08.jpg",
+      "lec": "Thyroid hormones",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-thyroid/11.jpg",
+      "lec": "Thyroid hormones",
+      "n": 11
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "The steps of thyroid hormone biosynthesis include:",
+    "options": [
+     "Formation and storage of thyroglobulin",
+     "Uptake of active iodine by the thyrocytes",
+     "Iodination of the tyrosine groups of thyroglobulin",
+     "Endocytosis of iodinated thyroglobulin",
+     "Secretion of MIT, DIT, T3 and T4"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Thyrocytes take up iodide, which is activated inside.",
+     "",
+     "",
+     "MIT and DIT are not secreted."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Iodide is taken up and activated by TPO, thyroglobulin is iodinated, then taken back by endocytosis into lysosomes that free T3 and T4.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/06.jpg",
+      "lec": "Thyroid hormones",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-thyroid/11.jpg",
+      "lec": "Thyroid hormones",
+      "n": 11
+     }
+    ],
+    "seen": "May 2016"
+   },
+   {
+    "q": "Thyroid hormone synthesis:",
+    "options": [
+     "Needs an amino acid, thyronine",
+     "Requires binding of iodine to amino acids",
+     "Needs their prior formation on thyroglobulin",
+     "Uses monoiodotyrosine and diiodotyrosine as precursors",
+     "Involves thyroid peroxidases"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "The amino acid needed is tyrosine. Thyronine is formed from two tyrosines.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "TPO binds iodine to the tyrosines of thyroglobulin, forming MIT and DIT, then couples them into T3 and T4 while still on thyroglobulin.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/07.jpg",
+      "lec": "Thyroid hormones",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-thyroid/10.jpg",
+      "lec": "Thyroid hormones",
+      "n": 10
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Among the peripheral biological actions of thyroid hormones:",
+    "options": [
+     "Increased heat production",
+     "Acceleration of basal metabolism",
+     "Increased lipogenesis",
+     "Increased synthesis of various RNAs",
+     "Synergistic action with growth hormone"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "They increase lipolysis.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroid hormones raise heat production and basal metabolism, drive gene transcription through T3 nuclear receptors and act with GH on bone.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/16.jpg",
+      "lec": "Thyroid hormones",
+      "n": 16
+     },
+     {
+      "src": "files/slides/biochem-thyroid/23.jpg",
+      "lec": "Thyroid hormones",
+      "n": 23
+     },
+     {
+      "src": "files/slides/biochem-thyroid/24.jpg",
+      "lec": "Thyroid hormones",
+      "n": 24
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Among the biological actions of thyroid hormones:",
+    "options": [
+     "Calorigenic effect",
+     "Molecular mechanisms",
+     "Increased number of adrenergic receptors in blood vessels",
+     "Influence on tissue growth and development",
+     "Decreased basal metabolism"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "They accelerate basal metabolism."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroid hormones produce heat, act on genes at the cellular level, raise vascular adrenergic receptors and are essential for the development of all cells.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/16.jpg",
+      "lec": "Thyroid hormones",
+      "n": 16
+     },
+     {
+      "src": "files/slides/biochem-thyroid/22.jpg",
+      "lec": "Thyroid hormones",
+      "n": 22
+     },
+     {
+      "src": "files/slides/biochem-thyroid/23.jpg",
+      "lec": "Thyroid hormones",
+      "n": 23
+     },
+     {
+      "src": "files/slides/biochem-thyroid/24.jpg",
+      "lec": "Thyroid hormones",
+      "n": 24
+     }
+    ],
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "The biological actions of thyroid hormones are:",
+    "options": [
+     "Development of the skeletal system",
+     "Development of the nervous system",
+     "Development of reproductive functions",
+     "Stabilisation of blood pressure",
+     "Regulation of basal metabolism"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroid hormones act on bone with GH, on neural development, on reproduction, on vascular adrenergic receptors, stabilising blood pressure, and on basal metabolism.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/22.jpg",
+      "lec": "Thyroid hormones",
+      "n": 22
+     },
+     {
+      "src": "files/slides/biochem-thyroid/23.jpg",
+      "lec": "Thyroid hormones",
+      "n": 23
+     },
+     {
+      "src": "files/slides/biochem-thyroid/24.jpg",
+      "lec": "Thyroid hormones",
+      "n": 24
+     }
+    ],
+    "seen": "May 2016"
+   },
+   {
+    "q": "Among the biological actions of thyroid hormones:",
+    "options": [
+     "Development of the skeletal system",
+     "Development of the nervous system",
+     "Development of reproductive functions",
+     "Regulation of basal metabolism",
+     "No action on blood pressure"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "They increase vascular adrenergic receptors and stabilise blood pressure."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroid hormones act on bone, nervous system, reproduction and basal metabolism, and stabilise blood pressure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/22.jpg",
+      "lec": "Thyroid hormones",
+      "n": 22
+     },
+     {
+      "src": "files/slides/biochem-thyroid/23.jpg",
+      "lec": "Thyroid hormones",
+      "n": 23
+     },
+     {
+      "src": "files/slides/biochem-thyroid/24.jpg",
+      "lec": "Thyroid hormones",
+      "n": 24
+     }
+    ],
+    "seen": "June 2019, 2nd session, June 2018"
+   },
+   {
+    "q": "The amino acid whose iodination leads to thyroid hormone synthesis is:",
+    "options": [
+     "Tyrosine",
+     "Thyronine",
+     "Thyroxine",
+     "Thyroglobulin",
+     "Triiodothyronine"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Thyronine is formed from two tyrosines.",
+     "Thyroxine is T4, the hormone itself.",
+     "Thyroglobulin is the protein carrying the tyrosines.",
+     "Triiodothyronine is T3, the hormone itself."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Iodine binds the tyrosines of thyroglobulin, forming MIT and DIT.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     }
+    ],
+    "seen": "July 2020, June 2019, 2nd session, May 2017, Resit 2015-2016, July 2021"
+   },
+   {
+    "q": "The enzyme needed for iodination in the thyroid cell, turning iodides into active iodine, is:",
+    "options": [
+     "Peroxidase",
+     "Hydroxylase",
+     "Dehydrogenase",
+     "Osmolase",
+     "Isomerase"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Hydroxylases act in steroid and catecholamine synthesis.",
+     "Dehydrogenases act in steroid synthesis.",
+     "This enzyme does not exist.",
+     "Isomerase acts in steroid synthesis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroid peroxidase oxidises iodide into active iodine and binds it to thyroglobulin.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/06.jpg",
+      "lec": "Thyroid hormones",
+      "n": 6
+     }
+    ],
+    "seen": "July 2021, Resit 2015-2016"
+   },
+   {
+    "q": "The hormones secreted by the thyroid are:",
+    "options": [
+     "Monoiodotyrosine, MIT",
+     "Diiodotyrosine, DIT",
+     "Triiodothyronine, T3",
+     "Tetraiodothyronine, T4",
+     "Thyroxine-binding globulin, TBG"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "MIT stays in the thyrocyte.",
+     "DIT stays in the thyrocyte.",
+     "",
+     "",
+     "TBG is a transport protein made by the liver."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Only T3, T4 and inactive reverse T3 are secreted, and only T3 and T4 have a hormonal action.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/11.jpg",
+      "lec": "Thyroid hormones",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-thyroid/12.jpg",
+      "lec": "Thyroid hormones",
+      "n": 12
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Iodine in the body:",
+    "options": [
+     "Circulates in the blood as iodides",
+     "Enters the thyroid follicular cells passively",
+     "Is activated in the follicular cells",
+     "Undergoes the action of thyroid peroxidases in the follicular cells",
+     "Allows iodination of the tyrosine groups of thyroglobulin"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Uptake is active.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Iodide from food is taken up actively, oxidised by TPO into active iodine and bound to the tyrosines of thyroglobulin.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/06.jpg",
+      "lec": "Thyroid hormones",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     }
+    ],
+    "seen": "May 2016"
+   },
+   {
+    "q": "Tetraiodothyronine or thyroxine, T4:",
+    "options": [
+     "Is the main thyroid hormone secreted by the thyroid follicles",
+     "Is the main thyroid hormone circulating in the blood",
+     "Is converted to active T3 in peripheral cells",
+     "Circulates mainly in free form in the blood",
+     "Its free fraction is the biologically active one"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Only a very small fraction is free.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "T4 is 90% of secretion, circulates bound to proteins, and is converted to active T3 in peripheral cells by deiodinase.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/12.jpg",
+      "lec": "Thyroid hormones",
+      "n": 12
+     },
+     {
+      "src": "files/slides/biochem-thyroid/13.jpg",
+      "lec": "Thyroid hormones",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-thyroid/16.jpg",
+      "lec": "Thyroid hormones",
+      "n": 16
+     }
+    ],
+    "seen": "May 2016"
+   },
+   {
+    "q": "In diagnostic thyroid exploration, the two hormones measured first are:",
+    "options": [
+     "Ultrasensitive TSH",
+     "FT3",
+     "FT4",
+     "TRH",
+     "FT3 plus FT4"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "FT4 is the first-line thyroid hormone.",
+     "",
+     "TRH is not measured first-line.",
+     "FT4 alone is measured with TSH."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "FT4 makes the positive diagnosis of hyper- or hypothyroidism and ultrasensitive TSH locates the problem centrally or peripherally.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/36.jpg",
+      "lec": "Thyroid hormones",
+      "n": 36
+     }
+    ],
+    "seen": "June 2019, 2nd session, June 2018, Resit June 2017"
+   },
+   {
+    "q": "TSH:",
+    "options": [
+     "Is a glycoprotein secreted by the pituitary",
+     "Is made of 2 subunits, alpha which is specific and beta which is shared by glycoprotein hormones",
+     "Binds to the membrane receptors of thyroid cells",
+     "Stimulates the effectors adenylate cyclase and phospholipase C",
+     "Activates every step of iodine metabolism, from uptake to hormone secretion"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "It is the reverse: alpha is shared, beta is specific.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "TSH is an anterior pituitary glycoprotein with a shared alpha chain and a specific beta chain. It binds thyrocyte receptors and activates every step of synthesis. Its receptor signals through adenylate cyclase and phospholipase C, which is not in this year's lecture.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/17.jpg",
+      "lec": "Thyroid hormones",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-thyroid/18.jpg",
+      "lec": "Thyroid hormones",
+      "n": 18
+     }
+    ],
+    "seen": "Resit June 2017, variant in June 2019, 2nd session"
+   },
+   {
+    "q": "The hormones secreted by the hypothalamus are:",
+    "options": [
+     "Corticotrophin, ACTH",
+     "Corticoliberin, CRH",
+     "Thyroliberin, TRH",
+     "Thyrotrophin, TSH",
+     "Follicle-stimulating hormone, FSH"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "ACTH comes from the pituitary.",
+     "",
+     "",
+     "TSH comes from the pituitary.",
+     "FSH comes from the pituitary."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The hypothalamus releases the releasing hormones CRF, TRH and GnRH, and the pituitary answers with the stimulins.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/17.jpg",
+      "lec": "Thyroid hormones",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-steroids/49.jpg",
+      "lec": "Steroid hormones",
+      "n": 49
+     }
+    ],
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "The stimulins secreted by the pituitary are:",
+    "options": [
+     "Thyroliberin, TRH",
+     "Corticotrophin, ACTH",
+     "Luteinising hormone, LH",
+     "Thyrotrophin, TSH",
+     "Follicle-stimulating hormone, FSH"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "TRH comes from the hypothalamus.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The anterior pituitary secretes the stimulins ACTH, TSH, FSH and LH in response to hypothalamic releasing hormones.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/18.jpg",
+      "lec": "Thyroid hormones",
+      "n": 18
+     },
+     {
+      "src": "files/slides/biochem-steroids/51.jpg",
+      "lec": "Steroid hormones",
+      "n": 51
+     }
+    ],
+    "seen": "May 2016"
+   },
+   {
+    "q": "The stimulins secreted by the pituitary are:",
+    "options": [
+     "Corticotrophin, ACTH",
+     "Thyroliberin, TRH",
+     "Gonadoliberin, GnRH",
+     "Luteinising hormone, LH",
+     "Follicle-stimulating hormone, FSH"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "TRH comes from the hypothalamus.",
+     "GnRH comes from the hypothalamus.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The anterior pituitary secretes ACTH, TSH, FSH and LH. TRH and GnRH are hypothalamic.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/49.jpg",
+      "lec": "Steroid hormones",
+      "n": 49
+     },
+     {
+      "src": "files/slides/biochem-steroids/51.jpg",
+      "lec": "Steroid hormones",
+      "n": 51
+     }
+    ],
+    "seen": "May 2017"
+   }
+  ]
+ },
+ {
+  "id": "biochem-latifa-3",
+  "subject": "biochem",
+  "title": "Latifa copy: Steroid hormones",
+  "year": "2015-2023",
+  "note": "From the Latifa copy of past exams. The session is shown on each question. June 2021 and June 2023 came with official answers.",
+  "keyBy": "part",
+  "questions": [
+   {
+    "q": "The following hormones are steroid hormones:",
+    "options": [
+     "Cortisol",
+     "Cholesterol",
+     "Aldosterone",
+     "Oestradiol",
+     "Pregnenolone"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Cholesterol is the precursor, not a hormone.",
+     "",
+     "",
+     "Pregnenolone is the first common precursor, not a hormone."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cortisol, aldosterone, testosterone, oestradiol and progesterone are steroid hormones. Cholesterol and pregnenolone are their precursors.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/03.jpg",
+      "lec": "Steroid hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-steroids/04.jpg",
+      "lec": "Steroid hormones",
+      "n": 4
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Regarding steroid hormones:",
+    "options": [
+     "They derive from the metabolism of triglycerides",
+     "The ovary is the main oestrogen-producing organ in the first trimester of pregnancy",
+     "The main action of aldosterone is in the kidney",
+     "Some are synthesised by the cells of three different layers of the adrenal",
+     "Oestrogen synthesis needs androgen molecules"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "They all derive from cholesterol.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In the 1st trimester the corpus luteum makes oestrogen under hCG. Aldosterone acts on the distal tubule. The three cortical zones make different steroids. Oestrogens come only from androgens.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/07.jpg",
+      "lec": "Steroid hormones",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     },
+     {
+      "src": "files/slides/biochem-steroids/39.jpg",
+      "lec": "Steroid hormones",
+      "n": 39
+     },
+     {
+      "src": "files/slides/biochem-steroids/44.jpg",
+      "lec": "Steroid hormones",
+      "n": 44
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "A mother brings her 16-year-old daughter for primary amenorrhoea. The girl has male-pattern hair, and the mother lost two baby boys to infections. Abdominal and pelvic ultrasound shows a retroperitoneal tumour. Which disease do you suspect?",
+    "options": [
+     "Ovarian cancer",
+     "Tumour of the urinary tract",
+     "Colon cancer",
+     "Virilising adrenal tumour",
+     "Uterine cancer"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "The androgen excess, family history and retroperitoneal mass point to the adrenal.",
+     "It does not explain the virilisation.",
+     "It does not explain the virilisation.",
+     "",
+     "It does not explain the virilisation."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Primary amenorrhoea and virilisation in a girl, baby boys lost to salt-wasting crises and an adrenal mass point to congenital adrenal hyperplasia from 21-hydroxylase deficiency.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/27.jpg",
+      "lec": "Steroid hormones",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-steroids/28.jpg",
+      "lec": "Steroid hormones",
+      "n": 28
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Same patient. Which raised biological parameter lets you strongly suspect the disease?",
+    "options": [
+     "Cancer antigen 125, CA125",
+     "Oestradiol",
+     "Progesterone",
+     "Oestrone",
+     "17-hydroxyprogesterone"
+    ],
+    "answers": [
+     4
+    ],
+    "notes": [
+     "CA125 is an ovarian tumour marker.",
+     "Oestradiol is not the marker.",
+     "Progesterone is not the marker.",
+     "Oestrone is not the marker.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "21-hydroxylase deficiency blocks the pathway, so 17-hydroxyprogesterone accumulates and is diverted into DHEA and androgens.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/26.jpg",
+      "lec": "Steroid hormones",
+      "n": 26
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Steroid hormones:",
+    "options": [
+     "All derive from cholesterol",
+     "All go through a common step of their synthesis",
+     "Can be secreted by the gonads",
+     "Can be secreted by the adrenal cortex",
+     "Can be secreted by the adrenal medulla"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "The medulla secretes catecholamines."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "All steroids come from cholesterol through pregnenolone, in the adrenal cortex, the gonads and the placenta.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/03.jpg",
+      "lec": "Steroid hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-steroids/06.jpg",
+      "lec": "Steroid hormones",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-steroids/19.jpg",
+      "lec": "Steroid hormones",
+      "n": 19
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "Progesterone:",
+    "options": [
+     "Has an anti-oestrogen action in the mammary gland",
+     "Exerts negative feedback on luteinising hormone, LH",
+     "Increases the excitability of uterine smooth muscle during pregnancy",
+     "Prepares implantation of the embryo during pregnancy",
+     "Opposes the start of lactation during pregnancy"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "It decreases it.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In the uterus progesterone prepares implantation and calms smooth muscle in pregnancy. In the breast it is anti-oestrogenic and opposes lactogenesis. It brakes GnRH and LH.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/47.jpg",
+      "lec": "Steroid hormones",
+      "n": 47
+     },
+     {
+      "src": "files/slides/biochem-steroids/55.jpg",
+      "lec": "Steroid hormones",
+      "n": 55
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "21-hydroxylase deficiency shows as:",
+    "options": [
+     "A raised blood androgen concentration",
+     "A lowered blood cortisol concentration",
+     "A lowered blood ACTH concentration",
+     "Dehydration",
+     "Sexual ambiguity"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "ACTH rises, with no cortisol feedback.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cortisol and aldosterone fall and DHEA rises. Girls are born with ambiguous genitalia and dehydration crises resist rehydration.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/28.jpg",
+      "lec": "Steroid hormones",
+      "n": 28
+     },
+     {
+      "src": "files/slides/biochem-steroids/63.jpg",
+      "lec": "Steroid hormones",
+      "n": 63
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "The corticoliberin, CRF, test:",
+    "options": [
+     "Is a static test",
+     "Is a stimulation test",
+     "Is a suppression test",
+     "Is used to tell hypothalamic from pituitary adrenal insufficiency",
+     "Its interpretation is based on following ACTH concentrations"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "It is a dynamic stimulation test.",
+     "",
+     "It stimulates the pituitary.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "CRF is injected and ACTH is followed. A rise in ACTH means the pituitary works, so the cause is hypothalamic. No rise points to the pituitary. Dynamic tests are not in this year's lectures.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2022"
+   },
+   {
+    "q": "The organs that synthesise steroid hormones are:",
+    "options": [
+     "The liver",
+     "The adrenal medulla",
+     "The placenta",
+     "The gonads",
+     "The adrenal cortex"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "The liver degrades steroids.",
+     "The medulla secretes catecholamines.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The steroidogenic organs are the adrenal cortex, the gonads and the placenta.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/06.jpg",
+      "lec": "Steroid hormones",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-steroids/08.jpg",
+      "lec": "Steroid hormones",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-steroids/14.jpg",
+      "lec": "Steroid hormones",
+      "n": 14
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Regarding steroid hormones:",
+    "options": [
+     "The predominant pathway for glucocorticoid synthesis is that of 17alpha-hydroxypregnenolone",
+     "The main action of aldosterone is in the adrenal",
+     "Testicular androgen synthesis does not go through DHA",
+     "Androgens are precursors for oestrogen synthesis",
+     "The ovary is the main oestrogen-producing organ in the 3rd trimester of pregnancy"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Aldosterone acts on the kidney.",
+     "",
+     "",
+     "The feto-placental unit takes over from the 2nd trimester."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Glucocorticoids follow the 17alpha-hydroxypregnenolone pathway. Leydig cells make testosterone from progesterone and androstenedione, not DHEA. The key printed in the copy left out the androgen statement, but the lecture and the 2023 official key count it right.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/13.jpg",
+      "lec": "Steroid hormones",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-steroids/22.jpg",
+      "lec": "Steroid hormones",
+      "n": 22
+     },
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "The 11beta-hydroxylase of the adrenal cortex is responsible for the synthesis of:",
+    "options": [
+     "Glucocorticoids",
+     "Mineralocorticoids",
+     "Catecholamines",
+     "Insulin",
+     "Oestrogens"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "Catecholamines come from the medulla.",
+     "Insulin comes from the pancreas.",
+     "Oestrogens come from aromatases."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "11beta-hydroxylase gives cortisol and corticosterone, on the way to aldosterone.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/24.jpg",
+      "lec": "Steroid hormones",
+      "n": 24
+     },
+     {
+      "src": "files/slides/biochem-steroids/30.jpg",
+      "lec": "Steroid hormones",
+      "n": 30
+     }
+    ],
+    "seen": "June 2021, July 2020, June 2019, 2nd session, May 2017, official key in 2021"
+   },
+   {
+    "q": "Cortisol:",
+    "options": [
+     "Is produced in the reticular zone of the adrenal cortex",
+     "Has an anti-inflammatory action",
+     "Can be responsible for an adrenal tumour",
+     "Takes part in forming pulmonary surfactant in the fetus",
+     "Is broken down in the kidney into cortisone"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "It comes from the fascicular zone.",
+     "",
+     "",
+     "",
+     "It is broken down in the liver."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cortisol is anti-inflammatory and needed for fetal surfactant. When its synthesis is blocked, ACTH rises and causes the virilising adrenal tumour.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/24.jpg",
+      "lec": "Steroid hormones",
+      "n": 24
+     },
+     {
+      "src": "files/slides/biochem-steroids/27.jpg",
+      "lec": "Steroid hormones",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-steroids/42.jpg",
+      "lec": "Steroid hormones",
+      "n": 42
+     },
+     {
+      "src": "files/slides/biochem-steroids/43.jpg",
+      "lec": "Steroid hormones",
+      "n": 43
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "The following hormones are steroid hormones:",
+    "options": [
+     "Cortisol",
+     "Pregnenolone",
+     "Aldosterone",
+     "Testosterone",
+     "Oestradiol"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Pregnenolone is the precursor, not a hormone.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The main steroid hormones are cortisol, aldosterone, testosterone, oestradiol and progesterone. Pregnenolone is their precursor, as the 2023 official key counts it.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/03.jpg",
+      "lec": "Steroid hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-steroids/04.jpg",
+      "lec": "Steroid hormones",
+      "n": 4
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "The ovarian cells that synthesise steroid hormones are:",
+    "options": [
+     "Theca cells",
+     "Leydig cells",
+     "Granulosa cells",
+     "Sertoli cells",
+     "Differentiated cells with specific enzymes for their synthesis"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Leydig cells are in the testis.",
+     "",
+     "Sertoli cells are in the testis and help sperm mature.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Theca cells make androgens and granulosa cells turn them into oestradiol, each with its own enzymes.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/05.jpg",
+      "lec": "Steroid hormones",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-steroids/10.jpg",
+      "lec": "Steroid hormones",
+      "n": 10
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Addison's disease is a primary corticosteroid insufficiency. It is characterised biologically by:",
+    "options": [
+     "Decreased melanocyte-stimulating hormone, MSH",
+     "Decreased cortisol",
+     "Decreased aldosterone",
+     "Decreased adrenocorticotropic hormone, ACTH",
+     "Decreased urinary 17-hydroxysteroid and 17-ketosteroid metabolites"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "MSH rises, causing skin pigmentation.",
+     "",
+     "",
+     "ACTH rises in primary insufficiency.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In Addison's disease cortisol and aldosterone fall, potassium rises and ACTH and MSH rise. Their urinary metabolites fall with them.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/58.jpg",
+      "lec": "Steroid hormones",
+      "n": 58
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "The secretion of the following peripheral hormones is stimulated by pituitary hormones as follows:",
+    "options": [
+     "Progesterone is stimulated by LH",
+     "Oestradiol is stimulated by FSH",
+     "Cortisol is stimulated by CRF",
+     "Aldosterone is stimulated by ACTH",
+     "Adrenal androgens are stimulated by ACTH"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "CRF is hypothalamic. ACTH stimulates cortisol.",
+     "Aldosterone is regulated by the renin-angiotensin system.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "LH gives progesterone, FSH oestrogens, and ACTH cortisol and adrenal androgens. Aldosterone follows blood volume through the renin-angiotensin system.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/52.jpg",
+      "lec": "Steroid hormones",
+      "n": 52
+     },
+     {
+      "src": "files/slides/biochem-steroids/54.jpg",
+      "lec": "Steroid hormones",
+      "n": 54
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "The following hormones are steroid hormones:",
+    "options": [
+     "Cortisol",
+     "Cholesterol",
+     "Aldosterone",
+     "Oestradiol",
+     "Testosterone"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Cholesterol is the precursor, not a hormone.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cortisol, aldosterone, oestradiol and testosterone are steroid hormones derived from cholesterol.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/03.jpg",
+      "lec": "Steroid hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-steroids/04.jpg",
+      "lec": "Steroid hormones",
+      "n": 4
+     }
+    ],
+    "seen": "July 2020, Resit June 2017, Resit 2015-2016, May-June 2019"
+   },
+   {
+    "q": "In women of reproductive age, with menstrual cycles:",
+    "options": [
+     "Oestrogen predominates in the second part of the cycle",
+     "The LH surge is responsible for progesterone secretion",
+     "Progesterone exerts feedback on FSH",
+     "Oestrogens exert feedback on LH",
+     "Oestrogens are synthesised mainly by the ovary"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "Oestrogen is secreted alone in the first half.",
+     "",
+     "Progesterone brakes GnRH and LH.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Above a threshold, oestrogens exert positive feedback on the LH cells, causing the LH surge and ovulation, then progesterone secretion. Progesterone brakes GnRH and LH.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/09.jpg",
+      "lec": "Steroid hormones",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-steroids/55.jpg",
+      "lec": "Steroid hormones",
+      "n": 55
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "Primary hypogonadism in men is characterised by a concentration of:",
+    "options": [
+     "High FSH",
+     "Low LH",
+     "Low testosterone",
+     "High oestrogens",
+     "Low 17-ketosteroids"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "LH rises.",
+     "",
+     "Oestrogens are not part of this profile.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The testis fails, so testosterone and its urinary metabolites, the 17-ketosteroids, fall, and FSH and LH rise.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/66.jpg",
+      "lec": "Steroid hormones",
+      "n": 66
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "In exploring the adrenal cortex, the tests done are:",
+    "options": [
+     "TRH test",
+     "CRF test",
+     "Metopirone test",
+     "Synacthen test",
+     "Dexamethasone test"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "TRH explores the thyroid axis.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The adrenal cortex is explored by stimulation tests, CRF and Synacthen, an ACTH analogue, by the metopirone test and by dexamethasone suppression. Dynamic tests are not in this year's lectures.",
+    "extra": "Not in this year's lectures",
+    "seen": "May-June 2019"
+   },
+   {
+    "q": "The dynamic metopirone test:",
+    "options": [
+     "Is indicated in hypercorticism",
+     "Explores pituitary function",
+     "Blocks cortisol synthesis",
+     "Is interpreted by following ACTH",
+     "Stimulates aldosterone synthesis"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "It explores insufficiency and pituitary reserve.",
+     "",
+     "",
+     "",
+     "It blocks 11beta-hydroxylase, which aldosterone also needs."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Metopirone blocks 11beta-hydroxylase, so cortisol falls. A normal pituitary answers with a rise in ACTH and in 11-deoxycortisol. Dynamic tests are not in this year's lectures.",
+    "extra": "Not in this year's lectures",
+    "seen": "May-June 2019"
+   },
+   {
+    "q": "The tests done to explore the adrenal cortex are:",
+    "options": [
+     "Metopirone test",
+     "CRF test",
+     "TRH test",
+     "Synacthen test",
+     "Dexamethasone test"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "TRH explores the thyroid axis.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The adrenal cortex is explored with the CRF, Synacthen, metopirone and dexamethasone tests. Dynamic tests are not in this year's lectures.",
+    "extra": "Not in this year's lectures",
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "In exploring the adrenal cortex, one test is not done:",
+    "options": [
+     "Metopirone test",
+     "CRF test",
+     "TRH test",
+     "Synacthen test",
+     "Dexamethasone test"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "It explores the adrenal and pituitary.",
+     "It explores the adrenal axis.",
+     "",
+     "It stimulates the adrenal cortex.",
+     "It suppresses the adrenal axis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "TRH explores the thyroid axis, not the adrenal cortex. Dynamic tests are not in this year's lectures.",
+    "extra": "Not in this year's lectures",
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "Steroid hormones:",
+    "options": [
+     "All derive from cholesterol",
+     "Progesterone is their common precursor",
+     "Their synthesis depends on the specificity of the enzymes",
+     "Their synthesis depends on the type of cells in the same tissue",
+     "Are classed by the number of hydrogen atoms in their structure"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Pregnenolone is.",
+     "",
+     "",
+     "They are classed by the number of carbons: 18, 19 or 21."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The type of steroid made depends on cell differentiation and the enzymes specific to each tissue, even between cells of the same organ.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/03.jpg",
+      "lec": "Steroid hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-steroids/05.jpg",
+      "lec": "Steroid hormones",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-steroids/15.jpg",
+      "lec": "Steroid hormones",
+      "n": 15
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "The enzymes involved in steroid hormone biosynthesis:",
+    "options": [
+     "Carboxylase",
+     "Hydroxylase",
+     "Desmolase",
+     "Dehydrogenase",
+     "Isomerase"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "Carboxylases are not part of steroid synthesis.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Steroid synthesis uses hydroxylases, desmolases and the dehydrogenase-isomerase pair.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/18.jpg",
+      "lec": "Steroid hormones",
+      "n": 18
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "The enzymes involved in steroid hormone biosynthesis:",
+    "options": [
+     "Carboxylase",
+     "Oxygenase",
+     "Desmolase",
+     "The dehydrogenase-isomerase pair",
+     "Phosphokinase"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "Carboxylases are not part of steroid synthesis.",
+     "",
+     "",
+     "",
+     "Phosphokinases are not part of steroid synthesis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Hydroxylases are oxygenases. With desmolases and the dehydrogenase-isomerase pair, they build all steroids.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/18.jpg",
+      "lec": "Steroid hormones",
+      "n": 18
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "The organs that synthesise steroid hormones are:",
+    "options": [
+     "The liver",
+     "The pancreas",
+     "The adrenal cortex",
+     "The placenta",
+     "The gonads"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "The liver degrades steroids.",
+     "The pancreas secretes insulin and glucagon.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The steroidogenic organs are the adrenal cortex, the gonads and the placenta.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/06.jpg",
+      "lec": "Steroid hormones",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-steroids/08.jpg",
+      "lec": "Steroid hormones",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-steroids/14.jpg",
+      "lec": "Steroid hormones",
+      "n": 14
+     }
+    ],
+    "seen": "June 2018, May 2016, May 2017, Resit 2017-2018, Resit June 2017"
+   },
+   {
+    "q": "Regarding steroid hormones:",
+    "options": [
+     "The predominant pathway for glucocorticoid synthesis is that of 17alpha-hydroxypregnenolone",
+     "The main action of aldosterone is in the adrenal",
+     "Testicular androgen synthesis does not go through DHA",
+     "Oestrogen synthesis happens independently of androgen synthesis",
+     "The ovary is the main oestrogen-producing organ in the 1st trimester of pregnancy"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "It acts on the kidney.",
+     "",
+     "Oestrogens can only be made from androgens.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Glucocorticoids follow the 17alpha-hydroxypregnenolone pathway, testosterone comes from androstenedione, and the ovary makes oestrogen in the 1st trimester.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/13.jpg",
+      "lec": "Steroid hormones",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-steroids/22.jpg",
+      "lec": "Steroid hormones",
+      "n": 22
+     },
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     },
+     {
+      "src": "files/slides/biochem-steroids/39.jpg",
+      "lec": "Steroid hormones",
+      "n": 39
+     }
+    ],
+    "seen": "Resit June 2017, with variants in June 2018, May 2016 and Resit 2015-2016"
+   },
+   {
+    "q": "The enzyme whose deficiency causes the virilising adrenal tumour syndrome is:",
+    "options": [
+     "21-hydroxylase",
+     "11-hydroxylase",
+     "3beta-dehydrogenase",
+     "17,20-desmolase",
+     "Aromatases"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Its deficiency gives hypertension from excess DOC.",
+     "Not the enzyme behind the virilising tumour.",
+     "Not the enzyme behind the virilising tumour.",
+     "Aromatases make oestrogens."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "21-hydroxylase deficiency stops cortisol, ACTH rises and the adrenal cortex grows and overproduces androgens.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/27.jpg",
+      "lec": "Steroid hormones",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-steroids/28.jpg",
+      "lec": "Steroid hormones",
+      "n": 28
+     }
+    ],
+    "seen": "June 2018, Resit June 2017, Resit 2015-2016"
+   },
+   {
+    "q": "In the fetus, cortisol acts mainly on:",
+    "options": [
+     "Development of the liver's glycogen function",
+     "Development of bone growth",
+     "Development of pulmonary surfactant",
+     "Regulation of blood volume",
+     "Intellectual development"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Cortisol degrades bone.",
+     "",
+     "That is aldosterone.",
+     "Thyroid hormones drive neural development."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cortisol rises in pregnancy to develop the glycogen function of the fetal liver and pulmonary surfactant.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/43.jpg",
+      "lec": "Steroid hormones",
+      "n": 43
+     }
+    ],
+    "seen": "June 2018, May 2016"
+   },
+   {
+    "q": "The biological explanation for lactation starting at delivery is:",
+    "options": [
+     "The sudden fall in oestrogens",
+     "The sudden fall in progesterone",
+     "The appearance of an LH surge",
+     "The rise in FSH secretion",
+     "The rise in prolactin secretion"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "The LH surge triggers ovulation.",
+     "FSH drives follicles and oestrogen.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The abrupt fall in oestrogen after birth stimulates prolactin, which starts milk production. Progesterone opposes lactogenesis during pregnancy, so its fall also lifts that brake.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/46.jpg",
+      "lec": "Steroid hormones",
+      "n": 46
+     },
+     {
+      "src": "files/slides/biochem-steroids/47.jpg",
+      "lec": "Steroid hormones",
+      "n": 47
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "In women of reproductive age:",
+    "options": [
+     "Oestrogen is the predominant hormone in the second part of the cycle",
+     "Progesterone exerts feedback on LH",
+     "The predominant oestrogen is oestradiol, O2",
+     "Oestrogens are synthesised mainly by the ovary",
+     "The FSH surge is responsible for progesterone secretion"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "Oestrogen is secreted alone in the first half.",
+     "",
+     "",
+     "",
+     "The LH surge is."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Before menopause the ovary makes mostly oestradiol. The LH surge starts progesterone secretion, and progesterone brakes GnRH and LH.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/15.jpg",
+      "lec": "Steroid hormones",
+      "n": 15
+     },
+     {
+      "src": "files/slides/biochem-steroids/55.jpg",
+      "lec": "Steroid hormones",
+      "n": 55
+     }
+    ],
+    "seen": "June 2018, May 2016"
+   },
+   {
+    "q": "The origin of gestational hypertension is:",
+    "options": [
+     "A mutation in the mineralocorticoid receptor",
+     "A mutation of the glucocorticoid receptor",
+     "Hypersecretion of aldosterone",
+     "Overproduction of renin",
+     "Progesterone acting as a potent agonist on the aldosterone receptor"
+    ],
+    "answers": [
+     0,
+     4
+    ],
+    "notes": [
+     "",
+     "The aldosterone receptor is mutated.",
+     "Aldosterone is not raised.",
+     "Renin is not the cause.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In this rare genetic disease, the mutated aldosterone receptor recognises progesterone, which rises in pregnancy, as a potent agonist.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/31.jpg",
+      "lec": "Steroid hormones",
+      "n": 31
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "The corticoliberin, CRF, test:",
+    "options": [
+     "Is indicated in hypocorticism",
+     "Determines the site of the adrenal insufficiency",
+     "Its principle is to inject ACTH intravenously and follow the CRF concentration",
+     "Reveals pituitary adrenal insufficiency if ACTH stays low",
+     "Reveals hypothalamic adrenal insufficiency if ACTH stays low"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "CRF is injected and ACTH is followed.",
+     "",
+     "If ACTH stays low, the pituitary is at fault."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "CRF stimulates the pituitary. If ACTH rises, the pituitary works and the cause is hypothalamic. If it stays low, the cause is pituitary. Dynamic tests are not in this year's lectures.",
+    "extra": "Not in this year's lectures",
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "The level of human chorionic gonadotrophin, hCG, is high in:",
+    "options": [
+     "Ectopic pregnancy",
+     "Pregnancy toxaemia",
+     "Death of the embryo",
+     "Choriocarcinoma",
+     "Hydatidiform mole"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "hCG is lower than expected for the term.",
+     "",
+     "hCG falls.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "hCG is very high in molar pregnancy and choriocarcinoma and is also raised in pre-eclampsia, while it is low for the term in ectopic pregnancy and falls when the pregnancy stops. hCG disorders are not in this year's lectures.",
+    "extra": "Not in this year's lectures",
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "Steroid hormones:",
+    "options": [
+     "All derive from cholesterol",
+     "Have pregnenolone as precursor",
+     "With 18 carbons, are the androgens",
+     "All go through a common step of synthesis",
+     "The key enzyme of their synthesis is cholesterol 20-22 desmolase"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "18-carbon steroids are oestrogens. Androgens have 19.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "All steroids start from cholesterol, turned by 20-22 desmolase, the key enzyme, into pregnenolone. Oestrogens have 18 carbons, androgens 19, progesterone and corticoids 21.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/15.jpg",
+      "lec": "Steroid hormones",
+      "n": 15
+     },
+     {
+      "src": "files/slides/biochem-steroids/16.jpg",
+      "lec": "Steroid hormones",
+      "n": 16
+     },
+     {
+      "src": "files/slides/biochem-steroids/19.jpg",
+      "lec": "Steroid hormones",
+      "n": 19
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "Cortisol:",
+    "options": [
+     "Is produced in the reticular zone of the adrenal cortex",
+     "Uses mainly the 17alpha-hydroxypregnenolone pathway for its synthesis",
+     "Blocking its synthesis by an enzyme deficiency causes an adrenal tumour",
+     "Is required for the formation of pulmonary surfactant",
+     "Is broken down in the kidney into cortisone"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "It comes from the fascicular zone.",
+     "",
+     "",
+     "",
+     "It is broken down in the liver."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cortisol comes from the fascicular zone through 17alpha-hydroxypregnenolone. When 21-hydroxylase deficiency blocks it, ACTH causes the virilising tumour. The 2026-2027 midterm official key counts the surfactant statement right.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/22.jpg",
+      "lec": "Steroid hormones",
+      "n": 22
+     },
+     {
+      "src": "files/slides/biochem-steroids/27.jpg",
+      "lec": "Steroid hormones",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-steroids/43.jpg",
+      "lec": "Steroid hormones",
+      "n": 43
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "The transport of hormones in plasma bound to a protein:",
+    "options": [
+     "Is their most frequent form of transport",
+     "Is done by albumin, non-specifically",
+     "Is an active form",
+     "Is a reserve form",
+     "Can be affected by a deficit in protein synthesis"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "Bound hormones are inactive.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Most hormone circulates bound to specific proteins or non-specifically to albumin. The bound form is inactive and acts as a reserve, and a liver unable to make proteins changes it. The general rules of hormone transport are not in this year's lectures.",
+    "extra": "Not in this year's lectures",
+    "seen": "May 2017"
+   },
+   {
+    "q": "Hormones circulating bound to proteins:",
+    "options": [
+     "Are active",
+     "Are a reserve form",
+     "Are the most frequent",
+     "Are transported specifically by albumin",
+     "Their transport can be affected by a deficit in protein synthesis"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "Bound hormones are inactive.",
+     "",
+     "",
+     "Albumin is a non-specific carrier.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bound hormones are inactive, act as a reserve and are the majority. Albumin carries them non-specifically. The general rules of hormone transport are not in this year's lectures.",
+    "extra": "Not in this year's lectures",
+    "seen": "Resit 2015-2016"
+   }
+  ]
+ },
+ {
+  "id": "biochem-latifa-4",
+  "subject": "biochem",
+  "title": "Latifa copy: Adrenal medulla",
+  "year": "2015-2023",
+  "note": "From the Latifa copy of past exams. The session is shown on each question. June 2021 and June 2023 came with official answers.",
+  "keyBy": "part",
+  "questions": [
+   {
+    "q": "Catecholamines are represented by the following hormones:",
+    "options": [
+     "Adrenaline",
+     "Dopamine",
+     "Phenylalanine",
+     "Noradrenaline",
+     "Insulin"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Phenylalanine is their precursor.",
+     "",
+     "Insulin is a pancreatic peptide."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The three catecholamines are adrenaline, noradrenaline and dopamine.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Regarding catecholamines:",
+    "options": [
+     "They are secreted by the body in immediate response to stress",
+     "They are secreted by the body during physical exercise",
+     "Their precursor is phenylalanine",
+     "They are secreted only by the adrenal medulla",
+     "Dopamine is the most abundant circulating hormone"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Nerve cells also make them.",
+     "Adrenaline is, at 80%."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines answer stress and exercise. They come from phenylalanine and are made by the adrenal medulla and by nerve cells.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/04.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 5
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Neuroblastoma:",
+    "options": [
+     "Is a malignant tumour proliferation",
+     "Mainly sits in the adrenal medulla",
+     "Is characterised by a large production of adrenaline",
+     "Its clinical symptoms are not very specific",
+     "Mainly affects children"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Only 1/3 are adrenal. The rest are along the sympathetic chain.",
+     "It lacks the enzyme that makes adrenaline and produces dopamine.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Neuroblastoma is malignant, appears in early childhood, has non-specific symptoms and lacks PNMT, so dopamine accumulates.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 17
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Regarding catecholamines:",
+    "options": [
+     "They are secreted by the body in immediate response to stress",
+     "They are secreted during muscular exercise",
+     "They are secreted by the adrenal cortex",
+     "They are also released by nerve endings",
+     "Noradrenaline is the most abundant circulating hormone"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "They come from the adrenal medulla.",
+     "",
+     "Adrenaline is."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The medulla is a sympathetic ganglion with endocrine function. The three catecholamines are also neurotransmitters, noradrenaline mainly in synaptic vesicles.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/04.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 4
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "Among the stimuli of catecholamine secretion:",
+    "options": [
+     "Arterial hypertension",
+     "Hypoxia",
+     "Normocapnia",
+     "Hypothermia",
+     "Emotion"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "Low blood pressure stimulates secretion.",
+     "",
+     "Hypercapnia stimulates secretion.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Secretion answers low blood pressure, hypoxia or hypercapnia, hypoglycaemia, hypothermia, pain, emotion, stress and exercise.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/06.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 6
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "The actions of catecholamines on the cardiovascular system are:",
+    "options": [
+     "Positive chronotropic effect",
+     "Negative inotropic effect",
+     "Vasodilation in active territories",
+     "Vasoconstriction in inactive territories",
+     "Decreased blood pressure"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "The inotropic effect is positive.",
+     "",
+     "",
+     "Blood pressure rises."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines raise heart rate and force, dilate vessels in muscle and coronaries and constrict splanchnic, renal and skin vessels.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/10.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 10
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "The catecholamine most abundantly secreted in neuroblastoma is:",
+    "options": [
+     "Cortisol",
+     "Adrenaline",
+     "Dopamine",
+     "Meta-epinephrine",
+     "3-methoxy-4-hydroxyphenylglycol, MHPG"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Cortisol is a steroid.",
+     "The tumour lacks the enzyme that makes adrenaline.",
+     "",
+     "Methoxylated derivatives point to pheochromocytoma.",
+     "MHPG is a breakdown product."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Neuroblastoma lacks PNMT, so dopamine accumulates.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 17
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "The catecholamine most abundantly secreted in adults is:",
+    "options": [
+     "Noradrenaline",
+     "Adrenaline",
+     "Dopa",
+     "Dopamine",
+     "Phenylalanine"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Noradrenaline is mainly a neurotransmitter.",
+     "",
+     "Dopa is a precursor.",
+     "Dopamine acts mainly in the central nervous system.",
+     "Phenylalanine is the precursor amino acid."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Adrenaline is the predominant hormone in the blood, 80% of secretion in adults.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     }
+    ],
+    "seen": "June 2021, Resit 2017-2018, official key in 2021"
+   },
+   {
+    "q": "The metabolic effects of catecholamines are:",
+    "options": [
+     "Hyperglycaemia",
+     "Lipogenesis",
+     "Hyperkalaemia",
+     "Heat production",
+     "Skin vasodilation"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "They cause lipolysis.",
+     "",
+     "",
+     "They constrict skin vessels to keep heat."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Through beta receptors catecholamines cause glycogenolysis, lipolysis, hyperkalaemia and thermogenesis with skin vasoconstriction.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 13
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "The peripheral actions of adrenaline are:",
+    "options": [
+     "Decreased intestinal motility",
+     "Contraction of uterine muscle through beta2 receptors",
+     "Relaxation of bronchial muscle through beta2 receptors",
+     "Increased ocular tone through beta2 receptors",
+     "Contraction of sphincters"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Beta2 relaxes the uterus.",
+     "",
+     "Beta2 in the eye causes mydriasis.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines slow the intestine and contract sphincters, and through beta2 relax the bronchi and uterus.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/09.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 11
+     }
+    ],
+    "seen": "June 2021, May-June 2019, official key in 2021"
+   },
+   {
+    "q": "The peripheral actions of adrenaline are:",
+    "options": [
+     "Contraction of uterine muscle through beta2 receptors",
+     "Bronchial dilation through beta2 receptors",
+     "Decreased ocular tone through beta2 receptors",
+     "Relaxation of the bladder wall",
+     "Increased tone of striated muscle"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "Beta2 relaxes the uterus.",
+     "",
+     "Beta2 in the eye causes mydriasis.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Adrenaline causes bronchodilation and bladder wall relaxation, and increases striated muscle tone and delays fatigue.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/12.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 12
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Pheochromocytoma:",
+    "options": [
+     "Is a mostly benign tumour",
+     "Sits mostly in the adrenal medulla",
+     "Appears in early childhood",
+     "Is characterised by increased dopamine secretion",
+     "Is linked to a deficiency of phenyl-N-methyltransferase, PNMT"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "It appears in adults aged 20 to 50.",
+     "That is neuroblastoma.",
+     "PNMT deficiency is neuroblastoma."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pheochromocytoma is benign in 90%, adrenal in 90%, seen in adults, with hypertension and high catecholamines and metanephrines.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 17
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "The biological explorations of adrenal medulla disease are:",
+    "options": [
+     "Measuring vanillylmandelic acid, VMA, in the urine",
+     "Measuring VMA in the blood",
+     "Measuring catecholamines in the blood",
+     "Measuring thyroxine in the blood",
+     "Measuring the methoxylated derivatives, metanephrine and normetanephrine, in the urine"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "VMA is measured in 24-hour urine.",
+     "",
+     "Thyroxine explores the thyroid.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Urinary VMA and dopamine explore neuroblastoma. For pheochromocytoma the lecture now uses plasma metanephrines first, while blood catecholamines and urinary metanephrines are the older tests.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/15.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 15
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 19
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "The catecholamine most abundantly secreted in adults is:",
+    "options": [
+     "Adrenaline",
+     "Dopamine",
+     "Noradrenaline",
+     "Phenylalanine",
+     "Dopa"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Dopamine acts mainly in the central nervous system.",
+     "Noradrenaline is mainly a neurotransmitter.",
+     "Phenylalanine is the precursor.",
+     "Dopa is a precursor."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Adrenaline is 80% of adrenal secretion in adults.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "The biological effects of catecholamines are:",
+    "options": [
+     "Vasodilation in active territories",
+     "Lipogenesis",
+     "Hyperkalaemia",
+     "Heat production",
+     "Skin vasodilation"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "They cause lipolysis.",
+     "",
+     "",
+     "They constrict skin vessels."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines dilate vessels in muscle and coronaries, cause lipolysis, hyperkalaemia and thermogenesis, and constrict skin vessels.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/10.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 13
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "The first-line biological exploration of pheochromocytoma is based on measurement:",
+    "options": [
+     "Mainly in plasma",
+     "Mainly in 24-hour urine",
+     "Of catecholamines",
+     "Of metanephrines",
+     "Of vanillylmandelic acid, VMA"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "Urine is used first for neuroblastoma.",
+     "Their methoxylated metabolites are measured.",
+     "",
+     "VMA is used for neuroblastoma."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Plasma metaepinephrine and normetanephrine have very good sensitivity and specificity for pheochromocytoma.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 19
+     }
+    ],
+    "seen": "July 2020, May 2017, May 2016, Resit 2017-2018, Resit 2015-2016"
+   },
+   {
+    "q": "Neuroblastoma:",
+    "options": [
+     "Is a malignant tumour",
+     "Sits in the adrenal medulla in 90% of cases",
+     "Is diagnosed mainly in children",
+     "Shows mainly as arterial hypertension",
+     "Produces dopamine in large amounts"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Only 1/3 are adrenal.",
+     "",
+     "Hypertension is pheochromocytoma. Neuroblastoma symptoms are not specific.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Neuroblastoma is malignant, appears in early childhood and accumulates dopamine because it lacks PNMT.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 17
+     }
+    ],
+    "seen": "Resit June 2017, Resit 2015-2016"
+   },
+   {
+    "q": "Neuroblastoma:",
+    "options": [
+     "Is a malignant tumour",
+     "Sits in the adrenal medulla in 90% of cases",
+     "Appears mainly in children",
+     "Is diagnosed mainly by measuring vanillylmandelic acid in the urine",
+     "Produces dopamine in large amounts"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Only 1/3 are adrenal.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Neuroblastoma is malignant, seen in children, and diagnosed first by dopamine and VMA in 24-hour urine.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 19
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "The biological exploration of neuroblastoma can be done by measuring:",
+    "options": [
+     "Dopamine",
+     "Vanillylmandelic acid, VMA",
+     "Adrenaline",
+     "In 24-hour urine",
+     "In a blood sample"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "The tumour does not make adrenaline.",
+     "",
+     "First-line tests are in 24-hour urine. Plasma NSE is only a second-line marker."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "First-line tests for neuroblastoma are dopamine and VMA in 24-hour urine.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 19
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "The biological exploration of neuroblastoma can be done by measuring in 24-hour urine:",
+    "options": [
+     "Dopamine",
+     "Vanillylmandelic acid, VMA",
+     "Adrenaline",
+     "Noradrenaline",
+     "Neuron-specific enolase, NSE"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "The tumour does not make adrenaline.",
+     "Noradrenaline is not the marker.",
+     "NSE is measured in plasma."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Dopamine and VMA are measured in 24-hour urine, and NSE in plasma as a tumour marker.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 19
+     }
+    ],
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "The metabolic effects of catecholamines are:",
+    "options": [
+     "Hyperglycaemia",
+     "Lipolysis",
+     "Skin vasodilation",
+     "Hyperkalaemia",
+     "Calorigenesis"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "They constrict skin vessels.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines raise glucose, cause lipolysis and hyperkalaemia, and produce heat.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 13
+     }
+    ],
+    "seen": "June 2018, Resit June 2017"
+   },
+   {
+    "q": "The metabolic effects of catecholamines are:",
+    "options": [
+     "Hyperglycaemia",
+     "Hyperkalaemia",
+     "Calorigenesis",
+     "Lipogenesis",
+     "Skin vasodilation"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "They cause lipolysis.",
+     "They constrict skin vessels."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines raise glucose, cause hyperkalaemia and produce heat through increased metabolism.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 13
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "The metabolic effects of catecholamines are:",
+    "options": [
+     "Hyperglycaemia",
+     "Lipolysis",
+     "Hyperkalaemia",
+     "Calorie production",
+     "Skin vasodilation"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "They constrict skin vessels."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines raise glucose, cause lipolysis and hyperkalaemia, and produce heat.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 13
+     }
+    ],
+    "seen": "May 2016"
+   },
+   {
+    "q": "The essential amino acid precursor of catecholamine synthesis is:",
+    "options": [
+     "Tyrosine",
+     "Pregnenolone",
+     "Cholesterol",
+     "Thyronine",
+     "Phenylalanine"
+    ],
+    "answers": [
+     4
+    ],
+    "notes": [
+     "Tyrosine comes from phenylalanine and is not essential.",
+     "Pregnenolone is the steroid precursor.",
+     "Cholesterol is the steroid precursor.",
+     "Thyronine is part of thyroid hormones.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Phenylalanine, an essential amino acid, is hydroxylated into tyrosine, then dopa, dopamine, noradrenaline and adrenaline.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 5
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "Adrenaline acts on:",
+    "options": [
+     "The immediate response to stress",
+     "Blood pressure",
+     "Blood glucose",
+     "Temperature",
+     "Hydration of the skin surface"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "It inhibits all glands except sweat glands, which simply keep working."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines protect vital functions: immediate stress response, blood pressure, blood glucose and thermoregulation.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/12.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 12
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 13
+     }
+    ],
+    "seen": "Resit 2017-2018, Resit June 2017"
+   },
+   {
+    "q": "Catecholamines:",
+    "options": [
+     "Are represented by three hormones",
+     "Play a fundamental role in the major physiological regulations",
+     "Their precursor is phenylalanine",
+     "Noradrenaline is also secreted by nerve endings",
+     "Adrenaline is synthesised only in the adrenal medulla"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "The three catecholamines are also made by nerve cells."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Adrenaline, noradrenaline and dopamine keep blood pressure and glucose constant. All three are also neurotransmitters made by nerve cells.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/04.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 5
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "Noradrenaline:",
+    "options": [
+     "Is a specifically adrenal medulla hormone",
+     "Is also a neurotransmitter released by neuron endings",
+     "Is turned into adrenaline",
+     "Has phenylalanine as precursor",
+     "Takes part in the last step of catecholamine synthesis"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "It is also a neurotransmitter.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Noradrenaline is stored in synaptic vesicles of noradrenergic neurons. Its methylation into adrenaline is the last step of the chain that starts from phenylalanine.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/04.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 5
+     }
+    ],
+    "seen": "May 2016"
+   }
+  ]
+ },
+ {
+  "id": "biochem-latifa-5",
+  "subject": "biochem",
+  "title": "Latifa copy: Insulin and diabetes",
+  "year": "2015-2023",
+  "note": "From the Latifa copy of past exams. The session is shown on each question. June 2021 and June 2023 came with official answers.",
+  "keyBy": "part",
+  "questions": [
+   {
+    "q": "Insulin:",
+    "options": [
+     "Is a vital hormone",
+     "Is the only hypoglycaemic hormone of the body",
+     "Is secreted by the alpha cells of the islets of Langerhans",
+     "Is made of two long chains linked by disulfide bridges",
+     "Is secreted by the pancreas together with C-peptide"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "It comes from the beta cells.",
+     "Chain A is short, chain B is long.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin from the beta cells is secreted with C-peptide. It is the only hypoglycaemic hormone and its absence is fatal.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-insulin/05.jpg",
+      "lec": "Insulin",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Regarding lipid metabolism, insulin:",
+    "options": [
+     "Activates triglyceride biosynthesis",
+     "Inhibits the entry of fatty acids into the adipocyte",
+     "Activates the conversion of glucose into acetyl-CoA and fatty acids",
+     "Inhibits lipolysis in adipocytes",
+     "Activates the building of lipid reserves in the body"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "It activates it.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin brings fatty acids and glucose into the adipocyte, builds triglycerides and fatty acids, and inhibits lipolysis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/11.jpg",
+      "lec": "Insulin",
+      "n": 11
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "The peripheral effects of insulin are:",
+    "options": [
+     "Activates the release of free glucose from the liver into the blood",
+     "Activates the storage of energy molecules",
+     "Stimulates protein catabolism",
+     "Stimulates co-transport of glucose and sodium into the cell",
+     "Inhibits gluconeogenesis"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "It inhibits it.",
+     "",
+     "It inhibits protein catabolism.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin stores energy, blocks hepatic glucose output and gluconeogenesis, and stimulates glucose-sodium co-transport.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-insulin/12.jpg",
+      "lec": "Insulin",
+      "n": 12
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "The entry of glucose into the pancreatic beta cell after a meal leads to:",
+    "options": [
+     "Exocytosis of insulin granules",
+     "Inhibition of insulin secretion",
+     "Binding of the secreted insulin to the beta cell receptor",
+     "Activation of insulin gene transcription",
+     "Rapid restoration of the pancreas's insulin reserves"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "It triggers secretion.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Glucose raises ATP, depolarises the cell and opens calcium channels, triggering exocytosis. Released insulin binds its own receptor and activates its gene to restore reserves.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/08.jpg",
+      "lec": "Insulin",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-insulin/09.jpg",
+      "lec": "Insulin",
+      "n": 9
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Measuring one peptide is useful for exploring insulin secretion in diabetics. Which one?",
+    "options": [
+     "Peptide A",
+     "Peptide B",
+     "Peptide C",
+     "Peptide D",
+     "Peptide E"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Peptide A is part of insulin.",
+     "Peptide B is part of insulin.",
+     "",
+     "There is no peptide D.",
+     "There is no peptide E."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "C-peptide is secreted with insulin, one for one, so it measures the patient's own insulin secretion even under insulin treatment. Its use as a test is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2022"
+   },
+   {
+    "q": "Transduction of insulin's message in peripheral tissues relies on the enzyme activity of its receptor, which is of the type:",
+    "options": [
+     "Kinase",
+     "Desmolase",
+     "Hydrolase",
+     "Dehydrogenase",
+     "Peroxidase"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Desmolases act in steroid synthesis.",
+     "Not the receptor's enzyme type.",
+     "Dehydrogenases act in steroid synthesis.",
+     "Peroxidase acts in thyroid hormone synthesis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The insulin receptor is a tyrosine kinase that phosphorylates itself and its substrates when insulin binds. Receptor signalling is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2022"
+   },
+   {
+    "q": "Type 2 diabetes:",
+    "options": [
+     "Is due to absent insulin secretion",
+     "Appears most often in children",
+     "Is due mainly to anti-beta islet antibodies",
+     "Is characterised by insulin resistance",
+     "Obesity is one of its risk factors"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "notes": [
+     "Insulin is still secreted.",
+     "It appears mostly in adults.",
+     "Those mark type 1.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Type 2 diabetes combines insulin resistance and relative insulin deficiency, mostly in overweight adults. Diabetes types are not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2022"
+   },
+   {
+    "q": "Glycated haemoglobin, HbA1c, measures the percentage of:",
+    "options": [
+     "Glycated and non-glycated forms of haemoglobin A",
+     "Haemoglobin A that has bound glucose on the N-terminal end of the beta chains",
+     "Haemoglobin A that has not bound glucose on the N-terminal end of the beta chains",
+     "Haemoglobin A that has bound various sugars on the N-terminal end of the beta chains",
+     "Haemoglobin A that has bound no sugar on the N-terminal end of the beta chains"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Only the glycated form counts.",
+     "",
+     "That is the non-glycated form.",
+     "HbA1c is glucose specifically.",
+     "That is the non-glycated form."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "HbA1c is haemoglobin A with glucose fixed on the N-terminal valine of the beta chains, and reflects glycaemia over 2 to 3 months. Its definition is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2022"
+   },
+   {
+    "q": "Insulin:",
+    "options": [
+     "Is the only hypoglycaemic hormone of the body",
+     "Is secreted by the alpha cells of the islets of Langerhans",
+     "Is made of two long chains linked by disulfide bridges",
+     "Is secreted by the pancreas together with C-peptide",
+     "Its absence in the body is fatal"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "It comes from the beta cells.",
+     "Chain A is short, chain B is long.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin, the only hypoglycaemic hormone, comes from beta cells with C-peptide, and its absence is fatal within months.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-insulin/05.jpg",
+      "lec": "Insulin",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "The parameter that follows a diabetic's glycaemic balance over the longest period is:",
+    "options": [
+     "Fasting blood glucose",
+     "Glycated haemoglobin",
+     "Glycosuria",
+     "Ketonuria",
+     "Oral glucose tolerance test"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "It reflects only that morning.",
+     "",
+     "Glycosuria reflects the moment.",
+     "Ketonuria reflects the moment.",
+     "It is a diagnostic test."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "HbA1c, measured every 2 to 3 months, reflects glycaemic balance over that period.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/14.jpg",
+      "lec": "Insulin",
+      "n": 14
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "The entry of glucose into the pancreatic beta cell causes:",
+    "options": [
+     "Depolarisation of the cell membrane",
+     "Exocytosis of insulin granules",
+     "Binding of insulin to its own receptor by an autocrine effect",
+     "Inactivation of insulin gene transcription",
+     "Rapid restoration of insulin reserves"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "It activates transcription.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Glucose raises ATP, blocks potassium exit and depolarises the membrane. Calcium triggers exocytosis, and insulin binds its own receptor to restore reserves.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/08.jpg",
+      "lec": "Insulin",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-insulin/09.jpg",
+      "lec": "Insulin",
+      "n": 9
+     }
+    ],
+    "seen": "June 2021, official key, and July 2020"
+   },
+   {
+    "q": "Insulin in the periphery:",
+    "options": [
+     "Activates the release of free glucose from the liver into the blood",
+     "Inhibits gluconeogenesis",
+     "Stimulates lipogenesis in adipocytes",
+     "Stimulates protein catabolism",
+     "Stimulates co-transport of glucose and sodium into the cell"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "It inhibits it.",
+     "",
+     "",
+     "It inhibits it.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin inhibits hepatic glucose output, gluconeogenesis and protein catabolism, and stimulates lipogenesis and glucose-sodium co-transport.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-insulin/11.jpg",
+      "lec": "Insulin",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-insulin/12.jpg",
+      "lec": "Insulin",
+      "n": 12
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Diabetes is diagnosed at a confirmed fasting blood glucose of:",
+    "options": [
+     "1.11 g/L",
+     "1.15 g/L",
+     "1.20 g/L",
+     "1.26 g/L",
+     "2.00 g/L"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "Below the threshold.",
+     "Below the threshold.",
+     "Below the threshold.",
+     "",
+     "That is the threshold for a random or post-load value."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Diabetes is a fasting glucose of 1.26 g/L or more, 7 mmol/L, on two occasions, by WHO and ADA criteria. The threshold is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "The fructosamine index:",
+    "options": [
+     "Is made up of all the glycated serum proteins",
+     "Is made up of haemoglobin A glycated by glucose",
+     "Reflects glycaemic balance over the previous three months",
+     "Is used to follow glycaemic balance in patients with a haemoglobinopathy",
+     "The sample must be taken in a tube with anticoagulant, EDTA"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "That is HbA1c.",
+     "It reflects about 2 to 3 weeks and is checked every 15 days.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Fructosamines are glycated serum proteins, the alternative to HbA1c when a haemoglobinopathy distorts it, checked every 15 days. The official key also counts the EDTA tube right.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/14.jpg",
+      "lec": "Insulin",
+      "n": 14
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Insulin:",
+    "options": [
+     "Is a hyperglycaemic hormone",
+     "Is secreted by the beta cells of the islets of Langerhans",
+     "Is linked to C-peptide before its secretion",
+     "Takes part in basal energy metabolism",
+     "Its secretion is stimulated by gastrointestinal hormones"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "It is the only hypoglycaemic hormone.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Proinsulin links insulin to C-peptide until secretion. Insulin is secreted with food in the gut and under hormones, and regulates energy substrates.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-insulin/06.jpg",
+      "lec": "Insulin",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "The insulin receptor:",
+    "options": [
+     "Is made of two extracellular alpha chains that bind insulin",
+     "Is made of two transmembrane beta chains",
+     "Has a hydroxylase-type enzyme activity",
+     "Allows transduction of the insulin signal",
+     "Allows intracellular biological effects"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "It is a tyrosine kinase.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The receptor has 2 alpha chains outside the cell that bind insulin and 2 transmembrane beta chains carrying the tyrosine kinase that relays the signal. Receptor structure is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "July 2021"
+   },
+   {
+    "q": "Insulin's action in the liver:",
+    "options": [
+     "Activates glycogenesis",
+     "Activates gluconeogenesis",
+     "Activates glycolysis",
+     "Activates glycogenolysis",
+     "Activates glucose exit from the cell"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "It inhibits gluconeogenesis.",
+     "",
+     "It inhibits glycogenolysis.",
+     "It inhibits glucose release."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In the liver insulin activates glycogenesis, glycolysis and the pentose phosphate pathway, and inhibits gluconeogenesis, glycogenolysis and glucose release.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "The metabolic disorders seen in diabetes are:",
+    "options": [
+     "Decreased cellular entry of glucose",
+     "Increased glycogenesis",
+     "Increased glycogenolysis",
+     "Increased gluconeogenesis",
+     "Increased lipolysis in adipocytes"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Glycogenesis needs insulin.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Without insulin, glucose stays outside cells and the pathways insulin normally inhibits, glycogenolysis, gluconeogenesis and lipolysis, run unchecked.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-insulin/11.jpg",
+      "lec": "Insulin",
+      "n": 11
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Diabetes is defined by a blood glucose:",
+    "options": [
+     "Fasting, 1 g/L or more",
+     "Fasting, 1.10 g/L or more",
+     "Fasting, 1.26 g/L or more",
+     "Fasting, 1.40 g/L or more",
+     "After a load or at random, 2 g/L or more"
+    ],
+    "answers": [
+     2,
+     4
+    ],
+    "notes": [
+     "Below the threshold.",
+     "That is impaired fasting glucose.",
+     "",
+     "The threshold is 1.26 g/L.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "WHO and ADA define diabetes as fasting glucose of 1.26 g/L or more, or 2 g/L or more after a glucose load or at random with symptoms. The thresholds are not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "July 2021"
+   },
+   {
+    "q": "Diabetic ketoacidotic coma is an acute complication in diabetics:",
+    "options": [
+     "It is common in type 1 diabetics",
+     "It is due to ketone bodies building up in the blood",
+     "It is due to respiratory acidosis",
+     "It is marked by ketone bodies in the urine",
+     "It is marked by glucose in the urine"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "It is a metabolic acidosis.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Without insulin, lipolysis feeds ketone body production, causing metabolic acidosis with ketonuria and glycosuria, typically in type 1 diabetes. Diabetic complications are not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "July 2021"
+   },
+   {
+    "q": "Insulin:",
+    "options": [
+     "Is secreted by the alpha cells of the islets of Langerhans",
+     "Is the only hypoglycaemic hormone in the body",
+     "Is a vital hormone",
+     "Is a protein formed of a single peptide chain",
+     "Comes from the cleavage of proinsulin by a proteinase"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "It comes from the beta cells.",
+     "",
+     "",
+     "It has two chains, A and B.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A proteinase cleaves proinsulin to release C-peptide, and insulin, two chains, is secreted. It is the only hypoglycaemic hormone and vital.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-insulin/05.jpg",
+      "lec": "Insulin",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "The peripheral effects of insulin are:",
+    "options": [
+     "Inhibits the release of free glucose from the liver into the blood",
+     "Inhibits lipolysis in adipocytes",
+     "Stimulates protein catabolism",
+     "Stimulates co-transport of glucose and sodium into the cell",
+     "Inhibits gluconeogenesis"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "It inhibits it.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin blocks hepatic glucose release, gluconeogenesis, lipolysis and protein catabolism, and stimulates glucose-sodium co-transport.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-insulin/11.jpg",
+      "lec": "Insulin",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-insulin/12.jpg",
+      "lec": "Insulin",
+      "n": 12
+     }
+    ],
+    "seen": "July 2020, Resit June 2017, May 2016, June 2019, 2nd session, June 2018"
+   },
+   {
+    "q": "Regarding insulin, the start of the stem was not readable on the scan:",
+    "options": [
+     "Activates triglyceride biosynthesis",
+     "Activates amino acid uptake by muscle",
+     "Activates the conversion of amino acids into glucose",
+     "Activates the conversion of glucose into fatty acids",
+     "Inhibits lipolysis"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "It inhibits gluconeogenesis.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin builds triglycerides and fatty acids, brings amino acids into muscle and inhibits gluconeogenesis and lipolysis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/11.jpg",
+      "lec": "Insulin",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-insulin/12.jpg",
+      "lec": "Insulin",
+      "n": 12
+     }
+    ],
+    "seen": "May-June 2019"
+   },
+   {
+    "q": "Type 1 diabetes:",
+    "options": [
+     "Is an insulin-dependent diabetes",
+     "Appears most often in adulthood",
+     "Can result from a poor lifestyle such as chronic obesity",
+     "Is due mainly to anti-beta islet antibodies",
+     "Its treatment is based on insulin injections"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "It appears mostly in children.",
+     "That is type 2.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Type 1 is autoimmune destruction of the beta cells, mostly in children, and needs insulin. Diabetes types are not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "May-June 2019, Resit 2017-2018"
+   },
+   {
+    "q": "Signal transduction of a hormone by a cell:",
+    "options": [
+     "Means the integration of a message from outside the cell",
+     "Means the amplification of an intracellular signal",
+     "Happens after the hormone binds the extracellular part of its receptor",
+     "Needs a transmembrane receptor",
+     "Needs an intracellular receptor"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Transduction turns an outside signal into an inside one.",
+     "",
+     "",
+     "Intracellular receptors act on genes directly, without transduction."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Transduction relays a hormone that cannot cross the membrane: binding to the outside of a transmembrane receptor creates a message inside the cell. Cell signalling is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "The second messengers released after a hormone binds its receptor are:",
+    "options": [
+     "cAMP, cyclic adenosine monophosphate",
+     "IP3, inositol triphosphate",
+     "DAG, diacylglycerol",
+     "PK, protein kinase",
+     "PG, G protein"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Protein kinases are effectors, not messengers.",
+     "The G protein is a transducer, not a messenger."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "cAMP, IP3 and DAG are small molecules released inside the cell that carry the hormone's message. Cell signalling is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Intracellular receptors:",
+    "options": [
+     "Can use second messengers",
+     "Act by turning ATP into cAMP",
+     "Need a G protein",
+     "Can change the cell's synthesis activity",
+     "Can control the expression of nuclear genes"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "notes": [
+     "Second messengers belong to membrane receptors.",
+     "That is adenylate cyclase, after a membrane receptor.",
+     "G proteins work with membrane receptors.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Steroid and thyroid hormones cross the membrane and bind intracellular receptors that act directly on gene transcription. Cell signalling is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "The entry of glucose into the pancreatic beta cell:",
+    "options": [
+     "Happens through a saturable GLUT2 transporter",
+     "Inhibits glucokinase",
+     "Causes depolarisation of the cell membrane",
+     "Causes opening of voltage-gated calcium channels",
+     "Stimulates the cell's contractile system"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "GLUT2 is not saturated at blood glucose levels, so entry follows glycaemia.",
+     "Glucose metabolism runs faster.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "More ATP blocks potassium exit and depolarises the membrane. Calcium enters through voltage-gated channels and drives the contractile systems that bring granules to the membrane.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/08.jpg",
+      "lec": "Insulin",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-insulin/09.jpg",
+      "lec": "Insulin",
+      "n": 9
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "The insulin receptor:",
+    "options": [
+     "Has no enzyme activity at rest",
+     "Can autophosphorylate",
+     "Is an intranuclear receptor",
+     "Is made of one alpha chain and two beta chains",
+     "Has an intracytoplasmic catalytic domain with tyrosine kinase activity"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "It is a membrane receptor.",
+     "It has 2 alpha and 2 beta chains.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The kinase on the beta chains switches on only when insulin binds, then phosphorylates the receptor itself. Receptor signalling is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "The MAP kinase pathway:",
+    "options": [
+     "Starts with activation of the insulin receptor substrate, IRS",
+     "Can be triggered by two routes",
+     "Activates the relay protein phosphatidylinositol 3-kinase, PI3K",
+     "Activates transcription factors",
+     "Is responsible for metabolic effects in the target cell"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "It can start from IRS or from Shc.",
+     "",
+     "PI3K belongs to the other, metabolic pathway.",
+     "",
+     "It mediates growth effects."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The MAP kinase pathway, reached through IRS or Shc, ends on transcription factors and drives growth. The PI3K pathway carries insulin's metabolic effects. Receptor signalling is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "The structure of insulin includes:",
+    "options": [
+     "The A peptide",
+     "The B peptide",
+     "The C peptide",
+     "Disulfide bridges",
+     "A kinase-type enzyme"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "C-peptide is cut off before secretion.",
+     "",
+     "Insulin is a hormone. The kinase is on its receptor."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin has a short A chain and a long B chain linked by 2 disulfide bridges, with a third inside chain A.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/05.jpg",
+      "lec": "Insulin",
+      "n": 5
+     }
+    ],
+    "seen": "June 2019, 2nd session, June 2018, Resit June 2017"
+   },
+   {
+    "q": "Type 2 diabetes:",
+    "options": [
+     "Is an insulin-dependent diabetes",
+     "Appears most often in adults over 40",
+     "Is due mainly to anti-beta islet antibodies",
+     "Is characterised by insulin that is available, secreted in the body",
+     "Is a hereditary disease linked to a genetic factor"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "Type 1 is.",
+     "",
+     "That is type 1.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Type 2 diabetes appears mostly after 40, with insulin still secreted but resisted, and has a strong genetic part. Diabetes types are not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2019, 2nd session, May 2016"
+   },
+   {
+    "q": "Insulin secretion is stimulated by:",
+    "options": [
+     "Glucagon",
+     "Adrenaline",
+     "Gastrin",
+     "Cortisol",
+     "Glucose"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Catecholamines inhibit insulin secretion.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Glucose is the main stimulus, with hormones such as glucagon and gut hormones. Adrenaline inhibits secretion. Cortisol raises it mainly by raising glycaemia, which is not in this year's lecture.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 13
+     }
+    ],
+    "extra": "Not in this year's lectures",
+    "seen": "June 2019, 2nd session, June 2018, Resit June 2017, Resit 2015-2016"
+   },
+   {
+    "q": "Signal transduction by a cell:",
+    "options": [
+     "Is the integration of a message from outside the cell",
+     "Is the birth of an intracellular message",
+     "Needs a transmembrane receptor",
+     "Needs an intracellular receptor",
+     "Needs a hormone to bind the extracellular part of the receptor"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Intracellular receptors act without transduction.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A hormone binds the outside of a transmembrane receptor, and this creates a new message inside the cell. Cell signalling is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "June 2018"
+   },
+   {
+    "q": "The entry of glucose into the pancreatic beta cell causes:",
+    "options": [
+     "Exocytosis of insulin granules",
+     "Inhibition of insulin secretion",
+     "Binding of insulin to its own receptor by an autocrine effect",
+     "Activation of insulin gene transcription",
+     "Rapid restoration of insulin reserves"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "It triggers secretion.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Glucose triggers exocytosis, and the released insulin binds its own receptor, activates its gene and restores reserves.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/08.jpg",
+      "lec": "Insulin",
+      "n": 8
+     },
+     {
+      "src": "files/slides/biochem-insulin/09.jpg",
+      "lec": "Insulin",
+      "n": 9
+     }
+    ],
+    "seen": "Resit 2017-2018, Resit June 2017"
+   },
+   {
+    "q": "The insulin receptor:",
+    "options": [
+     "Is a membrane receptor made of 2 alpha chains and 2 beta chains",
+     "Has a transmembrane beta chain",
+     "Has a catalytic tyrosine kinase domain on the alpha chain",
+     "Inhibits phosphorylation of tyrosine substrates",
+     "Once phosphorylated, is responsible for signal transduction"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "It is on the beta chain.",
+     "It phosphorylates them.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin binds the alpha chains, the tyrosine kinase of the transmembrane beta chains phosphorylates the receptor and its substrates, and this relays the signal. Receptor structure is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "Resit 2017-2018, Resit June 2017"
+   },
+   {
+    "q": "Insulin:",
+    "options": [
+     "Is secreted by the beta cells of the islets of Langerhans",
+     "Is the only hypoglycaemic hormone",
+     "Has a major role in the metabolism of the body's cells, and its absence is lethal",
+     "Is a protein formed of a single peptide chain",
+     "Is cleaved by a proteinase into insulin and C-peptide before its release"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "It has two chains.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Proinsulin is cleaved by a proteinase into insulin and C-peptide. Insulin, from beta cells, is the only hypoglycaemic hormone and is vital.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-insulin/05.jpg",
+      "lec": "Insulin",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ],
+    "seen": "Resit 2017-2018, May 2016"
+   },
+   {
+    "q": "Enzyme receptors:",
+    "options": [
+     "Have an enzyme activity on the cytoplasmic side",
+     "Are mostly receptors with tyrosine kinase activity",
+     "Their stimulation by the hormone causes autophosphorylation of their tyrosine residues",
+     "Their phosphorylation prevents signalling proteins from binding",
+     "The insulin receptor is an enzyme receptor"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Phosphorylated tyrosines are docking sites for them.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Most enzyme receptors are tyrosine kinases that phosphorylate themselves, creating docking sites for signalling proteins. The insulin receptor is one. Receptor signalling is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "May 2017"
+   },
+   {
+    "q": "Insulin:",
+    "options": [
+     "Is linked to C-peptide before its secretion",
+     "Comes from the expression of a gene on chromosome 11",
+     "Results from the cleavage of proinsulin by a proteinase",
+     "Has a major role in regulating energy substrates",
+     "Is stored before secretion in granules as pre-pro-insulin"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "It is stored as proinsulin."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The insulin gene on the short arm of chromosome 11 gives pre-pro-insulin, then proinsulin, stored in granules until a proteinase releases C-peptide.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-insulin/06.jpg",
+      "lec": "Insulin",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "The insulin receptor:",
+    "options": [
+     "Is an extracellular receptor",
+     "Is made of 2 alpha chains and 2 beta chains",
+     "Has a catalytic tyrosine kinase domain on the beta chain",
+     "When activated, phosphorylates the tyrosine substrates of the IRS",
+     "Its role is to inhibit phosphorylation of cytoplasmic substrates"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "It is a membrane receptor.",
+     "",
+     "",
+     "",
+     "It phosphorylates them."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The activated receptor's beta chain kinase phosphorylates IRS proteins, which relay insulin's signal. Receptor structure is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "May 2017"
+   },
+   {
+    "q": "Type 2 diabetes:",
+    "options": [
+     "Is a non-insulin-dependent diabetes",
+     "Appears most often in adults over 40",
+     "Is due mainly to anti-beta islet antibodies",
+     "Insulin is secreted by the pancreas",
+     "Is a disease linked to a genetic factor"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "That is type 1.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Type 2 diabetes is non-insulin-dependent, appears mostly after 40, with insulin still secreted, and has a genetic part. Diabetes types are not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "May 2017"
+   },
+   {
+    "q": "The parameter that best follows glycaemic balance in diabetics, measured every three months, is:",
+    "options": [
+     "Fasting blood glucose",
+     "Glycated haemoglobin",
+     "Glycosuria",
+     "Ketonuria",
+     "Oral glucose tolerance test"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "It reflects only that morning.",
+     "",
+     "Glycosuria reflects the moment.",
+     "Ketonuria reflects the moment.",
+     "It is a diagnostic test."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "HbA1c is measured every 2 to 3 months to follow treatment.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/14.jpg",
+      "lec": "Insulin",
+      "n": 14
+     }
+    ],
+    "seen": "May 2017, Resit 2015-2016"
+   },
+   {
+    "q": "The insulin receptor:",
+    "options": [
+     "Is a membrane receptor made of 2 alpha chains and 2 beta chains",
+     "Has a transmembrane beta chain",
+     "Has a catalytic tyrosine kinase domain on the alpha chain",
+     "When activated, phosphorylates tyrosine substrates",
+     "Once phosphorylated, is responsible for signal transduction"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "It is on the beta chain.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The kinase of the transmembrane beta chains phosphorylates the receptor and its substrates to relay insulin's signal. Receptor structure is not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "May 2016"
+   },
+   {
+    "q": "Insulin:",
+    "options": [
+     "Is a protein with 2 chains linked by disulfide bridges",
+     "Its gene is on chromosome 11",
+     "Has a major role in regulating energy substrates",
+     "Is stored before secretion in granules as proinsulin",
+     "A glucokinase cleaves proinsulin into insulin and C-peptide"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "A proteinase does."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin's gene is on chromosome 11. Proinsulin waits in granules until a proteinase releases C-peptide, and insulin regulates energy substrates.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-insulin/05.jpg",
+      "lec": "Insulin",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-insulin/06.jpg",
+      "lec": "Insulin",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ],
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "Type 1 diabetes, the diabetes type was not readable on the scan:",
+    "options": [
+     "Is a non-insulin-dependent diabetes",
+     "Appears most often in children",
+     "Can result from a poor lifestyle such as chronic obesity",
+     "Is due mainly to anti-beta islet antibodies",
+     "Its treatment is based on insulin injections"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "Type 1 is insulin-dependent.",
+     "",
+     "That is type 2.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Type 1 is autoimmune destruction of beta cells, mostly in children, treated with insulin. Diabetes types are not in this year's lecture.",
+    "extra": "Not in this year's lectures",
+    "seen": "Resit 2015-2016"
+   }
+  ]
+ },
+ {
   "id": "y1-biochem-correction",
   "subject": "biochem1",
   "title": "Structural and metabolic biochemistry exam, with correction",
