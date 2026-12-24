@@ -2,6 +2,9 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "24 December 2026", items: [
+    { t: "Added a suggested feature: Combined past papers. Tick several papers and do them all at once. You can choose across several subjects and practise them all in one session.", link: { text: "Past papers", href: "#/papers" } }
+  ] },
   { date: "23 December 2026", items: [
     { t: "Added a suggested feature: a Save button on practice questions. Saved questions stay on their own page, grouped by lecture, in the menu under My work, just below Redo my mistakes.", link: { text: "Saved questions", href: "#/saved" } },
     "Added: 10 translated Clinical Biochemistry past papers as quizzes, 5 of them with their PDF."
