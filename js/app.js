@@ -3254,11 +3254,12 @@
     if (sec === "papers") {
       var quiz = papers.filter(function (x) { return x.questions && x.questions.length; }), pdf = papers.filter(function (x) { return !(x.questions && x.questions.length); }), parts = paperParts(papers);
       var qrow = function (x) { return '<li class="paper-row"><a href="#/paper/' + esc(x.id) + '"><span>' + esc(x.title) + (x.year ? " (" + esc(x.year) + ")" : "") + '</span></a><span class="paper-btns"><a class="btn small primary" href="#/paper/' + esc(x.id) + '">Start quiz (' + x.questions.length + ")</a></span></li>"; };
-      if (parts) { p.innerHTML = parts.map(function (g) { return '<h2 class="group-title">' + esc(g[0]) + '</h2><ul class="lec-list">' + g[1].map(function (x) { return x.questions && x.questions.length ? qrow(x) : paperRow(x); }).join("") + "</ul>"; }).join(""); return; }
+      if (parts) { p.innerHTML = parts.map(function (g) { return '<h2 class="group-title">' + esc(g[0]) + '</h2><ul class="lec-list">' + g[1].map(function (x) { return x.questions && x.questions.length ? qrow(x) : paperRow(x); }).join("") + "</ul>"; }).join(""); ppWire(p); return; }
       p.innerHTML = (quiz.length ? '<h2 class="group-title">Past papers as quizzes</h2><ul class="lec-list">' + quiz.map(function (x) {
           return '<li class="paper-row"><a href="#/paper/' + esc(x.id) + '"><span>' + esc(x.title) + (x.year ? " (" + esc(x.year) + ")" : "") + '</span></a><span class="paper-btns"><a class="btn small primary" href="#/paper/' + esc(x.id) + '">Start quiz (' + x.questions.length + ")</a></span></li>";
         }).join("") + "</ul>" : "") +
         (pdf.length ? '<h2 class="group-title">PDF only for now</h2><ul class="lec-list">' + pdf.map(paperRow).join("") + "</ul>" : "");
+      ppWire(p);
     } else subQuestionsPanel(p, s, arg);
   }
 
@@ -3347,6 +3348,7 @@
     if (!any) html += "<p>Past papers will be added here soon.</p>" + (folder ? '<p class="src">Meanwhile, see <a href="' + esc(folder) + '" target="_blank" rel="noopener">the Google Drive folder</a>.</p>' : "");
     else if (folder) html += '<p class="src" style="margin-top:1.6rem">All the past papers are also in <a href="' + esc(folder) + '" target="_blank" rel="noopener">this Google Drive folder</a>.</p>';
     setView(html + "</div>", "Past papers");
+    ppWire(document.getElementById("app"));
     document.querySelectorAll("details.sem-fold[data-pp]").forEach(function (dd) {
       dd.addEventListener("toggle", function () { try { localStorage.setItem("sinaui:pp" + dd.dataset.pp, dd.open ? "1" : "0"); } catch (e) {} });
     });
@@ -3383,6 +3385,120 @@
       if (examSaved({ id: x.id, mcqs: qlist() })) document.getElementById("exam-btn").click();
     }
   }
+
+  /* ---------- several past papers as one session ---------- */
+  var PP_PICK = "sina:ppPick", PP_OPT = "sina:ppOpt";
+  function ppPapers() { var ids = store.get(PP_PICK, []); return ids.map(function (id) { return (S.papers || []).filter(function (x) { return x.id === id && x.questions && x.questions.length; })[0]; }).filter(Boolean); }
+  function ppOpts() { var o = store.get(PP_OPT, {}) || {}; return { rep: o.rep || "remove", n: o.n || "all", order: o.order || "mix", mode: o.mode || "tutor", timed: o.timed || "timed" }; }
+  function ppLabel(x) { return x.title + (x.year && String(x.title).indexOf(x.year) < 0 ? ", " + x.year : ""); }
+  function ppBuild(papers, o) {
+    var list = [], seen = {}, removed = 0;
+    papers.forEach(function (x) {
+      x.questions.forEach(function (q) {
+        var k = qKey(q);
+        if (o.rep === "remove" && seen[k]) { removed++; return; }
+        seen[k] = 1;
+        var d = {}; for (var f in q) d[f] = q[f];
+        d._k = k; d._lid = x.id; d._pp = x.id; d._from = ppLabel(x); d.seen = d._from;
+        list.push(d);
+      });
+    });
+    var total = list.length;
+    if (o.order === "mix") list = shuffle(list);
+    if (o.n !== "all") list = list.slice(0, +o.n);
+    return { list: list, total: total, removed: removed };
+  }
+  /* the tick boxes on past paper lists, and the bar that starts a session */
+  function ppWire(root) {
+    var pick = store.get(PP_PICK, []).filter(function (id) { return (S.papers || []).some(function (x) { return x.id === id; }); });
+    root.querySelectorAll('.lec-list li').forEach(function (li) {
+      var a = li.querySelector('a[href^="#/paper/"]'); if (!a || li.querySelector(".pp-chk")) return;
+      var id = a.getAttribute("href").slice(8), x = (S.papers || []).filter(function (y) { return y.id === id; })[0];
+      if (!x || !x.questions || !x.questions.length) return;
+      var lab = document.createElement("label"); lab.className = "pp-chk"; lab.title = "Add to a combined session";
+      lab.innerHTML = '<input type="checkbox" value="' + esc(id) + '"' + (pick.indexOf(id) > -1 ? " checked" : "") + ' aria-label="Pick ' + esc(ppLabel(x)) + '"><span class="pp-box" aria-hidden="true"></span>';
+      li.classList.add("pp-li"); li.insertBefore(lab, li.firstChild);
+    });
+    var wrap = root.querySelector(".wrap") || root; if (!root.querySelector(".pp-chk")) return;
+    var bar = document.createElement("div"); bar.className = "cb-go-bar ppx-bar"; wrap.appendChild(bar);
+    function sync() {
+      var ps = ppPapers(), o = ppOpts();
+      root.querySelectorAll(".pp-chk input").forEach(function (i) { i.checked = store.get(PP_PICK, []).indexOf(i.value) > -1; i.closest("li").classList.toggle("pp-on", i.checked); });
+      root.querySelectorAll("details.sem-fold[data-pp]").forEach(function (d) { var n = d.querySelectorAll(".pp-chk input:checked").length, sn = d.querySelector(".sf-n");
+        if (sn) { if (!sn.dataset.base) sn.dataset.base = sn.textContent; sn.textContent = n ? n + " of " + sn.dataset.base : sn.dataset.base; } });
+      bar.hidden = !ps.length;
+      if (!ps.length) return;
+      var b = ppBuild(ps, { rep: o.rep, n: "all", order: "paper" });
+      bar.innerHTML = '<span class="cb-sum">' + ps.length + " paper" + (ps.length > 1 ? "s" : "") + " · " + b.total + " questions" + (b.removed ? '<small>' + b.removed + " repeat" + (b.removed > 1 ? "s" : "") + " removed</small>" : "") + '</span><span class="pp-acts"><button type="button" class="btn small pp-clear">Clear</button><a class="btn" href="#/pastmix">Options</a><a class="btn primary" href="#/pastmix/run">Start</a></span>';
+      bar.querySelector(".pp-clear").onclick = function () { store.set(PP_PICK, []); sync(); };
+    }
+    root.addEventListener("change", function (e) {
+      var i = e.target.closest && e.target.closest(".pp-chk input"); if (!i) return;
+      var ids = store.get(PP_PICK, []).filter(function (x) { return x !== i.value; }); if (i.checked) ids.push(i.value);
+      store.set(PP_PICK, ids); sync();
+    });
+    sync();
+  }
+  function pastMixView(sub) {
+    var ps = ppPapers(), o = ppOpts();
+    var head = '<div class="wrap cb"><p class="crumbs"><a href="#/">Home</a> / <a href="#/papers">Past papers</a> / Combined session</p>';
+    if (!ps.length) { setView(head + '<h1>Combined session</h1><p>Tick two or more past papers on the <a href="#/papers">Past papers</a> page, then come back here.</p></div>', "Past papers"); return; }
+    if (sub === "run") {
+      var b = ppBuild(ps, o), el;
+      setView(head + '<h1>Past papers</h1><p class="meta">' + ps.length + " paper" + (ps.length > 1 ? "s" : "") + " · " + b.list.length + " question" + (b.list.length > 1 ? "s" : "") + (b.removed ? " · " + b.removed + " repeats removed" : "") + '</p><div id="ppq"></div></div>', "Past papers");
+      el = document.getElementById("ppq");
+      if (o.mode === "exam") { try { localStorage.removeItem(EXAM_KEY); } catch (e) {} examPanel(el, { id: "pastmix", paper: false, mcqs: b.list, secsPer: o.timed === "timed" ? 60 : 0 }, function () { location.hash = "#/pastmix"; }); }
+      else questionsPanel(el, { id: "pastmix", mcqs: b.list });
+      return;
+    }
+    function seg(k, opts, cur) { return '<div class="pq-seg" role="group" data-k="' + k + '">' + opts.map(function (x) { return '<button type="button" data-v="' + x[0] + '" aria-pressed="' + (x[0] === cur) + '">' + x[1] + "</button>"; }).join("") + "</div>"; }
+    function draw() {
+      ps = ppPapers(); o = ppOpts();
+      if (!ps.length) { pastMixView(); return; }
+      var all = ppBuild(ps, { rep: o.rep, n: "all", order: "paper" }), go = o.n === "all" ? all.total : Math.min(+o.n, all.total);
+      setView(head + '<h1>Combined session</h1>' +
+        '<section class="cb-box"><div class="cb-h"><h2>Your papers</h2><a class="pq-link" href="#/papers">Add papers</a></div><ul class="pp-picked">' +
+        ps.map(function (x) { return '<li><span>' + esc(ppLabel(x)) + '<small>' + esc((subjectById(x.subject) || {}).name || "") + " · " + x.questions.length + ' questions</small></span><button type="button" class="pp-x" data-id="' + esc(x.id) + '" aria-label="Remove ' + esc(ppLabel(x)) + '">Remove</button></li>'; }).join("") + "</ul></section>" +
+        '<section class="cb-box cb-set"><h2>Your session</h2>' +
+        '<div class="cb-row"><span class="cb-l">Repeats</span>' + seg("rep", [["remove", "Remove repeats"], ["keep", "Keep every copy"]], o.rep) + "</div>" +
+        '<div class="cb-row"><span class="cb-l">Questions</span>' + seg("n", [["all", "All " + all.total], ["20", "20"], ["40", "40"]], o.n) + "</div>" +
+        '<div class="cb-row"><span class="cb-l">Order</span>' + seg("order", [["mix", "Shuffled"], ["paper", "Paper by paper"]], o.order) + "</div>" +
+        '<div class="cb-row"><span class="cb-l">Mode</span>' + seg("mode", [["tutor", "Tutor: answer after each question"], ["exam", "Exam: answers at the end"]], o.mode) + "</div>" +
+        (o.mode === "exam" ? '<div class="cb-row"><span class="cb-l">Timer</span>' + seg("timed", [["timed", "Timed: 1 min a question"], ["untimed", "Untimed"]], o.timed) + "</div>" : "") +
+        '<p class="src">' + (o.rep === "remove" ? (all.removed ? all.removed + " questions appear in more than one of these papers. Each shows once, with the papers it came up in." : "None of these papers share a question.") : "Questions that appear in several papers show every time.") + "</p></section>" +
+        '<div class="cb-go-bar"><span class="cb-sum">' + go + " question" + (go > 1 ? "s" : "") + " · " + (o.mode === "tutor" ? "Tutor" : "Exam · " + (o.timed === "timed" ? "Timed" : "Untimed")) + '</span><a class="btn primary cb-go" href="#/pastmix/run">Start</a></div></div>', "Past papers");
+      document.querySelectorAll(".pq-seg button").forEach(function (bt) { bt.onclick = function () { var oo = ppOpts(); oo[bt.parentNode.dataset.k] = bt.dataset.v; store.set(PP_OPT, oo); draw(); }; });
+      document.querySelectorAll(".pp-x").forEach(function (bt) { bt.onclick = function () { store.set(PP_PICK, store.get(PP_PICK, []).filter(function (x) { return x !== bt.dataset.id; })); draw(); }; });
+    }
+    draw();
+  }
+  /* results of a combined session: score by paper and the weakest lectures */
+  function ppResults(qs, oks, panel, anchor) {
+    var byP = {}, orderP = [], byL = {};
+    qs.forEach(function (q, n) {
+      var ok = !!oks[n], pid = q._pp; if (!pid) return;
+      if (!byP[pid]) { byP[pid] = [0, 0]; orderP.push(pid); } byP[pid][1]++; if (ok) byP[pid][0]++;
+      var l = (S.paperLec || {})[q._k || qKey(q)]; if (l) { if (!byL[l]) byL[l] = [0, 0]; byL[l][1]++; if (ok) byL[l][0]++; }
+    });
+    if (!orderP.length) return;
+    var row = function (name, r) { var pc = Math.round(r[0] / r[1] * 100); return '<li><span class="cbr-n">' + esc(name) + '</span><span class="cbr-bar"><i style="width:' + pc + '%"></i></span><span class="cbr-s">' + r[0] + " / " + r[1] + "</span></li>"; };
+    var weak = Object.keys(byL).filter(function (l) { return byL[l][1] >= 2 && byL[l][0] < byL[l][1]; }).sort(function (a, b) { return byL[a][0] / byL[a][1] - byL[b][0] / byL[b][1]; }).slice(0, 5);
+    var box = document.createElement("div"); box.className = "cb-res";
+    box.innerHTML = "<h2>By paper</h2><ul>" + orderP.map(function (pid) { var x = (S.papers || []).filter(function (y) { return y.id === pid; })[0]; return row(x ? ppLabel(x) : pid, byP[pid]); }).join("") + "</ul>" +
+      (weak.length ? "<h2>Lectures to go back to</h2><ul>" + weak.map(function (l) { return row(lectureTitle(l) || (S.lectures[l] || {}).title || l, byL[l]); }).join("") + "</ul>" : "") +
+      '<div class="row"><a class="btn primary" href="#/pastmix">New session</a><a class="btn" href="#/papers">Pick other papers</a></div>';
+    if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor.nextSibling); else panel.appendChild(box);
+  }
+  document.addEventListener("sina:quizend", function (ev) {
+    var d = ev.detail || {}; if (d.lec !== "pastmix" || !d.panel) return;
+    [].forEach.call(d.panel.querySelectorAll("p"), function (x) { if (/^Best score on this device/.test(x.textContent)) x.remove(); });
+    var ag = d.panel.querySelector("#again");
+    ppResults(d.qs || [], (d.qs || []).map(function (q, n) { return !!(d.done[n] && d.done[n].ok); }), d.panel, ag && ag.closest(".row"));
+  });
+  document.addEventListener("sina:examend", function (ev) {
+    var d = ev.detail || {}; if (d.lec !== "pastmix" || !d.panel) return;
+    var r = d.panel.querySelector("#xr-wrong"); ppResults(d.qs || [], d.oks || [], d.panel, r && r.closest(".row"));
+  });
 
   function notFound() {
     var lec = /^#\/lecture\//.test(location.hash);
@@ -4438,6 +4554,7 @@
       p.innerHTML = '<div class="exam-result"><p class="meta">' + (auto ? "Time is up." : "Exam submitted.") + " Time used: " + fmt(used) + '</p>' + scoreRevealHTML(score, n) +
         '<div class="row"><button class="btn primary" id="xr-wrong">Show wrong answers (' + res.filter(function (x) { return !x; }).length + ')</button><button class="btn" id="xr-all">Show all answers</button>' + (back ? '<button class="btn" id="xr-back">Back</button>' : "") + '</div>' + (S.api && set.paper ? lbPostHTML() : "") + weakHTML(qs.filter(function (q, k) { return !res[k]; }).map(function (q) { return { q: q, lid: set.id }; })) + '</div><div id="xrev"></div>';
       if (S.api && set.paper) lbPostWire(p, set.id, score, n, Math.round(used));
+      try { document.dispatchEvent(new CustomEvent("sina:examend", { detail: { lec: set.id, qs: qs, oks: res, panel: p } })); } catch (e) {}
       scoreReveal(p, score, n);
       function review(onlyWrong) {
         p.querySelector("#xrev").innerHTML = qs.map(function (q, k) {
@@ -6117,6 +6234,7 @@
     if (parts[0] === "friends" && window.SinaFriends) return SinaFriends.view(setView, parts[1], parts[2]);
     if (parts[0] === "find") return findView(parts[1], parts[2], decodeURIComponent(parts[3] || ""));
     if (parts[0] === "practice") return parts[1] ? practiceView(parts[1], parts[2], parts[3]) : practiceHome();
+    if (parts[0] === "pastmix") return pastMixView(parts[1]);
     if (parts[0] === "papers") return papersView(parts[1]);
     if (parts[0] === "paper") return paperView(parts[1]);
     if (parts[0] === "subject") return subjectView(parts[1], parts[2], parts[3]);

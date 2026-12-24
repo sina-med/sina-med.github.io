@@ -2665,3 +2665,33 @@ body[data-route="home"] footer.site { border-top: 1px solid var(--line); }
   .pp-tg, .lec-tick, .psa-close, .pp-box, .rev-btn, .linkbtn, .gchk, .lang-tog button { position: relative; }
   .pp-tg::before, .lec-tick::before, .psa-close::before, .pp-box::before, .rev-btn::before, .linkbtn::before, .lang-tog button::before { content: ""; position: absolute; inset: -8px; }
 }
+/* past papers: tick several papers and practise them as one session */
+.lec-list li.pp-li { display: flex; align-items: center; gap: .75rem; }
+.lec-list li.pp-li > a, .lec-list li.pp-li.paper-row > a { flex: 1 1 auto; min-width: 0; }
+.pp-chk { position: relative; flex: none; display: grid; place-items: center; width: 40px; height: 40px; margin: 0 -6px 0 -8px; cursor: pointer; }
+.pp-chk input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.pp-box { width: 20px; height: 20px; border: 1.8px solid var(--line-2, #b9b3a6); border-radius: 6px; background: var(--bg); transition: background .15s ease, border-color .15s ease; }
+.pp-chk input:checked + .pp-box { background: var(--accent); border-color: var(--accent); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3.2L15 7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-size: 100%; }
+.pp-chk input:focus-visible + .pp-box { outline: 2px solid var(--accent); outline-offset: 2px; }
+.lec-list li.pp-on > a { color: var(--accent); }
+.lec-list li.pp-li .paper-btns { flex: none; flex-wrap: nowrap; }
+.lec-list li.pp-li .paper-btns a.btn { white-space: nowrap; padding: .45rem .9rem; }
+.ppx-bar .cb-sum small { display: block; font-weight: 400; font-size: .8rem; }
+.pp-acts { display: flex; gap: .5rem; flex: none; align-items: center; }
+.pp-acts .btn { width: auto; margin: 0; white-space: nowrap; }
+.pp-acts .pp-clear { border: 0; background: none; color: var(--muted); padding-inline: .4rem; }
+.pp-picked { list-style: none; margin: 0; padding: 0; }
+.pp-picked li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .6rem 0; border-top: 1px solid var(--line); }
+.pp-picked li:first-child { border-top: 0; }
+.pp-picked small { display: block; color: var(--muted); font-size: .82rem; }
+.pp-x { flex: none; border: 1px solid var(--line); background: var(--bg); color: var(--muted); border-radius: 10px; padding: .4rem .8rem; font: inherit; font-size: .85rem; cursor: pointer; }
+.pp-x:hover { color: var(--ink); border-color: var(--ink); }
+.cb-res h2 + ul + h2 { margin-top: 1.2rem; }
+@media (max-width: 700px) {
+  .lec-list li.pp-li.paper-row { flex-wrap: wrap; }
+  .lec-list li.pp-li.paper-row .paper-btns { flex-basis: 100%; padding-left: 2.1rem; padding-bottom: .3rem; }
+  .pp-acts .pp-clear { display: none; }
+}
+/* the back-to-top button sits above a start bar (case bank, combined past papers) instead of on its Start button */
+body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
+@media (max-width: 700px) { body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem + var(--tabh)); } }
