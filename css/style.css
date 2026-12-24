@@ -2695,3 +2695,4 @@ body[data-route="home"] footer.site { border-top: 1px solid var(--line); }
 /* the back-to-top button sits above a start bar (case bank, combined past papers) instead of on its Start button */
 body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 @media (max-width: 700px) { body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem + var(--tabh)); } }
+.cb > h1 + .cb-box { margin-top: 1.5rem; }
