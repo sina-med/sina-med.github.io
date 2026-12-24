@@ -666,7 +666,25 @@
   }
 
   /* ---------- views ---------- */
+  var lastView = { hash: null, title: null };
   function setView(html, title) {
+    /* the same page drawn again (a toggle, a tick box, a filter): keep the scroll position and the focused control,
+       no page-in animation, so picking an option does not flash the page back to the top */
+    var same = lastView.hash === location.hash && lastView.title === title && app.firstChild;
+    lastView = { hash: location.hash, title: title };
+    if (same) {
+      var y = window.scrollY, ae = document.activeElement, sel = null;
+      if (ae && ae !== document.body && app.contains(ae)) {
+        if (ae.id) sel = "#" + CSS.escape(ae.id);
+        else if (ae.dataset && ae.dataset.v != null && ae.parentNode && ae.parentNode.dataset && ae.parentNode.dataset.k) sel = '[data-k="' + ae.parentNode.dataset.k + '"] [data-v="' + ae.dataset.v + '"]';
+        else if (ae.value && ae.type === "checkbox") sel = 'input[type="checkbox"][value="' + CSS.escape(ae.value) + '"]';
+      }
+      app.innerHTML = html;
+      document.title = (title ? title + " | " : "") + "Sina";
+      window.scrollTo(0, y);
+      var f = sel && app.querySelector(sel); if (f) f.focus({ preventScroll: true });
+      return;
+    }
     app.innerHTML = html;
     app.classList.remove("page-in"); void app.offsetWidth; app.classList.add("page-in");
     document.title = (title ? title + " | " : "") + "Sina";

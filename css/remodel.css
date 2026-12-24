@@ -184,8 +184,9 @@ html { scrollbar-color: var(--line-strong) transparent; overflow-x: clip; }
 .hero.slim.has-cells::before { display: none; }
 .hero-cells {
   position: absolute;
-  top: -1rem; bottom: 0; left: calc(50% - 50vw);
+  top: -1rem; left: calc(50% - 50vw);
   width: 100vw; height: calc(100% + 1rem);
+  max-height: 880px;   /* a fixed band at the top: opening the lecture list below makes the hero taller, and the cells stay where they can be seen */
   z-index: -1;
   pointer-events: none;
   opacity: var(--cells-op, .72);
