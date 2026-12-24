@@ -28,7 +28,7 @@
   if (!REDUCE && FINE && window.Lenis) {
     lenis = new window.Lenis({ lerp: 0.14, wheelMultiplier: 1, smoothWheel: true, syncTouch: false, allowNestedScroll: true, autoRaf: !gsap });
     if (gsap) {
-      gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
+      gsap.ticker.add(function (t) { if (lenis) lenis.raf(t * 1000); });
       gsap.ticker.lagSmoothing(0);
     }
     window.sinaLenis = lenis;
@@ -51,10 +51,28 @@
 
     /* the site locks the page for menus and overlays with body.noscroll or overflow:hidden */
     function syncLock() {
+      if (!lenis) return;
       var locked = document.body.classList.contains("noscroll") || document.body.style.overflow === "hidden";
       if (locked && !lenis.isStopped) lenis.stop(); else if (!locked && lenis.isStopped) lenis.start();
     }
     new MutationObserver(syncLock).observe(document.body, { attributes: true, attributeFilter: ["class", "style"] });
+
+    /* safety net: if the wheel turns, the page has room to move and nothing has locked it, but the smooth scroller does not
+       follow three times in a row, switch it off for this visit and let the browser scroll the page itself */
+    var miss = 0;
+    window.addEventListener("wheel", function (e) {
+      if (!lenis || e.ctrlKey || !e.deltaY) return;
+      if (e.target.closest && e.target.closest("[data-lenis-prevent], .wl-list")) return;
+      if (document.body.classList.contains("noscroll") || document.body.style.overflow === "hidden") return;
+      var max = document.documentElement.scrollHeight - innerHeight, y0 = window.scrollY;
+      if ((e.deltaY > 0 && y0 >= max - 2) || (e.deltaY < 0 && y0 <= 0)) return;   /* already at the end: nothing should move */
+      if (lenis.isStopped) lenis.start();
+      setTimeout(function () {
+        if (!lenis) return;
+        if (Math.abs(window.scrollY - y0) < 1) { if (++miss >= 3) { lenis.destroy(); lenis = null; window.sinaLenis = null; document.documentElement.classList.remove("lenis", "lenis-smooth", "lenis-stopped"); } }
+        else miss = 0;
+      }, 260);
+    }, { passive: true });
   }
 
   /* ---------- hero ---------- */
