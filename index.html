@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <!-- Content security policy: where scripts, styles, frames and data may come from. The sha256 values are the two inline scripts below:
        after editing one of them, update its hash (node tools/csp-hashes.js prints them) or that script stops running. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-i99Dm0Qa5IMFyusMWVhBjWhr54M+Jmc0vofY7y/tuII=' 'sha256-oSlsWn0fFM4Pj4bpV3SLOOykGO9e3OPLXGRVEIM2OIo=' 'sha256-lr+zd9QJY847HSJj8EBIjda0Cq/nn+DVQ1XE/sEhwRA=' https://www.gstatic.com https://gc.zgo.at https://*.firebasedatabase.app https://www.google.com https://www.recaptcha.net https://script.google.com https://script.googleusercontent.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://*.firebasedatabase.app wss://*.firebasedatabase.app https://*.googleapis.com https://docs.google.com https://*.googleusercontent.com https://script.google.com https://kejjja1.goatcounter.com https://en.wikipedia.org https://en.wiktionary.org https://www.google.com; frame-src https://sketchfab.com https://www.google.com https://www.recaptcha.net https://sina-chat-f7c98.firebaseapp.com https://drive.google.com https://docs.google.com https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <!-- Spotify's player script (open.spotify.com, embed-cdn.spotifycdn.com, unsafe-eval) is allowed only while Sina Wrapped 2026 runs, until 20 Jan 2027 -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-i99Dm0Qa5IMFyusMWVhBjWhr54M+Jmc0vofY7y/tuII=' 'sha256-oSlsWn0fFM4Pj4bpV3SLOOykGO9e3OPLXGRVEIM2OIo=' 'sha256-lr+zd9QJY847HSJj8EBIjda0Cq/nn+DVQ1XE/sEhwRA=' https://www.gstatic.com https://gc.zgo.at https://*.firebasedatabase.app https://www.google.com https://www.recaptcha.net https://script.google.com https://script.googleusercontent.com https://open.spotify.com https://embed-cdn.spotifycdn.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://*.firebasedatabase.app wss://*.firebasedatabase.app https://*.googleapis.com https://docs.google.com https://*.googleusercontent.com https://script.google.com https://kejjja1.goatcounter.com https://en.wikipedia.org https://en.wiktionary.org https://www.google.com https://open.spotify.com https://embed-cdn.spotifycdn.com; frame-src https://open.spotify.com https://sketchfab.com https://www.google.com https://www.recaptcha.net https://sina-chat-f7c98.firebaseapp.com https://drive.google.com https://docs.google.com https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Sina</title>
   <meta name="description" content="Lecture summaries, questions and flashcards for medical students, built from the lectures and checked against references.">
@@ -16,7 +17,7 @@
   <meta name="apple-mobile-web-app-title" content="Sina">
   <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=7b1d4f3f">
+  <link rel="stylesheet" href="css/style.css?v=0105227f">
   <link rel="stylesheet" href="css/remodel.css?v=b7512d1c">
   <link rel="stylesheet" href="css/community.css?v=30e4eb4c">
   <script>try{var t=localStorage.getItem("sina:theme");t=t?JSON.parse(t):(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");if(t!=="dark")t="light";document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
@@ -91,6 +92,6 @@ done();if(!any)location.replace("https://kejjja1.github.io/sina-med/?to="+encode
   <div id="boot" hidden><div class="boot-in"><svg viewBox="0 0 320 60" aria-hidden="true"><path id="boot-ecg" pathLength="1" d="M0 34 H110 L122 34 L130 10 L140 54 L150 24 L158 34 H320"/></svg><p id="boot-pct">0%</p></div></div>
   <style>#boot{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:var(--bg,#faf8f3);transition:opacity .3s}#boot.out{opacity:0}#boot[hidden]{display:none}#boot svg{width:min(300px,70vw);height:56px}#boot path{fill:none;stroke:var(--accent,#14753f);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .15s}#boot p{margin:.5rem 0 0;text-align:center;font:500 .8rem ui-monospace,monospace;color:var(--muted,#5a6178)}.boot-err{padding:0 24px;text-align:center}html.sina-partial .mid-side,html.sina-partial .cl-m{visibility:hidden}</style>
   <script src="js/i18n.js?v=fd4b8430"></script>
-  <script src="js/boot.js?v=0186a135"></script>
+  <script src="js/boot.js?v=68614898"></script>
 </body>
 </html>

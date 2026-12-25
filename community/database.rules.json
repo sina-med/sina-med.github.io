@@ -371,6 +371,32 @@
           ".validate": "newData.isNumber() && newData.val() === (data.exists() ? data.val() : 0) + 1"
         }
       }
+    },
+    "wrapped26": {
+      ".read": "auth != null",
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.hasChildren(['n', 'q', 't']) && newData.child('n').isString() && newData.child('n').val().length >= 2 && newData.child('n').val().length <= 20 && newData.child('q').isNumber() && newData.child('q').val() >= 0 && newData.child('q').val() <= 30000 && newData.child('t').val() === now",
+        "y": {
+          ".validate": "newData.isString() && newData.val().length <= 20"
+        },
+        "$other": {
+          ".validate": "$other === 'n' || $other === 'q' || $other === 't' || $other === 'y'"
+        }
+      }
+    },
+    "wr26q": {
+      ".read": "auth != null",
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.hasChildren(['q', 't']) && newData.child('q').isNumber() && newData.child('q').val() >= 0 && newData.child('q').val() <= 30000 && newData.child('t').val() === now",
+        "y": {
+          ".validate": "newData.isString() && newData.val().length <= 20"
+        },
+        "$other": {
+          ".validate": "$other === 'q' || $other === 't' || $other === 'y'"
+        }
+      }
     }
   }
 }
