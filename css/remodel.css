@@ -92,7 +92,7 @@ h1, h2, h3 {
 }
 h1 { font-weight: 500; font-size: clamp(2.1rem, 5.4vw, 3.3rem); line-height: 1.04; }
 h2 { font-weight: 560; }
-h1 em, h2 em { font-style: italic; font-weight: 400; color: var(--accent); font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1; }
+h1 em, h2 em { font-style: italic; font-weight: 400; color: var(--accent-text); font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1; }
 p, li { text-wrap: pretty; }
 
 ::selection { background: color-mix(in srgb, var(--accent) 24%, transparent); color: var(--ink); }
@@ -216,7 +216,7 @@ html { scrollbar-color: var(--line-strong) transparent; overflow-x: clip; }
 }
 /* Colour the S and the dot by their own classes, never by a bare "span": motion.js splits the wordmark into
    spans to animate it, so a descendant rule here turns the whole word green instead of just the dot. */
-.hero-brand .hb-s { color: var(--accent); }
+.hero-brand .hb-s { color: var(--accent-text); }
 /* the dot is the signal colour everywhere else on the site: the header wordmark's dot and the dot that ends
    the trace right below this one. Red on light, orange on dark, and it follows the mode on its own. */
 .hero-brand .hb-dot { color: var(--signal); }
@@ -335,7 +335,7 @@ nav.quick {
 }
 .subject-list .desc { font-size: .92rem; margin-top: .15rem; max-width: 60ch; }
 .subject-list .tag { font-family: var(--mono); font-size: .78rem; letter-spacing: .02em; }
-.subject-list .tag.live { font-weight: 500; color: var(--accent); }
+.subject-list .tag.live { font-weight: 500; color: var(--accent-text); }
 .subject-list a .tag.live::after {
   content: "\2192";
   display: inline-block;
@@ -385,15 +385,15 @@ nav.quick {
   content: ""; position: absolute; left: -1px; top: 0; height: 50%; width: 1px; background: var(--line-strong);
 }
 .subject-list a.subgroup > span:first-child { transition: transform 220ms var(--ease-out); }
-.subject-list a.subgroup:hover, .subject-list a.subgroup:focus-visible { background: none; color: var(--accent); padding-left: 1.5rem; }
+.subject-list a.subgroup:hover, .subject-list a.subgroup:focus-visible { background: none; color: var(--accent-text); padding-left: 1.5rem; }
 @media (hover: hover) and (pointer: fine) {
   .subject-list a.subgroup:hover::before { width: 1.15rem; background: var(--accent); }
   .subject-list a.subgroup:hover > span:first-child { transform: translateX(3px); }
 }
 .subject-list a.subgroup .sg-n { font-family: var(--mono); font-size: .76rem; font-weight: 500; }
 :root[data-theme="dark"] .subject-list a, :root[data-theme="dark"] .subject-list a.subgroup { color: var(--ink); }
-:root[data-theme="dark"] .subject-list a:hover .name { color: var(--accent); }
-:root[data-theme="dark"] .subject-list a.subgroup:hover { color: var(--accent); }
+:root[data-theme="dark"] .subject-list a:hover .name { color: var(--accent-text); }
+:root[data-theme="dark"] .subject-list a.subgroup:hover { color: var(--accent-text); }
 .sub-toggle { border-color: var(--line-strong); background: transparent; }
 
 /* =====================================================================

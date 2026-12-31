@@ -75,7 +75,8 @@
         "<h3>" + esc(d.title) + "</h3><p>" + esc(d.text) + "</p>" +
         '<p class="dict-src">From <a href="' + esc(d.url) + '" target="_blank" rel="noopener">' + esc(d.src) + "</a> (CC BY-SA). Check it against your lecture: an encyclopedia isn’t the exam’s answer key.</p></article>";
     }).catch(function () {
-      out.innerHTML = '<p class="dict-wait">No definition found for “' + esc(term) + "”. Try a shorter or more general term" + (navigator.onLine === false ? " (you seem to be offline)" : "") + ".</p>";
+      out.innerHTML = navigator.onLine === false ? '<p class="dict-wait">The dictionary needs internet. Try again once you are back online.</p>'
+        : '<p class="dict-wait">No definition found for “' + esc(term) + "”. Try a shorter or more general term.</p>";
     });
   }
   function open(term) {

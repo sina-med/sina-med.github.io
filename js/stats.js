@@ -51,6 +51,14 @@
   /* "mix" only when the quiz draws from two or more lectures; one lecture picked on the subject page counts as "lec" */
   function modeOf(id) { id = String(id || ""); return /^mock:/.test(id) ? "mock" : /:smart$/.test(id) ? "smart" : /^mix:[^:]*\+/.test(id) ? "mix" : "lec"; }
 
+  /* the site version (the hash on boot.js), so answers sent by an old copy of the site can be told apart */
+  var SV = null;
+  function siteVersion() {
+    if (SV !== null) return SV;
+    SV = "";
+    try { var sc = document.querySelector('script[src*="boot.js?v="]'); var m = sc && /boot\.js\?v=([0-9a-f]{8})/.exec(sc.getAttribute("src")); if (m) SV = m[1]; } catch (e) {}
+    return SV;
+  }
   /* the random device code, new each semester */
   var DEV = "sinastats:dev";
   function semester() { var d = new Date(), y = d.getUTCFullYear(), m = d.getUTCMonth() + 1; return m >= 9 ? y + "a" : m === 1 ? (y - 1) + "a" : y + "s"; }
@@ -102,9 +110,11 @@
     var chosen = (d.chosen || []).map(function (i) { return orig.options.indexOf(q.options[i]); }).filter(function (i) { return i >= 0; });
     if (!chosen.length) return;
     /* first attempt on this device: counts that approximate "how many different students" (kept only on this device) */
-    var seen = seenSet(), sk = lid + "|" + k, first = seen[sk] ? 0 : 1;
+    /* first attempt: not seen on this device, and not in the student's synced answer history (another device, or storage wiped by Safari) */
+    var seen = seenSet(), sk = lid + "|" + k, pa = window.SinaPrevAsked || {}, before = pa[k] !== undefined && pa[k] !== null, first = seen[sk] || before ? 0 : 1;
     if (first) { seen[sk] = 1; set(SEEN, JSON.stringify(seen)); }
     var item = { l: lid, k: k, f: first, ok: d.ok ? 1 : 0, c: chosen.slice(0, 8), n: orig.options.length, d: devCode() };
+    var sv = siteVersion(); if (sv) item.s = sv;
     /* extra fields are optional: anything odd here is skipped, never the answer itself */
     try {
       var secs = Math.round((+d.ms || 0) / 1000);

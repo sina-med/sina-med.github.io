@@ -59,6 +59,12 @@
   document.addEventListener("error", function (e) {
     var el = e.target, how = el && el.getAttribute && el.tagName === "IMG" && el.getAttribute("data-fail");
     if (how === "remove") el.remove(); else if (how === "parent" && el.parentNode) el.parentNode.remove();
+    /* offline: a slide or question picture that is not saved on this device says so, instead of a broken image */
+    else if (el && el.tagName === "IMG" && navigator.onLine === false && !el.dataset.offmsg && el.closest && el.closest(".slides, .slide, .qimg, .qfig, .diagram-box, .sl-car, figure")) {
+      el.dataset.offmsg = "1";
+      var note = document.createElement("p"); note.className = "off-pic"; note.textContent = "This picture needs internet. It will show once you're back online.";
+      el.style.display = "none"; el.parentNode.insertBefore(note, el.nextSibling);
+    }
   }, true);
 
   /* ---------- settings menu (light or dark) and suggestion button ---------- */
@@ -180,7 +186,7 @@
     function onKey(e) {
       if (e.key === "Escape") { e.preventDefault(); close(); return; }
       if (e.key === "Tab") {
-        var f = [].slice.call(box.querySelectorAll("button")), i = f.indexOf(document.activeElement);
+        var f = [].slice.call(box.querySelectorAll("button, a[href]")), i = f.indexOf(document.activeElement);
         e.preventDefault(); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
       }
     }
@@ -528,13 +534,33 @@
   function hideSearch() { sRes.hidden = true; sBox.classList.remove("open"); }
   /* British and American spellings find each other: haemoptysis/hemoptysis, oedema/edema, oesophagus/esophagus, tumour/tumor.
      The same folding is applied to the query and to the text searched, so it only has to be consistent, not correct English. */
-  function fold(t) { return String(t || "").toLowerCase().replace(/ae/g, "e").replace(/oe/g, "e").replace(/our\b/g, "or"); }
-  function searchHits(q) {
+  function fold(t) { return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/œ/g, "oe").replace(/ae/g, "e").replace(/oe/g, "e").replace(/our\b/g, "or"); }
+  /* French words students type, turned into the English used on the site (hand-made list, longest phrases first) */
+  var FR_EN = [["nerfs craniens", "cranial nerves"], ["nerf cranien", "cranial nerve"], ["tronc cerebral", "brainstem"], ["moelle epiniere", "spinal cord"], ["liquide cephalo-rachidien", "csf"], ["liquide cephalorachidien", "csf"],
+    ["sinus paranasaux", "paranasal sinuses"], ["cavite buccale", "oral cavity"], ["fosses nasales", "nasal cavity"], ["globe oculaire", "eyeball"], ["voies descendantes", "descending tracts"], ["voies ascendantes", "ascending tracts"],
+    ["glande thyroide", "thyroid"], ["insuffisance cardiaque", "heart failure"], ["insuffisance renale", "kidney injury"], ["arret cardiaque", "cardiac arrest"], ["equilibre acido-basique", "acid-base"], ["equilibre acido basique", "acid-base"],
+    ["filtration glomerulaire", "glomerular filtration"], ["douleur thoracique", "chest pain"], ["hemorragie digestive", "gastrointestinal bleeding"], ["premiers secours", "first aid"], ["histoire de la medecine", "history of medicine"],
+    ["cervelet", "cerebellum"], ["cerveau", "cerebrum"], ["diencephale", "diencephalon"], ["ventricules", "ventricles"], ["oreille", "ear"], ["larynx", "larynx"], ["pharynx", "pharynx"], ["orbite", "orbit"], ["paupiere", "eyelid"],
+    ["muscles oculaires", "ocular muscles"], ["crane", "skull"], ["visage", "face"], ["langue", "tongue"], ["palais", "palate"], ["nerf", "nerve"], ["nerfs", "nerves"], ["artere", "artery"], ["arteres", "arteries"], ["veine", "vein"],
+    ["muscle", "muscle"], ["os", "bone"], ["rein", "kidney"], ["reins", "kidneys"], ["coeur", "heart"], ["poumon", "lung"], ["poumons", "lungs"], ["foie", "liver"], ["estomac", "stomach"], ["intestin", "intestine"],
+    ["vision", "vision"], ["audition", "hearing"], ["gout", "taste"], ["odorat", "olfaction"], ["olfaction", "olfaction"], ["douleur", "pain"], ["sommeil", "sleep"], ["reflexe", "reflex"], ["reflexes", "reflexes"],
+    ["ictere", "jaundice"], ["ascite", "ascites"], ["diarrhee", "diarrhoea"], ["vomissements", "vomiting"], ["constipation", "constipation"], ["dysphagie", "dysphagia"], ["hepatomegalie", "hepatomegaly"], ["dyspnee", "dyspnoea"],
+    ["toux", "cough"], ["angine de poitrine", "angina"], ["arythmie", "arrhythmia"], ["diabete", "diabetes"], ["surrenale", "adrenal"], ["hypophyse", "pituitary"], ["parathyroide", "parathyroid"], ["fer", "iron"], ["calcium", "calcium"],
+    ["choc", "shock"], ["brulure", "burn"], ["brulures", "burns"], ["saignement", "bleeding"], ["hemorragie", "bleeding"], ["etouffement", "choking"]];
+  function frToEn(q) {
+    var f = " " + fold(q).replace(/\s+/g, " ").trim() + " ", hit = false;
+    FR_EN.forEach(function (p) { var k = " " + fold(p[0]) + " "; if (f.indexOf(k) > -1) { f = f.split(k).join(" " + p[1] + " "); hit = true; } });
+    return hit ? f.trim() : null;
+  }
+  function searchHits(q, noFr) {
     var raw = String(q || "").toLowerCase();
+    var en = noFr ? null : frToEn(q);
+    if (en && en !== fold(q).replace(/\s+/g, " ").trim()) { var hits0 = searchHits(en, true); if (hits0.length) { hits0.q = raw; hits0.fr = en; return hits0; } }
     q = fold(q);
     if (!IDX) { IDX = searchIndex(); IDX.forEach(function (r) { r.ft = fold(r.title); r.fh = fold(r.hay); }); }
     var words = q.split(/\s+/), scored = [], deepN = { Question: 0, Flashcard: 0 };
     var rx = words.map(function (w) { return new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![0-9])", "i"); });
+    var rs = words.map(function (w) { return new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"); });
     IDX.forEach(function (r) {
       if (r.deep) {
         if (!rx.every(function (x) { return x.test(r.fh); })) return;
@@ -542,11 +568,14 @@
         return;
       }
       var title = r.ft, hay = r.fh;
-      var inTitle = words.every(function (w) { return title.indexOf(w) > -1; });
-      var inAll = words.every(function (w) { return hay.indexOf(w) > -1; });
-      var anyTitle = words.some(function (w) { return title.indexOf(w) > -1; });
+      /* words match from their start ("cranial" finds "cranial nerves", not "intracranial") */
+      var inTitle = rs.every(function (x) { return x.test(title); });
+      var inAll = rs.every(function (x) { return x.test(hay); });
+      var anyTitle = rs.some(function (x) { return x.test(title); });
       if (!inTitle && !inAll && !anyTitle) return;
       var score = inTitle ? 0 : anyTitle ? 1 : 2;
+      /* whole words first: "cranial nerves" should find the cranial nerves before "intracranial pressure" */
+      if (rx.every(function (x) { return x.test(title); })) score -= 0.75; else if (rx.every(function (x) { return x.test(hay); })) score -= 0.25;
       if (r.kind === "Lecture") score -= 0.5;
       scored.push({ r: r, score: score });
     });
@@ -576,7 +605,8 @@
   function runSearch() {
     var q = sInput.value.trim();
     if (q.length < 2) { hideSearch(); return; }
-    sRes.innerHTML = hitsHTML(searchHits(q));
+    var hs = searchHits(q);
+    sRes.innerHTML = (hs.fr ? '<p class="sgrp">Results for \u201c' + esc(hs.fr) + '\u201d</p>' : "") + hitsHTML(hs);
     sRes.hidden = false; sBox.classList.add("open");
     sRes.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { sInput.value = ""; hideSearch(); closePhoneSearch(); }); });
   }
@@ -825,6 +855,22 @@
   var remT; function remindSoon() { clearTimeout(remT); remT = setTimeout(remindSync, 4000); }
   /* keyboard for the card on screen: space or Enter flips, 1-4 rates */
   var FCK = null;
+  /* quiz keys on a laptop: A to H (or 1 to 8) pick an option, Enter checks or goes on, S saves the question.
+     Only on the question screens, never while typing, in a dialog, or on the one-page exam screen. */
+  document.addEventListener("keydown", function (e) {
+    if (e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable) return;
+    if (document.querySelector(".rdlg, .coach, #year-chooser, .yc-backdrop, #drawer.is-open") || document.querySelector("#app .evb")) return;
+    var opts = [].slice.call(document.querySelectorAll("#app .opt:not(.static)")).filter(function (o) { return !o.closest(".follow") && o.offsetParent; });
+    if (!opts.length && !document.querySelector("#app #qnext, #app #xn")) return;
+    var k = e.key.toLowerCase(), n = "abcdefgh".indexOf(k); if (n < 0 && /^[1-8]$/.test(k)) n = +k - 1;
+    if (n >= 0 && k.length === 1) { var o = opts[n]; if (o && !o.disabled) { e.preventDefault(); o.click(); } return; }
+    if (e.key === "Enter") {
+      if (document.activeElement && document.activeElement.tagName === "BUTTON" && document.activeElement !== document.body && !document.activeElement.classList.contains("opt")) return;   /* a focused button keeps its own Enter */
+      var b = document.querySelector("#app #chk:not([disabled])") || document.querySelector("#app #qnext") || document.querySelector("#app #xn");
+      if (b) { e.preventDefault(); b.click(); } return;
+    }
+    if (k === "s") { var sv = document.querySelector("#app #qmark"); if (sv) { e.preventDefault(); sv.click(); } }
+  });
   document.addEventListener("keydown", function (e) {
     if (!FCK || !document.body.contains(FCK.el) || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.ctrlKey || e.metaKey || e.altKey) return;
     FCK.key(e);
@@ -1427,7 +1473,9 @@
     var m = { subject: s.id, subjects: [s.id], groups: s.groups.map(function (g) { return { name: g.name, items: g.items.filter(function (it) { return S.lectures[it.id]; }).map(function (it) { return it.id; }) }; }) };
     var rows = midRows(m), byId = {}, total = 0, done = 0; rows.forEach(function (r) { byId[r.id] = r; total += r.total; done += r.right; });
     var pct = !total ? 0 : done && done < total ? Math.min(99, Math.max(1, Math.round(done / total * 100))) : Math.round(done / total * 100);
-    var weak = rows.slice().sort(function (a, b) { return a.cov - b.cov; }).filter(function (r) { return r.cov < 1; })[0];
+    /* where to start: lectures on the final only, the least covered first, weighted by how much of the paper their block is worth */
+    var wOf = {}; try { mockBlocks(s).blocks.forEach(function (b) { var per = (b.w || 0) / Math.max(1, b.lecs.length); b.lecs.forEach(function (l) { wOf[l] = per; }); }); } catch (e) {}
+    var weak = rows.filter(function (r) { return r.cov < 1 && !lecOffFin(r.id); }).sort(function (a, b) { return (1 - b.cov) * (wOf[b.id] || 1) - (1 - a.cov) * (wOf[a.id] || 1); })[0];
     var openList = store.get("sina:revOpen", !(window.matchMedia && matchMedia("(max-width: 700px)").matches)), multi = m.groups.filter(function (g) { return g.items.length; }).length > 1;
     var list = m.groups.map(function (g) {
       if (!g.items.length) return "";
@@ -1442,8 +1490,9 @@
       '<p class="meta">' + rows.length + " lecture" + (rows.length === 1 ? "" : "s") + " in " + esc(s.name) + '</p><div class="row"><a class="btn primary" href="#/subject/' + s.id + '">Open ' + esc(s.name) + '</a><a class="btn" href="#/practice/' + s.id + '">Practice questions</a>' + (hasPapers ? '<a class="btn" href="#/practice/' + s.id + '/papers">Past papers as quizzes</a>' : "") + (mockBlocks(s).blocks.length ? '<a class="btn" href="#/mocks/' + s.id + '">Mock exams</a>' : "") + "</div></div>" +
       '<div class="mid-side"><div class="mid-ring">' + heartRing(pct, done) + "<span>" + done + " of " + total + " questions right</span></div></div>" +
       '<div class="cram-plan rev-list' + (openList ? " open" : "") + '"><button type="button" class="cram-bar rev-bar" aria-expanded="' + openList + '"><span class="cb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3M4 12h3M4 18h3M10 6h10M10 12h7M10 18h9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>' +
-      '<span class="cb-txt"><span class="cb-t">All ' + rows.length + " lectures</span><span class=\"cb-s\">" + (weak ? "Start with " + esc(weak.title) : "Every question answered right") + '</span></span><svg class="cb-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
-      '<div class="cram-body"><div class="cram-inner">' + list + "</div></div></div></div>";
+      '<span class="cb-txt"><span class="cb-t">All ' + rows.length + " lectures</span><span class=\"cb-s\">" + (weak ? "Next up: " + esc(weak.title) : "Every question answered right") + '</span></span><svg class="cb-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+      '<div class="cram-body"><div class="cram-inner">' + list + "</div></div></div>" +
+      (weak ? '<a class="rev-next" href="#/subject/' + s.id + "/questions/" + weak.id + '">Start ' + esc(weak.title) + ' <span aria-hidden="true">&rarr;</span></a>' : "") + "</div>";
   }
   function wireRevCard() {
     var card = document.getElementById("rev-card"); if (!card) return;
@@ -1648,8 +1697,8 @@
       var hasSpot = spotTasks(ids).length, hasCase = casesOf(ids).length;
       h += '</div><aside class="pq-panel" id="pq-panel" aria-label="Practice options"><div class="pq-sh"><strong>Practice options</strong><button type="button" class="pq-x" aria-label="Close">&times;</button></div>' +
         '<p class="pq-sum"><strong id="pq-n"></strong><span id="pq-q"></span></p>' +
-        '<p class="pq-k">Pick</p><div class="pq-chips">' + (mid ? '<button type="button" data-q="mid">Midterm</button>' : "") + '<button type="button" data-q="weak">Weak</button><button type="button" data-q="new">Not started</button><button type="button" data-q="all">All</button></div>' +
-        '<p class="pq-k">Questions to include</p>' + seg("which", [["all", "All"], ["new", "Not seen"], ["wrong", "Still wrong"], ["rep", "Repeated in past papers"]], which) +
+        '<p class="pq-k">Select lectures</p><div class="pq-chips">' + (mid ? '<button type="button" data-q="mid">Midterm lectures</button>' : "") + '<button type="button" data-q="weak">My weak lectures</button><button type="button" data-q="new">Lectures not started</button><button type="button" data-q="all">Every lecture</button></div>' +
+        '<p class="pq-k">Questions from those lectures</p>' + seg("which", [["all", "All"], ["new", "Not seen"], ["wrong", "Still wrong"], ["rep", "Repeated in past papers"]], which) +
         '<p class="pq-k">How many</p>' + seg("count", [["10", "10"], ["20", "20"], ["40", "40"], ["all", "All"]], count) +
         '<p class="pq-k">Mode</p>' + seg("mode", [["practice", "Practice"], ["exam", "Exam"]], mode) +
         '<button class="btn primary pq-go" id="qstart" type="button">Start</button><p class="pq-hint" id="pq-hint" role="status"></p>' +
@@ -2934,6 +2983,14 @@
   }
   function questionsPanel(p, lec, resume) {
     var drafts = {};
+    var offPics = 0;
+    if (!resume && navigator.onLine === false && lec.mcqs.length > 1) {   /* pictures are not kept offline, so their questions could not be answered */
+      var keep = lec.mcqs.filter(function (q) { var pic = q.img || q.occ || q.m3d; if (pic) offPics++; return !pic; });
+      if (keep.length) lec = Object.assign({}, lec, { mcqs: keep }); else offPics = 0;
+      if (offPics) setTimeout(function () { toast(offPics + " picture question" + (offPics > 1 ? "s were" : " was") + " left out because you're offline.", 4200); }, 400);
+    }
+    /* once, on a laptop: the quiz keys */
+    if (!store.get("sina:keysTip", false) && window.matchMedia && matchMedia("(pointer: fine)").matches) { store.set("sina:keysTip", true); setTimeout(function () { toast("Tip: press A to E to pick an answer, Enter to check and go on, S to save.", 5200); }, 900); }
     var all = lec.mcqs.length > 1 ? lec.mcqs.filter(function (q) { return !qIgnored(q._k || qKey(q)); }).map(qApply) : lec.mcqs.map(qApply), qs = all, fullRun = true, i = 0, score = 0, wrong = [], done = [], marked = {}, key = "sina:best:" + lec.id, LET = "abcdefgh", streak = 0;
     if (resume) { qs = resume.qs; all = resume.full ? resume.qs : all; fullRun = !!resume.full; done = resume.done || []; i = 0; while (i < qs.length && done[i]) i++; if (i >= qs.length) i = qs.length - 1; }
     vbMarked(qs, marked); savedMarked(qs, marked);
@@ -3010,7 +3067,7 @@
         ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "q" + i, options: q.options }) + "</div>"
         : "";
       p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false, true) + qMenuHTML() + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q._fin ? '<span class="qoff">Not on the final</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
-        (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + '<div id="fb"></div>' + (multi ? '<div class="qdock"><button class="btn primary" id="chk" type="button" disabled>Check</button></div>' : "");
+        (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + '<p id="qsr" class="sr-only" role="status" aria-live="polite"></p><div id="fb"></div>' + (multi ? '<div class="qdock"><button class="btn primary" id="chk" type="button" disabled>Check</button></div>' : "");
       centerTarget(p); m3dMount(p, q);
       var opts = p.querySelectorAll(".opt");
       function finish(chosen, skipped) {
@@ -3033,6 +3090,9 @@
         opts.forEach(function (x) {
           var n = +x.dataset.n; x.disabled = true; x.classList.remove("picked");
           if (ans.indexOf(n) > -1) x.classList.add("correct"); else if (chosen.indexOf(n) > -1) x.classList.add("wrong");
+          /* screen readers hear the result too, not only the colour */
+          var srt = ans.indexOf(n) > -1 ? (chosen.indexOf(n) > -1 ? "Your answer, correct." : "Correct answer.") : chosen.indexOf(n) > -1 ? "Your answer, wrong." : "";
+          if (srt) x.insertAdjacentHTML("beforeend", '<span class="sr-only"> ' + srt + "</span>");
           var on = optNote(q, n); if (on) x.insertAdjacentHTML("beforeend", '<span class="onote">' + (/^(correct|wrong)\b/i.test(on) ? "" : ans.indexOf(n) > -1 ? "Correct. " : "Wrong. ") + esc(on) + "</span>");
         });
         var c = p.querySelector("#chk");
@@ -3042,6 +3102,7 @@
         var ot = p.querySelector(".otile.q"); if (ot) { ot.classList.add("show"); ot.textContent = ""; }
         if (q.flow) { var fq = p.querySelector(".flowq"); if (fq) fq.outerHTML = flowHTML(q, true); }
         document.getElementById("fb").innerHTML = feedback(q, ok, skipped, (done[i] || {}).pts);
+        var qsr = p.querySelector("#qsr"); if (qsr) qsr.textContent = skipped ? "Skipped. The correct answer is " + ans.map(function (n) { return LET[n].toUpperCase(); }).join(", ") + "." : ok ? "Correct." : "Wrong. The correct answer is " + ans.map(function (n) { return LET[n].toUpperCase(); }).join(", ") + ".";
         if (!skipped) followMount(document.getElementById("fb"), q);
         if (!skipped && !ok) drillMount(document.getElementById("fb"), q, chosen, q._lid || lec.id, function () { p.querySelector("#fwd").click(); });
         p.querySelector("#rep").onclick = function () { reportMistake(q, lec.id); };
@@ -4649,12 +4710,16 @@
     clearTimeout(t._h); t._h = setTimeout(function () { t.classList.remove("show"); }, ms || 2800);
   }
   function today() { var d = new Date(); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+  /* the anonymous stats ask whether a question was ever answered before, on any of the student's devices (the history syncs with the account).
+     The history is stamped with today before the stats see the answer, so the earlier value is kept here for them. */
+  window.SinaPrevAsked = window.SinaPrevAsked || {};
+  function prevAsk(k, v) { window.SinaPrevAsked[k] = v === undefined ? null : v; }
   function trackAnswer(q, src, ok) {
     if (/^mix:[^:+]+:smart$/.test(src)) return; /* Smart MCQ beta sessions keep their own local history: never touch synced progress */
     var k = q._k || qKey(q), lid = q._lid || src;
     if (q.case && q.case.v) { var vb = store.get("sina:vb", {}), e0 = vb[q.case.id]; vb[q.case.id] = e0 ? [e0[0], ok ? 1 : 0, e0[2] + 1, q._vl] : [ok ? 1 : 0, ok ? 1 : 0, 1, q._vl]; store.set("sina:vb", vb); lid = "";
-      var asked0 = store.get("sina:asked", {}); asked0[k] = dayNo(); store.set("sina:asked", asked0); return; }
-    var asked = store.get("sina:asked", {}); asked[k] = dayNo(); store.set("sina:asked", asked);
+      var asked0 = store.get("sina:asked", {}); prevAsk(k, asked0[k]); asked0[k] = dayNo(); store.set("sina:asked", asked0); return; }
+    var asked = store.get("sina:asked", {}); prevAsk(k, asked[k]); asked[k] = dayNo(); store.set("sina:asked", asked);
     if (!lid || /^mix:|^mistakes/.test(lid)) return;
     var st = store.get("sina:stats", {}), e = st[lid] || (st[lid] = [0, 0]); e[0]++; if (ok) e[1]++; store.set("sina:stats", st);
     var mk = store.get("sina:mistakes", {}); if (ok) delete mk[k]; else mk[k] = { l: lid, t: Date.now() }; store.set("sina:mistakes", mk);
@@ -4759,6 +4824,9 @@
     if (FCB.sem && sems.indexOf(FCB.sem) < 0) FCB.sem = "";
     var q = FCB.q.trim().toLowerCase();
     var secs = "", nLec = 0, nCard = 0, nSend = 0, shown = [];
+    /* cards due today, per lecture, so a student can start the day's reviews from here */
+    var dueBy = {}, srD = store.get("sina:fcsrs", {}), dNow = dayNo();
+    for (var dk in srD) if (srD[dk][0] <= dNow && fcLive(dk) && !fcOff(dk)) { var dl = dk.split("|")[0]; dueBy[dl] = (dueBy[dl] || 0) + 1; }
     mine.forEach(function (sub) {
       if (FCB.sem && sub.semester !== FCB.sem) return;
       var subHit = sub.name && sub.name.toLowerCase().indexOf(q) > -1;
@@ -4777,7 +4845,7 @@
           });
           if (send.length) { shown.push({ name: lectureTitle(it.id) || L.title || it.id, key: it.id, cards: send }); nSend += send.length; }
           rows += '<li class="fcb-row' + (allOff ? " off" : "") + '"><a href="#/cards/' + it.id + '"><span class="fcb-t">' + esc(title) + '</span>' +
-            '<span class="fcb-n">' + (off ? (n - off) + " of " + n : n) + " card" + (n === 1 ? "" : "s") + "</span></a>" +
+            '<span class="fcb-n">' + (off ? (n - off) + " of " + n : n) + " card" + (n === 1 ? "" : "s") + (dueBy[it.id] ? ' · <b class="fcb-due">' + dueBy[it.id] + " due</b>" : "") + "</span></a>" +
             '<button type="button" class="pp-tg fcb-sw' + (allOff ? "" : " on") + '" role="switch" aria-checked="' + (!allOff) + '" data-lec="' + it.id + '" aria-label="Use these cards"></button></li>';
         });
       });
@@ -4790,6 +4858,11 @@
     };
     var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / Flashcards</p><h1>Flashcards</h1>' +
       '<p class="meta">Every deck on the site. Open a lecture to study it, or switch one off to keep it out of your reviews.</p>' +
+      (function () { var ids = Object.keys(dueBy).filter(function (l) { return inProgram(l); }), tot = ids.reduce(function (a, l) { return a + dueBy[l]; }, 0);
+        if (!tot) return "";
+        ids.sort(function (a, b) { return dueBy[b] - dueBy[a]; });
+        return '<section class="fcb-today"><div><b>' + tot + " card" + (tot > 1 ? "s" : "") + " due today</b> in " + ids.length + " lecture" + (ids.length > 1 ? "s" : "") + '</div><a class="btn primary" href="#/lecture/' + ids[0] + '/cards">Review due cards</a>' +
+          (ids.length > 1 ? '<ul class="fcb-today-list">' + ids.slice(0, 8).map(function (l) { return '<li><a href="#/lecture/' + l + '/cards">' + esc(lectureTitle(l) || l) + "</a> <span>" + dueBy[l] + "</span></li>"; }).join("") + "</ul>" : "") + "</section>"; })() +
       '<div class="fcb-tools"><label class="fcb-find"><span class="sr-only">Search lectures and subjects</span>' +
       '<input id="fcb-q" type="search" placeholder="Search a lecture or subject" autocomplete="off" value="' + esc(FCB.q) + '"></label>' +
       chips("prog", FCB.prog, progs.map(function (p2) { return [p2, progName(p2)]; })) +
@@ -5666,7 +5739,7 @@
       score = Math.round(score * 100) / 100;
       var pct = Math.round(score / n * 100);
       p.innerHTML = '<div class="exam-result"><p class="meta">' + (auto ? "Time is up." : "Exam submitted.") + " Time used: " + fmt(used) + '</p>' + scoreRevealHTML(score, n) +
-        '<div class="row"><button class="btn primary" id="xr-wrong">Show wrong answers (' + res.filter(function (x) { return !x; }).length + ')</button><button class="btn" id="xr-all">Show all answers</button>' + (res.some(function (x, k) { return !x && sel[k].length; }) ? '<button class="btn" id="xr-redo">Redo my mistakes as a quiz</button>' : "") + (back ? '<button class="btn" id="xr-back">Back</button>' : "") + '</div>' + (S.api && set.paper ? lbPostHTML() : "") + weakHTML(qs.filter(function (q, k) { return !res[k]; }).map(function (q) { return { q: q, lid: set.id }; })) + '</div><div id="xrev"></div>';
+        '<div class="row"><button class="btn primary" id="xr-wrong">Show wrong answers (' + res.filter(function (x) { return !x; }).length + ')</button><button class="btn" id="xr-all">Show all answers</button>' + (res.some(function (x, k) { return !x && sel[k].length; }) ? '<button class="btn" id="xr-redo">Redo my mistakes as a quiz</button>' : "") + (back ? '<button class="btn" id="xr-back">Back</button>' : "") + '</div>' + (S.api && set.paper ? lbPostHTML() : "") + weakHTML(qs.filter(function (q, k) { return !res[k] && sel[k].length; }).map(function (q) { return { q: q, lid: set.id }; })) + '</div><div id="xrev"></div>';
       if (S.api && set.paper) lbPostWire(p, set.id, score, n, Math.round(used));
       try { document.dispatchEvent(new CustomEvent("sina:examend", { detail: { lec: set.id, qs: qs, oks: res, sel: sel, paper: !!set.paper || set.id === "pastmix", panel: p } })); } catch (e) {}
       scoreReveal(p, score, n);
@@ -5853,12 +5926,14 @@
   document.addEventListener("sina:examend", function (e) {
     var d = e.detail || {}; if (!/^mock:/.test(d.lec || "") || !mockLast) return;
     var rows = {}, order = [], worst = null;
-    d.qs.forEach(function (q, k) { var b = q._blk; if (b == null) return; if (!rows[b]) { rows[b] = { n: 0, ok: 0 }; order.push(b); } rows[b].n++; if (d.oks[k]) rows[b].ok++; });
+    /* points as the faculty marks them (1, 0.5 or 0), and blanks counted apart, so an unfinished mock reads honestly */
+    var sel0 = d.sel || [], pts = function (x) { return Math.round(x * 10) / 10; };
+    d.qs.forEach(function (q, k) { var b = q._blk; if (b == null) return; if (!rows[b]) { rows[b] = { n: 0, p: 0, blank: 0 }; order.push(b); } rows[b].n++; var s0 = sel0[k] || []; if (!s0.length) rows[b].blank++; else rows[b].p += qPoints(q, s0); });
     order.sort(function (a, b) { return a - b; });
-    order.forEach(function (b) { var lost = rows[b].n - rows[b].ok; if (lost && (!worst || lost > worst.lost)) worst = { b: b, lost: lost }; });
-    var html = '<section class="mk-res"><h2>By exam block</h2><table class="pp-tbl"><thead><tr><th scope="col">Block</th><th scope="col">Right</th></tr></thead><tbody>' +
-      order.map(function (b) { var r = rows[b]; return '<tr><th scope="row">' + esc(mockLast.names[b] || "") + "</th><td>" + r.ok + " / " + r.n + " (" + Math.round(r.ok / r.n * 100) + "%)</td></tr>"; }).join("") + "</tbody></table>" +
-      (worst ? '<p class="mk-worst">You lost the most points in <b>' + esc(mockLast.names[worst.b] || "") + "</b>: " + worst.lost + " of " + rows[worst.b].n + ".</p>" : "") + "</section>";
+    order.forEach(function (b) { var lost = rows[b].n - rows[b].blank - rows[b].p; if (lost > 0 && (!worst || lost > worst.lost)) worst = { b: b, lost: lost }; });
+    var html = '<section class="mk-res"><h2>By exam block</h2><table class="pp-tbl"><thead><tr><th scope="col">Block</th><th scope="col">Points</th></tr></thead><tbody>' +
+      order.map(function (b) { var r = rows[b]; return '<tr><th scope="row">' + esc(mockLast.names[b] || "") + "</th><td>" + pts(r.p) + " / " + r.n + " (" + Math.round(r.p / r.n * 100) + "%)" + (r.blank ? ' <span class="meta">· ' + r.blank + " left blank</span>" : "") + "</td></tr>"; }).join("") + "</tbody></table>" +
+      (worst ? '<p class="mk-worst">Among the questions you answered, you lost the most points in <b>' + esc(mockLast.names[worst.b] || "") + "</b>: " + pts(worst.lost) + " of " + (rows[worst.b].n - rows[worst.b].blank) + ".</p>" : "") + "</section>";
     var box = d.panel && d.panel.querySelector(".exam-result .row");
     if (box) box.insertAdjacentHTML("beforebegin", html);
     var right = d.oks.filter(Boolean).length, hist = store.get("sina:mocks", []);
@@ -5885,7 +5960,7 @@
     var html = head + '<h1>Mock exams</h1><button type="button" class="pq-link tour-again" id="mk-how">How it works</button>' +
       '<label class="mk-sub"><span class="cb-l">Subject</span><select id="mk-sub">' + subs.map(function (x) { return '<option value="' + x.id + '"' + (x === sb ? " selected" : "") + ">" + esc(x.name || x.id) + "</option>"; }).join("") + "</select></label>" +
       '<div class="mk-sub mk-lay"><span class="cb-l">Exam screen</span>' + seg("lay", [["sina", "Sina"], ["evalbox", "EvalBox style"]], mockLayout()) + '<span class="meta">' + (mockLayout() === "evalbox" ? "All questions just like the real exam." : "One question at a time.") + "</span></div>" +
-      '<section class="cb-box mk-bp"><h2>The real paper</h2><p>' + (B.known ? "This is how the repartition of questions is made per subject as of Dec 28 2026." : "There is no official repartition for this subject yet. The blocks share the questions evenly.") + '</p><p class="meta">' + B.n + ' questions split into the following:</p><div class="mk-bar">' +
+      '<section class="cb-box mk-bp"><h2>The real paper</h2><p>' + (B.known ? "This is how the real paper splits its questions, as of 28 Dec 2026." : "There is no official split for this subject yet. The blocks share the questions evenly.") + '</p><p class="meta">' + B.n + ' questions split into the following:</p><div class="mk-bar">' +
       B.blocks.map(function (b, i) { var tw = B.blocks.reduce(function (a, x) { return a + x.w; }, 0) || 1; return '<span class="mk-seg" style="flex:' + quota[i] + '"><span class="mk-num"><b>' + quota[i] + "</b><small>" + Math.round(b.w / tw * 100) + "%</small></span>" + esc(b.name) + "</span>"; }).join("") + "</div>" +
       (last ? '<p class="meta">Your last mock in this subject: ' + last.r + " / " + last.n + ".</p>" : "") + "</section>" +
       '<div class="mk-cards">' + MOCK_MODES.map(function (m) { var a = avail[m.id];
@@ -5925,7 +6000,7 @@
   }
   var MOCK_TOUR = [
     { t: "Mock exams", b: "Mock exams are built so you can practise every point the exam can ask about and do well across the whole subject." },
-    { el: ".mk-bp", t: "The real paper", b: "This is how the questions are shared out on the real paper. Every mock keeps the same repartition." },
+    { el: ".mk-bp", t: "The real paper", b: "This is how the questions are shared out on the real paper. Every mock keeps the same split." },
     { el: ".mk-cards", t: "Four ready-made mocks", b: '"Fresh" tests your understanding. "Likely" drills the questions that keep coming back. "Clinical" uses cases. "My weak spots" goes after your mistakes.' },
     { el: ".mk-build", t: "Build your own", b: "Pick the blocks you want, the number of questions and where they come from." },
     { t: "Your result", b: "At the end you get your score per block and the block where you lost the most points. Here is an example.",
@@ -6553,7 +6628,8 @@
   }
   function scoreReveal(p, score, n) {
     try { ev("quiz-finished"); } catch (e) {}
-    try { remindNudge(p.querySelector(".score-reveal"), "quiz", 0); } catch (e) {}
+    /* the reminder offer goes under the buttons and results, not between the score and what it means */
+    try { var rAfter = p.querySelector(".exam-result > .row:last-of-type") || p.querySelector(".score-reveal ~ .row") || p.querySelector(".score-reveal"); remindNudge(rAfter, "quiz", 0); } catch (e) {}
     var ring = p.querySelector(".score-reveal .fg"), num = p.querySelector(".sr-n"), pc = p.querySelector(".sr-pct"), pct = n ? Math.round(score / n * 100) : 0;
     requestAnimationFrame(function () { if (ring) ring.style.strokeDashoffset = ring.getAttribute("data-to"); });
     if (REDUCE) return;
