@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <!-- Content security policy: where scripts, styles, frames and data may come from. The sha256 values are the two inline scripts below:
+       after editing one of them, update its hash (node tools/csp-hashes.js prints them) or that script stops running. -->
+  <!-- Spotify's player script (open.spotify.com, embed-cdn.spotifycdn.com, unsafe-eval) is allowed only while Sina Wrapped 2026 runs, until 20 Jan 2027 -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-i99Dm0Qa5IMFyusMWVhBjWhr54M+Jmc0vofY7y/tuII=' 'sha256-oSlsWn0fFM4Pj4bpV3SLOOykGO9e3OPLXGRVEIM2OIo=' 'sha256-lr+zd9QJY847HSJj8EBIjda0Cq/nn+DVQ1XE/sEhwRA=' https://www.gstatic.com https://gc.zgo.at https://*.firebasedatabase.app https://www.google.com https://www.recaptcha.net https://script.google.com https://script.googleusercontent.com https://open.spotify.com https://embed-cdn.spotifycdn.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://*.firebasedatabase.app wss://*.firebasedatabase.app https://*.googleapis.com https://docs.google.com https://*.googleusercontent.com https://script.google.com https://kejjja1.goatcounter.com https://en.wikipedia.org https://en.wiktionary.org https://www.google.com https://open.spotify.com https://embed-cdn.spotifycdn.com; frame-src https://open.spotify.com https://sketchfab.com https://www.google.com https://www.recaptcha.net https://sina-chat-f7c98.firebaseapp.com https://drive.google.com https://docs.google.com https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sina</title>
+  <meta name="description" content="Lecture summaries, questions and flashcards for medical students, built from the lectures and checked against references.">
+  <meta name="theme-color" content="#faf8f3">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Sina">
+  <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=13c5c235">
+  <link rel="stylesheet" href="css/remodel.css?v=b7512d1c">
+  <link rel="stylesheet" href="css/community.css?v=493ba3a6">
+  <script>try{var t=localStorage.getItem("sina:theme");t=t?JSON.parse(t):(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");if(t!=="dark")t="light";document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="js/prefs.js?v=09947c6e"></script>
+  <!-- Visitor statistics (GoatCounter: no cookies, no personal data). Page views are sent by js/app.js on each route. -->
+  <script>/* moving from kejjja1.github.io/sina-med: bring saved progress over once */
+(function(){try{var h=location.hash,L=localStorage;function done(){L.setItem("sina:migrated","1")}
+if(h.indexOf("#import=")===0){var m=h.slice(8).split("&to="),d=m[0],to=decodeURIComponent(m[1]||"#/");
+if(d){var o=JSON.parse(decodeURIComponent(escape(atob(d.replace(/-/g,"+").replace(/_/g,"/")))));for(var k in o){var c=L.getItem(k);if(c===null){L.setItem(k,o[k]);continue}try{var x=JSON.parse(o[k]),y=JSON.parse(c);if(Array.isArray(x)&&Array.isArray(y)){var seen={},u=[];y.concat(x).forEach(function(v){var s=JSON.stringify(v);if(!seen[s]){seen[s]=1;u.push(v)}});L.setItem(k,JSON.stringify(u))}else if(x&&y&&typeof x=="object"&&typeof y=="object"){for(var j in x)if(!(j in y))y[j]=x[j];L.setItem(k,JSON.stringify(y))}}catch(e){}}var t=L.getItem("sina:theme");if(t)document.documentElement.setAttribute("data-theme",JSON.parse(t)==="dark"?"dark":"light")}
+done();history.replaceState(null,"",location.pathname+to);return}
+if(location.hostname==="sina-med.github.io"&&!L.getItem("sina:migrated")){var any=false;for(var i=0;i<L.length;i++)if(L.key(i).indexOf("sina:")===0&&L.key(i)!=="sina:theme")any=true;
+done();if(!any)location.replace("https://kejjja1.github.io/sina-med/?to="+encodeURIComponent(h||"#/"))}}catch(e){}})();</script>
+  <script data-goatcounter="https://kejjja1.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body class="no-anim">
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="site-header">
+    <div class="bar">
+      <div class="left">
+        <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-controls="drawer" aria-expanded="false"><span></span><span></span><span></span><i class="ndot mdot" hidden></i></button>
+        <a class="wordmark" href="#/" aria-label="Sina, home">Sina<span>.</span></a>
+        <div class="prog" id="prog">
+          <button class="prog-btn" id="prog-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="prog-menu"><span class="prog-cur" id="prog-cur"></span><svg class="prog-caret" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="prog-menu" id="prog-menu" role="menu" hidden></div>
+        </div>
+        <a class="news-btn prep-hbtn" id="prep-btn" href="#/prep" aria-label="Exam preparation"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span class="nlbl" data-short="Exam prep">Exam preparation</span></a>
+        <a class="news-btn wl-hbtn" id="wl-btn" href="#/clinidle" aria-label="Clinidle, today's patient" hidden><span>Clinidle</span><i class="ndot" hidden></i></a>
+      </div>
+      <div class="search" id="search">
+        <input id="search-input" type="search" placeholder="Search lectures and subjects" aria-label="Search lectures and subjects" autocomplete="off">
+        <div class="search-results" id="search-results" hidden></div>
+      </div>
+      <div class="hdr-actions">
+        <button class="search-toggle" id="search-toggle" type="button" aria-label="Search" aria-controls="search" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+        <!-- Paste the Google Form link inside data-form="https://forms.gle/F8G5jWpr6S1NoMmdA" below. -->
+        <a class="pill-btn" id="suggest-btn" href="#" data-form="https://forms.gle/F8G5jWpr6S1NoMmdA" target="_blank" rel="noopener" aria-label="Send a suggestion"><span class="qmark" aria-hidden="true"><svg viewBox="0 -0.5 24 24" focusable="false"><path d="M4 3.5h16a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5H10l-5 4v-4H4A1.5 1.5 0 0 1 2.5 15V5A1.5 1.5 0 0 1 4 3.5z"/></svg></span><span class="plbl" data-i18n="hdr.suggest">Suggestion</span></a>
+        <button class="theme-dot" id="theme-dot" type="button" aria-label="Switch between light and dark"><i></i></button>
+        <div class="settings">
+          <button class="gear-btn" id="settings-btn" type="button" aria-label="Settings" aria-haspopup="true" aria-expanded="false" aria-controls="settings-menu">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </button>
+          <div class="settings-menu" id="settings-menu" role="menu" aria-label="Settings" hidden>
+            <a class="sm-acct" role="menuitem" href="#/account"><span class="sm-av" id="acct-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg></span><span class="sm-acct-t"><span id="acct-label">Account and sync</span><small id="acct-sub" data-i18n="menu.accountSub">Keep your progress on every device</small></span><span class="sm-chev" aria-hidden="true">&rsaquo;</span></a>
+            <div class="sm-seg" role="group" aria-label="Theme"><button type="button" role="menuitemradio" data-theme-choice="light" aria-checked="false" data-i18n="menu.light">Light</button><button type="button" role="menuitemradio" data-theme-choice="dark" aria-checked="false" data-i18n="menu.dark">Dark</button><button type="button" role="menuitemradio" data-theme-choice="auto" aria-checked="false" data-i18n="menu.auto">Auto</button></div>
+            <hr class="sm-sep">
+            <a class="sm-suggest sm-link sm-cz" role="menuitem" href="#/customize"><span class="sm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></span><span data-i18n="menu.customize">Customize Sina</span><span class="sm-chev" aria-hidden="true">&rsaquo;</span></a>
+            <a class="sm-suggest sm-link" role="menuitem" href="#" data-dict><span class="sm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3"/><path d="M9 7.5h6M9 10.5h4"/></svg></span><span data-i18n="menu.dictionary">Dictionary</span></a>
+            <a class="sm-suggest sm-link" role="menuitem" href="#/reminders"><span class="sm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 21h4"/></svg></span><span data-i18n="menu.reminders">Reminders</span></a>
+            <a class="sm-suggest sm-link" role="menuitem" href="#/ignored"><span class="sm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg></span><span data-i18n="menu.ignored">Ignored questions</span></a>
+            <hr class="sm-sep">
+            <a class="sm-suggest sm-link" role="menuitem" href="#/tour"><span class="sm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></svg></span><span data-i18n="menu.tour">How Sina works</span></a>
+            <a class="sm-suggest sm-link" role="menuitem" href="#/install"><span class="sm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span><span data-i18n="menu.install">Add to home screen</span></a>
+            <a class="sm-suggest" role="menuitem" href="https://forms.gle/F8G5jWpr6S1NoMmdA" target="_blank" rel="noopener"><span class="sm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3.5h16a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5H10l-5 4v-4H4A1.5 1.5 0 0 1 2.5 15V5A1.5 1.5 0 0 1 4 3.5z"/></svg></span><span data-i18n="menu.suggest">Send a suggestion</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div id="welcome" class="welcome" hidden>
+    <div class="wbox">
+      <h1>Welcome to Sina, your study buddy.</h1>
+      <button class="btn primary big" id="enter" type="button">Start studying</button>
+    </div>
+  </div>
+  <nav id="drawer" class="drawer" aria-label="Site menu"></nav>
+  <div id="backdrop" class="backdrop"></div>
+  <!-- phones: the main places along the bottom, where the thumb is; "More" opens the menu -->
+  <nav class="tabbar" id="tabbar" aria-label="Main"><a href="#/" class="tb" data-t="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span data-i18n="tab.home">Home</span><i class="ndot" hidden></i></a><button type="button" class="tb" data-t="subj"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.5c2.5-1 5-1 7.5.5v13c-2.5-1.5-5-1.5-7.5-.5zM19.5 5.5c-2.5-1-5-1-7.5.5v13c2.5-1.5 5-1.5 7.5-.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span data-i18n="tab.subjects">Subjects</span><i class="ndot" hidden></i></button><a href="#/practice" class="tb" data-t="prac"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 12l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="tab.practice">Practice</span><i class="ndot" hidden></i></a><a href="#/prep" class="tb" data-t="prep"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span data-i18n="tab.prep">Exam prep</span></a><button type="button" class="tb" data-t="more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span data-i18n="tab.more">More</span><i class="ndot" hidden></i></button></nav>
+  <main id="app"><noscript><div class="wrap"><p>Sina needs JavaScript to show lectures.</p></div></noscript></main>
+  <footer class="site" id="sitefoot"><nav aria-label="About Sina"><a href="#/privacy" data-i18n="foot.privacy">Privacy</a><a href="#/terms" data-i18n="foot.terms">Terms</a><a href="#/credits" data-i18n="foot.credits">Credits</a><a href="https://forms.gle/F8G5jWpr6S1NoMmdA" target="_blank" rel="noopener" data-i18n="foot.feedback">Feedback</a></nav><p>&copy; 2026 Sina</p></footer>
+  <!-- loading line: an ECG that draws as the data arrives (only shown if loading takes more than a moment) -->
+  <div id="boot" hidden><div class="boot-in"><svg viewBox="0 0 320 60" aria-hidden="true"><path id="boot-ecg" pathLength="1" d="M0 34 H110 L122 34 L130 10 L140 54 L150 24 L158 34 H320"/></svg><p id="boot-pct">0%</p></div></div>
+  <style>#boot{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:var(--bg,#faf8f3);transition:opacity .3s}#boot.out{opacity:0}#boot[hidden]{display:none}#boot svg{width:min(300px,70vw);height:56px}#boot path{fill:none;stroke:var(--accent,#14753f);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .15s}#boot p{margin:.5rem 0 0;text-align:center;font:500 .8rem ui-monospace,monospace;color:var(--muted,#5a6178)}.boot-err{padding:0 24px;text-align:center}html.sina-partial .mid-side,html.sina-partial .cl-m{visibility:hidden}</style>
+  <script src="js/i18n.js?v=c1fd93e3"></script>
+  <script src="js/boot.js?v=2aacfe4b"></script>
+</body>
+</html>

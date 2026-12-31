@@ -1,0 +1,17 @@
+{
+  "name": "sina",
+  "private": true,
+  "description": "Sina study site: build tools (the site itself is static files)",
+  "scripts": {
+    "build": "node build/build.mjs",
+    "typecheck": "tsc --noEmit -p .",
+    "check:highlights": "node scripts/check-highlights.js",
+    "repeats": "node scripts/build-repeats.js",
+    "check:site": "bash scripts/sitecheck/run.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.9.3"
+  }
+}

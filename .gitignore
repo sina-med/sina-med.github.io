@@ -1,0 +1,16 @@
+node_modules/
+build/audit.sqlite
+.cache/
+scripts/sitecheck/out/
+scripts/out/
+
+# Private: kept in the private sina-build repo (site-src/), never committed here
+/build/
+/src/
+/tools/
+/community/
+/tsconfig.json
+/README.md
+/scripts/*
+!/scripts/send-reminders.mjs
+/mock-notes/
