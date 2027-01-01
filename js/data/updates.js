@@ -2,9 +2,6 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
-  { date: "1 January 2027", items: [
-    { t: "Added for 2nd year: the Clinical Biochemistry mock from January 1 as a quiz.", link: { text: "Biochemistry mock", href: "#/paper/biochem-mock-jan1-2027" } }
-  ] },
   { date: "31 December 2026", items: [
     { t: "Added for 2nd year: the Semiology mock from December 31 as a quiz.", link: { text: "Semiology mock", href: "#/paper/semio-mock-dec31-2026" } }
   ] },
