@@ -3002,7 +3002,7 @@
       if (on && !store.get("sina:savedTip", 0)) { store.set("sina:savedTip", 1); toast("Saved. Find it under More, Saved questions.", 4200); }
     }
     /* resume: the unfinished quiz is saved after every answer (one at a time, the most recent) */
-    var smartBeta = /:smart$/.test(lec.id); /* Smart MCQ beta sessions never touch the student's saved quiz (sina:resume is synced) */
+    var smartBeta = /^mix:[^:+]+:smart$/.test(lec.id); /* Smart MCQ beta sessions never touch the student's saved quiz (sina:resume is synced) */
     function saveResume() {
       if (smartBeta || !done.some(Boolean) || i >= qs.length) return;
       var lite = qs.map(function (q) { var c = {}; for (var k in q) if (k !== "_fig") c[k] = q[k]; return c; });
@@ -3023,7 +3023,7 @@
         qs.forEach(function (q, n) { var d = done[n] || { chosen: [], ok: false, pts: 0 }; score += d.ok ? 1 : (d.pts || 0); if (!d.ok) wrong.push({ q: q, n: n + 1, chosen: d.chosen }); });
         score = Math.round(score * 100) / 100;
         var full = fullRun, best = store.get(key, 0);
-        if (full && score > best && !/:smart$/.test(lec.id)) { best = score; store.set(key, best); } /* no best-score key for Smart MCQ beta sessions */
+        if (full && score > best && !/^mix:[^:+]+:smart$/.test(lec.id)) { best = score; store.set(key, best); } /* no best-score key for Smart MCQ beta sessions */
         var missed = wrong.slice();
         /* recap: one mark per question, in order; tap one to go back to it */
         var recap = '<div class="recap" aria-label="Your answers, question by question">' + qs.map(function (q, n) {
@@ -4664,9 +4664,10 @@
   var evSeen = {};
   window.addEventListener("hashchange", function () { evSeen = {}; });
   function ev(name, extra, once) {
-    var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean), where = parts[0] === "subject" && parts[3] ? parts[3] : parts[0] === "lecture" || parts[0] === "subject" || parts[0] === "paper" || parts[0] === "practice" ? parts.slice(0, 2).join("-") : (parts[0] || "home");
-    var path = "/event/" + name + (extra ? "/" + extra : ""), key = path + "@" + where;
-    if (once && evSeen[key]) return; evSeen[key] = 1;
+    var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean), where = parts[0] === "subject" && parts[3] ? parts[3] : parts[0] === "lecture" && parts[1] ? parts[1] : parts[0] === "subject" || parts[0] === "paper" || parts[0] === "practice" ? parts.slice(0, 2).join("-") : (parts[0] || "home");
+    /* the page goes in the path itself (GoatCounter merges hits by path and keeps one title), so the usage sheet can split each action by lecture */
+    var path = "/event/" + name + (extra ? "/" + extra : "") + "@" + where;
+    if (once && evSeen[path]) return; evSeen[path] = 1;
     track(path, name.replace(/-/g, " ") + (extra ? ": " + extra : "") + " · " + where + " | " + progName(), true);
   }
   document.addEventListener("click", function (e) {
@@ -4684,6 +4685,7 @@
       else if (id === "rd-send") ev("report-sent");
       else if (el.hasAttribute("data-pdf")) ev("pdf-download");
       else if (el.tagName === "SUMMARY" && el.parentNode.classList.contains("slide-ref")) ev("slide-explain", "", true);
+      else if (el.classList.contains("qx-sl") && el.getAttribute("aria-expanded") !== "true") ev("slide-explain", "quiz");   /* the slides button under a quiz answer (it replaced the summary line on 29 Dec), counted each time it opens */
       else if (el.dataset && el.dataset.mode) ev("anking-mode", el.dataset.mode === "c" ? "flashcards" : "questions");
       else if (el.dataset && el.dataset.themeChoice) ev("theme", el.dataset.themeChoice);
       else if (el.classList.contains("qtile")) ev("home-tile", (el.getAttribute("href") || "").replace(/^#\/?/, "").split("/")[0] || "continue");
@@ -5272,7 +5274,7 @@
       return { lid: lid, a: a, r: r, pct: Math.round(r / a * 100), score: (r + 1) / (a + 2), miss: miss, keys: byL[lid] };
     }).sort(function (x, y) { return x.score - y.score || y.miss - x.miss; });
     var untried = Object.keys(byL).filter(function (lid) { return !st[lid] || st[lid][0] < 3; });
-    return { rows: rows, weak: rows.filter(function (x) { return x.pct < 90; }).slice(0, 5), untried: untried, mid: mid, scope: !!scope, mk: mk, rt: rt, idx: idx };
+    return { rows: rows, weak: rows.filter(function (x) { return x.pct < 90; }).slice(0, 5), untried: untried, mid: mid, scope: !!scope, mk: mk, rt: rt, idx: idx, lids: Object.keys(byL) };
   }
   function weakView(arg) {
     var mid = progMidterms()[0], only = arg === "midterm" || (arg !== "all" && !!mid && store.get("sina:weakMid", true));
@@ -5283,7 +5285,7 @@
     if (!W.weak.length) {
       html += '<p class="empty-note">' + (W.rows.length ? "No weak spots: you score 90% or more in every lecture you have practised" + (W.scope ? " for this midterm" : "") + ". Well done." : "Not enough answers yet. Answer at least 3 questions in a few lectures" + (W.scope ? " from this midterm" : "") + " and your weak spots will show here.") + "</p>";
       if (W.untried.length) html += '<p class="meta">Fewer than 3 answers so far: ' + W.untried.slice(0, 8).map(function (lid) { return '<a href="#/subject/' + S.lectures[lid].subject + "/questions/" + lid + '">' + esc(lectureTitle(lid) || S.lectures[lid].title) + "</a>"; }).join(", ") + (W.untried.length > 8 ? "…" : "") + ".</p>";
-      setView(html + "</div>", "Weak spots"); wkWire(); return;
+      setView(html + "</div>", "Weak spots"); wkWire(); lvMount(W); return;
     }
     html += '<ol class="wk-list">' + W.weak.map(function (x) {
       var tone = x.pct < 50 ? "low" : x.pct < 75 ? "mid" : "good";
@@ -5292,7 +5294,7 @@
       '<p class="meta wk-hint">Tick the lectures to include in the quiz, or tap a lecture to practise it on its own.</p><div class="row"><button class="btn primary" id="wk-go" type="button">Start the weak-spot quiz (' + N + " questions)</button></div>" +
       (W.untried.length ? '<p class="meta">Fewer than 3 answers so far' + (W.scope ? " in this midterm" : "") + ": " + W.untried.slice(0, 6).map(function (lid) { return '<a href="#/subject/' + S.lectures[lid].subject + "/questions/" + lid + '">' + esc(lectureTitle(lid) || S.lectures[lid].title) + "</a>"; }).join(", ") + (W.untried.length > 6 ? "…" : "") + ".</p>" : "") +
       '<div id="wkq"></div></div>';
-    setView(html, "Weak spots"); wkWire(); animateRings();
+    setView(html, "Weak spots"); wkWire(); animateRings(); lvMount(W);
     var goB = document.getElementById("wk-go");
     function chosen() { var on = {}; app.querySelectorAll(".wk-chk").forEach(function (c) { if (c.checked) on[c.value] = 1; }); return W.weak.filter(function (x) { return on[x.lid]; }); }
     function wkLabel() { var c = chosen(), n = Math.min(N, c.reduce(function (a, x) { return a + x.keys.length; }, 0)); goB.disabled = !c.length; goB.textContent = c.length ? "Start the weak-spot quiz (" + n + " questions" + (c.length < W.weak.length ? ", " + c.length + " lecture" + (c.length > 1 ? "s" : "") : "") + ")" : "Tick at least one lecture"; }
@@ -5306,9 +5308,55 @@
         miss.concat(notyet, rest).slice(0, want).forEach(function (k) { if (!used[k]) { used[k] = 1; pool.push(k); } });
       });
       pool = shuffle(pool).slice(0, N).map(function (k) { var e = W.idx[k], c = shuffleQ(e.q), d = {}; for (var j in c) d[j] = c[j]; d._k = k; d._lid = e.lid; d._fig = e.fig; d._from = lectureTitle(e.lid) || S.lectures[e.lid].title; return d; });
-      var box = document.getElementById("wkq"); app.querySelectorAll(".wk-list, .row, .wk-scope, .lede-s, .wrap > .meta, .wk-hint").forEach(function (el) { el.hidden = true; });
+      var box = document.getElementById("wkq"); app.querySelectorAll(".wk-list, .row, .wk-scope, .lede-s, .wrap > .meta, .wk-hint, #lv").forEach(function (el) { el.hidden = true; });
       questionsPanel(box, { id: "weak", _title: "Weak-spot quiz", mcqs: pool }); box.scrollIntoView({ block: "start" });
     };
+  }
+  /* Topics: the level engine (js/engine.js) works out each topic's level from the student's answers, on this device.
+     Shown on the Weak spots page for subjects with reviewed topic tags; the lecture list below stays for the rest. */
+  function lvMount(W) {
+    var E = window.SinaEngine; if (!E || !W.lids) return;
+    /* the subjects' questions may still be on their way (first visit, or opened straight from a link): fetch them, then draw again */
+    var need = progSubjects().map(function (x) { return x.id; }).filter(function (id) { return E.has(id) && !(S.loadedSubjects || {})[id]; });
+    if (need.length && S.loadSubjects && !lvMount.wait) {
+      lvMount.wait = 1;
+      S.loadSubjects(need).then(function () { lvMount.wait = 0; QIDX = null; if (/^#\/weak/.test(location.hash || "")) weakView((location.hash.split("/")[2]) || ""); }).catch(function () { lvMount.wait = 0; });
+      return;
+    }
+    var lids = W.lids.filter(function (lid) { return S.lectures[lid] && E.has(S.lectures[lid].subject); });
+    if (!lids.length) return;
+    var subs = lids.map(function (lid) { return S.lectures[lid].subject; }).filter(function (x, i, a) { return a.indexOf(x) === i; });
+    var box = document.createElement("section"); box.id = "lv"; box.className = "lv"; box.setAttribute("aria-label", "Topics");
+    var after = app.querySelector(".wk-scope") || app.querySelector(".lede-s"); if (!after) return;
+    after.parentNode.insertBefore(box, after.nextSibling);
+    E.ready(subs, function () {
+      if (!document.body.contains(box)) return;
+      var T = E.topics(lids), weak = T.filter(function (t) { return t.label === "weak"; }).sort(function (a, b) { return a.p - b.p; }),
+        ms = T.filter(function (t) { return t.label === "mastered"; }).length, seen = T.filter(function (t) { return t.n > 0; }).length;
+      if (!T.length) { box.remove(); return; }
+      var ld = app.querySelector(".lede-s"); if (ld) ld.textContent = "Your weakest topics and lectures so far, and practice built from them.";
+      var h = '<h2 class="group-title">Topics</h2><p class="meta lv-sum"><b>' + weak.length + "</b> weak · <b>" + ms + "</b> mastered · <b>" + (T.length - weak.length - ms) + "</b> not sure yet, of " + T.length + " topics</p>";
+      if (weak.length) h += '<ol class="wk-list lv-list">' + weak.slice(0, 8).map(function (t) {
+        return '<li><a href="#/subject/' + S.lectures[t.lid].subject + "/questions/" + t.lid + '"><span class="wk-name">' + esc(t.name) + '</span><span class="wk-num">' + esc(lectureTitle(t.lid) || S.lectures[t.lid].title) + "</span></a></li>";
+      }).join("") + "</ol>";
+      else h += '<p class="empty-note">' + (seen ? "No weak topics so far. A topic is only called weak after about 5 answers on it." : "Sina finds your weak topics from your answers. Answer some questions and they show up here.") + "</p>";
+      h += '<div class="row"><button class="btn primary" id="lv-go" type="button">Practice at my level (20 questions)</button></div><h2 class="group-title lv-by">By lecture</h2>';
+      box.innerHTML = h;
+      document.getElementById("lv-go").onclick = function () {
+        var pool = E.pick(lids, 20).map(function (c) { var x = shuffleQ(c.q), d = {}; for (var j in x) d[j] = x[j]; d._k = c.k; d._lid = c.lid; d._from = lectureTitle(c.lid) || S.lectures[c.lid].title; return d; });
+        if (!pool.length) { toast("No questions found for these lectures yet."); return; }
+        var q = document.getElementById("wkq"); if (!q) { q = document.createElement("div"); q.id = "wkq"; app.querySelector(".wrap").appendChild(q); }
+        app.querySelectorAll(".wk-list, .row, .wk-scope, .lede-s, .wrap > .meta, .wk-hint, .empty-note, #lv").forEach(function (el) { el.hidden = true; });
+        questionsPanel(q, { id: "mix:level+" + subs.join("+") + ":smart", _title: "Practice at my level", mcqs: pool }); q.scrollIntoView({ block: "start" });
+      };
+      if (window.SinaTour && SinaTour.run && !SinaTour.seen("sina:levelsTour")) setTimeout(function () {
+        if (!document.getElementById("lv-go")) return;
+        SinaTour.run([
+          { el: ".lv-sum", t: "Your topics", b: "<p>Sina now follows each topic of a lecture, not just the lecture as a whole. Every answer you give moves that topic's level a little.</p><p>A topic is called <b>weak</b> only after about 5 answers, and <b>mastered</b> only once you also get it right on another day.</p>" },
+          { el: "#lv-go", t: "Practice at your level", b: "<p>20 questions picked for you: mostly your weak topics, some review of what you know, and a few harder ones.</p><p>Your levels stay with your account. Nothing here is shared.</p>" }
+        ], "sina:levelsTour");
+      }, 600);
+    });
   }
   function wkWire() { app.querySelectorAll("[data-w]").forEach(function (b) { b.onclick = function () { store.set("sina:weakMid", b.dataset.w === "midterm"); weakView(b.dataset.w); }; }); }
 
@@ -8058,6 +8106,6 @@
     });
   }
   /* Smart MCQ beta: read-only access to the question renderer and helpers (used by js/smart-beta.js only) */
-  window.SinaBeta = { qKey: qKey, questionsPanel: questionsPanel, setView: setView, esc: esc, shuffle: shuffle, shuffleQ: shuffleQ, toast: toast, lectureTitle: lectureTitle,
+  window.SinaBeta = { store: store, qKey: qKey, questionsPanel: questionsPanel, setView: setView, esc: esc, shuffle: shuffle, shuffleQ: shuffleQ, toast: toast, lectureTitle: lectureTitle,
     program: function () { return PROG; }, midterms: progMidterms, reportMistake: reportMistake, drawer: renderDrawer, reindex: function () { IDX = null; QIDX = null; } };   /* also used by the exam planner */
 })();

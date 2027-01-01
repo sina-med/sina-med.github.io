@@ -428,7 +428,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
   {
    "q": "Which muscle is involved in ptosis, and which nerve supplies it?",
    "options": [
-    "Levator palpebrae superioris (CN III)",
+    "Levator palpebrae superioris, supplied by CN III",
     "Orbicularis oculi, supplied by CN VII",
     "Superior rectus, supplied by CN IV",
     "Ciliary muscle, supplied by CN VI"
@@ -450,9 +450,9 @@ SINA.lectures["anat3-ocular-clinical"] = {
   {
    "q": "What is the difference between a chalazion and a stye?",
    "options": [
-    "A chalazion is infective; a stye is never painful",
-    "A chalazion affects the cornea; a stye the retina",
-    "A chalazion is in the lid; a stye at its edge",
+    "A chalazion is infective, a stye is never painful",
+    "A chalazion affects the cornea, a stye the retina",
+    "A chalazion is in the lid, a stye at its edge",
     "There is no difference, the names are interchangeable"
    ],
    "answer": 2,
@@ -595,13 +595,13 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "q": "Which structure is at the arrow?",
    "target": "retina",
    "options": [
-    "Retina (both eyes)",
+    "Retina of both eyes",
     "Primary visual cortex",
     "Lateral geniculate nucleus",
     "Optic radiation"
    ],
    "answer": 0,
-   "why": "The arrow points to the retina (both eyes). The fully labelled diagram is on the Visual tab."
+   "why": "The arrow points to the retina of both eyes. The fully labelled diagram is on the Visual tab."
   },
   {
    "q": "Which structure is at the arrow?",
@@ -632,7 +632,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "target": "tract",
    "options": [
     "Primary visual cortex",
-    "Retina (both eyes)",
+    "Retina of both eyes",
     "Optic nerve",
     "Optic tract"
    ],

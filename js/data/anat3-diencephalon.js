@@ -451,10 +451,10 @@ SINA.lectures["anat3-diencephalon"] = {
   {
    "q": "Which geniculate body relays vision?",
    "options": [
-    "The medial one (MGB)",
+    "The medial geniculate body",
     "The pulvinar nuclei",
     "The mammillary bodies",
-    "The lateral one (LGB)"
+    "The lateral geniculate body"
    ],
    "answer": 3,
    "why": "The LGB receives visual input from the retina via the optic tract and relays it via the optic radiations to the occipital cortex. The MGB relays hearing from the inferior colliculus to the temporal cortex."
@@ -528,7 +528,7 @@ SINA.lectures["anat3-diencephalon"] = {
   {
    "q": "Name the three regions of the hypothalamus.",
    "options": [
-    "Anterior, medial and lateral one",
+    "Anterior, medial and lateral",
     "Habenular, pineal and stria",
     "Dorsal, ventral and central",
     "Supraoptic, tuber, mammillary"
@@ -750,7 +750,7 @@ SINA.lectures["anat3-diencephalon"] = {
     "Midbrain",
     "Hypothalamus",
     "Third ventricle",
-    "Pituitary gland (via infundibulum)"
+    "Pituitary gland"
    ],
    "answer": 2,
    "why": "The arrow points to the third ventricle. The fully labelled diagram is on the Visual tab."
@@ -759,7 +759,7 @@ SINA.lectures["anat3-diencephalon"] = {
    "q": "Which structure is at the arrow?",
    "target": "hypothalamus",
    "options": [
-    "Pituitary gland (via infundibulum)",
+    "Pituitary gland",
     "Mammillary body",
     "Third ventricle",
     "Hypothalamus"
@@ -771,13 +771,13 @@ SINA.lectures["anat3-diencephalon"] = {
    "q": "Which structure is at the arrow?",
    "target": "pituitary",
    "options": [
-    "Pituitary gland (via infundibulum)",
-    "Pineal gland (epithalamus)",
+    "Pituitary gland",
+    "Pineal gland",
     "Mammillary body",
     "Thalamus"
    ],
    "answer": 0,
-   "why": "The arrow points to the pituitary gland (via infundibulum). The fully labelled diagram is on the Visual tab."
+   "why": "The arrow points to the pituitary gland, joined by the infundibulum. The fully labelled diagram is on the Visual tab."
   },
   {
    "q": "Which structure is at the arrow?",
@@ -785,7 +785,7 @@ SINA.lectures["anat3-diencephalon"] = {
    "options": [
     "Third ventricle",
     "Mammillary body",
-    "Pituitary gland (via infundibulum)",
+    "Pituitary gland",
     "Hypothalamus"
    ],
    "answer": 1,

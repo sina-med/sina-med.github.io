@@ -522,7 +522,7 @@ SINA.lectures["anat3-cerebrum"] = {
     "Superior temporal lobe",
     "Inferior frontal gyrus",
     "Occipital pole",
-    "Precentral gyrus, front"
+    "Precentral gyrus"
    ],
    "answer": 0,
    "why": "Wernicke's area, for understanding language, lies in the posterior superior temporal lobe, at the end of the first temporal sulcus, linked to Broca's area."
@@ -609,7 +609,7 @@ SINA.lectures["anat3-cerebrum"] = {
    "options": [
     "0.5 mm",
     "1 to 2 cm",
-    "2 cm",
+    "8 to 10 mm",
     "3 to 4 mm"
    ],
    "answer": 3,
@@ -713,7 +713,7 @@ SINA.lectures["anat3-cerebrum"] = {
    "q": "Which functions belong to the frontal lobe? (choose all)",
    "options": [
     "Personality and behaviour",
-    "Speech production (Broca)",
+    "Speech production in Broca’s area",
     "Vision",
     "Hearing"
    ],
@@ -742,9 +742,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "target": "frontal",
    "options": [
     "Frontal lobe",
-    "Lateral sulcus (Sylvius)",
-    "Wernicke’s area (understanding)",
-    "Postcentral gyrus (sensory strip)"
+    "Lateral sulcus of Sylvius",
+    "Wernicke’s area",
+    "Postcentral gyrus"
    ],
    "answer": 0,
    "why": "The arrow points to the frontal lobe. The fully labelled diagram is on the Visual tab."
@@ -753,9 +753,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "q": "Which structure is at the arrow?",
    "target": "parietal",
    "options": [
-    "Precentral gyrus (motor strip)",
+    "Precentral gyrus",
     "Parietal lobe",
-    "Lateral sulcus (Sylvius)",
+    "Lateral sulcus of Sylvius",
     "Occipital lobe"
    ],
    "answer": 1,
@@ -765,7 +765,7 @@ SINA.lectures["anat3-cerebrum"] = {
    "q": "Which structure is at the arrow?",
    "target": "occipital",
    "options": [
-    "Lateral sulcus (Sylvius)",
+    "Lateral sulcus of Sylvius",
     "Cerebellum",
     "Occipital lobe",
     "Parietal lobe"
@@ -777,9 +777,9 @@ SINA.lectures["anat3-cerebrum"] = {
    "q": "Which structure is at the arrow?",
    "target": "temporal",
    "options": [
-    "Postcentral gyrus (sensory strip)",
-    "Lateral sulcus (Sylvius)",
-    "Central sulcus (Rolando)",
+    "Postcentral gyrus",
+    "Lateral sulcus of Sylvius",
+    "Central sulcus of Rolando",
     "Temporal lobe"
    ],
    "answer": 3,
@@ -789,25 +789,25 @@ SINA.lectures["anat3-cerebrum"] = {
    "q": "Which structure is at the arrow?",
    "target": "central-sulcus",
    "options": [
-    "Central sulcus (Rolando)",
-    "Postcentral gyrus (sensory strip)",
-    "Wernicke’s area (understanding)",
+    "Central sulcus of Rolando",
+    "Postcentral gyrus",
+    "Wernicke’s area",
     "Frontal lobe"
    ],
    "answer": 0,
-   "why": "The arrow points to the central sulcus (rolando). The fully labelled diagram is on the Visual tab."
+   "why": "The arrow points to the central sulcus of Rolando. The fully labelled diagram is on the Visual tab."
   },
   {
    "q": "Which structure is at the arrow?",
    "target": "lateral-sulcus",
    "options": [
-    "Postcentral gyrus (sensory strip)",
-    "Lateral sulcus (Sylvius)",
-    "Broca’s area (speech)",
+    "Postcentral gyrus",
+    "Lateral sulcus of Sylvius",
+    "Broca’s area",
     "Occipital lobe"
    ],
    "answer": 1,
-   "why": "The arrow points to the lateral sulcus (sylvius). The fully labelled diagram is on the Visual tab."
+   "why": "The arrow points to the lateral sulcus of Sylvius. The fully labelled diagram is on the Visual tab."
   }
  ],
  "cards": [
