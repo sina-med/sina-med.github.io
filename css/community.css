@@ -773,6 +773,5 @@ a, a:hover, .linkbtn, .linkbtn:hover, button, button:hover { text-decoration: no
 .dp-n, .dp-b { display: block; font-size: .82rem; color: var(--muted); }
 .dk-foot { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .9rem; }
 .dk-foot .meta { margin: 0; }
-/* the reasoning button carries its name, so it is not mistaken for a hint */
-.rsn-open { display: inline-flex; align-items: center; gap: .35rem; width: auto; padding: 0 .6rem; }
-.rsn-open .rsn-lbl { font-size: .84rem; }
+/* the reasoning button is icon only: "Explain why" shows on hover, and screen readers still hear its name */
+.rsn-open .rsn-lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
