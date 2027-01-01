@@ -72,7 +72,8 @@
     if (typeof navigator !== "undefined" && navigator.onLine === false) return "You are offline. Reconnect, then reload.";
     return "Could not reach the chat server. Reload in a moment.";
   }
-  function ready() {
+  function ready(ms) { return boot().then(function (d) { touch(typeof ms === "number" ? ms : 0); return d; }); }
+  function boot() {
     if (!FIREBASE) return Promise.reject(new Error("off"));
     if (readyP) return readyP;
     readyP = loadSdk()
@@ -94,28 +95,71 @@
     return readyP;
   }
 
-  /* ---------- presence: one entry per open device, removed by the server when it disconnects ---------- */
-  var counts = { all: 0 }, countCbs = [];
+  /* ---------- connection: the free database plan takes 100 devices at once, so Sina connects only while it needs to.
+     Pages that update live (chat, Friends, exam preparation) keep the connection; elsewhere it closes a minute after
+     the last use, and opens again by itself at the next one. Students in Friends stay connected, for duel invitations. ---------- */
+  var online = true, offT = null, IDLE = 6e4;
+  function keepOn() { return /^#\/(chat|friends|prep)\b/.test(location.hash) || !!get("sina:pid", null) || !!document.querySelector(".wr-ov"); }
+  var offAt = 0;
+  function touch(ms) {
+    if (!db) return;
+    if (!online) { db.goOnline(); online = true; }
+    var at = Date.now() + (ms || IDLE);
+    if (ms && offT && offAt > at) return;   /* a short hold never cuts a longer one */
+    clearTimeout(offT); offAt = at; offT = setTimeout(idle, at - Date.now());
+  }
+  function idle() {
+    if (!db) return;
+    if (keepOn()) { offAt = Date.now() + IDLE; offT = setTimeout(idle, IDLE); return; }
+    db.goOffline(); online = false;
+  }
+
+  /* ---------- presence: each open device writes presence/<uid> with the server time when Sina opens, then every
+     4 minutes while it is in view. A device counts as online for 10 minutes after its last write. Nothing is removed
+     when the connection closes, since it now closes while the student is still on the site. ---------- */
+  var counts = { all: 0 }, countCbs = [], FRESH = 6e5, BEAT = 24e4, offset = 0, lastBeat = 0, liveRef = null, liveVal = null;
+  function fresh(v) { return !!v && +v.t > Date.now() + offset - FRESH; }
+  /* only recent entries: with ".indexOn": "t" in the database rules the server does the filtering; without it the
+     database sends the whole list and the same filter runs here */
+  function recent(path) { return db.ref(path).orderByChild("t").startAt(Date.now() + offset - FRESH); }
+  function freshOnly(all) { var o = {}; Object.keys(all || {}).forEach(function (k) { if (fresh(all[k])) o[k] = all[k]; }); return o; }
+  function setCounts(all) {
+    var c = { all: 0 }, f = freshOnly(all);
+    Object.keys(f).forEach(function (k) { var y = f[k].y || "other"; c.all++; c[y] = (c[y] || 0) + 1; });
+    counts = c; badge(); countCbs.forEach(function (fn) { fn(c); });
+  }
   var me = null;   /* this device's presence entry; moves when the moderator signs in or out */
   function joinPresence() {
     me = db.ref("presence/" + uid);
-    var ref = me;
-    ref.onDisconnect().remove().then(function () { if (me === ref) ref.set({ y: year() || "other", t: fb.database.ServerValue.TIMESTAMP }); });
+    me.set({ y: year() || "other", t: fb.database.ServerValue.TIMESTAMP }).catch(function () {});
   }
   function leavePresence() {
     if (!me) return Promise.resolve();
     var ref = me; me = null;
-    return ref.onDisconnect().cancel().then(function () { return ref.remove(); }).catch(function () {});
+    return ref.remove().catch(function () {});
+  }
+  function beat() {
+    lastBeat = Date.now();
+    return ready(8e3).then(function () { joinPresence(); onlWrite(true); });   /* a beat holds the connection 8 seconds */
+  }
+  /* the live count, only on the pages that keep the connection; elsewhere the count read when Sina opened stays */
+  function liveCount() {
+    var want = /^#\/(chat|prep)\b/.test(location.hash);
+    if (want && !liveRef && db) { liveRef = recent("presence"); liveRef.on("value", function (x) { liveVal = x.val() || {}; setCounts(liveVal); }, function () {}); }
+    else if (!want && liveRef) { liveRef.off(); liveRef = null; liveVal = null; }
   }
   function startPresence() {
-    ready().then(function () {
-      db.ref(".info/connected").on("value", function (s) { if (s.val() === true) { joinPresence(); onlLast = ""; onlRef = null; setTimeout(onlWrite, 600); setTimeout(hallWrite, 1200); } });
-      document.addEventListener("sina:program", function () { if (me) me.update({ y: year() || "other", t: fb.database.ServerValue.TIMESTAMP }); });
-      db.ref("presence").on("value", function (s) {
-        var c = { all: 0 }; s.forEach(function (ch) { var y = (ch.val() || {}).y || "other"; c.all++; c[y] = (c[y] || 0) + 1; });
-        counts = c; badge(); countCbs.forEach(function (f) { f(c); });
-      });
-    }).catch(function () {});
+    beat().then(function () {
+      db.ref(".info/serverTimeOffset").once("value").then(function (x) { offset = +x.val() || 0; }).catch(function () {});
+      db.ref(".info/connected").on("value", function (x) { if (x.val() === true) { onlLast = ""; setTimeout(hallWrite, 1200); } });
+      document.addEventListener("sina:program", function () { if (me) joinPresence(); });
+      liveCount();
+      return recent("presence").once("value");
+    }).then(function (x) { if (!liveRef) setCounts(x.val() || {}); }).catch(function () {});
+    setInterval(function () { if (document.visibilityState === "visible") beat(); }, BEAT);
+    setInterval(function () { if (liveVal) setCounts(liveVal); }, 6e4);   /* entries age out while the page stays open */
+    document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible" && Date.now() - lastBeat > BEAT) beat(); });
+    window.addEventListener("hashchange", function () { if (db) { liveCount(); if (keepOn()) touch(); } });
   }
   /* "● 12 online" in the header, next to What's new; it opens the chat */
   function badge() {
@@ -131,7 +175,9 @@
   }
 
   /* ---------- who's online: chat names, and for students who switch it on, what they are doing ----------
-     Kept under onl/<uid>, apart from presence/, so the online counter works even before its rules exist.
+     Kept under onl/<uid>, apart from presence/, so the online counter works even before its rules exist. Written with
+     each presence beat and when the page changes (queued until the next connection); readers skip entries older than
+     10 minutes.
      Students without a Sina account are listed by name only and see only names and "Online"; that part is decided
      in the app, not by the database, which cannot tell who has a Sina account. */
   var ONL = "sina:onl";
@@ -155,20 +201,20 @@
       d.k === "practice" ? "Practising questions" : d.k === "duel" ? "In a duel" : d.k === "clinidle" ? "Playing Clinidle" : "";
   }
   var onlRef = null, onlLast = "";
-  function onlWrite() {
+  function onlWrite(force) {
     if (!db || !uid) return;
     var p = onlPref();
     if (!plus() || !myName() || p.hide) {
-      if (onlRef) { var r = onlRef; onlRef = null; onlLast = ""; r.onDisconnect().cancel().catch(function () {}); r.remove().catch(function () {}); }
+      if (onlRef) { var r = onlRef; onlRef = null; onlLast = ""; r.remove().catch(function () {}); }
       return;
     }
     var a = hasAcct(), v = { n: myName(), a: a, t: fb.database.ServerValue.TIMESTAMP };
     if (a && p.s) v.s = p.s;
     if (a && p.act && document.visibilityState !== "hidden") { var d = doing(); if (d) v.d = d; }
-    var key = uid + JSON.stringify([v.n, v.a, v.s, v.d]); if (key === onlLast) return; onlLast = key;
+    var key = uid + JSON.stringify([v.n, v.a, v.s, v.d]); if (key === onlLast && !force) return; onlLast = key;
     if (!onlRef || onlRef.key !== uid) {
       if (onlRef) onlRef.remove().catch(function () {});   /* the moderator signed in or out: the old ID leaves the list */
-      onlRef = db.ref("onl/" + uid); onlRef.onDisconnect().remove();
+      onlRef = db.ref("onl/" + uid);
     }
     onlRef.set(v).catch(function () {});
   }
@@ -207,9 +253,9 @@
       ready().then(function () {
         if (stop) return;
         hallWrite();
-        hr = db.ref("hall"); pr = db.ref("presence");
+        hr = db.ref("hall"); pr = recent("presence");
         hr.on("value", function (x) { H = x.val() || {}; out(); }, function () { if (!stop) cb(null); });
-        pr.on("value", function (x) { P = x.val() || {}; out(); }, function () {});
+        pr.on("value", function (x) { P = freshOnly(x.val() || {}); out(); }, function () {});
       }).catch(function () { if (!stop) cb(null); });
       return function () { stop = true; if (hr) hr.off(); if (pr) pr.off(); };
     }
@@ -982,7 +1028,8 @@
     ready().then(function () {
       if (!ul.isConnected) return;
       onlWrite();
-      var r = db.ref("onl"), fn = function (s) { data = s.val() || {}; draw(); };
+      var r = recent("onl"), raw = {}, fn = function (s) { raw = s.val() || {}; data = freshOnly(raw); draw(); }, age = setInterval(function () { data = freshOnly(raw); draw(); }, 6e4);
+      offs.push(function () { clearInterval(age); });
       r.on("value", fn, function () { ul.innerHTML = '<li class="meta">The online list is not switched on yet.</li>'; });
       offs.push(function () { r.off("value", fn); });
     }).catch(function () {});
@@ -1034,8 +1081,8 @@
       chips(); draw();
     }).catch(function () { list.innerHTML = '<p class="meta">Discussion is not switched on yet.</p>'; });
     /* who is studying these lectures right now: account holders only see it, as with the online list */
-    if (acc) ready().then(function () { return db.ref("onl").once("value"); }).then(function (s) {
-      var o = s.val() || {}, k = Object.keys(o).filter(function (u) { return u !== uid && o[u] && o[u].d && lids.indexOf(o[u].d.l) > -1; }).length, pp = el.querySelector(".mt-ppl");
+    if (acc) ready().then(function () { return recent("onl").once("value"); }).then(function (s) {
+      var o = freshOnly(s.val() || {}), k = Object.keys(o).filter(function (u) { return u !== uid && o[u] && o[u].d && lids.indexOf(o[u].d.l) > -1; }).length, pp = el.querySelector(".mt-ppl");
       if (k && pp) { pp.hidden = false; pp.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>' + k + (k === 1 ? " classmate studying" : " classmates studying") + ' these lectures · <a href="#/chat">View people</a>'; }
     }).catch(function () {});
   }
