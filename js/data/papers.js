@@ -21719,6 +21719,565 @@ SINA.papers = [
   ]
  },
  {
+  "id": "biochem-mock-jan1-2027",
+  "subject": "biochem",
+  "title": "Clinical biochemistry mock exam, January 1, 2027",
+  "year": "2027",
+  "keyBy": "sina",
+  "note": "The 25-question Clinical Biochemistry mock taken on Evalbox on January 1, 2027. The key was checked against Pr Kamal's lectures and scored 19.2/20. Question 5 is the one answer still uncertain.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1KaIvDU1zIbf4M7j0l_R4qr6k7l-Wf85m/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "During the transport of blood samples to the laboratory, it is recommended to:",
+    "options": [
+     "Shake the tubes vigorously.",
+     "Keep the tubes in a horizontal position.",
+     "Store the tubes at room temperature for as long as possible.",
+     "Avoid exposing the sample to daylight."
+    ],
+    "answers": [
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Tubes travel upright, handled gently and sent quickly, away from light, because light breaks down analytes like bilirubin.",
+    "notes": [
+     "Shaking causes hemolysis and falsely raises K+ and LDH.",
+     "Tubes are kept upright so the clot settles and the stopper stays dry.",
+     "Samples should reach the lab fast. Cells keep using glucose and leaking K+ while they wait.",
+     "Light breaks down photosensitive analytes such as bilirubin, so the sample is protected from daylight."
+    ]
+   },
+   {
+    "q": "In the event of blood sample hemolysis, assay results for the following parameters may be falsely elevated:",
+    "options": [
+     "Chloride.",
+     "Lactate dehydrogenase, LDH.",
+     "Sodium, Na+.",
+     "Potassium, K+."
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Red cells are full of LDH and K+, so when they burst both leak into the plasma and read falsely high.",
+    "notes": [
+     "Chloride is mostly extracellular, so hemolysis doesn't raise it.",
+     "Red cells are rich in LDH, so it leaks out on hemolysis.",
+     "Sodium is mainly extracellular, so hemolysis doesn't push it up.",
+     "K+ is the main intracellular cation, so it rises sharply in a hemolysed sample."
+    ]
+   },
+   {
+    "q": "Regarding thyroglobulin:",
+    "options": [
+     "It is a protein synthesized by thyroid follicular cells.",
+     "It is iodinated by deiodinase, also called iodothyronine deiodinase.",
+     "It is stored within the colloid of the thyroid follicle.",
+     "It binds thyroid hormones via lysosomal enzymes."
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroglobulin is made by the thyrocytes and stored in the colloid. Iodination is done by thyroperoxidase, and lysosomal enzymes release the hormones from it.",
+    "notes": [
+     "The thyrocytes make thyroglobulin, the scaffold on which T3 and T4 are built.",
+     "Thyroperoxidase iodinates it. Deiodinase recycles iodine from MIT and DIT.",
+     "It sits in the colloid until the thyrocyte takes it back in by endocytosis.",
+     "Lysosomal enzymes separate the hormones from thyroglobulin, they don't bind them to it."
+    ]
+   },
+   {
+    "q": "Regarding the thyroid hormone triiodothyronine, T3:",
+    "options": [
+     "It is the predominant thyroid hormone secreted by the thyroid gland.",
+     "It can bind to nuclear receptors.",
+     "It is converted into thyroxine, T4, in peripheral tissues.",
+     "It can bind to cytoplasmic receptors."
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lecture says T3 binds receptors in the cytoplasm to trigger effects and in the nucleus to drive gene transcription.",
+    "notes": [
+     "T4 is the main hormone secreted. T3 is mostly made in the tissues from T4.",
+     "In the nucleus T3 drives transcription of genes for the enzymes the cell needs.",
+     "It's the reverse: T4 is converted into T3 in peripheral tissues.",
+     "The lecture lists cytoplasmic receptors as well as nuclear ones."
+    ]
+   },
+   {
+    "q": "The presence of anti-TSH receptor antibodies in the body is responsible for:",
+    "options": [
+     "Goiter.",
+     "Graves' disease.",
+     "Idiopathic myxedema.",
+     "Hashimoto's thyroiditis."
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In the lecture, anti-TSH receptor antibodies are the cause of Graves' disease: they copy TSH and stimulate the receptor nonstop. This key is our best reading of the lecture, since no official correction was released.",
+    "notes": [
+     "Graves' disease often comes with a goiter, but the lecture ties the antibodies to Graves' disease itself, not to goiter as such.",
+     "The antibodies look like TSH and keep the receptor switched on, causing hyperthyroidism.",
+     "Idiopathic myxedema isn't linked to these antibodies in the lecture.",
+     "Hashimoto's comes from anti-thyroglobulin, anti-microsomal and anti-peroxidase antibodies."
+    ]
+   },
+   {
+    "q": "Regarding steroid hormones:",
+    "options": [
+     "They are derived from triglyceride metabolism.",
+     "The placenta is the main organ producing estrogens during the second and third trimesters of pregnancy.",
+     "They are synthesized by the adrenal medulla.",
+     "Estrogen synthesis is derived from androgens."
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Steroids come from cholesterol, made in the adrenal cortex and gonads. Estrogens are made from androgens by aromatase, and the placenta takes over estrogen production later in pregnancy.",
+    "notes": [
+     "They all come from cholesterol, not triglycerides.",
+     "From the second trimester the placenta becomes the main source of estrogens.",
+     "The adrenal cortex makes steroids. The medulla makes catecholamines.",
+     "Aromatase turns androgens into estrogens."
+    ]
+   },
+   {
+    "q": "Estrogen biosynthesis takes place:",
+    "options": [
+     "During both phases of the menstrual cycle, follicular and luteal.",
+     "Primarily in adipose tissue during reproductive life, between puberty and menopause.",
+     "In parallel with progesterone during the first phase of the menstrual cycle.",
+     "Primarily in the ovaries during menopause."
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Estrogens are made in both phases of the cycle. The ovary is the main source during reproductive life, and adipose tissue takes over after menopause.",
+    "notes": [
+     "Estrogens are produced in the follicular phase and again by the corpus luteum.",
+     "Before menopause the ovary is the main source. Adipose tissue matters after menopause.",
+     "Progesterone is made in the second, luteal phase.",
+     "After menopause the ovaries stop, and peripheral fat becomes the main source."
+    ]
+   },
+   {
+    "q": "21-hydroxylase deficiency is responsible for the hypersecretion of:",
+    "options": [
+     "Aldosterone.",
+     "ACTH.",
+     "Cortisol.",
+     "Adrenal androgens."
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Without 21-hydroxylase, cortisol and aldosterone can't be made. Low cortisol lifts the brake on ACTH, and the precursors are pushed toward androgens.",
+    "notes": [
+     "Aldosterone also needs 21-hydroxylase, so it falls.",
+     "No cortisol feedback means ACTH rises.",
+     "Cortisol can't be made, so it falls.",
+     "Piled-up precursors are diverted to adrenal androgens."
+    ]
+   },
+   {
+    "q": "Pheochromocytoma:",
+    "options": [
+     "Is diagnosed by measuring vanillylmandelic acid, VMA, in urine.",
+     "Is a frequently malignant tumor proliferation.",
+     "Is characterized by a marked production of methoxylated derivatives of epinephrine, metanephrines, in the blood.",
+     "Is predominantly located in the adrenal medulla."
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lecture's first-line test is plasma metanephrines. Pheochromocytoma is benign in 90% of cases and in the adrenal medulla in 90%.",
+    "notes": [
+     "In the lecture, urinary VMA is the first test for neuroblastoma. For pheochromocytoma it's plasma metanephrines.",
+     "It's benign in 90% of cases.",
+     "Plasma metaepinephrine and normetanephrine are the first-line test, with very good sensitivity and specificity.",
+     "90% arise in the adrenal medulla."
+    ]
+   },
+   {
+    "q": "Factors that can stimulate catecholamine secretion include:",
+    "options": [
+     "A mild elevation in body temperature.",
+     "Hypoxia.",
+     "Pain.",
+     "Hyperglycemia."
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lecture lists low blood pressure, hypoxia and hypercapnia as reflex triggers, hypoglycemia and hypothermia as central ones, and pain, emotion, stress and exercise.",
+    "notes": [
+     "Hypothermia triggers secretion, not a mild fever.",
+     "Carotid chemoreceptors sense hypoxia and trigger the reflex.",
+     "Pain is one of the triggers, with emotion, stress and exercise.",
+     "Hypoglycemia triggers it, not hyperglycemia."
+    ]
+   },
+   {
+    "q": "In pancreatic beta cells, hyperglycemia is responsible for the following actions:",
+    "options": [
+     "Autocrine binding of insulin to its receptor.",
+     "Calcium efflux from the intracellular to the extracellular compartment.",
+     "Insulin secretion.",
+     "Glucose entry via saturable transporters."
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Glucose enters the beta cell through GLUT2, ATP rises, K+ channels close, calcium flows in and insulin is released.",
+    "notes": [
+     "The key effect of glucose on the beta cell is insulin secretion, not insulin acting back on it.",
+     "Calcium flows into the cell, and that triggers insulin release.",
+     "Rising glucose is the main trigger for insulin secretion.",
+     "GLUT2 is a carrier, so glucose entry through it is saturable."
+    ]
+   },
+   {
+    "q": "In peripheral cells, insulin:",
+    "options": [
+     "Activates the conversion of glucose into fatty acids.",
+     "Activates proteolysis.",
+     "Activates the conversion of amino acids into glucose, gluconeogenesis.",
+     "Activates lipolysis."
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin is the storage hormone: it drives lipogenesis and protein synthesis and blocks breakdown and gluconeogenesis.",
+    "notes": [
+     "Insulin drives lipogenesis from glucose.",
+     "Insulin blocks protein breakdown.",
+     "Insulin blocks gluconeogenesis. Glucagon and cortisol drive it.",
+     "Insulin blocks lipolysis."
+    ]
+   },
+   {
+    "q": "Transaminases increase markedly with a predominance of ALT in the following condition:",
+    "options": [
+     "Hepatic cholestasis.",
+     "Skeletal muscle injury.",
+     "Chronic hepatitis.",
+     "Acute hepatitis."
+    ],
+    "answers": [
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A big rise with ALT above AST is the picture of acute hepatitis, with hepatocyte necrosis.",
+    "notes": [
+     "Cholestasis mainly raises ALP and GGT. Transaminases move only a little.",
+     "Muscle injury mostly raises AST and CK, not ALT.",
+     "Chronic hepatitis gives a moderate rise, not a marked one.",
+     "Acute hepatitis gives a marked rise with ALT above AST."
+    ]
+   },
+   {
+    "q": "Circumstances that can cause an isolated elevation of serum Gamma-Glutamyl Transferase, GGT, without an increase in Alkaline Phosphatase, ALP, include:",
+    "options": [
+     "Prolonged fasting.",
+     "Physical exercise.",
+     "Alcohol consumption.",
+     "Intake of certain medications."
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "GGT is an inducible enzyme, so alcohol and enzyme-inducing drugs can raise it alone.",
+    "notes": [
+     "Fasting doesn't induce GGT.",
+     "Exercise raises CK and AST, not GGT.",
+     "Alcohol induces GGT, which is why it's used to follow drinking.",
+     "Enzyme inducers such as some antiepileptics raise GGT."
+    ]
+   },
+   {
+    "q": "Laboratory parameters whose elevation in the blood supports a diagnosis of cholestasis syndrome include:",
+    "options": [
+     "Unconjugated, indirect, bilirubin.",
+     "Aminotransferases, AST and ALT.",
+     "Alkaline phosphatase, ALP.",
+     "Gamma-glutamyl transferase, GGT."
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cholestasis raises ALP and GGT, plus conjugated bilirubin.",
+    "notes": [
+     "Cholestasis raises conjugated bilirubin. Unconjugated bilirubin points to hemolysis.",
+     "Transaminases reflect hepatocyte damage, not cholestasis.",
+     "ALP rises in cholestasis.",
+     "GGT rises with ALP and confirms the liver origin."
+    ]
+   },
+   {
+    "q": "Uric acid:",
+    "options": [
+     "Its measurement requires a purine-free diet for three days prior to sampling.",
+     "Its blood concentration decreases in renal failure.",
+     "Its serum concentration varies proportionally with that of creatinine.",
+     "Its measurement does not require fasting."
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The renal lecture says the patient should be fasting and on a purine-free diet for the three days before the sample.",
+    "notes": [
+     "The lecture asks for a purine-free diet for the previous three days.",
+     "Its serum level rises in renal failure.",
+     "The lecture says it's often not proportional to urea and creatinine.",
+     "The sample is taken fasting."
+    ]
+   },
+   {
+    "q": "Complications of chronic kidney disease, CKD, include:",
+    "options": [
+     "Drug toxicity.",
+     "Fluid and electrolyte imbalance.",
+     "Hyperglycemia.",
+     "Hypercholesterolemia."
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The failing kidney can't clear drugs or keep water and electrolytes in balance.",
+    "notes": [
+     "Drugs cleared by the kidney build up, so doses must be adjusted.",
+     "The kidney can't keep water, K+, calcium, phosphate and bicarbonate in balance.",
+     "CKD tends toward hypoglycemia, because the kidney clears less insulin.",
+     "CKD dyslipidemia is mostly high triglycerides. High cholesterol points more to nephrotic syndrome."
+    ]
+   },
+   {
+    "q": "Regarding troponins:",
+    "options": [
+     "Assay of their T or I subunits can be specific to cardiac muscle.",
+     "An increase in their blood concentration can be detected within the first hour of myocardial infarction.",
+     "It is recommended to monitor serial measurements for the same patient in different laboratories.",
+     "An increase in their blood concentration can be observed outside of myocardial infarction."
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "cTnT and cTnI have cardiac isoforms. They rise 2 hours after the pain with the hypersensitive test and 4 hours with the standard one, and follow-up should stay in one lab.",
+    "notes": [
+     "Troponin T and I have cardiac isoforms, cTnT and cTnI.",
+     "The earliest rise is at 2 hours with the hypersensitive test, not within the first hour.",
+     "Troponin assays aren't standardized, so follow-up is done in the same lab.",
+     "They also rise in myocarditis, drug toxicity and other non-ischemic damage."
+    ]
+   },
+   {
+    "q": "Markers of chronic heart failure include:",
+    "options": [
+     "Creatine kinase-MB, CK-MB.",
+     "B-type natriuretic peptide, BNP.",
+     "N-terminal pro-B-type natriuretic peptide, NT-proBNP.",
+     "Myoglobin."
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lecture gives BNP and NT-proBNP for chronic heart failure and troponins for acute coronary syndrome.",
+    "notes": [
+     "CK-MB is an old marker of myocardial infarction.",
+     "BNP is one of the two heart failure markers.",
+     "NT-proBNP has the same diagnostic value as BNP.",
+     "Myoglobin is an early, non-specific marker of muscle or heart damage."
+    ]
+   },
+   {
+    "q": "The organs where hydroxylation of vitamin D3 occurs are:",
+    "options": [
+     "The skin.",
+     "The kidneys.",
+     "The liver.",
+     "The small intestine."
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The liver adds the 25-OH, then the kidney adds the 1-alpha-OH to make active calcitriol.",
+    "notes": [
+     "The skin makes vitamin D3 under UV light but doesn't hydroxylate it.",
+     "The kidney's 1-alpha-hydroxylase makes active calcitriol.",
+     "The liver makes 25-OH vitamin D.",
+     "The intestine is where calcitriol acts, absorbing calcium."
+    ]
+   },
+   {
+    "q": "Calcitonin:",
+    "options": [
+     "Is a hormone synthesized by the parathyroid glands.",
+     "Is a hypercalcemic hormone.",
+     "Is a hyperphosphatemia hormone.",
+     "Decreases renal reabsorption of calcium and phosphorus."
+    ],
+    "answers": [
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcitonin comes from the thyroid C cells and lowers blood calcium and phosphate.",
+    "notes": [
+     "Thyroid C cells make calcitonin. The parathyroids make PTH.",
+     "It lowers calcium.",
+     "It lowers phosphate.",
+     "It makes the kidney excrete more calcium and phosphate."
+    ]
+   },
+   {
+    "q": "Regarding serum calcium measurement:",
+    "options": [
+     "In clinical practice, it is frequently ordered alongside serum phosphorus measurement.",
+     "It must be performed postprandially.",
+     "Serum calcium may falsely decrease during prolonged tourniquet application at venipuncture.",
+     "Serum calcium must be corrected in cases of hypoalbuminemia."
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcium and phosphate are read together, taken fasting, and calcium is corrected for albumin.",
+    "notes": [
+     "Calcium and phosphate are ordered together as the phosphocalcic balance.",
+     "The sample is taken fasting.",
+     "A long tourniquet concentrates proteins and falsely raises calcium.",
+     "About half of calcium is bound to albumin, so low albumin lowers total calcium."
+    ]
+   },
+   {
+    "q": "Regarding water and electrolyte exchanges between intracellular and extracellular compartments:",
+    "options": [
+     "Electroneutrality is maintained in both compartments.",
+     "Water flows from the hypertonic compartment to the hypotonic compartment.",
+     "The plasma membrane is semipermeable.",
+     "Potassium is extruded into the extracellular compartment via active transport."
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Each compartment stays electrically neutral, and water crosses the semipermeable membrane toward the more concentrated side.",
+    "notes": [
+     "In each compartment, cations balance anions.",
+     "Water moves toward the hypertonic side.",
+     "The membrane lets water through but not most solutes.",
+     "The Na+/K+ pump brings K+ in and pushes Na+ out."
+    ]
+   },
+   {
+    "q": "Regarding sodium:",
+    "options": [
+     "It plays a role in fluid and electrolyte balance.",
+     "It plays a role in maintaining intracellular osmotic pressure.",
+     "Its blood concentration depends on the body's hydration status.",
+     "Hyponatremia can result primarily from water loss, dehydration."
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Sodium is the main extracellular cation and sets extracellular osmolality, so its level reflects hydration.",
+    "notes": [
+     "Sodium drives extracellular volume and fluid balance.",
+     "K+ holds intracellular osmotic pressure. Sodium is extracellular.",
+     "Natremia reflects the balance of water, so it shifts with hydration.",
+     "Water loss concentrates sodium and gives hypernatremia."
+    ]
+   },
+   {
+    "q": "The following parameters regulate fluid and electrolyte balance at the renal level:",
+    "options": [
+     "Insulin.",
+     "Aldosterone.",
+     "Cortisol.",
+     "Antidiuretic hormone, ADH."
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Aldosterone makes the kidney keep sodium and lose potassium, and ADH makes it keep water.",
+    "notes": [
+     "Insulin shifts K+ into cells but isn't a renal regulator of fluid balance.",
+     "Aldosterone makes the distal nephron reabsorb Na+ and excrete K+.",
+     "Cortisol isn't one of the renal regulators here.",
+     "ADH makes the collecting duct reabsorb water."
+    ]
+   }
+  ]
+ },
+ {
   "id": "biochem-mock-2026",
   "questions": [
    {
