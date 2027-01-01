@@ -21811,7 +21811,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The lecture says T3 binds receptors in the cytoplasm to trigger effects and in the nucleus to drive gene transcription.",
+    "why": "The lecture says T3 binds receptors in the cytoplasm to trigger effects and in the nucleus to drive gene transcription. Beyond the course: the receptor that carries T3's effect is in the nucleus. In the cytoplasm T3 mostly attaches to binding proteins that carry it, not to receptors. The lecture says cytoplasmic and nuclear receptors, so answer both for this exam.",
     "notes": [
      "T4 is the main hormone secreted. T3 is mostly made in the tissues from T4.",
      "In the nucleus T3 drives transcription of genes for the enzymes the cell needs.",
@@ -21833,7 +21833,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Anti-TSH receptor antibodies copy TSH and stimulate the thyroid nonstop, causing Graves' disease with a diffuse goiter.",
+    "why": "Anti-TSH receptor antibodies copy TSH and stimulate the thyroid nonstop, causing Graves' disease with a diffuse goiter. Beyond the course: the antibodies cause Graves' disease, and goiter is one of its signs, because the same antibodies make the gland grow. It is a sign of the disease, not a separate condition.",
     "notes": [
      "The constant stimulation makes the whole thyroid grow, so Graves' disease comes with a goiter.",
      "The antibodies look like TSH and keep the receptor switched on, causing hyperthyroidism.",
@@ -21920,7 +21920,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The lecture's first-line test is plasma metanephrines. Pheochromocytoma is benign in 90% of cases and in the adrenal medulla in 90%.",
+    "why": "The lecture's first-line test is plasma metanephrines. Pheochromocytoma is benign in 90% of cases and in the adrenal medulla in 90%. Beyond the course: urinary VMA is still a recognised test for pheochromocytoma, only less sensitive than metanephrines. The lecture keeps VMA for neuroblastoma, so the key counts it wrong.",
     "notes": [
      "In the lecture, urinary VMA is the first test for neuroblastoma. For pheochromocytoma it's plasma metanephrines.",
      "It's benign in 90% of cases.",
@@ -21964,7 +21964,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Glucose raises ATP, K+ channels close, calcium flows in and insulin is released. The lecture adds that the released insulin binds its own receptor on the beta cell by an autocrine effect. It never says glucose enters through saturable transporters, and the key counts that option wrong.",
+    "why": "Glucose raises ATP, K+ channels close, calcium flows in and insulin is released. The lecture adds that the released insulin binds its own receptor on the beta cell by an autocrine effect. It never says glucose enters through saturable transporters, and the key counts that option wrong. Beyond the course: glucose enters beta cells through GLUT2, a carrier, and carrier transport can in principle be saturated. GLUT2 needs about 15 to 20 mmol/L to be half saturated, so it never saturates at normal sugar levels, which is why the key counts that option wrong. Whether insulin really acts back on its own beta cell is still debated in research.",
     "notes": [
      "The lecture says the released insulin binds its own receptor on the beta cell by an autocrine effect.",
      "Calcium flows into the cell, and that triggers insulin release.",
@@ -22071,7 +22071,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The renal lecture says the patient should be fasting and on a purine-free diet for the three days before the sample.",
+    "why": "The renal lecture says the patient should be fasting and on a purine-free diet for the three days before the sample. Beyond the course: most labs today ask for neither a purine-free diet nor fasting before a uric acid test. The lecture asks for both, so answer the lecture's way here.",
     "notes": [
      "The lecture asks for a purine-free diet for the previous three days.",
      "Its serum level rises in renal failure.",
@@ -22093,7 +22093,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The failing kidney can't clear drugs or keep water and electrolytes in balance.",
+    "why": "The failing kidney can't clear drugs or keep water and electrolytes in balance. Beyond the course: abnormal blood fats are a recognised complication of chronic kidney disease, but it is mostly high triglycerides, and cholesterol is often normal. That is why hypercholesterolemia is not counted.",
     "notes": [
      "Drugs cleared by the kidney build up, so doses must be adjusted.",
      "The kidney can't keep water, K+, calcium, phosphate and bicarbonate in balance.",
@@ -22115,7 +22115,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "cTnT and cTnI have cardiac isoforms. They rise 2 hours after the pain with the hypersensitive test and 4 hours with the standard one, and follow-up should stay in one lab.",
+    "why": "cTnT and cTnI have cardiac isoforms. They rise 2 hours after the pain with the hypersensitive test and 4 hours with the standard one, and follow-up should stay in one lab. Beyond the course: with the latest high-sensitivity tests a rise can often be seen within the first hour, and the European Society of Cardiology uses a 0 and 1 hour rule. The lecture gives 2 hours, so the key counts the first hour as wrong.",
     "notes": [
      "Troponin T and I have cardiac isoforms, cTnT and cTnI.",
      "The earliest rise is at 2 hours with the hypersensitive test, not within the first hour.",
@@ -22180,7 +22180,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Calcitonin comes from the thyroid C cells and lowers blood calcium and phosphate.",
+    "why": "Calcitonin comes from the thyroid C cells and lowers blood calcium and phosphate. Beyond the course: calcitonin does lower renal reabsorption of calcium and phosphorus, but in humans this effect is small.",
     "notes": [
      "Thyroid C cells make calcitonin. The parathyroids make PTH.",
      "It lowers calcium.",
@@ -22202,7 +22202,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Calcium and phosphate are read together, taken fasting, and calcium is corrected for albumin.",
+    "why": "Calcium and phosphate are read together, taken fasting, and calcium is corrected for albumin. Beyond the course: the albumin correction is accepted but unreliable, and many labs now prefer measuring ionized calcium directly.",
     "notes": [
      "Calcium and phosphate are ordered together as the phosphocalcic balance.",
      "The sample is taken fasting.",
@@ -22268,7 +22268,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Aldosterone makes the kidney keep sodium and lose potassium, and ADH makes it keep water.",
+    "why": "Aldosterone makes the kidney keep sodium and lose potassium, and ADH makes it keep water. Beyond the course: cortisol at high levels acts on the aldosterone receptor, and insulin makes the kidney tubules hold sodium, so both play a part. The key keeps the two main regulators, aldosterone and ADH.",
     "notes": [
      "Insulin shifts K+ into cells but isn't a renal regulator of fluid balance.",
      "Aldosterone makes the distal nephron reabsorb Na+ and excrete K+.",
