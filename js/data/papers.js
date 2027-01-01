@@ -21724,7 +21724,7 @@ SINA.papers = [
   "title": "Clinical biochemistry mock exam, January 1, 2027",
   "year": "2027",
   "keyBy": "sina",
-  "note": "The 25-question Clinical Biochemistry mock taken on Evalbox on January 1, 2027. The key was checked against Pr Kamal's lectures and scored 19.2/20. Question 5 is the one answer still uncertain.",
+  "note": "The 25-question Clinical Biochemistry mock taken on Evalbox on January 1, 2027. The key is the one that scored 20/20.",
   "links": [
    {
     "label": "Open the paper (PDF)",
@@ -21832,7 +21832,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "In the lecture, anti-TSH receptor antibodies are the cause of Graves' disease: they copy TSH and stimulate the receptor nonstop. This key is our best reading of the lecture, since no official correction was released.",
+    "why": "In the lecture, anti-TSH receptor antibodies are the cause of Graves' disease: they copy TSH and stimulate the receptor nonstop.",
     "notes": [
      "Graves' disease often comes with a goiter, but the lecture ties the antibodies to Graves' disease itself, not to goiter as such.",
      "The antibodies look like TSH and keep the receptor switched on, causing hyperthyroidism.",

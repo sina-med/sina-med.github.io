@@ -855,13 +855,24 @@
   var remT; function remindSoon() { clearTimeout(remT); remT = setTimeout(remindSync, 4000); }
   /* keyboard for the card on screen: space or Enter flips, 1-4 rates */
   var FCK = null;
-  /* quiz keys on a laptop: A to H (or 1 to 8) pick an option, Enter checks or goes on, S saves the question.
+  /* quiz keys on a laptop: A to H (or 1 to 8) pick an option, up and down arrows move between options and Space ticks,
+     left and right arrows change question, Enter checks or goes on, S saves the question.
      Only on the question screens, never while typing, in a dialog, or on the one-page exam screen. */
   document.addEventListener("keydown", function (e) {
     if (e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable) return;
     if (document.querySelector(".rdlg, .coach, #year-chooser, .yc-backdrop, #drawer.is-open") || document.querySelector("#app .evb")) return;
     var opts = [].slice.call(document.querySelectorAll("#app .opt:not(.static)")).filter(function (o) { return !o.closest(".follow") && o.offsetParent; });
-    if (!opts.length && !document.querySelector("#app #qnext, #app #xn")) return;
+    if (!opts.length && !document.querySelector("#app #qnext, #app #xn, #app #fwd, #app #prev")) return;
+    /* arrows: up and down move between the options (Space ticks the highlighted one), left and right go to the previous or next question */
+    if (/^Arrow(Up|Down|Left|Right)$/.test(e.key) && !(e.target.closest && e.target.closest(".sl-car, .qgrid, .gal, [role=tablist], [role=listbox]"))) {
+      if (e.key === "ArrowUp" || e.key === "ArrowDown") {
+        if (!opts.length) return;
+        var at = opts.indexOf(document.activeElement), to = at < 0 ? (e.key === "ArrowDown" ? 0 : opts.length - 1) : Math.max(0, Math.min(opts.length - 1, at + (e.key === "ArrowDown" ? 1 : -1)));
+        e.preventDefault(); opts[to].focus(); return;
+      }
+      var nb = e.key === "ArrowLeft" ? document.querySelector("#app #prev:not([disabled]), #app #xp:not([disabled])") : document.querySelector("#app #qnext, #app #fwd, #app #xn");
+      if (nb) { e.preventDefault(); nb.click(); } return;
+    }
     var k = e.key.toLowerCase(), n = "abcdefgh".indexOf(k); if (n < 0 && /^[1-8]$/.test(k)) n = +k - 1;
     if (n >= 0 && k.length === 1) { var o = opts[n]; if (o && !o.disabled) { e.preventDefault(); o.click(); } return; }
     if (e.key === "Enter") {
